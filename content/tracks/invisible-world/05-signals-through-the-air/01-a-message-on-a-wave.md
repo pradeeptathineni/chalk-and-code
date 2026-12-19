@@ -94,6 +94,14 @@ Lightning sends out bursts of radio noise that add bumps to the size of every wa
 2. What does AM change about the wave? What does FM change?
 3. How does wifi turn a letter into something a wave can carry?
 
+<details><summary>Answer</summary>
+
+1. A carrier wave is a regular wave that carries a message. The message changes one of its features.
+2. AM changes the wave’s amplitude, while FM changes its frequency. The letters name the feature that varies.
+3. Wifi turns letters into binary bits and changes a radio wave to encode those bits. A receiver reads the changes back into data.
+
+</details>
+
 ## Where this goes next
 
 - [Wifi and Bluetooth](./02-wifi-and-bluetooth.md)

@@ -58,7 +58,7 @@ Try this:
 A signal from a satellite takes 0.07 seconds to arrive. How far away is the satellite?
 
 1. Light travels 300,000 km every second.
-2. 00{,}000 \times 0.07 = 21{,}000$.
+2. $300{,}000 \times 0.07 = 21{,}000$.
 3. The satellite is about **21,000 km** away.
 
 ## Your turn (faded example)
@@ -70,7 +70,7 @@ A signal takes 0.06 seconds.
 
 <details><summary>Answer</summary>
 
-00{,}000 \times 0.06 = 18{,}000$ km.
+$300{,}000 \times 0.06 = 18{,}000$ km.
 
 </details>
 
@@ -88,7 +88,7 @@ Two: the two points where the circles around A and B cross, one on each side of 
 
 <details><summary>Answer</summary>
 
-Light travels 00{,}000{,}000 \times 0.000001 = 300$ m in that time. Your map would put you 300 m away, maybe on the wrong street.
+Light travels $300{,}000{,}000 \times 0.000001 = 300$ m in that time. Your map would put you 300 m away, maybe on the wrong street.
 
 </details>
 
@@ -97,6 +97,14 @@ Light travels 00{,}000{,}000 \times 0.000001 = 300$ m in that time. Your map wou
 1. Does your phone send anything to the GPS satellites?
 2. How does a time delay tell you a distance?
 3. Why does one satellite only put you "somewhere on a circle"?
+
+<details><summary>Answer</summary>
+
+1. No. GPS satellites send timed signals, and your phone only receives them. The phone calculates its position from those signals.
+2. The signal travels at a known speed, so distance equals speed times travel time. A longer delay means a farther satellite.
+3. A known distance from one satellite places you on a circle around it. More satellite distances narrow down your location.
+
+</details>
 
 ## Where this goes next
 

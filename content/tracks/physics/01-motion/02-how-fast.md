@@ -98,6 +98,14 @@ $(-6 - 4)/(5 - 0) = -2\text{ m/s}$.
 2. On an $x$–$t$ graph, what does a flat line mean?
 3. Velocity is the ____ of the position–time graph.
 
+<details><summary>Answer</summary>
+
+1. Speed has size only, while velocity includes direction. Velocity is signed when you choose a positive direction.
+2. It means the object is not changing position. A horizontal graph has zero slope.
+3. Velocity is the slope of the position–time graph. Slope is change in position divided by change in time.
+
+</details>
+
 ## Where this goes next
 
 - [Speeding up: acceleration](./03-speeding-up.md)

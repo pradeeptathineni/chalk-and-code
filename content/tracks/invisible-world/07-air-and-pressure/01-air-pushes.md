@@ -53,7 +53,7 @@ Try this:
 A tabletop is 100 cm by 50 cm. Roughly how much weight is the air pressing down on it with?
 
 1. Area $= 100 \times 50 = 5{,}000$ square centimetres.
-2. About 1 kg on each square centimetre, so {,}000$ kg.
+2. About 1 kg on each square centimetre, so $5{,}000$ kg.
 3. That's **5 tonnes**, about the weight of an elephant. The table doesn't collapse because air underneath pushes up just as hard.
 
 ## Your turn (faded example)
@@ -92,6 +92,14 @@ With no air inside, nothing pushed the halves apart, while the outside air pushe
 1. What is air made of, and what are the particles doing?
 2. What causes air pressure?
 3. Why don't we feel air pressure pressing on us?
+
+<details><summary>Answer</summary>
+
+1. Air is made of particles moving in every direction. They move constantly and collide with things.
+2. Air pressure comes from particles colliding with a surface. Each collision pushes on it.
+3. Pressure pushes from every direction, including inside your body. The forces balance, so you do not feel a net push.
+
+</details>
 
 ## Where this goes next
 

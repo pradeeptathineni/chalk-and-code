@@ -92,6 +92,14 @@ Wind more turns of wire, so more loops add their fields together. (The next less
 2. What happens to the field when you switch off the current?
 3. What does reversing the current do?
 
+<details><summary>Answer</summary>
+
+1. Ørsted noticed that a wire carrying current deflected a nearby compass needle. The current created a magnetic field.
+2. The magnetic field around the wire disappears when current stops. The moving charges made the field.
+3. Reversing current reverses the magnetic field’s direction. The field follows the direction of charge flow.
+
+</details>
+
 ## Where this goes next
 
 - [Electromagnets](./02-electromagnets.md)

@@ -100,6 +100,14 @@ $2.5\text{ m/s}$ with it. Against it, $1.5 - 1 = 0.5\text{ m/s}$ in the directio
 2. Which heading gives the fastest crossing?
 3. When is landing straight opposite impossible?
 
+<details><summary>Answer</summary>
+
+1. $\vec v_{A/C}=\vec v_{A/B}+\vec v_{B/C}$. The middle reference frame matches, so the velocities add.
+2. Aim straight across for the fastest crossing. Any upstream angle reduces the across-river component of the boat’s speed.
+3. Landing straight opposite is impossible when the current is at least as fast as the boat’s speed across the water. The boat cannot cancel the full downstream current.
+
+</details>
+
 ## Where this goes next
 
 - Forces and Newton's laws (coming next in [Physics](../index.md))

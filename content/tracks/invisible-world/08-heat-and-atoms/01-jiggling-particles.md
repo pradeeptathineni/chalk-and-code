@@ -94,6 +94,14 @@ They only jiggle on the spot, over tiny distances, and they all jiggle in differ
 2. What did Robert Brown see, and what did Einstein work out about it?
 3. Do the particles in a solid move?
 
+<details><summary>Answer</summary>
+
+1. Everything is made of tiny particles, such as atoms and molecules. Their arrangement and motion make different materials.
+2. Brown saw pollen grains jiggle, and Einstein explained that water molecules bump them. Random collisions cause the motion.
+3. Yes. Solid particles vibrate around fixed places. They cannot travel freely through the solid.
+
+</details>
+
 ## Where this goes next
 
 - [Hot and cold: what temperature really is](./02-temperature-and-heat.md)

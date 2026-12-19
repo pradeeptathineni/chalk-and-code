@@ -30,10 +30,42 @@ function walk(dir) {
 const problems = []
 const lessons = []
 
+// Catch unmatched inline math while allowing display math and code examples
+function unmatchedMathLines(body) {
+  const failures = []
+  let inCode = false
+  for (const [index, line] of body.split("\n").entries()) {
+    if (/^\s*```/.test(line)) {
+      inCode = !inCode
+      continue
+    }
+    if (inCode) continue
+    const inline = line.replace(/\$\$/g, "")
+    if ((inline.match(/\$/g) ?? []).length % 2) failures.push(index + 1)
+  }
+  return failures
+}
+
+// Keep the known regressions covered even when lesson text changes
+const mathExamples = [
+  ["0 + 30 = 60$", true],
+  ["00{,}000 \\times 0.07 = 21{,}000$", true],
+  ["$30 + 30 = 60$", false],
+  ["$300{,}000 \\times 0.07 = 21{,}000$", false],
+]
+for (const [example, invalid] of mathExamples) {
+  if ((unmatchedMathLines(example).length > 0) !== invalid) {
+    throw new Error(`Math delimiter regression example failed: ${example}`)
+  }
+}
+
 for (const file of walk(join(root, "content/tracks"))) {
-  const { data } = matter(readFileSync(file, "utf8"))
+  const { data, content } = matter(readFileSync(file, "utf8"))
   if (!data.id) continue // track and unit landing pages
   const rel = relative(root, file)
+  for (const line of unmatchedMathLines(content)) {
+    problems.push(`${rel}:${line}: unmatched math delimiter`)
+  }
   for (const key of schema.required) {
     if (!(key in data)) problems.push(`${rel}: missing "${key}"`)
   }

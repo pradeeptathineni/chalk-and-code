@@ -57,20 +57,20 @@ Try this:
 
 You start with 800 radioactive atoms with a half-life of 2 hours. How many are left after 6 hours?
 
-1. 6 hours is  \div 2 = 3$ half-lives.
-2. Halve three times: 00 \to 400 \to 200 \to 100$.
+1. 6 hours is $6 \div 2 = 3$ half-lives.
+2. Halve three times: $800 \to 400 \to 200 \to 100$.
 3. About **100** atoms are left.
 
 ## Your turn (faded example)
 
 You start with 1,000 atoms of carbon-14 in a piece of wood. How many are left after 11,400 years?
 
-1. 1{,}400 \div 5{,}700 = \;?$ half-lives.
-2. Halve that many times: {,}000 \to \;? \to \;?$
+1. $11{,}400 \div 5{,}700 = \;?$ half-lives.
+2. Halve that many times: $1{,}000 \to \;? \to \;?$
 
 <details><summary>Answer</summary>
 
-2 half-lives: {,}000 \to 500 \to 250$. About 250 are left.
+2 half-lives: $1{,}000 \to 500 \to 250$. About 250 are left.
 
 </details>
 
@@ -80,7 +80,7 @@ You start with 1,000 atoms of carbon-14 in a piece of wood. How many are left af
 
 <details><summary>Answer</summary>
 
-One-eighth means it has halved three times ( \to \frac12 \to \frac14 \to \frac18$). Three half-lives of 5,700 years is about **17,100 years**.
+One-eighth means it has halved three times ($1 \to \frac12 \to \frac14 \to \frac18$). Three half-lives of 5,700 years is about **17,100 years**.
 
 </details>
 
@@ -97,6 +97,14 @@ Nobody can say. It has a 50% chance. Half-lives only become predictable when the
 1. What is a half-life?
 2. After two half-lives, what fraction is left?
 3. How does carbon dating work?
+
+<details><summary>Answer</summary>
+
+1. A half-life is the time it takes for half of a large group of unstable atoms to decay. Each atom decays randomly.
+2. One quarter remains. Half of the original remains after the first half-life, and half of that after the second.
+3. Carbon dating compares the carbon-14 left in once-living material with the expected starting amount. The decay rate estimates elapsed time.
+
+</details>
 
 ## Where this goes next
 

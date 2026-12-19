@@ -94,6 +94,14 @@ Longitudinal. The air is pushed and pulled back and forth in the same direction 
 2. What's the difference between a transverse and a longitudinal wave?
 3. Give one example of each.
 
+<details><summary>Answer</summary>
+
+1. A wave carries energy from place to place. The material itself usually does not travel along with it.
+2. In a transverse wave, motion is across the direction the wave travels; in a longitudinal wave, it is along that direction. The particle motion differs.
+3. A rope wave is transverse, and sound in air is longitudinal. The rope moves sideways while air particles vibrate along the sound’s path.
+
+</details>
+
 ## Where this goes next
 
 - [Measuring waves](./02-measuring-waves.md)

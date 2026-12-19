@@ -96,6 +96,14 @@ The signal is light, and your hand blocks it, just as it would block a flashligh
 2. How does a TV remote send "volume up"?
 3. Why might a robot's infrared sensor miss a black object?
 
+<details><summary>Answer</summary>
+
+1. William Herschel discovered infrared in 1800 by measuring temperatures beyond the red end of a spectrum. The thermometer warmed most outside visible red.
+2. The remote sends a coded pattern of infrared pulses. The TV reads the pattern as a command.
+3. A black surface absorbs much of the infrared instead of reflecting it to the sensor. Less reflected light returns.
+
+</details>
+
 ## Where this goes next
 
 - [Ultraviolet and beyond](./04-ultraviolet-and-beyond.md)

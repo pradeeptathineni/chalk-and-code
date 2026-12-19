@@ -53,7 +53,7 @@ Try this:
 Strength in the sim is turns × current (× 40 with the iron core). A coil has 10 turns, carries 2 A and has an iron core. How strong is it?
 
 1. Turns × current $= 10 \times 2 = 20$.
-2. With the core, $\times 40$: 0 \times 40 = 800$.
+2. With the core, $\times 40$: $20 \times 40 = 800$.
 3. Strength **800**.
 
 ## Your turn (faded example)
@@ -66,7 +66,7 @@ The same coil, 10 turns at 2 A, but without the core.
 
 <details><summary>Answer</summary>
 
-0 \times 2 = 20$, and with no core the strength is just 20. The core made it 40 times stronger.
+$10 \times 2 = 20$, and with no core the strength is just 20. The core made it 40 times stronger.
 
 </details>
 
@@ -93,6 +93,14 @@ So it can let go. Switch off the current and the electromagnet stops being a mag
 1. Name three ways to make an electromagnet stronger.
 2. What does the iron core do?
 3. Name two things at home that use an electromagnet.
+
+<details><summary>Answer</summary>
+
+1. Add more wire turns, increase the current, and add an iron core. Each makes the magnetic field stronger.
+2. The iron core concentrates the magnetic field and makes the electromagnet stronger. Its domains line up with the field.
+3. Doorbells and speakers use electromagnets. Current in a coil creates a changing magnetic force.
+
+</details>
 
 ## Where this goes next
 

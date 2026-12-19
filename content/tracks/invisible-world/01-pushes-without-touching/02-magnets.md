@@ -93,6 +93,14 @@ At any spot, the field points in just one direction. If two lines crossed, the f
 2. On a field-line picture, how can you tell where the field is strongest?
 3. Why does a compass point north?
 
+<details><summary>Answer</summary>
+
+1. They repel. Like magnetic poles push apart.
+2. Field lines are closest together where the field is strongest. Line density represents field strength.
+3. A compass needle lines up with Earth’s magnetic field. Its north end points toward Earth’s magnetic south near the geographic North Pole.
+
+</details>
+
 ## Where this goes next
 
 - [Static electricity](./03-static-electricity.md)

@@ -58,7 +58,7 @@ Try this:
 Wifi at 2.4 GHz has waves about 12.5 cm long. Light travels 300,000,000 m every second. Check that number.
 
 1. speed = wavelength × frequency, so wavelength = speed ÷ frequency.
-2. 00{,}000{,}000 \div 2{,}400{,}000{,}000 = 0.125$ m.
+2. $300{,}000{,}000 \div 2{,}400{,}000{,}000 = 0.125$ m.
 3. That's **12.5 cm**. ✓
 
 ## Your turn (faded example)
@@ -70,7 +70,7 @@ Wifi at 2.4 GHz has waves about 12.5 cm long. Light travels 300,000,000 m every 
 
 <details><summary>Answer</summary>
 
-00{,}000{,}000 \div 5{,}000{,}000{,}000 = 0.06$ m, which is 6 cm. Shorter waves get soaked up by walls more easily, which is one reason 5 GHz wifi is fast nearby but doesn't reach as far.
+$300{,}000{,}000 \div 5{,}000{,}000{,}000 = 0.06$ m, which is 6 cm. Shorter waves get soaked up by walls more easily, which is one reason 5 GHz wifi is fast nearby but doesn't reach as far.
 
 </details>
 
@@ -97,6 +97,14 @@ Bluetooth sends very weak signals to save battery. After a few metres and a wall
 1. What kind of light is wifi, and roughly how long are its waves?
 2. Give two things that make a wifi signal weaker.
 3. Why can a microwave oven interfere with wifi?
+
+<details><summary>Answer</summary>
+
+1. Wifi is radio light, with waves about 12.5 cm long at 2.4 GHz. Wavelength is speed divided by frequency.
+2. Distance, walls, and interference can weaken wifi. The signal spreads out and materials absorb some of it.
+3. Microwave ovens use radio waves near the 2.4 GHz wifi band. Their leakage can add noise on nearby channels.
+
+</details>
 
 ## Where this goes next
 

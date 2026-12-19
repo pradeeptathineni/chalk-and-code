@@ -52,7 +52,7 @@ Try this:
 A guitar string vibrates 110 times a second. How long is each sound wave in air?
 
 1. wavelength = speed ÷ frequency.
-2. 40 \div 110 \approx 3.1$.
+2. $340 \div 110 \approx 3.1$.
 3. Each wave is about **3 metres** long, longer than a car is wide.
 
 ## Your turn (faded example)
@@ -64,7 +64,7 @@ A whistle vibrates 3,400 times a second.
 
 <details><summary>Answer</summary>
 
-40 \div 3{,}400 = 0.1$ m, which is 10 cm. Higher pitch, shorter wave.
+$340 \div 3{,}400 = 0.1$ m, which is 10 cm. Higher pitch, shorter wave.
 
 </details>
 
@@ -91,6 +91,14 @@ Sound is squeezed and stretched air (or water, or rock). Space is almost empty, 
 1. What is sound, really?
 2. What decides the pitch of a sound? What decides how loud it is?
 3. What are infrasound and ultrasound?
+
+<details><summary>Answer</summary>
+
+1. Sound is a vibration traveling through a material as a pressure wave. Particles pass the vibration along.
+2. Frequency sets pitch, and amplitude relates to loudness. Faster vibrations sound higher, and larger pressure changes sound louder.
+3. Infrasound is below human hearing, while ultrasound is above it. Both are sound outside our usual frequency range.
+
+</details>
 
 ## Where this goes next
 
