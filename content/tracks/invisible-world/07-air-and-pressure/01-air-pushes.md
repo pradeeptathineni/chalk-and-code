@@ -39,9 +39,9 @@ You only notice air pressure when the push on one side is **different** from the
 
 ## Play with it
 
-<iframe src="../../../sims/air-pressure/index.html" title="Air pressure simulation" width="100%" height="860" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Air pressure simulation](../../../sims/air-pressure/preview.png)](../../../sims/air-pressure/index.html)
 
-[Open the sim on its own page](../../../sims/air-pressure/index.html)
+Open the sim: [Air pressure](../../../sims/air-pressure/index.html)
 
 Try this:
 1. Follow the red particle. How long does it go before hitting something?
@@ -60,7 +60,7 @@ A tabletop is 100 cm by 50 cm. Roughly how much weight is the air pressing down 
 
 A sheet of paper is about 20 cm by 30 cm.
 
-1. Area $= 20 \times 30 = \;?$ square centimetres.
+1. Area $= 20 \times 30 = \square$ square centimetres.
 2. Air pushes on it with about ___ kg.
 
 <details><summary>Answer</summary>

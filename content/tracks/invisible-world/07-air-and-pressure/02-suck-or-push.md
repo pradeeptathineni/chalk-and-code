@@ -41,9 +41,9 @@ There's no such thing as a pull from "suction". When you sip on a straw, you **l
 
 ## Play with it
 
-<iframe src="../../../sims/air-pressure/index.html" title="Air pressure simulation" width="100%" height="860" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Air pressure simulation](../../../sims/air-pressure/preview.png)](../../../sims/air-pressure/index.html)
 
-[Open the sim on its own page](../../../sims/air-pressure/index.html)
+Open the sim: [Air pressure](../../../sims/air-pressure/index.html)
 
 Try this:
 1. Press **Squeeze to half**. What happened to the pressure? Why do the particles hit the walls more often?

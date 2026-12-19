@@ -40,9 +40,9 @@ Infrared shows up in three ways you'll meet every day:
 
 ## Play with it
 
-<iframe src="../../../sims/light-spectrum/index.html" title="Light spectrum simulation" width="100%" height="780" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Light spectrum simulation](../../../sims/light-spectrum/preview.png)](../../../sims/light-spectrum/index.html)
 
-[Open the sim on its own page](../../../sims/light-spectrum/index.html)
+Open the sim: [Light spectrum](../../../sims/light-spectrum/index.html)
 
 Try this:
 1. Press **Red**, then **TV remote**. How much longer is the remote's wave? Is it far from red on the bar, or just next door?

@@ -48,9 +48,9 @@ Radiation has been all around us since before life began. It comes from rocks, f
 
 ## Play with it
 
-<iframe src="../../../sims/half-life/index.html" title="Half-life simulation" width="100%" height="820" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Half-life simulation](../../../sims/half-life/preview.png)](../../../sims/half-life/index.html)
 
-[Open the sim on its own page](../../../sims/half-life/index.html)
+Open the sim: [Half-life](../../../sims/half-life/index.html)
 
 Try this:
 1. Set the half-life to 1 s and press **Start**. Then set it to 10 s. Which would make a better medical tracer that clears out of the body quickly?
@@ -70,7 +70,7 @@ A doctor uses a tracer with a half-life of 6 hours. What fraction is left in the
 You stand 1 metre from a weak source, then step back to 3 metres.
 
 1. You're ___ times further away.
-2. Radiation spreads out, so it drops by $3 \times 3 = \;?$
+2. Radiation spreads out, so it drops by $3 \times 3 = \square$
 3. You get about ___ of what you got before.
 
 <details><summary>Answer</summary>

@@ -39,9 +39,9 @@ And the best part: **switch off the current and the magnet switches off.** That'
 
 ## Play with it
 
-<iframe src="../../../sims/electromagnet/index.html" title="Electromagnet and generator simulation" width="100%" height="820" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Electromagnet and generator simulation](../../../sims/electromagnet/preview.png)](../../../sims/electromagnet/index.html)
 
-[Open the sim on its own page](../../../sims/electromagnet/index.html)
+Open the sim: [Electromagnet and generator](../../../sims/electromagnet/index.html)
 
 Try this:
 1. Start with **20 turns**, **1.5 A** and the iron nail. How many paperclips does it lift? Now untick the nail. What happens?
@@ -60,8 +60,8 @@ Strength in the sim is turns × current (× 40 with the iron core). A coil has 1
 
 The same coil, 10 turns at 2 A, but without the core.
 
-1. Turns × current $= \;?$
-2. No core, so strength $= \;?$
+1. Turns × current $= \square$
+2. No core, so strength $= \square$
 3. How many times stronger was it with the core? ___
 
 <details><summary>Answer</summary>

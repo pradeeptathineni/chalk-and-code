@@ -44,9 +44,9 @@ You can sit by a sunny window all afternoon and not get sunburned. Sit outside i
 
 ## Play with it
 
-<iframe src="../../../sims/light-spectrum/index.html" title="Light spectrum simulation" width="100%" height="780" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Light spectrum simulation](../../../sims/light-spectrum/preview.png)](../../../sims/light-spectrum/index.html)
 
-[Open the sim on its own page](../../../sims/light-spectrum/index.html)
+Open the sim: [Light spectrum](../../../sims/light-spectrum/index.html)
 
 Try this:
 1. Press **Violet**, then **Sunburn UV**. Are they far apart on the bar? What changes in the "Safe?" box?

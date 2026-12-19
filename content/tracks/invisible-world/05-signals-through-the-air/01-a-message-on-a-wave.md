@@ -41,9 +41,9 @@ Here's why FM sounds clearer. On its way to you, a wave picks up **noise** from 
 
 ## Play with it
 
-<iframe src="../../../sims/signal-on-a-wave/index.html" title="A message on a wave simulation" width="100%" height="860" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![A message on a wave simulation](../../../sims/signal-on-a-wave/preview.png)](../../../sims/signal-on-a-wave/index.html)
 
-[Open the sim on its own page](../../../sims/signal-on-a-wave/index.html)
+Open the sim: [A message on a wave](../../../sims/signal-on-a-wave/index.html)
 
 Try this:
 1. Type your name. Look at the bits for the first letter. Now find where the wave sent (row 2) gets bigger or smaller.

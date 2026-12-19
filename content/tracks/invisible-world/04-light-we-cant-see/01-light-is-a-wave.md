@@ -45,9 +45,9 @@ Shorter wavelength, higher frequency. Longer wavelength, lower frequency. Always
 
 ## Play with it
 
-<iframe src="../../../sims/light-spectrum/index.html" title="Light spectrum simulation" width="100%" height="780" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Light spectrum simulation](../../../sims/light-spectrum/preview.png)](../../../sims/light-spectrum/index.html)
 
-[Open the sim on its own page](../../../sims/light-spectrum/index.html)
+Open the sim: [Light spectrum](../../../sims/light-spectrum/index.html)
 
 Try this:
 1. Press **FM radio**, then **Red**. Watch the wave on the screen: which one has more waves squeezed in?
@@ -67,7 +67,7 @@ A wave runs along a rope at 6 metres every second. Each wave is 2 metres long. H
 The same rope, still 6 m every second, but now you shake it faster and the waves are only 0.5 m long.
 
 1. In one second, ___ m of wave goes past.
-2. Number of waves $= 6 \div 0.5 = \;?$
+2. Number of waves $= 6 \div 0.5 = \square$
 
 <details><summary>Answer</summary>
 

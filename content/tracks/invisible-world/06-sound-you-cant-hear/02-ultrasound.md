@@ -39,9 +39,9 @@ Dolphins do the same underwater, clicking up to 150,000 times a second. Ships us
 
 ## Play with it
 
-<iframe src="../../../sims/hearing-range/index.html" title="Hearing range simulation" width="100%" height="860" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Hearing range simulation](../../../sims/hearing-range/preview.png)](../../../sims/hearing-range/index.html)
 
-[Open the sim on its own page](../../../sims/hearing-range/index.html)
+Open the sim: [Hearing range](../../../sims/hearing-range/index.html)
 
 Try this:
 1. Press **Bat call**. How long is one wave? Compare it with a moth.
@@ -60,8 +60,8 @@ A bat calls and hears the echo from a wall 0.1 seconds later. Sound travels at 3
 
 The echo from a moth comes back after 0.01 seconds.
 
-1. Distance there and back $= 340 \times 0.01 = \;?$
-2. Distance to the moth $= \;? \div 2$
+1. Distance there and back $= 340 \times 0.01 = \square$
+2. Distance to the moth $= \square \div 2$
 
 <details><summary>Answer</summary>
 

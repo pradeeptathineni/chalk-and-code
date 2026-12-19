@@ -38,16 +38,16 @@ The inner labels "chain" (water … water), which is a handy check that you have
 For a river of width $w$, current $u$, and a boat speed $v$ through the water at heading $\theta$ from straight across (negative = upstream):
 
 - across-river speed: $v\cos\theta$, so crossing time $t = \dfrac{w}{v\cos\theta}$
-- downstream speed: $u + v\sin\theta$, so drift $= (u + v\sin\theta)\,t$
+- downstream speed: $u + v\sin\theta$, so drift $= (u + v\sin\theta)\thinspace t$
 
 **Fastest crossing:** $\theta = 0$, because that makes $\cos\theta$ as big as possible.
 **Land opposite:** make the downstream speed zero, $\sin\theta = -u/v$. This is only possible if $v > u$.
 
 ## Play with it
 
-<iframe src="../../../sims/river-crossing/index.html" title="River crossing simulation" width="100%" height="840" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![River crossing simulation](../../../sims/river-crossing/preview.png)](../../../sims/river-crossing/index.html)
 
-[Open the sim on its own page](../../../sims/river-crossing/index.html)
+Open the sim: [River crossing](../../../sims/river-crossing/index.html)
 
 Try this:
 1. Heading 0°, current 2 m/s. Note the time to cross. Now change the current to 5 m/s. Did the crossing time change? Why not?
@@ -66,9 +66,9 @@ A boat moves at $5\text{ m/s}$ through the water across a $60\text{ m}$ river fl
 
 Same boat and river, but it aims straight across.
 
-1. Time to cross: $t = 60 / 5 = \;?$
-2. Drift: $3 \times t = \;?$
-3. Speed over ground: $\sqrt{5^2 + 3^2} = \;?$
+1. Time to cross: $t = 60 / 5 = \square$
+2. Drift: $3 \times t = \square$
+3. Speed over ground: $\sqrt{5^2 + 3^2} = \square$
 
 <details><summary>Answer</summary>
 

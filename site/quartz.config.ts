@@ -68,6 +68,7 @@ const config: QuartzConfig = {
       Plugin.GitHubFlavoredMarkdown(),
       Plugin.TableOfContents(),
       Plugin.CrawlLinks({ markdownLinkResolution: "relative" }),
+      Plugin.SimEmbed(), // after CrawlLinks, which would otherwise rewrite the sim address
       Plugin.Description(),
       Plugin.Latex({ renderEngine: "katex" }),
     ],

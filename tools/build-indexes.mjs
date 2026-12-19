@@ -46,6 +46,47 @@ function unmatchedMathLines(body) {
   return failures
 }
 
+// Find math that GitHub shows wrongly. GitHub escapes markdown before it reads
+// math, so "\;" renders as ";" and "\," as ",". Use \medspace, \thinspace or
+// \square instead. Returns the line numbers that contain such math.
+function escapedPunctuationMathLines(body) {
+  const failures = []
+  let inCode = false
+  for (const [index, line] of body.split("\n").entries()) {
+    if (/^\s*```/.test(line)) {
+      inCode = !inCode
+      continue
+    }
+    if (inCode) continue
+    // Inline ($...$) and display ($$...$$) math on the same line
+    const spans = line.match(/\$\$[^$]+\$\$|\$[^$]+\$/g) ?? []
+    if (spans.some((span) => /\\[!-\/:-@[-`{-~]/.test(span))) failures.push(index + 1)
+  }
+  return failures
+}
+
+// Find raw <iframe> tags in a lesson body. GitHub strips them and shows the tag as
+// text, so lessons link a sim's preview.png instead (see templates/lesson.md).
+function rawIframeLines(body) {
+  const failures = []
+  let inCode = false
+  for (const [index, line] of body.split("\n").entries()) {
+    if (/^\s*```/.test(line)) {
+      inCode = !inCode
+      continue
+    }
+    if (!inCode && /<iframe\b/i.test(line)) failures.push(index + 1)
+  }
+  return failures
+}
+
+// List the sims a lesson body links to, such as "(../../../sims/gps/index.html?mode=a)" -> "gps"
+function linkedSims(body) {
+  const names = new Set()
+  for (const match of body.matchAll(/\]\([^)\s]*sims\/([^/)\s]+)\/index\.html[^)]*\)/g)) names.add(match[1])
+  return names
+}
+
 // Keep the known regressions covered even when lesson text changes
 const mathExamples = [
   ["0 + 30 = 60$", true],
@@ -59,12 +100,48 @@ for (const [example, invalid] of mathExamples) {
   }
 }
 
+const punctuationExamples = [
+  ["$30 + (-30) = \\;?$", true],
+  ["$a\\,b$", true],
+  ["$$a\\!b$$", true],
+  ["$30 + (-30) = \\square$", false],
+  ["$a\\thinspace b$", false],
+]
+for (const [example, invalid] of punctuationExamples) {
+  if ((escapedPunctuationMathLines(example).length > 0) !== invalid) {
+    throw new Error(`Math punctuation regression example failed: ${example}`)
+  }
+}
+
+const iframeExamples = [
+  ['<iframe src="../../../sims/gps/index.html"></iframe>', true],
+  ["[![GPS simulation](../../../sims/gps/preview.png)](../../../sims/gps/index.html)", false],
+  ["```html\n<iframe></iframe>\n```", false],
+]
+for (const [example, invalid] of iframeExamples) {
+  if ((rawIframeLines(example).length > 0) !== invalid) {
+    throw new Error(`Raw iframe regression example failed: ${example}`)
+  }
+}
+const simLinkExample = "Open the sim: [Latch lab](../../../sims/latch-lab/index.html?mode=sr) and [Gps](../../../sims/gps/index.html)"
+if ([...linkedSims(simLinkExample)].sort().join() !== "gps,latch-lab") {
+  throw new Error("Linked sims regression example failed")
+}
+
 for (const file of walk(join(root, "content/tracks"))) {
   const { data, content } = matter(readFileSync(file, "utf8"))
   if (!data.id) continue // track and unit landing pages
   const rel = relative(root, file)
   for (const line of unmatchedMathLines(content)) {
     problems.push(`${rel}:${line}: unmatched math delimiter`)
+  }
+  for (const line of escapedPunctuationMathLines(content)) {
+    problems.push(`${rel}:${line}: math has a backslash before punctuation, which GitHub renders wrongly (use \\medspace, \\thinspace or \\square)`)
+  }
+  // Every sim named in the front matter must be linked in the body
+  const linked = linkedSims(content)
+  for (const sim of data.sims ?? []) {
+    if (!linked.has(sim)) problems.push(`${rel}: front-matter sim "${sim}" is not linked in the lesson body`)
   }
   for (const key of schema.required) {
     if (!(key in data)) problems.push(`${rel}: missing "${key}"`)
@@ -80,6 +157,24 @@ for (const file of walk(join(root, "content/tracks"))) {
     if (!existsSync(join(root, "content/sims", sim, "index.html"))) problems.push(`${rel}: sim "${sim}" not found in content/sims`)
   }
   lessons.push({ ...data, file: rel })
+}
+
+// Every page under content/ (lessons, the map, index pages) follows the sim picture rule:
+// no raw <iframe>, and every linked preview picture exists and has a frame height in data/sims.json.
+// The topic map's picture is "./preview.png" in content/map, and its manifest key is "map".
+const simHeights = JSON.parse(readFileSync(join(root, "data/sims.json"), "utf8")).heights ?? {}
+for (const file of walk(join(root, "content"))) {
+  const body = matter(readFileSync(file, "utf8")).content
+  const rel = relative(root, file)
+  for (const line of rawIframeLines(body)) {
+    problems.push(`${rel}:${line}: raw <iframe> tag, which GitHub does not show (link the sim's preview.png instead)`)
+  }
+  for (const match of body.matchAll(/!\[[^\]]*\]\((?:[^)\s]*sims\/([^/)\s]+)\/preview\.png|\.\/preview\.png)\)/g)) {
+    const name = match[1] ?? "map"
+    const picture = match[1] ? join(root, "content/sims", name, "preview.png") : join(dirname(file), "preview.png")
+    if (!existsSync(picture)) problems.push(`${rel}: "${name}" has no preview.png (run node tools/sim-previews.mjs)`)
+    if (!Number.isInteger(simHeights[name])) problems.push(`${rel}: "${name}" has no frame height in data/sims.json`)
+  }
 }
 
 const ids = new Set()

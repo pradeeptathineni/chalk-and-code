@@ -45,9 +45,9 @@ Particles **jiggle** (more when hotter) and **stick** to their neighbours (a lit
 
 ## Play with it
 
-<iframe src="../../../sims/states-of-matter/index.html" title="Solid, liquid, gas simulation" width="100%" height="820" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Solid, liquid, gas simulation](../../../sims/states-of-matter/preview.png)](../../../sims/states-of-matter/index.html)
 
-[Open the sim on its own page](../../../sims/states-of-matter/index.html)
+Open the sim: [Solid, liquid, gas](../../../sims/states-of-matter/index.html)
 
 Try this:
 1. Press **Melt it** and watch the neat pattern fall apart. Is there a moment when part is solid and part is liquid?

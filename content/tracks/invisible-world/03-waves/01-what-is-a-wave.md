@@ -38,9 +38,9 @@ There are two kinds:
 
 ## Play with it
 
-<iframe src="../../../sims/wave-machine/index.html" title="Wave machine simulation" width="100%" height="840" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Wave machine simulation](../../../sims/wave-machine/preview.png)](../../../sims/wave-machine/index.html)
 
-[Open the sim on its own page](../../../sims/wave-machine/index.html)
+Open the sim: [Wave machine](../../../sims/wave-machine/index.html)
 
 Try this:
 1. Watch only the red bead. Does it ever move to the right with the wave?

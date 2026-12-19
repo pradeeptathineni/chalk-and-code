@@ -56,9 +56,9 @@ For the fridge trip, taking the desk as $x=0$ and the fridge direction as positi
 
 ## Play with it
 
-<iframe src="../../../sims/motion-graphs/index.html" title="Motion graphs simulation" width="100%" height="760" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Motion graphs simulation](../../../sims/motion-graphs/preview.png)](../../../sims/motion-graphs/index.html)
 
-[Open the sim on its own page](../../../sims/motion-graphs/index.html)
+Open the sim: [Motion graphs](../../../sims/motion-graphs/index.html)
 
 Try this:
 1. Set $x_0 = -6$, $v_0 = 2$, $a = 0$ and press Go. Pause at about 3 s. What is the displacement so far?
@@ -77,8 +77,8 @@ A runner starts at $x = 2\text{ m}$, runs to $x = 10\text{ m}$, then jogs back t
 
 A cat starts at $x = 5\text{ m}$, walks to $x = -1\text{ m}$, then to $x = 3\text{ m}$.
 
-1. Displacement: $\Delta x = 3 - 5 = \;?$
-2. Distance: $|{-1} - 5| + |3 - (-1)| = \;?$
+1. Displacement: $\Delta x = 3 - 5 = \square$
+2. Distance: $|{-1} - 5| + |3 - (-1)| = \square$
 
 <details><summary>Answer</summary>
 

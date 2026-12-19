@@ -38,9 +38,9 @@ People hear from about **20 Hz** (20 vibrations a second, a deep rumble) to abou
 
 ## Play with it
 
-<iframe src="../../../sims/hearing-range/index.html" title="Hearing range simulation" width="100%" height="860" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Hearing range simulation](../../../sims/hearing-range/preview.png)](../../../sims/hearing-range/index.html)
 
-[Open the sim on its own page](../../../sims/hearing-range/index.html)
+Open the sim: [Hearing range](../../../sims/hearing-range/index.html)
 
 Try this:
 1. Press **Middle C**, then **▶ Play it**. Now try **Highest piano note** and play it. Which has the shorter wave?
