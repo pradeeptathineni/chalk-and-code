@@ -138,14 +138,8 @@ for (const file of walk(join(root, "content/tracks"))) {
   for (const line of escapedPunctuationMathLines(content)) {
     problems.push(`${rel}:${line}: math has a backslash before punctuation, which GitHub renders wrongly (use \\medspace, \\thinspace or \\square)`)
   }
-  for (const line of rawIframeLines(content)) {
-    problems.push(`${rel}:${line}: raw <iframe> tag, which GitHub does not show (link the sim's preview.png instead)`)
-  }
-  // Every sim linked in the body needs a preview picture, and every front-matter sim must be linked
+  // Every sim named in the front matter must be linked in the body
   const linked = linkedSims(content)
-  for (const sim of linked) {
-    if (!existsSync(join(root, "content/sims", sim, "preview.png"))) problems.push(`${rel}: sim "${sim}" has no preview.png (run node tools/sim-previews.mjs)`)
-  }
   for (const sim of data.sims ?? []) {
     if (!linked.has(sim)) problems.push(`${rel}: front-matter sim "${sim}" is not linked in the lesson body`)
   }
@@ -163,6 +157,24 @@ for (const file of walk(join(root, "content/tracks"))) {
     if (!existsSync(join(root, "content/sims", sim, "index.html"))) problems.push(`${rel}: sim "${sim}" not found in content/sims`)
   }
   lessons.push({ ...data, file: rel })
+}
+
+// Every page under content/ (lessons, the map, index pages) follows the sim picture rule:
+// no raw <iframe>, and every linked preview picture exists and has a frame height in data/sims.json.
+// The topic map's picture is "./preview.png" in content/map, and its manifest key is "map".
+const simHeights = JSON.parse(readFileSync(join(root, "data/sims.json"), "utf8")).heights ?? {}
+for (const file of walk(join(root, "content"))) {
+  const body = matter(readFileSync(file, "utf8")).content
+  const rel = relative(root, file)
+  for (const line of rawIframeLines(body)) {
+    problems.push(`${rel}:${line}: raw <iframe> tag, which GitHub does not show (link the sim's preview.png instead)`)
+  }
+  for (const match of body.matchAll(/!\[[^\]]*\]\((?:[^)\s]*sims\/([^/)\s]+)\/preview\.png|\.\/preview\.png)\)/g)) {
+    const name = match[1] ?? "map"
+    const picture = match[1] ? join(root, "content/sims", name, "preview.png") : join(dirname(file), "preview.png")
+    if (!existsSync(picture)) problems.push(`${rel}: "${name}" has no preview.png (run node tools/sim-previews.mjs)`)
+    if (!Number.isInteger(simHeights[name])) problems.push(`${rel}: "${name}" has no frame height in data/sims.json`)
+  }
 }
 
 const ids = new Set()
