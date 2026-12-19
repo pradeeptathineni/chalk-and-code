@@ -70,7 +70,7 @@ A doctor uses a tracer with a half-life of 6 hours. What fraction is left in the
 You stand 1 metre from a weak source, then step back to 3 metres.
 
 1. You're ___ times further away.
-2. Radiation spreads out, so it drops by $3 \times 3 = \;?$
+2. Radiation spreads out, so it drops by $3 \times 3 = \square$
 3. You get about ___ of what you got before.
 
 <details><summary>Answer</summary>

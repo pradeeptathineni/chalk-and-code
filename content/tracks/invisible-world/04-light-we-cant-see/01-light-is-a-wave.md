@@ -67,7 +67,7 @@ A wave runs along a rope at 6 metres every second. Each wave is 2 metres long. H
 The same rope, still 6 m every second, but now you shake it faster and the waves are only 0.5 m long.
 
 1. In one second, ___ m of wave goes past.
-2. Number of waves $= 6 \div 0.5 = \;?$
+2. Number of waves $= 6 \div 0.5 = \square$
 
 <details><summary>Answer</summary>
 

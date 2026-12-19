@@ -46,6 +46,25 @@ function unmatchedMathLines(body) {
   return failures
 }
 
+// Find math that GitHub shows wrongly. GitHub escapes markdown before it reads
+// math, so "\;" renders as ";" and "\," as ",". Use \medspace, \thinspace or
+// \square instead. Returns the line numbers that contain such math.
+function escapedPunctuationMathLines(body) {
+  const failures = []
+  let inCode = false
+  for (const [index, line] of body.split("\n").entries()) {
+    if (/^\s*```/.test(line)) {
+      inCode = !inCode
+      continue
+    }
+    if (inCode) continue
+    // Inline ($...$) and display ($$...$$) math on the same line
+    const spans = line.match(/\$\$[^$]+\$\$|\$[^$]+\$/g) ?? []
+    if (spans.some((span) => /\\[!-\/:-@[-`{-~]/.test(span))) failures.push(index + 1)
+  }
+  return failures
+}
+
 // Keep the known regressions covered even when lesson text changes
 const mathExamples = [
   ["0 + 30 = 60$", true],
@@ -59,12 +78,28 @@ for (const [example, invalid] of mathExamples) {
   }
 }
 
+const punctuationExamples = [
+  ["$30 + (-30) = \\;?$", true],
+  ["$a\\,b$", true],
+  ["$$a\\!b$$", true],
+  ["$30 + (-30) = \\square$", false],
+  ["$a\\thinspace b$", false],
+]
+for (const [example, invalid] of punctuationExamples) {
+  if ((escapedPunctuationMathLines(example).length > 0) !== invalid) {
+    throw new Error(`Math punctuation regression example failed: ${example}`)
+  }
+}
+
 for (const file of walk(join(root, "content/tracks"))) {
   const { data, content } = matter(readFileSync(file, "utf8"))
   if (!data.id) continue // track and unit landing pages
   const rel = relative(root, file)
   for (const line of unmatchedMathLines(content)) {
     problems.push(`${rel}:${line}: unmatched math delimiter`)
+  }
+  for (const line of escapedPunctuationMathLines(content)) {
+    problems.push(`${rel}:${line}: math has a backslash before punctuation, which GitHub renders wrongly (use \\medspace, \\thinspace or \\square)`)
   }
   for (const key of schema.required) {
     if (!(key in data)) problems.push(`${rel}: missing "${key}"`)

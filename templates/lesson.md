@@ -26,7 +26,7 @@ Name the misconception plainly, and say why it feels right.
 
 ## The idea
 
-The explanation, short. Equations in `$...$`.
+The explanation, short. Equations in `$...$`. In math, write a blank as `\square` and spaces as `\thinspace` or `\medspace`: GitHub drops the backslash from `\;` and `\,`, so the check rejects them.
 
 ## Play with it
 

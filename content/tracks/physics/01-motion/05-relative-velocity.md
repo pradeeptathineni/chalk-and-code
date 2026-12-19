@@ -38,7 +38,7 @@ The inner labels "chain" (water … water), which is a handy check that you have
 For a river of width $w$, current $u$, and a boat speed $v$ through the water at heading $\theta$ from straight across (negative = upstream):
 
 - across-river speed: $v\cos\theta$, so crossing time $t = \dfrac{w}{v\cos\theta}$
-- downstream speed: $u + v\sin\theta$, so drift $= (u + v\sin\theta)\,t$
+- downstream speed: $u + v\sin\theta$, so drift $= (u + v\sin\theta)\thinspace t$
 
 **Fastest crossing:** $\theta = 0$, because that makes $\cos\theta$ as big as possible.
 **Land opposite:** make the downstream speed zero, $\sin\theta = -u/v$. This is only possible if $v > u$.
@@ -66,9 +66,9 @@ A boat moves at $5\text{ m/s}$ through the water across a $60\text{ m}$ river fl
 
 Same boat and river, but it aims straight across.
 
-1. Time to cross: $t = 60 / 5 = \;?$
-2. Drift: $3 \times t = \;?$
-3. Speed over ground: $\sqrt{5^2 + 3^2} = \;?$
+1. Time to cross: $t = 60 / 5 = \square$
+2. Drift: $3 \times t = \square$
+3. Speed over ground: $\sqrt{5^2 + 3^2} = \square$
 
 <details><summary>Answer</summary>
 

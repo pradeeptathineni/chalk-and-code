@@ -36,7 +36,7 @@ Treat the flight as **two separate one-dimensional problems** that share the sam
 |---|---|---|
 | start velocity | $v_0\cos\theta$ | $v_0\sin\theta$ |
 | acceleration | $0$ | $-g$ |
-| so | $x = v_0\cos\theta \; t$ | $y = h + v_0\sin\theta\; t - \tfrac12 g t^2$ |
+| so | $x = v_0\cos\theta \medspace t$ | $y = h + v_0\sin\theta\medspace t - \tfrac12 g t^2$ |
 
 Useful results for a launch from ground level, landing at the same height:
 
@@ -69,8 +69,8 @@ A ball is kicked at $20\text{ m/s}$ at $30°$ above flat ground. Find its range.
 
 A stone is thrown horizontally at $8\text{ m/s}$ off a $20\text{ m}$ cliff. How far from the base does it land?
 
-1. Vertical: $v_y = 0$, so $20 = \tfrac12 (9.8) t^2 \Rightarrow t = \;?$
-2. Horizontal: $x = 8t = \;?$
+1. Vertical: $v_y = 0$, so $20 = \tfrac12 (9.8) t^2 \Rightarrow t = \square$
+2. Horizontal: $x = 8t = \square$
 
 <details><summary>Answer</summary>
 
