@@ -30,7 +30,7 @@ The explanation, short. Equations in `$...$`. In math, write a blank as `\square
 
 ## Play with it
 
-<!-- Link the sim's preview picture, never an <iframe>: GitHub strips iframes. The site swaps the picture for the live sim. Make the picture with `node tools/sim-previews.mjs NAME`. Keep any ?mode= on the links. -->
+<!-- Link the sim's preview picture, never an <iframe>: GitHub strips iframes. The site swaps the picture for the live sim. Make the picture with `node tools/sim-previews.mjs NAME` and add the sim to data/sims.json with its frame height. Keep any ?mode= on the links. -->
 
 [![SIM TITLE simulation](../../../sims/NAME/preview.png)](../../../sims/NAME/index.html)
 

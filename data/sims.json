@@ -1,0 +1,26 @@
+{
+  "_note": "Frame height in pixels for each embedded sim, by folder name. 'map' is the topic map. Read by the SimEmbed transformer and tools/build-indexes.mjs.",
+  "heights": {
+    "adder-lab": 760,
+    "air-pressure": 860,
+    "binary-counter": 720,
+    "colour-mixing": 820,
+    "electromagnet": 820,
+    "field-lines": 820,
+    "gps": 860,
+    "half-life": 820,
+    "hearing-range": 860,
+    "latch-lab": 760,
+    "light-spectrum": 780,
+    "logic-gates": 760,
+    "map": 560,
+    "motion-graphs": 760,
+    "projectile-motion": 820,
+    "river-crossing": 840,
+    "signal-on-a-wave": 860,
+    "states-of-matter": 820,
+    "transistor-switch": 760,
+    "truth-table-explorer": 760,
+    "wave-machine": 840
+  }
+}
