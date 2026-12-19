@@ -95,24 +95,14 @@ Convection: warm air is lighter than cool air, so it rises and collects at the t
 2. Which way does heat always flow?
 3. Name the three ways heat moves.
 
-
 <details><summary>Answer</summary>
 
-Temperature measures the particles’ average kinetic energy. Faster average motion means a higher temperature.
+1. Temperature measures the particles’ average kinetic energy. Faster average motion means a higher temperature.
+2. Heat flows from warmer objects to cooler ones. Energy moves down the temperature difference.
+3. Heat moves by conduction, convection, and radiation. They transfer energy through contact, moving fluids, or waves.
 
 </details>
 
-<details><summary>Answer</summary>
-
-Heat flows from warmer objects to cooler ones. Energy moves down the temperature difference.
-
-</details>
-
-<details><summary>Answer</summary>
-
-Heat moves by conduction, convection, and radiation. They transfer energy through contact, moving fluids, or waves.
-
-</details>
 ## Where this goes next
 
 - [Melting, boiling and changing state](./03-changing-state.md)

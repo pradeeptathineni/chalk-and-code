@@ -95,24 +95,14 @@ Seeing needs light to bounce off things into your eyes. With no light at all, th
 2. What do rods do? What do cones do?
 3. How many kinds of cone do people have?
 
-
 <details><summary>Answer</summary>
 
-Light goes into your eyes. Objects reflect or make light that reaches the retina.
+1. Light goes into your eyes. Objects reflect or make light that reaches the retina.
+2. Rods help you see in dim light, while cones detect colour and detail. They work best in brighter light.
+3. People usually have three kinds of cone. Each responds best to a different range of colours.
 
 </details>
 
-<details><summary>Answer</summary>
-
-Rods help you see in dim light, while cones detect colour and detail. They work best in brighter light.
-
-</details>
-
-<details><summary>Answer</summary>
-
-People usually have three kinds of cone. Each responds best to a different range of colours.
-
-</details>
 ## Where this goes next
 
 - [Mixing light and mixing paint](./02-mixing-colours.md)

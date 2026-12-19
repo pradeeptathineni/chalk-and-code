@@ -99,24 +99,14 @@ $300{,}000{,}000 \div 3 = 100{,}000{,}000$ Hz, which is 100 million hertz or 100
 2. What does a frequency of 5 Hz mean?
 3. Two kinds of light: one has long waves, one has short waves. Which travels faster?
 
-
 <details><summary>Answer</summary>
 
-A wavelength is the distance from one point on a wave to the matching point on the next wave. Crest to crest is one example.
+1. A wavelength is the distance from one point on a wave to the matching point on the next wave. Crest to crest is one example.
+2. A frequency of 5 Hz means five waves pass a point each second. Hertz means cycles per second.
+3. Both travel at the same speed in a vacuum. Wavelength changes with frequency, while light’s vacuum speed stays constant.
 
 </details>
 
-<details><summary>Answer</summary>
-
-A frequency of 5 Hz means five waves pass a point each second. Hertz means cycles per second.
-
-</details>
-
-<details><summary>Answer</summary>
-
-Both travel at the same speed in a vacuum. Wavelength changes with frequency, while light’s vacuum speed stays constant.
-
-</details>
 ## Where this goes next
 
 - [The electromagnetic spectrum](./02-the-spectrum.md)

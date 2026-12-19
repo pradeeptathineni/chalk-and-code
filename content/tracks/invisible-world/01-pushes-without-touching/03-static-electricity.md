@@ -93,24 +93,14 @@ Mainly the amount of charge and the distance it jumps. A doorknob spark jumps a 
 2. Two negatively charged things: attract or repel?
 3. What is lightning?
 
-
 <details><summary>Answer</summary>
 
-Rubbing transfers electrons from one material to another. It does not create charge from nothing.
+1. Rubbing transfers electrons from one material to another. It does not create charge from nothing.
+2. They repel. Like charges push away from each other.
+3. Lightning is a large electrical discharge between charged regions. The charge imbalance becomes strong enough to cross the air.
 
 </details>
 
-<details><summary>Answer</summary>
-
-They repel. Like charges push away from each other.
-
-</details>
-
-<details><summary>Answer</summary>
-
-Lightning is a large electrical discharge between charged regions. The charge imbalance becomes strong enough to cross the air.
-
-</details>
 ## Where this goes next
 
 - [Magnets and electricity are the same thing](../02-magnets-and-electricity/index.md)

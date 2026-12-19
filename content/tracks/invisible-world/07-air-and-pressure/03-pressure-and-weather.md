@@ -93,24 +93,14 @@ Clouds and probably rain, maybe wind. In low pressure, air rises and cools, and 
 2. What happens to the pressure in a sealed container when you heat it?
 3. What moves the air to make wind?
 
-
 <details><summary>Answer</summary>
 
-There is less air above you on a mountain, so less air presses down. That gives lower pressure.
+1. There is less air above you on a mountain, so less air presses down. That gives lower pressure.
+2. The pressure rises when a sealed container is heated. Faster particles hit the walls harder and more often.
+3. Pressure differences move air and make wind. Air flows from higher pressure toward lower pressure.
 
 </details>
 
-<details><summary>Answer</summary>
-
-The pressure rises when a sealed container is heated. Faster particles hit the walls harder and more often.
-
-</details>
-
-<details><summary>Answer</summary>
-
-Pressure differences move air and make wind. Air flows from higher pressure toward lower pressure.
-
-</details>
 ## Where this goes next
 
 - [Heat and atoms](../08-heat-and-atoms/index.md), to see what temperature really is

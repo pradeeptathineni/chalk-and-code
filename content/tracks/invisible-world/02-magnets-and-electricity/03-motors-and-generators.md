@@ -91,24 +91,14 @@ Faster pedalling spins the generator's magnet faster, so the field through its c
 2. What does Faraday's discovery say a magnet must do to make a current?
 3. Name two ways to get more current from a generator.
 
-
 <details><summary>Answer</summary>
 
-A motor turns electrical energy into movement, while a generator turns movement into electrical energy. Each converts energy between these forms.
+1. A motor turns electrical energy into movement, while a generator turns movement into electrical energy. Each converts energy between these forms.
+2. Faraday found that a changing magnetic field can make a current. The field through the wire must change.
+3. Move the magnet or coil faster, or use a stronger magnet or more coil turns. Each change increases the changing magnetic field through the coil.
 
 </details>
 
-<details><summary>Answer</summary>
-
-Faraday found that a changing magnetic field can make a current. The field through the wire must change.
-
-</details>
-
-<details><summary>Answer</summary>
-
-Move the magnet or coil faster, or use a stronger magnet or more coil turns. Each change increases the changing magnetic field through the coil.
-
-</details>
 ## Where this goes next
 
 - [Waves](../03-waves/index.md), because a shaking speaker cone is where sound waves begin

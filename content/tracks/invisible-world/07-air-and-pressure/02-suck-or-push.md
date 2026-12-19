@@ -96,24 +96,14 @@ On a rough wall, air leaks in through the gaps under the rubber, so the pressure
 2. What happens to air pressure when you squeeze the air into a smaller space?
 3. Which way does air get pushed: from high pressure to low, or low to high?
 
-
 <details><summary>Answer</summary>
 
-Air pressure pushes the drink up the straw. Your mouth lowers pressure in the straw, so outside air pushes the liquid upward.
+1. Air pressure pushes the drink up the straw. Your mouth lowers pressure in the straw, so outside air pushes the liquid upward.
+2. The pressure rises. The same particles collide with the smaller space’s walls more often.
+3. Air is pushed from high pressure toward low pressure. The pressure difference drives the motion.
 
 </details>
 
-<details><summary>Answer</summary>
-
-The pressure rises. The same particles collide with the smaller space’s walls more often.
-
-</details>
-
-<details><summary>Answer</summary>
-
-Air is pushed from high pressure toward low pressure. The pressure difference drives the motion.
-
-</details>
 ## Where this goes next
 
 - [Pressure, heat and the weather](./03-pressure-and-weather.md)

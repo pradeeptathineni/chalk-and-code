@@ -94,24 +94,14 @@ So it can let go. Switch off the current and the electromagnet stops being a mag
 2. What does the iron core do?
 3. Name two things at home that use an electromagnet.
 
-
 <details><summary>Answer</summary>
 
-Add more wire turns, increase the current, and add an iron core. Each makes the magnetic field stronger.
+1. Add more wire turns, increase the current, and add an iron core. Each makes the magnetic field stronger.
+2. The iron core concentrates the magnetic field and makes the electromagnet stronger. Its domains line up with the field.
+3. Doorbells and speakers use electromagnets. Current in a coil creates a changing magnetic force.
 
 </details>
 
-<details><summary>Answer</summary>
-
-The iron core concentrates the magnetic field and makes the electromagnet stronger. Its domains line up with the field.
-
-</details>
-
-<details><summary>Answer</summary>
-
-Doorbells and speakers use electromagnets. Current in a coil creates a changing magnetic force.
-
-</details>
 ## Where this goes next
 
 - [Motors, speakers and generators](./03-motors-and-generators.md)

@@ -93,24 +93,14 @@ With no air inside, nothing pushed the halves apart, while the outside air pushe
 2. What causes air pressure?
 3. Why don't we feel air pressure pressing on us?
 
-
 <details><summary>Answer</summary>
 
-Air is made of particles moving in every direction. They move constantly and collide with things.
+1. Air is made of particles moving in every direction. They move constantly and collide with things.
+2. Air pressure comes from particles colliding with a surface. Each collision pushes on it.
+3. Pressure pushes from every direction, including inside your body. The forces balance, so you do not feel a net push.
 
 </details>
 
-<details><summary>Answer</summary>
-
-Air pressure comes from particles colliding with a surface. Each collision pushes on it.
-
-</details>
-
-<details><summary>Answer</summary>
-
-Pressure pushes from every direction, including inside your body. The forces balance, so you do not feel a net push.
-
-</details>
 ## Where this goes next
 
 - [Suck or push? Straws, syringes and suction cups](./02-suck-or-push.md)

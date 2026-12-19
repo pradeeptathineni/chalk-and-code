@@ -98,24 +98,14 @@ Light travels $300{,}000{,}000 \times 0.000001 = 300$ m in that time. Your map w
 2. How does a time delay tell you a distance?
 3. Why does one satellite only put you "somewhere on a circle"?
 
-
 <details><summary>Answer</summary>
 
-No. GPS satellites send timed signals, and your phone only receives them. The phone calculates its position from those signals.
+1. No. GPS satellites send timed signals, and your phone only receives them. The phone calculates its position from those signals.
+2. The signal travels at a known speed, so distance equals speed times travel time. A longer delay means a farther satellite.
+3. A known distance from one satellite places you on a circle around it. More satellite distances narrow down your location.
 
 </details>
 
-<details><summary>Answer</summary>
-
-The signal travels at a known speed, so distance equals speed times travel time. A longer delay means a farther satellite.
-
-</details>
-
-<details><summary>Answer</summary>
-
-A known distance from one satellite places you on a circle around it. More satellite distances narrow down your location.
-
-</details>
 ## Where this goes next
 
 - [Sound you can't hear](../06-sound-you-cant-hear/index.md), where bats use the same timing trick with sound

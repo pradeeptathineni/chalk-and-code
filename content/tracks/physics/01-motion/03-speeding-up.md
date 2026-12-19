@@ -104,24 +104,14 @@ Slope: $(14-2)/6 = 2\text{ m/s}^2$. Area (a trapezoid): $\tfrac12(2+14)(6) = 48\
 2. Which kinematic equation would you use if the problem never mentions time?
 3. What does the area under a velocity–time graph represent?
 
-
 <details><summary>Answer</summary>
 
-At the top, velocity is zero and acceleration is downward at about $9.8\text{ m/s}^2$. Gravity still acts there.
+1. At the top, velocity is zero and acceleration is downward at about $9.8\text{ m/s}^2$. Gravity still acts there.
+2. Use $v^2=v_0^2+2a\Delta x$. It relates the known velocities and acceleration without time.
+3. It represents displacement. The signed area adds velocity over each time interval.
 
 </details>
 
-<details><summary>Answer</summary>
-
-Use $v^2=v_0^2+2a\Delta x$. It relates the known velocities and acceleration without time.
-
-</details>
-
-<details><summary>Answer</summary>
-
-It represents displacement. The signed area adds velocity over each time interval.
-
-</details>
 ## Where this goes next
 
 - [Projectile motion](./04-projectile-motion.md)

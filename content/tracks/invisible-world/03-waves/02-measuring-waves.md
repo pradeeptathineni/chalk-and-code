@@ -98,24 +98,14 @@ It halves. The speed stays the same, so if frequency doubles, wavelength must ha
 2. What is frequency, and what unit do we measure it in?
 3. Write the rule linking speed, wavelength and frequency.
 
-
 <details><summary>Answer</summary>
 
-Amplitude tells you the maximum displacement from the resting position. A taller wave has greater amplitude.
+1. Amplitude tells you the maximum displacement from the resting position. A taller wave has greater amplitude.
+2. Frequency is the number of waves passing each second, measured in hertz (Hz). One hertz is one cycle per second.
+3. Speed equals wavelength times frequency, or $v = f\lambda$. The units multiply to distance per second.
 
 </details>
 
-<details><summary>Answer</summary>
-
-Frequency is the number of waves passing each second, measured in hertz (Hz). One hertz is one cycle per second.
-
-</details>
-
-<details><summary>Answer</summary>
-
-Speed equals wavelength times frequency, or $v = f\lambda$. The units multiply to distance per second.
-
-</details>
 ## Where this goes next
 
 - [Waves meet and bounce](./03-waves-meet-and-bounce.md)

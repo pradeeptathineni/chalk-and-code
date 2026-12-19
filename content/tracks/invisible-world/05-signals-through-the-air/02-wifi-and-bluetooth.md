@@ -98,24 +98,14 @@ Bluetooth sends very weak signals to save battery. After a few metres and a wall
 2. Give two things that make a wifi signal weaker.
 3. Why can a microwave oven interfere with wifi?
 
-
 <details><summary>Answer</summary>
 
-Wifi is radio light, with waves about 12.5 cm long at 2.4 GHz. Wavelength is speed divided by frequency.
+1. Wifi is radio light, with waves about 12.5 cm long at 2.4 GHz. Wavelength is speed divided by frequency.
+2. Distance, walls, and interference can weaken wifi. The signal spreads out and materials absorb some of it.
+3. Microwave ovens use radio waves near the 2.4 GHz wifi band. Their leakage can add noise on nearby channels.
 
 </details>
 
-<details><summary>Answer</summary>
-
-Distance, walls, and interference can weaken wifi. The signal spreads out and materials absorb some of it.
-
-</details>
-
-<details><summary>Answer</summary>
-
-Microwave ovens use radio waves near the 2.4 GHz wifi band. Their leakage can add noise on nearby channels.
-
-</details>
 ## Where this goes next
 
 - [GPS: finding yourself from space](./03-gps.md)

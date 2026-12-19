@@ -92,24 +92,14 @@ Sound is squeezed and stretched air (or water, or rock). Space is almost empty, 
 2. What decides the pitch of a sound? What decides how loud it is?
 3. What are infrasound and ultrasound?
 
-
 <details><summary>Answer</summary>
 
-Sound is a vibration traveling through a material as a pressure wave. Particles pass the vibration along.
+1. Sound is a vibration traveling through a material as a pressure wave. Particles pass the vibration along.
+2. Frequency sets pitch, and amplitude relates to loudness. Faster vibrations sound higher, and larger pressure changes sound louder.
+3. Infrasound is below human hearing, while ultrasound is above it. Both are sound outside our usual frequency range.
 
 </details>
 
-<details><summary>Answer</summary>
-
-Frequency sets pitch, and amplitude relates to loudness. Faster vibrations sound higher, and larger pressure changes sound louder.
-
-</details>
-
-<details><summary>Answer</summary>
-
-Infrasound is below human hearing, while ultrasound is above it. Both are sound outside our usual frequency range.
-
-</details>
 ## Where this goes next
 
 - [Too high to hear: ultrasound](./02-ultrasound.md)

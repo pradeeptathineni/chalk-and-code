@@ -100,24 +100,14 @@ The apron has lead in it, which stops X-rays. It protects the rest of your body,
 2. Why does a window protect you from sunburn?
 3. Which kinds of light carry enough energy to damage cells?
 
-
 <details><summary>Answer</summary>
 
-Johann Ritter discovered ultraviolet in 1801, one year after Herschel found infrared. He tested the dark area beyond violet light.
+1. Johann Ritter discovered ultraviolet in 1801, one year after Herschel found infrared. He tested the dark area beyond violet light.
+2. Glass blocks much of the ultraviolet that causes sunburn. Less of that radiation reaches your skin through a window.
+3. Ultraviolet and X-rays carry enough energy to damage cells, and gamma rays do too. Their short wavelengths mean higher photon energy.
 
 </details>
 
-<details><summary>Answer</summary>
-
-Glass blocks much of the ultraviolet that causes sunburn. Less of that radiation reaches your skin through a window.
-
-</details>
-
-<details><summary>Answer</summary>
-
-Ultraviolet and X-rays carry enough energy to damage cells, and gamma rays do too. Their short wavelengths mean higher photon energy.
-
-</details>
 ## Where this goes next
 
 - Signals through the air, coming in Unit 5 of [The invisible world](../index.md): how radio and wifi carry a message on a wave.

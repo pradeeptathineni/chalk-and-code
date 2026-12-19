@@ -100,24 +100,14 @@ When the water inside freezes, it expands by about 9%. The pipe can't stretch th
 2. Why does evaporation cool things down?
 3. Why does ice float?
 
-
 <details><summary>Answer</summary>
 
-Solid particles vibrate in place, liquid particles move past one another, and gas particles spread far apart. Their motion and spacing differ.
+1. Solid particles vibrate in place, liquid particles move past one another, and gas particles spread far apart. Their motion and spacing differ.
+2. The fastest particles escape from the liquid’s surface. That leaves a lower average particle energy behind.
+3. Ice is less dense than liquid water because its crystal structure spaces molecules farther apart. Less density makes it float.
 
 </details>
 
-<details><summary>Answer</summary>
-
-The fastest particles escape from the liquid’s surface. That leaves a lower average particle energy behind.
-
-</details>
-
-<details><summary>Answer</summary>
-
-Ice is less dense than liquid water because its crystal structure spaces molecules farther apart. Less density makes it float.
-
-</details>
 ## Where this goes next
 
 - [Air and pressure](../07-air-and-pressure/index.md), for what gas particles do to the walls around them

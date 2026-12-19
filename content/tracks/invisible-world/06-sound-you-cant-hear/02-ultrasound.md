@@ -93,24 +93,14 @@ $1{,}500 \times 0.02 = 30$ m there and back, so the fish is **15 m** away.
 2. Why do bats use very high-pitched sound and not low sound?
 3. Name one way people use ultrasound.
 
-
 <details><summary>Answer</summary>
 
-Echolocation means using reflected sound to find objects. You send a sound and listen for its echo.
+1. Echolocation means using reflected sound to find objects. You send a sound and listen for its echo.
+2. High-pitched sounds have short wavelengths, which help bats locate small nearby objects. Low sounds have less detail.
+3. People use ultrasound for medical scans or to measure distance. High-frequency sound reflects from boundaries inside the body.
 
 </details>
 
-<details><summary>Answer</summary>
-
-High-pitched sounds have short wavelengths, which help bats locate small nearby objects. Low sounds have less detail.
-
-</details>
-
-<details><summary>Answer</summary>
-
-People use ultrasound for medical scans or to measure distance. High-frequency sound reflects from boundaries inside the body.
-
-</details>
 ## Where this goes next
 
 - [Too low to hear: infrasound](./03-infrasound.md)

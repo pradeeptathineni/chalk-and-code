@@ -110,24 +110,14 @@ No. The straight line from start to end is the shortest possible path, so the si
 2. Write displacement as a formula.
 3. Which one can be negative: distance or displacement?
 
-
 <details><summary>Answer</summary>
 
-Choose an origin, a direction that counts as positive, and a unit. Those choices define the coordinate.
+1. Choose an origin, a direction that counts as positive, and a unit. Those choices define the coordinate.
+2. Displacement is final position minus initial position, $\Delta x=x_f-x_i$. It compares the two endpoints.
+3. Displacement can be negative. Distance is the length of the path and cannot be negative.
 
 </details>
 
-<details><summary>Answer</summary>
-
-Displacement is final position minus initial position, $\Delta x=x_f-x_i$. It compares the two endpoints.
-
-</details>
-
-<details><summary>Answer</summary>
-
-Displacement can be negative. Distance is the length of the path and cannot be negative.
-
-</details>
 ## Where this goes next
 
 - [How fast? Speed and velocity](./02-how-fast.md)

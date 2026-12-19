@@ -93,24 +93,14 @@ Low sounds lose less energy as they travel and pass around trees and hills more 
 2. Name two animals that use very low sounds.
 3. Why does a low sound travel further than a high one?
 
-
 <details><summary>Answer</summary>
 
-Infrasound is sound below about 20 Hz, too low for most people to hear. Its frequency is below the hearing range.
+1. Infrasound is sound below about 20 Hz, too low for most people to hear. Its frequency is below the hearing range.
+2. Elephants and whales use very low sounds. Those sounds can travel long distances.
+3. Low sounds are absorbed less by air and obstacles. They also bend around obstacles more readily.
 
 </details>
 
-<details><summary>Answer</summary>
-
-Elephants and whales use very low sounds. Those sounds can travel long distances.
-
-</details>
-
-<details><summary>Answer</summary>
-
-Low sounds are absorbed less by air and obstacles. They also bend around obstacles more readily.
-
-</details>
 ## Where this goes next
 
 - [Air and pressure](../07-air-and-pressure/index.md), because sound is just pressure going up and down very fast

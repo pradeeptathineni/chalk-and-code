@@ -65,8 +65,8 @@ You start with 800 radioactive atoms with a half-life of 2 hours. How many are l
 
 You start with 1,000 atoms of carbon-14 in a piece of wood. How many are left after 11,400 years?
 
-1. $11{,}400 \div 5{,}700 = 2$ half-lives.
-2. Halve that many times: $1{,}000 \to 500 \to 250$.
+1. $11{,}400 \div 5{,}700 = \;?$ half-lives.
+2. Halve that many times: $1{,}000 \to \;? \to \;?$
 
 <details><summary>Answer</summary>
 
@@ -98,24 +98,14 @@ Nobody can say. It has a 50% chance. Half-lives only become predictable when the
 2. After two half-lives, what fraction is left?
 3. How does carbon dating work?
 
-
 <details><summary>Answer</summary>
 
-A half-life is the time it takes for half of a large group of unstable atoms to decay. Each atom decays randomly.
+1. A half-life is the time it takes for half of a large group of unstable atoms to decay. Each atom decays randomly.
+2. One quarter remains. Half of the original remains after the first half-life, and half of that after the second.
+3. Carbon dating compares the carbon-14 left in once-living material with the expected starting amount. The decay rate estimates elapsed time.
 
 </details>
 
-<details><summary>Answer</summary>
-
-One quarter remains. Half of the original remains after the first half-life, and half of that after the second.
-
-</details>
-
-<details><summary>Answer</summary>
-
-Carbon dating compares the carbon-14 left in once-living material with the expected starting amount. The decay rate estimates elapsed time.
-
-</details>
 ## Where this goes next
 
 - [Living with radiation](./03-living-with-radiation.md)

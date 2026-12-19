@@ -103,24 +103,14 @@ Radon is a radioactive gas from rocks and soil that can collect in low, closed s
 2. Name two ways people use radioactivity.
 3. What are the three rules for staying safe?
 
-
 <details><summary>Answer</summary>
 
-Radon from rocks and cosmic rays from space are natural sources. They reach us without human activity.
+1. Radon from rocks and cosmic rays from space are natural sources. They reach us without human activity.
+2. People use radioactivity in medical treatment and to generate electricity. Radiation can damage cells or release heat.
+3. Limit time near a source, increase distance, and use shielding. These reduce exposure.
 
 </details>
 
-<details><summary>Answer</summary>
-
-People use radioactivity in medical treatment and to generate electricity. Radiation can damage cells or release heat.
-
-</details>
-
-<details><summary>Answer</summary>
-
-Limit time near a source, increase distance, and use shielding. These reduce exposure.
-
-</details>
 ## Where this goes next
 
 - [The light we can't see](../04-light-we-cant-see/index.md), for gamma rays as part of the spectrum
