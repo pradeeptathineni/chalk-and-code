@@ -38,9 +38,9 @@ Every magnet, however small, has **both** a north and a south pole. Snap a magne
 
 ## Play with it
 
-<iframe src="../../../sims/field-lines/index.html" title="Field lines simulation" width="100%" height="820" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Field lines simulation](../../../sims/field-lines/preview.png)](../../../sims/field-lines/index.html)
 
-[Open the sim on its own page](../../../sims/field-lines/index.html)
+Open the sim: [Field lines](../../../sims/field-lines/index.html)
 
 Try this:
 1. Start with **Two magnets** and press **Flip the right one**. What changes in the readout and in the field lines between them?

@@ -42,9 +42,9 @@ And in space, with no air to scatter light, the sky is black even when the Sun i
 
 ## Play with it
 
-<iframe src="../../../sims/colour-mixing/index.html" title="Mixing colours simulation" width="100%" height="820" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Mixing colours simulation](../../../sims/colour-mixing/preview.png)](../../../sims/colour-mixing/index.html)
 
-[Open the sim on its own page](../../../sims/colour-mixing/index.html)
+Open the sim: [Mixing colours](../../../sims/colour-mixing/index.html)
 
 Try this:
 1. Press **Light on things**, then **Only blue light**. Which things still show up? Why?

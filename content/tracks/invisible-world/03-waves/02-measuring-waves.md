@@ -44,9 +44,9 @@ Why? In one second, *frequency* waves go past, and each is *wavelength* long, so
 
 ## Play with it
 
-<iframe src="../../../sims/wave-machine/index.html" title="Wave machine simulation" width="100%" height="840" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Wave machine simulation](../../../sims/wave-machine/preview.png)](../../../sims/wave-machine/index.html)
 
-[Open the sim on its own page](../../../sims/wave-machine/index.html)
+Open the sim: [Wave machine](../../../sims/wave-machine/index.html)
 
 Try this:
 1. Keep the speed at 2 m/s. Change the frequency from 1 Hz to 2 Hz. What happens to the wavelength?

@@ -44,9 +44,9 @@ Most atoms do stay the same forever. But some atoms are **unstable**. Sooner or 
 
 ## Play with it
 
-<iframe src="../../../sims/half-life/index.html" title="Half-life simulation" width="100%" height="820" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Half-life simulation](../../../sims/half-life/preview.png)](../../../sims/half-life/index.html)
 
-[Open the sim on its own page](../../../sims/half-life/index.html)
+Open the sim: [Half-life](../../../sims/half-life/index.html)
 
 Try this:
 1. Press **Start**. Watch the grid. Can you predict which atom will decay next?

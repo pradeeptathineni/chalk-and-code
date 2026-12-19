@@ -44,9 +44,9 @@ Here's the "wait, really?" part: light travels 300 km in a single millisecond. I
 
 ## Play with it
 
-<iframe src="../../../sims/gps/index.html" title="GPS simulation" width="100%" height="860" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![GPS simulation](../../../sims/gps/preview.png)](../../../sims/gps/index.html)
 
-[Open the sim on its own page](../../../sims/gps/index.html)
+Open the sim: [GPS](../../../sims/gps/index.html)
 
 Try this:
 1. Press **Show the next circle** once. Drag the phone along circle A. Does the time from satellite A change?

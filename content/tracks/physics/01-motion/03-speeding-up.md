@@ -50,9 +50,9 @@ On graphs:
 
 ## Play with it
 
-<iframe src="../../../sims/motion-graphs/index.html" title="Motion graphs simulation" width="100%" height="760" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Motion graphs simulation](../../../sims/motion-graphs/preview.png)](../../../sims/motion-graphs/index.html)
 
-[Open the sim on its own page](../../../sims/motion-graphs/index.html)
+Open the sim: [Motion graphs](../../../sims/motion-graphs/index.html)
 
 Try this:
 1. Press **Try: turn around** ($v_0 = 5$, $a = -2$). Pause when the velocity graph crosses zero. Look at the acceleration graph at that moment. Is it zero?

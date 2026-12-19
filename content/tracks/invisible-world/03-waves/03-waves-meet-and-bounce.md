@@ -42,9 +42,9 @@ Waves **pass straight through** each other. While they overlap they **add up**, 
 
 ## Play with it
 
-<iframe src="../../../sims/wave-machine/index.html" title="Wave machine simulation" width="100%" height="840" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Wave machine simulation](../../../sims/wave-machine/preview.png)](../../../sims/wave-machine/index.html)
 
-[Open the sim on its own page](../../../sims/wave-machine/index.html)
+Open the sim: [Wave machine](../../../sims/wave-machine/index.html)
 
 Try this:
 1. Press **Pulse from the left**, then quickly **Pulse from the right**. Watch the middle when they meet. How tall is the rope at that moment?

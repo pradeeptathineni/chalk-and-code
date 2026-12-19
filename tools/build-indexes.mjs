@@ -65,6 +65,28 @@ function escapedPunctuationMathLines(body) {
   return failures
 }
 
+// Find raw <iframe> tags in a lesson body. GitHub strips them and shows the tag as
+// text, so lessons link a sim's preview.png instead (see templates/lesson.md).
+function rawIframeLines(body) {
+  const failures = []
+  let inCode = false
+  for (const [index, line] of body.split("\n").entries()) {
+    if (/^\s*```/.test(line)) {
+      inCode = !inCode
+      continue
+    }
+    if (!inCode && /<iframe\b/i.test(line)) failures.push(index + 1)
+  }
+  return failures
+}
+
+// List the sims a lesson body links to, such as "(../../../sims/gps/index.html?mode=a)" -> "gps"
+function linkedSims(body) {
+  const names = new Set()
+  for (const match of body.matchAll(/\]\([^)\s]*sims\/([^/)\s]+)\/index\.html[^)]*\)/g)) names.add(match[1])
+  return names
+}
+
 // Keep the known regressions covered even when lesson text changes
 const mathExamples = [
   ["0 + 30 = 60$", true],
@@ -91,6 +113,21 @@ for (const [example, invalid] of punctuationExamples) {
   }
 }
 
+const iframeExamples = [
+  ['<iframe src="../../../sims/gps/index.html"></iframe>', true],
+  ["[![GPS simulation](../../../sims/gps/preview.png)](../../../sims/gps/index.html)", false],
+  ["```html\n<iframe></iframe>\n```", false],
+]
+for (const [example, invalid] of iframeExamples) {
+  if ((rawIframeLines(example).length > 0) !== invalid) {
+    throw new Error(`Raw iframe regression example failed: ${example}`)
+  }
+}
+const simLinkExample = "Open the sim: [Latch lab](../../../sims/latch-lab/index.html?mode=sr) and [Gps](../../../sims/gps/index.html)"
+if ([...linkedSims(simLinkExample)].sort().join() !== "gps,latch-lab") {
+  throw new Error("Linked sims regression example failed")
+}
+
 for (const file of walk(join(root, "content/tracks"))) {
   const { data, content } = matter(readFileSync(file, "utf8"))
   if (!data.id) continue // track and unit landing pages
@@ -100,6 +137,17 @@ for (const file of walk(join(root, "content/tracks"))) {
   }
   for (const line of escapedPunctuationMathLines(content)) {
     problems.push(`${rel}:${line}: math has a backslash before punctuation, which GitHub renders wrongly (use \\medspace, \\thinspace or \\square)`)
+  }
+  for (const line of rawIframeLines(content)) {
+    problems.push(`${rel}:${line}: raw <iframe> tag, which GitHub does not show (link the sim's preview.png instead)`)
+  }
+  // Every sim linked in the body needs a preview picture, and every front-matter sim must be linked
+  const linked = linkedSims(content)
+  for (const sim of linked) {
+    if (!existsSync(join(root, "content/sims", sim, "preview.png"))) problems.push(`${rel}: sim "${sim}" has no preview.png (run node tools/sim-previews.mjs)`)
+  }
+  for (const sim of data.sims ?? []) {
+    if (!linked.has(sim)) problems.push(`${rel}: front-matter sim "${sim}" is not linked in the lesson body`)
   }
   for (const key of schema.required) {
     if (!(key in data)) problems.push(`${rel}: missing "${key}"`)

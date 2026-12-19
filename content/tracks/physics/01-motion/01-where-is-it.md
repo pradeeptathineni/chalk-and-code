@@ -56,9 +56,9 @@ For the fridge trip, taking the desk as $x=0$ and the fridge direction as positi
 
 ## Play with it
 
-<iframe src="../../../sims/motion-graphs/index.html" title="Motion graphs simulation" width="100%" height="760" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Motion graphs simulation](../../../sims/motion-graphs/preview.png)](../../../sims/motion-graphs/index.html)
 
-[Open the sim on its own page](../../../sims/motion-graphs/index.html)
+Open the sim: [Motion graphs](../../../sims/motion-graphs/index.html)
 
 Try this:
 1. Set $x_0 = -6$, $v_0 = 2$, $a = 0$ and press Go. Pause at about 3 s. What is the displacement so far?

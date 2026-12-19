@@ -38,9 +38,9 @@ Rubbing doesn't create anything. Everything is already full of electric charges:
 
 ## Play with it
 
-<iframe src="../../../sims/field-lines/index.html" title="Field lines simulation" width="100%" height="820" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Field lines simulation](../../../sims/field-lines/preview.png)](../../../sims/field-lines/index.html)
 
-[Open the sim on its own page](../../../sims/field-lines/index.html)
+Open the sim: [Field lines](../../../sims/field-lines/index.html)
 
 Try this:
 1. Press **Two charges**. They start as + and −. Do they attract or repel?

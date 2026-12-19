@@ -44,9 +44,9 @@ On a position–time graph, $\frac{\Delta x}{\Delta t}$ is rise over run. So:
 
 ## Play with it
 
-<iframe src="../../../sims/motion-graphs/index.html" title="Motion graphs simulation" width="100%" height="760" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Motion graphs simulation](../../../sims/motion-graphs/preview.png)](../../../sims/motion-graphs/index.html)
 
-[Open the sim on its own page](../../../sims/motion-graphs/index.html)
+Open the sim: [Motion graphs](../../../sims/motion-graphs/index.html)
 
 Try this:
 1. Keep $a = 0$. Run with $v_0 = 1$, then $v_0 = 4$. Compare the slopes on the position graph.

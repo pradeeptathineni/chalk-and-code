@@ -45,9 +45,9 @@ Shorter wavelength, higher frequency. Longer wavelength, lower frequency. Always
 
 ## Play with it
 
-<iframe src="../../../sims/light-spectrum/index.html" title="Light spectrum simulation" width="100%" height="780" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Light spectrum simulation](../../../sims/light-spectrum/preview.png)](../../../sims/light-spectrum/index.html)
 
-[Open the sim on its own page](../../../sims/light-spectrum/index.html)
+Open the sim: [Light spectrum](../../../sims/light-spectrum/index.html)
 
 Try this:
 1. Press **FM radio**, then **Red**. Watch the wave on the screen: which one has more waves squeezed in?

@@ -39,9 +39,9 @@ All sound travels at the same speed in air, but **low sounds travel much further
 
 ## Play with it
 
-<iframe src="../../../sims/hearing-range/index.html" title="Hearing range simulation" width="100%" height="860" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Hearing range simulation](../../../sims/hearing-range/preview.png)](../../../sims/hearing-range/index.html)
 
-[Open the sim on its own page](../../../sims/hearing-range/index.html)
+Open the sim: [Hearing range](../../../sims/hearing-range/index.html)
 
 Try this:
 1. Press **Elephant rumble**. Who can hear it? How long is one wave?

@@ -39,9 +39,9 @@ You only notice air pressure when the push on one side is **different** from the
 
 ## Play with it
 
-<iframe src="../../../sims/air-pressure/index.html" title="Air pressure simulation" width="100%" height="860" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Air pressure simulation](../../../sims/air-pressure/preview.png)](../../../sims/air-pressure/index.html)
 
-[Open the sim on its own page](../../../sims/air-pressure/index.html)
+Open the sim: [Air pressure](../../../sims/air-pressure/index.html)
 
 Try this:
 1. Follow the red particle. How long does it go before hitting something?

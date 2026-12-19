@@ -48,9 +48,9 @@ Light doesn't flow out smoothly like water from a tap. It comes in tiny bundles 
 
 ## Play with it
 
-<iframe src="../../../sims/light-spectrum/index.html" title="Light spectrum simulation" width="100%" height="780" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Light spectrum simulation](../../../sims/light-spectrum/preview.png)](../../../sims/light-spectrum/index.html)
 
-[Open the sim on its own page](../../../sims/light-spectrum/index.html)
+Open the sim: [Light spectrum](../../../sims/light-spectrum/index.html)
 
 Try this:
 1. Slide from the far left to the far right and say the name of each kind of light out loud as you cross into it.

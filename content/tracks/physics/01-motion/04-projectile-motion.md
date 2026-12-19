@@ -46,9 +46,9 @@ Don't memorise those three. Derive them once from the table above, and you'll be
 
 ## Play with it
 
-<iframe src="../../../sims/projectile-motion/index.html" title="Projectile motion simulation" width="100%" height="820" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Projectile motion simulation](../../../sims/projectile-motion/preview.png)](../../../sims/projectile-motion/index.html)
 
-[Open the sim on its own page](../../../sims/projectile-motion/index.html)
+Open the sim: [Projectile motion](../../../sims/projectile-motion/index.html)
 
 Try this:
 1. Launch at 45°. Watch the blue $v_x$ arrow the whole way. Does it ever change length?

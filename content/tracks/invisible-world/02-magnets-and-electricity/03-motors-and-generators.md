@@ -37,9 +37,9 @@ It won't. In 1831 Michael Faraday found that a magnet makes current only while i
 
 ## Play with it
 
-<iframe src="../../../sims/electromagnet/index.html" title="Electromagnet and generator simulation" width="100%" height="820" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Electromagnet and generator simulation](../../../sims/electromagnet/preview.png)](../../../sims/electromagnet/index.html)
 
-[Open the sim on its own page](../../../sims/electromagnet/index.html)
+Open the sim: [Electromagnet and generator](../../../sims/electromagnet/index.html)
 
 Try this:
 1. Press **Generator**. Drag the magnet into the coil slowly, then quickly. What happens to the meter and the bulb?

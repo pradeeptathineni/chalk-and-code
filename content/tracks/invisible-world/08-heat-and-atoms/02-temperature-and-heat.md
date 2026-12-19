@@ -41,9 +41,9 @@ There's no such thing as "cold" flowing anywhere. **Heat** flows, always from **
 
 ## Play with it
 
-<iframe src="../../../sims/states-of-matter/index.html" title="Solid, liquid, gas simulation" width="100%" height="820" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Solid, liquid, gas simulation](../../../sims/states-of-matter/preview.png)](../../../sims/states-of-matter/index.html)
 
-[Open the sim on its own page](../../../sims/states-of-matter/index.html)
+Open the sim: [Solid, liquid, gas](../../../sims/states-of-matter/index.html)
 
 Try this:
 1. Turn the heat up slowly. Watch the colours. What happens to the number of orange (fast) particles?

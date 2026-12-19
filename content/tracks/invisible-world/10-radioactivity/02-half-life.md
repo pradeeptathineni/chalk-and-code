@@ -44,9 +44,9 @@ The **half-life** is the time it takes for half of the atoms to decay. Each kind
 
 ## Play with it
 
-<iframe src="../../../sims/half-life/index.html" title="Half-life simulation" width="100%" height="820" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Half-life simulation](../../../sims/half-life/preview.png)](../../../sims/half-life/index.html)
 
-[Open the sim on its own page](../../../sims/half-life/index.html)
+Open the sim: [Half-life](../../../sims/half-life/index.html)
 
 Try this:
 1. Press **Flip a coin for every atom** once. How close are you to 200? Flip again. How close to 100?
