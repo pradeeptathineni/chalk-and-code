@@ -63,9 +63,9 @@ The staircase light is on for 01 and 10 and off for 00 and 11. That's XOR. In th
 
 ## Play with it
 
-<iframe src="../../../sims/truth-table-explorer/index.html" title="Truth table explorer simulation" width="100%" height="760" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Truth table explorer simulation](../../../sims/truth-table-explorer/preview.png)](../../../sims/truth-table-explorer/index.html)
 
-[Open the sim on its own page](../../../sims/truth-table-explorer/index.html)
+Open the sim: [Truth table explorer](../../../sims/truth-table-explorer/index.html)
 
 Click a switch or a table row, use the buttons, or press the keys: **A**, **B**, and **C** flip the inputs, **1** to **5** pick AND, OR, NAND, NOR, and XOR, and **I** switches between two and three inputs. Nothing needs dragging.
 

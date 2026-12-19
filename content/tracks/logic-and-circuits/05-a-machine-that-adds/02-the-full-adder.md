@@ -69,9 +69,9 @@ That's five gates in all: two XOR, two AND, and one OR.
 
 ## Play with it
 
-<iframe src="../../../sims/adder-lab/index.html" title="Adder lab simulation" width="100%" height="760" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Adder lab simulation](../../../sims/adder-lab/preview.png)](../../../sims/adder-lab/index.html)
 
-[Open the sim on its own page](../../../sims/adder-lab/index.html)
+Open the sim: [Adder lab](../../../sims/adder-lab/index.html)
 
 Pick **Full adder**, or press **M** to switch adders. You can click or tap an input, use the buttons, or press the keys: **A**, **B**, and **C** flip A, B, and the carry in. Nothing needs dragging.
 

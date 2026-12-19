@@ -64,9 +64,9 @@ One latch stores **one bit**. Eight latches store eight bits, which is enough fo
 
 ## Play with it
 
-<iframe src="../../../sims/latch-lab/index.html?mode=sr" title="Latch lab simulation" width="100%" height="760" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Latch lab simulation](../../../sims/latch-lab/preview.png)](../../../sims/latch-lab/index.html?mode=sr)
 
-[Open the sim on its own page](../../../sims/latch-lab/index.html?mode=sr)
+Open the sim: [Latch lab](../../../sims/latch-lab/index.html?mode=sr)
 
 Click or tap the S and R circles, use the buttons, or press **S** and **R**. **P** powers off and on. Nothing needs dragging.
 

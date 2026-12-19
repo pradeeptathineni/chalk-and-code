@@ -65,9 +65,9 @@ NAND is also called a **universal** gate, because you can build every other gate
 
 ## Play with it
 
-<iframe src="../../../sims/transistor-switch/index.html" title="Transistor switches make gates simulation" width="100%" height="760" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Transistor switches make gates simulation](../../../sims/transistor-switch/preview.png)](../../../sims/transistor-switch/index.html)
 
-[Open the sim on its own page](../../../sims/transistor-switch/index.html)
+Open the sim: [Transistor switches make gates](../../../sims/transistor-switch/index.html)
 
 Pick **NAND**, then **AND**. You can click a transistor, use the buttons, or press **A** and **B** and the keys **1** to **4**. Nothing needs dragging.
 

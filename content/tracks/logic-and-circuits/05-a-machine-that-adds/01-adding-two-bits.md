@@ -75,9 +75,9 @@ This circuit is called a **half adder**. It's "half" because it can add two bits
 
 ## Play with it
 
-<iframe src="../../../sims/adder-lab/index.html" title="Adder lab simulation" width="100%" height="760" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Adder lab simulation](../../../sims/adder-lab/preview.png)](../../../sims/adder-lab/index.html)
 
-[Open the sim on its own page](../../../sims/adder-lab/index.html)
+Open the sim: [Adder lab](../../../sims/adder-lab/index.html)
 
 Start on **Half adder**. You can click or tap an input in the picture, use the buttons, or press the keys: **A** and **B** flip the inputs. Nothing needs dragging.
 

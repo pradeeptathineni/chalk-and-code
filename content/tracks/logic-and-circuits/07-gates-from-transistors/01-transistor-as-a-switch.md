@@ -66,9 +66,9 @@ One more fact will matter in the next two lessons. The output of one gate can be
 
 ## Play with it
 
-<iframe src="../../../sims/transistor-switch/index.html" title="Transistor switches make gates simulation" width="100%" height="760" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Transistor switches make gates simulation](../../../sims/transistor-switch/preview.png)](../../../sims/transistor-switch/index.html)
 
-[Open the sim on its own page](../../../sims/transistor-switch/index.html)
+Open the sim: [Transistor switches make gates](../../../sims/transistor-switch/index.html)
 
 Pick **One transistor**. You can click or tap the transistor, use the buttons, or press **A** to flip the input. Nothing needs dragging.
 
