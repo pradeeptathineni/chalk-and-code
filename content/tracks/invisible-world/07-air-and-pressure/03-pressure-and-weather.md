@@ -38,9 +38,9 @@ Air pressure changes with **height**, with **temperature**, and from **day to da
 
 ## Play with it
 
-<iframe src="../../../sims/air-pressure/index.html" title="Air pressure simulation" width="100%" height="860" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Air pressure simulation](../../../sims/air-pressure/preview.png)](../../../sims/air-pressure/index.html)
 
-[Open the sim on its own page](../../../sims/air-pressure/index.html)
+Open the sim: [Air pressure](../../../sims/air-pressure/index.html)
 
 Try this:
 1. Turn the temperature up to 300 °C. Watch the particles' colour and speed. What happens to the pressure?

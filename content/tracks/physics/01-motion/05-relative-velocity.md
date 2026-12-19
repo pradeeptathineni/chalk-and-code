@@ -45,9 +45,9 @@ For a river of width $w$, current $u$, and a boat speed $v$ through the water at
 
 ## Play with it
 
-<iframe src="../../../sims/river-crossing/index.html" title="River crossing simulation" width="100%" height="840" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![River crossing simulation](../../../sims/river-crossing/preview.png)](../../../sims/river-crossing/index.html)
 
-[Open the sim on its own page](../../../sims/river-crossing/index.html)
+Open the sim: [River crossing](../../../sims/river-crossing/index.html)
 
 Try this:
 1. Heading 0°, current 2 m/s. Note the time to cross. Now change the current to 5 m/s. Did the crossing time change? Why not?

@@ -41,9 +41,9 @@ All three fields get **weaker with distance**, and fast. Move a magnet twice as 
 
 ## Play with it
 
-<iframe src="../../../sims/field-lines/index.html" title="Field lines simulation" width="100%" height="820" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Field lines simulation](../../../sims/field-lines/preview.png)](../../../sims/field-lines/index.html)
 
-[Open the sim on its own page](../../../sims/field-lines/index.html)
+Open the sim: [Field lines](../../../sims/field-lines/index.html)
 
 Try this:
 1. With **Two magnets**, drag the right magnet slowly away from the left one. Watch the "How strongly" readout. How quickly does the pull fade?

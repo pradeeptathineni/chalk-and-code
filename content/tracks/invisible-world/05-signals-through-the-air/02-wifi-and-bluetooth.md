@@ -44,9 +44,9 @@ Wifi is **microwave light**, the same family as the light from a lamp. Its waves
 
 ## Play with it
 
-<iframe src="../../../sims/signal-on-a-wave/index.html" title="A message on a wave simulation" width="100%" height="860" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![A message on a wave simulation](../../../sims/signal-on-a-wave/preview.png)](../../../sims/signal-on-a-wave/index.html)
 
-[Open the sim on its own page](../../../sims/signal-on-a-wave/index.html)
+Open the sim: [A message on a wave](../../../sims/signal-on-a-wave/index.html)
 
 Try this:
 1. Imagine you're walking away from the router. Raise the noise slider step by step, as if the signal is getting weaker. At what point does the message start breaking?

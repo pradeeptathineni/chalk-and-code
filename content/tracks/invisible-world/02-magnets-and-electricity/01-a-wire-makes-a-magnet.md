@@ -37,9 +37,9 @@ For a long time, scientists thought exactly that. Then in 1820, during a lecture
 
 ## Play with it
 
-<iframe src="../../../sims/electromagnet/index.html" title="Electromagnet and generator simulation" width="100%" height="820" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Electromagnet and generator simulation](../../../sims/electromagnet/preview.png)](../../../sims/electromagnet/index.html)
 
-[Open the sim on its own page](../../../sims/electromagnet/index.html)
+Open the sim: [Electromagnet and generator](../../../sims/electromagnet/index.html)
 
 Try this:
 1. Untick **Iron nail inside the coil** so you have just the wire. Turn the current up and down and watch the compass.

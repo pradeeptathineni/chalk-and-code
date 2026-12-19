@@ -30,9 +30,11 @@ The explanation, short. Equations in `$...$`. In math, write a blank as `\square
 
 ## Play with it
 
-<iframe src="../../../sims/NAME/index.html" title="NAME simulation" width="100%" height="720" loading="lazy" style="border:0;border-radius:8px"></iframe>
+<!-- Link the sim's preview picture, never an <iframe>: GitHub strips iframes. The site swaps the picture for the live sim. Make the picture with `node tools/sim-previews.mjs NAME`. Keep any ?mode= on the links. -->
 
-[Open the sim on its own page](../../../sims/NAME/index.html)
+[![SIM TITLE simulation](../../../sims/NAME/preview.png)](../../../sims/NAME/index.html)
+
+Open the sim: [SIM TITLE](../../../sims/NAME/index.html)
 
 Try this:
 1. ...

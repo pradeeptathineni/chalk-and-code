@@ -40,9 +40,9 @@ Other animals see differently. Dogs have only two kinds of cone, so reds and gre
 
 ## Play with it
 
-<iframe src="../../../sims/colour-mixing/index.html" title="Mixing colours simulation" width="100%" height="820" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Mixing colours simulation](../../../sims/colour-mixing/preview.png)](../../../sims/colour-mixing/index.html)
 
-[Open the sim on its own page](../../../sims/colour-mixing/index.html)
+Open the sim: [Mixing colours](../../../sims/colour-mixing/index.html)
 
 Try this:
 1. In **Mix light**, drag the red and green spotlights so they overlap. What colour appears? Remember: there's no yellow light there.

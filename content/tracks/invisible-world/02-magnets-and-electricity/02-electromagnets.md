@@ -39,9 +39,9 @@ And the best part: **switch off the current and the magnet switches off.** That'
 
 ## Play with it
 
-<iframe src="../../../sims/electromagnet/index.html" title="Electromagnet and generator simulation" width="100%" height="820" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Electromagnet and generator simulation](../../../sims/electromagnet/preview.png)](../../../sims/electromagnet/index.html)
 
-[Open the sim on its own page](../../../sims/electromagnet/index.html)
+Open the sim: [Electromagnet and generator](../../../sims/electromagnet/index.html)
 
 Try this:
 1. Start with **20 turns**, **1.5 A** and the iron nail. How many paperclips does it lift? Now untick the nail. What happens?
