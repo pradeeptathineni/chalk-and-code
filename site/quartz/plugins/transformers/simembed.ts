@@ -29,13 +29,27 @@ function replacePreviewLinks() {
       const title = (image.alt ?? "").replace(/"/g, "&quot;")
       const src = link.url.replace(/"/g, "&quot;")
 
-      // Replace the paragraph with the same iframe the lessons used before
+      // Replace the paragraph with an iframe. The address goes in data-sim-src for now:
+      // Quartz's link crawler rewrites every iframe "src" and would drop the "?mode=" part,
+      // so the HTML step below sets the real src afterwards.
       parent.children[index] = {
         type: "html",
         value:
-          `<iframe src="${src}" title="${title}" width="100%" height="760" loading="lazy" ` +
+          `<iframe data-sim-src="${src}" title="${title}" width="100%" height="760" loading="lazy" ` +
           `style="border:0;border-radius:8px"></iframe>`,
       }
+    })
+  }
+}
+
+// Rehype (HTML) plugin: must run after CrawlLinks in quartz.config.ts so its rewriting is already done
+function restoreSimSrc() {
+  return (tree: any) => {
+    visit(tree, "element", (node: any) => {
+      if (node.tagName !== "iframe" || !node.properties?.dataSimSrc) return
+      // Move the untouched address from data-sim-src into src
+      node.properties.src = node.properties.dataSimSrc
+      delete node.properties.dataSimSrc
     })
   }
 }
@@ -45,6 +59,9 @@ export const SimEmbed: QuartzTransformerPlugin = () => {
     name: "SimEmbed",
     markdownPlugins() {
       return [replacePreviewLinks]
+    },
+    htmlPlugins() {
+      return [restoreSimSrc]
     },
   }
 }
