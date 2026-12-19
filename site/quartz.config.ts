@@ -54,7 +54,6 @@ const config: QuartzConfig = {
   plugins: {
     transformers: [
       Plugin.FrontMatter(),
-      Plugin.SimEmbed(),
       Plugin.CreatedModifiedDate({
         priority: ["frontmatter", "git", "filesystem"],
       }),
@@ -69,6 +68,7 @@ const config: QuartzConfig = {
       Plugin.GitHubFlavoredMarkdown(),
       Plugin.TableOfContents(),
       Plugin.CrawlLinks({ markdownLinkResolution: "relative" }),
+      Plugin.SimEmbed(), // after CrawlLinks, which would otherwise rewrite the sim address
       Plugin.Description(),
       Plugin.Latex({ renderEngine: "katex" }),
     ],
