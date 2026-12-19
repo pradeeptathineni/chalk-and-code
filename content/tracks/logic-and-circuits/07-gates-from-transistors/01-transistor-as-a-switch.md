@@ -16,42 +16,42 @@ sources:
 ---
 
 > **After this lesson you can:**
-> - say what the three connections of a transistor do
+> - say what the three connections in the switch model do
 > - explain how a voltage on the gate switches a path on or off
 > - tell an n-type transistor from a p-type one
 > - use one transistor to light a lamp from an input
 
 ## Start here
 
-In the logic gates unit, you flipped push switches with your finger. A computer can't do that. It has billions of gates, and each gate's output has to flip the switches in the next gate.
+In the logic gates unit, you pressed switches with your finger. In a computer, the output of one logic gate can switch the next one.
 
-So here is the puzzle. What kind of switch could electricity itself flip?
+How could a voltage do what your finger did?
 
-Think of a doorbell button. A finger closes it. Now picture a different button that closes whenever a wire nearby carries 1. That part needs a place for the signal to arrive. It also needs a path that opens and closes. Sketch it as a box with three wires, and label what each one does.
+Picture a doorbell button that closes when a wire connected to it carries a 1. Sketch the switch as a box with three wires. Which wire controls the switch? Which two carry the current for the bell?
 
 ## The common wrong idea
 
-"The signal flows through the transistor, from the input to the output."
+"Current flows from the gate through the transistor to the lamp."
 
-It feels right because a wire does that, and a transistor looks like a part you put in a wire.
+Think of a faucet. You turn the handle to let water flow, but the water comes from the pipe.
 
-A transistor doesn't pass the input along. The input only decides whether a *different* path is open. The current in that path comes from the supply, not from the input. Think of a tap. Turning the handle doesn't make the water. The water comes from the pipe, and the handle only decides whether it flows. A small push on the handle controls a big flow.
+In the lamp circuit, the gate acts like the handle. Its voltage controls a separate path for current. The supply provides the current that lights the lamp.
 
 ## The idea
 
-A transistor has three connections. This lesson uses the kind that chips use most, called a **MOSFET**.
+The kind of transistor we'll use is called a **MOSFET**. We'll draw it as a switch with three connections.
 
 | Connection | Job |
 |---|---|
-| **gate** | the control. You put a voltage here. |
+| **gate** | controls the switch |
 | **source** | one end of the path |
 | **drain** | the other end of the path |
 
-A thin layer of insulator sits under the gate. So almost no current flows into the gate. A voltage there makes an electric field, and the field opens or closes a channel in the silicon between the source and the drain. If the channel is open, current flows. If it's closed, almost none does.
+A thin layer insulates the gate from the silicon underneath. Almost no steady current flows into the gate. The voltage between the gate and the source creates an electric field. When a conducting channel forms between the source and the drain, the switch is closed (ON). Without that channel, the switch is open (OFF).
 
-That makes a transistor a switch with no moving parts. It is also very small and very fast, which is why a chip can hold billions of them. The first working transistor was built at Bell Labs in 1947. Before that, computers used relays and glass tubes.
+A MOSFET has no moving parts. Billions of these tiny switches can fit on one chip. The first working transistor was built at Bell Labs in 1947. Before that, computers used relays and vacuum tubes.
 
-Now the logic. Call a high voltage 1 and a low voltage (ground) 0. There are two kinds of transistor, and they are opposites.
+In the sim, 1 means the supply voltage and 0 means ground. Treat each transistor as an ideal switch. The two kinds respond to opposite inputs.
 
 | Kind | Closed (ON) when the gate is | Open (OFF) when the gate is |
 |---|---|---|
@@ -60,9 +60,9 @@ Now the logic. Call a high voltage 1 and a low voltage (ground) 0. There are two
 
 In this unit we draw each transistor as a box with a switch inside it. Green means ON, and pink means OFF. The gate input is written beside it.
 
-For more on voltage and current, see [Electricity and electronics](../../electricity/index.md). The short version: current flows only around a complete loop, and a closed switch completes it.
+Current needs a complete loop back to the supply. In these circuits, ground provides the return path. For more on voltage and current, see [Electricity and electronics](../../electricity/index.md).
 
-One more fact will matter in the next two lessons. The output of one gate can be wired straight to the gate connection of the next transistor. The 1 or 0 on that wire is all the next transistor needs. That is how gates feed gates, without a finger.
+Wire the output of one logic gate to the gate of a transistor in the next circuit. Now the output voltage controls that switch.
 
 ## Play with it
 
@@ -92,7 +92,7 @@ The supply provided the current. The input only held the switch closed.
 
 ## Your turn (faded example)
 
-Swap the n-type for a p-type transistor. Keep the same line: supply, lamp, transistor, ground. The gate is still wired to A.
+Swap the n-type for a p-type transistor. Put it between the supply and the lamp, with its source at the supply. Connect the other end of the lamp to ground. The gate is still wired to A.
 
 1. For A = 0, is a p-type ON or OFF?
 2. For A = 0, is the lamp lit?
@@ -102,7 +102,7 @@ Swap the n-type for a p-type transistor. Keep the same line: supply, lamp, trans
 
 <details><summary>Answer</summary>
 
-A p-type is ON when its gate is 0. So for A = 0 the line is complete and the lamp is lit. For A = 1 the p-type is OFF and the lamp is dark. The table is 1, then 0, so the lamp flips A. That is NOT's table. The next lesson shows why this line alone isn't a good NOT gate.
+For A = 0, the p-type is ON, so current flows through the lamp and it lights. For A = 1, the p-type is OFF and the lamp is dark. The table is 1, then 0, so the lamp flips A. That's the truth table for NOT.
 
 </details>
 
@@ -128,29 +128,29 @@ Current can take either path. The lamp is dark only when both transistors are OF
 
 <details><summary>Answer</summary>
 
-The gate is insulated from the path, so almost no current flows into it. The lamp's current comes from the supply, through the source and drain. The gate voltage only decides whether that path is open.
+The gate is insulated from the channel. The supply sends current through the lamp and the n-type transistor to ground. The 1 on the gate keeps the switch closed.
 
 </details>
 
-4. Stretch. Put a p-type and an n-type in one line between the supply and ground, with the lamp. Both gates are wired to the same input A. Can the lamp ever light?
+4. Stretch. Wire the parts in order from supply to ground, with a p-type transistor first, then the lamp, then an n-type transistor. Both gates are wired to A. Can the lamp light for A = 0 or A = 1?
 
 <details><summary>Answer</summary>
 
-No. The n-type needs A = 1 to be ON. The p-type needs A = 0 to be ON. Only one of them is ON at a time, so the line is always broken somewhere. This odd pairing is the key to the next lesson.
+No. At 0, the n-type is OFF. At 1, the p-type is OFF. Either way, one open switch breaks the loop.
 
 </details>
 
 ## Check yourself
 
-1. What are the three connections of a MOSFET, and which one is the control?
+1. What are the three connections in our MOSFET switch model, and which one is the control?
 2. An n-type transistor has 0 on its gate. Is the path open or closed?
 3. Which kind of transistor is ON when its gate is 0?
 
 <details><summary>Answer</summary>
 
-1. Gate, source, and drain. The gate is the control.
+1. Gate, source, and drain. The gate controls the switch because its voltage relative to the source determines whether the channel conducts.
 2. Open. An n-type is ON only when its gate is 1.
-3. The p-type.
+3. The p-type. With its source at the supply and its gate at ground, the gate voltage is low enough to turn it ON.
 
 </details>
 

@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- transistor-switch/index.html - Explore a lamp switch and three logic gates. -->
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -9,12 +10,13 @@
   <body>
     <main class="sim">
       <h1>Transistor switches make gates</h1>
-      <p class="hint">Pick a circuit, then flip the inputs. Click a transistor, press a button, or use the keys: <b>A</b> and <b>B</b> flip the inputs, <b>1</b> <b>2</b> <b>3</b> <b>4</b> pick the circuit. Yellow wire is connected to the supply (1). Blue wire is connected to ground (0).</p>
+      <p class="hint">Pick a circuit, then flip the inputs. Click or tap a transistor labeled A or B, press a button, or use the keys: <b>A</b> and <b>B</b> flip the inputs, <b>1</b> <b>2</b> <b>3</b> <b>4</b> pick the circuit. Yellow wire is connected to the supply (1). Blue wire is connected to ground (0). A gray wire is connected to neither.</p>
       <div class="stage" id="stage"></div>
       <div class="readouts" id="readouts" aria-live="polite"></div>
       <div class="controls" id="controls"></div>
       <div class="buttons" id="buttons"></div>
     </main>
+    <!-- Load the drawing library and shared controls before the sketch uses them -->
     <script src="../lib/p5.min.js"></script>
     <script src="../lib/sim-kit.js"></script>
     <script src="sketch.js"></script>

@@ -26,12 +26,18 @@ let autoFrom = 0;
 // Page controls, filled in by setup
 let readouts, numSlider, autoBtn, sizeBtns, fingerBox;
 
+// Offer three row sizes and restore the count button label when stopped
 const SIZES = [4, 5, 8];
 const AUTO_LABEL = "Count up by itself";
+
+
+// With all bits on, the number is one less than the next place value
 const maxValue = () => 2 ** nBits - 1;
 
-// Bit k (0 is the ones place) is 1 when the number has 2^k in it
+
+// Divide away smaller places. An odd whole part means bit k is 1
 const bitOf = (v, k) => Math.floor(v / 2 ** k) % 2;
+
 
 // Where each bit sits (x of its centre), bit 0 on the right
 const slotX = (k) => W / 2 + ((nBits - 1) / 2 - k) * Math.min(100, 840 / nBits);
@@ -45,19 +51,24 @@ function setValue(v, msg) {
   if (numSlider) numSlider.set(value);
 }
 
+
 // Flips one bit by adding or removing its place value
 function toggleBit(k) {
   if (k >= nBits) return;
   stopAuto();
+
+  // Keys start at 1, but the ones place has index 0
   const was = bitOf(value, k);
   setValue(value + (was ? -1 : 1) * 2 ** k, `Bit ${k + 1} (worth ${2 ** k}) is now ${was ? 0 : 1}.`);
 }
+
 
 // Adds d by hand, which also stops the automatic count
 function add(d) {
   stopAuto();
   step(d);
 }
+
 
 // Moves the number by d, wrapping around at both ends because the bits run out
 function step(d) {
@@ -67,20 +78,25 @@ function step(d) {
   else setValue(next, "");
 }
 
+
 // Switches to n bits and keeps the number inside the new range
 function setBits(n) {
   nBits = n;
   stopAuto();
+
+  // Change the slider limit before fitting the number to the new range
   if (numSlider) numSlider.input.max = maxValue();
   setValue(Math.min(value, maxValue()), `Now ${n} bits: the numbers run from 0 to ${maxValue()}.`);
   refresh();
 }
+
 
 // Turns the automatic count off and resets its button
 function stopAuto() {
   auto = false;
   if (autoBtn) autoBtn.textContent = AUTO_LABEL;
 }
+
 
 // The sum of place values that makes the number, such as "8 + 2 = 10"
 function sumText() {
@@ -89,6 +105,7 @@ function sumText() {
   return parts.length ? `${parts.join(" + ")} = ${value}` : "0";
 }
 
+
 // The bits as text, biggest place first, such as "01010"
 function bitString() {
   let s = "";
@@ -96,15 +113,20 @@ function bitString() {
   return s;
 }
 
+
 // Marks the button for the current bit count as selected
 function refresh() {
   if (!sizeBtns) return;
+
+  // Give screen readers the same selection shown by the button color
   sizeBtns.forEach((b, i) => {
     b.className = SIZES[i] === nBits ? "primary" : "";
     b.setAttribute("aria-pressed", SIZES[i] === nBits ? "true" : "false");
   });
 }
 
+
+// Use the same bit positions for drawing and for taps
 new p5((p) => {
   let stage;
 
@@ -125,12 +147,15 @@ new p5((p) => {
     SimKit.button(buttons, { label: "Add 1 (+)", onClick: () => add(1) });
     SimKit.button(buttons, { label: "Take 1 (-)", onClick: () => add(-1) });
     SimKit.button(buttons, { label: "Reset to 0", onClick: () => { stopAuto(); setValue(0, "Back to 0."); } });
+
+    // Let learners pause the count to inspect the bits
     autoBtn = SimKit.button(buttons, {
       label: AUTO_LABEL,
+      // Start the clock at the current number so paused time never counts
       onClick: () => {
         auto = !auto;
         autoStart = p.millis();
-        autoFrom = value; // count on from the current number
+        autoFrom = value;
         autoBtn.textContent = auto ? "Stop" : AUTO_LABEL;
       },
     });
@@ -144,21 +169,27 @@ new p5((p) => {
       step: 1,
       value: 0,
       digits: 0,
+      // Stop counting so the next tick cannot undo a manual choice
       onChange: (v) => {
         stopAuto();
         value = v;
         note = "";
       },
     });
+
+    // Both views share the same number and place-value sum
     fingerBox = SimKit.checkbox(controls, { label: "Show bits as fingers" });
     readouts = SimKit.readouts(document.getElementById("readouts"), { b: "Binary", d: "Decimal", s: "Sum", m: "Note" });
     refresh();
 
     // One pointer listener covers mouse, touch and pen: a press on a bit flips it
     stage.addEventListener("pointerdown", (e) => {
-      const r = stage.getBoundingClientRect();
+      // Convert the press to drawing units even on a small screen
+      const r = c.elt.getBoundingClientRect();
       const x = ((e.clientX - r.left) * W) / r.width;
-      const y = ((e.clientY - r.top) * W) / r.width; // same scale as x, so the aspect ratio holds
+      const y = ((e.clientY - r.top) * H) / r.height;
+
+      // Use the same target for a lamp and a folded or raised finger
       for (let k = 0; k < nBits; k++) {
         if (Math.abs(x - slotX(k)) < 45 && Math.abs(y - SLOT_Y) < 110) return toggleBit(k);
       }
@@ -167,7 +198,8 @@ new p5((p) => {
     // Keyboard shortcuts: 1 to 8 flip bits, + and - step, 0 resets
     document.addEventListener("keydown", (e) => {
       if (e.ctrlKey || e.metaKey || e.altKey) return;
-      if (e.target && e.target.type === "range") return; // let the slider keep its arrow keys
+
+      // Match only our shortcuts so arrow keys still move the focused slider
       const k = e.key;
       if (k >= "1" && k <= "8") toggleBit(Number(k) - 1);
       else if (k === "+" || k === "=") add(1);
@@ -176,6 +208,7 @@ new p5((p) => {
     });
   };
 
+  // Keep the whole row visible when the window changes size
   p.windowResized = () => SimKit.fit(p, stage, W / H);
 
   // Advances the auto-count, then draws the bits and updates the readouts
@@ -183,19 +216,23 @@ new p5((p) => {
     // One count every 0.9 s, starting from where the number was
     if (auto) {
       const ticks = Math.floor((p.millis() - autoStart) / 900);
+      // The remainder restarts the count after all possible values
       const want = (autoFrom + ticks) % (maxValue() + 1);
       if (want !== value) setValue(want, want === 0 ? `${nBits} bits can't hold ${maxValue() + 1}, so the count wraps around to 0.` : "");
     }
+
+    // Scale the drawing to fit the available width
     p.scale(p.width / W);
     SimKit.grid(p, 40);
 
-    // Title line
+    // Show the range so learners can predict when the count wraps
     p.noStroke();
     p.fill(Chalk.dim);
     p.textSize(16);
     p.textAlign(p.CENTER, p.CENTER);
     p.text(`${nBits} bits: the numbers run from 0 to ${maxValue()}`, W / 2, 40);
 
+    // Read each bit from the number shown below the row
     for (let k = 0; k < nBits; k++) drawBit(k, bitOf(value, k));
 
     // The same number written both ways
@@ -203,6 +240,7 @@ new p5((p) => {
     p.textSize(30);
     p.text(`${bitString()} in binary = ${value} in decimal`, W / 2, 430);
 
+    // Repeat the result outside the canvas with the sum and any wrap message
     readouts.set("b", bitString());
     readouts.set("d", String(value));
     readouts.set("s", sumText());

@@ -27,15 +27,15 @@ Build a gate with two inputs, A and B, where Q is 0 only when A and B are both 1
 
 Sketch the pull-down first. Then sketch the pull-up, so Q is never left floating. Which transistors do you use there, and how do you wire them?
 
-Check your own sketch against this rule. For every row of the table, exactly one of the two paths should be closed.
+Check your sketch against each row of the truth table. Q should connect to the supply or to ground, but never to both.
 
 ## The common wrong idea
 
 "AND is the simplest two-input gate, so it should need the fewest transistors."
 
-It feels right because AND is the first gate people learn.
+Think back to the two switches in series. Both have to close for the bulb to light.
 
-The simplest gate to build is NAND, which is AND with its output flipped. It takes four transistors. AND takes six. The reason is in the transistors. When an input rises to 1, an n-type turns ON and pulls Q down. A single stage of these parts can only flip the signal. AND needs a second stage to flip it back.
+Now put two n-types in series between Q and ground. When both inputs are 1, both switches close and Q goes to 0. Add a pull-up that connects Q to the supply in the other three rows. Now you have NAND. In this CMOS circuit, NAND takes four transistors. AND needs two more to flip the output.
 
 ## The idea
 
@@ -69,7 +69,7 @@ NAND is also called a **universal** gate, because you can build every other gate
 
 Open the sim: [Transistor switches make gates](../../../sims/transistor-switch/index.html)
 
-Pick **NAND**, then **AND**. You can click a transistor, use the buttons, or press **A** and **B** and the keys **1** to **4**. Nothing needs dragging.
+Pick **NAND** with **3** or **AND** with **4**. Press **A** or **B** to flip that input. You can also click a transistor or use the buttons.
 
 Try this:
 1. In **NAND**, set A = 1 and B = 0. Which transistors are ON? Which path is closed, up or down?
@@ -91,10 +91,10 @@ Walk through every row of NAND and check the transistors.
 | 1 | 1 | OFF | OFF | ON | ON | 0 |
 
 1. Take row 00. Both p-types are ON, so Q connects up to the supply. The n-types are OFF. Q = 1.
-2. Take row 01. The p-type for A is ON, so there's a path up. The two n-types in series are broken at A, so there's no path down. Q = 1.
-3. Take row 10. The p-type for B is ON, so there's a path up. The n-types are broken at B. Q = 1.
+2. Take row 01. The p-type for A is ON, so there's a path up. The n-type for A is OFF, so there's no path down. Q = 1.
+3. Take row 10. The p-type for B is ON, so there's a path up. The n-type for B is OFF, so there's no path down. Q = 1.
 4. Take row 11. Both p-types are OFF, so there's no path up. Both n-types are ON, so Q joins ground. Q = 0.
-5. Check the pattern. The Q column is 1, 1, 1, 0, which is NAND. Every row has exactly one closed path, so nothing floats and nothing shorts.
+5. The Q column is 1, 1, 1, 0, which is NAND. In row 00, both paths up are closed. Both lead to the same supply, and neither n-type is ON.
 
 ## Your turn (faded example)
 
@@ -126,7 +126,7 @@ A three-input NAND has three n-types in series and three p-types in parallel, so
 
 <details><summary>Answer</summary>
 
-Only rows 00 and 11 can happen. For 00, Q = 1. For 11, Q = 0. So Q is NOT A. Tied-together NAND is a NOT, which is one reason NAND is universal.
+Only rows 00 and 11 can happen. For 00, Q = 1. For 11, Q = 0. So Q is NOT A.
 
 </details>
 
@@ -138,7 +138,7 @@ No. The pull-down is closed only for 11. The pull-up is closed for 00, 01, and 1
 
 </details>
 
-4. Stretch. Design NOR, where Q = 1 only when A = 0 and B = 0. Which networks go in series, and which in parallel? How many transistors?
+4. Stretch. Design NOR, where Q = 1 only when A = 0 and B = 0. Which transistors go in series, and which go in parallel? How many transistors?
 
 <details><summary>Answer</summary>
 
@@ -150,19 +150,19 @@ Q = 1 needs a path up for A = 0 and B = 0 together, so two p-types in series. Q 
 
 1. Why are the two n-types in a NAND wired in series?
 2. How many transistors are in a two-input NAND, and in a two-input AND?
-3. Why can a single stage of CMOS only flip a signal?
+3. In a NAND gate, A goes from 0 to 1. What happens to Q if B stays at 0? What if B stays at 1?
 
 <details><summary>Answer</summary>
 
 1. The path to ground must close only when both inputs are 1, and a series path needs every part to be ON.
-2. 4 for the NAND and 6 for the AND.
-3. A rising input turns an n-type ON and pulls Q down, so the output moves the opposite way to the input.
+2. NAND has two n-types and two p-types, so 4 transistors. AND adds a NOT with one of each, so 4 + 2 = 6.
+3. If B is 0, its p-type stays ON and its n-type stays OFF. Q stays at 1. If B is 1, raising A closes the path to ground and turns off the last p-type. Q goes from 1 to 0.
 
 </details>
 
 ## Where this goes next
 
-You've now gone from true and false to the switches inside a chip. Every gate in the earlier units, the adder, and the latch can be built from these four-transistor and six-transistor pieces. Return to the [Logic and circuits track](../index.md), or visit [Electricity and electronics](../../electricity/index.md) to see how the same transistor amplifies a signal.
+You can build the adder and the latch from earlier lessons using NAND gates alone. Return to the [Logic and circuits track](../index.md), or visit [Electricity and electronics](../../electricity/index.md) to see how a transistor amplifies a signal.
 
 ## Sources and credits
 

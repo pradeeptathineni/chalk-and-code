@@ -30,17 +30,17 @@ Add these in binary, one bit each:
 - 1 + 0
 - 1 + 1
 
-The first three are easy. The last one is the puzzle. In decimal it's 2. But binary has no digit 2. You only have 0 and 1.
+In decimal, 1 + 1 is 2. Binary has only two digits, 0 and 1. How do you write two in binary?
 
-You already know how to write two in binary. What is it? Now suppose you want a circuit whose output wires show the answer. How many output wires do you need, and what does each one mean?
+Suppose you want a circuit to show the answer. How many output wires do you need, and what does each one mean?
 
 ## The common wrong idea
 
 "Adding two bits gives one answer, so one output wire is enough."
 
-It feels right because the question has one answer. Two numbers go in and one number comes out.
+Try 1 + 1. The answer is one number, but it takes two digits to write it in binary. Each wire can show only one bit at a time, so you need two wires to show 10.
 
-But the answer to 1 + 1 is 10 in binary, and that has two digits. One wire can only hold a 0 or a 1, so it can't show a 10. You need one wire for the right-hand digit and one wire for the left-hand digit. The left-hand digit is the 1 you carry over to the next place, the same as when you add 9 + 1 in decimal and write 0 and carry 1.
+Think of 9 + 1 in decimal. You write 0 and carry 1. In binary, you do the same thing when you add 1 + 1.
 
 ## The idea
 
@@ -55,7 +55,7 @@ For one column with two bits, there are four cases.
 | 1 | 0 | 1 | 01 |
 | 1 | 1 | 2 | 10 |
 
-Write each binary answer as two digits. The right-hand digit is the **sum**. It's the digit that stays in this column. The left-hand digit is the **carry**. It's the 1 that moves to the next column.
+Write each binary answer as two digits. The right-hand digit is the **sum**. It's the digit that stays in this column. The left-hand digit is the **carry**. It's 1 if you carry to the next column and 0 otherwise.
 
 | A | B | Carry | Sum |
 |---|---|---|---|
@@ -87,7 +87,7 @@ Try this:
 3. Find the one row where both outputs are 0. Is there a row where both outputs are 1?
 4. Read the line at the bottom of the picture. Does it match the binary answer in the table above for every row?
 
-Then try it in Logisim-evolution. Open a new circuit and place two input pins (A and B), one XOR gate, one AND gate, and two output pins (Sum and Carry). Wire each input pin to both gates, as you did in the last unit. Connect each gate to its own output pin. Poke all four rows and compare them with the table.
+Then try it in Logisim-evolution. Open a new circuit and place two input pins (A and B), one XOR gate, one AND gate, and two output pins (Sum and Carry). Wire each input pin to both gates, as you did in the last unit. Connect XOR to Sum and AND to Carry. Poke all four rows and compare them with the table.
 
 ## Worked example
 
@@ -97,9 +97,7 @@ Add 1 + 1 with a half adder, and check the result.
 2. Send both to the XOR gate. The inputs are the same, so XOR gives 0. The sum is 0.
 3. Send both to the AND gate. Both are 1, so AND gives 1. The carry is 1.
 4. Read the outputs as one number, carry first and sum second. The carry is 1 and the sum is 0, so the answer is 10.
-5. Check it. Binary 10 is $1 \times 2 + 0 \times 1 = 2$. And 1 + 1 is 2. It works.
-
-Notice that the gates never "did arithmetic." One gate compared the inputs and the other checked whether both were 1. Arithmetic comes out of the pattern.
+5. Check it. Binary 10 is $1 \times 2 + 0 \times 1 = 2$. That's 1 + 1 in decimal.
 
 ## Your turn (faded example)
 
@@ -134,7 +132,7 @@ Row 11. OR gives 1 there, and AND still gives a carry of 1, so the machine says 
 
 </details>
 
-3. How many gates does a half adder use? How many times does each input wire split?
+3. How many gates did you use to build this half adder? How many times does each input wire split?
 
 <details><summary>Answer</summary>
 
@@ -146,7 +144,7 @@ Two gates, one XOR and one AND. Each input goes to both gates, so each input wir
 
 <details><summary>Answer</summary>
 
-The right column is 1 + 1, which is sum 0, carry 1. A half adder handles this. The left column is 1 + 0, plus the carry of 1 from the right. That's three bits, and a half adder only has two inputs. The answer is 100, which is 4, and 3 + 1 is 4. To get it with gates, you need a circuit that takes a carry in. That's the full adder in the next lesson.
+The right column is 1 + 1, which is sum 0, carry 1. A half adder handles this. The left column is 1 + 0, plus the carry of 1 from the right. That's three bits, and a half adder only has two inputs. In binary, 1 + 0 + 1 is 10. Write 0 and carry 1 into a new column. That's 100 in binary. In decimal, 3 + 1 = 4. To get it with gates, you need a circuit that takes a carry in. That's the full adder in the next lesson.
 
 </details>
 
@@ -158,15 +156,15 @@ The right column is 1 + 1, which is sum 0, carry 1. A half adder handles this. T
 
 <details><summary>Answer</summary>
 
-1. The sum and the carry.
-2. XOR gives the sum. AND gives the carry.
+1. The sum is the bit you write in this column. The carry is the bit you pass to the next column.
+2. XOR gives the sum because the sum is 1 only when the inputs differ. AND gives the carry because you carry only when both inputs are 1.
 3. The answer is binary 10. That's two digits, and each wire holds one digit.
 
 </details>
 
 ## Where this goes next
 
-A half adder can start a long addition, but it can't continue one. Every column after the first also has to add the carry from the column on its right. The next lesson fixes that: [The full adder](./02-the-full-adder.md).
+A half adder works for the rightmost column. Each column to its left needs a third input for the carry. You'll wire that input in [The full adder](./02-the-full-adder.md).
 
 For more on adder circuits, look at the Wikipedia page on adders. It uses the same two-gate half adder and shows a few other ways to draw it.
 
