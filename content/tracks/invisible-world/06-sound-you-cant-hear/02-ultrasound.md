@@ -60,8 +60,8 @@ A bat calls and hears the echo from a wall 0.1 seconds later. Sound travels at 3
 
 The echo from a moth comes back after 0.01 seconds.
 
-1. Distance there and back $= 340 \times 0.01 = \;?$
-2. Distance to the moth $= \;? \div 2$
+1. Distance there and back $= 340 \times 0.01 = \square$
+2. Distance to the moth $= \square \div 2$
 
 <details><summary>Answer</summary>
 

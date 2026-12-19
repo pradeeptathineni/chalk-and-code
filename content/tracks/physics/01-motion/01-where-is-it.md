@@ -77,8 +77,8 @@ A runner starts at $x = 2\text{ m}$, runs to $x = 10\text{ m}$, then jogs back t
 
 A cat starts at $x = 5\text{ m}$, walks to $x = -1\text{ m}$, then to $x = 3\text{ m}$.
 
-1. Displacement: $\Delta x = 3 - 5 = \;?$
-2. Distance: $|{-1} - 5| + |3 - (-1)| = \;?$
+1. Displacement: $\Delta x = 3 - 5 = \square$
+2. Distance: $|{-1} - 5| + |3 - (-1)| = \square$
 
 <details><summary>Answer</summary>
 

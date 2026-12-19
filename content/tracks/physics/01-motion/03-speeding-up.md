@@ -39,8 +39,8 @@ When $a$ is constant, four equations cover everything. Each one leaves out one q
 |---|---|
 | $v = v_0 + at$ | $\Delta x$ |
 | $\Delta x = v_0 t + \tfrac12 a t^2$ | $v$ |
-| $v^2 = v_0^2 + 2a\,\Delta x$ | $t$ |
-| $\Delta x = \tfrac12 (v_0 + v)\, t$ | $a$ |
+| $v^2 = v_0^2 + 2a\thinspace \Delta x$ | $t$ |
+| $\Delta x = \tfrac12 (v_0 + v)\thinspace t$ | $a$ |
 
 On graphs:
 
@@ -64,7 +64,7 @@ Try this:
 A car at $15\text{ m/s}$ brakes at $3\text{ m/s}^2$. How far does it travel before stopping?
 
 1. Knowns: $v_0 = 15$, $v = 0$, $a = -3$ (taking the direction of travel as positive). Unknown: $\Delta x$. We don't know or need $t$.
-2. The equation that leaves out $t$: $v^2 = v_0^2 + 2a\,\Delta x$.
+2. The equation that leaves out $t$: $v^2 = v_0^2 + 2a\thinspace \Delta x$.
 3. $0 = 225 + 2(-3)\Delta x \Rightarrow \Delta x = 225 / 6 = 37.5\text{ m}$.
 
 ## Your turn (faded example)
@@ -72,7 +72,7 @@ A car at $15\text{ m/s}$ brakes at $3\text{ m/s}^2$. How far does it travel befo
 A skateboarder starts from rest and accelerates at $2\text{ m/s}^2$ for $4\text{ s}$. How far do they go?
 
 1. Knowns: $v_0 = 0$, $a = 2$, $t = 4$. Unknown: $\Delta x$. Leaves out $v$, so use $\Delta x = v_0 t + \tfrac12 a t^2$.
-2. $\Delta x = 0 + \tfrac12 (2)(4)^2 = \;?$
+2. $\Delta x = 0 + \tfrac12 (2)(4)^2 = \square$
 
 <details><summary>Answer</summary>
 
@@ -86,7 +86,7 @@ $16\text{ m}$.
 
 <details><summary>Answer</summary>
 
-At the top $v = 0$. With up positive, $a = -9.8$. $0 = 144 - 19.6\,\Delta x \Rightarrow \Delta x \approx 7.3\text{ m}$.
+At the top $v = 0$. With up positive, $a = -9.8$. $0 = 144 - 19.6\thinspace \Delta x \Rightarrow \Delta x \approx 7.3\text{ m}$.
 
 </details>
 

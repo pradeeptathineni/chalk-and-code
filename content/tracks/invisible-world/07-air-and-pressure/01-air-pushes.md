@@ -60,7 +60,7 @@ A tabletop is 100 cm by 50 cm. Roughly how much weight is the air pressing down 
 
 A sheet of paper is about 20 cm by 30 cm.
 
-1. Area $= 20 \times 30 = \;?$ square centimetres.
+1. Area $= 20 \times 30 = \square$ square centimetres.
 2. Air pushes on it with about ___ kg.
 
 <details><summary>Answer</summary>

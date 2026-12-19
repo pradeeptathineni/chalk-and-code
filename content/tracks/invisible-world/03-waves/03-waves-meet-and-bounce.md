@@ -63,7 +63,7 @@ Two pulses, each 30 cm high, meet in the middle of a rope. How high is the rope 
 
 A pulse 30 cm **up** meets a pulse 30 cm **down**.
 
-1. Heights add: $30 + (-30) = \;?$
+1. Heights add: $30 + (-30) = \square$
 2. So at that instant, the rope is ___.
 
 <details><summary>Answer</summary>

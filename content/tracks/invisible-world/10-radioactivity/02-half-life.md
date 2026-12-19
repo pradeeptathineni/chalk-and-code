@@ -65,8 +65,8 @@ You start with 800 radioactive atoms with a half-life of 2 hours. How many are l
 
 You start with 1,000 atoms of carbon-14 in a piece of wood. How many are left after 11,400 years?
 
-1. $11{,}400 \div 5{,}700 = \;?$ half-lives.
-2. Halve that many times: $1{,}000 \to \;? \to \;?$
+1. $11{,}400 \div 5{,}700 = \square$ half-lives.
+2. Halve that many times: $1{,}000 \to \square \to \square$
 
 <details><summary>Answer</summary>
 

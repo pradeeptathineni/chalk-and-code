@@ -65,8 +65,8 @@ A cyclist is at $x = 20\text{ m}$ at $t = 2\text{ s}$ and at $x = 65\text{ m}$ a
 
 A ball rolls from $x = 12\text{ m}$ at $t = 0$ to $x = 3\text{ m}$ at $t = 3\text{ s}$.
 
-1. $\Delta x = \;?$
-2. $v_\text{avg} = \Delta x / \Delta t = \;?$
+1. $\Delta x = \square$
+2. $v_\text{avg} = \Delta x / \Delta t = \square$
 
 <details><summary>Answer</summary>
 

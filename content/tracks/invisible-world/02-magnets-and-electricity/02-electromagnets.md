@@ -60,8 +60,8 @@ Strength in the sim is turns × current (× 40 with the iron core). A coil has 1
 
 The same coil, 10 turns at 2 A, but without the core.
 
-1. Turns × current $= \;?$
-2. No core, so strength $= \;?$
+1. Turns × current $= \square$
+2. No core, so strength $= \square$
 3. How many times stronger was it with the core? ___
 
 <details><summary>Answer</summary>
