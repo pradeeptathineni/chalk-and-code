@@ -74,9 +74,9 @@ In the guessing game, three yes/no questions give you only $2^3 = 8$ possible an
 
 ## Play with it
 
-<iframe src="../../../sims/binary-counter/index.html" title="Binary counter simulation" width="100%" height="720" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Binary counter simulation](../../../sims/binary-counter/preview.png)](../../../sims/binary-counter/index.html)
 
-[Open the sim on its own page](../../../sims/binary-counter/index.html)
+Open the sim: [Binary counter](../../../sims/binary-counter/index.html)
 
 Click or tap a lamp to flip it, or press the keys **1** to **8**. The **+** key adds one. Nothing needs dragging.
 

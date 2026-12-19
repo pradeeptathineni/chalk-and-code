@@ -68,9 +68,9 @@ You know this gate already. It's the triangle with the small circle: NOT.
 
 ## Play with it
 
-<iframe src="../../../sims/transistor-switch/index.html" title="Transistor switches make gates simulation" width="100%" height="760" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Transistor switches make gates simulation](../../../sims/transistor-switch/preview.png)](../../../sims/transistor-switch/index.html)
 
-[Open the sim on its own page](../../../sims/transistor-switch/index.html)
+Open the sim: [Transistor switches make gates](../../../sims/transistor-switch/index.html)
 
 Pick **NOT**. Click a transistor, use the buttons, or press **A** to flip the input. Press **1** to **4** to change circuit.
 

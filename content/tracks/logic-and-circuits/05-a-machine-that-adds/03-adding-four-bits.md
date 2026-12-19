@@ -59,9 +59,9 @@ It uses four full adders of five gates each, so twenty gates in all.
 
 ## Play with it
 
-<iframe src="../../../sims/adder-lab/index.html" title="Adder lab simulation" width="100%" height="760" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Adder lab simulation](../../../sims/adder-lab/preview.png)](../../../sims/adder-lab/index.html)
 
-[Open the sim on its own page](../../../sims/adder-lab/index.html)
+Open the sim: [Adder lab](../../../sims/adder-lab/index.html)
 
 Pick **Four-bit adder**, or press **M** until it shows. Click or tap a bit to flip it, use the buttons, or press the keys. Keys **1** to **4** flip the bits of A from left to right, and keys **5** to **8** flip the bits of B. **Add 1 to A** counts up for you. Nothing needs dragging.
 

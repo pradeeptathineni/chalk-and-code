@@ -85,9 +85,9 @@ Some books draw gates as boxes. Look for `&` for AND, `≥1` for OR, and `1` wit
 
 ## Play with it
 
-<iframe src="../../../sims/logic-gates/index.html" title="Logic gates simulation" width="100%" height="760" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Logic gates simulation](../../../sims/logic-gates/preview.png)](../../../sims/logic-gates/index.html)
 
-[Open the sim on its own page](../../../sims/logic-gates/index.html)
+Open the sim: [Logic gates](../../../sims/logic-gates/index.html)
 
 You can click or tap a switch in the picture, use the buttons, or press the keys: **A** and **B** flip the switches, and **1**, **2**, **3** pick AND, OR, and NOT. Nothing needs dragging.
 

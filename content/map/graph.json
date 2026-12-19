@@ -463,6 +463,302 @@
       "href": "tracks/invisible-world/10-radioactivity/03-living-with-radiation"
     },
     {
+      "id": "track.logic-and-circuits",
+      "type": "track",
+      "label": "logic-and-circuits"
+    },
+    {
+      "id": "unit.logic-and-circuits.true-or-false",
+      "type": "unit",
+      "label": "true-or-false"
+    },
+    {
+      "id": "logic-and-circuits.true-or-false.statements",
+      "type": "lesson",
+      "label": "True or false: statements",
+      "level": 0,
+      "levelName": "At rest",
+      "track": "logic-and-circuits",
+      "unit": "true-or-false",
+      "summary": "Tell a statement from a question, a command, or an opinion, and say whether a statement is true or false.",
+      "href": "tracks/logic-and-circuits/01-true-or-false/01-statements"
+    },
+    {
+      "id": "logic-and-circuits.true-or-false.and-or-not-in-words",
+      "type": "lesson",
+      "label": "AND, OR, and NOT in words",
+      "level": 0,
+      "levelName": "At rest",
+      "track": "logic-and-circuits",
+      "unit": "true-or-false",
+      "summary": "Join two statements with AND or OR, flip one with NOT, and work out when the result is true.",
+      "href": "tracks/logic-and-circuits/01-true-or-false/02-and-or-not-in-words"
+    },
+    {
+      "id": "logic-and-circuits.true-or-false.logic-puzzles",
+      "type": "lesson",
+      "label": "Logic puzzles: knights, knaves, and a missing cookie",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "logic-and-circuits",
+      "unit": "true-or-false",
+      "summary": "Solve puzzles about who tells the truth by trying every case and keeping only the ones that fit.",
+      "href": "tracks/logic-and-circuits/01-true-or-false/03-logic-puzzles"
+    },
+    {
+      "id": "unit.logic-and-circuits.logic-gates",
+      "type": "unit",
+      "label": "logic-gates"
+    },
+    {
+      "id": "logic-and-circuits.logic-gates.and-or-not",
+      "type": "lesson",
+      "label": "AND, OR, and NOT: gates as switches and bulbs",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "logic-and-circuits",
+      "unit": "logic-gates",
+      "summary": "Read the symbols for AND, OR, and NOT, fill in their truth tables, and wire each one with switches and a light bulb.",
+      "href": "tracks/logic-and-circuits/02-logic-gates/01-and-or-not"
+    },
+    {
+      "id": "sim.logic-gates",
+      "type": "sim",
+      "label": "logic-gates",
+      "href": "sims/logic-gates/index.html"
+    },
+    {
+      "id": "logic-and-circuits.logic-gates.more-inputs",
+      "type": "lesson",
+      "label": "More inputs: three-input gates and eight-row tables",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "logic-and-circuits",
+      "unit": "logic-gates",
+      "summary": "Extend AND and OR to three inputs, write all eight rows of a table in order, and read a table back into a circuit.",
+      "href": "tracks/logic-and-circuits/02-logic-gates/02-more-inputs"
+    },
+    {
+      "id": "sim.truth-table-explorer",
+      "type": "sim",
+      "label": "truth-table-explorer",
+      "href": "sims/truth-table-explorer/index.html"
+    },
+    {
+      "id": "logic-and-circuits.logic-gates.nand-nor-xor",
+      "type": "lesson",
+      "label": "NAND, NOR, and XOR",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "logic-and-circuits",
+      "unit": "logic-gates",
+      "summary": "Learn three more gates, fill in their truth tables, and see how to build NOT and AND using only NAND gates.",
+      "href": "tracks/logic-and-circuits/02-logic-gates/03-nand-nor-xor"
+    },
+    {
+      "id": "unit.logic-and-circuits.building-in-logisim",
+      "type": "unit",
+      "label": "building-in-logisim"
+    },
+    {
+      "id": "logic-and-circuits.building-in-logisim.first-circuit",
+      "type": "lesson",
+      "label": "Your first circuit in Logisim",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "logic-and-circuits",
+      "unit": "building-in-logisim",
+      "summary": "Open Logisim-evolution, place input and output pins and one AND gate, wire them, and flip the inputs to watch the output change.",
+      "href": "tracks/logic-and-circuits/03-building-in-logisim/01-your-first-circuit"
+    },
+    {
+      "id": "logic-and-circuits.building-in-logisim.testing-every-row",
+      "type": "lesson",
+      "label": "Testing every row",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "logic-and-circuits",
+      "unit": "building-in-logisim",
+      "summary": "Test a circuit by flipping its inputs through every row of the truth table in counting order, and catch a gate that only looks right.",
+      "href": "tracks/logic-and-circuits/03-building-in-logisim/02-testing-every-row"
+    },
+    {
+      "id": "logic-and-circuits.building-in-logisim.gates-feeding-gates",
+      "type": "lesson",
+      "label": "Gates feeding gates",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "logic-and-circuits",
+      "unit": "building-in-logisim",
+      "summary": "Build a two-level circuit in Logisim, send one input to two gates, and test the whole thing row by row.",
+      "href": "tracks/logic-and-circuits/03-building-in-logisim/03-gates-feeding-gates"
+    },
+    {
+      "id": "unit.logic-and-circuits.counting-in-binary",
+      "type": "unit",
+      "label": "counting-in-binary"
+    },
+    {
+      "id": "logic-and-circuits.counting-in-binary.why-two-digits",
+      "type": "lesson",
+      "label": "Why two digits are enough",
+      "level": 0,
+      "levelName": "At rest",
+      "track": "logic-and-circuits",
+      "unit": "counting-in-binary",
+      "summary": "See why a computer can count to any number using only 0 and 1, and count from 0 upward in binary.",
+      "href": "tracks/logic-and-circuits/04-counting-in-binary/01-why-two-digits"
+    },
+    {
+      "id": "sim.binary-counter",
+      "type": "sim",
+      "label": "binary-counter",
+      "href": "sims/binary-counter/index.html"
+    },
+    {
+      "id": "logic-and-circuits.counting-in-binary.converting-numbers",
+      "type": "lesson",
+      "label": "Converting numbers",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "logic-and-circuits",
+      "unit": "counting-in-binary",
+      "summary": "Change a binary number to decimal, and a decimal number to binary, using place values.",
+      "href": "tracks/logic-and-circuits/04-counting-in-binary/02-converting-numbers"
+    },
+    {
+      "id": "logic-and-circuits.counting-in-binary.binary-on-your-fingers",
+      "type": "lesson",
+      "label": "Binary on your fingers",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "logic-and-circuits",
+      "unit": "counting-in-binary",
+      "summary": "Use each finger as a bit to count from 0 to 31 on one hand and from 0 to 1,023 on two.",
+      "href": "tracks/logic-and-circuits/04-counting-in-binary/03-binary-on-your-fingers"
+    },
+    {
+      "id": "unit.logic-and-circuits.a-machine-that-adds",
+      "type": "unit",
+      "label": "a-machine-that-adds"
+    },
+    {
+      "id": "logic-and-circuits.a-machine-that-adds.adding-two-bits",
+      "type": "lesson",
+      "label": "Adding two bits: the half adder",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "logic-and-circuits",
+      "unit": "a-machine-that-adds",
+      "summary": "Add two single bits with two gates, and see why the answer needs two output wires, a sum and a carry.",
+      "href": "tracks/logic-and-circuits/05-a-machine-that-adds/01-adding-two-bits"
+    },
+    {
+      "id": "sim.adder-lab",
+      "type": "sim",
+      "label": "adder-lab",
+      "href": "sims/adder-lab/index.html"
+    },
+    {
+      "id": "logic-and-circuits.a-machine-that-adds.full-adder",
+      "type": "lesson",
+      "label": "The full adder: adding a carry",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "a-machine-that-adds",
+      "summary": "Add three bits with two half adders and an OR gate, and test all eight rows.",
+      "href": "tracks/logic-and-circuits/05-a-machine-that-adds/02-the-full-adder"
+    },
+    {
+      "id": "logic-and-circuits.a-machine-that-adds.four-bit-adder",
+      "type": "lesson",
+      "label": "Adding four bits: a row of full adders",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "a-machine-that-adds",
+      "summary": "Chain four full adders so each carry feeds the next column, and add two four-bit numbers.",
+      "href": "tracks/logic-and-circuits/05-a-machine-that-adds/03-adding-four-bits"
+    },
+    {
+      "id": "unit.logic-and-circuits.remembering",
+      "type": "unit",
+      "label": "remembering"
+    },
+    {
+      "id": "logic-and-circuits.remembering.loop-that-remembers",
+      "type": "lesson",
+      "label": "A loop that remembers",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "remembering",
+      "summary": "See how wiring a gate's output back into its own input gives a circuit a memory, and why a ring of two NOT gates holds one bit.",
+      "href": "tracks/logic-and-circuits/06-remembering/01-a-loop-that-remembers"
+    },
+    {
+      "id": "sim.latch-lab",
+      "type": "sim",
+      "label": "latch-lab",
+      "href": "sims/latch-lab/index.html"
+    },
+    {
+      "id": "logic-and-circuits.remembering.sr-latch",
+      "type": "lesson",
+      "label": "The SR latch",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "remembering",
+      "summary": "Build a latch from two NOR gates, set and reset the bit it holds, and explain why S and R must never be 1 together.",
+      "href": "tracks/logic-and-circuits/06-remembering/02-the-sr-latch"
+    },
+    {
+      "id": "unit.logic-and-circuits.gates-from-transistors",
+      "type": "unit",
+      "label": "gates-from-transistors"
+    },
+    {
+      "id": "logic-and-circuits.gates-from-transistors.transistor-as-a-switch",
+      "type": "lesson",
+      "label": "The transistor as a switch",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "gates-from-transistors",
+      "summary": "Explain how a voltage on one terminal of a transistor opens or closes a path for current, and tell the n-type from the p-type.",
+      "href": "tracks/logic-and-circuits/07-gates-from-transistors/01-transistor-as-a-switch"
+    },
+    {
+      "id": "sim.transistor-switch",
+      "type": "sim",
+      "label": "transistor-switch",
+      "href": "sims/transistor-switch/index.html"
+    },
+    {
+      "id": "logic-and-circuits.gates-from-transistors.making-not",
+      "type": "lesson",
+      "label": "Making NOT from two transistors",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "gates-from-transistors",
+      "summary": "Build a NOT gate from an n-type and a p-type transistor, and explain why the pair wastes no current.",
+      "href": "tracks/logic-and-circuits/07-gates-from-transistors/02-making-not"
+    },
+    {
+      "id": "logic-and-circuits.gates-from-transistors.making-and",
+      "type": "lesson",
+      "label": "Making NAND, then AND",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "logic-and-circuits",
+      "unit": "gates-from-transistors",
+      "summary": "Build NAND from four transistors, then AND by adding a NOT, and explain why AND costs more than NAND.",
+      "href": "tracks/logic-and-circuits/07-gates-from-transistors/03-making-and"
+    },
+    {
       "id": "track.physics",
       "type": "track",
       "label": "physics"
@@ -1045,6 +1341,311 @@
     {
       "source": "invisible-world.radioactivity.living-with-radiation",
       "target": "sim.half-life",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.logic-and-circuits.true-or-false",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.true-or-false.statements",
+      "target": "unit.logic-and-circuits.true-or-false",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.true-or-false.and-or-not-in-words",
+      "target": "unit.logic-and-circuits.true-or-false",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.true-or-false.statements",
+      "target": "logic-and-circuits.true-or-false.and-or-not-in-words",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.true-or-false.logic-puzzles",
+      "target": "unit.logic-and-circuits.true-or-false",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.true-or-false.and-or-not-in-words",
+      "target": "logic-and-circuits.true-or-false.logic-puzzles",
+      "type": "prerequisite"
+    },
+    {
+      "source": "unit.logic-and-circuits.logic-gates",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.and-or-not",
+      "target": "unit.logic-and-circuits.logic-gates",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.true-or-false.logic-puzzles",
+      "target": "logic-and-circuits.logic-gates.and-or-not",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.and-or-not",
+      "target": "sim.logic-gates",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.more-inputs",
+      "target": "unit.logic-and-circuits.logic-gates",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.and-or-not",
+      "target": "logic-and-circuits.logic-gates.more-inputs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.more-inputs",
+      "target": "sim.truth-table-explorer",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.nand-nor-xor",
+      "target": "unit.logic-and-circuits.logic-gates",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.more-inputs",
+      "target": "logic-and-circuits.logic-gates.nand-nor-xor",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.nand-nor-xor",
+      "target": "sim.truth-table-explorer",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.logic-and-circuits.building-in-logisim",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.building-in-logisim.first-circuit",
+      "target": "unit.logic-and-circuits.building-in-logisim",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.nand-nor-xor",
+      "target": "logic-and-circuits.building-in-logisim.first-circuit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.building-in-logisim.testing-every-row",
+      "target": "unit.logic-and-circuits.building-in-logisim",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.building-in-logisim.first-circuit",
+      "target": "logic-and-circuits.building-in-logisim.testing-every-row",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.building-in-logisim.gates-feeding-gates",
+      "target": "unit.logic-and-circuits.building-in-logisim",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.building-in-logisim.testing-every-row",
+      "target": "logic-and-circuits.building-in-logisim.gates-feeding-gates",
+      "type": "prerequisite"
+    },
+    {
+      "source": "unit.logic-and-circuits.counting-in-binary",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.why-two-digits",
+      "target": "unit.logic-and-circuits.counting-in-binary",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.true-or-false.logic-puzzles",
+      "target": "logic-and-circuits.counting-in-binary.why-two-digits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.why-two-digits",
+      "target": "sim.binary-counter",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.converting-numbers",
+      "target": "unit.logic-and-circuits.counting-in-binary",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.why-two-digits",
+      "target": "logic-and-circuits.counting-in-binary.converting-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.converting-numbers",
+      "target": "sim.binary-counter",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.binary-on-your-fingers",
+      "target": "unit.logic-and-circuits.counting-in-binary",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.converting-numbers",
+      "target": "logic-and-circuits.counting-in-binary.binary-on-your-fingers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.binary-on-your-fingers",
+      "target": "sim.binary-counter",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.logic-and-circuits.a-machine-that-adds",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.a-machine-that-adds.adding-two-bits",
+      "target": "unit.logic-and-circuits.a-machine-that-adds",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.binary-on-your-fingers",
+      "target": "logic-and-circuits.a-machine-that-adds.adding-two-bits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.building-in-logisim.gates-feeding-gates",
+      "target": "logic-and-circuits.a-machine-that-adds.adding-two-bits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.a-machine-that-adds.adding-two-bits",
+      "target": "sim.adder-lab",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.a-machine-that-adds.full-adder",
+      "target": "unit.logic-and-circuits.a-machine-that-adds",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.a-machine-that-adds.adding-two-bits",
+      "target": "logic-and-circuits.a-machine-that-adds.full-adder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.a-machine-that-adds.full-adder",
+      "target": "sim.adder-lab",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.a-machine-that-adds.four-bit-adder",
+      "target": "unit.logic-and-circuits.a-machine-that-adds",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.a-machine-that-adds.full-adder",
+      "target": "logic-and-circuits.a-machine-that-adds.four-bit-adder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.a-machine-that-adds.four-bit-adder",
+      "target": "sim.adder-lab",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.logic-and-circuits.remembering",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.remembering.loop-that-remembers",
+      "target": "unit.logic-and-circuits.remembering",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.a-machine-that-adds.four-bit-adder",
+      "target": "logic-and-circuits.remembering.loop-that-remembers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.remembering.loop-that-remembers",
+      "target": "sim.latch-lab",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.remembering.sr-latch",
+      "target": "unit.logic-and-circuits.remembering",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.remembering.loop-that-remembers",
+      "target": "logic-and-circuits.remembering.sr-latch",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.remembering.sr-latch",
+      "target": "sim.latch-lab",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.logic-and-circuits.gates-from-transistors",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.gates-from-transistors.transistor-as-a-switch",
+      "target": "unit.logic-and-circuits.gates-from-transistors",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.remembering.sr-latch",
+      "target": "logic-and-circuits.gates-from-transistors.transistor-as-a-switch",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.gates-from-transistors.transistor-as-a-switch",
+      "target": "sim.transistor-switch",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.gates-from-transistors.making-not",
+      "target": "unit.logic-and-circuits.gates-from-transistors",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.gates-from-transistors.transistor-as-a-switch",
+      "target": "logic-and-circuits.gates-from-transistors.making-not",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.gates-from-transistors.making-not",
+      "target": "sim.transistor-switch",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.gates-from-transistors.making-and",
+      "target": "unit.logic-and-circuits.gates-from-transistors",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.gates-from-transistors.making-not",
+      "target": "logic-and-circuits.gates-from-transistors.making-and",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.gates-from-transistors.making-and",
+      "target": "sim.transistor-switch",
       "type": "uses-sim"
     },
     {

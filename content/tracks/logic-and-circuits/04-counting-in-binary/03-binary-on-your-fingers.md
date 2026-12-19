@@ -61,9 +61,9 @@ To show 4, raise only your middle finger.
 
 ## Play with it
 
-<iframe src="../../../sims/binary-counter/index.html" title="Binary counter simulation" width="100%" height="720" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Binary counter simulation](../../../sims/binary-counter/preview.png)](../../../sims/binary-counter/index.html)
 
-[Open the sim on its own page](../../../sims/binary-counter/index.html)
+Open the sim: [Binary counter](../../../sims/binary-counter/index.html)
 
 Pick **5 bits** and turn on **Show bits as fingers**. Think of the rightmost finger in the picture as your thumb, worth 1. Click a finger to raise or fold it, or press keys **1** to **5**.
 

@@ -75,9 +75,9 @@ The ring has a flaw. It holds a bit but has no input to change it. The next less
 
 ## Play with it
 
-<iframe src="../../../sims/latch-lab/index.html?mode=not" title="Latch lab simulation" width="100%" height="760" loading="lazy" style="border:0;border-radius:8px"></iframe>
+[![Latch lab simulation](../../../sims/latch-lab/preview.png)](../../../sims/latch-lab/index.html?mode=not)
 
-[Open the sim on its own page](../../../sims/latch-lab/index.html?mode=not)
+Open the sim: [Latch lab](../../../sims/latch-lab/index.html?mode=not)
 
 Click or tap the Q lamp or the buttons, or press keys: **1** and **0** force Q, **G** lets go, **P** powers off and on. Nothing needs dragging.
 
