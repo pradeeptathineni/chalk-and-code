@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Binary counter</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Binary counter: bits as lamps or fingers</h1>
+      <p class="hint">Click a lamp to flip it, or press a key: <b>1</b> to <b>8</b> flip the bits (1 is the ones place), <b>+</b> adds one, <b>-</b> takes one away, <b>0</b> resets. The Number slider works with the arrow keys. Nothing needs dragging.</p>
+      <div class="stage" id="stage"></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+      <div class="controls" id="controls"></div>
+      <div class="buttons" id="buttons"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

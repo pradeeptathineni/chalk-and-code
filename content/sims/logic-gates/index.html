@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Logic gates with switches and a bulb</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Logic gates with switches and a bulb</h1>
+      <p class="hint">Pick a gate, then flip the switches. Click a switch in the picture, press its button, or use the keys: <b>A</b> and <b>B</b> flip the switches, <b>1</b> <b>2</b> <b>3</b> pick AND, OR, NOT. The truth table fills in as you find each row.</p>
+      <div class="stage" id="stage"></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+      <div class="controls" id="controls"></div>
+      <div class="buttons" id="buttons"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

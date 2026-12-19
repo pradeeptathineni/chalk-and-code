@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Latch lab: a loop of gates that remembers</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Latch lab: a loop of gates that remembers</h1>
+      <p class="hint">Pick a circuit, then poke it. <b>Two NOTs:</b> press <b>1</b> or <b>0</b> to force Q, then <b>G</b> to let go. <b>SR latch:</b> click an input or press <b>S</b> or <b>R</b> to flip it. <b>N</b> and <b>L</b> switch circuits, <b>P</b> powers off and on. Nothing needs dragging.</p>
+      <div class="stage" id="stage"></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+      <div class="buttons" id="modes"></div>
+      <div class="buttons" id="buttons"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>
