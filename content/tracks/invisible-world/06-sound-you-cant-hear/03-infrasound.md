@@ -53,7 +53,7 @@ Try this:
 How long is an elephant's 15 Hz rumble in air?
 
 1. wavelength = speed ÷ frequency.
-2. 40 \div 15 \approx 23$.
+2. $340 \div 15 \approx 23$.
 3. Each wave is about **23 metres** long, as long as two buses.
 
 ## Your turn (faded example)
@@ -65,7 +65,7 @@ A blue whale sings at 17 Hz underwater, where sound travels at about 1,500 m/s.
 
 <details><summary>Answer</summary>
 
-{,}500 \div 17 \approx 88$ m. Each wave of the whale's song is nearly as long as a football field.
+$1{,}500 \div 17 \approx 88$ m. Each wave of the whale's song is nearly as long as a football field.
 
 </details>
 
@@ -93,6 +93,24 @@ Low sounds lose less energy as they travel and pass around trees and hills more 
 2. Name two animals that use very low sounds.
 3. Why does a low sound travel further than a high one?
 
+
+<details><summary>Answer</summary>
+
+Infrasound is sound below about 20 Hz, too low for most people to hear. Its frequency is below the hearing range.
+
+</details>
+
+<details><summary>Answer</summary>
+
+Elephants and whales use very low sounds. Those sounds can travel long distances.
+
+</details>
+
+<details><summary>Answer</summary>
+
+Low sounds are absorbed less by air and obstacles. They also bend around obstacles more readily.
+
+</details>
 ## Where this goes next
 
 - [Air and pressure](../07-air-and-pressure/index.md), because sound is just pressure going up and down very fast

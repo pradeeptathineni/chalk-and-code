@@ -96,6 +96,24 @@ Put a compass there. Its needle lines up with the field. Move the compass around
 2. What is a field?
 3. What happens to a field as you move away from what made it?
 
+
+<details><summary>Answer</summary>
+
+Gravity, magnetic force, and electric force act without objects touching. Their fields reach through space.
+
+</details>
+
+<details><summary>Answer</summary>
+
+A field describes how a force would act at each point around an object. It maps the object’s influence.
+
+</details>
+
+<details><summary>Answer</summary>
+
+The field usually gets weaker as you move away. The influence spreads over a larger area.
+
+</details>
 ## Where this goes next
 
 - [Magnets and their fields](./02-magnets.md)

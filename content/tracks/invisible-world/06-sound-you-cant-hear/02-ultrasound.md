@@ -52,9 +52,9 @@ Try this:
 
 A bat calls and hears the echo from a wall 0.1 seconds later. Sound travels at 340 m/s. How far away is the wall?
 
-1. In 0.1 s, sound travels 40 \times 0.1 = 34$ m.
+1. In 0.1 s, sound travels $340 \times 0.1 = 34$ m.
 2. But that's there **and back**.
-3. So the wall is 4 \div 2 = $ **17 m** away.
+3. So the wall is $34 \div 2 =$ **17 m** away.
 
 ## Your turn (faded example)
 
@@ -65,7 +65,7 @@ The echo from a moth comes back after 0.01 seconds.
 
 <details><summary>Answer</summary>
 
-40 \times 0.01 = 3.4$ m there and back, so the moth is **1.7 m** away. The bat has a fraction of a second to catch it, and it does this over and over, sending more and more calls per second as it closes in.
+$340 \times 0.01 = 3.4$ m there and back, so the moth is **1.7 m** away. The bat has a fraction of a second to catch it, and it does this over and over, sending more and more calls per second as it closes in.
 
 </details>
 
@@ -83,7 +83,7 @@ The sound travels to the object and back again, so the total path is twice the d
 
 <details><summary>Answer</summary>
 
-{,}500 \times 0.02 = 30$ m there and back, so the fish is **15 m** away.
+$1{,}500 \times 0.02 = 30$ m there and back, so the fish is **15 m** away.
 
 </details>
 
@@ -93,6 +93,24 @@ The sound travels to the object and back again, so the total path is twice the d
 2. Why do bats use very high-pitched sound and not low sound?
 3. Name one way people use ultrasound.
 
+
+<details><summary>Answer</summary>
+
+Echolocation means using reflected sound to find objects. You send a sound and listen for its echo.
+
+</details>
+
+<details><summary>Answer</summary>
+
+High-pitched sounds have short wavelengths, which help bats locate small nearby objects. Low sounds have less detail.
+
+</details>
+
+<details><summary>Answer</summary>
+
+People use ultrasound for medical scans or to measure distance. High-frequency sound reflects from boundaries inside the body.
+
+</details>
 ## Where this goes next
 
 - [Too low to hear: infrasound](./03-infrasound.md)

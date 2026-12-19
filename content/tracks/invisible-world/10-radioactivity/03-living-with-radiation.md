@@ -61,8 +61,8 @@ Try this:
 
 A doctor uses a tracer with a half-life of 6 hours. What fraction is left in the body after one day?
 
-1. One day is 24 hours, which is 4 \div 6 = 4$ half-lives.
-2. Halve four times:  \to \frac12 \to \frac14 \to \frac18 \to \frac{1}{16}$.
+1. One day is 24 hours, which is $24 \div 6 = 4$ half-lives.
+2. Halve four times: $1 \to \frac12 \to \frac14 \to \frac18 \to \frac{1}{16}$.
 3. Only **1/16** is left after a day (and the body flushes some out too). That's why short half-lives are chosen for tracers.
 
 ## Your turn (faded example)
@@ -70,12 +70,12 @@ A doctor uses a tracer with a half-life of 6 hours. What fraction is left in the
 You stand 1 metre from a weak source, then step back to 3 metres.
 
 1. You're ___ times further away.
-2. Radiation spreads out, so it drops by  \times 3 = \;?$
+2. Radiation spreads out, so it drops by $3 \times 3 = \;?$
 3. You get about ___ of what you got before.
 
 <details><summary>Answer</summary>
 
-3 times further away, so the radiation drops by  \times 3 = 9$. You get about one-ninth as much.
+3 times further away, so the radiation drops by $3 \times 3 = 9$. You get about one-ninth as much.
 
 </details>
 
@@ -103,6 +103,24 @@ Radon is a radioactive gas from rocks and soil that can collect in low, closed s
 2. Name two ways people use radioactivity.
 3. What are the three rules for staying safe?
 
+
+<details><summary>Answer</summary>
+
+Radon from rocks and cosmic rays from space are natural sources. They reach us without human activity.
+
+</details>
+
+<details><summary>Answer</summary>
+
+People use radioactivity in medical treatment and to generate electricity. Radiation can damage cells or release heat.
+
+</details>
+
+<details><summary>Answer</summary>
+
+Limit time near a source, increase distance, and use shielding. These reduce exposure.
+
+</details>
 ## Where this goes next
 
 - [The light we can't see](../04-light-we-cant-see/index.md), for gamma rays as part of the spectrum

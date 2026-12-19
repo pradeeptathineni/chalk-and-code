@@ -99,6 +99,24 @@ Outside, your dead outer layer of skin stops it. Breathed in, there's nothing to
 2. What does "radioactive" mean?
 3. Which kind of radiation is stopped by paper? Which needs lead?
 
+
+<details><summary>Answer</summary>
+
+The nucleus contains protons and neutrons. Electrons occupy the space around it.
+
+</details>
+
+<details><summary>Answer</summary>
+
+Radioactive means an unstable nucleus can change and release radiation. That change is called decay.
+
+</details>
+
+<details><summary>Answer</summary>
+
+Paper stops alpha radiation, while thick lead can shield gamma rays. Gamma rays penetrate much farther.
+
+</details>
 ## Where this goes next
 
 - [Half-life: random atoms, predictable crowds](./02-half-life.md)

@@ -56,14 +56,14 @@ Try this:
 Two pulses, each 30 cm high, meet in the middle of a rope. How high is the rope where they overlap exactly?
 
 1. Both pulses go up, so their heights add.
-2. 0 + 30 = 60$.
+2. $30 + 30 = 60$.
 3. For an instant the rope rises **60 cm**. Then both pulses carry on at 30 cm each.
 
 ## Your turn (faded example)
 
 A pulse 30 cm **up** meets a pulse 30 cm **down**.
 
-1. Heights add: 0 + (-30) = \;?$
+1. Heights add: $30 + (-30) = 0$.
 2. So at that instant, the rope is ___.
 
 <details><summary>Answer</summary>
@@ -96,6 +96,24 @@ To cancel a sound, the headphones must play its exact upside-down copy at the sa
 2. What happens when a crest meets a trough of the same size?
 3. Do waves bounce off each other?
 
+
+<details><summary>Answer</summary>
+
+An echo is sound that reflects back to you. It is a sound wave bouncing off a surface.
+
+</details>
+
+<details><summary>Answer</summary>
+
+They cancel while they overlap. Equal opposite displacements add to zero.
+
+</details>
+
+<details><summary>Answer</summary>
+
+They pass through each other, then continue on. Their displacements combine only while they overlap.
+
+</details>
 ## Where this goes next
 
 - [The light we can't see](../04-light-we-cant-see/index.md)

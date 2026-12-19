@@ -102,6 +102,24 @@ Purely horizontal: $v_0\cos\theta$. The vertical part is zero at that instant, b
 2. What decides how long a projectile is in the air?
 3. Which two launch angles give the same range on flat ground as 20°?
 
+
+<details><summary>Answer</summary>
+
+The horizontal component stays constant because there is no horizontal acceleration in the model. Gravity acts vertically.
+
+</details>
+
+<details><summary>Answer</summary>
+
+The vertical motion decides the time in the air. The projectile lands when its vertical position returns to the ground.
+
+</details>
+
+<details><summary>Answer</summary>
+
+The matching angles are 20° and 70°. Complementary launch angles have the same value of $\sin 2\theta$ and range.
+
+</details>
 ## Where this goes next
 
 - [Relative velocity: crossing a river](./05-relative-velocity.md)

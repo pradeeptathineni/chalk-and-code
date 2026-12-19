@@ -102,6 +102,24 @@ Both are light, and "radiation" just means energy spreading out. But wifi waves 
 2. Which kind of light is a TV remote? Which is wifi?
 3. As the waves get shorter, what happens to the energy?
 
+
+<details><summary>Answer</summary>
+
+Radio, microwave, infrared, visible, ultraviolet, X-ray, gamma ray. The list runs from longest waves to shortest.
+
+</details>
+
+<details><summary>Answer</summary>
+
+A TV remote uses infrared, and wifi uses microwaves. Both are electromagnetic waves outside visible light.
+
+</details>
+
+<details><summary>Answer</summary>
+
+Energy increases as wavelength gets shorter. Frequency rises, and each photon carries more energy.
+
+</details>
 ## Where this goes next
 
 - [Infrared all around you](./03-infrared.md)

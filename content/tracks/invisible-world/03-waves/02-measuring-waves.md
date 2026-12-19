@@ -58,7 +58,7 @@ Try this:
 Waves travel along a rope at 3 m/s and you shake it 1.5 times a second. How long is each wave?
 
 1. speed = wavelength × frequency, so wavelength = speed ÷ frequency.
-2.  \div 1.5 = 2$.
+2. $3 \div 1.5 = 2$.
 3. Each wave is **2 m** long. (Set the sim to 3 m/s and 1.5 Hz to check.)
 
 ## Your turn (faded example)
@@ -70,7 +70,7 @@ Water waves 4 m long pass a pier, and 0.5 of a wave passes every second.
 
 <details><summary>Answer</summary>
 
- \times 0.5 = 2$ m/s.
+$4 \times 0.5 = 2$ m/s.
 
 </details>
 
@@ -80,7 +80,7 @@ Water waves 4 m long pass a pier, and 0.5 of a wave passes every second.
 
 <details><summary>Answer</summary>
 
-40 \div 262 \approx 1.3$ m. Each sound wave from middle C is about as long as a 9-year-old is tall.
+$340 \div 262 \approx 1.3$ m. Each sound wave from middle C is about as long as a 9-year-old is tall.
 
 </details>
 
@@ -98,6 +98,24 @@ It halves. The speed stays the same, so if frequency doubles, wavelength must ha
 2. What is frequency, and what unit do we measure it in?
 3. Write the rule linking speed, wavelength and frequency.
 
+
+<details><summary>Answer</summary>
+
+Amplitude tells you the maximum displacement from the resting position. A taller wave has greater amplitude.
+
+</details>
+
+<details><summary>Answer</summary>
+
+Frequency is the number of waves passing each second, measured in hertz (Hz). One hertz is one cycle per second.
+
+</details>
+
+<details><summary>Answer</summary>
+
+Speed equals wavelength times frequency, or $v = f\lambda$. The units multiply to distance per second.
+
+</details>
 ## Where this goes next
 
 - [Waves meet and bounce](./03-waves-meet-and-bounce.md)

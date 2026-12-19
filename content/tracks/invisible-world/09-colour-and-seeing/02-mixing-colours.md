@@ -104,6 +104,24 @@ Ink works by taking away. Red ink soaks up green and blue, so mixing red and gre
 2. What are the tiny dots on a screen called, and what colours are they?
 3. Why does mixing paint make darker colours?
 
+
+<details><summary>Answer</summary>
+
+Red and green light make yellow light. Screen lights add together, so both colours reach your eyes.
+
+</details>
+
+<details><summary>Answer</summary>
+
+They are pixels, made of red, green, and blue subpixels. Varying their brightness makes different colours.
+
+</details>
+
+<details><summary>Answer</summary>
+
+Paint absorbs some colours each time you mix it. More mixing leaves less light to reflect back.
+
+</details>
 ## Where this goes next
 
 - [Why things have colour](./03-why-things-have-colour.md)

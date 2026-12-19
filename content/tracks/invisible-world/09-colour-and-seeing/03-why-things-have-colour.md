@@ -97,6 +97,24 @@ Red. A banana reflects red and green; only red is arriving, so it reflects red.
 2. What colour does a red apple look under blue light, and why?
 3. Why is the sky blue?
 
+
+<details><summary>Answer</summary>
+
+It reflects red light and absorbs most other visible colours. The reflected red light reaches your eyes.
+
+</details>
+
+<details><summary>Answer</summary>
+
+It looks dark, because blue light has no red light for the apple to reflect. The apple absorbs most blue light.
+
+</details>
+
+<details><summary>Answer</summary>
+
+Air scatters shorter blue wavelengths more than red wavelengths. Sunlight scattered across the sky makes it look blue.
+
+</details>
 ## Where this goes next
 
 - [The light we can't see](../04-light-we-cant-see/index.md), for the colours beyond red and violet
