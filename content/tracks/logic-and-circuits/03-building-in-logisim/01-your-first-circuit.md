@@ -13,6 +13,9 @@ sources:
   - { title: "Logisim-evolution releases (downloads)", url: "https://github.com/logisim-evolution/logisim-evolution/releases", license: "GPL-3.0", use: reference }
   - { title: "Logisim (original site, Carl Burch's user's guide)", url: "http://www.cburch.com/logisim/", license: "GPL-2.0", use: reference }
   - { title: "CircuitVerse (browser circuit simulator)", url: "https://circuitverse.org", license: "MIT", use: reference }
+audience: ["grades 6–8"]
+defaultView: learn
+estimatedMinutes: 45
 ---
 
 > **After this lesson you can:**

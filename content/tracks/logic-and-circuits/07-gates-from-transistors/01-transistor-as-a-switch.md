@@ -13,6 +13,9 @@ sources:
   - { title: "Wikipedia, Transistor (history and uses as a switch)", url: "https://en.wikipedia.org/wiki/Transistor", license: "CC-BY-SA-4.0", use: reference }
   - { title: "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits", url: "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits", license: "CC-BY-4.0", use: reference }
   - { title: "OpenStax University Physics Volume 3, 9.7 Semiconductor Devices", url: "https://openstax.org/books/university-physics-volume-3/pages/9-7-semiconductor-devices", license: "CC-BY-4.0", use: reference }
+audience: ["grades 7–8"]
+defaultView: learn
+estimatedMinutes: 40
 ---
 
 > **After this lesson you can:**

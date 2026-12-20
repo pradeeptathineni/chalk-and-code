@@ -2,11 +2,11 @@
   "id": "chalk-and-code",
   "title": "Chalk & Code",
   "audience": [
-    "grade school and middle school learners",
+    "learners in grades 3–8",
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:685182788fe9c15baeabb52b066921d744747aa8ae94461d60de71724f518986",
+  "version": "sha256:14aa9af339f3aec1307599c47ce83ee030a896fa0d3c29546ea9d47b314aaa3c",
   "units": [
     {
       "id": "logic-and-circuits.true-or-false",

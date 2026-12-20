@@ -11,6 +11,9 @@ sims: [latch-lab]
 sources:
   - { title: "Wikipedia, Sequential logic (circuits whose output depends on past inputs)", url: "https://en.wikipedia.org/wiki/Sequential_logic", license: "CC-BY-SA-4.0", use: reference }
   - { title: "Wikipedia, Static random-access memory (cross-coupled inverters as a memory cell)", url: "https://en.wikipedia.org/wiki/Static_random-access_memory", license: "CC-BY-SA-4.0", use: reference }
+audience: ["grades 7–8"]
+defaultView: learn
+estimatedMinutes: 40
 ---
 
 > **After this lesson you can:**

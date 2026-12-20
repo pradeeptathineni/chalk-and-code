@@ -12,6 +12,9 @@ sources:
   - { title: "Wikipedia, Flip-flop (electronics) (SR latch, NOR and NAND forms)", url: "https://en.wikipedia.org/wiki/Flip-flop_(electronics)", license: "CC-BY-SA-4.0", use: reference }
   - { title: "Wikipedia, Sequential logic", url: "https://en.wikipedia.org/wiki/Sequential_logic", license: "CC-BY-SA-4.0", use: reference }
   - { title: "Logisim-evolution (circuit simulator used in unit 3)", url: "https://github.com/logisim-evolution/logisim-evolution", license: "GPL-3.0", use: reference }
+audience: ["grades 7–8"]
+defaultView: learn
+estimatedMinutes: 45
 ---
 
 > **After this lesson you can:**

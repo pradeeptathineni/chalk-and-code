@@ -11,6 +11,9 @@ sims: [binary-counter]
 sources:
   - { title: "CS Unplugged, Binary numbers", url: "https://www.csunplugged.org/en/topics/binary-numbers/", license: "CC-BY-SA-4.0", use: reference }
   - { title: "Wikipedia, Finger binary", url: "https://en.wikipedia.org/wiki/Finger_binary", license: "CC-BY-SA-4.0", use: reference }
+audience: ["grades 5–8"]
+defaultView: learn
+estimatedMinutes: 30
 ---
 
 > **After this lesson you can:**

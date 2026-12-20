@@ -13,6 +13,9 @@ sources:
   - { title: "Wikipedia, Binary number", url: "https://en.wikipedia.org/wiki/Binary_number", license: "CC-BY-SA-4.0", use: reference }
   - { title: "CircuitVerse (browser circuit simulator)", url: "https://circuitverse.org", license: "MIT", use: reference }
   - { title: "Logisim-evolution (circuit simulator)", url: "https://github.com/logisim-evolution/logisim-evolution", license: "GPL-3.0", use: reference }
+audience: ["grades 6–8"]
+defaultView: learn
+estimatedMinutes: 40
 ---
 
 > **After this lesson you can:**

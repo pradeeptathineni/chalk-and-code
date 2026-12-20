@@ -14,6 +14,9 @@ sources:
   - { title: "Wikipedia, Exclusive or", url: "https://en.wikipedia.org/wiki/Exclusive_or", license: "CC-BY-SA-4.0", use: reference }
   - { title: "Wikipedia, Functional completeness (why NAND alone is enough)", url: "https://en.wikipedia.org/wiki/Functional_completeness", license: "CC-BY-SA-4.0", use: reference }
   - { title: "CircuitVerse (browser circuit simulator)", url: "https://circuitverse.org", license: "MIT", use: reference }
+audience: ["grades 5–8"]
+defaultView: learn
+estimatedMinutes: 35
 ---
 
 > **After this lesson you can:**

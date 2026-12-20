@@ -12,6 +12,9 @@ sources:
   - { title: "Wikipedia, Binary number", url: "https://en.wikipedia.org/wiki/Binary_number", license: "CC-BY-SA-4.0", use: reference }
   - { title: "CS Unplugged, Binary numbers", url: "https://www.csunplugged.org/en/topics/binary-numbers/", license: "CC-BY-SA-4.0", use: reference }
   - { title: "CircuitVerse (browser circuit simulator)", url: "https://circuitverse.org", license: "MIT", use: reference }
+audience: ["grades 5–8"]
+defaultView: learn
+estimatedMinutes: 30
 ---
 
 > **After this lesson you can:**

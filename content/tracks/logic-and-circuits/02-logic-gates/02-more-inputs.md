@@ -12,6 +12,9 @@ sources:
   - { title: "Wikipedia, Truth table (rows, counting order, how tables are read)", url: "https://en.wikipedia.org/wiki/Truth_table", license: "CC-BY-SA-4.0", use: reference }
   - { title: "Wikipedia, Logic gate (gates with more than two inputs)", url: "https://en.wikipedia.org/wiki/Logic_gate", license: "CC-BY-SA-4.0", use: reference }
   - { title: "CircuitVerse (browser circuit simulator)", url: "https://circuitverse.org", license: "MIT", use: reference }
+audience: ["grades 5–8"]
+defaultView: learn
+estimatedMinutes: 35
 ---
 
 > **After this lesson you can:**

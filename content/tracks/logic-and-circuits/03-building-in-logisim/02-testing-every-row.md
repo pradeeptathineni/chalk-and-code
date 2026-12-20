@@ -13,6 +13,9 @@ sources:
   - { title: "Logisim (original site, Carl Burch's user's guide)", url: "http://www.cburch.com/logisim/", license: "GPL-2.0", use: reference }
   - { title: "Wikipedia, Truth table", url: "https://en.wikipedia.org/wiki/Truth_table", license: "CC-BY-SA-4.0", use: reference }
   - { title: "CircuitVerse (browser circuit simulator)", url: "https://circuitverse.org", license: "MIT", use: reference }
+audience: ["grades 6–8"]
+defaultView: learn
+estimatedMinutes: 40
 ---
 
 > **After this lesson you can:**
