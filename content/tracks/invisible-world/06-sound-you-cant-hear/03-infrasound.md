@@ -11,6 +11,9 @@ sims: [hearing-range]
 sources:
   - { title: "OpenStax College Physics 2e, chapter 17 (Physics of Hearing)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-4.0", use: reference }
   - { title: "NOAA Ocean Explorer, Sound in the Sea", url: "https://oceanexplorer.noaa.gov/explorations/sound01/background/acoustics/acoustics.html", license: "public domain (US government work)", use: reference }
+audience: ["grades 5–8"]
+defaultView: learn
+estimatedMinutes: 30
 ---
 
 > **After this lesson you can:**

@@ -11,6 +11,9 @@ sims: [air-pressure]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 11 (Fluid Statics) and 13 (Temperature, Kinetic Theory, and the Gas Laws)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-4.0", use: reference }
   - { title: "NOAA National Weather Service, Air Pressure", url: "https://www.weather.gov/jetstream/pressure", license: "public domain (US government work)", use: reference }
+audience: ["grades 4–8"]
+defaultView: learn
+estimatedMinutes: 30
 ---
 
 > **After this lesson you can:**

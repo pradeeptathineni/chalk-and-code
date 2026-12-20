@@ -11,6 +11,9 @@ sims: [gps]
 sources:
   - { title: "OpenStax College Physics 2e, chapter 24 (Electromagnetic Waves)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-4.0", use: reference }
   - { title: "GPS.gov, How GPS Works", url: "https://www.gps.gov/systems/gps/", license: "public domain (US government work)", use: reference }
+audience: ["grades 6–8"]
+defaultView: learn
+estimatedMinutes: 30
 ---
 
 > **After this lesson you can:**

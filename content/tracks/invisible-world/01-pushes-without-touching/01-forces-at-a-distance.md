@@ -10,6 +10,9 @@ prerequisites: []
 sims: [field-lines]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 18 (Electric Charge and Electric Field) and 22 (Magnetism)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-4.0", use: reference }
+audience: ["grades 3–8"]
+defaultView: learn
+estimatedMinutes: 25
 ---
 
 > **After this lesson you can:**

@@ -10,6 +10,9 @@ prerequisites: [invisible-world.waves.measuring-waves, invisible-world.light-we-
 sims: [signal-on-a-wave]
 sources:
   - { title: "OpenStax College Physics 2e, chapter 24 (Electromagnetic Waves)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-4.0", use: reference }
+audience: ["grades 6–8"]
+defaultView: learn
+estimatedMinutes: 30
 ---
 
 > **After this lesson you can:**

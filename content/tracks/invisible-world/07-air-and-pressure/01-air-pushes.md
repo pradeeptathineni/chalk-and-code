@@ -10,6 +10,9 @@ prerequisites: []
 sims: [air-pressure]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 11 (Fluid Statics) and 13 (Temperature, Kinetic Theory, and the Gas Laws)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-4.0", use: reference }
+audience: ["grades 3–8"]
+defaultView: learn
+estimatedMinutes: 25
 ---
 
 > **After this lesson you can:**

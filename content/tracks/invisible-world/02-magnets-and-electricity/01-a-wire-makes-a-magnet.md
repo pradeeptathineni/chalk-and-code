@@ -10,6 +10,9 @@ prerequisites: [invisible-world.pushes-without-touching.magnets]
 sims: [electromagnet]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 22 (Magnetism) and 23 (Electromagnetic Induction)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-4.0", use: reference }
+audience: ["grades 5–8"]
+defaultView: learn
+estimatedMinutes: 25
 ---
 
 > **After this lesson you can:**

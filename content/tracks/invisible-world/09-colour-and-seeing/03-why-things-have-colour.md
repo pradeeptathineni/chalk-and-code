@@ -11,6 +11,9 @@ sims: [colour-mixing]
 sources:
   - { title: "OpenStax College Physics 2e, chapter 26 (Vision and Optical Instruments)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-4.0", use: reference }
   - { title: "NASA Space Place, Why Is the Sky Blue?", url: "https://spaceplace.nasa.gov/blue-sky/en/", license: "public domain (US government work)", use: reference }
+audience: ["grades 4–8"]
+defaultView: learn
+estimatedMinutes: 30
 ---
 
 > **After this lesson you can:**

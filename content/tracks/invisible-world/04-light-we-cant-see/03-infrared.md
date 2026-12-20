@@ -11,6 +11,9 @@ sims: [light-spectrum]
 sources:
   - { title: "NASA Science, Infrared Waves", url: "https://science.nasa.gov/ems/07_infraredwaves/", license: "public domain (US government work)", use: reference }
   - { title: "OpenStax College Physics 2e, 24.3 The Electromagnetic Spectrum", url: "https://openstax.org/books/college-physics-2e/pages/24-3-the-electromagnetic-spectrum", license: "CC-BY-4.0", use: reference }
+audience: ["grades 5–8"]
+defaultView: learn
+estimatedMinutes: 30
 ---
 
 > **After this lesson you can:**

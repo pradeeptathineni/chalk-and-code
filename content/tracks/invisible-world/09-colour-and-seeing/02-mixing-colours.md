@@ -10,6 +10,9 @@ prerequisites: [invisible-world.colour-and-seeing.how-we-see]
 sims: [colour-mixing]
 sources:
   - { title: "OpenStax College Physics 2e, chapter 26 (Vision and Optical Instruments)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-4.0", use: reference }
+audience: ["grades 4–8"]
+defaultView: learn
+estimatedMinutes: 30
 ---
 
 > **After this lesson you can:**
