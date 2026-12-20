@@ -10,6 +10,9 @@ prerequisites: [physics.motion.where-is-it]
 sims: [motion-graphs]
 sources:
   - { title: "OpenStax College Physics 2e, 2.3 Time, Velocity, and Speed", url: "https://openstax.org/books/college-physics-2e/pages/2-3-time-velocity-and-speed", license: "CC-BY-4.0", use: reference }
+audience: ["grades 6–8"]
+defaultView: learn
+estimatedMinutes: 25
 ---
 
 > **After this lesson you can:**

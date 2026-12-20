@@ -1,0 +1,176 @@
+{
+  "id": "chalk-and-code",
+  "title": "Chalk & Code",
+  "audience": [
+    "grade school and middle school learners",
+    "high school learners ready for algebra and trigonometry"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "version": "sha256:685182788fe9c15baeabb52b066921d744747aa8ae94461d60de71724f518986",
+  "units": [
+    {
+      "id": "logic-and-circuits.true-or-false",
+      "title": "True or false (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.true-or-false.statements",
+        "logic-and-circuits.true-or-false.and-or-not-in-words",
+        "logic-and-circuits.true-or-false.logic-puzzles"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.logic-gates",
+      "title": "Logic gates (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.logic-gates.and-or-not",
+        "logic-and-circuits.logic-gates.more-inputs",
+        "logic-and-circuits.logic-gates.nand-nor-xor"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.building-in-logisim",
+      "title": "Building in Logisim (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.building-in-logisim.first-circuit",
+        "logic-and-circuits.building-in-logisim.testing-every-row",
+        "logic-and-circuits.building-in-logisim.gates-feeding-gates"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.counting-in-binary",
+      "title": "Counting in binary (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.counting-in-binary.why-two-digits",
+        "logic-and-circuits.counting-in-binary.converting-numbers",
+        "logic-and-circuits.counting-in-binary.binary-on-your-fingers"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.a-machine-that-adds",
+      "title": "A machine that adds (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.a-machine-that-adds.adding-two-bits",
+        "logic-and-circuits.a-machine-that-adds.full-adder",
+        "logic-and-circuits.a-machine-that-adds.four-bit-adder"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.remembering",
+      "title": "Remembering (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.remembering.loop-that-remembers",
+        "logic-and-circuits.remembering.sr-latch"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.gates-from-transistors",
+      "title": "Gates are made of transistors (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.gates-from-transistors.transistor-as-a-switch",
+        "logic-and-circuits.gates-from-transistors.making-not",
+        "logic-and-circuits.gates-from-transistors.making-and"
+      ]
+    },
+    {
+      "id": "physics.motion",
+      "title": "Motion (Physics)",
+      "lessons": [
+        "physics.motion.where-is-it",
+        "physics.motion.how-fast",
+        "physics.motion.speeding-up",
+        "physics.motion.projectile-motion",
+        "physics.motion.relative-velocity"
+      ]
+    },
+    {
+      "id": "invisible-world.pushes-without-touching",
+      "title": "Pushes without touching (The invisible world)",
+      "lessons": [
+        "invisible-world.pushes-without-touching.forces-at-a-distance",
+        "invisible-world.pushes-without-touching.magnets",
+        "invisible-world.pushes-without-touching.static-electricity"
+      ]
+    },
+    {
+      "id": "invisible-world.magnets-and-electricity",
+      "title": "Magnets and electricity are the same thing (The invisible world)",
+      "lessons": [
+        "invisible-world.magnets-and-electricity.a-wire-makes-a-magnet",
+        "invisible-world.magnets-and-electricity.electromagnets",
+        "invisible-world.magnets-and-electricity.motors-and-generators"
+      ]
+    },
+    {
+      "id": "invisible-world.waves",
+      "title": "Waves (The invisible world)",
+      "lessons": [
+        "invisible-world.waves.what-is-a-wave",
+        "invisible-world.waves.measuring-waves",
+        "invisible-world.waves.waves-meet-and-bounce"
+      ]
+    },
+    {
+      "id": "invisible-world.light-we-cant-see",
+      "title": "The light we can't see (The invisible world)",
+      "lessons": [
+        "invisible-world.light-we-cant-see.light-is-a-wave",
+        "invisible-world.light-we-cant-see.the-spectrum",
+        "invisible-world.light-we-cant-see.infrared",
+        "invisible-world.light-we-cant-see.ultraviolet-and-beyond"
+      ]
+    },
+    {
+      "id": "invisible-world.signals-through-the-air",
+      "title": "Signals through the air (The invisible world)",
+      "lessons": [
+        "invisible-world.signals-through-the-air.a-message-on-a-wave",
+        "invisible-world.signals-through-the-air.wifi-and-bluetooth",
+        "invisible-world.signals-through-the-air.gps"
+      ]
+    },
+    {
+      "id": "invisible-world.sound-you-cant-hear",
+      "title": "Sound you can't hear (The invisible world)",
+      "lessons": [
+        "invisible-world.sound-you-cant-hear.sound-is-a-wave",
+        "invisible-world.sound-you-cant-hear.ultrasound",
+        "invisible-world.sound-you-cant-hear.infrasound"
+      ]
+    },
+    {
+      "id": "invisible-world.air-and-pressure",
+      "title": "Air and pressure (The invisible world)",
+      "lessons": [
+        "invisible-world.air-and-pressure.air-pushes",
+        "invisible-world.air-and-pressure.suck-or-push",
+        "invisible-world.air-and-pressure.pressure-and-weather"
+      ]
+    },
+    {
+      "id": "invisible-world.heat-and-atoms",
+      "title": "Heat and atoms (The invisible world)",
+      "lessons": [
+        "invisible-world.heat-and-atoms.jiggling-particles",
+        "invisible-world.heat-and-atoms.temperature-and-heat",
+        "invisible-world.heat-and-atoms.changing-state"
+      ]
+    },
+    {
+      "id": "invisible-world.colour-and-seeing",
+      "title": "Colour and seeing (The invisible world)",
+      "lessons": [
+        "invisible-world.colour-and-seeing.how-we-see",
+        "invisible-world.colour-and-seeing.mixing-colours",
+        "invisible-world.colour-and-seeing.why-things-have-colour"
+      ]
+    },
+    {
+      "id": "invisible-world.radioactivity",
+      "title": "Radioactivity (The invisible world)",
+      "lessons": [
+        "invisible-world.radioactivity.unstable-atoms",
+        "invisible-world.radioactivity.half-life",
+        "invisible-world.radioactivity.living-with-radiation"
+      ]
+    }
+  ]
+}

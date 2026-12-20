@@ -11,6 +11,9 @@ sims: [projectile-motion]
 sources:
   - { title: "OpenStax College Physics 2e, 3.4 Projectile Motion", url: "https://openstax.org/books/college-physics-2e/pages/3-4-projectile-motion", license: "CC-BY-4.0", use: reference }
   - { title: "PhET Projectile Motion (for comparison)", url: "https://phet.colorado.edu/en/simulations/projectile-motion", license: "CC-BY-4.0", use: reference }
+audience: ["middle school learners comfortable with trigonometry", "high school learners"]
+defaultView: learn
+estimatedMinutes: 40
 ---
 
 > **After this lesson you can:**
