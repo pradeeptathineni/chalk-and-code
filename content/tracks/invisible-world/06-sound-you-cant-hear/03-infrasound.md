@@ -9,7 +9,7 @@ unit: sound-you-cant-hear
 prerequisites: [invisible-world.sound-you-cant-hear.sound-is-a-wave]
 sims: [hearing-range]
 sources:
-  - { title: "OpenStax College Physics 2e, chapter 17 (Physics of Hearing)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-4.0", use: reference }
+  - { title: "OpenStax College Physics 2e, chapter 17 (Physics of Hearing)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "NOAA Ocean Explorer, Sound in the Sea", url: "https://oceanexplorer.noaa.gov/explorations/sound01/background/acoustics/acoustics.html", license: "public domain (US government work)", use: reference }
 audience: ["grades 5–8"]
 defaultView: learn

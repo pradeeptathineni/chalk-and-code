@@ -10,7 +10,7 @@ prerequisites: [logic-and-circuits.true-or-false.logic-puzzles]
 sims: [logic-gates]
 sources:
   - { title: "Wikipedia, Logic gate (symbols, truth tables, the two symbol sets)", url: "https://en.wikipedia.org/wiki/Logic_gate", license: "CC-BY-SA-4.0", use: reference }
-  - { title: "OpenStax College Physics 2e, 21.1 Resistors in Series and Parallel", url: "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel", license: "CC-BY-4.0", use: reference }
+  - { title: "OpenStax College Physics 2e, 21.1 Resistors in Series and Parallel", url: "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "CircuitVerse (browser circuit simulator)", url: "https://circuitverse.org", license: "MIT", use: reference }
   - { title: "Logisim-evolution (circuit simulator used in unit 3)", url: "https://github.com/logisim-evolution/logisim-evolution", license: "GPL-3.0", use: reference }
 audience: ["grades 5–8"]

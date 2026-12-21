@@ -9,7 +9,7 @@ unit: pushes-without-touching
 prerequisites: [invisible-world.pushes-without-touching.forces-at-a-distance]
 sims: [field-lines]
 sources:
-  - { title: "OpenStax College Physics 2e, chapters 18 (Electric Charge and Electric Field) and 22 (Magnetism)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-4.0", use: reference }
+  - { title: "OpenStax College Physics 2e, chapters 18 (Electric Charge and Electric Field) and 22 (Magnetism)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "NASA Science, Earth's Magnetosphere", url: "https://science.nasa.gov/earth/earths-magnetosphere/", license: "public domain (US government work)", use: reference }
 audience: ["grades 3–8"]
 defaultView: learn

@@ -9,7 +9,7 @@ unit: light-we-cant-see
 prerequisites: [invisible-world.light-we-cant-see.light-is-a-wave]
 sims: [light-spectrum]
 sources:
-  - { title: "OpenStax College Physics 2e, 24.3 The Electromagnetic Spectrum", url: "https://openstax.org/books/college-physics-2e/pages/24-3-the-electromagnetic-spectrum", license: "CC-BY-4.0", use: reference }
+  - { title: "OpenStax College Physics 2e, 24.3 The Electromagnetic Spectrum", url: "https://openstax.org/books/college-physics-2e/pages/24-3-the-electromagnetic-spectrum", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "NASA Science, Tour of the Electromagnetic Spectrum", url: "https://science.nasa.gov/ems/", license: "public domain (US government work)", use: reference }
 audience: ["grades 4–8"]
 defaultView: learn

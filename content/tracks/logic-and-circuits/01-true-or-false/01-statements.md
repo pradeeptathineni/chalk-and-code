@@ -9,7 +9,7 @@ unit: true-or-false
 prerequisites: []
 sims: []
 sources:
-  - { title: "OpenStax Contemporary Mathematics, Chapter 3 (Logic)", url: "https://openstax.org/books/contemporary-mathematics/pages/3-introduction", license: "CC-BY-4.0", use: reference }
+  - { title: "OpenStax Contemporary Mathematics, Chapter 3 (Logic)", url: "https://openstax.org/books/contemporary-mathematics/pages/3-introduction", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "Wikipedia, Truth value", url: "https://en.wikipedia.org/wiki/Truth_value", license: "CC-BY-SA-4.0", use: reference }
   - { title: "CircuitVerse (browser circuit simulator)", url: "https://circuitverse.org", license: "MIT", use: reference }
 audience: ["grades 4–8"]

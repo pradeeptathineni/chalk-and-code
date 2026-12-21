@@ -9,7 +9,7 @@ unit: heat-and-atoms
 prerequisites: [invisible-world.heat-and-atoms.jiggling-particles]
 sims: [states-of-matter]
 sources:
-  - { title: "OpenStax College Physics 2e, chapters 13 (Temperature, Kinetic Theory, and the Gas Laws) and 14 (Heat and Heat Transfer Methods)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-4.0", use: reference }
+  - { title: "OpenStax College Physics 2e, chapters 13 (Temperature, Kinetic Theory, and the Gas Laws) and 14 (Heat and Heat Transfer Methods)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["grades 4–8"]
 defaultView: learn
 estimatedMinutes: 30

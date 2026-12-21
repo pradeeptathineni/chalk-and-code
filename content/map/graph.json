@@ -82,6 +82,538 @@
       "href": "tracks/coding/02-loops-and-patterns/03-drawing-shapes"
     },
     {
+      "id": "unit.coding.events-and-games",
+      "type": "unit",
+      "label": "events-and-games"
+    },
+    {
+      "id": "coding.events-and-games.when-something-happens",
+      "type": "lesson",
+      "label": "When something happens",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "coding",
+      "unit": "events-and-games",
+      "summary": "Start a script with the green flag, a key press, or a click on a sprite, and predict which scripts run.",
+      "href": "tracks/coding/03-events-and-games/01-when-something-happens"
+    },
+    {
+      "id": "coding.events-and-games.sprites-that-talk",
+      "type": "lesson",
+      "label": "Sprites that talk",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "coding",
+      "unit": "events-and-games",
+      "summary": "Send a broadcast from one sprite and make other sprites respond to it in the right order.",
+      "href": "tracks/coding/03-events-and-games/02-sprites-that-talk"
+    },
+    {
+      "id": "coding.events-and-games.first-game",
+      "type": "lesson",
+      "label": "Your first game",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "events-and-games",
+      "summary": "Build a catch game with a steered sprite, a falling sprite, a touch test, and a message, then test it.",
+      "href": "tracks/coding/03-events-and-games/03-first-game"
+    },
+    {
+      "id": "unit.coding.decisions-and-variables",
+      "type": "unit",
+      "label": "decisions-and-variables"
+    },
+    {
+      "id": "coding.decisions-and-variables.if-and-else",
+      "type": "lesson",
+      "label": "If and else",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "coding",
+      "unit": "decisions-and-variables",
+      "summary": "Use a true-or-false question to choose which blocks run, and trace both paths.",
+      "href": "tracks/coding/04-decisions-and-variables/01-if-and-else"
+    },
+    {
+      "id": "coding.decisions-and-variables.keeping-score",
+      "type": "lesson",
+      "label": "Keeping score",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "coding",
+      "unit": "decisions-and-variables",
+      "summary": "Make a variable, set its starting value, change it when something happens, and test it.",
+      "href": "tracks/coding/04-decisions-and-variables/02-keeping-score"
+    },
+    {
+      "id": "coding.decisions-and-variables.a-timer",
+      "type": "lesson",
+      "label": "A timer",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "decisions-and-variables",
+      "summary": "Count down with a variable and a loop, end a game at zero, and measure time with the built-in timer.",
+      "href": "tracks/coding/04-decisions-and-variables/03-a-timer"
+    },
+    {
+      "id": "coding.decisions-and-variables.random-numbers",
+      "type": "lesson",
+      "label": "Random numbers",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "decisions-and-variables",
+      "summary": "Use pick random to vary a game, choose the range, and keep one roll in a variable.",
+      "href": "tracks/coding/04-decisions-and-variables/04-random-numbers"
+    },
+    {
+      "id": "unit.coding.from-blocks-to-python",
+      "type": "unit",
+      "label": "from-blocks-to-python"
+    },
+    {
+      "id": "coding.from-blocks-to-python.print",
+      "type": "lesson",
+      "label": "Your first Python program",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "coding",
+      "unit": "from-blocks-to-python",
+      "summary": "Write lines that print text and numbers, run them in order, and read an error message.",
+      "href": "tracks/coding/05-from-blocks-to-python/01-print"
+    },
+    {
+      "id": "coding.from-blocks-to-python.variables",
+      "type": "lesson",
+      "label": "Variables and input",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "coding",
+      "unit": "from-blocks-to-python",
+      "summary": "Store and update values with =, ask the user for input, and turn typed text into a number.",
+      "href": "tracks/coding/05-from-blocks-to-python/02-variables"
+    },
+    {
+      "id": "coding.from-blocks-to-python.if",
+      "type": "lesson",
+      "label": "Decisions in Python",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "from-blocks-to-python",
+      "summary": "Write if, elif, and else with correct indentation and compare values.",
+      "href": "tracks/coding/05-from-blocks-to-python/03-if"
+    },
+    {
+      "id": "coding.from-blocks-to-python.for-and-while",
+      "type": "lesson",
+      "label": "for and while",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "from-blocks-to-python",
+      "summary": "Repeat a counted number of times with for, and repeat while a condition holds with while.",
+      "href": "tracks/coding/05-from-blocks-to-python/04-for-and-while"
+    },
+    {
+      "id": "unit.coding.functions-and-tools",
+      "type": "unit",
+      "label": "functions-and-tools"
+    },
+    {
+      "id": "coding.functions-and-tools.naming-steps",
+      "type": "lesson",
+      "label": "Naming a set of steps",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "functions-and-tools",
+      "summary": "Define a function once, call it many times, and trace the order in which lines run.",
+      "href": "tracks/coding/06-functions-and-your-own-tools/01-naming-steps"
+    },
+    {
+      "id": "coding.functions-and-tools.inputs-and-outputs",
+      "type": "lesson",
+      "label": "Inputs and outputs",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "functions-and-tools",
+      "summary": "Give a function values through parameters and get an answer back with return.",
+      "href": "tracks/coding/06-functions-and-your-own-tools/02-inputs-and-outputs"
+    },
+    {
+      "id": "coding.functions-and-tools.reusing-code",
+      "type": "lesson",
+      "label": "Reusing your code",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "functions-and-tools",
+      "summary": "Test small functions, save them in a file, and import them into other programs.",
+      "href": "tracks/coding/06-functions-and-your-own-tools/03-reusing-code"
+    },
+    {
+      "id": "unit.coding.making-things-move",
+      "type": "unit",
+      "label": "making-things-move"
+    },
+    {
+      "id": "coding.making-things-move.drawing-with-code",
+      "type": "lesson",
+      "label": "Drawing with code",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "making-things-move",
+      "summary": "Place shapes on a p5.js canvas using x and y, color them, and draw a row with a loop.",
+      "href": "tracks/coding/07-making-things-move/01-drawing-with-code"
+    },
+    {
+      "id": "coding.making-things-move.animation",
+      "type": "lesson",
+      "label": "Animation",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "making-things-move",
+      "summary": "Move a shape by changing a variable each frame and turn it around at the edges.",
+      "href": "tracks/coding/07-making-things-move/02-animation"
+    },
+    {
+      "id": "coding.making-things-move.bouncing-ball",
+      "type": "lesson",
+      "label": "A bouncing ball",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "making-things-move",
+      "summary": "Add gravity to a velocity each frame, bounce off the floor, and lose some speed at every bounce.",
+      "href": "tracks/coding/07-making-things-move/03-bouncing-ball"
+    },
+    {
+      "id": "sim.bouncing-ball",
+      "type": "sim",
+      "label": "bouncing-ball",
+      "href": "sims/bouncing-ball/index.html"
+    },
+    {
+      "id": "track.electricity",
+      "type": "track",
+      "label": "electricity"
+    },
+    {
+      "id": "unit.electricity.what-is-electricity",
+      "type": "unit",
+      "label": "what-is-electricity"
+    },
+    {
+      "id": "electricity.what-is-electricity.charge",
+      "type": "lesson",
+      "label": "Charge: what is already in the wire",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "electricity",
+      "unit": "what-is-electricity",
+      "summary": "Describe the two kinds of charge and explain why a metal wire is full of electrons that are free to move.",
+      "href": "tracks/electricity/01-what-is-electricity/01-charge"
+    },
+    {
+      "id": "sim.charge-flow",
+      "type": "sim",
+      "label": "charge-flow",
+      "href": "sims/charge-flow/index.html"
+    },
+    {
+      "id": "electricity.what-is-electricity.current",
+      "type": "lesson",
+      "label": "Current: charge on the move",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "electricity",
+      "unit": "what-is-electricity",
+      "summary": "Describe current as charge passing a point each second, and explain why a bulb lights at once although electrons drift slowly.",
+      "href": "tracks/electricity/01-what-is-electricity/02-current"
+    },
+    {
+      "id": "electricity.what-is-electricity.conductors-and-insulators",
+      "type": "lesson",
+      "label": "Conductors and insulators",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "electricity",
+      "unit": "what-is-electricity",
+      "summary": "Test materials with a battery and bulb and explain the results with charges that can or cannot move.",
+      "href": "tracks/electricity/01-what-is-electricity/03-conductors-and-insulators"
+    },
+    {
+      "id": "unit.electricity.making-a-circuit",
+      "type": "unit",
+      "label": "making-a-circuit"
+    },
+    {
+      "id": "electricity.making-a-circuit.a-complete-loop",
+      "type": "lesson",
+      "label": "A complete loop",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "electricity",
+      "unit": "making-a-circuit",
+      "summary": "Light a bulb with a battery and wires, and draw the loop the current takes.",
+      "href": "tracks/electricity/02-making-a-circuit/01-a-complete-loop"
+    },
+    {
+      "id": "sim.circuit-loop",
+      "type": "sim",
+      "label": "circuit-loop",
+      "href": "sims/circuit-loop/index.html"
+    },
+    {
+      "id": "electricity.making-a-circuit.batteries-and-bulbs",
+      "type": "lesson",
+      "label": "Batteries and bulbs",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "electricity",
+      "unit": "making-a-circuit",
+      "summary": "Predict how bright a bulb will be from the number of cells and the way they face, and read the voltage on a label.",
+      "href": "tracks/electricity/02-making-a-circuit/02-batteries-and-bulbs"
+    },
+    {
+      "id": "electricity.making-a-circuit.switches-and-broken-loops",
+      "type": "lesson",
+      "label": "Switches and broken loops",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "electricity",
+      "unit": "making-a-circuit",
+      "summary": "Make a switch, explain why it can go anywhere in a single loop, and find the fault in a circuit that will not light.",
+      "href": "tracks/electricity/02-making-a-circuit/03-switches-and-broken-loops"
+    },
+    {
+      "id": "unit.electricity.series-and-parallel",
+      "type": "unit",
+      "label": "series-and-parallel"
+    },
+    {
+      "id": "electricity.series-and-parallel.series",
+      "type": "lesson",
+      "label": "Bulbs in series",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "electricity",
+      "unit": "series-and-parallel",
+      "summary": "Predict what happens to brightness and current when bulbs share a single path.",
+      "href": "tracks/electricity/03-series-and-parallel/01-series"
+    },
+    {
+      "id": "sim.series-parallel",
+      "type": "sim",
+      "label": "series-parallel",
+      "href": "sims/series-parallel/index.html"
+    },
+    {
+      "id": "electricity.series-and-parallel.parallel",
+      "type": "lesson",
+      "label": "Bulbs in parallel",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "electricity",
+      "unit": "series-and-parallel",
+      "summary": "Predict what happens to brightness, current and battery life when bulbs each have their own path.",
+      "href": "tracks/electricity/03-series-and-parallel/02-parallel"
+    },
+    {
+      "id": "electricity.series-and-parallel.house-wiring",
+      "type": "lesson",
+      "label": "How your house is wired",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "series-and-parallel",
+      "summary": "Explain why home circuits are wired in parallel, what a fuse or circuit breaker does, and how to stay safe.",
+      "href": "tracks/electricity/03-series-and-parallel/03-house-wiring"
+    },
+    {
+      "id": "unit.electricity.voltage-current-resistance",
+      "type": "unit",
+      "label": "voltage-current-resistance"
+    },
+    {
+      "id": "electricity.voltage-current-resistance.water-pipe-picture",
+      "type": "lesson",
+      "label": "The water-pipe picture",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "electricity",
+      "unit": "voltage-current-resistance",
+      "summary": "Use water in pipes to describe voltage, current and resistance, and say where the picture stops working.",
+      "href": "tracks/electricity/04-voltage-current-resistance/01-water-pipe-picture"
+    },
+    {
+      "id": "sim.ohms-law",
+      "type": "sim",
+      "label": "ohms-law",
+      "href": "sims/ohms-law/index.html"
+    },
+    {
+      "id": "electricity.voltage-current-resistance.ohms-law",
+      "type": "lesson",
+      "label": "Ohm's law",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "electricity",
+      "unit": "voltage-current-resistance",
+      "summary": "Use V = I × R to find voltage, current or resistance, with units that match.",
+      "href": "tracks/electricity/04-voltage-current-resistance/02-ohms-law"
+    },
+    {
+      "id": "electricity.voltage-current-resistance.led-resistor",
+      "type": "lesson",
+      "label": "Choosing a resistor for an LED",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "voltage-current-resistance",
+      "summary": "Work out a safe series resistor for an LED, round to a real value and read its color bands.",
+      "href": "tracks/electricity/04-voltage-current-resistance/03-led-resistor"
+    },
+    {
+      "id": "unit.electricity.parts-with-personality",
+      "type": "unit",
+      "label": "parts-with-personality"
+    },
+    {
+      "id": "electricity.parts-with-personality.leds",
+      "type": "lesson",
+      "label": "LEDs: one way, and not too much",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "electricity",
+      "unit": "parts-with-personality",
+      "summary": "Identify an LED's two sides and read the two numbers that keep it safe.",
+      "href": "tracks/electricity/05-parts-with-personality/01-leds"
+    },
+    {
+      "id": "sim.parts-bench",
+      "type": "sim",
+      "label": "parts-bench",
+      "href": "sims/parts-bench/index.html"
+    },
+    {
+      "id": "electricity.parts-with-personality.motors-and-buzzers",
+      "type": "lesson",
+      "label": "Motors and buzzers",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "electricity",
+      "unit": "parts-with-personality",
+      "summary": "Connect a small motor and a buzzer within their ratings and predict what reversing them does.",
+      "href": "tracks/electricity/05-parts-with-personality/02-motors-and-buzzers"
+    },
+    {
+      "id": "electricity.parts-with-personality.sensors",
+      "type": "lesson",
+      "label": "Sensors",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "parts-with-personality",
+      "summary": "Turn a change in light into a change in voltage with a light sensor and a resistor.",
+      "href": "tracks/electricity/05-parts-with-personality/03-sensors"
+    },
+    {
+      "id": "unit.electricity.the-transistor",
+      "type": "unit",
+      "label": "the-transistor"
+    },
+    {
+      "id": "electricity.the-transistor.switch-with-no-moving-parts",
+      "type": "lesson",
+      "label": "A switch with no moving parts",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "the-transistor",
+      "summary": "Name a transistor's three legs and use one to switch an LED from a small signal.",
+      "href": "tracks/electricity/06-the-transistor/01-switch-with-no-moving-parts"
+    },
+    {
+      "id": "sim.transistor-control",
+      "type": "sim",
+      "label": "transistor-control",
+      "href": "sims/transistor-control/index.html"
+    },
+    {
+      "id": "electricity.the-transistor.small-controls-big",
+      "type": "lesson",
+      "label": "A small current controls a big one",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "the-transistor",
+      "summary": "Use a transistor's gain to choose a base resistor that switches a load fully on.",
+      "href": "tracks/electricity/06-the-transistor/02-small-controls-big"
+    },
+    {
+      "id": "electricity.the-transistor.a-circuit-that-decides",
+      "type": "lesson",
+      "label": "A circuit that decides",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "electricity",
+      "unit": "the-transistor",
+      "summary": "Combine a light sensor, a resistor and a transistor into a night light, and change it to do the opposite.",
+      "href": "tracks/electricity/06-the-transistor/03-a-circuit-that-decides"
+    },
+    {
+      "id": "unit.electricity.from-switches-to-computers",
+      "type": "unit",
+      "label": "from-switches-to-computers"
+    },
+    {
+      "id": "electricity.from-switches-to-computers.signals-and-chips",
+      "type": "lesson",
+      "label": "From switches to signals and chips",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "from-switches-to-computers",
+      "summary": "Explain how voltages stand for 0 and 1, why that survives small disturbances and how transistors are packed into chips.",
+      "href": "tracks/electricity/07-from-switches-to-computers/01-signals-and-chips"
+    },
+    {
+      "id": "sim.transistor-switch",
+      "type": "sim",
+      "label": "transistor-switch",
+      "href": "sims/transistor-switch/index.html"
+    },
+    {
+      "id": "electricity.from-switches-to-computers.gates-to-a-computer",
+      "type": "lesson",
+      "label": "From gates to a computer",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "electricity",
+      "unit": "from-switches-to-computers",
+      "summary": "Trace how a clock, memory and arithmetic gates carry out a short program, one step at a time.",
+      "href": "tracks/electricity/07-from-switches-to-computers/02-gates-to-a-computer"
+    },
+    {
+      "id": "sim.adder-lab",
+      "type": "sim",
+      "label": "adder-lab",
+      "href": "sims/adder-lab/index.html"
+    },
+    {
+      "id": "sim.latch-lab",
+      "type": "sim",
+      "label": "latch-lab",
+      "href": "sims/latch-lab/index.html"
+    },
+    {
       "id": "track.invisible-world",
       "type": "track",
       "label": "invisible-world"
@@ -735,12 +1267,6 @@
       "href": "tracks/logic-and-circuits/05-a-machine-that-adds/01-adding-two-bits"
     },
     {
-      "id": "sim.adder-lab",
-      "type": "sim",
-      "label": "adder-lab",
-      "href": "sims/adder-lab/index.html"
-    },
-    {
       "id": "logic-and-circuits.a-machine-that-adds.full-adder",
       "type": "lesson",
       "label": "The full adder: adding a carry",
@@ -779,12 +1305,6 @@
       "href": "tracks/logic-and-circuits/06-remembering/01-a-loop-that-remembers"
     },
     {
-      "id": "sim.latch-lab",
-      "type": "sim",
-      "label": "latch-lab",
-      "href": "sims/latch-lab/index.html"
-    },
-    {
       "id": "logic-and-circuits.remembering.sr-latch",
       "type": "lesson",
       "label": "The SR latch",
@@ -812,12 +1332,6 @@
       "href": "tracks/logic-and-circuits/07-gates-from-transistors/01-transistor-as-a-switch"
     },
     {
-      "id": "sim.transistor-switch",
-      "type": "sim",
-      "label": "transistor-switch",
-      "href": "sims/transistor-switch/index.html"
-    },
-    {
       "id": "logic-and-circuits.gates-from-transistors.making-not",
       "type": "lesson",
       "label": "Making NOT from two transistors",
@@ -838,6 +1352,440 @@
       "unit": "gates-from-transistors",
       "summary": "Build NAND from four transistors, then AND by adding a NOT, and explain why AND costs more than NAND.",
       "href": "tracks/logic-and-circuits/07-gates-from-transistors/03-making-and"
+    },
+    {
+      "id": "track.math",
+      "type": "track",
+      "label": "math"
+    },
+    {
+      "id": "unit.math.number-sense",
+      "type": "unit",
+      "label": "number-sense"
+    },
+    {
+      "id": "math.number-sense.place-value",
+      "type": "lesson",
+      "label": "Place value: what each digit is worth",
+      "level": 0,
+      "levelName": "At rest",
+      "track": "math",
+      "unit": "number-sense",
+      "summary": "Read a number as hundreds, tens and ones, and regroup it without changing its value.",
+      "href": "tracks/math/01-number-sense/01-place-value"
+    },
+    {
+      "id": "sim.base-ten-blocks",
+      "type": "sim",
+      "label": "base-ten-blocks",
+      "href": "sims/base-ten-blocks/index.html"
+    },
+    {
+      "id": "math.number-sense.mental-math",
+      "type": "lesson",
+      "label": "Mental math: make a friendly number",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "number-sense",
+      "summary": "Add and subtract in your head by breaking numbers apart and aiming for a ten.",
+      "href": "tracks/math/01-number-sense/02-mental-math"
+    },
+    {
+      "id": "math.number-sense.estimating",
+      "type": "lesson",
+      "label": "Estimating: close enough, on purpose",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "number-sense",
+      "summary": "Round numbers to get a quick answer and use it to catch mistakes.",
+      "href": "tracks/math/01-number-sense/03-estimating"
+    },
+    {
+      "id": "math.number-sense.multiplication-as-area",
+      "type": "lesson",
+      "label": "Multiplication as area",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "number-sense",
+      "summary": "Picture a product as a rectangle and split it into easier rectangles.",
+      "href": "tracks/math/01-number-sense/04-multiplication-as-area"
+    },
+    {
+      "id": "unit.math.fractions",
+      "type": "unit",
+      "label": "fractions"
+    },
+    {
+      "id": "math.fractions.what-a-fraction-is",
+      "type": "lesson",
+      "label": "What a fraction is",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "fractions",
+      "summary": "Name equal parts of a whole and place fractions on a number line.",
+      "href": "tracks/math/02-fractions/01-what-a-fraction-is"
+    },
+    {
+      "id": "sim.fraction-bars",
+      "type": "sim",
+      "label": "fraction-bars",
+      "href": "sims/fraction-bars/index.html"
+    },
+    {
+      "id": "math.fractions.equivalent-fractions",
+      "type": "lesson",
+      "label": "Equivalent fractions: same amount, new name",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "fractions",
+      "summary": "Rename a fraction by splitting or grouping parts, and compare two fractions.",
+      "href": "tracks/math/02-fractions/02-equivalent-fractions"
+    },
+    {
+      "id": "math.fractions.adding-fractions",
+      "type": "lesson",
+      "label": "Adding fractions: make the parts match",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "fractions",
+      "summary": "Add and subtract fractions by rewriting them with a common denominator.",
+      "href": "tracks/math/02-fractions/03-adding-fractions"
+    },
+    {
+      "id": "math.fractions.multiplying-fractions",
+      "type": "lesson",
+      "label": "Multiplying fractions: a part of a part",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "fractions",
+      "summary": "Find a fraction of a fraction with an area picture and multiply straight across.",
+      "href": "tracks/math/02-fractions/04-multiplying-fractions"
+    },
+    {
+      "id": "unit.math.decimals-and-percents",
+      "type": "unit",
+      "label": "decimals-and-percents"
+    },
+    {
+      "id": "math.decimals-and-percents.tenths-and-hundredths",
+      "type": "lesson",
+      "label": "Tenths and hundredths",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "decimals-and-percents",
+      "summary": "Read, write and compare decimals by picturing a whole cut into 10 or 100 parts.",
+      "href": "tracks/math/03-decimals-and-percents/01-tenths-and-hundredths"
+    },
+    {
+      "id": "sim.hundred-grid",
+      "type": "sim",
+      "label": "hundred-grid",
+      "href": "sims/hundred-grid/index.html"
+    },
+    {
+      "id": "math.decimals-and-percents.percent",
+      "type": "lesson",
+      "label": "Percent: out of 100",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "decimals-and-percents",
+      "summary": "Turn percents into fractions and decimals and find a percent of a number.",
+      "href": "tracks/math/03-decimals-and-percents/02-percent"
+    },
+    {
+      "id": "math.decimals-and-percents.discounts-and-tips",
+      "type": "lesson",
+      "label": "Discounts and tips",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "decimals-and-percents",
+      "summary": "Work out sale prices, tips and percent changes, and see why the whole matters.",
+      "href": "tracks/math/03-decimals-and-percents/03-discounts-and-tips"
+    },
+    {
+      "id": "unit.math.negative-numbers",
+      "type": "unit",
+      "label": "negative-numbers"
+    },
+    {
+      "id": "math.negative-numbers.below-zero",
+      "type": "lesson",
+      "label": "Below zero: temperature, debt and the number line",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "negative-numbers",
+      "summary": "Place negative numbers on a number line, compare them and read them in real situations.",
+      "href": "tracks/math/04-negative-numbers/01-below-zero"
+    },
+    {
+      "id": "sim.number-line-walk",
+      "type": "sim",
+      "label": "number-line-walk",
+      "href": "sims/number-line-walk/index.html"
+    },
+    {
+      "id": "math.negative-numbers.adding-negatives",
+      "type": "lesson",
+      "label": "Adding negative numbers",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "negative-numbers",
+      "summary": "Add positive and negative numbers with steps on a line and with zero pairs.",
+      "href": "tracks/math/04-negative-numbers/02-adding-negatives"
+    },
+    {
+      "id": "math.negative-numbers.subtracting-negatives",
+      "type": "lesson",
+      "label": "Subtracting negative numbers",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "negative-numbers",
+      "summary": "Subtract integers by adding the opposite, and explain why it works.",
+      "href": "tracks/math/04-negative-numbers/03-subtracting-negatives"
+    },
+    {
+      "id": "unit.math.ratios-and-rates",
+      "type": "unit",
+      "label": "ratios-and-rates"
+    },
+    {
+      "id": "math.ratios-and-rates.ratio-tables",
+      "type": "lesson",
+      "label": "Ratios and ratio tables",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "ratios-and-rates",
+      "summary": "Compare two amounts with a ratio and build equivalent ratios in a table.",
+      "href": "tracks/math/05-ratios-and-rates/01-ratio-tables"
+    },
+    {
+      "id": "sim.double-number-line",
+      "type": "sim",
+      "label": "double-number-line",
+      "href": "sims/double-number-line/index.html"
+    },
+    {
+      "id": "math.ratios-and-rates.unit-rates-and-speed",
+      "type": "lesson",
+      "label": "Unit rates and speed",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "ratios-and-rates",
+      "summary": "Find how much goes with one, and use it to compare prices and speeds.",
+      "href": "tracks/math/05-ratios-and-rates/02-unit-rates-and-speed"
+    },
+    {
+      "id": "math.ratios-and-rates.recipes-and-maps",
+      "type": "lesson",
+      "label": "Scaling recipes and maps",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "ratios-and-rates",
+      "summary": "Use a scale factor to resize a recipe and to turn map lengths into real distances.",
+      "href": "tracks/math/05-ratios-and-rates/03-recipes-and-maps"
+    },
+    {
+      "id": "unit.math.expressions-and-equations",
+      "type": "unit",
+      "label": "expressions-and-equations"
+    },
+    {
+      "id": "math.expressions-and-equations.letters-for-numbers",
+      "type": "lesson",
+      "label": "Letters for numbers",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "expressions-and-equations",
+      "summary": "Write an expression with a variable, find its value and collect like terms.",
+      "href": "tracks/math/06-expressions-and-equations/01-letters-for-numbers"
+    },
+    {
+      "id": "math.expressions-and-equations.keeping-the-balance",
+      "type": "lesson",
+      "label": "Keeping the balance",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "expressions-and-equations",
+      "summary": "Solve one-step equations by doing the same thing to both sides.",
+      "href": "tracks/math/06-expressions-and-equations/02-keeping-the-balance"
+    },
+    {
+      "id": "sim.balance-scale",
+      "type": "sim",
+      "label": "balance-scale",
+      "href": "sims/balance-scale/index.html"
+    },
+    {
+      "id": "math.expressions-and-equations.solving-for-x",
+      "type": "lesson",
+      "label": "Solving for x",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "expressions-and-equations",
+      "summary": "Solve two-step equations and equations with x on both sides.",
+      "href": "tracks/math/06-expressions-and-equations/03-solving-for-x"
+    },
+    {
+      "id": "unit.math.geometry",
+      "type": "unit",
+      "label": "geometry"
+    },
+    {
+      "id": "math.geometry.area-and-perimeter",
+      "type": "lesson",
+      "label": "Area and perimeter",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Measure the distance around a shape and the space inside it.",
+      "href": "tracks/math/07-geometry/01-area-and-perimeter"
+    },
+    {
+      "id": "sim.stretchy-shapes",
+      "type": "sim",
+      "label": "stretchy-shapes",
+      "href": "sims/stretchy-shapes/index.html"
+    },
+    {
+      "id": "math.geometry.volume",
+      "type": "lesson",
+      "label": "Volume: filling a box",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Find the volume of a box or prism by counting layers of cubes.",
+      "href": "tracks/math/07-geometry/02-volume"
+    },
+    {
+      "id": "math.geometry.angles",
+      "type": "lesson",
+      "label": "Angles",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Measure turns and use straight lines and triangles to find missing angles.",
+      "href": "tracks/math/07-geometry/03-angles"
+    },
+    {
+      "id": "math.geometry.pythagorean-theorem",
+      "type": "lesson",
+      "label": "The Pythagorean theorem",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Find a missing side of a right triangle and explain why the squares add up.",
+      "href": "tracks/math/07-geometry/04-pythagorean-theorem"
+    },
+    {
+      "id": "unit.math.graphs-and-functions",
+      "type": "unit",
+      "label": "graphs-and-functions"
+    },
+    {
+      "id": "math.graphs-and-functions.the-coordinate-plane",
+      "type": "lesson",
+      "label": "The coordinate plane",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "graphs-and-functions",
+      "summary": "Name and plot any point with a pair of numbers, including negative ones.",
+      "href": "tracks/math/08-graphs-and-functions/01-the-coordinate-plane"
+    },
+    {
+      "id": "sim.line-plotter",
+      "type": "sim",
+      "label": "line-plotter",
+      "href": "sims/line-plotter/index.html"
+    },
+    {
+      "id": "math.graphs-and-functions.rules-tables-graphs",
+      "type": "lesson",
+      "label": "Functions: rules, tables and graphs",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "graphs-and-functions",
+      "summary": "Describe a function with a rule, a table and a graph, and move between them.",
+      "href": "tracks/math/08-graphs-and-functions/02-rules-tables-graphs"
+    },
+    {
+      "id": "math.graphs-and-functions.slope-and-lines",
+      "type": "lesson",
+      "label": "Slope and straight lines",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "graphs-and-functions",
+      "summary": "Find the slope of a line and read y = mx + b as a story.",
+      "href": "tracks/math/08-graphs-and-functions/03-slope-and-lines"
+    },
+    {
+      "id": "unit.math.data-and-chance",
+      "type": "unit",
+      "label": "data-and-chance"
+    },
+    {
+      "id": "math.data-and-chance.averages",
+      "type": "lesson",
+      "label": "Averages: mean, median and mode",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "data-and-chance",
+      "summary": "Find the mean, median, mode and range, and pick the one that describes the data best.",
+      "href": "tracks/math/09-data-and-chance/01-averages"
+    },
+    {
+      "id": "math.data-and-chance.charts",
+      "type": "lesson",
+      "label": "Charts that tell the truth",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "data-and-chance",
+      "summary": "Choose, read and question bar charts, dot plots and line graphs.",
+      "href": "tracks/math/09-data-and-chance/02-charts"
+    },
+    {
+      "id": "math.data-and-chance.chance",
+      "type": "lesson",
+      "label": "Chance with coins and dice",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "data-and-chance",
+      "summary": "Work out probabilities by counting equally likely results and compare them with experiments.",
+      "href": "tracks/math/09-data-and-chance/03-chance"
+    },
+    {
+      "id": "sim.dice-roller",
+      "type": "sim",
+      "label": "dice-roller",
+      "href": "sims/dice-roller/index.html"
     },
     {
       "id": "track.physics",
@@ -921,6 +1869,769 @@
       "type": "sim",
       "label": "river-crossing",
       "href": "sims/river-crossing/index.html"
+    },
+    {
+      "id": "unit.physics.pushes-and-pulls",
+      "type": "unit",
+      "label": "pushes-and-pulls"
+    },
+    {
+      "id": "physics.pushes-and-pulls.forces-and-balance",
+      "type": "lesson",
+      "label": "Pushes, pulls and balance",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "physics",
+      "unit": "pushes-and-pulls",
+      "summary": "Draw the forces on an object as arrows, add them up, and say what a balanced or unbalanced result does to its motion.",
+      "href": "tracks/physics/02-pushes-and-pulls/01-forces-and-balance"
+    },
+    {
+      "id": "sim.free-body",
+      "type": "sim",
+      "label": "free-body",
+      "href": "sims/free-body/index.html"
+    },
+    {
+      "id": "physics.pushes-and-pulls.friction",
+      "type": "lesson",
+      "label": "Friction: the grip between surfaces",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "pushes-and-pulls",
+      "summary": "Say which way friction acts, what changes its size, and find the angle at which a block slips down a ramp.",
+      "href": "tracks/physics/02-pushes-and-pulls/02-friction"
+    },
+    {
+      "id": "sim.ramp",
+      "type": "sim",
+      "label": "ramp",
+      "href": "sims/ramp/index.html"
+    },
+    {
+      "id": "physics.pushes-and-pulls.force-mass-acceleration",
+      "type": "lesson",
+      "label": "Force, mass and acceleration",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "pushes-and-pulls",
+      "summary": "Use net force = mass × acceleration to predict how quickly something speeds up or slows down.",
+      "href": "tracks/physics/02-pushes-and-pulls/03-force-mass-acceleration"
+    },
+    {
+      "id": "physics.pushes-and-pulls.forces-in-pairs",
+      "type": "lesson",
+      "label": "Pushing back: forces come in pairs",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "pushes-and-pulls",
+      "summary": "Name both forces in a pair and explain why they don't cancel each other out.",
+      "href": "tracks/physics/02-pushes-and-pulls/04-forces-in-pairs"
+    },
+    {
+      "id": "unit.physics.energy",
+      "type": "unit",
+      "label": "energy"
+    },
+    {
+      "id": "physics.energy.kinds-and-changes",
+      "type": "lesson",
+      "label": "Energy changing form",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "physics",
+      "unit": "energy",
+      "summary": "Name the common kinds of energy and trace how energy passes from one form to another.",
+      "href": "tracks/physics/03-energy/01-kinds-and-changes"
+    },
+    {
+      "id": "physics.energy.roller-coasters",
+      "type": "lesson",
+      "label": "Roller coasters: height and speed",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "energy",
+      "summary": "Follow energy between height and motion on a track, and predict how fast a cart goes and which hills it can climb.",
+      "href": "tracks/physics/03-energy/02-roller-coasters"
+    },
+    {
+      "id": "sim.energy-coaster",
+      "type": "sim",
+      "label": "energy-coaster",
+      "href": "sims/energy-coaster/index.html"
+    },
+    {
+      "id": "physics.energy.levers",
+      "type": "lesson",
+      "label": "Levers and simple machines",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "energy",
+      "summary": "Balance a lever and explain why a machine can cut the force you need but not the energy.",
+      "href": "tracks/physics/03-energy/03-levers"
+    },
+    {
+      "id": "sim.levers",
+      "type": "sim",
+      "label": "levers",
+      "href": "sims/levers/index.html"
+    },
+    {
+      "id": "unit.physics.waves-and-sound",
+      "type": "unit",
+      "label": "waves-and-sound"
+    },
+    {
+      "id": "physics.waves-and-sound.vibrations",
+      "type": "lesson",
+      "label": "Vibrations: back and forth, on time",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "physics",
+      "unit": "waves-and-sound",
+      "summary": "Time a vibration, find its period and frequency, and test what changes them.",
+      "href": "tracks/physics/04-waves-and-sound/01-vibrations"
+    },
+    {
+      "id": "physics.waves-and-sound.making-notes",
+      "type": "lesson",
+      "label": "Making notes: strings, rulers, and bottles",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "waves-and-sound",
+      "summary": "Change the pitch and loudness of a homemade instrument on purpose and explain why it works.",
+      "href": "tracks/physics/04-waves-and-sound/02-making-notes"
+    },
+    {
+      "id": "physics.waves-and-sound.echoes",
+      "type": "lesson",
+      "label": "Echoes: timing sound",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "waves-and-sound",
+      "summary": "Use an echo to measure the speed of sound, and explain why some rooms ring and others don't.",
+      "href": "tracks/physics/04-waves-and-sound/03-echoes"
+    },
+    {
+      "id": "unit.physics.space-and-gravity",
+      "type": "unit",
+      "label": "space-and-gravity"
+    },
+    {
+      "id": "physics.space-and-gravity.why-things-fall",
+      "type": "lesson",
+      "label": "Why things fall",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "physics",
+      "unit": "space-and-gravity",
+      "summary": "Explain which way gravity pulls, why heavy and light things fall together without air, and how weight differs from mass.",
+      "href": "tracks/physics/05-space-and-gravity/01-why-things-fall"
+    },
+    {
+      "id": "physics.space-and-gravity.orbits",
+      "type": "lesson",
+      "label": "Orbits: falling and missing",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "space-and-gravity",
+      "summary": "Explain an orbit as a fall that keeps missing the ground, and predict what launch speed does.",
+      "href": "tracks/physics/05-space-and-gravity/02-orbits"
+    },
+    {
+      "id": "sim.orbit-sandbox",
+      "type": "sim",
+      "label": "orbit-sandbox",
+      "href": "sims/orbit-sandbox/index.html"
+    },
+    {
+      "id": "physics.space-and-gravity.moon-phases",
+      "type": "lesson",
+      "label": "The Moon's changing shape",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "physics",
+      "unit": "space-and-gravity",
+      "summary": "Model the Moon's phases with a lamp and a ball and explain why they happen.",
+      "href": "tracks/physics/05-space-and-gravity/03-moon-phases"
+    },
+    {
+      "id": "physics.space-and-gravity.seasons",
+      "type": "lesson",
+      "label": "Why we have seasons",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "space-and-gravity",
+      "summary": "Explain how Earth's tilt changes sunlight through the year and why the two halves of the world have opposite seasons.",
+      "href": "tracks/physics/05-space-and-gravity/04-seasons"
+    },
+    {
+      "id": "track.robots",
+      "type": "track",
+      "label": "robots"
+    },
+    {
+      "id": "unit.robots.hello-robot",
+      "type": "unit",
+      "label": "hello-robot"
+    },
+    {
+      "id": "robots.hello-robot.wake-it-up",
+      "type": "lesson",
+      "label": "Wake the robot up",
+      "level": 0,
+      "levelName": "At rest",
+      "track": "robots",
+      "unit": "hello-robot",
+      "summary": "Connect to the robot, give it commands in order and predict what it will do.",
+      "href": "tracks/robots/01-hello-robot/01-wake-it-up"
+    },
+    {
+      "id": "sim.robot-yard",
+      "type": "sim",
+      "label": "robot-yard",
+      "href": "sims/robot-yard/index.html"
+    },
+    {
+      "id": "robots.hello-robot.beeps",
+      "type": "lesson",
+      "label": "Beep: time and pitch",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "robots",
+      "unit": "hello-robot",
+      "summary": "Choose how long and how high a beep is, and work out how long a tune lasts.",
+      "href": "tracks/robots/01-hello-robot/02-beeps"
+    },
+    {
+      "id": "robots.hello-robot.say-your-name",
+      "type": "lesson",
+      "label": "Make it say your name",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "robots",
+      "unit": "hello-robot",
+      "summary": "Use text and a variable so the program speaks your name and prints a greeting.",
+      "href": "tracks/robots/01-hello-robot/03-say-your-name"
+    },
+    {
+      "id": "unit.robots.driving",
+      "type": "unit",
+      "label": "driving"
+    },
+    {
+      "id": "robots.driving.forward-and-stop",
+      "type": "lesson",
+      "label": "Forward, backward and stop",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "robots",
+      "unit": "driving",
+      "summary": "Drive for a chosen time and work out how far the robot goes.",
+      "href": "tracks/robots/02-driving/01-forward-and-stop"
+    },
+    {
+      "id": "robots.driving.turning-and-squares",
+      "type": "lesson",
+      "label": "Turning, and drawing a square",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "robots",
+      "unit": "driving",
+      "summary": "Turn by timing the motors and combine drives and turns into shapes.",
+      "href": "tracks/robots/02-driving/02-turning-and-squares"
+    },
+    {
+      "id": "robots.driving.never-quite-square",
+      "type": "lesson",
+      "label": "Why the square never comes out square",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "robots",
+      "unit": "driving",
+      "summary": "Explain where driving errors come from, measure your robot and correct your numbers.",
+      "href": "tracks/robots/02-driving/03-never-quite-square"
+    },
+    {
+      "id": "unit.robots.loops-that-dance",
+      "type": "unit",
+      "label": "loops-that-dance"
+    },
+    {
+      "id": "robots.loops-that-dance.say-it-once",
+      "type": "lesson",
+      "label": "Say it once with a loop",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "robots",
+      "unit": "loops-that-dance",
+      "summary": "Use a for loop to repeat moves and count how often each line runs.",
+      "href": "tracks/robots/03-loops-that-dance/01-say-it-once"
+    },
+    {
+      "id": "robots.loops-that-dance.build-your-moves",
+      "type": "lesson",
+      "label": "Build your own moves",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "robots",
+      "unit": "loops-that-dance",
+      "summary": "Define a function for a move, call it, and give it a number to change how it behaves.",
+      "href": "tracks/robots/03-loops-that-dance/02-build-your-moves"
+    },
+    {
+      "id": "robots.loops-that-dance.robot-dance",
+      "type": "lesson",
+      "label": "A robot dance set to beeps",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "robots",
+      "unit": "loops-that-dance",
+      "summary": "Plan a routine on a timeline, loop through a list of notes and keep moves in time.",
+      "href": "tracks/robots/03-loops-that-dance/03-robot-dance"
+    },
+    {
+      "id": "unit.robots.sensing-the-world",
+      "type": "unit",
+      "label": "sensing-the-world"
+    },
+    {
+      "id": "robots.sensing-the-world.light-numbers",
+      "type": "lesson",
+      "label": "Light as numbers",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "robots",
+      "unit": "sensing-the-world",
+      "summary": "Read the three light sensors and turn the numbers into a decision about bright and dark.",
+      "href": "tracks/robots/04-sensing-the-world/01-light-numbers"
+    },
+    {
+      "id": "robots.sensing-the-world.stop-before-the-wall",
+      "type": "lesson",
+      "label": "Stop before the wall",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "robots",
+      "unit": "sensing-the-world",
+      "summary": "Use a while loop and the infrared sensors to drive until something is in the way.",
+      "href": "tracks/robots/04-sensing-the-world/02-stop-before-the-wall"
+    },
+    {
+      "id": "robots.sensing-the-world.follow-the-light",
+      "type": "lesson",
+      "label": "Follow the light",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "robots",
+      "unit": "sensing-the-world",
+      "summary": "Compare two sensors and steer toward the brighter side, over and over.",
+      "href": "tracks/robots/04-sensing-the-world/03-follow-the-light"
+    },
+    {
+      "id": "unit.robots.robots-eye",
+      "type": "unit",
+      "label": "robots-eye"
+    },
+    {
+      "id": "robots.robots-eye.taking-a-picture",
+      "type": "lesson",
+      "label": "Take a picture",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "robots",
+      "unit": "robots-eye",
+      "summary": "Take and show a picture, and locate any pixel by its x and y numbers.",
+      "href": "tracks/robots/05-the-robots-eye/01-taking-a-picture"
+    },
+    {
+      "id": "robots.robots-eye.pixels-as-numbers",
+      "type": "lesson",
+      "label": "Pixels are numbers",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "robots",
+      "unit": "robots-eye",
+      "summary": "Read a pixel's red, green and blue numbers and change pixels with a loop.",
+      "href": "tracks/robots/05-the-robots-eye/02-pixels-as-numbers"
+    },
+    {
+      "id": "robots.robots-eye.find-a-color",
+      "type": "lesson",
+      "label": "Find a color",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "robots",
+      "unit": "robots-eye",
+      "summary": "Count the pixels of one color, find where they are and turn the robot toward them.",
+      "href": "tracks/robots/05-the-robots-eye/03-find-a-color"
+    },
+    {
+      "id": "unit.robots.decide",
+      "type": "unit",
+      "label": "decide"
+    },
+    {
+      "id": "robots.decide.if-and-else",
+      "type": "lesson",
+      "label": "If, elif and else",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "robots",
+      "unit": "decide",
+      "summary": "Choose between actions with conditions, and order them so the right one wins.",
+      "href": "tracks/robots/06-robots-that-decide/01-if-and-else"
+    },
+    {
+      "id": "robots.decide.tic-tac-toe",
+      "type": "lesson",
+      "label": "A tic-tac-toe player",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "robots",
+      "unit": "decide",
+      "summary": "Store a board in a list and write rules that choose a sensible move.",
+      "href": "tracks/robots/06-robots-that-decide/02-tic-tac-toe"
+    },
+    {
+      "id": "robots.decide.maze-runner",
+      "type": "lesson",
+      "label": "A maze runner",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "robots",
+      "unit": "decide",
+      "summary": "Combine sensing and decisions into a rule that finds the way through a maze.",
+      "href": "tracks/robots/06-robots-that-decide/03-maze-runner"
+    },
+    {
+      "id": "track.security",
+      "type": "track",
+      "label": "security"
+    },
+    {
+      "id": "unit.security.how-attacks-work",
+      "type": "unit",
+      "label": "how-attacks-work"
+    },
+    {
+      "id": "security.how-attacks-work.phishing",
+      "type": "lesson",
+      "label": "Phishing: messages that want you to hurry",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "security",
+      "unit": "how-attacks-work",
+      "summary": "Spot the signs of a phishing message and check it another way before doing anything.",
+      "href": "tracks/security/01-how-attacks-work/01-phishing"
+    },
+    {
+      "id": "security.how-attacks-work.guessing-and-reuse",
+      "type": "lesson",
+      "label": "Guessing and reuse: how passwords fall",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "security",
+      "unit": "how-attacks-work",
+      "summary": "Explain why common, short and reused passwords fail, and why length helps.",
+      "href": "tracks/security/01-how-attacks-work/02-guessing-and-reuse"
+    },
+    {
+      "id": "security.how-attacks-work.scams-and-social-engineering",
+      "type": "lesson",
+      "label": "Scams and social engineering",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "how-attacks-work",
+      "summary": "Recognize when someone is using trust, fear or kindness to get around your good sense, and pause the conversation.",
+      "href": "tracks/security/01-how-attacks-work/03-scams-and-social-engineering"
+    },
+    {
+      "id": "unit.security.accounts-and-passwords",
+      "type": "unit",
+      "label": "accounts-and-passwords"
+    },
+    {
+      "id": "security.accounts-and-passwords.strong-passwords",
+      "type": "lesson",
+      "label": "Long, unique passwords and password managers",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "security",
+      "unit": "accounts-and-passwords",
+      "summary": "Make a long random passphrase and explain how a password manager keeps every account different.",
+      "href": "tracks/security/02-accounts-and-passwords/01-strong-passwords"
+    },
+    {
+      "id": "security.accounts-and-passwords.two-factor",
+      "type": "lesson",
+      "label": "Two-factor sign-in",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "accounts-and-passwords",
+      "summary": "Turn on a second sign-in step and choose a stronger kind when one is offered.",
+      "href": "tracks/security/02-accounts-and-passwords/02-two-factor"
+    },
+    {
+      "id": "security.accounts-and-passwords.passkeys",
+      "type": "lesson",
+      "label": "Passkeys and getting back in",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "accounts-and-passwords",
+      "summary": "Explain what a passkey is, why a fake site can't use it, and how to plan for a lost device.",
+      "href": "tracks/security/02-accounts-and-passwords/03-passkeys"
+    },
+    {
+      "id": "unit.security.devices-and-updates",
+      "type": "unit",
+      "label": "devices-and-updates"
+    },
+    {
+      "id": "security.devices-and-updates.updates",
+      "type": "lesson",
+      "label": "Why updates matter",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "security",
+      "unit": "devices-and-updates",
+      "summary": "Explain what a security update fixes and set up devices so updates happen.",
+      "href": "tracks/security/03-devices-and-updates/01-updates"
+    },
+    {
+      "id": "security.devices-and-updates.backups",
+      "type": "lesson",
+      "label": "Backups you can get back",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "devices-and-updates",
+      "summary": "Plan copies that survive a lost device, a mistake or a harmful program, and test that they restore.",
+      "href": "tracks/security/03-devices-and-updates/02-backups"
+    },
+    {
+      "id": "security.devices-and-updates.locks-and-lost-devices",
+      "type": "lesson",
+      "label": "Screen locks and lost devices",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "security",
+      "unit": "devices-and-updates",
+      "summary": "Choose a good screen lock and follow a calm plan when a device is lost or stolen.",
+      "href": "tracks/security/03-devices-and-updates/03-locks-and-lost-devices"
+    },
+    {
+      "id": "unit.security.privacy",
+      "type": "unit",
+      "label": "privacy"
+    },
+    {
+      "id": "security.privacy.what-apps-collect",
+      "type": "lesson",
+      "label": "What apps collect",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "security",
+      "unit": "privacy",
+      "summary": "List the kinds of data an app can gather and decide whether each is needed for what the app does.",
+      "href": "tracks/security/04-privacy/01-what-apps-collect"
+    },
+    {
+      "id": "security.privacy.settings-that-matter",
+      "type": "lesson",
+      "label": "Settings that matter",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "privacy",
+      "summary": "Find the few settings that change who can reach you and what an app can see.",
+      "href": "tracks/security/04-privacy/02-settings-that-matter"
+    },
+    {
+      "id": "security.privacy.sharing-with-care",
+      "type": "lesson",
+      "label": "Sharing with care",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "security",
+      "unit": "privacy",
+      "summary": "Pause before posting, protect other people's information, and get help if something shared goes wrong.",
+      "href": "tracks/security/04-privacy/03-sharing-with-care"
+    },
+    {
+      "id": "unit.security.families-and-classrooms",
+      "type": "unit",
+      "label": "families-and-classrooms"
+    },
+    {
+      "id": "security.families-and-classrooms.talking-with-kids",
+      "type": "lesson",
+      "label": "Talking about it with kids",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "families-and-classrooms",
+      "summary": "Hold short, calm conversations that make a child more likely to tell you when something goes wrong.",
+      "href": "tracks/security/05-families-and-classrooms/01-talking-with-kids"
+    },
+    {
+      "id": "security.families-and-classrooms.school-accounts",
+      "type": "lesson",
+      "label": "School accounts",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "families-and-classrooms",
+      "summary": "Help students keep school accounts safe and know what to ask a school about their data.",
+      "href": "tracks/security/05-families-and-classrooms/02-school-accounts"
+    },
+    {
+      "id": "security.families-and-classrooms.household-plan",
+      "type": "lesson",
+      "label": "A household plan",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "security",
+      "unit": "families-and-classrooms",
+      "summary": "Write a one-page plan that says how the household protects accounts and what it does when something goes wrong.",
+      "href": "tracks/security/05-families-and-classrooms/03-household-plan"
+    },
+    {
+      "id": "unit.security.underneath",
+      "type": "unit",
+      "label": "underneath"
+    },
+    {
+      "id": "security.underneath.padlocks-and-codes",
+      "type": "lesson",
+      "label": "Padlocks and secret codes",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "underneath",
+      "summary": "Encrypt with a shift code, explain the job of a key, and say why real ciphers need far more keys.",
+      "href": "tracks/security/06-underneath/01-padlocks-and-codes"
+    },
+    {
+      "id": "security.underneath.public-keys",
+      "type": "lesson",
+      "label": "Two keys: public-key encryption",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "security",
+      "unit": "underneath",
+      "summary": "Explain how a public key locks and a private key unlocks, and try it with very small numbers.",
+      "href": "tracks/security/06-underneath/02-public-keys"
+    },
+    {
+      "id": "security.underneath.hashing",
+      "type": "lesson",
+      "label": "Hashing: fingerprints for data",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "security",
+      "unit": "underneath",
+      "summary": "Explain what a hash does, how it differs from encryption, and why sites store salted password hashes.",
+      "href": "tracks/security/06-underneath/03-hashing"
+    },
+    {
+      "id": "security.underneath.certificates",
+      "type": "lesson",
+      "label": "Certificates and the padlock in your browser",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "security",
+      "unit": "underneath",
+      "summary": "Say what a certificate proves, what HTTPS protects, and what neither one promises.",
+      "href": "tracks/security/06-underneath/04-certificates"
+    },
+    {
+      "id": "track.study-skills",
+      "type": "track",
+      "label": "study-skills"
+    },
+    {
+      "id": "unit.study-skills.learning-that-sticks",
+      "type": "unit",
+      "label": "learning-that-sticks"
+    },
+    {
+      "id": "study-skills.learning-that-sticks.test-yourself",
+      "type": "lesson",
+      "label": "Test yourself, don't reread",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "study-skills",
+      "unit": "learning-that-sticks",
+      "summary": "Study by closing the page, recalling from memory, and then checking what you missed.",
+      "href": "tracks/study-skills/01-learning-that-sticks/01-test-yourself"
+    },
+    {
+      "id": "study-skills.learning-that-sticks.space-it-out",
+      "type": "lesson",
+      "label": "Space it out",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "study-skills",
+      "unit": "learning-that-sticks",
+      "summary": "Split study into short sessions on different days and plan reviews back from the test date.",
+      "href": "tracks/study-skills/01-learning-that-sticks/02-space-it-out"
+    },
+    {
+      "id": "study-skills.learning-that-sticks.mix-your-practice",
+      "type": "lesson",
+      "label": "Mix your practice",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "study-skills",
+      "unit": "learning-that-sticks",
+      "summary": "Shuffle kinds of problems so you practice choosing the method as well as using it.",
+      "href": "tracks/study-skills/01-learning-that-sticks/03-mix-your-practice"
+    },
+    {
+      "id": "study-skills.learning-that-sticks.worked-examples-first",
+      "type": "lesson",
+      "label": "Worked examples first",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "study-skills",
+      "unit": "learning-that-sticks",
+      "summary": "Study a solved problem, finish a half-solved one, then solve one on your own.",
+      "href": "tracks/study-skills/01-learning-that-sticks/04-worked-examples-first"
+    },
+    {
+      "id": "study-skills.learning-that-sticks.getting-unstuck",
+      "type": "lesson",
+      "label": "Getting unstuck",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "study-skills",
+      "unit": "learning-that-sticks",
+      "summary": "Draw the problem, name what you know and want, try a smaller version, and check the answer.",
+      "href": "tracks/study-skills/01-learning-that-sticks/05-getting-unstuck"
+    },
+    {
+      "id": "study-skills.learning-that-sticks.exam-strategy",
+      "type": "lesson",
+      "label": "Exam strategy",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "study-skills",
+      "unit": "learning-that-sticks",
+      "summary": "Read the question closely, budget your time, and check units, signs, and doubtful answers.",
+      "href": "tracks/study-skills/01-learning-that-sticks/06-exam-strategy"
     }
   ],
   "edges": [
@@ -988,6 +2699,536 @@
       "source": "coding.loops-and-patterns.spotting-patterns",
       "target": "coding.loops-and-patterns.drawing-shapes",
       "type": "prerequisite"
+    },
+    {
+      "source": "unit.coding.events-and-games",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.events-and-games.when-something-happens",
+      "target": "unit.coding.events-and-games",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.loops-and-patterns.drawing-shapes",
+      "target": "coding.events-and-games.when-something-happens",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.events-and-games.sprites-that-talk",
+      "target": "unit.coding.events-and-games",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.events-and-games.when-something-happens",
+      "target": "coding.events-and-games.sprites-that-talk",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.events-and-games.first-game",
+      "target": "unit.coding.events-and-games",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.events-and-games.sprites-that-talk",
+      "target": "coding.events-and-games.first-game",
+      "type": "prerequisite"
+    },
+    {
+      "source": "unit.coding.decisions-and-variables",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.decisions-and-variables.if-and-else",
+      "target": "unit.coding.decisions-and-variables",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.events-and-games.first-game",
+      "target": "coding.decisions-and-variables.if-and-else",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.decisions-and-variables.keeping-score",
+      "target": "unit.coding.decisions-and-variables",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.decisions-and-variables.if-and-else",
+      "target": "coding.decisions-and-variables.keeping-score",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.decisions-and-variables.a-timer",
+      "target": "unit.coding.decisions-and-variables",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.decisions-and-variables.keeping-score",
+      "target": "coding.decisions-and-variables.a-timer",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.decisions-and-variables.random-numbers",
+      "target": "unit.coding.decisions-and-variables",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.decisions-and-variables.a-timer",
+      "target": "coding.decisions-and-variables.random-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "unit.coding.from-blocks-to-python",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.from-blocks-to-python.print",
+      "target": "unit.coding.from-blocks-to-python",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.decisions-and-variables.random-numbers",
+      "target": "coding.from-blocks-to-python.print",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.variables",
+      "target": "unit.coding.from-blocks-to-python",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.from-blocks-to-python.print",
+      "target": "coding.from-blocks-to-python.variables",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.if",
+      "target": "unit.coding.from-blocks-to-python",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.from-blocks-to-python.variables",
+      "target": "coding.from-blocks-to-python.if",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.for-and-while",
+      "target": "unit.coding.from-blocks-to-python",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.from-blocks-to-python.if",
+      "target": "coding.from-blocks-to-python.for-and-while",
+      "type": "prerequisite"
+    },
+    {
+      "source": "unit.coding.functions-and-tools",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.functions-and-tools.naming-steps",
+      "target": "unit.coding.functions-and-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.from-blocks-to-python.for-and-while",
+      "target": "coding.functions-and-tools.naming-steps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "unit.coding.functions-and-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.functions-and-tools.naming-steps",
+      "target": "coding.functions-and-tools.inputs-and-outputs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.functions-and-tools.reusing-code",
+      "target": "unit.coding.functions-and-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.functions-and-tools.reusing-code",
+      "type": "prerequisite"
+    },
+    {
+      "source": "unit.coding.making-things-move",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.making-things-move.drawing-with-code",
+      "target": "unit.coding.making-things-move",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.making-things-move.drawing-with-code",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.making-things-move.animation",
+      "target": "unit.coding.making-things-move",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.making-things-move.drawing-with-code",
+      "target": "coding.making-things-move.animation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.making-things-move.bouncing-ball",
+      "target": "unit.coding.making-things-move",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.making-things-move.animation",
+      "target": "coding.making-things-move.bouncing-ball",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.making-things-move.bouncing-ball",
+      "target": "sim.bouncing-ball",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.electricity.what-is-electricity",
+      "target": "track.electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.what-is-electricity.charge",
+      "target": "unit.electricity.what-is-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.what-is-electricity.charge",
+      "target": "sim.charge-flow",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.what-is-electricity.current",
+      "target": "unit.electricity.what-is-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.what-is-electricity.charge",
+      "target": "electricity.what-is-electricity.current",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.what-is-electricity.current",
+      "target": "sim.charge-flow",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.what-is-electricity.conductors-and-insulators",
+      "target": "unit.electricity.what-is-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.what-is-electricity.current",
+      "target": "electricity.what-is-electricity.conductors-and-insulators",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.what-is-electricity.conductors-and-insulators",
+      "target": "sim.charge-flow",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.electricity.making-a-circuit",
+      "target": "track.electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.making-a-circuit.a-complete-loop",
+      "target": "unit.electricity.making-a-circuit",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.making-a-circuit.a-complete-loop",
+      "target": "sim.circuit-loop",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.making-a-circuit.batteries-and-bulbs",
+      "target": "unit.electricity.making-a-circuit",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.making-a-circuit.a-complete-loop",
+      "target": "electricity.making-a-circuit.batteries-and-bulbs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.making-a-circuit.batteries-and-bulbs",
+      "target": "sim.circuit-loop",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.making-a-circuit.switches-and-broken-loops",
+      "target": "unit.electricity.making-a-circuit",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.making-a-circuit.batteries-and-bulbs",
+      "target": "electricity.making-a-circuit.switches-and-broken-loops",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.making-a-circuit.switches-and-broken-loops",
+      "target": "sim.circuit-loop",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.electricity.series-and-parallel",
+      "target": "track.electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.series-and-parallel.series",
+      "target": "unit.electricity.series-and-parallel",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.making-a-circuit.switches-and-broken-loops",
+      "target": "electricity.series-and-parallel.series",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.series-and-parallel.series",
+      "target": "sim.series-parallel",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.series-and-parallel.parallel",
+      "target": "unit.electricity.series-and-parallel",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.series-and-parallel.series",
+      "target": "electricity.series-and-parallel.parallel",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.series-and-parallel.parallel",
+      "target": "sim.series-parallel",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.series-and-parallel.house-wiring",
+      "target": "unit.electricity.series-and-parallel",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.series-and-parallel.parallel",
+      "target": "electricity.series-and-parallel.house-wiring",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.series-and-parallel.house-wiring",
+      "target": "sim.series-parallel",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.electricity.voltage-current-resistance",
+      "target": "track.electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.water-pipe-picture",
+      "target": "unit.electricity.voltage-current-resistance",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.series-and-parallel.series",
+      "target": "electricity.voltage-current-resistance.water-pipe-picture",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.water-pipe-picture",
+      "target": "sim.ohms-law",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "unit.electricity.voltage-current-resistance",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.water-pipe-picture",
+      "target": "electricity.voltage-current-resistance.ohms-law",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "sim.ohms-law",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.led-resistor",
+      "target": "unit.electricity.voltage-current-resistance",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.voltage-current-resistance.led-resistor",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.led-resistor",
+      "target": "sim.ohms-law",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.electricity.parts-with-personality",
+      "target": "track.electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.parts-with-personality.leds",
+      "target": "unit.electricity.parts-with-personality",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.led-resistor",
+      "target": "electricity.parts-with-personality.leds",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.parts-with-personality.leds",
+      "target": "sim.parts-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.parts-with-personality.motors-and-buzzers",
+      "target": "unit.electricity.parts-with-personality",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.parts-with-personality.leds",
+      "target": "electricity.parts-with-personality.motors-and-buzzers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.parts-with-personality.motors-and-buzzers",
+      "target": "sim.parts-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.parts-with-personality.sensors",
+      "target": "unit.electricity.parts-with-personality",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.parts-with-personality.motors-and-buzzers",
+      "target": "electricity.parts-with-personality.sensors",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.parts-with-personality.sensors",
+      "target": "sim.parts-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.electricity.the-transistor",
+      "target": "track.electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.the-transistor.switch-with-no-moving-parts",
+      "target": "unit.electricity.the-transistor",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.parts-with-personality.sensors",
+      "target": "electricity.the-transistor.switch-with-no-moving-parts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.the-transistor.switch-with-no-moving-parts",
+      "target": "sim.transistor-control",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.the-transistor.small-controls-big",
+      "target": "unit.electricity.the-transistor",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.the-transistor.switch-with-no-moving-parts",
+      "target": "electricity.the-transistor.small-controls-big",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.the-transistor.small-controls-big",
+      "target": "sim.transistor-control",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.the-transistor.a-circuit-that-decides",
+      "target": "unit.electricity.the-transistor",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.the-transistor.small-controls-big",
+      "target": "electricity.the-transistor.a-circuit-that-decides",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.the-transistor.a-circuit-that-decides",
+      "target": "sim.transistor-control",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.electricity.from-switches-to-computers",
+      "target": "track.electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.from-switches-to-computers.signals-and-chips",
+      "target": "unit.electricity.from-switches-to-computers",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.the-transistor.a-circuit-that-decides",
+      "target": "electricity.from-switches-to-computers.signals-and-chips",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.from-switches-to-computers.signals-and-chips",
+      "target": "sim.transistor-switch",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.from-switches-to-computers.gates-to-a-computer",
+      "target": "unit.electricity.from-switches-to-computers",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.from-switches-to-computers.signals-and-chips",
+      "target": "electricity.from-switches-to-computers.gates-to-a-computer",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.from-switches-to-computers.gates-to-a-computer",
+      "target": "sim.adder-lab",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.from-switches-to-computers.gates-to-a-computer",
+      "target": "sim.latch-lab",
+      "type": "uses-sim"
     },
     {
       "source": "unit.invisible-world.pushes-without-touching",
@@ -1795,6 +4036,476 @@
       "type": "uses-sim"
     },
     {
+      "source": "unit.math.number-sense",
+      "target": "track.math",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.place-value",
+      "target": "unit.math.number-sense",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.place-value",
+      "target": "sim.base-ten-blocks",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.number-sense.mental-math",
+      "target": "unit.math.number-sense",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.place-value",
+      "target": "math.number-sense.mental-math",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.estimating",
+      "target": "unit.math.number-sense",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.place-value",
+      "target": "math.number-sense.estimating",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.mental-math",
+      "target": "math.number-sense.estimating",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.multiplication-as-area",
+      "target": "unit.math.number-sense",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.place-value",
+      "target": "math.number-sense.multiplication-as-area",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.mental-math",
+      "target": "math.number-sense.multiplication-as-area",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.multiplication-as-area",
+      "target": "sim.base-ten-blocks",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.math.fractions",
+      "target": "track.math",
+      "type": "part-of"
+    },
+    {
+      "source": "math.fractions.what-a-fraction-is",
+      "target": "unit.math.fractions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.multiplication-as-area",
+      "target": "math.fractions.what-a-fraction-is",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.what-a-fraction-is",
+      "target": "sim.fraction-bars",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.fractions.equivalent-fractions",
+      "target": "unit.math.fractions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.fractions.what-a-fraction-is",
+      "target": "math.fractions.equivalent-fractions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.equivalent-fractions",
+      "target": "sim.fraction-bars",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.fractions.adding-fractions",
+      "target": "unit.math.fractions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.fractions.equivalent-fractions",
+      "target": "math.fractions.adding-fractions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.adding-fractions",
+      "target": "sim.fraction-bars",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.fractions.multiplying-fractions",
+      "target": "unit.math.fractions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.fractions.equivalent-fractions",
+      "target": "math.fractions.multiplying-fractions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.multiplication-as-area",
+      "target": "math.fractions.multiplying-fractions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.multiplying-fractions",
+      "target": "sim.fraction-bars",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.math.decimals-and-percents",
+      "target": "track.math",
+      "type": "part-of"
+    },
+    {
+      "source": "math.decimals-and-percents.tenths-and-hundredths",
+      "target": "unit.math.decimals-and-percents",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.place-value",
+      "target": "math.decimals-and-percents.tenths-and-hundredths",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.equivalent-fractions",
+      "target": "math.decimals-and-percents.tenths-and-hundredths",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.decimals-and-percents.tenths-and-hundredths",
+      "target": "sim.hundred-grid",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.decimals-and-percents.percent",
+      "target": "unit.math.decimals-and-percents",
+      "type": "part-of"
+    },
+    {
+      "source": "math.decimals-and-percents.tenths-and-hundredths",
+      "target": "math.decimals-and-percents.percent",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.multiplying-fractions",
+      "target": "math.decimals-and-percents.percent",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.decimals-and-percents.percent",
+      "target": "sim.hundred-grid",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.decimals-and-percents.discounts-and-tips",
+      "target": "unit.math.decimals-and-percents",
+      "type": "part-of"
+    },
+    {
+      "source": "math.decimals-and-percents.percent",
+      "target": "math.decimals-and-percents.discounts-and-tips",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.decimals-and-percents.discounts-and-tips",
+      "target": "sim.hundred-grid",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.math.negative-numbers",
+      "target": "track.math",
+      "type": "part-of"
+    },
+    {
+      "source": "math.negative-numbers.below-zero",
+      "target": "unit.math.negative-numbers",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.place-value",
+      "target": "math.negative-numbers.below-zero",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.negative-numbers.below-zero",
+      "target": "sim.number-line-walk",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.negative-numbers.adding-negatives",
+      "target": "unit.math.negative-numbers",
+      "type": "part-of"
+    },
+    {
+      "source": "math.negative-numbers.below-zero",
+      "target": "math.negative-numbers.adding-negatives",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.negative-numbers.adding-negatives",
+      "target": "sim.number-line-walk",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.negative-numbers.subtracting-negatives",
+      "target": "unit.math.negative-numbers",
+      "type": "part-of"
+    },
+    {
+      "source": "math.negative-numbers.adding-negatives",
+      "target": "math.negative-numbers.subtracting-negatives",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.negative-numbers.subtracting-negatives",
+      "target": "sim.number-line-walk",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.math.ratios-and-rates",
+      "target": "track.math",
+      "type": "part-of"
+    },
+    {
+      "source": "math.ratios-and-rates.ratio-tables",
+      "target": "unit.math.ratios-and-rates",
+      "type": "part-of"
+    },
+    {
+      "source": "math.ratios-and-rates.ratio-tables",
+      "target": "sim.double-number-line",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.ratios-and-rates.unit-rates-and-speed",
+      "target": "unit.math.ratios-and-rates",
+      "type": "part-of"
+    },
+    {
+      "source": "math.ratios-and-rates.ratio-tables",
+      "target": "math.ratios-and-rates.unit-rates-and-speed",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.ratios-and-rates.unit-rates-and-speed",
+      "target": "sim.double-number-line",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.ratios-and-rates.recipes-and-maps",
+      "target": "unit.math.ratios-and-rates",
+      "type": "part-of"
+    },
+    {
+      "source": "math.ratios-and-rates.unit-rates-and-speed",
+      "target": "math.ratios-and-rates.recipes-and-maps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.ratios-and-rates.recipes-and-maps",
+      "target": "sim.double-number-line",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.math.expressions-and-equations",
+      "target": "track.math",
+      "type": "part-of"
+    },
+    {
+      "source": "math.expressions-and-equations.letters-for-numbers",
+      "target": "unit.math.expressions-and-equations",
+      "type": "part-of"
+    },
+    {
+      "source": "math.expressions-and-equations.keeping-the-balance",
+      "target": "unit.math.expressions-and-equations",
+      "type": "part-of"
+    },
+    {
+      "source": "math.expressions-and-equations.letters-for-numbers",
+      "target": "math.expressions-and-equations.keeping-the-balance",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.expressions-and-equations.keeping-the-balance",
+      "target": "sim.balance-scale",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.expressions-and-equations.solving-for-x",
+      "target": "unit.math.expressions-and-equations",
+      "type": "part-of"
+    },
+    {
+      "source": "math.expressions-and-equations.keeping-the-balance",
+      "target": "math.expressions-and-equations.solving-for-x",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.expressions-and-equations.solving-for-x",
+      "target": "sim.balance-scale",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.math.geometry",
+      "target": "track.math",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.area-and-perimeter",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.area-and-perimeter",
+      "target": "sim.stretchy-shapes",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.volume",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.area-and-perimeter",
+      "target": "math.geometry.volume",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.volume",
+      "target": "sim.stretchy-shapes",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.angles",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.angles",
+      "target": "sim.stretchy-shapes",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.pythagorean-theorem",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.area-and-perimeter",
+      "target": "math.geometry.pythagorean-theorem",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.angles",
+      "target": "math.geometry.pythagorean-theorem",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.pythagorean-theorem",
+      "target": "sim.stretchy-shapes",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.math.graphs-and-functions",
+      "target": "track.math",
+      "type": "part-of"
+    },
+    {
+      "source": "math.graphs-and-functions.the-coordinate-plane",
+      "target": "unit.math.graphs-and-functions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.graphs-and-functions.the-coordinate-plane",
+      "target": "sim.line-plotter",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.graphs-and-functions.rules-tables-graphs",
+      "target": "unit.math.graphs-and-functions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.graphs-and-functions.the-coordinate-plane",
+      "target": "math.graphs-and-functions.rules-tables-graphs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.expressions-and-equations.letters-for-numbers",
+      "target": "math.graphs-and-functions.rules-tables-graphs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.rules-tables-graphs",
+      "target": "sim.line-plotter",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.graphs-and-functions.slope-and-lines",
+      "target": "unit.math.graphs-and-functions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.graphs-and-functions.rules-tables-graphs",
+      "target": "math.graphs-and-functions.slope-and-lines",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.slope-and-lines",
+      "target": "sim.line-plotter",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.math.data-and-chance",
+      "target": "track.math",
+      "type": "part-of"
+    },
+    {
+      "source": "math.data-and-chance.averages",
+      "target": "unit.math.data-and-chance",
+      "type": "part-of"
+    },
+    {
+      "source": "math.data-and-chance.charts",
+      "target": "unit.math.data-and-chance",
+      "type": "part-of"
+    },
+    {
+      "source": "math.data-and-chance.averages",
+      "target": "math.data-and-chance.charts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.chance",
+      "target": "unit.math.data-and-chance",
+      "type": "part-of"
+    },
+    {
+      "source": "math.data-and-chance.charts",
+      "target": "math.data-and-chance.chance",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.chance",
+      "target": "sim.dice-roller",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.physics.motion",
       "target": "track.physics",
       "type": "part-of"
@@ -1868,6 +4579,756 @@
       "source": "physics.motion.relative-velocity",
       "target": "sim.river-crossing",
       "type": "uses-sim"
+    },
+    {
+      "source": "unit.physics.pushes-and-pulls",
+      "target": "track.physics",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-and-balance",
+      "target": "unit.physics.pushes-and-pulls",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.motion.how-fast",
+      "target": "physics.pushes-and-pulls.forces-and-balance",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-and-balance",
+      "target": "sim.free-body",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.pushes-and-pulls.friction",
+      "target": "unit.physics.pushes-and-pulls",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-and-balance",
+      "target": "physics.pushes-and-pulls.friction",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.friction",
+      "target": "sim.ramp",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "unit.physics.pushes-and-pulls",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-and-balance",
+      "target": "physics.pushes-and-pulls.force-mass-acceleration",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.motion.speeding-up",
+      "target": "physics.pushes-and-pulls.force-mass-acceleration",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "sim.free-body",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-in-pairs",
+      "target": "unit.physics.pushes-and-pulls",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "physics.pushes-and-pulls.forces-in-pairs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "unit.physics.energy",
+      "target": "track.physics",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.energy.kinds-and-changes",
+      "target": "unit.physics.energy",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.energy.roller-coasters",
+      "target": "unit.physics.energy",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.energy.kinds-and-changes",
+      "target": "physics.energy.roller-coasters",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.roller-coasters",
+      "target": "sim.energy-coaster",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.energy.levers",
+      "target": "unit.physics.energy",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.energy.kinds-and-changes",
+      "target": "physics.energy.levers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-and-balance",
+      "target": "physics.energy.levers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.levers",
+      "target": "sim.levers",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.physics.waves-and-sound",
+      "target": "track.physics",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.waves-and-sound.vibrations",
+      "target": "unit.physics.waves-and-sound",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.waves-and-sound.vibrations",
+      "target": "sim.wave-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.waves-and-sound.making-notes",
+      "target": "unit.physics.waves-and-sound",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.waves-and-sound.vibrations",
+      "target": "physics.waves-and-sound.making-notes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.sound-you-cant-hear.sound-is-a-wave",
+      "target": "physics.waves-and-sound.making-notes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.waves-and-sound.echoes",
+      "target": "unit.physics.waves-and-sound",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.waves-and-sound.vibrations",
+      "target": "physics.waves-and-sound.echoes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.waves-meet-and-bounce",
+      "target": "physics.waves-and-sound.echoes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "unit.physics.space-and-gravity",
+      "target": "track.physics",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.space-and-gravity.why-things-fall",
+      "target": "unit.physics.space-and-gravity",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.space-and-gravity.orbits",
+      "target": "unit.physics.space-and-gravity",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.space-and-gravity.why-things-fall",
+      "target": "physics.space-and-gravity.orbits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.space-and-gravity.orbits",
+      "target": "sim.orbit-sandbox",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.space-and-gravity.moon-phases",
+      "target": "unit.physics.space-and-gravity",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.space-and-gravity.orbits",
+      "target": "physics.space-and-gravity.moon-phases",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.space-and-gravity.seasons",
+      "target": "unit.physics.space-and-gravity",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.space-and-gravity.orbits",
+      "target": "physics.space-and-gravity.seasons",
+      "type": "prerequisite"
+    },
+    {
+      "source": "unit.robots.hello-robot",
+      "target": "track.robots",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.hello-robot.wake-it-up",
+      "target": "unit.robots.hello-robot",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.hello-robot.wake-it-up",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.hello-robot.beeps",
+      "target": "unit.robots.hello-robot",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.hello-robot.wake-it-up",
+      "target": "robots.hello-robot.beeps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.hello-robot.beeps",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.hello-robot.say-your-name",
+      "target": "unit.robots.hello-robot",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.hello-robot.beeps",
+      "target": "robots.hello-robot.say-your-name",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.hello-robot.say-your-name",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.robots.driving",
+      "target": "track.robots",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.driving.forward-and-stop",
+      "target": "unit.robots.driving",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.hello-robot.wake-it-up",
+      "target": "robots.driving.forward-and-stop",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.driving.forward-and-stop",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.driving.turning-and-squares",
+      "target": "unit.robots.driving",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.driving.forward-and-stop",
+      "target": "robots.driving.turning-and-squares",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.driving.turning-and-squares",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.driving.never-quite-square",
+      "target": "unit.robots.driving",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.driving.turning-and-squares",
+      "target": "robots.driving.never-quite-square",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.driving.never-quite-square",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.robots.loops-that-dance",
+      "target": "track.robots",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.loops-that-dance.say-it-once",
+      "target": "unit.robots.loops-that-dance",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.driving.turning-and-squares",
+      "target": "robots.loops-that-dance.say-it-once",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.loops-that-dance.say-it-once",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.loops-that-dance.build-your-moves",
+      "target": "unit.robots.loops-that-dance",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.loops-that-dance.say-it-once",
+      "target": "robots.loops-that-dance.build-your-moves",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.loops-that-dance.build-your-moves",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.loops-that-dance.robot-dance",
+      "target": "unit.robots.loops-that-dance",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.loops-that-dance.build-your-moves",
+      "target": "robots.loops-that-dance.robot-dance",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.loops-that-dance.robot-dance",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.robots.sensing-the-world",
+      "target": "track.robots",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.sensing-the-world.light-numbers",
+      "target": "unit.robots.sensing-the-world",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.loops-that-dance.say-it-once",
+      "target": "robots.sensing-the-world.light-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.sensing-the-world.light-numbers",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.sensing-the-world.stop-before-the-wall",
+      "target": "unit.robots.sensing-the-world",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.sensing-the-world.light-numbers",
+      "target": "robots.sensing-the-world.stop-before-the-wall",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.sensing-the-world.stop-before-the-wall",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.sensing-the-world.follow-the-light",
+      "target": "unit.robots.sensing-the-world",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.sensing-the-world.stop-before-the-wall",
+      "target": "robots.sensing-the-world.follow-the-light",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.sensing-the-world.follow-the-light",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.robots.robots-eye",
+      "target": "track.robots",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.robots-eye.taking-a-picture",
+      "target": "unit.robots.robots-eye",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.sensing-the-world.light-numbers",
+      "target": "robots.robots-eye.taking-a-picture",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.robots-eye.taking-a-picture",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.robots-eye.pixels-as-numbers",
+      "target": "unit.robots.robots-eye",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.robots-eye.taking-a-picture",
+      "target": "robots.robots-eye.pixels-as-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.robots-eye.pixels-as-numbers",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.robots-eye.find-a-color",
+      "target": "unit.robots.robots-eye",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.robots-eye.pixels-as-numbers",
+      "target": "robots.robots-eye.find-a-color",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.robots-eye.find-a-color",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.robots.decide",
+      "target": "track.robots",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.decide.if-and-else",
+      "target": "unit.robots.decide",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.sensing-the-world.stop-before-the-wall",
+      "target": "robots.decide.if-and-else",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.decide.if-and-else",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.decide.tic-tac-toe",
+      "target": "unit.robots.decide",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.decide.if-and-else",
+      "target": "robots.decide.tic-tac-toe",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.loops-that-dance.build-your-moves",
+      "target": "robots.decide.tic-tac-toe",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.decide.tic-tac-toe",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.decide.maze-runner",
+      "target": "unit.robots.decide",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.decide.if-and-else",
+      "target": "robots.decide.maze-runner",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.sensing-the-world.follow-the-light",
+      "target": "robots.decide.maze-runner",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.decide.maze-runner",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.security.how-attacks-work",
+      "target": "track.security",
+      "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.phishing",
+      "target": "unit.security.how-attacks-work",
+      "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.guessing-and-reuse",
+      "target": "unit.security.how-attacks-work",
+      "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.scams-and-social-engineering",
+      "target": "unit.security.how-attacks-work",
+      "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.phishing",
+      "target": "security.how-attacks-work.scams-and-social-engineering",
+      "type": "prerequisite"
+    },
+    {
+      "source": "unit.security.accounts-and-passwords",
+      "target": "track.security",
+      "type": "part-of"
+    },
+    {
+      "source": "security.accounts-and-passwords.strong-passwords",
+      "target": "unit.security.accounts-and-passwords",
+      "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.guessing-and-reuse",
+      "target": "security.accounts-and-passwords.strong-passwords",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.accounts-and-passwords.two-factor",
+      "target": "unit.security.accounts-and-passwords",
+      "type": "part-of"
+    },
+    {
+      "source": "security.accounts-and-passwords.strong-passwords",
+      "target": "security.accounts-and-passwords.two-factor",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.accounts-and-passwords.passkeys",
+      "target": "unit.security.accounts-and-passwords",
+      "type": "part-of"
+    },
+    {
+      "source": "security.accounts-and-passwords.two-factor",
+      "target": "security.accounts-and-passwords.passkeys",
+      "type": "prerequisite"
+    },
+    {
+      "source": "unit.security.devices-and-updates",
+      "target": "track.security",
+      "type": "part-of"
+    },
+    {
+      "source": "security.devices-and-updates.updates",
+      "target": "unit.security.devices-and-updates",
+      "type": "part-of"
+    },
+    {
+      "source": "security.devices-and-updates.backups",
+      "target": "unit.security.devices-and-updates",
+      "type": "part-of"
+    },
+    {
+      "source": "security.devices-and-updates.locks-and-lost-devices",
+      "target": "unit.security.devices-and-updates",
+      "type": "part-of"
+    },
+    {
+      "source": "unit.security.privacy",
+      "target": "track.security",
+      "type": "part-of"
+    },
+    {
+      "source": "security.privacy.what-apps-collect",
+      "target": "unit.security.privacy",
+      "type": "part-of"
+    },
+    {
+      "source": "security.privacy.settings-that-matter",
+      "target": "unit.security.privacy",
+      "type": "part-of"
+    },
+    {
+      "source": "security.privacy.what-apps-collect",
+      "target": "security.privacy.settings-that-matter",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.privacy.sharing-with-care",
+      "target": "unit.security.privacy",
+      "type": "part-of"
+    },
+    {
+      "source": "unit.security.families-and-classrooms",
+      "target": "track.security",
+      "type": "part-of"
+    },
+    {
+      "source": "security.families-and-classrooms.talking-with-kids",
+      "target": "unit.security.families-and-classrooms",
+      "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.scams-and-social-engineering",
+      "target": "security.families-and-classrooms.talking-with-kids",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.families-and-classrooms.school-accounts",
+      "target": "unit.security.families-and-classrooms",
+      "type": "part-of"
+    },
+    {
+      "source": "security.accounts-and-passwords.two-factor",
+      "target": "security.families-and-classrooms.school-accounts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.families-and-classrooms.household-plan",
+      "target": "unit.security.families-and-classrooms",
+      "type": "part-of"
+    },
+    {
+      "source": "security.accounts-and-passwords.passkeys",
+      "target": "security.families-and-classrooms.household-plan",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.devices-and-updates.backups",
+      "target": "security.families-and-classrooms.household-plan",
+      "type": "prerequisite"
+    },
+    {
+      "source": "unit.security.underneath",
+      "target": "track.security",
+      "type": "part-of"
+    },
+    {
+      "source": "security.underneath.padlocks-and-codes",
+      "target": "unit.security.underneath",
+      "type": "part-of"
+    },
+    {
+      "source": "security.underneath.public-keys",
+      "target": "unit.security.underneath",
+      "type": "part-of"
+    },
+    {
+      "source": "security.underneath.padlocks-and-codes",
+      "target": "security.underneath.public-keys",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.underneath.hashing",
+      "target": "unit.security.underneath",
+      "type": "part-of"
+    },
+    {
+      "source": "security.underneath.certificates",
+      "target": "unit.security.underneath",
+      "type": "part-of"
+    },
+    {
+      "source": "security.underneath.public-keys",
+      "target": "security.underneath.certificates",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.underneath.hashing",
+      "target": "security.underneath.certificates",
+      "type": "prerequisite"
+    },
+    {
+      "source": "unit.study-skills.learning-that-sticks",
+      "target": "track.study-skills",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.test-yourself",
+      "target": "unit.study-skills.learning-that-sticks",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.space-it-out",
+      "target": "unit.study-skills.learning-that-sticks",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.test-yourself",
+      "target": "study-skills.learning-that-sticks.space-it-out",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.mix-your-practice",
+      "target": "unit.study-skills.learning-that-sticks",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.space-it-out",
+      "target": "study-skills.learning-that-sticks.mix-your-practice",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.worked-examples-first",
+      "target": "unit.study-skills.learning-that-sticks",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.test-yourself",
+      "target": "study-skills.learning-that-sticks.worked-examples-first",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.getting-unstuck",
+      "target": "unit.study-skills.learning-that-sticks",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.worked-examples-first",
+      "target": "study-skills.learning-that-sticks.getting-unstuck",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.exam-strategy",
+      "target": "unit.study-skills.learning-that-sticks",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.getting-unstuck",
+      "target": "study-skills.learning-that-sticks.exam-strategy",
+      "type": "prerequisite"
     }
   ]
 }

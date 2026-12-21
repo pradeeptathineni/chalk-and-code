@@ -9,7 +9,7 @@ unit: signals-through-the-air
 prerequisites: [invisible-world.waves.measuring-waves, invisible-world.light-we-cant-see.the-spectrum]
 sims: [signal-on-a-wave]
 sources:
-  - { title: "OpenStax College Physics 2e, chapter 24 (Electromagnetic Waves)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-4.0", use: reference }
+  - { title: "OpenStax College Physics 2e, chapter 24 (Electromagnetic Waves)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["grades 6–8"]
 defaultView: learn
 estimatedMinutes: 30

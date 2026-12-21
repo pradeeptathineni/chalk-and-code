@@ -9,7 +9,7 @@ unit: magnets-and-electricity
 prerequisites: [invisible-world.magnets-and-electricity.electromagnets]
 sims: [electromagnet]
 sources:
-  - { title: "OpenStax College Physics 2e, chapters 22 (Magnetism) and 23 (Electromagnetic Induction)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-4.0", use: reference }
+  - { title: "OpenStax College Physics 2e, chapters 22 (Magnetism) and 23 (Electromagnetic Induction)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["grades 5–8"]
 defaultView: learn
 estimatedMinutes: 30

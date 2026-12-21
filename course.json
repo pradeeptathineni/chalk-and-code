@@ -6,8 +6,92 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:b3484b3a27ae4c705f7355ab00069e0c53c3a2f090ccfccae95d7abad5b93b5d",
+  "version": "sha256:e71768f9ee5bf23421f7aa3dfd44b486520eb6fc6278f39af05862c3c54f1692",
   "units": [
+    {
+      "id": "math.number-sense",
+      "title": "Number sense (Math)",
+      "lessons": [
+        "math.number-sense.place-value",
+        "math.number-sense.mental-math",
+        "math.number-sense.estimating",
+        "math.number-sense.multiplication-as-area"
+      ]
+    },
+    {
+      "id": "math.fractions",
+      "title": "Fractions (Math)",
+      "lessons": [
+        "math.fractions.what-a-fraction-is",
+        "math.fractions.equivalent-fractions",
+        "math.fractions.adding-fractions",
+        "math.fractions.multiplying-fractions"
+      ]
+    },
+    {
+      "id": "math.decimals-and-percents",
+      "title": "Decimals and percents (Math)",
+      "lessons": [
+        "math.decimals-and-percents.tenths-and-hundredths",
+        "math.decimals-and-percents.percent",
+        "math.decimals-and-percents.discounts-and-tips"
+      ]
+    },
+    {
+      "id": "math.negative-numbers",
+      "title": "Negative numbers (Math)",
+      "lessons": [
+        "math.negative-numbers.below-zero",
+        "math.negative-numbers.adding-negatives",
+        "math.negative-numbers.subtracting-negatives"
+      ]
+    },
+    {
+      "id": "math.ratios-and-rates",
+      "title": "Ratios and rates (Math)",
+      "lessons": [
+        "math.ratios-and-rates.ratio-tables",
+        "math.ratios-and-rates.unit-rates-and-speed",
+        "math.ratios-and-rates.recipes-and-maps"
+      ]
+    },
+    {
+      "id": "math.expressions-and-equations",
+      "title": "Expressions and equations (Math)",
+      "lessons": [
+        "math.expressions-and-equations.letters-for-numbers",
+        "math.expressions-and-equations.keeping-the-balance",
+        "math.expressions-and-equations.solving-for-x"
+      ]
+    },
+    {
+      "id": "math.geometry",
+      "title": "Geometry (Math)",
+      "lessons": [
+        "math.geometry.area-and-perimeter",
+        "math.geometry.volume",
+        "math.geometry.angles",
+        "math.geometry.pythagorean-theorem"
+      ]
+    },
+    {
+      "id": "math.graphs-and-functions",
+      "title": "Graphs and functions (Math)",
+      "lessons": [
+        "math.graphs-and-functions.the-coordinate-plane",
+        "math.graphs-and-functions.rules-tables-graphs",
+        "math.graphs-and-functions.slope-and-lines"
+      ]
+    },
+    {
+      "id": "math.data-and-chance",
+      "title": "Data and chance (Math)",
+      "lessons": [
+        "math.data-and-chance.averages",
+        "math.data-and-chance.charts",
+        "math.data-and-chance.chance"
+      ]
+    },
     {
       "id": "coding.telling-a-computer",
       "title": "Telling a computer what to do (Coding)",
@@ -24,6 +108,107 @@
         "coding.loops-and-patterns.repeat-blocks",
         "coding.loops-and-patterns.spotting-patterns",
         "coding.loops-and-patterns.drawing-shapes"
+      ]
+    },
+    {
+      "id": "coding.events-and-games",
+      "title": "Events and games (Coding)",
+      "lessons": [
+        "coding.events-and-games.when-something-happens",
+        "coding.events-and-games.sprites-that-talk",
+        "coding.events-and-games.first-game"
+      ]
+    },
+    {
+      "id": "coding.decisions-and-variables",
+      "title": "Decisions and variables (Coding)",
+      "lessons": [
+        "coding.decisions-and-variables.if-and-else",
+        "coding.decisions-and-variables.keeping-score",
+        "coding.decisions-and-variables.a-timer",
+        "coding.decisions-and-variables.random-numbers"
+      ]
+    },
+    {
+      "id": "coding.from-blocks-to-python",
+      "title": "From blocks to Python (Coding)",
+      "lessons": [
+        "coding.from-blocks-to-python.print",
+        "coding.from-blocks-to-python.variables",
+        "coding.from-blocks-to-python.if",
+        "coding.from-blocks-to-python.for-and-while"
+      ]
+    },
+    {
+      "id": "coding.functions-and-tools",
+      "title": "Functions and your own tools (Coding)",
+      "lessons": [
+        "coding.functions-and-tools.naming-steps",
+        "coding.functions-and-tools.inputs-and-outputs",
+        "coding.functions-and-tools.reusing-code"
+      ]
+    },
+    {
+      "id": "coding.making-things-move",
+      "title": "Making things move (Coding)",
+      "lessons": [
+        "coding.making-things-move.drawing-with-code",
+        "coding.making-things-move.animation",
+        "coding.making-things-move.bouncing-ball"
+      ]
+    },
+    {
+      "id": "robots.hello-robot",
+      "title": "Hello, robot (Robots)",
+      "lessons": [
+        "robots.hello-robot.wake-it-up",
+        "robots.hello-robot.beeps",
+        "robots.hello-robot.say-your-name"
+      ]
+    },
+    {
+      "id": "robots.driving",
+      "title": "Driving (Robots)",
+      "lessons": [
+        "robots.driving.forward-and-stop",
+        "robots.driving.turning-and-squares",
+        "robots.driving.never-quite-square"
+      ]
+    },
+    {
+      "id": "robots.loops-that-dance",
+      "title": "Loops that dance (Robots)",
+      "lessons": [
+        "robots.loops-that-dance.say-it-once",
+        "robots.loops-that-dance.build-your-moves",
+        "robots.loops-that-dance.robot-dance"
+      ]
+    },
+    {
+      "id": "robots.sensing-the-world",
+      "title": "Sensing the world (Robots)",
+      "lessons": [
+        "robots.sensing-the-world.light-numbers",
+        "robots.sensing-the-world.stop-before-the-wall",
+        "robots.sensing-the-world.follow-the-light"
+      ]
+    },
+    {
+      "id": "robots.robots-eye",
+      "title": "The robot's eye (Robots)",
+      "lessons": [
+        "robots.robots-eye.taking-a-picture",
+        "robots.robots-eye.pixels-as-numbers",
+        "robots.robots-eye.find-a-color"
+      ]
+    },
+    {
+      "id": "robots.decide",
+      "title": "Robots that decide (Robots)",
+      "lessons": [
+        "robots.decide.if-and-else",
+        "robots.decide.tic-tac-toe",
+        "robots.decide.maze-runner"
       ]
     },
     {
@@ -97,6 +282,44 @@
         "physics.motion.speeding-up",
         "physics.motion.projectile-motion",
         "physics.motion.relative-velocity"
+      ]
+    },
+    {
+      "id": "physics.pushes-and-pulls",
+      "title": "Pushes and pulls (Physics)",
+      "lessons": [
+        "physics.pushes-and-pulls.forces-and-balance",
+        "physics.pushes-and-pulls.friction",
+        "physics.pushes-and-pulls.force-mass-acceleration",
+        "physics.pushes-and-pulls.forces-in-pairs"
+      ]
+    },
+    {
+      "id": "physics.energy",
+      "title": "Energy (Physics)",
+      "lessons": [
+        "physics.energy.kinds-and-changes",
+        "physics.energy.roller-coasters",
+        "physics.energy.levers"
+      ]
+    },
+    {
+      "id": "physics.waves-and-sound",
+      "title": "Waves and sound (Physics)",
+      "lessons": [
+        "physics.waves-and-sound.vibrations",
+        "physics.waves-and-sound.making-notes",
+        "physics.waves-and-sound.echoes"
+      ]
+    },
+    {
+      "id": "physics.space-and-gravity",
+      "title": "Space and gravity (Physics)",
+      "lessons": [
+        "physics.space-and-gravity.why-things-fall",
+        "physics.space-and-gravity.orbits",
+        "physics.space-and-gravity.moon-phases",
+        "physics.space-and-gravity.seasons"
       ]
     },
     {
@@ -188,6 +411,135 @@
         "invisible-world.radioactivity.unstable-atoms",
         "invisible-world.radioactivity.half-life",
         "invisible-world.radioactivity.living-with-radiation"
+      ]
+    },
+    {
+      "id": "electricity.what-is-electricity",
+      "title": "What is electricity? (Electricity and electronics)",
+      "lessons": [
+        "electricity.what-is-electricity.charge",
+        "electricity.what-is-electricity.current",
+        "electricity.what-is-electricity.conductors-and-insulators"
+      ]
+    },
+    {
+      "id": "electricity.making-a-circuit",
+      "title": "Making a circuit (Electricity and electronics)",
+      "lessons": [
+        "electricity.making-a-circuit.a-complete-loop",
+        "electricity.making-a-circuit.batteries-and-bulbs",
+        "electricity.making-a-circuit.switches-and-broken-loops"
+      ]
+    },
+    {
+      "id": "electricity.series-and-parallel",
+      "title": "Series and parallel (Electricity and electronics)",
+      "lessons": [
+        "electricity.series-and-parallel.series",
+        "electricity.series-and-parallel.parallel",
+        "electricity.series-and-parallel.house-wiring"
+      ]
+    },
+    {
+      "id": "electricity.voltage-current-resistance",
+      "title": "Voltage, current and resistance (Electricity and electronics)",
+      "lessons": [
+        "electricity.voltage-current-resistance.water-pipe-picture",
+        "electricity.voltage-current-resistance.ohms-law",
+        "electricity.voltage-current-resistance.led-resistor"
+      ]
+    },
+    {
+      "id": "electricity.parts-with-personality",
+      "title": "Parts with personality (Electricity and electronics)",
+      "lessons": [
+        "electricity.parts-with-personality.leds",
+        "electricity.parts-with-personality.motors-and-buzzers",
+        "electricity.parts-with-personality.sensors"
+      ]
+    },
+    {
+      "id": "electricity.the-transistor",
+      "title": "The transistor (Electricity and electronics)",
+      "lessons": [
+        "electricity.the-transistor.switch-with-no-moving-parts",
+        "electricity.the-transistor.small-controls-big",
+        "electricity.the-transistor.a-circuit-that-decides"
+      ]
+    },
+    {
+      "id": "electricity.from-switches-to-computers",
+      "title": "From switches to computers (Electricity and electronics)",
+      "lessons": [
+        "electricity.from-switches-to-computers.signals-and-chips",
+        "electricity.from-switches-to-computers.gates-to-a-computer"
+      ]
+    },
+    {
+      "id": "security.how-attacks-work",
+      "title": "How attacks actually work (Security)",
+      "lessons": [
+        "security.how-attacks-work.phishing",
+        "security.how-attacks-work.guessing-and-reuse",
+        "security.how-attacks-work.scams-and-social-engineering"
+      ]
+    },
+    {
+      "id": "security.accounts-and-passwords",
+      "title": "Accounts and passwords (Security)",
+      "lessons": [
+        "security.accounts-and-passwords.strong-passwords",
+        "security.accounts-and-passwords.two-factor",
+        "security.accounts-and-passwords.passkeys"
+      ]
+    },
+    {
+      "id": "security.devices-and-updates",
+      "title": "Devices and updates (Security)",
+      "lessons": [
+        "security.devices-and-updates.updates",
+        "security.devices-and-updates.backups",
+        "security.devices-and-updates.locks-and-lost-devices"
+      ]
+    },
+    {
+      "id": "security.privacy",
+      "title": "Privacy (Security)",
+      "lessons": [
+        "security.privacy.what-apps-collect",
+        "security.privacy.settings-that-matter",
+        "security.privacy.sharing-with-care"
+      ]
+    },
+    {
+      "id": "security.families-and-classrooms",
+      "title": "Security for families and classrooms (Security)",
+      "lessons": [
+        "security.families-and-classrooms.talking-with-kids",
+        "security.families-and-classrooms.school-accounts",
+        "security.families-and-classrooms.household-plan"
+      ]
+    },
+    {
+      "id": "security.underneath",
+      "title": "How security works underneath (Security)",
+      "lessons": [
+        "security.underneath.padlocks-and-codes",
+        "security.underneath.public-keys",
+        "security.underneath.hashing",
+        "security.underneath.certificates"
+      ]
+    },
+    {
+      "id": "study-skills.learning-that-sticks",
+      "title": "Learning that sticks (Study skills)",
+      "lessons": [
+        "study-skills.learning-that-sticks.test-yourself",
+        "study-skills.learning-that-sticks.space-it-out",
+        "study-skills.learning-that-sticks.mix-your-practice",
+        "study-skills.learning-that-sticks.worked-examples-first",
+        "study-skills.learning-that-sticks.getting-unstuck",
+        "study-skills.learning-that-sticks.exam-strategy"
       ]
     }
   ]

@@ -11,8 +11,8 @@ sims: [transistor-switch]
 sources:
   - { title: "Wikipedia, CMOS (complementary pairs of n-type and p-type transistors)", url: "https://en.wikipedia.org/wiki/CMOS", license: "CC-BY-SA-4.0", use: reference }
   - { title: "Wikipedia, Inverter (logic gate)", url: "https://en.wikipedia.org/wiki/Inverter_(logic_gate)", license: "CC-BY-SA-4.0", use: reference }
-  - { title: "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits", url: "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits", license: "CC-BY-4.0", use: reference }
-  - { title: "OpenStax College Physics 2e, 20.4 Electric Power and Energy", url: "https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy", license: "CC-BY-4.0", use: reference }
+  - { title: "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits", url: "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits", license: "CC-BY-NC-SA-4.0", use: reference }
+  - { title: "OpenStax College Physics 2e, 20.4 Electric Power and Energy", url: "https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["grades 7–8"]
 defaultView: learn
 estimatedMinutes: 45

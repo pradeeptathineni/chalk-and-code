@@ -12,7 +12,7 @@ sources:
   - { title: "Wikipedia, NAND gate (CMOS construction and universality)", url: "https://en.wikipedia.org/wiki/NAND_gate", license: "CC-BY-SA-4.0", use: reference }
   - { title: "Wikipedia, CMOS (pull-up and pull-down networks)", url: "https://en.wikipedia.org/wiki/CMOS", license: "CC-BY-SA-4.0", use: reference }
   - { title: "Logisim-evolution (circuit simulator, has Transistor, Power, and Ground parts)", url: "https://github.com/logisim-evolution/logisim-evolution", license: "GPL-3.0", use: reference }
-  - { title: "OpenStax University Physics Volume 3, 9.7 Semiconductor Devices", url: "https://openstax.org/books/university-physics-volume-3/pages/9-7-semiconductor-devices", license: "CC-BY-4.0", use: reference }
+  - { title: "OpenStax University Physics Volume 3, 9.7 Semiconductor Devices", url: "https://openstax.org/books/university-physics-volume-3/pages/9-7-semiconductor-devices", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["grades 7–8"]
 defaultView: learn
 estimatedMinutes: 45

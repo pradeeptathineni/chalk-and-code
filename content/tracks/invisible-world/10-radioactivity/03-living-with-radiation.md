@@ -9,7 +9,7 @@ unit: radioactivity
 prerequisites: [invisible-world.radioactivity.half-life]
 sims: [half-life]
 sources:
-  - { title: "OpenStax College Physics 2e, chapters 31 (Radioactivity and Nuclear Physics) and 32 (Medical Applications of Nuclear Physics)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-4.0", use: reference }
+  - { title: "OpenStax College Physics 2e, chapters 31 (Radioactivity and Nuclear Physics) and 32 (Medical Applications of Nuclear Physics)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "US Nuclear Regulatory Commission, Doses in Our Daily Lives", url: "https://www.nrc.gov/about-nrc/radiation/around-us/doses-daily-lives.html", license: "public domain (US government work)", use: reference }
 audience: ["grades 7–8"]
 defaultView: learn

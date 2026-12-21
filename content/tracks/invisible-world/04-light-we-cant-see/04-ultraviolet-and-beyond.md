@@ -11,7 +11,7 @@ sims: [light-spectrum]
 sources:
   - { title: "NASA Science, Ultraviolet Waves", url: "https://science.nasa.gov/ems/10_ultravioletwaves/", license: "public domain (US government work)", use: reference }
   - { title: "NASA Science, X-Rays", url: "https://science.nasa.gov/ems/11_xrays/", license: "public domain (US government work)", use: reference }
-  - { title: "OpenStax College Physics 2e, 24.3 The Electromagnetic Spectrum", url: "https://openstax.org/books/college-physics-2e/pages/24-3-the-electromagnetic-spectrum", license: "CC-BY-4.0", use: reference }
+  - { title: "OpenStax College Physics 2e, 24.3 The Electromagnetic Spectrum", url: "https://openstax.org/books/college-physics-2e/pages/24-3-the-electromagnetic-spectrum", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["grades 5–8"]
 defaultView: learn
 estimatedMinutes: 30
