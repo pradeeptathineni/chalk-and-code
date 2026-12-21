@@ -10,10 +10,10 @@ This is the path I take students along, usually starting in grade school. Every 
 |---|---|---|---|---|---|
 | 1 | [Telling a computer what to do](./01-telling-a-computer/index.md) | instructions in order, debugging by acting it out, "unplugged" games with cards and arrows | paper, Blockly | K–3 | Ready |
 | 2 | [Loops and patterns](./02-loops-and-patterns/index.md) | repeat blocks, spotting the pattern, drawing shapes with loops | Blockly, Scratch | 2–5 | Ready |
-| 3 | Events and games | "when clicked", keys, sprites that talk to each other, a first game | Scratch | 3–6 | Planned |
-| 4 | Decisions and variables | if / else, keeping score, a timer, random numbers | Scratch | 3–6 | Planned |
-| 5 | From blocks to Python | the same programs as text: `print`, variables, `if`, `for`, `while` | Python | 5–8 | Planned |
-| 6 | Functions and your own tools | naming a set of steps, inputs and outputs, reusing your code | Python | 6–8 | Planned |
-| 7 | Making things move | drawing and animation with p5.js; a bouncing ball with real gravity | p5.js | 6–8 | Planned |
+| 3 | [Events and games](./03-events-and-games/index.md) | "when clicked", keys, sprites that talk to each other, a first game | Scratch | 3–6 | Ready |
+| 4 | [Decisions and variables](./04-decisions-and-variables/index.md) | if / else, keeping score, a timer, random numbers | Scratch | 3–6 | Ready |
+| 5 | [From blocks to Python](./05-from-blocks-to-python/index.md) | the same programs as text: `print`, variables, `if`, `for`, `while` | Python | 5–8 | Ready |
+| 6 | [Functions and your own tools](./06-functions-and-your-own-tools/index.md) | naming a set of steps, inputs and outputs, reusing your code | Python | 6–8 | Ready |
+| 7 | [Making things move](./07-making-things-move/index.md) | drawing and animation with p5.js; a bouncing ball with real gravity | p5.js | 6–8 | Ready |
 
 Two other tracks pick up from here: [Robots](../robots/index.md), where your Python program drives a real robot, and [Physics](../physics/index.md), where the animation loop `v += a·dt; x += v·dt` turns out to be the same idea as the equations of motion, done one small step at a time.

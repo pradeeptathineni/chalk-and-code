@@ -1,0 +1,208 @@
+---
+id: coding.from-blocks-to-python.variables
+title: "Variables and input"
+summary: "Store and update values with =, ask the user for input, and turn typed text into a number."
+level: 1
+tags: [coding, python, variables]
+track: coding
+unit: from-blocks-to-python
+prerequisites: [coding.from-blocks-to-python.print]
+sims: []
+sources:
+  - { title: "OpenStax Introduction to Python Programming, 1.3 Variables", url: "https://openstax.org/books/introduction-python-programming/pages/1-3-variables", license: "CC-BY-NC-SA-4.0", use: reference }
+  - { title: "The Python Standard Library, Built-in Functions", url: "https://docs.python.org/3/library/functions.html", license: "PSF-2.0", use: reference }
+audience: ["grades 5–8"]
+defaultView: learn
+estimatedMinutes: 35
+---
+
+> **After this lesson you can:**
+> - store a value in a variable and change it
+> - ask a question with `input`
+> - use `int` before doing arithmetic with typed text
+
+## Start here
+
+In math, can $x = x + 1$ ever be true? In Python, `x = x + 1` is a normal, useful line. What could it mean?
+
+## The common wrong idea
+
+"`=` means the two sides are equal."
+
+In Python, `=` is an instruction: work out the right side, then store it under the name on the left. So `x = x + 1` means "take x, add 1, put the result back in x".
+
+## The idea
+
+| Scratch | Python |
+|---|---|
+| `set score to 0` | `score = 0` |
+| `change score by 1` | `score = score + 1` or `score += 1` |
+| `say score` | `print(score)` |
+| `ask ... and wait`, `answer` | `answer = input("...")` |
+
+```python
+score = 0
+score = score + 5
+score += 2
+print("score is", score)
+```
+
+It prints:
+
+```text
+score is 7
+```
+
+`input` always gives back a **string**, even when you type digits. `int(...)` turns it into a whole number.
+
+```text
+age = input("How old are you? ")
+print("Next year:", int(age) + 1)
+```
+
+Type 10 and it shows `Next year: 11`.
+
+Names can use letters, digits, and `_`, but can't start with a digit. `Score` and `score` are two different names.
+
+## Play with it
+
+Type the age program.
+
+Try this:
+1. Remove `int(...)` so the line says `age + 1`. Read the error. Which two kinds of thing did it try to add?
+2. Replace `+ 1` with `* 12`. What does the program tell you now?
+3. Type `ten` instead of 10. What happens?
+
+## Worked example
+
+```python
+a = 4
+b = a
+a = 9
+print(a, b)
+```
+
+It prints:
+
+```text
+9 4
+```
+
+| Line | a | b |
+|---|---|---|
+| `a = 4` | 4 | |
+| `b = a` | 4 | 4 |
+| `a = 9` | 9 | 4 |
+
+`b = a` copies the value `a` has **at that moment**. It does not tie the two names together.
+
+## Your turn (faded example)
+
+Predict the output.
+
+```python
+coins = 10
+coins -= 3
+coins = coins * 2
+print(coins)
+```
+
+<details><summary>Answer</summary>
+
+It prints:
+
+```text
+14
+```
+
+10 becomes 7, then 7 × 2 = 14. `-=` takes away from the current value.
+
+</details>
+
+## Practice
+
+1. After `x = 5` and `x = x + x`, what is `x`?
+2. What does this print?
+
+```python
+a = "3"
+b = "4"
+print(a + b)
+print(int(a) + int(b))
+```
+
+3. Swap the values of `left = 1` and `right = 2` using a third name.
+4. Write a program that asks for the length and width of a rectangle in whole centimetres and prints the area.
+5. Write a program that asks for a number of minutes and prints hours and minutes. Use `//` (whole-number divide) and `%` (remainder). Test with 135.
+
+<details><summary>Answer</summary>
+
+1. 10.
+2. It prints:
+
+```text
+34
+7
+```
+
+Adding strings joins them. Adding numbers adds.
+
+3. Keep one value safe first:
+
+```python
+left = 1
+right = 2
+spare = left
+left = right
+right = spare
+print(left, right)
+```
+
+It prints:
+
+```text
+2 1
+```
+
+4. Convert both answers before multiplying:
+
+```text
+length = int(input("Length: "))
+width = int(input("Width: "))
+print("Area:", length * width, "square cm")
+```
+
+For 6 and 4 it shows `Area: 24 square cm`.
+
+5. There are 60 minutes in an hour:
+
+```text
+total = int(input("Minutes: "))
+print(total // 60, "hours and", total % 60, "minutes")
+```
+
+For 135 it shows `2 hours and 15 minutes`, since 2 × 60 + 15 = 135.
+
+</details>
+
+## Check yourself
+
+1. What does `=` do?
+2. What kind of value does `input` give?
+3. What is `7 % 2`?
+
+<details><summary>Answer</summary>
+
+1. Stores the value on the right under the name on the left.
+2. A string.
+3. 1, the remainder after 7 is split into twos.
+
+</details>
+
+## Where this goes next
+
+- [Decisions in Python](./03-if.md)
+
+## Sources and credits
+
+The programs and exercises are original. Listed in the front matter and in [Credits](../../../credits.md).

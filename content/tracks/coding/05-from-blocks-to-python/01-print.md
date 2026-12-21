@@ -1,0 +1,177 @@
+---
+id: coding.from-blocks-to-python.print
+title: "Your first Python program"
+summary: "Write lines that print text and numbers, run them in order, and read an error message."
+level: 1
+tags: [coding, python, print]
+track: coding
+unit: from-blocks-to-python
+prerequisites: [coding.decisions-and-variables.random-numbers]
+sims: []
+sources:
+  - { title: "The Python Tutorial, An Informal Introduction to Python", url: "https://docs.python.org/3/tutorial/introduction.html", license: "PSF-2.0", use: reference }
+  - { title: "OpenStax Introduction to Python Programming, 1.2 Input/output", url: "https://openstax.org/books/introduction-python-programming/pages/1-2-input-output", license: "CC-BY-NC-SA-4.0", use: reference }
+audience: ["grades 5–8"]
+defaultView: learn
+estimatedMinutes: 30
+---
+
+> **After this lesson you can:**
+> - print words and the results of sums
+> - tell text apart from a calculation
+> - use an error message to find a typing mistake
+
+## Start here
+
+What will each line show?
+
+```python
+print("2 + 3")
+print(2 + 3)
+```
+
+Write your guess before you run it.
+
+## The common wrong idea
+
+"The computer will work out what I meant."
+
+It reads exactly what you typed. `Print` with a capital P is a different name from `print`. A missing quote or bracket stops the program before it starts.
+
+## The idea
+
+`print(...)` shows something on the screen. It is the `say` block for text programs. Lines run from top to bottom.
+
+- Text inside quotes is a **string**. Python shows it unchanged.
+- Without quotes, Python works it out first.
+
+```python
+print("2 + 3")
+print(2 + 3)
+print("Total:", 4 * 5)
+```
+
+It prints:
+
+```text
+2 + 3
+5
+Total: 20
+```
+
+The signs are `+`, `-`, `*` for times, and `/` for divide. A comma in `print` shows both items with a space between. A line starting with `#` is a note for people. Python skips it.
+
+## Play with it
+
+Type the program above and run it.
+
+Try this:
+1. Change `*` to `+`. Predict the last line first.
+2. Remove the closing quote on the first line and run. Which line does the message point at?
+3. Try `print("ha" * 3)`. What does times do to a string?
+
+## Worked example
+
+This program has two mistakes.
+
+```text
+print("Ready")
+Print("Set")
+print("Go)
+```
+
+1. Run it. Python reports a `SyntaxError` for line 3: the string never ends. It checks the whole file's writing first, so nothing prints.
+2. Add the quote: `print("Go")`.
+3. Run again. Now "Ready" prints, then a `NameError` for line 2: `Print` is not a name Python knows.
+4. Change it to `print`.
+
+The exact wording of messages differs between Python versions. Read the last line and the line number.
+
+## Your turn (faded example)
+
+Fill the blanks so the program prints `6 cats` and then `9`.
+
+```text
+print(____ * 3, "cats")
+print(______)
+```
+
+The second line must use `+` with two numbers.
+
+<details><summary>Answer</summary>
+
+```python
+print(2 * 3, "cats")
+print(4 + 5)
+```
+
+It prints:
+
+```text
+6 cats
+9
+```
+
+2 × 3 is 6. Any two numbers that add to 9 work on the second line.
+
+</details>
+
+## Practice
+
+1. What does `print("7 - 4")` show?
+2. What does `print(10 - 4 - 3)` show?
+3. What does `print(2 + 3 * 4)` show, and why?
+4. What does `print("-" * 10)` show?
+5. Write a program that draws this box using three `print` lines.
+
+```text
++----+
+|    |
++----+
+```
+
+<details><summary>Answer</summary>
+
+1. `7 - 4`. It is inside quotes.
+2. `3`. Python works left to right: 6, then 3.
+3. `14`. Times comes before plus, as in math.
+4. `----------`, ten dashes.
+5. One `print` per row:
+
+```python
+print("+----+")
+print("|    |")
+print("+----+")
+```
+
+It prints:
+
+```text
++----+
+|    |
++----+
+```
+
+</details>
+
+## Check yourself
+
+1. What makes something a string?
+2. In what order do lines run?
+3. What should you read first in an error message?
+
+<details><summary>Answer</summary>
+
+1. The quotes around it.
+2. Top to bottom.
+3. The last line, which names the problem, and the line number.
+
+</details>
+
+## Where this goes next
+
+- [Variables and input](./02-variables.md)
+
+## Sources and credits
+
+The programs and exercises are original. Listed in the front matter and in [Credits](../../../credits.md).
