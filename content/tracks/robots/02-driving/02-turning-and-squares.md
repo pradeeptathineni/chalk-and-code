@@ -1,0 +1,152 @@
+---
+id: robots.driving.turning-and-squares
+title: "Turning, and drawing a square"
+summary: "Turn by timing the motors and combine drives and turns into shapes."
+level: 2
+tags: [robots, python]
+track: robots
+unit: driving
+prerequisites: [robots.driving.forward-and-stop]
+sims: [robot-yard]
+sources:
+  - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
+  - { title: "Myro library, community Python port", url: "https://github.com/jarulsamy/myro", license: "GPL-3.0", use: reference }
+audience: ["grades 5–8"]
+defaultView: learn
+estimatedMinutes: 30
+---
+
+> **After this lesson you can:**
+> - turn left or right by choosing a time
+> - find the turn needed at each corner of a shape
+> - drive a square and name every move
+
+## Start here
+
+Walk a square on the floor. At each corner, how much do you turn? Is it the same every time? Now try a triangle and notice how your turn changes.
+
+## The common wrong idea
+
+"`turnLeft(1, 90)` turns 90 degrees." The second number is **seconds**, not degrees. That command would spin the robot for a minute and a half. The robot has no command for an angle, only a speed and a time.
+
+## The idea
+
+`turnLeft(speed, seconds)` runs the wheels in opposite directions, so the robot spins in place. `turnRight` spins the other way.
+
+In the robot yard, speed 1 turns 300 degrees each second. So a quarter turn takes
+
+$$90 \div 300 = 0.3 \thinspace \text{seconds}$$
+
+which is `turnLeft(1, 0.3)`. A real robot needs its own time, found by trying.
+
+A square is four sides and four quarter turns:
+
+```python
+forward(1, 2)
+turnLeft(1, 0.3)
+forward(1, 2)
+turnLeft(1, 0.3)
+forward(1, 2)
+turnLeft(1, 0.3)
+forward(1, 2)
+turnLeft(1, 0.3)
+```
+
+Around any closed shape you turn 360 degrees in total. So for a shape with equal sides, each corner is $360 \div \text{number of sides}$. [Loops that dance](../03-loops-that-dance/index.md) shows how to stop typing the same two lines.
+
+## Play with it
+
+[![Robot yard simulation](../../../sims/robot-yard/preview.png)](../../../sims/robot-yard/index.html?mode=square)
+
+Open the sim: [Robot yard](../../../sims/robot-yard/index.html?mode=square)
+
+Press **Run** and watch the pink line.
+
+Try this:
+1. Change every `0.3` to `0.2`. Predict the shape first.
+2. Draw a triangle. What time gives a 120 degree turn?
+3. Delete the last turn. Is the square still a square? Where does the robot face?
+
+## Worked example
+
+Make each side of the square 30 cm, using speed 0.5 for the turns (yard values).
+
+1. Side: at speed 1 the robot covers 20 cm per second, so 30 cm takes $30 \div 20 = 1.5$ seconds.
+2. Turn: speed 0.5 turns $0.5 \times 300 = 150$ degrees per second.
+3. A corner takes $90 \div 150 = 0.6$ seconds.
+4. So each corner is `forward(1, 1.5)` then `turnLeft(0.5, 0.6)`, written four times.
+
+## Your turn (faded example)
+
+An equilateral triangle. Fill in the turn, at speed 1 in the yard.
+
+```text
+forward(1, 2)
+turnLeft(1, ____)
+forward(1, 2)
+turnLeft(1, ____)
+forward(1, 2)
+turnLeft(1, ____)
+```
+
+<details><summary>Answer</summary>
+
+Each corner turns $360 \div 3 = 120$ degrees, so $120 \div 300 = 0.4$ seconds: `turnLeft(1, 0.4)`. The inside angle of the triangle is 60 degrees, but the robot turns the **outside** angle.
+
+</details>
+
+## Practice
+
+1. How long does a half turn take at speed 1 in the yard?
+
+<details><summary>Answer</summary>
+
+$180 \div 300 = 0.6$ seconds.
+
+</details>
+
+2. What is the total distance driven in a square with sides `forward(1, 2)`?
+
+<details><summary>Answer</summary>
+
+Each side is 40 cm, so $4 \times 40 = 160$ cm. Turning in place adds no distance.
+
+</details>
+
+3. What turn time draws a hexagon (6 equal sides) at speed 1?
+
+<details><summary>Answer</summary>
+
+$360 \div 6 = 60$ degrees, and $60 \div 300 = 0.2$ seconds.
+
+</details>
+
+4. Plan a letter L: 60 cm down the screen, then 40 cm to the right. The robot starts facing right. Write the moves at speed 1. (In the yard, drag the robot near the top first, so it has room.)
+
+<details><summary>Answer</summary>
+
+Turn right a quarter turn to face down: `turnRight(1, 0.3)`. Drive 60 cm: `forward(1, 3)`. Turn left to face right: `turnLeft(1, 0.3)`. Drive 40 cm: `forward(1, 2)`.
+
+</details>
+
+## Check yourself
+
+1. What does the second number in `turnLeft` mean?
+2. How many degrees do you turn in total around a square?
+3. What is each corner turn of a pentagon?
+
+<details><summary>Answer</summary>
+
+1. Seconds.
+2. 360 degrees, four turns of 90.
+3. $360 \div 5 = 72$ degrees.
+
+</details>
+
+## Where this goes next
+
+- [Why the square never comes out square](./03-never-quite-square.md)
+
+## Sources and credits
+
+The programs, activities and problems are original. The command names and their meanings follow the Myro library and its textbook, listed above. The robot yard is a simplified model with round numbers, so a real robot will differ. See [Credits](../../../credits.md).

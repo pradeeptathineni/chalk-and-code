@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Robot yard</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      .sim textarea, .sim select {
+        width: 100%;
+        font-size: 16px;
+        border-radius: 8px;
+        border: 1px solid var(--board-line);
+        background: #14211c;
+        color: var(--chalk);
+        padding: 8px;
+      }
+      .sim textarea { font-family: ui-monospace, Menlo, Consolas, monospace; line-height: 1.4; white-space: pre; resize: vertical; }
+      .sim select { font-family: inherit; }
+      .sim pre { margin: 0; min-height: 4.5em; max-height: 9em; overflow: auto; background: #14211c; border-radius: 8px; padding: 8px; font-size: 14px; white-space: pre-wrap; }
+      .sim .stage { touch-action: none; }
+      .sim .stage:focus-visible, .sim textarea:focus-visible, .sim select:focus-visible { outline: 2px solid var(--chalk-blue); outline-offset: 2px; }
+      .sim .label { font-size: 0.95rem; color: var(--chalk-dim); }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Robot yard</h1>
+      <p class="hint">An on-screen robot that understands a small part of Python and the Myro commands used in the lessons. Pick a program, press Run, then change a number. Drag the robot or the lamp to move them (keyboard: click the yard, arrow keys move the robot, Shift with arrows moves the lamp).</p>
+      <label class="label" for="example">Program</label>
+      <select id="example"></select>
+      <div class="stage" id="stage" tabindex="0" role="application" aria-label="Robot yard. Arrow keys move the robot, Shift and arrows move the lamp."></div>
+      <div class="buttons" id="buttons"></div>
+      <div class="buttons" id="answers"></div>
+      <div class="readouts" id="readouts"></div>
+      <label class="label" for="code">Your code (indent with spaces)</label>
+      <textarea id="code" rows="12" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off"></textarea>
+      <span class="label">What the program says</span>
+      <pre id="console" aria-live="polite"></pre>
+      <div class="controls" id="controls"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

@@ -8,13 +8,15 @@ For middle schoolers, nothing beats code that makes something roll across the fl
 
 | # | Unit | What it covers | Grades | Status |
 |---|---|---|---|---|
-| 1 | Hello, robot | connecting, `beep`, `speak`, making it say your name | 5–8 | Planned |
-| 2 | Driving | `forward`, `turn`, timing, drawing a square; why it never comes out quite square | 5–8 | Planned |
-| 3 | Loops that dance | repeat, sequences of moves, a robot dance set to beeps | 5–8 | Planned |
-| 4 | Sensing the world | light sensors and infrared obstacle sensors; follow a light, stop before a wall | 6–8 | Planned |
-| 5 | The robot's eye | taking pictures, pixels as numbers, finding a colour | 6–8 | Planned |
-| 6 | Robots that decide | if / else with sensors, a simple tic-tac-toe player, a maze runner | 6–8 | Planned |
+| 1 | [Hello, robot](./01-hello-robot/index.md) | connecting, `beep`, `speak`, making it say your name | 5–8 | Ready |
+| 2 | [Driving](./02-driving/index.md) | `forward`, `turn`, timing, drawing a square; why it never comes out quite square | 5–8 | Ready |
+| 3 | [Loops that dance](./03-loops-that-dance/index.md) | repeat, sequences of moves, a robot dance set to beeps | 5–8 | Ready |
+| 4 | [Sensing the world](./04-sensing-the-world/index.md) | light sensors and infrared obstacle sensors; follow a light, stop before a wall | 6–8 | Ready |
+| 5 | [The robot's eye](./05-the-robots-eye/index.md) | taking pictures, pixels as numbers, finding a colour | 6–8 | Ready |
+| 6 | [Robots that decide](./06-robots-that-decide/index.md) | if / else with sensors, a simple tic-tac-toe player, a maze runner | 6–8 | Ready |
 
-**No robot? No problem.** Each unit will come with an on-screen robot that runs the same programs, so the ideas work at home too.
+**No robot? No problem.** Every unit uses the [Robot yard](../../sims/robot-yard/index.html), an on-screen robot that runs the lessons' programs, so the ideas work at home too. It understands a small part of Python and uses round numbers, so a real robot will differ.
+
+**With a real robot:** the commands come from the Myro library and its textbook, *Learning Computing with Robots*. Versions of Myro differ, and some newer ports rename commands, so check yours. Drive on the floor, away from stairs, and have an adult handle the batteries.
 
 The sensors connect straight to [The invisible world](../invisible-world/index.md): the obstacle sensor works by shining infrared light you can't see and checking whether it bounces back.
