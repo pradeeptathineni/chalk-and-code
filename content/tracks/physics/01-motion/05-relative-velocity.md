@@ -9,7 +9,7 @@ unit: motion
 prerequisites: [physics.motion.projectile-motion]
 sims: [river-crossing]
 sources:
-  - { title: "OpenStax College Physics 2e, 3.5 Addition of Velocities", url: "https://openstax.org/books/college-physics-2e/pages/3-5-addition-of-velocities", license: "CC-BY-4.0", use: reference }
+  - { title: "OpenStax College Physics 2e, 3.5 Addition of Velocities", url: "https://openstax.org/books/college-physics-2e/pages/3-5-addition-of-velocities", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["middle school learners comfortable with trigonometry", "high school learners"]
 defaultView: learn
 estimatedMinutes: 40

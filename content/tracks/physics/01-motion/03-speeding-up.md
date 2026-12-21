@@ -9,7 +9,7 @@ unit: motion
 prerequisites: [physics.motion.how-fast]
 sims: [motion-graphs]
 sources:
-  - { title: "OpenStax College Physics 2e, 2.5 Motion Equations for Constant Acceleration in One Dimension", url: "https://openstax.org/books/college-physics-2e/pages/2-5-motion-equations-for-constant-acceleration-in-one-dimension", license: "CC-BY-4.0", use: reference }
+  - { title: "OpenStax College Physics 2e, 2.5 Motion Equations for Constant Acceleration in One Dimension", url: "https://openstax.org/books/college-physics-2e/pages/2-5-motion-equations-for-constant-acceleration-in-one-dimension", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["middle school learners comfortable with algebra", "high school learners"]
 defaultView: learn
 estimatedMinutes: 35

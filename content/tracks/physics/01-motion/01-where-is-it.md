@@ -9,7 +9,7 @@ unit: motion
 prerequisites: []
 sims: [motion-graphs]
 sources:
-  - { title: "OpenStax College Physics 2e, 2.1 Displacement", url: "https://openstax.org/books/college-physics-2e/pages/2-1-displacement", license: "CC-BY-4.0", use: reference }
+  - { title: "OpenStax College Physics 2e, 2.1 Displacement", url: "https://openstax.org/books/college-physics-2e/pages/2-1-displacement", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["grades 6–8"]
 defaultView: learn
 estimatedMinutes: 25

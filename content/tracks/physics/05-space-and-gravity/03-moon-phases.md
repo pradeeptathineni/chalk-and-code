@@ -1,0 +1,127 @@
+---
+id: physics.space-and-gravity.moon-phases
+title: "The Moon's changing shape"
+summary: "Model the Moon's phases with a lamp and a ball and explain why they happen."
+level: 1
+tags: [physics, space, moon]
+track: physics
+unit: space-and-gravity
+prerequisites: [physics.space-and-gravity.orbits]
+sims: []
+sources:
+  - { title: "NASA Science, Moon Phases", url: "https://science.nasa.gov/moon/moon-phases/", license: "public-domain", use: reference }
+audience: ["grades 3–8"]
+defaultView: learn
+estimatedMinutes: 30
+---
+
+> **After this lesson you can:**
+> - explain why the Moon seems to change shape
+> - put the main phases in order
+> - say why a phase is not Earth's shadow
+
+## Start here
+
+Have you ever seen the Moon in the daytime? Draw what it looked like, and mark where the Sun was. Which side of the Moon was bright?
+
+## The common wrong idea
+
+"Earth's shadow covers part of the Moon and makes the phases."
+
+Earth's shadow reaches the Moon only during a **lunar eclipse**, which happens at a full Moon. The ordinary phases come from our **viewing angle**.
+
+## The idea
+
+The Moon makes no light of its own. The Sun lights half of it, always. As the Moon orbits Earth, we see different amounts of that lit half.
+
+In order: **new Moon** (lit side faces away), waxing crescent, first quarter, waxing gibbous, **full Moon**, waning gibbous, last quarter, waning crescent, and new again.
+
+**Waxing** means growing. **Waning** means shrinking. The whole cycle takes about 29 and a half days.
+
+## Play with it
+
+You need a ball and one lamp with its shade off, in a dark room. A flashlight held still by a partner also works. The lamp is the Sun, your head is Earth, and the ball is the Moon.
+
+1. Hold the ball at arm's length toward the lamp, a little above it. How much of the side facing you is lit?
+2. Turn left in place, keeping the ball in front of you. Stop every quarter turn and draw it.
+3. Where is the ball when it looks fully lit? Hold it high enough that your head's shadow misses it.
+
+A grown-up should handle the lamp: the bulb gets hot. Don't stare at the bulb, and never look at the real Sun.
+
+## Worked example
+
+You see half of the Moon lit, high in the sky at sunset. Which phase?
+
+1. Half lit means a quarter Moon.
+2. At sunset the Sun is in the west. A Moon high in the south (seen from the northern half of the world) is a quarter turn east of the Sun.
+3. A half Moon east of the Sun is still growing toward full, so this is the **first quarter**.
+
+## Your turn (faded example)
+
+A full Moon rises.
+
+1. The Moon is on the ___ side of Earth from the Sun.
+2. So it rises around ___.
+
+<details><summary>Answer</summary>
+
+The opposite side. It rises around sunset, as the Sun goes down on the other side of the sky.
+
+</details>
+
+## Practice
+
+1. Which phase comes after full?
+
+<details><summary>Answer</summary>
+
+Waning gibbous. The lit part starts to shrink.
+
+</details>
+
+2. About how long from new Moon to full Moon?
+
+<details><summary>Answer</summary>
+
+Half the cycle: $29.5 / 2 \approx 14.8$ days, about two weeks.
+
+</details>
+
+3. A new Moon falls on the 1st of a month. About when is the first quarter?
+
+<details><summary>Answer</summary>
+
+A quarter of the cycle is $29.5 / 4 \approx 7.4$ days, so around the 8th.
+
+</details>
+
+4. Why isn't there a lunar eclipse at every full Moon?
+
+<details><summary>Answer</summary>
+
+The Moon's orbit is tilted a little compared with Earth's path around the Sun. Most full Moons pass above or below Earth's shadow.
+
+</details>
+
+## Check yourself
+
+1. Where does moonlight come from?
+2. What does waxing mean?
+3. How long is one cycle of phases?
+
+<details><summary>Answer</summary>
+
+1. Sunlight reflected off the Moon.
+2. The lit part we see is growing.
+3. About 29 and a half days.
+
+</details>
+
+## Where this goes next
+
+- [Seasons](./04-seasons.md)
+- [How we see](../../invisible-world/09-colour-and-seeing/01-how-we-see.md), for more on reflected light
+
+## Sources and credits
+
+The activities, problems, and worked numbers are original to this lesson. The listed sources are good places to read more. See [Credits](../../../credits.md) for licenses.

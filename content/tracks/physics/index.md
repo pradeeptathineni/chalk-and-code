@@ -13,10 +13,10 @@ Electricity, magnetism, light and radio have their own tracks: [The invisible wo
 | # | Unit | Lessons | Sims | Grades | Status |
 |---|---|---|---|---|---|
 | 1 | [Motion](./01-motion/index.md) | position, velocity, acceleration, projectiles, relative velocity | motion graphs, projectile motion, river crossing | 6–8 and up | Ready |
-| 2 | Pushes and pulls | forces, balanced and unbalanced, friction, Newton's laws | free-body builder, ramp | 4–8 | Planned |
-| 3 | Energy | kinds of energy, energy changing form, roller coasters, simple machines | roller coaster energy bars, levers | 4–8 | Planned |
-| 4 | Waves and sound | vibrations, pitch and loudness, echoes | wave machine, slinky | 4–8 | Planned |
-| 5 | Space and gravity | why things fall, orbits, the Moon and seasons | orbit sandbox | 3–8 | Planned |
+| 2 | [Pushes and pulls](./02-pushes-and-pulls/index.md) | forces, balanced and unbalanced, friction, Newton's laws | free-body builder, ramp | 4–8 | Ready |
+| 3 | [Energy](./03-energy/index.md) | kinds of energy, energy changing form, roller coasters, simple machines | roller coaster energy bars, levers | 4–8 | Ready |
+| 4 | [Waves and sound](./04-waves-and-sound/index.md) | vibrations, pitch and loudness, echoes | wave machine, slinky | 4–8 | Ready |
+| 5 | [Space and gravity](./05-space-and-gravity/index.md) | why things fall, orbits, the Moon and seasons | orbit sandbox | 3–8 | Ready |
 
 ## How the sims are built
 
