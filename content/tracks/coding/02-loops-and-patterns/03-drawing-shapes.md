@@ -1,0 +1,122 @@
+---
+id: coding.loops-and-patterns.drawing-shapes
+title: "Drawing shapes with loops"
+summary: "Draw a square with a repeated move and turn, then check the final position and direction."
+level: 1
+tags: [coding, loops, drawing]
+track: coding
+unit: loops-and-patterns
+prerequisites: [coding.loops-and-patterns.spotting-patterns]
+sims: []
+sources:
+  - { title: "Scratch, repeat block", url: "https://scratch.mit.edu/help/studio/tips/blocks/repeat/", license: "free to use; see its terms", use: reference }
+  - { title: "Scratch VM, pen extension", url: "https://github.com/scratchfoundation/scratch-vm/blob/develop/src/extensions/scratch3_pen/index.js", license: "BSD-3-Clause", use: reference }
+  - { title: "Blockly, loop blocks", url: "https://github.com/RaspberryPiFoundation/blockly/blob/master/blocks/loops.ts", license: "Apache-2.0", use: reference }
+audience: ["grades 2–5"]
+defaultView: learn
+estimatedMinutes: 35
+---
+
+> **After this lesson you can:**
+> - draw a square using four passes of a move and a quarter turn
+> - record the corner and direction after each pass
+> - explain what changes when a loop runs one pass too few or too many
+
+## Start here
+
+Draw a square on paper. Put the tip of your pencil at its top left corner, pointing right. Trace one side, turn at the corner, and repeat. Count the sides and turns. Does your pencil finish pointing the way it started?
+
+## The common wrong idea
+
+Three turns can draw the last side of a square when you start facing along the first side. You only need to turn at the first three corners to close the outline. A loop that moves and turns four times also turns at the starting corner. That last turn restores the starting direction without drawing another side.
+
+## The idea
+
+A drawing instruction can move a pencil while a turn changes its direction in place. Put both inside a repeat block. For a square, each side has the same length and each turn is a quarter turn, or 90 degrees.
+
+```text
+repeat 4 times:
+    move 40
+    turn right 90 degrees
+```
+
+Start facing east. On a grid with north up, a right turn from east points south. Four quarter turns add up to 360 degrees, one full turn. The move draws a side; the turn draws no side.
+
+## Play with it
+
+Use a square sheet of grid paper and a pencil. Mark a starting corner with an arrow. Draw one side four squares long, turn right, and mark the new direction. Repeat until you have drawn four sides. A partner can count passes while you draw.
+
+In Scratch, add the Pen extension. Put pen up before moving the sprite to a starting point with room to draw. Point it right, put pen down, and place move 40 steps and turn clockwise 90 degrees inside repeat 4. Put pen up after the loop. Run the script and check the starting corner.
+
+In a Blockly workspace with drawing blocks, use the matching move and turn blocks inside repeat 4. Block names depend on the workspace. If drawing blocks are absent, trace the same instructions on paper.
+
+## Worked example
+
+Start at (-40, 40) facing east. Use coordinates with x increasing to the right and y increasing upward. Each move is 40 units.
+
+| Point | Position | Facing |
+|---|---|---|
+| Start | (-40, 40) | east |
+| Pass 1 | (0, 40) | south |
+| Pass 2 | (0, 0) | west |
+| Pass 3 | (-40, 0) | north |
+| Pass 4 | (-40, 40) | east |
+
+On pass 1 the move changes x by 40. The turn then points down. Pass 2 changes y by -40. Pass 3 changes x by -40. Pass 4 changes y by 40, returning to the start. The final turn points east again.
+
+If the loop stops after three passes, the left side is missing. A fifth pass draws over the first side and turns south. The outline may look closed, but the trace has an extra move and the direction has changed.
+
+## Your turn (faded example)
+
+Start at (0, 0) facing east. Repeat move 20 and turn right 90 four times.
+
+1. After pass 1, the position is (20, 0), facing south.
+2. After pass 2, the position is ___, facing ___.
+3. After pass 3, the position is ___, facing ___.
+4. After pass 4, where are you facing?
+
+<details><summary>Answer</summary>
+
+Pass 2 reaches (20, -20), facing west. Pass 3 reaches (0, -20), facing north. Pass 4 reaches (0, 0), facing east. Each move follows the direction left by the previous turn.
+
+</details>
+
+## Practice
+
+1. Repeat move 30 and turn right 90 three times from (0, 0) facing east. Where do you finish? Which side is missing?
+2. Draw a square with side length 10. How far do you move in total? How many degrees do you turn?
+3. Draw a triangle with three equal sides. How many degrees should you turn clockwise after each side to close the shape in three passes? Try the turn on paper before checking.
+
+<details><summary>Answer</summary>
+
+1. The moves reach (30, 0), (30, -30), then (0, -30). You face north. The side from (0, -30) to (0, 0) is missing.
+2. Four moves of 10 give 40 units. Four turns of 90 give 360 degrees.
+3. Turn right 120 degrees after each move. Three turns total 360 degrees. The turn is the outside angle, while each inside corner of an equilateral triangle is 60 degrees.
+
+</details>
+
+## Check yourself
+
+1. Does turning move the pencil?
+2. Why put pen up after the loop?
+3. If the square closes, how can you check whether the loop ran five times?
+
+<details><summary>Answer</summary>
+
+1. No. It changes the direction at the same point.
+2. Later moves can then take the sprite somewhere else without drawing a line.
+3. Count the moves in the trace and check the final direction. Five right turns leave the sprite facing one quarter turn from its start.
+
+</details>
+
+## Try it outside the lesson
+
+A square garden plan needs four equal sides. Sketch it on grid paper with the move-and-turn loop. If each side is 3 grid squares, the boundary is 12 grid squares long. Label the starting corner to check closure.
+
+## Where this goes next
+
+Return to the [Coding track](../index.md) for the planned Events and games unit. A game can start a drawing loop when a player clicks a sprite.
+
+## Sources and credits
+
+The traces and drawing exercises are original. The linked Scratch and Blockly references describe the blocks and pen behavior. See [Credits](../../../credits.md) for tool licenses.

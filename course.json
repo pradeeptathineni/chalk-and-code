@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:1533d5240ae1aeb58ff068f7d76858933f6a704b3967534ece14b5b194936ff3",
+  "version": "sha256:b3484b3a27ae4c705f7355ab00069e0c53c3a2f090ccfccae95d7abad5b93b5d",
   "units": [
     {
       "id": "coding.telling-a-computer",
@@ -15,6 +15,15 @@
         "coding.telling-a-computer.instructions-in-order",
         "coding.telling-a-computer.acting-and-debugging",
         "coding.telling-a-computer.arrow-card-routes"
+      ]
+    },
+    {
+      "id": "coding.loops-and-patterns",
+      "title": "Loops and patterns (Coding)",
+      "lessons": [
+        "coding.loops-and-patterns.repeat-blocks",
+        "coding.loops-and-patterns.spotting-patterns",
+        "coding.loops-and-patterns.drawing-shapes"
       ]
     },
     {

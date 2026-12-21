@@ -9,7 +9,7 @@ This is the path I take students along, usually starting in grade school. Every 
 | # | Unit | What it covers | Tools | Grades | Status |
 |---|---|---|---|---|---|
 | 1 | [Telling a computer what to do](./01-telling-a-computer/index.md) | instructions in order, debugging by acting it out, "unplugged" games with cards and arrows | paper, Blockly | K–3 | Ready |
-| 2 | Loops and patterns | repeat blocks, spotting the pattern, drawing shapes with loops | Blockly, Scratch | 2–5 | Planned |
+| 2 | [Loops and patterns](./02-loops-and-patterns/index.md) | repeat blocks, spotting the pattern, drawing shapes with loops | Blockly, Scratch | 2–5 | Ready |
 | 3 | Events and games | "when clicked", keys, sprites that talk to each other, a first game | Scratch | 3–6 | Planned |
 | 4 | Decisions and variables | if / else, keeping score, a timer, random numbers | Scratch | 3–6 | Planned |
 | 5 | From blocks to Python | the same programs as text: `print`, variables, `if`, `for`, `while` | Python | 5–8 | Planned |

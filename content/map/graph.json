@@ -44,6 +44,44 @@
       "href": "tracks/coding/01-telling-a-computer/03-arrow-card-routes"
     },
     {
+      "id": "unit.coding.loops-and-patterns",
+      "type": "unit",
+      "label": "loops-and-patterns"
+    },
+    {
+      "id": "coding.loops-and-patterns.repeat-blocks",
+      "type": "lesson",
+      "label": "Repeat blocks",
+      "level": 0,
+      "levelName": "At rest",
+      "track": "coding",
+      "unit": "loops-and-patterns",
+      "summary": "Find the actions that repeat and count how many times a repeat block runs them.",
+      "href": "tracks/coding/02-loops-and-patterns/01-repeat-blocks"
+    },
+    {
+      "id": "coding.loops-and-patterns.spotting-patterns",
+      "type": "lesson",
+      "label": "Spotting the repeating pattern",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "coding",
+      "unit": "loops-and-patterns",
+      "summary": "Find a repeating group, count complete copies, and keep any leftover actions.",
+      "href": "tracks/coding/02-loops-and-patterns/02-spotting-patterns"
+    },
+    {
+      "id": "coding.loops-and-patterns.drawing-shapes",
+      "type": "lesson",
+      "label": "Drawing shapes with loops",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "coding",
+      "unit": "loops-and-patterns",
+      "summary": "Draw a square with a repeated move and turn, then check the final position and direction.",
+      "href": "tracks/coding/02-loops-and-patterns/03-drawing-shapes"
+    },
+    {
       "id": "track.invisible-world",
       "type": "track",
       "label": "invisible-world"
@@ -914,6 +952,41 @@
     {
       "source": "coding.telling-a-computer.acting-and-debugging",
       "target": "coding.telling-a-computer.arrow-card-routes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "unit.coding.loops-and-patterns",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.loops-and-patterns.repeat-blocks",
+      "target": "unit.coding.loops-and-patterns",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.telling-a-computer.instructions-in-order",
+      "target": "coding.loops-and-patterns.repeat-blocks",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.loops-and-patterns.spotting-patterns",
+      "target": "unit.coding.loops-and-patterns",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.loops-and-patterns.repeat-blocks",
+      "target": "coding.loops-and-patterns.spotting-patterns",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.loops-and-patterns.drawing-shapes",
+      "target": "unit.coding.loops-and-patterns",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.loops-and-patterns.spotting-patterns",
+      "target": "coding.loops-and-patterns.drawing-shapes",
       "type": "prerequisite"
     },
     {
