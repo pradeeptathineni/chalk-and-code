@@ -118,3 +118,7 @@ Slope: $(14-2)/6 = 2\text{ m/s}^2$. Area (a trapezoid): $\tfrac12(2+14)(6) = 48\
 ## Where this goes next
 
 - [Projectile motion](./04-projectile-motion.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

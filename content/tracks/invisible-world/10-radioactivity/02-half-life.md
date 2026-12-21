@@ -112,3 +112,7 @@ Nobody can say. It has a 50% chance. Half-lives only become predictable when the
 ## Where this goes next
 
 - [Living with radiation](./03-living-with-radiation.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

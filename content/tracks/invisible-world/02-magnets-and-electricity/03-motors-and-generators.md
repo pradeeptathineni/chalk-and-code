@@ -106,3 +106,7 @@ Faster pedalling spins the generator's magnet faster, so the field through its c
 
 - [Waves](../03-waves/index.md), because a shaking speaker cone is where sound waves begin
 - [Electricity and electronics](../../electricity/index.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

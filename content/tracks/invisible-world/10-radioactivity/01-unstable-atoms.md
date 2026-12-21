@@ -113,3 +113,7 @@ Outside, your dead outer layer of skin stops it. Breathed in, there's nothing to
 ## Where this goes next
 
 - [Half-life: random atoms, predictable crowds](./02-half-life.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

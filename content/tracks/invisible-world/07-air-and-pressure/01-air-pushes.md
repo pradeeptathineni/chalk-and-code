@@ -107,3 +107,7 @@ With no air inside, nothing pushed the halves apart, while the outside air pushe
 ## Where this goes next
 
 - [Suck or push? Straws, syringes and suction cups](./02-suck-or-push.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

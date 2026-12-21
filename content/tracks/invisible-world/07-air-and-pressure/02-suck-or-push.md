@@ -110,3 +110,7 @@ On a rough wall, air leaks in through the gaps under the rubber, so the pressure
 ## Where this goes next
 
 - [Pressure, heat and the weather](./03-pressure-and-weather.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

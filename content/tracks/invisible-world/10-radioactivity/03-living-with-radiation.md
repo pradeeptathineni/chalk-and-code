@@ -118,3 +118,7 @@ Radon is a radioactive gas from rocks and soil that can collect in low, closed s
 
 - [The light we can't see](../04-light-we-cant-see/index.md), for gamma rays as part of the spectrum
 - [Electricity and electronics](../../electricity/index.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

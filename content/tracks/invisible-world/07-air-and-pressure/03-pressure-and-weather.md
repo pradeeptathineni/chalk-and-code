@@ -107,3 +107,7 @@ Clouds and probably rain, maybe wind. In low pressure, air rises and cools, and 
 ## Where this goes next
 
 - [Heat and atoms](../08-heat-and-atoms/index.md), to see what temperature really is
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

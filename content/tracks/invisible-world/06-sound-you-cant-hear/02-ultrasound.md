@@ -108,3 +108,7 @@ $1{,}500 \times 0.02 = 30$ m there and back, so the fish is **15 m** away.
 
 - [Too low to hear: infrasound](./03-infrasound.md)
 - [GPS](../05-signals-through-the-air/03-gps.md), which uses timing the same way, with light instead of sound
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

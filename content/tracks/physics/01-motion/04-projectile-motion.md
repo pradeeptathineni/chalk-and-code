@@ -116,3 +116,7 @@ Purely horizontal: $v_0\cos\theta$. The vertical part is zero at that instant, b
 ## Where this goes next
 
 - [Relative velocity: crossing a river](./05-relative-velocity.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

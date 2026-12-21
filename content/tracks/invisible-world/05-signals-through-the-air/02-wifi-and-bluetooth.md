@@ -112,3 +112,7 @@ Bluetooth sends very weak signals to save battery. After a few metres and a wall
 ## Where this goes next
 
 - [GPS: finding yourself from space](./03-gps.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

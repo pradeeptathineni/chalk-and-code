@@ -115,3 +115,7 @@ The apron has lead in it, which stops X-rays. It protects the rest of your body,
 
 - Signals through the air, coming in Unit 5 of [The invisible world](../index.md): how radio and wifi carry a message on a wave.
 - [Light is a wave](./01-light-is-a-wave.md), if you want to revisit wavelength and frequency.
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

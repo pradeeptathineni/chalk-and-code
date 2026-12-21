@@ -113,3 +113,7 @@ $300{,}000{,}000 \div 3 = 100{,}000{,}000$ Hz, which is 100 million hertz or 100
 ## Where this goes next
 
 - [The electromagnetic spectrum](./02-the-spectrum.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

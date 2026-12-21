@@ -106,3 +106,7 @@ Wind more turns of wire, so more loops add their fields together. (The next less
 ## Where this goes next
 
 - [Electromagnets](./02-electromagnets.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

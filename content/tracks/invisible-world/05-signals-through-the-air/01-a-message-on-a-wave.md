@@ -108,3 +108,7 @@ Lightning sends out bursts of radio noise that add bumps to the size of every wa
 ## Where this goes next
 
 - [Wifi and Bluetooth](./02-wifi-and-bluetooth.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

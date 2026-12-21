@@ -111,3 +111,7 @@ To cancel a sound, the headphones must play its exact upside-down copy at the sa
 
 - [The light we can't see](../04-light-we-cant-see/index.md)
 - [Sound you can't hear](../06-sound-you-cant-hear/index.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

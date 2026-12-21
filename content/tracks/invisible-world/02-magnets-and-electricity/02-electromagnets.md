@@ -109,3 +109,7 @@ So it can let go. Switch off the current and the electromagnet stops being a mag
 
 - [Motors, speakers and generators](./03-motors-and-generators.md)
 - [Electricity and electronics](../../electricity/index.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

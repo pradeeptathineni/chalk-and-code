@@ -109,3 +109,7 @@ Seeing needs light to bounce off things into your eyes. With no light at all, th
 ## Where this goes next
 
 - [Mixing light and mixing paint](./02-mixing-colours.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

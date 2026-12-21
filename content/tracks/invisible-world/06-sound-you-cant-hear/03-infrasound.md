@@ -107,3 +107,7 @@ Low sounds lose less energy as they travel and pass around trees and hills more 
 ## Where this goes next
 
 - [Air and pressure](../07-air-and-pressure/index.md), because sound is just pressure going up and down very fast
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

@@ -111,3 +111,7 @@ Red. A banana reflects red and green; only red is arriving, so it reflects red.
 ## Where this goes next
 
 - [The light we can't see](../04-light-we-cant-see/index.md), for the colours beyond red and violet
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

@@ -108,3 +108,7 @@ At any spot, the field points in just one direction. If two lines crossed, the f
 
 - [Static electricity](./03-static-electricity.md)
 - [Magnets and electricity are the same thing](../02-magnets-and-electricity/index.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

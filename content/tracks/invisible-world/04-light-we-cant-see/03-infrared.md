@@ -111,3 +111,7 @@ The signal is light, and your hand blocks it, just as it would block a flashligh
 
 - [Ultraviolet and beyond](./04-ultraviolet-and-beyond.md)
 - The [Robots](../../robots/index.md) track uses these sensors for real.
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

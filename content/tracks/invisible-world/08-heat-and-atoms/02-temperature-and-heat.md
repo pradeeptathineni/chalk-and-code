@@ -110,3 +110,7 @@ Convection: warm air is lighter than cool air, so it rises and collects at the t
 
 - [Melting, boiling and changing state](./03-changing-state.md)
 - [Infrared all around you](../04-light-we-cant-see/03-infrared.md), for more on heat as light
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

@@ -112,3 +112,7 @@ $(-6 - 4)/(5 - 0) = -2\text{ m/s}$.
 ## Where this goes next
 
 - [Speeding up: acceleration](./03-speeding-up.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

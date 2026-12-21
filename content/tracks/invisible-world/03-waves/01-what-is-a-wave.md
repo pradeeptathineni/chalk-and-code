@@ -108,3 +108,7 @@ Longitudinal. The air is pushed and pulled back and forth in the same direction 
 ## Where this goes next
 
 - [Measuring waves](./02-measuring-waves.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

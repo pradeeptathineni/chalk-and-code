@@ -108,3 +108,7 @@ Mainly the amount of charge and the distance it jumps. A doorknob spark jumps a 
 
 - [Magnets and electricity are the same thing](../02-magnets-and-electricity/index.md)
 - [Electricity and electronics](../../electricity/index.md), for charge on the move in circuits
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

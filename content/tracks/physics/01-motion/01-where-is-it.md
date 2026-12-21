@@ -124,3 +124,7 @@ No. The straight line from start to end is the shortest possible path, so the si
 ## Where this goes next
 
 - [How fast? Speed and velocity](./02-how-fast.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

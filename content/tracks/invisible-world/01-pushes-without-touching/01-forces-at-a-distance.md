@@ -111,3 +111,7 @@ Put a compass there. Its needle lines up with the field. Move the compass around
 
 - [Magnets and their fields](./02-magnets.md)
 - [Static electricity](./03-static-electricity.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

@@ -117,3 +117,7 @@ Both are light, and "radiation" just means energy spreading out. But wifi waves 
 
 - [Infrared all around you](./03-infrared.md)
 - [Ultraviolet and beyond](./04-ultraviolet-and-beyond.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

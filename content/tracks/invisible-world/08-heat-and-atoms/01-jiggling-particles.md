@@ -108,3 +108,7 @@ They only jiggle on the spot, over tiny distances, and they all jiggle in differ
 ## Where this goes next
 
 - [Hot and cold: what temperature really is](./02-temperature-and-heat.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

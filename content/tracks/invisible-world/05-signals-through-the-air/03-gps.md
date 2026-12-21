@@ -112,3 +112,7 @@ Light travels $300{,}000{,}000 \times 0.000001 = 300$ m in that time. Your map w
 ## Where this goes next
 
 - [Sound you can't hear](../06-sound-you-cant-hear/index.md), where bats use the same timing trick with sound
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

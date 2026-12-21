@@ -118,3 +118,7 @@ Ink works by taking away. Red ink soaks up green and blue, so mixing red and gre
 ## Where this goes next
 
 - [Why things have colour](./03-why-things-have-colour.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

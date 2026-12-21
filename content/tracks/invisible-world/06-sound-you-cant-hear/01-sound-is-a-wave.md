@@ -107,3 +107,7 @@ Sound is squeezed and stretched air (or water, or rock). Space is almost empty, 
 
 - [Too high to hear: ultrasound](./02-ultrasound.md)
 - [Too low to hear: infrasound](./03-infrasound.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

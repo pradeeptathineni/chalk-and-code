@@ -113,3 +113,7 @@ It halves. The speed stays the same, so if frequency doubles, wavelength must ha
 
 - [Waves meet and bounce](./03-waves-meet-and-bounce.md)
 - [Light is a wave](../04-light-we-cant-see/01-light-is-a-wave.md), where the speed is 300,000 km every second
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).
