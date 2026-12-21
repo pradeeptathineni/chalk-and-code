@@ -1,0 +1,140 @@
+---
+id: security.how-attacks-work.scams-and-social-engineering
+title: "Scams and social engineering"
+summary: "Recognize when someone is using trust, fear or kindness to get around your good sense, and pause the conversation."
+level: 2
+tags: [security, scams, social-engineering]
+track: security
+unit: how-attacks-work
+prerequisites: [security.how-attacks-work.phishing]
+sims: []
+sources:
+  - { title: "CISA, Avoiding Social Engineering and Phishing Attacks (2021, archived page)", url: "https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks", license: "public domain (US government work)", use: reference }
+  - { title: "FTC, Scammers Use Fake Emergencies To Steal Your Money", url: "https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money", license: "public domain (US government work)", use: reference }
+  - { title: "FTC, Avoiding and Reporting Gift Card Scams", url: "https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams", license: "public domain (US government work)", use: reference }
+audience: ["grades 5\u20138 and up"]
+defaultView: learn
+estimatedMinutes: 30
+---
+
+> **After this lesson you can:**
+> - describe social engineering in plain words
+> - name the feeling a scam is using
+> - use a pause and a call-back to check a request
+
+## Start here
+
+Someone calls the school office: "This is Ana's uncle. I'm picking her up today and I've lost the form. Could you just tell me which room she's in?"
+
+The caller is polite and knows her name. Should the office answer?
+
+## The common wrong idea
+
+"Only careless or unintelligent people fall for scams."
+
+Scams work on ordinary good habits: helping, trusting a familiar voice, obeying someone in charge, not wanting to be rude. Anyone who is rushed or worried can be caught. That's why you use a **rule**, not a gut feeling.
+
+## The idea
+
+**Social engineering** means getting information or access by working on a person instead of breaking a machine. Phishing is one kind. A phone call, a chat in a game, or a knock at the door can be others.
+
+| Lever | The line | The rule that beats it |
+|---|---|---|
+| Authority | "I'm from IT, I need your password" | Real support doesn't need your password. |
+| Urgency | "Do it now or it's gone" | A real deadline survives a five-minute check. |
+| Kindness | "Hold the door, my hands are full" | Offer to fetch someone who can check. |
+| Secrecy | "Don't tell your parents" | A request to hide it is the signal to tell. |
+| Reward | "Free skins if you log in here" | Don't trade a secret for a prize. |
+
+Voices, photos and video can be faked. If a call sounds like someone you love asking for money or secrets, hang up and call them back on a number you already had. Some families also agree on a code word.
+
+**If it already happened:** tell a trusted adult straight away. Being fooled isn't a crime, and speed helps. Change the password, contact the bank or card company if money is involved, and report it. In the US: [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/), and [ic3.gov](https://www.ic3.gov/) for internet crime.
+
+## Play with it
+
+Role-play with a partner. One is the caller, one answers. Use made-up names only.
+
+Try this:
+1. The caller tries one lever from the table. The listener names it out loud.
+2. The listener replies with one sentence that buys time, such as "I'll call you back."
+3. Swap. Which lever was hardest to refuse? Why?
+
+## Worked example
+
+Message in a game: "I'm a moderator. Your account is being banned in 10 minutes. Send me your login code so I can stop it."
+
+1. **Lever:** authority plus urgency.
+2. **What is asked:** a sign-in code. A code proves you are you, so handing it over hands over the account.
+3. **Rule:** never read a code to anyone.
+4. **Action:** don't reply, use the game's report button, and tell an adult.
+
+## Your turn (faded example)
+
+Caller: "Grandma, it's me. I'm in trouble and need money. Please don't tell Mom."
+
+1. Levers used: ___
+2. What to do before anything else: ___
+3. Why the voice isn't proof: ___
+
+<details><summary>Answer</summary>
+
+Urgency, kindness (wanting to help family) and secrecy. Hang up and call the grandchild, or another family member, on a number already saved. A voice can be imitated by software from a short recording, so it proves nothing by itself.
+
+</details>
+
+## Practice
+
+1. Name the lever: "The principal needs the class list in two minutes."
+
+<details><summary>Answer</summary>
+
+Authority and urgency. The check is to confirm with the principal or office directly.
+
+</details>
+
+2. A friend's account messages you: "Vote for me here, you need to log in." What do you do?
+
+<details><summary>Answer</summary>
+
+Don't log in. The account may have been taken over. Ask your friend in person or by another route, and tell them if they didn't send it.
+
+</details>
+
+3. A visitor in a company shirt wants to use the classroom computer to "fix the wifi". What is a polite, safe reply?
+
+<details><summary>Answer</summary>
+
+"I'll take you to the office so they can sign you in." It is kind, and it moves the decision to someone who can check. A shirt is easy to get.
+
+</details>
+
+4. Transfer: write a three-line family rule that would stop both a fake emergency call and a fake school payment text.
+
+<details><summary>Answer</summary>
+
+One good rule: 1) No money, codes or passwords because of a call or message. 2) Hang up and contact the person on a saved number or the school on its usual number. 3) Anyone can pause and ask an adult, and nobody gets in trouble for asking.
+
+</details>
+
+## Check yourself
+
+1. What is social engineering?
+2. What should a request for secrecy make you do?
+3. Who should you never read a sign-in code to?
+
+<details><summary>Answer</summary>
+
+1. Getting information or access by persuading or tricking a person.
+2. Tell a trusted adult.
+3. Anyone, including someone who says they are support or a moderator.
+
+</details>
+
+## Where this goes next
+
+- [Accounts and passwords](../02-accounts-and-passwords/index.md)
+- [Talking about it with kids](../05-families-and-classrooms/01-talking-with-kids.md)
+
+## Sources and credits
+
+The role-play and scenarios are original. Social engineering terms follow CISA, and the voice and gift card advice follows the FTC. See [Credits](../../../credits.md).

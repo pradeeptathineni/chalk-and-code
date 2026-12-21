@@ -1,0 +1,135 @@
+---
+id: security.devices-and-updates.backups
+title: "Backups you can get back"
+summary: "Plan copies that survive a lost device, a mistake or a harmful program, and test that they restore."
+level: 2
+tags: [security, backups]
+track: security
+unit: devices-and-updates
+prerequisites: []
+sims: []
+sources:
+  - { title: "US-CERT, Data Backup Options (Carnegie Mellon University)", url: "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf", license: "(c) 2012 Carnegie Mellon University; see the document", use: reference }
+  - { title: "CISA, Cybersecurity Awareness Month (four core steps)", url: "https://www.cisa.gov/cybersecurity-awareness-month", license: "public domain (US government work)", use: reference }
+audience: ["grades 5\u20138 and up"]
+defaultView: learn
+estimatedMinutes: 30
+---
+
+> **After this lesson you can:**
+> - explain the 3-2-1 rule
+> - tell a backup from syncing
+> - test that a file can be restored
+
+## Start here
+
+Your school project is on one laptop. List three different things that could make it disappear. Would one copy on a USB stick beside the laptop survive all three?
+
+## The common wrong idea
+
+"My files sync to the cloud, so they're backed up."
+
+Syncing keeps copies **the same**. Delete or damage a file on one device and the change may copy everywhere. A backup keeps an **older** copy you can go back to. Some cloud services keep old versions for a while; check what yours does.
+
+## The idea
+
+A **backup** is a spare copy you can restore. A good starting rule is **3-2-1**:
+
+- **3** copies of anything important: the one you use and two backups
+- on **2** different kinds of storage, such as the laptop and an external drive
+- with **1** kept somewhere else, such as a cloud service or a relative's house
+
+It helps against spills, theft, fire, mistakes, and **ransomware**, a harmful program that scrambles files and demands payment. A drive that stays plugged in can be scrambled too, so unplug it when the backup finishes.
+
+Protect backups like the originals: a lock or encryption on the drive, a strong sign-in on the cloud account.
+
+**Test it.** Until you've restored a file, you only hope you have a backup.
+
+## Play with it
+
+Draw your files as boxes: one box per place a copy lives.
+
+Try this:
+1. Cross out every box that a house fire would destroy. What's left?
+2. Cross out every box that changes when you delete the file. What's left?
+3. Add one box that would survive both.
+
+## Worked example
+
+Noor has photos on a phone, synced to a cloud account.
+
+1. Copies: the phone and the cloud. That is two.
+2. Noor deletes an album by accident, and the sync deletes it in the cloud.
+3. Fix: every month, copy photos to an external drive, then unplug it.
+4. Now there are three copies on two kinds of storage, with one away from home. The cloud copy follows deletions, so it only counts as a backup if it keeps old versions; check that it does.
+5. Test: open one old photo from the drive.
+
+## Your turn (faded example)
+
+Kai's essay is on a laptop and on a USB stick kept in the same bag.
+
+1. Copies: ___
+2. What single event destroys both? ___
+3. One change that fixes it: ___
+
+<details><summary>Answer</summary>
+
+Two copies. Losing the bag destroys both. Add a copy somewhere else, such as a school cloud drive with version history, which also makes a third copy.
+
+</details>
+
+## Practice
+
+1. What do the 3, 2 and 1 mean?
+
+<details><summary>Answer</summary>
+
+Three copies, two kinds of storage, one somewhere else.
+
+</details>
+
+2. Why unplug the backup drive?
+
+<details><summary>Answer</summary>
+
+Anything that damages or scrambles the computer can reach a connected drive.
+
+</details>
+
+3. A backup runs weekly on Sunday. A laptop dies on Saturday. What is lost?
+
+<details><summary>Answer</summary>
+
+Changes made since the last Sunday backup, up to six days of work. Back up important work more often.
+
+</details>
+
+4. Transfer: plan 3-2-1 backups for a family recipe collection that exists only on paper cards.
+
+<details><summary>Answer</summary>
+
+Keep the cards (1), photograph them into a computer or phone (2), and put a copy of the photos in a cloud account or at a relative's house (3). Paper and digital are two kinds, and one copy is away. Open a photo to check it's readable.
+
+</details>
+
+## Check yourself
+
+1. How is a backup different from sync?
+2. How do you know a backup works?
+3. What is ransomware?
+
+<details><summary>Answer</summary>
+
+1. A backup lets you return to an earlier copy; sync repeats the latest change.
+2. Restore a file and open it.
+3. A harmful program that scrambles files and demands payment.
+
+</details>
+
+## Where this goes next
+
+- [Screen locks and lost devices](./03-locks-and-lost-devices.md)
+
+## Sources and credits
+
+The box drawing is original. The 3-2-1 rule is described in the US-CERT document listed. See [Credits](../../../credits.md).

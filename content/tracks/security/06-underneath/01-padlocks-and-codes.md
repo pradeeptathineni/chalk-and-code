@@ -1,0 +1,153 @@
+---
+id: security.underneath.padlocks-and-codes
+title: "Padlocks and secret codes"
+summary: "Encrypt with a shift code, explain the job of a key, and say why real ciphers need far more keys."
+level: 2
+tags: [security, encryption]
+track: security
+unit: underneath
+prerequisites: []
+sims: []
+sources:
+  - { title: "Wikipedia, Caesar cipher", url: "https://en.wikipedia.org/wiki/Caesar_cipher", license: "CC-BY-SA-4.0", use: reference }
+  - { title: "NIST FIPS 197, Advanced Encryption Standard", url: "https://csrc.nist.gov/pubs/fips/197/final", license: "public domain (US government work)", use: reference }
+audience: ["grades 6\u20138 and up"]
+defaultView: learn
+estimatedMinutes: 35
+---
+
+> **After this lesson you can:**
+> - use the words plaintext, ciphertext and key
+> - encrypt and decrypt with a shift code
+> - explain why a small number of keys is weak
+
+## Start here
+
+You want to send a friend a note through five classmates. How could it arrive so only your friend can read it?
+
+## The common wrong idea
+
+"The safest code is one with a secret method nobody else knows."
+
+Methods get discovered. Good encryption can be published for anyone to study and stays safe because the **key** is secret.
+
+## The idea
+
+Put the note in a box with a padlock. The box travels; only someone with the key opens it.
+
+**Encryption** does this with math. The readable message is **plaintext**. The scrambled one is **ciphertext**. A **key** controls how to scramble and unscramble.
+
+A **shift code** (Caesar cipher) moves each letter along the alphabet. With key 3, A becomes D, B becomes E, and Z wraps round to C.
+
+```text
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+DEFGHIJKLMNOPQRSTUVWXYZABC
+```
+
+It is easy to break: there are only 25 useful keys, so you can try them all.
+
+**The real idea** is the same shape with far better machinery. A standard cipher called **AES** works on bits, mixes them over many rounds and has keys of 128 bits or more. A 128-bit key allows $2^{128}$ choices, a number with 39 digits. Using one shared key to lock and unlock is called **symmetric** encryption.
+
+Its puzzle: how do two people agree on the key if others are listening? The next lesson answers that.
+
+## Play with it
+
+Cut two paper strips with the alphabet, and tape one into a loop around the other to make a code wheel.
+
+Try this:
+1. Set a key and swap short messages with a partner.
+2. Receive one without the key. How long does trying every shift take?
+3. Optional Python. Run it, then change the key.
+
+```python
+def shift(text, key):
+    out = ""
+    for ch in text.upper():
+        if "A" <= ch <= "Z":
+            out += chr((ord(ch) - ord("A") + key) % 26 + ord("A"))
+        else:
+            out += ch
+    return out
+
+secret = shift("meet at noon", 3)
+print(secret)             # PHHW DW QRRQ
+print(shift(secret, -3))  # MEET AT NOON
+```
+
+## Worked example
+
+Decrypt `KHOOR` with key 3.
+
+1. Decrypting goes backwards 3 letters.
+2. K→H, H→E, O→L, O→L, R→O.
+3. The message is `HELLO`.
+
+## Your turn (faded example)
+
+Encrypt `CAFE` with key 4.
+
+1. C → ___
+2. A → ___
+3. Whole ciphertext: ___
+
+<details><summary>Answer</summary>
+
+C becomes G and A becomes E. F becomes J and E becomes I, so the ciphertext is `GEJI`.
+
+</details>
+
+## Practice
+
+1. Encrypt `ZOO` with key 3.
+
+<details><summary>Answer</summary>
+
+`CRR`. Z wraps round: A, B, C.
+
+</details>
+
+2. Crack `DPEF` without being told the key.
+
+<details><summary>Answer</summary>
+
+Try shifts in turn. Going back 1 gives `CODE`, a real word, so the key was 1. With only 25 keys this is quick.
+
+</details>
+
+3. A message is shifted by 3 and then by 5. Is that safer than one shift?
+
+<details><summary>Answer</summary>
+
+No. It is the same as one shift of 8, so there are still only 25 useful keys.
+
+</details>
+
+4. Transfer: 4 friends each want a different secret key with each other friend. How many keys? What about 30 friends?
+
+<details><summary>Answer</summary>
+
+Each pair needs one: $4 \times 3 \div 2 = 6$, and $30 \times 29 \div 2 = 435$. Sharing keys gets hard quickly, which motivates public keys.
+
+</details>
+
+## Check yourself
+
+1. What is ciphertext?
+2. What should be secret, the method or the key?
+3. Why is a shift code weak?
+
+<details><summary>Answer</summary>
+
+1. The scrambled form of a message.
+2. The key.
+3. There are so few keys that all can be tried by hand.
+
+</details>
+
+## Where this goes next
+
+- [Two keys: public-key encryption](./02-public-keys.md)
+
+## Sources and credits
+
+The activities and code are original. The shift cipher is described on Wikipedia, and AES is defined in FIPS 197. See [Credits](../../../credits.md).

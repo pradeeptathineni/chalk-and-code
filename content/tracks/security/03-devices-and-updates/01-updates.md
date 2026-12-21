@@ -1,0 +1,131 @@
+---
+id: security.devices-and-updates.updates
+title: "Why updates matter"
+summary: "Explain what a security update fixes and set up devices so updates happen."
+level: 1
+tags: [security, updates]
+track: security
+unit: devices-and-updates
+prerequisites: []
+sims: []
+sources:
+  - { title: "CISA Secure Our World, Update Software (archived page)", url: "https://www.cisa.gov/secure-our-world/update-software", license: "public domain (US government work)", use: reference }
+  - { title: "CISA, Cybersecurity Awareness Month (four core steps)", url: "https://www.cisa.gov/cybersecurity-awareness-month", license: "public domain (US government work)", use: reference }
+audience: ["grades 5\u20138 and up"]
+defaultView: learn
+estimatedMinutes: 25
+---
+
+> **After this lesson you can:**
+> - say what a security flaw and a patch are
+> - find where a device's update settings are
+> - tell a real update from a fake one
+
+## Start here
+
+A school finds a window latch that doesn't catch. A note about it goes to every building with the same latch. What happens to the buildings that leave the note unread?
+
+## The common wrong idea
+
+"If my device works fine, it doesn't need updating."
+
+A flaw doesn't slow anything down or show on the screen. The device can work perfectly and still have an open window.
+
+## The idea
+
+Software has mistakes. Some let an attacker in: these are **vulnerabilities**. A **patch**, delivered as an update, closes one. Once a fix is published, attackers know where to look on devices that haven't installed it, so waiting raises the risk.
+
+- Turn on **automatic updates** for the system, browser and apps.
+- Restart when asked. Many fixes wait for a restart.
+- Don't forget the quiet ones: home router, game console, smart TV, watch.
+- A device too old to get updates keeps its open windows. Plan to replace it, or keep it off the internet and away from accounts that matter.
+- Remove apps you don't use. Less software means fewer flaws.
+
+**Fake updates.** A web page shouting "Your computer is infected, click to update" is not an update. Update from the device's own settings or its official app store.
+
+## Play with it
+
+With permission, open the settings on one device and find the update screen.
+
+Try this:
+1. Write down the version number and when it last updated.
+2. Is automatic update on for the system? For apps?
+3. List every thing at home that connects to the internet. Which have you never seen update?
+
+## Worked example
+
+A pop-up on a web page says: "Video player out of date. Download the new one."
+
+1. It appeared inside a web page, not in the device's settings.
+2. It asks you to download a file from an unknown place.
+3. Close the page. If you wonder whether something needs an update, check in settings or the app store yourself.
+
+## Your turn (faded example)
+
+A game console asks to update while you're playing.
+
+1. What might the update fix? ___
+2. A safe plan: ___
+3. A setting that would avoid this: ___
+
+<details><summary>Answer</summary>
+
+It may fix security flaws as well as bugs. Finish or save, then install the same day. Turn on automatic updates and let it run when the console is resting.
+
+</details>
+
+## Practice
+
+1. What is a patch?
+
+<details><summary>Answer</summary>
+
+A change to software that fixes a mistake, often a security hole.
+
+</details>
+
+2. Why does a restart matter?
+
+<details><summary>Answer</summary>
+
+Some fixes only take effect after the old software is closed and the new version starts.
+
+</details>
+
+3. Your family has a 9-year-old tablet that no longer gets updates. What options are there?
+
+<details><summary>Answer</summary>
+
+Stop signing in to important accounts on it, keep it offline for things like reading saved files, or retire it after erasing it.
+
+</details>
+
+4. Transfer: a teacher has 30 class laptops. Design a simple way to know they're updated.
+
+<details><summary>Answer</summary>
+
+Turn on automatic updates, keep them charged and connected overnight on a set day, and keep a checklist with each laptop's number and last-checked date. A school technician may have a management tool that does this.
+
+</details>
+
+## Check yourself
+
+1. What does a security update close?
+2. Where should updates come from?
+3. Name one device people forget to update.
+
+<details><summary>Answer</summary>
+
+1. A vulnerability, which is a flaw an attacker could use.
+2. The device's own settings or official app store.
+3. A router, TV, console or watch.
+
+</details>
+
+## Where this goes next
+
+- [Backups you can get back](./02-backups.md)
+
+## Sources and credits
+
+The window-latch puzzle and activities are original. The update advice follows CISA. See [Credits](../../../credits.md).
