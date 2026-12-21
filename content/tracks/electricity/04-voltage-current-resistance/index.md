@@ -1,0 +1,23 @@
+---
+title: "Unit 4: Voltage, current and resistance"
+summary: "The water-pipe picture, Ohm's law, and choosing a resistor that keeps an LED alive."
+tags: [physics, electricity, ohms-law]
+---
+
+Three words run through all of electronics: voltage, current and resistance. This unit ties them together, first with a picture, then with one equation, then with a real job: keeping an LED safe. The [volts, amps and ohms](../../../sims/ohms-law/index.html) simulation covers all three.
+
+**Who it's for:** grades 6 to 8. You should know [series circuits](../03-series-and-parallel/01-series.md) and be comfortable dividing decimals.
+
+| # | Lesson | Level | Sim |
+|---|---|---|---|
+| 1 | [The water-pipe picture](./01-water-pipe-picture.md) | 2 | volts, amps and ohms |
+| 2 | [Ohm's law](./02-ohms-law.md) | 2 | volts, amps and ohms |
+| 3 | [Choosing a resistor for an LED](./03-led-resistor.md) | 3 | volts, amps and ohms |
+
+**Kit:** two AA cells in a holder, a red LED, a few resistors (100 Ω, 220 Ω, 1 kΩ), a small breadboard or clip wires.
+
+**Safety:** batteries only. Never connect an LED to a battery without a resistor. A resistor carrying a lot of current can get hot, so disconnect if you smell or feel heat.
+
+**Unit check:** if you can pick a safe resistor for a new battery and LED and defend your choice, you have this unit at level 4.
+
+Next: [Unit 5: Parts with personality](../05-parts-with-personality/index.md).

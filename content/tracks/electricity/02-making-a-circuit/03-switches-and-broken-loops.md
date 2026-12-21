@@ -1,0 +1,148 @@
+---
+id: electricity.making-a-circuit.switches-and-broken-loops
+title: "Switches and broken loops"
+summary: "Make a switch, explain why it can go anywhere in a single loop, and find the fault in a circuit that will not light."
+level: 2
+tags: [physics, electricity, circuits]
+track: electricity
+unit: making-a-circuit
+prerequisites: [electricity.making-a-circuit.batteries-and-bulbs]
+sims: [circuit-loop]
+sources:
+  - { title: "Wikipedia, Switch", url: "https://en.wikipedia.org/wiki/Switch", license: "CC-BY-SA-4.0", use: reference }
+  - { title: "Wikipedia, Short circuit", url: "https://en.wikipedia.org/wiki/Short_circuit", license: "CC-BY-SA-4.0", use: reference }
+audience: ["grades 3–6"]
+defaultView: learn
+estimatedMinutes: 40
+---
+
+> **After this lesson you can:**
+> - build a switch from a paper clip
+> - explain what open and closed mean
+> - find a fault by testing one thing at a time
+> - say why a short circuit is dangerous
+
+## Start here
+
+Your circuit was working. Now the bulb is dark and nothing looks wrong. List every reason you can think of. Which would you check first, and why?
+
+## The common wrong idea
+
+"The switch has to be before the bulb, or the current gets to the bulb first."
+
+Current does not set off from the battery and arrive at parts one by one. It moves all round the loop together, or not at all. A gap after the bulb stops it just as well as a gap before.
+
+## The idea
+
+A **switch** is a gap you can open and close on purpose.
+
+- **Closed**: the metal pieces touch. The loop is complete and current flows.
+- **Open**: there is a gap. No current flows.
+
+"Closed" means on. That sounds backwards if you think of a closed door, so picture a drawbridge: cars cross only when it is down and closed.
+
+In a single loop, the switch works anywhere in the loop.
+
+When something does not work, check in order, changing **one thing at a time**:
+
+1. Is the switch closed?
+2. Is every clip touching bare metal?
+3. Are the cells the right way round, and fresh?
+4. Is the bulb screwed in tightly? Is its filament whole?
+5. Is any wire broken inside its plastic? Swap it for one you know works.
+
+A **short circuit** is a path from one end of the battery to the other with nothing to limit the current, such as a wire across the terminals. A large current flows. The wire and cell get hot and can burn you or leak.
+
+## Play with it
+
+[![Complete the loop simulation](../../../sims/circuit-loop/preview.png)](../../../sims/circuit-loop/index.html)
+
+Open the sim: [Complete the loop](../../../sims/circuit-loop/index.html)
+
+Try this:
+1. Open and close the switch. What do the readouts say each time?
+2. Make two faults at once: cut the wire and unscrew the bulb. Fix only one. Does it light?
+3. Have someone else set up one fault while you look away. Name it before you read the message at the top.
+
+**Make a switch.** Push two brass paper fasteners through cardboard, a paper clip's length apart. Put the clip under the head of one. Fold the legs flat underneath and clip a circuit wire to each fastener's legs. Swing the clip to touch the second head, and the loop closes. Unhook the battery while you build.
+
+## Worked example
+
+A circuit with two cells, a switch and a bulb is dark. Find the fault.
+
+1. Look first. The switch is closed and the clips are on metal.
+2. Test the battery: swap in two cells you know are good. Still dark, so the cells were not the fault. Put the old ones back.
+3. Test the bulb: swap in a bulb you know is good. Still dark.
+4. Test the wires: swap one wire at a time. After the second swap the bulb lights.
+5. The fault was inside that wire. Changing one thing at a time told you which.
+
+## Your turn (faded example)
+
+The bulb is dark. When you touch a spare wire across the switch's two fasteners, it lights.
+
+1. The spare wire gives current a way round the $\square$.
+2. So the rest of the loop is $\square$.
+3. The fault is in the $\square$.
+
+<details><summary>Answer</summary>
+
+The wire goes round the switch, so the rest of the loop must be fine, and the fault is in the switch. Perhaps the paper clip is not pressing on the second fastener. This test is safe only because the bulb stays in the loop.
+
+</details>
+
+## Practice
+
+1. Is an open switch on or off?
+
+<details><summary>Answer</summary>
+
+Off. Open means there is a gap in the loop.
+
+</details>
+
+2. A switch is moved from between the battery and bulb to the other side of the bulb. What changes?
+
+<details><summary>Answer</summary>
+
+Nothing you can see. It is still a gap in the same single loop, so it still turns the bulb on and off.
+
+</details>
+
+3. Why is a wire straight from + to − dangerous, when a wire with a bulb in the loop is not?
+
+<details><summary>Answer</summary>
+
+The bulb's thin filament limits how much current can flow. A bare wire barely limits it, so a large current flows and heats the wire and the cell.
+
+</details>
+
+4. Transfer. A doorbell has a button at the front door and a bell far away in the kitchen. Draw the loop. What kind of switch is the button?
+
+<details><summary>Answer</summary>
+
+One loop: supply, wire to the button, wire to the bell, wire back to the supply. The button is a switch that is closed only while you press it, a **push switch**.
+
+</details>
+
+## Check yourself
+
+1. Which is on: an open switch or a closed one?
+2. Why change one thing at a time when fault finding?
+3. What is a short circuit?
+
+<details><summary>Answer</summary>
+
+1. A closed switch.
+2. So that when it starts working, you know which change fixed it.
+3. A path across the battery with nothing to limit the current.
+
+</details>
+
+## Where this goes next
+
+- [Unit 3: Series and parallel](../03-series-and-parallel/index.md)
+- [AND, OR and NOT](../../logic-and-circuits/02-logic-gates/01-and-or-not.md), where two switches make decisions
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

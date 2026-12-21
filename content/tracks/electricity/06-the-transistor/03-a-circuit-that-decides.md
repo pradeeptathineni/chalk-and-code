@@ -1,0 +1,142 @@
+---
+id: electricity.the-transistor.a-circuit-that-decides
+title: "A circuit that decides"
+summary: "Combine a light sensor, a resistor and a transistor into a night light, and change it to do the opposite."
+level: 4
+tags: [physics, electricity, transistor, sensors]
+track: electricity
+unit: the-transistor
+prerequisites: [electricity.the-transistor.small-controls-big]
+sims: [transistor-control]
+sources:
+  - { title: "Wikipedia, Voltage divider", url: "https://en.wikipedia.org/wiki/Voltage_divider", license: "CC-BY-SA-4.0", use: reference }
+  - { title: "Wikipedia, Photoresistor", url: "https://en.wikipedia.org/wiki/Photoresistor", license: "CC-BY-SA-4.0", use: reference }
+  - { title: "Wikipedia, Bipolar junction transistor", url: "https://en.wikipedia.org/wiki/Bipolar_junction_transistor", license: "CC-BY-SA-4.0", use: reference }
+audience: ["grades 7–8"]
+defaultView: learn
+estimatedMinutes: 60
+---
+
+> **After this lesson you can:**
+> - explain how a divider feeds a transistor's base
+> - build a light that comes on in the dark
+> - tune it, or reverse what it does
+
+## Start here
+
+You have a light sensor whose resistance rises in the dark, and a transistor that turns on when its base reaches about 0.7 V. Sketch a circuit whose LED lights when you cover the sensor.
+
+## The common wrong idea
+
+"The sensor switches the LED off and on itself."
+
+The sensor only changes its resistance. The divider turns that into a voltage, and the transistor turns the voltage into an on or off.
+
+## The idea
+
+Three stages, each doing one job:
+
+1. **Sense**: the light sensor's resistance changes.
+2. **Turn it into a signal**: a fixed resistor and the sensor form a divider, with the base in the middle.
+3. **Act**: the transistor switches the LED.
+
+For a night light, the 47 kΩ resistor goes from **+** to the base, and the sensor from the base to **−**.
+
+- Bright: the sensor's resistance is small. The base is held below 0.7 V. The LED is off.
+- Dark: the sensor's resistance is large. The base voltage would rise, so base current flows and the LED lights.
+
+Once the base conducts, it holds itself near 0.7 V, so the divider formula works only while the transistor is off. Use it to find the tipping point. The extra current that would have raised the voltage goes into the base instead.
+
+## Play with it
+
+[![A small current controls a big one simulation](../../../sims/transistor-control/preview.png)](../../../sims/transistor-control/index.html)
+
+Open the sim: [A small current controls a big one](../../../sims/transistor-control/index.html)
+
+Try this:
+1. Press **Night light**. Lower the light slowly. Where does the lamp begin to glow?
+2. Is there a range where it is only partly on? Why might that be a problem for a switch?
+3. Predict what happens if the fixed resistor and sensor trade places.
+
+**Build it:** start from lesson 1's circuit with the battery out. Remove the button and 10 kΩ. Put 47 kΩ from + to the base and the sensor from the base to −. Fit the battery and cup your hand over the sensor. If the LED never goes off, try a larger fixed resistor, such as 100 kΩ. If it never comes on, try a smaller one, such as 10 kΩ.
+
+## Worked example
+
+With 6 V and 47 kΩ on top, how small must the sensor's resistance be to keep the LED off?
+
+1. The transistor stays off while the base is below 0.7 V.
+2. While off, no current enters the base, so the divider formula works: $V = 6 \times R / (47000 + R)$.
+3. At the tipping point $V = 0.7$. The sensor takes 0.7 V and the fixed resistor takes $6 - 0.7 = 5.3$ V.
+4. In series, the voltages are in proportion to the resistances: $R / 47000 = 0.7 / 5.3$.
+5. $R \approx 6200$ Ω. Below about 6.2 kΩ, the LED is off.
+
+## Your turn (faded example)
+
+Change the fixed resistor to 10 kΩ. Find the tipping point.
+
+1. Sensor share: 0.7 V. Resistor share: $\square$ V.
+2. $R / 10000 = 0.7 / \square$.
+3. $R \approx \square$ Ω.
+
+<details><summary>Answer</summary>
+
+The resistor takes 5.3 V, so $R = 10000 \times 0.7 / 5.3 \approx 1320$ Ω. The sensor must now be very low, meaning very bright light, to turn the LED off.
+
+</details>
+
+## Practice
+
+1. In the night light, the sensor is unplugged. What happens to the LED?
+
+<details><summary>Answer</summary>
+
+It lights. A missing sensor is like a huge resistance, total darkness, so the 47 kΩ feeds the base.
+
+</details>
+
+2. A wire is put across the sensor. What happens?
+
+<details><summary>Answer</summary>
+
+The base is joined to −, so it is at 0 V and the LED stays off. Only the 47 kΩ carries a tiny current, so nothing is damaged.
+
+</details>
+
+3. How do you make the LED light in **bright** conditions instead?
+
+<details><summary>Answer</summary>
+
+Swap the places: sensor from + to the base, and a fixed resistor from the base to −. Keep a resistor of about 1 kΩ in series with the sensor, so bright light cannot push too much current into the base.
+
+</details>
+
+4. Transfer. Design a "too hot" warning with a thermistor whose resistance falls as it warms. Where does it go, and why?
+
+<details><summary>Answer</summary>
+
+From + to the base, with a 1 kΩ protection resistor, and a fixed resistor from the base to −. As it warms, its resistance falls, the base voltage rises past 0.7 V and the LED or buzzer comes on. Pick the fixed resistor by the tipping-point method, using the thermistor's resistance at your warning temperature. Test with warm hands, not flames or boiling water.
+
+</details>
+
+## Check yourself
+
+1. What are the three stages?
+2. Which way does a light sensor's resistance change in the dark?
+3. How do you reverse the night light?
+
+<details><summary>Answer</summary>
+
+1. Sense, make a signal, act.
+2. It rises.
+3. Swap the sensor and the fixed resistor, keeping the base protected.
+
+</details>
+
+## Where this goes next
+
+- [Unit 7: From switches to computers](../07-from-switches-to-computers/index.md), where one switch's output becomes another's input
+- [Python that reads sensors on a robot](../../robots/index.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).

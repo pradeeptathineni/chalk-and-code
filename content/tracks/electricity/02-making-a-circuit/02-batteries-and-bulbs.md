@@ -1,0 +1,148 @@
+---
+id: electricity.making-a-circuit.batteries-and-bulbs
+title: "Batteries and bulbs"
+summary: "Predict how bright a bulb will be from the number of cells and the way they face, and read the voltage on a label."
+level: 1
+tags: [physics, electricity, batteries]
+track: electricity
+unit: making-a-circuit
+prerequisites: [electricity.making-a-circuit.a-complete-loop]
+sims: [circuit-loop]
+sources:
+  - { title: "OpenStax College Physics 2e, 21.2 Electromotive Force: Terminal Voltage", url: "https://openstax.org/books/college-physics-2e/pages/21-2-electromotive-force-terminal-voltage", license: "CC-BY-NC-SA-4.0", use: reference }
+  - { title: "Wikipedia, Electric battery", url: "https://en.wikipedia.org/wiki/Electric_battery", license: "CC-BY-SA-4.0", use: reference }
+audience: ["grades 3–6"]
+defaultView: learn
+estimatedMinutes: 30
+---
+
+> **After this lesson you can:**
+> - read the voltage on a cell and on a bulb
+> - add up the voltage of cells in a row
+> - predict what a backwards cell does
+> - match a bulb to a battery
+
+## Start here
+
+One AA cell makes the bulb glow faintly. You add a second cell. Predict: the same, brighter, or out?
+
+Would your answer change if the new cell went in the wrong way round?
+
+## The common wrong idea
+
+"A battery is a box of electricity, and two batteries just last twice as long."
+
+Some arrangements do last longer. But two cells end to end, facing the same way, give a **bigger push**. The bulb gets brighter.
+
+## The idea
+
+A **cell** turns stored chemical energy into an electrical push. A **battery** is one or more cells. In everyday talk, one AA cell is often called a battery too.
+
+The size of the push is the **voltage**, measured in **volts** (V). A new AA or AAA cell is about 1.5 V.
+
+Cells in a row, + of one touching − of the next, add their voltages:
+
+| Cells facing the same way | Voltage |
+|---|---|
+| 1 | 1.5 V |
+| 2 | 3 V |
+| 3 | 4.5 V |
+
+A cell turned backwards pushes the other way. One forwards and one backwards gives $1.5 - 1.5 = 0$ V, and the bulb stays dark.
+
+A bulb has a number too, such as 2.5 V or 3 V. That is the push it is made for. Much less and it is dim. Much more and the filament can burn out.
+
+A simple bulb does not care which way the current goes. Turn the whole battery round and it glows just the same.
+
+## Play with it
+
+[![Complete the loop simulation](../../../sims/circuit-loop/preview.png)](../../../sims/circuit-loop/index.html)
+
+Open the sim: [Complete the loop](../../../sims/circuit-loop/index.html)
+
+Try this:
+1. Close the switch. Compare one cell with two. What happens to the glow and to the speed of the dots?
+2. With two cells, tick **Turn one cell around**. Explain what you see.
+3. Use one cell and turn it around. Does the bulb light? Which way do the dots go now?
+
+## Worked example
+
+A flashlight takes three AA cells facing the same way. What voltage does its bulb get?
+
+1. Each new cell gives about 1.5 V.
+2. All three push the same way, so add: $1.5 + 1.5 + 1.5 = 4.5$ V.
+3. A bulb for this flashlight should be made for about 4.5 V.
+
+## Your turn (faded example)
+
+A radio takes four AA cells. One has been put in backwards.
+
+1. Voltage from the three good ones: $\square$ V.
+2. The backwards one takes away $\square$ V.
+3. The radio gets $\square$ V.
+
+<details><summary>Answer</summary>
+
+Three cells give $3 \times 1.5 = 4.5$ V. The backwards cell takes away 1.5 V, so the radio gets 3 V instead of 6 V. It may be weak or not work. Never leave a cell backwards: it can leak or get hot.
+
+</details>
+
+## Practice
+
+1. How many 1.5 V cells make 9 V?
+
+<details><summary>Answer</summary>
+
+6, because $9 / 1.5 = 6$. A rectangular 9 V battery is a package of six small cells.
+
+</details>
+
+2. You have a 2.5 V bulb. Which is the better supply: one AA cell, two, or six?
+
+<details><summary>Answer</summary>
+
+Two, giving 3 V, which is close to 2.5 V. One cell, 1.5 V, would be dim. Six, 9 V, would likely burn out the bulb.
+
+</details>
+
+3. Two cells are placed with both + ends touching in the middle. What voltage is there between the two free ends?
+
+<details><summary>Answer</summary>
+
+About 0 V. They push against each other, so $1.5 - 1.5 = 0$.
+
+</details>
+
+4. Transfer. A toy works with its two cells swapped end for end together, both turned around. Another does not work at all. Why might the two toys behave differently?
+
+<details><summary>Answer</summary>
+
+Turning both cells keeps 3 V but reverses the current. A bulb does not care. A motor runs backwards. Electronic parts such as LEDs only let current through one way, so a toy with them may not work.
+
+</details>
+
+## Check yourself
+
+1. What does voltage describe?
+2. What do two AA cells in a row give?
+3. What happens if a bulb gets far too many volts?
+
+<details><summary>Answer</summary>
+
+1. The size of the push the battery gives.
+2. About 3 V, if they face the same way.
+3. The filament gets too hot and can burn out.
+
+</details>
+
+## Try it outside the lesson
+
+Find three things at home that use cells. Without opening anything sealed, count the cells shown by the battery door and work out the voltage. Ask an adult first. Put used cells in a battery recycling box, not in the fire or the trash.
+
+## Where this goes next
+
+- [Switches and broken loops](./03-switches-and-broken-loops.md)
+
+## Sources and credits
+
+Listed in the front matter and in [Credits](../../../credits.md).
