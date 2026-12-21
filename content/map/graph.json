@@ -1,6 +1,49 @@
 {
   "nodes": [
     {
+      "id": "track.coding",
+      "type": "track",
+      "label": "coding"
+    },
+    {
+      "id": "unit.coding.telling-a-computer",
+      "type": "unit",
+      "label": "telling-a-computer"
+    },
+    {
+      "id": "coding.telling-a-computer.instructions-in-order",
+      "type": "lesson",
+      "label": "Telling a computer: instructions in order",
+      "level": 0,
+      "levelName": "At rest",
+      "track": "coding",
+      "unit": "telling-a-computer",
+      "summary": "Put simple commands in order and trace where a pretend robot goes.",
+      "href": "tracks/coding/01-telling-a-computer/01-instructions-in-order"
+    },
+    {
+      "id": "coding.telling-a-computer.acting-and-debugging",
+      "type": "lesson",
+      "label": "Acting out a program and debugging",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "coding",
+      "unit": "telling-a-computer",
+      "summary": "Trace a sequence, find the first wrong step, and test a corrected sequence.",
+      "href": "tracks/coding/01-telling-a-computer/02-acting-and-debugging"
+    },
+    {
+      "id": "coding.telling-a-computer.arrow-card-routes",
+      "type": "lesson",
+      "label": "Arrow-card routes",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "coding",
+      "unit": "telling-a-computer",
+      "summary": "Plan a route around a blocked square, test it, and explain a change.",
+      "href": "tracks/coding/01-telling-a-computer/03-arrow-card-routes"
+    },
+    {
       "id": "track.invisible-world",
       "type": "track",
       "label": "invisible-world"
@@ -744,7 +787,7 @@
       "levelName": "Accelerating",
       "track": "logic-and-circuits",
       "unit": "gates-from-transistors",
-      "summary": "Build a NOT gate from an n-type and a p-type transistor, and explain why the pair wastes no current.",
+      "summary": "Build a NOT gate from an n-type and a p-type transistor, and explain why the pair draws almost no current when the input stays at 0 or 1.",
       "href": "tracks/logic-and-circuits/07-gates-from-transistors/02-making-not"
     },
     {
@@ -843,6 +886,36 @@
     }
   ],
   "edges": [
+    {
+      "source": "unit.coding.telling-a-computer",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.telling-a-computer.instructions-in-order",
+      "target": "unit.coding.telling-a-computer",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.telling-a-computer.acting-and-debugging",
+      "target": "unit.coding.telling-a-computer",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.telling-a-computer.instructions-in-order",
+      "target": "coding.telling-a-computer.acting-and-debugging",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.telling-a-computer.arrow-card-routes",
+      "target": "unit.coding.telling-a-computer",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.telling-a-computer.acting-and-debugging",
+      "target": "coding.telling-a-computer.arrow-card-routes",
+      "type": "prerequisite"
+    },
     {
       "source": "unit.invisible-world.pushes-without-touching",
       "target": "track.invisible-world",

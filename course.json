@@ -2,12 +2,21 @@
   "id": "chalk-and-code",
   "title": "Chalk & Code",
   "audience": [
-    "learners in grades 3–8",
+    "learners in grades K–8",
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:044bbab91eacd5da050678409ae4744592cf92a6cfce052622ea4f00c2f1222b",
+  "version": "sha256:1533d5240ae1aeb58ff068f7d76858933f6a704b3967534ece14b5b194936ff3",
   "units": [
+    {
+      "id": "coding.telling-a-computer",
+      "title": "Telling a computer what to do (Coding)",
+      "lessons": [
+        "coding.telling-a-computer.instructions-in-order",
+        "coding.telling-a-computer.acting-and-debugging",
+        "coding.telling-a-computer.arrow-card-routes"
+      ]
+    },
     {
       "id": "logic-and-circuits.true-or-false",
       "title": "True or false (Logic and circuits)",
