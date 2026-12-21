@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Line plotter</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Line plotter</h1>
+      <p class="hint">Tap the grid, or use the sliders, to place a point. Switch to Lines to tilt a line with its slope and lift it with its starting value, then try to thread both stars.</p>
+      <div class="stage" id="stage"></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+      <div class="controls" id="controls"></div>
+      <div class="buttons" id="buttons"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

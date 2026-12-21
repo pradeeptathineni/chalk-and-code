@@ -1,0 +1,139 @@
+---
+id: math.graphs-and-functions.the-coordinate-plane
+title: "The coordinate plane"
+summary: "Name and plot any point with a pair of numbers, including negative ones."
+level: 1
+tags: [math, graphs]
+track: math
+unit: graphs-and-functions
+prerequisites: []
+sims: [line-plotter]
+sources:
+  - { title: "Illustrative Mathematics, Grade 6 Unit 7: Rational Numbers", url: "https://im.kendallhunt.com/MS/teachers/1/7/index.html", license: "CC-BY-4.0", use: reference }
+  - { title: "OpenStax Prealgebra 2e, 11.1 Use the Rectangular Coordinate System", url: "https://openstax.org/books/prealgebra-2e/pages/11-1-use-the-rectangular-coordinate-system", license: "CC-BY-NC-SA-4.0", use: reference }
+audience: ["grade 6"]
+defaultView: learn
+estimatedMinutes: 25
+---
+
+> **After this lesson you can:**
+> - plot and name points with coordinates
+> - say which quadrant a point is in
+> - find the distance between points on the same row or column
+
+## Start here
+
+You're guiding a friend to a hidden coin on a tiled floor without pointing. You may say two numbers. What must you both agree on first?
+
+## The common wrong idea
+
+"$(2, 5)$ and $(5, 2)$ are the same point, since they use the same numbers."
+
+The order carries the meaning: **across first, then up**. $(2, 5)$ is 2 across and 5 up. $(5, 2)$ is 5 across and 2 up, a different spot.
+
+## The idea
+
+Two number lines cross at the **origin**, $(0, 0)$. The flat one is the **x-axis**, the upright one the **y-axis**. A point is an **ordered pair** $(x, y)$:
+
+- $x$: right is positive, left is negative
+- $y$: up is positive, down is negative
+
+The axes cut the plane into four **quadrants**, numbered anticlockwise from the top right: I, II, III, IV. A point on an axis is in no quadrant.
+
+## Play with it
+
+[![Line plotter simulation](../../../sims/line-plotter/preview.png)](../../../sims/line-plotter/index.html?mode=points)
+
+Open the sim: [Line plotter](../../../sims/line-plotter/index.html?mode=points)
+
+Try this:
+1. Tap a point in quadrant III. What signs do its two numbers have?
+2. Move only $x$. Which way does the point travel?
+3. Tick **Hide the answers**, place a point, and say its coordinates before unticking.
+
+At home: draw a grid on paper, hide a "coin" at a point your partner can't see, and let them guess pairs. Answer "higher or lower, left or right."
+
+## Worked example
+
+Plot $(-3, 4)$ and $(4, -3)$, then find the distance from $(1, 2)$ to $(6, 2)$.
+
+1. $(-3, 4)$: go 3 left, then 4 up. It's in quadrant II.
+2. $(4, -3)$: go 4 right, then 3 down. It's in quadrant IV.
+3. $(1, 2)$ and $(6, 2)$ share the same height, so the distance is $6 - 1 = 5$ steps.
+
+## Your turn (faded example)
+
+A rectangle has corners at $(1, 1)$, $(5, 1)$ and $(5, 4)$.
+
+1. The fourth corner is $(\square, \square)$.
+2. Its width is $\square$ and its height is $\square$.
+
+<details><summary>Answer</summary>
+
+The fourth corner is $(1, 4)$. Width $5 - 1 = 4$ and height $4 - 1 = 3$.
+
+</details>
+
+## Practice
+
+1. Describe how to walk from the origin to $(4, -2)$.
+
+<details><summary>Answer</summary>
+
+4 right, then 2 down.
+
+</details>
+
+2. Which quadrant holds $(-5, -1)$?
+
+<details><summary>Answer</summary>
+
+Both numbers are negative: left and down, so quadrant III.
+
+</details>
+
+3. Name the point on the y-axis 3 steps below the origin.
+
+<details><summary>Answer</summary>
+
+$(0, -3)$. On the y-axis, $x$ is 0.
+
+</details>
+
+4. How far is it from $(-2, 3)$ to $(4, 3)$?
+
+<details><summary>Answer</summary>
+
+Same height. From $-2$ to 0 is 2 steps, then 4 more, so 6.
+
+</details>
+
+5. How far is it, in a straight line, from $(1, 1)$ to $(4, 5)$?
+
+<details><summary>Answer</summary>
+
+Across is 3 and up is 4, two sides of a right triangle. $9 + 16 = 25$, so the distance is 5. See [the Pythagorean theorem](../07-geometry/04-pythagorean-theorem.md).
+
+</details>
+
+## Check yourself
+
+1. Which number in $(x, y)$ comes first?
+2. What are the coordinates of the origin?
+3. What is true of every point on the x-axis?
+
+<details><summary>Answer</summary>
+
+1. The across number, $x$.
+2. $(0, 0)$.
+3. Its $y$ is 0.
+
+</details>
+
+## Where this goes next
+
+- [Functions: rules, tables and graphs](./02-rules-tables-graphs.md)
+
+## Sources and credits
+
+The coin hunt is a game written for this lesson. See [Credits](../../../credits.md).

@@ -1,0 +1,143 @@
+---
+id: math.expressions-and-equations.solving-for-x
+title: "Solving for x"
+summary: "Solve two-step equations and equations with x on both sides."
+level: 2
+tags: [math, algebra, equations]
+track: math
+unit: expressions-and-equations
+prerequisites: [math.expressions-and-equations.keeping-the-balance]
+sims: [balance-scale]
+sources:
+  - { title: "Illustrative Mathematics, Grade 7 Unit 6: Expressions, Equations, and Inequalities", url: "https://im.kendallhunt.com/MS/teachers/2/6/index.html", license: "CC-BY-4.0", use: reference }
+  - { title: "OpenStax Prealgebra 2e, 8.3 Solve Equations with Variables and Constants on Both Sides", url: "https://openstax.org/books/prealgebra-2e/pages/8-3-solve-equations-with-variables-and-constants-on-both-sides", license: "CC-BY-NC-SA-4.0", use: reference }
+audience: ["grades 7–8"]
+defaultView: learn
+estimatedMinutes: 35
+---
+
+> **After this lesson you can:**
+> - solve equations that need two steps
+> - solve equations with $x$ on both sides
+> - turn a story into an equation and check your answer
+
+## Start here
+
+Two boxes and 3 marbles balance 11 marbles. What would you take away first?
+
+## The common wrong idea
+
+"Divide just the parts I feel like." From $2x + 6 = 14$, someone writes $x + 6 = 7$.
+
+Dividing by 2 has to act on **everything** on each side: $x + 3 = 7$. Another slip is "moving a number across and it changes sign" without knowing why. It's subtraction from both sides, so write it that way until it feels obvious.
+
+## The idea
+
+To build $2x + 3$, you multiply by 2, then add 3. To undo it, go **backwards**: subtract 3, then divide by 2. Shoes go on after socks and come off first.
+
+$$2x + 3 = 11$$
+$$2x = 8$$
+$$x = 4$$
+
+With $x$ on **both** sides, first take the same number of $x$s off both sides, so they're left on one side only. Then solve as before.
+
+Finish every time with a **check** in the original equation.
+
+## Play with it
+
+[![Balance scale simulation](../../../sims/balance-scale/preview.png)](../../../sims/balance-scale/index.html?mode=both)
+
+Open the sim: [Balance scale](../../../sims/balance-scale/index.html?mode=both)
+
+Try this:
+1. Start with **boxes on both sides**. Write each move as a line of algebra next to you.
+2. Predict the weight of a box before you finish, then tick **Peek**.
+3. Try two different orders of moves on the same puzzle with **Start over**. Do you reach the same $x$?
+
+## Worked example
+
+Solve $5x + 2 = 2x + 14$.
+
+1. Subtract $2x$ from both sides: $3x + 2 = 14$.
+2. Subtract 2 from both sides: $3x = 12$.
+3. Divide both sides by 3: $x = 4$.
+4. Check: $5 \times 4 + 2 = 22$ and $2 \times 4 + 14 = 22$.
+
+## Your turn (faded example)
+
+Solve $4x + 3 = 2x + 15$.
+
+1. Subtract $\square$ from both sides: $\square x + 3 = 15$
+2. Subtract 3 from both sides: $\square x = \square$
+3. Divide: $x = \square$
+4. Check both sides: $\square = \square$
+
+<details><summary>Answer</summary>
+
+Subtract $2x$ to get $2x + 3 = 15$, then $2x = 12$, so $x = 6$. Both sides are $27$.
+
+</details>
+
+## Practice
+
+1. Solve $2x + 5 = 17$.
+
+<details><summary>Answer</summary>
+
+$2x = 12$, so $x = 6$.
+
+</details>
+
+2. Solve $5x - 4 = 26$.
+
+<details><summary>Answer</summary>
+
+Add 4: $5x = 30$. Divide by 5: $x = 6$.
+
+</details>
+
+3. Solve $3(x + 2) = 21$.
+
+<details><summary>Answer</summary>
+
+Divide both sides by 3: $x + 2 = 7$, so $x = 5$. Expanding to $3x + 6 = 21$ also works.
+
+</details>
+
+4. Solve $6x + 1 = 2x + 13$.
+
+<details><summary>Answer</summary>
+
+Subtract $2x$: $4x + 1 = 13$. Then $4x = 12$ and $x = 3$. Check: $19 = 19$.
+
+</details>
+
+5. Plan A costs USD 10 plus USD 2 for each gigabyte. Plan B costs USD 4 plus USD 3.50 for each gigabyte. For how much data do they cost the same, and which is cheaper above that?
+
+<details><summary>Answer</summary>
+
+$10 + 2g = 4 + 3.5g$. Subtract $2g$ and then 4: $6 = 1.5g$, so $g = 4$. Both cost USD 18. Above 4 GB, Plan A is cheaper because it rises more slowly. At 6 GB, A is USD 22 and B is USD 25.
+
+</details>
+
+## Check yourself
+
+1. In $3x + 8 = 20$, which operation do you undo first?
+2. With $x$ on both sides, what is your first aim?
+3. How do you check a solution?
+
+<details><summary>Answer</summary>
+
+1. The addition of 8, by subtracting it from both sides.
+2. Get the $x$ terms onto one side by subtracting the same amount of $x$ from both.
+3. Substitute it into the original equation and see that both sides match.
+
+</details>
+
+## Where this goes next
+
+- [Plotting points](../08-graphs-and-functions/01-the-coordinate-plane.md) starts drawing equations.
+
+## Sources and credits
+
+The phone plan prices are invented. See [Credits](../../../credits.md).
