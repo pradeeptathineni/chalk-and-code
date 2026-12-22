@@ -76,7 +76,7 @@ Find $\frac{2}{3} - \frac{1}{4}$.
 
 <details><summary>Answer</summary>
 
-12. Then $\frac{8}{12} - \frac{3}{12} = \frac{5}{12}$.
+12\. Then $\frac{8}{12} - \frac{3}{12} = \frac{5}{12}$.
 
 </details>
 

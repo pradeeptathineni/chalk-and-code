@@ -123,7 +123,7 @@ $20 \times 30 = 600$, $20 \times 5 = 100$, $4 \times 30 = 120$, $4 \times 5 = 20
 
 <details><summary>Answer</summary>
 
-The garden is $9 \times 19 = 180 - 9 = 171$ square meters ($9 \times 20$ minus one extra 9). The pond is $3 \times 3 = 9$ square meters. That leaves $171 - 9 = 162$ square meters.
+The garden is $9 \times 19 = 9 \times 20 - 9 = 180 - 9 = 171$ square meters. The pond is $3 \times 3 = 9$ square meters. That leaves $171 - 9 = 162$ square meters.
 
 </details>
 

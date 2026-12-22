@@ -110,7 +110,7 @@ Green is strongest. The gray value is $300 \div 3 = 100$.
 
 <details><summary>Answer</summary>
 
-90. Equal numbers are already gray.
+90\. Equal numbers are already gray.
 
 </details>
 

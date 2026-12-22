@@ -99,7 +99,7 @@ Find 15% of 140.
 
 <details><summary>Answer</summary>
 
-23. Half of 46.
+23\. Half of 46.
 
 </details>
 

@@ -39,7 +39,7 @@ A full turn is 360°. Half a turn, a straight line, is 180°. A quarter turn, a 
 - Where two lines cross, the opposite angles are equal.
 - The three angles of any flat triangle add to 180°.
 
-Why the triangle rule holds: draw a line through corner C parallel to side AB. The angles at A and B reappear beside the angle at C (matching angles between parallel lines), and the three together make a straight line.
+Why the triangle rule holds: draw a line through corner C parallel to side AB. The angles at A and B reappear beside the angle at C (alternate angles between parallel lines are equal), and the three together make a straight line.
 
 ## Play with it
 

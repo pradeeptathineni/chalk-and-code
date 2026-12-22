@@ -80,7 +80,7 @@ $\frac{6}{10}$ and $\frac{5}{10}$, so $\frac{3}{5}$ is bigger.
 
 <details><summary>Answer</summary>
 
-8. The bottom was multiplied by 4, so the top is too.
+8\. The bottom was multiplied by 4, so the top is too.
 
 </details>
 

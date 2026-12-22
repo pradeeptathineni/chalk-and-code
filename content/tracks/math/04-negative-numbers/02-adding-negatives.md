@@ -84,7 +84,7 @@ Different. $12 - 7 = 5$, and the bigger size is negative, so $-5$.
 
 <details><summary>Answer</summary>
 
-2. One zero pair is removed.
+2\. One zero pair is removed.
 
 </details>
 
@@ -100,7 +100,7 @@ $-11$. Both steps go left.
 
 <details><summary>Answer</summary>
 
-0. Opposites cancel.
+0\. Opposites cancel.
 
 </details>
 
@@ -116,7 +116,7 @@ $-3 + 8 = 5$, then $5 + (-11) = -6$. It is −6 °C.
 
 <details><summary>Answer</summary>
 
-7. You owed 9, someone gives you 7 toward it, and you still owe 2.
+7\. You owed 9, someone gives you 7 toward it, and you still owe 2.
 
 </details>
 

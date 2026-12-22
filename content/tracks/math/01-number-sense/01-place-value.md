@@ -100,7 +100,7 @@ Build 243, then break one hundred.
 
 <details><summary>Answer</summary>
 
-400. It sits in the hundreds place.
+400\. It sits in the hundreds place.
 
 </details>
 
@@ -108,7 +108,7 @@ Build 243, then break one hundred.
 
 <details><summary>Answer</summary>
 
-509. The 0 keeps the 5 in the hundreds place.
+509\. The 0 keeps the 5 in the hundreds place.
 
 </details>
 

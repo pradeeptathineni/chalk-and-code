@@ -78,7 +78,7 @@ Estimate $6 \times 48$.
 
 <details><summary>Answer</summary>
 
-70. 73 is 3 from 70 and 7 from 80.
+70\. 73 is 3 from 70 and 7 from 80.
 
 </details>
 

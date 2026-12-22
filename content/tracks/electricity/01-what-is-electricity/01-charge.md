@@ -105,7 +105,7 @@ Negative. It now has 5 more − than +.
 
 <details><summary>Answer</summary>
 
-6. A charge of 2 positive means there are 2 more protons than electrons, and $8 - 2 = 6$.
+6\. A charge of 2 positive means there are 2 more protons than electrons, and $8 - 2 = 6$.
 
 </details>
 
