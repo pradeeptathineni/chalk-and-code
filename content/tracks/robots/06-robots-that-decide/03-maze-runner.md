@@ -107,7 +107,7 @@ The left. Yes, 0 is less than 3900. It runs `turnLeft(0.5, 1.2)`, a half turn fr
 
 <details><summary>Answer</summary>
 
-0.
+0\.
 
 </details>
 

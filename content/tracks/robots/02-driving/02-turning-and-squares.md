@@ -52,7 +52,7 @@ forward(1, 2)
 turnLeft(1, 0.3)
 ```
 
-Around any closed shape you turn 360 degrees in total. So for a shape with equal sides, each corner is $360 \div \text{number of sides}$. [Loops that dance](../03-loops-that-dance/index.md) shows how to stop typing the same two lines.
+Around any closed shape that does not cross itself you turn 360 degrees in total. So for a shape with equal sides, each corner is $360 \div \text{number of sides}$. [Loops that dance](../03-loops-that-dance/index.md) shows how to stop typing the same two lines.
 
 ## Play with it
 

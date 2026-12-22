@@ -34,7 +34,7 @@ It probably holds your email, and email can reset other accounts. It holds photo
 
 ## The idea
 
-**Lock it.** Use at least a 6-digit PIN, or a longer passcode. NIST says a device unlock secret should be at least six characters. Avoid `123456`, `000000`, birthdays and patterns. A fingerprint or face unlock is handy, with the PIN behind it. Set the screen to lock itself after a short wait, and don't share the PIN with friends.
+**Lock it.** Use at least a 6-digit PIN, or a longer passcode. NIST requires at least four characters for a secret that unlocks a device, and recommends six or more. Avoid `123456`, `000000`, birthdays and patterns. A fingerprint or face unlock is handy, with the PIN behind it. Set the screen to lock itself after a short wait, and don't share the PIN with friends.
 
 **Prepare.** Turn on the find-my-device feature, and backups. Note the device's model. Add a lock-screen message with a way to return it, using an adult's contact, not your home address.
 
@@ -136,4 +136,4 @@ Back up what you want, move sign-in apps and passkeys, sign out of accounts and 
 
 ## Sources and credits
 
-The scenarios and slip-sorting activity are original. The six-character guidance is from NIST SP 800-63B-4; see also the CISA and FTC pages listed. See [Credits](../../../credits.md).
+The scenarios and slip-sorting activity are original. The PIN length guidance is from NIST SP 800-63B-4; see also the CISA and FTC pages listed. See [Credits](../../../credits.md).
