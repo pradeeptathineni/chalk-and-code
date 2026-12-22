@@ -95,7 +95,7 @@ Both get 3 V. The battery supplies $0.5 + 0.2 = 0.7$ A. With the first removed, 
 
 </details>
 
-3. A battery can give a certain amount of charge before it is flat. It runs one bulb for 6 hours. Roughly how long would it run two in parallel?
+3. A battery's chemicals hold a certain amount of energy before it is flat. It runs one bulb for 6 hours. Roughly how long would it run two in parallel?
 
 <details><summary>Answer</summary>
 

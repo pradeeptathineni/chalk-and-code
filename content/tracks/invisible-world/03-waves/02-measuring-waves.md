@@ -41,7 +41,7 @@ Four numbers describe a steady wave:
 
 They're linked by one rule:
 
-1204\text{speed} = \text{wavelength} \times \text{frequency}1204
+$$\text{speed} = \text{wavelength} \times \text{frequency}$$
 
 Why? In one second, *frequency* waves go past, and each is *wavelength* long, so the total distance the wave moves in a second is wavelength × frequency.
 

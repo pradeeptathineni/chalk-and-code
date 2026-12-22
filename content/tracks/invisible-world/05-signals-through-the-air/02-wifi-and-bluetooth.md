@@ -103,9 +103,9 @@ Bluetooth sends very weak signals to save battery. After a few metres and a wall
 
 <details><summary>Answer</summary>
 
-1. Wifi is radio light, with waves about 12.5 cm long at 2.4 GHz. Wavelength is speed divided by frequency.
+1. Wifi is microwave light, with waves about 12.5 cm long at 2.4 GHz. Wavelength is speed divided by frequency.
 2. Distance, walls, and interference can weaken wifi. The signal spreads out and materials absorb some of it.
-3. Microwave ovens use radio waves near the 2.4 GHz wifi band. Their leakage can add noise on nearby channels.
+3. Microwave ovens use microwaves near the 2.4 GHz wifi band. Their leakage can add noise on nearby channels.
 
 </details>
 

@@ -40,7 +40,7 @@ A **circuit** is a loop that current can go all the way round.
 
 A battery has two ends, marked **+** and **−**. A bulb has two contacts. Join them like this:
 
-1. + end of the battery to one contact of the bulb
+1. the **+** end of the battery to one contact of the bulb
 2. the other contact of the bulb back to the − end
 
 Now there is one unbroken path: battery, wire, bulb, wire, battery. It is called a **complete** or **closed** circuit. If there is a gap anywhere, the current stops everywhere in that loop, and the bulb goes dark.
@@ -136,7 +136,7 @@ Metal conducts. Current goes along the wire to the lamp and comes back through t
 <details><summary>Answer</summary>
 
 1. A loop that current can go all the way round.
-2. + and −.
+2. Plus (+) and minus (−).
 3. The current stops everywhere in the loop.
 
 </details>

@@ -22,7 +22,7 @@ estimatedMinutes: 25
 
 ## Start here
 
-Put a compass next to a wire that's connected to a battery. Before you look at the sim: will the compass care? Wires aren't magnets... are they?
+Put a compass next to a wire in a working circuit, with a battery and a bulb. Before you look at the sim: will the compass care? Wires aren't magnets... are they?
 
 ## The common wrong idea
 

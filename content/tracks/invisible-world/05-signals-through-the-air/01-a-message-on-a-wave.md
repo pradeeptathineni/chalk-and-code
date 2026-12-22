@@ -22,7 +22,7 @@ estimatedMinutes: 30
 
 ## Start here
 
-A radio wave is a steady wiggle of invisible light, billions of times a second. A steady wiggle says nothing at all, just like a flashlight that's always on. So how does a radio station get a whole song into it?
+A radio wave is a steady wiggle of invisible light, millions to billions of times a second. A steady wiggle says nothing at all, just like a flashlight that's always on. So how does a radio station get a whole song into it?
 
 ## The common wrong idea
 

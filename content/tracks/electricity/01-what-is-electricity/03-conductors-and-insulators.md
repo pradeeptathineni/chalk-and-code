@@ -96,7 +96,7 @@ Plastic is an insulator, so it keeps a path through the metal shaft from reachin
 
 </details>
 
-2. You draw a thick, dark pencil line on paper and touch your free wires to it, close together. The bulb stays dark. Does that prove graphite is an insulator?
+2. You draw a thin, dark pencil line on paper and touch your free wires to it, close together. The bulb stays dark. Does that prove graphite is an insulator?
 
 <details><summary>Answer</summary>
 

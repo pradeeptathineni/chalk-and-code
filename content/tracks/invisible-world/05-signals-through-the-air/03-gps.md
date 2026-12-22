@@ -33,7 +33,7 @@ The satellites have no idea where you are. They just keep announcing, over and o
 
 ## The idea
 
-About 30 GPS satellites circle the Earth, roughly **20,000 km up**. Each carries an **atomic clock**, a clock that keeps time by counting the steady vibrations of atoms. It is so accurate it would take thousands of years to drift by a single second.
+About 30 GPS satellites circle the Earth, roughly **20,000 km up**. Each carries an **atomic clock**, a clock that keeps time by counting the steady vibrations of atoms. It is so accurate it would take hundreds of thousands of years to drift by a single second.
 
 1. Each satellite sends a radio signal saying when it was sent.
 2. Your phone notes when the signal arrives. The signal travels at the speed of light, so the delay tells your phone the distance: **distance = speed of light × time taken**. A delay of 0.067 seconds means about 20,000 km.
@@ -79,7 +79,7 @@ $300{,}000 \times 0.06 = 18{,}000$ km.
 
 ## Practice
 
-1. You know you're exactly 100 km from Town A and 100 km from Town B, which are 150 km apart. How many places could you be?
+1. On a flat map, you know you're exactly 100 km from Town A and 100 km from Town B, which are 150 km apart. How many places could you be?
 
 <details><summary>Answer</summary>
 

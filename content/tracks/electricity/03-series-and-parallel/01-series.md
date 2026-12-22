@@ -110,7 +110,7 @@ The broken filament is a gap in the only path. No current can pass, so nothing i
 
 <details><summary>Answer</summary>
 
-$60 / 20 = 3$ V each. With a plain gap the whole string goes dark. Many real strings have a way for current to get round a dead light, so only that one goes out. Do not open or repair a mains decoration.
+$60 / 20 = 3$ V each. With a plain gap the whole string goes dark. Many real strings have a way for current to get round a dead light, so only that one goes out. Do not open or repair a decoration that plugs into the wall.
 
 </details>
 

@@ -36,7 +36,7 @@ A **wave** is a disturbance that travels, carrying energy without carrying the m
 
 There are two kinds:
 
-- **Transverse waves**: the material moves **side to side** (or up and down) while the wave moves along. A rope you shake, ripples on water, a stadium wave. Light is a transverse wave too, but it doesn't need any material at all, which is why it can cross empty space.
+- **Transverse waves**: the material moves **side to side** (or up and down) while the wave moves along. A rope you shake, a stadium wave. Ripples on water mostly bob up and down too, though each bit of water really moves in a small circle. Light is a transverse wave too, but it doesn't need any material at all, which is why it can cross empty space.
 - **Longitudinal waves**: the material moves **back and forth**, in the same direction the wave travels. Push the end of a slinky and a squashed-up bit runs along it. **Sound** is a longitudinal wave: squashed and stretched air.
 
 ## Play with it

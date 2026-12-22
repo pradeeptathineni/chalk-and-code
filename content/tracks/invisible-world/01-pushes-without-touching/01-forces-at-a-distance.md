@@ -59,7 +59,7 @@ Why doesn't the Earth's gravity pull you into the ground hard enough to hurt, wh
 
 1. Gravity only pulls, and it pulls on every bit of mass.
 2. You have a small mass, so the pull on you (your weight) is modest, and the ground pushes back to hold you up.
-3. The Moon is enormous, so even though it's far away and the field is weaker there, the total pull is huge. With nothing to hold it up, the Moon keeps falling *around* the Earth instead of into it.
+3. The Moon is enormous, so even though it's far away and the field is weaker there, the total pull is huge. It also moves sideways very fast, so as it falls it keeps missing: the Moon keeps falling *around* the Earth instead of into it.
 
 ## Your turn (faded example)
 

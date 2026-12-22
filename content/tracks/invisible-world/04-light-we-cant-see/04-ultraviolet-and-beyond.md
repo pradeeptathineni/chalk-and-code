@@ -53,7 +53,7 @@ Open the sim: [Light spectrum](../../../sims/light-spectrum/index.html)
 
 Try this:
 1. Press **Violet**, then **Sunburn UV**. Are they far apart on the bar? What changes in the "Safe?" box?
-2. Press **X-ray**. How big is one wave? Why might something that small slip between the parts of your body?
+2. Press **X-ray**. How big is one wave? X-rays carry a lot of energy. Why might they go through skin and muscle but not bone?
 3. Slide slowly from violet to the right. Watch the frequency. Higher frequency goes with more energy.
 
 ## Worked example

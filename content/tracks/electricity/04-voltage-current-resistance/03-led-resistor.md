@@ -48,7 +48,7 @@ $$R = \frac{V_\text{supply} - V_f}{I}$$
 
 Pick a current of about 10 to 15 mA. It is bright enough and safely under 20 mA.
 
-Shops sell set values: 100, 150, 220, 330, 470, 680, 1000 Ω and others. **Round up**, so the current comes out a little less than planned.
+Shops sell set values: 100, 150, 220, 330, 390, 470, 560, 680, 1000 Ω and others. **Round up**, so the current comes out a little less than planned.
 
 An LED is also one-way. Its longer leg is usually **+**. The flat spot on the rim marks the **−** side.
 

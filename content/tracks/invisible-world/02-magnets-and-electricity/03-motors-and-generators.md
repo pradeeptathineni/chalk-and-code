@@ -36,7 +36,7 @@ It won't. In 1831 Michael Faraday found that a magnet makes current only while i
 
 **Speakers.** A speaker has a coil attached to a paper or plastic cone, sitting next to a magnet. The music arrives as an electric current that changes direction hundreds or thousands of times a second. The coil is pushed in and out just as fast, the cone shakes the air, and you hear sound.
 
-**Generators.** Run it backwards: **move a magnet in and out of a coil, and a current flows**. Moving it in pushes current one way, pulling it out pushes it the other way. Move faster, or use more turns, and you get more current. Almost all of the world's electricity comes from this: giant magnets spun inside coils by steam, wind or falling water.
+**Generators.** Run it backwards: **move a magnet in and out of a coil, and a current flows**. Moving it in pushes current one way, pulling it out pushes it the other way. Move faster, or use more turns, and you get more current. Most of the world's electricity comes from this (solar panels are the big exception): giant magnets spun inside coils by steam, wind or falling water.
 
 ## Play with it
 
