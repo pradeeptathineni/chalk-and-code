@@ -41,7 +41,7 @@ They work in opposite directions. **Light adds:** each new light adds more light
 | red + blue | magenta (pink-purple) |
 | red + green + blue | white |
 
-**Every screen works this way.** Look at a phone or TV screen through a magnifying glass, or put a tiny drop of water on it (on a phone only, and wipe it off after). You'll see it's made of millions of tiny red, green and blue dots called **pixels**. Turning each dot up or down mixes every colour you've ever seen on a screen. A white screen is all three at full brightness.
+**Every screen works this way.** Look at a phone or TV screen through a magnifying glass, or zoom in on it with another phone's camera. You'll see it's made of millions of tiny red, green and blue dots called **pixels**. Turning each dot up or down mixes every colour you've ever seen on a screen. A white screen is all three at full brightness.
 
 **Mixing paint (taking away).** Paint gets its colour by soaking up some colours of light and reflecting the rest. Printers use **cyan**, **magenta** and **yellow** inks:
 

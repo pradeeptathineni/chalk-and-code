@@ -36,7 +36,7 @@ Radiation has been all around us since before life began. It comes from rocks, f
 **Where natural radiation comes from:**
 - **Rocks and soil**, which contain small amounts of uranium and other radioactive atoms. Some give off radon gas, which can collect in basements.
 - **Space**: fast particles called cosmic rays rain down all the time. On a long plane flight, higher up with less air above you to block them, you get a little more.
-- **Food and your body**: bananas contain potassium, and a tiny part of all potassium is radioactive. So does your body.
+- **Food and your body**: bananas contain potassium, and a tiny part of all potassium is radioactive. Your body has some too.
 
 **Radioactivity put to work:**
 - **Smoke alarms**: many have a speck of a radioactive element called americium inside. Its alpha radiation lets a tiny current flow through the air; smoke blocks it and sets off the alarm.
@@ -46,7 +46,7 @@ Radiation has been all around us since before life began. It comes from rocks, f
 
 **The three rules for staying safe**, used by everyone who works with radiation:
 1. **Time**: spend as little time near it as you can.
-2. **Distance**: stay as far away as you can. Radiation spreads out, so moving twice as far away cuts it to a quarter.
+2. **Distance**: stay as far away as you can. Radiation spreads out, so moving twice as far from a small source cuts it to a quarter.
 3. **Shielding**: put something in the way: paper for alpha, metal for beta, lead or concrete for gamma.
 
 ## Play with it

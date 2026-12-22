@@ -68,7 +68,7 @@ A sheet of paper is about 20 cm by 30 cm.
 
 <details><summary>Answer</summary>
 
-600 square centimetres, so about 600 kg, the weight of a small car, pressing on a sheet of paper. And the same push from below, which is why it doesn't move.
+600 square centimetres, so about 600 kg, more than the weight of a grand piano, pressing on a sheet of paper. And the same push from below, which is why it doesn't move.
 
 </details>
 
