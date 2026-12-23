@@ -28,6 +28,8 @@ If a stranger searched for your game name today, what would they see? Could they
 
 "The defaults are chosen to keep me safe."
 
+It feels right because the people who made the app chose them.
+
 Some are. Others are chosen to help the service grow, such as letting anyone find you or suggesting you to contacts. Check them yourself.
 
 ## The idea
@@ -62,10 +64,10 @@ Try this:
 
 A new video app account for a 13-year-old.
 
-1. Make the account private.
-2. Allow messages from friends only.
-3. Turn off "suggest my account to contacts" and contact upload.
-4. Deny location. Allow camera and microphone only while recording.
+1. Make the account private, so strangers can't watch the videos.
+2. Allow messages from friends only, so strangers can't reach the child.
+3. Turn off "suggest my account to contacts" and contact upload, so people you didn't choose don't find the account.
+4. Deny location, because making a video doesn't need it. Allow camera and microphone only while recording, so the app can't use them at other times.
 5. Put a reminder to check again in three months, since updates can add new settings.
 
 ## Your turn (faded example)
@@ -125,7 +127,7 @@ Example: 1) Is the age rating right? 2) Account private? 3) Who can contact us? 
 <details><summary>Answer</summary>
 
 1. Any two of location, camera, microphone, contacts, photos.
-2. No.
+2. No. Anyone who can see a post can still capture the screen.
 3. After big updates and every few months.
 
 </details>

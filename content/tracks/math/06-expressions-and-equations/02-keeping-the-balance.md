@@ -27,7 +27,7 @@ A bag and 3 marbles on one side of a scale balance 8 marbles on the other. The b
 
 ## The common wrong idea
 
-"The equals sign means **here comes the answer**." With that idea, $3 + 4 = \square + 2$ looks like it needs 7 in the box.
+"The equals sign means **here comes the answer**." With that idea, $3 + 4 = \square + 2$ looks like it needs 7 in the box. It feels right because most early sums put the answer just after the sign.
 
 The sign means both sides have the **same value**. Here both sides must be 7, so the box holds 5.
 

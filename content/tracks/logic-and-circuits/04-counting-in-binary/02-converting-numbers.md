@@ -35,6 +35,8 @@ Try 13, 22, and 31 before you read on.
 
 "101 in binary is one hundred one."
 
+It feels right because you have read 101 that way for years.
+
 In decimal, the 1 on the left of 101 is worth 100. In binary, it's worth 4. The three places are fours, twos, and ones, so you get 4 + 1 = 5.
 
 The little 2 in $101_2 = 5$ tells you to read 101 in base 2.
@@ -105,8 +107,8 @@ So $10110_2 = 22$.
 Convert 37 to binary.
 
 1. The place values are 32, 16, 8, 4, 2, 1. The biggest one that fits in 37 is 32. Write 1. Left: 37 − 32 = ___.
-2. Does 16 fit in 5? ___. Does 8 fit? ___.
-3. Does 4 fit in 5? ___. Left: ___.
+2. Does 16 fit in what's left? ___. Does 8 fit? ___.
+3. Does 4 fit? ___. Left: ___.
 4. Does 2 fit? ___. Does 1 fit? ___.
 5. Write the bits and check by adding.
 

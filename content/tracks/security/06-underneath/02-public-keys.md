@@ -29,7 +29,7 @@ Ben wants anyone to be able to send him a locked box that only he can open. He h
 
 "If the key for locking is public, anyone can unlock too."
 
-In public-key encryption the two keys are different. Knowing the locking key doesn't give you a practical way to work out the unlocking key.
+It feels right because a door key both locks and unlocks. Picture open padlocks that Ben hands out: anyone can snap one shut, but only Ben's key opens it. In public-key encryption the two keys are different. Knowing the locking key doesn't give you a practical way to work out the unlocking key.
 
 ## The idea
 
@@ -66,6 +66,7 @@ Send the number 4 with public key (3, 33).
 2. $64 \bmod 33 = 31$. So 31 is sent.
 3. Unlock: $31^7 \bmod 33 = 4$.
 4. To do step 3 by hand, note that 31 leaves the same remainder as $-2$. $(-2)^7 = -128$, and $-128 + 4 \times 33 = 4$.
+5. With a calculator, find any remainder this way: divide by 33, drop the decimals, multiply that by 33 and subtract. For $64$: $64 - 1 \times 33 = 31$.
 
 ## Your turn (faded example)
 

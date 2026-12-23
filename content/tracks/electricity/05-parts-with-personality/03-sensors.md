@@ -30,6 +30,8 @@ A street lamp comes on by itself at dusk. Nobody presses anything. What must the
 
 "A sensor sends out a message saying how bright it is."
 
+It feels right because people talk about sensors "telling" a robot things.
+
 The sensors here send nothing. Each is a part whose **resistance changes**. The rest of the circuit turns that change into a voltage.
 
 ## The idea

@@ -27,9 +27,9 @@ Think of a game you like. What can you press? What moves even when you press not
 
 ## The common wrong idea
 
-"A game is one big script."
+"The apple script can't start until the bowl script has finished."
 
-A game is several short scripts that run at the same time. The bowl listens for keys while the apple falls. Short scripts are also easier to fix.
+It feels right because you read and build one script at a time. Scripts that start on the same event run **side by side**. The bowl's `forever` loop never finishes, yet the apple still falls while you steer.
 
 ## The idea
 

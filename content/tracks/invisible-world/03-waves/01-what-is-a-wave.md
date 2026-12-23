@@ -28,6 +28,8 @@ A rubber duck floats in a pond. You drop a stone in the middle and ripples sprea
 
 "A wave carries water (or rope, or air) along with it."
 
+It feels right because you watch the ripples travel across the pond.
+
 The duck just bobs up and down as the ripples pass. It stays in about the same place. A wave carries **energy** from one place to another, but the water itself mostly stays where it was. Think of a stadium wave: the wave races round the stadium, but every fan stays in their seat, just standing up and sitting down.
 
 ## The idea
@@ -52,24 +54,27 @@ Try this:
 
 ## Worked example
 
-Is a wave of falling dominoes a wave in the physics sense?
+You flick one end of a long rope up and down once. Is this a wave, and which kind?
 
-1. Does a disturbance travel along? Yes, the falling moves down the line.
-2. Does energy travel? Yes, each domino passes energy to the next.
-3. Does each domino stay roughly where it was? Yes, it just tips over in place.
-4. So it **behaves like a wave** (though, unlike a real wave, it can only happen once: the dominoes don't stand back up).
+1. Does a disturbance travel along? Yes, a bump runs down the rope.
+2. Does energy travel? Yes, the bump can jerk the far end.
+3. Does the rope stay roughly where it was? Yes, each bit goes up and comes back down.
+4. So it is a **wave**: energy moves along and the rope does not.
+5. To find the kind, compare directions. The rope moves up and down, across the way the bump travels, so it is **transverse**.
 
 ## Your turn (faded example)
 
-You and a friend hold a slinky stretched along the floor. You push your end forward once.
+You and a friend hold a slinky stretched along the floor. You push your end forward and pull it back once.
 
-1. Which way do the coils move? ___
-2. Which way does the squashed-up bit travel? ___
-3. So it's a ___ wave.
+1. Does a disturbance travel along? ___
+2. Does energy travel? ___
+3. Do the coils stay roughly where they were? ___
+4. Which way do the coils move, compared with the way the squashed-up bit travels? ___
+5. So it's a ___ wave.
 
 <details><summary>Answer</summary>
 
-The coils move back and forth along the slinky, the same direction the squashed bit travels. That makes it a longitudinal wave, like sound.
+Yes to the first three: a squashed-up bit runs along, it can push your friend's hand, and each coil comes back. The coils move back and forth along the slinky, the same direction the squashed bit travels. That makes it a longitudinal wave, like sound.
 
 </details>
 

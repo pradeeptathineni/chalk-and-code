@@ -30,7 +30,9 @@ estimatedMinutes: 40
 
 "`range(5)` counts 1, 2, 3, 4, 5."
 
-It gives **0, 1, 2, 3, 4**. There are five numbers, it starts at 0, and it stops before 5.
+It feels right because people count from 1 and stop on the last number they say.
+
+`range(5)` gives **0, 1, 2, 3, 4**. There are five numbers, it starts at 0, and it stops before 5.
 
 ## The idea
 
@@ -107,6 +109,26 @@ It prints:
 1. `total` starts at 0, before the loop. Inside the loop it would reset every pass.
 2. `range(1, 5)` gives 1 to 4.
 3. Each pass adds the current number, so the last total is 10.
+
+The same sum works with `while`. Now you move the counter yourself.
+
+```python
+total = 0
+n = 1
+while n <= 4:
+    total += n
+    n += 1
+print(total)
+```
+
+It prints:
+
+```text
+10
+```
+
+1. The condition says when to keep going: 4 still has to be added, so it is `n <= 4`.
+2. `n += 1` moves `n` toward 5, where the condition is false and the loop stops.
 
 ## Your turn (faded example)
 

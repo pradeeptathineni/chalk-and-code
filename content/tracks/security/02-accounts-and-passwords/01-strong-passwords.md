@@ -62,7 +62,7 @@ Try this:
 A dice word list has $6^5 = 7{,}776$ words, one for each result of five dice. How many four-word passphrases does it give?
 
 1. Each word has 7,776 choices.
-2. Four words: $7{,}776^4$, about 3,700 million million.
+2. Four words: $7{,}776^4$, about 3,700 million million. Multiply, because every first word can be followed by any second word, and so on.
 3. Five words: 7,776 times more again, about 28 million million million.
 4. The strength comes from the rolls. A sentence you invent is far easier to guess than its length suggests.
 

@@ -27,7 +27,7 @@ Clap a steady beat: one clap every half second. Can you do one small move on eac
 
 ## The common wrong idea
 
-"The beep and the move happen together if I write them next to each other." One line finishes before the next begins. `beep(1, 440)` then `forward(1, 1)` is one second of sound, **then** one second of driving.
+"The beep and the move happen together if I write them next to each other." It feels right because in a real dance, music and steps go together. One line finishes before the next begins. `beep(1, 440)` then `forward(1, 1)` is one second of sound, **then** one second of driving.
 
 ## The idea
 
@@ -152,7 +152,7 @@ Many answers work. For example, a 2 second move and a 1 second move inside a loo
 
 1. Start the motors with no time, beep, then `stop()`.
 2. It runs the loop twice, with `note` as 440 and then 550.
-3. 0.5 seconds.
+3. It lasts 0.5 seconds, because $60 \div 120 = 0.5$.
 
 </details>
 

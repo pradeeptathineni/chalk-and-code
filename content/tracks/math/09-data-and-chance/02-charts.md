@@ -29,6 +29,8 @@ A shop's chart shows last year's sales as a short bar and this year's as a bar t
 
 "A bar twice as tall means twice as much."
 
+It feels right because your eye reads the height of a bar as the amount.
+
 Only when the axis starts at **zero**. If it starts at 96, a value of 98 gets a bar 2 high and 102 gets 6 high. The picture triples while the number grew by about 4 in 100.
 
 ## The idea
@@ -56,25 +58,24 @@ The tallest stack is the mode. Then draw the same data as a bar chart and compar
 
 ## Worked example
 
-Use the dot plot above.
+A bar chart shows 60 visitors on Saturday and 66 on Sunday. Its axis starts at 54. Is Sunday really twice as busy?
 
-1. Eight dots, so eight people.
-2. Mode: the tallest stack is at 1.
-3. Median: the 4th and 5th values in order are 1 and 2, so 1.5.
-4. Mean: $0 + 1 + 1 + 1 + 2 + 2 + 3 + 5 = 15$, and $15 \div 8 = 1.875$.
-
-The single 5 pulls the mean above the median.
+1. Check where the axis starts: 54, not zero. So the bar lengths can mislead.
+2. Each bar shows only the part above 54: $60 - 54 = 6$ and $66 - 54 = 12$.
+3. So Sunday's bar looks $12 \div 6 = 2$ times as tall.
+4. Compare the real numbers: $66 - 60 = 6$ more on 60, which is 10 more for every 100. Sunday is only a little busier.
 
 ## Your turn (faded example)
 
-Noon temperatures Monday to Friday were 12, 14, 13, 17 and 18 degrees.
+A bar chart shows 40 books lent in May and 44 in June. Its axis starts at 38.
 
-1. The line goes $\square$ (up or down) from Tuesday to Wednesday.
-2. The steepest rise is from $\square$ to $\square$, a change of $\square$ degrees.
+1. Bar heights above the start: $40 - \square = \square$ and $44 - \square = \square$
+2. June's bar looks $\square$ times as tall as May's.
+3. Real change: $\square$ more on 40, which is $\square$ more for every 100.
 
 <details><summary>Answer</summary>
 
-Down, from 14 to 13. The steepest rise is Wednesday to Thursday, 4 degrees.
+$40 - 38 = 2$ and $44 - 38 = 6$, so June's bar looks 3 times as tall. The real change is 4 more on 40, which is 10 more for every 100.
 
 </details>
 

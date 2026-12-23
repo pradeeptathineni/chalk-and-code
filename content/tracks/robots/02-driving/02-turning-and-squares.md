@@ -27,7 +27,7 @@ Walk a square on the floor. At each corner, how much do you turn? Is it the same
 
 ## The common wrong idea
 
-"`turnLeft(1, 90)` turns 90 degrees." The second number is **seconds**, not degrees. That command would spin the robot for a minute and a half. The robot has no command for an angle, only a speed and a time.
+"`turnLeft(1, 90)` turns 90 degrees." It feels right because 90 is the number of degrees in a square's corner. The second number is **seconds**, not degrees. That command would spin the robot for a minute and a half. The robot has no command for an angle, only a speed and a time.
 
 ## The idea
 
@@ -73,7 +73,7 @@ Make each side of the square 30 cm, using speed 0.5 for the turns (yard values).
 
 1. Side: at speed 1 the robot covers 20 cm per second, so 30 cm takes $30 \div 20 = 1.5$ seconds.
 2. Turn: speed 0.5 turns $0.5 \times 300 = 150$ degrees per second.
-3. A corner takes $90 \div 150 = 0.6$ seconds.
+3. You turn 360 degrees around the whole square, so each corner is $360 \div 4 = 90$ degrees. It takes $90 \div 150 = 0.6$ seconds.
 4. So each corner is `forward(1, 1.5)` then `turnLeft(0.5, 0.6)`, written four times.
 
 ## Your turn (faded example)

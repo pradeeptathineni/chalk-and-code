@@ -71,15 +71,15 @@ Order 3, −6, 0, −1 from least to greatest.
 
 ## Your turn (faded example)
 
-At dawn it is −7 °C and by noon it is 4 °C.
+Order 4, −2, −8, 1 from least to greatest.
 
-1. From −7 up to 0 is $\square$ degrees.
-2. From 0 up to 4 is $\square$ degrees.
-3. The temperature rose $\square$ degrees.
+1. The numbers left of 0 come first: $\square$ and $\square$.
+2. $\square$ is further left than $\square$, so it is smaller.
+3. Order: $\square, \square, \square, \square$
 
 <details><summary>Answer</summary>
 
-7, then 4, so it rose 11 degrees.
+−2 and −8 are left of 0. −8 is further left than −2. The order is −8, −2, 1, 4.
 
 </details>
 
@@ -135,7 +135,7 @@ The diver: 12 m against 9 m. They are $12 + 9 = 21$ m apart in height, because t
 
 1. To the left of zero.
 2. Yes. −8 is smaller than 3, but its absolute value 8 is bigger.
-3. 0.
+3. It is 0, because 0 is no distance from itself on either side.
 
 </details>
 

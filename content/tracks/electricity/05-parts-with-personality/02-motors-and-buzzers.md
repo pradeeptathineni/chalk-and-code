@@ -30,6 +30,8 @@ You swap the two wires on a small motor. Then you swap the two wires on a buzzer
 
 "A motor takes a fixed current, like its label says."
 
+It feels right because a label shows one number for current.
+
 A motor's current depends on what it is doing. Spinning freely it takes little. Held still, it takes much more, and it heats up.
 
 ## The idea
@@ -64,7 +66,7 @@ A project has a 3 V motor, a "3–5 V" active buzzer and a choice of two AA cell
 1. The motor is made for 3 V. 6 V is double its rating and would overheat it.
 2. The buzzer works from 3 to 5 V. 6 V is above its range too.
 3. Two cells, 3 V, suits both.
-4. Connect them in parallel, so each gets the full 3 V and each still works if the other is removed.
+4. Connect the motor and the buzzer in parallel: each has its own path straight across the battery. So each gets the full 3 V and each still works if the other is removed.
 
 ## Your turn (faded example)
 

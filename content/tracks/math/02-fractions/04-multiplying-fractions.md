@@ -58,11 +58,12 @@ Try this:
 
 ## Worked example
 
-Find $\frac{3}{4} \times \frac{2}{9}$.
+A field is $\frac{2}{9}$ planted. $\frac{3}{4}$ of the planted part is corn. What fraction of the field is corn?
 
-1. $\frac{3 \times 2}{4 \times 9} = \frac{6}{36}$.
-2. Divide top and bottom by 6: $\frac{1}{6}$.
-3. Check the size: less than $\frac{2}{9}$, as it should be for three quarters of it.
+1. Corn is a part of a part, so we want $\frac{3}{4}$ of $\frac{2}{9}$.
+2. "Of" means multiply. The cuts make $4 \times 9$ small boxes, and you want $3 \times 2$ of them: $\frac{3 \times 2}{4 \times 9} = \frac{6}{36}$.
+3. Divide top and bottom by 6 to name it simply: $\frac{1}{6}$.
+4. Check the size: $\frac{1}{6}$ is less than $\frac{2}{9}$, as a part of the planted land should be.
 
 ## Your turn (faded example)
 
@@ -128,7 +129,7 @@ After the first gift $\frac{2}{3}$ remain. Half of that is $\frac{1}{2} \times \
 <details><summary>Answer</summary>
 
 1. Multiply.
-2. No.
+2. No. You multiply tops and bottoms, so the pieces need not match first.
 3. Less, because $\frac{9}{10}$ is less than 1. It is 45.
 
 </details>

@@ -28,7 +28,7 @@ In a dark room you can find a wall by holding your hand out. Could a robot "reac
 
 ## The common wrong idea
 
-"The sensor tells the robot how far away the wall is in centimetres." It does not. It reports how much of its own infrared light bounces back, or only whether something is there. A dark or slanted surface returns less, so the same distance can give a different reading.
+"The sensor tells the robot how far away the wall is in centimetres." It feels right because the number changes as the wall gets closer. It does not. It reports how much of its own infrared light bounces back, or only whether something is there. A dark or slanted surface returns less, so the same distance can give a different reading.
 
 ## The idea
 

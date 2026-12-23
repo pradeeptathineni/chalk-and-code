@@ -28,6 +28,8 @@ You sit in a rolling chair and push hard against the wall. The wall doesn't move
 
 "The stronger or heavier one pushes harder."
 
+It feels right because the smaller one usually gets thrown or damaged more.
+
 When a big truck and a small car touch, each pushes the other **equally hard**. The car gets the worse of it because it has less mass, so the same force changes its motion much more.
 
 ## The idea

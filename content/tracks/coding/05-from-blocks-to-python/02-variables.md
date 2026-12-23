@@ -29,6 +29,8 @@ In math, can $x = x + 1$ ever be true? In Python, `x = x + 1` is a normal, usefu
 
 "`=` means the two sides are equal."
 
+It feels right because that is what the sign means in maths.
+
 In Python, `=` is an instruction: work out the right side, then store it under the name on the left. So `x = x + 1` means "take x, add 1, put the result back in x".
 
 ## The idea
@@ -98,24 +100,32 @@ It prints:
 
 ## Your turn (faded example)
 
-Predict the output.
+Fill in the table, then predict the output.
 
 ```python
 coins = 10
+saved = coins
 coins -= 3
 coins = coins * 2
-print(coins)
+print(coins, saved)
 ```
+
+| Line | coins | saved |
+|---|---|---|
+| `coins = 10` | 10 | |
+| `saved = coins` | 10 | 10 |
+| `coins -= 3` | ______ | ______ |
+| `coins = coins * 2` | ______ | ______ |
 
 <details><summary>Answer</summary>
 
 It prints:
 
 ```text
-14
+14 10
 ```
 
-10 becomes 7, then 7 × 2 = 14. `-=` takes away from the current value.
+`coins` becomes 7, then 7 × 2 = 14. `-=` takes away from the current value. `saved` stays 10, because it got the value `coins` had at that moment.
 
 </details>
 
@@ -137,7 +147,7 @@ print(int(a) + int(b))
 
 <details><summary>Answer</summary>
 
-1. 10.
+1. The answer is 10.
 2. It prints:
 
 ```text

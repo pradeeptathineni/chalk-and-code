@@ -30,6 +30,8 @@ A bank card needs the card **and** a PIN. Why not just one of them?
 
 "With two-factor on, I can't be phished."
 
+It feels right because a stolen password alone no longer gets in.
+
 A fake page can ask for your password and then for your code, and pass both to the real site while the code still works. A second step stops many attacks, and some kinds stop much more than others.
 
 ## The idea

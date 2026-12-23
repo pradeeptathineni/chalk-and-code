@@ -29,6 +29,8 @@ Rub a balloon on your hair, then hold it near a wall. It sticks. Hold it near a 
 
 "Rubbing *makes* electricity."
 
+It feels right because nothing seems charged until you rub.
+
 Rubbing doesn't create anything. Everything is already full of electric charges: **protons** with a positive charge and **electrons** with a negative charge, in equal numbers, so they cancel out. Rubbing just **moves some electrons** from one thing to another. Now one thing has extra electrons (negative) and the other is missing some (positive).
 
 ## The idea

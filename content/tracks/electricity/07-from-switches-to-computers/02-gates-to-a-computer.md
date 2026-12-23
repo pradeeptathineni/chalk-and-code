@@ -30,7 +30,9 @@ You can build a circuit that [adds two numbers](../../logic-and-circuits/05-a-ma
 
 "A computer understands what you want."
 
-It does one very small step, then the next, exactly as written. The cleverness is in the program people wrote and in the enormous number of steps each second.
+It feels right because apps often seem to guess what you want.
+
+A computer does one very small step, then the next, exactly as written. Ask for 2 − 7 when you meant 7 − 2, and you get −5. The cleverness is in the program people wrote and in the enormous number of steps each second.
 
 ## The idea
 
@@ -92,6 +94,8 @@ Trace the program above.
 | 3 | ADD 4 | 16 | |
 | 4 | SHOW | 16 | 16 |
 | 5 | STOP | 16 | |
+
+Each tick is one full loop. On tick 1, fetch the slip at address 1, decode it as "load the number 5", execute it by putting 5 in Total, then move on to address 2.
 
 LOAD replaces whatever was in Total. ADD sends Total and the number through the adder and stores the result back. Real processors take several ticks, or overlap several instructions. One tick each keeps the paper version simple.
 

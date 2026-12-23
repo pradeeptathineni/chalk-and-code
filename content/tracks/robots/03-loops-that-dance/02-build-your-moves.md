@@ -27,7 +27,7 @@ A dance teacher says "spin" and everyone knows the whole movement behind that on
 
 ## The common wrong idea
 
-"Writing `def wiggle():` makes the robot wiggle." `def` only **teaches** the word. Nothing moves until you **call** it with `wiggle()`.
+"Writing `def wiggle():` makes the robot wiggle." It feels right because the moves are written right there, like any other commands. `def` only **teaches** the word. Nothing moves until you **call** it with `wiggle()`.
 
 ## The idea
 
@@ -144,13 +144,13 @@ $3 \times 2 = 6$ times.
 
 ## Check yourself
 
-1. What word starts a function definition?
+1. A program has `def spin():` and its steps, but no line `spin()`. When you run it, does the robot spin?
 2. What is the difference between defining and calling?
 3. What is a parameter?
 
 <details><summary>Answer</summary>
 
-1. `def`.
+1. No. `def` only stores the steps, and nothing calls them.
 2. Defining stores the steps. Calling runs them.
 3. A name in the brackets that takes a value at each call.
 

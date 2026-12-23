@@ -29,6 +29,8 @@ Two locks have number wheels. One has 3 wheels, the other 4. How many more setti
 
 "Nobody is going to sit there typing guesses at **my** account."
 
+It feels right if you picture one person guessing by hand.
+
 Nobody has to. Programs do the guessing, and they try many accounts, not only yours. They don't start at `aaaa` either. They start with the passwords people use most.
 
 ## The idea

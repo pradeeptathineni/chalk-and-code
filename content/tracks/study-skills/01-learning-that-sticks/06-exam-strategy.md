@@ -75,13 +75,13 @@ Try this:
 
 1. **Budget.** Save 5 minutes, leaving 40 minutes for 40 marks. That's about 1 minute a mark, so about 3 minutes here.
 2. **Read.** Task: find the speed. Units: km/h.
-3. **Do.** $150 \div 2.5 = 60$.
+3. **Do.** Speed is distance divided by time: $150 \div 2.5 = 60$.
 4. **Write** the unit: 60 km/h.
 5. **Check.** At 60 km/h for 2.5 hours, you travel $60 \times 2.5 = 150$ km.
 
 ## Your turn (faded example)
 
-"At night it is $-3$ degrees. It then gets 5 degrees colder. What is the temperature?" It's worth 2 marks, at 1 minute a mark.
+"At night it is $-3$ degrees. It then gets 5 degrees colder. What is the temperature?" It's worth 2 marks, on a 30-mark, 35-minute test. Save 5 minutes.
 
 1. Time: about $\square$ minutes.
 2. Colder means the number goes $\square$.

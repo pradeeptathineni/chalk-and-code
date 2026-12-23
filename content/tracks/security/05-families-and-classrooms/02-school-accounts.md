@@ -31,6 +31,8 @@ A student leaves a classroom computer signed in. The next student sits down. Lis
 
 "It's only a school account. There's nothing worth taking."
 
+It feels right because there is no money in it.
+
 It can hold personal details, grades, messages with teachers and shared files. It also looks trustworthy, so someone who takes it over can phish classmates.
 
 ## The idea
@@ -74,15 +76,15 @@ Email: "From the Principal: your account closes tonight. Sign in here to keep it
 
 ## Your turn (faded example)
 
-A shared class document holds names and phone numbers and is set to "anyone with the link".
+A text says: "School office: fees are overdue. Pay in the next hour with this link."
 
-1. Risk: ___
-2. Fix: ___
-3. Prevention: ___
+1. Warning signs: ___
+2. How to check: ___
+3. Who to tell, and why: ___
 
 <details><summary>Answer</summary>
 
-The link can be forwarded to anyone. Change access to named people, remove numbers that aren't needed, check the history if the tool shows it, and tell the school's privacy contact. In future, collect only what's needed and share with named accounts.
+Hurry, the school's name and a link picked for you. Don't use the link; ask the office in person or on its usual number. If it is fake, send it to the school's technology staff the way they ask, so they can warn others.
 
 </details>
 
@@ -123,13 +125,13 @@ Two minutes: a signed-in computer story. Three: sign out practice. Three: spot o
 ## Check yourself
 
 1. Why protect staff accounts especially well?
-2. What does FERPA cover?
+2. Under FERPA, what may a parent ask to do with their child's school records?
 3. Who do you tell if a school account is taken over?
 
 <details><summary>Answer</summary>
 
 1. They reach many students' information.
-2. Rights over education records at schools that it applies to.
+2. See them and ask for changes. FERPA gives these rights for education records.
 3. The school's technology staff, right away.
 
 </details>

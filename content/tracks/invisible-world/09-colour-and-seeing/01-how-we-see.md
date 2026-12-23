@@ -28,6 +28,8 @@ In a room with no light at all, can your eyes get used to the dark and eventuall
 
 "We see by sending something out from our eyes."
 
+It feels right because you have to point your eyes at a thing to see it.
+
 People believed that for thousands of years. It's the other way round: light comes **into** your eyes. You see a book because light from a lamp or the Sun **bounces off** the book and some of it lands in your eye. In a room with truly no light, nothing bounces, and you see nothing at all, however long you wait.
 
 ## The idea
@@ -62,15 +64,15 @@ A banana looks yellow. What light is actually reaching your eye from it?
 
 ## Your turn (faded example)
 
-A blueberry looks blue.
+White light from the Sun falls on a ripe tomato. The tomato soaks up the green and blue light.
 
-1. The blueberry reflects mostly ___ light.
-2. That light excites your ___ cones.
+1. The tomato reflects mostly ___ light.
+2. That light excites your ___ cones most.
 3. Your brain calls it ___.
 
 <details><summary>Answer</summary>
 
-It reflects mostly blue light, which excites your blue cones, and your brain calls it blue.
+It reflects mostly red light, the part of white light it does not soak up. That excites your red cones most, and your brain calls it red.
 
 </details>
 

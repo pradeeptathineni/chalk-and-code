@@ -103,15 +103,15 @@ Walk through every row of NAND and check the transistors.
 
 Finish the AND. The NAND stage gives X. The NOT stage has a p-type and an n-type, both with gate X.
 
-1. Row 00: X is ___, so the NOT stage gives Q = ___.
-2. Row 01: X is ___, so Q = ___.
-3. Row 10: X is ___, so Q = ___.
-4. Row 11: X is ___, so Q = ___.
+1. Row 00: X is ___, so the ___-type in the NOT stage is ON and Q = ___.
+2. Row 01: X is ___, so the ___-type is ON and Q = ___.
+3. Row 10: X is ___, so the ___-type is ON and Q = ___.
+4. Row 11: X is ___, so the ___-type is ON and Q = ___.
 5. How many transistors are in the whole AND?
 
 <details><summary>Answer</summary>
 
-X is 1, 1, 1, 0 for the rows 00, 01, 10, 11. The NOT stage flips it, so Q is 0, 0, 0, 1. That's AND. The NAND stage has 4 transistors and the NOT stage has 2, so the AND has 6.
+X is 1, 1, 1, 0 for the rows 00, 01, 10, 11. In the first three rows X is 1, so the n-type is ON and pulls Q down to 0. In row 11 X is 0, so the p-type is ON and pulls Q up to 1. So Q is 0, 0, 0, 1. That's AND. The NAND stage has 4 transistors and the NOT stage has 2, so the AND has 6.
 
 </details>
 

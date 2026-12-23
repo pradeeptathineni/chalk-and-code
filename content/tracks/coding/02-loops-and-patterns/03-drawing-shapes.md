@@ -28,7 +28,9 @@ Draw a square on paper. Put the tip of your pencil at its top left corner, point
 
 ## The common wrong idea
 
-Three turns can draw the last side of a square when you start facing along the first side. You only need to turn at the first three corners to close the outline. A loop that moves and turns four times also turns at the starting corner. That last turn restores the starting direction without drawing another side.
+"`turn right` always points the pencil at the right side of the page."
+
+It feels right because of the word "right". A turn is measured from the way you already face. Face east and turn right 90 degrees: you face south. Turn right 90 again: you face west, which is the left of the page.
 
 ## The idea
 

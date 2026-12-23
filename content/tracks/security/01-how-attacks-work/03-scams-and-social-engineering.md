@@ -32,6 +32,8 @@ The caller is polite and knows her name. Should the office answer?
 
 "Only careless or unintelligent people fall for scams."
 
+It feels right because a trick looks obvious once you know it was one.
+
 Scams work on ordinary good habits: helping, trusting a familiar voice, obeying someone in charge, not wanting to be rude. Anyone who is rushed or worried can be caught. That's why you use a **rule**, not a gut feeling.
 
 ## The idea

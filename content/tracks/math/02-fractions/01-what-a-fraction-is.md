@@ -139,7 +139,7 @@ The first cake was much bigger. Fractions compare parts of their own whole. To c
 
 1. How many equal parts make the whole.
 2. They are equal in size.
-3. 1.
+3. It is 1, because all 6 of the 6 equal parts make one whole.
 
 </details>
 

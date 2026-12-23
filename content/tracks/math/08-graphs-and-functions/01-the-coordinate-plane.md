@@ -63,14 +63,15 @@ Plot $(-3, 4)$ and $(4, -3)$, then find the distance from $(1, 2)$ to $(6, 2)$.
 
 ## Your turn (faded example)
 
-A rectangle has corners at $(1, 1)$, $(5, 1)$ and $(5, 4)$.
+Plot $(-2, 5)$ and $(5, -2)$, then find the distance from $(3, 1)$ to $(3, 7)$.
 
-1. The fourth corner is $(\square, \square)$.
-2. Its width is $\square$ and its height is $\square$.
+1. $(-2, 5)$: go $\square$ left, then $\square$ up. It's in quadrant $\square$.
+2. $(5, -2)$: go $\square$ right, then $\square$ down. It's in quadrant $\square$.
+3. $(3, 1)$ and $(3, 7)$ share the same $\square$ number, so the distance is $\square$ steps.
 
 <details><summary>Answer</summary>
 
-The fourth corner is $(1, 4)$. Width $5 - 1 = 4$ and height $4 - 1 = 3$.
+2 left and 5 up, in quadrant II. 5 right and 2 down, in quadrant IV. They share the across number, so the distance is $7 - 1 = 6$ steps.
 
 </details>
 

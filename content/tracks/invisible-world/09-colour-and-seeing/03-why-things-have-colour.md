@@ -29,6 +29,8 @@ Is a red apple red in the dark? Is it red under a blue lamp? What does "red" eve
 
 "Colour is painted onto things. A red apple is red, whatever the light."
 
+It feels right because an apple looks red in nearly every light you see it in.
+
 An apple doesn't *have* red the way it has a stalk. It **reflects** red light and **soaks up** the other colours. In white light, which contains all colours, the red bounces back to your eyes. Under pure blue light there's no red to reflect, so the apple soaks up everything and looks **black**.
 
 ## The idea

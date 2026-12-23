@@ -62,15 +62,15 @@ Write $\frac{12}{18}$ in simplest form.
 
 ## Your turn (faded example)
 
-Which is bigger, $\frac{3}{5}$ or $\frac{1}{2}$?
+Write $\frac{18}{30}$ in simplest form.
 
-1. $\frac{3}{5} = \frac{\square}{10}$
-2. $\frac{1}{2} = \frac{\square}{10}$
-3. The bigger fraction is $\square$.
+1. 2 divides both: $\frac{\square}{\square}$.
+2. $\square$ divides both: $\frac{\square}{\square}$.
+3. Can you stop now? Say why.
 
 <details><summary>Answer</summary>
 
-$\frac{6}{10}$ and $\frac{5}{10}$, so $\frac{3}{5}$ is bigger.
+$\frac{9}{15}$, then 3 divides both: $\frac{3}{5}$. You can stop, because only 1 divides both 3 and 5.
 
 </details>
 

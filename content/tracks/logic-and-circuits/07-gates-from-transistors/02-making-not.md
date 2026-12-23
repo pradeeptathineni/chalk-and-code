@@ -36,6 +36,8 @@ Predict Q for A = 0 and for A = 1. When A = 1, trace the path from the supply to
 
 "When the transistor is off, the output is 0."
 
+It feels right because "off" and 0 sound like the same thing.
+
 OFF tells you the transistor has opened the path to ground. What else is Q connected to?
 
 Leave out the resistor for a moment. When A = 0, the transistor is OFF, so Q **floats**. It may hold its old voltage for a while. A change in voltage on a nearby wire can shift it.

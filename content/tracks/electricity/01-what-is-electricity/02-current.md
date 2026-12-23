@@ -68,7 +68,7 @@ A charge of 12 C passes through a lamp in 4 seconds. Find the current.
 1. Write what you know: $Q = 12$ C and $t = 4$ s.
 2. Current is charge per second, so divide: $I = Q / t$.
 3. $I = 12 / 4 = 3$ A.
-4. Read it back: 3 coulombs pass each second. Over 4 seconds that is 12 coulombs, which matches.
+4. Read it back: 3 coulombs pass each second. Over 4 seconds, $Q = I \times t = 3 \times 4 = 12$ C, which matches.
 
 ## Your turn (faded example)
 

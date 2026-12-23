@@ -29,6 +29,8 @@ A juice press takes in oranges and gives out juice. What goes into `int("42")`, 
 
 "`print` and `return` both give the answer."
 
+It feels right because when you try code, both can make the answer appear on the screen.
+
 `print` shows something to a **person**. `return` hands a value back to the **program**, which can store it or calculate with it.
 
 ## The idea

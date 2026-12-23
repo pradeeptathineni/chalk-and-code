@@ -29,7 +29,9 @@ A car radio, a TV remote and a rainbow. One of them is not like the others... or
 
 "Radio, light and the beam from a TV remote are completely different things."
 
-They aren't. All three are **light**. They are all the same kind of wave, made of electricity and magnetism, travelling at the same enormous speed. The only thing that changes is how long each wave is. Our eyes happen to notice one small range of lengths, and we call that range "light". The rest is still light; we just can't see it.
+It feels right because you use them for very different jobs.
+
+They are not different things. All three are **light**. They are all the same kind of wave, made of electricity and magnetism, travelling at the same enormous speed. The only thing that changes is how long each wave is. Our eyes happen to notice one small range of lengths, and we call that range "light". The rest is still light; we just can't see it.
 
 ## The idea
 
@@ -100,13 +102,13 @@ $300{,}000{,}000 \div 3 = 100{,}000{,}000$ Hz, which is 100 million hertz or 100
 
 1. What is a wavelength?
 2. What does a frequency of 5 Hz mean?
-3. Two kinds of light: one has long waves, one has short waves. Which travels faster?
+3. In empty space, one kind of light has long waves and another has short waves. Which travels faster?
 
 <details><summary>Answer</summary>
 
 1. A wavelength is the distance from one point on a wave to the matching point on the next wave. Crest to crest is one example.
 2. A frequency of 5 Hz means five waves pass a point each second. Hertz means cycles per second.
-3. Both travel at the same speed in a vacuum. Wavelength changes with frequency, while light’s vacuum speed stays constant.
+3. Neither. All light travels at the same speed in empty space. The shorter wave just has a higher frequency.
 
 </details>
 

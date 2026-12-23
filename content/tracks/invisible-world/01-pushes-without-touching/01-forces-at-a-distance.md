@@ -28,6 +28,8 @@ Hold a fridge magnet a finger's width from the fridge door. Let go. It jumps the
 
 "To push or pull something, you have to touch it."
 
+It feels right because almost every push you make yourself needs a touch.
+
 Most pushes and pulls you feel *are* touching: kicking a ball, pushing a door. But three of the most important forces in the universe work across empty space: **gravity**, **magnetism** and **electric force** (the force behind static electricity).
 
 ## The idea
@@ -55,11 +57,11 @@ Try this:
 
 ## Worked example
 
-Why doesn't the Earth's gravity pull you into the ground hard enough to hurt, while it pulls the Moon all the way around us?
+You rub a balloon on your hair. Held 2 cm above your head, it lifts your hair. Held 50 cm above, your hair stays flat. Why?
 
-1. Gravity only pulls, and it pulls on every bit of mass.
-2. You have a small mass, so the pull on you (your weight) is modest, and the ground pushes back to hold you up.
-3. The Moon is enormous, so even though it's far away and the field is weaker there, the total pull is huge. It also moves sideways very fast, so as it falls it keeps missing: the Moon keeps falling *around* the Earth instead of into it.
+1. Rubbing leaves the balloon and your hair charged, so the balloon's electric field pulls on your hair.
+2. A field gets weaker with distance, so at 50 cm the pull is much smaller than at 2 cm. It is still there.
+3. A hair lifts only if the pull beats its weight. At 50 cm it does not, so your hair stays flat.
 
 ## Your turn (faded example)
 
@@ -90,6 +92,14 @@ Gravity. Magnets and charges can push or pull, depending on which ends or signs 
 <details><summary>Answer</summary>
 
 Put a compass there. Its needle lines up with the field. Move the compass around to map the whole field.
+
+</details>
+
+3. The Moon is far from the Earth, where gravity is weaker. Why is the Earth's pull on it still huge, and why does it not fall in?
+
+<details><summary>Answer</summary>
+
+The Moon has an enormous mass, so the total pull is huge. It also moves sideways very fast, so as it falls it keeps missing: it falls *around* the Earth.
 
 </details>
 

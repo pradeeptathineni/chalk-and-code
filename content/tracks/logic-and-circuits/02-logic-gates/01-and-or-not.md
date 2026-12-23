@@ -162,13 +162,13 @@ Current has to pass through C and at least one of the two parallel switches. In 
 
 ## Check yourself
 
-1. What does a truth table list?
+1. Both inputs of an OR gate are 1. What is the output, and why?
 2. Two switches are wired in series with a bulb. Which gate is that?
 3. What does the small circle on a gate symbol mean?
 
 <details><summary>Answer</summary>
 
-1. Each row lists one combination of inputs and its output. Include every combination so you can check any input you choose.
+1. The output is 1. OR needs at least one input to be 1, and both counts.
 2. AND. Both switches must be closed for the current to get through.
 3. The circle flips the signal. On a NOT gate, 0 becomes 1, and 1 becomes 0.
 

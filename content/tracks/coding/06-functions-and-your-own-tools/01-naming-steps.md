@@ -29,6 +29,8 @@ A recipe says "make the sauce (see page 4)". Why not print the sauce steps again
 
 "Writing `def` runs the steps."
 
+It feels right because you have just written the steps, so it seems they have happened.
+
 `def` only **saves** the steps under a name. They run when you **call** the name with brackets: `cheer()`.
 
 ## The idea

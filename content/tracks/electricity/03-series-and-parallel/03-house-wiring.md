@@ -31,6 +31,8 @@ Switch off a lamp in one room and the refrigerator keeps running. What does that
 
 "A circuit breaker is there to protect the appliance from too much electricity."
 
+It feels right because the breaker switches off when an appliance goes wrong.
+
 Its main job is to protect the **wires in the walls**. Wires carrying too much current get hot and can start a fire. The breaker opens the circuit before that happens.
 
 ## The idea

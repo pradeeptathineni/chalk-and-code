@@ -30,6 +30,8 @@ A red LED wants about 2 V and no more than 20 mA. You have a 9 V battery. What g
 
 "An LED takes only the current it needs, like a bulb rated for that battery."
 
+It feels right because a matched bulb works straight across its battery.
+
 An LED does not hold itself back. A little above its working voltage, the current shoots up and the LED overheats. Something else in the loop must set the current.
 
 ## The idea

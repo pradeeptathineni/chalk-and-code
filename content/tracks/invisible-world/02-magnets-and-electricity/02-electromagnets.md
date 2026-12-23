@@ -28,6 +28,8 @@ A scrapyard crane picks up a whole car with a giant magnet, swings it over a pil
 
 "A stronger battery is the only way to make a stronger electromagnet."
 
+It feels right because in a torch, more battery means more light.
+
 More current helps, but so does **more wire**, and the biggest boost of all costs nothing: **put a piece of iron in the middle**.
 
 ## The idea
@@ -61,15 +63,15 @@ Strength in the sim is turns × current (× 40 with the iron core). A coil has 1
 
 ## Your turn (faded example)
 
-The same coil, 10 turns at 2 A, but without the core.
+A coil has 20 turns, carries 3 A and has an iron core.
 
 1. Turns × current $= \square$
-2. No core, so strength $= \square$
-3. How many times stronger was it with the core? ___
+2. With the core, strength $= \square$
+3. Take the core out. Strength $= \square$
 
 <details><summary>Answer</summary>
 
-$10 \times 2 = 20$, and with no core the strength is just 20. The core made it 40 times stronger.
+$20 \times 3 = 60$. With the core, $60 \times 40 = 2400$. Without it, the strength is just 60.
 
 </details>
 

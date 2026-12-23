@@ -29,7 +29,7 @@ You have USD 5 and you owe USD 8. If you hand over all your money, where do you 
 
 "Adding always makes the number bigger."
 
-Adding a positive number does. Adding a debt leaves you with less.
+It feels right because with counting numbers it always did. Adding a positive number does make it bigger. Adding a debt leaves you with less: $5 + (-3) = 2$.
 
 ## The idea
 
@@ -129,7 +129,7 @@ $-3 + 8 = 5$, then $5 + (-11) = -6$. It is −6 °C.
 <details><summary>Answer</summary>
 
 1. One $+1$ and one $-1$, which make 0.
-2. Negative.
+2. Negative, because a debt added to a debt is a bigger debt.
 3. Negative, because the negative number has the bigger size.
 
 </details>

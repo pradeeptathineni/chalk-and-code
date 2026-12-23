@@ -30,6 +30,8 @@ You download a large file. How could you check that not a single letter changed,
 
 "A hash is encryption you can reverse if you have the key."
 
+It feels right because both turn readable text into scrambled characters.
+
 A hash has no key and no way back. It is made to check, not to hide and recover.
 
 ## The idea
@@ -74,9 +76,9 @@ for word in ["cat", "Cat"]:
 
 Find the toy hash of `bee`.
 
-1. b=2, e=5, e=5.
-2. Sum: 12.
-3. Last digit: 2.
+1. Turn each letter into its number: b=2, e=5, e=5.
+2. Add them, so every letter counts: 12.
+3. Keep only the last digit, so the hash is always one digit long: 2.
 
 ## Your turn (faded example)
 
@@ -134,7 +136,7 @@ It shows your copy is the same as the file that value was made from. It doesn't 
 
 <details><summary>Answer</summary>
 
-1. No.
+1. No. A hash uses no key and has no way back.
 2. Random data stored with each account and mixed into the password hash.
 3. Two different inputs with the same output.
 

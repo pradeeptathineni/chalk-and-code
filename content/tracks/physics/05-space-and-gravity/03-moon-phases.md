@@ -28,6 +28,8 @@ Have you ever seen the Moon in the daytime? Draw what it looked like, and mark w
 
 "Earth's shadow covers part of the Moon and makes the phases."
 
+It feels right because shadows do make dark parts, and Earth's shadow sometimes does cross the Moon.
+
 Earth's shadow reaches the Moon only during a **lunar eclipse**, which happens at a full Moon. The ordinary phases come from our **viewing angle**.
 
 ## The idea
@@ -58,14 +60,15 @@ You see half of the Moon lit, high in the sky at sunset. Which phase?
 
 ## Your turn (faded example)
 
-A full Moon rises.
+You see half of the Moon lit, high in the south at sunrise (seen from the northern half of the world). Which phase?
 
-1. The Moon is on the ___ side of Earth from the Sun.
-2. So it rises around ___.
+1. Half lit means a quarter Moon.
+2. At sunrise the Sun is in the ___. So this Moon is a quarter turn ___ of the Sun.
+3. So it is ___ (growing or shrinking), and the phase is ___.
 
 <details><summary>Answer</summary>
 
-The opposite side. It rises around sunset, as the Sun goes down on the other side of the sky.
+The Sun is in the east, so the Moon is a quarter turn west of it. It is shrinking toward new, so this is the last quarter.
 
 </details>
 

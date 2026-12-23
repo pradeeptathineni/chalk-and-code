@@ -28,6 +28,8 @@ You are keeping score in a game of catch. Where do you keep the number between o
 
 "`change score by 1` and `set score to 1` do the same job."
 
+It feels right because both blocks name `score` and a number.
+
 `set` throws the old value away and puts in a new one. `change` adds to the old value. After five catches, `change` shows 5. `set` shows 1.
 
 ## The idea
@@ -104,7 +106,7 @@ Write the value after each line.
 
 <details><summary>Answer</summary>
 
-1. 5.
+1. The answer is 5.
 2. 6 × 4 = 24.
 3. `if lives < 1:` then `stop all`. Put it inside the `forever` loop, or right after the change.
 4. 7 × 2 = 14 and 2 × 3 = 6, so 14 − 6 = 8.

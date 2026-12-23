@@ -27,9 +27,11 @@ Break a bar magnet in half, right between its north and south ends. Do you get o
 
 ## The common wrong idea
 
-"North and south are two different stuffs, packed into each end."
+"Snap a magnet in half and you get one north piece and one south piece."
 
-Every magnet, however small, has **both** a north and a south pole. Snap a magnet in half and you get two smaller magnets, each with its own north and south. Keep breaking it and the same thing happens, all the way down to single atoms, which behave like tiny magnets themselves.
+It feels right because the two ends behave differently, as if each held its own thing.
+
+Every magnet, however small, has **both** a north and a south pole. Snap a magnet in half and you get two smaller magnets, each with its own north and south. Keep breaking it and the same thing happens, all the way down to the tiny groups of atoms inside it, which line up like tiny magnets.
 
 ## The idea
 
@@ -92,13 +94,13 @@ At any spot, the field points in just one direction. If two lines crossed, the f
 
 ## Check yourself
 
-1. What happens when two north poles meet?
+1. You snap a bar magnet in half. What poles does each piece have?
 2. On a field-line picture, how can you tell where the field is strongest?
 3. Why does a compass point north?
 
 <details><summary>Answer</summary>
 
-1. They repel. Like magnetic poles push apart.
+1. Each piece has both a north and a south pole. You can't cut one pole off by itself.
 2. Field lines are closest together where the field is strongest. Line density represents field strength.
 3. A compass needle lines up with Earth’s magnetic field. Its north end points toward Earth’s magnetic south near the geographic North Pole.
 

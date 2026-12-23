@@ -28,9 +28,9 @@ You have a bulb and an LED that look about the same size. You turn each one arou
 
 ## The common wrong idea
 
-"A part that does not light is broken."
+"An LED works either way round, like a bulb."
 
-An LED that stays dark is often just backwards. Turn it round before you throw it out.
+It feels right because a small bulb glows whichever way you connect it. An LED lets current through one way only. Swap its two legs and it goes dark. Swap them back and it lights.
 
 ## The idea
 
@@ -75,8 +75,8 @@ Try this:
 A bag says: "Red LED, $V_f$ 2.0 V, 20 mA max." You have two AA cells and a 330 Ω resistor. Is it safe and will it light?
 
 1. The supply is 3 V, above 2.0 V, so there is enough push to light it.
-2. The resistor gets $3 - 2 = 1$ V.
-3. Current: $1 / 330 \approx 0.0030$ A, about 3 mA.
+2. The LED takes about 2.0 V, so the resistor gets the rest: $3 - 2 = 1$ V.
+3. Current is the resistor's volts divided by its ohms: $1 / 330 \approx 0.0030$ A, about 3 mA. The LED is in the same loop, so it gets this current too.
 4. 3 mA is far below 20 mA, so it is safe. It will glow, though not at full strength.
 
 ## Your turn (faded example)
@@ -130,13 +130,13 @@ Connect a green LED with its resistor one way across the battery leads, and a re
 ## Check yourself
 
 1. What does a diode do?
-2. Name the two numbers to look up.
+2. An LED with a resistor stays dark on two AA cells. What do you try first?
 3. Which needs a resistor to protect it, a matched bulb or an LED?
 
 <details><summary>Answer</summary>
 
 1. Lets current through one way only.
-2. Forward voltage and maximum current.
+2. Turn it round. It lets current through one way only.
 3. The LED.
 
 </details>

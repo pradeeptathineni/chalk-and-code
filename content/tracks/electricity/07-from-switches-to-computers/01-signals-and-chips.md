@@ -31,7 +31,9 @@ Your night light turned a smooth change in light into an LED that was mostly on 
 
 "A computer stores numbers as different amounts of electricity, like a dial."
 
-Most computers use only two states. A voltage counts as **0** or **1**. Bigger numbers are made from many of these, side by side.
+It feels right because voltage can have any value, like a dial.
+
+Most computers use only two states. A voltage counts as **0** or **1**, and a small wobble does not change which. Bigger numbers are made from many of these, side by side.
 
 ## The idea
 

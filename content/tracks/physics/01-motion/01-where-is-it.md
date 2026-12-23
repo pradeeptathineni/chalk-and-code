@@ -30,7 +30,9 @@ There are two honest answers. You covered 8 m of floor. But you ended up exactly
 
 "Distance and displacement are the same thing with a fancier word."
 
-They agree only when you move in one direction and never turn back. The moment you turn around, they split apart.
+It feels right because on a one-way walk the two numbers match.
+
+They agree only when you move in one direction and never turn back. The moment you turn around, they split apart. Walk 4 m out and 4 m back: distance 8 m, displacement 0.
 
 ## The idea
 
@@ -110,13 +112,13 @@ No. The straight line from start to end is the shortest possible path, so the si
 ## Check yourself
 
 1. What three choices do you need before a position means anything?
-2. Write displacement as a formula.
+2. You walk 5 m east, then 2 m back west. East is positive. What are your distance and displacement?
 3. Which one can be negative: distance or displacement?
 
 <details><summary>Answer</summary>
 
 1. Choose an origin, a direction that counts as positive, and a unit. Those choices define the coordinate.
-2. Displacement is final position minus initial position, $\Delta x=x_f-x_i$. It compares the two endpoints.
+2. Distance is 7 m, the whole path. Displacement is $+3$ m, because you end 3 m east of the start.
 3. Displacement can be negative. Distance is the length of the path and cannot be negative.
 
 </details>

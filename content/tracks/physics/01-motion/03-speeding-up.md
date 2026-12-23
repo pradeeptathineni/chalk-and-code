@@ -30,6 +30,8 @@ Hold that thought. Most people say yes. The sim below is going to argue with the
 
 "Zero velocity means zero acceleration," and its cousin, "negative acceleration means slowing down."
 
+They feel right because a parked car has neither speed nor acceleration, and "negative" sounds like "less".
+
 Acceleration is about how velocity is **changing**, not what it is right now. At the top of the throw the velocity is zero, but it is changing from up to down, so the acceleration is still $9.8\text{ m/s}^2$ downward. And negative acceleration only means slowing down if the velocity is positive.
 
 ## The idea

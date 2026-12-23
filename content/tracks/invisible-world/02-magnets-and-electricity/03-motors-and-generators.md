@@ -28,7 +28,9 @@ A motor turns electricity into movement. Could you run it backwards: turn moveme
 
 "A magnet sitting inside a coil will make electricity."
 
-It won't. In 1831 Michael Faraday found that a magnet makes current only while it's **moving** (or, more exactly, while the magnetic field through the coil is **changing**). A magnet that just sits there makes nothing at all.
+It feels right because a magnet and a coil are the two parts a generator needs.
+
+A still magnet makes nothing. In 1831 Michael Faraday found that a magnet makes current only while it's **moving** (or, more exactly, while the magnetic field through the coil is **changing**). A magnet that just sits there makes nothing at all.
 
 ## The idea
 
@@ -63,10 +65,11 @@ You hold the magnet still and move the **coil** onto it instead.
 
 1. Is the magnetic field through the coil changing? ___
 2. So does current flow? ___
+3. Pushing the magnet in swung the meter right. Moving the coil onto that same end swings it ___.
 
 <details><summary>Answer</summary>
 
-Yes and yes. It doesn't matter which one moves: what matters is that the field through the coil changes. That's why some generators spin the magnet and others spin the coil.
+Yes, yes and right. The coil and magnet get closer either way. It doesn't matter which one moves: what matters is that the field through the coil changes. That's why some generators spin the magnet and others spin the coil.
 
 </details>
 

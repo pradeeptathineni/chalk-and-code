@@ -28,6 +28,8 @@ You give the same hard shove to an empty shopping cart and a full one. Which spe
 
 "A bigger force means a bigger speed."
 
+It feels right because pushing harder on a bike does get you going faster.
+
 A force sets how fast the speed **changes**. A small force that lasts a long time can build up a large speed.
 
 ## The idea
@@ -70,14 +72,15 @@ So each second, the crate gets 3 m/s faster.
 
 ## Your turn (faded example)
 
-A 1,000 kg car speeds up at $2 \text{ m/s}^2$.
+An 8 kg box is pushed with 40 N. Friction is 24 N the other way. Find the acceleration.
 
-1. $F_\text{net} = m \times a = \square \times \square$
-2. $F_\text{net} = \square$
+1. Net force first: $\square - \square = \square$ N
+2. $a = F_\text{net} / m = \square / \square$
+3. $a = \square \text{ m/s}^2$
 
 <details><summary>Answer</summary>
 
-$1{,}000 \times 2 = 2{,}000$ N, in the direction the car is speeding up.
+The net force is $40 - 24 = 16$ N, so $a = 16 / 8 = 2 \text{ m/s}^2$, in the direction of the push.
 
 </details>
 

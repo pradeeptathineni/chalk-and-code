@@ -29,6 +29,8 @@ You wrote `area` last week and need it again today. Copying it works. What goes 
 
 "To reuse code, copy and paste it."
 
+It feels right because copying is quick and the copy works at once.
+
 Every copy must then be fixed by hand, and one gets missed. Keep **one** copy and import it.
 
 ## The idea
@@ -91,6 +93,11 @@ assert clamp(5, 0, 10) == 5
 assert clamp(-3, 0, 10) == 0
 assert clamp(12, 0, 10) == 10
 assert clamp(10, 0, 10) == 10
+
+def heal(health, bonus):
+    return clamp(health + bonus, 0, 100)
+
+assert heal(90, 30) == 100
 print("all checks passed")
 ```
 
@@ -102,7 +109,8 @@ all checks passed
 
 1. `assert` does nothing when its condition is true, and stops the program when it is false.
 2. The checks cover inside, below, above, and on an edge.
-3. After any change to `clamp`, run them again.
+3. `heal` is built from `clamp`, so the limit rule is written only once. 90 + 30 is 120, and `clamp` brings it down to 100.
+4. After any change to `clamp`, run the checks again.
 
 ## Your turn (faded example)
 

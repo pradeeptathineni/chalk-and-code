@@ -28,6 +28,8 @@ When you drink through a straw, do you pull the drink up? Here's a puzzle: no ma
 
 "Suction pulls things."
 
+It feels right because your mouth seems to do all the work on a straw.
+
 There's no such thing as a pull from "suction". When you sip on a straw, you **lower the air pressure** inside your mouth. The air outside is still pushing down on the drink in the glass with its full weight, and that **push** forces the drink up the straw into the space where the pressure is lower.
 
 ## The idea

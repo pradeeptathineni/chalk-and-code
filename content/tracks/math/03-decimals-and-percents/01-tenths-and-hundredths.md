@@ -132,7 +132,7 @@ The smallest time wins: 12.38. As hundredths of a second the times are 1240, 123
 
 1. Tenths.
 2. Yes. 20 hundredths equal 2 tenths.
-3. 10.
+3. The answer is 10, because a tenth splits into 10 hundredths.
 
 </details>
 

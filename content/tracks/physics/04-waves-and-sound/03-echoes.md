@@ -28,9 +28,9 @@ Sound crosses a room too fast to time with a stopwatch. How could you still meas
 
 ## The common wrong idea
 
-"Echoes only happen in mountains and caves."
+"No echo means the sound didn't bounce."
 
-Sound reflects off almost every wall. In a small room the reflections return so quickly that they blur into the original. You notice them as ringing, not as a second clap.
+It feels right because you hear only one clap. But sound reflects off almost every wall. In a small room the reflections return so quickly that they blur into the original. You notice them as ringing, not as a second clap.
 
 ## The idea
 

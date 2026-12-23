@@ -30,6 +30,8 @@ You find an unlocked phone on a bench. Without meaning any harm, what could you 
 
 "There's nothing important on my phone."
 
+It feels right when you keep no money or school work on it.
+
 It probably holds your email, and email can reset other accounts. It holds photos, messages, contacts and maybe a way to pay.
 
 ## The idea
@@ -63,10 +65,10 @@ Try this:
 Ravi leaves a school laptop on a bus.
 
 1. Ravi tells a parent and the school at once. The laptop isn't Ravi's, so the school decides what to do with it.
-2. The school locks it remotely.
-3. Ravi changes the school password from home.
-4. The bus company is contacted through its official number.
-5. Ravi signs out other sessions from the account's security page.
+2. The school locks it remotely, so whoever finds it can't get in.
+3. Ravi changes the school password from home, in case the laptop is still signed in.
+4. The bus company is contacted through its official number, so no stranger can pose as it.
+5. Ravi signs out other sessions from the account's security page, which cuts the lost laptop off from the account.
 
 ## Your turn (faded example)
 

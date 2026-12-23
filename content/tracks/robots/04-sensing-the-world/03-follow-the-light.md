@@ -27,7 +27,7 @@ A moth heads for a lamp without a map. What is the least it needs to know to get
 
 ## The common wrong idea
 
-"The robot needs to know where the lamp is." It never does. It only asks, many times a second, which side is brighter **now**, and takes a small step that way.
+"The robot needs to know where the lamp is." It feels right because you would look for the lamp before walking to it. It never does. It only asks, many times a second, which side is brighter **now**, and takes a small step that way.
 
 ## The idea
 

@@ -74,14 +74,15 @@ Find $-2 - (-9)$.
 
 ## Your turn (faded example)
 
-Find $6 - 10$.
+Find $-3 - (-8)$.
 
-1. Rewrite: $6 + \square$.
-2. The answer is $\square$.
+1. Change to adding the opposite: $-3 + \square$.
+2. Different signs: $\square - \square = \square$, and the answer is $\square$.
+3. Check by adding back: $\square + (-8) = -3$.
 
 <details><summary>Answer</summary>
 
-$6 + (-10) = -4$.
+$-3 + 8$. Then $8 - 3 = 5$, and 8 is bigger, so $+5$. Check: $5 + (-8) = -3$.
 
 </details>
 

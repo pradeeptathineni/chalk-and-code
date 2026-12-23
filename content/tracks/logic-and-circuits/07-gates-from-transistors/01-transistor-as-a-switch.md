@@ -36,6 +36,8 @@ Picture a doorbell button that closes when a wire connected to it carries a 1. S
 
 "Current flows from the gate through the transistor to the lamp."
 
+It feels right because the wire into the gate looks like the start of the path.
+
 Think of a faucet. You turn the handle to let water flow, but the water comes from the pipe.
 
 In the lamp circuit, the gate acts like the handle. Its voltage controls a separate path for current. The supply provides the current that lights the lamp.

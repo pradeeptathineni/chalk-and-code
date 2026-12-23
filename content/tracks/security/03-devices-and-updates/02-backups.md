@@ -29,6 +29,8 @@ Your school project is on one laptop. List three different things that could mak
 
 "My files sync to the cloud, so they're backed up."
 
+It feels right because you can see the files on a second device.
+
 Syncing keeps copies **the same**. Delete or damage a file on one device and the change may copy everywhere. A backup keeps an **older** copy you can go back to. Some cloud services keep old versions for a while; check what yours does.
 
 ## The idea

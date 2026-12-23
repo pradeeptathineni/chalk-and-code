@@ -29,6 +29,8 @@ A resistor passes 10 mA on 2 V, 20 mA on 4 V, and 30 mA on 6 V. Predict the curr
 
 "The current is just the number on the battery."
 
+It feels right because the only number you see on a battery seems to say what it gives out.
+
 The battery sets the voltage. The current depends on what you connect to it. The same 3 V can push a tiny current through a large resistance and a big one through a small resistance.
 
 ## The idea

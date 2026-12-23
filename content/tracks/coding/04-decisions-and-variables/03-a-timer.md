@@ -26,9 +26,9 @@ Count down from 5 out loud. Say what you do between one number and the next, and
 
 ## The common wrong idea
 
-"A countdown can be `wait 30 seconds`, with nothing else."
+"`repeat until` stops the moment its question turns true, even halfway through a pass."
 
-That ends at the right time, but the player sees nothing for 30 seconds. To show the time left, wait in small pieces and change a number after each one.
+It feels right because "until" sounds like something that watches all the time. The loop only checks **before** each pass. Put a `play sound` block in the loop, after `change [time left] by -1`. On the last pass `time left` becomes 0, and the sound still plays.
 
 ## The idea
 
@@ -70,7 +70,15 @@ Three passes and four checks. About 3 seconds go by.
 
 ## Your turn (faded example)
 
-Make a stopwatch that reports how long it takes to press space.
+**Part 1.** Trace a countdown from 4 that drops by 2 each pass. The first row is done.
+
+| Check | time left = 0? | What the pass does |
+|---|---|---|
+| 1 | no, it is 4 | wait, change to 2 |
+| 2 | ______ | ______ |
+| 3 | ______ | ______ |
+
+**Part 2.** Make a stopwatch that reports how long it takes to press space.
 
 ```text
 when green flag clicked
@@ -80,6 +88,10 @@ when green flag clicked
 ```
 
 <details><summary>Answer</summary>
+
+Part 1: check 2 says no, it is 2, so wait and change to 0. Check 3 says yes, so leave the loop. That is two passes and three checks.
+
+Part 2:
 
 ```text
     say timer
@@ -99,7 +111,7 @@ The `timer` block holds the seconds since `reset timer`. To keep the number, use
 
 <details><summary>Answer</summary>
 
-1. 10.
+1. The answer is 10.
 2. 20 ÷ 2 = 10 passes. 10 × 2 = about 20 seconds.
 3. The values are 15, 13, 11, 9, 7, 5, 3, 1, −1 and so on. It skips 0, so the loop never ends.
 4. `repeat until time left < 1`.

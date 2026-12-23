@@ -28,6 +28,8 @@ Put a coin on a hardback book and slowly tilt the book. The coin stays, stays, s
 
 "Friction is always bad. It only slows things down."
 
+It feels right because we notice it when it stops a sliding box or wears out a shoe.
+
 You couldn't walk without it. Your shoe pushes back on the floor, and friction stops the shoe from slipping, so **you** go forward. Friction acts against **sliding** between surfaces, and sometimes that is exactly what gets you moving.
 
 ## The idea

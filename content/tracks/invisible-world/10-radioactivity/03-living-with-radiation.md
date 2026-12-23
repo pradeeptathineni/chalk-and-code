@@ -29,6 +29,8 @@ You are slightly radioactive. So is your lunch, especially if it has a banana in
 
 "Any radiation at all is dangerous, and only nuclear accidents have it."
 
+It feels right because radiation is mostly in the news when something has gone wrong.
+
 Radiation has been all around us since before life began. It comes from rocks, from space, and from inside our own bodies. This everyday **background radiation** is small, and life has always lived with it. What matters is **how much**, and for how long.
 
 ## The idea
@@ -62,18 +64,18 @@ Try this:
 
 ## Worked example
 
-A doctor uses a tracer with a half-life of 6 hours. What fraction is left in the body after one day?
+You stand 1 metre from a weak source, then step back to 2 metres. How much of the radiation do you get now?
 
-1. One day is 24 hours, which is $24 \div 6 = 4$ half-lives.
-2. Halve four times: $1 \to \frac12 \to \frac14 \to \frac18 \to \frac{1}{16}$.
-3. Only **1/16** is left after a day (and the body flushes some out too). That's why short half-lives are chosen for tracers.
+1. Compare the distances: $2 \div 1 = 2$, so you're 2 times further away.
+2. Radiation spreads out both across and up. At 2 times the distance, it covers an area $2 \times 2 = 4$ times as big.
+3. The same radiation is shared over 4 times the area, so you get **one-quarter** as much. That's why distance keeps you safer.
 
 ## Your turn (faded example)
 
 You stand 1 metre from a weak source, then step back to 3 metres.
 
 1. You're ___ times further away.
-2. Radiation spreads out, so it drops by $3 \times 3 = \square$
+2. Radiation spreads out both across and up, so it covers an area ___ $\times$ ___ = ___ times as big.
 3. You get about ___ of what you got before.
 
 <details><summary>Answer</summary>

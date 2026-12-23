@@ -29,6 +29,8 @@ Your phone knows where you are to within a few metres, anywhere on Earth, even i
 
 "GPS satellites watch you and tell your phone where you are."
 
+It feels right because a map app shows your dot, as if someone above were watching.
+
 The satellites have no idea where you are. They just keep announcing, over and over: "This is satellite number 12, and the time is exactly ..." Your phone does all the working out.
 
 ## The idea
@@ -61,7 +63,7 @@ Try this:
 A signal from a satellite takes 0.07 seconds to arrive. How far away is the satellite?
 
 1. Light travels 300,000 km every second.
-2. $300{,}000 \times 0.07 = 21{,}000$.
+2. Distance is speed times time: $300{,}000 \times 0.07 = 21{,}000$ km.
 3. The satellite is about **21,000 km** away.
 
 ## Your turn (faded example)
@@ -105,7 +107,7 @@ Light travels $300{,}000{,}000 \times 0.000001 = 300$ m in that time. Your map w
 
 1. No. GPS satellites send timed signals, and your phone only receives them. The phone calculates its position from those signals.
 2. The signal travels at a known speed, so distance equals speed times travel time. A longer delay means a farther satellite.
-3. A known distance from one satellite places you on a circle around it. More satellite distances narrow down your location.
+3. A known distance from one satellite places you somewhere on a sphere around it, which meets the ground in a circle. More satellite distances narrow down your location.
 
 </details>
 

@@ -30,6 +30,8 @@ You have a light sensor whose resistance rises in the dark, and a transistor tha
 
 "The sensor switches the LED off and on itself."
 
+It feels right because you cover the sensor and the LED reacts at once.
+
 The sensor only changes its resistance. The divider turns that into a voltage, and the transistor turns the voltage into an on or off.
 
 ## The idea
@@ -68,7 +70,7 @@ With 6 V and 47 kΩ on top, how small must the sensor's resistance be to keep th
 2. While off, no current enters the base, so the divider formula works: $V = 6 \times R / (47000 + R)$.
 3. At the tipping point $V = 0.7$. The sensor takes 0.7 V and the fixed resistor takes $6 - 0.7 = 5.3$ V.
 4. In series, the voltages are in proportion to the resistances: $R / 47000 = 0.7 / 5.3$.
-5. $R \approx 6200$ Ω. Below about 6.2 kΩ, the LED is off.
+5. Multiply both sides by 47000: $R = 47000 \times 0.7 / 5.3 \approx 6200$ Ω. Below about 6.2 kΩ, the LED is off.
 
 ## Your turn (faded example)
 

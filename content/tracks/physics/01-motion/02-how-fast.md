@@ -28,7 +28,9 @@ Two friends both finish a 400 m lap of a track in 80 s. One ran steadily; the ot
 
 "A steeper position graph means the object is higher up" or "is further away."
 
-Height on an $x$–$t$ graph tells you **where** it is. **Steepness** tells you **how fast** the position is changing. Those are different questions.
+It feels right because the graph looks like a picture of a hill.
+
+Height on an $x$–$t$ graph tells you **where** it is. **Steepness** tells you **how fast** the position is changing. Those are different questions. A line can sit high and stay flat: the object is far away and not moving.
 
 ## The idea
 
@@ -60,9 +62,9 @@ Try this:
 
 A cyclist is at $x = 20\text{ m}$ at $t = 2\text{ s}$ and at $x = 65\text{ m}$ at $t = 11\text{ s}$.
 
-1. $\Delta x = 65 - 20 = 45\text{ m}$
-2. $\Delta t = 11 - 2 = 9\text{ s}$
-3. $v_\text{avg} = 45 / 9 = 5\text{ m/s}$ in the positive direction.
+1. Change in position, end minus start: $\Delta x = 65 - 20 = 45\text{ m}$
+2. Time that change took, end minus start: $\Delta t = 11 - 2 = 9\text{ s}$
+3. Velocity is the change in position each second: $v_\text{avg} = 45 / 9 = 5\text{ m/s}$. It is positive, so the cyclist moved in the positive direction. On an $x$–$t$ graph this is rise over run, the slope.
 
 ## Your turn (faded example)
 
@@ -99,13 +101,13 @@ $(-6 - 4)/(5 - 0) = -2\text{ m/s}$.
 
 1. What is the difference between speed and velocity?
 2. On an $x$–$t$ graph, what does a flat line mean?
-3. Velocity is the ____ of the position–time graph.
+3. On an $x$–$t$ graph, line A is high and flat. Line B is low and steep. Which object is moving faster?
 
 <details><summary>Answer</summary>
 
 1. Speed has size only, while velocity includes direction. Velocity is signed when you choose a positive direction.
 2. It means the object is not changing position. A horizontal graph has zero slope.
-3. Velocity is the slope of the position–time graph. Slope is change in position divided by change in time.
+3. B. Speed shows in the steepness, not the height, and a flat line means at rest.
 
 </details>
 

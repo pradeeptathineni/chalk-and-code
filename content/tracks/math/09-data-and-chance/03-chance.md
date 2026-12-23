@@ -29,6 +29,8 @@ Flip a coin 10 times. Did you get exactly 5 heads? If you got 7, is the coin unf
 
 "I've had five heads in a row, so tails is due."
 
+It feels right because about half of many flips are tails, so a run of heads seems to need evening out.
+
 The coin has no memory. The next flip is still one half heads. What happens over many flips is that a lucky streak gets **swamped** by the thousands around it, not paid back.
 
 ## The idea
@@ -129,8 +131,8 @@ No, it favours you. Your ways are $5 + 6 + 5 = 16$. Your friend's are $1 + 2 + 3
 
 <details><summary>Answer</summary>
 
-1. 1.
-2. 36.
+1. The answer is 1, because it happens every time.
+2. The answer is 36, because each of 6 results on one die pairs with 6 on the other.
 3. Only one pair makes 2, while six pairs make 7.
 
 </details>

@@ -108,7 +108,7 @@ Predict the table for "A and B, or C." Then build the circuit and test it. Q = (
 
 ## Your turn (faded example)
 
-Predict the table for Q = (A AND B) OR (NOT A). Here A branches to two gates, the AND and the NOT.
+Predict the table for Q = (A AND B) OR (NOT A). This time one input needs a branch.
 
 1. Rows, in counting order: 00, 01, 10, 11.
 2. Fill in A AND B: ___, ___, ___, ___.

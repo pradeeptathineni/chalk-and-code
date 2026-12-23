@@ -29,6 +29,8 @@ A rectangular field is 30 m by 40 m. Walking along two edges from one corner to 
 
 "The long side is the two short sides added: $c = a + b$."
 
+It feels right because adding is the usual way to put two lengths together.
+
 That would make cutting across no shorter than going round. A straight line is always shorter than the bent route. It's the **squares** on the sides that add, not the sides.
 
 ## The idea
@@ -60,9 +62,11 @@ At home: on squared paper, cut squares of side 3, 4 and 5. Lay them edge to edge
 
 A right triangle has short sides 6 cm and 8 cm. Find the long side. Then find the other short side of a triangle with long side 13 cm and one side 5 cm.
 
-1. $c^2 = 36 + 64 = 100$, so $c = 10$ cm.
-2. $5^2 + b^2 = 13^2$, so $25 + b^2 = 169$.
-3. $b^2 = 144$, so $b = 12$ cm.
+1. The long side is $c$, so add the two squares: $c^2 = 6^2 + 8^2 = 36 + 64 = 100$.
+2. Undo the square with a square root: $c = 10$ cm, because $10 \times 10 = 100$.
+3. Now 13 is the long side, so it is $c$ and stands alone: $5^2 + b^2 = 13^2$, so $25 + b^2 = 169$.
+4. Subtract 25 from both sides to leave $b^2$ alone: $b^2 = 144$.
+5. Take the square root: $b = 12$ cm.
 
 ## Your turn (faded example)
 
@@ -123,13 +127,13 @@ Across the floor: $9 + 16 = 25$, so 5. That floor diagonal and the height 12 mak
 
 1. Which side is $c$?
 2. When does the theorem apply?
-3. What is $\sqrt{81}$?
+3. A right triangle has short sides 6 and 8. How long is the longest side?
 
 <details><summary>Answer</summary>
 
 1. The longest side, opposite the right angle.
 2. Only to triangles with a right angle.
-3. 9, because $9 \times 9 = 81$.
+3. The answer is 10, because $36 + 64 = 100$ and $10 \times 10 = 100$.
 
 </details>
 

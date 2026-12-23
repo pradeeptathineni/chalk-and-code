@@ -29,6 +29,8 @@ On a math graph, which way is up as y gets bigger? Guess whether a computer scre
 
 "A bigger y is higher up."
 
+It feels right because on a maths graph, a bigger y is higher.
+
 On the canvas, `(0, 0)` is the **top left** corner. x grows to the right and y grows **downward**. This is also unlike Scratch, where 0, 0 is the middle and y grows up.
 
 ## The idea

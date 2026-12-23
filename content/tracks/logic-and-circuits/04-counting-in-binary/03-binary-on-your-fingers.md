@@ -157,7 +157,7 @@ Left ring (256) fits in 365, leaving 109. Left middle (128) doesn't fit. Left in
 
 <details><summary>Answer</summary>
 
-1. 8. The values go 1, 2, 4, 8, 16 from the thumb.
+1. The answer is 8. The values go 1, 2, 4, 8, 16 from the thumb.
 2. 1,023, with all ten fingers up. That's $2^{10} - 1$.
 3. Each finger is a bit with its own place value. The number depends on which fingers are up, not only how many.
 

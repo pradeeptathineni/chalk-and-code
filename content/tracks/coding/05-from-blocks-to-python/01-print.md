@@ -36,7 +36,9 @@ Write your guess before you run it.
 
 "The computer will work out what I meant."
 
-It reads exactly what you typed. `Print` with a capital P is a different name from `print`. A missing quote or bracket stops the program before it starts.
+It feels right because a person reading the same line would understand it.
+
+The computer reads exactly what you typed. `Print` with a capital P is a different name from `print`. A missing quote or bracket stops the program before it starts.
 
 ## The idea
 
@@ -89,20 +91,27 @@ The exact wording of messages differs between Python versions. Read the last lin
 
 ## Your turn (faded example)
 
-Fill the blanks so the program prints `6 cats` and then `9`.
+This program has two mistakes. It should print `6 cats`, `9`, and `Done`.
 
 ```text
-print(____ * 3, "cats")
-print(______)
+print(2 * 3, "cats")
+Print(4 + 5)
+print("Done)
 ```
 
-The second line must use `+` with two numbers.
+1. Run it. Python reports a `SyntaxError` for line 3, because the string never ends. Nothing prints.
+2. Fix line 3: ______
+3. Run again. What prints first, and which error comes next, for which line? ______
+4. Fix that line: ______
 
 <details><summary>Answer</summary>
+
+Line 3 becomes `print("Done")`. On the next run `6 cats` prints, then a `NameError` comes for line 2, because `Print` has a capital P. Change it to `print`.
 
 ```python
 print(2 * 3, "cats")
 print(4 + 5)
+print("Done")
 ```
 
 It prints:
@@ -110,9 +119,8 @@ It prints:
 ```text
 6 cats
 9
+Done
 ```
-
-2 × 3 is 6. Any two numbers that add to 9 work on the second line.
 
 </details>
 

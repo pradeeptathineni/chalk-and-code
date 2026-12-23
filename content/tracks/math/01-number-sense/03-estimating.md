@@ -27,9 +27,9 @@ Someone says $48 + 33 = 711$. Can you tell it is wrong without working out the r
 
 ## The common wrong idea
 
-"An estimate is a wild guess."
+"To estimate, work out the exact answer, then round it."
 
-A guess comes from nowhere. An estimate comes from the numbers in the problem, made simpler. You can say how you got it.
+It feels right because the exact answer is usually what gets marked. But $48 + 33 = 81$, then "about 80", saves no work and checks nothing. Round first: $50 + 30 = 80$.
 
 ## The idea
 
@@ -60,15 +60,16 @@ Estimate $387 + 214$ to the nearest hundred.
 
 ## Your turn (faded example)
 
-Estimate $6 \times 48$.
+Estimate $578 + 196$ to the nearest hundred.
 
-1. 48 rounds to $\square$.
-2. $6 \times \square = \square$.
-3. Is the exact answer more or less than the estimate? Why?
+1. 578 is closer to $\square$.
+2. 196 is closer to $\square$.
+3. The sum is about $\square$.
+4. The exact sum is 774. Does it fit your estimate?
 
 <details><summary>Answer</summary>
 
-48 rounds to 50, and $6 \times 50 = 300$. The exact answer is less, because 50 is bigger than 48. It is $300 - 12 = 288$.
+600 and 200, so the sum is about 800. Yes, 774 fits. It is a bit less than 800, because both numbers were rounded up.
 
 </details>
 

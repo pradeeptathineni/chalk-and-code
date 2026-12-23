@@ -29,6 +29,8 @@ You want two bulbs on one battery, both as bright as one on its own. You also wa
 
 "Two bulbs must each get half as much, because one battery is shared."
 
+It feels right because sharing one thing between two usually gives each half.
+
 That happens in series. In parallel each bulb is connected straight across the battery, so each gets the full push. The battery pays for it: it has to supply **more** current.
 
 ## The idea

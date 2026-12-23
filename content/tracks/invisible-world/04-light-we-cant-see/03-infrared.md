@@ -95,13 +95,13 @@ The signal is light, and your hand blocks it, just as it would block a flashligh
 
 ## Check yourself
 
-1. Who discovered infrared, and how?
+1. A TV remote sends infrared. Why doesn't it warm your hand?
 2. How does a TV remote send "volume up"?
 3. Why might a robot's infrared sensor miss a black object?
 
 <details><summary>Answer</summary>
 
-1. William Herschel discovered infrared in 1800 by measuring temperatures beyond the red end of a spectrum. The thermometer warmed most outside visible red.
+1. Its beam is far too weak to warm anything. Infrared is light, not heat itself.
 2. The remote sends a coded pattern of infrared pulses. The TV reads the pattern as a command.
 3. A black surface absorbs much of the infrared instead of reflecting it to the sensor. Less reflected light returns.
 

@@ -29,6 +29,8 @@ What is $38 + 25$? Do it in your head, then tell someone exactly what you did. C
 
 "The right way is to line up the digits in your head and carry."
 
+It feels right because that is the method often taught on paper. Try $300 - 298$. Borrowing takes several steps, but counting up from 298 shows 2 at once.
+
 That method is fine on paper. In your head it asks you to hold many small digits at once. Moving whole chunks is often easier.
 
 ## The idea
@@ -61,15 +63,14 @@ Find $467 + 198$.
 
 ## Your turn (faded example)
 
-Find $83 - 57$ by counting up.
+Find $356 + 297$.
 
-1. From 57 to 60 is $\square$.
-2. From 60 to 83 is $\square$.
-3. Altogether: $\square$.
+1. 297 is $\square$ short of 300, so add 300 instead: $356 + 300 = \square$.
+2. That added $\square$ too many. Take them back: $\square$.
 
 <details><summary>Answer</summary>
 
-3, then 23, so 26. Check by adding back: $57 + 26 = 83$.
+297 is 3 short of 300. $356 + 300 = 656$, then $656 - 3 = 653$.
 
 </details>
 
@@ -117,13 +118,13 @@ One way: $48 + 27 = 75$, and $100 - 75 = 25$. Another: $100 - 48 = 52$, then $52
 
 ## Check yourself
 
-1. What makes a number friendly?
+1. In $67 + 25$, what would you add to 67 first to reach a friendly number?
 2. You added 30 instead of 29. How do you fix it?
 3. How can addition check a subtraction?
 
 <details><summary>Answer</summary>
 
-1. It is easy to add to or take from, often because it ends in 0.
+1. Add 3. It makes 70, which is easy to add to.
 2. Take 1 away from the result.
 3. Add the answer to the number you took away. You should get the number you started with.
 

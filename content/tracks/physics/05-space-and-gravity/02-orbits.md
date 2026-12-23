@@ -29,6 +29,8 @@ Throw a ball level and it lands a few steps away. Throw harder and it lands fart
 
 "There's no gravity in space, so astronauts float."
 
+It feels right because they look weightless in videos.
+
 At the height of the space station, about 400 km, gravity is still nearly nine tenths as strong as on the ground. The station and everyone in it are **falling together**. Nothing presses them to the floor, so they float.
 
 ## The idea
@@ -60,22 +62,25 @@ No screen? Swing a soft ball of socks in a stocking in slow circles, in a clear 
 
 ## Worked example
 
-The space station circles Earth about every 92 minutes. How many times a day is that?
+Imagine no air and no hills. A ball is fired level from a tower at 8 km each second. Does it get closer to the ground?
 
-1. Minutes in a day: $24 \times 60 = 1{,}440$.
-2. $1{,}440 / 92 \approx 15.7$.
-3. Astronauts see the Sun rise about 16 times a day.
+1. Gravity pulls it down, so in the first second it falls about 5 m below a level line. Its sideways speed does not change that.
+2. In the same second it travels 8 km along. The Earth is round, so over 8 km the ground curves down about 5 m below that line.
+3. Compare the two: the ball drops 5 m and so does the ground. Its height stays the same.
+4. This carries on second after second. The ball keeps falling and keeps missing, so it is in orbit.
 
 ## Your turn (faded example)
 
-A satellite takes 120 minutes per orbit.
+Now the ball is fired at 4 km each second. Over 4 km the ground curves down about 1.3 m.
 
-1. Minutes in a day $= \square$
-2. Orbits each day $= \square / 120 = \square$
+1. In the first second the ball falls about $\square$ m.
+2. In that second the ground drops away $\square$ m.
+3. So the ball gets $\square$ m closer to the ground.
+4. In the end it ___.
 
 <details><summary>Answer</summary>
 
-1,440 minutes, so $1{,}440 / 120 = 12$ orbits each day.
+The ball falls 5 m while the ground drops 1.3 m, so it gets 3.7 m closer. It is too slow to orbit, and in the end it hits the ground.
 
 </details>
 

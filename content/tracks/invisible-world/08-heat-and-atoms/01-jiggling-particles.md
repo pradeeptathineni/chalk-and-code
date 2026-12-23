@@ -28,6 +28,8 @@ Drop a little food colouring into a glass of still water and don't stir. Come ba
 
 "Solid things are solid all the way through, and things that look still are still."
 
+It feels right because your desk looks smooth and stays where you put it.
+
 Everything, your desk, the air, your hand, is made of **particles** far too small to see: **atoms**, often joined into groups called **molecules**. And they are **never still**. In a solid they jiggle on the spot. In a liquid they slide past each other. In a gas they fly about freely. The food colouring spreads because slow swirls in the water carry it, and the water molecules keep bumping it around.
 
 ## The idea
@@ -94,13 +96,13 @@ They only jiggle on the spot, over tiny distances, and they all jiggle in differ
 ## Check yourself
 
 1. What is everything made of?
-2. What did Robert Brown see, and what did Einstein work out about it?
+2. You don't stir. Why does food colouring still spread through water?
 3. Do the particles in a solid move?
 
 <details><summary>Answer</summary>
 
 1. Everything is made of tiny particles, such as atoms and molecules. Their arrangement and motion make different materials.
-2. Brown saw tiny specks from pollen jiggle, and Einstein explained that water molecules bump them. Random collisions cause the motion.
+2. The water is never still. Slow swirls carry the colour, and water molecules keep bumping it around.
 3. Yes. Solid particles vibrate around fixed places. They cannot travel freely through the solid.
 
 </details>

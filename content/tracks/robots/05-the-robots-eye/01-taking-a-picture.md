@@ -73,6 +73,7 @@ How many pixels are in a 256 by 192 picture?
 2. $256 \times 192 = 49152$ pixels.
 3. A color pixel stores 3 numbers, so $49152 \times 3 = 147456$ numbers.
 4. A gray pixel stores 1, so a gray picture needs only 49152.
+5. The bottom right pixel is `getPixel(pic, 255, 191)`. Counting starts at 0, so each number is one less than the size.
 
 **Paper version:** draw an 8 by 8 grid, shade a simple face and label x and y. Read one pixel's address to a partner and let them shade it on their own grid.
 

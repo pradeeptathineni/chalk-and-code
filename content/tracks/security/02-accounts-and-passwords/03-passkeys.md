@@ -30,6 +30,8 @@ Suppose you could sign in by unlocking your own phone, and there was no password
 
 "A passkey sends my fingerprint to the website."
 
+It feels right because you touch the sensor at the moment you sign in.
+
 Your fingerprint or face only unlocks the key **on your device**. The website gets a proof made with the key, not your fingerprint and not the private key itself.
 
 ## The idea
@@ -67,7 +69,8 @@ Leo adds a passkey to an email account.
 1. In the account's security settings, choose **add a passkey**.
 2. Unlock the phone to confirm. The phone creates the pair and keeps the private key.
 3. Leo signs out and signs in again to test it.
-4. Leo saves recovery codes on paper in a drawer at home, and checks that the recovery phone number is current.
+4. Leo saves recovery codes on paper in a drawer at home, and checks that the recovery phone number is current. These give a way back in if the phone is lost.
+5. Later, a link opens a sign-in page with a name that only looks like the email site's. No passkey is offered, because Leo's passkey was made for the real name. Leo closes the page and opens the real site from a bookmark.
 
 ## Your turn (faded example)
 

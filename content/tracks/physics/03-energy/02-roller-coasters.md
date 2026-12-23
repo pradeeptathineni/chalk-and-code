@@ -29,6 +29,8 @@ A coaster with no motor after the first hill has to get over every later hill. W
 
 "A heavier cart goes much faster down the hill."
 
+It feels right because gravity does pull harder on a heavier cart.
+
 A heavier cart has more height energy, but it also needs more energy to move at each speed. The two grow together. Without friction, a light cart and a heavy cart reach the same speed.
 
 ## The idea
@@ -71,7 +73,7 @@ The same cart reaches the top of the 4 m hill.
 
 1. Drop from the start: $6 - 4 = \square$ m
 2. Motion energy: $100 \times 9.8 \times \square = \square$ J
-3. Speed: $v^2 = 39.2$, so $v \approx \square$ m/s
+3. Speed: $\tfrac12 \times 100 \times v^2 = \square$, so $v^2 = \square$ and $v \approx \square$ m/s
 
 <details><summary>Answer</summary>
 

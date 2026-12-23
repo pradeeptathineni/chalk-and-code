@@ -29,6 +29,8 @@ A box is 4 cubes long, 3 wide and 2 high. How many cubes fill it? Now double eve
 
 "Double the sides, double the volume."
 
+It feels right because "double" sounds like it should carry straight through.
+
 Each of the three directions doubles, so the number of cubes is multiplied by $2 \times 2 \times 2 = 8$. Build a $2 \times 2 \times 2$ block next to a single cube to see it.
 
 ## The idea
@@ -58,9 +60,10 @@ At home: measure an empty food box in whole centimetres and work out its volume.
 
 A fish tank is 50 cm long, 30 cm wide and 40 cm high. How many litres does it hold if the water stops 5 cm below the top?
 
-1. Water height: $40 - 5 = 35$ cm.
-2. Volume: $50 \times 30 \times 35 = 52500$ cm³.
-3. In litres: $52500 \div 1000 = 52.5$ litres.
+1. Use the water's height, not the tank's: $40 - 5 = 35$ cm.
+2. One layer of water, 1 cm deep, holds $50 \times 30 = 1500$ cm³.
+3. There are 35 layers: $1500 \times 35 = 52500$ cm³.
+4. 1000 cm³ make 1 litre: $52500 \div 1000 = 52.5$ litres.
 
 ## Your turn (faded example)
 

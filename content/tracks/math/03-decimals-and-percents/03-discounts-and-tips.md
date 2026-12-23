@@ -62,19 +62,20 @@ A meal costs USD 36 and you add a 15% tip. Find the total.
 1. 10% of 36 is 3.60.
 2. 5% is half of that: 1.80.
 3. The tip is $3.60 + 1.80 = 5.40$.
-4. The total is $36 + 5.40 = 41.40$, so USD 41.40. One step: $36 \times 1.15 = 41.40$.
+4. The total is $36 + 5.40 = 41.40$, so USD 41.40. One step: you pay the whole bill and 15% more, which is 115%. So $36 \times 1.15 = 41.40$.
 
 ## Your turn (faded example)
 
-A USD 60 jacket is 25% off.
+A USD 60 jacket is 25% off. Find the sale price.
 
-1. You pay $\square$ percent of the price.
-2. As a decimal that is $\square$.
-3. The sale price is USD $\square$.
+1. 10% of 60 is $\square$.
+2. 25% is two lots of 10% and half of one more: $\square$.
+3. A discount comes off, so the sale price is USD $\square$.
+4. One step: you pay $\square$ percent, so $60 \times \square = \square$.
 
 <details><summary>Answer</summary>
 
-75 percent, 0.75, and USD 45.
+10% is 6, and 25% is $6 + 6 + 3 = 15$. The sale price is $60 - 15 = 45$, so USD 45. In one step, you pay 75 percent: $60 \times 0.75 = 45$.
 
 </details>
 
@@ -128,8 +129,8 @@ No. $100 \times 0.8 = 80$, then $80 \times 0.8 = 64$. That is 36% off, because t
 
 <details><summary>Answer</summary>
 
-1. 65%.
-2. 1.2.
+1. You pay 65%, because $100 - 35 = 65$.
+2. Multiply by 1.2, which is the whole bill (1) plus the tip (0.2).
 3. It is a percent of a smaller price.
 
 </details>

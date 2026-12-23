@@ -33,6 +33,8 @@ You want to test each vault on every combination of keys or windows, with none m
 
 "One more input means one more row."
 
+It feels right because adding one thing to a list usually adds one line.
+
 Take row 01 from the two-input table. If C is 0, you get 010. If C is 1, you get 011. Each of the four rows gives you two rows, so you get eight. Each new input doubles the count.
 
 ## The idea
@@ -111,8 +113,8 @@ Which gates and wiring make it?
 Here is another lamp. Q for rows 000 to 111 is 0, 0, 0, 1, 1, 1, 1, 1.
 
 1. Which rows give Q = 1? Write them as three digits.
-2. Four of them have A = 1. What does that tell you? If A is on, is anything else needed?
-3. One more lit row has A = 0. Which one is it? What must B and C be there?
+2. Look at the rows with A = 1. If A is on, is anything else needed?
+3. Which lit rows have A = 0? What must B and C be there?
 4. Put it together: Q is on when ___ is 1, or when ___ and ___ are both 1.
 5. How would you wire it?
 6. Check rows 001 and 010.

@@ -122,13 +122,13 @@ A second question could be "What does a plant make, and what gas does it give of
 
 ## Check yourself
 
-1. What are the three moves?
+1. A page looks familiar, but with the book shut you cannot say its main points. Do you know it yet?
 2. Why can rereading feel better than it works?
 3. You tried to recall and got it wrong. What next?
 
 <details><summary>Answer</summary>
 
-1. Close, recall, check.
+1. Not yet. You can recognize it, but you cannot recall it.
 2. The page becomes familiar, and familiarity feels like knowing even when you couldn't produce it yourself.
 3. Check the right answer, fix yours, and try that one again later.
 

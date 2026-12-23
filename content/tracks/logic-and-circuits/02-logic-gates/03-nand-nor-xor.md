@@ -35,6 +35,8 @@ Use 0 for down and 1 for up. Write down what the light does for 00, 01, 10, and 
 
 "NAND means flip each input, then AND them."
 
+It feels right because a NOT stuck on a gate could sit on either side of it.
+
 Try that with A = 1 and B = 0. Flip both inputs and you get 0 and 1. Then 0 AND 1 gives 0.
 
 NAND flips the **output** of AND. With the same inputs, 1 AND 0 gives 0. Flip that 0 and you get 1.
@@ -148,13 +150,13 @@ XOR gives 1 when an odd number of inputs are 1. In order, Q is 0, 1, 1, 0, 1, 0,
 ## Check yourself
 
 1. Which gate gives 1 only when its inputs are different?
-2. What does the small circle on a gate symbol mean?
+2. A NAND gate has A = 1 and B = 0. What is the output, and why?
 3. For which input row does NOR give 1?
 
 <details><summary>Answer</summary>
 
 1. XOR. It gives 1 for 01 and 10 and 0 for 00 and 11.
-2. The signal is flipped. AND with a circle is NAND, and OR with a circle is NOR.
+2. The output is 1. AND gives 0 for this row, and NAND flips it.
 3. Row 00. That's the only row where OR gives 0, and NOR flips that 0 to 1.
 
 </details>

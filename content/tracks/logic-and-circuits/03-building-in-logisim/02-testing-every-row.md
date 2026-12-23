@@ -38,6 +38,8 @@ Which rows would you try next?
 
 "If it works on a few rows, it works."
 
+It feels right because each correct row feels like proof.
+
 Two gates can agree on three rows and differ on the fourth. If you skip that row, how will you tell them apart?
 
 
@@ -109,7 +111,7 @@ If you knew the box had to be OR or XOR, testing 11 alone would be enough. With 
 A circuit with three inputs, A, B, and C, has a 3-input AND gate inside. You want to test it fully.
 
 1. How many rows are there? ___
-2. Write the rows in counting order: 000, 001, 010, ___, ___, ___, ___, ___.
+2. Write the rows in counting order. Start with 000, 001, 010 and carry on until you run out.
 3. What should Q be in each row?
 4. If you tested only 000 and 111, would you catch a gate that was really an OR?
 

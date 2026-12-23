@@ -93,7 +93,7 @@ Add 011 (3) and 001 (1) one column at a time. Use a full adder in each column, s
 1. **Right column.** A is 1, B is 1, and Cin is 0, because nothing comes in from the right. Two 1s make binary 10. The sum is 0 and Cout is 1.
 2. **Middle column.** A is 1, B is 0, and Cin is the 1 from the right column. Two 1s again. The sum is 0 and Cout is 1.
 3. **Left column.** A is 0, B is 0, and Cin is the 1 from the middle. One 1. The sum is 1 and Cout is 0.
-4. Read the sums from left to right: 1, 0, 0. The answer is 100.
+4. The last Cout is 0, so there's no new digit on the left. Read the sums from left to right: 1, 0, 0. The answer is 100.
 5. Check it. Binary 100 is 4, and 3 + 1 is 4.
 
 Each column does the same job. The only thing that changes between columns is what comes into Cin.

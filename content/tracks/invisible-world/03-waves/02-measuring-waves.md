@@ -28,6 +28,8 @@ You shake a rope faster and faster. Do the waves get longer or shorter? Make a g
 
 "Shaking faster makes the wave travel faster."
 
+It feels right because your hand is working harder.
+
 On the same rope, pulled just as tight, waves always travel at the **same speed**. Shaking faster makes **more** waves, so each one has to be **shorter** to fit. The speed depends on the rope (how heavy, how tight), not on your hand.
 
 ## The idea
@@ -66,14 +68,15 @@ Waves travel along a rope at 3 m/s and you shake it 1.5 times a second. How long
 
 ## Your turn (faded example)
 
-Water waves 4 m long pass a pier, and 0.5 of a wave passes every second.
+Water waves travel past a pier at 2 m/s, and 0.5 of a wave passes every second. How long is each wave?
 
-1. speed = wavelength × frequency = ___ × ___
-2. speed = ___
+1. speed = wavelength × frequency, so wavelength = speed ÷ ___
+2. wavelength = ___ ÷ ___
+3. wavelength = ___ m
 
 <details><summary>Answer</summary>
 
-$4 \times 0.5 = 2$ m/s.
+wavelength = speed ÷ frequency, so $2 \div 0.5 = 4$ m.
 
 </details>
 
@@ -97,13 +100,13 @@ It halves. The speed stays the same, so if frequency doubles, wavelength must ha
 
 ## Check yourself
 
-1. What does the amplitude of a wave tell you?
+1. You shake a rope twice as often, at the same tightness. What happens to the wave speed and the wavelength?
 2. What is frequency, and what unit do we measure it in?
 3. Write the rule linking speed, wavelength and frequency.
 
 <details><summary>Answer</summary>
 
-1. Amplitude tells you the maximum displacement from the resting position. A taller wave has greater amplitude.
+1. The speed stays the same and the wavelength halves, because twice as many waves must fit.
 2. Frequency is the number of waves passing each second, measured in hertz (Hz). One hertz is one cycle per second.
 3. Speed equals wavelength times frequency, or $v = f\lambda$. The units multiply to distance per second.
 

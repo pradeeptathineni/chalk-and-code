@@ -81,16 +81,16 @@ The robot beeps only when you shine the light. More on `if` comes in [Robots tha
 
 ## Your turn (faded example)
 
-The readings are left 900, center 1500, right 2400. Where is the light?
+The left sensor reads 400 with a flashlight on it and 2600 in the plain room. Choose a dividing line.
 
 ```text
-smallest reading: ____
-so the light is toward the: ____
+halfway: (____ + ____) ÷ 2 = ____
+the light is on it when the reading is ____ that number
 ```
 
 <details><summary>Answer</summary>
 
-The smallest is 900, on the left. Small means bright, so the light is toward the left.
+$(400 + 2600) \div 2 = 1500$. The light is on it when the reading is below 1500, because small means bright.
 
 </details>
 
@@ -131,13 +131,13 @@ It acts when it is dark, because big means dark. In a dim room the readings may 
 ## Check yourself
 
 1. Does a small reading mean bright or dark?
-2. How many light sensors does `getLight()` report?
+2. `getLight("left")` gives 300 and `getLight("right")` gives 3000. Which side is brighter?
 3. What is a threshold?
 
 <details><summary>Answer</summary>
 
 1. Bright.
-2. Three.
+2. The left side. A smaller reading means more light.
 3. A chosen number that separates two cases.
 
 </details>

@@ -27,7 +27,7 @@ Clap, tap the desk, clap, tap the desk, clap, tap the desk. How many pairs did y
 
 ## The common wrong idea
 
-A repeat block can look like a shortcut for the next line only. Look at the blocks tucked inside it. If both clap and tap are inside, both happen on every pass. A block below the loop runs after all the passes.
+A repeat block can look like a shortcut for the next line only. It feels right because a repeat often has just one action inside it. Look at the blocks tucked inside it. If both clap and tap are inside, both happen on every pass. A block below the loop runs after all the passes.
 
 ## The idea
 

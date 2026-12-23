@@ -28,6 +28,8 @@ In December, people in New York wear coats while people in Sydney go to the beac
 
 "It's summer when Earth is closer to the Sun."
 
+It feels right because you get warmer as you move closer to a fire.
+
 Earth is closest to the Sun in early January, in the middle of the northern winter. Its distance changes only a little. Distance can't explain opposite seasons at the same time.
 
 ## The idea

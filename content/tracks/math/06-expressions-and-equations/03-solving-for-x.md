@@ -27,7 +27,7 @@ Two boxes and 3 marbles balance 11 marbles. What would you take away first?
 
 ## The common wrong idea
 
-"Divide just the parts I feel like." From $2x + 6 = 14$, someone writes $x + 6 = 7$.
+"Divide just the parts I feel like." From $2x + 6 = 14$, someone writes $x + 6 = 7$. It feels right because both sides did get divided by something.
 
 Dividing by 2 has to act on **everything** on each side: $x + 3 = 7$. Another slip is "moving a number across and it changes sign" without knowing why. It's subtraction from both sides, so write it that way until it feels obvious.
 
@@ -58,10 +58,10 @@ Try this:
 
 Solve $5x + 2 = 2x + 14$.
 
-1. Subtract $2x$ from both sides: $3x + 2 = 14$.
-2. Subtract 2 from both sides: $3x = 12$.
-3. Divide both sides by 3: $x = 4$.
-4. Check: $5 \times 4 + 2 = 22$ and $2 \times 4 + 14 = 22$.
+1. There are $x$s on both sides. Subtract $2x$ from both, so they are on one side only: $3x + 2 = 14$.
+2. Undo the add 2: subtract 2 from both sides: $3x = 12$.
+3. Undo the times 3: divide both sides by 3: $x = 4$.
+4. Check in the first equation: $5 \times 4 + 2 = 22$ and $2 \times 4 + 14 = 22$.
 
 ## Your turn (faded example)
 

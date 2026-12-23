@@ -29,6 +29,8 @@ Your eyes can see red, orange, yellow, green, blue and violet. Guess: out of *al
 
 "The rainbow is most of the light there is."
 
+It feels right because the rainbow is all the light you have ever seen.
+
 The rainbow is a **tiny** slice. Open the sim and find the coloured stripe on the bar: it's barely wider than the marker. Everything else, from waves longer than a football field to waves smaller than an atom, is light our eyes simply can't detect.
 
 ## The idea
@@ -101,7 +103,7 @@ Both are light, and "radiation" just means energy spreading out. But wifi waves 
 
 ## Check yourself
 
-1. Name the seven kinds of light in order.
+1. Name the seven kinds of light in order, from longest waves to shortest.
 2. Which kind of light is a TV remote? Which is wifi?
 3. As the waves get shorter, what happens to the energy?
 

@@ -29,6 +29,8 @@ A sensor can supply only a tiny current. A lamp needs a hundred times more. How 
 
 "More base current always means more lamp current."
 
+It feels right because over the first part of the range, it is true.
+
 Only up to a point. The lamp and battery set a ceiling. Once the transistor is fully on, extra base current changes nothing you can see.
 
 ## The idea
@@ -62,10 +64,10 @@ Try this:
 
 A lamp needs 50 mA. The gain is 100. The signal is 5 V. Choose a base resistor.
 
-1. Least base current: $50 / 100 = 0.5$ mA.
-2. Allow a margin. Aim for about 1 mA.
-3. The resistor has $5 - 0.7 = 4.3$ V across it.
-4. $R = 4.3 / 0.001 = 4300$ Ω.
+1. Least base current: the gain multiplies the base current, so divide the lamp current by it. $50 / 100 = 0.5$ mA.
+2. Allow a margin, because gain varies. Aim for about 1 mA.
+3. The base sits at about 0.7 V, so the resistor has the rest: $5 - 0.7 = 4.3$ V.
+4. Ohm's law, with 1 mA as 0.001 A: $R = 4.3 / 0.001 = 4300$ Ω.
 5. A common value nearby is 4.7 kΩ. It gives $4.3 / 4700 \approx 0.91$ mA, which could drive 91 mA, well over the 50 mA needed. So it is fully on.
 
 ## Your turn (faded example)

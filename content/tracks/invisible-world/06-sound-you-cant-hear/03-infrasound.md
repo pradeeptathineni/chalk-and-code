@@ -29,6 +29,8 @@ When a neighbour plays music loudly, what do you hear through the wall: the sing
 
 "High sounds and low sounds travel the same way, just at different pitches."
 
+It feels right because a bass note and a high note from one speaker reach you together.
+
 All sound travels at the same speed in air, but **low sounds travel much further** before fading away. Walls, air and trees soak up high sounds quickly. Long, low waves roll on through. That's why the bass makes it through the wall, and why thunder far away is a low rumble while thunder close by is a sharp crack.
 
 ## The idea
@@ -55,7 +57,7 @@ Try this:
 
 How long is an elephant's 15 Hz rumble in air?
 
-1. wavelength = speed ÷ frequency.
+1. wavelength = speed ÷ frequency. In air, sound travels about 340 m every second.
 2. $340 \div 15 \approx 23$.
 3. Each wave is about **23 metres** long, as long as two buses.
 

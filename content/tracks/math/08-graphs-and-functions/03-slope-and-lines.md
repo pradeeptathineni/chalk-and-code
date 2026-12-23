@@ -29,6 +29,8 @@ One ramp climbs 1 m over 2 m of ground. Another climbs 2 m over 6 m. The second 
 
 "The line that's higher up is steeper."
 
+It feels right because higher on the page looks like more.
+
 Height tells you **where** the line is. Steepness is how much it rises **for each step across**. The first ramp rises $1 \div 2 = 0.5$ per metre, the second $2 \div 6 \approx 0.33$, so the first is steeper.
 
 ## The idea

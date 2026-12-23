@@ -31,6 +31,8 @@ Pour different amounts of water into two identical glass bottles. Tap the sides,
 
 "More water always means a lower note."
 
+It feels right if you have only tapped glasses, where this is what happens.
+
 It depends on **what vibrates**. Tapping shakes the glass and water together, and more water gives a **lower** note. Blowing shakes the air above the water, and more water leaves less air, giving a **higher** note.
 
 ## The idea
@@ -67,8 +69,8 @@ A string half as long, with the same tightness, vibrates twice as fast. A string
 
 A string vibrates at 300 Hz.
 
-1. Half as long: $300 \times \square = \square$ Hz
-2. Twice as long: $300 \div \square = \square$ Hz
+1. Half as long, so it vibrates ___ as fast: $\square$ Hz
+2. Twice as long, so it vibrates ___ as fast: $\square$ Hz
 
 <details><summary>Answer</summary>
 

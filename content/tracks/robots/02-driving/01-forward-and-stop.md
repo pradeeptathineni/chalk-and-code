@@ -81,15 +81,22 @@ backward(0.5, 2)
 
 ## Your turn (faded example)
 
-In the yard, make the robot go forward exactly 50 cm at speed 0.5.
+In the yard, where does the robot end up after this?
 
 ```text
-forward(0.5, ____)
+forward(0.5, 7)
+wait(2)
+backward(1, 1)
 ```
+
+1. Forward: $10 \times 7 = \square$ cm
+2. `wait(2)` adds $\square$ cm
+3. Back: $\square \times 1 = \square$ cm
+4. It ends $\square$ cm ahead of the start, after $\square$ seconds.
 
 <details><summary>Answer</summary>
 
-Speed 0.5 is 10 cm per second, so it needs $50 \div 10 = 5$ seconds: `forward(0.5, 5)`.
+70 cm forward, 0 cm while waiting, then $20 \times 1 = 20$ cm back. It ends 50 cm ahead, after $7 + 2 + 1 = 10$ seconds.
 
 </details>
 

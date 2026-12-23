@@ -29,6 +29,8 @@ A phone says its battery is at 50%. A laptop says 50% too. Do they hold the same
 
 "25% means 25."
 
+It feels right because 25 is the number you see, and 25% of 100 really is 25.
+
 It means 25 out of every 100 **of something**. 25% of 8 is 2. 25% of 800 is 200. A percent has no size until you know the whole.
 
 ## The idea

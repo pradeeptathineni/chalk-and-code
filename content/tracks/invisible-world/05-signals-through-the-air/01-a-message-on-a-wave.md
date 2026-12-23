@@ -28,6 +28,8 @@ A radio wave is a steady wiggle of invisible light, millions to billions of time
 
 "The radio station sends the sound itself through the air."
 
+It feels right because what comes out of the radio sounds just like the voice that went in.
+
 Sound can't travel far. Shout across a football field and the far end barely hears you. A radio station turns the sound into a pattern of **changes** in a radio wave, which flies at the speed of light for hundreds of kilometres. Your radio reads the changes and turns them back into sound.
 
 ## The idea
@@ -65,7 +67,7 @@ With AM in the sim, a 1 is a big wave and a 0 is a small wave. The receiver sees
 With FM, a 1 is fast wiggles and a 0 is slow wiggles. You receive: slow, fast, slow, slow, fast, slow, slow, fast.
 
 1. Bits: 0 1 ___ ___ ___ ___ ___ ___
-2. Type "I" into the sim and compare.
+2. Which letter is it? H is 01001000, and the letter codes count up in alphabet order. Type your answer into the sim to check.
 
 <details><summary>Answer</summary>
 

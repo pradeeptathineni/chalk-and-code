@@ -28,6 +28,8 @@ You swim straight across a river, aiming at a tree on the far bank. The current 
 
 "To land straight across, aim straight across."
 
+It feels right because on dry ground you get to a spot by heading straight at it.
+
 The water moves you whether you like it or not. Aiming straight across gives you the **quickest** crossing, but it lands you downstream. To land opposite you must aim partly **upstream**, which makes the crossing slower.
 
 ## The idea
@@ -67,15 +69,15 @@ A boat moves at $5\text{ m/s}$ through the water across a $60\text{ m}$ river fl
 
 ## Your turn (faded example)
 
-Same boat and river, but it aims straight across.
+Same boat and river, but now the current is $4\text{ m/s}$. The boat wants to land straight opposite.
 
-1. Time to cross: $t = 60 / 5 = \square$
-2. Drift: $3 \times t = \square$
-3. Speed over ground: $\sqrt{5^2 + 3^2} = \square$
+1. Downstream speed must be zero: $4 + 5\sin\theta = 0 \Rightarrow \sin\theta = -0.8$
+2. Across speed: $5\cos\theta = \square$
+3. Time: $60 / \square = \square$
 
 <details><summary>Answer</summary>
 
-$12\text{ s}$, $36\text{ m}$ downstream, and about $5.83\text{ m/s}$.
+$\theta \approx -53.1°$ (53.1° upstream), so the across speed is $3\text{ m/s}$ (a 3-4-5 triangle). The time is $60 / 3 = 20\text{ s}$.
 
 </details>
 

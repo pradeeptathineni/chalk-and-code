@@ -29,6 +29,8 @@ Think of a number. Double it. Add 10. Halve the result. Now take away the number
 
 "$3x$ means thirty-something," or "$x$ is short for a thing, like apples."
 
+It feels right because a 3 written first in 35 means thirty, and words often get shortened to a letter.
+
 A letter in math stands for a **number**, often one you don't know yet. $3x$ means $3 \times x$, so when $x = 5$ it is 15, not 35. Writing "$a$ = apples" hides the difference between an apple and **how many** apples or **how much** one costs. Say what the letter counts: "$a$ is the number of apples."
 
 ## The idea

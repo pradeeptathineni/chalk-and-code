@@ -28,6 +28,8 @@ On a cold morning, a metal bench feels much colder than a wooden one right next 
 
 "Cold is a thing that flows into you."
 
+It feels right because the chill seems to creep from the bench into your fingers.
+
 There's no such thing as "cold" flowing anywhere. **Heat** flows, always from **hotter to colder**. The metal bench and the wooden one are at the same temperature. The metal just carries heat away from your hand much faster, so your hand cools quickly and feels cold.
 
 ## The idea
@@ -96,13 +98,13 @@ Convection: warm air is lighter than cool air, so it rises and collects at the t
 
 1. What is temperature, in terms of particles?
 2. Which way does heat always flow?
-3. Name the three ways heat moves.
+3. A metal bench and a wooden one are at the same temperature. Why does the metal one feel colder?
 
 <details><summary>Answer</summary>
 
 1. Temperature measures the particles’ average kinetic energy. Faster average motion means a higher temperature.
 2. Heat flows from warmer objects to cooler ones. Energy moves down the temperature difference.
-3. Heat moves by conduction, convection, and radiation. They transfer energy through contact, moving fluids, or waves.
+3. Metal carries heat away from your hand faster, so your skin cools more quickly.
 
 </details>
 

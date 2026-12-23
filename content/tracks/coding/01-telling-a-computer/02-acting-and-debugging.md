@@ -31,8 +31,8 @@ practice:
     answer: "Check the final direction and each move along the way. A turn changes direction without moving."
 selfCheck:
   - id: "bug"
-    prompt: "What is debugging?"
-    answer: "Finding and fixing a problem in the program, then testing the change."
+    prompt: "Your robot ends on the wrong square. Which card do you look for first?"
+    answer: "The first card where the trace differs from the plan. Every step after it can go wrong too."
   - id: "reset"
     prompt: "Why reset before testing a changed sequence?"
     answer: "The same starting position and direction let you compare the steps."
@@ -54,7 +54,7 @@ A robot should go from (1, 1) facing north to (2, 2) facing east. Its cards say 
 
 ## The common wrong idea
 
-It can be tempting to move the last card because the robot ends in the wrong place. Look at the first card too. A turn at the start changes where both moves go.
+It can be tempting to move the last card because the robot ends in the wrong place. It feels right because the mistake only shows at the end. Look at the first card too. A turn at the start changes where both moves go.
 
 ## The idea
 
@@ -128,13 +128,13 @@ Check the final direction and each move along the way. A turn can leave the posi
 
 ## Check yourself
 
-1. What is debugging?
+1. Your robot ends on the wrong square. Which card do you look for first?
 2. Why reset before testing a changed sequence?
 3. What should you write down before tracing?
 
 <details><summary>Answer</summary>
 
-1. Find and fix the problem, then test the change.
+1. The first card where the trace differs from the plan. Every step after it can go wrong too.
 2. The same starting position and direction let you compare the steps.
 
 3. The goal, starting position, and starting direction.

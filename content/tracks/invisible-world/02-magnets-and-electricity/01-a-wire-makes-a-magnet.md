@@ -26,9 +26,11 @@ Put a compass next to a wire in a working circuit, with a battery and a bulb. Be
 
 ## The common wrong idea
 
-"Electricity and magnetism are two separate things that just happen to have similar rules."
+"Copper isn't magnetic, so a copper wire can't move a compass."
 
-For a long time, scientists thought exactly that. Then in 1820, during a lecture, Hans Christian Ørsted noticed a compass needle twitch every time he switched on a current in a nearby wire. **A current makes a magnetic field.** Electricity and magnetism turned out to be two sides of one thing: **electromagnetism**.
+It feels right because a magnet won't stick to copper. Run a current through a copper wire next to a compass and the needle swings. Switch the current off and it swings back.
+
+For a long time, nobody had shown clearly that a current has anything to do with magnets. Then in 1820, during a lecture, Hans Christian Ørsted noticed a compass needle twitch every time he switched on a current in a nearby wire. **A current makes a magnetic field.** Electricity and magnetism turned out to be two sides of one thing: **electromagnetism**.
 
 ## The idea
 

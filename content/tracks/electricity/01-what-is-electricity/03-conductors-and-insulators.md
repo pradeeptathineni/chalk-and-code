@@ -30,6 +30,8 @@ Gather a coin, a key, a plastic spoon, a wooden pencil, a rubber eraser, a piece
 
 "Insulators have no charges in them."
 
+It feels right because no current gets through, so it seems there is nothing inside to move.
+
 A plastic spoon is made of atoms like everything else, so it is full of charges. The difference is that they cannot travel. Each electron stays with its own atom or molecule.
 
 ## The idea

@@ -110,7 +110,8 @@ Now use an AND gate with its output fed back. The rule is Q(new) = A AND Q(old).
 2. Step 2: 1 AND 1 = ___.
 3. Step 3: A is 0, so Q is ___.
 4. Step 4: A is back to 1 and Q(old) is ___, so Q is ___.
-5. What does this circuit remember, compared with the OR version?
+5. Step 5: A is 1 and Q(old) is ___, so Q is ___.
+6. What does this circuit remember, compared with the OR version?
 
 <details><summary>Answer</summary>
 

@@ -28,6 +28,8 @@ Roll a die six times. Did you get each number once? Roll six more. No die? Put s
 
 "I haven't had a 6 for ages, so a 6 is due."
 
+It feels right because over many rolls every number turns up about equally often.
+
 The die has no memory. Each roll of a fair die gives 6 with the same chance, 1 in 6, whatever came before. `pick random` works the same way.
 
 ## The idea
@@ -67,7 +69,7 @@ Roll two dice and add them. Which total is most common?
 2. A total of 7 comes from 1+6, 2+5, 3+4, 4+3, 5+2, 6+1: six pairs.
 3. A total of 2 comes from 1+1 only.
 
-So 7 happens with chance 6 in 36, which is 1 in 6. A total of 2 has chance 1 in 36. In Scratch: `set total to (pick random 1 to 6) + (pick random 1 to 6)`.
+Count every total from 2 to 12 the same way. The numbers of pairs are 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1. So 7 is the most common, with chance 6 in 36, which is 1 in 6. A total of 2 has chance 1 in 36. In Scratch: `set total to (pick random 1 to 6) + (pick random 1 to 6)`.
 
 ## Your turn (faded example)
 

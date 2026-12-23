@@ -35,6 +35,8 @@ Where would you put the two input pins? What would you connect to the output pin
 
 "If the parts are on the screen, the circuit works."
 
+It feels right because in a drawing, parts side by side look like they belong together.
+
 Place two input pins near an AND gate. Flip one pin. Its value changes, but the signal can't cross the gap to the gate.
 
 Even if both inputs are 1, the output pin can't show the gate's 1 if you leave them unconnected. Try it below.
@@ -89,7 +91,7 @@ If a row doesn't match, leave the inputs where they are and trace the wires to Q
 
 ## Your turn (faded example)
 
-Build a NOT gate. It has one input and one output.
+Build a NOT gate.
 
 1. The parts are ___ input pin(s), one NOT gate, and one output pin.
 2. Wire the input to the gate's ___, and the gate's output to the output pin.

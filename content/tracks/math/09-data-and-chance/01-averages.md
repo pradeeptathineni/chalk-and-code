@@ -29,6 +29,8 @@ Five friends have 2, 3, 3, 4 and 18 stickers. A newcomer asks, "How many does a 
 
 "The average is always a typical value."
 
+It feels right because the mean uses every number, so it seems to speak for all of them.
+
 Add the stickers and share them equally: $30 \div 5 = 6$. Yet four of the five friends have 4 or fewer. One big number can pull the mean away from most of the group.
 
 ## The idea
@@ -56,6 +58,7 @@ Five runners' times in seconds are 12, 15, 11, 15 and 17.
 2. In order: 11, 12, 15, 15, 17. The middle, third, value is the median: 15.
 3. Mode: 15 appears twice.
 4. Range: $17 - 11 = 6$.
+5. Choose an average: no time is far from the rest, so the mean, 14, and the median, 15, are close. Either one shows a typical time.
 
 ## Your turn (faded example)
 
@@ -115,13 +118,13 @@ The mean is $300 \div 5 = 60$ thousand, so it's correct arithmetic. But four of 
 
 ## Check yourself
 
-1. Which average is the fair share?
+1. One value is far bigger than the rest. Which better shows a typical value, the mean or the median?
 2. What must you do before finding a median?
 3. What does a large range tell you?
 
 <details><summary>Answer</summary>
 
-1. The mean.
+1. The median. One big value pulls the mean up but barely moves the middle.
 2. Put the values in order.
 3. The data is spread widely between the smallest and largest.
 

@@ -28,7 +28,9 @@ estimatedMinutes: 30
 
 "An `if` block watches all the time and jumps in when its question turns true."
 
-It checks **once, at the moment the program reaches it**. To keep watching, put the `if` inside a `forever` loop.
+It feels right because "if it happens, do this" in everyday speech means any time it happens.
+
+The block checks **once, at the moment the program reaches it**. To keep watching, put the `if` inside a `forever` loop.
 
 ## The idea
 

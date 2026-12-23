@@ -29,6 +29,8 @@ A number machine turns 1 into 5, 2 into 8 and 3 into 11. What would it make of 1
 
 "The rule is **add 3**."
 
+It feels right because the +3 is easy to spot going down the table.
+
 The outputs go up by 3, but that describes how to get from one **output** to the next. It doesn't take 10 straight to its answer. The machine multiplies by 3 and adds 2: $y = 3x + 2$, so 10 becomes 32.
 
 ## The idea
@@ -61,20 +63,21 @@ At home: play "guess my rule". A partner thinks of a rule, you give inputs, they
 Draw $y = 2x + 1$.
 
 1. Choose easy inputs: $x = 0, 1, 2$.
-2. Outputs: $1, 3, 5$.
+2. Put each input into the rule, times 2 then add 1. The outputs are $1, 3, 5$.
 3. Plot $(0, 1)$, $(1, 3)$ and $(2, 5)$.
 4. Join them with a straight line and continue it both ways. Check a fourth point: $x = -1$ gives $-1$, on the line.
 
 ## Your turn (faded example)
 
-For $y = 2x - 1$:
+Draw $y = 2x - 1$.
 
-1. Fill the table for $x = 0, 1, 2, 3$: $\square, \square, \square, \square$
-2. Each step of 1 in $x$ changes $y$ by $\square$.
+1. Outputs for $x = 0, 1, 2, 3$: $\square, \square, \square, \square$
+2. Plot $(0, \square)$, $(1, \square)$, $(2, \square)$ and $(3, \square)$, then join them.
+3. Check another point: $x = -1$ gives $y = \square$. Is it on your line?
 
 <details><summary>Answer</summary>
 
-The outputs are $-1, 1, 3, 5$, and each step adds 2.
+The outputs are $-1, 1, 3, 5$, so plot $(0, -1)$, $(1, 1)$, $(2, 3)$ and $(3, 5)$. At $x = -1$, $y = -3$, which is on the same straight line.
 
 </details>
 

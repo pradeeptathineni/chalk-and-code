@@ -27,7 +27,7 @@ Draw a maze with right-angle turns on squared paper and hide it from a friend. T
 
 ## The common wrong idea
 
-"If it solves this maze, it solves mazes." A rule that works on one layout can spin forever on another. Every test you pass tells you about that test.
+"If it solves this maze, it solves mazes." It feels right because reaching the flag looks like proof. But this rule only looks left and right when the way ahead is blocked. It drives straight past a side opening, so a flag down that path is missed.
 
 ## The idea
 

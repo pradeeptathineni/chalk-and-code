@@ -30,6 +30,8 @@ You can sit by a sunny window all afternoon and not get sunburned. Sit outside i
 
 "All radiation is dangerous."
 
+It feels right because you mostly hear the word "radiation" in warnings.
+
 "Radiation" just means energy spreading out from somewhere. The light from a lamp is radiation. So is the warmth from a campfire, and the radio signal in your car. What matters most is **how much energy each photon, each little packet of light, carries**, and that depends on the wavelength. (Strength matters too: a laser can hurt your eyes.) Only the short waves on the right of the spectrum, ultraviolet and beyond, carry enough in each photon to damage cells.
 
 ## The idea
@@ -67,15 +69,15 @@ Why does an X-ray picture show bones white and the rest of the hand dark?
 
 ## Your turn (faded example)
 
-You lie on a beach under an umbrella and still get a little sunburned.
+A bag goes through an X-ray scanner. Inside are a wool sweater and a metal key. The picture turns dark where X-rays reach it.
 
-1. Does the umbrella block ultraviolet coming straight down from the Sun? ___
-2. Sand and water reflect some ultraviolet. Where does that reflected light come from? ___
-3. So where did the sunburn come from? ___
+1. X-rays pass through the sweater ___, because it is soft and not dense.
+2. The key is dense metal, so it stops ___ of them.
+3. So behind the key the picture is ___.
 
 <details><summary>Answer</summary>
 
-The umbrella blocks the direct sunlight, but ultraviolet also bounces off the sand and water and reaches you from below and the sides. That's why you still need sunscreen in the shade at the beach.
+Easily, more, light. Fewer X-rays arrive behind the key, so the picture shows its shape as a light shadow, just like bone.
 
 </details>
 
@@ -97,15 +99,23 @@ The apron has lead in it, which stops X-rays. It adds some shielding for the res
 
 </details>
 
+3. You lie on a beach under an umbrella and still get a little sunburned. How?
+
+<details><summary>Answer</summary>
+
+The umbrella blocks the direct sunlight, but ultraviolet also bounces off the sand and water and reaches you from below and the sides. That's why you still need sunscreen in the shade at the beach.
+
+</details>
+
 ## Check yourself
 
-1. Who discovered ultraviolet, a year after infrared?
+1. Why can a radio signal pass through you safely when ultraviolet can burn you?
 2. Why does a window protect you from sunburn?
 3. Which kinds of light carry enough energy to damage cells?
 
 <details><summary>Answer</summary>
 
-1. Johann Ritter discovered ultraviolet in 1801, one year after Herschel found infrared. He tested the dark area beyond violet light.
+1. Each photon of radio carries too little energy to damage cells. Each ultraviolet photon carries more.
 2. Glass blocks much of the ultraviolet that causes sunburn. Less of that radiation reaches your skin through a window.
 3. Ultraviolet and X-rays carry enough energy to damage cells, and gamma rays do too. Their short wavelengths mean higher photon energy.
 

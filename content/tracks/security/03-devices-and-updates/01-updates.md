@@ -59,6 +59,7 @@ A pop-up on a web page says: "Video player out of date. Download the new one."
 1. It appeared inside a web page, not in the device's settings.
 2. It asks you to download a file from an unknown place.
 3. Close the page. If you wonder whether something needs an update, check in settings or the app store yourself.
+4. Later the device's own settings show an update. That one is real. It may close a security flaw, and once a fix is out attackers know where to look. So save your work, restart the same day and turn on automatic updates.
 
 ## Your turn (faded example)
 

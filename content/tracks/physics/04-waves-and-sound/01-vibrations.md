@@ -28,6 +28,8 @@ Two swings hang from the same frame, one with long chains and one with short. A 
 
 "A bigger swing takes longer, so it has a lower frequency."
 
+It feels right because a longer trip usually takes more time.
+
 A wider swing has farther to go, but it also moves faster. For small swings the two nearly cancel, and the time per swing hardly changes.
 
 ## The idea

@@ -29,9 +29,9 @@ The phone that gets all the family's sign-in codes falls in a lake tonight. Who 
 
 ## The common wrong idea
 
-"A plan is a long document that companies write."
+"We'll work it out if something happens."
 
-Yours fits on one page. Its job is to be found and followed when people are worried.
+It feels right because the adults know the accounts today. But if the phone that gets the sign-in codes falls in a lake, knowing a password may not be enough. A one-page plan says where the recovery codes are.
 
 ## The idea
 
@@ -123,13 +123,13 @@ List the tablets by number, who manages accounts, update day, how they're locked
 
 ## Check yourself
 
-1. What goes first?
+1. Which accounts should you protect first?
 2. How often should you review?
 3. How do you test the plan?
 
 <details><summary>Answer</summary>
 
-1. Email and money accounts.
+1. Email and money accounts. Email can reset other passwords, and money is costly to lose.
 2. Every six months, and after a change or incident.
 3. Run a short pretend incident and restore one file.
 

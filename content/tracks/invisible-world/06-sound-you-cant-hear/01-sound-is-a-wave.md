@@ -28,6 +28,8 @@ Some shops once played a very high-pitched buzz outside their doors to keep teen
 
 "If a sound is there, everyone hears it the same way."
 
+It feels right because you can only check with your own ears.
+
 Your ears only pick up a certain range of pitches, and that range **shrinks as you get older**, from the top. Most children can hear up to about 20,000 vibrations a second. Many adults can't hear anything above 12,000 or so. The sound is there either way; some ears just can't catch it.
 
 ## The idea
@@ -54,8 +56,8 @@ Try this:
 
 A guitar string vibrates 110 times a second. How long is each sound wave in air?
 
-1. wavelength = speed ÷ frequency.
-2. $340 \div 110 \approx 3.1$.
+1. In one second the sound travels 340 m, and the string sends out 110 waves.
+2. Those 110 waves fill the 340 m, so wavelength = speed ÷ frequency: $340 \div 110 \approx 3.1$ m.
 3. Each wave is about **3 metres** long, longer than a car is wide.
 
 ## Your turn (faded example)

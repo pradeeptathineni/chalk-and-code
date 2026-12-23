@@ -28,7 +28,7 @@ Play three games of tic-tac-toe on paper. Each time you are about to move, say o
 
 ## The common wrong idea
 
-"The computer thinks of a clever move." It follows the rules you wrote, in your order. If you forget to tell it to block, it will watch you win.
+"The computer thinks of a clever move." It feels right because it can block you or beat you, as a person would. It follows the rules you wrote, in your order. If you forget to tell it to block, it will watch you win.
 
 ## The idea
 
@@ -99,12 +99,13 @@ X X 9
 ```
 
 ```text
-can O win? squares ____ finishes the line ____
+1. Can O win now? O has squares ____ and ____, so square ____ finishes a line.
+2. O plays that square: board[____] = "O".
 ```
 
 <details><summary>Answer</summary>
 
-O holds squares 1 and 5, so square 9 finishes the diagonal. Rule 1 fires: O plays square 9 and wins.
+O holds squares 1 and 5, so square 9 finishes the diagonal. Rule 1 fires: O plays square 9 and wins. In the list that is `board[8] = "O"`.
 
 </details>
 
@@ -150,7 +151,7 @@ You hold 1, 7 and 8. Square 4 would finish the left column and square 9 the bott
 
 <details><summary>Answer</summary>
 
-1. Position 8.
+1. Position 8, because list positions start at 0.
 2. Eight.
 3. The first rule that fits chooses the move, so winning must be checked before blocking.
 

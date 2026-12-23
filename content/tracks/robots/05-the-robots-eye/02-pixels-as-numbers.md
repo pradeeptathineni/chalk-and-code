@@ -139,7 +139,7 @@ White (255, 255, 255) and yellow (255, 255, 0) also have a lot of red. Asking fo
 <details><summary>Answer</summary>
 
 1. Red, green and blue.
-2. 255.
+2. The answer is 255.
 3. Black.
 
 </details>

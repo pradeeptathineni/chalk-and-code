@@ -34,6 +34,8 @@ You are expecting a parcel. What would you do first, and why?
 
 "I'd know a fake, because fakes have bad spelling."
 
+It feels right because the fakes people notice often do.
+
 Some do. Many don't: they copy real logos and read perfectly well. Good spelling tells you nothing. Look at what the message **asks you to do** and **how it gets you to do it**.
 
 ## The idea

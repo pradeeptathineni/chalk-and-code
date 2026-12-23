@@ -29,6 +29,8 @@ Cut out any paper triangle. Tear off its three corners and put them point to poi
 
 "A longer arm means a bigger angle."
 
+It feels right because a drawing with longer arms looks bigger.
+
 An angle measures **how much you turn** between two directions, not how long the lines are. Draw a small and a large clock face at 3 o'clock. The hands turn through the same quarter.
 
 ## The idea
@@ -56,24 +58,27 @@ At home: fold a sheet of paper's edge onto itself to make a right angle. Use it 
 
 ## Worked example
 
-A triangle has angles of 48° and 67°. Find the third angle, and the outside angle next to it.
+A triangle has angles of 48° and 67°. Find the third angle and the outside angle next to it. Then carry both sides on past that corner, and find the angle opposite the third angle.
 
-1. $48 + 67 = 115$.
-2. Third angle: $180 - 115 = 65$°.
+1. Add the two angles you know: $48 + 67 = 115$.
+2. All three add to 180°, so the third angle is $180 - 115 = 65$°.
 3. The outside angle sits on a straight line with it: $180 - 65 = 115$°.
+4. The two sides now cross, and opposite angles are equal, so the angle opposite is 65°.
 
 That outside angle equals $48 + 67$, the two angles far from it.
 
 ## Your turn (faded example)
 
-Two straight lines cross. One angle is 35°.
+A triangle has angles of 35° and 85°. Find the same three angles.
 
-1. The angle opposite it: $\square$°
-2. The angles beside it: $180 - 35 = \square$°
+1. The two you know add to $\square$°.
+2. Third angle: $\square - \square = \square$°
+3. Outside angle next to it: $\square - \square = \square$°
+4. Angle opposite the third angle, past the corner: $\square$°
 
 <details><summary>Answer</summary>
 
-The opposite angle is 35°. Each neighbour is 145°. All four add to $35 + 145 + 35 + 145 = 360$°.
+$35 + 85 = 120$. The third angle is $180 - 120 = 60$°. The outside angle is $180 - 60 = 120$°. The opposite angle is 60°.
 
 </details>
 

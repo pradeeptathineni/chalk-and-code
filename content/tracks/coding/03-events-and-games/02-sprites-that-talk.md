@@ -28,6 +28,8 @@ A coach blows a whistle once. The whole team starts running, and the coach never
 
 "A broadcast is sent to one sprite, the one I have in mind."
 
+It feels right because when you speak, you usually have one listener in mind.
+
 A broadcast goes to **every** sprite and the stage. It has a name but no address. Any script that waits for that name runs. Sprites without such a script ignore it.
 
 ## The idea

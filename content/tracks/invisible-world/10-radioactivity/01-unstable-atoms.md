@@ -29,6 +29,8 @@ In 1896, the scientist Henri Becquerel wrapped some photographic plates in thick
 
 "Atoms last forever and never change."
 
+It feels right because the things around you don't seem to turn into anything else.
+
 Most atoms do stay the same forever. But some atoms are **unstable**. Sooner or later they fall apart into a different kind of atom, firing out a tiny burst of energy or particles as they go. That's **radioactivity**, and it's what fogged Becquerel's plates through the paper.
 
 ## The idea

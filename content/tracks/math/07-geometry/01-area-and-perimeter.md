@@ -29,6 +29,8 @@ You have 16 m of fence to make a rectangular pen. A 4 by 4 pen and a 7 by 1 pen 
 
 "Same perimeter, same area." Or "a longer fence always holds more."
 
+It feels right because a bigger shape often has both more edge and more room.
+
 The fence measures the edge. Room to move is what's **inside**. On squared paper, draw the 4 by 4 and the 7 by 1 and count squares: 16 against 7. Same fence, very different room.
 
 ## The idea
@@ -60,24 +62,25 @@ At home: tie a string into a loop, and stretch it around four pins or four objec
 
 ## Worked example
 
-An L-shaped room is a 6 m by 4 m rectangle with a 2 m by 2 m square missing from one corner. Find its area and perimeter.
+A triangle has a base of 14 m and other sides of 13 m and 15 m. Its height, straight up from the base, is 12 m. Find its area and perimeter.
 
-1. Area of the full rectangle: $6 \times 4 = 24$ m².
-2. Take away the missing square: $24 - 4 = 20$ m².
-3. Walk round the edge: $6 + 2 + 2 + 2 + 4 + 4 = 20$ m.
+1. Two copies make a parallelogram with the same base and height: $14 \times 12 = 168$ m².
+2. The triangle is one of the two copies, so halve it: $168 \div 2 = 84$ m².
+3. Perimeter is the walk round the edge, so add the three sides: $14 + 13 + 15 = 42$ m.
 
-The notch removes area but not perimeter: its two new edges replace two of the same length.
+The height is used for area. It is not part of the edge.
 
 ## Your turn (faded example)
 
-A triangle has base 10 cm and height 6 cm.
+A triangle has a base of 16 cm and two slanted sides of 10 cm each. Its height is 6 cm.
 
-1. The matching parallelogram has area $10 \times \square = \square$ cm².
+1. The matching parallelogram has area $16 \times \square = \square$ cm².
 2. The triangle is half: $\square$ cm².
+3. Its perimeter is $\square$ cm.
 
 <details><summary>Answer</summary>
 
-The parallelogram is $10 \times 6 = 60$ cm², so the triangle is 30 cm².
+The parallelogram is $16 \times 6 = 96$ cm², so the triangle is 48 cm². The perimeter is $16 + 10 + 10 = 36$ cm.
 
 </details>
 

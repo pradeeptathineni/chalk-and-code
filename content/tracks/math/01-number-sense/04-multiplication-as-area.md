@@ -61,12 +61,12 @@ On paper, draw the rectangles on squared paper and color each part.
 
 ## Worked example
 
-Find $7 \times 16$.
+Find $14 \times 22$.
 
-1. Draw 7 rows of 16.
-2. Cut the 16 into 10 and 6, because both are easy to multiply.
-3. $7 \times 10 = 70$ and $7 \times 6 = 42$.
-4. $70 + 42 = 112$.
+1. Draw 14 rows of 22.
+2. Cut both sides into tens and ones, because those are easy to multiply: 10 and 4, 20 and 2.
+3. That makes four parts, and each needs counting: $10 \times 20 = 200$, $10 \times 2 = 20$, $4 \times 20 = 80$, $4 \times 2 = 8$.
+4. Add the parts to get the whole rectangle: $200 + 20 + 80 + 8 = 308$.
 
 ## Your turn (faded example)
 
@@ -137,7 +137,7 @@ The garden is $9 \times 19 = 9 \times 20 - 9 = 180 - 9 = 171$ square meters. The
 
 1. The number of rows and the number of squares in each row.
 2. Turning the rectangle does not add or remove squares.
-3. Four.
+3. Four, because each part of one side meets each part of the other.
 
 </details>
 

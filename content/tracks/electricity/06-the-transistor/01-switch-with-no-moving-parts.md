@@ -29,7 +29,9 @@ A push button turns on a lamp because a finger moves a piece of metal. Now imagi
 
 "A transistor makes electricity or adds energy."
 
-It adds nothing. The energy comes from the battery. The transistor only decides how much the battery's current gets through.
+It feels right because a tiny base current seems to produce a much bigger one.
+
+It adds nothing. The energy comes from the battery. Take the battery away and the lamp stays dark. The transistor only decides how much the battery's current gets through.
 
 ## The idea
 
@@ -70,12 +72,12 @@ Try this:
 
 ## Worked example
 
-In the circuit above, how much current goes into the base when the button is pressed?
+In the circuit above, with a 6 V battery, how much current goes into the base when the button is pressed?
 
 1. The base sits about 0.7 V above the emitter, and the emitter is at 0 V.
 2. So the resistor has $6 - 0.7 = 5.3$ V across it.
 3. Ohm's law: $I = 5.3 / 10000 = 0.00053$ A, or 0.53 mA.
-4. That is tiny. The LED's path carries about $(6 - 2) / 330 \approx 0.012$ A, or 12 mA. (A fully on transistor takes a small part of a volt, so it is a little less.)
+4. That is tiny. The lit LED takes about 2 V, leaving the rest for the 330 Ω resistor. So the LED's path carries about $(6 - 2) / 330 \approx 0.012$ A, or 12 mA. (A fully on transistor takes a small part of a volt, so it is a little less.)
 
 ## Your turn (faded example)
 

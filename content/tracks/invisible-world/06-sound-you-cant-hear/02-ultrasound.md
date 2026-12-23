@@ -28,6 +28,8 @@ A bat flies through a pitch-black cave, swerves around rocks and snatches a moth
 
 "Bats are blind, so they just fly around and hope."
 
+It feels right because bats fly in the dark, and people say "blind as a bat".
+
 Bats can see, but at night most kinds rely on something better: **echolocation**. They shout, then listen for the echo. Their shouts are ultrasound, far too high for us to hear, and some are louder than a smoke alarm. Good thing we can't hear them!
 
 ## The idea

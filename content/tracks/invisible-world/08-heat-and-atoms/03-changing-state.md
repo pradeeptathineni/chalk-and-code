@@ -28,6 +28,8 @@ Ice is frozen water. So why does ice float on water instead of sinking? Almost e
 
 "When ice melts or water boils, it turns into a different substance."
 
+It feels right because ice, water and steam look and behave so differently.
+
 It's the same molecules the whole time. Ice, water and steam are all made of exactly the same water molecules. The only thing that changes is how fast they're jiggling, and so how tightly they hold on to each other.
 
 ## The idea
@@ -64,6 +66,7 @@ You leave a puddle out on a warm day. It's not boiling, but by evening it's gone
 1. The water molecules are all jiggling, some faster than others.
 2. The fastest ones at the surface break free and fly off into the air as water vapour.
 3. Bit by bit, the whole puddle **evaporates** into the air, without ever boiling.
+4. The fast ones take energy with them, so the water left behind is a little cooler. That is why sweat cools you.
 
 ## Your turn (faded example)
 
@@ -71,7 +74,7 @@ You step out of a swimming pool on a windy day and feel freezing.
 
 1. Water on your skin starts to ___.
 2. The fastest molecules leave, carrying ___ away from your skin.
-3. Wind blows the escaped molecules away, so even ___ can escape.
+3. Wind blows the escaped molecules away, so fewer fall back and the water evaporates ___.
 
 <details><summary>Answer</summary>
 

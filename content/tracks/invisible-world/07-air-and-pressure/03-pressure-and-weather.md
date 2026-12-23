@@ -29,6 +29,8 @@ Take a sealed bag of chips up a mountain or on a plane, and it puffs up like a p
 
 "Air pressure is the same everywhere."
 
+It feels right because you don't usually feel it change.
+
 Air pressure changes with **height**, with **temperature**, and from **day to day**. Those changes are why your ears pop, why car tyres look flatter on cold mornings, and why it rains.
 
 ## The idea
@@ -68,7 +70,7 @@ A balloon blown up indoors is taken outside on a freezing day.
 
 <details><summary>Answer</summary>
 
-Slower, less, and the balloon shrinks a little. Bring it back inside and it grows again.
+Slower, less. The outside air now pushes harder than the inside air, so the balloon shrinks a little until the two pushes match. Bring it back inside and it grows again.
 
 </details>
 

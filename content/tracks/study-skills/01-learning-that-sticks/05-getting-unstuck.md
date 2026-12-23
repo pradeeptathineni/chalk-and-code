@@ -31,6 +31,8 @@ Don't solve it yet. If you're not sure where to start, what's one thing you coul
 
 "If I can't see the answer straight away, I'm no good at this."
 
+It feels right when others seem to answer at once.
+
 A problem you can solve at a glance is practice. Being stuck is where problem solving starts. What helps is having a next move.
 
 ## The idea

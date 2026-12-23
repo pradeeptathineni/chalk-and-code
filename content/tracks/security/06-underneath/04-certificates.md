@@ -30,6 +30,8 @@ A stranger hands you an open padlock and says, "It's your bank's. Lock your note
 
 "The padlock icon means the site is safe and honest."
 
+It feels right because a padlock usually means something is protected.
+
 It means the connection is encrypted to the site named in the address. A scam site can have a valid certificate for its own look-alike name.
 
 ## The idea
@@ -68,21 +70,21 @@ Try this:
 You visit `shop.example-deals.example` and there is no warning.
 
 1. The certificate matches that name, so the connection is encrypted to it.
-2. The registered name is `example-deals.example`.
+2. Read the address from the right: the registered name is `example-deals.example`.
 3. Nothing here says it is the shop you meant, or that it will send goods.
 4. Reach the real shop from a saved bookmark or a source you trust.
 
 ## Your turn (faded example)
 
-A certificate's end date was last week.
+You visit `bank.example.account-help.example` and there is no warning.
 
-1. What will the browser do? ___
-2. Why does an end date help? ___
-3. What should you do? ___
+1. What does "no warning" tell you? ___
+2. What is the registered name? ___
+3. How should you reach your bank? ___
 
 <details><summary>Answer</summary>
 
-It warns that the connection isn't trusted. End dates limit how long a lost or misused certificate keeps working and make sites prove control again. Don't continue; come back later or contact the site another way.
+Only that the connection is encrypted to the name in the address. The registered name is `account-help.example`, not your bank's. Use a saved bookmark, the bank's app or the number on your card.
 
 </details>
 

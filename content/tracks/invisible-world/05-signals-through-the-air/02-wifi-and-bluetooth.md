@@ -28,7 +28,9 @@ Right now, if you're near a router, your room is full of invisible light flashin
 
 "Wifi is some special kind of signal, totally different from light."
 
-Wifi is **microwave light**, the same family as the light from a lamp. Its waves are just much longer: about **12 cm**, roughly the width of your hand. Your eyes can't see waves that long, and luckily they pass harmlessly through you.
+It feels right because you can't see wifi and you can see lamplight.
+
+Wifi is **microwave light**, the same family as the light from a lamp. Its waves are just much longer: about **12 cm**, roughly the width of your hand. Your eyes can't see waves that long, and at wifi power they do you no harm.
 
 ## The idea
 

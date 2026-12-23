@@ -30,6 +30,8 @@ estimatedMinutes: 30
 
 "Looking at a solution is cheating. Real learning means working it all out alone."
 
+It feels right because on a test you do have to work alone.
+
 When a method is new, you can spend all your effort hunting for where to start and learn little about the method. A good example shows the path. The trick is not to stop there.
 
 ## The idea
@@ -100,13 +102,13 @@ $21 \div 3 = 7$, because the number was tripled. Check: $7 \times 3 + 4 = 25$.
 
 ## Check yourself
 
-1. What are the three rungs?
+1. You can follow every step of a solved problem. What should you try next?
 2. What question should you ask after each step of an example?
 3. When is it time to leave examples behind?
 
 <details><summary>Answer</summary>
 
-1. Study, finish, solve.
+1. Finish a half-solved one, then solve one alone. Following a solution does not show you can make the steps.
 2. What changed, and why?
 3. When you can say the next step before reading it, and can solve a fresh one alone.
 

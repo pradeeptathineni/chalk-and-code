@@ -29,6 +29,8 @@ You want to send a friend a note through five classmates. How could it arrive so
 
 "The safest code is one with a secret method nobody else knows."
 
+It feels right because a trick that nobody knows seems impossible to beat.
+
 Methods get discovered. Good encryption can be published for anyone to study and stays safe because the **key** is secret.
 
 ## The idea
@@ -84,15 +86,16 @@ Decrypt `KHOOR` with key 3.
 
 ## Your turn (faded example)
 
-Encrypt `CAFE` with key 4.
+Decrypt `GEJI` with key 4.
 
-1. C → ___
-2. A → ___
-3. Whole ciphertext: ___
+1. Decrypting goes ___ 4 letters.
+2. G → ___
+3. E → ___
+4. Whole message: ___
 
 <details><summary>Answer</summary>
 
-C becomes G and A becomes E. F becomes J and E becomes I, so the ciphertext is `GEJI`.
+Backwards. G becomes C and E becomes A. J becomes F and I becomes E, so the message is `CAFE`.
 
 </details>
 

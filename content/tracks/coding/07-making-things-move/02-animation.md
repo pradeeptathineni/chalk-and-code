@@ -28,6 +28,8 @@ Draw a dot in the corner of each page of a small notepad, each a little farther 
 
 "The computer slides the circle across the screen."
 
+It feels right because your eyes see one circle moving smoothly.
+
 Nothing slides. `draw` paints a new picture about 60 times a second, each with the circle somewhere slightly different. Each picture is a **frame**.
 
 ## The idea
@@ -93,6 +95,8 @@ let ySpeed = 2;
   circle(x, y, 40);
 ```
 
+Then find when it first turns up or down. After n frames, y = ______. It turns on frame ______.
+
 <details><summary>Answer</summary>
 
 ```text
@@ -103,6 +107,8 @@ let ySpeed = 2;
 ```
 
 The limits are one radius in from the top (20) and bottom (200 − 20 = 180).
+
+After n frames, y = 100 + 2n. It turns when y > 180, so n > 40. That is frame 41, where y is 182.
 
 </details>
 

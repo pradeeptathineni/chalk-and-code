@@ -28,7 +28,9 @@ Hold your hand flat, palm up. The air is pressing down on it with about the weig
 
 "Air is nothing. Empty space with a bit of smell in it."
 
-Air is **stuff**. It's made of tiny particles, mostly nitrogen and oxygen, far too small to see, zooming around at about **470 metres per second**, faster than a jet airliner. Each one crashes into everything in its way, trillions of trillions of times a second on every patch of your skin. Each crash is a tiny push. All together they add up to **air pressure**.
+It feels right because you can't see air and you walk through it easily.
+
+Yet air is **stuff**. It's made of tiny particles, mostly nitrogen and oxygen, far too small to see, zooming around at about **470 metres per second**, faster than a jet airliner. Each one crashes into everything in its way, trillions of trillions of times a second on every patch of your skin. Each crash is a tiny push. All together they add up to **air pressure**.
 
 ## The idea
 

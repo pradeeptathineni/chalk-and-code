@@ -26,7 +26,7 @@ Close your eyes, walk four paces, turn, and repeat until you have walked a squar
 
 ## The common wrong idea
 
-"The code is right, so the square must be right. The robot is broken." Code says what to ask of the motors. It does not measure what they actually did. Nothing in this program checks where the robot is.
+"The code is right, so the square must be right. The robot is broken." It feels right because the code describes a perfect square. Code says what to ask of the motors. It does not measure what they actually did. Nothing in this program checks where the robot is.
 
 ## The idea
 

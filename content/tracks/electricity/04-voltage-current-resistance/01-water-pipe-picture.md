@@ -29,6 +29,8 @@ A pump pushes water round a closed loop of pipe. One part of the loop is very na
 
 "Voltage flows through the wire."
 
+It feels right because people say "voltage" and "current" as if they meant the same thing.
+
 Voltage does not flow. **Current** flows. Voltage is a difference between two points, like a difference in water pressure. You can have voltage with no flow at all: a battery sitting in a drawer has 1.5 V between its ends.
 
 ## The idea
@@ -130,13 +132,13 @@ Both of the bird's feet are on the same wire, so there is almost no voltage betw
 ## Check yourself
 
 1. What does voltage do?
-2. What is the unit of resistance?
+2. A battery sits in a drawer, joined to nothing. Does it have a voltage? Does current flow?
 3. Name one way a wire differs from a water pipe.
 
 <details><summary>Answer</summary>
 
 1. It pushes charge. It is a difference between two points.
-2. The ohm, Ω.
+2. It has a voltage, but no current flows, because there is no loop.
 3. A cut wire does not spill, or the wire already holds its own moving charges.
 
 </details>

@@ -58,7 +58,9 @@ On a four by four grid, start at (0, 1) facing north. The square (1, 1) is block
 
 ## The common wrong idea
 
-A route can end at the goal and still break a rule on the way. Check each square the robot enters. If it enters a blocked square, stop the run there.
+"If the robot ends on the goal, the route is right."
+
+It feels right because the goal is what you were asked to reach. On the board below, RIGHT, FORWARD, FORWARD, LEFT, FORWARD ends on (2, 2). Its first FORWARD drives into the blocked square (1, 1), so the route fails.
 
 ## The idea
 
@@ -98,19 +100,19 @@ Start at (0, 1) facing north. Avoid (1, 1) and reach (2, 2).
 
 The move north reaches row 2 before the robot turns east. Neither eastward move enters the blocked square.
 
-If RIGHT comes first, the next FORWARD tries to enter (1, 1). Stop there. Put FORWARD first and test the full route again.
+If a turn comes too early, the next FORWARD can try to enter a blocked square. Stop at the first move that breaks the rule, fix it, and test the full route again.
 
 ## Your turn (faded example)
 
-Start at (0, 0) facing east. Block (1, 0). Reach (1, 1).
+Start at (3, 0) facing west. Block (2, 0). Reach (2, 1).
 
-1. LEFT turns the robot to face ___.
+1. RIGHT turns the robot to face ___.
 2. FORWARD reaches ___.
-3. Add two cards to reach (1, 1). Trace them before moving the counter.
+3. Add two cards to reach (2, 1). Trace them before moving the counter.
 
 <details><summary>Answer</summary>
 
-LEFT faces north. FORWARD reaches (0, 1). RIGHT faces east and FORWARD reaches (1, 1). The route avoids (1, 0).
+RIGHT faces north. FORWARD reaches (3, 1). LEFT faces west and FORWARD reaches (2, 1). The route avoids (2, 0).
 
 </details>
 

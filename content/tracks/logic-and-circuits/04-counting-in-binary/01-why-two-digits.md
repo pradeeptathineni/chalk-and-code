@@ -36,6 +36,8 @@ Do both before you read on.
 
 "A computer uses only 0 and 1, so it can only handle the numbers 0 and 1."
 
+It feels right because there are only two digits to see.
+
 Look at how you write ten. You have no single digit for ten. You write 1 and 0 side by side, and the position of the 1 tells you it means one ten. Binary works the same way. With enough switches, you can show any whole number.
 
 ## The idea
@@ -155,13 +157,13 @@ Seven. Six lamps give $2^6 = 64$ patterns, which is not enough. Seven lamps give
 
 ## Check yourself
 
-1. What does "bit" stand for?
+1. A computer has only 0 and 1. How can it show the number five?
 2. How many different patterns can 4 bits make?
 3. What decimal number does binary 111 represent?
 
 <details><summary>Answer</summary>
 
-1. Binary digit. It is one place that holds a 0 or a 1.
+1. It puts several bits side by side: 101, which is one 4 and one 1.
 2. Each bit doubles the count, so 4 bits give $2^4 = 16$ patterns.
 3. Seven. In the counting table, 111 comes right before 1000, which is eight.
 

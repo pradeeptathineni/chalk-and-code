@@ -29,6 +29,8 @@ Drop a ball from shoulder height. Is it moving at the same speed near your shoul
 
 "Gravity gives a falling ball a speed."
 
+It feels right because a falling ball is moving, so it seems gravity just hands it one speed.
+
 Gravity **changes** the speed, by the same amount every moment. The ball starts at zero and gets faster and faster. So the code needs two updates, not one.
 
 ## The idea
@@ -96,6 +98,14 @@ Trace the first frames with `gravity = 0.5`, starting at y 100 with `vy = 0`.
 | 4 | 2 | 105 |
 
 The velocity grows by the same 0.5. The gaps between positions grow: 0.5, 1, 1.5, 2.
+
+Now a bounce. The floor for the center is `height - r`, which is 380. The ball is at y 375 with `vy = 9.5` and `bounce = 0.8`.
+
+1. Gravity first: `vy` = 9.5 + 0.5 = 10.
+2. Then position: y = 375 + 10 = 385. That is below the floor.
+3. Put the ball back on the floor: y = 380.
+4. Flip the velocity and keep 80 percent: `vy` = −10 × 0.8 = −8.
+5. Next frame: `vy` = −8 + 0.5 = −7.5 and y = 372.5. The ball is going up.
 
 ## Your turn (faded example)
 

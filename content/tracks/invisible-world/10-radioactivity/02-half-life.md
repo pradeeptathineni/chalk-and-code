@@ -29,6 +29,8 @@ Toss 100 coins. Take out every coin that lands heads. Toss the rest again, and t
 
 "If something has a half-life of 10 years, it's all gone after 20 years."
 
+It feels right because two halves usually make a whole.
+
 After one half-life, **half** is left. After the second, **half of that half**: a quarter. Then an eighth, a sixteenth... It keeps halving, getting smaller and smaller, but it takes a long time to disappear completely.
 
 ## The idea
@@ -69,7 +71,7 @@ You start with 800 radioactive atoms with a half-life of 2 hours. How many are l
 You start with 1,000 atoms of carbon-14 in a piece of wood. How many are left after 11,400 years?
 
 1. $11{,}400 \div 5{,}700 = \square$ half-lives.
-2. Halve that many times: $1{,}000 \to \square \to \square$
+2. Halve that many times, starting from 1,000. About how many are left? $\square$
 
 <details><summary>Answer</summary>
 

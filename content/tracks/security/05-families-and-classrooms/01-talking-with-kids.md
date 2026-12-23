@@ -31,6 +31,8 @@ A child clicks a fake "free coins" link and types a password. What is the first 
 
 "One serious talk, plus blocking software, takes care of it."
 
+It feels right because both are clear jobs you can finish.
+
 Apps, friends and tricks change. Filters help with some things and miss others. What lasts is a child who expects a calm answer when they bring you a problem.
 
 ## The idea

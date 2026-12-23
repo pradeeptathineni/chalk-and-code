@@ -62,8 +62,8 @@ Find $\frac{3}{4} + \frac{5}{6}$.
 
 1. Estimate: both are close to 1, so expect something under 2.
 2. 12 is the smallest number that 4 and 6 both divide.
-3. $\frac{3}{4} = \frac{9}{12}$ and $\frac{5}{6} = \frac{10}{12}$.
-4. $\frac{9}{12} + \frac{10}{12} = \frac{19}{12}$.
+3. Rename both as twelfths. Multiply top and bottom by 3 for $\frac{3}{4} = \frac{9}{12}$, and by 2 for $\frac{5}{6} = \frac{10}{12}$.
+4. The parts now match, so add the tops: $\frac{9}{12} + \frac{10}{12} = \frac{19}{12}$.
 5. That is one whole and $\frac{7}{12}$, written $1\frac{7}{12}$.
 
 ## Your turn (faded example)
@@ -132,7 +132,7 @@ In twelfths: $\frac{8}{12} - \frac{6}{12} + \frac{3}{12} = \frac{5}{12}$ full. A
 
 1. You can only count pieces of the same size together.
 2. No. Only the number of pieces changes.
-3. A little under 2.
+3. A little under 2, because each fraction is a little under 1.
 
 </details>
 

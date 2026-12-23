@@ -30,9 +30,9 @@ Would your answer change if the new cell went in the wrong way round?
 
 ## The common wrong idea
 
-"A battery is a box of electricity, and two batteries just last twice as long."
+"A second cell only makes the bulb last longer. It can't make it brighter."
 
-Some arrangements do last longer. But two cells end to end, facing the same way, give a **bigger push**. The bulb gets brighter.
+It feels right because a second tank of fuel makes a car go further, not faster. Put two cells end to end, facing the same way. The push doubles and the bulb gets **brighter**.
 
 ## The idea
 
@@ -72,6 +72,7 @@ A flashlight takes three AA cells facing the same way. What voltage does its bul
 1. Each new cell gives about 1.5 V.
 2. All three push the same way, so add: $1.5 + 1.5 + 1.5 = 4.5$ V.
 3. A bulb for this flashlight should be made for about 4.5 V.
+4. If the third cell went in backwards, it would push against the others, so take it away: $1.5 + 1.5 - 1.5 = 1.5$ V.
 
 ## Your turn (faded example)
 
@@ -123,13 +124,13 @@ Turning both cells keeps 3 V but reverses the current. A bulb does not care. A m
 
 ## Check yourself
 
-1. What does voltage describe?
+1. Two AA cells sit in a holder, one the wrong way round. What does the bulb do?
 2. What do two AA cells in a row give?
 3. What happens if a bulb gets far too many volts?
 
 <details><summary>Answer</summary>
 
-1. The size of the push the battery gives.
+1. It stays dark. The two pushes cancel: 1.5 − 1.5 = 0 V.
 2. About 3 V, if they face the same way.
 3. The filament gets too hot and can burn out.
 

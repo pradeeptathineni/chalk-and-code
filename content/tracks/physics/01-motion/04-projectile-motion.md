@@ -29,6 +29,8 @@ You drop one coin and flick another off the edge of a table at the same moment. 
 
 "The flicked coin is moving faster, so it stays up longer" (or "lands sooner").
 
+It feels right because the flicked coin travels farther, so it seems to need a different time.
+
 They land together. Falling is a vertical motion. How fast you are going sideways does not change how fast you fall. That one fact is the whole lesson.
 
 ## The idea
@@ -63,8 +65,8 @@ Try this:
 
 A ball is kicked at $20\text{ m/s}$ at $30°$ above flat ground. Find its range.
 
-1. Components: $v_x = 20\cos 30° \approx 17.3\text{ m/s}$, $v_y = 20\sin 30° = 10\text{ m/s}$.
-2. Vertical problem for the time: it lands when $y = 0$, so $0 = 10t - 4.9t^2 \Rightarrow t = 10/4.9 \approx 2.04\text{ s}$.
+1. Split the launch velocity, so each direction can be solved alone (cosine for along, sine for up): $v_x = 20\cos 30° \approx 17.3\text{ m/s}$, $v_y = 20\sin 30° = 10\text{ m/s}$.
+2. Vertical problem for the time: it lands when $y = 0$, so $0 = 10t - 4.9t^2$. One answer is $t = 0$, the kick itself. For the landing, divide by $t$: $0 = 10 - 4.9t \Rightarrow t = 10/4.9 \approx 2.04\text{ s}$.
 3. Horizontal problem for the distance: $x = 17.3 \times 2.04 \approx 35.3\text{ m}$.
 4. Check with the sim: speed 20, angle 30, height 0.
 
@@ -72,7 +74,7 @@ A ball is kicked at $20\text{ m/s}$ at $30°$ above flat ground. Find its range.
 
 A stone is thrown horizontally at $8\text{ m/s}$ off a $20\text{ m}$ cliff. How far from the base does it land?
 
-1. Vertical: $v_y = 0$, so $20 = \tfrac12 (9.8) t^2 \Rightarrow t = \square$
+1. Vertical: thrown level, so it starts with $v_y = 0$ and only has to fall $20\text{ m}$: $20 = \tfrac12 (9.8) t^2 \Rightarrow t = \square$
 2. Horizontal: $x = 8t = \square$
 
 <details><summary>Answer</summary>

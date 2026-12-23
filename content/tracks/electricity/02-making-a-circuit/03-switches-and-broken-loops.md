@@ -30,7 +30,9 @@ Your circuit was working. Now the bulb is dark and nothing looks wrong. List eve
 
 "The switch has to be before the bulb, or the current gets to the bulb first."
 
-Current does not set off from the battery and arrive at parts one by one. It moves all round the loop together, or not at all. A gap after the bulb stops it just as well as a gap before.
+It feels right because it sounds as if current leaves the battery and reaches the parts one by one.
+
+It doesn't. It moves all round the loop together, or not at all. A gap after the bulb stops it just as well as a gap before.
 
 ## The idea
 
@@ -72,7 +74,7 @@ A circuit with two cells, a switch and a bulb is dark. Find the fault.
 
 1. Look first. The switch is closed and the clips are on metal.
 2. Test the battery: swap in two cells you know are good. Still dark, so the cells were not the fault. Put the old ones back.
-3. Test the bulb: swap in a bulb you know is good. Still dark.
+3. Test the bulb: swap in a bulb you know is good. Still dark, so the bulb was not the fault. Put the old one back.
 4. Test the wires: swap one wire at a time. After the second swap the bulb lights.
 5. The fault was inside that wire. Changing one thing at a time told you which.
 

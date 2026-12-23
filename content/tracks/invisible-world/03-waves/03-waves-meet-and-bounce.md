@@ -28,6 +28,8 @@ Two pulses race towards each other along a rope, one from each end. When they me
 
 "Waves crash into each other and bounce, like balls do."
 
+It feels right because most things that meet, like two balls, bounce apart.
+
 Waves **pass straight through** each other. While they overlap they **add up**, and afterwards each carries on exactly as before, as if the other had never been there.
 
 ## The idea
@@ -66,7 +68,7 @@ Two pulses, each 30 cm high, meet in the middle of a rope. How high is the rope 
 
 A pulse 30 cm **up** meets a pulse 30 cm **down**.
 
-1. Heights add: $30 + (-30) = \square$
+1. Count up as positive and down as negative. Heights add: ___ $+$ ___ $=$ ___
 2. So at that instant, the rope is ___.
 
 <details><summary>Answer</summary>

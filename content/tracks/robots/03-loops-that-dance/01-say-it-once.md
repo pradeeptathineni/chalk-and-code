@@ -137,8 +137,8 @@ Each corner is $360 / n$ degrees and the robot turns 300 degrees per second, so 
 <details><summary>Answer</summary>
 
 1. They are indented under the `for` line.
-2. Ten.
-3. 0.
+2. Ten, the numbers 0 to 9.
+3. It is 0, because `range` starts counting at 0.
 
 </details>
 

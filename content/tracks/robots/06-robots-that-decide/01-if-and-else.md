@@ -27,7 +27,7 @@ estimatedMinutes: 30
 
 ## The common wrong idea
 
-"Every true condition runs." In one `if / elif / else` chain Python takes the **first** true branch and skips all the others, even if they are true too.
+"Every true condition runs." It feels right because separate `if` lines are each checked. In one `if / elif / else` chain Python takes the **first** true branch and skips all the others, even if they are true too. With `x = 10`, `if x > 5` runs and a later `elif x > 1` is skipped.
 
 ## The idea
 
