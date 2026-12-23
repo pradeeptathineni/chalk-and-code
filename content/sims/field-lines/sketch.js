@@ -100,9 +100,10 @@ new p5((p) => {
     showLines = SimKit.checkbox(controls, { label: "Show field lines", checked: true });
 
     const buttons = document.getElementById("buttons");
-    SimKit.button(buttons, { label: "Two magnets", primary: true, onClick: setup2Magnets });
-    SimKit.button(buttons, { label: "One magnet", onClick: setup1Magnet });
-    SimKit.button(buttons, { label: "Two charges", onClick: setupCharges });
+    const presets = [["Two magnets", setup2Magnets], ["One magnet", setup1Magnet], ["Two charges", setupCharges]].map(([label, setup], i) =>
+      SimKit.button(buttons, { label, onClick: () => { setup(); pick(i); } }));
+    const pick = (on) => presets.forEach((b, i) => { b.className = i === on ? "primary" : ""; b.setAttribute("aria-pressed", i === on); });
+    pick(0);
     SimKit.button(buttons, { label: "Flip the right one", onClick: flip });
 
     readouts = SimKit.readouts(document.getElementById("readouts"), { what: "The two are", how: "How strongly" });
