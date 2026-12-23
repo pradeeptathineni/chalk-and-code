@@ -103,13 +103,13 @@ Purely horizontal: $v_0\cos\theta$. The vertical part is zero at that instant, b
 
 1. Which component of velocity stays constant, and why?
 2. What decides how long a projectile is in the air?
-3. Which two launch angles give the same range on flat ground as 20°?
+3. Which other launch angle gives the same range on flat ground as 20°?
 
 <details><summary>Answer</summary>
 
 1. The horizontal component stays constant because there is no horizontal acceleration in the model. Gravity acts vertically.
 2. The vertical motion decides the time in the air. The projectile lands when its vertical position returns to the ground.
-3. The matching angles are 20° and 70°. Complementary launch angles have the same value of $\sin 2\theta$ and range.
+3. The other angle is 70°. Complementary launch angles have the same value of $\sin 2\theta$ and range.
 
 </details>
 

@@ -107,11 +107,11 @@ Acceleration $= 8 / 0.2 = 40 \text{ m/s}^2$. Force $= 0.5 \times 40 = 20$ N.
 
 </details>
 
-4. A 60 kg skater glides at 6 m/s and stops in 4 s with no one touching them. What stopped them, and how big was it?
+4. A 60 kg skater glides at 6 m/s, then drags a skate brake and stops in 4 s. What stopped them, and how big was it?
 
 <details><summary>Answer</summary>
 
-Friction from the ice, plus a little air resistance. The velocity changed by 6 m/s in 4 s, so $a = 1.5 \text{ m/s}^2$ against the motion. Force $= 60 \times 1.5 = 90$ N, backward.
+Mostly friction on the dragged brake, plus a little air resistance. The velocity changed by 6 m/s in 4 s, so $a = 1.5 \text{ m/s}^2$ against the motion. Force $= 60 \times 1.5 = 90$ N, backward.
 
 </details>
 

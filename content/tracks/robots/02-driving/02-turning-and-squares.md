@@ -52,7 +52,7 @@ forward(1, 2)
 turnLeft(1, 0.3)
 ```
 
-Around any closed shape that does not cross itself you turn 360 degrees in total. So for a shape with equal sides, each corner is $360 \div \text{number of sides}$. [Loops that dance](../03-loops-that-dance/index.md) shows how to stop typing the same two lines.
+Around any closed shape that does not cross itself you turn 360 degrees in total. So for a shape with equal sides and equal corners, each corner turn is $360 \div \text{number of sides}$. [Loops that dance](../03-loops-that-dance/index.md) shows how to stop typing the same two lines.
 
 ## Play with it
 
@@ -113,7 +113,7 @@ Each side is 40 cm, so $4 \times 40 = 160$ cm. Turning in place adds no distance
 
 </details>
 
-3. What turn time draws a hexagon (6 equal sides) at speed 1?
+3. What turn time draws a regular hexagon (6 equal sides and corners) at speed 1?
 
 <details><summary>Answer</summary>
 
@@ -133,7 +133,7 @@ Turn right a quarter turn to face down: `turnRight(1, 0.3)`. Drive 60 cm: `forwa
 
 1. What does the second number in `turnLeft` mean?
 2. How many degrees do you turn in total around a square?
-3. What is each corner turn of a pentagon?
+3. What is each corner turn of a regular pentagon?
 
 <details><summary>Answer</summary>
 

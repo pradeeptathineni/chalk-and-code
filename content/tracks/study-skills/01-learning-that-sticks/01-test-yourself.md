@@ -38,7 +38,7 @@ Familiar means you can **recognize** it when you see it. A test usually asks you
 
 Pulling something out of your memory is called **retrieval**. Each honest try makes it easier to pull out again. So a quiz isn't only a way to measure learning. It's a way to do it.
 
-In one well-known experiment, college students studied short reading passages. Some studied a passage twice. Others studied it once and then wrote down what they remembered, with no answers shown.
+In one well-known experiment, college students studied short reading passages. Each student studied one passage twice. They studied another once and then wrote down what they remembered, with no answers shown.
 
 | Final test after | Studied twice | Studied once, then recalled |
 |---|---|---|

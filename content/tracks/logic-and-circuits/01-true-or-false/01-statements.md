@@ -81,7 +81,7 @@ You'll make a wire that says true or false, and then flip it. You need a browser
 
 1. Pick the statement "The door is closed." Write it on paper. You'll use the wire to stand for it.
 2. In the left panel, choose **Input** and click the canvas to place it. Choose **Output** and place it to the right.
-3. Click the small dot on the Input, then the dot on the Output. That draws a wire between them.
+3. Drag from the small dot on the Input to the dot on the Output. That draws a wire between them.
 4. Click the Input. It switches between 0 and 1. The Output shows the same number. Say what each number means: 1 means "The door is closed" is true, and 0 means it's false.
 5. Delete the wire (click it, then press Delete). Place a **NOT** gate from **Gates** between the Input and Output. Wire the Input to the gate and the gate to the Output. Set the Input to 1. What does the Output show?
 6. The Output stands for "The door is not closed." It should read 0. Switch the Input to 0 and check the other row of the table.

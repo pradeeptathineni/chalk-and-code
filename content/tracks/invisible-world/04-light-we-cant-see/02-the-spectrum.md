@@ -47,7 +47,7 @@ Put every kind of light in a line, from the longest waves to the shortest, and y
 
 A sentence to remember the order: **R**eal **M**onkeys **I**n **V**ests **U**se **X**-ray **G**oggles.
 
-Light doesn't flow out smoothly like water from a tap. It comes in tiny bundles of energy called **photons**. Think of each one as a little packet. As the waves get shorter, each packet carries **more energy**. Radio, microwaves, infrared and visible light don't have enough energy to damage the inside of our cells. Ultraviolet has enough to cause sunburn. X-rays and gamma rays have enough to go right through us and damage cells, which is why doctors use them carefully.
+Light doesn't flow out smoothly like water from a tap. It comes in tiny bundles of energy called **photons**. Think of each one as a little packet. As the waves get shorter, each packet carries **more energy**. One packet of radio, microwave, infrared or visible light is too weak to damage the inside of our cells, though very strong beams, like lasers, can still burn. Ultraviolet has enough to cause sunburn. X-rays and gamma rays have enough to go right through us and damage cells, which is why doctors use them carefully.
 
 ## Play with it
 

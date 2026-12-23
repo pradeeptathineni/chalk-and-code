@@ -18,7 +18,7 @@ estimatedMinutes: 30
 > **After this lesson you can:**
 > - predict the colour you get by mixing coloured lights
 > - predict the colour you get by mixing paints
-> - explain how a screen makes every colour from just three
+> - explain how a screen makes all its colours from just three
 
 ## Start here
 
@@ -41,7 +41,7 @@ They work in opposite directions. **Light adds:** each new light adds more light
 | red + blue | magenta (pink-purple) |
 | red + green + blue | white |
 
-**Every screen works this way.** Look at a phone or TV screen through a magnifying glass, or zoom in on it with another phone's camera. You'll see it's made of millions of tiny red, green and blue dots called **pixels**. Turning each dot up or down mixes every colour you've ever seen on a screen. A white screen is all three at full brightness.
+**Every screen works this way.** Look at a phone or TV screen through a magnifying glass, or zoom in on it with another phone's camera. You'll see it's made of tiny red, green and blue dots. Each little group of them is one **pixel**, and a screen has millions. Turning each dot up or down mixes every colour you've ever seen on a screen. A white screen is all three at full brightness.
 
 **Mixing paint (taking away).** Paint gets its colour by soaking up some colours of light and reflecting the rest. Printers use **cyan**, **magenta** and **yellow** inks:
 
@@ -97,7 +97,7 @@ Magenta: red light plus blue light.
 
 <details><summary>Answer</summary>
 
-Ink works by taking away. Red ink soaks up green and blue, so mixing red and green ink would soak up almost everything and make a dark mess. Cyan, magenta and yellow each take away just one of the three, so mixing them can make any colour.
+Ink works by taking away. Red ink soaks up green and blue, so mixing red and green ink would soak up almost everything and make a dark mess. Cyan, magenta and yellow each take away just one of the three, so mixing them can make a huge range of colours.
 
 </details>
 
@@ -110,7 +110,7 @@ Ink works by taking away. Red ink soaks up green and blue, so mixing red and gre
 <details><summary>Answer</summary>
 
 1. Red and green light make yellow light. Screen lights add together, so both colours reach your eyes.
-2. They are pixels, made of red, green, and blue subpixels. Varying their brightness makes different colours.
+2. They are subpixels, in red, green, and blue, grouped into pixels. Varying their brightness makes different colours.
 3. Paint absorbs some colours each time you mix it. More mixing leaves less light to reflect back.
 
 </details>

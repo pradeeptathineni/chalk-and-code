@@ -123,7 +123,7 @@ $0.5 \times 300 \times 1.2 = 180$ degrees.
 
 <details><summary>Answer</summary>
 
-It turns to one side, finds that wall still close and looks again. One of those looks points back the way it came, which is open, so it leaves. To save turns, add a case: if both readings are over 4500, turn around at once.
+It turns to one side, finds that wall still close and looks again. One of those looks points back the way it came, which is open, so it leaves. To save turns, add a case: if both readings are over 4500, turn one more quarter right to face back the way it came.
 
 </details>
 

@@ -37,7 +37,7 @@ In 1800 the astronomer William Herschel split sunlight into a rainbow with a pri
 
 Infrared shows up in three ways you'll meet every day:
 
-- **Everything warm glows in infrared.** You, your dog and a cup of cocoa all give it off. Heat cameras and night-vision cameras turn that glow into a picture. Some snakes can sense it, which helps them find warm prey in the dark.
+- **Everything warm glows in infrared.** You, your dog and a cup of cocoa all give it off. Heat cameras turn that glow into a picture. Some snakes can sense it, which helps them find warm prey in the dark.
 - **Remotes talk in infrared.** A small infrared light on the front of the remote flashes on and off in a pattern, a code for "volume up" or "channel 4". A sensor on the TV reads the flashes. Phone cameras can pick up some infrared, so they show you the flashing.
 - **Robots feel their way with infrared.** A robot's obstacle sensor shines an infrared light forward and has a detector next to it. If the light bounces off something and comes back, there's something in front. Nothing comes back? The way is clear.
 

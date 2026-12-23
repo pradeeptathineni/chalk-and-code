@@ -49,7 +49,7 @@ On graphs:
 
 - acceleration is the **slope** of the $v$–$t$ graph
 - displacement is the **area** under the $v$–$t$ graph
-- with constant acceleration the $x$–$t$ graph is a **parabola**
+- with constant, non-zero acceleration the $x$–$t$ graph is a **parabola**
 
 ## Play with it
 

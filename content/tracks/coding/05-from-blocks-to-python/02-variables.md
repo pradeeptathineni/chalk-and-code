@@ -94,7 +94,7 @@ It prints:
 | `b = a` | 4 | 4 |
 | `a = 9` | 9 | 4 |
 
-`b = a` copies the value `a` has **at that moment**. It does not tie the two names together.
+`b = a` gives `b` the value `a` has **at that moment**. Storing something new in `a` later does not change `b`.
 
 ## Your turn (faded example)
 

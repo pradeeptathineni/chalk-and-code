@@ -28,7 +28,7 @@ A bat flies through a pitch-black cave, swerves around rocks and snatches a moth
 
 "Bats are blind, so they just fly around and hope."
 
-Bats can see, but at night they rely on something better: **echolocation**. They shout, then listen for the echo. Their shouts are ultrasound, far too high for us to hear, and some are louder than a smoke alarm. Good thing we can't hear them!
+Bats can see, but at night most kinds rely on something better: **echolocation**. They shout, then listen for the echo. Their shouts are ultrasound, far too high for us to hear, and some are louder than a smoke alarm. Good thing we can't hear them!
 
 ## The idea
 
@@ -36,7 +36,7 @@ Bats can see, but at night they rely on something better: **echolocation**. They
 2. The sound bounces off anything in front of it: a wall, a branch, a moth.
 3. The bat hears the echo. The **longer the echo takes, the further away** the object is. Which ear hears it first tells it which side the object is on.
 
-Why such high pitches? A wave can only bounce off things that are about its own size or bigger. A bat call at 50,000 Hz has waves about **7 mm** long, so small that they bounce off a tiny insect. A low sound would wash right past it.
+Why such high pitches? A wave bounces back strongly from things about its own size or bigger. Much smaller things send back only a faint echo. A bat call at 50,000 Hz has waves about **7 mm** long, so small that they bounce off a tiny insect. A low sound would wash right past it.
 
 Dolphins do the same underwater, with clicks pitched up to about 150,000 vibrations a second. Ships use it too and call it **sonar**. And doctors use ultrasound at millions of vibrations a second to make pictures of the inside of the body, like a baby before it's born. Sound bounces differently off bone, muscle and fluid, so the echoes draw a picture, without any of the harm X-rays could do.
 

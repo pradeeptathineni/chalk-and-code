@@ -159,7 +159,7 @@ Holding is S' = 1 and R' = 1, because NAND(1, x) = NOT x, so each gate acts like
 
 ## Where this goes next
 
-Real memory adds one more step, so you don't need two buttons. A bit of data and a signal that says "store now" are turned into the right S and R pulses. Chips then pack huge numbers of these cells together.
+Many memory circuits add one more step, so you don't need two buttons. A bit of data and a signal that says "store now" are turned into the right S and R pulses. Chips pack huge numbers of memory cells together, though not all are latches. A computer's main memory stores each bit as electric charge instead.
 
 So far each gate has been a symbol. [Unit 7](../07-gates-from-transistors/01-transistor-as-a-switch.md) opens a gate up and shows it's built from transistors, tiny electric switches. You can try the NOR latch yourself in Logisim-evolution from unit 3, with two NOR gates and two input pins.
 

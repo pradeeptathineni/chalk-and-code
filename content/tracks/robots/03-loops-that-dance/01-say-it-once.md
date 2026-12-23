@@ -120,7 +120,7 @@ $5 \times 2 + 1 = 11$ times.
 
 </details>
 
-4. For a shape with `n` equal sides, write the turn time in terms of `n` for the yard at speed 1, then test `n = 12`.
+4. For a shape with `n` equal sides and equal corners, write the turn time in terms of `n` for the yard at speed 1, then test `n = 12`.
 
 <details><summary>Answer</summary>
 

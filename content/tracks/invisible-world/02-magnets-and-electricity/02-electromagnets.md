@@ -79,7 +79,7 @@ $10 \times 2 = 20$, and with no core the strength is just 20. The core made it 4
 
 <details><summary>Answer</summary>
 
-Double the number of turns of wire. (Or add an iron core if it doesn't have one, which does far more than double it.)
+Double the number of turns of wire, keeping the current the same. (Or add an iron core if it doesn't have one, which does far more than double it.)
 
 </details>
 

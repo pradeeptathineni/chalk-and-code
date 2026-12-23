@@ -38,7 +38,7 @@ Shake one end of a skipping rope up and down and a wave runs along it. Two words
 - **Wavelength**: the length of one complete wave, from one crest (top) to the next.
 - **Frequency**: how many waves pass a point every second. We measure it in **hertz** (Hz). 1 Hz means one wave per second.
 
-Here's the key fact about light: **every kind of light travels at the same speed**, about 300,000 km every second. That's fast enough to go round the Earth seven and a half times in one second.
+Here's the key fact about light: **every kind of light travels at the same speed** through empty space, about 300,000 km every second. That's fast enough to go round the Earth seven and a half times in one second.
 
 So if the speed is fixed, long waves and short waves can't pass by equally often. Picture a line of long train carriages and a line of short ones, both moving at the same speed. More short carriages pass you every second. With waves:
 

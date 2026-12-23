@@ -23,7 +23,7 @@ estimatedMinutes: 30
 
 ## Start here
 
-In 1896, the scientist Henri Becquerel wrapped some photographic plates in thick black paper, put them in a drawer next to a lump of uranium, and forgot about them. When he developed them, they were fogged, as if light had got in. But no light could have. What got through?
+In 1896, the scientist Henri Becquerel wrapped some photographic plates in thick black paper, put them in a drawer with some uranium salt crystals on top, and left them there for a few days. When he developed them, they were fogged, as if light had got in. But no light could have. What got through?
 
 ## The common wrong idea
 
@@ -61,7 +61,7 @@ Try this:
 A lump of radioactive material is sealed in a thick paper envelope. Which kinds of radiation could get out?
 
 1. Alpha is stopped by paper, so **no alpha**.
-2. Beta needs metal to stop it, so **beta gets out**.
+2. Beta goes through paper, so **beta gets out**.
 3. Gamma needs thick lead or concrete, so **gamma gets out**.
 
 ## Your turn (faded example)

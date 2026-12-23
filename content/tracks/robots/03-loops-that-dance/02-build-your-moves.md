@@ -134,7 +134,7 @@ $3 \times 2 = 6$ times.
 
 </details>
 
-4. Write `polygon(n)` that draws any shape with `n` equal sides of 1 second each, in the yard at speed 1.
+4. Write `polygon(n)` that draws a regular shape (equal sides and corners) with `n` sides of 1 second each, in the yard at speed 1.
 
 <details><summary>Answer</summary>
 

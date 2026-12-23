@@ -28,7 +28,7 @@ Drop a little food colouring into a glass of still water and don't stir. Come ba
 
 "Solid things are solid all the way through, and things that look still are still."
 
-Everything, your desk, the air, your hand, is made of **particles** far too small to see: **atoms**, often joined into groups called **molecules**. And they are **never still**. In a solid they jiggle on the spot. In a liquid they slide past each other. In a gas they fly about freely. The food colouring spreads because the water molecules keep bumping it around.
+Everything, your desk, the air, your hand, is made of **particles** far too small to see: **atoms**, often joined into groups called **molecules**. And they are **never still**. In a solid they jiggle on the spot. In a liquid they slide past each other. In a gas they fly about freely. The food colouring spreads because slow swirls in the water carry it, and the water molecules keep bumping it around.
 
 ## The idea
 
@@ -69,7 +69,7 @@ You open a bottle of perfume at one end of a room, and a minute later someone at
 
 <details><summary>Answer</summary>
 
-The perfume molecules fly off into the air, get bumped around by the air molecules, and spread out until some reach the other person's nose.
+The perfume molecules fly off into the air, get carried by moving air and bumped around by air molecules, and spread out until some reach the other person's nose.
 
 </details>
 
@@ -100,7 +100,7 @@ They only jiggle on the spot, over tiny distances, and they all jiggle in differ
 <details><summary>Answer</summary>
 
 1. Everything is made of tiny particles, such as atoms and molecules. Their arrangement and motion make different materials.
-2. Brown saw pollen grains jiggle, and Einstein explained that water molecules bump them. Random collisions cause the motion.
+2. Brown saw tiny specks from pollen jiggle, and Einstein explained that water molecules bump them. Random collisions cause the motion.
 3. Yes. Solid particles vibrate around fixed places. They cannot travel freely through the solid.
 
 </details>

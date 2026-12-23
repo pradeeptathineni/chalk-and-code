@@ -30,7 +30,7 @@ You can sit by a sunny window all afternoon and not get sunburned. Sit outside i
 
 "All radiation is dangerous."
 
-"Radiation" just means energy spreading out from somewhere. The light from a lamp is radiation. So is the warmth from a campfire, and the radio signal in your car. What matters is **how much energy each photon, each little packet of light, carries**, and that depends on the wavelength. Only the short waves on the right of the spectrum, ultraviolet and beyond, carry enough to damage cells.
+"Radiation" just means energy spreading out from somewhere. The light from a lamp is radiation. So is the warmth from a campfire, and the radio signal in your car. What matters most is **how much energy each photon, each little packet of light, carries**, and that depends on the wavelength. (Strength matters too: a laser can hurt your eyes.) Only the short waves on the right of the spectrum, ultraviolet and beyond, carry enough in each photon to damage cells.
 
 ## The idea
 
@@ -41,7 +41,7 @@ You can sit by a sunny window all afternoon and not get sunburned. Sit outside i
 - Some materials soak up ultraviolet and give the energy back as visible light. That's why posters and white T-shirts glow under a "black light".
 - Bees can see ultraviolet. Many flowers have ultraviolet patterns, invisible to us, that guide bees to the nectar.
 
-**X-rays** were found in 1895 by Wilhelm Röntgen. They have so much energy that they pass straight through skin and muscle, but bone stops more of them. Put a detector behind your hand and you get a shadow picture of your bones. Doctors keep X-ray doses small, and you wear a lead apron to protect the parts not being pictured.
+**X-rays** were found in 1895 by Wilhelm Röntgen. They have so much energy that they pass straight through skin and muscle, but bone stops more of them. Put a detector behind your hand and you get a shadow picture of your bones. Doctors keep X-ray doses small and aim them only at the part being pictured.
 
 **Gamma rays** have the shortest waves and the most energy of all. They come from radioactive atoms and from the most violent events in space, like exploding stars. Doctors aim them very carefully to destroy cancer cells.
 
@@ -89,11 +89,11 @@ Wifi, visible, ultraviolet, X-ray. Same order as shortest wavelength last.
 
 </details>
 
-2. Why does the dentist put a heavy apron on you before an X-ray?
+2. Why might a dentist put a heavy apron on you before an X-ray?
 
 <details><summary>Answer</summary>
 
-The apron has lead in it, which stops X-rays. It protects the rest of your body, so only the small area being pictured gets a dose.
+The apron has lead in it, which stops X-rays. It adds some shielding for the rest of your body. Modern X-rays use such small, well-aimed doses that many dentists no longer use one.
 
 </details>
 

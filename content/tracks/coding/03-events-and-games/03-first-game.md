@@ -116,7 +116,7 @@ The apple now falls 10 steps each pass, over the same 300 steps. How many passes
 
 1. The apple checks whether it touches the bowl.
 2. 200 ÷ 4 = 50 passes.
-3. The `forever` loop, or the test that sends it back to the top when y is low.
+3. The test that sends it back to the top when y is low.
 4. The key in the `if` block should be left arrow, and the change should be −10. Also check that the second `if` sits inside `forever`.
 5. Copy the apple, change the picture, and change the message:
 

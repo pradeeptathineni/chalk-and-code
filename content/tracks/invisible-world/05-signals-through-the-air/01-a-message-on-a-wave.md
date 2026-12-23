@@ -34,11 +34,11 @@ Sound can't travel far. Shout across a football field and the far end barely hea
 
 The steady wave a station sends out is called the **carrier**, because it carries the message. On its own it's boring: same size, same speed, forever. The trick is to **change** it in a pattern. Changing a wave to carry a message is called **modulation**.
 
-- **On-off.** Switch the wave on and off. Long and short bursts can spell out letters in Morse code. That's how the first radio messages crossed the Atlantic, in 1901.
+- **On-off.** Switch the wave on and off. Long and short bursts can spell out letters in Morse code. That's how the first radio signal crossed the Atlantic, in 1901.
 - **AM, amplitude modulation.** Make the wave **bigger and smaller** to follow the message.
 - **FM, frequency modulation.** Keep the size the same but make it wiggle **faster and slower**.
 
-Wifi and phones send **bits**, 1s and 0s, instead of sound. Every letter you type becomes a code of eight bits ("H" is 01001000), and the bits change the wave just like a song would.
+Wifi and phones send **bits**, 1s and 0s, instead of sound. Every English letter you type can be written as a code of eight bits ("H" is 01001000), and the bits change the wave just like a song would.
 
 Here's why FM sounds clearer. On its way to you, a wave picks up **noise** from lightning, motors and electrical gadgets, and noise mostly adds random bumps to the wave's *size*. An AM receiver is reading the size, so the noise gets into the message. An FM receiver only cares about how *fast* the wave wiggles, so it mostly ignores the bumps.
 

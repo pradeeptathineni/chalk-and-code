@@ -123,8 +123,8 @@ $20 \times 30 = 600$ suggests yes, but that is close to 550, so check: $19 \time
 <details><summary>Answer</summary>
 
 1. "Is about."
-2. 700. It is in the middle, so round up.
-3. When checking you have enough money, time or supplies.
+2. The answer is 700. It is in the middle, so round up.
+3. When adding up prices to check you have enough money.
 
 </details>
 

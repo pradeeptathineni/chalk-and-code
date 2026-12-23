@@ -38,7 +38,7 @@ Wifi is **microwave light**, the same family as the light from a lamp. Its waves
 
 **Why walls and distance matter.**
 - The further the signal travels, the more it **spreads out**, like the ripples from a pebble, so less of it reaches your device.
-- Walls **soak some of it up**, especially concrete, metal and water. (People are mostly water. A crowded room really does weaken wifi a little.)
+- Walls **soak some of it up** or bounce it back, especially concrete, metal and water. (People are mostly water. A crowded room really does weaken wifi a little.)
 - Weaker signal means the noise matters more, so the router slows down and sends more carefully, just like in the sim when the noise goes up.
 
 **Why the microwave oven interferes.** A microwave oven heats food with microwaves at about 2.45 GHz, right next to wifi's 2.4 GHz. A little leaks out (harmlessly, but loudly), and that's noise for your wifi. Using 5 GHz wifi avoids it.

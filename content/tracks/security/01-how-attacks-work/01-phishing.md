@@ -119,7 +119,7 @@ Don't reply. Replying tells the sender the number is live and starts a conversat
 
 <details><summary>Answer</summary>
 
-Treat it as phishing. A QR code is a link you can't read in advance, the free credit is the bait, and it asks for a secret. Don't type anything. Tell a teacher or the office so they can take it down and check whether anyone else signed in.
+Treat it as phishing. A QR code is a link you can't read just by looking, the free credit is the bait, and it asks for a secret. Don't type anything. Tell a teacher or the office so they can take it down and check whether anyone else signed in.
 
 </details>
 

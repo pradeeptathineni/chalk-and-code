@@ -39,7 +39,7 @@ Light enters your eye through the dark hole in the middle, the **pupil**. A lens
 
 So how do you see yellow, pink, brown and millions of other colours with only three sensors? Your brain compares how strongly each kind of cone is responding. Yellow light makes your red and green cones respond about equally, and your brain says "yellow". That's also why **red and green light mixed together look yellow** to you, even though no yellow light is there at all.
 
-Other animals see differently. Dogs have only two kinds of cone, so reds and greens look alike to them. Many birds and insects have a fourth kind that sees ultraviolet, a colour we can't even imagine.
+Other animals see differently. Dogs have only two kinds of cone, so reds and greens look alike to them. Many birds have a fourth kind that sees ultraviolet, and many insects, such as bees, see ultraviolet too, a colour we can't even imagine.
 
 ## Play with it
 

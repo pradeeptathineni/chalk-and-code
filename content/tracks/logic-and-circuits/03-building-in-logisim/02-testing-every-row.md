@@ -162,7 +162,7 @@ AND gives 0 on row 10, so this circuit gives 1 there. For rows 00, 01, 10, and 1
 <details><summary>Answer</summary>
 
 1. Each input can be 0 or 1, so four inputs give $2^4 = 16$ rows.
-2. 100. Counting order is binary counting. 011 is 3, and 4 is 100.
+2. The answer is 100. Counting order is binary counting. 011 is 3, and 4 is 100.
 3. A prediction gives you something to compare against. If you only watch the output, you may believe whatever it shows.
 
 </details>
