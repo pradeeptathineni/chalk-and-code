@@ -22,6 +22,7 @@ let t = 0;
 let released = false;
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
 
   p.setup = () => {
@@ -88,7 +89,7 @@ new p5((p) => {
     const rise = LENGTH * PX_PER_M * Math.sin(th);
     p.stroke(Chalk.chalk);
     p.strokeWeight(3);
-    p.fill("#31473b");
+    p.fill(Chalk.grid);
     p.triangle(bx - run, by - rise, bx, by, bx - run, by);
 
     const size = 54;
@@ -101,7 +102,7 @@ new p5((p) => {
     p.push();
     p.translate(cx, cy);
     p.rotate(th);
-    p.fill("#8a6a45");
+    p.fill(Chalk.dim);
     p.rect(-size / 2, -size / 2, size, size, 6);
     p.pop();
 
