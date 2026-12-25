@@ -1,6 +1,6 @@
 // Projectile motion: two independent motions glued together.
 // Sideways: no force, so vx stays constant.  Up/down: gravity, so vy changes by g every second.
-// Optional air drag (linear, F = -k v) shows why real balls fall short of the ideal path.
+// Optional air drag (linear, F = -k v) shows drag cutting a path short. A real ball's drag grows with speed squared.
 
 const WORLD_W = 60; // metres shown across
 let speed, angle, gravity, height, drag;
