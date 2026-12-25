@@ -25,6 +25,7 @@ let auto = false;
 let autoT = 0;
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
   let turnsCtl, currentCtl, coreCtl, switchBtn, reverseBtn, autoBtn, emBtn, genBtn;
 
@@ -131,7 +132,7 @@ new p5((p) => {
     // Coil: one loop drawn for each turn
     p.noFill();
     p.strokeWeight(3);
-    p.stroke("#d9894f");
+    p.stroke(Chalk.yellow);
     for (let i = 0; i < n; i++) {
       const x = COIL.x1 + ((i + 0.5) * (COIL.x2 - COIL.x1)) / n;
       p.ellipse(x, COIL.y, 12, COIL.r * 2);
@@ -143,7 +144,7 @@ new p5((p) => {
       p.noStroke();
       p.textSize(22);
       p.textAlign(p.CENTER, p.CENTER);
-      p.fill("#f29fb5");
+      p.fill(Chalk.pink);
       p.text("N", dir > 0 ? COIL.x2 + 40 : COIL.x1 - 60, COIL.y - 50);
       p.fill(Chalk.blue);
       p.text("S", dir > 0 ? COIL.x1 - 60 : COIL.x2 + 40, COIL.y - 50);
@@ -160,7 +161,7 @@ new p5((p) => {
     p.line(450, by, COIL.x2, by);
     p.strokeWeight(1);
     p.noStroke();
-    p.fill("#3a3a3a");
+    p.fill(Chalk.board);
     p.rect(390, by - 22, 60, 44, 4);
     p.fill(Chalk.yellow);
     p.rect(390 + (reversed ? 0 : 52), by - 22, 8, 44);
@@ -212,7 +213,7 @@ new p5((p) => {
     p.translate(cx, cy);
     p.rotate(angle);
     p.noStroke();
-    p.fill("#d9506b");
+    p.fill(Chalk.pink);
     p.triangle(-8, 0, 8, 0, 0, -44);
     p.fill(Chalk.chalk);
     p.triangle(-8, 0, 8, 0, 0, 44);
@@ -233,7 +234,7 @@ new p5((p) => {
     p.translate(x, y);
     p.rotate(rot);
     p.noFill();
-    p.stroke("#c7ccd1");
+    p.stroke(Chalk.dim);
     p.strokeWeight(2);
     p.rect(-4, -8, 8, 16, 4);
     p.strokeWeight(1);
@@ -259,7 +260,7 @@ new p5((p) => {
     const n = turns.value();
     p.noFill();
     p.strokeWeight(3);
-    p.stroke("#d9894f");
+    p.stroke(Chalk.yellow);
     for (let i = 0; i < n; i++) {
       const x = COIL.x1 + ((i + 0.5) * (COIL.x2 - COIL.x1)) / n;
       p.ellipse(x, COIL.y, 12, COIL.r * 2);
@@ -268,9 +269,9 @@ new p5((p) => {
 
     // Bar magnet (draggable)
     p.noStroke();
-    p.fill("#4f86c6");
+    p.fill(Chalk.blue);
     p.rect(magnetX - 60, COIL.y - 16, 60, 32, 6, 0, 0, 6);
-    p.fill("#d9506b");
+    p.fill(Chalk.pink);
     p.rect(magnetX, COIL.y - 16, 60, 32, 0, 6, 6, 0);
     p.fill(255);
     p.textSize(18);
@@ -296,7 +297,7 @@ new p5((p) => {
     // Meter: needle swings one way as the magnet goes in, the other way as it comes out.
     const mcx = 420;
     p.noStroke();
-    p.fill("#2c3a33");
+    p.fill(Chalk.grid);
     p.arc(mcx, by + 10, 120, 120, Math.PI, 2 * Math.PI);
     p.stroke(Chalk.dim);
     p.noFill();
