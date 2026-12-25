@@ -113,6 +113,7 @@ function stateOf(free) {
 }
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
   let state = "solid";
   let free = 0;
@@ -160,7 +161,7 @@ new p5((p) => {
     p.noStroke();
     ps.forEach((q, i) => {
       const s = Math.min(1, Math.hypot(q.vx, q.vy) / 2.4);
-      p.fill(i === 40 ? "#e05a5a" : p.lerpColor(p.color(Chalk.blue), p.color("#f2a35c"), s));
+      p.fill(i === 40 ? Chalk.pink : p.lerpColor(p.color(Chalk.blue), p.color(Chalk.yellow), s));
       p.circle(BOX.x + q.x * SIG, BOX.y + q.y * SIG, SIG * 0.9);
     });
 
@@ -169,12 +170,12 @@ new p5((p) => {
     const top = 70;
     const bot = 430;
     const frac = Math.min(1, T / 3);
-    p.fill("#2c3a33");
+    p.fill(Chalk.grid);
     p.stroke(Chalk.dim);
     p.rect(tx - 14, top, 28, bot - top, 14);
     p.circle(tx, bot + 14, 50);
     p.noStroke();
-    p.fill("#e05a5a");
+    p.fill(Chalk.pink);
     p.rect(tx - 7, bot - frac * (bot - top - 10), 14, frac * (bot - top - 10) + 10, 7);
     p.circle(tx, bot + 14, 36);
     p.fill(Chalk.dim);
