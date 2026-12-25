@@ -100,6 +100,7 @@ function decode() {
 }
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
   const modeBtns = {};
 
@@ -187,13 +188,13 @@ new p5((p) => {
 
     // 3. Wave received
     label("3. The wave that arrives, with noise picked up on the way", 290);
-    trace(received, 290, 130, "#e0a36b");
+    trace(received, 290, 130, Chalk.yellow);
 
     // 4. Receiver's guesses
     label("4. What the receiver works out", 470);
     for (let i = 0; i < shown; i++) {
       const ok = guess[i] === bits[i];
-      p.fill(ok ? Chalk.green : "#e05a5a");
+      p.fill(ok ? Chalk.green : Chalk.pink);
       p.textSize(22);
       p.textAlign(p.CENTER, p.CENTER);
       p.text(guess[i], X0 + (i + 0.5) * BIT_W, 490);
