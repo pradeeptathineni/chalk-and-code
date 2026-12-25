@@ -167,6 +167,7 @@ function updateReadouts() {
 
 // The p5 sketch: drawing, clicks and taps, and keys
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
   let hits = []; // click and tap targets for this frame: { x, y, fn }
 
