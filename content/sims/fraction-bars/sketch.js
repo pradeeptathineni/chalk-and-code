@@ -23,6 +23,7 @@ function simplest(n, d) {
 }
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
   const modeButtons = {};
 
