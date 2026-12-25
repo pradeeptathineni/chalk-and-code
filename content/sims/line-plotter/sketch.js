@@ -34,6 +34,7 @@ function makeStars() {
 }
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage, canvas, readouts;
   let mode = "points";
   let stars = null;
