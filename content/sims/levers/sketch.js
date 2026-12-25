@@ -18,6 +18,7 @@ let pivot, load, push, readouts;
 let tilt = 0; // radians, + means the right end is down
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
 
   p.setup = () => {
@@ -59,7 +60,7 @@ new p5((p) => {
     p.line(0, floor, W, floor);
 
     const fx = X0 + a * PX;
-    p.fill("#8a6a45");
+    p.fill(Chalk.dim);
     p.triangle(fx, PY, fx - 34, floor, fx + 34, floor);
 
     const cos = Math.cos(tilt);
@@ -74,7 +75,7 @@ new p5((p) => {
 
     p.stroke(Chalk.chalk);
     p.strokeWeight(2);
-    p.fill("#5d7f6d");
+    p.fill(Chalk.green);
     const box = 36 + load.value() * 0.8;
     p.rect(lx - box / 2, ly - box - 6, box, box, 6);
 
