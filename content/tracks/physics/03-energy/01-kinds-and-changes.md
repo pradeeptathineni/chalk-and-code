@@ -32,7 +32,7 @@ A battery goes flat and a ball stops bouncing, so it looks as if energy vanishes
 
 ## The idea
 
-**Energy** is what lets things move, heat up, light up, or make sound. We measure it in **joules** (J). Lifting an apple one meter takes about 1 J.
+**Energy** is what lets things move, heat up, light up, or make sound. We measure it in **joules** (J). Lifting a 100 g apple one meter takes about 1 J.
 
 | Kind | You find it in |
 |---|---|

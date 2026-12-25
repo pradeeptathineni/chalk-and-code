@@ -115,7 +115,7 @@ $2.5\text{ m/s}$ with it. Against it, $1.5 - 1 = 0.5\text{ m/s}$ in the directio
 
 ## Where this goes next
 
-- Forces and Newton's laws (coming next in [Physics](../index.md))
+- Forces and Newton's laws (in [Physics](../index.md))
 
 ## Sources and credits
 

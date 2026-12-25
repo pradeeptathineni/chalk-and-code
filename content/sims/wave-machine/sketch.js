@@ -78,7 +78,7 @@ new p5((p) => {
   p.draw = () => {
     p.scale(p.width / W);
     SimKit.grid(p, 50);
-    t += 1 / 60;
+    t += Math.min(p.deltaTime, 100) / 1000; // real time, so periods are right on any screen
     pulses = pulses.filter((pl) => speed.value() * PX_PER_M * (t - pl.t0) < LEN + 200);
 
     const mid = 250;

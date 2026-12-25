@@ -43,7 +43,8 @@ Smaller, lighter, or tighter things tend to vibrate faster.
 |---|---|
 | a string | make it shorter, tighter, or thinner |
 | a ruler over a table edge | let less of it stick out |
-| air in a bottle or pipe | make the air column shorter |
+| air in a bottle | leave less air inside |
+| air in a pipe | make the air column shorter |
 
 **Loudness** depends on how big the vibration is, and on how much air it can push. A thin string on its own moves very little air. Stretch it over a box and the box vibrates too, pushing much more.
 

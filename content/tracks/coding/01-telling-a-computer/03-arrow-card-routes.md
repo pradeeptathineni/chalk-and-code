@@ -159,7 +159,7 @@ Answers vary. Check the starting direction, each entered square, and the final p
 
 ## Where this goes next
 
-[Loops and patterns](../index.md) is the next planned coding unit. Look for routes with repeated cards and ask how you could say the repeated part once.
+[Loops and patterns](../index.md) is the next coding unit. Look for routes with repeated cards and ask how you could say the repeated part once.
 
 ## Sources and credits
 

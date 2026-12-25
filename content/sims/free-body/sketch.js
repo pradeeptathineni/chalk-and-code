@@ -97,7 +97,7 @@ new p5((p) => {
 
     p.textSize(22);
     p.textAlign(p.LEFT, p.BASELINE);
-    const lw = weight * PX_PER_N * 0.55;
+    const lw = weight * PX_PER_N; // the same scale as every other force
     SimKit.arrow(p, cx, cy, 0, lw, Chalk.blue);
     SimKit.arrow(p, cx, cy, 0, -lw, Chalk.green);
     if (right.value()) SimKit.arrow(p, cx + size / 2, cy - 12, right.value() * PX_PER_N, 0, Chalk.yellow);

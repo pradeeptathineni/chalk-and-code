@@ -16,4 +16,4 @@ Start with a pair of actions, find a group in a longer sequence, then use a move
 
 **Unit check:** write a repeat for a pattern with a leftover action, then trace a square and explain its final direction.
 
-Return to the [Coding track](../index.md) to see the next planned unit.
+Return to the [Coding track](../index.md) to see the next unit.

@@ -81,8 +81,9 @@ new p5((p) => {
 
     p.textSize(22);
     p.textAlign(p.LEFT, p.BASELINE);
-    SimKit.arrow(p, lx + box / 2 + 10, ly - 110, 0, 30 + W_load * 0.16, Chalk.blue);
-    if (push.value() > 0) SimKit.arrow(p, rx, ry - 40 - push.value() * 0.3, 0, 30 + push.value() * 0.3, Chalk.pink);
+    const PX_N = 0.3; // one scale for both forces
+    SimKit.arrow(p, lx + box / 2 + 10, ly - 10 - W_load * PX_N, 0, W_load * PX_N, Chalk.blue);
+    if (push.value() > 0) SimKit.arrow(p, rx, ry - 10 - push.value() * PX_N, 0, push.value() * PX_N, Chalk.pink);
 
     p.noStroke();
     p.fill(Chalk.chalk);

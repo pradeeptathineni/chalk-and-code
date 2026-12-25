@@ -67,7 +67,7 @@ Open the sim: [Motion graphs](../../../sims/motion-graphs/index.html)
 
 Try this:
 1. Set $x_0 = -6$, $v_0 = 2$, $a = 0$ and press Go. Pause at about 3 s. What is the displacement so far?
-2. Press **Try: turn around**. The cart goes forward, stops, and comes back. Watch the position graph: where is the cart furthest from where it started?
+2. Press **Try: turn around**. The cart goes forward, stops, and comes back. Watch the position graph: where is the cart furthest in the positive direction?
 3. In that same run, find a moment when the displacement is zero but the distance is not.
 
 ## Worked example

@@ -72,7 +72,7 @@ Type the age program.
 
 Try this:
 1. Remove `int(...)` so the line says `age + 1`. Read the error. Which two kinds of thing did it try to add?
-2. Replace `+ 1` with `* 12`. What does the program tell you now?
+2. Put `int(...)` back, then replace `+ 1` with `* 12`. What does the program tell you now?
 3. Type `ten` instead of 10. What happens?
 
 ## Worked example
