@@ -226,7 +226,7 @@ new p5((p) => {
     // AND and NAND share a round-front shape; OR, NOR and XOR share a pointed one
     p.stroke(Chalk.chalk);
     p.strokeWeight(4);
-    p.fill(q ? "rgba(242,212,107,0.30)" : "rgba(244,241,232,0.06)");
+    p.fill(q ? Chalk.yellow : Chalk.chalk);
     p.beginShape();
     if (!orLike) {
       // AND shape: flat back, round front
@@ -256,7 +256,7 @@ new p5((p) => {
     let outX = gx + gw;
     if (bubble) {
       p.stroke(Chalk.chalk);
-      p.fill(q ? "rgba(242,212,107,0.30)" : Chalk.board);
+      p.fill(q ? Chalk.yellow : Chalk.board);
       p.circle(outX + 8, mid, 16);
       outX += 16;
     }
