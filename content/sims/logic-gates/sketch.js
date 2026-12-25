@@ -348,7 +348,7 @@ new p5((p) => {
     // Gate body, tinted yellow when the output is 1
     p.stroke(Chalk.chalk);
     p.strokeWeight(4);
-    p.fill(lit ? "rgba(242,212,107,0.30)" : "rgba(244,241,232,0.06)");
+    p.fill(lit ? Chalk.yellow : Chalk.chalk);
     p.beginShape();
     if (gate === "AND") {
       p.vertex(x0, y0);
@@ -371,7 +371,7 @@ new p5((p) => {
     // NOT adds a small bubble at the tip, then every gate gets an output line and labels
     let outX = x0 + w;
     if (gate === "NOT") {
-      p.fill(lit ? "rgba(242,212,107,0.30)" : Chalk.board);
+      p.fill(lit ? Chalk.yellow : Chalk.board);
       p.circle(x0 + w - 4, mid, 12);
       outX = x0 + w + 2;
     }
