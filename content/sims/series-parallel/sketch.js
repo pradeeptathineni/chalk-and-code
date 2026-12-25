@@ -39,6 +39,7 @@ function total() {
 }
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
 
   p.setup = () => {
@@ -109,7 +110,7 @@ new p5((p) => {
     } else {
       p.stroke(Chalk.chalk);
       p.strokeWeight(4);
-      p.fill(p.lerpColor(p.color("#2b4237"), p.color("#ffe680"), glow));
+      p.fill(p.lerpColor(p.color(Chalk.grid), p.color(Chalk.yellow), glow));
       p.circle(x, y, 84);
       p.line(x - 26, y - 26, x + 26, y + 26);
       p.line(x - 26, y + 26, x + 26, y - 26);
@@ -156,7 +157,7 @@ new p5((p) => {
     p.noStroke();
     p.fill(Chalk.green);
     p.rect(LEFT - 40, 240, 80, 100, 8);
-    p.fill("#10201a");
+    p.fill(Chalk.board);
     p.textSize(28);
     p.text("+", LEFT, 258);
     p.text("3 V", LEFT, 290);
