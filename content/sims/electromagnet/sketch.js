@@ -123,7 +123,7 @@ new p5((p) => {
     // Iron nail
     if (core.value()) {
       p.noStroke();
-      p.fill("#8a8f94");
+      p.fill(Chalk.dim);
       p.rect(COIL.x1 - 30, COIL.y - 12, COIL.x2 - COIL.x1 + 60, 24, 3);
       p.triangle(COIL.x2 + 30, COIL.y - 12, COIL.x2 + 30, COIL.y + 12, COIL.x2 + 60, COIL.y);
       p.rect(COIL.x1 - 40, COIL.y - 20, 12, 40, 2);
