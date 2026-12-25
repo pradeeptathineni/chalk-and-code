@@ -12,9 +12,9 @@ const KM_PER_PX = 50; // map scale: 1 pixel = 50 km
 const C_KM_PER_MS = 300; // light travels 300 km every millisecond
 
 const SATS = [
-  { x: 150, y: 110, color: "#f29fb5", name: "A" },
-  { x: 820, y: 140, color: "#8fc9f2", name: "B" },
-  { x: 520, y: 500, color: "#9fe0a8", name: "C" },
+  { x: 150, y: 110, color: Chalk.pink, name: "A" },
+  { x: 820, y: 140, color: Chalk.blue, name: "B" },
+  { x: 520, y: 500, color: Chalk.green, name: "C" },
 ];
 
 let phone = { x: 430, y: 270 };
@@ -23,6 +23,7 @@ let clockError, readouts;
 let dragging = false;
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
 
   p.setup = () => {
@@ -81,7 +82,7 @@ new p5((p) => {
 
     // The phone
     p.noStroke();
-    p.fill("#2b2b2b");
+    p.fill(Chalk.board);
     p.rect(phone.x - 11, phone.y - 18, 22, 36, 4);
     p.fill(Chalk.yellow);
     p.rect(phone.x - 8, phone.y - 14, 16, 24, 2);
@@ -112,7 +113,7 @@ new p5((p) => {
     p.push();
     p.translate(s.x, s.y);
     p.noStroke();
-    p.fill("#9aa3ab");
+    p.fill(Chalk.dim);
     p.rect(-26, -6, 16, 12);
     p.rect(10, -6, 16, 12);
     p.fill(s.color);
