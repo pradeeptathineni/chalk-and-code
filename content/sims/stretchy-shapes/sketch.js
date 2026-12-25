@@ -169,7 +169,7 @@ new p5((p) => {
     for (let x = 0; x <= 16; x++) p.line(...at(x, 0), ...at(x, 8));
     for (let y = 0; y <= 8; y++) p.line(...at(0, y), ...at(16, y));
 
-    const fill = "rgba(143, 201, 242, 0.35)";
+    const fill = Chalk.blue;
     if (shape === "triangle") polygon([at(0, 0), at(base, 0), at(slant, height)], fill);
     else polygon([at(0, 0), at(base, 0), at(base + slant, height), at(slant, height)], fill);
 
@@ -262,7 +262,7 @@ new p5((p) => {
     const at = ([x, y]) => [view.x0 + x * view.u, view.y0 - y * view.u];
     const [pa, pb, pc] = [at([0, 0]), at([1, 0]), at(apex)];
 
-    polygon([pa, pb, pc], "rgba(255,255,255,0.06)");
+    polygon([pa, pb, pc], Chalk.chalk);
     const r = Math.min(34, view.u * 0.2);
     wedge(pa[0], pa[1], r, 0, A, Chalk.pink);
     wedge(pb[0], pb[1], r, 180 - B, 180, Chalk.blue);
@@ -323,7 +323,7 @@ new p5((p) => {
     const u = Math.min((W - 30) / (maxX - minX), (H - 30) / (maxY - minY));
     const at = ([x, y]) => [(W - (maxX - minX) * u) / 2 + (x - minX) * u, H - 15 - (y - minY) * u];
 
-    const colors = ["rgba(143,201,242,0.45)", "rgba(242,212,107,0.45)", "rgba(242,159,181,0.45)"];
+    const colors = [Chalk.blue, Chalk.yellow, Chalk.pink];
     const sizes = [b, c, a];
     squares.forEach((q, i) => {
       polygon(q.map(at), colors[i], Chalk.chalk, 2);
