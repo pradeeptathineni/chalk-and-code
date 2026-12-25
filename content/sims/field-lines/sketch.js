@@ -87,6 +87,7 @@ function forceOnSecond() {
 }
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
 
   p.setup = () => {
@@ -211,9 +212,9 @@ new p5((p) => {
     p.translate(t.x, t.y);
     p.rotate(t.angle);
     p.noStroke();
-    p.fill("#d9506b");
+    p.fill(Chalk.pink);
     p.rect(0, -MAGNET_T / 2, MAGNET_L / 2, MAGNET_T, 0, 6, 6, 0);
-    p.fill("#4f86c6");
+    p.fill(Chalk.blue);
     p.rect(-MAGNET_L / 2, -MAGNET_T / 2, MAGNET_L / 2, MAGNET_T, 6, 0, 0, 6);
     p.fill(255);
     p.textSize(20);
@@ -225,7 +226,7 @@ new p5((p) => {
 
   function drawCharge(t) {
     p.noStroke();
-    p.fill(t.q > 0 ? "#d9506b" : "#4f86c6");
+    p.fill(t.q > 0 ? Chalk.pink : Chalk.blue);
     p.circle(t.x, t.y, 44);
     p.fill(255);
     p.textSize(30);
