@@ -20,6 +20,7 @@ let t = 0; // seconds since the wave started
 let pulses = []; // {from: "left"|"right", t0, sign}
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
   let steadyBtn;
 
@@ -102,7 +103,7 @@ new p5((p) => {
         const x = (i * LEN) / (BEADS - 1);
         const red = i === 30;
         p.noStroke();
-        p.fill(red ? "#e05a5a" : Chalk.blue);
+        p.fill(red ? Chalk.pink : Chalk.blue);
         p.circle(X0 + x, mid - displacement(x), red ? 16 : 7);
       }
     } else {
@@ -111,7 +112,7 @@ new p5((p) => {
         const x = (i * LEN) / (BEADS - 1);
         const dx = 0.35 * displacement(x);
         const red = i === 30;
-        p.stroke(red ? "#e05a5a" : Chalk.blue);
+        p.stroke(red ? Chalk.pink : Chalk.blue);
         p.strokeWeight(red ? 5 : 2);
         p.line(X0 + x + dx, mid - 60, X0 + x + dx, mid + 60);
       }
