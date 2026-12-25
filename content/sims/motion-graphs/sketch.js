@@ -15,6 +15,7 @@ let trail = []; // [{t, x, v}]
 let readouts;
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
 
   p.setup = () => {
