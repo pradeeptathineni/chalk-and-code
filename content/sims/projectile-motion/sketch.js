@@ -12,6 +12,7 @@ let landed = null;
 let readouts;
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
   let scale; // pixels per metre
 
