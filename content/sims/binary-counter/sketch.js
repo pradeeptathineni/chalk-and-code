@@ -128,6 +128,7 @@ function refresh() {
 
 // Use the same bit positions for drawing and for taps
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
 
   // True when the "Show bits as fingers" box is ticked
@@ -270,14 +271,14 @@ new p5((p) => {
         p.fill(242, 212, 107, 90);
         p.circle(x, SLOT_Y, 86);
       }
-      p.fill(on ? Chalk.yellow : "#2a3b33");
+      p.fill(on ? Chalk.yellow : Chalk.grid);
       p.stroke(on ? Chalk.yellow : Chalk.dim);
       p.strokeWeight(3);
       p.circle(x, SLOT_Y, 64);
     } else {
       // A finger: tall for 1, folded down for 0
       const h = on ? 150 : 50;
-      p.fill(on ? Chalk.yellow : "#2a3b33");
+      p.fill(on ? Chalk.yellow : Chalk.grid);
       p.stroke(on ? Chalk.yellow : Chalk.dim);
       p.strokeWeight(3);
       p.rect(x - 24, SLOT_Y + 75 - h, 48, h, 24);
