@@ -30,6 +30,7 @@ function friction(push, velocity, m, mu) {
 }
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage, goButton;
 
   p.setup = () => {
@@ -89,7 +90,7 @@ new p5((p) => {
     const size = 70 + m * 5;
     const cx = W / 2 + x * PX_PER_M;
     const cy = floor - size / 2;
-    p.fill("#8a6a45");
+    p.fill(Chalk.dim);
     p.stroke(Chalk.chalk);
     p.strokeWeight(2);
     p.rect(cx - size / 2, floor - size, size, size, 6);
