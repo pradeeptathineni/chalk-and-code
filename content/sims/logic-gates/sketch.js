@@ -73,6 +73,7 @@ function refresh() {
 
 // The p5 sketch, in instance mode
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
 
   // Builds the canvas, buttons, readouts and input handlers
@@ -189,11 +190,11 @@ new p5((p) => {
       p.circle(cx, cy, 90);
     }
     // Glass, then the zigzag filament
-    p.fill(lit ? Chalk.yellow : "#2a3b33");
+    p.fill(lit ? Chalk.yellow : Chalk.grid);
     p.stroke(lit ? Chalk.yellow : Chalk.dim);
     p.strokeWeight(3);
     p.circle(cx, cy, 64);
-    p.stroke(lit ? "#8a6d12" : Chalk.dim);
+    p.stroke(lit ? Chalk.yellow : Chalk.dim);
     p.strokeWeight(2);
     p.line(cx - 14, cy + 14, cx - 6, cy - 4);
     p.line(cx - 6, cy - 4, cx + 6, cy + 8);
