@@ -18,6 +18,7 @@ const usd = (cents) => `USD ${(cents / 100).toFixed(2)}`;
 function gcd(a, b) { return b === 0 ? a : gcd(b, a % b); }
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage, cell = 1, x0 = 0, y0 = 0;
   const modeButtons = {};
 
