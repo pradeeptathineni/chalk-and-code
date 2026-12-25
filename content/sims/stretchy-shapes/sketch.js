@@ -28,6 +28,7 @@ const box = (l, w, h) => ({ volume: l * w * h, surface: 2 * (l * w + l * h + w *
 const thirdSide = (a, b, corner) => Math.sqrt(a * a + b * b - 2 * a * b * Math.cos(rad(corner)));
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage, readouts, canvas;
   let mode = "area";
   let shape = "rectangle";
@@ -217,10 +218,10 @@ new p5((p) => {
         for (let i = 0; i < l; i++) {
           const x = x0 + i * u + k * dx;
           const y = y0 - j * u - k * dy;
-          const front = j % 2 ? "#5b93bd" : "#8fc9f2";
+          const front = j % 2 ? Chalk.blue : Chalk.blue;
           polygon([[x, y], [x + u, y], [x + u, y - u], [x, y - u]], front, Chalk.board, 1.5);
-          polygon([[x, y - u], [x + u, y - u], [x + u + dx, y - u - dy], [x + dx, y - u - dy]], "#cfe8fa", Chalk.board, 1.5);
-          polygon([[x + u, y], [x + u + dx, y - dy], [x + u + dx, y - u - dy], [x + u, y - u]], "#41759b", Chalk.board, 1.5);
+          polygon([[x, y - u], [x + u, y - u], [x + u + dx, y - u - dy], [x + dx, y - u - dy]], Chalk.blue, Chalk.board, 1.5);
+          polygon([[x + u, y], [x + u + dx, y - dy], [x + u + dx, y - u - dy], [x + u, y - u]], Chalk.blue, Chalk.board, 1.5);
         }
       }
     }
