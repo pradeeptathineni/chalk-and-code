@@ -12,7 +12,7 @@ const H = 560;
 const SAFE = 20; // mA
 const BURN = 30; // mA
 const LEDS = [
-  { name: "Red", vf: 2.0, color: "#ff6b5e" },
+  { name: "Red", vf: 2.0, color: Chalk.pink },
   { name: "Green", vf: 2.2, color: "#7ee08a" },
   { name: "Blue", vf: 3.0, color: "#7fb6ff" },
 ];
@@ -107,7 +107,7 @@ new p5((p) => {
       p.fill(BANDS[d]);
       p.rect(x - 48 + i * 28, y - 28, 14, 56);
     });
-    p.fill("#c9a227"); // gold band: within 5 percent
+    p.fill(Chalk.yellow); // gold band: within 5 percent
     p.rect(x + 38, y - 28, 14, 56);
   }
 
@@ -121,7 +121,7 @@ new p5((p) => {
     p.fill(Chalk.chalk);
     p.textSize(30);
     p.text("Water: pump pressure and a narrow pipe", W / 2, 36);
-    p.fill("#28506b");
+    p.fill(Chalk.blue);
     p.rect(150, 90, 260, 80);
     p.rect(410, 130 - gap / 2, 180, gap);
     p.rect(590, 90, 260, 80);
