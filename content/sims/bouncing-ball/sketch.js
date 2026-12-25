@@ -50,6 +50,7 @@ function step() {
 }
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
 
   function setRunning(on) {
