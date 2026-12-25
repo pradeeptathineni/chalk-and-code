@@ -44,6 +44,7 @@ function pointAt(d) {
 }
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
 
   p.setup = () => {
@@ -141,7 +142,7 @@ new p5((p) => {
       p.noStroke();
       p.fill(back ? Chalk.pink : Chalk.green);
       p.rect(L - 30, y + 5, 60, 50, 6);
-      p.fill("#10201a");
+      p.fill(Chalk.board);
       p.textAlign(p.CENTER, p.CENTER);
       p.textSize(28);
       // + on top, unless this cell has been turned around
@@ -164,7 +165,7 @@ new p5((p) => {
     if (!unscrewed) {
       p.stroke(Chalk.chalk);
       p.strokeWeight(4);
-      p.fill(glow ? p.lerpColor(p.color("#6b5a2a"), p.color("#ffe680"), glow) : p.color("#2b4237"));
+      p.fill(glow ? p.lerpColor(p.color(Chalk.dim), p.color(Chalk.yellow), glow) : p.color(Chalk.grid));
       p.circle(R, cy, 100);
       p.line(R - 28, cy - 28, R + 28, cy + 28);
       p.line(R - 28, cy + 28, R + 28, cy - 28);
