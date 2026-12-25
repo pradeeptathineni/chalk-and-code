@@ -46,6 +46,7 @@ function drift(sign) {
 }
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
 
   p.setup = () => {
@@ -82,7 +83,7 @@ new p5((p) => {
 
     // The wire itself
     p.noStroke();
-    p.fill(material === 0 ? "#5a3d22" : material === 1 ? "#3a3f55" : "#1f4050");
+    p.fill(material === 0 ? Chalk.dim : material === 1 ? Chalk.blue : Chalk.blue);
     p.rect(LEFT, TOP, LEN, DEPTH, 20);
 
     // Atoms (or ions that are fixed in place) that never travel
@@ -126,7 +127,7 @@ new p5((p) => {
       p.noStroke();
       p.fill(c.sign < 0 ? Chalk.blue : Chalk.pink);
       p.circle(x, y, 24);
-      p.fill("#10201a");
+      p.fill(Chalk.board);
       p.textSize(22);
       p.textAlign(p.CENTER, p.CENTER);
       p.text(c.sign < 0 ? "−" : "+", x, y - 1);
