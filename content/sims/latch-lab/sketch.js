@@ -272,7 +272,7 @@ new p5((p) => {
     const mid = y0 + h / 2;
     p.stroke(Chalk.chalk);
     p.strokeWeight(4);
-    p.fill(v ? "rgba(242,212,107,0.30)" : "rgba(244,241,232,0.06)");
+    p.fill(v ? Chalk.yellow : Chalk.chalk);
     p.beginShape();
     if (dir === 1) {
       p.vertex(x0, y0);
@@ -284,7 +284,7 @@ new p5((p) => {
       p.vertex(x0 + w, y0 + h);
     }
     p.endShape(p.CLOSE);
-    p.fill(v ? "rgba(242,212,107,0.30)" : Chalk.board);
+    p.fill(v ? Chalk.yellow : Chalk.board);
     p.circle(dir === 1 ? x0 + w - 4 : x0 + 4, mid, 12);
   }
   // NOR gate: an OR shape with a bubble on its point.
@@ -294,14 +294,14 @@ new p5((p) => {
     const mid = y0 + h / 2;
     p.stroke(Chalk.chalk);
     p.strokeWeight(4);
-    p.fill(v ? "rgba(242,212,107,0.30)" : "rgba(244,241,232,0.06)");
+    p.fill(v ? Chalk.yellow : Chalk.chalk);
     p.beginShape();
     p.vertex(x0, y0);
     p.bezierVertex(x0 + w * 0.5, y0, x0 + w * 0.85, y0 + h * 0.2, x0 + w, mid);
     p.bezierVertex(x0 + w * 0.85, y0 + h * 0.8, x0 + w * 0.5, y0 + h, x0, y0 + h);
     p.bezierVertex(x0 + w * 0.3, y0 + h * 0.7, x0 + w * 0.3, y0 + h * 0.3, x0, y0);
     p.endShape(p.CLOSE);
-    p.fill(v ? "rgba(242,212,107,0.30)" : Chalk.board);
+    p.fill(v ? Chalk.yellow : Chalk.board);
     p.circle(x0 + w + 6, mid, 12);
   }
 
@@ -363,7 +363,7 @@ new p5((p) => {
   function inputKnob(cx, cy, name, v) {
     p.stroke(v ? Chalk.green : Chalk.pink);
     p.strokeWeight(4);
-    p.fill(v ? "rgba(159,224,168,0.25)" : "rgba(242,159,181,0.12)");
+    p.fill(v ? Chalk.green : Chalk.pink);
     p.circle(cx, cy, 60);
     label(`${name} = ${v}`, cx, cy, p.CENTER, 20, v ? Chalk.green : Chalk.pink);
   }
