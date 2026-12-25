@@ -95,6 +95,7 @@ function refresh() {
 
 // The p5 sketch
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
 
   // Builds the canvas, buttons, readouts and the click and key handlers
@@ -285,7 +286,7 @@ new p5((p) => {
       p.fill(242, 212, 107, 45);
       p.circle(585, cy, 110);
     }
-    p.fill(q ? Chalk.yellow : "#2a3b33");
+    p.fill(q ? Chalk.yellow : Chalk.grid);
     p.stroke(q ? Chalk.yellow : Chalk.dim);
     p.strokeWeight(3);
     p.circle(585, cy, 56);
