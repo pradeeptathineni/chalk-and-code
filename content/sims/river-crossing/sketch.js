@@ -85,7 +85,7 @@ new p5((p) => {
 
     // Banks and water.
     p.noStroke();
-    p.fill("#284a5a");
+    p.fill(Chalk.blue);
     p.rect(sx(0), sy(RIVER_W), RIVER_L * scale, RIVER_W * scale);
     p.fill(Chalk.grid);
     p.rect(0, sy(0), p.width, 50);
