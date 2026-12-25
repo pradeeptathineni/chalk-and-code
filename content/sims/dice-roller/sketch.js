@@ -22,6 +22,7 @@ let W = 960;
 let H = 460;
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage, readouts, showTheory;
   let kind = "die";
   let counts = [];
