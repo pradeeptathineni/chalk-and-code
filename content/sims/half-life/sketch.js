@@ -38,6 +38,7 @@ function reset() {
 const left = () => atoms.filter(Boolean).length;
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
 
   p.setup = () => {
@@ -96,7 +97,7 @@ new p5((p) => {
     for (let i = 0; i < N; i++) {
       const x = GRID.x + (i % COLS) * CELL + CELL / 2;
       const y = GRID.y + Math.floor(i / COLS) * CELL + CELL / 2;
-      p.fill(atoms[i] ? Chalk.yellow : "#3b4d44");
+      p.fill(atoms[i] ? Chalk.yellow : Chalk.grid);
       p.circle(x, y, CELL * 0.7);
     }
     for (const f of flashes) {
@@ -116,7 +117,7 @@ new p5((p) => {
     p.textAlign(p.LEFT, p.TOP);
     p.fill(Chalk.yellow);
     p.text("● not yet decayed", GRID.x, GRID.y + ROWS * CELL + 10);
-    p.fill("#6b7f75");
+    p.fill(Chalk.dim);
     p.text("● decayed", GRID.x + 140, GRID.y + ROWS * CELL + 10);
 
     // Graph: atoms left against time, with the formula's smooth curve
