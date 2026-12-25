@@ -90,7 +90,7 @@ new p5((p) => {
 
   function wires(x2) {
     const swapped = part !== 3 && flip.value();
-    p.stroke("#ff8a7a"); // red lead from +
+    p.stroke(Chalk.pink); // red lead from +
     p.strokeWeight(6);
     p.noFill();
     p.line(180, 205, 180, 130);
@@ -160,14 +160,14 @@ new p5((p) => {
         }
         p.stroke(Chalk.chalk);
         p.strokeWeight(5);
-        p.fill(s.out > 0 ? "#ff6b5e" : "#3b2a2a");
+        p.fill(s.out > 0 ? Chalk.pink : Chalk.board);
         p.arc(cx, 270, 140, 160, Math.PI, 2 * Math.PI);
         p.rect(cx - 70, 270, 140, 80);
       } else if (part === 1) {
         angle += s.out * 6 * dt;
         p.stroke(Chalk.chalk);
         p.strokeWeight(5);
-        p.fill("#44555f");
+        p.fill(Chalk.dim);
         p.circle(cx, 280, 170);
         p.stroke(Chalk.yellow);
         p.strokeWeight(16);
@@ -178,7 +178,7 @@ new p5((p) => {
       } else {
         p.stroke(Chalk.chalk);
         p.strokeWeight(5);
-        p.fill("#333333");
+        p.fill(Chalk.board);
         p.circle(cx, 280, 160);
         p.fill(Chalk.chalk);
         p.circle(cx, 280, 30);
