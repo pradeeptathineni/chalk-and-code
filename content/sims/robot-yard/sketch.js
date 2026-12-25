@@ -916,6 +916,7 @@ if (typeof window !== "undefined") {
   const S = 3; // pixels per cm
 
   new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
     let stage, world, runner, readouts, wobble, sound, dragging, picture, bubble, audio;
     const code = document.getElementById("code");
     const output = document.getElementById("console");
@@ -1144,9 +1145,9 @@ if (typeof window !== "undefined") {
       p.rotate(-world.heading);
       p.stroke(Chalk.chalk);
       p.strokeWeight(2);
-      p.fill(world.stall ? "#e05a5a" : "#3d6b8f");
+      p.fill(world.stall ? Chalk.pink : "#3d6b8f");
       p.circle(0, 0, 2 * R * S);
-      p.fill("#222");
+      p.fill(Chalk.board);
       p.rect(-10, -R * S - 2, 20, 8, 3);
       p.rect(-10, R * S - 6, 20, 8, 3);
       p.fill(Chalk.yellow);
@@ -1161,7 +1162,7 @@ if (typeof window !== "undefined") {
         p.noStroke();
         p.fill(Chalk.chalk);
         p.rect(x, y, w, 26, 8);
-        p.fill("#1f2a24");
+        p.fill(Chalk.chalk);
         p.textAlign(p.LEFT, p.CENTER);
         p.text(bubble.text, x + 8, y + 13, w - 12);
       }
