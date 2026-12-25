@@ -43,6 +43,7 @@ function state() {
 }
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
 
   p.setup = () => {
@@ -80,7 +81,7 @@ new p5((p) => {
     p.noStroke();
     p.fill(Chalk.green);
     p.rect(x - 55, y - 75, 110, 150, 12);
-    p.fill("#10201a");
+    p.fill(Chalk.board);
     p.textSize(34);
     p.text("+", x, y - 48);
     p.text(`${volts.value().toFixed(1)} V`, x, y);
@@ -121,10 +122,10 @@ new p5((p) => {
       p.line(180, 470, 180, 355);
       p.line(520, 280, 700, 280);
       p.noStroke();
-      p.fill("#e8d3a8");
+      p.fill(Chalk.chalk);
       p.rect(470, 140, 100, 100, 14);
       p.rect(470, 320, 100, 100, 14);
-      p.fill("#10201a");
+      p.fill(Chalk.board);
       p.textSize(28);
       p.text("sensor", 520, 190);
       p.text("10 kΩ", 520, 370);
