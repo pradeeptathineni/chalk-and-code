@@ -41,6 +41,7 @@ function solve() {
 }
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
 
   p.setup = () => {
@@ -99,9 +100,9 @@ new p5((p) => {
 
   function box(x, y, label) {
     p.noStroke();
-    p.fill("#e8d3a8");
+    p.fill(Chalk.chalk);
     p.rect(x - 75, y - 28, 150, 56, 12);
-    p.fill("#10201a");
+    p.fill(Chalk.board);
     p.textSize(26);
     p.text(label, x, y);
   }
@@ -142,7 +143,7 @@ new p5((p) => {
     // The transistor
     p.stroke(Chalk.blue);
     p.strokeWeight(4);
-    p.fill(s.ib === 0 ? "#2b4237" : "#2f6f5e");
+    p.fill(s.ib === 0 ? Chalk.grid : Chalk.green);
     p.circle(640, 310, 110);
     p.stroke(Chalk.chalk);
     p.strokeWeight(7);
@@ -165,7 +166,7 @@ new p5((p) => {
     }
     p.stroke(Chalk.chalk);
     p.strokeWeight(4);
-    p.fill(p.lerpColor(p.color("#2b4237"), p.color("#ffe680"), Math.sqrt(glow)));
+    p.fill(p.lerpColor(p.color(Chalk.grid), p.color(Chalk.yellow), Math.sqrt(glow)));
     p.circle(640, 165, 90);
     p.line(610, 135, 670, 195);
     p.line(610, 195, 670, 135);
