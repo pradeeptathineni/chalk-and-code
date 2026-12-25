@@ -62,6 +62,7 @@ function escaping(b) {
 }
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
 
   p.setup = () => {
@@ -108,7 +109,7 @@ new p5((p) => {
     SimKit.grid(p, (60 * p.width) / W); // before scaling, so it fills the board
     p.scale(p.width / W);
     p.noStroke();
-    p.fill("#2f6f8f");
+    p.fill(Chalk.blue);
     p.circle(CX, CY, 2 * EARTH * SCALE);
     p.fill(Chalk.chalk);
     p.textSize(28);
