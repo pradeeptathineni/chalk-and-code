@@ -15,6 +15,7 @@ let h = 2, t = 4, o = 3;
 let readouts, rows, cols, message = "Tap a flat or a rod to break it.";
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
   let hitBoxes = []; // {x, y, w, h, kind} rebuilt every frame
   const groups = {};
