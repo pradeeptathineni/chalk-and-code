@@ -98,6 +98,7 @@ function refresh() {
 
 // Keep the drawing tools inside this sketch so they share the same canvas
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   // Rebuild the list of closed switches as each frame is drawn
   let stage;
   let onNow = [];
@@ -300,12 +301,12 @@ new p5((p) => {
     }
 
     // Print the bit inside the bulb so the result is readable without color
-    p.fill(q ? Chalk.yellow : "#2a3b33");
+    p.fill(q ? Chalk.yellow : Chalk.grid);
     p.stroke(q ? Chalk.yellow : Chalk.blue);
     p.strokeWeight(3);
     p.circle(x, y, 44);
     p.noStroke();
-    p.fill(q ? "#3a3000" : Chalk.chalk);
+    p.fill(q ? Chalk.board : Chalk.chalk);
     p.textSize(18);
     p.textAlign(p.CENTER, p.CENTER);
     p.text(q, x, y);
@@ -329,7 +330,7 @@ new p5((p) => {
       p.fill(242, 212, 107, 50);
       p.circle(300, 200, 110);
     }
-    p.fill(lit ? Chalk.yellow : "#2a3b33");
+    p.fill(lit ? Chalk.yellow : Chalk.grid);
     p.stroke(lit ? Chalk.yellow : Chalk.dim);
     p.strokeWeight(3);
     p.circle(300, 200, 60);
