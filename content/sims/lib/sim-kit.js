@@ -2,7 +2,7 @@
 // Each sim keeps its physics in its own sketch.js; this file only builds controls
 // and draws the chalkboard look, so a sim reads like a lesson, not like plumbing.
 
-const Chalk = {
+const chalkFallbacks = {
   board: "#1f2f28",
   grid: "#2b4237",
   chalk: "#f4f1e8",
@@ -12,6 +12,33 @@ const Chalk = {
   blue: "#8fc9f2",
   green: "#9fe0a8",
 };
+
+// Resolve host theme tokens before drawing so canvas APIs receive concrete colors
+const Chalk = {};
+const chalkProperties = {
+  board: "--board",
+  grid: "--board-line",
+  chalk: "--chalk",
+  dim: "--chalk-dim",
+  yellow: "--chalk-yellow",
+  pink: "--chalk-pink",
+  blue: "--chalk-blue",
+  green: "--chalk-green",
+};
+
+function refreshChalk() {
+  const style = getComputedStyle(document.documentElement);
+  for (const [key, property] of Object.entries(chalkProperties)) {
+    Chalk[key] = style.getPropertyValue(property).trim() || chalkFallbacks[key];
+  }
+  window.dispatchEvent(new Event("chalk-theme-change"));
+}
+
+refreshChalk();
+new MutationObserver(refreshChalk).observe(document.documentElement, {
+  attributes: true,
+  attributeFilter: ["style"],
+});
 
 const SimKit = {
   // A labelled slider. Returns { value() } and calls onChange(value) on input.
