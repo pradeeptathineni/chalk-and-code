@@ -44,6 +44,7 @@ const side = (boxes, units) => {
 };
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage, peek, readouts;
   let level = "two";
   let state, start;
