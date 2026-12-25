@@ -122,7 +122,7 @@ new p5((p) => {
     // The hand shaking the left end (steady mode)
     if (mode === "steady") {
       p.noStroke();
-      p.fill("#e8c39e");
+      p.fill(Chalk.chalk);
       const hy = slinky.value() ? 0 : displacement(0);
       const hx = slinky.value() ? 0.35 * displacement(0) : 0;
       p.circle(X0 - 10 + hx, mid - hy, 26);
