@@ -29,6 +29,7 @@ function makeParticle(boxW) {
 }
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
   let lastTemp = 20;
 
@@ -112,7 +113,7 @@ new p5((p) => {
     p.line(BOX.x, BOX.y, BOX.x, BOX.y + BOX.h);
     p.strokeWeight(1);
     p.noStroke();
-    p.fill("#9aa3ab");
+    p.fill(Chalk.dim);
     p.rect(right, BOX.y - 10, 14, BOX.h + 20, 3);
     p.rect(right + 14, BOX.y + BOX.h / 2 - 8, 720 - right, 16);
     p.fill(Chalk.dim);
@@ -132,14 +133,14 @@ new p5((p) => {
     const t = temp.value();
     const warm = Math.max(0, Math.min(1, (t + 100) / 400));
     particles.forEach((q, i) => {
-      p.fill(i === 0 ? "#e05a5a" : p.lerpColor(p.color(Chalk.blue), p.color("#f2a35c"), warm));
+      p.fill(i === 0 ? Chalk.pink : p.lerpColor(p.color(Chalk.blue), p.color(Chalk.yellow), warm));
       p.circle(q.x, q.y, i === 0 ? 2 * R + 4 : 2 * R);
     });
 
     // Gauge
     const gx = 840;
     const gy = 200;
-    p.fill("#2c3a33");
+    p.fill(Chalk.grid);
     p.stroke(Chalk.dim);
     p.circle(gx, gy, 170);
     p.noStroke();
