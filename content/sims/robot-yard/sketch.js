@@ -1145,7 +1145,7 @@ if (typeof window !== "undefined") {
       p.rotate(-world.heading);
       p.stroke(Chalk.chalk);
       p.strokeWeight(2);
-      p.fill(world.stall ? Chalk.pink : "#3d6b8f");
+      p.fill(world.stall ? Chalk.pink : Chalk.blue);
       p.circle(0, 0, 2 * R * S);
       p.fill(Chalk.board);
       p.rect(-10, -R * S - 2, 20, 8, 3);
