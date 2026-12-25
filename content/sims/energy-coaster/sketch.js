@@ -57,6 +57,7 @@ function advance(state, dt, h0, h1, mu) {
 }
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
 
   p.setup = () => {
