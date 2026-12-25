@@ -35,6 +35,7 @@ function ledCurrent() {
 }
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
 
   p.setup = () => {
@@ -98,7 +99,7 @@ new p5((p) => {
 
   function bands(x, y, value) {
     p.noStroke();
-    p.fill("#e8d3a8");
+    p.fill(Chalk.chalk);
     p.rect(x - 70, y - 28, 140, 56, 14);
     const digits = String(value);
     const parts = [Number(digits[0]), Number(digits[1]), digits.length - 2];
@@ -126,7 +127,7 @@ new p5((p) => {
     p.rect(590, 90, 260, 80);
     p.fill(Chalk.blue);
     p.rect(60, 80, 90, 100, 12);
-    p.fill("#10201a");
+    p.fill(Chalk.board);
     p.textSize(26);
     p.text("pump", 105, 130);
     dots(150, 850, 130, Chalk.blue, Math.min(16, gap - 2));
@@ -142,7 +143,7 @@ new p5((p) => {
     p.noStroke();
     p.fill(Chalk.green);
     p.rect(60, 340, 90, 100, 12);
-    p.fill("#10201a");
+    p.fill(Chalk.board);
     p.textSize(26);
     p.text(`${V.toFixed(1)} V`, 105, 390);
     p.fill(Chalk.yellow);
@@ -164,7 +165,7 @@ new p5((p) => {
     p.noStroke();
     p.fill(Chalk.green);
     p.rect(70, 220, 100, 100, 12);
-    p.fill("#10201a");
+    p.fill(Chalk.board);
     p.textSize(28);
     p.text(`${supply.value().toFixed(1)} V`, 120, 270);
     if (R) bands(380, 150, R);
@@ -182,7 +183,7 @@ new p5((p) => {
     }
     p.fill(Chalk.board);
     p.rect(625, 115, 90, 70);
-    p.fill(burnt ? "#555555" : glow ? led.color : "#2b4237");
+    p.fill(burnt ? Chalk.dim : glow ? led.color : Chalk.grid);
     p.stroke(Chalk.chalk);
     p.strokeWeight(4);
     p.triangle(635, 115, 635, 185, 700, 150);
