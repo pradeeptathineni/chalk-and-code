@@ -17,6 +17,7 @@ const signed = (n) => (n < 0 ? `(${n})` : `${n}`).replace("-", "−");
 const show = (n) => `${n}`.replace("-", "−");
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
   const opButtons = {};
 
