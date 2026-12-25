@@ -71,6 +71,7 @@ function play() {
 }
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
   const X0 = 200;
   const X1 = 920;
@@ -134,7 +135,7 @@ new p5((p) => {
       p.textSize(15);
       p.textAlign(p.RIGHT, p.CENTER);
       p.text(h.name, X0 - 12, y);
-      p.fill(can ? "#f2d46b" : "rgba(244,241,232,0.35)");
+      p.fill(can ? Chalk.yellow : "rgba(244,241,232,0.35)");
       p.rect(xOf(h.lo), y - 9, xOf(h.hi) - xOf(h.lo), 18, 9);
     });
 
