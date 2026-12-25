@@ -263,7 +263,7 @@ new p5((p) => {
   function box(x, y, w, h, label, lit) {
     p.stroke(Chalk.chalk);
     p.strokeWeight(3);
-    p.fill(lit ? "rgba(242,212,107,0.28)" : "rgba(244,241,232,0.06)");
+    p.fill(lit ? Chalk.yellow : Chalk.chalk);
     p.rect(x, y, w, h, 10);
     text(label, x + w / 2, y + h / 2, 22, Chalk.chalk);
   }
@@ -271,7 +271,7 @@ new p5((p) => {
   function input(x, y, name, v, fn) {
     p.stroke(v ? Chalk.green : Chalk.pink);
     p.strokeWeight(4);
-    p.fill(v ? "rgba(159,224,168,0.25)" : "rgba(242,159,181,0.12)");
+    p.fill(v ? Chalk.green : Chalk.pink);
     p.circle(x, y, 56);
     text(v, x, y, 26, v ? Chalk.green : Chalk.pink);
     if (name) text(name, x, y - 42, 17, Chalk.chalk);
@@ -281,7 +281,7 @@ new p5((p) => {
   function output(x, y, name, v) {
     p.stroke(col(v));
     p.strokeWeight(4);
-    p.fill(v ? "rgba(242,212,107,0.30)" : "rgba(244,241,232,0.05)");
+    p.fill(v ? Chalk.yellow : Chalk.chalk);
     p.circle(x, y, 56);
     text(v, x, y, 26, v ? Chalk.yellow : Chalk.dim);
     text(name, x, y + 42, 17, Chalk.chalk);
