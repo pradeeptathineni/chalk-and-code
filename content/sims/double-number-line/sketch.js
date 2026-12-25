@@ -18,6 +18,7 @@ let rate, topValue, hide, readouts;
 let scene = "walk";
 
 new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
   let stage;
   const buttonsByScene = {};
   let dragging = false;
