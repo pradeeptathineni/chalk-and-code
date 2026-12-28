@@ -52,7 +52,7 @@ The table is a list of points. Plot them and they fall on a straight line, becau
 Open the sim: [Line plotter](../../../sims/line-plotter/index.html?mode=line)
 
 Try this:
-1. Set slope 3 and starting value 2. Compare the pairs listed under the graph with the table in **The idea**.
+1. Set slope 3 and starting value 2. The pairs listed under the graph match the table you read: 0 gives 2, 1 gives 5, 2 gives 8, 3 gives 11.
 2. Change only the starting value. What happens to the line?
 3. Tick **Hide the answers**, then write the rule you think you see.
 

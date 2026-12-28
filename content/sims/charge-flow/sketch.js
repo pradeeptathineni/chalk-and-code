@@ -83,7 +83,7 @@ new p5((p) => {
 
     // The wire itself
     p.noStroke();
-    p.fill(material === 0 ? Chalk.dim : material === 1 ? Chalk.blue : Chalk.blue);
+    p.fill(material === 0 ? Chalk.dim : Chalk.grid);
     p.rect(LEFT, TOP, LEN, DEPTH, 20);
 
     // Atoms (or ions that are fixed in place) that never travel
