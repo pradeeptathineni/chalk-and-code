@@ -55,7 +55,7 @@ Open the sim: [GPS](../../../sims/gps/index.html)
 
 Try this:
 1. Press **Show the next circle** once. Drag the phone along circle A. Does the time from satellite A change?
-2. Show two circles. Find the second place where they cross. Could the phone be there instead?
+2. Drag the phone up until it is just below satellites A and B, then show two circles. Find the second place where they cross. Could the phone be there instead?
 3. Show all three circles, then set the clock error to 1 ms. What happens to where the circles meet?
 
 ## Worked example

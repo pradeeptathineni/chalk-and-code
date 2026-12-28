@@ -65,7 +65,7 @@ Press **Run** and watch the pink line.
 Try this:
 1. Change every `0.3` to `0.2`. Predict the shape first.
 2. Draw a triangle. What time gives a 120 degree turn?
-3. Delete the last turn. Is the square still a square? Where does the robot face?
+3. The loop types the turn once. Replace the program with the eight lines above, then delete the last turn. Is the square still a square? Where does the robot face?
 
 ## Worked example
 

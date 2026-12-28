@@ -296,6 +296,7 @@ new p5((p) => {
     p.text("Safe?", 500, y + 110);
     p.fill(Chalk.chalk);
     let safe = "Yes. This light passes harmlessly around and through us every day.";
+    if (b.name === "Infrared") safe = "Yes. Your skin soaks up everyday infrared as gentle warmth. Very strong infrared can burn.";
     if (b.name === "Ultraviolet") safe = "Too much is harmful: it causes sunburn. Sunscreen and shade block it.";
     if (b.name === "X-ray" || b.name === "Gamma ray") safe = "Enough energy to damage cells, so doctors use small, careful doses and lead shields.";
     if (b.name === "Visible") safe = "Yes, but never stare at the Sun or into a laser.";

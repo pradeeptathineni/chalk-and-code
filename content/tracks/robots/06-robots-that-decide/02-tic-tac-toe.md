@@ -69,7 +69,7 @@ Run it and play by pressing the square numbers under the yard.
 
 Try this:
 1. Find a way to beat it. Which rule is missing?
-2. Delete the blocking rule (the two lines with `finisher("X")`). Play again.
+2. Delete the blocking rule (the line `i = finisher("X")` and the `if i < 0:` just above it). Play again.
 3. Change the last rule to prefer corners (1, 3, 7, 9) before edges.
 
 ## Worked example

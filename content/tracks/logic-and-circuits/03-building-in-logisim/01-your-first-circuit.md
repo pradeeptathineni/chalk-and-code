@@ -49,8 +49,8 @@ You work in a large grid called the **canvas**. A list of parts runs down the le
 
 | Name | What it is | What it does |
 |---|---|---|
-| Input pin | a square | a place where you set a 1 or a 0 |
-| Output pin | a circle | shows the value coming out |
+| Input pin | a box with a point on its right side | a place where you set a 1 or a 0 |
+| Output pin | a box with a point on its left side | shows the value coming out |
 | AND gate | the D shape | gives 1 only when both inputs are 1 |
 | Wire | a line | carries a value from one part to another |
 | Poke tool | a hand | flips an input pin when you click it |

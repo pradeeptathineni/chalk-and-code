@@ -165,6 +165,6 @@ new p5((p) => {
 
     readouts.set("n", `${crossed}`);
     readouts.set("t", `${seconds.toFixed(0)} s`);
-    readouts.set("r", material === 1 ? "0" : ((COUNT / LEN) * cells.value() * STEP).toFixed(0));
+    readouts.set("r", material === 1 ? "0" : ((COUNT / LEN) * cells.value() * STEP).toFixed(1));
   };
 });

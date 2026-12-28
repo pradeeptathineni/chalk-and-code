@@ -30,7 +30,7 @@ Hold your hand flat, palm up. The air is pressing down on it with about the weig
 
 It feels right because you can't see air and you walk through it easily.
 
-Yet air is **stuff**. It's made of tiny particles, mostly nitrogen and oxygen, far too small to see, zooming around at about **470 metres per second**, faster than a jet airliner. Each one crashes into everything in its way, trillions of trillions of times a second on every patch of your skin. Each crash is a tiny push. All together they add up to **air pressure**.
+Yet air is **stuff**. It's made of tiny particles, mostly nitrogen and oxygen, far too small to see, zooming around at about **470 metres per second**, faster than a jet airliner. Together they hit every patch of your skin trillions of trillions of times a second. Each hit is a tiny push. All together they add up to **air pressure**.
 
 ## The idea
 
@@ -49,7 +49,7 @@ You only notice air pressure when the push on one side is **different** from the
 Open the sim: [Air pressure](../../../sims/air-pressure/index.html)
 
 Try this:
-1. Follow the red particle. How long does it go before hitting something?
+1. Follow the pink particle. How long does it go before hitting something?
 2. Press **Suck out most of the air**. What happens to the number of hits, and to the pressure?
 3. Press **Pump in double**. Did the pressure double too?
 

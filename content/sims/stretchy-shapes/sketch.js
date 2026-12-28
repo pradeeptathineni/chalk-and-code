@@ -64,7 +64,7 @@ new p5((p) => {
     area: { area: "Area", second: "Perimeter", third: "Rule" },
     volume: { area: "Volume", second: "Surface area", third: "Rule" },
     angles: { area: "Angles", second: "Sum", third: "Triangle" },
-    pythagoras: { area: "a² + b²", second: "c²", third: "Longest side c" },
+    pythagoras: { area: "a² + b²", second: "c²", third: "Side c" },
   };
   const names = {};
 

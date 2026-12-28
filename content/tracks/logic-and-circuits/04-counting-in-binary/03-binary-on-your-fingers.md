@@ -60,7 +60,7 @@ You can assign the values in any order as long as you stick to it. Here's why th
 
 Each finger on your left hand is worth 32 times as much as the same finger on your right. With both hands open, you get $31 + 32 \times 31 = 1{,}023$.
 
-To show 4, raise only your middle finger.
+To show 6, raise your index and middle fingers: 2 + 4.
 
 ## Play with it
 

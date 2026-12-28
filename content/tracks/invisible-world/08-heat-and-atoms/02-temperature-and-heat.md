@@ -51,7 +51,7 @@ There's no such thing as "cold" flowing anywhere. **Heat** flows, always from **
 Open the sim: [Solid, liquid, gas](../../../sims/states-of-matter/index.html)
 
 Try this:
-1. Turn the heat up slowly. Watch the colours. What happens to the number of orange (fast) particles?
+1. Turn the heat up slowly. Watch the colours. What happens to the number of yellow (fast) particles?
 2. Turn it all the way down. Do the particles ever stop completely?
 3. Pick out one particle and watch it bump into its neighbours. That's conduction, one bump at a time.
 

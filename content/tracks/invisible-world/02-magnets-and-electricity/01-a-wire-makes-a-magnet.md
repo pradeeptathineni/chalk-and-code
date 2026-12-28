@@ -47,7 +47,7 @@ For a long time, nobody had shown clearly that a current has anything to do with
 Open the sim: [Electromagnet and generator](../../../sims/electromagnet/index.html)
 
 Try this:
-1. Untick **Iron nail inside the coil** so you have just the wire. Turn the current up and down and watch the compass.
+1. Turn the **Current** up and down and watch the compass. Then untick **Iron nail inside the coil** and try again. Without the nail the swing is only a degree or two, so read **Compass turned**. Tick the nail again.
 2. Press **Switch off**. What does the compass do? Switch back on.
 3. Press **Reverse the battery**. Which way does the compass swing now? What happened to the N and S labels?
 

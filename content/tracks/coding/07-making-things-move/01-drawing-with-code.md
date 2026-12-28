@@ -59,7 +59,7 @@ Later shapes cover earlier ones, like paint.
 
 ## Play with it
 
-Type the sketch into the editor and press the play button.
+This code is JavaScript with the p5.js library. Open the [p5.js editor](https://editor.p5js.org), replace the code there with the sketch above, and press the play button.
 
 Try this:
 1. Change the circle to `circle(200, 250, 80)`. Predict first. Why is part of it hidden or on top?
@@ -71,6 +71,8 @@ On paper: on squared paper, put 0, 0 at the top left and number both ways. Draw 
 ## Worked example
 
 Draw five dots in a row, 60 apart, starting at x 80.
+
+`for (let i = 0; i < 5; i++)` is the JavaScript way to write Python's `for i in range(5):`. It repeats the lines inside `{ }` with `i` equal to 0, 1, 2, 3, and 4.
 
 ```javascript
 function setup() {

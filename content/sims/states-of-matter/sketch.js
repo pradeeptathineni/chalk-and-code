@@ -157,7 +157,7 @@ new p5((p) => {
     p.rect(BOX.x, BOX.y, BOX.w, BOX.h, 4);
     p.strokeWeight(1);
 
-    // Particles coloured by their own speed: blue slow, orange fast
+    // Particles coloured by their own speed: blue slow, yellow fast
     p.noStroke();
     ps.forEach((q, i) => {
       const s = Math.min(1, Math.hypot(q.vx, q.vy) / 2.4);

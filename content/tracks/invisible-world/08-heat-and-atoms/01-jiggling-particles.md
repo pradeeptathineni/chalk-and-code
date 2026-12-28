@@ -50,8 +50,8 @@ Open the sim: [Solid, liquid, gas](../../../sims/states-of-matter/index.html)
 
 Try this:
 1. Press **Start again** and look closely at the solid. Are the particles perfectly still?
-2. Follow the red particle as you warm things up. How does its movement change?
-3. Look at the colours: blue particles are moving slowly, orange ones fast. Even at one temperature, are they all moving at the same speed?
+2. Follow the pink particle as you warm things up. How does its movement change?
+3. Look at the colours: blue particles are moving slowly, yellow ones fast. Even at one temperature, are they all moving at the same speed?
 
 ## Worked example
 

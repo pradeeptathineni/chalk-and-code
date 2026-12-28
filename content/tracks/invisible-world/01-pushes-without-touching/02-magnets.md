@@ -70,7 +70,7 @@ Two magnets lie end to end: **N–S** then **N–S**.
 
 <details><summary>Answer</summary>
 
-The facing ends are S (first magnet) and N (second). Unlike poles attract, so they pull together. This is exactly the "Two magnets" setup in the sim.
+The facing ends are S (first magnet) and N (second). Unlike poles attract, so they pull together. The "Two magnets" setup in the sim attracts too, but there the first magnet's N faces the second one's S.
 
 </details>
 

@@ -84,7 +84,7 @@ Try this:
 1. Set A to 0, then to 1. In each row, which transistor is ON? Is it ever both?
 2. Follow the wire from Q. Is it yellow or blue, and what does that color say about what Q is joined to?
 3. Press **Try every row** and watch the "Transistors ON" readout. How many are ON at once?
-4. Pick **One transistor** and set A to 0. The sim shows the wire below the lamp in gray. It still connects to the supply through the lamp. The path to ground is open, so the lamp stays dark. Switch back to **NOT**. What pulls Q up when A = 0?
+4. Pick **One transistor** and set A to 0. The wire below the lamp is yellow, because it still connects to the supply through the lamp. The path to ground is open, so the lamp stays dark. Switch back to **NOT**. What pulls Q up when A = 0?
 
 ## Worked example
 
