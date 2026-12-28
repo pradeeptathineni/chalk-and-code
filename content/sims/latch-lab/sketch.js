@@ -365,7 +365,7 @@ new p5((p) => {
     p.strokeWeight(4);
     p.fill(v ? Chalk.green : Chalk.pink);
     p.circle(cx, cy, 60);
-    label(`${name} = ${v}`, cx, cy, p.CENTER, 18, Chalk.board);
+    label(`${v}`, cx, cy, p.CENTER, 26, Chalk.board);
   }
 
   // Truth table for S and R, with the row matching the current inputs highlighted

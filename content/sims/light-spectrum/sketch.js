@@ -102,14 +102,19 @@ const trim = (x) => {
 new p5((p) => {
   let stage;
   const W = 960;
-  const H = 560;
+  // On a phone the words take more of the drawing, so it is taller and spreads its rows out
+  const small = () => stage.clientWidth < 600;
+  const fit = () => {
+    BAR.y = small() ? 80 : 64;
+    SimKit.fit(p, stage, W / (small() ? 850 : 560));
+  };
   const BAR = { x: 40, y: 64, w: 880, h: 44 };
   const xOf = (m) => BAR.x + ((LOG_LONG - Math.log10(m)) / (LOG_LONG - LOG_SHORT)) * BAR.w;
 
   p.setup = () => {
     stage = document.getElementById("stage");
-    p.createCanvas(W, H).parent(stage);
-    SimKit.fit(p, stage, W / H);
+    p.createCanvas(W, 560).parent(stage);
+    fit();
     p.textFont("Helvetica");
 
     const controls = document.getElementById("controls");
@@ -134,7 +139,7 @@ new p5((p) => {
     update();
   };
 
-  p.windowResized = () => SimKit.fit(p, stage, W / H);
+  p.windowResized = fit;
 
   function update() {
     const m = wavelength();
@@ -172,7 +177,7 @@ new p5((p) => {
           p.rect(x, BAR.y, 0.6, BAR.h);
         }
         p.fill(Chalk.chalk);
-        p.text("Visible", (left + right) / 2, BAR.y - 20);
+        p.text("Visible", (left + right) / 2, BAR.y - 4 - p.lineOf(16));
         p.stroke(Chalk.dim);
         p.line((left + right) / 2, BAR.y - 18, (left + right) / 2, BAR.y - 2);
       } else {
@@ -201,9 +206,9 @@ new p5((p) => {
     }
     p.noStroke();
     p.textAlign(p.LEFT, p.TOP);
-    p.text("← longer waves, less energy", BAR.x, BAR.y + BAR.h + 28);
+    p.text("← longer waves, less energy", BAR.x, BAR.y + BAR.h + 9 + p.lineOf(19));
     p.textAlign(p.RIGHT, p.TOP);
-    p.text("shorter waves, more energy →", BAR.x + BAR.w, BAR.y + BAR.h + 28);
+    p.text("shorter waves, more energy →", BAR.x + BAR.w, BAR.y + BAR.h + 9 + p.lineOf(19));
 
     // Where we are now.
     const x = xOf(m);
@@ -217,8 +222,8 @@ new p5((p) => {
   }
 
   function drawWave(m) {
-    const top = 192;
-    const mid = 285;
+    const top = small() ? 224 : 192;
+    const mid = small() ? 400 : 285;
     const amp = 55;
     // The wave on screen is not to scale (real ones range from kilometres to smaller than atoms).
     // Longer real waves get longer screen waves, so you can see the pattern.
@@ -232,7 +237,7 @@ new p5((p) => {
     p.fill(Chalk.dim);
     p.textSize(12);
     p.textAlign(p.LEFT, p.TOP);
-    p.text("The wave (not to scale). Every kind of light travels at the same speed: about 300,000 km every second.", 40, top - 22);
+    p.text("The wave (not to scale). Every kind of light travels at the same speed: about 300,000 km every second.", 40, top - 22 + (small() ? 6 : 0));
 
     p.noFill();
     p.stroke(...[].concat(waveColor(m)));
@@ -274,7 +279,9 @@ new p5((p) => {
 
   function drawFacts(m) {
     const b = bandOf(m);
-    const y = 380;
+    const y = small() ? 510 : 380;
+    const line = p.lineOf(20);
+    const safeAt = y + (small() ? 40 + 4 * line : 110);
     p.noStroke();
     p.textAlign(p.LEFT, p.TOP);
     p.fill(Chalk.chalk);
@@ -285,21 +292,21 @@ new p5((p) => {
     p.fill(Chalk.yellow);
     p.text("Where you meet it", 40, y + 40);
     p.fill(Chalk.chalk);
-    p.text(b.meet, 40, y + 60, 420);
+    p.text(b.meet, 40, y + 40 + line, 420);
 
     p.fill(Chalk.yellow);
     p.text("One wave is about the size of", 500, y + 40);
     p.fill(Chalk.chalk);
-    p.text(sizeOf(m).text, 500, y + 60, 420);
+    p.text(sizeOf(m).text, 500, y + 40 + line, 420);
 
     p.fill(Chalk.yellow);
-    p.text("Safe?", 500, y + 110);
+    p.text("Safe?", 500, safeAt);
     p.fill(Chalk.chalk);
     let safe = "Yes. This light passes harmlessly around and through us every day.";
     if (b.name === "Infrared") safe = "Yes. Your skin soaks up everyday infrared as gentle warmth. Very strong infrared can burn.";
     if (b.name === "Ultraviolet") safe = "Too much is harmful: it causes sunburn. Sunscreen and shade block it.";
     if (b.name === "X-ray" || b.name === "Gamma ray") safe = "Enough energy to damage cells, so doctors use small, careful doses and lead shields.";
     if (b.name === "Visible") safe = "Yes, but never stare at the Sun or into a laser.";
-    p.text(safe, 500, y + 130, 420);
+    p.text(safe, 500, safeAt + line, 420);
   }
 });

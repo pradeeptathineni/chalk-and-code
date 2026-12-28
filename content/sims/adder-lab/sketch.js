@@ -265,7 +265,14 @@ new p5((p) => {
     p.strokeWeight(3);
     p.fill(lit ? Chalk.yellow : Chalk.grid);
     p.rect(x, y, w, h, 10);
-    text(label, x + w / 2, y + h / 2, 22, lit ? Chalk.board : Chalk.chalk);
+    // A long name takes two lines where the words are held at a readable size
+    const ink = lit ? Chalk.board : Chalk.chalk;
+    const [first, ...rest] = label.split(" ");
+    const step = p.lineOf(22);
+    if (rest.length && step > 26) {
+      text(first, x + w / 2, y + h / 2 - step / 2, 22, ink);
+      text(rest.join(" "), x + w / 2, y + h / 2 + step / 2, 22, ink);
+    } else text(label, x + w / 2, y + h / 2, 22, ink);
   }
   // An input you can click or tap, and a target for it. Green is 1 and pink is 0, like the logic gates sim
   function input(x, y, name, v, fn) {
@@ -308,8 +315,8 @@ new p5((p) => {
     input(80, 410, "B", B, () => flipInput("B"));
     output(670, 170, "Sum", r.sum);
     output(670, 390, "Carry", r.carry);
-    text("XOR gives the digit that stays in this place", 790, 250, 15, Chalk.dim);
-    text("AND gives the 1 that moves to the next place", 790, 470, 15, Chalk.dim);
+    text("XOR gives the digit that stays in this place", 790, 262, 15, Chalk.dim);
+    text("AND gives the 1 that moves to the next place", 790, 482, 15, Chalk.dim);
     text(`${A} + ${B} = ${r.carry}${r.sum} in binary`, 480, 520, 20, Chalk.chalk);
   }
 
@@ -382,7 +389,8 @@ new p5((p) => {
     wire([[130, 210], [98, 210]], r.carries[4]);
     output(70, 210, "", r.carries[4]);
     text("16s", 70, 465, 16, Chalk.dim);
-    text("carry in", 905, 190, 14);
+    if (p.lineOf(14) > 20) { text("carry", 912, 150, 14); text("in", 912, 150 + p.lineOf(14), 14); }
+    else text("carry in", 905, 190, 14);
     // The sum as a decimal sum, for checking
     const total = r.carries[4] * 16 + toNum(r.sums);
     text(`${toNum(numA)} + ${toNum(numB)} = ${total}`, 480, 520, 22, Chalk.chalk);

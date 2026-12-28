@@ -14,8 +14,8 @@ const SOUND_SPEED = 340;
 // Approximate hearing ranges in Hz. Every animal (and person) differs, so treat these as rough.
 const HEARERS = [
   { name: "Elephant", lo: 16, hi: 12000 },
-  { name: "Person (young)", lo: 20, hi: 20000 },
-  { name: "Person (older adult)", lo: 20, hi: 12000 },
+  { name: "Young person", lo: 20, hi: 20000 },
+  { name: "Older adult", lo: 20, hi: 12000 },
   { name: "Dog", lo: 67, hi: 45000 },
   { name: "Cat", lo: 45, hi: 64000 },
   { name: "Mouse", lo: 1000, hi: 91000 },
@@ -148,16 +148,17 @@ new p5((p) => {
     p.textSize(12);
     p.textAlign(p.CENTER, p.TOP);
     const ticks = [[0.1, "0.1 Hz"], [1, "1 Hz"], [10, "10 Hz"], [100, "100 Hz"], [1000, "1 kHz"], [1e4, "10 kHz"], [1e5, "100 kHz"], [1e6, "1 MHz"], [1e7, "10 MHz"]];
-    for (const [v, lab] of ticks) {
+    const crowded = p.lineOf(12) > 20;
+    for (const [i, [v, lab]] of ticks.entries()) {
       p.stroke(Chalk.dim);
       p.line(xOf(v), ay, xOf(v), ay + 6);
       p.noStroke();
-      p.text(lab, xOf(v), ay + 9);
+      if (!crowded || i % 2 === 0) p.text(lab, xOf(v), ay + 9);
     }
     p.textAlign(p.LEFT, p.TOP);
-    p.text("← lower pitch, longer waves", X0, ay + 28);
+    p.text("← lower pitch, longer waves", X0, ay + 9 + p.lineOf(19));
     p.textAlign(p.RIGHT, p.TOP);
-    p.text("higher pitch, shorter waves →", X1, ay + 28);
+    p.text("higher pitch, shorter waves →", X1, ay + 9 + p.lineOf(19));
 
     // Current frequency marker
     const x = xOf(f);

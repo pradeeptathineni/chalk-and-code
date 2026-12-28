@@ -435,6 +435,6 @@ new p5((p) => {
     p.fill(Chalk.dim);
     p.textSize(14);
     p.textAlign(p.LEFT, p.TOP);
-    p.text("Q is the bulb. Try each row to fill in the ?", x0, y0 + 22 + rows.length * rh + 14);
+    p.text("Q is the bulb. Try each row to fill the gaps.", x0, y0 + 22 + rows.length * rh + 14);
   }
 });

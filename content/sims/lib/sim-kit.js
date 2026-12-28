@@ -148,8 +148,49 @@ const SimKit = {
     }
   },
 
+  // A drawing shrinks to fit a phone, but its words stop shrinking at 9 pixels. Words that would then run
+  // off the canvas break onto another line, or move back in.
+  keepWords(p) {
+    p.wordsFloor = 9;
+    const size = p.textSize.bind(p);
+    const write = p.text.bind(p);
+    const least = () => {
+      const { a, b } = p.drawingContext.getTransform();
+      return (p.wordsFloor * p.pixelDensity()) / Math.hypot(a, b);
+    };
+    p.textSize = (n) => (n === undefined ? size() : size(Math.max(n, least())));
+    // The space between two lines: what the drawing asks for, or enough for words at their floor
+    p.lineOf = (n) => Math.max(n, least() * 1.15);
+    p.text = (words, x, y, ...box) => {
+      const { a, b, e } = p.drawingContext.getTransform();
+      if (box.length || Math.abs(b) > 0.001 || a <= 0) return write(words, x, y, ...box);
+      const edge = 4;
+      const [left, right] = [(0 - e) / a + edge, (p.drawingContext.canvas.width - e) / a - edge];
+      const { horizontal, vertical } = p.textAlign();
+      const wide = p.textWidth(String(words));
+      const room = horizontal === p.RIGHT ? x - left : horizontal === p.CENTER ? 2 * Math.min(x - left, right - x) : right - x;
+      if (wide <= room) return write(words, x, y);
+      const from = horizontal === p.RIGHT ? x - wide : horizontal === p.CENTER ? x - wide / 2 : x;
+      const parts = String(words).split(" ");
+      // Nearly fits, or can't be broken: move it in
+      if (parts.length < 3 || wide < room * 1.15 || room < size() * 5) {
+        return write(words, x + (from + wide > right ? right - from - wide : left - from), y);
+      }
+      const lines = [""];
+      for (const part of parts) {
+        const longer = lines[lines.length - 1] ? `${lines[lines.length - 1]} ${part}` : part;
+        if (p.textWidth(longer) <= room || !lines[lines.length - 1]) lines[lines.length - 1] = longer;
+        else lines.push(part);
+      }
+      const step = size() * 1.15;
+      const top = vertical === p.CENTER ? y - ((lines.length - 1) * step) / 2 : y;
+      lines.forEach((line, i) => write(line, x, top + i * step));
+    };
+  },
+
   // Fit the canvas to its container width, keeping an aspect ratio.
   fit(p, stage, aspect) {
+    if (!p.wordsFloor) SimKit.keepWords(p);
     const w = Math.min(stage.clientWidth || 800, 960);
     p.resizeCanvas(w, Math.round(w / aspect));
   },

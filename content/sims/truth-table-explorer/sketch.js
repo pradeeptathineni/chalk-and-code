@@ -270,7 +270,7 @@ new p5((p) => {
     p.textAlign(p.CENTER, p.TOP);
     p.text(`${gate} gate`, gx + gw / 2, gy + gh + 14);
     p.textSize(14);
-    p.text(WORDS[gate], gx - 60, gy + gh + 40, 280, 50);
+    p.text(WORDS[gate], gx - 60, gy + gh + 14 + p.lineOf(26), 280, 110);
   }
 
   // Draws the output bulb, lit when Q is 1

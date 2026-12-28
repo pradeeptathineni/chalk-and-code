@@ -64,6 +64,7 @@ new p5((p) => {
     stage = document.getElementById("stage");
     p.createCanvas(W, H).parent(stage);
     SimKit.fit(p, stage, W / H);
+    p.wordsFloor = 8; // three names share the width of three bars
     p.textFont("Helvetica");
 
     const c = document.getElementById("controls");

@@ -237,7 +237,8 @@ new p5((p) => {
     p.text("supply (1)", 44, 54);
     p.textAlign(p.LEFT, p.TOP);
     p.fill(Chalk.blue);
-    p.text("ground (0)", 44, 518);
+    // Above the line on a phone, where the note below needs the room
+    p.text("ground (0)", 44, p.lineOf(16) > 20 ? 484 : 518);
   }
 
 
@@ -275,9 +276,9 @@ new p5((p) => {
     p.fill(on ? Chalk.green : Chalk.pink);
     p.textSize(13);
     p.textAlign(p.LEFT, p.CENTER);
-    p.text(`${kind}-type`, cx + 44, cy - 14);
-    p.text(`gate ${name} = ${gv}`, cx + 44, cy + 2);
-    p.text(on ? "ON" : "OFF", cx + 44, cy + 18);
+    p.text(`${kind}-type`, cx + 44, cy + 2 - p.lineOf(16));
+    p.text(p.lineOf(16) > 20 ? `${name} = ${gv}` : `gate ${name} = ${gv}`, cx + 44, cy + 2); // short where two stand close on a phone
+    p.text(on ? "ON" : "OFF", cx + 44, cy + 2 + p.lineOf(16));
     return on;
   }
 
@@ -426,8 +427,10 @@ new p5((p) => {
     p.text(`X = ${x}`, 334, 270);
     p.fill(Chalk.dim);
     p.textSize(13);
-    p.text("X goes to both gates", 318, 300);
-    p.text("of the NOT stage", 334, 316);
+    if (p.lineOf(16) < 20) {
+      p.text("X goes to both gates", 318, 300);
+      p.text("of the NOT stage", 334, 316);
+    }
 
     // Stage 2: the NOT circuit, driven by X instead of an input
     const nx = 520;
@@ -442,7 +445,7 @@ new p5((p) => {
     wire(nx, 285, 628, 285, q);
     dot(nx, 285);
     qBulb(650, 285, q);
-    note("Stage 1 (left) is NAND and makes X. Stage 2 (right) is NOT and flips X into Q.");
+    note("Stage 1 is NAND and makes X. Stage 2 is NOT and flips X into Q.");
   }
 
   // ---------- The truth table ----------
@@ -497,6 +500,6 @@ new p5((p) => {
     p.fill(Chalk.dim);
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
-    p.text("Try each row to fill in the ?", x0, y0 + 22 + rows.length * rh + 14);
+    p.text("Try each row to fill the gaps.", x0, y0 + 22 + rows.length * rh + 14);
   }
 });

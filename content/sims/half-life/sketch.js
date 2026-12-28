@@ -118,7 +118,7 @@ new p5((p) => {
     p.fill(Chalk.yellow);
     p.text("● not yet decayed", GRID.x, GRID.y + ROWS * CELL + 10);
     p.fill(Chalk.dim);
-    p.text("● decayed", GRID.x + 140, GRID.y + ROWS * CELL + 10);
+    p.text("● decayed", GRID.x + Math.max(140, p.textWidth("● not yet decayed") + 16), GRID.y + ROWS * CELL + 10);
 
     // Graph: atoms left against time, with the formula's smooth curve
     const hl = halfLife.value();
@@ -145,7 +145,7 @@ new p5((p) => {
     p.text(`${N}`, GRAPH.x - 6, gy(N));
     p.textAlign(p.CENTER, p.TOP);
     p.textSize(13);
-    p.text("half-lives passed", GRAPH.x + GRAPH.w / 2, GRAPH.y + GRAPH.h + 24);
+    p.text("half-lives passed", GRAPH.x + GRAPH.w / 2, GRAPH.y + GRAPH.h + 6 + p.lineOf(18));
     p.textAlign(p.LEFT, p.BOTTOM);
     p.text("atoms left", GRAPH.x, GRAPH.y - 8);
 
@@ -173,7 +173,7 @@ new p5((p) => {
     p.textAlign(p.RIGHT, p.TOP);
     p.text("— what happened", GRAPH.x + GRAPH.w, GRAPH.y);
     p.fill(Chalk.blue);
-    p.text("- - formula", GRAPH.x + GRAPH.w, GRAPH.y + 16);
+    p.text("- - formula", GRAPH.x + GRAPH.w, GRAPH.y + p.lineOf(16));
 
     readouts.set("n", `${left()} of ${N}`);
     readouts.set("time", `${t.toFixed(1)} s`);
