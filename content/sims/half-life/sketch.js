@@ -104,7 +104,7 @@ new p5((p) => {
       const x = GRID.x + (f.i % COLS) * CELL + CELL / 2;
       const y = GRID.y + Math.floor(f.i / COLS) * CELL + CELL / 2;
       p.noFill();
-      p.stroke(242, 159, 181, f.life * 12);
+      p.stroke(SimKit.fade(p, Chalk.pink, f.life * 12));
       p.strokeWeight(2);
       p.circle(x, y, CELL * 0.7 + (20 - f.life) * 1.5);
       f.life--;

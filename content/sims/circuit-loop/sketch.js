@@ -159,7 +159,7 @@ new p5((p) => {
     const glow = flowing() ? Math.min(Math.abs(v) / 3, 1) : 0;
     p.noStroke();
     if (glow) {
-      p.fill(242, 212, 107, 60 * glow);
+      p.fill(SimKit.fade(p, Chalk.yellow, 60 * glow));
       p.circle(R, cy, 100 + 110 * glow);
     }
     if (!unscrewed) {

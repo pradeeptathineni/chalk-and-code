@@ -130,7 +130,7 @@ new p5((p) => {
       p.text("sensor", 520, 190);
       p.text("10 kΩ", 520, 370);
       // Light falling on the sensor
-      p.fill(242, 212, 107, 40 + light.value() * 2);
+      p.fill(SimKit.fade(p, Chalk.yellow, 40 + light.value() * 2));
       p.circle(360, 150, 40 + light.value() * 0.6);
       SimKit.arrow(p, 395, 165, 60, 20, Chalk.yellow);
       // Output meter

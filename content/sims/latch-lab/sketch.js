@@ -256,7 +256,7 @@ new p5((p) => {
   function lamp(cx, cy, v, name) {
     p.noStroke();
     if (v) {
-      p.fill(242, 212, 107, 45);
+      p.fill(SimKit.fade(p, Chalk.yellow, 45));
       p.circle(cx, cy, 110);
     }
     p.fill(v ? Chalk.yellow : Chalk.grid);
@@ -365,7 +365,7 @@ new p5((p) => {
     p.strokeWeight(4);
     p.fill(v ? Chalk.green : Chalk.pink);
     p.circle(cx, cy, 60);
-    label(`${name} = ${v}`, cx, cy, p.CENTER, 20, v ? Chalk.green : Chalk.pink);
+    label(`${name} = ${v}`, cx, cy, p.CENTER, 18, Chalk.board);
   }
 
   // Truth table for S and R, with the row matching the current inputs highlighted
@@ -391,7 +391,7 @@ new p5((p) => {
       const y = y0 + 20 + rh * (i + 0.5);
       if (s === S && r === R) {
         p.noStroke();
-        p.fill(242, 212, 107, 45);
+        p.fill(SimKit.fade(p, Chalk.yellow, 45));
         p.rect(x0, y - rh / 2, 250, rh, 6);
       }
       label(`${s}`, 725, y, p.CENTER, 22, Chalk.chalk);

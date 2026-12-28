@@ -123,7 +123,7 @@ new p5((p) => {
 
     // Flashes where particles hit
     for (const f of flashes) {
-      p.fill(242, 212, 107, f.t * 25);
+      p.fill(SimKit.fade(p, Chalk.yellow, f.t * 25));
       p.circle(f.x, f.y, 10);
       f.t--;
     }

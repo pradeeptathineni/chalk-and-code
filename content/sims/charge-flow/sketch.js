@@ -83,7 +83,7 @@ new p5((p) => {
 
     // The wire itself
     p.noStroke();
-    p.fill(material === 0 ? Chalk.dim : Chalk.grid);
+    p.fill(Chalk.grid);
     p.rect(LEFT, TOP, LEN, DEPTH, 20);
 
     // Atoms (or ions that are fixed in place) that never travel
@@ -93,7 +93,7 @@ new p5((p) => {
       for (let col = 0; col < 12; col++) {
         for (let row = 0; row < 3; row++) {
           p.noStroke();
-          p.fill(242, 159, 181, 90);
+          p.fill(SimKit.fade(p, Chalk.pink, 90));
           const x = LEFT + 35 + col * 70;
           const y = TOP + 56 + row * 52;
           p.circle(x, y, 30);

@@ -184,9 +184,9 @@ new p5((p) => {
     // Glow rings only when lit
     p.noStroke();
     if (lit) {
-      p.fill(242, 212, 107, 45);
+      p.fill(SimKit.fade(p, Chalk.yellow, 45));
       p.circle(cx, cy, 130);
-      p.fill(242, 212, 107, 90);
+      p.fill(SimKit.fade(p, Chalk.yellow, 90));
       p.circle(cx, cy, 90);
     }
     // Glass, then the zigzag filament
@@ -417,7 +417,7 @@ new p5((p) => {
       const here = key === rowKey();
       if (here) {
         p.noStroke();
-        p.fill(242, 212, 107, 45);
+        p.fill(SimKit.fade(p, Chalk.yellow, 45));
         p.rect(x0, y - rh / 2, 230, rh, 6);
       }
       const q = OUT(gate, r[0], r[1] || 0);

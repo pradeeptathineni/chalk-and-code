@@ -41,6 +41,14 @@ new MutationObserver(refreshChalk).observe(document.documentElement, {
 });
 
 const SimKit = {
+  // One of the board's colors, partly see-through, so it follows a light or dark board.
+  // Alpha runs from 0 (clear) to 255 (solid).
+  fade(p, color, alpha) {
+    const c = p.color(color);
+    c.setAlpha(alpha);
+    return c;
+  },
+
   // A labelled slider. Returns { value() } and calls onChange(value) on input.
   slider(parent, { label, min, max, step, value, unit = "", digits = 1, onChange }) {
     const wrap = document.createElement("label");

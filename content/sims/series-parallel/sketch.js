@@ -95,7 +95,7 @@ new p5((p) => {
     p.fill(Chalk.board);
     p.circle(x, y, 90);
     if (glow) {
-      p.fill(242, 212, 107, 70 * glow);
+      p.fill(SimKit.fade(p, Chalk.yellow, 70 * glow));
       p.circle(x, y, 100 + 80 * glow);
     }
     if (out[i]) {

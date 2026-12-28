@@ -180,7 +180,7 @@ new p5((p) => {
     p.drawingContext.setLineDash([6, 6]);
     p.line(...at(footX, height), ...at(footX, 0));
     p.drawingContext.setLineDash([]);
-    label(`height ${height}`, at(footX, 0)[0] + 38, at(0, height / 2)[1], Chalk.pink);
+    label(`height ${height}`, at(footX, 0)[0] + 38, at(0, height / 2)[1], Chalk.board);
     label(`base ${base}`, at(base / 2, 0)[0], y0 + 20);
     dot(...corner);
 
@@ -262,7 +262,7 @@ new p5((p) => {
     const at = ([x, y]) => [view.x0 + x * view.u, view.y0 - y * view.u];
     const [pa, pb, pc] = [at([0, 0]), at([1, 0]), at(apex)];
 
-    polygon([pa, pb, pc], Chalk.chalk);
+    polygon([pa, pb, pc], Chalk.grid);
     const r = Math.min(34, view.u * 0.2);
     wedge(pa[0], pa[1], r, 0, A, Chalk.pink);
     wedge(pb[0], pb[1], r, 180 - B, 180, Chalk.blue);

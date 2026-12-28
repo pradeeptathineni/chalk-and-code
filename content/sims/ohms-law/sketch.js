@@ -12,7 +12,7 @@ const H = 560;
 const SAFE = 20; // mA
 const BURN = 30; // mA
 const LEDS = [
-  { name: "Red", vf: 2.0, color: Chalk.pink },
+  { name: "Red", vf: 2.0, get color() { return Chalk.pink; } },
   { name: "Green", vf: 2.2, color: "#7ee08a" },
   { name: "Blue", vf: 3.0, color: "#7fb6ff" },
 ];

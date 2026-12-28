@@ -12,9 +12,9 @@ const KM_PER_PX = 50; // map scale: 1 pixel = 50 km
 const C_KM_PER_MS = 300; // light travels 300 km every millisecond
 
 const SATS = [
-  { x: 150, y: 110, color: Chalk.pink, name: "A" },
-  { x: 820, y: 140, color: Chalk.blue, name: "B" },
-  { x: 520, y: 500, color: Chalk.green, name: "C" },
+  { x: 150, y: 110, get color() { return Chalk.pink; }, name: "A" },
+  { x: 820, y: 140, get color() { return Chalk.blue; }, name: "B" },
+  { x: 520, y: 500, get color() { return Chalk.green; }, name: "C" },
 ];
 
 let phone = { x: 430, y: 270 };

@@ -167,9 +167,9 @@ new p5((p) => {
         // Brighter needles where the field is stronger.
         const bright = Math.min(255, 70 + 4e6 * len);
         p.strokeWeight(2);
-        p.stroke(242, 159, 181, bright); // the end pointing along the field (where a compass's north end points)
+        p.stroke(SimKit.fade(p, Chalk.pink, bright)); // the end pointing along the field (where a compass's north end points)
         p.line(x, y, x + 11 * ux, y + 11 * uy);
-        p.stroke(143, 201, 242, bright);
+        p.stroke(SimKit.fade(p, Chalk.blue, bright));
         p.line(x, y, x - 11 * ux, y - 11 * uy);
       }
     }
@@ -182,7 +182,7 @@ new p5((p) => {
     const dir = starts.length ? 1 : -1;
     const from = starts.length ? starts : list;
     p.noFill();
-    p.stroke(244, 241, 232, 90);
+    p.stroke(SimKit.fade(p, Chalk.chalk, 90));
     p.strokeWeight(1.2);
     for (const s of from) {
       const n = s.owner.kind === "charge" ? 16 : 14;
@@ -216,7 +216,7 @@ new p5((p) => {
     p.rect(0, -MAGNET_T / 2, MAGNET_L / 2, MAGNET_T, 0, 6, 6, 0);
     p.fill(Chalk.blue);
     p.rect(-MAGNET_L / 2, -MAGNET_T / 2, MAGNET_L / 2, MAGNET_T, 6, 0, 0, 6);
-    p.fill(255);
+    p.fill(Chalk.board);
     p.textSize(20);
     p.textAlign(p.CENTER, p.CENTER);
     p.text("N", MAGNET_L / 4, 1);
@@ -228,7 +228,7 @@ new p5((p) => {
     p.noStroke();
     p.fill(t.q > 0 ? Chalk.pink : Chalk.blue);
     p.circle(t.x, t.y, 44);
-    p.fill(255);
+    p.fill(Chalk.board);
     p.textSize(30);
     p.textAlign(p.CENTER, p.CENTER);
     p.text(t.q > 0 ? "+" : "−", t.x, t.y + 1);
@@ -248,6 +248,14 @@ new p5((p) => {
     // Arrow on the second object showing the push or pull it feels.
     const b = things[1];
     const scale = Math.min(110, 15 + 6 * Math.sqrt(s));
-    SimKit.arrow(p, b.x, b.y - 40, (scale * f.fx) / f.size, (scale * f.fy) / f.size, Chalk.yellow, pulling ? "pull" : "push");
+    SimKit.arrow(p, b.x, b.y - 40, (scale * f.fx) / f.size, (scale * f.fy) / f.size, Chalk.yellow);
+    // A rim of the board's color keeps the word clear of the needles behind it
+    p.stroke(Chalk.board);
+    p.strokeWeight(5);
+    p.fill(Chalk.chalk);
+    p.textSize(16);
+    p.textAlign(p.CENTER, p.BASELINE);
+    p.text(pulling ? "pull" : "push", b.x, b.y - 52);
+    p.noStroke();
   }
 });

@@ -127,7 +127,7 @@ new p5((p) => {
       path([[250, 310], [590, 310]], bDot, Chalk.blue, 10, 3);
       box(250, 200, "47 kΩ");
       box(250, 400, "sensor");
-      p.fill(242, 212, 107, 40 + light.value() * 2);
+      p.fill(SimKit.fade(p, Chalk.yellow, 40 + light.value() * 2));
       p.noStroke();
       p.circle(130, 400, 20 + light.value() * 0.7);
     } else {
@@ -161,7 +161,7 @@ new p5((p) => {
     // Lamp
     const glow = s.ic / ICMAX;
     if (glow > 0) {
-      p.fill(242, 212, 107, 80 * glow);
+      p.fill(SimKit.fade(p, Chalk.yellow, 80 * glow));
       p.circle(640, 165, 120 + 90 * glow);
     }
     p.stroke(Chalk.chalk);

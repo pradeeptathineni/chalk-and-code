@@ -266,9 +266,9 @@ new p5((p) => {
     if (!fingersOn()) {
       // A lamp: lit with a glow for 1, dark for 0
       if (on) {
-        p.fill(242, 212, 107, 45);
+        p.fill(SimKit.fade(p, Chalk.yellow, 45));
         p.circle(x, SLOT_Y, 120);
-        p.fill(242, 212, 107, 90);
+        p.fill(SimKit.fade(p, Chalk.yellow, 90));
         p.circle(x, SLOT_Y, 86);
       }
       p.fill(on ? Chalk.yellow : Chalk.grid);

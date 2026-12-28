@@ -112,7 +112,7 @@ new p5((p) => {
       const north = { x: dir > 0 ? COIL.x2 + 20 : COIL.x1 - 20, y: COIL.y };
       const south = { x: dir > 0 ? COIL.x1 - 20 : COIL.x2 + 20, y: COIL.y };
       p.noFill();
-      p.stroke(244, 241, 232, alpha);
+      p.stroke(SimKit.fade(p, Chalk.chalk, alpha));
       for (let k = 1; k <= 5; k++) {
         const h = 40 + k * 34;
         p.bezier(north.x, north.y, north.x + dir * h, north.y - h * 1.6, south.x - dir * h, south.y - h * 1.6, south.x, south.y);
@@ -273,7 +273,7 @@ new p5((p) => {
     p.rect(magnetX - 60, COIL.y - 16, 60, 32, 6, 0, 0, 6);
     p.fill(Chalk.pink);
     p.rect(magnetX, COIL.y - 16, 60, 32, 0, 6, 6, 0);
-    p.fill(255);
+    p.fill(Chalk.board);
     p.textSize(18);
     p.textAlign(p.CENTER, p.CENTER);
     p.text("S", magnetX - 30, COIL.y + 1);
@@ -316,9 +316,9 @@ new p5((p) => {
     // Bulb glows with the size of the current, whichever way it flows.
     const glow = Math.min(1, Math.abs(made) / 2);
     p.noStroke();
-    p.fill(242, 212, 107, 30 + 160 * glow);
+    p.fill(SimKit.fade(p, Chalk.yellow, 30 + 160 * glow));
     p.circle(COIL.x2, bulbY, 32 + 50 * glow);
-    p.fill(242, 212, 107, 90 + 165 * glow);
+    p.fill(SimKit.fade(p, Chalk.yellow, 90 + 165 * glow));
     p.circle(COIL.x2, bulbY, 30);
     p.fill(Chalk.dim);
     p.textAlign(p.LEFT, p.CENTER);

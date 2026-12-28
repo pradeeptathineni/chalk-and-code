@@ -142,7 +142,7 @@ new p5((p) => {
     p.noFill();
     p.strokeWeight(1.5);
     for (const path of ghosts) {
-      p.stroke(170, 184, 176, 110);
+      p.stroke(SimKit.fade(p, Chalk.dim, 110));
       p.beginShape();
       for (const q of path) p.vertex(sx(q.x), sy(q.y));
       p.endShape();

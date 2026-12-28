@@ -263,9 +263,9 @@ new p5((p) => {
   function box(x, y, w, h, label, lit) {
     p.stroke(Chalk.chalk);
     p.strokeWeight(3);
-    p.fill(lit ? Chalk.yellow : Chalk.chalk);
+    p.fill(lit ? Chalk.yellow : Chalk.grid);
     p.rect(x, y, w, h, 10);
-    text(label, x + w / 2, y + h / 2, 22, Chalk.chalk);
+    text(label, x + w / 2, y + h / 2, 22, lit ? Chalk.board : Chalk.chalk);
   }
   // An input you can click or tap, and a target for it. Green is 1 and pink is 0, like the logic gates sim
   function input(x, y, name, v, fn) {
@@ -273,7 +273,7 @@ new p5((p) => {
     p.strokeWeight(4);
     p.fill(v ? Chalk.green : Chalk.pink);
     p.circle(x, y, 56);
-    text(v, x, y, 26, v ? Chalk.green : Chalk.pink);
+    text(v, x, y, 26, Chalk.board);
     if (name) text(name, x, y - 42, 17, Chalk.chalk);
     hits.push({ x, y, fn });
   }
@@ -281,9 +281,9 @@ new p5((p) => {
   function output(x, y, name, v) {
     p.stroke(col(v));
     p.strokeWeight(4);
-    p.fill(v ? Chalk.yellow : Chalk.chalk);
+    p.fill(v ? Chalk.yellow : Chalk.grid);
     p.circle(x, y, 56);
-    text(v, x, y, 26, v ? Chalk.yellow : Chalk.dim);
+    text(v, x, y, 26, v ? Chalk.board : Chalk.chalk);
     text(name, x, y + 42, 17, Chalk.chalk);
   }
 
@@ -308,8 +308,8 @@ new p5((p) => {
     input(80, 410, "B", B, () => flipInput("B"));
     output(670, 170, "Sum", r.sum);
     output(670, 390, "Carry", r.carry);
-    text("XOR gives the digit that stays in this place", 820, 250, 15, Chalk.dim);
-    text("AND gives the 1 that moves to the next place", 820, 470, 15, Chalk.dim);
+    text("XOR gives the digit that stays in this place", 790, 250, 15, Chalk.dim);
+    text("AND gives the 1 that moves to the next place", 790, 470, 15, Chalk.dim);
     text(`${A} + ${B} = ${r.carry}${r.sum} in binary`, 480, 520, 20, Chalk.chalk);
   }
 
@@ -320,8 +320,8 @@ new p5((p) => {
     const { A, B, C } = ins;
     const r = full(A, B, C);
     // Half adder 1 takes A and B. Half adder 2 takes S1 and the carry in. An OR gate joins the two carries
-    wire([[100, 140], [240, 140]], A);
-    wire([[100, 200], [240, 200]], B);
+    wire([[100, 110], [170, 110], [170, 140], [240, 140]], A);
+    wire([[100, 230], [170, 230], [170, 200], [240, 200]], B);
     wire([[100, 400], [500, 400]], C);
     wire([[380, 140], [440, 140], [440, 340], [500, 340]], r.s1);
     wire([[380, 200], [740, 200]], r.c1);
@@ -331,8 +331,8 @@ new p5((p) => {
     box(240, 110, 140, 120, "Half adder 1", r.s1 || r.c1);
     box(500, 310, 140, 120, "Half adder 2", r.sum || r.c2);
     box(740, 170, 100, 100, "OR", r.cout);
-    input(70, 140, "A", A, () => flipInput("A"));
-    input(70, 200, "B", B, () => flipInput("B"));
+    input(70, 110, "A", A, () => flipInput("A"));
+    input(70, 230, "B", B, () => flipInput("B"));
     input(70, 400, "Carry in", C, () => flipInput("C"));
     output(905, 220, "Carry out", r.cout);
     output(905, 340, "Sum", r.sum);

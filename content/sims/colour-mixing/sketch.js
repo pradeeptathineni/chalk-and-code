@@ -160,11 +160,11 @@ new p5((p) => {
       const y = 340;
       drawThing(t.draw, x, y, c);
       p.noStroke();
-      p.fill(Chalk.chalk);
+      p.fill("#f4f1e8"); // the scene is dark whatever the page's colours
       p.textSize(14);
       p.textAlign(p.CENTER, p.TOP);
       p.text(t.name, x, 440);
-      p.fill(Chalk.dim);
+      p.fill("#aab8b0");
       p.textSize(12);
       const seen = colourName(c);
       p.text(`looks ${seen}`, x, 460);

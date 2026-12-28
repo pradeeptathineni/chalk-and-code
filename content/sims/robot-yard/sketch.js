@@ -1112,7 +1112,7 @@ if (typeof window !== "undefined") {
       if (world.lamp) {
         p.noStroke();
         for (let r = 120; r > 0; r -= 20) {
-          p.fill(242, 212, 107, 16);
+          p.fill(SimKit.fade(p, Chalk.yellow, 16));
           p.circle(sx(world.lamp[0]), sy(world.lamp[1]), r * 2);
         }
         p.fill(Chalk.yellow);
@@ -1162,9 +1162,9 @@ if (typeof window !== "undefined") {
         p.noStroke();
         p.fill(Chalk.chalk);
         p.rect(x, y, w, 26, 8);
-        p.fill(Chalk.chalk);
+        p.fill(Chalk.board);
         p.textAlign(p.LEFT, p.CENTER);
-        p.text(bubble.text, x + 8, y + 13, w - 12);
+        p.text(bubble.text, x + 8, y + 13);
       }
 
       if (picture) {

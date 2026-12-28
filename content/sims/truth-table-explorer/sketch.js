@@ -283,7 +283,7 @@ new p5((p) => {
     p.line(585, gy + gh / 2, 585, cy - 32);
     p.noStroke();
     if (q) {
-      p.fill(242, 212, 107, 45);
+      p.fill(SimKit.fade(p, Chalk.yellow, 45));
       p.circle(585, cy, 110);
     }
     p.fill(q ? Chalk.yellow : Chalk.grid);
@@ -319,7 +319,7 @@ new p5((p) => {
       const y = y0 + 22 + rh * (i + 0.5);
       if (i === currentRow()) {
         p.noStroke();
-        p.fill(242, 212, 107, 45);
+        p.fill(SimKit.fade(p, Chalk.yellow, 45));
         p.rect(x0, y - rh / 2, 250, rh, 6);
       }
       const r = rowBits(i);

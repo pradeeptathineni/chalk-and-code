@@ -111,7 +111,7 @@ new p5((p) => {
     p.noStroke();
     p.fill(Chalk.blue);
     p.circle(CX, CY, 2 * EARTH * SCALE);
-    p.fill(Chalk.chalk);
+    p.fill(Chalk.board);
     p.textSize(28);
     p.textAlign(p.CENTER, p.CENTER);
     p.text("Earth", CX, CY);

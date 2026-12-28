@@ -85,14 +85,14 @@ new p5((p) => {
 
     // Banks and water.
     p.noStroke();
-    p.fill(Chalk.blue);
+    p.fill(SimKit.fade(p, Chalk.blue, 60));
     p.rect(sx(0), sy(RIVER_W), RIVER_L * scale, RIVER_W * scale);
     p.fill(Chalk.grid);
     p.rect(0, sy(0), p.width, 50);
     p.rect(0, 0, p.width, sy(RIVER_W));
 
     // Flowing current lines.
-    p.stroke(143, 201, 242, 90);
+    p.stroke(SimKit.fade(p, Chalk.blue, 150));
     p.strokeWeight(2);
     const shift = ((p.millis() / 1000) * current.value() * scale) % 60;
     for (let row = 4; row < RIVER_W; row += 8) {
@@ -146,7 +146,7 @@ new p5((p) => {
     const bx0 = sx(RIVER_L) - boxW - 10;
     const by0 = sy(RIVER_W) + 12;
     p.noStroke();
-    p.fill(31, 47, 40, 220);
+    p.fill(SimKit.fade(p, Chalk.board, 220));
     p.rect(bx0, by0, boxW, boxH, 8);
     p.fill(Chalk.chalk);
     p.textSize(13);
@@ -159,10 +159,10 @@ new p5((p) => {
     p.noStroke();
     p.textSize(12);
     p.fill(Chalk.chalk);
-    p.text("white: boat through water", bx0 + 10, by0 + 36);
+    p.text("boat through water", bx0 + 10, by0 + 36);
     p.fill(Chalk.blue);
-    p.text("blue: water over ground", bx0 + 10, by0 + 52);
+    p.text("water over ground", bx0 + 10, by0 + 52);
     p.fill(Chalk.yellow);
-    p.text("yellow: boat over ground", bx0 + 10, by0 + 68);
+    p.text("boat over ground", bx0 + 10, by0 + 68);
   };
 });

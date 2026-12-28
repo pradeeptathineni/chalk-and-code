@@ -296,7 +296,7 @@ new p5((p) => {
   function qBulb(x, y, q) {
     p.noStroke();
     if (q) {
-      p.fill(242, 212, 107, 60);
+      p.fill(SimKit.fade(p, Chalk.yellow, 60));
       p.circle(x, y, 80);
     }
 
@@ -327,7 +327,7 @@ new p5((p) => {
     // The lamp, with a glow when lit
     p.noStroke();
     if (lit) {
-      p.fill(242, 212, 107, 50);
+      p.fill(SimKit.fade(p, Chalk.yellow, 50));
       p.circle(300, 200, 110);
     }
     p.fill(lit ? Chalk.yellow : Chalk.grid);
@@ -477,7 +477,7 @@ new p5((p) => {
       const key = r.join("");
       if (key === rowKey()) {
         p.noStroke();
-        p.fill(242, 212, 107, 45);
+        p.fill(SimKit.fade(p, Chalk.yellow, 45));
         p.rect(x0, y - rh / 2, 210, rh, 6);
       }
 

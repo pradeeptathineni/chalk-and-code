@@ -113,11 +113,11 @@ new p5((p) => {
 
     // Infrasound / audible / ultrasound zones
     p.noStroke();
-    p.fill(143, 201, 242, 25);
+    p.fill(SimKit.fade(p, Chalk.blue, 25));
     p.rect(X0, 40, xOf(20) - X0, 420);
-    p.fill(159, 224, 168, 25);
+    p.fill(SimKit.fade(p, Chalk.green, 25));
     p.rect(xOf(20), 40, xOf(20000) - xOf(20), 420);
-    p.fill(242, 159, 181, 25);
+    p.fill(SimKit.fade(p, Chalk.pink, 25));
     p.rect(xOf(20000), 40, X1 - xOf(20000), 420);
     p.fill(Chalk.dim);
     p.textSize(14);
