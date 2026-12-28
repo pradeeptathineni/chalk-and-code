@@ -143,7 +143,8 @@ const SimKit = {
       p.noStroke();
       p.fill(color);
       p.textSize(14);
-      p.text(label, x + dx + 6, y + dy - 6);
+      // Past the tip, so an arrow pointing left doesn't run through its own label
+      p.text(label, dx < 0 ? x + dx - 6 - p.textWidth(label) : x + dx + 6, y + dy - 6);
     }
   },
 
