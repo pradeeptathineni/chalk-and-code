@@ -49,7 +49,7 @@ function niceLen(m) {
   if (m >= 1) return `${+m.toFixed(1)} m`;
   if (m >= 0.01) return `${+(m * 100).toFixed(1)} cm`;
   if (m >= 0.001) return `${+(m * 1000).toFixed(1)} mm`;
-  return `${+(m * 1e6).toFixed(0)} micrometres (thinner than a hair)`;
+  return `${+(m * 1e6).toFixed(0)} micrometers (thinner than a hair)`;
 }
 
 function play() {

@@ -33,7 +33,7 @@ The bigger pack costs more **and** holds more, so neither number alone says much
 
 ## The idea
 
-A **rate** compares two different kinds of amount, like dollars and boxes or metres and seconds. A **unit rate** says how much of one goes with **1** of the other.
+A **rate** compares two different kinds of amount, like dollars and boxes or meters and seconds. A **unit rate** says how much of one goes with **1** of the other.
 
 - Shop 1: $3 \div 6 = 0.50$, so USD 0.50 per box.
 - Shop 2: $4.50 \div 10 = 0.45$, so USD 0.45 per box. This one is cheaper.
@@ -46,7 +46,7 @@ Once you have it, you can go both ways: distance is speed times time, and time i
 
 | Seconds | 0 | 1 | 2 | 4 | 10 |
 |---|---|---|---|---|---|
-| Metres | 0 | 1.5 | 3 | 6 | 15 |
+| Meters | 0 | 1.5 | 3 | 6 | 15 |
 
 ## Play with it
 
@@ -56,16 +56,16 @@ Open the sim: [Double number line](../../../sims/double-number-line/index.html?m
 
 Try this:
 1. Find the pink marks. What do they say about the walker's speed?
-2. Set the unit rate to 2.5. Predict the metres at 8 seconds, then drag the marker there.
-3. Make the walker slower. Do the metres marks move closer together or further apart in value?
+2. Set the unit rate to 2.5. Predict the meters at 8 seconds, then drag the marker there.
+3. Make the walker slower. Do the meters marks move closer together or further apart in value?
 
-At home: mark 10 steps along a safe, clear floor or path and measure it. Time yourself walking it three times. Find your speed each time in metres per second.
+At home: mark 10 steps along a safe, clear floor or path and measure it. Time yourself walking it three times. Find your speed each time in meters per second.
 
 ## Worked example
 
 A runner covers 400 m in 80 s at a steady pace. At that pace, how long does 1 km take?
 
-1. Unit rate: $400 \div 80 = 5$ metres each second.
+1. Unit rate: $400 \div 80 = 5$ meters each second.
 2. 1 km is 1000 m.
 3. Time is $1000 \div 5 = 200$ seconds.
 4. That is 3 minutes 20 seconds. Check: 400 m took 80 s, and $2.5 \times 80 = 200$.

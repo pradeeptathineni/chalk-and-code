@@ -22,7 +22,7 @@ estimatedMinutes: 25
 
 ## Start here
 
-Drop a little food colouring into a glass of still water and don't stir. Come back in ten minutes. The colour has spread all through the glass. Nobody touched it. What moved it?
+Drop a little food coloring into a glass of still water and don't stir. Come back in ten minutes. The color has spread all through the glass. Nobody touched it. What moved it?
 
 ## The common wrong idea
 
@@ -30,11 +30,11 @@ Drop a little food colouring into a glass of still water and don't stir. Come ba
 
 It feels right because your desk looks smooth and stays where you put it.
 
-Everything, your desk, the air, your hand, is made of **particles** far too small to see: **atoms**, often joined into groups called **molecules**. And they are **never still**. In a solid they jiggle on the spot. In a liquid they slide past each other. In a gas they fly about freely. The food colouring spreads because slow swirls in the water carry it, and the water molecules keep bumping it around.
+Everything, your desk, the air, your hand, is made of **particles** far too small to see: **atoms**, often joined into groups called **molecules**. And they are **never still**. In a solid they jiggle on the spot. In a liquid they slide past each other. In a gas they fly about freely. The food coloring spreads because slow swirls in the water carry it, and the water molecules keep bumping it around.
 
 ## The idea
 
-**How small?** Line up water molecules side by side and you'd need about **three and a half million** of them to make a row one millimetre long, a little more than the thickness of a credit card.
+**How small?** Line up water molecules side by side and you'd need about **three and a half million** of them to make a row one millimeter long, a little more than the thickness of a credit card.
 
 **How many?** There are more water molecules in one glass of water than there are glasses of water in all the oceans on Earth.
 
@@ -51,15 +51,15 @@ Open the sim: [Solid, liquid, gas](../../../sims/states-of-matter/index.html)
 Try this:
 1. Press **Start again** and look closely at the solid. Are the particles perfectly still?
 2. Follow the pink particle as you warm things up. How does its movement change?
-3. Look at the colours: blue particles are moving slowly, yellow ones fast. Even at one temperature, are they all moving at the same speed?
+3. Look at the colors: blue particles are moving slowly, yellow ones fast. Even at one temperature, are they all moving at the same speed?
 
 ## Worked example
 
-Why does food colouring spread faster in hot water than in cold water?
+Why does food coloring spread faster in hot water than in cold water?
 
 1. In hot water, the water molecules jiggle and move faster.
-2. They bump the colouring molecules harder and more often.
-3. So the colouring spreads **faster**. (Try it with two glasses side by side!)
+2. They bump the coloring molecules harder and more often.
+3. So the coloring spreads **faster**. (Try it with two glasses side by side!)
 
 ## Your turn (faded example)
 
@@ -96,13 +96,13 @@ They only jiggle on the spot, over tiny distances, and they all jiggle in differ
 ## Check yourself
 
 1. What is everything made of?
-2. You don't stir. Why does food colouring still spread through water?
+2. You don't stir. Why does food coloring still spread through water?
 3. Do the particles in a solid move?
 
 <details><summary>Answer</summary>
 
 1. Everything is made of tiny particles, such as atoms and molecules. Their arrangement and motion make different materials.
-2. The water is never still. Slow swirls carry the colour, and water molecules keep bumping it around.
+2. The water is never still. Slow swirls carry the color, and water molecules keep bumping it around.
 3. Yes. Solid particles vibrate around fixed places. They cannot travel freely through the solid.
 
 </details>

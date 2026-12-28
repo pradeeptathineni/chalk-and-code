@@ -34,7 +34,7 @@ It's the same molecules the whole time. Ice, water and steam are all made of exa
 
 ## The idea
 
-Particles **jiggle** (more when hotter) and **stick** to their neighbours (a little). The state depends on which wins:
+Particles **jiggle** (more when hotter) and **stick** to their neighbors (a little). The state depends on which wins:
 
 | State | Particles | Shape and size |
 |---|---|---|
@@ -64,7 +64,7 @@ Try this:
 You leave a puddle out on a warm day. It's not boiling, but by evening it's gone. Where did it go?
 
 1. The water molecules are all jiggling, some faster than others.
-2. The fastest ones at the surface break free and fly off into the air as water vapour.
+2. The fastest ones at the surface break free and fly off into the air as water vapor.
 3. Bit by bit, the whole puddle **evaporates** into the air, without ever boiling.
 4. The fast ones take energy with them, so the water left behind is a little cooler. That is why sweat cools you.
 
@@ -78,7 +78,7 @@ You step out of a swimming pool on a windy day and feel freezing.
 
 <details><summary>Answer</summary>
 
-The water evaporates, the fastest molecules carry heat away from your skin, and the wind sweeps the vapour away so evaporation keeps going quickly. That's why you feel colder in the wind than standing still.
+The water evaporates, the fastest molecules carry heat away from your skin, and the wind sweeps the vapor away so evaporation keeps going quickly. That's why you feel colder in the wind than standing still.
 
 </details>
 

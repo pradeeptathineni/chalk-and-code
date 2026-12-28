@@ -23,7 +23,7 @@ estimatedMinutes: 30
 
 ## Start here
 
-When a neighbour plays music loudly, what do you hear through the wall: the singing, the guitar, or the thumping bass? Why that part?
+When a neighbor plays music loudly, what do you hear through the wall: the singing, the guitar, or the thumping bass? Why that part?
 
 ## The common wrong idea
 
@@ -35,10 +35,10 @@ All sound travels at the same speed in air, but **low sounds travel much further
 
 ## The idea
 
-**Infrasound** is sound below about 20 Hz, too low for human ears. Its waves are enormous: a 10 Hz wave in air is 34 metres long, longer than a basketball court.
+**Infrasound** is sound below about 20 Hz, too low for human ears. Its waves are enormous: a 10 Hz wave in air is 34 meters long, longer than a basketball court.
 
-- **Elephants** rumble to each other at pitches near the bottom edge of our hearing and below. The low rumbles carry for **kilometres**, so herds far apart can keep in touch. Elephants may even feel some of the vibrations through the ground with their feet.
-- **Blue whales**, the biggest animals ever, sing at very low pitches. Low sound travels astonishingly well in water, so their songs can cross **hundreds of kilometres** of ocean.
+- **Elephants** rumble to each other at pitches near the bottom edge of our hearing and below. The low rumbles carry for **kilometers**, so herds far apart can keep in touch. Elephants may even feel some of the vibrations through the ground with their feet.
+- **Blue whales**, the biggest animals ever, sing at very low pitches. Low sound travels astonishingly well in water, so their songs can cross **hundreds of kilometers** of ocean.
 - **The Earth rumbles.** Earthquakes, volcanoes and even big ocean storms make infrasound. Scientists keep a worldwide network of infrasound listening stations, and they can hear a volcano erupt from the other side of the planet.
 - Some people feel infrasound as an odd unease or pressure, even though they can't hear it.
 
@@ -50,7 +50,7 @@ Open the sim: [Hearing range](../../../sims/hearing-range/index.html)
 
 Try this:
 1. Press **Elephant rumble**. Who can hear it? How long is one wave?
-2. Press **Earthquake rumble**. How many metres long is that wave?
+2. Press **Earthquake rumble**. How many meters long is that wave?
 3. Slide from 20 Hz down to 1 Hz and watch the wave length grow. Why might a long wave get past a wall more easily than a short one?
 
 ## Worked example
@@ -59,7 +59,7 @@ How long is an elephant's 15 Hz rumble in air?
 
 1. wavelength = speed ÷ frequency. In air, sound travels about 340 m every second.
 2. $340 \div 15 \approx 23$.
-3. Each wave is about **23 metres** long, as long as two buses.
+3. Each wave is about **23 meters** long, as long as two buses.
 
 ## Your turn (faded example)
 

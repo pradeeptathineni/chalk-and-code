@@ -16,6 +16,6 @@ Electricity and magnetism look like separate subjects until you put a compass ne
 
 **Before you start:** [Magnets and their fields](../01-pushes-without-touching/02-magnets.md).
 
-**Hands on:** a large iron nail, a metre of thin insulated wire, a battery and paperclips make a working electromagnet. Keep it connected only for a few seconds at a time: the wire gets warm.
+**Hands on:** a large iron nail, a meter of thin insulated wire, a battery and paperclips make a working electromagnet. Keep it connected only for a few seconds at a time: the wire gets warm.
 
 **Unit check:** if you can explain to someone why a power station spins a magnet, and why a scrapyard crane can drop a car, you have this unit at level 4.

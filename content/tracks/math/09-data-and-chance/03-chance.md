@@ -119,7 +119,7 @@ Still $\frac{1}{2}$. Earlier flips don't change this one.
 
 <details><summary>Answer</summary>
 
-No, it favours you. Your ways are $5 + 6 + 5 = 16$. Your friend's are $1 + 2 + 3 + 3 + 2 + 1 = 12$. The other 8 ways (sums 5 and 9) win for nobody. Numbers on a list aren't equally likely.
+No, it favors you. Your ways are $5 + 6 + 5 = 16$. Your friend's are $1 + 2 + 3 + 3 + 2 + 1 = 12$. The other 8 ways (sums 5 and 9) win for nobody. Numbers on a list aren't equally likely.
 
 </details>
 

@@ -57,7 +57,7 @@ Open the sim: [River crossing](../../../sims/river-crossing/index.html)
 Try this:
 1. Heading 0°, current 2 m/s. Note the time to cross. Now change the current to 5 m/s. Did the crossing time change? Why not?
 2. Try to land on the green marker by changing only the heading. Then press **Show me: land opposite** and compare.
-3. Set the current faster than the boat. Can you land opposite at all? What heading minimises the drift?
+3. Set the current faster than the boat. Can you land opposite at all? What heading minimizes the drift?
 
 ## Worked example
 

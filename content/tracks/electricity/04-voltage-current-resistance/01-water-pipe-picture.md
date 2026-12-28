@@ -38,7 +38,7 @@ Voltage does not flow. **Current** flows. Voltage is a difference between two po
 | Electricity | Water | Unit |
 |---|---|---|
 | **voltage**: the push between two points | pressure difference from a pump | volt (V) |
-| **current**: charge passing each second | litres passing each second | ampere (A) |
+| **current**: charge passing each second | liters passing each second | ampere (A) |
 | **resistance**: how much a part holds back the flow | a narrow or clogged stretch of pipe | ohm (Ω) |
 | battery | pump | |
 | wire | wide pipe | |

@@ -31,7 +31,7 @@ A car radio, a TV remote and a rainbow. One of them is not like the others... or
 
 It feels right because you use them for very different jobs.
 
-They are not different things. All three are **light**. They are all the same kind of wave, made of electricity and magnetism, travelling at the same enormous speed. The only thing that changes is how long each wave is. Our eyes happen to notice one small range of lengths, and we call that range "light". The rest is still light; we just can't see it.
+They are not different things. All three are **light**. They are all the same kind of wave, made of electricity and magnetism, traveling at the same enormous speed. The only thing that changes is how long each wave is. Our eyes happen to notice one small range of lengths, and we call that range "light". The rest is still light; we just can't see it.
 
 ## The idea
 
@@ -61,7 +61,7 @@ Try this:
 
 ## Worked example
 
-A wave runs along a rope at 6 metres every second. Each wave is 2 metres long. How many waves pass your hand every second?
+A wave runs along a rope at 6 meters every second. Each wave is 2 meters long. How many waves pass your hand every second?
 
 1. In one second, 6 m of wave goes past.
 2. Each wave is 2 m long, so the number of waves is $6 \div 2 = 3$.

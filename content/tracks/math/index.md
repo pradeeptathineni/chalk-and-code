@@ -4,7 +4,7 @@ summary: "Grade school and middle school math, taught with pictures you can move
 tags: [math]
 ---
 
-I have tutored math from early grade school through middle school. The aim is always the same: see *why* a rule works before memorising it. Each unit comes with something to drag, slide or play with.
+I have tutored math from early grade school through middle school. The aim is always the same: see *why* a rule works before memorizing it. Each unit comes with something to drag, slide or play with.
 
 | # | Unit | What it covers | Interactive | Grades | Status |
 |---|---|---|---|---|---|

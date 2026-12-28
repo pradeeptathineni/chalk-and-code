@@ -136,7 +136,7 @@ new p5((p) => {
     p.textSize(14);
     p.textAlign(p.LEFT, p.TOP);
     p.text("Three blobs of paint on white paper. Drag them around.", 20, 20);
-    readouts.set("info", "Paint takes away: each paint soaks up some colours. Cyan + yellow = green, cyan + magenta = blue, magenta + yellow = red, and all three soak up almost everything: nearly black.");
+    readouts.set("info", "Paint takes away: each paint soaks up some colors. Cyan + yellow = green, cyan + magenta = blue, magenta + yellow = red, and all three soak up almost everything: nearly black.");
   }
 
   function drawObjects() {
@@ -170,7 +170,7 @@ new p5((p) => {
       p.text(`looks ${seen}`, x, 440 + p.lineOf(20));
     });
     const on = ["r", "g", "b"].filter((k) => lights[k]).map((k) => ({ r: "red", g: "green", b: "blue" })[k]);
-    readouts.set("info", on.length === 3 ? "White light (red + green + blue): everything shows its everyday colour." : on.length ? `Only ${on.join(" and ")} light: each thing can only reflect the light that's there.` : "No light at all: nothing to reflect, so everything is black.");
+    readouts.set("info", on.length === 3 ? "White light (red + green + blue): everything shows its everyday color." : on.length ? `Only ${on.join(" and ")} light: each thing can only reflect the light that's there.` : "No light at all: nothing to reflect, so everything is black.");
   }
 
   function drawThing(kind, x, y, c) {

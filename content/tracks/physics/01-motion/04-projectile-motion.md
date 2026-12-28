@@ -47,7 +47,7 @@ Useful results for a launch from ground level, landing at the same height:
 
 $$t_\text{flight} = \frac{2v_0\sin\theta}{g} \qquad H_\text{max} = \frac{(v_0\sin\theta)^2}{2g} \qquad R = \frac{v_0^2\sin 2\theta}{g}$$
 
-Don't memorise those three. Derive them once from the table above, and you'll be able to rebuild them whenever you need them.
+Don't memorize those three. Derive them once from the table above, and you'll be able to rebuild them whenever you need them.
 
 ## Play with it
 

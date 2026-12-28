@@ -40,7 +40,7 @@ There's no such thing as "cold" flowing anywhere. **Heat** flows, always from **
 
 **Heat is energy on the move** from hot things to cold things. It moves three ways:
 
-- **Conduction (touching):** fast-jiggling particles bump into their neighbours and pass the jiggle along. A metal spoon in hot soup gets hot all the way up the handle. Metals conduct heat very well; wood, plastic, air and wool conduct it badly, which is why they keep you warm.
+- **Conduction (touching):** fast-jiggling particles bump into their neighbors and pass the jiggle along. A metal spoon in hot soup gets hot all the way up the handle. Metals conduct heat very well; wood, plastic, air and wool conduct it badly, which is why they keep you warm.
 - **Convection (flowing):** hot liquids and gases spread out, become lighter and rise, while cooler ones sink. That flow carries heat around a pot of soup, a room, or the whole atmosphere.
 - **Radiation (glowing):** everything gives off infrared light, and hotter things give off more. That's how the Sun warms you across 150 million km of empty space, and how you feel the warmth of a campfire on your face.
 
@@ -51,9 +51,9 @@ There's no such thing as "cold" flowing anywhere. **Heat** flows, always from **
 Open the sim: [Solid, liquid, gas](../../../sims/states-of-matter/index.html)
 
 Try this:
-1. Turn the heat up slowly. Watch the colours. What happens to the number of yellow (fast) particles?
+1. Turn the heat up slowly. Watch the colors. What happens to the number of yellow (fast) particles?
 2. Turn it all the way down. Do the particles ever stop completely?
-3. Pick out one particle and watch it bump into its neighbours. That's conduction, one bump at a time.
+3. Pick out one particle and watch it bump into its neighbors. That's conduction, one bump at a time.
 
 ## Worked example
 

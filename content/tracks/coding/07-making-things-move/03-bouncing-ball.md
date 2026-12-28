@@ -19,7 +19,7 @@ estimatedMinutes: 45
 > **After this lesson you can:**
 > - update a velocity with gravity, then a position with the velocity
 > - bounce a ball and make each bounce lower
-> - turn real gravity, in metres and seconds, into pixels and frames
+> - turn real gravity, in meters and seconds, into pixels and frames
 
 ## Start here
 
@@ -66,7 +66,7 @@ Each frame:
 
 ### Real gravity
 
-Near the ground, gravity adds about 9.8 metres per second to the speed every second, when air resistance is small. Say 100 pixels stand for 1 metre and there are 60 frames a second. Then:
+Near the ground, gravity adds about 9.8 meters per second to the speed every second, when air resistance is small. Say 100 pixels stand for 1 meter and there are 60 frames a second. Then:
 
 $$9.8 \times 100 / (60 \times 60) \approx 0.272$$
 
@@ -122,7 +122,7 @@ After the bounce, `vy = -18 * 0.8 = -14.4`. One frame later, −14.4 + 0.5 = −
 1. With gravity 0.5 and a start from rest, what is `vy` after 10 frames?
 2. From rest at y 100, what are y on frames 5 and 6?
 3. A ball hits at speed 20 with `bounce = 0.5`. What speed does it leave with? What about after the next landing, if it lands at the speed it left with?
-4. At 50 pixels per metre and 60 frames a second, what `gravity` matches 9.8 metres per second each second?
+4. At 50 pixels per meter and 60 frames a second, what `gravity` matches 9.8 meters per second each second?
 5. Add sideways motion so the ball also bounces off both side walls. Which lines do you add?
 
 <details><summary>Answer</summary>

@@ -30,7 +30,7 @@ A radio wave is a steady wiggle of invisible light, millions to billions of time
 
 It feels right because what comes out of the radio sounds just like the voice that went in.
 
-Sound can't travel far. Shout across a football field and the far end barely hears you. A radio station turns the sound into a pattern of **changes** in a radio wave, which flies at the speed of light for hundreds of kilometres. Your radio reads the changes and turns them back into sound.
+Sound can't travel far. Shout across a football field and the far end barely hears you. A radio station turns the sound into a pattern of **changes** in a radio wave, which flies at the speed of light for hundreds of kilometers. Your radio reads the changes and turns them back into sound.
 
 ## The idea
 
@@ -81,7 +81,7 @@ With FM, a 1 is fast wiggles and a 0 is slow wiggles. You receive: slow, fast, s
 
 <details><summary>Answer</summary>
 
-Sound fades quickly and travels slowly, at about 340 m every second. Radio waves are light, travel 300,000 km every second, and reach hundreds of kilometres away.
+Sound fades quickly and travels slowly, at about 340 m every second. Radio waves are light, travel 300,000 km every second, and reach hundreds of kilometers away.
 
 </details>
 

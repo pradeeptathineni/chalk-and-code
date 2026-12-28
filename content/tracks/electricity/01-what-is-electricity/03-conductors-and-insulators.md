@@ -36,7 +36,7 @@ A plastic spoon is made of atoms like everything else, so it is full of charges.
 
 ## The idea
 
-A **conductor** has charges that are free to move through it. Metals are good conductors because of their free electrons. Graphite, the grey core of a pencil, conducts too.
+A **conductor** has charges that are free to move through it. Metals are good conductors because of their free electrons. Graphite, the gray core of a pencil, conducts too.
 
 An **insulator** holds its charges tightly. Plastic, rubber, glass, dry wood and dry paper are insulators.
 
@@ -131,7 +131,7 @@ String picks up damp from the air, and damp carries ions. Very high voltages can
 <details><summary>Answer</summary>
 
 1. It has charges that are free to move through it.
-2. For example copper and aluminium conduct. Plastic and glass insulate.
+2. For example copper and aluminum conduct. Plastic and glass insulate.
 3. Ordinary water carries ions, so it conducts, and it can make a path through you.
 
 </details>

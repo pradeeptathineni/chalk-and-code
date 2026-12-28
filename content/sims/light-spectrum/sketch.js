@@ -14,7 +14,7 @@ const BANDS = [
   { name: "Radio", min: 1, color: "#c9a26b", meet: "AM and FM radio, TV broadcasts, walkie-talkies" },
   { name: "Microwave", min: 1e-3, color: "#d98f6b", meet: "wifi, Bluetooth, phones, GPS, microwave ovens, weather radar" },
   { name: "Infrared", min: 7e-7, color: "#e0736b", meet: "TV remotes, the warmth from your skin or a stove, night-vision and heat cameras" },
-  { name: "Visible", min: 3.8e-7, color: "#f4f1e8", meet: "everything your eyes can see: the colours of the rainbow" },
+  { name: "Visible", min: 3.8e-7, color: "#f4f1e8", meet: "everything your eyes can see: the colors of the rainbow" },
   { name: "Ultraviolet", min: 1e-8, color: "#b38cf2", meet: "sunburn, black lights, lamps that clean water and air" },
   { name: "X-ray", min: 1e-11, color: "#8fb5f2", meet: "X-rays at the doctor and dentist, airport bag scanners" },
   { name: "Gamma ray", min: 0, color: "#8ff2d9", meet: "radioactive atoms, exploding stars, some cancer treatments" },
@@ -30,7 +30,7 @@ const SIZES = [
   { min: 1e-7, text: "a bacterium, far too small to see" },
   { min: 1e-9, text: "a virus" },
   { min: 1e-11, text: "an atom" },
-  { min: 0, text: "the tiny nucleus at the centre of an atom" },
+  { min: 0, text: "the tiny nucleus at the center of an atom" },
 ];
 
 const PRESETS = [
@@ -254,7 +254,7 @@ new p5((p) => {
       p.noStroke();
       p.fill(Chalk.dim);
       p.textAlign(p.RIGHT, p.TOP);
-      p.text("Drawn in a made-up colour: your eyes can't see this light.", 920, mid + amp + 12);
+      p.text("Drawn in a made-up color: your eyes can't see this light.", 920, mid + amp + 12);
     }
 
     // Mark one wavelength when it fits on screen.

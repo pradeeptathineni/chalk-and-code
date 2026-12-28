@@ -105,7 +105,7 @@ $3.5 \times 5 = 17.5$ km.
 
 </details>
 
-4. A plan is drawn at 1:50. A room is 8 cm by 6 cm on the plan. What are its real sides in metres?
+4. A plan is drawn at 1:50. A room is 8 cm by 6 cm on the plan. What are its real sides in meters?
 
 <details><summary>Answer</summary>
 

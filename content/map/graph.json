@@ -742,7 +742,7 @@
     {
       "id": "invisible-world.waves.waves-meet-and-bounce",
       "type": "lesson",
-      "label": "Waves meet and bounce: echoes, adding up and cancelling out",
+      "label": "Waves meet and bounce: echoes, adding up and canceling out",
       "level": 2,
       "levelName": "Rolling",
       "track": "invisible-world",
@@ -995,12 +995,12 @@
     {
       "id": "invisible-world.colour-and-seeing.how-we-see",
       "type": "lesson",
-      "label": "How we see: light, eyes and three colour sensors",
+      "label": "How we see: light, eyes and three color sensors",
       "level": 1,
       "levelName": "Nudge",
       "track": "invisible-world",
       "unit": "colour-and-seeing",
-      "summary": "Follow light from a lamp to an object to your eye, and discover that you see millions of colours with just three kinds of sensor.",
+      "summary": "Follow light from a lamp to an object to your eye, and discover that you see millions of colors with just three kinds of sensor.",
       "href": "tracks/invisible-world/09-colour-and-seeing/01-how-we-see"
     },
     {
@@ -1012,7 +1012,7 @@
     {
       "id": "invisible-world.colour-and-seeing.mixing-colours",
       "type": "lesson",
-      "label": "Mixing light and mixing paint: why screens and printers use different colours",
+      "label": "Mixing light and mixing paint: why screens and printers use different colors",
       "level": 2,
       "levelName": "Rolling",
       "track": "invisible-world",
@@ -1023,12 +1023,12 @@
     {
       "id": "invisible-world.colour-and-seeing.why-things-have-colour",
       "type": "lesson",
-      "label": "Why things have colour: red apples, blue skies and orange sunsets",
+      "label": "Why things have color: red apples, blue skies and orange sunsets",
       "level": 2,
       "levelName": "Rolling",
       "track": "invisible-world",
       "unit": "colour-and-seeing",
-      "summary": "Discover that colour isn't inside objects but in the light they reflect, and why the sky is blue and sunsets are red.",
+      "summary": "Discover that color isn't inside objects but in the light they reflect, and why the sky is blue and sunsets are red.",
       "href": "tracks/invisible-world/09-colour-and-seeing/03-why-things-have-colour"
     },
     {

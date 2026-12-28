@@ -30,13 +30,13 @@ Hold your hand flat, palm up. The air is pressing down on it with about the weig
 
 It feels right because you can't see air and you walk through it easily.
 
-Yet air is **stuff**. It's made of tiny particles, mostly nitrogen and oxygen, far too small to see, zooming around at about **470 metres per second**, faster than a jet airliner. Together they hit every patch of your skin trillions of trillions of times a second. Each hit is a tiny push. All together they add up to **air pressure**.
+Yet air is **stuff**. It's made of tiny particles, mostly nitrogen and oxygen, far too small to see, zooming around at about **470 meters per second**, faster than a jet airliner. Together they hit every patch of your skin trillions of trillions of times a second. Each hit is a tiny push. All together they add up to **air pressure**.
 
 ## The idea
 
 We live at the bottom of an ocean of air about 100 km deep. All that air above us has weight, and it squashes the air down here, packing the particles close together so they push hard.
 
-How hard? About **1 kilogram's weight on every square centimetre**, roughly the size of your fingernail. On a car roof, that's about 10 tonnes, the weight of an elephant or two.
+How hard? About **1 kilogram's weight on every square centimeter**, roughly the size of your fingernail. On a car roof, that's about 10 tonnes, the weight of an elephant or two.
 
 So why don't we get crushed? Because air pushes **in every direction**: down, up, sideways, and from inside us too. The air in your lungs and the fluids in your body push back just as hard. Everything balances, so you feel nothing at all.
 
@@ -57,20 +57,20 @@ Try this:
 
 A tabletop is 100 cm by 50 cm. Roughly how much weight is the air pressing down on it with?
 
-1. Area $= 100 \times 50 = 5{,}000$ square centimetres.
-2. About 1 kg on each square centimetre, so $5{,}000$ kg.
+1. Area $= 100 \times 50 = 5{,}000$ square centimeters.
+2. About 1 kg on each square centimeter, so $5{,}000$ kg.
 3. That's **5 tonnes**, about the weight of an elephant. The table doesn't collapse because air underneath pushes up just as hard.
 
 ## Your turn (faded example)
 
 A sheet of paper is about 20 cm by 30 cm.
 
-1. Area $= 20 \times 30 = \square$ square centimetres.
+1. Area $= 20 \times 30 = \square$ square centimeters.
 2. Air pushes on it with about ___ kg.
 
 <details><summary>Answer</summary>
 
-600 square centimetres, so about 600 kg, more than the weight of a grand piano, pressing on a sheet of paper. And the same push from below, which is why it doesn't move.
+600 square centimeters, so about 600 kg, more than the weight of a grand piano, pressing on a sheet of paper. And the same push from below, which is why it doesn't move.
 
 </details>
 

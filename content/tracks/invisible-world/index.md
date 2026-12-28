@@ -4,7 +4,7 @@ summary: "Forces, waves, signals and tiny things you can't see: magnets, radio, 
 tags: [physics, electromagnetism, waves, light]
 ---
 
-Some of my favourite sessions are about things nobody can see. A magnet pushes without touching. Your phone talks to a router across the house, through a wall. A TV remote shines a light that your eyes can't detect, but a phone camera can. A bat finds a moth in the dark with a sound you'll never hear. This track makes those invisible things visible, with simulations and with simple experiments you can do at home.
+Some of my favorite sessions are about things nobody can see. A magnet pushes without touching. Your phone talks to a router across the house, through a wall. A TV remote shines a light that your eyes can't detect, but a phone camera can. A bat finds a moth in the dark with a sound you'll never hear. This track makes those invisible things visible, with simulations and with simple experiments you can do at home.
 
 | # | Unit | What it covers | Grades | Status |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ Some of my favourite sessions are about things nobody can see. A magnet pushes w
 | 6 | [Sound you can't hear](./06-sound-you-cant-hear/index.md) | ultrasound and infrasound, bat sonar, whale calls, medical scans | 4–8 | Ready |
 | 7 | [Air and pressure](./07-air-and-pressure/index.md) | the air pushing on everything; straws, suction cups, weather and ears popping | 3–8 | Ready |
 | 8 | [Heat and atoms](./08-heat-and-atoms/index.md) | everything is made of jiggling particles; hot and cold, melting and boiling | 4–8 | Ready |
-| 9 | [Colour and seeing](./09-colour-and-seeing/index.md) | why things have colour, mixing light vs mixing paint, how cameras and screens work | 4–8 | Ready |
+| 9 | [Color and seeing](./09-colour-and-seeing/index.md) | why things have color, mixing light vs mixing paint, how cameras and screens work | 4–8 | Ready |
 | 10 | [Radioactivity](./10-radioactivity/index.md) | unstable atoms, half-life with coins and dice, how it's used and how we stay safe | 7–8 | Ready |
 
 **Try this at home:** point a TV remote at your phone's camera and press a button. You may see a flicker of light that your eyes alone can't see. That's infrared, and lesson 3 of [The light we can't see](./04-light-we-cant-see/03-infrared.md) explains it.

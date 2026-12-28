@@ -22,7 +22,7 @@ estimatedMinutes: 30
 
 ## Start here
 
-When you drink through a straw, do you pull the drink up? Here's a puzzle: no matter how strong your lungs are, you could never drink water through a straw more than about **10 metres** tall. Why would there be a limit?
+When you drink through a straw, do you pull the drink up? Here's a puzzle: no matter how strong your lungs are, you could never drink water through a straw more than about **10 meters** tall. Why would there be a limit?
 
 ## The common wrong idea
 
@@ -38,7 +38,7 @@ There's no such thing as a pull from "suction". When you sip on a straw, you **l
 - **Give air more space** and they hit less often: **lower pressure**.
 - Stuff gets pushed from **high pressure towards low pressure**.
 
-**Straws.** Your cheeks and tongue make the space in your mouth bigger, lowering the pressure there. The air pressing on the drink in the glass pushes it up the straw. And the 10-metre limit? Even if you took *all* the air out of the straw, the outside air can only push water up about 10 metres before the water's own weight balances the push.
+**Straws.** Your cheeks and tongue make the space in your mouth bigger, lowering the pressure there. The air pressing on the drink in the glass pushes it up the straw. And the 10-meter limit? Even if you took *all* the air out of the straw, the outside air can only push water up about 10 meters before the water's own weight balances the push.
 
 **Suction cups.** Pressing a cup flat squeezes most of the air out from under it. When the rubber springs back a little, the space under it gets bigger and the pressure drops. Now the outside air pushes the cup against the wall much harder than the little air left inside pushes it away.
 

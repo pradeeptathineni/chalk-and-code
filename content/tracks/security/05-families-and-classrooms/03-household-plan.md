@@ -65,7 +65,7 @@ The Okafor family (made up) starts its plan.
 
 | Thing | Protection | Who | Checked |
 |---|---|---|---|
-| Parent email | manager, passkey, recovery codes in drawer | Mum | 3 May |
+| Parent email | manager, passkey, recovery codes in drawer | Mom | 3 May |
 | Bank | unique password, app second step | Dad | 3 May |
 | Photos | cloud plus drive every month | Ada, age 13, with Dad | 3 May |
 

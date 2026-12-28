@@ -1,9 +1,9 @@
 ---
 id: invisible-world.colour-and-seeing.why-things-have-colour
-title: "Why things have colour: red apples, blue skies and orange sunsets"
-summary: "Discover that colour isn't inside objects but in the light they reflect, and why the sky is blue and sunsets are red."
+title: "Why things have color: red apples, blue skies and orange sunsets"
+summary: "Discover that color isn't inside objects but in the light they reflect, and why the sky is blue and sunsets are red."
 level: 2
-tags: [colour, light, scattering]
+tags: [color, light, scattering]
 track: invisible-world
 unit: colour-and-seeing
 prerequisites: [invisible-world.colour-and-seeing.mixing-colours]
@@ -17,8 +17,8 @@ estimatedMinutes: 30
 ---
 
 > **After this lesson you can:**
-> - explain why an object looks the colour it does
-> - predict what colour something will look under coloured light
+> - explain why an object looks the color it does
+> - predict what color something will look under colored light
 > - explain why the sky is blue and sunsets are red
 
 ## Start here
@@ -27,19 +27,19 @@ Is a red apple red in the dark? Is it red under a blue lamp? What does "red" eve
 
 ## The common wrong idea
 
-"Colour is painted onto things. A red apple is red, whatever the light."
+"Color is painted onto things. A red apple is red, whatever the light."
 
 It feels right because an apple looks red in nearly every light you see it in.
 
-An apple doesn't *have* red the way it has a stalk. It **reflects** red light and **soaks up** the other colours. In white light, which contains all colours, the red bounces back to your eyes. Under pure blue light there's no red to reflect, so the apple soaks up everything and looks **black**.
+An apple doesn't *have* red the way it has a stalk. It **reflects** red light and **soaks up** the other colors. In white light, which contains all colors, the red bounces back to your eyes. Under pure blue light there's no red to reflect, so the apple soaks up everything and looks **black**.
 
 ## The idea
 
-- **White** things reflect all colours. **Black** things soak up all colours (which is why a black T-shirt gets hot in the sun: the light it soaks up turns into heat).
-- A **coloured** thing reflects its own colour and soaks up the rest.
-- So what colour something *looks* depends on two things: what light shines on it, and what it reflects.
+- **White** things reflect all colors. **Black** things soak up all colors (which is why a black T-shirt gets hot in the sun: the light it soaks up turns into heat).
+- A **colored** thing reflects its own color and soaks up the rest.
+- So what color something *looks* depends on two things: what light shines on it, and what it reflects.
 
-**Why is the sky blue?** Sunlight is white, a mix of all colours. On its way through the air, it bumps into air molecules (the tiny particles air is made of), and these scatter **blue** light (short waves) all over the sky much more than red light (long waves). Look anywhere in the sky and you see that scattered blue.
+**Why is the sky blue?** Sunlight is white, a mix of all colors. On its way through the air, it bumps into air molecules (the tiny particles air is made of), and these scatter **blue** light (short waves) all over the sky much more than red light (long waves). Look anywhere in the sky and you see that scattered blue.
 
 **Why are sunsets red and orange?** At sunset, sunlight travels through much more air to reach you. By the time it arrives, most of the blue has been scattered away sideways, leaving the reds and oranges.
 
@@ -47,14 +47,14 @@ And in space, with no air to scatter light, the sky is black even when the Sun i
 
 ## Play with it
 
-[![Mixing colours simulation](../../../sims/colour-mixing/preview.png)](../../../sims/colour-mixing/index.html)
+[![Mixing colors simulation](../../../sims/colour-mixing/preview.png)](../../../sims/colour-mixing/index.html)
 
-Open the sim: [Mixing colours](../../../sims/colour-mixing/index.html)
+Open the sim: [Mixing colors](../../../sims/colour-mixing/index.html)
 
 Try this:
 1. Press **Light on things**, then **Only blue light**. Which things still show up? Why?
 2. Press **Only red light**. Now which things look black? Which look the same?
-3. Turn on red and green lamps only. What colour does the white T-shirt look? Why?
+3. Turn on red and green lamps only. What color does the white T-shirt look? Why?
 
 ## Worked example
 
@@ -68,13 +68,13 @@ What does a green leaf look like under red light?
 
 What does a white T-shirt look like under green light?
 
-1. White reflects ___ colours.
+1. White reflects ___ colors.
 2. The only light arriving is ___.
 3. So the T-shirt looks ___.
 
 <details><summary>Answer</summary>
 
-White reflects all colours, but only green is arriving, so it reflects green and looks green.
+White reflects all colors, but only green is arriving, so it reflects green and looks green.
 
 </details>
 
@@ -88,7 +88,7 @@ White reflects most of the sunlight, so less of it is soaked up and turned into 
 
 </details>
 
-2. A banana is under red light. What colour does it look?
+2. A banana is under red light. What color does it look?
 
 <details><summary>Answer</summary>
 
@@ -99,12 +99,12 @@ Red. A banana reflects red and green; only red is arriving, so it reflects red.
 ## Check yourself
 
 1. Why does a red apple look red in sunlight?
-2. What colour does a red apple look under blue light, and why?
+2. What color does a red apple look under blue light, and why?
 3. Why is the sky blue?
 
 <details><summary>Answer</summary>
 
-1. It reflects red light and absorbs most other visible colours. The reflected red light reaches your eyes.
+1. It reflects red light and absorbs most other visible colors. The reflected red light reaches your eyes.
 2. It looks dark, because blue light has no red light for the apple to reflect. The apple absorbs most blue light.
 3. Air scatters shorter blue wavelengths more than red wavelengths. Sunlight scattered across the sky makes it look blue.
 
@@ -112,7 +112,7 @@ Red. A banana reflects red and green; only red is arriving, so it reflects red.
 
 ## Where this goes next
 
-- [The light we can't see](../04-light-we-cant-see/index.md), for the colours beyond red and violet
+- [The light we can't see](../04-light-we-cant-see/index.md), for the colors beyond red and violet
 
 ## Sources and credits
 

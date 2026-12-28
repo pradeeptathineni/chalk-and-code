@@ -12,7 +12,7 @@ For middle schoolers, nothing beats code that makes something roll across the fl
 | 2 | [Driving](./02-driving/index.md) | `forward`, `turn`, timing, drawing a square; why it never comes out quite square | 5–8 | Ready |
 | 3 | [Loops that dance](./03-loops-that-dance/index.md) | repeat, sequences of moves, a robot dance set to beeps | 5–8 | Ready |
 | 4 | [Sensing the world](./04-sensing-the-world/index.md) | light sensors and infrared obstacle sensors; follow a light, stop before a wall | 6–8 | Ready |
-| 5 | [The robot's eye](./05-the-robots-eye/index.md) | taking pictures, pixels as numbers, finding a colour | 6–8 | Ready |
+| 5 | [The robot's eye](./05-the-robots-eye/index.md) | taking pictures, pixels as numbers, finding a color | 6–8 | Ready |
 | 6 | [Robots that decide](./06-robots-that-decide/index.md) | if / else with sensors, a simple tic-tac-toe player, a maze runner | 6–8 | Ready |
 
 **No robot? No problem.** Every unit uses the [Robot yard](../../sims/robot-yard/index.html), an on-screen robot that runs the lessons' programs, so the ideas work at home too. It understands a small part of Python and uses round numbers, so a real robot will differ.

@@ -34,7 +34,7 @@ Your ears only pick up a certain range of pitches, and that range **shrinks as y
 
 ## The idea
 
-A sound starts with something **vibrating**: a guitar string, a speaker cone, your vocal cords. Each vibration squeezes the air next to it, then lets it stretch out again. Those squeezes pass from air to air as a **longitudinal wave**, at about **340 metres every second**, until they reach your eardrum and make it vibrate too.
+A sound starts with something **vibrating**: a guitar string, a speaker cone, your vocal cords. Each vibration squeezes the air next to it, then lets it stretch out again. Those squeezes pass from air to air as a **longitudinal wave**, at about **340 meters every second**, until they reach your eardrum and make it vibrate too.
 
 - **Pitch is frequency.** Fast vibrations (many per second) sound high. Slow vibrations sound low.
 - **Loudness is amplitude.** Bigger squeezes carry more energy and sound louder.
@@ -58,7 +58,7 @@ A guitar string vibrates 110 times a second. How long is each sound wave in air?
 
 1. In one second the sound travels 340 m, and the string sends out 110 waves.
 2. Those 110 waves fill the 340 m, so wavelength = speed ÷ frequency: $340 \div 110 \approx 3.1$ m.
-3. Each wave is about **3 metres** long, longer than a car is wide.
+3. Each wave is about **3 meters** long, longer than a car is wide.
 
 ## Your turn (faded example)
 

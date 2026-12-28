@@ -1,6 +1,6 @@
 ---
 id: invisible-world.waves.waves-meet-and-bounce
-title: "Waves meet and bounce: echoes, adding up and cancelling out"
+title: "Waves meet and bounce: echoes, adding up and canceling out"
 summary: "See what happens when waves hit a wall or run into each other: reflection, and waves that add up or cancel out."
 level: 2
 tags: [waves, reflection, interference]
@@ -18,7 +18,7 @@ estimatedMinutes: 30
 > **After this lesson you can:**
 > - explain what an echo is
 > - predict what happens when two pulses meet
-> - explain how noise-cancelling headphones make sound disappear
+> - explain how noise-canceling headphones make sound disappear
 
 ## Start here
 
@@ -41,7 +41,7 @@ Waves **pass straight through** each other. While they overlap they **add up**, 
 - **Crest meets crest**: they add up to a bigger crest. Louder sound, taller water wave.
 - **Crest meets trough** (up meets down): they **cancel out**, for a moment leaving the rope flat.
 
-**Noise-cancelling headphones** use this trick. A tiny microphone listens to the noise around you, and the speaker plays the exact same sound wave **upside down**. Crest meets trough, and the noise cancels before it reaches your ear.
+**Noise-canceling headphones** use this trick. A tiny microphone listens to the noise around you, and the speaker plays the exact same sound wave **upside down**. Crest meets trough, and the noise cancels before it reaches your ear.
 
 **Bending (refraction).** When a wave goes from one material into another where it travels at a different speed, it can change direction. That's why a straw in a glass of water looks bent. Light travels more slowly in water than in air, so it changes direction as it leaves the water on its way to your eye.
 
@@ -87,7 +87,7 @@ Yes. The sound goes 170 m there and 170 m back, 340 m in total, which takes 340 
 
 </details>
 
-2. Why do noise-cancelling headphones work best on steady sounds, like a plane engine, and worse on sudden ones, like a voice?
+2. Why do noise-canceling headphones work best on steady sounds, like a plane engine, and worse on sudden ones, like a voice?
 
 <details><summary>Answer</summary>
 

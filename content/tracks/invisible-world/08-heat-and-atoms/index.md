@@ -14,6 +14,6 @@ Look closely enough at anything and it's made of tiny particles that never stop 
 | 2 | [Hot and cold: what temperature really is, and how heat moves](./02-temperature-and-heat.md) | 2 | solid, liquid, gas |
 | 3 | [Melting, boiling and changing state](./03-changing-state.md) | 2 | solid, liquid, gas |
 
-**Hands on:** food colouring dropped into a glass of hot water and a glass of cold water, side by side. An ice cube on a metal tray and one on a plastic plate: which melts first, and why?
+**Hands on:** food coloring dropped into a glass of hot water and a glass of cold water, side by side. An ice cube on a metal tray and one on a plastic plate: which melts first, and why?
 
 **Unit check:** if you can explain to someone why a metal bench feels colder than a wooden one, and why ice floats, you have this unit at level 4.

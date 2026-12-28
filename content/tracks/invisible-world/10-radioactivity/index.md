@@ -16,6 +16,6 @@ Some atoms don't last forever. This unit tells the story of how that was discove
 
 **Before you start:** [Everything is jiggling](../08-heat-and-atoms/01-jiggling-particles.md) and [Ultraviolet and beyond](../04-light-we-cant-see/04-ultraviolet-and-beyond.md).
 
-**Hands on:** 100 coins (or M&Ms with a letter on one side) in a cup. Shake, pour, remove the heads, count, repeat, and graph what's left. You've just modelled half-life.
+**Hands on:** 100 coins (or M&Ms with a letter on one side) in a cup. Shake, pour, remove the heads, count, repeat, and graph what's left. You've just modeled half-life.
 
 **Unit check:** if you can explain to someone why you can't predict when one atom will decay but can predict when half of a million will, and why a banana is nothing to worry about, you have this unit at level 4.

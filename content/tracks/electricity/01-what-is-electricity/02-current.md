@@ -45,7 +45,7 @@ $$I = \frac{Q}{t}$$
 
 One coulomb is a lot of electrons: about 6 billion billion. So 1 A means about 6 billion billion electrons pass each second. Small gadgets often use **milliamps**, where 1000 mA = 1 A.
 
-A battery gives the free electrons a push. Think of a bicycle chain. Push the pedal and the whole chain moves together, so the back wheel turns at once. Electrons already fill the wire, so when the push starts, they all start drifting almost together. The signal to start travels very fast. Each electron itself drifts slowly, often less than a millimetre each second in a thin household-sized wire.
+A battery gives the free electrons a push. Think of a bicycle chain. Push the pedal and the whole chain moves together, so the back wheel turns at once. Electrons already fill the wire, so when the push starts, they all start drifting almost together. The signal to start travels very fast. Each electron itself drifts slowly, often less than a millimeter each second in a thin household-sized wire.
 
 One more thing to know. Long ago, scientists chose to draw current from the **+** end of the battery to the **−** end. That is called the **current direction**. In a metal the electrons actually drift the other way. Both descriptions give the same answers, and circuit diagrams use the current direction.
 

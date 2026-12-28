@@ -58,7 +58,7 @@ An LED is also one-way. Its longer leg is usually **+**. The flat spot on the ri
 
 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|---|---|---|---|---|---|---|---|---|
-| black | brown | red | orange | yellow | green | blue | violet | grey | white |
+| black | brown | red | orange | yellow | green | blue | violet | gray | white |
 
 So yellow, violet, brown is 4, 7, one zero: 470 Ω. Gold means within 5 in every 100 of that value.
 

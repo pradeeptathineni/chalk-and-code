@@ -92,7 +92,7 @@ A door opens for people **taller than 120 cm**. Write the condition and fill in 
 
 <details><summary>Answer</summary>
 
-The condition is `height > 120`. It is false for 119, false for 120, and true for 121. If 120 should get in, use `height > 119` for whole centimetres, or `not height < 120`.
+The condition is `height > 120`. It is false for 119, false for 120, and true for 121. If 120 should get in, use `height > 119` for whole centimeters, or `not height < 120`.
 
 </details>
 

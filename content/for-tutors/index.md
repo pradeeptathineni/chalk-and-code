@@ -13,14 +13,14 @@ A typical hour:
 | 5–15 | **Find the real gap.** Ask the student to explain a problem out loud. Listen for the first step where the reasoning goes wrong. | The homework question is rarely the actual problem. The gap is usually one or two lessons earlier. |
 | 15–35 | **Teach one idea.** Puzzle first, then the common wrong idea, then the explanation, then the sim. | One idea taught well beats three skimmed. |
 | 35–50 | **Worked example, then their turn.** Do one fully, then hand over a half-done one, then a fresh one. | Fading the help builds independence without leaving them stranded. |
-| 50–60 | **Wrap-up.** They explain the idea back to you in their own words, and you agree what to practise. | If they can teach it, they know it. |
+| 50–60 | **Wrap-up.** They explain the idea back to you in their own words, and you agree what to practice. | If they can teach it, they know it. |
 
 ## Habits that matter more than any explanation
 
 - **Ask, then wait.** Count to five silently after a question. Most students answer if you give them the time.
 - **Have them predict before the sim runs.** "Which way will the line tilt?" A wrong prediction followed by the right result is the most memorable moment in a lesson.
-- **Name misconceptions without judgement.** "Most people think this at first, and here's why it feels right."
-- **Draw everything.** A diagram with the knowns labelled solves half of any physics problem.
+- **Name misconceptions without judgment.** "Most people think this at first, and here's why it feels right."
+- **Draw everything.** A diagram with the knowns labeled solves half of any physics problem.
 - **Check units and signs out loud.** Make it a habit they hear you do.
 - **End on something they got right.**
 

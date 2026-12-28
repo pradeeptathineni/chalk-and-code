@@ -37,7 +37,7 @@ Only when the axis starts at **zero**. If it starts at 96, a value of 98 gets a 
 
 | Data | Good chart |
 |---|---|
-| Counts in groups (favourite fruit) | bar chart |
+| Counts in groups (favorite fruit) | bar chart |
 | One number from each person (siblings) | dot plot |
 | Change over time (temperature) | line graph |
 
@@ -81,7 +81,7 @@ $40 - 38 = 2$ and $44 - 38 = 6$, so June's bar looks 3 times as tall. The real c
 
 ## Practice
 
-1. Votes for favourite fruit: apple 8, banana 5, cherry 3. How many voted, and how many more chose apple than cherry?
+1. Votes for favorite fruit: apple 8, banana 5, cherry 3. How many voted, and how many more chose apple than cherry?
 
 <details><summary>Answer</summary>
 

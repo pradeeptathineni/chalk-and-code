@@ -18,7 +18,7 @@ estimatedMinutes: 30
 
 > **After this lesson you can:**
 > - find the volume of a box by layers
-> - use cubic units and turn cm³ into litres
+> - use cubic units and turn cm³ into liters
 > - find the volume of a prism from its end area
 
 ## Start here
@@ -39,7 +39,7 @@ Each of the three directions doubles, so the number of cubes is multiplied by $2
 
 $$V = l \times w \times h$$
 
-Units are cubic: cm³ or m³. One cm³ holds 1 millilitre, so 1000 cm³ is 1 litre.
+Units are cubic: cm³ or m³. One cm³ holds 1 milliliter, so 1000 cm³ is 1 liter.
 
 A **prism** has the same cross-section all the way along, so its volume is that end area times the length.
 
@@ -54,16 +54,16 @@ Try this:
 2. Find two boxes with 24 cubes and different shapes. Which has less surface area?
 3. Start 2 long, 2 wide and 2 high. Double the length only. Then double length and width. What happens to the volume each time?
 
-At home: measure an empty food box in whole centimetres and work out its volume. Or build boxes from sugar cubes or toy bricks and count.
+At home: measure an empty food box in whole centimeters and work out its volume. Or build boxes from sugar cubes or toy bricks and count.
 
 ## Worked example
 
-A fish tank is 50 cm long, 30 cm wide and 40 cm high. How many litres does it hold if the water stops 5 cm below the top?
+A fish tank is 50 cm long, 30 cm wide and 40 cm high. How many liters does it hold if the water stops 5 cm below the top?
 
 1. Use the water's height, not the tank's: $40 - 5 = 35$ cm.
 2. One layer of water, 1 cm deep, holds $50 \times 30 = 1500$ cm³.
 3. There are 35 layers: $1500 \times 35 = 52500$ cm³.
-4. 1000 cm³ make 1 litre: $52500 \div 1000 = 52.5$ litres.
+4. 1000 cm³ make 1 liter: $52500 \div 1000 = 52.5$ liters.
 
 ## Your turn (faded example)
 
@@ -74,7 +74,7 @@ A cereal box is 20 cm wide, 8 cm deep and 30 cm tall.
 
 <details><summary>Answer</summary>
 
-A 1 cm layer holds $20 \times 8 = 160$ cm³. Thirty layers give 4800 cm³, which is 4.8 litres.
+A 1 cm layer holds $20 \times 8 = 160$ cm³. Thirty layers give 4800 cm³, which is 4.8 liters.
 
 </details>
 
@@ -124,7 +124,7 @@ The big one is $4 \times 6 \times 8 = 192$ and the small one 24, so 8 small cart
 
 1. Why is volume measured in cubic units?
 2. How many cubes are in one layer of a box?
-3. How many millilitres is 250 cm³?
+3. How many milliliters is 250 cm³?
 
 <details><summary>Answer</summary>
 

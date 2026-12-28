@@ -88,7 +88,7 @@ Water in the air lets extra charge leak away slowly and quietly. In dry air the 
 
 <details><summary>Answer</summary>
 
-Mainly the amount of charge and the distance it jumps. A doorknob spark jumps a few millimetres. Lightning carries vastly more charge across kilometres of air, heating the air so fast it explodes outward: that's thunder.
+Mainly the amount of charge and the distance it jumps. A doorknob spark jumps a few millimeters. Lightning carries vastly more charge across kilometers of air, heating the air so fast it explodes outward: that's thunder.
 
 </details>
 

@@ -1,9 +1,9 @@
 ---
 id: invisible-world.colour-and-seeing.how-we-see
-title: "How we see: light, eyes and three colour sensors"
-summary: "Follow light from a lamp to an object to your eye, and discover that you see millions of colours with just three kinds of sensor."
+title: "How we see: light, eyes and three color sensors"
+summary: "Follow light from a lamp to an object to your eye, and discover that you see millions of colors with just three kinds of sensor."
 level: 1
-tags: [light, vision, colour, eyes]
+tags: [light, vision, color, eyes]
 track: invisible-world
 unit: colour-and-seeing
 prerequisites: []
@@ -18,7 +18,7 @@ estimatedMinutes: 25
 > **After this lesson you can:**
 > - explain how light gets from a lamp to your eyes when you look at something
 > - describe what the rods and cones in your eyes do
-> - explain how three kinds of colour sensor can see millions of colours
+> - explain how three kinds of color sensor can see millions of colors
 
 ## Start here
 
@@ -36,21 +36,21 @@ People believed that for thousands of years. It's the other way round: light com
 
 Light enters your eye through the dark hole in the middle, the **pupil**. A lens focuses it onto the back of the eye, the **retina**, which is covered in millions of tiny light sensors.
 
-- **Rods** work in dim light. They can't tell colours apart, which is why everything looks grey by moonlight.
-- **Cones** work in brighter light and see colour. There are only **three kinds**: one most sensitive to red light, one to green, one to blue.
+- **Rods** work in dim light. They can't tell colors apart, which is why everything looks gray by moonlight.
+- **Cones** work in brighter light and see color. There are only **three kinds**: one most sensitive to red light, one to green, one to blue.
 
-So how do you see yellow, pink, brown and millions of other colours with only three sensors? Your brain compares how strongly each kind of cone is responding. Yellow light makes your red and green cones respond about equally, and your brain says "yellow". That's also why **red and green light mixed together look yellow** to you, even though no yellow light is there at all.
+So how do you see yellow, pink, brown and millions of other colors with only three sensors? Your brain compares how strongly each kind of cone is responding. Yellow light makes your red and green cones respond about equally, and your brain says "yellow". That's also why **red and green light mixed together look yellow** to you, even though no yellow light is there at all.
 
-Other animals see differently. Dogs have only two kinds of cone, so reds and greens look alike to them. Many birds have a fourth kind that sees ultraviolet, and many insects, such as bees, see ultraviolet too, a colour we can't even imagine.
+Other animals see differently. Dogs have only two kinds of cone, so reds and greens look alike to them. Many birds have a fourth kind that sees ultraviolet, and many insects, such as bees, see ultraviolet too, a color we can't even imagine.
 
 ## Play with it
 
-[![Mixing colours simulation](../../../sims/colour-mixing/preview.png)](../../../sims/colour-mixing/index.html)
+[![Mixing colors simulation](../../../sims/colour-mixing/preview.png)](../../../sims/colour-mixing/index.html)
 
-Open the sim: [Mixing colours](../../../sims/colour-mixing/index.html)
+Open the sim: [Mixing colors](../../../sims/colour-mixing/index.html)
 
 Try this:
-1. In **Mix light**, drag the red and green spotlights so they overlap. What colour appears? Remember: there's no yellow light there.
+1. In **Mix light**, drag the red and green spotlights so they overlap. What color appears? Remember: there's no yellow light there.
 2. Overlap all three. What does your brain see when all three kinds of cone are fully excited?
 3. Press **Light on things**, then untick all three lamps. What can you see?
 
@@ -58,7 +58,7 @@ Try this:
 
 A banana looks yellow. What light is actually reaching your eye from it?
 
-1. White light from the Sun contains all colours.
+1. White light from the Sun contains all colors.
 2. The banana reflects mostly red and green light, and soaks up the blue.
 3. Red and green light reach your eye, your red and green cones both respond, and your brain calls it **yellow**.
 
@@ -78,11 +78,11 @@ It reflects mostly red light, the part of white light it does not soak up. That 
 
 ## Practice
 
-1. Why do colours fade at dusk, even though you can still see shapes?
+1. Why do colors fade at dusk, even though you can still see shapes?
 
 <details><summary>Answer</summary>
 
-As light fades, your cones stop working well and your rods take over. Rods can't tell colours apart, so the world looks grey.
+As light fades, your cones stop working well and your rods take over. Rods can't tell colors apart, so the world looks gray.
 
 </details>
 
@@ -103,8 +103,8 @@ Seeing needs light to bounce off things into your eyes. With no light at all, th
 <details><summary>Answer</summary>
 
 1. Light goes into your eyes. Objects reflect or make light that reaches the retina.
-2. Rods help you see in dim light, while cones detect colour and detail. They work best in brighter light.
-3. People usually have three kinds of cone. Each responds best to a different range of colours.
+2. Rods help you see in dim light, while cones detect color and detail. They work best in brighter light.
+3. People usually have three kinds of cone. Each responds best to a different range of colors.
 
 </details>
 

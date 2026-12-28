@@ -35,7 +35,7 @@ Most atoms do stay the same forever. But some atoms are **unstable**. Sooner or 
 
 ## The idea
 
-**Inside an atom.** Every atom has a tiny, heavy centre called the **nucleus**, made of **protons** and **neutrons**, with **electrons** whizzing around far outside it. The nucleus is astonishingly small: if an atom were the size of a football stadium, the nucleus would be a pea on the centre spot.
+**Inside an atom.** Every atom has a tiny, heavy center called the **nucleus**, made of **protons** and **neutrons**, with **electrons** whizzing around far outside it. The nucleus is astonishingly small: if an atom were the size of a football stadium, the nucleus would be a pea on the center spot.
 
 **Unstable nuclei.** In some nuclei, the protons and neutrons aren't in a comfortable balance. At some random moment, the nucleus changes to become more stable, and throws out **radiation**:
 

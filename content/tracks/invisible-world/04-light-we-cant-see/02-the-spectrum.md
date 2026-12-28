@@ -31,7 +31,7 @@ Your eyes can see red, orange, yellow, green, blue and violet. Guess: out of *al
 
 It feels right because the rainbow is all the light you have ever seen.
 
-The rainbow is a **tiny** slice. Open the sim and find the coloured stripe on the bar: it's barely wider than the marker. Everything else, from waves longer than a football field to waves smaller than an atom, is light our eyes simply can't detect.
+The rainbow is a **tiny** slice. Open the sim and find the colored stripe on the bar: it's barely wider than the marker. Everything else, from waves longer than a football field to waves smaller than an atom, is light our eyes simply can't detect.
 
 ## The idea
 
@@ -60,7 +60,7 @@ Open the sim: [Light spectrum](../../../sims/light-spectrum/index.html)
 Try this:
 1. Slide from the far left to the far right and say the name of each kind of light out loud as you cross into it.
 2. Press **Wifi**. Read "One wave is about the size of". Hold your hand up: that's roughly one wifi wave.
-3. Find the edges of the visible stripe. What colour is right next to infrared? What colour is right next to ultraviolet?
+3. Find the edges of the visible stripe. What color is right next to infrared? What color is right next to ultraviolet?
 
 ## Worked example
 

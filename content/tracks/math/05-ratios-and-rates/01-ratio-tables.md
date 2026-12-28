@@ -62,11 +62,11 @@ At home: mix 1 spoon of juice or squash with 4 spoons of water. Then mix 2 with 
 
 ## Worked example
 
-Paint is mixed from blue and yellow in the ratio $3 : 2$. You need 20 litres of green. How much of each colour?
+Paint is mixed from blue and yellow in the ratio $3 : 2$. You need 20 liters of green. How much of each color?
 
-1. One "batch" has $3 + 2 = 5$ parts, because the 20 litres is the **whole**.
-2. Each part is $20 \div 5 = 4$ litres.
-3. Blue: $3 \times 4 = 12$ litres. Yellow: $2 \times 4 = 8$ litres.
+1. One "batch" has $3 + 2 = 5$ parts, because the 20 liters is the **whole**.
+2. Each part is $20 \div 5 = 4$ liters.
+3. Blue: $3 \times 4 = 12$ liters. Yellow: $2 \times 4 = 8$ liters.
 4. Check: $12 + 8 = 20$, and $12 : 8 = 3 : 2$.
 
 ## Your turn (faded example)

@@ -93,7 +93,7 @@ The signal has spread out over a longer distance, and each wall soaks some of it
 
 <details><summary>Answer</summary>
 
-Bluetooth sends very weak signals to save battery. After a few metres and a wall, too little reaches the earbuds to be read through the noise.
+Bluetooth sends very weak signals to save battery. After a few meters and a wall, too little reaches the earbuds to be read through the noise.
 
 </details>
 

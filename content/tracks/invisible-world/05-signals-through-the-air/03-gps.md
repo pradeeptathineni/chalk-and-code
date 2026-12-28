@@ -23,7 +23,7 @@ estimatedMinutes: 30
 
 ## Start here
 
-Your phone knows where you are to within a few metres, anywhere on Earth, even in the middle of the ocean. It isn't sending anything to do it. It's only *listening*. How can listening tell you where you are?
+Your phone knows where you are to within a few meters, anywhere on Earth, even in the middle of the ocean. It isn't sending anything to do it. It's only *listening*. How can listening tell you where you are?
 
 ## The common wrong idea
 

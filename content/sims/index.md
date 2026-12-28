@@ -19,7 +19,7 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Who can hear it?](./hearing-range/index.html) | pitch, hearing ranges, infrasound and ultrasound, with sound | [Sound you can't hear](../tracks/invisible-world/06-sound-you-cant-hear/index.md) |
 | [Air pressure](./air-pressure/index.html) | air as moving particles; pressure from amount, space and temperature | [Air and pressure](../tracks/invisible-world/07-air-and-pressure/index.md) |
 | [Solid, liquid, gas](./states-of-matter/index.html) | particles that jiggle and stick; melting, boiling, evaporation | [Heat and atoms](../tracks/invisible-world/08-heat-and-atoms/index.md) |
-| [Mixing colours](./colour-mixing/index.html) | adding light, subtracting with paint, coloured light on objects | [Colour and seeing](../tracks/invisible-world/09-colour-and-seeing/index.md) |
+| [Mixing colors](./colour-mixing/index.html) | adding light, subtracting with paint, colored light on objects | [Color and seeing](../tracks/invisible-world/09-colour-and-seeing/index.md) |
 | [Half-life](./half-life/index.html) | random decay of single atoms, predictable halving of many | [Radioactivity](../tracks/invisible-world/10-radioactivity/index.md) |
 | [Base-ten blocks](./base-ten-blocks/index.html) | break apart and bundle hundreds, tens and ones; multiplication as area | [Place value: what each digit is worth](../tracks/math/01-number-sense/01-place-value.md), [Multiplication as area](../tracks/math/01-number-sense/04-multiplication-as-area.md) |
 | [Fraction bars](./fraction-bars/index.html) | comparing, adding and multiplying fractions | [What a fraction is](../tracks/math/02-fractions/01-what-a-fraction-is.md), [Equivalent fractions: same amount, new name](../tracks/math/02-fractions/02-equivalent-fractions.md), [Adding fractions: make the parts match](../tracks/math/02-fractions/03-adding-fractions.md), [Multiplying fractions: a part of a part](../tracks/math/02-fractions/04-multiplying-fractions.md) |
@@ -49,7 +49,7 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 ```
 sims/
 ├── lib/
-│   ├── p5.min.js       p5.js 1.11.1 (LGPL-2.1, unmodified; licence in p5.LICENSE.txt)
+│   ├── p5.min.js       p5.js 1.11.1 (LGPL-2.1, unmodified; license in p5.LICENSE.txt)
 │   ├── sim-kit.js      shared sliders, buttons, arrows and the chalkboard look
 │   └── sim.css
 └── projectile-motion/

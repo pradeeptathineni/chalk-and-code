@@ -153,7 +153,7 @@ It prints:
 ## Practice
 
 1. Where must `tools.py` be for `from tools import area` to work in this lesson?
-2. How many tins do 12, 13, and 24 square metres need if one tin covers 12? Use `paint_tins`.
+2. How many tins do 12, 13, and 24 square meters need if one tin covers 12? Use `paint_tins`.
 3. Write two more `assert` lines for `paint_tins`: one exact fit and one just over.
 4. Write `average(numbers)` for a list that is not empty. Use `sum` and `len`, and check it on `[4, 6, 11]`.
 5. Make `dice.py` with `roll(sides)` and `roll_many(count, sides)` that returns a total. In another file, roll two dice. What can you `assert` about a random result?

@@ -59,10 +59,10 @@ Working alone? Shuffle cups you filled a day ago, or use numbered cards face dow
 
 ## Worked example
 
-A taxi charges USD 4 to start plus USD 2 for each kilometre. Write the cost for $d$ km and find it for 7 km.
+A taxi charges USD 4 to start plus USD 2 for each kilometer. Write the cost for $d$ km and find it for 7 km.
 
 1. The USD 4 is paid once: $4$.
-2. The kilometre part is $2$ for each of $d$: $2d$.
+2. The kilometer part is $2$ for each of $d$: $2d$.
 3. Cost: $2d + 4$ dollars.
 4. When $d = 7$: $2 \times 7 + 4 = 18$, so USD 18.
 

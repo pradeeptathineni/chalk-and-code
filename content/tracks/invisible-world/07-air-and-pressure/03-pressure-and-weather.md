@@ -31,13 +31,13 @@ Take a sealed bag of chips up a mountain or on a plane, and it puffs up like a p
 
 It feels right because you don't usually feel it change.
 
-Air pressure changes with **height**, with **temperature**, and from **day to day**. Those changes are why your ears pop, why car tyres look flatter on cold mornings, and why it rains.
+Air pressure changes with **height**, with **temperature**, and from **day to day**. Those changes are why your ears pop, why car tires look flatter on cold mornings, and why it rains.
 
 ## The idea
 
 **Higher up, less air on top.** At the top of a tall mountain, there's less air above you squashing the air down, so the pressure is lower. At the top of Mount Everest it's only about a third of the pressure at sea level. The chip bag was sealed at the factory near sea level, so the air inside pushes outward harder than the thin mountain air pushes in, and the bag swells. Your ears pop when the air trapped behind your eardrums escapes to match the new pressure outside.
 
-**Hotter air pushes harder.** Heat air and its particles move faster. They hit the walls more often and harder, so in a closed container the pressure goes **up**. That's why a ball left in a hot car gets rock hard, and why tyres look a little flat on a cold morning.
+**Hotter air pushes harder.** Heat air and its particles move faster. They hit the walls more often and harder, so in a closed container the pressure goes **up**. That's why a ball left in a hot car gets rock hard, and why tires look a little flat on a cold morning.
 
 **Weather.** The Sun heats the Earth unevenly, so some places end up with slightly higher air pressure and some with lower. Air is pushed from high pressure towards low, and that moving air is **wind**. Where the pressure is **low**, air rises, cools and forms clouds: often rain. Where it's **high**, air sinks and the sky clears. A **barometer** measures air pressure, and a falling barometer is an old sign that a storm is coming.
 
@@ -48,7 +48,7 @@ Air pressure changes with **height**, with **temperature**, and from **day to da
 Open the sim: [Air pressure](../../../sims/air-pressure/index.html)
 
 Try this:
-1. Turn the temperature up to 300 °C. Watch the particles' colour and speed. What happens to the pressure?
+1. Turn the temperature up to 300 °C. Watch the particles' color and speed. What happens to the pressure?
 2. Cool it to −100 °C. What does the pressure do?
 3. Press **Suck out most of the air** to imagine the thin air near the top of a mountain. Now think about the sealed chip bag: which side has more pressure?
 
@@ -88,7 +88,7 @@ If you closed it up high, it's full of the lower-pressure cabin air. On the grou
 
 <details><summary>Answer</summary>
 
-Clouds and probably rain, maybe wind. In low pressure, air rises and cools, and its water vapour turns into cloud.
+Clouds and probably rain, maybe wind. In low pressure, air rises and cools, and its water vapor turns into cloud.
 
 </details>
 

@@ -64,7 +64,7 @@ Try this:
 
 ## Worked example
 
-You stand 1 metre from a weak source, then step back to 2 metres. How much of the radiation do you get now?
+You stand 1 meter from a weak source, then step back to 2 meters. How much of the radiation do you get now?
 
 1. Compare the distances: $2 \div 1 = 2$, so you're 2 times further away.
 2. Radiation spreads out both across and up. At 2 times the distance, it covers an area $2 \times 2 = 4$ times as big.
@@ -72,7 +72,7 @@ You stand 1 metre from a weak source, then step back to 2 metres. How much of th
 
 ## Your turn (faded example)
 
-You stand 1 metre from a weak source, then step back to 3 metres.
+You stand 1 meter from a weak source, then step back to 3 meters.
 
 1. You're ___ times further away.
 2. Radiation spreads out both across and up, so it covers an area ___ $\times$ ___ = ___ times as big.

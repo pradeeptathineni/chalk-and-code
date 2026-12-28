@@ -55,7 +55,7 @@ Try this:
 2. Swap `change` for `set` and catch three apples. Explain the number you see.
 3. If you built the rock, make it cost 2 points.
 
-On paper: draw a box labelled `score`. Keep one number in it. For each instruction, cross out the old number and write the new one.
+On paper: draw a box labeled `score`. Keep one number in it. For each instruction, cross out the old number and write the new one.
 
 ## Worked example
 

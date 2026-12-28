@@ -22,10 +22,10 @@ Since 2018 I have tutored and taught grade school and middle school students in 
 | [Robots](./tracks/robots/index.md) | Python that drives a real robot: motors, sounds, sensors, camera | 5–8 | Ready |
 | [Logic and circuits](./tracks/logic-and-circuits/index.md) | True and false, logic gates, Logisim, binary, transistors | 4–8 | Ready |
 | [Physics](./tracks/physics/index.md) | Motion, forces, energy, waves, gravity, with p5.js simulations | 3–8 and up | Ready |
-| [The invisible world](./tracks/invisible-world/index.md) | Magnets, waves, light we can't see, radio, wifi and GPS, sound you can't hear, air, atoms, colour, radioactivity | 3–8 | Ready |
+| [The invisible world](./tracks/invisible-world/index.md) | Magnets, waves, light we can't see, radio, wifi and GPS, sound you can't hear, air, atoms, color, radioactivity | 3–8 | Ready |
 | [Electricity and electronics](./tracks/electricity/index.md) | Circuits, batteries, LEDs, resistors, transistors, real gadgets | 3–8 | Ready |
 | [Security](./tracks/security/index.md) | Everyday security, taught for people rather than for IT departments | 5–8 and up | Ready |
-| [Study skills](./tracks/study-skills/index.md) | How to learn, practise and remember | All | Ready |
+| [Study skills](./tracks/study-skills/index.md) | How to learn, practice and remember | All | Ready |
 
 The tracks connect: a loop in **Coding** drives the **Robot**, the robot's sensor uses **infrared light**, a light switch becomes a **logic gate**, and a logic gate is a handful of **transistors**.
 

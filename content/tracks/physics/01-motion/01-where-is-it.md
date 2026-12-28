@@ -40,7 +40,7 @@ They agree only when you move in one direction and never turn back. The moment y
 
 1. a **zero point** (the origin),
 2. a **positive direction**,
-3. a **unit** (usually metres).
+3. a **unit** (usually meters).
 
 With those choices, position is just a number, $x$. A cart at $x = -3\text{ m}$ is 3 m on the negative side of the origin.
 

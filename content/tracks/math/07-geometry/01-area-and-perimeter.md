@@ -35,7 +35,7 @@ The fence measures the edge. Room to move is what's **inside**. On squared paper
 
 ## The idea
 
-**Perimeter** is the distance around, measured in units such as metres. **Area** is how many unit squares cover the inside, measured in square units such as m².
+**Perimeter** is the distance around, measured in units such as meters. **Area** is how many unit squares cover the inside, measured in square units such as m².
 
 | Shape | Area |
 |---|---|
@@ -118,7 +118,7 @@ The outer rectangle is $10 \times 7 = 70$ m². The garden is 40 m². The path is
 
 </details>
 
-5. You have 24 m of fence for a pen against a wall, so the wall is one side. Using whole metres, how far out from the wall should the pen go to get the most area?
+5. You have 24 m of fence for a pen against a wall, so the wall is one side. Using whole meters, how far out from the wall should the pen go to get the most area?
 
 <details><summary>Answer</summary>
 

@@ -29,7 +29,7 @@ In math, can $x = x + 1$ ever be true? In Python, `x = x + 1` is a normal, usefu
 
 "`=` means the two sides are equal."
 
-It feels right because that is what the sign means in maths.
+It feels right because that is what the sign means in math.
 
 In Python, `=` is an instruction: work out the right side, then store it under the name on the left. So `x = x + 1` means "take x, add 1, put the result back in x".
 
@@ -142,7 +142,7 @@ print(int(a) + int(b))
 ```
 
 3. Swap the values of `left = 1` and `right = 2` using a third name.
-4. Write a program that asks for the length and width of a rectangle in whole centimetres and prints the area.
+4. Write a program that asks for the length and width of a rectangle in whole centimeters and prints the area.
 5. Write a program that asks for a number of minutes and prints hours and minutes. Use `//` (whole-number divide) and `%` (remainder). Test with 135.
 
 <details><summary>Answer</summary>
