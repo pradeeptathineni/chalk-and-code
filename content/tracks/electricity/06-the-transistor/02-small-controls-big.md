@@ -68,7 +68,7 @@ A lamp needs 50 mA. The gain is 100. The signal is 5 V. Choose a base resistor.
 2. Allow a margin, because gain varies. Aim for about 1 mA.
 3. The base sits at about 0.7 V, so the resistor has the rest: $5 - 0.7 = 4.3$ V.
 4. Ohm's law, with 1 mA as 0.001 A: $R = 4.3 / 0.001 = 4300$ Ω.
-5. A common value nearby is 4.7 kΩ. It gives $4.3 / 4700 \approx 0.91$ mA, which could drive 91 mA, well over the 50 mA needed. So it is fully on.
+5. A common value nearby is 4.7 kΩ. It gives $4.3 / 4700 \approx 0.00091$ A, which is 0.91 mA. That could drive 91 mA, well over the 50 mA needed. So it is fully on.
 
 ## Your turn (faded example)
 
@@ -106,7 +106,7 @@ $100 \times 0.3 = 30$ mA.
 
 <details><summary>Answer</summary>
 
-$I_B = 4.3 / 47000 \approx 0.0915$ mA, so $I_C \approx 9.1$ mA. That is partly on.
+$I_B = 4.3 / 47000 \approx 0.0000915$ A, which is 0.0915 mA, so $I_C \approx 9.1$ mA. That is partly on.
 
 </details>
 
