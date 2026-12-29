@@ -50,9 +50,9 @@ A spinning motor also acts as a small generator and pushes back against the batt
 
 ## Play with it
 
-[![Parts with personality simulation](../../../sims/parts-bench/preview.png)](../../../sims/parts-bench/index.html)
+[![Parts with personality simulation](../../../sims/parts-bench/preview.png)](../../../sims/parts-bench/index.html?mode=motor)
 
-Open the sim: [Parts with personality](../../../sims/parts-bench/index.html)
+Open the sim: [Parts with personality](../../../sims/parts-bench/index.html?mode=motor)
 
 Try this:
 1. Pick **Motor**. Slide from 0 V to 3 V. Does it start straight away?

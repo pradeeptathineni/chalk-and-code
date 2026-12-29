@@ -48,9 +48,9 @@ Two matching bulbs side by side are half as hard to get through as one.
 
 ## Play with it
 
-[![Series and parallel simulation](../../../sims/series-parallel/preview.png)](../../../sims/series-parallel/index.html)
+[![Series and parallel simulation](../../../sims/series-parallel/preview.png)](../../../sims/series-parallel/index.html?mode=parallel)
 
-Open the sim: [Series and parallel](../../../sims/series-parallel/index.html)
+Open the sim: [Series and parallel](../../../sims/series-parallel/index.html?mode=parallel)
 
 Try this:
 1. Pick **Parallel** and add bulbs one at a time. What happens to each bulb's current? To the battery current?

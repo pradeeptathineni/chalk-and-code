@@ -47,9 +47,9 @@ $V_\text{out}$ is measured between the middle point and the − end. With the li
 
 ## Play with it
 
-[![Parts with personality simulation](../../../sims/parts-bench/preview.png)](../../../sims/parts-bench/index.html)
+[![Parts with personality simulation](../../../sims/parts-bench/preview.png)](../../../sims/parts-bench/index.html?mode=light)
 
-Open the sim: [Parts with personality](../../../sims/parts-bench/index.html)
+Open the sim: [Parts with personality](../../../sims/parts-bench/index.html?mode=light)
 
 Try this:
 1. Pick **Light sensor** with 6 V. Slide the light from 0 to 100. Which way does the output go?

@@ -51,9 +51,9 @@ Once the base conducts, it holds itself near 0.7 V, so the divider formula works
 
 ## Play with it
 
-[![A small current controls a big one simulation](../../../sims/transistor-control/preview.png)](../../../sims/transistor-control/index.html)
+[![A small current controls a big one simulation](../../../sims/transistor-control/preview.png)](../../../sims/transistor-control/index.html?mode=night)
 
-Open the sim: [A small current controls a big one](../../../sims/transistor-control/index.html)
+Open the sim: [A small current controls a big one](../../../sims/transistor-control/index.html?mode=night)
 
 Try this:
 1. Press **Night light**. Lower the light slowly. Where does the lamp begin to glow?

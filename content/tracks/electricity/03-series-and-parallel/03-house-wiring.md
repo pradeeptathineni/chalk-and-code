@@ -56,9 +56,9 @@ Mains electricity can kill. A battery's few volts cannot push a dangerous curren
 
 ## Play with it
 
-[![Series and parallel simulation](../../../sims/series-parallel/preview.png)](../../../sims/series-parallel/index.html)
+[![Series and parallel simulation](../../../sims/series-parallel/preview.png)](../../../sims/series-parallel/index.html?mode=parallel)
 
-Open the sim: [Series and parallel](../../../sims/series-parallel/index.html)
+Open the sim: [Series and parallel](../../../sims/series-parallel/index.html?mode=parallel)
 
 Try this:
 1. Pick **Parallel** and treat each bulb as a room. Unscrew one. Which rooms notice?
