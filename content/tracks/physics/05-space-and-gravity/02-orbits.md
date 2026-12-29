@@ -45,6 +45,8 @@ Newton imagined a cannon on a very tall mountain. Fire a ball sideways:
 
 Low orbits need about 8 km every second. The Moon is in orbit around Earth, and Earth is in orbit around the Sun.
 
+Farther from Earth, gravity is weaker, so a satellite in a higher orbit moves more slowly and takes longer to go around.
+
 ## Play with it
 
 [![Orbit sandbox simulation](../../../sims/orbit-sandbox/preview.png)](../../../sims/orbit-sandbox/index.html)

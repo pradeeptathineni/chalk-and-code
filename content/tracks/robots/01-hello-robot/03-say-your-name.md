@@ -43,7 +43,7 @@ speak("Hello, " + name)
 | Command | What happens | Where |
 |---|---|---|
 | `beep(1, 880)` | a tone | the robot |
-| `speak("hi")` | a spoken sentence | the computer |
+| `speak("hi")` | a spoken sentence, also shown as text | the computer |
 | `print("hi")` | words on the screen | the computer |
 
 A real robot also keeps its own name. `setName("Bolt")` changes it and `getName()` reads it back.

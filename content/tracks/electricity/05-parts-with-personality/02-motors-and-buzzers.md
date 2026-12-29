@@ -46,6 +46,8 @@ A **buzzer** turns electrical energy into sound. An **active** buzzer has its ow
 
 The **rating** is the range the maker designed for, such as "DC 3 V" on a motor or "3–5 V" on a buzzer. DC means direct current, the one-way kind from batteries.
 
+A spinning motor also acts as a small generator and pushes back against the battery, which cuts the current. Held still, or just starting, it has no **back push**, so the current is large.
+
 ## Play with it
 
 [![Parts with personality simulation](../../../sims/parts-bench/preview.png)](../../../sims/parts-bench/index.html)

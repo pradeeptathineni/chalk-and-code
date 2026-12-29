@@ -51,7 +51,7 @@ Apps, friends and tricks change. Filters help with some things and miss others. 
 
 **Model it.** Pause before you click, ask before you post their picture, and say when a message nearly fooled you.
 
-**Serious cases** need more than a talk: threats, sexual messages, requests for pictures or money, or an adult arranging to meet. Stay calm, keep the messages, don't reply to the person, and report to police, the [CyberTipline](https://report.cybertip.org/) or your school's safeguarding lead. If a child is in immediate danger, call emergency services.
+**Serious cases** need more than a talk: threats, sexual messages, requests for pictures or money, or an adult arranging to meet. Stay calm, keep the messages, don't reply to the person, and report to police, the [CyberTipline](https://report.cybertip.org/) or your school's school counselor or principal. If a child is in immediate danger, call emergency services.
 
 ## Play with it
 

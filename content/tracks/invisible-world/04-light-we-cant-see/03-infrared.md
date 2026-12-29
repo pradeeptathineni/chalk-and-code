@@ -58,7 +58,7 @@ A robot drives toward a white wall and stops in time. Then it drives toward a bl
 
 1. The sensor only knows something is there if enough infrared **bounces back**.
 2. A white wall reflects most of the light that hits it, infrared included, so plenty comes back.
-3. Black velvet soaks up (absorbs) most of the light that hits it, so very little comes back.
+3. This black velvet happens to soak up (absorb) infrared as well as visible light, so very little comes back. (Not every black cloth does: some black dyes reflect infrared well.)
 4. The detector sees almost nothing and decides the way is clear. **Bump.**
 
 ## Your turn (faded example)
@@ -97,7 +97,7 @@ The signal is light, and your hand blocks it, just as it would block a flashligh
 
 1. A TV remote sends infrared. Why doesn't it warm your hand?
 2. How does a TV remote send "volume up"?
-3. Why might a robot's infrared sensor miss a black object?
+3. Why might a robot's infrared sensor miss some black objects?
 
 <details><summary>Answer</summary>
 

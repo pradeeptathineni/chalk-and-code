@@ -48,6 +48,8 @@ Particles **jiggle** (more when hotter) and **stick** to their neighbors (a litt
 
 **Why ice floats.** Water is unusual. As it freezes, its molecules lock into an open, six-sided pattern with lots of empty space (the same six sides you see in every snowflake), so ice takes up about **9% more room** than the water it came from. Bigger but the same weight means lighter for its size, so it floats. That's why lakes freeze from the top down, keeping fish alive underneath, and why a full water bottle left in the freezer can burst.
 
+While a solid is melting, its temperature stays the same, because the heat goes into breaking the particles out of their pattern.
+
 ## Play with it
 
 [![Solid, liquid, gas simulation](../../../sims/states-of-matter/preview.png)](../../../sims/states-of-matter/index.html)

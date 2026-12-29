@@ -53,7 +53,7 @@ Open the sim: [Stretchy shapes](../../../sims/stretchy-shapes/index.html?mode=py
 
 Try this:
 1. With sides 3 and 4, count the little squares in all three big squares.
-2. Open the corner past 90°. Is the square on the long side bigger or smaller than the other two together?
+2. Open the corner past 90°. Is the square on side $c$, across from the corner, bigger or smaller than the other two together?
 3. Close it below 90° and check again.
 
 At home: on squared paper, cut squares of side 3, 4 and 5. Lay them edge to edge to make a triangle and check the corner with a sheet of paper.

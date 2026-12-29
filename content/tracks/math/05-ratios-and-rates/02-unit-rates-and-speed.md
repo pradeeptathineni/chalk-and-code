@@ -48,6 +48,8 @@ Once you have it, you can go both ways: distance is speed times time, and time i
 |---|---|---|---|---|---|
 | Meters | 0 | 1.5 | 3 | 6 | 15 |
 
+When the speed changes during a trip, **average speed** is total distance ÷ total time. It is usually not the mean of the two speeds.
+
 ## Play with it
 
 [![Double number line simulation](../../../sims/double-number-line/preview.png)](../../../sims/double-number-line/index.html?mode=walk)
@@ -56,7 +58,7 @@ Open the sim: [Double number line](../../../sims/double-number-line/index.html?m
 
 Try this:
 1. Find the pink marks. What do they say about the walker's speed?
-2. Set the unit rate to 2.5. Predict the meters at 8 seconds, then drag the marker there.
+2. Tick **Hide the bottom value**. Set the unit rate to 2.5 and predict the meters at 8 seconds. Drag the marker there, then untick to check.
 3. Make the walker slower. Do the meters marks move closer together or further apart in value?
 
 At home: mark 10 steps along a safe, clear floor or path and measure it. Time yourself walking it three times. Find your speed each time in meters per second.

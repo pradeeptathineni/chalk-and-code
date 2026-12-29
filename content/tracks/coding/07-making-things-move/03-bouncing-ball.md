@@ -83,7 +83,7 @@ The sim measures height from the floor, so there gravity subtracts from the velo
 Try this:
 1. Press "One frame" several times. How much does the velocity change each frame?
 2. Compare Moon and Earth gravity from the same height. Predict which ball lands first.
-3. Set bounciness to 1. A perfect ball would return to the same height. Does this one? Try 10 and then 120 frames a second.
+3. Set bounciness to 1. A perfect ball would return to the same height. Does this one? It doesn't quite. Moving one frame at a time only comes close to real motion. Try 10 and then 120 frames a second. Which comes closer?
 
 ## Worked example
 

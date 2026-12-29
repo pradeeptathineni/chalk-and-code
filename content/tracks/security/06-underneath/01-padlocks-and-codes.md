@@ -52,6 +52,8 @@ It is easy to break: there are only 25 useful keys, so you can try them all.
 
 Its puzzle: how do two people agree on the key if others are listening? The next lesson answers that.
 
+If every pair of friends needs its own key, $n$ friends need $n \times (n - 1) \div 2$ keys: 3 friends need 3, and 4 need 6. Two shifts in a row add up, so 3 then 5 is the same as one shift of 8.
+
 ## Play with it
 
 Cut two paper strips with the alphabet, and tape one into a loop around the other to make a code wheel.

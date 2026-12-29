@@ -51,6 +51,8 @@ To find a percent **of** a number, multiply by the decimal. Or build it from eas
 
 Percents can pass 100. 150% of 20 is one and a half twenties: 30.
 
+To find the **whole** from a part, find 10% first. If 30% is 12, then 10% is 4 and 100% is 40.
+
 ## Play with it
 
 [![Hundred grid simulation](../../../sims/hundred-grid/preview.png)](../../../sims/hundred-grid/index.html)

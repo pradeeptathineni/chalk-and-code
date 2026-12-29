@@ -39,7 +39,7 @@ Scientists explain these forces with the idea of a **field**. A magnet fills the
 | Force | What makes the field | What feels it | Pulls, pushes, or both? |
 |---|---|---|---|
 | Gravity | anything with mass | anything with mass | only pulls |
-| Magnetism | magnets, and electric currents | magnets, iron, steel, nickel | both |
+| Magnetism | magnets, and electric currents | magnets, electric currents, iron, steel, nickel | both |
 | Electric force | electric charges | electric charges | both |
 
 All three fields get **weaker with distance**, and fast. Move a magnet twice as far away and its pull drops to well under half. That's why the fridge magnet only jumps when it's close.

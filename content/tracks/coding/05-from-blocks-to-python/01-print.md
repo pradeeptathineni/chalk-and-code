@@ -63,6 +63,8 @@ Total: 20
 
 The signs are `+`, `-`, `*` for times, and `/` for divide. A comma in `print` shows both items with a space between. A line starting with `#` is a note for people. Python skips it.
 
+With text, `+` joins two strings with no space, so `"sun" + "set"` gives `sunset`. `*` repeats a string, so `"ab" * 3` gives `ababab`.
+
 ## Play with it
 
 Type the program above and run it.

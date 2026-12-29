@@ -31,13 +31,13 @@ Your phone knows where you are to within a few meters, anywhere on Earth, even i
 
 It feels right because a map app shows your dot, as if someone above were watching.
 
-The satellites have no idea where you are. They just keep announcing, over and over: "This is satellite number 12, and the time is exactly ..." Your phone does all the working out.
+The satellites have no idea where you are. They just keep announcing, over and over: "This is satellite number 12, here is where I am, and the time is exactly ..." Your phone does all the working out.
 
 ## The idea
 
 About 30 GPS satellites circle the Earth, roughly **20,000 km up**. Each carries an **atomic clock**, a clock that keeps time by counting the steady vibrations of atoms. It is so accurate it would take hundreds of thousands of years to drift by a single second.
 
-1. Each satellite sends a radio signal saying when it was sent.
+1. Each satellite sends a radio signal saying where the satellite is and when the signal was sent.
 2. Your phone notes when the signal arrives. The signal travels at the speed of light, so the delay tells your phone the distance: **distance = speed of light × time taken**. A delay of 0.067 seconds means about 20,000 km.
 3. Knowing you're 20,000 km from satellite A puts you somewhere on a big circle around it. That's not enough!
 4. Add satellite B: now you're where the two circles cross, which is one of **two** places.
@@ -68,14 +68,14 @@ A signal from a satellite takes 0.07 seconds to arrive. How far away is the sate
 
 ## Your turn (faded example)
 
-A signal takes 0.06 seconds.
+A signal takes 0.075 seconds.
 
 1. distance = 300,000 × ___
 2. distance = ___ km
 
 <details><summary>Answer</summary>
 
-$300{,}000 \times 0.06 = 18{,}000$ km.
+$300{,}000 \times 0.075 = 22{,}500$ km.
 
 </details>
 

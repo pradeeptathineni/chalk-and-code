@@ -53,6 +53,8 @@ Three rules:
 2. Never read a code to anyone. Never approve a prompt you didn't start. If one appears, deny it and change your password from the real app or site.
 3. Save the **recovery codes** somewhere safe, away from the phone.
 
+Some authenticator entries don't copy to a new phone. Move them and test sign-in before you erase the old one.
+
 ## Play with it
 
 Act out a sign-in with three people: you, the website, and a pretender with a paper "fake page".

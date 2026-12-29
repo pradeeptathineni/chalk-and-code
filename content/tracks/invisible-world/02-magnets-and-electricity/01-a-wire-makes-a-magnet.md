@@ -83,7 +83,7 @@ Until about 1800 there were no batteries, so there was no steady current in wire
 
 </details>
 
-2. How could you make a coil's magnetic field stronger without changing the battery?
+2. How could you make a coil's magnetic field stronger while the same current flows through it?
 
 <details><summary>Answer</summary>
 

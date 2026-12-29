@@ -50,7 +50,7 @@ Open the sim: [Field lines](../../../sims/field-lines/index.html)
 Try this:
 1. Start with **Two magnets** and press **Flip the right one**. What changes in the readout and in the field lines between them?
 2. With **One magnet**, find the places where the field lines are bunched together. Drag the magnet so they're near the middle of the board. Where are the brightest needles?
-3. Drag one magnet so it sits above the other, side by side. Do they attract or repel now? Why?
+3. Press **Flip the right one** again to turn it back. Then drag one magnet so it sits just above the other. Do they attract or repel now? Why?
 
 ## Worked example
 

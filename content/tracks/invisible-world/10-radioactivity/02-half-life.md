@@ -35,7 +35,7 @@ After one half-life, **half** is left. After the second, **half of that half**: 
 
 ## The idea
 
-Each unstable atom has the same chance of decaying in any second. It's like every atom is flipping its own coin, over and over. You can **never** say when a particular atom will go. But with billions of atoms, the chances average out beautifully, and the total halves at a perfectly steady rate.
+Every unstable atom of one kind has the same chance of decaying in any second. It's like every atom is flipping its own coin, over and over. You can **never** say when a particular atom will go. But with billions of atoms, the chances average out beautifully, and the total halves at a perfectly steady rate.
 
 The **half-life** is the time it takes for half of the atoms to decay. Each kind of atom has its own:
 

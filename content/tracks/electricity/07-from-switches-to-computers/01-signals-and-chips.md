@@ -106,7 +106,7 @@ $2 \times 2 \times 2 = 8$. See [counting in binary](../../logic-and-circuits/04-
 
 <details><summary>Answer</summary>
 
-1. The first gives 0, and the second flips it back.
+1. The output is 1: the first gate gives 0, and the second flips it back.
 
 </details>
 

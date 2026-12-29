@@ -32,7 +32,7 @@ practice:
 selfCheck:
   - id: "turn"
     prompt: "Does RIGHT move the robot into a new square?"
-    answer: "No. It turns in place to face right."
+    answer: "No. It stays in the same square and makes one quarter turn clockwise, to the robot's own right."
   - id: "sequence"
     prompt: "Why write the cards in order?"
     answer: "The robot follows one card at a time. A turn changes the direction of later moves."
@@ -75,6 +75,8 @@ Number columns 0 to 3 from left to right and rows 0 to 3 from bottom to top. A p
 | LEFT | Turn one quarter turn counterclockwise in the same square. |
 
 Start with the square and the direction. Both can change as you follow the cards.
+
+A list of steps, in order, that solves a problem is called an **algorithm**.
 
 ## Play with it
 

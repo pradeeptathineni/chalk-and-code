@@ -47,6 +47,8 @@ $$\text{speed} = \text{wavelength} \times \text{frequency}$$
 
 Why? In one second, *frequency* waves go past, and each is *wavelength* long, so the total distance the wave moves in a second is wavelength × frequency.
 
+For sound, the wavelength goes with the note. For light, it goes with the color.
+
 ## Play with it
 
 [![Wave machine simulation](../../../sims/wave-machine/preview.png)](../../../sims/wave-machine/index.html)

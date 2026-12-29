@@ -87,7 +87,7 @@ Easily, more, light. Fewer X-rays arrive behind the key, so the picture shows it
 
 <details><summary>Answer</summary>
 
-Wifi, visible, ultraviolet, X-ray. Same order as shortest wavelength last.
+Wifi, visible, ultraviolet, X-ray. This is also the order from longest wave to shortest.
 
 </details>
 

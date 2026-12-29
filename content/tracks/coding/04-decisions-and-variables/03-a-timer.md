@@ -111,7 +111,7 @@ The `timer` block holds the seconds since `reset timer`. To keep the number, use
 
 <details><summary>Answer</summary>
 
-1. The answer is 10.
+1. 10 passes. Each pass takes 1 away, and 10 ones take the count from 10 to 0.
 2. 20 ÷ 2 = 10 passes. 10 × 2 = about 20 seconds.
 3. The values are 15, 13, 11, 9, 7, 5, 3, 1, −1 and so on. It skips 0, so the loop never ends.
 4. `repeat until time left < 1`.

@@ -42,13 +42,13 @@ Radiation has been all around us since before life began. It comes from rocks, f
 
 **Radioactivity put to work:**
 - **Smoke alarms**: many have a speck of a radioactive element called americium inside. Its alpha radiation lets a tiny current flow through the air; smoke blocks it and sets off the alarm.
-- **Medicine**: doctors aim gamma rays at tumours to destroy cancer cells, and inject short-half-life "tracers" that show how organs are working.
+- **Medicine**: doctors aim gamma rays at tumors to destroy cancer cells, and inject short-half-life "tracers" that show how organs are working.
 - **Power**: nuclear power stations use the heat from splitting uranium atoms to boil water and spin generators, the same way as in [Motors, speakers and generators](../02-magnets-and-electricity/03-motors-and-generators.md).
 - **Dating**: carbon-14 tells us the age of ancient bones and wood. Uranium tells us the age of the Earth's oldest rocks.
 
 **The three rules for staying safe**, used by everyone who works with radiation:
 1. **Time**: spend as little time near it as you can.
-2. **Distance**: stay as far away as you can. Radiation spreads out, so moving twice as far from a small source cuts it to a quarter.
+2. **Distance**: stay as far away as you can. Radiation spreads out, so moving twice as far from a small source cuts it to a quarter. This pattern is called the **inverse-square law**: divide by the distance multiplier times itself.
 3. **Shielding**: put something in the way: paper for alpha, metal for beta, lead or concrete for gamma.
 
 ## Play with it
@@ -98,7 +98,7 @@ Distance and shielding. They take many X-rays every day, so even small amounts w
 
 <details><summary>Answer</summary>
 
-Radon is a radioactive gas from rocks and soil that can collect in low, closed spaces. Breathing it in over many years brings alpha radiation inside the lungs, where nothing shields the cells, so homes with lots of it are fixed with better ventilation.
+Radon is a radioactive gas from rocks and soil that can collect in low, closed spaces. Breathing it in over many years brings alpha radiation inside the lungs, where nothing shields the cells, so homes with lots of it are usually fixed with a pipe and fan that pull the gas from under the house and vent it outside.
 
 </details>
 

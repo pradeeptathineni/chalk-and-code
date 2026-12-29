@@ -83,7 +83,7 @@ The goal is (2, 2) facing east. The program starts with RIGHT, FORWARD, FORWARD.
 | FORWARD | (2, 1) | east |
 | FORWARD | (3, 1) | east |
 
-The first planned move was north to (1, 2). The first actual card turns east. Try FORWARD, RIGHT, FORWARD.
+Our plan was to go north to $(1, 2)$, turn right, and go east to $(2, 2)$. The first planned step is a move north, but the first card turns east. Try FORWARD, RIGHT, FORWARD.
 
 | Card just used | New position | Facing |
 |---|---|---|

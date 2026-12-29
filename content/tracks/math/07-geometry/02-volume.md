@@ -43,6 +43,8 @@ Units are cubic: cm³ or m³. One cm³ holds 1 milliliter, so 1000 cm³ is 1 lit
 
 A **prism** has the same cross-section all the way along, so its volume is that end area times the length.
 
+**Surface area** is the total area of all the outside faces, in square units. A box has 6 faces, and opposite faces match.
+
 ## Play with it
 
 [![Stretchy shapes simulation](../../../sims/stretchy-shapes/preview.png)](../../../sims/stretchy-shapes/index.html?mode=volume)

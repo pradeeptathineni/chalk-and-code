@@ -72,7 +72,7 @@ A flashlight takes three AA cells facing the same way. What voltage does its bul
 1. Each new cell gives about 1.5 V.
 2. All three push the same way, so add: $1.5 + 1.5 + 1.5 = 4.5$ V.
 3. A bulb for this flashlight should be made for about 4.5 V.
-4. If the third cell went in backwards, it would push against the others, so take it away: $1.5 + 1.5 - 1.5 = 1.5$ V.
+4. If the third cell went in backwards, it would push against the others, so subtract its voltage: $1.5 + 1.5 - 1.5 = 1.5$ V.
 
 ## Your turn (faded example)
 

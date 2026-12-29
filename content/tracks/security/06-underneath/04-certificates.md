@@ -56,6 +56,8 @@ The browser checks each signature, the dates and that the name matches the addre
 
 Browsers change their icons, so some show a settings symbol instead of a padlock. Read the **address**.
 
+HTTPS hides what you send, but others on the network may still see which site you connect to. Your device also trusts any root certificate you install, and whoever holds it can make certificates your device accepts. Install one only if the person responsible for the device asks.
+
 ## Play with it
 
 Act the chain with three people: Root, Intermediate and Site. Each writes a slip vouching for the next and signs it with a mark only they use.

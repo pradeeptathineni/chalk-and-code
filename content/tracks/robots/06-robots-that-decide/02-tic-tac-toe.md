@@ -55,7 +55,7 @@ The player in the yard picks its move with these rules, in this order:
 3. Else if the center is free, take it.
 4. Else take the first free square.
 
-To test a move, it **tries** it on the board, checks for a winner and then puts the square back.
+To test a move, it tries it on the board, checks for a winner and then puts the square back. The program does this in a function called `finisher`. For a square at position `i`, whose label is `spot`, it runs `board[i] = mark`, then `won = winner(mark)`, then `board[i] = spot`.
 
 `askQuestion` shows buttons and returns the one you choose. The game works on a real robot too. The thinking all happens in your computer.
 
@@ -70,7 +70,7 @@ Run it and play by pressing the square numbers under the yard.
 Try this:
 1. Find a way to beat it. Which rule is missing?
 2. Delete the blocking rule (the line `i = finisher("X")` and the `if i < 0:` just above it). Play again.
-3. Change the last rule to prefer corners (1, 3, 7, 9) before edges.
+3. Prefer corners (1, 3, 7, 9) before edges: just above the last rule, copy the center rule once for each corner. The corners are at positions 0, 2, 6 and 8.
 
 ## Worked example
 

@@ -40,6 +40,8 @@ In order: **new Moon** (lit side faces away), waxing crescent, first quarter, wa
 
 **Waxing** means growing. **Waning** means shrinking. The whole cycle takes about 29 and a half days.
 
+The Moon also turns once on its own axis for each orbit of Earth, so the same side always faces us. The far side still gets sunlight.
+
 ## Play with it
 
 You need a ball and one lamp with its shade off, in a dark room. A flashlight held still by a partner also works. The lamp is the Sun, your head is Earth, and the ball is the Moon.

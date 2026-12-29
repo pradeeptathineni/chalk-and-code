@@ -41,7 +41,7 @@ A **vibration** is motion that repeats back and forth. One full **cycle** goes o
 
 $$f = \frac{1}{T}$$
 
-The **amplitude** is how far it moves from the middle.
+The **amplitude** is how far it moves from the middle. For a sound, a bigger amplitude means a louder sound.
 
 A vibrating thing that shakes what is next to it can start a **wave**. That is the link to [What is a wave?](../../invisible-world/03-waves/01-what-is-a-wave.md)
 

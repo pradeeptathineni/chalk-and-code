@@ -32,7 +32,7 @@ Close your eyes, walk four paces, turn, and repeat until you have walked a squar
 
 The program **assumes** that a command for 0.3 seconds always gives the same turn. In real life:
 
-- the two motors are not exactly equal, so "straight" curves a little
+- the two motors are not exactly equal, so "straight" curves a little, and the longer the drive, the farther off it ends up pointing
 - wheels slip, and carpet grips differently from a wood floor
 - starting from still takes extra push, so short moves lose the most
 - batteries run down and the robot gets slower

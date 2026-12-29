@@ -51,6 +51,8 @@ The answer is 5 for **every** $n$. That's what a letter lets you show.
 
 **Like terms** are the same kind of thing: $3n + 2n = 5n$, but $3n + 2$ can't be joined, because cups and loose coins are different.
 
+**Brackets** group terms. $2(x + 3)$ means two lots of $x + 3$, so it equals $2x + 6$.
+
 ## Play with it
 
 A partner fills three cups with the same number of coins while you look away. Add some loose coins beside them and write the expression. Your partner then tells you the number in one cup. Work out the total, then tip everything out and count to check.

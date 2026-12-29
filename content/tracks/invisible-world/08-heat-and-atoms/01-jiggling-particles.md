@@ -38,7 +38,7 @@ Everything, your desk, the air, your hand, is made of **particles** far too smal
 
 **How many?** There are more water molecules in one glass of water than there are glasses of water in all the oceans on Earth.
 
-**How do we know they're moving?** In 1827 a scientist called Robert Brown looked through a microscope at tiny specks of pollen in water. They were dancing about in little zigzags, never stopping. Nobody could explain it until 1905, when Albert Einstein worked out that the specks were being bombarded by water molecules too small to see, unevenly, from all sides. That was some of the strongest evidence that atoms are real.
+**How do we know they're moving?** In 1827 a scientist called Robert Brown looked through a microscope at tiny specks from inside pollen grains, floating in water. They were dancing about in little zigzags, never stopping. Nobody could explain it until 1905, when Albert Einstein worked out that the specks were being bombarded by water molecules too small to see, unevenly, from all sides. That was some of the strongest evidence that atoms are real.
 
 The particles also **pull on each other** a little when they're close. How strongly they pull, and how hard they jiggle, decides whether something is a solid, a liquid or a gas.
 
@@ -81,7 +81,7 @@ The perfume molecules fly off into the air, get carried by moving air and bumped
 
 <details><summary>Answer</summary>
 
-No. Atoms are thousands of times smaller than the smallest thing light microscopes can show. Scientists use special microscopes that "feel" the surface with an incredibly sharp tip to make pictures of atoms.
+No. Atoms are hundreds to thousands of times smaller than the smallest thing light microscopes can show. Scientists use special microscopes that "feel" the surface with an incredibly sharp tip to make pictures of atoms.
 
 </details>
 

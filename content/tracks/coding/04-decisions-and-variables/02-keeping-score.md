@@ -106,7 +106,7 @@ Write the value after each line.
 
 <details><summary>Answer</summary>
 
-1. The answer is 5.
+1. 5. `set` puts 2 in `coins`, then `change` adds 3 to it: $2 + 3 = 5$. If both blocks were `set`, `coins` would be 3.
 2. 6 × 4 = 24.
 3. `if lives < 1:` then `stop all`. Put it inside the `forever` loop, or right after the change.
 4. 7 × 2 = 14 and 2 × 3 = 6, so 14 − 6 = 8.

@@ -63,9 +63,10 @@ Open the sim: [Robot yard](../../../sims/robot-yard/index.html?mode=square)
 Press **Run** and watch the pink line.
 
 Try this:
-1. Change every `0.3` to `0.2`. Predict the shape first.
-2. Draw a triangle. What time gives a 120 degree turn?
-3. The loop types the turn once. Replace the program with the eight lines above, then delete the last turn. Is the square still a square? Where does the robot face?
+1. The yard program uses a loop, which you will learn later. Replace it with the eight lines above and press **Run**.
+2. Change every `0.3` to `0.2`. Predict the shape first.
+3. Draw a triangle with three sides and three turns. What time gives a 120 degree turn?
+4. Go back to the eight-line square and delete the last turn. Is the square still a square? Where does the robot face?
 
 ## Worked example
 

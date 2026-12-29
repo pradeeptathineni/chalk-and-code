@@ -77,12 +77,14 @@ Time!
 
 Something inside a `while` loop must move the condition toward false. If nothing does, press Ctrl and C together to stop the program.
 
+A third number in `range` is the **step**, the amount added each time. `range(1, 10, 3)` gives 1, 4, 7. A negative step counts down: `range(5, 0, -1)` gives 5, 4, 3, 2, 1. The stop number is still left out.
+
 ## Play with it
 
 Run both programs.
 
 Try this:
-1. Predict `range(2, 11, 2)`, then print it with a loop. What is the third number for?
+1. Predict the numbers from `range(2, 11, 2)`, then print them with a loop. What does the 2 at the end do?
 2. Delete `time_left -= 1`. Say what you expect, run it, and stop it with Ctrl and C.
 3. Start `time_left` at 0. How many numbers print?
 

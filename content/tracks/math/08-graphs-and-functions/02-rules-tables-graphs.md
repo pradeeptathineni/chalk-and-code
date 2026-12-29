@@ -52,9 +52,9 @@ The table is a list of points. Plot them and they fall on a straight line, becau
 Open the sim: [Line plotter](../../../sims/line-plotter/index.html?mode=line)
 
 Try this:
-1. Set slope 3 and starting value 2. The pairs listed under the graph match the table you read: 0 gives 2, 1 gives 5, 2 gives 8, 3 gives 11.
+1. Set slope 3 and starting value 2. The pairs listed under the graph include $(0, 2)$, $(1, 5)$ and $(2, 8)$, the same as in the table.
 2. Change only the starting value. What happens to the line?
-3. Tick **Hide the answers**, then write the rule you think you see.
+3. Ask a partner to tick **Hide the answers** and move both sliders while you look away. Write the rule you think the line shows, then untick to check.
 
 At home: play "guess my rule". A partner thinks of a rule, you give inputs, they give outputs. Write a table, then guess.
 

@@ -60,7 +60,7 @@ Open the sim: [Robot yard](../../../sims/robot-yard/index.html?mode=drive)
 One square of the yard is 20 cm. The pink line shows where the robot has been.
 
 Try this:
-1. Change `forward(1, 3)` to `forward(1, 1)`. How many squares now?
+1. Change `forward(1, 3)` to `forward(1, 1)`. How many squares does it drive forward now, and where does it finish?
 2. Run just `forward(0.5)`. What happens when the program ends? What stops it?
 3. Try `motors(0.2, 0.8)` followed by `wait(3)` and `stop()`. Which way does it curve?
 

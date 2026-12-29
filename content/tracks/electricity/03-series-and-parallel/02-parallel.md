@@ -44,6 +44,8 @@ Parts are **in parallel** when each sits on its own path between the same two po
 
 At a junction, the current splits, and it joins again later. What flows in equals what flows out.
 
+Two matching bulbs side by side are half as hard to get through as one.
+
 ## Play with it
 
 [![Series and parallel simulation](../../../sims/series-parallel/preview.png)](../../../sims/series-parallel/index.html)

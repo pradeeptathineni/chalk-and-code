@@ -43,6 +43,8 @@ Only when the axis starts at **zero**. If it starts at 96, a value of 98 gets a 
 
 Before reading any chart, read the **title**, both **axes** and their **units**, and check where the axis starts. Bar charts should start at zero, because the bar's length is the message.
 
+A **circle chart**, also called a pie chart, shows parts of one whole. The full circle is 360°, so a group that is one quarter of the total gets a slice of $360° \div 4 = 90°$.
+
 ## Play with it
 
 Ask eight people how many siblings they have, or use this set: 0, 1, 1, 1, 2, 2, 3, 5. Draw a number line from 0 to 5 and put one dot above the number for every person.

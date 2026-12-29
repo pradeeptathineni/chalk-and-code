@@ -41,7 +41,7 @@ The Scribbler has two kinds of obstacle sensing:
 | `getIR()` | 2, on the robot's front | 1 means clear, **0** means something is close |
 | `getObstacle()` | 3, on the camera add-on (the Fluke) | 0 means nothing seen, up to about 7000, **bigger** is closer |
 
-A **while** loop repeats as long as its test is true:
+A **while** loop checks its test before each pass, including the first, and repeats as long as the test is true:
 
 ```python
 forward(0.5)
@@ -79,7 +79,7 @@ stop()
 beep(0.5, 880)
 ```
 
-1. `1` means clear, so the loop continues while **both** sides are clear.
+1. `1` means clear, so the loop continues while **both** sides are clear. `and` is true only when both tests are true. `or` is true when at least one test is true.
 2. As soon as either reads `0`, the test is false.
 3. The robot stops and beeps.
 

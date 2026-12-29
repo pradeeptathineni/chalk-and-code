@@ -28,7 +28,7 @@ A scrapyard crane picks up a whole car with a giant magnet, swings it over a pil
 
 "A stronger battery is the only way to make a stronger electromagnet."
 
-It feels right because in a torch, more battery means more light.
+It feels right because in a flashlight, more battery means more light.
 
 More current helps, but so does **more wire**, and the biggest boost of all costs nothing: **put a piece of iron in the middle**.
 
@@ -41,6 +41,8 @@ An **electromagnet** is a coil of wire with current flowing through it, usually 
 3. **An iron core.** Iron is full of tiny magnetic regions, normally pointing every which way. The coil's field lines them all up, and together they add a field far stronger than the coil's own: hundreds of times stronger in a real electromagnet.
 
 And the best part: **switch off the current and the magnet switches off.** That's how the scrapyard crane drops the car. Electromagnets are everywhere: doorbells, door locks, speakers and headphones, electric motors, MRI scanners in hospitals, and the relays that let a small current switch a big one.
+
+Current is measured in **amps** (A). 1 A is 1,000 milliamps (mA).
 
 ## Play with it
 
@@ -77,7 +79,7 @@ $20 \times 3 = 60$. With the core, $60 \times 40 = 2400$. Without it, the streng
 
 ## Practice
 
-1. You want to double an electromagnet's strength but you can't change the battery. What could you do?
+1. You want to double an electromagnet's strength while the current stays the same. What could you do?
 
 <details><summary>Answer</summary>
 

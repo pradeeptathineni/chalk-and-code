@@ -23,7 +23,7 @@ estimatedMinutes: 30
 
 ## Start here
 
-"If it is raining, take an umbrella. If it is raining **and** windy, take a raincoat." You check the first one first. What happens to the second?
+"If it is raining, take an umbrella. Otherwise, if it is raining **and** windy, take a raincoat." It is raining and windy. What do you take?
 
 ## The common wrong idea
 
@@ -50,6 +50,7 @@ Remember that `0` means something is close.
 - `or` is true when at least one side is true.
 - `elif` is "otherwise, if".
 - `else` catches everything left over.
+- `getStall()` is `True` when the robot is trying to move but cannot.
 
 Put the **most specific** case first. "Both sides blocked" must come before "left blocked", or it can never run.
 

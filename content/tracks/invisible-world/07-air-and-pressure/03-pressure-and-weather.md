@@ -35,7 +35,7 @@ Air pressure changes with **height**, with **temperature**, and from **day to da
 
 ## The idea
 
-**Higher up, less air on top.** At the top of a tall mountain, there's less air above you squashing the air down, so the pressure is lower. At the top of Mount Everest it's only about a third of the pressure at sea level. The chip bag was sealed at the factory near sea level, so the air inside pushes outward harder than the thin mountain air pushes in, and the bag swells. Your ears pop when the air trapped behind your eardrums escapes to match the new pressure outside.
+**Higher up, less air on top.** At the top of a tall mountain, there's less air above you squashing the air down, so the pressure is lower. At the top of Mount Everest it's only about a third of the pressure at sea level. The chip bag was sealed at the factory near sea level, so the air inside pushes outward harder than the thin mountain air pushes in, and the bag swells. Your ears pop when air moves out of, or back into, the space behind your eardrums to match the new pressure outside.
 
 **Hotter air pushes harder.** Heat air and its particles move faster. They hit the walls more often and harder, so in a closed container the pressure goes **up**. That's why a ball left in a hot car gets rock hard, and why tires look a little flat on a cold morning.
 

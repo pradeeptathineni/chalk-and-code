@@ -38,7 +38,7 @@ A still magnet makes nothing. In 1831 Michael Faraday found that a magnet makes 
 
 **Speakers.** A speaker has a coil attached to a paper or plastic cone, sitting next to a magnet. The music arrives as an electric current that changes direction hundreds or thousands of times a second. The coil is pushed in and out just as fast, the cone shakes the air, and you hear sound.
 
-**Generators.** Run it backwards: **move a magnet in and out of a coil, and a current flows**. Moving it in pushes current one way, pulling it out pushes it the other way. Move faster, or use more turns, and you get more current. Most of the world's electricity comes from this (solar panels are the big exception): giant magnets spun inside coils by steam, wind or falling water.
+**Generators.** Run it backwards: **move a magnet in and out of a coil, and a current flows**. Moving it in pushes current one way, pulling it out pushes it the other way. Move faster, use more turns, or use a stronger magnet, and you get more current. Most of the world's electricity comes from this (solar panels are the big exception): giant magnets spun inside coils by steam, wind or falling water.
 
 ## Play with it
 
@@ -87,7 +87,7 @@ No wind means no spinning, so the field through the coils stops changing, and no
 
 <details><summary>Answer</summary>
 
-Faster pedalling spins the generator's magnet faster, so the field through its coil changes faster, which pushes more current through the bulb.
+Faster pedaling spins the generator's magnet faster, so the field through its coil changes faster, which pushes more current through the bulb.
 
 </details>
 
@@ -101,7 +101,7 @@ Faster pedalling spins the generator's magnet faster, so the field through its c
 
 1. A motor turns electrical energy into movement, while a generator turns movement into electrical energy. Each converts energy between these forms.
 2. Faraday found that a changing magnetic field can make a current. The field through the wire must change.
-3. Move the magnet or coil faster, or use a stronger magnet or more coil turns. Each change increases the changing magnetic field through the coil.
+3. Move the magnet or coil faster, or use a stronger magnet or more coil turns. Each change gives a bigger push on the charges in the coil.
 
 </details>
 

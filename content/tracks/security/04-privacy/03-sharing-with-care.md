@@ -46,7 +46,7 @@ Don't post full names with school, home address, phone number, travel plans, pas
 
 **If something goes wrong,** tell a trusted adult. You won't make it worse by telling. Save evidence such as names and times, block and report the account, and don't pay or send more.
 
-If anyone pressures or threatens a young person over private or nude pictures, **that young person is not in trouble**. Don't forward the image, even as evidence. An adult can report to the [CyberTipline](https://report.cybertip.org/) and police. [Take It Down](https://takeitdown.ncmec.org/) can help stop images of someone under 18 from spreading. In an emergency, call your local emergency number.
+If anyone pressures or threatens a young person over private or nude pictures, **that young person is not in trouble**. Don't forward the image, even as evidence. An adult can report to the [CyberTipline](https://report.cybertip.org/) and police. [Take It Down](https://takeitdown.ncmec.org/) can help stop the spread of nude or sexual images taken when the person was under 18, even if they are an adult now. In an emergency, call your local emergency number.
 
 ## Play with it
 
@@ -76,7 +76,7 @@ A classmate asks you to forward an embarrassing video of another student.
 
 <details><summary>Answer</summary>
 
-It isn't yours. Forwarding spreads harm and you become part of it. Don't send it, delete it or follow the school's advice about keeping evidence, tell a trusted adult, and check in kindly with the student.
+It isn't yours. Forwarding spreads harm and you become part of it. Don't send it on. Tell a trusted adult, ask the school whether to keep or delete your copy, and check in kindly with the student.
 
 </details>
 

@@ -55,7 +55,7 @@ function draw() {
 ```
 
 - `x = x + speed` moves it a bit each frame.
-- `||` means "or".
+- `||` means "or", and `&&` means "and".
 - `speed = -speed` turns 3 into −3, so it heads back. The radius is 20, so 20 and 380 are where the edge touches a wall.
 - `background` paints over the last frame.
 

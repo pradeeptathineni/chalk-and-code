@@ -63,7 +63,7 @@ This code is JavaScript with the p5.js library. Open the [p5.js editor](https://
 
 Try this:
 1. Change the circle to `circle(200, 250, 80)`. Predict first. Why is part of it hidden or on top?
-2. Move the circle line below the `rect` lines. What is in front now?
+2. Keep `circle(200, 250, 80)`. Move the yellow fill line and the circle line together below the rect line. What is in front now?
 3. Add `print(mouseX, mouseY);` inside `draw`. Point at each corner and read the numbers.
 
 On paper: on squared paper, put 0, 0 at the top left and number both ways. Draw `rect(2, 1, 4, 3)` in squares.

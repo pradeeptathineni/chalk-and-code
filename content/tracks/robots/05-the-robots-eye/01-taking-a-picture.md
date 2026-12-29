@@ -63,7 +63,7 @@ Run the program. The robot's picture appears in the top corner of the yard.
 Try this:
 1. Drag the robot nearer the red card and run again. How does the red patch change?
 2. Press **Turn robot 45°** twice and run. What does the camera see now?
-3. Change `takePicture()` to `takePicture("gray")`. What happens to the red pixel count, and why?
+3. Change `takePicture()` to `takePicture("gray")`. The red pixel count drops to 0. A gray picture keeps only how light or dark each pixel is. Why can the program no longer find the red card?
 
 ## Worked example
 

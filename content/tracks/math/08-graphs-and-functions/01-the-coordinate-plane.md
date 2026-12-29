@@ -38,7 +38,7 @@ Two number lines cross at the **origin**, $(0, 0)$. The flat one is the **x-axis
 - $x$: right is positive, left is negative
 - $y$: up is positive, down is negative
 
-The axes cut the plane into four **quadrants**, numbered anticlockwise from the top right: I, II, III, IV. A point on an axis is in no quadrant.
+The axes cut the plane into four **quadrants**, numbered counterclockwise from the top right: I, II, III, IV. A point on an axis is in no quadrant.
 
 ## Play with it
 

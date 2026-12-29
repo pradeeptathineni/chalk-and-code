@@ -42,6 +42,8 @@ For the shirt: up 50% gives $40 \times 1.5 = 60$. Then half off gives $60 \times
 
 Always ask: percent of **what**?
 
+To find the **percent off**, divide the drop by the old price. From USD 50 to USD 35 the drop is 15, and $15 \div 50 = 0.30$, so 30% off. To find the **old price**, work out what percent you paid: if USD 90 is 60% of it, then 10% is 15 and 100% is 150.
+
 ## Play with it
 
 [![Hundred grid simulation, discount](../../../sims/hundred-grid/preview.png)](../../../sims/hundred-grid/index.html?mode=discount)

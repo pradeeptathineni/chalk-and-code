@@ -76,7 +76,7 @@ Let input A be 1 if Ann is a knight and 0 if she's a knave, and B the same for B
 
 If you'd rather not build it, make a four-row table on paper and test each case by hand.
 
-Only 01 gives 1. Ann is a knave, so her claim that they're both knights is false. Ben is a knight, and he's right about Ann.
+For the case that gives 1, check both sentences by hand: does each speaker's kind match what they said?
 
 ## Worked example
 

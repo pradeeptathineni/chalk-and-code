@@ -42,6 +42,8 @@ We need about a tenth of a second to hear two sounds as separate. At 340 m/s tha
 
 The many overlapping reflections in a room are called **reverberation**. Hard, flat surfaces reflect most of the sound. Soft, bumpy things such as curtains, rugs, and sofas soak up much of it.
 
+Sound needs something to travel through. It goes faster in water than in air, faster still in steel, and cannot cross a vacuum.
+
 ## Play with it
 
 Find a large blank wall with open ground in front, well away from roads. Go with a grown-up.

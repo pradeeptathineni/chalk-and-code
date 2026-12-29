@@ -92,7 +92,7 @@ Open the simulator in [CircuitVerse](https://circuitverse.org) to test all four 
 3. Delete the AND gate and put an **OR** gate in its place. Wire it the same way. Test all four rows again. Which row would you have gotten wrong if you thought OR means "one or the other, but not both"?
 4. Now build "A AND (NOT B)." Use an AND gate, and put a **NOT** gate on the B wire before it reaches the AND. Test all four rows. Which row is the only one that gives 1?
 
-In step 3, OR gives 1 for 11 because both inputs are on. In step 4, the Output should be 1 only when A is 1 and B is 0. That's the "(NOT A) AND B" column from the table above, with the roles of A and B swapped.
+Check each column you wrote down against the meaning of AND, OR and NOT.
 
 ## Worked example
 

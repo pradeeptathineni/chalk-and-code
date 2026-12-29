@@ -56,6 +56,8 @@ We draw circuits with simple symbols, so anyone can read them.
 | bulb | a circle with a cross in it |
 | switch | a line with a gap and a little arm |
 
+On a bare flashlight bulb, the two contacts are the tip at the bottom and the metal side of the base.
+
 ## Play with it
 
 [![Complete the loop simulation](../../../sims/circuit-loop/preview.png)](../../../sims/circuit-loop/index.html)

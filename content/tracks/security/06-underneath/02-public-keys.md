@@ -49,6 +49,8 @@ With numbers this small, anyone can factor 33 as $3 \times 11$ and work out the 
 
 **In practice,** public-key methods are slow for big messages. A secure web connection uses them to check who it is talking to and to agree on a shared key, then uses fast symmetric encryption for the data. Both ideas together are the heart of **TLS**, the protection behind HTTPS.
 
+The keys can also prove who sent something. Ben marks a notice with his private key, and anyone can check the mark with his public key. This is a **digital signature**. So whoever holds a private key can pass as its owner.
+
 ## Play with it
 
 Use a box and a paper "padlock" (a clip). Hand several open clips to classmates.

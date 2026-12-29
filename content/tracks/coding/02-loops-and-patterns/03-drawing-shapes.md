@@ -44,6 +44,8 @@ repeat 4 times:
 
 Start facing east. On a grid with north up, a right turn from east points south. Four quarter turns add up to 360 degrees, one full turn. The move draws a side; the turn draws no side.
 
+In `(20, -40)`, the first number says how far right and the second how far up. A minus sign means the other way, so `-40` as the second number means 40 below the starting line at 0.
+
 ## Play with it
 
 Use a square sheet of grid paper and a pencil. Mark a starting corner with an arrow. Draw one side four squares long, turn right, and mark the new direction. Repeat until you have drawn four sides. A partner can count passes while you draw.

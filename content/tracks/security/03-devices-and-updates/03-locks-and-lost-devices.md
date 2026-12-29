@@ -51,6 +51,8 @@ It probably holds your email, and email can reset other accounts. It holds photo
 
 Watch out afterwards: a text saying "Your phone has been found, sign in here" may be phishing. Open the official site yourself.
 
+Before you sell or give away a phone, back up what you want, sign out and remove the phone from your accounts, then do a factory reset.
+
 ## Play with it
 
 Write the six steps above on six slips and shuffle them.

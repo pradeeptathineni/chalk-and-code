@@ -52,6 +52,8 @@ Teaching pupils to draw problems and to check how their plan is going both have 
 
 Still stuck after a fair try? Ask for help, and show your work: "I need to find this. I know this. I tried this, and here's where it stopped." That tells a helper exactly where to begin.
 
+A short break can help too. When you come back, you may see the problem in a new way. If you don't, try another move or ask for help.
+
 ## Play with it
 
 Put some coins or buttons on a table. Each one is a person. Lay a piece of string, or draw a line, between two of them for one handshake.

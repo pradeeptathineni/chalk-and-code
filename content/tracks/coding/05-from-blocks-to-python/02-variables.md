@@ -72,7 +72,7 @@ Type the age program.
 
 Try this:
 1. Remove `int(...)` so the line says `age + 1`. Read the error. Which two kinds of thing did it try to add?
-2. Put `int(...)` back, then replace `+ 1` with `* 12`. What does the program tell you now?
+2. Put `int(...)` back. Change `"Next year:"` to `"Age in months:"` and `+ 1` to `* 12`. Predict what it shows for 10.
 3. Type `ten` instead of 10. What happens?
 
 ## Worked example
@@ -147,7 +147,7 @@ print(int(a) + int(b))
 
 <details><summary>Answer</summary>
 
-1. The answer is 10.
+1. 10. Python works out the right side first, $5 + 5$, then stores it in `x`.
 2. It prints:
 
 ```text

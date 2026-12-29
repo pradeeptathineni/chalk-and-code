@@ -118,7 +118,7 @@ The breaker trips because something is wrong: too much current or a fault. Holdi
 
 <details><summary>Answer</summary>
 
-No. Two ordinary switches in series would need both closed, and in parallel either one closed would keep it on. Homes use a pair of two-way switches, each choosing between two wires, so flipping either one changes the light. In logic terms this is like [XOR](../../logic-and-circuits/02-logic-gates/03-nand-nor-xor.md).
+No. Two ordinary switches in series would need both closed, and in parallel either one closed would keep it on. Homes use a pair of two-way switches (called three-way switches in the US), each choosing between two wires, so flipping either one changes the light. In logic terms, flipping either input always flips the output, as in [XOR](../../logic-and-circuits/02-logic-gates/03-nand-nor-xor.md).
 
 </details>
 

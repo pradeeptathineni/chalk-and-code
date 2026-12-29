@@ -48,6 +48,8 @@ Free services often earn money from advertising, which works better with more da
 
 The test to use: **what does this app need to do its job?** Anything more is a choice you can often refuse.
 
+Facts such as a pet's name or first school are also common answers to account security questions.
+
 ## Play with it
 
 Draw a table with the three rows above. Pick a familiar kind of app, such as a map or a game.

@@ -57,6 +57,8 @@ cat. -> 248a128397d8e9c5...
 
 Plain SHA-256 is fast, so it is not enough on its own for passwords. A hash also can't rescue a common password: a thief can hash popular ones and compare.
 
+There are only so many outputs, so with one more input than outputs, two must match. A matching hash shows two copies are the same, not that a file is safe.
+
 ## Play with it
 
 Use the toy hash on your own made-up words.

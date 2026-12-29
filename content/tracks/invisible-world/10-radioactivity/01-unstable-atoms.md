@@ -45,7 +45,7 @@ Most atoms do stay the same forever. But some atoms are **unstable**. Sooner or 
 | **Beta** | a fast electron | a thin sheet of aluminum |
 | **Gamma** | very high-energy light (see [Ultraviolet and beyond](../04-light-we-cant-see/04-ultraviolet-and-beyond.md)) | thick lead or concrete, and even then not all of it |
 
-**Marie Curie** took up Becquerel's mystery, named it "radioactivity", and discovered two brand-new elements, polonium and radium. She became the first person to win two Nobel prizes, in two different sciences. Nobody then knew how dangerous radiation could be, and her notebooks are **still radioactive** today, over a century later. Visitors to the library that keeps them must sign a form and wear protective clothing.
+**Marie Curie** took up Becquerel's mystery. Working with her husband, Pierre, she named it "radioactivity" and discovered two brand-new elements, polonium and radium. She became the first person to win two Nobel prizes, in two different sciences. Nobody then knew how dangerous radiation could be, and her notebooks are **still radioactive** today, over a century later. Visitors to the library that keeps them must sign a form and wear protective clothing.
 
 ## Play with it
 
@@ -56,7 +56,7 @@ Open the sim: [Half-life](../../../sims/half-life/index.html)
 Try this:
 1. Press **Start**. Watch the grid. Can you predict which atom will decay next?
 2. Press **Reset**, then **Start** again. Do the same atoms decay first this time?
-3. Each decay you see is a nucleus throwing out radiation. Watch how fast the decays happen at the start compared with later on. Why does it slow down?
+3. Each decay you see is a nucleus throwing out radiation. Watch how fast the decays happen at the start compared with later on. Why does it slow down? (Hint: count how many atoms are still left to decay.)
 
 ## Worked example
 
