@@ -55,7 +55,7 @@ Then use **stop, check, report**:
 
 1. **Stop.** Don't tap, reply, or open anything.
 2. **Check another way.** Open the app or type the address you already know. Call a number you already had.
-3. **Report and delete.** Tell an adult. Use the report button. In the US, forward a phishing text to 7726 (SPAM), a phishing email to reportphishing@apwg.org, and report scams at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/).
+3. **Report and delete.** Tell someone you trust: a parent or teacher if you're a child, a family member or friend if you're grown. Use the report button. In the US, forward a phishing text to 7726 (SPAM), a phishing email to reportphishing@apwg.org, and report scams at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/).
 
 A web address is read from the right-hand end of the name. In `school.example.login-check.example`, the site is `login-check.example`. The word "school" at the front is only decoration. (Names ending in `.example` are made up for lessons.)
 
@@ -75,7 +75,7 @@ Try this:
 1. **What does it want?** For you to tap and type your password.
 2. **How does it push?** Fear that someone is in your account.
 3. **Check another way.** Don't use the link. Open the game the way you normally do and look at the account's security page.
-4. **Then what?** If nothing is there, report the message and delete it. If there is a real sign-in you don't recognize, change the password from inside the game and tell an adult.
+4. **Then what?** If nothing is there, report the message and delete it. If there is a real sign-in you don't recognize, change the password from inside the game and tell someone you trust.
 
 ## Your turn (faded example)
 
@@ -113,7 +113,7 @@ The unexpected one. You can't connect it to anything you did, and it is pushing 
 
 <details><summary>Answer</summary>
 
-Don't reply. Replying tells the sender the number is live and starts a conversation. Show an adult, check the real shop or bank account directly if you're worried, then report and delete.
+Don't reply. Replying tells the sender the number is live and starts a conversation. Show someone you trust, check the real shop or bank account directly if you're worried, then report and delete.
 
 </details>
 

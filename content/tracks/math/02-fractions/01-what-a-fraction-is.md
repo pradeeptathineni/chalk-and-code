@@ -23,7 +23,11 @@ estimatedMinutes: 25
 
 ## Start here
 
-Two children share a sandwich. One gets a piece, the other gets a piece. One child says, "I got half." Could they be wrong? Draw how.
+Two children share a sandwich. One piece is plainly bigger than the other. Is that a fair share?
+
+You already know this one: no. Hold on to that, because fair shares are what this lesson is about.
+
+Now one child says, "I got half." Could they be wrong? Draw how.
 
 ## The common wrong idea
 
