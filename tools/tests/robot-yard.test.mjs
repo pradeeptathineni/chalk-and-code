@@ -137,3 +137,14 @@ test("with the front sensor unplugged, the unchecked program pushes on the wall 
   assert.equal(said.at(-1), "Stopped: reached the wall");
   assert.equal(sees.bumps, 0);
 });
+
+test("a kept robot from an earlier stage brings its quarter turn, and a finished one opens whole", () => {
+  const { rescue, rescue1, rescue2 } = yard.PROGRAMS;
+  const early = rescue1.code.replace("quarter = 0.6", "quarter = 1.0");
+  const next = yard.carryOver(early, rescue2.code);
+  assert.equal(next.whole, false);
+  assert.ok(next.code.includes("quarter = 1.0") && next.code.includes("def redAt"));
+  assert.equal(yard.carryOver(rescue.code, rescue2.code).whole, true);
+  assert.equal(yard.carryOver(rescue.code, rescue.code).code, rescue.code);
+  assert.equal(yard.carryOver(early, rescue1.code).code, early);
+});

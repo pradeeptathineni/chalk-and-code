@@ -1356,7 +1356,7 @@ while timeRemaining(175):
         else:
             move(0.6, (16 - seen[1]) * 0.02)
     elif state == "home":
-        # your homing behavior goes here (lesson 2 of the rescue run)
+        # your homing behavior goes here
         stop()
         break
     else:
@@ -1437,7 +1437,16 @@ function logText(world) {
   return "time,name,value\n" + world.log.map((r) => `${r.t},${r.name},${Math.round(r.value * 1000) / 1000}`).join("\n") + "\n";
 }
 
-if (typeof module !== "undefined") module.exports = { parse, makeWorld, makeRunner, camera, PROGRAMS, show, move, coasting, lightSensors, obstacleSensors, logText, GEARS, SCENES, CARD_SPOTS, RUN_LIMIT };
+// A kept rescue robot reopening on a page. If the page's starter has stages the kept program lacks (the next
+// lesson of a staged build), the starter stays and only the measured quarter turn comes along.
+function carryOver(kept, starter) {
+  const stages = (text) => new Set(text.match(/state == "\w+"/g) || []).size;
+  if (stages(kept) >= stages(starter)) return { code: kept, whole: true };
+  const line = kept.match(/^quarter = [0-9.]+/m);
+  return { code: line ? starter.replace(/^quarter = [0-9.]+/m, line[0]) : starter, whole: false };
+}
+
+if (typeof module !== "undefined") module.exports = { parse, makeWorld, makeRunner, camera, PROGRAMS, show, move, coasting, lightSensors, obstacleSensors, logText, carryOver, GEARS, SCENES, CARD_SPOTS, RUN_LIMIT };
 
 // ---------------------------------------------------------------- the page
 
@@ -1675,12 +1684,13 @@ if (typeof window !== "undefined") {
           status.textContent = "This is the log you kept. Press Run to make a new one.";
         }
       } else if (scene === "rescue" && data.text.trim() && code.value === starter && !runner) {
-        code.value = data.text;
+        const carried = carryOver(data.text, starter);
+        code.value = carried.code;
         const state = data.state && typeof data.state === "object" ? data.state : {};
         if (Object.hasOwn(GEARS, state.gear)) gear.value = state.gear;
         if (SIDE_ANGLES.includes(Number(state.side))) side.value = String(Number(state.side));
         reset();
-        status.textContent = "This is the robot you kept. Pick the program from the list again to start over.";
+        status.textContent = carried.whole ? "This is the robot you kept. Pick the program from the list again to start over." : "Your design and your quarter turn came with you. This program adds the next stage.";
       }
     });
 

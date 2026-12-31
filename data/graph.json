@@ -3739,6 +3739,44 @@
       "href": "tracks/robots/10-behaviors/03-safe-stops"
     },
     {
+      "id": "unit.robots.rescue-run",
+      "type": "unit",
+      "label": "rescue-run"
+    },
+    {
+      "id": "robots.rescue-run.design-it",
+      "type": "lesson",
+      "label": "Design it",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "robots",
+      "unit": "rescue-run",
+      "summary": "Turn a rescue job into requirements you can measure, then choose the robot's gearing by predicting trip times and checking them.",
+      "href": "tracks/robots/11-the-rescue-run/01-design-it"
+    },
+    {
+      "id": "robots.rescue-run.build-it-in-stages",
+      "type": "lesson",
+      "label": "Build it in stages",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "robots",
+      "unit": "rescue-run",
+      "summary": "Write the rescue robot one state at a time, test each stage before the next, and see what each added rule fixes.",
+      "href": "tracks/robots/11-the-rescue-run/02-build-it-in-stages"
+    },
+    {
+      "id": "robots.rescue-run.test-it-like-an-engineer",
+      "type": "lesson",
+      "label": "Test it like an engineer",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "robots",
+      "unit": "rescue-run",
+      "summary": "Judge the rescue robot by ten runs, not one, change one thing at a time, and tell a real improvement from luck.",
+      "href": "tracks/robots/11-the-rescue-run/03-test-it-like-an-engineer"
+    },
+    {
       "id": "track.security",
       "type": "track",
       "label": "security"
@@ -8277,6 +8315,71 @@
     },
     {
       "source": "robots.behaviors.safe-stops",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.robots.rescue-run",
+      "target": "track.robots",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.rescue-run.design-it",
+      "target": "unit.robots.rescue-run",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.behaviors.safe-stops",
+      "target": "robots.rescue-run.design-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.driving.never-quite-square",
+      "target": "robots.rescue-run.design-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.rescue-run.design-it",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.rescue-run.build-it-in-stages",
+      "target": "unit.robots.rescue-run",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.rescue-run.design-it",
+      "target": "robots.rescue-run.build-it-in-stages",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.behaviors.which-behavior-wins",
+      "target": "robots.rescue-run.build-it-in-stages",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.robots-eye.find-a-color",
+      "target": "robots.rescue-run.build-it-in-stages",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.rescue-run.build-it-in-stages",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.rescue-run.test-it-like-an-engineer",
+      "target": "unit.robots.rescue-run",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.rescue-run.build-it-in-stages",
+      "target": "robots.rescue-run.test-it-like-an-engineer",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.rescue-run.test-it-like-an-engineer",
       "target": "sim.robot-yard",
       "type": "uses-sim"
     },
