@@ -7,7 +7,7 @@ tags: [coding, loops, patterns]
 track: coding
 unit: loops-and-patterns
 prerequisites: [coding.loops-and-patterns.repeat-blocks]
-sims: []
+sims: [card-robot]
 sources:
   - { title: "Scratch, repeat block", url: "https://scratch.mit.edu/help/studio/tips/blocks/repeat/", license: "free to use; see its terms", use: reference }
   - { title: "Blockly, loop blocks", url: "https://github.com/RaspberryPiFoundation/blockly/blob/master/blocks/loops.ts", license: "Apache-2.0", use: reference }
@@ -52,9 +52,18 @@ Check the boundary between passes. The last action of one pass is followed by th
 
 ## Play with it
 
-Use two colors of scrap paper. Lay out red, red, blue, red, red, blue, red. Slide a paper frame over the first three cards. Move it three places and compare the next three. Leave the last card outside the frame.
+[![Card robot simulation, say the repeating group once](../../../sims/card-robot/preview.png)](../../../sims/card-robot/index.html?mode=pattern)
 
-In Scratch, place a repeat block from Control around say blocks for the two colors. Put the leftover say block after the repeat. Use a short wait between words if you need time to watch them. In a Blockly workspace, use available drawing or movement blocks in the same order and trace them on paper if the display runs too quickly.
+Open the sim: [Card robot](../../../sims/card-robot/index.html?mode=pattern)
+
+The outlined squares show a route that takes ten cards the long way.
+
+Try this:
+1. Read the ten cards in the task aloud. Where does the group start again? How many full groups are there, and which card is left over?
+2. Build the same route with a repeat: set the count, add the group's cards inside the repeat, and add the leftover card after it. Press **Run**. The board tells you whether the route matches.
+3. Change the count to 2 and run it. Which card of the long route is the first one missing?
+
+With paper: use two colors of scrap paper. Lay out red, red, blue, red, red, blue, red. Slide a paper frame over the first three cards, move it three places, and compare the next three. Leave the last card outside the frame.
 
 ## Worked example
 

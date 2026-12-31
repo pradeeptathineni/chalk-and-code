@@ -124,6 +124,7 @@ The midday Sun stays high in every month and the days stay about 12 hours long, 
 
 ## Where this goes next
 
+- [Land it](../09-land-it/index.md): use the whole course to predict where a ball lands, then test it
 - [Light is a wave](../../invisible-world/04-light-we-cant-see/01-light-is-a-wave.md), the carrier of the Sun's energy
 
 ## Sources and credits

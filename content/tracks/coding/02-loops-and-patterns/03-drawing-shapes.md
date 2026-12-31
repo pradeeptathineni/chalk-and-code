@@ -7,7 +7,7 @@ tags: [coding, loops, drawing]
 track: coding
 unit: loops-and-patterns
 prerequisites: [coding.loops-and-patterns.spotting-patterns]
-sims: []
+sims: [card-robot]
 sources:
   - { title: "Scratch, repeat block", url: "https://scratch.mit.edu/help/studio/tips/blocks/repeat/", license: "free to use; see its terms", use: reference }
   - { title: "Scratch VM, pen extension", url: "https://github.com/scratchfoundation/scratch-vm/blob/develop/src/extensions/scratch3_pen/index.js", license: "BSD-3-Clause", use: reference }
@@ -48,11 +48,20 @@ In `(20, -40)`, the first number says how far right and the second how far up. A
 
 ## Play with it
 
-Use a square sheet of grid paper and a pencil. Mark a starting corner with an arrow. Draw one side four squares long, turn right, and mark the new direction. Repeat until you have drawn four sides. A partner can count passes while you draw.
+[![Card robot simulation, draw with a move and a turn](../../../sims/card-robot/preview.png)](../../../sims/card-robot/index.html?mode=draw)
 
-In Scratch, add the Pen extension. Put pen up before moving the sprite to a starting point with room to draw. Point it right, put pen down, and place move 40 steps and turn clockwise 90 degrees inside repeat 4. Put pen up after the loop. Run the script and check the starting corner.
+Open the sim: [Card robot](../../../sims/card-robot/index.html?mode=draw)
 
-In a Blockly workspace with drawing blocks, use the matching move and turn blocks inside repeat 4. Block names depend on the workspace. If drawing blocks are absent, trace the same instructions on paper.
+The sim opens with the square from the idea above: four passes of MOVE 40 and TURN RIGHT 90, starting at (-40, 40) facing east.
+
+Try this:
+1. Step through all four passes. Which cards add a line to the drawing, and which only change the Facing column?
+2. Set the passes to 3 and run it, then to 5. Read what the board says each time.
+3. Set the passes to 6 and the move to 20. Find the turn that closes a six-sided shape with the pen facing the way it started.
+
+With paper: mark a starting corner with an arrow on grid paper. Draw one side four squares long, turn right, and mark the new direction. Repeat until you have drawn four sides.
+
+In Scratch, add the Pen extension. Put pen up, move the sprite to a starting point with room to draw, point it right, and put pen down. Place move 40 steps and turn clockwise 90 degrees inside repeat 4, and put pen up after the loop.
 
 ## Worked example
 

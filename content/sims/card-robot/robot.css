@@ -1,0 +1,59 @@
+/* card-robot/robot.css - The board, the cards, and the trace table. Colors come from ../lib/sim.css. */
+[hidden] { display: none !important; }
+
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+@media (max-width: 640px) { .split { grid-template-columns: minmax(0, 1fr); } }
+.side { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.sim .stage { line-height: 1.2; }
+
+/* The grid. Row 0 is at the bottom, so rows are laid out from the top row down. */
+.board { display: grid; gap: 4px; max-width: 420px; margin: 0 auto; }
+.board .axis { color: var(--chalk-dim); font-size: 0.8rem; display: grid; place-items: center; min-width: 1.2rem; }
+.square { position: relative; aspect-ratio: 1; border: 1px solid var(--chalk-dim); border-radius: 6px; background: rgba(255, 255, 255, 0.04); color: var(--chalk); font: inherit; padding: 0; display: grid; place-items: center; }
+button.square { cursor: pointer; }
+.square:focus-visible { outline: 2px solid var(--chalk-blue); outline-offset: 2px; }
+.square.blocked { background: repeating-linear-gradient(45deg, rgba(242, 159, 181, 0.35) 0 6px, transparent 6px 12px); border-color: var(--chalk-pink); }
+.square.goal { border: 2px dashed var(--chalk-green); }
+.square.been { background: rgba(143, 201, 242, 0.16); }
+.square.path { border: 2px dotted var(--chalk-blue); }
+.square.guess { box-shadow: inset 0 0 0 3px var(--chalk-yellow); }
+.square .mark { font-size: 0.8rem; color: var(--chalk-dim); position: absolute; top: 3px; left: 5px; }
+.square.goal .mark { color: var(--chalk-green); }
+.square.blocked .mark { color: var(--chalk-pink); }
+.robot { width: 62%; height: 62%; transition: transform 0.25s ease; }
+.robot path { fill: var(--chalk-yellow); }
+@media (prefers-reduced-motion: reduce) { .robot { transition: none; } }
+
+.caption { color: var(--chalk-dim); font-size: 0.85rem; line-height: 1.3; max-width: 420px; margin: 8px auto 0; }
+
+/* The drawing board for the pen. */
+.paper { width: 100%; max-width: 420px; display: block; margin: 0 auto; border: 1px solid var(--board-line); border-radius: 8px; background: rgba(255, 255, 255, 0.04); }
+.paper .dot { fill: var(--chalk-dim); opacity: 0.5; }
+.paper .line { stroke: var(--chalk); stroke-width: 2.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.paper .start { fill: none; stroke: var(--chalk-green); stroke-width: 2; }
+.paper .pen { fill: var(--chalk-yellow); }
+.paper text { fill: var(--chalk-dim); font-size: 11px; }
+
+/* The program. */
+.part { border: 1px solid var(--board-line); border-radius: 8px; padding: 8px 10px; background: rgba(255, 255, 255, 0.05); margin-bottom: 8px; }
+.part h2 { font-size: 0.95rem; font-weight: 600; margin: 0 0 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.part.loop { border-color: var(--chalk-blue); }
+.part input[type="number"], .controls input[type="number"] { font: inherit; width: 4.2rem; padding: 2px 6px; border-radius: 6px; border: 1px solid var(--chalk-dim); background: transparent; color: var(--chalk); }
+.cards { display: flex; flex-wrap: wrap; gap: 6px; min-height: 2.3rem; align-items: center; }
+.cards .none { color: var(--chalk-dim); font-size: 0.9rem; }
+.card { font: inherit; font-size: 0.9rem; letter-spacing: 0.02em; padding: 5px 10px; border-radius: 6px; border: 1px solid var(--chalk-dim); background: var(--panel); color: var(--ink); cursor: pointer; }
+.card[aria-pressed="true"] { outline: 3px solid var(--chalk-blue); outline-offset: 1px; }
+.card.now { background: var(--chalk-yellow); border-color: var(--chalk-yellow); }
+.card:focus-visible { outline: 2px solid var(--chalk-blue); outline-offset: 2px; }
+.where { display: flex; gap: 8px; align-items: center; font-size: 0.95rem; margin-bottom: 6px; }
+.where select { font: inherit; padding: 3px 6px; border-radius: 6px; border: 1px solid var(--chalk-dim); background: var(--board); color: var(--chalk); }
+.add { display: flex; flex-direction: column; gap: 8px; }
+.buttons button:disabled { opacity: 0.45; cursor: default; }
+.say { margin: 0; font-size: 1rem; min-height: 2.6em; }
+
+/* The trace: the table a learner would write by hand. */
+.trace { border-collapse: collapse; width: 100%; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+.trace th, .trace td { text-align: left; padding: 4px 10px; border-bottom: 1px solid var(--board-line); }
+.trace th { color: var(--chalk-dim); font-weight: 600; }
+.trace tr.stopped td { color: var(--chalk-pink); }
+.trace tr:last-child td { color: var(--chalk-yellow); }

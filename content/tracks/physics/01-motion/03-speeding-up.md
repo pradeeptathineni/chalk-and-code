@@ -36,9 +36,26 @@ Acceleration is about how velocity is **changing**, not what it is right now. At
 
 ## The idea
 
+**Acceleration** is how fast the velocity changes:
+
 $$a = \frac{\Delta v}{\Delta t}$$
 
-When $a$ is constant, four equations cover everything. Each one leaves out one quantity, which is how you pick:
+Its unit is meters per second, per second, written $\text{m/s}^2$. Read $a = 2\text{ m/s}^2$ as "the velocity grows by 2 m/s every second". Starting from rest:
+
+| time (s) | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| velocity (m/s) | 0 | 2 | 4 | 6 | 8 |
+
+Acceleration has a sign, as velocity does. When the two signs match, the object speeds up. When they differ, it slows down. A cart with $v = -4\text{ m/s}$ and $a = +1.5\text{ m/s}^2$ is moving in the negative direction and slowing.
+
+**The velocity graph holds everything.** With constant acceleration, the $v$–$t$ graph is a straight line that starts at $v_0$, the velocity at time zero.
+
+- Its **slope** is the acceleration. After a time $t$ the velocity has changed by $at$, so $v = v_0 + at$.
+- The **area** under it is the displacement. The shape under the line is a trapezoid with sides $v_0$ and $v$ and width $t$, so $\Delta x = \tfrac12 (v_0 + v)\thinspace t$. In words: the average of the first and last velocity, times the time.
+
+The other two equations are those two put together. Write $v_0 + at$ in place of $v$ in the area, and $v$ drops out: $\Delta x = v_0 t + \tfrac12 a t^2$. Write $(v - v_0)/a$ in place of $t$, and the time drops out: $v^2 = v_0^2 + 2a\thinspace \Delta x$.
+
+So there are four equations, and each one leaves out one quantity. Pick the one that leaves out what you neither know nor want:
 
 | Equation | Leaves out |
 |---|---|
@@ -47,11 +64,9 @@ When $a$ is constant, four equations cover everything. Each one leaves out one q
 | $v^2 = v_0^2 + 2a\thinspace \Delta x$ | $t$ |
 | $\Delta x = \tfrac12 (v_0 + v)\thinspace t$ | $a$ |
 
-On graphs:
+They hold only while $a$ stays constant.
 
-- acceleration is the **slope** of the $v$–$t$ graph
-- displacement is the **area** under the $v$–$t$ graph
-- with constant, non-zero acceleration the $x$–$t$ graph is a **parabola**
+On the position graph, steepness is velocity. With constant, non-zero acceleration the steepness changes steadily, so the $x$–$t$ graph is a curve called a **parabola**.
 
 ## Play with it
 
@@ -60,7 +75,7 @@ On graphs:
 Open the sim: [Motion graphs](../../../sims/motion-graphs/index.html)
 
 Try this:
-1. Press **Try: turn around** ($v_0 = 5$, $a = -2$). Pause when the velocity graph crosses zero. Look at the acceleration graph at that moment. Is it zero?
+1. Press **Try: turn around** ($v_0 = 5$, $a = -2$), then **Go**. Pause when the velocity graph crosses zero. Look at the acceleration graph at that moment. Is it zero?
 2. Set $v_0 = -4$ and $a = +1.5$. Is the cart speeding up or slowing down at first? Does the sign of $a$ alone tell you?
 3. Watch the position graph curve. Where is it steepest? Check that against the velocity graph at the same time.
 

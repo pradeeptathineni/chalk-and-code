@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:5c0638edf02442de3bd7b0600778ea00374d7619ce8ddd9ef9df2658673a48e2",
+  "version": "sha256:cc871702a9e9f9f5cb63ff2f0679caa362a352fc4d07a9d6ea1ee2810a74a8df",
   "units": [
     {
       "id": "math.number-sense",
@@ -608,10 +608,10 @@
       "lessons": [
         "invisible-world.magnets-and-electricity.a-wire-makes-a-magnet",
         "invisible-world.magnets-and-electricity.electromagnets",
+        "invisible-world.magnets-and-electricity.motors-and-generators",
         "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
         "invisible-world.magnets-and-electricity.the-push-on-a-wire",
         "invisible-world.magnets-and-electricity.moving-charges-curve",
-        "invisible-world.magnets-and-electricity.motors-and-generators",
         "invisible-world.magnets-and-electricity.faradays-law",
         "invisible-world.magnets-and-electricity.the-field-pushes-back",
         "invisible-world.magnets-and-electricity.alternating-current",

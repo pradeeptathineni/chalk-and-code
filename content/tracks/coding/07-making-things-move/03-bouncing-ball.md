@@ -161,6 +161,7 @@ Gravity does not touch `vx`. It pulls only down.
 
 ## Where this goes next
 
+- [Lists](../08-lists-and-text/01-lists.md): back in Python, one name that holds many values.
 - [Physics](../../physics/index.md): the same two updates describe motion with any acceleration.
 - [Speeding up: acceleration](../../physics/01-motion/03-speeding-up.md)
 
