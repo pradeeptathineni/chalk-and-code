@@ -39,7 +39,7 @@ const spec = () => V.TASKS[task];
 // The height of the drawing for the chosen task, in drawing units
 const ROW = 28;
 const WAVE = 52;
-const heightOf = (key) => (V.TASKS[key].want ? 44 + 2 ** V.TASKS[key].inputs.length * ROW + 64 : 16 + (V.TASKS[key].inputs.length + V.TASKS[key].outputs.length) * WAVE + 96);
+const heightOf = (key) => (V.TASKS[key].want ? 44 + 2 ** V.TASKS[key].inputs.length * ROW + 10 : 16 + (V.TASKS[key].inputs.length + V.TASKS[key].outputs.length) * WAVE + 34);
 
 function refresh() {
   if (!readouts) return;
@@ -50,6 +50,10 @@ function refresh() {
   readouts.set("gates", count ? count.words : "fix the text first");
   readouts.set("done", `${keys.filter((key) => passed[key]).length} of ${keys.length} parts work`);
   note = "";
+  const checked = result && result.rows.length;
+  document.getElementById("legend").textContent = spec().want
+    ? checked ? "A green row came out right. A pink row shows what your part gave, then what it should give in ( )." : "The table shows what each output should be. Press Check my part to try your text against it."
+    : checked ? "Time runs left to right. A ring is a look at the output: green came out right, pink came out wrong." : "Time runs left to right. A ring marks a moment the output will be looked at, and the level it should be at.";
   redraw();
 }
 function open(key) {
@@ -164,10 +168,6 @@ new p5((p) => {
     t.inputs.forEach((n, i) => p.text(n, left + i * inW + inW / 2, 22));
     t.outputs.forEach((n, i) => p.text(n, outLeft + i * outW + outW / 2, 22));
     const rowsEnd = 44 + 2 ** t.inputs.length * ROW;
-    p.textSize(16);
-    p.textAlign(p.LEFT, p.TOP);
-    p.text(result && result.rows.length ? "A green row came out right. A pink row shows what your part gave, then what it should give in ( )." : "This is what each output should be. Press Check my part to try your text against it.", left, rowsEnd + 12, W - 32, 50);
-    p.textAlign(p.CENTER, p.CENTER);
     p.stroke(Chalk.dim);
     p.strokeWeight(1);
     p.line(outLeft - 11, 10, outLeft - 11, rowsEnd);
@@ -250,8 +250,6 @@ new p5((p) => {
     t.script.forEach((step, i) => { if (step.set.clk === 1) p.text(`${++ticks}`, left + i * stepW + stepW / 2, foot); });
     p.textAlign(p.RIGHT, p.CENTER);
     p.text("tick", left - 12, foot);
-    p.textAlign(p.LEFT, p.TOP);
-    p.text(result && result.rows.length ? "Time runs left to right. A ring is a look at the output: green came out right, pink came out wrong." : "Time runs left to right. A ring marks a moment the output will be looked at, and the level it should be at.", 16, foot + 18, W - 32, 50);
   }
 
   p.draw = () => {
