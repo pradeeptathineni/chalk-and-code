@@ -31,7 +31,7 @@
 .safe pre.page { margin: 0; padding: 12px; border-radius: 8px; background: #fbfaf6; color: #22302a; font: 0.9rem / 1.5 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
 /* A made-up phone or browser screen is always dark ink on light paper, whatever the board's colors */
 .safe .screen { border-radius: 10px; background: #fbfaf6; color: #22302a; padding: 10px 12px; display: grid; gap: 8px; border: 1px solid var(--board-line, #2b4237); overflow-wrap: anywhere; }
-.safe .screen button, .safe .screen select { color: #22302a; border-color: #5b6a62; background: #ffffff; }
+.safe .screen button, .safe .screen select { color: #22302a; border-color: #5b6a62; background: #ffffff; color-scheme: light; }
 .safe .screen .small { color: #4d5b54; }
 .safe .screen .good { color: #1b6b3a; }
 .safe .screen .bad { color: #a3243b; }
