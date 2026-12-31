@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Code pad</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <link rel="stylesheet" href="pad.css" />
+  </head>
+  <body>
+    <main class="sim pad">
+      <h1 id="title">Code pad: write Python and run it</h1>
+      <p class="hint" id="task"></p>
+      <div class="pad-grid">
+        <section class="pad-code" aria-label="Your program">
+          <div class="editor" id="editor">
+            <div class="gutter" id="gutter" aria-hidden="true"></div>
+            <div class="sheet">
+              <pre class="paint" id="paint" aria-hidden="true"></pre>
+              <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" wrap="off" aria-label="Python program" aria-describedby="keys"></textarea>
+            </div>
+          </div>
+          <p class="hint small" id="keys">Tab indents. To leave the editor with the keyboard, press Esc, then Tab.</p>
+          <div class="buttons" id="buttons">
+            <button type="button" class="primary" id="run">Run</button>
+            <button type="button" id="step">Step</button>
+            <button type="button" id="stop" disabled>Stop</button>
+            <button type="button" id="check" hidden>Check my work</button>
+            <button type="button" id="tests" hidden>Run tests</button>
+            <button type="button" id="reset">Start over</button>
+            <button type="button" id="keep">Keep a copy</button>
+          </div>
+        </section>
+        <section class="pad-side">
+          <div class="board" id="board" hidden>
+            <canvas id="canvas" width="400" height="400" tabindex="0" role="img" aria-label="Drawing board"></canvas>
+            <div class="buttons keys" id="keypad" hidden></div>
+            <div class="buttons"><button type="button" id="picture">Save picture</button></div>
+          </div>
+          <div class="error" id="error" role="alert" hidden></div>
+          <h2 id="out-title">Output</h2>
+          <pre class="output" id="output" aria-live="polite" aria-labelledby="out-title" tabindex="0"></pre>
+          <div class="typing" id="typing" hidden>
+            <label for="typed" id="typed-label">The program is waiting for you to type:</label>
+            <div class="row"><input id="typed" type="text" autocomplete="off" autocapitalize="off" /><button type="button" class="primary" id="enter">Enter</button></div>
+          </div>
+          <div class="results" id="results" aria-live="polite" hidden></div>
+          <div class="names" id="names" hidden>
+            <h2>What the names hold</h2>
+            <div id="names-body"></div>
+          </div>
+        </section>
+      </div>
+      <p class="hint small" id="status" aria-live="polite"></p>
+      <p class="hint small">This pad runs neon1's own small Python, made for these lessons. It has the parts the course teaches, and says so plainly when it meets a part it doesn't have. A program that runs here runs the same in Python on a computer.</p>
+    </main>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="py-read.js"></script>
+    <script src="py-run.js"></script>
+    <script src="turtle.js"></script>
+    <script src="starters.js"></script>
+    <script src="checks.js"></script>
+    <script src="pad.js"></script>
+  </body>
+</html>

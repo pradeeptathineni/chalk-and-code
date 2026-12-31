@@ -1,0 +1,52 @@
+/* inspector/inspector.css - The practice inspector's layout: a small page on paper, and under or beside it the Elements and Console tabs. */
+
+.insp { --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; --paper: color-mix(in srgb, var(--chalk) 7%, var(--board)); }
+.insp [hidden] { display: none !important; }
+.insp h2 { font-size: 0.95rem; margin: 10px 0 4px; color: var(--chalk-dim); font-weight: 600; }
+.insp .small { font-size: 0.85rem; }
+.insp code { font-family: var(--mono); }
+.insp-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+@media (min-width: 760px) { .insp-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: start; } }
+.insp button { font: inherit; min-height: 44px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--chalk-dim); background: transparent; color: var(--chalk); cursor: pointer; touch-action: manipulation; }
+.insp .buttons { margin-top: 8px; }
+
+/* The made-up page is always dark ink on light paper, as most sites are, whatever the board's colors */
+.tabstrip { display: flex; padding: 6px 8px 0; border: 1px solid var(--board-line, #2b4237); border-bottom: 0; border-radius: 8px 8px 0 0; background: var(--paper); }
+.tabname { padding: 4px 12px; border-radius: 8px 8px 0 0; background: #fbfaf6; color: #22302a; font-size: 0.85rem; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.site { padding: 12px 14px; border: 1px solid var(--board-line, #2b4237); border-radius: 0 0 8px 8px; background: #fbfaf6; color: #22302a; font-family: Georgia, "Times New Roman", serif; min-height: 13em; }
+.site > *, .site li { cursor: pointer; border-radius: 4px; overflow-wrap: anywhere; }
+.site h1 { margin: 0 0 6px; font-weight: 700; }
+.site p { margin: 6px 0; }
+.site ul { margin: 8px 0; }
+.site .page-button { font: inherit; font-family: system-ui, sans-serif; min-height: 44px; padding: 6px 14px; border-radius: 8px; border: 1px solid #22302a; background: #ffffff; color: #22302a; }
+.site .lit { outline: 3px solid #1565c0; outline-offset: 2px; }
+
+.tabs { display: flex; gap: 6px; }
+.insp .tabs button { border-radius: 8px 8px 0 0; border-bottom: 0; }
+.insp .tabs button[aria-selected="true"] { background: var(--paper); border-color: var(--chalk); font-weight: 700; }
+.count { display: inline-block; min-width: 1.4em; padding: 0 5px; border-radius: 999px; background: var(--chalk-pink); color: var(--board); font-size: 0.8rem; font-weight: 700; }
+#elements, #console { border: 1px solid var(--board-line, #2b4237); border-radius: 0 8px 8px 8px; padding: 8px; background: var(--paper); }
+.lines { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.insp .lines button { display: block; inline-size: 100%; text-align: start; min-height: 36px; padding: 4px 8px; border: 1px solid transparent; border-radius: 6px; font: 0.85rem / 1.4 var(--mono); overflow-wrap: anywhere; }
+.insp .lines button.deep { padding-inline-start: 28px; }
+.insp .lines button[aria-pressed="true"] { border-color: var(--chalk-blue); background: color-mix(in srgb, var(--chalk-blue) 18%, transparent); }
+.detail { margin-top: 8px; padding-top: 4px; border-top: 1px solid var(--board-line, #2b4237); display: grid; gap: 6px; }
+.detail label { display: grid; grid-template-columns: 5.5em minmax(0, 1fr); gap: 8px; align-items: center; font: 0.9rem var(--mono); color: var(--chalk-dim); }
+.insp input[type="text"] { min-width: 0; font: 16px var(--mono); background: transparent; color: var(--chalk); border: 0; border-bottom: 1px solid var(--chalk-dim); padding: 6px 2px; }
+.insp input:focus-visible, .insp button:focus-visible { outline: 2px solid var(--chalk-blue); outline-offset: 2px; }
+.rules { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.rules li { display: grid; grid-template-columns: 24px 7em minmax(0, 1fr); gap: 8px; align-items: center; font: 0.9rem var(--mono); }
+.rules input[type="checkbox"] { inline-size: 22px; block-size: 22px; }
+.rules li.off span, .rules li.off input[type="text"] { text-decoration: line-through; opacity: 0.6; }
+.screen { margin: 0; height: 12em; overflow: auto; padding: 8px; color: var(--chalk); font: 0.9rem / 1.45 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+.screen .typed { color: var(--chalk-blue); }
+.screen .bad { color: var(--chalk-pink); }
+.line { display: flex; gap: 8px; align-items: center; padding-top: 8px; border-top: 1px solid var(--board-line, #2b4237); }
+.line label { font: 0.95rem var(--mono); color: var(--chalk-green); }
+.line input { flex: 1; }
+.steps { margin: 0; padding-left: 1.4em; display: grid; gap: 6px; }
+.steps li.ok { color: var(--chalk-green); }
+.steps li.ok::marker { content: "✓  "; }
+.insp #done { margin-top: 8px; color: var(--chalk-green); }
+.insp .steps code, .insp .hint code { overflow-wrap: anywhere; }
+.insp .steps li, .insp .hint { min-width: 0; overflow-wrap: anywhere; }

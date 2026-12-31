@@ -139,6 +139,38 @@ You're welcome to teach with, adapt and share this material:
 | [OpenStax Introduction to Python Programming, 6.5 Return values](https://openstax.org/books/introduction-python-programming/pages/6-5-return-values) | CC BY-NC-SA 4.0 | reference | Coding |
 | [The Python Tutorial, Modules](https://docs.python.org/3/tutorial/modules.html) | PSF-2.0 | reference | Coding |
 | [The Python Standard Library, random](https://docs.python.org/3/library/random.html) | PSF-2.0 | reference | Coding |
+| [Python Standard Library, Built-in Functions: input](https://docs.python.org/3/library/functions.html#input) | PSF-2.0 | reference | Coding |
+| [Python Standard Library, pdb, The Python Debugger](https://docs.python.org/3/library/pdb.html) | PSF-2.0 | reference | Coding |
+| [The Python Tutorial, 5.1 More on Lists](https://docs.python.org/3/tutorial/datastructures.html#more-on-lists) | PSF-2.0 | reference | Coding |
+| [The Python Tutorial, 4.2 for Statements](https://docs.python.org/3/tutorial/controlflow.html#for-statements) | PSF-2.0 | reference | Coding |
+| [The Python Tutorial, 5.6 Looping Techniques](https://docs.python.org/3/tutorial/datastructures.html#looping-techniques) | PSF-2.0 | reference | Coding |
+| [The Python Tutorial, 3.1.2 Text](https://docs.python.org/3/tutorial/introduction.html#text) | PSF-2.0 | reference | Coding |
+| [Python Standard Library, String Methods](https://docs.python.org/3/library/stdtypes.html#string-methods) | PSF-2.0 | reference | Coding |
+| [The Python Tutorial, 5.1.4 Nested List Comprehensions](https://docs.python.org/3/tutorial/datastructures.html#nested-list-comprehensions) | PSF-2.0 | reference | Coding |
+| [Python FAQ, How do I create a multidimensional list?](https://docs.python.org/3/faq/programming.html#how-do-i-create-a-multidimensional-list) | PSF-2.0 | reference | Coding |
+| [The Python Tutorial, 5.5 Dictionaries](https://docs.python.org/3/tutorial/datastructures.html#dictionaries) | PSF-2.0 | reference | Coding |
+| [RFC 4180, Common Format for Comma-Separated Values (CSV) Files](https://www.rfc-editor.org/rfc/rfc4180) | IETF Trust | reference | Coding |
+| [Python Standard Library, csv](https://docs.python.org/3/library/csv.html) | PSF-2.0 | reference | Coding |
+| [Python Standard Library, bisect](https://docs.python.org/3/library/bisect.html) | PSF-2.0 | reference | Coding |
+| [Python documentation, Sorting Techniques](https://docs.python.org/3/howto/sorting.html) | PSF-2.0 | reference | Coding |
+| [The Python Tutorial, Errors and Exceptions](https://docs.python.org/3/tutorial/errors.html) | PSF-2.0 | reference | Coding |
+| [pytest documentation, Get Started](https://docs.pytest.org/en/stable/getting-started.html) | MIT | reference | Coding |
+| [Python Standard Library, unittest](https://docs.python.org/3/library/unittest.html) | PSF-2.0 | reference | Coding |
+| [Python Standard Library, turtle](https://docs.python.org/3/library/turtle.html) | PSF-2.0 | reference | Coding |
+| [The Open Group Base Specifications, Shell and Utilities](https://pubs.opengroup.org/onlinepubs/9799919799/) | The Open Group, reference only | reference | Coding |
+| [GNU Coreutils manual](https://www.gnu.org/software/coreutils/manual/) | GFDL-1.3, reference only | reference | Coding |
+| [Python Setup and Usage](https://docs.python.org/3/using/index.html) | PSF-2.0 | reference | Coding |
+| [Visual Studio Code documentation, Python tutorial](https://code.visualstudio.com/docs/python/python-tutorial) | reference only | reference | Coding |
+| [Git reference manual](https://git-scm.com/docs) | reference only | reference | Coding |
+| [Pro Git, by Scott Chacon and Ben Straub](https://git-scm.com/book/en/v2) | CC BY-NC-SA 3.0, reference only | reference | Coding |
+| [MDN Web Docs, What are browser developer tools?](https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools) | CC BY-SA 2.5, reference only | reference | Coding |
+| [Chrome DevTools documentation](https://developer.chrome.com/docs/devtools) | CC BY 4.0, reference only | reference | Coding |
+| [NIST AI 600-1, Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile](https://doi.org/10.6028/NIST.AI.600-1) | Public domain (US government work) | reference | Coding |
+| [Python documentation, dis: Disassembler for Python bytecode](https://docs.python.org/3/library/dis.html) | PSF-2.0 | reference | Coding |
+| [Python documentation, Glossary: interpreted, bytecode, virtual machine](https://docs.python.org/3/glossary.html) | PSF-2.0 | reference | Coding |
+| [Python Wiki, TimeComplexity](https://wiki.python.org/moin/TimeComplexity) | reference only | reference | Coding |
+| [The Python Tutorial, Defining Functions](https://docs.python.org/3/tutorial/controlflow.html#defining-functions) | PSF-2.0 | reference | Coding |
+| [Python Setup and Usage, Using Python on Windows](https://docs.python.org/3/using/windows.html) | PSF-2.0 | reference | Coding |
 | [p5.js reference, circle()](https://p5js.org/reference/p5/circle/) | CC BY-NC-SA 4.0 | reference | Coding |
 | [p5.js reference, createCanvas()](https://p5js.org/reference/p5/createCanvas/) | CC BY-NC-SA 4.0 | reference | Coding |
 | [p5.js reference, draw()](https://p5js.org/reference/p5/draw/) | CC BY-NC-SA 4.0 | reference | Coding |
