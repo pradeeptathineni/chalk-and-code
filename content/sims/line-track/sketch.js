@@ -95,7 +95,7 @@ new p5((p) => {
   p.setup = () => {
     stage = document.getElementById("stage");
     p.createCanvas(W, 540).parent(stage);
-    if (SimKit.keepWords) SimKit.keepWords(p);
+    if (SimKit.keepWords) SimKit.keepWords(p, 13);
     p.textFont("Helvetica");
     p.frameRate(20);
 
@@ -212,7 +212,7 @@ new p5((p) => {
     const span = Math.max(20, Math.ceil(result.time / 5) * 5);
     const tx = (t) => left + ((right - left) * t) / span;
     const ey = (e) => mid - (e / M.REACH) * (height / 2);
-    words("Error: how far the line is from the middle of the sensor row", 12, top - 20, 18, Chalk.chalk);
+    words("Error: how far off-center the line is", 12, top - 20, 18, Chalk.chalk);
     p.stroke(Chalk.dim);
     p.strokeWeight(1);
     p.line(left, top, left, top + height);

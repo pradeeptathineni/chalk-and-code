@@ -240,7 +240,7 @@ new p5((p) => {
     stage = document.getElementById("stage");
     const c = p.createCanvas(W, heightNow());
     c.parent(stage);
-    if (SimKit.keepWords) SimKit.keepWords(p);
+    if (SimKit.keepWords) SimKit.keepWords(p, 13);
     p.textFont("Helvetica");
     p.frameRate(12);
 

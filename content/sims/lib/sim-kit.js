@@ -148,10 +148,11 @@ const SimKit = {
     }
   },
 
-  // A drawing shrinks to fit a phone, but its words stop shrinking at 9 pixels. Words that would then run
-  // off the canvas break onto another line, or move back in.
-  keepWords(p) {
-    p.wordsFloor = 9;
+  // A drawing shrinks to fit a phone, but its words stop shrinking at 9 pixels, or at the floor a sim asks for
+  // (13 is the size of a label on the page around it). Words that would then run off the canvas break onto
+  // another line, or move back in.
+  keepWords(p, floor = 9) {
+    p.wordsFloor = floor;
     const size = p.textSize.bind(p);
     const write = p.text.bind(p);
     const least = () => {
@@ -172,8 +173,9 @@ const SimKit = {
       if (wide <= room) return write(words, x, y);
       const from = horizontal === p.RIGHT ? x - wide : horizontal === p.CENTER ? x - wide / 2 : x;
       const parts = String(words).split(" ");
-      // Nearly fits, or can't be broken: move it in
-      if (parts.length < 3 || wide < room * 1.15 || room < size() * 5) {
+      // Nearly fits, or can't be broken: move it in. Words wider than the whole canvas always break
+      const fits = wide <= right - left;
+      if (parts.length < 2 || (fits && (parts.length < 3 || wide < room * 1.15)) || room < size() * 5) {
         return write(words, x + (from + wide > right ? right - from - wide : left - from), y);
       }
       const lines = [""];

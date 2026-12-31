@@ -6,11 +6,11 @@
 // The numbers come from model.js. Nothing needs dragging: tap, use the sliders, or use the arrow keys.
 
 const W = 540;
-const HEIGHTS = { tank: 500, light: 430 };
+const HEIGHTS = { tank: 500, light: 468 };
 // Tank view: the wall with its openings, the water, and the far side where brightness is drawn. 8 pixels to a centimeter.
 const TK = { wall: 44, right: 452, mid: 250, scale: 8, cell: 6, strip: 458, graph: 484 };
 // Light view: the screen seen face on, 20 pixels to a millimeter, with 0 in the middle
-const LV = { left: 30, right: 510, mid: 270, top: 196, tall: 96, scale: 20 };
+const LV = { left: 30, right: 510, mid: 270, top: 234, tall: 96, scale: 20 };
 
 const S = TwoSlitsModel;
 const VIEWS = ["tank", "light"];
@@ -132,7 +132,7 @@ new p5((p) => {
   p.setup = () => {
     stage = document.getElementById("stage");
     p.createCanvas(W, HEIGHTS.tank).parent(stage);
-    if (SimKit.keepWords) SimKit.keepWords(p);
+    if (SimKit.keepWords) SimKit.keepWords(p, 13);
     p.textFont("Helvetica");
     p.frameRate(12);
 
@@ -290,7 +290,8 @@ new p5((p) => {
     p.text("screen", 480, 150);
     p.text(`${fixed(screen)} m`, (sx + 480) / 2, 148);
     p.textAlign(p.LEFT, p.TOP);
-    p.text("The screen, seen from the front:", LV.left, LV.top - 26);
+    // Its own line, above the markers' letters, so a marker never sits on it
+    p.text("The screen, seen from the front:", LV.left, LV.top - 54);
     // The screen face on: one thin stripe for each pixel across
     for (let px = LV.left; px < LV.right; px++) {
       const mm = (px - LV.mid) / LV.scale;
