@@ -24,7 +24,7 @@ defaultView: learn
 
 Every program you have written so far forgets. A game counts your high score, the program ends, and the score is gone. Run it again and it starts from nothing.
 
-That is because variables live in the computer's working memory, which is cleared when the program stops. To keep something, the program has to put it somewhere that stays: a **file**. A file is text stored under a name, outside the program. Your essays, your photos, and the `.py` file of the program itself are all files.
+That is because variables live in the computer's working memory, which is cleared when the program stops. To keep something, the program has to put it somewhere that stays: a **file**. A file is information stored under a name, outside the program. Your essays, your photos, and the `.py` file of the program itself are all files. This unit uses text files, which hold letters, digits, spaces, and new lines.
 
 ## The common wrong idea
 
@@ -83,7 +83,7 @@ Four things to notice.
 3. `open("notes.txt")` with no letter opens the file for reading. You can also write `"r"`. `f.read()` gives back the whole file as one string.
 4. The text has two new-line characters in it, which is why `print` shows an empty line after it, and why its length is 30 and not 28.
 
-**Why `with`?** A file that is open has to be closed, or the last of what you wrote may never reach it. `with` closes the file for you when the indented lines end, even if an error stops them halfway. After that, `f` is no use:
+**Why `with`?** A file that is open has to be closed, or the last of what you wrote may never reach it. `with` closes the file for you when the indented lines end, even if an error stops them halfway. After that, `f` is no use. `f.closed` says whether the file has been closed:
 
 ```python
 with open("notes.txt", "w") as f:
@@ -121,7 +121,7 @@ Tuesday: 5 laps
 
 So: `"w"` to start the file again, `"a"` to add to it, and nothing or `"r"` to read it.
 
-**A file holds only text.** Try to write a number and Python refuses.
+**A text file holds only text.** Try to write a number and Python refuses.
 
 ```python
 best = 42
@@ -180,7 +180,7 @@ The next lesson shows how to catch it, because the first time a program runs, th
 Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=file-first)
 
 Try this:
-1. Press **Run** and look at `chores.txt` under "The pad's files". Three chores have run together on one line, and then the fourth has wiped them out.
+1. Press **Run** and look at `chores.txt` under "The pad's files". It holds only the fourth chore, which wiped out the other three. Now read the first loop: it wrote those three with no new lines between them, so they ran together.
 2. Fix both faults, so the file ends with four chores, one on each line.
 3. Read the file back and print it. Then write the number of chores to `count.txt`.
 4. Press **Run** twice. The file should still hold four chores, not eight. Then press **Check my work**.
@@ -351,7 +351,7 @@ Saw a heron
 
 1. It is wiped the moment the file is opened.
 2. It closes the file when the indented lines end, so everything written reaches the file.
-3. A file holds only text. Write `str(42)`.
+3. A text file holds only text. Write `str(42)`.
 
 </details>
 

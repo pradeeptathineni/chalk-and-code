@@ -889,7 +889,7 @@ with open("chores.txt", "w") as f:
 
 # Read chores.txt back and print its text here.
 
-# Write the number of chores, 4, to count.txt here. A file holds only text.
+# Write the number of chores, 4, to count.txt here. A text file holds only text.
 `,
     checks: [
       { say: "chores.txt holds four chores, one on each line.", file: "chores.txt", holds: "feed the cat\nwater the plants\ntake out the bins\nsweep the hall" },

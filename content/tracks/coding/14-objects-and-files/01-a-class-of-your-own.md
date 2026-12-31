@@ -37,7 +37,7 @@ KeyError: 'age'
 
 The slip is on line 2, where `agee` has one letter too many. Python had no way to catch it there, because a dictionary may hold any keys at all. Nothing in the program says what a pet is. That knowledge is only in your head.
 
-A **class** writes it down. It says once what every pet has, and Python holds you to it.
+A **class** writes it down. It says once, in one place, what every pet has.
 
 ## The common wrong idea
 
@@ -119,7 +119,7 @@ Pet
 
 `type(rex).__name__` asks an object what kind of thing it is. You have met other kinds already: `int`, `str`, `list`, `dict`. `Pet` is a kind you made.
 
-Now the slip from the start gets caught. Leave out a value, and Python stops on the very line that makes the pet:
+The names `name` and `age` are now spelled once, in `__init__`, instead of again for every pet. And a class catches another slip on the spot. Leave out a value, and Python stops on the very line that makes the pet:
 
 ```python
 class Pet:
@@ -147,7 +147,7 @@ One warning. Python lets you set any attribute from outside, so `tom.agee = 6` q
 Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=class-first)
 
 Try this:
-1. Press **Run**. The class `Book` has no `__init__` yet, so making a book with a title fails. Read the error.
+1. Press **Run**. The class `Book` has no `__init__` yet, so making a book with a title fails. Read the error. The word `pass` is a line that does nothing. It holds the place where your code will go.
 2. Write `__init__` so that a book keeps its `title` and its `pages`.
 3. At the end, make a third book of your own and print its title.
 4. Press **Step** and watch "What the names hold" as each book is made. Then press **Check my work**.

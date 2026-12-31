@@ -426,7 +426,7 @@
   "n": 1,
   "src": "import random\n\nprint(random.randint(1, 6))\n",
   "typed": [],
-  "out": "2\n",
+  "out": "6\n",
   "err": "",
   "random": true
  },
@@ -2114,7 +2114,7 @@
  {
   "file": "content/tracks/coding/14-objects-and-files/06-a-file-line-by-line.md",
   "n": 4,
-  "src": "def load(name):\n    rows = []\n    try:\n        with open(name) as f:\n            for line in f:\n                parts = line.strip().split(\",\")\n                rows.append({\"name\": parts[0], \"points\": int(parts[1])})\n    except FileNotFoundError:\n        print(\"No file yet. Starting fresh.\")\n    return rows\n\nprint(load(\"scores.txt\"))\n",
+  "src": "def load(name):\n    rows = []\n    try:\n        with open(name) as f:\n            for line in f:\n                line = line.strip()\n                if line == \"\":\n                    continue\n                parts = line.split(\",\")\n                rows.append({\"name\": parts[0], \"points\": int(parts[1])})\n    except FileNotFoundError:\n        print(\"No file yet. Starting fresh.\")\n    return rows\n\nprint(load(\"new-scores.txt\"))\n",
   "typed": [],
   "out": "No file yet. Starting fresh.\n[]\n",
   "err": "",
@@ -2231,7 +2231,7 @@
  {
   "file": "content/tracks/coding/14-objects-and-files/07-a-program-that-remembers.md",
   "n": 6,
-  "src": "import json\n\ndef load(name):\n    try:\n        with open(name) as f:\n            return json.load(f)\n    except FileNotFoundError:\n        return []\n\ndef save(table, name):\n    with open(name, \"w\") as f:\n        json.dump(table, f)\n\ndef points_of(row):\n    return row[\"points\"]\n\ndef add_score(table, name, points):\n    table.append({\"name\": name, \"points\": points})\n    return sorted(table, key=points_of, reverse=True)[:3]\n\nfor name, points in [[\"Ana\", 40], [\"Bo\", 65], [\"Cy\", 20], [\"Di\", 50]]:\n    table = load(\"high.json\")\n    table = add_score(table, name, points)\n    save(table, \"high.json\")\n\nfor row in load(\"high.json\"):\n    print(row[\"name\"], row[\"points\"])\n",
+  "src": "import json\n\ndef load(name):\n    try:\n        with open(name) as f:\n            return json.load(f)\n    except FileNotFoundError:\n        return []\n\ndef save(table, name):\n    with open(name, \"w\") as f:\n        json.dump(table, f)\n\ndef points_of(row):\n    return row[\"points\"]\n\ndef add_score(table, name, points):\n    longer = table + [{\"name\": name, \"points\": points}]\n    return sorted(longer, key=points_of, reverse=True)[:3]\n\nfor name, points in [[\"Ana\", 40], [\"Bo\", 65], [\"Cy\", 20], [\"Di\", 50]]:\n    table = load(\"high.json\")\n    table = add_score(table, name, points)\n    save(table, \"high.json\")\n\nfor row in load(\"high.json\"):\n    print(row[\"name\"], row[\"points\"])\n",
   "typed": [],
   "out": "Bo 65\nDi 50\nAna 40\n",
   "err": "",

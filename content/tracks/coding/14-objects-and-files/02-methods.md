@@ -99,7 +99,7 @@ False
 
 You call a method with the object, a dot, the method's name, and brackets: `rex.birthday()`. The object in front of the dot goes in as `self`. That is why the brackets are empty while the method lists one input.
 
-The two methods show the two jobs a method can have. `birthday` **changes** the object and gives nothing back. `is_grown` **reads** the object and gives back an answer. Try to keep each method to one job.
+The two methods show the two jobs a method can have. `birthday` **changes** the object and gives nothing back. `is_grown` **reads** the object and gives back an answer. Try to keep each method to one job. Now and then a method does both: it changes the object and gives back `True` or `False` to say whether the change went through.
 
 A method can take more inputs after `self`, like any function.
 
@@ -179,7 +179,7 @@ Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=class-methods)
 
 Try this:
 1. Press **Run**. The jar's methods do nothing yet, and the last line shows the jar the way Python shows an object with no `__str__`.
-2. Write `add`, then `take`. `take` must refuse to take more coins than the jar holds.
+2. Write `add`, then `take`. `take` must refuse to take more coins than the jar holds, and give back `True` or `False` to say whether the coins came out.
 3. Write `__str__` so the last line prints `Ana's jar: 7 coins`. Then press **Check my work**.
 
 ## Worked example

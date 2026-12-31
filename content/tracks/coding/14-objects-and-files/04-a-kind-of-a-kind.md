@@ -183,8 +183,8 @@ Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=class-kinds)
 
 Try this:
 1. Press **Run**. The class `Ticket` works. A child's ticket is charged the full price, which is wrong, and a group ticket can't be made at all: the last line stops with a `TypeError`.
-2. In `ChildTicket`, replace `cost` so it gives back half the price.
-3. In `GroupTicket`, write `__init__` with `super()` so the ticket also keeps how many `people`, and replace `cost`. Then press **Check my work**.
+2. In `ChildTicket`, replace `cost` so it gives back half the price. Divide with `/`.
+3. In `GroupTicket`, write `__init__` with `super()` so the ticket also keeps how many `people`, and replace `cost` so the group pays the price for each person. Then press **Check my work**.
 
 ## Worked example
 

@@ -32,13 +32,13 @@ Cy,10
 
 `f.read()` would give you all of that as one long string. What you want is one row at a time. A file can be looped over like a list, and each trip of the loop gives the next line.
 
-Every example in this lesson first writes the file it is going to read. That way each one runs by itself, here or on your own computer.
+Every example in this lesson that reads a file writes it first. That way each one runs by itself, here or on your own computer.
 
 ## The common wrong idea
 
 "Each line I read is just the text I can see."
 
-It feels right because that is all an editor shows. Every line also ends with the new-line character, `\n`, and the loop hands it to you along with the rest.
+It feels right because that is all an editor shows. Each line also ends with the new-line character, `\n`, and the loop hands it to you along with the rest. (Only the very last line may lack one, if the file doesn't end with a new line.)
 
 ```python
 with open("names.txt", "w") as f:
@@ -144,13 +144,16 @@ def load(name):
     try:
         with open(name) as f:
             for line in f:
-                parts = line.strip().split(",")
+                line = line.strip()
+                if line == "":
+                    continue
+                parts = line.split(",")
                 rows.append({"name": parts[0], "points": int(parts[1])})
     except FileNotFoundError:
         print("No file yet. Starting fresh.")
     return rows
 
-print(load("scores.txt"))
+print(load("new-scores.txt"))
 ```
 
 It prints:
@@ -192,8 +195,8 @@ Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=file-lines)
 
 Try this:
 1. Look at `scores.txt` under "The pad's files". Some names appear more than once.
-2. Finish `load` so it gives back one dictionary for each line, and an empty list when the file isn't there.
-3. Finish `save_totals` so it writes each person's total to `totals.txt`, with the names in order.
+2. Finish `load` so it gives back one dictionary for each line, with the keys `name` and `points`, and an empty list when the file isn't there.
+3. Finish `save_totals` so it writes each person's total to `totals.txt` on a line such as `Ana,15`, with the names in order from A to Z.
 4. Press **Run**, read `totals.txt`, then press **Check my work**.
 
 ## Worked example
@@ -227,7 +230,7 @@ Bo 34
 Cy 8
 ```
 
-1. The loop does four things to every line, always in this order: strip it, skip it if empty, split it, turn the numbers into numbers.
+1. The loop does four things to each line, in this order: strip it, skip it if empty, split it, turn the numbers into numbers.
 2. `totals.get(name, 0) + pages` is the counting pattern from the dictionaries lesson, adding pages instead of 1.
 3. Sorting a dictionary sorts its keys. `key=totals.get` orders the names by their totals.
 

@@ -259,7 +259,7 @@ Most money in: pen
 ```
 
 1. Each row becomes one `Item`. After that the program never touches positions like `row[2]` again. It says `item.count`, which reads as what it means.
-2. `worth` is a method, so the sum `price * count` is written once. The total, and the key for `max`, both use it.
+2. `worth` is a method, so the calculation `price * count` is written once. The total, and the key for `max`, both use it.
 3. The key function `worth_of` calls the method on whichever item it is handed.
 
 ## Your turn (faded example)

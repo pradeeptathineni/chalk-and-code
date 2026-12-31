@@ -153,7 +153,7 @@ It prints:
 ['first', 'second', 'third']
 ```
 
-The loop stands in for running the program three times. Each trip loads what the trip before saved.
+The loop stands in for running the program three times. Each trip loads what the trip before saved. That is the output the first time. Run it again on a computer and the list has six words, because `notes.json` is still there.
 
 **Objects.** Give the class a method that turns an object into a dictionary. To load, make an object from each dictionary.
 
@@ -230,8 +230,8 @@ def points_of(row):
     return row["points"]
 
 def add_score(table, name, points):
-    table.append({"name": name, "points": points})
-    return sorted(table, key=points_of, reverse=True)[:3]
+    longer = table + [{"name": name, "points": points}]
+    return sorted(longer, key=points_of, reverse=True)[:3]
 
 for name, points in [["Ana", 40], ["Bo", 65], ["Cy", 20], ["Di", 50]]:
     table = load("high.json")
@@ -251,8 +251,9 @@ Ana 40
 ```
 
 1. `load` and `save` are the same two functions as before. They work for any data JSON can hold, so you can carry them from program to program.
-2. `add_score` knows nothing about files. It takes a table and gives back a new one, which makes it easy to test with `assert`.
+2. `add_score` knows nothing about files. It takes a table and gives back a new one, leaving the old one as it was, which makes it easy to test with `assert`.
 3. Each trip of the loop is one "run": load, change, save. Cy's 20 was in the table for a while and was pushed out when Di scored 50.
+4. That is the output the first time. Run the whole program again on a computer and Bo is there twice, because `high.json` still holds the first run's table.
 
 ## Your turn (faded example)
 
