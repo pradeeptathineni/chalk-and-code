@@ -24,7 +24,7 @@ defaultView: learn
 
 Every program you have written so far forgets. A game counts your high score, the program ends, and the score is gone. Run it again and it starts from nothing.
 
-That is because variables live in the computer's working memory, which is cleared when the program stops. To keep something, the program has to put it somewhere that stays: a **file**. A file is information stored under a name, outside the program. Your essays, your photos, and the `.py` file of the program itself are all files. This unit uses text files, which hold letters, digits, spaces, and new lines.
+That is because variables live in the computer's working memory, which is cleared when the program stops. To keep something, the program has to put it somewhere that stays: a **file**. A file is information stored under a name, outside the program. Your essays, your photos, and the `.py` file of the program itself are all files. This unit uses text files, which hold letters, digits, punctuation, spaces, and new lines.
 
 ## The common wrong idea
 

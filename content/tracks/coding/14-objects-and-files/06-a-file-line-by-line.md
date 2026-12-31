@@ -32,7 +32,7 @@ Cy,10
 
 `f.read()` would give you all of that as one long string. What you want is one row at a time. A file can be looped over like a list, and each trip of the loop gives the next line.
 
-Every example in this lesson that reads a file writes it first. That way each one runs by itself, here or on your own computer.
+Every example in this lesson that reads a file writes it first, except the one that shows a missing file. That way each one runs by itself, here or on your own computer.
 
 ## The common wrong idea
 

@@ -119,7 +119,7 @@ Pet
 
 `type(rex).__name__` asks an object what kind of thing it is. You have met other kinds already: `int`, `str`, `list`, `dict`. `Pet` is a kind you made.
 
-The names `name` and `age` are now spelled once, in `__init__`, instead of again for every pet. And a class catches another slip on the spot. Leave out a value, and Python stops on the very line that makes the pet:
+You no longer type `"name"` and `"age"` again for every new pet. And a class catches another slip on the spot. Leave out a value, and Python stops on the very line that makes the pet:
 
 ```python
 class Pet:
