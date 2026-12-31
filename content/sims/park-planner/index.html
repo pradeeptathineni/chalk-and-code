@@ -7,7 +7,9 @@
     <link rel="stylesheet" href="../lib/sim.css" />
     <style>
       [hidden] { display: none !important; }
-      .sim h2 { font-size: 1rem; font-weight: 600; margin: 4px 0 0; }
+      .sim h2 { font-size: 1rem; font-weight: 600; margin: 14px 0 8px; }
+      .sim section { display: flex; flex-direction: column; gap: 10px; }
+      .sim section h2 { margin: 6px 0 -2px; }
       .bill { width: 100%; border-collapse: collapse; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
       .bill th, .bill td { padding: 5px 8px; border-bottom: 1px solid var(--board-line); text-align: right; }
       .bill th:first-child, .bill td:first-child { text-align: left; }
@@ -23,6 +25,7 @@
       <h1>Park planner</h1>
       <p class="hint" id="hint"></p>
       <div class="buttons" id="modes"></div>
+      <div class="controls" id="scale"></div>
       <div class="stage" id="stage"></div>
       <div class="readouts" id="readouts" aria-live="polite"></div>
       <p class="hint" id="say" role="status"></p>
@@ -32,7 +35,6 @@
         <div class="buttons" id="add"></div>
         <h2>Change the chosen part</h2>
         <div class="buttons" id="edit"></div>
-        <div class="controls" id="plan-controls"></div>
       </section>
 
       <section id="price" hidden>

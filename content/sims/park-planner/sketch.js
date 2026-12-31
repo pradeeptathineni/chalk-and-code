@@ -48,7 +48,7 @@ state.chosen = state.items[0];
 const rnd = M.random(Number(query.get("seed")) || Date.now());
 const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const money = (n) => `USD ${Math.round(n).toLocaleString("en-US")}`;
+const money = (n) => `$${Math.round(n).toLocaleString("en-US")}`;
 const tidy = (n, digits = 1) => (Math.abs(n - Math.round(n)) < 0.05 ? `${Math.round(n)}` : n.toFixed(digits));
 const el = (id) => document.getElementById(id);
 
@@ -207,7 +207,7 @@ new p5((p) => {
     } });
 
     const scaleText = (i) => `1 square = ${SCALES[i]} m`;
-    scaleSlider = SimKit.slider(el("plan-controls"), { label: "Scale", min: 0, max: 2, step: 1, value: 1, digits: 0, onChange: (i) => {
+    scaleSlider = SimKit.slider(el("scale"), { label: "Scale", min: 0, max: 2, step: 1, value: 1, digits: 0, onChange: (i) => {
       state.scale = SCALES[i];
       clearWalk();
       scaleSlider.input.previousSibling.lastChild.textContent = scaleText(i);
@@ -216,7 +216,7 @@ new p5((p) => {
     scaleSlider.input.previousSibling.lastChild.textContent = scaleText(1);
     scaleSlider.input.setAttribute("aria-valuetext", scaleText(1));
     scaleSlider.input.addEventListener("input", () => scaleSlider.input.setAttribute("aria-valuetext", scaleText(scaleSlider.value())));
-    SimKit.checkbox(el("plan-controls"), { label: "Fence around the whole plot", onChange: (on) => { state.fenced = on; refresh(); } });
+    SimKit.checkbox(el("scale"), { label: "Fence around the whole plot", onChange: (on) => { state.fenced = on; refresh(); } });
     SimKit.button(el("add"), { label: "Clear the plot", onClick: () => { state.items = []; state.chosen = null; say("An empty plot. Add a part to begin."); refresh(); } });
 
     const budget = SimKit.slider(el("price-controls"), { label: "Budget", min: 10000, max: 150000, step: 5000, value: state.budget, digits: 0, onChange: (v) => {
@@ -275,8 +275,8 @@ new p5((p) => {
     cell = (w - 2 * pad) / M.COLS;
     plotBottom = pad + cell * M.ROWS;
     const chartH = state.mode === "test" ? Math.max(250, Math.min(340, w * 0.42)) : 0;
-    chart = { x: pad + 44, y: plotBottom + 76, w: w - 2 * pad - 54, h: chartH - 68 };
-    const h = Math.round(plotBottom + 40 + chartH);
+    chart = { x: pad + 44, y: plotBottom + 100, w: w - 2 * pad - 54, h: chartH - 70 };
+    const h = Math.round(plotBottom + 62 + chartH);
     if (p.width !== w || p.height !== h) p.resizeCanvas(w, h, true);
   }
   p.windowResized = () => { size(); p.redraw(); };
@@ -382,15 +382,21 @@ new p5((p) => {
       p.fill(SimKit.fade(p, Chalk.chalk, 200));
       p.rect(X(item.x + 0.08), Y(item.y + 0.32), cell * 0.84, cell * 0.36, 2);
     }
-    if (shape !== "spot" && item.kind !== "path") {
+    if (shape !== "spot") {
       // Named only where the name fits inside the part
       const label = M.KINDS[item.kind].label;
       const [l, t, r, b] = M.box(item);
       p.textSize(12);
       const room = shape === "circle" ? item.r * cell * 1.5 : item.w * cell;
-      if (p.textWidth(label) + 8 <= room && (b - t) * cell > p.textSize() * 1.4) {
+      if (p.textWidth(label) + 8 <= room && (b - t) * cell > p.textSize() * 1.25) {
+        const [lx, ly] = [X((l + r) / 2), Y(shape === "circle" ? item.y + item.r * 0.5 : (t + b) / 2)];
+        if (item.kind === "play") {
+          // A plain patch, so the stripes don't run through the word
+          p.noStroke(); p.fill(Chalk.board);
+          p.rect(lx - p.textWidth(label) / 2 - 4, ly - p.textSize() * 0.7, p.textWidth(label) + 8, p.textSize() * 1.4, 3);
+        }
         p.noStroke(); p.fill(Chalk.chalk); p.textAlign(p.CENTER, p.CENTER);
-        p.text(label, X((l + r) / 2), Y(shape === "circle" ? item.y + item.r * 0.5 : (t + b) / 2));
+        p.text(label, lx, ly);
       }
     }
   }
@@ -424,6 +430,19 @@ new p5((p) => {
     p.text(`${5 * state.scale} m`, X(5) + 8, y);
     p.fill(Chalk.dim); p.textAlign(p.RIGHT, p.CENTER);
     p.text(`Whole plot: ${M.COLS * state.scale} m by ${M.ROWS * state.scale} m`, X(M.COLS), y);
+
+    // The two parts too small to carry their names
+    const ky = y + 24;
+    p.stroke(Chalk.green); p.strokeWeight(1.5); p.fill(SimKit.fade(p, Chalk.green, 200));
+    p.circle(X(0) + 7, ky, 14);
+    p.noStroke(); p.fill(Chalk.board); p.circle(X(0) + 7, ky, 3.5);
+    p.fill(Chalk.chalk); p.textAlign(p.LEFT, p.CENTER);
+    p.text("tree", X(0) + 20, ky);
+    const bx = X(0) + 30 + p.textWidth("tree") + 14;
+    p.stroke(Chalk.chalk); p.strokeWeight(1.5); p.fill(SimKit.fade(p, Chalk.chalk, 200));
+    p.rect(bx, ky - 4, 18, 8, 2);
+    p.noStroke(); p.fill(Chalk.chalk);
+    p.text("bench", bx + 25, ky);
   }
 
   function drawRoute() {
