@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:4144e534cb1b176f9b4215657064a54c3a7b8027be67cdf45cf4926b398a620b",
+  "version": "sha256:11680f82e0bd51275390cdb86bc1d1449ea0847b8ff98ae840a0648c2e4bea29",
   "units": [
     {
       "id": "math.number-sense",
@@ -551,7 +551,9 @@
       "lessons": [
         "invisible-world.magnets-and-electricity.a-wire-makes-a-magnet",
         "invisible-world.magnets-and-electricity.electromagnets",
+        "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
         "invisible-world.magnets-and-electricity.the-push-on-a-wire",
+        "invisible-world.magnets-and-electricity.moving-charges-curve",
         "invisible-world.magnets-and-electricity.motors-and-generators",
         "invisible-world.magnets-and-electricity.faradays-law",
         "invisible-world.magnets-and-electricity.alternating-current",
@@ -671,7 +673,8 @@
         "electricity.voltage-current-resistance.ohms-law",
         "electricity.voltage-current-resistance.led-resistor",
         "electricity.voltage-current-resistance.power-and-energy",
-        "electricity.voltage-current-resistance.measuring-with-a-meter"
+        "electricity.voltage-current-resistance.measuring-with-a-meter",
+        "electricity.voltage-current-resistance.any-circuit"
       ]
     },
     {
