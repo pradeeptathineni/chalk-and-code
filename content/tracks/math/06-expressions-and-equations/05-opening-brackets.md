@@ -39,11 +39,13 @@ The rectangle is in two parts. One is 3 by $x$, with area $3x$. The other is 3 b
 
 $$3(x + 4) = 3x + 12$$
 
-That is **opening the brackets**: the number outside multiplies **each** part inside. Its formal name is the distributive property, because the outside number is given out to every part.
+Brackets are also called parentheses. That is **opening the brackets**: the number outside multiplies **each** part inside. Its formal name is the distributive property, because the outside number is given out to every part.
 
 **Taking away works the same way.** For $4(x - 3)$, draw a rectangle 4 high and $x$ wide, then cut 3 off the width. The piece cut off is 4 by 3, so
 
 $$4(x - 3) = 4x - 12$$
+
+The picture needs $x$ to be more than 3, but the rule holds for every number. With $x = 2$ the brackets hold $-1$, and four lots of that is $-4$. And $8 - 12$ is $-4$ too.
 
 **You already do this with numbers.** $7 \times 98$ is $7 \times (100 - 2)$. Open it: $7 \times 100 - 7 \times 2 = 686$. And $6 \times 14$ is $6 \times 10 + 6 \times 4 = 84$. Splitting a rectangle into easy parts is the same move.
 
@@ -60,11 +62,11 @@ $$4(x - 3) = 4x - 12$$
 Open the sim: [Brackets as a rectangle](../../../sims/bracket-area/index.html?mode=open)
 
 Try this:
-1. The board opens with 3(x + 4), and x is 5 long. Count the small squares. How much area is in the x part? Add the two. Is that 3 times the whole width?
+1. The board opens with 3(x + 4), and x is 5 long. Count the small squares in the part that is 4 wide. Add the area of the x part. Is the total 3 times the whole width, 9?
 2. Slide **x stands for** from 1 to 10. Which numbers in "Opened" change? Which part of the drawing changes?
-3. Set **Number outside the brackets** to 5 and **Number inside the brackets** to 2. Before you read it, write the opened form on paper.
-4. Tick **Take away inside the brackets**. Make 4(x − 3) with x at 7. What is cut off, and what is left? Check that the part left is 4 times its width.
-5. Still taking away, slide **x stands for** down to 3 and below. What does the board say? Why can't it draw the rectangle?
+3. Before you move anything, write on paper what 5(x + 2) opens to. Then set **Number outside the brackets** to 5 and **Number inside the brackets** to 2 and check.
+4. Tick **Take away inside the brackets**. Make 4(x − 3) with x at 9. What is cut off, and what is left? The part left is 4 high and 6 wide. Does its area match?
+5. Still taking away, slide **x stands for** down to 3 and below. What does the board say? Why can't it draw the rectangle? The rule in "Opened" still holds.
 6. Untick the box. Find a setting where the squares and the x part have the same area. What must be true of x?
 
 Then on squared paper: draw a rectangle for $6 \times 14$ and split it into $6 \times 10$ and $6 \times 4$. Do the same for $8 \times 23$.

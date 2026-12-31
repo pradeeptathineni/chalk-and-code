@@ -34,9 +34,9 @@ function bracketAreaModel() {
     const fits = fitsX && fitsOnes;
     const greatest = gcd(set.xs, set.ones);
     const inside = fits ? `${lots(set.xs / set.height)} + ${set.ones / set.height}` : null;
-    const written = !fits ? null : set.height === 1 ? `1(${inside})` : `${set.height}(${inside})`;
+    const written = !fits ? null : greatest === 1 ? expression(set) : `${set.height}(${inside})`;
     const say = !fits
-      ? `${set.height} does not divide ${!fitsX && !fitsOnes ? `${set.xs} or ${set.ones}` : !fitsX ? `${set.xs}` : `${set.ones}`} evenly, so no rectangle ${set.height} high has this area.`
+      ? `${set.height} does not divide ${!fitsX && !fitsOnes ? `${set.xs} or ${set.ones}` : !fitsX ? `${set.xs}` : `${set.ones}`} evenly, so ${set.height} can't come out with whole numbers left inside.`
       : set.height === greatest
         ? greatest === 1
           ? `Only 1 divides both ${set.xs} and ${set.ones}, so there is nothing to take out.`

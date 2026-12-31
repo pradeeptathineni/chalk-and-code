@@ -31,7 +31,7 @@ function refresh() {
   for (const key of ["expression", "factored", "note"]) readouts.row(key).style.display = opening ? "none" : "";
   document.getElementById("hint").textContent = opening
     ? "The number outside the brackets is the rectangle's height. What is inside the brackets is its width, in two parts. The area can be written two ways."
-    : "Going backwards: the two parts are given. Try a height. If it divides both parts evenly, that number comes out in front of the brackets.";
+    : "Going backwards: the two parts are given. Try a height. If it divides both parts evenly, that number comes out in front of the brackets. The boxes are a sketch, not to scale.";
   if (opening) {
     readouts.set("brackets", M.withBrackets(open));
     readouts.set("opened", M.opened(open));
@@ -121,7 +121,7 @@ new p5((p) => {
     const a = M.areas(open);
     words(`${M.withBrackets(open)} = ${M.opened(open)}`, W / 2, 24, 22, Chalk.green);
     if (!M.drawable(open)) {
-      words(`x is ${open.x}, too short to take ${open.inside} from`, W / 2, H / 2, 19, Chalk.pink);
+      words(open.x === open.inside ? `x is ${open.x}, so taking ${open.inside} leaves no rectangle` : `x is ${open.x}, too short to take ${open.inside} from`, W / 2, H / 2, 19, Chalk.pink);
       return;
     }
     const xWide = open.x * unit;
@@ -158,7 +158,7 @@ new p5((p) => {
     }
     // The areas, to the right of the rectangle where there is always room
     const noteLeft = left + (open.takeAway ? xWide : xWide + inWide) + 16;
-    words(`x part: ${a.first}`, noteLeft, top + 14, 19, Chalk.blue, p.LEFT);
+    words(`${open.takeAway ? "whole x" : "x part"}: ${a.first}`, noteLeft, top + 14, 19, Chalk.blue, p.LEFT);
     words(`${open.takeAway ? "cut off" : "squares"}: ${a.second}`, noteLeft, top + 46, 19, open.takeAway ? Chalk.pink : Chalk.yellow, p.LEFT);
     words(`${open.takeAway ? "left" : "in all"}: ${a.parts}`, noteLeft, top + 78, 19, Chalk.green, p.LEFT);
   }
@@ -167,7 +167,7 @@ new p5((p) => {
   function drawFactor() {
     const f = M.factor(fac);
     const box = { left: 70, top: 96, tall: 150, first: 210, second: 170 };
-    words(f.written ? `${M.expression(fac)} = ${f.written}` : `${M.expression(fac)} = ${fac.height}( ? )`, W / 2, 24, 22, f.full ? Chalk.green : f.fits ? Chalk.yellow : Chalk.pink);
+    words(f.greatest === 1 && f.fits ? M.expression(fac) : f.written ? `${M.expression(fac)} = ${f.written}` : `${M.expression(fac)} = ${fac.height}( ? )`, W / 2, 24, 22, f.full ? Chalk.green : f.fits ? Chalk.yellow : Chalk.pink);
     p.stroke(Chalk.chalk);
     p.strokeWeight(2);
     p.fill(SimKit.fade(p, Chalk.blue, 70));
@@ -179,7 +179,7 @@ new p5((p) => {
     words(`area ${fac.ones}`, box.left + box.first + box.second / 2, box.top + box.tall / 2, 20, Chalk.chalk);
     words(f.fitsX ? M.lots(fac.xs / fac.height) : "?", box.left + box.first / 2, box.top - 18, 20, f.fitsX ? Chalk.blue : Chalk.pink);
     words(f.fitsOnes ? String(fac.ones / fac.height) : "?", box.left + box.first + box.second / 2, box.top - 18, 20, f.fitsOnes ? Chalk.yellow : Chalk.pink);
-    words(!f.fits ? "This height doesn't fit both parts" : f.full ? "Fully factored" : "It fits, but more can come out", W / 2, H - 40, 19, f.full ? Chalk.green : f.fits ? Chalk.yellow : Chalk.pink);
+    words(!f.fits ? "This height doesn't fit both parts" : f.full ? (f.greatest === 1 ? "Nothing to take out" : "Fully factored") : "It fits, but more can come out", W / 2, H - 40, 19, f.full ? Chalk.green : f.fits ? Chalk.yellow : Chalk.pink);
   }
 
   p.draw = () => {

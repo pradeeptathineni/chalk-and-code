@@ -38,7 +38,7 @@ Nothing is wrong, but it isn't finished. Inside the brackets, 4 and 6 still shar
 A height fits when it divides both parts evenly. For $6x + 9$:
 
 - A height of 3 works: $6x \div 3$ is $2x$ and $9 \div 3 = 3$. So $6x + 9 = 3(2x + 3)$.
-- A height of 2 does not: 2 divides 6, but 9 can't be cut into rows of 2.
+- A height of 2 does not: 2 divides 6, but 9 squares can't be shared into 2 equal rows.
 
 **Use the greatest common factor.** The best height is the largest number that divides both parts. You met it with prime factors. For $8x + 12$, the common factors of 8 and 12 are 1, 2 and 4, so take out 4: $8x + 12 = 4(2x + 3)$.
 
@@ -48,7 +48,7 @@ A height fits when it divides both parts evenly. For $6x + 9$:
 
 **Sometimes nothing comes out.** In $5x + 8$, only 1 divides both 5 and 8. It stays as it is.
 
-**Why bother?** The factored form shows what the expression is made of. $6x + 9$ written as $3(2x + 3)$ tells you it is a multiple of 3 whatever $x$ is. And it tells you one side of a rectangle when you know its area.
+**Why bother?** The factored form shows what the expression is made of. $6x + 9$ written as $3(2x + 3)$ tells you it is a multiple of 3 whenever $x$ is a whole number. And it tells you one side of a rectangle when you know its area.
 
 **A real tool: squared paper.** Draw two boxes side by side and write the areas inside them. Write the height you are trying down the side, then work out what must go along the top.
 
@@ -62,11 +62,11 @@ Try this:
 1. The board opens with 6x + 9 and a height of 3. Slide **Height to try** to 2. What does the board say? Now try 1.
 2. Make 8x + 12 with **How many x** and **The plain number**. Try every height from 1 to 12. Which ones fit? Which one does the board call the greatest?
 3. Make 5x + 8. Does any height other than 1 fit? Why not?
-4. Make 12x + 18. Before you move the height, work out the greatest common factor of 12 and 18. Then check.
+4. Before you touch the sliders, work out the greatest common factor of 12 and 18. Then make 12x + 18, set the height to your answer, and check.
 5. Make 5x + 15. The best height is 5. What is left along the top of the x part?
-6. Set **How many x** to 6. Slide **The plain number** from 1 to 24. For which numbers is 6 the best height?
+6. Set **Height to try** to 6 and **How many x** to 6. Slide **The plain number** from 1 to 24. For which numbers is 6 the best height?
 
-Then on squared paper: draw the two boxes for $9x + 6$ and find the best height. Open your answer to check.
+Then on squared paper: draw the two boxes for $9x + 6$ and find the best height. Open the brackets in your answer to check.
 
 ## Worked example
 
@@ -111,7 +111,7 @@ $3(3x - 4)$. Check: three lots of $3x$ is $9x$, and $3 \times 4 = 12$.
 
 </details>
 
-3. A friend says $6x + 9$ is $3(2x + 9)$. Open their answer to see what went wrong.
+3. A friend says $6x + 9$ is $3(2x + 9)$. Open the brackets in their answer to see what went wrong.
 
 <details><summary>Answer</summary>
 
@@ -127,11 +127,11 @@ No. Only 1 divides both 7 and 10, so there is nothing to take out.
 
 </details>
 
-5. Three friends each buy a ticket costing $x$ dollars and a snack costing USD 4. Write the total two ways, then find it when a ticket is USD 9.
+5. Three friends pay $3x + 12$ dollars in all for the same ticket and snack each. Factor it to find what one friend pays. Then find the total when $x = 9$.
 
 <details><summary>Answer</summary>
 
-Each friend pays $x + 4$, so the total is $3(x + 4)$, which opens to $3x + 12$. With $x = 9$: $3 \times 13 = 39$, and $27 + 12 = 39$. USD 39.
+$3x + 12 = 3(x + 4)$, so each friend pays $x + 4$ dollars: a ticket at $x$ and a snack at 4. With $x = 9$: $3 \times 13 = 39$, and $27 + 12 = 39$. USD 39.
 
 </details>
 
