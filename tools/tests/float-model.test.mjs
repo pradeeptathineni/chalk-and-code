@@ -25,7 +25,7 @@ test("what decides is density, not weight: a big block of pine floats and a smal
 });
 
 test("a floating block sinks in until it has pushed aside its own weight", () => {
-  for (const [material, liquid] of [["pine", "fresh"], ["ice", "fresh"], ["ice", "sea"], ["cork", "oil"], ["steel", "mercury"]]) {
+  for (const [material, liquid] of [["pine", "fresh"], ["ice", "fresh"], ["ice", "sea"], ["cork", "alcohol"], ["steel", "mercury"]]) {
     const share = F.under(material, 0, liquid);
     near(F.aside(400 * share, liquid), F.mass(400, material));
   }
@@ -43,8 +43,8 @@ test("a hollow steel box floats once enough of it is air", () => {
   near(F.mass(1000, "steel", 0.9), 780);
 });
 
-test("ice floats on water and sinks in oil; an egg-like thing floats in the Dead Sea; steel floats on mercury", () => {
-  assert.ok(F.floats("ice", 0, "fresh") && !F.floats("ice", 0, "oil"));
+test("ice floats on water and sinks in rubbing alcohol; an egg-like thing floats in the Dead Sea; steel floats on mercury", () => {
+  assert.ok(F.floats("ice", 0, "fresh") && !F.floats("ice", 0, "alcohol"));
   assert.ok(F.floats("steel", 0, "mercury") && !F.floats("gold", 0, "mercury"));
 });
 
@@ -71,6 +71,21 @@ test("dropped in, a block settles where the sums say: floating at its share, or 
   near(settle("pine", 0, "fresh").depth, 4, 0.05);
   near(settle("ice", 0, "fresh").depth, 8 * 0.92, 0.05);
   near(settle("steel", 0, "fresh").depth, 30, 1e-9);
+  near(settle("gold", 0, "mercury").depth, 30, 1e-9);
   near(settle("steel", 0.9, "fresh").depth, 8 * 0.78, 0.05);
   assert.ok(Math.abs(settle("cork", 0, "dead").speed) < 0.01);
+});
+
+test("the greater force always has the longer arrow: every solid block that sinks, in every liquid and size, on both layouts", () => {
+  for (const [px, most, sy] of [[8.5, 110, 112], [8, 120, 104]]) {
+    for (const material of Object.keys(F.materials)) for (const liquid of Object.keys(F.liquids)) for (let size = 100; size <= 1000; size += 50) {
+      if (F.floats(material, 0, liquid)) continue;
+      const side = Math.cbrt(size), bottom = sy + 25 * px, middle = bottom - (side * px) / 2, room = Math.max(20, sy + 30 * px - 6 - middle);
+      const { down, up } = F.arrows(F.mass(size, material), F.aside(size, liquid), most, room);
+      assert.ok(down > up * 1.02, `${material} ${size} in ${liquid}: ${down} against ${up}`);
+      assert.ok(down <= most + 1e-9 && down <= room + 1e-9 && down >= 3);
+    }
+  }
+  const even = F.arrows(250, 250, 110, 200);
+  near(even.down, even.up);
 });

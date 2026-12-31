@@ -15,7 +15,7 @@
     gold: { name: "Gold", dense: 19.3 },
   };
   const liquids = {
-    oil: { name: "Cooking oil", dense: 0.91 },
+    alcohol: { name: "Rubbing alcohol", dense: 0.87 },
     fresh: { name: "Fresh water", dense: 1 },
     sea: { name: "Sea water", dense: 1.03 },
     dead: { name: "Dead Sea water", dense: 1.24 },
@@ -64,7 +64,7 @@
     const real = materials[hidden.material];
     return guess === hidden.material
       ? { right: true, why: `Yes, it is ${real.name.toLowerCase()}: ${real.dense} grams in each cubic centimeter.` }
-      : { right: false, why: "Not that. In fresh water, the grams the scale loses are the block's size in cubic centimeters. Divide its mass by its size and compare with the table." };
+      : { right: false, why: "Not that. The grams the scale loses in fresh water are the block's size in cm³. Divide its mass by its size. Grams in each cm³: aluminum 2.7, steel 7.8, brass 8.5, gold 19.3." };
   }
 
   // One small step of the block's motion. depth is how far its bottom is below the surface (negative is above it),
@@ -79,5 +79,14 @@
     return { depth: d, speed: v };
   }
 
-  globalThis.FloatModel = { materials, liquids, mass, density, squeeze, push, aside, floats, under, inAir, heldUnder, nearest, mystery, fromScale, judge, step };
+  // How long to draw the two arrows, in the picture's own units. Both grow with the square root of the force, and both are
+  // shrunk by the same factor until the longest fits `most` and the weight arrow fits the `room` under the block, so the
+  // greater force always has the longer arrow.
+  function arrows(weight, lift, most, room) {
+    const down = 26 * Math.sqrt(weight / 100), up = 26 * Math.sqrt(lift / 100);
+    const fit = Math.min(1, most / Math.max(down, up, 1e-9), room / Math.max(down, 1e-9));
+    return { down: down * fit, up: up * fit };
+  }
+
+  globalThis.FloatModel = { arrows,  materials, liquids, mass, density, squeeze, push, aside, floats, under, inAir, heldUnder, nearest, mystery, fromScale, judge, step };
 })();
