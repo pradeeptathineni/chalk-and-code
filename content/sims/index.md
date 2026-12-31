@@ -94,6 +94,7 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Ramp](./ramp/index.html) | gravity on a slope and when things slip | [Friction: the grip between surfaces](../tracks/physics/02-pushes-and-pulls/02-friction.md) |
 | [Roller coaster energy](./energy-coaster/index.html) | height, motion and heat energy on a track | [Roller coasters: height and speed](../tracks/physics/03-energy/02-roller-coasters.md) |
 | [Levers](./levers/index.html) | turning effect, balance, force traded for distance | [Levers and simple machines](../tracks/physics/03-energy/03-levers.md) |
+| [Balance point](./balance-point/index.html) | a loaded plank that balances only over its center of mass, and a cabinet on a tilting board that tips when its center of mass passes the edge of its base | [The balance point](../tracks/physics/03-energy/05-balance-point.md), [Will it tip?](../tracks/physics/03-energy/06-will-it-tip.md) |
 | [Orbit sandbox](./orbit-sandbox/index.html) | fall, orbit or escape from one sideways launch | [Orbits: falling and missing](../tracks/physics/05-space-and-gravity/02-orbits.md) |
 | [Sharing and grouping](./sharing-and-grouping/index.html) | division as sharing, as grouping, and long division by chunks | [What division means](../tracks/math/10-division-and-factors/01-what-division-means.md) |
 | [Prime sieve](./prime-sieve/index.html) | primes left standing when multiples are crossed out; factors as rectangles | [Factors, multiples, and primes](../tracks/math/10-division-and-factors/04-factors-and-primes.md) |

@@ -128,7 +128,7 @@ The engine gains $300 \times 0.5 = 150$ J. Your pull gives the same energy over 
 
 ## Where this goes next
 
-- [Waves and sound](../04-waves-and-sound/index.md), where energy travels
+- [The balance point](./05-balance-point.md), where a whole object's weight acts at one point
 
 ## Sources and credits
 

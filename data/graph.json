@@ -4123,6 +4123,34 @@
       "href": "sims/work-meter/index.html"
     },
     {
+      "id": "physics.energy.balance-point",
+      "type": "lesson",
+      "label": "The balance point: where the weight acts",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "energy",
+      "summary": "Find the one point where a loaded plank balances, work it out before you look, and find it by hanging for any flat shape.",
+      "href": "tracks/physics/03-energy/05-balance-point"
+    },
+    {
+      "id": "sim.balance-point",
+      "type": "sim",
+      "label": "balance-point",
+      "href": "sims/balance-point/index.html"
+    },
+    {
+      "id": "physics.energy.will-it-tip",
+      "type": "lesson",
+      "label": "Will it tip?",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "energy",
+      "summary": "Predict when something falls over from where its center of mass is and how wide its base is, and make it harder to tip.",
+      "href": "tracks/physics/03-energy/06-will-it-tip"
+    },
+    {
       "id": "unit.physics.waves-and-sound",
       "type": "unit",
       "label": "waves-and-sound"
@@ -10181,6 +10209,36 @@
     {
       "source": "physics.energy.work-and-power",
       "target": "sim.spring-scale",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.energy.balance-point",
+      "target": "unit.physics.energy",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.energy.levers",
+      "target": "physics.energy.balance-point",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.balance-point",
+      "target": "sim.balance-point",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.energy.will-it-tip",
+      "target": "unit.physics.energy",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.energy.balance-point",
+      "target": "physics.energy.will-it-tip",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.will-it-tip",
+      "target": "sim.balance-point",
       "type": "uses-sim"
     },
     {
