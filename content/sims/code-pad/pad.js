@@ -116,7 +116,8 @@
     const n = m.names(), seen = new Map();
     const table = (rows, scope) => rows.length ? `<table><tr><th>Name</th><th>Value</th><th>Kind</th></tr>${rows.map((r) => { const k = scope + r.name; seen.set(k, r.value); return `<tr${before.has(k) && before.get(k) === r.value ? "" : ' class="changed"'}><td><code>${esc(r.name)}</code></td><td class="value"><code>${esc(r.value)}</code></td><td class="kind">${r.type}</td></tr>`; }).join("")}</table>` : `<p class="small">No names yet.</p>`;
     $("names-body").innerHTML = (n.function ? `<p class="where">Inside ${esc(n.function)}():</p>${table(n.locals, n.function + ":")}` + (n.waiting.length ? `<p class="where">Waiting for it to finish (${n.waiting.length}):</p><ol class="waiting">${n.waiting.slice(0, 8).map((w) => `<li><code>${esc(w.name)}()</code> ${w.locals.map((r) => `<code>${esc(r.name)} = ${esc(r.value)}</code>`).join(", ")}</li>`).join("")}</ol>${n.waiting.length > 8 ? `<p class="small">and ${n.waiting.length - 8} more under those.</p>` : ""}` : "") + `<p class="where">The whole program's names:</p>` : "") + table(n.globals, "") +
-      (n.functions.length ? `<p class="where">Functions: ${n.functions.map((f) => `<code>${esc(f)}()</code>`).join(", ")}</p>` : "");
+      (n.functions.length ? `<p class="where">Functions: ${n.functions.map((f) => `<code>${esc(f)}()</code>`).join(", ")}</p>` : "") +
+      (n.classes.length ? `<p class="where">Classes: ${n.classes.map((c) => `<code>${esc(c)}</code>`).join(", ")}</p>` : "");
     before = seen;
     box.hidden = false;
   }
@@ -180,9 +181,23 @@
 
   // ---- Running. mode: idle, running, paused (stepping), typing (waiting for input), events (a turtle program waiting for keys and timers)
   let m = null, mode = "idle", timer = 0, sinceWait = 0, resume = "running", lastTick = 0;
+  // ---- The pad's files. They are text kept on this page, so a second run finds what the first run wrote
+  let store = new Map(Object.entries(starter.files ?? {}));
+  function files() {
+    if (m) store = new Map(m.files);
+    const box = $("files");
+    box.hidden = !starter.files && !store.size && !/\bopen\(/.test(code.value);
+    if (box.hidden) return;
+    $("files-body").innerHTML = store.size ? [...store.entries()].map(([name, text]) => {
+      const lines = text === "" ? 0 : text.replace(/\n$/, "").split("\n").length;
+      return `<details open><summary><code>${esc(name)}</code> <span class="count">${lines === 0 ? "empty" : lines === 1 ? "1 line" : lines + " lines"}</span></summary><pre tabindex="0">${esc(text)}</pre></details>`;
+    }).join("") : `<p class="small none">No files yet. A program makes one with <code>open(name, "w")</code>.</p>`;
+  }
+  $("files-reset").addEventListener("click", () => { stop(""); m = null; store = new Map(Object.entries(starter.files ?? {})); files(); status.textContent = starter.files ? "The files are back to how the lesson began." : "The files are gone."; });
   const typing = $("typing"), typed = $("typed");
   function set(next, note = "") {
     mode = next;
+    files();
     $("stop").disabled = mode === "idle";
     $("run").textContent = mode === "paused" ? "Run on" : "Run";
     $("run").disabled = mode === "running" || mode === "events" || mode === "typing";
@@ -195,7 +210,7 @@
     output.textContent = ""; printed = 0; errorBox.hidden = true; $("results").hidden = true; before = new Map(); padKeys = "-";
     let tree;
     try { tree = Py.parse(code.value); } catch (e) { if (!(e instanceof Py.PyError)) throw e; m = null; draw(); showError(e); set("idle"); return false; }
-    m = new Py.Machine(tree, { out: print });
+    m = new Py.Machine(tree, { out: print, files: Object.fromEntries(store) });
     autosave();
     sinceWait = 0;
     mark(0);
@@ -220,7 +235,7 @@
     for (;;) {
       const r = m.advance(sent); sent = undefined;
       if (r.state === "line") {
-        if (mode === "paused") { mark(m.line); names(true); draw(); return; }
+        if (mode === "paused") { mark(m.line); names(true); files(); draw(); return; }
         if (++sinceWait > 3000000) { draw(); set("idle", ""); showError(new Py.PyError("StepLimit", "this program has run three million lines without stopping to wait for anything. Look for a loop whose condition never becomes False", m.line)); return; }
         if (performance.now() > until) { draw(); timer = setTimeout(pump, 0); return; }
       } else if (r.state === "sleep") {

@@ -36,14 +36,34 @@
   }
   class PyExc { constructor(type, msg) { this.type = type; this.msg = msg; } }
   class PyExcClass { constructor(name) { this.name = name; } }
+  // A class the program makes, the objects made from it, and a method tied to the object it was reached through
+  class PyClass {
+    constructor(name, base, attrs) { this.name = name; this.base = base; this.attrs = attrs; }
+    find(name) { for (let c = this; c; c = c.base) if (c.attrs.has(name)) return c.attrs.get(name); return undefined; }
+    isA(other) { for (let c = this; c; c = c.base) if (c === other) return true; return false; }
+  }
+  let made = 0;
+  class PyInstance { constructor(cls) { this.cls = cls; this.attrs = new Map(); this.id = ++made; } }
+  class PyMethod { constructor(self, fn) { this.self = self; this.fn = fn; } }
+  class PySuper { constructor(self, start) { this.self = self; this.start = start; } }
+  // An open file. The text itself lives in the machine's own small store of files, never on the computer's disk
+  class PyFile {
+    constructor(m, name, mode, kind) { this.m = m; this.name = name; this.mode = mode; this.kind = kind; this.pos = 0; this.closed = false; }
+    get text() { return this.m.files.get(this.name) ?? ""; }
+  }
+  // The machine that is running now, so that print, ==, and sorting can call a class's own __str__, __eq__, and __lt__
+  let ACTIVE = null, QUIET = false;
+  const has = (o, name) => o instanceof PyInstance && o.cls.find(name) instanceof PyFunc && ACTIVE !== null;
+  const special = (o, name, args = []) => ACTIVE.sync(o.cls.find(name), [o, ...args]);
   // What sits between square brackets when it has a colon: xs[1:3]
   class Slice { constructor(lo, hi, step) { this.lo = lo; this.hi = hi; this.step = step; } }
 
   // Which error is a kind of which, for except
   const PARENT = { ZeroDivisionError: "ArithmeticError", OverflowError: "ArithmeticError", IndexError: "LookupError", KeyError: "LookupError", UnboundLocalError: "NameError",
-    ModuleNotFoundError: "ImportError", RecursionError: "RuntimeError", NotImplementedError: "RuntimeError" };
+    ModuleNotFoundError: "ImportError", RecursionError: "RuntimeError", NotImplementedError: "RuntimeError", FileNotFoundError: "OSError", FileExistsError: "OSError", "io.UnsupportedOperation": "OSError",
+    "json.decoder.JSONDecodeError": "ValueError" };
   const EXCEPTIONS = ["Exception", "ArithmeticError", "LookupError", "ZeroDivisionError", "OverflowError", "IndexError", "KeyError", "NameError", "UnboundLocalError", "TypeError",
-    "ValueError", "AttributeError", "AssertionError", "ImportError", "ModuleNotFoundError", "RuntimeError", "RecursionError", "NotImplementedError", "StopIteration", "EOFError", "MemoryError"];
+    "ValueError", "AttributeError", "AssertionError", "ImportError", "ModuleNotFoundError", "RuntimeError", "RecursionError", "NotImplementedError", "StopIteration", "EOFError", "MemoryError", "OSError", "FileNotFoundError", "FileExistsError"];
   const isKind = (type, of) => { for (let t = type; t; t = PARENT[t]) if (t === of) return true; return of === "Exception"; };
 
   const err = (type, message) => new PyError(type, message);
@@ -70,7 +90,11 @@
     if (v instanceof PyModule) return "module";
     if (v instanceof PyObject) return v.kind;
     if (v instanceof PyExc) return v.type;
-    if (v instanceof PyExcClass) return "type";
+    if (v instanceof PyExcClass || v instanceof PyClass) return "type";
+    if (v instanceof PyInstance) return v.cls.name;
+    if (v instanceof PyMethod) return "method";
+    if (v instanceof PyFile) return "_io.TextIOWrapper";
+    if (v instanceof PySuper) return "super";
     return "object";
   }
 
@@ -111,10 +135,25 @@
     if (v instanceof PyObject) return `<${v.kind} object>`;
     if (v instanceof PyExc) return `${v.type}(${v.msg === "" ? "" : strRepr(v.msg)})`;
     if (v instanceof PyExcClass) return `<class '${v.name}'>`;
+    if (v instanceof PyInstance) {
+      // The names panel shows what an object holds, and never runs the learner's own code to do it
+      if (QUIET) return `<${v.cls.name}${v.attrs.size ? ": " : ""}${[...v.attrs.entries()].map(([k, x]) => `${k}=${repr(x)}`).join(", ")}>`;
+      if (has(v, "__repr__")) { const text = special(v, "__repr__"); if (typeof text !== "string") throw err("TypeError", `__repr__ returned non-string (type ${typeName(text)})`); return text; }
+      return `<__main__.${v.cls.name} object at 0x${(0x7f3a00000000 + v.id * 48).toString(16)}>`;
+    }
+    if (v instanceof PyClass) return `<class '__main__.${v.name}'>`;
+    if (v instanceof PyMethod) return `<bound method ${v.fn.name} of ${repr(v.self)}>`;
+    if (v instanceof PyFile && QUIET) return `<file ${strRepr(v.name)}, ${v.closed ? "closed" : v.kind === "r" ? "open to read" : "open to write"}>`;
+    if (v instanceof PyFile) return `<_io.TextIOWrapper name=${strRepr(v.name)} mode=${strRepr(v.mode)} encoding='UTF-8'>`;
     return String(v);
   }
   // The way print shows it
-  const str = (v) => (typeof v === "string" ? v : v instanceof PyExc ? v.msg : repr(v));
+  function str(v) {
+    if (typeof v === "string") return v;
+    if (v instanceof PyExc) return v.msg;
+    if (!QUIET && has(v, "__str__")) { const text = special(v, "__str__"); if (typeof text !== "string") throw err("TypeError", `__str__ returned non-string (type ${typeName(text)})`); return text; }
+    return repr(v);
+  }
 
   function truthy(v) {
     if (v === null || v === undefined || v === false) return false;
@@ -127,6 +166,8 @@
     if (v instanceof PyDict) return v.size > 0;
     if (v instanceof PyIter) return v.view ? v.list.length > 0 : true;
     if (v instanceof PyRange) return v.length > 0;
+    if (has(v, "__bool__")) return special(v, "__bool__") === true;
+    if (has(v, "__len__")) return Number(special(v, "__len__")) !== 0;
     return true;
   }
 
@@ -136,6 +177,10 @@
     if (v === null) return "N";
     if (v instanceof PyTuple) return "t(" + v.items.map(hashKey).join(",") + ")";
     if (v instanceof PyFunc || v instanceof PyBuiltin) return "f" + v.name;
+    if (v instanceof PyInstance && has(v, "__hash__")) return "h" + String(special(v, "__hash__"));
+    if (v instanceof PyInstance && !has(v, "__eq__")) return "o" + v.id;
+    if (v instanceof PyClass) return "c" + v.name;
+    if (v instanceof PyInstance) throw err("TypeError", `unhashable type: '${typeName(v)}'`);
     throw err("TypeError", `unhashable type: '${typeName(v)}'. A ${typeName(v)} can't be a dictionary key, because it can change. Use a string, a number, or a tuple`);
   }
 
@@ -145,7 +190,10 @@
     if (a instanceof PyTuple && b instanceof PyTuple) return eq(a.items, b.items);
     if (a instanceof PyDict && b instanceof PyDict) return a.size === b.size && [...a.map.entries()].every(([h, [, x]]) => b.map.has(h) && eq(x, b.map.get(h)[1]));
     if (a instanceof PyRange && b instanceof PyRange) return a.length === b.length && (a.length === 0 || (a.start === b.start && a.step === b.step));
-    return a === b;
+    if (a === b) return true;
+    if (has(a, "__eq__")) return truthy(special(a, "__eq__", [b]));
+    if (has(b, "__eq__")) return truthy(special(b, "__eq__", [a]));
+    return false;
   }
   // Is a before b? Python refuses to order things of different kinds
   function less(a, b, op = "<") {
@@ -156,6 +204,7 @@
       for (let i = 0; i < Math.min(xs[0].length, xs[1].length); i++) if (!eq(xs[0][i], xs[1][i])) return less(xs[0][i], xs[1][i], op);
       return xs[0].length < xs[1].length;
     }
+    if (has(a, "__lt__")) return truthy(special(a, "__lt__", [b]));
     throw err("TypeError", `'${op}' not supported between instances of '${typeName(a)}' and '${typeName(b)}'`);
   }
 
@@ -186,7 +235,9 @@
   }
   const isSeq = (v) => typeof v === "string" || Array.isArray(v) || v instanceof PyTuple;
 
+  const OPERATOR = { "+": "__add__", "-": "__sub__", "*": "__mul__", "/": "__truediv__" };
   function binop(op, a, b) {
+    if (op in OPERATOR && has(a, OPERATOR[op])) return special(a, OPERATOR[op], [b]);
     if (isNum(a) && isNum(b)) {
       const float = a instanceof PyFloat || b instanceof PyFloat;
       if ((op === "/" || op === "//" || op === "%") && toNum(b) === 0) throw err("ZeroDivisionError", float ? (op === "/" ? "float division by zero" : op === "%" ? "float modulo by zero" : "float floor division by zero") : op === "/" ? "division by zero" : op === "%" ? "integer modulo by zero" : "integer division or modulo by zero");
@@ -220,6 +271,7 @@
     else if (v instanceof PyTuple) yield* v.items;
     else if (v instanceof PyDict) { const size = v.size; for (const k of v.keys()) { yield k; if (v.size !== size) throw err("RuntimeError", "dictionary changed size during iteration"); } }
     else if (v instanceof PyIter) { if (v.view) yield* v.list; else while (v.at < v.list.length) yield v.list[v.at++]; }
+    else if (v instanceof PyFile) { for (let line = FILE.readline(v); line; line = FILE.readline(v)) yield line; }
     else throw err("TypeError", `'${typeName(v)}' object is not iterable`);
   }
   // The same, all at once
@@ -259,6 +311,7 @@
       if (o instanceof PyRange) return o.at(index(i, o.length, "range"));
       if (o instanceof PyDict) { if (!o.has(i)) throw err("KeyError", repr(i)); return o.get(i); }
     }
+    if (has(o, "__getitem__")) return special(o, "__getitem__", [i]);
     throw err("TypeError", `'${typeName(o)}' object is not subscriptable`);
   }
   function setItem(o, i, v) {
@@ -408,6 +461,46 @@
   // Methods real Python has that the pad leaves out, so the learner hears "not here yet" and not "no such thing"
   const REAL = { str: "casefold encode expandtabs format_map isascii isdecimal isidentifier isnumeric isprintable istitle maketrans partition removeprefix removesuffix rfind rindex rpartition rsplit swapcase translate".split(" "),
     list: [], dict: "fromkeys popitem".split(" "), tuple: [] };
+  // ---- Files. Reading moves a place marker forward; writing adds to the end, as "w" and "a" both do after opening
+  const usable = (f, need) => {
+    if (f.closed) throw err("ValueError", "I/O operation on closed file.");
+    if (need === "read" && f.kind !== "r") throw err("io.UnsupportedOperation", "not readable");
+    if (need === "write" && f.kind === "r") throw err("io.UnsupportedOperation", "not writable");
+  };
+  const FILE = {
+    read(f, [n] = []) { usable(f, "read"); const t = f.text, end = n === undefined || n === null || Number(n) < 0 ? t.length : Math.min(t.length, f.pos + Number(n)), out = t.slice(f.pos, end); f.pos = end; return out; },
+    readline(f) { usable(f, "read"); const t = f.text, i = t.indexOf("\n", f.pos), end = i < 0 ? t.length : i + 1, out = t.slice(f.pos, end); f.pos = end; return out; },
+    readlines(f) { const out = []; for (let line = FILE.readline(f); line; line = FILE.readline(f)) out.push(line); return out; },
+    write(f, [s]) {
+      usable(f, "write");
+      if (typeof s !== "string") throw err("TypeError", `write() argument must be str, not ${typeName(s)}`);
+      if (f.text.length + s.length > TOO_BIG / 4) throw err("MemoryError", "that file would be too large for the code pad");
+      f.m.files.set(f.name, f.text + s);
+      return Array.from(s).length;
+    },
+    writelines(f, [list]) { for (const s of items(list)) FILE.write(f, [s]); return null; },
+    close(f) { f.closed = true; return null; },
+  };
+  const FILE_TAKES = { read: [0, 1], readline: [0, 0], readlines: [0, 0], write: [1, 1], writelines: [1, 1], close: [0, 0] };
+  function openFile(m, args, kw) {
+    want("open", args, 1, 2);
+    for (const k of Object.keys(kw)) if (!["mode", "encoding", "newline"].includes(k)) throw limit(`open(${k}=...)`);
+    const name = args[0], mode = args[1] ?? kw.mode ?? "r";
+    if (typeof name !== "string") throw err("TypeError", `expected str, bytes or os.PathLike object, not ${typeName(name)}`);
+    if (typeof mode !== "string") throw err("TypeError", `open() argument 'mode' must be str, not ${typeName(mode)}`);
+    if (mode.includes("b")) throw limit('Opening a file as bytes ("b")');
+    if (mode.includes("+")) throw limit('Reading and writing through one open file ("+")');
+    const kind = mode.replace("t", "");
+    if (!["r", "w", "a", "x"].includes(kind)) throw err("ValueError", `invalid mode: '${mode}'`);
+    if (/[\/\\]/.test(name)) throw limit("A folder in a file's name");
+    const there = m.files.has(name);
+    if (kind === "r" && !there) throw err("FileNotFoundError", `[Errno 2] No such file or directory: ${strRepr(name)}`);
+    if (kind === "x" && there) throw err("FileExistsError", `[Errno 17] File exists: ${strRepr(name)}`);
+    if (!there && m.files.size >= 12) throw err("MemoryError", "the code pad holds at most 12 files. Remove one with os.remove");
+    if (kind === "w" || kind === "x" || !there) m.files.set(name, "");
+    return new PyFile(m, name, mode, kind);
+  }
+
   function getAttr(o, name) {
     const table = typeof o === "string" ? STR : Array.isArray(o) ? LIST : o instanceof PyDict ? DICT : o instanceof PyTuple ? TUPLE : null;
     if (table) {
@@ -423,6 +516,32 @@
       if (o.attrs.has(name)) return o.attrs.get(name);
       throw err("AttributeError", o instanceof PyModule ? `module '${o.name}' has no attribute '${name}'` : `'${o.kind}' object has no attribute '${name}'`);
     }
+    if (o instanceof PyInstance) {
+      if (o.attrs.has(name)) return o.attrs.get(name);
+      const v = o.cls.find(name);
+      if (v !== undefined) return v instanceof PyFunc ? new PyMethod(o, v) : v;
+      if (name === "__class__") return o.cls;
+      if (name === "__dict__") { const d = new PyDict(); for (const [k, x] of o.attrs) d.set(k, x); return d; }
+      throw err("AttributeError", `'${o.cls.name}' object has no attribute '${name}'`);
+    }
+    if (o instanceof PyClass) {
+      const v = o.find(name);
+      if (v !== undefined) return v;
+      if (name === "__name__") return o.name;
+      throw err("AttributeError", `type object '${o.name}' has no attribute '${name}'`);
+    }
+    if (o instanceof PySuper) {
+      const v = o.start?.find(name);
+      if (v !== undefined) return v instanceof PyFunc ? new PyMethod(o.self, v) : v;
+      if (name === "__init__") return new PyBuiltin("__init__", () => null);
+      throw err("AttributeError", `'super' object has no attribute '${name}'`);
+    }
+    if (o instanceof PyFile) {
+      if (name === "name" || name === "mode" || name === "closed") return o[name];
+      if (!Object.hasOwn(FILE, name)) { if (["seek", "tell", "flush", "truncate", "readable", "writable", "fileno"].includes(name)) throw limit(`file.${name}()`); throw err("AttributeError", `'_io.TextIOWrapper' object has no attribute '${name}'`); }
+      return new PyBuiltin(name, (args, kw) => { noKw(name, kw); want(name, args, ...FILE_TAKES[name]); return FILE[name](o, args); });
+    }
+    if (name === "__name__" && (o instanceof PyFunc || o instanceof PyExcClass || (o instanceof PyBuiltin && o.isType))) return (o.isType ?? o.name).split(".").pop();
     if (o instanceof PyFloat && name === "is_integer") return new PyBuiltin(name, () => Number.isInteger(o.v));
     if (o instanceof PyExc && name === "args") return new PyTuple([o.msg]);
     throw err("AttributeError", `'${typeName(o)}' object has no attribute '${name}'`);
@@ -495,6 +614,7 @@
       if (v instanceof PyTuple) return v.items.length;
       if (v instanceof PyDict) return v.size;
       if (v instanceof PyIter && v.view) return v.list.length;
+      if (has(v, "__len__")) return special(v, "__len__");
       throw err("TypeError", `object of type '${typeName(v)}' has no len()`);
     },
     range(args) {
@@ -531,12 +651,23 @@
     isinstance(args) {
       want("isinstance", args, 2);
       const kinds = args[1] instanceof PyTuple ? args[1].items : [args[1]], name = typeName(args[0]);
-      return kinds.some((k) => { if (k instanceof PyExcClass) return args[0] instanceof PyExc && isKind(name, k.name); if (!(k instanceof PyBuiltin) || !k.isType) throw err("TypeError", "isinstance() arg 2 must be a type, such as int or str"); return k.isType === name || (k.isType === "int" && name === "bool"); });
+      return kinds.some((k) => { if (k instanceof PyClass) return args[0] instanceof PyInstance && args[0].cls.isA(k); if (k instanceof PyExcClass) return args[0] instanceof PyExc && isKind(name, k.name); if (!(k instanceof PyBuiltin) || !k.isType) throw err("TypeError", "isinstance() arg 2 must be a type, such as int or str"); return k.isType === name || (k.isType === "int" && name === "bool"); });
     },
-    type(args) { want("type", args, 1); const name = typeName(args[0]); return args[0] instanceof PyExc ? new PyExcClass(name) : TYPES[name] ?? type(name, () => { throw err("TypeError", `cannot create '${name}' instances`); }); },
-    callable(args) { want("callable", args, 1); return args[0] instanceof PyFunc || args[0] instanceof PyBuiltin || args[0] instanceof PyExcClass; },
+    type(args) { want("type", args, 1); const name = typeName(args[0]); if (args[0] instanceof PyInstance) return args[0].cls; return args[0] instanceof PyExc ? new PyExcClass(name) : TYPES[name] ?? type(name, () => { throw err("TypeError", `cannot create '${name}' instances`); }); },
+    callable(args) { want("callable", args, 1); return args[0] instanceof PyFunc || args[0] instanceof PyBuiltin || args[0] instanceof PyExcClass || args[0] instanceof PyClass || args[0] instanceof PyMethod; },
+    open: (args, kw, m) => openFile(m, args, kw),
+    // super() inside a method: the same object, with names looked up from the parent class on
+    super(args, kw, m) {
+      if (args.length) throw limit("super() with something in its brackets");
+      const top = m.stack[m.stack.length - 1], f = top?.scope.fn, self = f?.params.length ? top.scope.vars.get(f.params[0].name) : undefined;
+      if (!f?.owner || !(self instanceof PyInstance)) throw err("RuntimeError", "super(): no arguments");
+      return new PySuper(self, f.owner.base);
+    },
+    hasattr(args) { want("hasattr", args, 2); try { getAttr(args[0], needStr(args[1], "hasattr")); return true; } catch (e) { if (e instanceof PyError && e.type === "AttributeError") return false; throw e; } },
+    getattr(args) { want("getattr", args, 2, 3); try { return getAttr(args[0], needStr(args[1], "getattr")); } catch (e) { if (e instanceof PyError && e.type === "AttributeError" && args.length === 3) return args[2]; throw e; } },
+    setattr(args, kw, m) { want("setattr", args, 3); m.setAttr(args[0], needStr(args[1], "setattr"), args[2]); return null; },
     exit() { throw err("SystemExit", ""); },
-    ...Object.fromEntries("set frozenset open eval exec iter next super object bytes bytearray complex getattr setattr hasattr vars dir help id hash slice globals locals compile memoryview bin hex oct ascii breakpoint classmethod staticmethod property".split(" ").map((name) => [name, () => { throw limit(`${name}()`); }])),
+    ...Object.fromEntries("set frozenset eval exec iter next object bytes bytearray complex vars dir help id hash slice globals locals compile memoryview bin hex oct ascii breakpoint classmethod staticmethod property".split(" ").map((name) => [name, () => { throw limit(`${name}()`); }])),
     quit() { throw err("SystemExit", ""); },
   };
   type("int", (args) => { want("int", args, 0, 2); return args.length ? toInt(args[0], args[1]) : 0; });
@@ -563,7 +694,7 @@
     let a = seed >>> 0;
     return () => { a = (a + 0x6d2b79f5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
   }
-  const STDLIB = "os sys json re datetime collections itertools functools string statistics pathlib csv decimal fractions copy typing tkinter pygame unittest pytest".split(" ");
+  const STDLIB = "sys re datetime collections itertools functools string statistics pathlib csv decimal fractions copy typing tkinter pygame unittest pytest".split(" ");
   const MODULES = {
     random(m) {
       const between = (a, b) => a + Math.floor(m.random() * (b - a));
@@ -597,6 +728,83 @@
         isclose: fn("isclose", (a) => { want("isclose", a, 2); const x = needNum(a[0], "isclose"), y = needNum(a[1], "isclose"); return Math.abs(x - y) <= 1e-9 * Math.max(Math.abs(x), Math.abs(y)); }),
       };
     },
+    // The pad's own small store of files, by the names real Python uses for a folder on a disk
+    os(m) {
+      const name = (a, f) => { want(f, a, 1); return needStr(a[0], f); };
+      return {
+        listdir: fn("listdir", (a) => { want("listdir", a, 0, 1); return [...m.files.keys()].sort(); }),
+        remove: fn("remove", (a) => { const n = name(a, "remove"); if (!m.files.delete(n)) throw err("FileNotFoundError", `[Errno 2] No such file or directory: ${strRepr(n)}`); return null; }),
+        path: new PyModule("os.path", new Map([["exists", fn("exists", (a) => m.files.has(name(a, "exists")))]])),
+      };
+    },
+    // JSON: lists, dictionaries, text, numbers, True, False, and None as text, written the way Python's json writes it
+    json() {
+      const text = (s) => '"' + s.replace(/["\\\u0000-\u001f\u0080-\uffff]/g, (c) => ({ '"': '\\"', "\\": "\\\\", "\n": "\\n", "\t": "\\t", "\r": "\\r", "\b": "\\b", "\f": "\\f" })[c] ?? "\\u" + c.charCodeAt(0).toString(16).padStart(4, "0")) + '"';
+      const number = (v) => (v instanceof PyFloat ? (Number.isFinite(v.v) ? floatText(v.v) : Number.isNaN(v.v) ? "NaN" : v.v > 0 ? "Infinity" : "-Infinity") : String(v));
+      function dump(v, indent, depth) {
+        if (v === null) return "null";
+        if (typeof v === "boolean") return v ? "true" : "false";
+        if (isNum(v)) return number(v);
+        if (typeof v === "string") return text(v);
+        const open = indent === null ? "" : "\n" + " ".repeat(indent * (depth + 1)), close = indent === null ? "" : "\n" + " ".repeat(indent * depth), sep = indent === null ? ", " : ",";
+        if (Array.isArray(v) || v instanceof PyTuple) { const xs = Array.isArray(v) ? v : v.items; return xs.length ? "[" + xs.map((x) => open + dump(x, indent, depth + 1)).join(sep) + close + "]" : "[]"; }
+        if (v instanceof PyDict) {
+          const key = (k) => { if (typeof k === "string") return text(k); if (k === null || typeof k === "boolean" || isNum(k)) return '"' + dump(k, null, 0) + '"'; throw err("TypeError", `keys must be str, int, float, bool or None, not ${typeName(k)}`); };
+          return v.size ? "{" + [...v.map.values()].map(([k, x]) => open + key(k) + ": " + dump(x, indent, depth + 1)).join(sep) + close + "}" : "{}";
+        }
+        throw err("TypeError", `Object of type ${typeName(v)} is not JSON serializable`);
+      }
+      function load(s) {
+        let i = 0;
+        const bad = (what = "Expecting value") => { const before = s.slice(0, i).split("\n"); return err("json.decoder.JSONDecodeError", `${what}: line ${before.length} column ${before[before.length - 1].length + 1} (char ${i})`); };
+        const space = () => { while (/[ \t\n\r]/.test(s[i] ?? "")) i++; };
+        function value() {
+          space();
+          const c = s[i];
+          if (c === "{") {
+            const d = new PyDict(); i++; space();
+            if (s[i] === "}") { i++; return d; }
+            for (;;) {
+              space();
+              if (s[i] !== '"') throw bad("Expecting property name enclosed in double quotes");
+              const k = value(); space();
+              if (s[i] !== ":") throw bad("Expecting ':' delimiter");
+              i++; d.set(k, value()); space();
+              if (s[i] === "}") { i++; return d; }
+              if (s[i] !== ",") throw bad("Expecting ',' delimiter");
+              i++;
+            }
+          }
+          if (c === "[") {
+            const out = []; i++; space();
+            if (s[i] === "]") { i++; return out; }
+            for (;;) { out.push(value()); space(); if (s[i] === "]") { i++; return out; } if (s[i] !== ",") throw bad("Expecting ',' delimiter"); i++; }
+          }
+          if (c === '"') {
+            const end = /^"((?:[^"\\\u0000-\u001f]|\\["\\\/bfnrt]|\\u[0-9a-fA-F]{4})*)"/.exec(s.slice(i));
+            if (!end) throw bad("Unterminated string starting at");
+            i += end[0].length;
+            return end[1].replace(/\\(u[0-9a-fA-F]{4}|.)/g, (_, e) => (e.length > 1 ? String.fromCharCode(parseInt(e.slice(1), 16)) : { n: "\n", t: "\t", r: "\r", b: "\b", f: "\f" }[e] ?? e));
+          }
+          for (const [word, v] of [["true", true], ["false", false], ["null", null]]) if (s.startsWith(word, i)) { i += word.length; return v; }
+          const n = /^-?(0|[1-9]\d*)(\.\d+)?([eE][+-]?\d+)?/.exec(s.slice(i));
+          if (!n) throw bad();
+          i += n[0].length;
+          return n[2] || n[3] ? new PyFloat(Number(n[0])) : toInt(n[0]);
+        }
+        const v = value(); space();
+        if (i < s.length) throw bad("Extra data");
+        return v;
+      }
+      const indent = (kw, name) => { for (const k of Object.keys(kw)) if (k !== "indent") throw limit(`json.${name}(${k}=...)`); return kw.indent === undefined || kw.indent === null ? null : needInt(kw.indent); };
+      return {
+        dumps: fn("dumps", (a, kw) => { want("dumps", a, 1); return dump(a[0], indent(kw, "dumps"), 0); }),
+        loads: fn("loads", (a) => { want("loads", a, 1); if (typeof a[0] !== "string") throw err("TypeError", `the JSON object must be str, bytes or bytearray, not ${typeName(a[0])}`); return load(a[0]); }),
+        dump: fn("dump", (a, kw) => { want("dump", a, 2); if (!(a[1] instanceof PyFile)) throw err("TypeError", "json.dump() needs an open file as its second argument"); FILE.write(a[1], [dump(a[0], indent(kw, "dump"), 0)]); return null; }),
+        load: fn("load", (a) => { want("load", a, 1); if (!(a[0] instanceof PyFile)) throw err("TypeError", "json.load() needs an open file. For text, use json.loads()"); return load(FILE.read(a[0])); }),
+        JSONDecodeError: new PyExcClass("json.decoder.JSONDecodeError"),
+      };
+    },
     time(m) {
       return {
         time: fn("time", () => new PyFloat(m.host.now() / 1000)),
@@ -624,6 +832,8 @@
       for (const [name, t] of Object.entries(TYPES)) if (["int", "float", "str", "bool", "list", "tuple", "dict", "range"].includes(name)) this.builtins.set(name, t);
       for (const name of EXCEPTIONS) this.builtins.set(name, new PyExcClass(name));
       this.modules = new Map();
+      // The pad's files: name to text. A lesson can start the program with some already there
+      this.files = new Map(Object.entries(host.files ?? {}));
       this.line = 0; this.steps = 0; this.maxSteps = Infinity; this.slept = 0;
       this.stack = []; this.handling = [];
       this.gen = this.program();
@@ -633,6 +843,7 @@
 
     // Run until the next pause: a new line, a wait for typing, a sleep, the end, or an error. `sent` answers a wait for typing
     advance(sent) {
+      ACTIVE = this;
       try {
         const r = this.gen.next(sent);
         return r.done ? DONE : r.value === 0 ? LINE : r.value;
@@ -648,6 +859,14 @@
     spawn(f, args = []) { const m = this; this.stack = []; this.scope = this.globals; this.gen = (function* () { yield* m.call(f, args, {}); })(); }
 
     fail(type, message) { const e = new PyError(type, message, this.line); return e; }
+
+    // Run one of the program's functions to its end from inside a single step: how print reaches a class's __str__
+    sync(f, args) {
+      const line = this.line, scope = this.scope, g = this.call(f, args, {});
+      try {
+        for (;;) { const r = g.next(); if (r.done) return r.value; if (r.value !== 0) throw this.fail("RuntimeError", "a method that Python calls for you, such as __str__, can't wait for typing or sleep in the code pad"); }
+      } finally { this.line = line; this.scope = scope; }
+    }
 
     lookup(name, sc) {
       for (let s = sc; s; s = s.outer) {
@@ -682,7 +901,9 @@
           if (t.t === "Name") { const old = this.lookup(t.id, sc), v = yield* this.ev(s.value, sc); if (Array.isArray(old) && s.op === "+") old.push(...items(v)); else this.store(t.id, binop(s.op, old, v), sc); return; }
           const o = yield* this.ev(t.o, sc);
           if (t.t === "Sub") { const i = yield* this.key(t.i, sc), v = yield* this.ev(s.value, sc); setItem(o, i, binop(s.op, getItem(o, i), v)); return; }
-          const v = yield* this.ev(s.value, sc); this.setAttr(o, t.name, binop(s.op, getAttr(o, t.name), v)); return;
+          const old = getAttr(o, t.name), v = yield* this.ev(s.value, sc);
+          if (Array.isArray(old) && s.op === "+") old.push(...items(v)); else this.setAttr(o, t.name, binop(s.op, old, v));
+          return;
         }
         case "If": {
           for (const [cond, body] of s.tests) if (truthy(yield* this.ev(cond, sc))) return yield* this.block(body, sc);
@@ -720,8 +941,46 @@
           const defaults = [];
           for (const p of s.params) defaults.push(p.def ? yield* this.ev(p.def, sc) : undefined);
           this.prepare(s);
-          this.store(s.name, new PyFunc(s.name, s.params, defaults, s.body, sc.fn ? sc : null, s), sc);
+          // A method is named Class.method, as in Python's messages, and sees the names around the class, not the class's own
+          const inside = sc.cls ? (sc.outer.fn || sc.outer.comp ? sc.outer : null) : sc.fn ? sc : null;
+          this.store(s.name, new PyFunc(sc.cls ? `${sc.cls}.${s.name}` : s.name, s.params, defaults, s.body, inside, s), sc);
           return;
+        }
+        case "Class": {
+          let base = null;
+          if (s.base && !(s.base.t === "Name" && s.base.id === "object")) {
+            base = yield* this.ev(s.base, sc);
+            if (base instanceof PyExcClass) {
+              // An error of the program's own: a new name that except can catch, and nothing more
+              if (s.body.some((x) => x.t !== "Pass" && !(x.t === "Expr" && x.e.t === "Str"))) throw limit("An error class with methods of its own");
+              PARENT[s.name] = base.name;
+              this.store(s.name, new PyExcClass(s.name), sc);
+              return;
+            }
+            if (base instanceof PyBuiltin && base.isType) throw limit(`A class built on ${base.isType}`);
+            if (!(base instanceof PyClass)) throw this.fail("TypeError", "what goes in a class's brackets must be another class");
+          }
+          const body = new Scope(null, sc);
+          body.cls = s.name;
+          yield* this.block(s.body, body);
+          const cls = new PyClass(s.name, base, body.vars);
+          for (const v of body.vars.values()) if (v instanceof PyFunc) v.owner ??= cls;
+          this.store(s.name, cls, sc);
+          return;
+        }
+        case "With": {
+          // Whatever happens inside, every file opened on the with line is closed on the way out
+          const opened = [];
+          try {
+            for (const item of s.items) {
+              const v = yield* this.ev(item.ctx, sc);
+              if (has(v, "__enter__")) throw limit("with on a class of your own");
+              if (!(v instanceof PyFile)) throw this.fail("TypeError", `'${typeName(v)}' object does not support the context manager protocol`);
+              opened.push(v);
+              if (item.target) yield* this.assign(item.target, v, sc);
+            }
+            return yield* this.block(s.body, sc);
+          } finally { for (const f of opened) f.closed = true; }
         }
         case "Return": return { ret: s.e ? yield* this.ev(s.e, sc) : null };
         case "Break": return BREAK;
@@ -820,7 +1079,8 @@
       for (let i = 0; i < values.length; i++) yield* this.assign(t.items[i], values[i], sc);
     }
     setAttr(o, name, v) {
-      if (o instanceof PyObject) return void o.attrs.set(name, v);
+      if (o instanceof PyObject || o instanceof PyInstance) return void o.attrs.set(name, v);
+      if (o instanceof PyClass) { if (v instanceof PyFunc) v.owner ??= o; return void o.attrs.set(name, v); }
       throw this.fail("AttributeError", `'${typeName(o)}' object has no attribute '${name}' that can be set`);
     }
     *key(i, sc) {
@@ -919,6 +1179,8 @@
           let found;
           if (typeof b === "string") { if (typeof a !== "string") throw this.fail("TypeError", `'in <string>' requires string as left operand, not ${typeName(a)}`); found = b.includes(a); }
           else if (b instanceof PyDict) found = b.has(a);
+          else if (has(b, "__contains__")) found = truthy(special(b, "__contains__", [a]));
+          else if (b instanceof PyFile) found = items(b).some((x) => eq(x, a));
           else if (b instanceof PyRange) found = isInt(a) && (Number(a) - b.start) % b.step === 0 && (b.step > 0 ? a >= b.start && a < b.stop : a <= b.start && a > b.stop);
           else if (Array.isArray(b) || b instanceof PyTuple || b instanceof PyIter) found = items(b).some((x) => eq(x, a));
           else throw this.fail("TypeError", `argument of type '${typeName(b)}' is not iterable`);
@@ -934,9 +1196,18 @@
         return f.fn(args, kw, this) ?? null;
       }
       if (f instanceof PyExcClass) return new PyExc(f.name, args.length ? str(args[0]) : "");
+      if (f instanceof PyMethod) return yield* this.call(f.fn, [f.self, ...args], kw);
+      if (f instanceof PyClass) {
+        // Calling a class makes a new, empty object and hands it to __init__ as self
+        const o = new PyInstance(f), init = f.find("__init__");
+        if (init instanceof PyFunc) { const r = yield* this.call(init, [o, ...args], kw); if (r !== null) throw this.fail("TypeError", `__init__() should return None, not '${typeName(r)}'`); }
+        else if (args.length || Object.keys(kw).length) throw this.fail("TypeError", `${f.name}() takes no arguments`);
+        return o;
+      }
       if (!(f instanceof PyFunc)) throw this.fail("TypeError", `'${typeName(f)}' object is not callable` + (isNum(f) ? ". To multiply, write * between the two" : ""));
       const local = new Scope(f, f.scope), n = f.params.length;
-      if (args.length > n) throw this.fail("TypeError", `${f.name}() takes ${n} positional argument${n === 1 ? "" : "s"} but ${args.length} ${args.length === 1 ? "was" : "were"} given`);
+      const least = f.defaults.filter((d) => d === undefined).length;
+      if (args.length > n) throw this.fail("TypeError", `${f.name}() takes ${least < n ? `from ${least} to ${n}` : n} positional argument${n === 1 ? "" : "s"} but ${args.length} ${args.length === 1 ? "was" : "were"} given`);
       args.forEach((v, i) => local.vars.set(f.params[i].name, v));
       for (const [name, v] of Object.entries(kw)) {
         if (!f.params.some((p) => p.name === name)) throw this.fail("TypeError", `${f.name}() got an unexpected keyword argument '${name}'`);
@@ -959,22 +1230,24 @@
 
     // What the names hold right now, for the pad's variables panel: the running function's own names, then the program's
     names() {
-      const show = (sc) => [...sc.vars.entries()].filter(([, v]) => !(v instanceof PyModule) && !(v instanceof PyFunc) && !(v instanceof PyBuiltin)).map(([name, v]) => ({ name, value: clip(repr(v)), type: typeName(v) }));
+      const quiet = (v) => { QUIET = true; try { return repr(v); } finally { QUIET = false; } };
+      const show = (sc) => [...sc.vars.entries()].filter(([, v]) => !(v instanceof PyModule) && !(v instanceof PyFunc) && !(v instanceof PyBuiltin) && !(v instanceof PyClass) && !(v instanceof PyMethod)).map(([name, v]) => ({ name, value: clip(quiet(v)), type: v instanceof PyFile ? "file" : typeName(v) }));
       const top = this.stack[this.stack.length - 1];
       // waiting: the calls that are paused until the one on top returns, newest first, each with its own names
       const waiting = this.stack.slice(0, -1).reverse().map((f) => ({ name: f.name, locals: show(f.scope) }));
-      return { function: top ? top.name : null, locals: top ? show(top.scope) : [], waiting, globals: show(this.globals), functions: [...this.globals.vars.entries()].filter(([, v]) => v instanceof PyFunc).map(([name]) => name) };
+      return { function: top ? top.name : null, locals: top ? show(top.scope) : [], waiting, globals: show(this.globals), functions: [...this.globals.vars.entries()].filter(([, v]) => v instanceof PyFunc).map(([name]) => name),
+        classes: [...this.globals.vars.entries()].filter(([, v]) => v instanceof PyClass).map(([name]) => name), files: [...this.files.entries()].map(([name, text]) => ({ name, text })) };
     }
   }
   const clip = (s) => (s.length > 200 ? s.slice(0, 197) + "..." : s);
 
   // Run a whole program at once, without a screen: for lesson checks and tests. `inputs` are the lines a person would type
-  function run(source, { inputs = [], maxSteps = 200000, seed, modules } = {}) {
+  function run(source, { inputs = [], maxSteps = 200000, seed, modules, files } = {}) {
     let out = "";
     const typed = [...inputs];
     let tree;
     try { tree = parse(source); } catch (e) { if (!(e instanceof PyError)) throw e; return { out, error: e, steps: 0 }; }
-    const m = new Machine(tree, { out: (t) => { out += t; m.output = out; if (out.length > 200000) { const e = err("MemoryError", "the program printed far too much"); e.fatal = true; throw e; } }, seed, now: () => 0 });
+    const m = new Machine(tree, { out: (t) => { out += t; m.output = out; if (out.length > 200000) { const e = err("MemoryError", "the program printed far too much"); e.fatal = true; throw e; } }, seed, files, now: () => 0 });
     m.maxSteps = maxSteps;
     let send, r;
     do {
@@ -989,6 +1262,7 @@
     if (!(f instanceof PyFunc)) return { error: err("NameError", `the program has no function called ${name}`) };
     let value = null;
     m.steps = 0; m.maxSteps = maxSteps; m.stack = [];
+    ACTIVE = m;
     m.gen = (function* () { value = yield* m.call(f, args, {}); })();
     let r, send;
     do { r = m.advance(send); send = r.state === "input" ? null : undefined; } while (r.state !== "done" && r.state !== "error");
@@ -1003,6 +1277,6 @@
     return v ?? null;
   }
 
-  Object.assign(globalThis.Py, { Machine, run, callIn, toPy, repr, str, eq, typeName, format, MODULES, PyFloat, PyTuple, PyDict, PyFunc, PyBuiltin, PyObject, PyModule, PyExc, isKind,
+  Object.assign(globalThis.Py, { Machine, run, callIn, toPy, repr, str, eq, typeName, format, MODULES, PyFloat, PyTuple, PyDict, PyFunc, PyBuiltin, PyObject, PyModule, PyExc, PyClass, PyInstance, PyFile, isKind,
     util: { want, needNum, needInt, needStr, items, truthy, toNum, isNum, fn, err } });
 })();

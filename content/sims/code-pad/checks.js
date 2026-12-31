@@ -8,7 +8,12 @@
   function check(c, source, starter = {}) {
     if (c.has) return { pass: new RegExp(c.has, "m").test(source) };
     if (c.lacks) return { pass: !new RegExp(c.lacks, "m").test(source) };
-    const r = Py.run(source, { inputs: c.inputs ?? starter.inputs ?? [], seed: c.seed ?? 1, maxSteps: 400000 });
+    // `runs: 2` runs the program again with the files the first run left, to check that it remembers
+    let r, files = c.files ?? starter.files;
+    for (let n = 0; n < (c.runs ?? 1); n++) {
+      r = Py.run(source, { inputs: c.inputs ?? starter.inputs ?? [], seed: c.seed ?? 1, maxSteps: 400000, files });
+      if (r.machine) files = Object.fromEntries(r.machine.files);
+    }
     if (r.error && !(c.call && r.error.type === "EOFError")) return { pass: false, note: `Line ${r.error.line}: ${r.error.type}: ${r.error.message}` };
     if (c.call) {
       const got = Py.callIn(r.machine, c.call, (c.args ?? []).map(Py.toPy));
@@ -27,13 +32,20 @@
       return short.length ? { pass: false, note: short.join(" ") } : { pass: true };
     }
     const clean = (s) => s.replace(/[ \t]+$/gm, "").trim();
+    // A file the program should leave behind: its whole text, or a pattern in it
+    if (c.file) {
+      const text = r.machine.files.get(c.file);
+      if (text === undefined) return { pass: false, note: `There is no file called ${c.file}.` };
+      const ok = c.holds !== undefined ? clean(text) === clean(c.holds) : new RegExp(c.matches, "m").test(text);
+      return ok ? { pass: true } : { pass: false, note: `${c.file} holds:\n${clean(text) || "(nothing)"}` };
+    }
     if (c.out !== undefined) return clean(r.out) === clean(c.out) ? { pass: true } : { pass: false, note: `It printed:\n${clean(r.out) || "(nothing)"}` };
     if (c.prints) return new RegExp(c.prints, "m").test(r.out) ? { pass: true } : { pass: false, note: `It printed:\n${clean(r.out) || "(nothing)"}` };
     return { pass: true };
   }
   // Like pytest: every function whose name starts with test_ is called, and passes if no assert fails
   function tests(source, starter = {}) {
-    const r = Py.run(source, { inputs: starter.inputs ?? [], seed: 1, maxSteps: 400000 });
+    const r = Py.run(source, { inputs: starter.inputs ?? [], seed: 1, maxSteps: 400000, files: starter.files });
     if (r.error && r.error.type !== "EOFError") return { ok: false, error: r.error, rows: [] };
     const lines = source.split("\n");
     const rows = r.machine.names().functions.filter((n) => n.startsWith("test_")).map((name) => {

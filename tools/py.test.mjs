@@ -24,7 +24,8 @@ test("programs print what Python prints, and stop with the error Python stops wi
 });
 
 test("what the pad leaves out stops plainly, and no except can swallow it", () => {
-  for (const source of ["s = set([1, 2])", "class A:\n    pass", "with open('f') as f:\n    pass", "import json", "print('%d' % 3)", "'a b'.partition(' ')", "f = open('x.txt')", "def f(*args):\n    pass",
+  for (const source of ["s = set([1, 2])", "class A(list):\n    pass", "@property\ndef f():\n    pass", "import sys", "print('%d' % 3)", "'a b'.partition(' ')", "f = open('x.txt', 'rb')", "open('folder/x.txt', 'w')", "def f(*args):\n    pass",
+    "class E(Exception):\n    def __init__(self):\n        pass", "f = open('x.txt', 'w')\nf.seek(0)", "class A:\n    def __enter__(self):\n        pass\nwith A() as a:\n    pass",
     "x = {1, 2}", "print(max([1, 2], key=abs))", "try:\n    s = set()\nexcept Exception:\n    print('hidden')", "x = [a for a in [1] for b in [2]]", "def g():\n    yield 1"]) {
     const r = Py.run(source);
     assert.ok(r.error && (r.error.type === "NotInCodePad" || r.error.type === "SyntaxError") && /code pad/.test(r.error.message), `${source}: ${r.error?.type}: ${r.error?.message}`);
@@ -59,6 +60,24 @@ test("a loop that never ends, and a function that never stops calling itself, ar
   assert.equal(error("while True:\n    pass", { maxSteps: 1000 }), "StepLimit@1");
   assert.equal(error("def f(n):\n    return f(n + 1)\nf(0)"), "RecursionError@2");
   assert.equal(error("try:\n    while True:\n        pass\nexcept Exception:\n    pass", { maxSteps: 1000 }).split("@")[0], "StepLimit");
+});
+
+test("files live in the machine, a lesson can put some there first, and nothing is shared between runs", () => {
+  const first = Py.run("with open('log.txt', 'a') as f:\n    f.write('run\\n')\nprint(open('log.txt').read(), end='')", { files: { "log.txt": "before\n" } });
+  assert.equal(first.out, "before\nrun\n");
+  assert.deepEqual([...first.machine.files.entries()], [["log.txt", "before\nrun\n"]]);
+  assert.equal(error("print(open('log.txt').read())"), "FileNotFoundError@1");
+  assert.deepEqual(first.machine.names().files, [{ name: "log.txt", text: "before\nrun\n" }]);
+});
+
+test("the names panel shows what an object holds without running the learner's own __repr__", () => {
+  const r = Py.run("class Pet:\n    def __init__(self, name):\n        self.name = name\n    def __repr__(self):\n        return 1 / 0\nrex = Pet('Rex')\npets = [rex]");
+  assert.equal(r.error, null);
+  const n = r.machine.names();
+  assert.deepEqual(n.globals, [{ name: "rex", value: "<Pet: name='Rex'>", type: "Pet" }, { name: "pets", value: "[<Pet: name='Rex'>]", type: "list" }]);
+  assert.deepEqual(n.classes, ["Pet"]);
+  assert.equal(error("class Pet:\n    def __str__(self):\n        return input()\nprint(Pet())"), "RuntimeError@3");
+  assert.equal(error("class Pet:\n    def __str__(self):\n        while True:\n            pass\nprint(Pet())", { maxSteps: 1000 }), "StepLimit@4");
 });
 
 test("typing reaches input(), and a seed repeats the random numbers", () => {

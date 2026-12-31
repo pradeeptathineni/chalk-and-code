@@ -110,6 +110,136 @@
   "err": ""
  },
  {
+  "src": "class Pet:\n    count = 0\n    def __init__(self, name, sound=\"...\"):\n        self.name = name\n        self.sound = sound\n        self.tricks = []\n        Pet.count += 1\n    def speak(self):\n        return f\"{self.name} says {self.sound}\"\n    def learn(self, trick):\n        self.tricks.append(trick)\n        self.tricks += [\"sit\"]\n    def __str__(self):\n        return f\"Pet {self.name}\"\n    def __repr__(self):\n        return f\"Pet({self.name!r})\"\n    def __eq__(self, other):\n        return isinstance(other, Pet) and self.name == other.name\n    def __lt__(self, other):\n        return self.name < other.name\n    def __len__(self):\n        return len(self.tricks)\na = Pet(\"Rex\", \"woof\")\nb = Pet(\"Ada\")\na.learn(\"roll\")\nprint(a, [a, b], a.speak(), b.speak(), Pet.count, a.count, len(a), len(b), bool(b), a == Pet(\"Rex\"), a != b, a is a)\nprint(sorted([a, b]), max([a, b]), f\"{a} and {a!r}\", str(a), repr(b), a.tricks, type(a).__name__, isinstance(a, Pet), isinstance(3, Pet))\na.age = 4\na.age += 1\nprint(a.age, a.__dict__, hasattr(a, \"age\"), hasattr(b, \"age\"), getattr(b, \"age\", 0), Pet.speak(a), a in [Pet(\"Rex\")], [a, b].index(b))\nm = a.speak\nprint(m(), callable(m), callable(Pet), type(a) == Pet, type(a) is Pet, Pet.__name__)\n",
+  "out": "Pet Rex [Pet('Rex'), Pet('Ada')] Rex says woof Ada says ... 2 2 2 0 False True True True\n[Pet('Ada'), Pet('Rex')] Pet Rex Pet Rex and Pet('Rex') Pet Rex Pet('Ada') ['roll', 'sit'] Pet True False\n5 {'name': 'Rex', 'sound': 'woof', 'tricks': ['roll', 'sit'], 'age': 5} True False 0 Rex says woof True 1\nRex says woof True True True True Pet\n",
+  "err": ""
+ },
+ {
+  "src": "class Animal:\n    legs = 4\n    def __init__(self, name):\n        self.name = name\n    def describe(self):\n        return f\"{self.name} has {self.legs} legs and says {self.sound()}\"\n    def sound(self):\n        return \"nothing\"\nclass Bird(Animal):\n    legs = 2\n    def __init__(self, name, wingspan):\n        super().__init__(name)\n        self.wingspan = wingspan\n    def sound(self):\n        return \"tweet\"\n    def describe(self):\n        return super().describe() + f\", wings {self.wingspan} cm\"\nclass Dog(Animal):\n    def sound(self):\n        return \"woof\"\nclass Puppy(Dog):\n    pass\nfor x in [Animal(\"Thing\"), Bird(\"Pip\", 20), Dog(\"Rex\"), Puppy(\"Bit\")]:\n    print(x.describe(), isinstance(x, Animal), isinstance(x, Dog), type(x).__name__)\nprint(isinstance(Puppy(\"a\"), (Bird, Dog)), Bird.legs, Animal.legs)\n",
+  "out": "Thing has 4 legs and says nothing True False Animal\nPip has 2 legs and says tweet, wings 20 cm True False Bird\nRex has 4 legs and says woof True True Dog\nBit has 4 legs and says woof True True Puppy\nTrue 2 4\n",
+  "err": ""
+ },
+ {
+  "src": "class Dog:\n    def __init__(self, name):\n        self.name = name\nd = Dog(\"Rex\")\nprint(d.nam)\n",
+  "out": "",
+  "err": "AttributeError: 'Dog' object has no attribute 'nam'. Did you mean: 'name'?"
+ },
+ {
+  "src": "class Dog:\n    def __init__(self, name):\n        self.name = name\nd = Dog()\n",
+  "out": "",
+  "err": "TypeError: Dog.__init__() missing 1 required positional argument: 'name'"
+ },
+ {
+  "src": "class Dog:\n    def speak():\n        return \"woof\"\nDog().speak()\n",
+  "out": "",
+  "err": "TypeError: Dog.speak() takes 0 positional arguments but 1 was given"
+ },
+ {
+  "src": "class Dog:\n    pass\nDog(\"Rex\")\n",
+  "out": "",
+  "err": "TypeError: Dog() takes no arguments"
+ },
+ {
+  "src": "class Dog:\n    def __init__(self, name):\n        self.name = name\nprint(Dog(\"a\") == Dog(\"a\"), Dog(\"a\") < Dog(\"b\"))\n",
+  "out": "",
+  "err": "TypeError: '<' not supported between instances of 'Dog' and 'Dog'"
+ },
+ {
+  "src": "class Dog:\n    pass\nd = Dog()\nd.name = \"Rex\"\ne = d\ne.name = \"Max\"\nprint(d.name, d is e, d == e, d == Dog(), {d: 1}[e])\nprint(Dog.bark)\n",
+  "out": "Max True True False 1\n",
+  "err": "AttributeError: type object 'Dog' has no attribute 'bark'"
+ },
+ {
+  "src": "class TooShort(Exception):\n    pass\nclass Tiny(TooShort):\n    \"\"\"even shorter\"\"\"\ndef check(word):\n    if len(word) < 2:\n        raise Tiny(\"one letter\")\n    if len(word) < 4:\n        raise TooShort(f\"{word} is too short\")\n    return word\nfor w in [\"a\", \"abc\", \"abcd\"]:\n    try:\n        print(check(w))\n    except Tiny as e:\n        print(\"tiny:\", e)\n    except TooShort as e:\n        print(\"short:\", e)\nraise TooShort(\"bye\")\n",
+  "out": "tiny: one letter\nshort: abc is too short\nabcd\n",
+  "err": "TooShort: bye"
+ },
+ {
+  "src": "class Stack:\n    def __init__(self):\n        self.items = []\n    def push(self, x):\n        self.items.append(x)\n        return self\n    def __contains__(self, x):\n        return x in self.items\n    def __getitem__(self, i):\n        return self.items[i]\n    def __add__(self, other):\n        s = Stack()\n        s.items = self.items + other.items\n        return s\ns = Stack().push(1).push(2)\nt = s + Stack().push(9)\nprint(2 in s, 5 in s, t[0], t[-1], t.items, len(t.items))\ndef make():\n    n = 10\n    class Box:\n        def get(self):\n            return n\n    return Box()\nprint(make().get())\n",
+  "out": "True False 1 9 [1, 2, 9] 3\n10\n",
+  "err": ""
+ },
+ {
+  "src": "with open(\"notes.txt\", \"w\") as f:\n    print(f.write(\"first line\\n\"), f.write(\"second\\n\"), f.closed, f.name, f.mode)\nprint(f.closed)\nwith open(\"notes.txt\") as f:\n    text = f.read()\nprint(repr(text), repr(f.read() if not f.closed else \"closed\"))\nwith open(\"notes.txt\", \"a\") as f:\n    f.write(\"third\")\nwith open(\"notes.txt\", encoding=\"utf-8\") as f:\n    for line in f:\n        print(repr(line), line.strip().upper())\nf = open(\"notes.txt\")\nprint(repr(f.readline()), repr(f.readline()), f.readlines(), repr(f.readline()), repr(f.read()))\nf.close()\nf = open(\"notes.txt\", \"r\")\nprint(repr(f.read(5)), repr(f.read(3)), list(f))\nf.close()\nwith open(\"notes.txt\") as a, open(\"copy.txt\", \"w\") as b:\n    b.writelines(line.upper() for line in a)\nprint(open(\"copy.txt\").read().splitlines())\n",
+  "out": "11 7 False notes.txt w\nTrue\n'first line\\nsecond\\n' 'closed'\n'first line\\n' FIRST LINE\n'second\\n' SECOND\n'third' THIRD\n'first line\\n' 'second\\n' ['third'] '' ''\n'first' ' li' ['ne\\n', 'second\\n', 'third']\n['FIRST LINE', 'SECOND', 'THIRD']\n",
+  "err": ""
+ },
+ {
+  "src": "with open(\"missing.txt\") as f:\n    print(f.read())\n",
+  "out": "",
+  "err": "FileNotFoundError: [Errno 2] No such file or directory: 'missing.txt'"
+ },
+ {
+  "src": "try:\n    f = open(\"missing.txt\")\nexcept FileNotFoundError as e:\n    print(\"no file yet:\", e)\nexcept OSError:\n    print(\"other\")\ntry:\n    open(\"missing.txt\")\nexcept OSError as e:\n    print(type(e).__name__)\n",
+  "out": "no file yet: [Errno 2] No such file or directory: 'missing.txt'\nFileNotFoundError\n",
+  "err": ""
+ },
+ {
+  "src": "f = open(\"a.txt\", \"w\")\nf.write(\"x\")\nf.close()\nf.write(\"y\")\n",
+  "out": "",
+  "err": "ValueError: I/O operation on closed file."
+ },
+ {
+  "src": "f = open(\"a.txt\", \"w\")\nf.write(42)\n",
+  "out": "",
+  "err": "TypeError: write() argument must be str, not int"
+ },
+ {
+  "src": "f = open(\"a.txt\", \"w\")\nf.read()\n",
+  "out": "",
+  "err": "io.UnsupportedOperation: not readable"
+ },
+ {
+  "src": "with open(\"a.txt\", \"w\") as f:\n    f.write(\"1\\n\")\nf = open(\"a.txt\")\nf.write(\"no\")\n",
+  "out": "",
+  "err": "io.UnsupportedOperation: not writable"
+ },
+ {
+  "src": "open(\"a.txt\", \"w\").close()\nopen(\"a.txt\", \"x\")\n",
+  "out": "",
+  "err": "FileExistsError: [Errno 17] File exists: 'a.txt'"
+ },
+ {
+  "src": "open(\"a.txt\", \"q\")\n",
+  "out": "",
+  "err": "ValueError: invalid mode: 'q'"
+ },
+ {
+  "src": "with 5 as x:\n    pass\n",
+  "out": "",
+  "err": "TypeError: 'int' object does not support the context manager protocol"
+ },
+ {
+  "src": "import json\ndata = {\"name\": \"Ana\", \"scores\": [9, 7.5, 10], \"ok\": True, \"pet\": None, \"nested\": {\"a\": [], \"b\": {}}, 3: \"three\", \"text\": \"say \\\"hi\\\"\\n\\tcaf\u00e9\"}\ns = json.dumps(data)\nprint(s)\nprint(json.dumps(data, indent=2))\nback = json.loads(s)\nprint(back, back == data, back[\"scores\"][1] * 2, type(back[\"scores\"][0]).__name__, json.loads(\"[1, 2.0, -3e2, \\\"x\\\", null, true]\"), json.dumps([(1, 2), \"a\", 1.0, 10 ** 20]))\nwith open(\"save.json\", \"w\") as f:\n    json.dump({\"level\": 3, \"items\": [\"key\", \"map\"]}, f)\nwith open(\"save.json\") as f:\n    print(f.read())\nwith open(\"save.json\") as f:\n    state = json.load(f)\nprint(state[\"level\"] + 1, state[\"items\"])\nimport os\nprint(os.path.exists(\"save.json\"), os.path.exists(\"nope.json\"), os.listdir())\nos.remove(\"save.json\")\nprint(os.path.exists(\"save.json\"))\nos.remove(\"save.json\")\n",
+  "out": "{\"name\": \"Ana\", \"scores\": [9, 7.5, 10], \"ok\": true, \"pet\": null, \"nested\": {\"a\": [], \"b\": {}}, \"3\": \"three\", \"text\": \"say \\\"hi\\\"\\n\\tcaf\\u00e9\"}\n{\n  \"name\": \"Ana\",\n  \"scores\": [\n    9,\n    7.5,\n    10\n  ],\n  \"ok\": true,\n  \"pet\": null,\n  \"nested\": {\n    \"a\": [],\n    \"b\": {}\n  },\n  \"3\": \"three\",\n  \"text\": \"say \\\"hi\\\"\\n\\tcaf\\u00e9\"\n}\n{'name': 'Ana', 'scores': [9, 7.5, 10], 'ok': True, 'pet': None, 'nested': {'a': [], 'b': {}}, '3': 'three', 'text': 'say \"hi\"\\n\\tcaf\u00e9'} False 15.0 int [1, 2.0, -300.0, 'x', None, True] [[1, 2], \"a\", 1.0, 100000000000000000000]\n{\"level\": 3, \"items\": [\"key\", \"map\"]}\n4 ['key', 'map']\nTrue False ['save.json']\nFalse\n",
+  "err": "FileNotFoundError: [Errno 2] No such file or directory: 'save.json'"
+ },
+ {
+  "src": "import json\nclass Dog:\n    pass\njson.dumps({\"d\": Dog()})\n",
+  "out": "",
+  "err": "TypeError: Object of type Dog is not JSON serializable"
+ },
+ {
+  "src": "import json\ntry:\n    json.loads(\"{'a': 1}\")\nexcept json.JSONDecodeError as e:\n    print(\"bad json\")\ntry:\n    json.loads(\"\")\nexcept ValueError:\n    print(\"also a ValueError\")\njson.loads(\"[1, 2\")\n",
+  "out": "bad json\nalso a ValueError\n",
+  "err": "json.decoder.JSONDecodeError: Expecting ',' delimiter: line 1 column 6 (char 5)"
+ },
+ {
+  "src": "class Counter:\n    def __init__(self):\n        self.n = 0\n    def bump(self, by=1):\n        self.n += by\n        return self.n\nc = Counter()\nc.bump(); c.bump(by=5)\nprint(c.n, Counter().n)\nc.bump(1, 2)\n",
+  "out": "6 0\n",
+  "err": "TypeError: Counter.bump() takes from 1 to 2 positional arguments but 3 were given"
+ },
+ {
+  "src": "class Point:\n    def __init__(self, x, y):\n        self.x = x\n        self.y = y\n    def __repr__(self):\n        return f\"Point({self.x}, {self.y})\"\n    def __eq__(self, other):\n        return self.x == other.x and self.y == other.y\np = Point(1, 2)\nprint({\"p\": p}, [p, Point(3, 4)], (p,), p == Point(1, 2), Point(1, 2) in [p], str(p))\nd = {p: 1}\n",
+  "out": "{'p': Point(1, 2)} [Point(1, 2), Point(3, 4)] (Point(1, 2),) True True Point(1, 2)\n",
+  "err": "TypeError: unhashable type: 'Point'"
+ },
+ {
+  "src": "def f(a, b=2):\n    return a + b\nprint(f(1), f(1, 5))\nf(1, 2, 3)\n",
+  "out": "3 6\n",
+  "err": "TypeError: f() takes from 1 to 2 positional arguments but 3 were given"
+ },
+ {
   "src": "print(scor)\n",
   "out": "",
   "err": "NameError: name 'scor' is not defined"

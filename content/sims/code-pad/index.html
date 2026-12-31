@@ -46,6 +46,12 @@
             <div class="row"><input id="typed" type="text" autocomplete="off" autocapitalize="off" /><button type="button" class="primary" id="enter">Enter</button></div>
           </div>
           <div class="results" id="results" aria-live="polite" hidden></div>
+          <div class="files" id="files" hidden>
+            <h2>The pad's files</h2>
+            <div id="files-body"></div>
+            <p class="hint small">These files are pretend. They are kept on this page, not on your computer, and they are gone when the page closes. On a computer, the same program reads and writes real files.</p>
+            <div class="buttons"><button type="button" id="files-reset">Reset the files</button></div>
+          </div>
           <div class="names" id="names" hidden>
             <h2>What the names hold</h2>
             <div id="names-body"></div>

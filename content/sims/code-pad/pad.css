@@ -58,3 +58,12 @@
 .board canvas:focus-visible { outline: 2px solid var(--chalk-blue); outline-offset: 2px; }
 .board .keys { justify-content: center; margin-top: 8px; }
 .board .keys button { min-width: 48px; min-height: 44px; touch-action: manipulation; }
+
+/* The pad's files: each one opens to show its text */
+.files details { border: 1px solid var(--board-line, #2b4237); border-radius: 8px; margin: 4px 0; background: var(--paper); }
+.files summary { padding: 6px 10px; cursor: pointer; min-height: 24px; }
+.files summary code { font-family: var(--mono); color: var(--chalk); }
+.files .count { color: var(--chalk-dim); font-size: 0.85rem; margin-left: 6px; }
+.files pre { margin: 0; padding: 6px 10px 10px; max-height: 12em; overflow: auto; font: 0.9rem / 1.4 var(--mono); color: var(--chalk); white-space: pre; border-top: 1px solid var(--board-line, #2b4237); }
+.files pre:empty::before { content: "(nothing in it yet)"; color: var(--chalk-dim); }
+.files .none { color: var(--chalk-dim); margin: 4px 0; }

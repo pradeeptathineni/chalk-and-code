@@ -87,6 +87,7 @@
       const word = /^[A-Za-z_\u00C0-\uFFFF][A-Za-z0-9_\u00C0-\uFFFF]*/.exec(text.slice(i, i + 200));
       if (word) { push(KEYWORDS.has(word[0]) ? "kw" : "name", word[0]); i += word[0].length; continue; }
       const op = OPERATORS.find((o) => text.startsWith(o, i));
+      if (!op && c === "@") throw new PyError("SyntaxError", "decorators (lines that start with @) aren't in the code pad", line);
       if (!op) throw new PyError("SyntaxError", c === "!" ? "a lone ! means nothing in Python. For \"not equal\" write !=" : `Python doesn't use the character ${c} here`, line);
       if (op in OPEN) open.push({ op, line });
       else if (op === ")" || op === "]" || op === "}") {
@@ -104,7 +105,7 @@
   }
 
   const COMPARE = new Set(["==", "!=", "<", ">", "<=", ">="]);
-  const BLOCK_WORDS = new Set(["if", "elif", "else", "for", "while", "def", "try", "except", "finally"]);
+  const BLOCK_WORDS = new Set(["if", "elif", "else", "for", "while", "def", "try", "except", "finally", "class", "with"]);
 
   // Tokens to a tree, by recursive descent: one function per rule of the grammar
   class Parser {
@@ -188,8 +189,28 @@
             return [{ t: "Try", body, handlers, orelse, final, line }];
           }
           case "elif": case "else": case "except": case "finally": this.fail(`this ${t.v} has no ${t.v === "elif" || t.v === "else" ? "if" : "try"} lined up above it. Check the indentation`);
-          case "class": this.fail("classes aren't in the code pad yet. Use functions, lists, and dictionaries");
-          case "with": this.fail("with isn't in the code pad. There are no files to open here");
+          case "class": {
+            this.p++;
+            const name = this.need("name", undefined, "after class comes the class's name, such as Pet").v;
+            let base = null;
+            if (this.take("op", "(")) {
+              if (!this.isOp(")")) base = this.expr();
+              if (this.isOp(",")) this.fail("the code pad allows one parent class in the brackets");
+              if (this.isOp("=")) this.fail("the code pad allows only a parent class in a class's brackets");
+              this.need("op", ")");
+            }
+            const body = this.block("class");
+            return [{ t: "Class", name, base, body, line }];
+          }
+          case "with": {
+            this.p++;
+            const items = [];
+            do {
+              const ctx = this.expr();
+              items.push({ ctx, target: this.take("kw", "as") ? this.target(this.postfix(), true) : null });
+            } while (this.take("op", ","));
+            return [{ t: "With", items, body: this.block("with"), line }];
+          }
           case "yield": case "async": case "await": this.fail(`${t.v} isn't in the code pad`);
         }
       }
@@ -480,7 +501,8 @@
       else if (s.t === "While") { locals(s.body, found); if (s.orelse) locals(s.orelse, found); }
       else if (s.t === "If") { s.tests.forEach(([, b]) => locals(b, found)); if (s.orelse) locals(s.orelse, found); }
       else if (s.t === "Try") { locals(s.body, found); s.handlers.forEach((h) => { if (h.name) found.add(h.name); locals(h.body, found); }); if (s.orelse) locals(s.orelse, found); if (s.final) locals(s.final, found); }
-      else if (s.t === "Def") found.add(s.name);
+      else if (s.t === "Def" || s.t === "Class") found.add(s.name);
+      else if (s.t === "With") { s.items.forEach((i) => { if (i.target) name(i.target); }); locals(s.body, found); }
       else if (s.t === "Import") found.add(s.as);
       else if (s.t === "From" && s.names) s.names.forEach(([, as]) => found.add(as));
     }
@@ -491,6 +513,7 @@
       if (s.t === kind) s.names.forEach((n) => found.add(n));
       else if (s.t === "For" || s.t === "While") { declared(s.body, kind, found); if (s.orelse) declared(s.orelse, kind, found); }
       else if (s.t === "If") { s.tests.forEach(([, b]) => declared(b, kind, found)); if (s.orelse) declared(s.orelse, kind, found); }
+      else if (s.t === "With") declared(s.body, kind, found);
       else if (s.t === "Try") { declared(s.body, kind, found); s.handlers.forEach((h) => declared(h.body, kind, found)); if (s.orelse) declared(s.orelse, kind, found); if (s.final) declared(s.final, kind, found); }
     }
     return found;

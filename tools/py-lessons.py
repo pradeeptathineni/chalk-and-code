@@ -6,8 +6,9 @@
 #
 # A block that needs typing is given the lines in a comment just above it:  <!-- typed: Ana | 11 -->
 # Blocks that draw (turtle) or wait (sleep) aren't run here; Python only checks that they are valid.
+# Each example runs in an empty folder of its own, so an example that reads a file must write it first.
 
-import ast, glob, json, os, re, subprocess, sys
+import ast, glob, json, os, re, subprocess, sys, tempfile
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 block = re.compile(r"(?:<!-- typed: (.*?) -->\s*)?```python\n(.*?)```(?:\s*It prints:\s*```text\n(.*?)```)?", re.S)
@@ -25,7 +26,9 @@ for path in sorted(glob.glob(os.path.join(root, "content/tracks/coding/*/*.md"))
         if "import turtle" in src or "sleep(" in src:
             entry["skip"] = True
         else:
-            r = subprocess.run([sys.executable, "-c", src], capture_output=True, text=True, input="\n".join(entry["typed"]) + "\n" if typed else "", timeout=20)
+            # An empty folder for each example, so one that writes a file finds only what it wrote, as in the pad
+            with tempfile.TemporaryDirectory() as folder:
+                r = subprocess.run([sys.executable, "-c", src], capture_output=True, text=True, input="\n".join(entry["typed"]) + "\n" if typed else "", timeout=20, cwd=folder)
             entry["out"] = r.stdout
             entry["err"] = r.stderr.strip().splitlines()[-1] if r.stderr else ""
             entry["random"] = "random" in src

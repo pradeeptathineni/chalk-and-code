@@ -3,7 +3,9 @@
 //   { say, call, args, want }  call a function and compare      { say, out }      the whole output
 //   { say, prints }            a pattern somewhere in the output { say, name, want } what a name holds at the end
 //   { say, has } / { say, lacks }  a pattern in the program's text   { say, tests: true }  the learner's own tests pass
-// `inputs` are the lines typed for the checks when the program calls input().
+//   { say, file, holds } / { say, file, matches }  a file the program leaves: its whole text, or a pattern in it
+// `inputs` are the lines typed for the checks when the program calls input(). `files` are the pad's files when the lesson opens,
+// name to text. A check may bring its own `files`, and `runs: 2` runs the program twice, the second time with the first run's files.
 
 globalThis.PAD_STARTERS = {
   free: {

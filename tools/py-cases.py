@@ -341,6 +341,266 @@ for a, b in zip([1, 2, 3], "ab"):
 for i, ch in enumerate("ab", start=1):
     print(i, ch, end=" ")
 print(list(zip([1, 2], [3, 4], [5, 6])), list(map(len, ["a", "bb"])), list(filter(lambda n: n % 2, range(6))), sum(n * n for n in range(4)), max(len(w) for w in ["a", "bbb"]), ",".join(str(n) for n in range(3)), list(enumerate("ab")))
+====
+class Pet:
+    count = 0
+    def __init__(self, name, sound="..."):
+        self.name = name
+        self.sound = sound
+        self.tricks = []
+        Pet.count += 1
+    def speak(self):
+        return f"{self.name} says {self.sound}"
+    def learn(self, trick):
+        self.tricks.append(trick)
+        self.tricks += ["sit"]
+    def __str__(self):
+        return f"Pet {self.name}"
+    def __repr__(self):
+        return f"Pet({self.name!r})"
+    def __eq__(self, other):
+        return isinstance(other, Pet) and self.name == other.name
+    def __lt__(self, other):
+        return self.name < other.name
+    def __len__(self):
+        return len(self.tricks)
+a = Pet("Rex", "woof")
+b = Pet("Ada")
+a.learn("roll")
+print(a, [a, b], a.speak(), b.speak(), Pet.count, a.count, len(a), len(b), bool(b), a == Pet("Rex"), a != b, a is a)
+print(sorted([a, b]), max([a, b]), f"{a} and {a!r}", str(a), repr(b), a.tricks, type(a).__name__, isinstance(a, Pet), isinstance(3, Pet))
+a.age = 4
+a.age += 1
+print(a.age, a.__dict__, hasattr(a, "age"), hasattr(b, "age"), getattr(b, "age", 0), Pet.speak(a), a in [Pet("Rex")], [a, b].index(b))
+m = a.speak
+print(m(), callable(m), callable(Pet), type(a) == Pet, type(a) is Pet, Pet.__name__)
+====
+class Animal:
+    legs = 4
+    def __init__(self, name):
+        self.name = name
+    def describe(self):
+        return f"{self.name} has {self.legs} legs and says {self.sound()}"
+    def sound(self):
+        return "nothing"
+class Bird(Animal):
+    legs = 2
+    def __init__(self, name, wingspan):
+        super().__init__(name)
+        self.wingspan = wingspan
+    def sound(self):
+        return "tweet"
+    def describe(self):
+        return super().describe() + f", wings {self.wingspan} cm"
+class Dog(Animal):
+    def sound(self):
+        return "woof"
+class Puppy(Dog):
+    pass
+for x in [Animal("Thing"), Bird("Pip", 20), Dog("Rex"), Puppy("Bit")]:
+    print(x.describe(), isinstance(x, Animal), isinstance(x, Dog), type(x).__name__)
+print(isinstance(Puppy("a"), (Bird, Dog)), Bird.legs, Animal.legs)
+====
+class Dog:
+    def __init__(self, name):
+        self.name = name
+d = Dog("Rex")
+print(d.nam)
+====
+class Dog:
+    def __init__(self, name):
+        self.name = name
+d = Dog()
+====
+class Dog:
+    def speak():
+        return "woof"
+Dog().speak()
+====
+class Dog:
+    pass
+Dog("Rex")
+====
+class Dog:
+    def __init__(self, name):
+        self.name = name
+print(Dog("a") == Dog("a"), Dog("a") < Dog("b"))
+====
+class Dog:
+    pass
+d = Dog()
+d.name = "Rex"
+e = d
+e.name = "Max"
+print(d.name, d is e, d == e, d == Dog(), {d: 1}[e])
+print(Dog.bark)
+====
+class TooShort(Exception):
+    pass
+class Tiny(TooShort):
+    """even shorter"""
+def check(word):
+    if len(word) < 2:
+        raise Tiny("one letter")
+    if len(word) < 4:
+        raise TooShort(f"{word} is too short")
+    return word
+for w in ["a", "abc", "abcd"]:
+    try:
+        print(check(w))
+    except Tiny as e:
+        print("tiny:", e)
+    except TooShort as e:
+        print("short:", e)
+raise TooShort("bye")
+====
+class Stack:
+    def __init__(self):
+        self.items = []
+    def push(self, x):
+        self.items.append(x)
+        return self
+    def __contains__(self, x):
+        return x in self.items
+    def __getitem__(self, i):
+        return self.items[i]
+    def __add__(self, other):
+        s = Stack()
+        s.items = self.items + other.items
+        return s
+s = Stack().push(1).push(2)
+t = s + Stack().push(9)
+print(2 in s, 5 in s, t[0], t[-1], t.items, len(t.items))
+def make():
+    n = 10
+    class Box:
+        def get(self):
+            return n
+    return Box()
+print(make().get())
+====
+with open("notes.txt", "w") as f:
+    print(f.write("first line\n"), f.write("second\n"), f.closed, f.name, f.mode)
+print(f.closed)
+with open("notes.txt") as f:
+    text = f.read()
+print(repr(text), repr(f.read() if not f.closed else "closed"))
+with open("notes.txt", "a") as f:
+    f.write("third")
+with open("notes.txt", encoding="utf-8") as f:
+    for line in f:
+        print(repr(line), line.strip().upper())
+f = open("notes.txt")
+print(repr(f.readline()), repr(f.readline()), f.readlines(), repr(f.readline()), repr(f.read()))
+f.close()
+f = open("notes.txt", "r")
+print(repr(f.read(5)), repr(f.read(3)), list(f))
+f.close()
+with open("notes.txt") as a, open("copy.txt", "w") as b:
+    b.writelines(line.upper() for line in a)
+print(open("copy.txt").read().splitlines())
+====
+with open("missing.txt") as f:
+    print(f.read())
+====
+try:
+    f = open("missing.txt")
+except FileNotFoundError as e:
+    print("no file yet:", e)
+except OSError:
+    print("other")
+try:
+    open("missing.txt")
+except OSError as e:
+    print(type(e).__name__)
+====
+f = open("a.txt", "w")
+f.write("x")
+f.close()
+f.write("y")
+====
+f = open("a.txt", "w")
+f.write(42)
+====
+f = open("a.txt", "w")
+f.read()
+====
+with open("a.txt", "w") as f:
+    f.write("1\n")
+f = open("a.txt")
+f.write("no")
+====
+open("a.txt", "w").close()
+open("a.txt", "x")
+====
+open("a.txt", "q")
+====
+with 5 as x:
+    pass
+====
+import json
+data = {"name": "Ana", "scores": [9, 7.5, 10], "ok": True, "pet": None, "nested": {"a": [], "b": {}}, 3: "three", "text": "say \"hi\"\n\tcafé"}
+s = json.dumps(data)
+print(s)
+print(json.dumps(data, indent=2))
+back = json.loads(s)
+print(back, back == data, back["scores"][1] * 2, type(back["scores"][0]).__name__, json.loads("[1, 2.0, -3e2, \"x\", null, true]"), json.dumps([(1, 2), "a", 1.0, 10 ** 20]))
+with open("save.json", "w") as f:
+    json.dump({"level": 3, "items": ["key", "map"]}, f)
+with open("save.json") as f:
+    print(f.read())
+with open("save.json") as f:
+    state = json.load(f)
+print(state["level"] + 1, state["items"])
+import os
+print(os.path.exists("save.json"), os.path.exists("nope.json"), os.listdir())
+os.remove("save.json")
+print(os.path.exists("save.json"))
+os.remove("save.json")
+====
+import json
+class Dog:
+    pass
+json.dumps({"d": Dog()})
+====
+import json
+try:
+    json.loads("{'a': 1}")
+except json.JSONDecodeError as e:
+    print("bad json")
+try:
+    json.loads("")
+except ValueError:
+    print("also a ValueError")
+json.loads("[1, 2")
+====
+class Counter:
+    def __init__(self):
+        self.n = 0
+    def bump(self, by=1):
+        self.n += by
+        return self.n
+c = Counter()
+c.bump(); c.bump(by=5)
+print(c.n, Counter().n)
+c.bump(1, 2)
+====
+class Point:
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+    def __repr__(self):
+        return f"Point({self.x}, {self.y})"
+    def __eq__(self, other):
+        return self.x == other.x and self.y == other.y
+p = Point(1, 2)
+print({"p": p}, [p, Point(3, 4)], (p,), p == Point(1, 2), Point(1, 2) in [p], str(p))
+d = {p: 1}
+====
+def f(a, b=2):
+    return a + b
+print(f(1), f(1, 5))
+f(1, 2, 3)
 '''
 
 # Common beginner mistakes. Each stops with an error; the pad must stop with the same kind, and for most the same words.
@@ -507,11 +767,13 @@ z = zip([1], [2])
 print(list(z), list(z))
 print(len(z))
 """
-import subprocess, json, sys
+import subprocess, json, sys, tempfile
 cases = [c.strip("\n") + "\n" for c in CASES.split("====")]
 out = []
 for c in cases + [e + "\n" for e in ERRORS.strip("\n").split("\n----\n")]:
-    r = subprocess.run([sys.executable, "-c", c], capture_output=True, text=True, input="")
+    # Each program gets an empty folder of its own, so one that writes a file finds only what it wrote
+    with tempfile.TemporaryDirectory() as folder:
+        r = subprocess.run([sys.executable, "-c", c], capture_output=True, text=True, input="", cwd=folder)
     out.append({"src": c, "out": r.stdout, "err": r.stderr.strip().splitlines()[-1] if r.stderr else ""})
 json.dump(out, open(__file__.replace("py-cases.py", "fixtures/py-cases.json"), "w"), indent=1)
 print(len(out), [o["err"] for o in out if o["err"]])
