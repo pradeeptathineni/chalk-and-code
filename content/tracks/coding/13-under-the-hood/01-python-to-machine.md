@@ -23,8 +23,8 @@ defaultView: learn
 ## Start here
 
 ```python
-a = 28
-b = 14
+a = 38
+b = 27
 total = a + b
 print(total)
 ```
@@ -32,7 +32,7 @@ print(total)
 It prints:
 
 ```text
-42
+65
 ```
 
 Four lines, and nothing in them is hard. Now the uncomfortable fact: the chip in your computer has no idea what `total` is, what `=` means, or what `print` does. It can't read. It can do perhaps a dozen kinds of tiny thing: copy a number from memory, add two numbers, put a number somewhere, jump to another instruction. Everything a computer has ever done is built out of those.
@@ -51,10 +51,10 @@ It feels right because you type Python and the computer does what it says. The c
 
 | Instruction | What it does |
 |---|---|
-| `LOAD 14` | copy the byte at address 14 into A |
-| `ADD 15` | add the byte at address 15 to A |
+| `LOAD 12` | copy the byte at address 12 into A |
+| `ADD 13` | add the byte at address 13 to A |
 | `SUB 14` | subtract the byte at address 14 from A |
-| `STORE 13` | copy A into memory at address 13 |
+| `STORE 15` | copy A into memory at address 15 |
 | `JUMP 1` | carry on from address 1 |
 | `JUMPZ 5` | carry on from address 5, but only if the last answer was zero |
 | `OUT` | show A on the display |
@@ -62,23 +62,23 @@ It feels right because you type Python and the computer does what it says. The c
 
 There are no names and no types in that list, and no `while` or `if`. There are only addresses, one register, and jumps.
 
-**Translating.** Here is the four-line program for that machine. The variables become memory addresses: `a` lives at address 14 and `b` at 15.
+**Translating.** Here is the four-line program for that machine. The variables become memory addresses: `a` lives at address 12 and `b` at 13.
 
 | Address | Instruction | From the Python |
 |---|---|---|
-| 0 | `LOAD 14` | fetch `a` |
-| 1 | `ADD 15` | `+ b` |
+| 0 | `LOAD 12` | fetch `a` |
+| 1 | `ADD 13` | `+ b` |
 | 2 | `OUT` | `print(...)` |
 | 3 | `HALT` | the program ends |
-| 14 | the number 28 | `a = 28` |
-| 15 | the number 14 | `b = 14` |
+| 12 | the number 38 | `a = 38` |
+| 13 | the number 27 | `b = 27` |
 
 One line of Python, `total = a + b`, took two instructions, and that is on a good day. A real `print` is thousands.
 
-Each instruction is stored as one byte: the first half says **what to do**, the second half says **where**. `LOAD` is 1, so `LOAD 14` is `1` then `14`, written `1e` in hexadecimal, where `e` is the digit for 14. The whole program, as the machine holds it:
+Each instruction is stored as one byte: the first half says **what to do**, the second half says **where**. `LOAD` is 1, so `LOAD 12` is `1` then `12`, written `1c` in hexadecimal, where `c` is the digit for 12. The whole program, as the machine holds it:
 
 ```text
-1e 2f e0 f0 00 00 00 00 00 00 00 00 00 00 1c 0e
+1c 2d e0 f0 00 00 00 00 00 00 00 00 26 1b 00 00
 ```
 
 That row of numbers **is** the program. It is all the processor ever sees. Writing programs this way is slow and full of mistakes, which is why languages such as Python were invented, along with programs to translate them.
@@ -97,10 +97,10 @@ You have used two interpreters in this course. On a computer, `python3` is a pro
 Open the sim: [The machine](../../../sims/the-machine/index.html?mode=run&program=add)
 
 Try this:
-1. Find the 16 bytes of memory. Addresses 0 to 3 hold the program and 14 and 15 hold the numbers, as in the table above.
+1. Find the 16 bytes of memory. Addresses 0 to 3 hold the program and 12 and 13 hold the numbers, as in the table above.
 2. Step the clock. Each instruction is fetched from memory, then carried out. Watch register A after `LOAD`, and again after `ADD`.
-3. When it halts, read the display. Is it 42?
-4. Change the byte at address 15 and run it again.
+3. When it halts, read the display. Is it 65?
+4. Change the byte at address 13 and run it again.
 
 ## Worked example
 
@@ -182,7 +182,7 @@ Load the first number, fold each of the others into A, show A.
 ## Practice
 
 1. Why can't a processor run a Python file directly?
-2. In the adding program, what is in register A after `LOAD 14`? After `ADD 15`?
+2. In the adding program, what is in register A after `LOAD 12`? After `ADD 13`?
 3. The byte `2f` is an instruction. `ADD` is 2, and `f` is the hexadecimal digit for 15. What does it do? What would `3e` do, given that `SUB` is 3?
 4. Write machine instructions for `print(a + a + a)` with `a` at address 15.
 5. Python's interpreter does not turn your program straight into the chip's instructions. It first makes simpler instructions of its own, called bytecode, and carries those out. On a computer, try this and read what comes back. What do you recognize?
@@ -199,7 +199,7 @@ dis.dis(add)
 <details><summary>Answer</summary>
 
 1. A processor only carries out its own few instructions, held as numbers. Python is text in a language made for people, and needs a program to carry it out.
-2. 28, then 42.
+2. 38, then 65.
 3. `2f` adds the byte at address 15 to A. `3e` subtracts the byte at address 14 from A.
 4. `LOAD 15`, `ADD 15`, `ADD 15`, `OUT`, `HALT`.
 5. A short list of steps with names such as `LOAD_FAST a`, `LOAD_FAST b`, a `BINARY_OP` for the `+`, and `RETURN_VALUE`: load, load, add, give back. The names vary between Python versions. Python 3.13 and later do both loads in one step, shown as `LOAD_FAST_LOAD_FAST` or `LOAD_FAST_BORROW_LOAD_FAST_BORROW`. It is the same shape as the machine's program. The code pad has no `dis`, because it carries your program out in a different way.
