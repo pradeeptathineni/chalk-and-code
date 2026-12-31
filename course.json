@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:787ebcdd8b0824d161926294c7d039f5beffac51f94495da4c81be817537d9ba",
+  "version": "sha256:37a2ae448c721164632efab89fa0207ec5d421463d3410b8556aa55c96bca278",
   "units": [
     {
       "id": "math.number-sense",
@@ -278,7 +278,9 @@
         "coding.objects-and-files.methods",
         "coding.objects-and-files.many-objects",
         "coding.objects-and-files.a-kind-of-a-kind",
-        "coding.objects-and-files.writing-and-reading-a-file"
+        "coding.objects-and-files.writing-and-reading-a-file",
+        "coding.objects-and-files.a-file-line-by-line",
+        "coding.objects-and-files.a-program-that-remembers"
       ]
     },
     {

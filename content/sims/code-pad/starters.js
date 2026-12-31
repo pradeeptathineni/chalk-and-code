@@ -900,7 +900,83 @@ with open("chores.txt", "w") as f:
     ],
     done: "\"w\" started the list again on every run, and \"a\" added to it. Both letters did their job.",
   },
-//UNIT14-END
+  "file-lines": {
+    title: "Code pad: a file, line by line",
+    task: "Finish load, which reads scores.txt into a list of dictionaries, and save_totals, which writes each person's total to totals.txt.",
+    files: { "scores.txt": "Ana,9\nBo,7\nCy,10\nAna,6\nBo,8\n" },
+    code: `def load(name):
+    # Give back a list with one dictionary for each line of the file,
+    # such as {"name": "Ana", "points": 9}. The points are a number.
+    # If the file isn't there, give back an empty list.
+    rows = []
+    return rows
+
+
+def save_totals(rows, name):
+    # Add up each person's points. Then write one line for each person to the file,
+    # such as Ana,15 with the names in order from A to Z.
+    totals = {}
+    with open(name, "w") as f:
+        pass
+
+
+rows = load("scores.txt")
+print(len(rows))
+save_totals(rows, "totals.txt")
+print(load("missing.txt"))
+`,
+    checks: [
+      { say: "It prints 5, for five rows, and then [].", out: "5\n[]" },
+      { say: "load gives dictionaries with the points as numbers.", call: "load", args: ["scores.txt"], want: [{ name: "Ana", points: 9 }, { name: "Bo", points: 7 }, { name: "Cy", points: 10 }, { name: "Ana", points: 6 }, { name: "Bo", points: 8 }] },
+      { say: "load gives [] for a file that isn't there.", call: "load", args: ["nothing-here.txt"], want: [] },
+      { say: "totals.txt holds Ana,15 then Bo,15 then Cy,10.", file: "totals.txt", holds: "Ana,15\nBo,15\nCy,10" },
+      { say: "With other scores in the file, the totals follow them.", files: { "scores.txt": "Zed,4\nMo,1\nZed,5\n" }, file: "totals.txt", holds: "Mo,1\nZed,9" },
+      { say: "Only the missing file is caught, by name.", has: "except FileNotFoundError" },
+    ],
+    done: "One function knows what the file looks like. Everything after it works with names and numbers.",
+  },
+  "file-remember": {
+    title: "Code pad: a program that remembers",
+    task: "Finish to_dict, load, and save, so each run finds the visits saved by the runs before it.",
+    code: `import json
+
+
+class Visit:
+    def __init__(self, number, note):
+        self.number = number
+        self.note = note
+
+    def to_dict(self):
+        # Give back this visit as a dictionary with the keys "number" and "note".
+        return {}
+
+
+def load(name):
+    # Give back the list of Visit objects saved in the file.
+    # If there is no file yet, give back an empty list.
+    return []
+
+
+def save(visits, name):
+    # Write the visits to the file as JSON: a list of dictionaries.
+    pass
+
+
+visits = load("visits.json")
+visits.append(Visit(len(visits) + 1, "hello again"))
+save(visits, "visits.json")
+print("Visits so far:", len(visits))
+print("Last visit:", visits[-1].number, visits[-1].note)
+`,
+    checks: [
+      { say: "The first run prints Visits so far: 1.", out: "Visits so far: 1\nLast visit: 1 hello again" },
+      { say: "The first run leaves visit number 1 in visits.json.", file: "visits.json", matches: "\"number\": ?1\\b" },
+      { say: "The second run prints Visits so far: 2.", runs: 2, out: "Visits so far: 2\nLast visit: 2 hello again" },
+      { say: "After three runs, visits.json holds visit number 3.", runs: 3, file: "visits.json", matches: "\"number\": ?3\\b" },
+      { say: "Starting from a file with two saved visits, it prints Visits so far: 3.", files: { "visits.json": "[{\"number\": 1, \"note\": \"first\"}, {\"number\": 2, \"note\": \"second\"}]" }, prints: "^Visits so far: 3$" },
+    ],
+    done: "Load, change, save. The program now picks up where its last run stopped.",
+  },
   // ---- Unit 13: functions that call themselves
   recurse: {
     title: "Code pad: a function that calls itself",

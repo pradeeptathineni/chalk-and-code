@@ -711,6 +711,28 @@
       "href": "tracks/coding/14-objects-and-files/05-writing-and-reading-a-file"
     },
     {
+      "id": "coding.objects-and-files.a-file-line-by-line",
+      "type": "lesson",
+      "label": "A file, line by line",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "objects-and-files",
+      "summary": "Read a file one line at a time, turn each line into a row of data, and carry on when the file isn't there yet.",
+      "href": "tracks/coding/14-objects-and-files/06-a-file-line-by-line"
+    },
+    {
+      "id": "coding.objects-and-files.a-program-that-remembers",
+      "type": "lesson",
+      "label": "A program that remembers",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "objects-and-files",
+      "summary": "Save a program's data as JSON when it ends and load it when it starts, so each run picks up where the last one stopped.",
+      "href": "tracks/coding/14-objects-and-files/07-a-program-that-remembers"
+    },
+    {
       "id": "unit.coding.your-own-program",
       "type": "unit",
       "label": "your-own-program"
@@ -6627,6 +6649,41 @@
     },
     {
       "source": "coding.objects-and-files.writing-and-reading-a-file",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.objects-and-files.a-file-line-by-line",
+      "target": "unit.coding.objects-and-files",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.objects-and-files.writing-and-reading-a-file",
+      "target": "coding.objects-and-files.a-file-line-by-line",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.reading-a-table",
+      "target": "coding.objects-and-files.a-file-line-by-line",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.objects-and-files.a-file-line-by-line",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.objects-and-files.a-program-that-remembers",
+      "target": "unit.coding.objects-and-files",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.objects-and-files.a-file-line-by-line",
+      "target": "coding.objects-and-files.a-program-that-remembers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.objects-and-files.a-program-that-remembers",
       "target": "sim.code-pad",
       "type": "uses-sim"
     },

@@ -619,5 +619,70 @@ print(text)
 with open("count.txt", "w") as f:
     f.write(str(len(chores) + 1))
 `,
-//SOL-END
+  "file-lines": `def load(name):
+    rows = []
+    try:
+        with open(name) as f:
+            for line in f:
+                line = line.strip()
+                if line == "":
+                    continue
+                parts = line.split(",")
+                rows.append({"name": parts[0], "points": int(parts[1])})
+    except FileNotFoundError:
+        pass
+    return rows
+
+
+def save_totals(rows, name):
+    totals = {}
+    for row in rows:
+        totals[row["name"]] = totals.get(row["name"], 0) + row["points"]
+    with open(name, "w") as f:
+        for person in sorted(totals):
+            f.write(f"{person},{totals[person]}\\n")
+
+
+rows = load("scores.txt")
+print(len(rows))
+save_totals(rows, "totals.txt")
+print(load("missing.txt"))
+`,
+  "file-remember": `import json
+
+
+class Visit:
+    def __init__(self, number, note):
+        self.number = number
+        self.note = note
+
+    def to_dict(self):
+        return {"number": self.number, "note": self.note}
+
+
+def load(name):
+    visits = []
+    try:
+        with open(name) as f:
+            for row in json.load(f):
+                visits.append(Visit(row["number"], row["note"]))
+    except FileNotFoundError:
+        pass
+    return visits
+
+
+def save(visits, name):
+    rows = []
+    for visit in visits:
+        rows.append(visit.to_dict())
+    with open(name, "w") as f:
+        json.dump(rows, f)
+
+
+visits = load("visits.json")
+visits.append(Visit(len(visits) + 1, "hello again"))
+save(visits, "visits.json")
+print("Visits so far:", len(visits))
+print("Last visit:", visits[-1].number, visits[-1].note)
+`,
 };

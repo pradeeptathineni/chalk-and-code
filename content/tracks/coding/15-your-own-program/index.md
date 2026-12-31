@@ -13,7 +13,7 @@ This is the unit the course has been walking toward. You will make one program t
 | 3 | [Let someone use it](./03-let-someone-use-it.md) | 3 |
 | 4 | [Keep it and run it on your own computer](./04-keep-and-run.md) | 3 |
 
-**Before you start:** finish [Unit 10](../10-when-things-go-wrong/index.md). The turtle unit is needed only if your program draws.
+**Before you start:** finish [Unit 10](../10-when-things-go-wrong/index.md). The turtle unit is needed only if your program draws. [Unit 14](../14-objects-and-files/index.md) is needed only if your program has its own classes or saves its data in a file between runs.
 
 **Unit check:** your program passes every check in the code pad, a person who has never seen it used it without your help, and the kept file ran on a computer.
 

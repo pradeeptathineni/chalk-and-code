@@ -426,7 +426,7 @@
   "n": 1,
   "src": "import random\n\nprint(random.randint(1, 6))\n",
   "typed": [],
-  "out": "1\n",
+  "out": "2\n",
   "err": "",
   "random": true
  },
@@ -2072,6 +2072,213 @@
   "src": "def add_line(name, text):\n    with open(name, \"a\") as f:\n        f.write(text + \"\\n\")\n\nadd_line(\"diary.txt\", \"Went swimming\")\nadd_line(\"diary.txt\", \"Saw a heron\")\nwith open(\"diary.txt\") as f:\n    print(f.read())\n",
   "typed": [],
   "out": "Went swimming\nSaw a heron\n\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/06-a-file-line-by-line.md",
+  "n": 0,
+  "src": "with open(\"names.txt\", \"w\") as f:\n    f.write(\"Ana\\nBo\\nCy\\n\")\n\nnames = []\nwith open(\"names.txt\") as f:\n    for line in f:\n        names.append(line)\n\nprint(names)\nprint(\"Bo\" in names)\n",
+  "typed": [],
+  "out": "['Ana\\n', 'Bo\\n', 'Cy\\n']\nFalse\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/06-a-file-line-by-line.md",
+  "n": 1,
+  "src": "with open(\"names.txt\", \"w\") as f:\n    f.write(\"Ana\\nBo\\nCy\\n\")\n\nnames = []\nwith open(\"names.txt\") as f:\n    for line in f:\n        names.append(line.strip())\n\nprint(names)\nprint(\"Bo\" in names)\n",
+  "typed": [],
+  "out": "['Ana', 'Bo', 'Cy']\nTrue\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/06-a-file-line-by-line.md",
+  "n": 2,
+  "src": "with open(\"scores.txt\", \"w\") as f:\n    f.write(\"Ana,9\\nBo,7\\nCy,10\\n\")\n\nrows = []\nwith open(\"scores.txt\") as f:\n    for line in f:\n        parts = line.strip().split(\",\")\n        rows.append({\"name\": parts[0], \"points\": int(parts[1])})\n\nprint(rows[0])\ntotal = 0\nfor row in rows:\n    total = total + row[\"points\"]\nprint(total)\n",
+  "typed": [],
+  "out": "{'name': 'Ana', 'points': 9}\n26\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/06-a-file-line-by-line.md",
+  "n": 3,
+  "src": "with open(\"scores.txt\", \"w\") as f:\n    f.write(\"Ana,9\\n\\nBo,7\\n\\n\")\n\ncount = 0\nwith open(\"scores.txt\") as f:\n    for line in f:\n        line = line.strip()\n        if line == \"\":\n            continue\n        count = count + 1\nprint(count)\n",
+  "typed": [],
+  "out": "2\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/06-a-file-line-by-line.md",
+  "n": 4,
+  "src": "def load(name):\n    rows = []\n    try:\n        with open(name) as f:\n            for line in f:\n                parts = line.strip().split(\",\")\n                rows.append({\"name\": parts[0], \"points\": int(parts[1])})\n    except FileNotFoundError:\n        print(\"No file yet. Starting fresh.\")\n    return rows\n\nprint(load(\"scores.txt\"))\n",
+  "typed": [],
+  "out": "No file yet. Starting fresh.\n[]\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/06-a-file-line-by-line.md",
+  "n": 5,
+  "src": "rows = [{\"name\": \"Ana\", \"points\": 9}, {\"name\": \"Bo\", \"points\": 7}]\n\nwith open(\"scores.txt\", \"w\") as f:\n    for row in rows:\n        f.write(f\"{row['name']},{row['points']}\\n\")\n\nwith open(\"scores.txt\") as f:\n    print(f.read())\n",
+  "typed": [],
+  "out": "Ana,9\nBo,7\n\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/06-a-file-line-by-line.md",
+  "n": 6,
+  "src": "with open(\"pages.txt\", \"w\") as f:\n    f.write(\"Ana,12\\nBo,30\\nAna,25\\nCy,8\\nBo,4\\n\\n\")\n\ntotals = {}\nwith open(\"pages.txt\") as f:\n    for line in f:\n        line = line.strip()\n        if line == \"\":\n            continue\n        parts = line.split(\",\")\n        name = parts[0]\n        pages = int(parts[1])\n        totals[name] = totals.get(name, 0) + pages\n\nfor name in sorted(totals, key=totals.get, reverse=True):\n    print(name, totals[name])\n",
+  "typed": [],
+  "out": "Ana 37\nBo 34\nCy 8\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/06-a-file-line-by-line.md",
+  "n": 7,
+  "src": "with open(\"nums.txt\", \"w\") as f:\n    f.write(\"4\\n7\\n8\\n\")\n\ntotal = 0\nwith open(\"nums.txt\") as f:\n    for line in f:\n        total = total + int(line.strip())\nprint(total)\n",
+  "typed": [],
+  "out": "19\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/06-a-file-line-by-line.md",
+  "n": 8,
+  "src": "with open(\"pets.txt\", \"w\") as f:\n    f.write(\"Rex,dog\\nTom,cat\\nPip,dog\\n\")\n\ncount = 0\nwith open(\"pets.txt\") as f:\n    for line in f:\n        parts = line.strip().split(\",\")\n        if parts[1] == \"dog\":\n            count = count + 1\nprint(count)\n",
+  "typed": [],
+  "out": "2\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/06-a-file-line-by-line.md",
+  "n": 9,
+  "src": "with open(\"words.txt\", \"w\") as f:\n    f.write(\"kiwi\\nbanana\\nfig\\n\")\n\nlongest = \"\"\nwith open(\"words.txt\") as f:\n    for line in f:\n        word = line.strip()\n        if len(word) > len(longest):\n            longest = word\nprint(longest)\n",
+  "typed": [],
+  "out": "banana\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/06-a-file-line-by-line.md",
+  "n": 10,
+  "src": "with open(\"stock.txt\", \"w\") as f:\n    f.write(\"pen,2,40\\npad,5,6\\nbag,12,3\\n\")\n\nworth = 0\nwith open(\"stock.txt\") as f:\n    for line in f:\n        parts = line.strip().split(\",\")\n        worth = worth + int(parts[1]) * int(parts[2])\nprint(worth)\n",
+  "typed": [],
+  "out": "146\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/07-a-program-that-remembers.md",
+  "n": 0,
+  "src": "try:\n    with open(\"runs.txt\") as f:\n        runs = int(f.read())\nexcept FileNotFoundError:\n    runs = 0\n\nruns = runs + 1\n\nwith open(\"runs.txt\", \"w\") as f:\n    f.write(str(runs))\n\nprint(\"Run number\", runs)\n",
+  "typed": [],
+  "out": "Run number 1\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/07-a-program-that-remembers.md",
+  "n": 1,
+  "src": "import json\n\nclass Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\nprint(json.dumps(Pet(\"Rex\", 3)))\n",
+  "typed": [],
+  "out": "",
+  "err": "TypeError: Object of type Pet is not JSON serializable",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/07-a-program-that-remembers.md",
+  "n": 2,
+  "src": "import json\n\ndata = {\"name\": \"Rex\", \"tricks\": [\"sit\", \"roll over\"], \"age\": 3, \"shy\": False}\ntext = json.dumps(data)\nprint(text)\nprint(type(text).__name__)\n\nback = json.loads(text)\nprint(back[\"tricks\"][1])\nprint(back == data)\n",
+  "typed": [],
+  "out": "{\"name\": \"Rex\", \"tricks\": [\"sit\", \"roll over\"], \"age\": 3, \"shy\": false}\nstr\nroll over\nTrue\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/07-a-program-that-remembers.md",
+  "n": 3,
+  "src": "import json\n\nscores = [{\"name\": \"Ana\", \"points\": 9}, {\"name\": \"Bo\", \"points\": 7}]\n\nwith open(\"scores.json\", \"w\") as f:\n    json.dump(scores, f)\n\nwith open(\"scores.json\") as f:\n    loaded = json.load(f)\n\nprint(loaded[1][\"name\"], loaded[0][\"points\"] + loaded[1][\"points\"])\n",
+  "typed": [],
+  "out": "Bo 16\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/07-a-program-that-remembers.md",
+  "n": 4,
+  "src": "import json\n\ndef load(name):\n    try:\n        with open(name) as f:\n            return json.load(f)\n    except FileNotFoundError:\n        return []\n\ndef save(data, name):\n    with open(name, \"w\") as f:\n        json.dump(data, f)\n\nfor word in [\"first\", \"second\", \"third\"]:\n    notes = load(\"notes.json\")\n    notes.append(word)\n    save(notes, \"notes.json\")\n\nprint(load(\"notes.json\"))\n",
+  "typed": [],
+  "out": "['first', 'second', 'third']\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/07-a-program-that-remembers.md",
+  "n": 5,
+  "src": "import json\n\nclass Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\n    def to_dict(self):\n        return {\"name\": self.name, \"age\": self.age}\n\npets = [Pet(\"Rex\", 3), Pet(\"Luna\", 1)]\n\nrows = []\nfor pet in pets:\n    rows.append(pet.to_dict())\nwith open(\"pets.json\", \"w\") as f:\n    json.dump(rows, f)\n\nloaded = []\nwith open(\"pets.json\") as f:\n    for row in json.load(f):\n        loaded.append(Pet(row[\"name\"], row[\"age\"]))\n\nprint(len(loaded), loaded[1].name, loaded[0].age + 1)\n",
+  "typed": [],
+  "out": "2 Luna 4\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/07-a-program-that-remembers.md",
+  "n": 6,
+  "src": "import json\n\ndef load(name):\n    try:\n        with open(name) as f:\n            return json.load(f)\n    except FileNotFoundError:\n        return []\n\ndef save(table, name):\n    with open(name, \"w\") as f:\n        json.dump(table, f)\n\ndef points_of(row):\n    return row[\"points\"]\n\ndef add_score(table, name, points):\n    table.append({\"name\": name, \"points\": points})\n    return sorted(table, key=points_of, reverse=True)[:3]\n\nfor name, points in [[\"Ana\", 40], [\"Bo\", 65], [\"Cy\", 20], [\"Di\", 50]]:\n    table = load(\"high.json\")\n    table = add_score(table, name, points)\n    save(table, \"high.json\")\n\nfor row in load(\"high.json\"):\n    print(row[\"name\"], row[\"points\"])\n",
+  "typed": [],
+  "out": "Bo 65\nDi 50\nAna 40\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/07-a-program-that-remembers.md",
+  "n": 7,
+  "src": "import json\n\nwith open(\"list.json\", \"w\") as f:\n    json.dump([\"milk\"], f)\n\nwith open(\"list.json\") as f:\n    items = json.load(f)\n\nitems.append(\"eggs\")\nprint(items)\n",
+  "typed": [],
+  "out": "['milk', 'eggs']\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/07-a-program-that-remembers.md",
+  "n": 8,
+  "src": "import json\n\ntext = json.dumps({\"a\": [1, 2], \"b\": None, \"c\": True})\nprint(text)\nback = json.loads(text)\nprint(len(back[\"a\"]), back[\"b\"], back[\"c\"])\n",
+  "typed": [],
+  "out": "{\"a\": [1, 2], \"b\": null, \"c\": true}\n2 None True\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/07-a-program-that-remembers.md",
+  "n": 9,
+  "src": "import json\n\nages = {7: \"Ana\", 9: \"Bo\"}\nback = json.loads(json.dumps(ages))\nprint(7 in back, \"7\" in back)\n",
+  "typed": [],
+  "out": "False True\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/07-a-program-that-remembers.md",
+  "n": 10,
+  "src": "import json\n\ndef load(name):\n    try:\n        with open(name) as f:\n            return json.load(f)\n    except FileNotFoundError:\n        return {\"sound\": True, \"level\": 1}\n\ndef save(settings, name):\n    with open(name, \"w\") as f:\n        json.dump(settings, f)\n\nsettings = load(\"settings.json\")\nsettings[\"level\"] = settings[\"level\"] + 1\nsave(settings, \"settings.json\")\nprint(load(\"settings.json\")[\"level\"])\n",
+  "typed": [],
+  "out": "2\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/07-a-program-that-remembers.md",
+  "n": 11,
+  "src": "import json\n\nclass Book:\n    def __init__(self, title, rating):\n        self.title = title\n        self.rating = rating\n\n    def to_dict(self):\n        return {\"title\": self.title, \"rating\": self.rating}\n\ndef rating_of(book):\n    return book.rating\n\nbooks = [Book(\"Holes\", 4), Book(\"Hatchet\", 5)]\nrows = []\nfor book in books:\n    rows.append(book.to_dict())\nwith open(\"books.json\", \"w\") as f:\n    json.dump(rows, f)\n\nloaded = []\nwith open(\"books.json\") as f:\n    for row in json.load(f):\n        loaded.append(Book(row[\"title\"], row[\"rating\"]))\nprint(max(loaded, key=rating_of).title)\n",
+  "typed": [],
+  "out": "Hatchet\n",
   "err": "",
   "random": false
  },
