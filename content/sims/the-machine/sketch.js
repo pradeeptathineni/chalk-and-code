@@ -46,6 +46,19 @@ const view = VIEWS[mode];
 let programKey = PROGRAMS[asked.get("program")] ? asked.get("program") : "add";
 let goalKey = GOALS[asked.get("goal")] ? asked.get("goal") : "sum";
 let saved = mode === "challenge" ? startBytes(goalKey) : PROGRAMS[programKey].bytes.slice(); // memory as loaded or last edited
+// A kept program opens again from the address: &bytes= and 32 hex digits, two for each row of memory. Anything else is ignored.
+const kept = asked.get("bytes") || "";
+if (/^[0-9a-f]{32}$/i.test(kept)) saved = kept.match(/../g).map((pair) => parseInt(pair, 16));
+
+// Hands the program in memory to the page that holds this simulation, which may keep it in the learner's notebook.
+// Only words and the address that opens it again are sent. A page that does not keep things ignores the message.
+function keepProgram() {
+  const hex = saved.map((byte) => byte.toString(16).padStart(2, "0")).join("");
+  const lines = saved.map((byte, row) => `${String(row).padStart(2, " ")}  ${bits(byte >> 4, 4)} ${bits(byte & 15, 4)}  ${readAs(byte)} or ${byte}`);
+  // nosemgrep: wildcard-postmessage-configuration (a sandboxed frame has no origin to name; nothing private is sent)
+  window.parent.postMessage({ sim: "keep", name: "My program for the machine", text: lines.join("\n"), open: `the-machine/index.html?mode=challenge&goal=own&bytes=${hex}` }, "*");
+  said = "Your program was handed to the page to keep. Its sixteen bytes open again exactly as they are now.";
+}
 let build = mode === "build" ? emptyBuild() : null; // which parts are in place (build view only)
 let place = "pc"; // the place chosen in the build view
 let chosen = []; // the signals turned on by the learner in the control view
@@ -357,6 +370,7 @@ new p5((p) => {
       g.append(label);
       SimKit.button(g, { label: "Check my program", primary: true, onClick: checkProgram });
       SimKit.button(g, { label: "Clear memory", onClick: () => pickGoal(goalKey) });
+      if (window.parent !== window) SimKit.button(g, { label: "Keep this program", onClick: keepProgram });
     }
 
     // Buttons that drive the clock
