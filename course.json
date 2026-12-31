@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:e361118758c99deb111d145046f269a4ed93567e0535c2263e9ad0c0571f2367",
+  "version": "sha256:2a7d1ff4f4016bd951e304a84e1889e1966f8b43569a3d3c7c2b597ec5d5ed50",
   "units": [
     {
       "id": "math.number-sense",
@@ -642,7 +642,9 @@
         "invisible-world.light-we-cant-see.light-is-a-wave",
         "invisible-world.light-we-cant-see.the-spectrum",
         "invisible-world.light-we-cant-see.infrared",
-        "invisible-world.light-we-cant-see.ultraviolet-and-beyond"
+        "invisible-world.light-we-cant-see.ultraviolet-and-beyond",
+        "invisible-world.light-we-cant-see.two-slits",
+        "invisible-world.light-we-cant-see.measure-light-with-a-ruler"
       ]
     },
     {

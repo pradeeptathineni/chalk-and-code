@@ -124,6 +124,7 @@ The umbrella blocks the direct sunlight, but ultraviolet also bounces off the sa
 ## Where this goes next
 
 - Signals through the air, coming in Unit 5 of [The invisible world](../index.md): how radio and wifi carry a message on a wave.
+- [How we know light is a wave: two slits](./05-two-slits.md), for grades 7–8 and up: the experiment that proves it.
 - [Light is a wave](./01-light-is-a-wave.md), if you want to revisit wavelength and frequency.
 
 ## Sources and credits

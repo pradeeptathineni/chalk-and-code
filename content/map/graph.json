@@ -1552,6 +1552,34 @@
       "href": "tracks/invisible-world/04-light-we-cant-see/04-ultraviolet-and-beyond"
     },
     {
+      "id": "invisible-world.light-we-cant-see.two-slits",
+      "type": "lesson",
+      "label": "How we know light is a wave: two slits",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "light-we-cant-see",
+      "summary": "Watch waves from two openings add in some places and cancel in others, and see why bands of light and dark settled a hundred-year argument.",
+      "href": "tracks/invisible-world/04-light-we-cant-see/05-two-slits"
+    },
+    {
+      "id": "sim.two-slits",
+      "type": "sim",
+      "label": "two-slits",
+      "href": "sims/two-slits/index.html"
+    },
+    {
+      "id": "invisible-world.light-we-cant-see.measure-light-with-a-ruler",
+      "type": "lesson",
+      "label": "Measure light with a ruler",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "light-we-cant-see",
+      "summary": "Use the spacing of the bands from two slits to measure a wavelength thousands of times smaller than a millimeter.",
+      "href": "tracks/invisible-world/04-light-we-cant-see/06-measure-light-with-a-ruler"
+    },
+    {
       "id": "unit.invisible-world.signals-through-the-air",
       "type": "unit",
       "label": "signals-through-the-air"
@@ -6996,6 +7024,41 @@
     {
       "source": "invisible-world.light-we-cant-see.ultraviolet-and-beyond",
       "target": "sim.light-spectrum",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.light-we-cant-see.two-slits",
+      "target": "unit.invisible-world.light-we-cant-see",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.light-we-cant-see.light-is-a-wave",
+      "target": "invisible-world.light-we-cant-see.two-slits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.waves-meet-and-bounce",
+      "target": "invisible-world.light-we-cant-see.two-slits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.light-we-cant-see.two-slits",
+      "target": "sim.two-slits",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.light-we-cant-see.measure-light-with-a-ruler",
+      "target": "unit.invisible-world.light-we-cant-see",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.light-we-cant-see.two-slits",
+      "target": "invisible-world.light-we-cant-see.measure-light-with-a-ruler",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.light-we-cant-see.measure-light-with-a-ruler",
+      "target": "sim.two-slits",
       "type": "uses-sim"
     },
     {
