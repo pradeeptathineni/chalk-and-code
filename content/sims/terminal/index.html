@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Practice terminal</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <link rel="stylesheet" href="term.css" />
+  </head>
+  <body>
+    <main class="sim term">
+      <h1 id="title">Practice terminal</h1>
+      <p class="hint" id="task"></p>
+      <div class="term-grid">
+        <section aria-label="Terminal">
+          <pre class="screen" id="screen" role="log" aria-live="polite" aria-label="What the terminal has printed" tabindex="0"></pre>
+          <div class="line">
+            <label for="command" id="prompt">$</label>
+            <input id="command" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-describedby="keys" />
+            <button type="button" class="primary" id="enter">Enter</button>
+          </div>
+          <p class="hint small" id="keys">Up and down arrows bring back earlier commands. Tab finishes a file name. Type help for the list of commands.</p>
+          <div class="editor" id="editor" hidden>
+            <label for="text" id="editing">Editing</label>
+            <textarea id="text" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" wrap="off"></textarea>
+            <div class="buttons"><button type="button" class="primary" id="save">Save and close</button><button type="button" id="cancel">Close without saving</button></div>
+          </div>
+        </section>
+        <section aria-label="Your tasks">
+          <h2>To do</h2>
+          <ol class="steps" id="steps"></ol>
+          <p class="hint small" id="done" aria-live="polite"></p>
+          <h2>The folders, as a picture</h2>
+          <pre class="tree" id="tree" aria-label="Folders and files"></pre>
+          <div class="buttons"><button type="button" id="reset">Start over</button></div>
+        </section>
+      </div>
+      <p class="hint small">This is a practice terminal inside the page. Its folders and files are made up and nothing here touches your computer. The commands are real ones: they work the same way in the terminal on a Mac or Linux computer, and most work in Windows PowerShell.</p>
+    </main>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="../code-pad/py-read.js"></script>
+    <script src="../code-pad/py-run.js"></script>
+    <script src="../code-pad/checks.js"></script>
+    <script src="shell.js"></script>
+    <script src="tasks.js"></script>
+    <script src="term.js"></script>
+  </body>
+</html>
