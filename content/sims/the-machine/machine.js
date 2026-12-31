@@ -83,12 +83,12 @@ const AIMS = {
 
 // The kinds of part the learner has built by the time they reach this machine, and the lesson each comes from
 const KINDS = {
-  counter: { name: "Counter", from: "Remembering and keeping time: the counter", does: "holds a number, takes a new one, and can count up by one" },
-  register: { name: "Register", from: "Remembering and keeping time: the register", does: "holds one number until it is told to take a new one" },
-  memory: { name: "Memory", from: "Memory: sixteen registers and a decoder", does: "holds 16 bytes and hands over the one at the address it is given" },
-  alu: { name: "ALU", from: "Choosing: the ALU", does: "adds A and B, or subtracts when its switch is on, and reports carry and zero" },
-  flags: { name: "Flag flip-flops", from: "Remembering and keeping time: the flip-flop", does: "two flip-flops that remember the ALU's carry and zero" },
-  control: { name: "Control unit", from: "The machine: build the control unit", does: "a step counter, a decoder and the control table: it switches the control lines on for each step" },
+  counter: { name: "Counter", from: "Remembering and keeping time, where you built a two-bit one from flip-flops", does: "holds a number, takes a new one, and can count up by one" },
+  register: { name: "Register", from: "Remembering and keeping time, where you built one bit of it from a multiplexer and a flip-flop", does: "holds one number until it is told to take a new one" },
+  memory: { name: "Memory", from: "Memory, where you built a two-row one from register bits", does: "holds 16 bytes and hands over the one at the address it is given" },
+  alu: { name: "ALU", from: "Choosing, where you built one bit of it from six gates", does: "adds A and B, or subtracts when its switch is on, and reports carry and zero" },
+  flags: { name: "Flag flip-flops", from: "Remembering and keeping time, where you built a flip-flop from two latches", does: "two flip-flops that remember the ALU's carry and zero" },
+  control: { name: "Control unit", from: "The machine, where you filled in its table", does: "a step counter, a decoder and the control table: it switches the control lines on for each step" },
 };
 
 // The places in the machine, the kind of part each needs, and what it is for

@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:e4e82365bc120b4d6c3b6efa63df6c57a756c989beaf292382aa248d63bec8a8",
+  "version": "sha256:21291ce18268dbf4f80a965141756a8c9e5f8244b90ab2d001bdea87aab0af90",
   "units": [
     {
       "id": "math.number-sense",
@@ -333,7 +333,8 @@
       "lessons": [
         "logic-and-circuits.choosing.multiplexer",
         "logic-and-circuits.choosing.decoder",
-        "logic-and-circuits.choosing.alu"
+        "logic-and-circuits.choosing.alu",
+        "logic-and-circuits.choosing.build-the-choosing-parts"
       ]
     },
     {
@@ -343,14 +344,16 @@
         "logic-and-circuits.keeping-time.d-latch",
         "logic-and-circuits.keeping-time.clock-and-flip-flop",
         "logic-and-circuits.keeping-time.register",
-        "logic-and-circuits.keeping-time.counter"
+        "logic-and-circuits.keeping-time.counter",
+        "logic-and-circuits.keeping-time.build-the-keeping-parts"
       ]
     },
     {
       "id": "logic-and-circuits.memory",
       "title": "Memory (Logic and circuits)",
       "lessons": [
-        "logic-and-circuits.memory.sixteen-bytes"
+        "logic-and-circuits.memory.sixteen-bytes",
+        "logic-and-circuits.memory.build-a-memory"
       ]
     },
     {

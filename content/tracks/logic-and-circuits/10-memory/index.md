@@ -11,6 +11,7 @@ A register holds one byte. A program needs many. This unit lines up sixteen regi
 | # | Lesson | Level | Sim |
 |---|---|---|---|
 | 1 | [Memory: sixteen bytes and an address](./01-sixteen-bytes-and-an-address.md) | 3 | parts of a computer |
+| 2 | [Build it: a memory with two rows](./02-build-a-memory.md) | 3 | gate bench |
 
 **Before you start:** know the decoder ([Unit 8](../08-choosing/index.md)) and the register with its in signal ([Unit 9](../09-keeping-time/index.md)).
 

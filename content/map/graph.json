@@ -1662,6 +1662,23 @@
       "href": "tracks/logic-and-circuits/08-choosing/03-the-alu"
     },
     {
+      "id": "logic-and-circuits.choosing.build-the-choosing-parts",
+      "type": "lesson",
+      "label": "Build it: a multiplexer, a decoder and one bit of the ALU",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "choosing",
+      "summary": "Put gates on a bench and wire them into a multiplexer, a two-bit decoder and one slice of the ALU, and let the bench test every input.",
+      "href": "tracks/logic-and-circuits/08-choosing/04-build-the-choosing-parts"
+    },
+    {
+      "id": "sim.gate-bench",
+      "type": "sim",
+      "label": "gate-bench",
+      "href": "sims/gate-bench/index.html"
+    },
+    {
       "id": "unit.logic-and-circuits.keeping-time",
       "type": "unit",
       "label": "keeping-time"
@@ -1711,6 +1728,17 @@
       "href": "tracks/logic-and-circuits/09-keeping-time/04-the-counter"
     },
     {
+      "id": "logic-and-circuits.keeping-time.build-the-keeping-parts",
+      "type": "lesson",
+      "label": "Build it: a latch, a flip-flop, a register bit and a counter",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "keeping-time",
+      "summary": "Build a D latch from gates, then use each finished part as a block in the next: two latches make a flip-flop, a flip-flop makes a register bit, two make a counter.",
+      "href": "tracks/logic-and-circuits/09-keeping-time/05-build-the-keeping-parts"
+    },
+    {
       "id": "unit.logic-and-circuits.memory",
       "type": "unit",
       "label": "memory"
@@ -1725,6 +1753,17 @@
       "unit": "memory",
       "summary": "Line up sixteen registers, pick one with a four-bit address and a decoder, and read or store one byte at a time.",
       "href": "tracks/logic-and-circuits/10-memory/01-sixteen-bytes-and-an-address"
+    },
+    {
+      "id": "logic-and-circuits.memory.build-a-memory",
+      "type": "lesson",
+      "label": "Build it: a memory with two rows",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "memory",
+      "summary": "Use two register bits, a multiplexer and three gates to build a memory with an address, and test that writing one row leaves the other alone.",
+      "href": "tracks/logic-and-circuits/10-memory/02-build-a-memory"
     },
     {
       "id": "unit.logic-and-circuits.the-bus",
@@ -5314,6 +5353,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "logic-and-circuits.choosing.build-the-choosing-parts",
+      "target": "unit.logic-and-circuits.choosing",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.choosing.alu",
+      "target": "logic-and-circuits.choosing.build-the-choosing-parts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.build-the-choosing-parts",
+      "target": "sim.gate-bench",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.logic-and-circuits.keeping-time",
       "target": "track.logic-and-circuits",
       "type": "part-of"
@@ -5384,6 +5438,26 @@
       "type": "uses-sim"
     },
     {
+      "source": "logic-and-circuits.keeping-time.build-the-keeping-parts",
+      "target": "unit.logic-and-circuits.keeping-time",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.counter",
+      "target": "logic-and-circuits.keeping-time.build-the-keeping-parts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.build-the-choosing-parts",
+      "target": "logic-and-circuits.keeping-time.build-the-keeping-parts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.build-the-keeping-parts",
+      "target": "sim.gate-bench",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.logic-and-circuits.memory",
       "target": "track.logic-and-circuits",
       "type": "part-of"
@@ -5406,6 +5480,26 @@
     {
       "source": "logic-and-circuits.memory.sixteen-bytes",
       "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.memory.build-a-memory",
+      "target": "unit.logic-and-circuits.memory",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.memory.sixteen-bytes",
+      "target": "logic-and-circuits.memory.build-a-memory",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.build-the-keeping-parts",
+      "target": "logic-and-circuits.memory.build-a-memory",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.memory.build-a-memory",
+      "target": "sim.gate-bench",
       "type": "uses-sim"
     },
     {

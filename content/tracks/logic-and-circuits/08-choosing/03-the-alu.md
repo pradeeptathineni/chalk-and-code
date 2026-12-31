@@ -176,7 +176,7 @@ One thing to do today: set any A and B in the simulation, cover the answer with 
 
 One sentence to keep: the ALU is always answering, and a control wire chooses the question.
 
-An answer that vanishes when the inputs change is no use to a program. The next unit, Remembering and keeping time, builds the parts that catch a value and hold it: the latch, the flip-flop, the register and the counter.
+You have now met three parts as drawings. In the next lesson you build all three from gates on a bench, and the bench tests them.
 
 ## Sources and credits
 

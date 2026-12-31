@@ -14,6 +14,7 @@ Unit 6 built a latch that holds one bit. This unit turns it into parts a compute
 | 2 | [The clock and the flip-flop](./02-the-clock-and-the-flip-flop.md) | 3 | parts of a computer |
 | 3 | [The register: holding a byte](./03-the-register.md) | 3 | parts of a computer |
 | 4 | [The counter: a register that counts](./04-the-counter.md) | 3 | parts of a computer |
+| 5 | [Build it: a latch, a flip-flop, a register bit and a counter](./05-build-the-keeping-parts.md) | 3 | gate bench |
 
 **Before you start:** know the SR latch ([Unit 6](../06-remembering/index.md)), the multiplexer and the ALU's control wire ([Unit 8](../08-choosing/index.md)).
 

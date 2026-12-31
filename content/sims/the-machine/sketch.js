@@ -263,7 +263,7 @@ function putIn(kind) {
   pin = null;
   startOver();
   const table = place === "control" && fit.ok ? (keptTable ? " It holds the control table you filled in." : " Its control table is empty: fill it in below.") : "";
-  said = fit.ok ? `${KINDS[kind].name} is in place: it ${KINDS[kind].does}. You met it in "${KINDS[kind].from}".${table} ${fit.note || ""} Now ${joinWords(place)}, then wire each of its pins to a control line.` : fit.note;
+  said = fit.ok ? `${KINDS[kind].name} is in place: it ${KINDS[kind].does}. It comes from ${KINDS[kind].from}.${table} ${fit.note || ""} Now ${joinWords(place)}, then wire each of its pins to a control line.` : fit.note;
 }
 // Chooses one pin of the part in the chosen place, ready to be given a control line
 function choosePin(index) {

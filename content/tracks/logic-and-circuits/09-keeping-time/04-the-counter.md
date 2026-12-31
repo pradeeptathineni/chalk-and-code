@@ -171,7 +171,7 @@ One thing to do today: in the simulation, make the counter show 9, 10, 11, 3, 4 
 
 One sentence to keep: a counter counts by itself and jumps when it is given a number.
 
-You can now hold a byte and keep a place. The next unit, Memory, lines up sixteen registers and uses a decoder to pick one of them.
+You can now hold a byte and keep a place. In the next lesson you build these parts yourself, each one from the part before it.
 
 ## Sources and credits
 

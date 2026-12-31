@@ -13,6 +13,7 @@ Every circuit so far gave the same kind of answer every time. This unit builds c
 | 1 | [The multiplexer: picking one input](./01-the-multiplexer.md) | 3 | parts of a computer |
 | 2 | [The decoder: one line out of many](./02-the-decoder.md) | 3 | parts of a computer |
 | 3 | [The ALU: one part that adds, subtracts and reports](./03-the-alu.md) | 3 | parts of a computer |
+| 4 | [Build it: a multiplexer, a decoder and one bit of the ALU](./04-build-the-choosing-parts.md) | 3 | gate bench |
 
 **Before you start:** know AND, OR and NOT, how to read four bits as a number, and how the adder subtracts and sets its two flags ([Unit 7](../07-taking-away/index.md)).
 

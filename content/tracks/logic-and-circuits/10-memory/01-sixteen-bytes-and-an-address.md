@@ -169,7 +169,7 @@ One thing to do today: store your age at address 7 in the simulation, go to anot
 
 One sentence to keep: the address says where, and the byte is what is there.
 
-You now have an ALU, registers, a counter and memory. Each has inputs and outputs, and so far nothing joins them. The next unit, The bus, gives them one shared road.
+In the next lesson you build a small memory on the bench, from the register bit and the multiplexer you made.
 
 ## Sources and credits
 
