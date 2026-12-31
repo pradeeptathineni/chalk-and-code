@@ -26,7 +26,7 @@ estimatedMinutes: 40
 
 The wavelength of orange light is about 0.0006 mm. A hair is about a hundred times wider. No ruler has marks that fine.
 
-Yet Thomas Young measured the wavelengths of the colors in the early 1800s, with slits, a screen, and a ruler. The bands from two slits are a few millimeters apart, which a ruler can read. How could a pattern that size tell you about a wave that small? Think about what you saw in the ripple tank when you changed the wavelength.
+Yet Thomas Young worked out the wavelengths of the colors in the early 1800s, from the patterns light makes when it overlaps with itself. The bands from two slits are a few millimeters apart, which a ruler can read. How could a pattern that size tell you about a wave that small? Think about what you saw in the ripple tank when you changed the wavelength.
 
 ## The common wrong idea
 
@@ -67,15 +67,15 @@ Keep all three lengths in the same unit. Millimeters work well.
 Open the sim: [Light through two slits](../../../sims/two-slits/index.html?mode=light)
 
 Try this:
-1. It opens on orange light, 600 nm. Slide the color toward violet. Do the bands spread or close up? Then toward red.
-2. Make the slit gap smaller. Predict first.
-3. Move the screen farther away. Predict first.
-4. Press **Cover one slit**. What is left on the screen?
-5. Press **Mystery lamp 1**. Tap the screen to put one marker on a bright band and the other four bands along. Divide the distance by 4.
+1. It opens on orange light, 600 nm. Slide **Color (wavelength)** toward violet, at 400 nm. Do the bands spread or close up? Then toward red.
+2. Make the **Slit gap** smaller. Predict first.
+3. Make the **Screen distance** longer. Predict first.
+4. Press **Cover one slit**. What is left on the screen? Uncover it again.
+5. Set the slit gap back to 0.25 mm and the screen distance to 2 m, so that several bands fit. Press **Mystery lamp 1**. Tap the screen to put one marker on the middle of a bright band and the other four bands along. Divide the distance by 4.
 6. Work out the wavelength from your spacing, the slit gap, and the screen distance. Then press **Show the wavelength**. How close were you?
 7. Do the same for the other two mystery lamps.
 
-**At home:** hold a CD under one small lamp in a dim room and tilt it. Find the plain white reflection of the lamp, then the bands of color beside it. Which color is farthest from the white reflection?
+**At home:** hold a CD under one small lamp in a dim room and tilt it. Never use the Sun or a laser: the CD can send the light into your eyes. Find the plain white reflection of the lamp, then the first band of colors beside it. In that band, which color is farthest from the white reflection?
 
 ## Worked example
 
@@ -135,7 +135,7 @@ Wavelength $= 5.2 \times 0.2 \div 2000 = 0.00052$ mm, which is 520 nm. That is g
 
 </details>
 
-5. You measure from one bright band to the seventh bright band along and read 21 mm. What is the spacing?
+5. Seven bright bands in a row measure 21 mm from the first to the seventh. What is the spacing?
 
 <details><summary>Answer</summary>
 
@@ -143,7 +143,7 @@ Wavelength $= 5.2 \times 0.2 \div 2000 = 0.00052$ mm, which is 520 nm. That is g
 
 </details>
 
-6. On a tilted CD, which color sits farthest from the white reflection, and why?
+6. In the first band of colors on a tilted CD, which color sits farthest from the white reflection, and why?
 
 <details><summary>Answer</summary>
 

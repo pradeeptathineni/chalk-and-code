@@ -68,7 +68,7 @@ Open the sim: [A mass on a spring](../../../sims/spring-swing/index.html?mode=sp
 
 Try this:
 1. Press **Let go** and watch the readout "Whole bounces finished". When it reaches 10, read "The 10th bounce ended at". What is one period? Then press **Show the period** to check.
-2. Press the same button again to hold the mass. Set **Pulled down by** to 2 cm, then to 20 cm, timing 10 bounces each time. What changed on the chart, and what didn't?
+2. Press the first button again to hold the mass, and press the second to hide the period, so you can predict before you check. Set **Pulled down by** to 2 cm, then to 20 cm, timing 10 bounces each time. What changed on the chart, and what didn't?
 3. Set **Mass** to 2.0 kg, four times what it was. Predict the period, then time it.
 4. Put the mass back to 0.5 kg and set **Stiffness of the spring** to 80 N/m. Predict, then time it.
 5. Find two different pairs of mass and stiffness that bounce once a second. What do the pairs have in common?

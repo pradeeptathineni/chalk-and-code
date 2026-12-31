@@ -62,7 +62,7 @@ So two reds come up 3 times in 10. That's less than a half, even though most of 
 
 $$\frac{6}{20} + \frac{6}{20} = \frac{12}{20} = \frac{3}{5}$$
 
-**The four ends always add to 1.** Here they are $\frac{6}{20}$, $\frac{6}{20}$, $\frac{6}{20}$, and $\frac{2}{20}$. Something has to happen. If your four ends don't add to 1, a branch is wrong.
+**The four ends always add to 1.** Here they are $\frac{6}{20}$, $\frac{6}{20}$, $\frac{6}{20}$, and $\frac{2}{20}$. Something has to happen. If your four ends don't add to 1, check the branches and the multiplying.
 
 **Put back, or kept out.** If the first counter goes back in the bag, the second draw is the same as the first: $\frac{3}{5}$ red every time. Then two reds is $\frac{3}{5} \times \frac{3}{5} = \frac{9}{25}$. Coins and dice always work this way, because a coin can't use up its heads.
 
@@ -155,11 +155,11 @@ Missing both is $\frac{1}{5} \times \frac{1}{5} = \frac{1}{25}$. So at least one
 
 </details>
 
-6. Tomas says: "With 3 red and 2 blue, two reds must be more likely when I keep the first one out, because I'm not wasting a draw putting it back." Is he right?
+6. Tomas says: "With 4 red and 2 blue, two reds must be more likely when I keep the first one out, because I'm not wasting a draw putting it back." Is he right?
 
 <details><summary>Answer</summary>
 
-No. Kept out, it's $\frac{3}{5} \times \frac{2}{4} = \frac{3}{10}$, which is 30%. Put back, it's $\frac{3}{5} \times \frac{3}{5} = \frac{9}{25}$, which is 36%. Taking a red out leaves fewer reds for the second draw.
+No. Kept out, it's $\frac{4}{6} \times \frac{3}{5} = \frac{2}{5}$, which is 40%. Put back, it's $\frac{4}{6} \times \frac{4}{6} = \frac{4}{9}$, which is about 44%. Taking a red out leaves fewer reds for the second draw.
 
 </details>
 

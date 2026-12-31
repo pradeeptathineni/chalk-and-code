@@ -61,7 +61,7 @@ def tree(size, depth):
 tree(80, 5)
 ```
 
-`depth` counts how many more times the branches split. When it reaches 0 the function returns without drawing: that's the stopping case.
+`depth` counts how many more levels of branches there are to draw. When it reaches 0 the function returns without drawing: that's the stopping case.
 
 **Leave the pen as you found it.** Follow one call. It goes forward, turns 25 left, then 50 right, then 25 left, and comes back. The turns cancel and the steps cancel. So when a call finishes, the pen is on the same spot, facing the same way, as when the call began.
 
@@ -173,11 +173,11 @@ It stops when `size` is less than 5. It draws 6 lines, of 30, 25, 20, 15, 10, an
 
 </details>
 
-5. One function calls itself once at each level. Another calls itself twice. Each goes 10 levels down before it stops. How many calls does each make?
+5. One function calls itself once at each level. Another calls itself twice. Each starts at depth 11 and stops at depth 0. How many calls does each make?
 
 <details><summary>Answer</summary>
 
-The first makes 11: one for each level and one that stops. The second makes 2,047, because the calls double at every level.
+The first makes 12: one for each depth from 11 down to 0. The second makes 4,095, because the calls double at every level.
 
 </details>
 

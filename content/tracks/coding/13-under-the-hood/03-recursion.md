@@ -113,7 +113,7 @@ Try this:
 1. Press **Run**. Then press **Step** again and again until "Lift off" is about to print. Under the names, read "Waiting for it to finish". How many calls are waiting, and what is `n` in each?
 2. Move `print(n)` to the line after `countdown(n - 1)`. Predict what it prints, then run it.
 3. Write `total` so it calls itself. Press **Check my work**.
-4. In `countdown`, change `n - 1` to `n + 1` and run it. Read the error. What line would have stopped it?
+4. In `countdown`, change `n - 1` to `n + 1` and run it. Read the error. Which line was meant to stop it, and why does that never happen?
 
 ## Worked example
 

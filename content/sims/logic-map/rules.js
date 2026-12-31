@@ -176,7 +176,9 @@ function judgeMap(terms, outputs, n) {
   else if (!done) say = `${missed.length === 1 ? "One 1 is" : `${missed.length} 1s are`} still outside every circle.`;
   else if (smallestYet) say = `Every 1 is circled, and no circuit of this kind is smaller: ${mine.all} ${mine.all === 1 ? "gate" : "gates"}.`;
   else if (terms.length > best.length) say = `Every 1 is circled, so this circuit is right. It can be done with ${best.length} ${best.length === 1 ? "circle" : "circles"}; you used ${terms.length}.`;
-  else say = "Every 1 is circled, so this circuit is right. One of your circles can grow: a bigger circle drops an input.";
+  else if (terms.some((t) => !largestBlocks(outputs, n).some((b) => b.join() === t.join()))) say = "Every 1 is circled, so this circuit is right. One of your circles can grow: a bigger circle drops an input.";
+  // Every circle is as big as it can be, but a different choice has bigger ones
+  else say = "Every 1 is circled, so this circuit is right. None of your circles can grow, but a different choice of circles makes smaller AND gates.";
   return { missed, done, smallest: smallestYet, gates: mine, least, best, say };
 }
 

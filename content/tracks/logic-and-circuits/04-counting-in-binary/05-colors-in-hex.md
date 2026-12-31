@@ -36,7 +36,7 @@ Which part of #3366CC says how much blue to use?
 
 It is written as one string of digits, and bigger numbers often mean more of something.
 
-A color code is three numbers written side by side. #0000FF is a strong, pure blue, and as one number it would be small. #FF0000 is a strong, pure red, and as one number it would be huge. Neither is brighter. Read a code two digits at a time.
+A color code is three numbers written side by side. #0000FF is a strong, pure blue, and as one number it would be small. #FF0000 is a strong, pure red, and as one number it would be huge. Yet each is one light on full with the other two off. Read a code two digits at a time.
 
 ## The idea
 
@@ -83,7 +83,7 @@ Try this:
 2. Now raise the second digit to F. How much did the color change? How much did the red value change?
 3. Before you touch anything, say what #FFFF00 will look like. Then make it.
 4. Press **Back to black**. Make a code where all three pairs are the same, such as #606060, then another. What do codes like that have in common?
-5. Press **Mystery color**. Match it by changing the first digit of each pair, and use the notes under the digits when you are stuck. Press **Show its code** only if you have to.
+5. Press **Mystery color**. Get close by changing the first digit of each pair. Then use the second digits and the notes under them to match it exactly. Press **Show its code** only if you have to.
 6. Match three more mystery colors. Try to say each code before you start.
 
 ## Worked example

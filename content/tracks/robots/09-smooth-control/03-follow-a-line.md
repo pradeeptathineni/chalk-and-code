@@ -67,7 +67,7 @@ You see the track from above: a straight, a gentle bend, a hairpin, and the way 
 Try this:
 1. Press **Run** with **Gain P** at 10. Where does the robot lose the line? Check it against the arithmetic above.
 2. Set **Gain P** to 5 and run. It fails sooner. Work out why with the table.
-3. Set **Gain P** to 20 and run. Read the biggest error and the number of swings.
+3. Set **Gain P** to 20 and run. Read the biggest error and the number of swings. A swing is counted each time the line goes from clearly on one side of the row to clearly on the other. The track bends left, right, and left again, so its bends alone make 2.
 4. Tick **On-off steering** and run. Compare the chart and the swings with step 3. Then untick it.
 5. Set **Speed** to 35 with the gain still at 20. What happens in the hairpin? Find a gain that gets the faster robot around.
 
@@ -87,9 +87,9 @@ Read the first two rows with the bend table. A gain of 5 would need $38 \div 5 =
 
 A gain of 20 needs $72 \div 20 = 3.6$ cm in the hairpin. The run shows 4.1 cm, a little more, because the robot arrives going straight and takes a moment to start turning.
 
-Doubling the gain to 40 halves the error. On this light robot more gain keeps helping. A heavy robot is another matter, and the next lesson deals with it.
+Doubling the gain to 40 halves the error. On this light robot more gain keeps helping. A heavy robot swings at every gain that holds the line, and the next lesson deals with that.
 
-The on-off robot finishes in about the same time. Look at its chart, though: a zigzag from start to end. Every one of those 43 swings is the motors working against each other. And its turn is one fixed size, so at 30 cm a second it cannot get around the hairpin at all.
+The on-off robot finishes in about the same time. Look at its chart, though: a zigzag along every straight. In most of those 43 swings the motors are only undoing the turn before. And its turn is one fixed size, so at 30 cm a second it cannot get around the hairpin at all.
 
 **Now go faster.** At 35 cm a second the hairpin takes less time to go around, so it asks for a faster turn: 125 degrees a second. A gain of 20 would need 6.3 cm of steady error, and the swing on the way in takes it past 7. The line is lost. A gain of 40 needs 3.1 cm and gets around, with a biggest error of 3.8 cm, in 10.8 seconds instead of 18.9.
 

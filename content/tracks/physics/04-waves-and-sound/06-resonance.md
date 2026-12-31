@@ -62,7 +62,7 @@ Try this:
 1. The hand starts at 0.5 pushes each second. Press **Skip ahead 30 s** and read "The mass swings". A mark appears on the chart.
 2. Set **Pushes each second** to 2.00 and skip ahead again. Bigger or smaller than the hand's 1 cm?
 3. Now set it to 1.00, which is **The swing's own rate**. Don't skip: watch the size grow for 10 seconds, then skip ahead. How many times bigger than the hand's movement is it?
-4. Fill in the curve: try 0.80, 0.90, 0.95, 1.05, 1.10 and 1.20, skipping ahead each time. How far from 1.00 can you go before the swing is under half its peak size?
+4. Fill in the curve: try 0.80, 0.90, 0.95, 1.05, 1.10 and 1.20, skipping ahead each time. Near the peak the swing settles slowly, so skip ahead twice there, or your reading may be 0.1 or 0.2 cm off. How far from 1.00 can you go before the swing is under half its peak size?
 5. Press **Friction: heavy** and try 0.90, 1.00 and 1.10 again. Compare the triangles with the circles. Where did friction make a big difference, and where almost none?
 6. Set **The swing's own rate** to 0.8. The chart clears. Where is the peak now?
 

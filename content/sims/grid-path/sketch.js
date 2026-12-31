@@ -145,14 +145,22 @@ new p5((p) => {
     p.text(text, x, y);
   };
   const mid = ([x, y]) => [LEFT + x * CELL + CELL / 2, TOP + y * CELL + CELL / 2];
-  function trail(way, tint, shift) {
+  // A dash starts half a dash in, so a way that doubles back on itself keeps its gaps
+  function trail(way, tint, shift, dashed) {
+    p.push();
     p.noFill();
     p.stroke(tint);
     p.strokeWeight(4);
     p.strokeJoin(p.ROUND);
+    if (dashed) {
+      p.strokeCap(p.SQUARE);
+      p.drawingContext.setLineDash([9, 7]);
+      p.drawingContext.lineDashOffset = 4.5;
+    }
     p.beginShape();
     for (const q of way) p.vertex(mid(q)[0] + shift, mid(q)[1] + shift);
     p.endShape();
+    p.pop();
   }
 
   p.draw = () => {
@@ -186,7 +194,7 @@ new p5((p) => {
     }
     if (hand) {
       const rule = M.handOnWall(map);
-      if (rule) trail(rule, SimKit.fade(p, Chalk.pink, 150), 9);
+      if (rule) trail(rule, SimKit.fade(p, Chalk.pink, 200), 9, true);
     }
     if (walk && best) trail(best, SimKit.fade(p, Chalk.yellow, 170), -9);
     // The numbers go on last, so a trail never hides one
@@ -206,7 +214,7 @@ new p5((p) => {
       p.strokeWeight(3);
       p.rect(fx - CELL / 2 + 3, fy - CELL / 2 + 3, CELL - 6, CELL - 6, 6);
     }
-    const legend = [walk && best ? ["yellow: downhill", Chalk.yellow] : null, hand && M.handOnWall(map) ? ["pink: hand on the wall", Chalk.pink] : null].filter(Boolean);
+    const legend = [walk && best ? ["solid: downhill", Chalk.yellow] : null, hand && M.handOnWall(map) ? ["dashed: hand on the wall", Chalk.pink] : null].filter(Boolean);
     legend.forEach(([text, tint], k) => words(text, k ? W - 14 : 14, H - 20, 18, tint, k ? p.RIGHT : p.LEFT));
     if (!legend.length) words("filled squares are walls", 14, H - 20, 18, Chalk.dim);
     p.pop();

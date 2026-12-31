@@ -192,8 +192,8 @@ function refresh() {
       !terms.length
         ? "No row is 1, so no AND gate is needed. Q is tied to 0."
         : q
-          ? `Row ${M.rowText(row, n)} is a 1 row. Its own AND gate (${M.termText(M.termOfRow(row, n))}) gives 1, and the OR passes it on. Every other AND gives 0.`
-          : `Row ${M.rowText(row, n)} is a 0 row. No AND gate was made for it, so every AND gives 0 and Q is 0.`,
+          ? `Row ${M.rowText(row, n)} is a 1 row. Its own AND gate (${M.termText(M.termOfRow(row, n))}) gives 1${terms.length > 1 ? ", and the OR passes it on. Every other AND gives 0." : ". It is the only AND, so it feeds Q and no OR is needed."}`
+          : `Row ${M.rowText(row, n)} is a 0 row. No AND gate was made for it, so ${terms.length > 1 ? "every AND gives 0" : "the one AND gives 0"} and Q is 0.`,
     );
   } else if (rules) {
     const rows = M.rowsOf(rule.inputs);
@@ -621,13 +621,13 @@ new p5((p) => {
       p.rect(x0 + cursor.x * s + 2, y0 + cursor.y * s + 2, s - 4, s - 4);
       p.drawingContext.setLineDash([]);
     }
-    // The circles as a list, each with the AND it stands for
+    // The circles as a list, each with the inputs it keeps
     const listY = y0 + rows * s + 34;
     p.noStroke();
     p.textAlign(p.LEFT, p.CENTER);
     p.textSize(21);
     p.fill(Chalk.dim);
-    p.text(circles.length ? "Each circle is one AND gate:" : "No circles yet.", 30, listY);
+    p.text(circles.length ? "What each circle keeps:" : "No circles yet.", 30, listY);
     circles.slice(0, n === 4 ? 5 : 4).forEach((term, k) => {
       const y = listY + 34 + k * 32;
       p.noStroke();
