@@ -15,6 +15,6 @@ Electricity is easy to use and hard to picture. In this track we picture it firs
 | 5 | [Parts with personality](./05-parts-with-personality/index.md) | LEDs, motors, buzzers, sensors; reading what a part needs | 6–8 | Ready |
 | 6 | [The transistor](./06-the-transistor/index.md) | a switch with no moving parts; using a small current to control a big one | 7–8 | Ready |
 | 7 | [From switches to computers](./07-from-switches-to-computers/index.md) | how transistors become logic gates, and gates become a computer | 7–8 | Ready |
-| 8 | [Fields and voltage](./08-fields-and-voltage/index.md) | the push around charges drawn as arrows, voltage as height, capacitors | 8–12 | In progress |
+| 8 | [Fields and voltage](./08-fields-and-voltage/index.md) | the push around charges drawn as arrows, voltage as height, capacitors and how they fill | 8–12 | In progress |
 
 Unit 7 hands over to [Logic and circuits](../logic-and-circuits/index.md). Unit 2 of [The invisible world](../invisible-world/index.md) shows the other side of electricity: magnetism.

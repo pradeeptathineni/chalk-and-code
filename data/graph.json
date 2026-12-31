@@ -681,6 +681,23 @@
       "href": "sims/capacitor/index.html"
     },
     {
+      "id": "electricity.fields-and-voltage.filling-and-emptying",
+      "type": "lesson",
+      "label": "Filling and emptying a capacitor",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "fields-and-voltage",
+      "summary": "Watch a capacitor fill and empty through a resistor, and use ohms times farads to say how long it takes.",
+      "href": "tracks/electricity/08-fields-and-voltage/05-filling-and-emptying"
+    },
+    {
+      "id": "sim.fill-and-empty",
+      "type": "sim",
+      "label": "fill-and-empty",
+      "href": "sims/fill-and-empty/index.html"
+    },
+    {
       "id": "track.invisible-world",
       "type": "track",
       "label": "invisible-world"
@@ -3365,6 +3382,26 @@
     {
       "source": "electricity.fields-and-voltage.capacitors",
       "target": "sim.capacitor",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.fields-and-voltage.filling-and-emptying",
+      "target": "unit.electricity.fields-and-voltage",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.fields-and-voltage.capacitors",
+      "target": "electricity.fields-and-voltage.filling-and-emptying",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.fields-and-voltage.filling-and-emptying",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.filling-and-emptying",
+      "target": "sim.fill-and-empty",
       "type": "uses-sim"
     },
     {

@@ -312,7 +312,9 @@ new p5((p) => {
   p.setup = () => {
     stage = document.getElementById("stage");
     const canvas = p.createCanvas(W, H);
-    p.textFont(getComputedStyle(document.body).fontFamily); // the page's own typeface
+    // The page's own typeface. p5 puts quotes around a name with spaces, and a quoted list is not a font the
+    // canvas accepts, so this takes the first plain name in the page's list (system-ui)
+    p.textFont(getComputedStyle(document.body).fontFamily.split(",").map((name) => name.trim()).find((name) => !/[\s"]/.test(name)) || "sans-serif");
     canvas.parent(stage);
     canvas.elt.setAttribute("role", "img");
     canvas.elt.setAttribute("aria-label", "The stations in the air, the radio's circuit, and the signal at three points in it. The numbers below say the same.");
