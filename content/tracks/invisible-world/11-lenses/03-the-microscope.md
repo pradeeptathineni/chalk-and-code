@@ -119,6 +119,7 @@ The first lens's. It is a real image, where light comes together. The eyepiece's
 
 ## Where this goes next
 
+- The same two lenses, pointed at the sky: [The telescope](./04-the-telescope.md)
 - The first thing a microscope settled about atoms is a speck that won't keep still: see [Everything is jiggling](../08-heat-and-atoms/01-jiggling-particles.md)
 - You will use a microscope in the final project, [The evidence file](../13-the-evidence-file/index.md)
 

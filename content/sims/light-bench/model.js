@@ -46,7 +46,22 @@ function lightBenchModel() {
   // the nearest most eyes focus comfortably
   const magnifier = (f) => 25 / f;
 
-  return { materials, bend, critical, lens, pair, magnifier };
+  // A telescope for far things: the front lens (or mirror) makes a small image one focal length behind it,
+  // and the eyepiece sits its own focal length beyond that image.
+  // times: how many times wider the gap between two stars looks. length: front lens to eyepiece.
+  const telescope = (front, eyepiece) => ({ times: front / eyepiece, length: front + eyepiece });
+
+  // How many times more light a lens or mirror `width` across collects than the opening of an eye in the dark
+  // (about 0.7 cm). Light collected goes with the area of the opening, so with the width squared.
+  const bucket = (width, pupil = 0.7) => (width / pupil) ** 2;
+
+  // A ray meeting a thin lens at height y (cm from the middle line) with a slope (cm up per cm along):
+  // the lens turns it toward the middle line by y / f. Good for the gentle slopes on this bench.
+  const turn = (ray, f) => ({ y: ray.y, slope: ray.slope - ray.y / f });
+  // The same ray after travelling `far` cm along the bench
+  const carry = (ray, far) => ({ y: ray.y + ray.slope * far, slope: ray.slope });
+
+  return { materials, bend, critical, lens, pair, magnifier, telescope, bucket, turn, carry };
 }
 
 globalThis.LightBenchModel = lightBenchModel();

@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:d0a455587fe33f8cfb81554835e822f60adf007d942a91482092adca7899f6ed",
+  "version": "sha256:8b8ebd3f8e25946ff5a098648401c7ac37b8687f2735ec98608f0bffcf3f8084",
   "units": [
     {
       "id": "math.number-sense",
@@ -563,7 +563,9 @@
       "lessons": [
         "invisible-world.lenses.bending-light",
         "invisible-world.lenses.lenses-and-the-magnifier",
-        "invisible-world.lenses.the-microscope"
+        "invisible-world.lenses.the-microscope",
+        "invisible-world.lenses.the-telescope",
+        "invisible-world.lenses.the-spectroscope"
       ]
     },
     {

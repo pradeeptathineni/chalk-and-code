@@ -1414,6 +1414,34 @@
       "href": "tracks/invisible-world/11-lenses/03-the-microscope"
     },
     {
+      "id": "invisible-world.lenses.the-telescope",
+      "type": "lesson",
+      "label": "The telescope: a bucket for light",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "lenses",
+      "summary": "Explain what a telescope's front lens or mirror and its eyepiece each do, work out its magnification and how much light it gathers, and say what it showed that no eye had seen.",
+      "href": "tracks/invisible-world/11-lenses/04-the-telescope"
+    },
+    {
+      "id": "invisible-world.lenses.the-spectroscope",
+      "type": "lesson",
+      "label": "The spectroscope: light as a fingerprint",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "lenses",
+      "summary": "Tell a hot solid, a glowing gas, and light that has passed through a gas apart by their spread-out light, and name a gas by matching its lines.",
+      "href": "tracks/invisible-world/11-lenses/05-the-spectroscope"
+    },
+    {
+      "id": "sim.spectroscope",
+      "type": "sim",
+      "label": "spectroscope",
+      "href": "sims/spectroscope/index.html"
+    },
+    {
       "id": "unit.invisible-world.the-evidence-file",
       "type": "unit",
       "label": "the-evidence-file"
@@ -5478,6 +5506,41 @@
     {
       "source": "invisible-world.lenses.the-microscope",
       "target": "sim.light-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.lenses.the-telescope",
+      "target": "unit.invisible-world.lenses",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.lenses.the-microscope",
+      "target": "invisible-world.lenses.the-telescope",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.lenses.the-telescope",
+      "target": "sim.light-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.lenses.the-spectroscope",
+      "target": "unit.invisible-world.lenses",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.lenses.bending-light",
+      "target": "invisible-world.lenses.the-spectroscope",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.colour-and-seeing.mixing-colours",
+      "target": "invisible-world.lenses.the-spectroscope",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.lenses.the-spectroscope",
+      "target": "sim.spectroscope",
       "type": "uses-sim"
     },
     {

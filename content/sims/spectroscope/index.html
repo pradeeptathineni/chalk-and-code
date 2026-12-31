@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The spectroscope</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      #say { margin: 6px 0 0; min-height: 2.8em; }
+      .pick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 6px 0; }
+      .pick > span { font-size: 0.95rem; min-width: 9em; }
+      .buttons button[aria-pressed="true"] { border-color: var(--chalk-yellow); box-shadow: inset 0 -3px 0 var(--chalk-yellow); }
+      #guess { border: 1px solid var(--board-line); border-radius: 10px; padding: 8px 12px; margin-top: 10px; }
+      #guess h2 { font-size: 1rem; margin: 0 0 4px; }
+      #verdict { margin: 6px 0 0; min-height: 1.4em; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>The spectroscope</h1>
+      <p class="hint">A spectroscope spreads light into its colors, violet at 400 nm to red at 700 nm. Look at a light in the top strip, put a lamp of one known gas in the bottom strip, and see whether the lines stand in the same places.</p>
+      <div class="pick buttons" id="look" role="group" aria-label="Look at"><span>Look at</span></div>
+      <div class="pick buttons" id="lamp" role="group" aria-label="Compare with a lamp of"><span>Compare with a lamp of</span></div>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <div class="controls" id="controls"></div>
+      <section id="guess" aria-labelledby="guess-title">
+        <h2 id="guess-title">What is in the mystery lamp?</h2>
+        <div class="pick" id="gases"></div>
+        <div class="pick buttons" id="judge"></div>
+        <p class="hint" id="verdict" aria-live="polite"></p>
+      </section>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="../field-kit/model.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

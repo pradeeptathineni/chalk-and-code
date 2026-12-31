@@ -1,17 +1,19 @@
-// The light bench: a ray crossing a surface, one lens, or two lenses in a row. The sums are in model.js.
+// The light bench: a ray crossing a surface, one lens, two lenses in a row, or a telescope pointed at two stars. The sums are in model.js.
 
 const L = LightBenchModel;
 const ask = new URLSearchParams(location.search);
-const mode = ["bend", "lens", "two"].includes(ask.get("mode")) ? ask.get("mode") : "lens";
+const mode = ["bend", "lens", "two", "far"].includes(ask.get("mode")) ? ask.get("mode") : "lens";
 const $ = (id) => document.getElementById(id);
 const say = (text) => ($("say").textContent = text);
-const set = { angle: 40, from: "air", to: "water", f: 10, object: 30, f1: 2, object1: 2.5, f2: 5, gap: 14 };
+const set = { angle: 40, from: "air", to: "water", f: 10, object: 30, f1: 2, object1: 2.5, f2: 5, gap: 14, front: 60, eye: 5, width: 7 };
+const tilt = 0.02; // how steeply the second star's light slants on the drawing (cm down per cm along)
 const one = (n) => (Math.abs(n) >= 100 ? n.toFixed(0) : n.toFixed(1));
 let readouts, sketch;
 
 const hints = {
   bend: "A thin beam of light meets the flat surface between two clear materials. Change the angle and the materials, and watch which way the beam turns.",
   lens: "A lens, a thing to look at (the arrow), and the image the lens makes of it. Slide the thing toward the lens and watch the image.",
+  far: "A telescope pointed at two stars. Each star is so far away that its light arrives as rays side by side. The front lens gathers them. The eyepiece hands them to your eye.",
   two: "Two lenses in a row, the way a microscope is built. The first lens makes an image inside the tube. The second lens is a magnifier pointed at that image.",
 };
 
@@ -29,6 +31,13 @@ function describe() {
     readouts.set("way", img.none ? "–" : img.upright ? "upright" : "upside down");
     readouts.set("screen", img.none ? "–" : img.real ? "yes" : "no, only by looking through the lens");
     say(img.none ? "The thing is exactly one focal length away. The rays leave side by side and never meet: no image." : img.real ? "Farther than the focal length: the rays cross behind the lens and make an upside-down image you could catch on paper." : "Closer than the focal length: the rays spread apart. Your eye follows them back to a bigger, upright image. This is a magnifier.");
+  } else if (mode === "far") {
+    const scope = L.telescope(set.front, set.eye), light = L.bucket(set.width);
+    readouts.set("times", `${one(scope.times)} times`);
+    readouts.set("length", `${one(scope.length)} cm`);
+    readouts.set("light", `${light >= 100 ? Math.round(light).toLocaleString("en-US") : one(light)} times the bare eye`);
+    readouts.set("apart", `${one(0.1 * scope.times)}° apart`);
+    say(`The front lens brings each star's light to a point ${one(set.front)} cm behind it. The eyepiece, ${one(set.eye)} cm past that point, sends the rays on side by side again, slanting ${one(scope.times)} times more steeply. A wider front lens makes each star brighter, not bigger.`);
   } else {
     const m = L.pair(set.f1, set.object1, set.f2, set.gap);
     const inside = m.second && m.first.real && set.gap - m.first.distance > 0 && set.gap - m.first.distance < set.f2;
@@ -62,7 +71,7 @@ new p5((p) => {
     canvas.parent(stage);
     p.textFont(getComputedStyle(document.body).fontFamily.split(",").map((name) => name.trim()).find((name) => !/[\s"]/.test(name)) || "sans-serif");
     canvas.elt.setAttribute("role", "img");
-    canvas.elt.setAttribute("aria-label", mode === "bend" ? "A beam of light meeting the surface between two materials. The angles are in the readings below." : "A side view of a bench with a lens, an arrow to look at, and the image of the arrow. Where the image is and how big are in the readings below.");
+    canvas.elt.setAttribute("aria-label", mode === "bend" ? "A beam of light meeting the surface between two materials. The angles are in the readings below." : mode === "far" ? "A side view of a telescope. Light from two stars comes in from the left, passes the wide front lens, comes to two points, and leaves the eyepiece toward the eye. How much it magnifies and how much light it gathers are in the readings below." : "A side view of a bench with a lens, an arrow to look at, and the image of the arrow. Where the image is and how big are in the readings below.");
     $("hint").textContent = hints[mode];
     const controls = $("controls");
     const slide = (key, label, min, max, step, unit, digits = 1) => SimKit.slider(controls, { label, min, max, step, value: set[key], unit, digits, onChange: (v) => { set[key] = v; describe(); } });
@@ -77,6 +86,12 @@ new p5((p) => {
       readouts = SimKit.readouts($("readouts"), { where: "Image", times: "Size", way: "Which way up", screen: "Catch it on paper?" });
       slide("object", "Thing's distance from the lens", 2, 40, 0.5, "cm");
       slide("f", "Focal length of the lens", 4, 20, 0.5, "cm");
+    } else if (mode === "far") {
+      $("title").textContent = "The light bench: far things";
+      readouts = SimKit.readouts($("readouts"), { times: "Magnifies", length: "Tube length", light: "Light gathered", apart: "Two stars 0.1° apart look" });
+      slide("front", "Focal length of the front lens", 20, 100, 5, "cm", 0);
+      slide("eye", "Focal length of the eyepiece", 2, 10, 0.5, "cm");
+      slide("width", "Width of the front lens", 2, 30, 0.5, "cm");
     } else {
       $("title").textContent = "The light bench: two lenses";
       readouts = SimKit.readouts($("readouts"), { first: "First image", second: "Eyepiece magnifies it", all: "Altogether" });
@@ -102,7 +117,7 @@ new p5((p) => {
   p.draw = () => {
     p.scale(p.width / W);
     p.background(Chalk.board);
-    (mode === "bend" ? bending : benches)();
+    (mode === "bend" ? bending : mode === "far" ? faraway : benches)();
     dashed(false);
   };
 
@@ -150,6 +165,35 @@ new p5((p) => {
     p.line(X(x), base, X(x), y); dashed(false);
     const d = h >= 0 ? 9 : -9;
     p.line(X(x) - 7, y + d, X(x), y); p.line(X(x) + 7, y + d, X(x), y);
+  }
+
+  // The telescope: two bundles of side-by-side rays, one from a star dead ahead (pink) and one from a star a
+  // little above it (yellow), followed through the front lens and the eyepiece
+  function faraway() {
+    const base = H / 2, S = (W * 0.8) / 110, VS = (H * 0.36) / 15, X = (cm) => W * 0.09 + cm * S, Y = (cm) => base - cm * VS;
+    const size = narrow ? 16 : 13, start = -9, at = set.front + set.eye, end = (W - X(0)) / S, half = set.width / 2;
+    p.stroke(Chalk.dim); p.strokeWeight(1); p.line(0, base, W, base);
+    const glass = (x, reach, name) => {
+      p.stroke(Chalk.blue); p.strokeWeight(3);
+      p.line(X(x), base - reach, X(x), base + reach);
+      for (const way of [-1, 1]) { p.line(X(x) - 6, base + way * (reach - 8), X(x), base + way * reach); p.line(X(x) + 6, base + way * (reach - 8), X(x), base + way * reach); }
+      words(name, X(x), base - reach - 8, size, Chalk.blue, p.CENTER);
+    };
+    for (const [slope, color] of [[0, Chalk.pink], [-tilt, Chalk.yellow]]) {
+      p.stroke(color); p.strokeWeight(2);
+      for (const y of [half * 0.92, 0, -half * 0.92]) {
+        const met = L.turn({ y, slope }, set.front), reached = L.carry(met, at), left = L.turn(reached, set.eye), out = L.carry(left, end - at);
+        p.line(X(start), Y(y - slope * (0 - start)), X(0), Y(y));
+        p.line(X(0), Y(y), X(at), Y(reached.y));
+        p.line(X(at), Y(reached.y), X(end), Y(out.y));
+      }
+      p.noStroke(); p.fill(color); p.circle(X(set.front), Y(slope * set.front), 8);
+    }
+    glass(0, Math.max(14, half * VS), "front lens");
+    glass(at, H * 0.2, "eyepiece");
+    words("light from two stars", 10, 22, size, Chalk.dim);
+    words("each star's light meets at a point here", X(set.front), base + H * 0.3, size, Chalk.dim, p.CENTER);
+    words("eye", W - 12, base - 10, size, Chalk.dim, p.RIGHT);
   }
 
   function benches() {
