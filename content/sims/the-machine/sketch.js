@@ -106,7 +106,7 @@ new p5((p) => {
     if (wide) {
       const box = (x, w, extra = {}) => ({ x, y: 352, w, h: 76, side: "below", ...extra });
       return {
-        wide, W: 960, H: 640, cell: 16, ramCell: 20, rowH: 27,
+        wide, W: 960, H: 664, cell: 16, ramCell: 20, rowH: 27,
         trunk: { x1: 20, x2: 940, y: 300 },
         parts: {
           mar: { x: 20, y: 150, w: 100, h: 76, side: "above", name: "MAR", width: 4 },
@@ -114,28 +114,30 @@ new p5((p) => {
           pc: box(20, 100, { name: "PC", width: 4 }),
           ir: box(128, 150, { name: "IR", width: 8 }),
           a: box(286, 150, { name: "A", width: 8 }),
-          alu: box(444, 150, { name: "Adder", width: 8 }),
+          alu: box(444, 150, { name: "ALU", width: 8 }),
+          flags: { x: 444, y: 436, w: 150, h: 76, side: "none", name: "Flags", width: 2 },
           b: box(602, 150, { name: "B", width: 8 }),
           out: box(760, 150, { name: "Display", width: 8 }),
         },
-        strip: { x: 20, y: 500, w: 920, h: 124 },
+        strip: { x: 20, y: 524, w: 920, h: 124 },
       };
     }
     const row = (y, extra = {}) => ({ x: 14, y, w: 400, h: 46, side: "left", ...extra });
     return {
-      wide, W: 480, H: 990, cell: 22, ramCell: 22, rowH: 24,
-      trunk: { x: 448, y1: 20, y2: 810 },
+      wide, W: 480, H: 1042, cell: 22, ramCell: 22, rowH: 24,
+      trunk: { x: 448, y1: 20, y2: 862 },
       parts: {
         pc: row(20, { name: "PC", width: 4 }),
         mar: row(72, { name: "MAR", width: 4 }),
         ram: { x: 14, y: 124, w: 400, h: 416, side: "left", name: "Memory" },
         ir: row(546, { name: "IR", width: 8 }),
         a: row(598, { name: "A", width: 8 }),
-        alu: row(650, { name: "Adder", width: 8 }),
-        b: row(702, { name: "B", width: 8 }),
-        out: row(754, { name: "Display", width: 8 }),
+        alu: row(650, { name: "ALU", width: 8 }),
+        flags: row(702, { name: "Flags", width: 2, side: "none" }),
+        b: row(754, { name: "B", width: 8 }),
+        out: row(806, { name: "Display", width: 8 }),
       },
-      strip: { x: 14, y: 826, w: 452, h: 150 },
+      strip: { x: 14, y: 878, w: 452, h: 150 },
     };
   }
 
@@ -166,7 +168,7 @@ new p5((p) => {
     // The canvas can take keyboard focus, so arrow keys can move through memory without scrolling the page
     c.elt.tabIndex = 0;
     c.elt.setAttribute("role", "img");
-    c.elt.setAttribute("aria-label", "A small computer: memory, registers, an adder and a display joined by one bus. With this picture focused, arrow keys choose a memory bit and 0 or 1 writes it. What each clock tick does is written below.");
+    c.elt.setAttribute("aria-label", "a small computer: memory, registers, an ALU and a display joined by one bus. With this picture focused, arrow keys choose a memory bit and 0 or 1 writes it. What each clock tick does is written below.");
 
     // Buttons that load a program
     const modes = document.getElementById("modes");
@@ -253,7 +255,7 @@ new p5((p) => {
   function frame(key) {
     const part = L.parts[key];
     const drives = last && last.driver === key;
-    const loads = last && last.loaders.includes(key);
+    const loads = last && (last.loaders.includes(key) || (key === "flags" && last.signals.includes("flagsIn")));
     p.stroke(drives ? Chalk.yellow : loads ? Chalk.green : Chalk.dim);
     p.strokeWeight(drives || loads ? 3 : 1.5);
     p.fill(SimKit.fade(p, drives ? Chalk.yellow : loads ? Chalk.green : Chalk.chalk, drives || loads ? 28 : 10));
@@ -321,6 +323,7 @@ new p5((p) => {
   // The short wire from each part to the bus, with an arrow showing which way the bits went
   function stubs() {
     for (const [key, part] of Object.entries(L.parts)) {
+      if (part.side === "none") continue; // the flags hang off the ALU, not the bus
       const s = stub(part);
       const drives = last && last.driver === key;
       const loads = last && last.loaders.includes(key);
@@ -332,6 +335,21 @@ new p5((p) => {
       }
       const [from, to] = drives ? [s.from, s.to] : [s.to, s.from];
       SimKit.arrow(p, from[0], from[1], to[0] - from[0], to[1] - from[1], drives ? Chalk.yellow : Chalk.green, "");
+    }
+  }
+
+  // Two wires that do not go through the bus: the address from the MAR into memory, and the ALU's
+  // carry and zero into the flags.
+  function wires() {
+    const { mar, ram, alu, flags } = L.parts;
+    if (L.wide) {
+      SimKit.arrow(p, mar.x + mar.w, mar.y + mar.h / 2, ram.x - mar.x - mar.w, 0, Chalk.blue, "");
+      label("address", (mar.x + mar.w + ram.x) / 2, mar.y + mar.h / 2 - 12, p.CENTER, 13, Chalk.blue);
+      SimKit.arrow(p, alu.x + alu.w / 2, alu.y + alu.h, 0, flags.y - alu.y - alu.h, Chalk.dim, "");
+    } else {
+      SimKit.arrow(p, mar.x + 150, mar.y + mar.h, 0, ram.y - mar.y - mar.h, Chalk.blue, "");
+      label("address", mar.x + 160, mar.y + mar.h - 10, p.LEFT, 12, Chalk.blue);
+      SimKit.arrow(p, alu.x + 150, alu.y + alu.h, 0, flags.y - alu.y - alu.h, Chalk.dim, "");
     }
   }
 
@@ -403,7 +421,9 @@ new p5((p) => {
     register("mar", m.mar, `looking at ${m.mar}`);
     register("ir", m.ir, ins);
     register("a", m.a, `${m.a}`);
-    register("alu", adder.value, `${minus ? "A − B" : "A + B"}   C ${m.c}  Z ${m.z}`);
+    register("alu", adder.value, minus ? "A − B right now" : "A + B right now");
+    register("flags", (m.c << 1) | m.z, "C carry   Z zero");
+    wires();
     register("b", m.b, `${m.b}`);
     register("out", m.out, `shows ${m.out}`);
     strip();
