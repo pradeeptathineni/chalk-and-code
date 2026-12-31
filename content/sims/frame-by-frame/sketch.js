@@ -205,8 +205,11 @@ new p5((p) => {
     if (line) {
       p.stroke(Chalk.yellow);
       p.strokeWeight(2);
-      const clip = (t) => Math.max(0, Math.min(yMax, line.start + line.slope * t));
-      p.line(px(0), py(clip(0)), px(tMax), py(clip(tMax)));
+      // Only the stretch of the line that is inside the graph: cutting its ends off by height would tilt it
+      const at = (t) => line.start + line.slope * t;
+      const cross = line.slope ? [(0 - line.start) / line.slope, (yMax - line.start) / line.slope] : [-Infinity, Infinity];
+      const t0 = Math.max(0, Math.min(...cross)), t1 = Math.min(tMax, Math.max(...cross));
+      if (t1 > t0 && at(t0) > -1e-9 && at(t0) < yMax + 1e-9) p.line(px(t0), py(at(t0)), px(t1), py(at(t1)));
     }
     p.noStroke();
     p.fill(color);
@@ -243,7 +246,7 @@ new p5((p) => {
       p.strokeWeight(2);
       p.rect(x0 - 18, rail - 40, 16, 30, 3);
       for (let i = 1; i <= 3; i++) p.arc(x0 - 2, rail - 25, i * 22, i * 22, -0.6, 0.6);
-      words("sensor", x0 + 2, rail - 58, Chalk.green, 11, p.LEFT);
+      words("sensor", x0 + 2, rail - 3 * r - (narrow ? 38 : 34), Chalk.green, 11, p.LEFT);
     }
 
     // One image for each flash, later ones drawn on top, as in a real strobe picture
@@ -256,13 +259,17 @@ new p5((p) => {
       if (set.scene === "steady") p.circle(cx, rail - r - 1, 2 * r);
       else p.rect(cx - r, rail - (set.scene === "sliding" ? 1.2 * r : 1.6 * r) - 1, 2 * r, set.scene === "sliding" ? 1.2 * r : 1.6 * r, 2);
     });
+    // A number goes over a mark only where it clears the number before it: images bunch up where the thing is slow
+    let numbered = -Infinity;
     for (const s of all) {
       if (!(s.n in marks)) continue;
       const mx = x0 + marks[s.n] * per;
       p.stroke(Chalk.yellow);
       p.strokeWeight(2);
       p.line(mx, rail - 3 * r - 6, mx, rail + 14);
-      if (all.length < 10 || s.n % 2 === 0 || !narrow) words(String(s.n + 1), mx, rail - 3 * r - (narrow ? 20 : 16), Chalk.yellow, 11);
+      if (Math.abs(mx - numbered) < 18) continue;
+      numbered = mx;
+      words(String(s.n + 1), mx, rail - 3 * r - (narrow ? 20 : 16), Chalk.yellow, 11);
     }
     words(set.sensor ? "measured by echo" : "tap the middle of each image", W / 2, narrow ? 22 : 18, Chalk.dim, 12);
 

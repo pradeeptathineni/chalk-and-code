@@ -84,8 +84,8 @@ Open the sim: [Arrow parts](../../../sims/arrow-parts/index.html)
 A plane flies at 200 km/h in a direction 40° north of east. How fast is it going east, and how fast north?
 
 1. East is the across direction and north is the up direction.
-2. East part: $200 \times \cos 40° = 200 \times 0.766 = 153$ km/h.
-3. North part: $200 \times \sin 40° = 200 \times 0.643 = 129$ km/h.
+2. East part: $200 \times \cos 40° = 200 \times 0.766 \approx 153$ km/h.
+3. North part: $200 \times \sin 40° = 200 \times 0.643 \approx 129$ km/h.
 4. Check with Pythagoras: $153^2 + 129^2 = 23{,}409 + 16{,}641 = 40{,}050$, and $\sqrt{40{,}050} \approx 200$.
 
 Now the other way. A drone moves 6 m/s east and 2.5 m/s upward at once. How fast is it really moving?
@@ -145,7 +145,7 @@ Across 300, up 300. Length: $\sqrt{300^2 + 300^2} \approx 424$ N, pointing north
 
 <details><summary>Answer</summary>
 
-Across: $8 \times (-0.866) = -6.93$, which is 6.93 to the left. Up: $8 \times 0.5 = 4$, upward.
+Across: $8 \times (-0.866) \approx -6.93$, which is 6.93 to the left. Up: $8 \times 0.5 = 4$, upward.
 
 </details>
 
