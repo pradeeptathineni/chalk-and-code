@@ -17,6 +17,15 @@
     }
     if (c.name) { const v = r.machine.globals.vars.get(c.name); return v !== undefined && Py.eq(v, Py.toPy(c.want)) ? { pass: true } : { pass: false, note: v === undefined ? `There is no name ${c.name}.` : `${c.name} holds ${show(v)}.` }; }
     if (c.tests) { const t = tests(source, starter); return { pass: t.ok && t.rows.length > 0 && t.rows.every((x) => x.pass), note: t.rows.length ? "" : "There are no test_ functions yet." }; }
+    // A drawing: how many lines, whether the pen came back to where it began, how many filled shapes, how many pen colors
+    if (c.drawn) {
+      const scene = r.machine.turtle, items = scene?.items ?? [], lines = items.filter((i) => i.k === "line");
+      const first = lines[0], last = lines[lines.length - 1], colors = new Set(lines.map((i) => i.color)).size, fills = items.filter((i) => i.k === "fill").length;
+      const closed = !!first && Math.hypot(last.x2 - first.x1, last.y2 - first.y1) < 1;
+      const short = [c.drawn.lines && lines.length < c.drawn.lines && `It drew ${lines.length} ${lines.length === 1 ? "line" : "lines"}.`, c.drawn.most && lines.length > c.drawn.most && `It drew ${lines.length} lines.`,
+        c.drawn.closed && !closed && "The pen did not end where it began.", c.drawn.fills && fills < c.drawn.fills && "Nothing is filled in yet.", c.drawn.colors && colors < c.drawn.colors && `It used ${colors} pen ${colors === 1 ? "color" : "colors"}.`].filter(Boolean);
+      return short.length ? { pass: false, note: short.join(" ") } : { pass: true };
+    }
     const clean = (s) => s.replace(/[ \t]+$/gm, "").trim();
     if (c.out !== undefined) return clean(r.out) === clean(c.out) ? { pass: true } : { pass: false, note: `It printed:\n${clean(r.out) || "(nothing)"}` };
     if (c.prints) return new RegExp(c.prints, "m").test(r.out) ? { pass: true } : { pass: false, note: `It printed:\n${clean(r.out) || "(nothing)"}` };

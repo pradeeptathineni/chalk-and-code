@@ -131,7 +131,8 @@ test("every Python example in the coding lessons does in the pad what it does in
   assert.ok(lessons.length > 50);
   for (const c of lessons) {
     const r = Py.run(c.src, { inputs: c.typed, seed: 1 }), where = `${c.file} example ${c.n}`;
-    if (c.skip) { assert.ok(!r.error || r.error.type !== "SyntaxError", `${where}: ${r.error?.message}`); continue; }
+    // A drawing has no printed output to compare, so it must at least run here from start to end
+    if (c.skip) { assert.ok(c.src.includes("import turtle") ? !r.error : r.error?.type !== "SyntaxError", `${where}: ${r.error?.type}: ${r.error?.message} (line ${r.error?.line})`); continue; }
     const mine = r.error ? r.error.type : "", theirs = c.err.split(":")[0];
     if (theirs === "ModuleNotFoundError" || theirs === "FileNotFoundError") continue;
     assert.equal(mine, theirs, `${where}: Python says "${c.err}", the pad says "${mine}: ${r.error?.message}" (line ${r.error?.line})`);

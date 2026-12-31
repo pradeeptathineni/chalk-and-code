@@ -337,7 +337,7 @@
   "n": 1,
   "src": "import random\n\nprint(random.randint(1, 6))\n",
   "typed": [],
-  "out": "2\n",
+  "out": "6\n",
   "err": "",
   "random": true
  },
@@ -1181,6 +1181,104 @@
   "out": "True False\n",
   "err": "",
   "random": false
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/01-draw-with-the-turtle.md",
+  "n": 0,
+  "src": "import turtle\n\npen = turtle.Turtle()\npen.forward(100)\npen.left(90)\npen.forward(100)\n",
+  "typed": [],
+  "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/01-draw-with-the-turtle.md",
+  "n": 1,
+  "src": "import turtle\n\npen = turtle.Turtle()\npen.color(\"navy\", \"gold\")\npen.begin_fill()\nfor side in range(4):\n    pen.forward(100)\n    pen.left(90)\npen.end_fill()\n",
+  "typed": [],
+  "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/01-draw-with-the-turtle.md",
+  "n": 2,
+  "src": "import turtle\n\npen = turtle.Turtle()\npen.pensize(2)\npen.color(\"darkorange\", \"gold\")\npen.begin_fill()\nfor point in range(5):\n    pen.forward(150)\n    pen.right(144)\npen.end_fill()\n",
+  "typed": [],
+  "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/01-draw-with-the-turtle.md",
+  "n": 3,
+  "src": "import turtle\n\npen = turtle.Turtle()\nfor side in range(3):\n    pen.forward(120)\n    pen.left(120)\n",
+  "typed": [],
+  "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/01-draw-with-the-turtle.md",
+  "n": 4,
+  "src": "import turtle\n\npen = turtle.Turtle()\nfor step in range(36):\n    pen.forward(15)\n    pen.left(10)\n",
+  "typed": [],
+  "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/01-draw-with-the-turtle.md",
+  "n": 5,
+  "src": "import turtle\n\npen = turtle.Turtle()\nfor side in range(6):\n    pen.forward(80)\n    pen.left(60)\n",
+  "typed": [],
+  "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/01-draw-with-the-turtle.md",
+  "n": 6,
+  "src": "import turtle\n\npen = turtle.Turtle()\nfor square in range(2):\n    for side in range(4):\n        pen.forward(60)\n        pen.left(90)\n    pen.penup()\n    pen.forward(90)\n    pen.pendown()\n",
+  "typed": [],
+  "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/01-draw-with-the-turtle.md",
+  "n": 7,
+  "src": "import turtle\n\npen = turtle.Turtle()\npen.color(\"brown\")\nfor side in range(4):\n    pen.forward(100)\n    pen.left(90)\npen.left(90)\npen.forward(100)\npen.right(90)\npen.color(\"red\")\nfor side in range(3):\n    pen.forward(100)\n    pen.left(120)\n",
+  "typed": [],
+  "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/02-functions-that-draw.md",
+  "n": 0,
+  "src": "import turtle\n\npen = turtle.Turtle()\n\ndef polygon(sides, size):\n    for side in range(sides):\n        pen.forward(size)\n        pen.left(360 / sides)\n\npolygon(3, 80)\npolygon(4, 80)\npolygon(6, 80)\n",
+  "typed": [],
+  "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/02-functions-that-draw.md",
+  "n": 1,
+  "src": "import turtle\n\npen = turtle.Turtle()\n\ndef jump(x, y):\n    pen.penup()\n    pen.goto(x, y)\n    pen.pendown()\n\ndef square(size):\n    for side in range(4):\n        pen.forward(size)\n        pen.left(90)\n\njump(-150, 100)\nsquare(40)\njump(50, -80)\nsquare(90)\n",
+  "typed": [],
+  "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/02-functions-that-draw.md",
+  "n": 2,
+  "src": "import turtle\n\npen = turtle.Turtle()\npen.speed(0)\n\ndef petal(size):\n    for half in range(2):\n        pen.circle(size, 60)\n        pen.left(120)\n\ndef flower(petals, size):\n    for n in range(petals):\n        petal(size)\n        pen.left(360 / petals)\n\npen.color(\"purple\")\nflower(12, 100)\npen.hideturtle()\n",
+  "typed": [],
+  "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/02-functions-that-draw.md",
+  "n": 3,
+  "src": "import turtle\n\npen = turtle.Turtle()\n\ndef square(size):\n    for side in range(4):\n        pen.forward(size)\n        pen.left(90)\n\ndef row_of_squares(count, size):\n    for n in range(count):\n        square(size)\n        pen.penup()\n        pen.forward(size + 10)\n        pen.pendown()\n\nrow_of_squares(4, 30)\n",
+  "typed": [],
+  "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/02-functions-that-draw.md",
+  "n": 4,
+  "src": "import turtle\n\npen = turtle.Turtle()\npen.speed(0)\nfor n in range(60):\n    pen.forward(n * 3)\n    pen.left(91)\n",
+  "typed": [],
+  "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/02-functions-that-draw.md",
+  "n": 5,
+  "src": "import random\nimport turtle\n\npen = turtle.Turtle()\npen.hideturtle()\npen.penup()\nfor n in range(20):\n    pen.goto(random.randint(-180, 180), random.randint(-180, 180))\n    pen.dot(random.randint(5, 30), \"teal\")\n",
+  "typed": [],
+  "skip": true
  },
  {
   "file": "content/tracks/coding/14-your-own-program/01-plan-it-small.md",

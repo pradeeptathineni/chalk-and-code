@@ -354,6 +354,169 @@ print(count_long("a zoo of elephants", 2))
     done: "Three bugs in two functions, found by watching the values instead of guessing. That is the whole method.",
   },
 
+  turtle: {
+    title: "Code pad: first drawing",
+    task: "Two sides of a square are drawn. Finish it with a loop, then give it a color and fill it in.",
+    code: `import turtle
+
+pen = turtle.Turtle()
+pen.pensize(3)
+
+pen.forward(120)
+pen.left(90)
+pen.forward(120)
+pen.left(90)
+`,
+    checks: [
+      { say: "The square has four sides.", drawn: { lines: 4, most: 4 } },
+      { say: "The pen ends where it began.", drawn: { closed: true } },
+      { say: "It uses a loop.", has: "^for \\w+ in range\\(" },
+      { say: "The square is filled in.", drawn: { fills: 1 } },
+    ],
+    done: "Forward, turn, repeat. Every shape with straight sides is that one idea with different numbers.",
+  },
+  shapes: {
+    title: "Code pad: one function, every shape",
+    task: "turn_for is wrong for anything but a square. Fix it, then use polygon to draw a triangle, a square, and a hexagon in three colors.",
+    code: `import turtle
+
+pen = turtle.Turtle()
+pen.pensize(2)
+
+
+def turn_for(sides):
+    # How far to turn at each corner so the shape closes.
+    return 90
+
+
+def polygon(sides, size):
+    for side in range(sides):
+        pen.forward(size)
+        pen.left(turn_for(sides))
+
+
+pen.color("crimson")
+polygon(3, 80)
+`,
+    checks: [
+      { say: "turn_for(3) gives 120.", call: "turn_for", args: [3], want: 120 },
+      { say: "turn_for(4) gives 90, and turn_for(6) gives 60.", call: "turn_for", args: [6], want: 60 },
+      { say: "A triangle, a square, and a hexagon make 13 lines.", drawn: { lines: 13, most: 13 } },
+      { say: "Each shape closes: the pen ends where it began.", drawn: { closed: true } },
+      { say: "Three pen colors are used.", drawn: { colors: 3 } },
+    ],
+    done: "One function with two inputs now draws any regular shape. The turns always add up to one full turn, 360.",
+  },
+  bounce: {
+    title: "Code pad: keep the ball in the box",
+    task: "The ball flies off the board. Finish bounce so it turns round at the walls, then make it bounce off the floor and ceiling too.",
+    code: `import turtle
+
+EDGE = 180   # the walls are at -180 and 180
+
+screen = turtle.Screen()
+screen.tracer(0)
+
+ball = turtle.Turtle()
+ball.shape("circle")
+ball.color("tomato")
+ball.penup()
+
+move = {"dx": 5, "dy": 3}
+
+
+def bounce(position, step):
+    # Give back the step to use next: turned round if the ball is past a wall, the same if not.
+    return step
+
+
+def frame():
+    ball.goto(ball.xcor() + move["dx"], ball.ycor() + move["dy"])
+    move["dx"] = bounce(ball.xcor(), move["dx"])
+    screen.update()
+    screen.ontimer(frame, 20)
+
+
+frame()
+screen.mainloop()
+`,
+    checks: [
+      { say: "bounce(0, 5) gives 5: in the middle, nothing changes.", call: "bounce", args: [0, 5], want: 5 },
+      { say: "bounce(185, 5) gives -5: past the right wall, it turns back.", call: "bounce", args: [185, 5], want: -5 },
+      { say: "bounce(-185, -5) gives 5: past the left wall, it turns back.", call: "bounce", args: [-185, -5], want: 5 },
+      { say: "bounce(185, -5) gives -5: already heading back, it is left alone.", call: "bounce", args: [185, -5], want: -5 },
+      { say: "The floor and ceiling bounce too.", has: 'move\\["dy"\\] = bounce\\(' },
+    ],
+    done: "Move, check, draw, wait, repeat. That loop is inside every game you have played.",
+  },
+  collect: {
+    title: "Code pad: collect the stars",
+    task: "The arrow keys move the player left and right only, and touching a star does nothing. Add up and down, then finish touching.",
+    code: `import random
+import turtle
+
+screen = turtle.Screen()
+screen.tracer(0)
+
+player = turtle.Turtle()
+player.shape("turtle")
+player.color("green")
+player.penup()
+
+star = turtle.Turtle()
+star.shape("circle")
+star.color("gold")
+star.penup()
+star.goto(100, 60)
+
+pen = turtle.Turtle()
+pen.hideturtle()
+pen.penup()
+pen.goto(-185, 170)
+
+game = {"score": 0}
+
+
+def touching(x1, y1, x2, y2):
+    # True when the two points are less than 20 apart.
+    return False
+
+
+def go_left():
+    player.setx(player.xcor() - 20)
+
+
+def go_right():
+    player.setx(player.xcor() + 20)
+
+
+def frame():
+    if touching(player.xcor(), player.ycor(), star.xcor(), star.ycor()):
+        game["score"] += 1
+        star.goto(random.randint(-160, 160), random.randint(-160, 160))
+        pen.clear()
+        pen.write("Stars: " + str(game["score"]), font=("Arial", 12, "bold"))
+    screen.update()
+    screen.ontimer(frame, 30)
+
+
+screen.onkeypress(go_left, "Left")
+screen.onkeypress(go_right, "Right")
+screen.listen()
+frame()
+screen.mainloop()
+`,
+    checks: [
+      { say: "touching(0, 0, 10, 10) gives True.", call: "touching", args: [0, 0, 10, 10], want: true },
+      { say: "touching(0, 0, 30, 0) gives False.", call: "touching", args: [0, 0, 30, 0], want: false },
+      { say: "touching(100, 60, 100, 60) gives True.", call: "touching", args: [100, 60, 100, 60], want: true },
+      { say: "touching(0, 0, 15, 15) gives False: that is more than 20 away.", call: "touching", args: [0, 0, 15, 15], want: false },
+      { say: "The Up key is wired to a function.", has: 'onkeypress\\(\\w+, "Up"\\)' },
+      { say: "The Down key is wired to a function.", has: 'onkeypress\\(\\w+, "Down"\\)' },
+    ],
+    done: "Keys, movement, touching, score. You have every piece of the catching game, and of your own.",
+  },
+
   project: {
     title: "Your own program",
     task: "Build your program here. It needs a main function, at least three other functions, and tests that pass. Keep a copy when it works.",

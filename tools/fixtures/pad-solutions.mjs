@@ -232,4 +232,136 @@ def count_long(sentence, size):
 print(longest_word("a zoo of elephants"))
 print(count_long("a zoo of elephants", 2))
 `,
+  turtle: `import turtle
+
+pen = turtle.Turtle()
+pen.pensize(3)
+pen.color("navy", "gold")
+
+pen.begin_fill()
+for side in range(4):
+    pen.forward(120)
+    pen.left(90)
+pen.end_fill()
+`,
+  shapes: `import turtle
+
+pen = turtle.Turtle()
+pen.pensize(2)
+
+
+def turn_for(sides):
+    return 360 / sides
+
+
+def polygon(sides, size):
+    for side in range(sides):
+        pen.forward(size)
+        pen.left(turn_for(sides))
+
+
+pen.color("crimson")
+polygon(3, 80)
+pen.color("navy")
+polygon(4, 80)
+pen.color("green")
+polygon(6, 80)
+`,
+  bounce: `import turtle
+
+EDGE = 180
+
+screen = turtle.Screen()
+screen.tracer(0)
+
+ball = turtle.Turtle()
+ball.shape("circle")
+ball.color("tomato")
+ball.penup()
+
+move = {"dx": 5, "dy": 3}
+
+
+def bounce(position, step):
+    if position > EDGE and step > 0:
+        return -step
+    if position < -EDGE and step < 0:
+        return -step
+    return step
+
+
+def frame():
+    ball.goto(ball.xcor() + move["dx"], ball.ycor() + move["dy"])
+    move["dx"] = bounce(ball.xcor(), move["dx"])
+    move["dy"] = bounce(ball.ycor(), move["dy"])
+    screen.update()
+    screen.ontimer(frame, 20)
+
+
+frame()
+screen.mainloop()
+`,
+  collect: `import random
+import turtle
+
+screen = turtle.Screen()
+screen.tracer(0)
+
+player = turtle.Turtle()
+player.shape("turtle")
+player.color("green")
+player.penup()
+
+star = turtle.Turtle()
+star.shape("circle")
+star.color("gold")
+star.penup()
+star.goto(100, 60)
+
+pen = turtle.Turtle()
+pen.hideturtle()
+pen.penup()
+pen.goto(-185, 170)
+
+game = {"score": 0}
+
+
+def touching(x1, y1, x2, y2):
+    return ((x1 - x2) ** 2 + (y1 - y2) ** 2) ** 0.5 < 20
+
+
+def go_left():
+    player.setx(player.xcor() - 20)
+
+
+def go_right():
+    player.setx(player.xcor() + 20)
+
+
+def go_up():
+    player.sety(player.ycor() + 20)
+
+
+def go_down():
+    player.sety(player.ycor() - 20)
+
+
+def frame():
+    if touching(player.xcor(), player.ycor(), star.xcor(), star.ycor()):
+        game["score"] += 1
+        star.goto(random.randint(-160, 160), random.randint(-160, 160))
+        pen.clear()
+        pen.write("Stars: " + str(game["score"]), font=("Arial", 12, "bold"))
+    screen.update()
+    screen.ontimer(frame, 30)
+
+
+screen.onkeypress(go_left, "Left")
+screen.onkeypress(go_right, "Right")
+screen.onkeypress(go_up, "Up")
+screen.onkeypress(go_down, "Down")
+screen.listen()
+frame()
+screen.mainloop()
+`,
 };
