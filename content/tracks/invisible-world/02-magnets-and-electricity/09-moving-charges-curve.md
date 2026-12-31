@@ -166,7 +166,7 @@ Charged particles from the Sun spiral along Earth's field lines, and those lines
 
 ## Where this is used
 
-Old televisions and computer screens, the deep ones with a glass front, fired a beam of electrons at the back of the glass. Coils around the neck of the tube bent the beam with their fields, sweeping it across the screen hundreds of lines at a time, thirty times a second. A **mass spectrometer** sends charged atoms through a field and sorts them by how much they curve: heavy ones swing wide, light ones turn tight. It is how airports check a swab for explosives, how a Mars rover learns what a rock is made of, and how sports labs test for banned drugs. The machines that speed up particles for cancer treatment use the fact that the time around a circle doesn't depend on the speed, to give a push at the same moment on every lap.
+Old televisions and computer screens, the deep ones with a glass front, fired a beam of electrons at the back of the glass. Coils around the neck of the tube bent the beam with their fields, sweeping it across the screen in hundreds of lines, thirty times a second. A **mass spectrometer** sends charged atoms through a field and sorts them by how much they curve: heavy ones swing wide, light ones turn tight. It is how carbon dating counts the rare atoms it depends on, and how the ages of rocks are measured. The machines that speed up particles for cancer treatment use the fact that the time around a circle doesn't depend on the speed, to give a push at the same moment on every lap.
 
 **One thing to do today:** look up tonight's aurora forecast for where you live. Space weather services publish a map each day showing how far from the poles the lights are expected to reach.
 
