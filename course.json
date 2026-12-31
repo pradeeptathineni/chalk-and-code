@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:b5aacdc5ab6f0565fc57a5ef6e147cd3f8865fa89165581fab683fa95180f315",
+  "version": "sha256:3785965608c73b5492a3938c0e00d2066a478f911a59dabb5ed963cd8663dab3",
   "units": [
     {
       "id": "math.number-sense",
@@ -559,7 +559,8 @@
         "electricity.voltage-current-resistance.water-pipe-picture",
         "electricity.voltage-current-resistance.ohms-law",
         "electricity.voltage-current-resistance.led-resistor",
-        "electricity.voltage-current-resistance.power-and-energy"
+        "electricity.voltage-current-resistance.power-and-energy",
+        "electricity.voltage-current-resistance.measuring-with-a-meter"
       ]
     },
     {

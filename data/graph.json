@@ -498,6 +498,23 @@
       "href": "sims/power-meter/index.html"
     },
     {
+      "id": "electricity.voltage-current-resistance.measuring-with-a-meter",
+      "type": "lesson",
+      "label": "Measuring with a meter without fooling yourself",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "voltage-current-resistance",
+      "summary": "Use a multimeter the right way round: volts across, amps in the loop, ohms with the power off. And see how the meter changes the thing it measures.",
+      "href": "tracks/electricity/04-voltage-current-resistance/05-measuring-with-a-meter"
+    },
+    {
+      "id": "sim.meter-bench",
+      "type": "sim",
+      "label": "meter-bench",
+      "href": "sims/meter-bench/index.html"
+    },
+    {
       "id": "unit.electricity.parts-with-personality",
       "type": "unit",
       "label": "parts-with-personality"
@@ -4097,6 +4114,26 @@
     {
       "source": "electricity.voltage-current-resistance.power-and-energy",
       "target": "sim.power-meter",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.measuring-with-a-meter",
+      "target": "unit.electricity.voltage-current-resistance",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.voltage-current-resistance.measuring-with-a-meter",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.series-and-parallel.parallel",
+      "target": "electricity.voltage-current-resistance.measuring-with-a-meter",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.measuring-with-a-meter",
+      "target": "sim.meter-bench",
       "type": "uses-sim"
     },
     {
