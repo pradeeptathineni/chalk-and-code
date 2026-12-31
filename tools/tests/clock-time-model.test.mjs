@@ -12,10 +12,10 @@ test("the minute hand turns 6 degrees a minute and the hour hand half a degree",
     assert.equal(h.hourTurn, (hour % 12) * 30 + minute / 2)
     assert.ok(h.hourTurn < 360 && h.minuteTurn < 360)
   }
-  // At 3:50 the hour hand is 25 of the 30 degrees from the 3 to the 4: nearly at the 4, and the hour is still 3
+  // At 3:50 the hour hand is 25 of the 30 degrees from the 3 to the 4: nearly on the 4, and the hour is still 3
   assert.equal(M.hands(3, 50).hourTurn, 115)
-  assert.equal(M.hourHand(3, 50), "nearly at the 4, so the hour is still 3")
-  assert.equal(M.hourHand(12, 55), "nearly at the 1, so the hour is still 12")
+  assert.equal(M.hourHand(3, 50), "nearly on the 4, so the hour is still 3")
+  assert.equal(M.hourHand(12, 55), "nearly on the 1, so the hour is still 12")
   assert.equal(M.hourHand(7, 0), "on the 7")
 })
 

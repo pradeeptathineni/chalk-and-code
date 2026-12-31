@@ -33,7 +33,7 @@ function refresh() {
   for (const key of ["short", "long", "time"]) readouts.row(key).style.display = reading ? "" : "none";
   for (const key of ["from", "to", "hops", "between"]) readouts.row(key).style.display = reading ? "none" : "";
   document.getElementById("hint").textContent = reading
-    ? "The short hand shows the hour. The long hand shows the minutes: each number is 5 minutes, and each small mark is 1. Read the short hand first."
+    ? "The short hand shows the hour. The long hand shows the minutes: from one number to the next is 5 minutes, and each small mark is 1. Read the short hand first."
     : "Two times in one day. Hop to the next whole hour, then by whole hours, then the minutes that are left. An hour is 60 minutes, not 100.";
   if (reading) {
     readouts.set("short", hidden ? "hidden" : M.hourHand(clock.hour, clock.minute));

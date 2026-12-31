@@ -31,7 +31,7 @@ function clockTimeModel() {
   // What the hour hand is doing: on a number only at o'clock, otherwise between two numbers
   function hourHand(hour, minute) {
     if (minute === 0) return `on the ${hour}`;
-    const where = minute < 20 ? `just past the ${hour}` : minute > 40 ? `nearly at the ${next(hour)}` : `between the ${hour} and the ${next(hour)}`;
+    const where = minute <= 10 ? `just past the ${hour}` : minute >= 50 ? `nearly on the ${next(hour)}` : `between the ${hour} and the ${next(hour)}`;
     return `${where}, so the hour is still ${hour}`;
   }
   function minuteHand(minute) {

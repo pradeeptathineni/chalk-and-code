@@ -21,13 +21,13 @@ estimatedMinutes: 30
 
 ## Start here
 
-A film starts at 6:45 p.m. and ends at 8:20 p.m. A friend types 8.20 − 6.45 into a calculator, gets 1.75, and says the film is "1 hour 75 minutes" long. Can any stretch of time be 1 hour 75 minutes? What has gone wrong?
+A film starts at 6:45 p.m. and ends at 8:20 p.m. A friend types 8.20 − 6.45 into a calculator, gets 1.75, and says the film is "1 hour 75 minutes" long. Is the film really that long? Count from 6:45 to 8:20 and see. What has gone wrong?
 
 ## The common wrong idea
 
 "Take one time from the other like ordinary numbers."
 
-It feels right because a time looks like a number with two parts, and [taking away in columns](./08-subtracting-on-paper.md) works for every other number.
+It feels right because a time looks like a number with two parts, and [taking away in columns](./08-subtracting-on-paper.md) works for ordinary numbers.
 
 But columns work because each place is worth ten of the place on its right. A clock breaks that pattern: one hour is 60 minutes, not 100. The calculator opened an hour as if it held 100 minutes, so its answer came out 40 minutes too big. The film is 1 hour 35 minutes long.
 
@@ -49,19 +49,19 @@ From 6:45 to 8:20:
 
 Add the hops: 15 minutes + 1 hour + 20 minutes = 1 hour 35 minutes.
 
-Sometimes a hop is missing. From 3:00 to 5:10 there is no first hop, because the start is already on the hour. From 4:10 to 4:50 both times are in the same hour, so one hop does it: 40 minutes.
+Sometimes a hop is missing. From 3:00 to 5:10 there is no first hop, because the start is already on the hour. From 4:10 to 4:50 both times are in the same hour, so one hop does it: 40 minutes. From 9:40 to 11:00 there is no last hop, because the end is on the hour.
 
 **When the two short hops pass 60.** From 2:40 to 5:30, the hops are 20 minutes, 2 hours and 30 minutes. From 2:40 to 5:50 they are 20 minutes, 2 hours and 50 minutes. Now the minutes add to 70, which is 1 hour 10 minutes. So the answer is 3 hours 10 minutes, not "2 hours 70 minutes". Never leave 60 or more minutes in an answer.
 
 **The same thing by opening an hour.** You can take away in columns if you remember what an hour holds. For 8:20 − 6:45, the minutes column runs short: 20 is less than 45. Open one hour into 60 minutes. Now 8 hours 20 minutes is 7 hours 80 minutes.
 
-80 minutes − 45 minutes = 35 minutes, and 7 hours − 6 hours = 1 hour. The answer is 1 hour 35 minutes again. It is the opening from [Subtracting on paper](./08-subtracting-on-paper.md), with 60 in place of 10.
+80 minutes − 45 minutes = 35 minutes, and 7 hours − 6 hours = 1 hour. The answer is 1 hour 35 minutes again. It is the opening from [Subtracting on paper](./08-subtracting-on-paper.md), with 60 in place of 10. If one time is a.m. and the other is p.m., write both on the 24-hour clock first.
 
-**The 24-hour clock.** Timetables often don't use a.m. and p.m. They number the hours of the day from 0 to 23 and write every time with four digits. Midnight is 00:00. Morning times look the same with a 0 in front: 7:05 a.m. is 07:05. Noon is 12:00. After noon the hours keep counting: 1 p.m. is 13:00, 2 p.m. is 14:00, and so on up to 23:59, one minute before midnight.
+**The 24-hour clock.** Timetables often don't use a.m. and p.m. They number the hours of the day from 0 to 23 and write every time with four digits. Midnight is 00:00. Morning times from 1:00 to 9:59 get a 0 in front: 7:05 a.m. is 07:05. From 10 a.m. to noon they look the same: 10:30 a.m. is 10:30. Noon is 12:00. After noon the hours keep counting: 1 p.m. is 13:00, 2 p.m. is 14:00, and so on up to 23:59, one minute before midnight.
 
 To change a p.m. time to the 24-hour clock, add 12 to the hour: 4:30 p.m. is 16:30. To change back, take 12 away: 21:15 is 9:15 p.m. The hour from noon to 1 p.m. is already 12, so it stays as it is: 12:40 p.m. is 12:40. The hour after midnight is the other exception: 12:40 a.m. is 00:40.
 
-On the 24-hour clock, a stretch that crosses noon needs nothing special. From 11:30 to 14:45 is 30 minutes, 2 hours and 45 minutes.
+On the 24-hour clock, a stretch that crosses noon needs nothing special. From 10:15 to 14:05 is 45 minutes, 3 hours and 5 minutes.
 
 **Adding a length to a time.** Hops work forwards too. A bus leaves at 10:50 and the ride takes 25 minutes. Ten minutes takes you to 11:00. That leaves 15 of the 25 minutes, so the bus arrives at 11:15.
 
@@ -75,13 +75,13 @@ Open the sim: [Clock and time, time between](../../../sims/clock-time/index.html
 
 Try this:
 1. The board opens with a line from 2:50 p.m. to 4:15 p.m., crossed by three arches, and the answer hidden. Work out the length of each hop on paper and add them. Then untick **Hide the answer**.
-2. Slide **End: minutes** to 50. The last hop is longer now. Add the two short hops. What do they make, and how could you have seen the whole answer without hopping?
+2. Tick **Hide the answer**. Slide **End: minutes** to 50. The last hop is longer now. Add the two short hops. What do they make, and how could you have seen the whole answer without hopping? Untick **Hide the answer** to check.
 3. Tick **Hide the answer**. Set **Start: hour (0 to 23)** to 9, **Start: minutes** to 40, **End: hour (0 to 23)** to 13 and **End: minutes** to 15. The "To" row under the board gives the end time both ways. How do you get from 13 to the hour a 12-hour clock shows? Work out the time between, then untick **Hide the answer** to check.
 4. Slide **End: hour (0 to 23)** to 9. What does the board say now, and why?
 5. Tick **Hide the answer**. Set **End: hour (0 to 23)** to 10 and **End: minutes** to 5. How many hops are there this time? Add them, then untick **Hide the answer**.
 6. Set **Start: hour (0 to 23)** to 0 and **Start: minutes** to 0. Set **End: hour (0 to 23)** to 23 and **End: minutes** to 55. How much of a whole day is missing?
 
-Then away from the screen: write down the time you woke up today and the time you plan to go to bed, both on the 24-hour clock. Work out how long your day is.
+Then away from the screen: write down the time you woke up today and the time you plan to go to bed, both on the 24-hour clock. If you go to bed before midnight, work out how long your day is.
 
 ## Worked example
 
@@ -113,11 +113,11 @@ Swimming practice runs from 3:25 p.m. to 6:10 p.m. How long is it?
 
 ## Practice
 
-1. How long is it from 4:05 p.m. to 4:50 p.m.?
+1. How long is it from 2:05 p.m. to 2:43 p.m.?
 
 <details><summary>Answer</summary>
 
-45 minutes. Both times are in the same hour, so one hop does it: 50 − 5 = 45.
+38 minutes. Both times are in the same hour, so one hop does it: 43 − 5 = 38.
 
 </details>
 
@@ -156,14 +156,14 @@ Swimming practice runs from 3:25 p.m. to 6:10 p.m. How long is it?
 ## Check yourself
 
 1. Why can't an answer be "2 hours 80 minutes"?
-2. What are the three hops from a start time to an end time?
-3. What is 15:00 on a 12-hour clock?
+2. What are the three kinds of hop from a start time to an end time?
+3. What is 19:00 on a 12-hour clock?
 
 <details><summary>Answer</summary>
 
 1. 80 minutes holds a whole hour: it is 1 hour 20 minutes. The answer should be 3 hours 20 minutes.
 2. Up to the next whole hour, then whole hours, then the minutes that are left.
-3. 3:00 p.m., because 15 − 12 = 3.
+3. 7:00 p.m., because 19 − 12 = 7.
 
 </details>
 
