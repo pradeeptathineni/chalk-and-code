@@ -11,8 +11,9 @@ Most break-ins start with a person being hurried or a password being reused. Thi
 | # | Lesson | Level |
 |---|---|---|
 | 1 | [Phishing: messages that want you to hurry](./01-phishing.md) | 1 |
-| 2 | [Guessing and reuse: how passwords fall](./02-guessing-and-reuse.md) | 1 |
-| 3 | [Scams and social engineering](./03-scams-and-social-engineering.md) | 2 |
+| 2 | [Reading a link and a sender](./02-reading-a-link-and-a-sender.md) | 2 |
+| 3 | [Guessing and reuse: how passwords fall](./03-guessing-and-reuse.md) | 1 |
+| 4 | [Scams and social engineering](./04-scams-and-social-engineering.md) | 2 |
 
 **Before you start:** paper, a pencil and someone to read messages aloud with. No account is needed, and you never click a real suspicious message.
 

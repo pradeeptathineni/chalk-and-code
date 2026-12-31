@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:e19740a5786ce00bb1a9eb43f7357480ebc5eed96f227793def49d5e8f9ec362",
+  "version": "sha256:43666d5f9b89a47f86fb5e453be37bd671be7ab1a0f70e43920a78fa85d5c6e3",
   "units": [
     {
       "id": "math.number-sense",
@@ -717,6 +717,7 @@
       "title": "How attacks actually work (Security)",
       "lessons": [
         "security.how-attacks-work.phishing",
+        "security.how-attacks-work.reading-a-link-and-a-sender",
         "security.how-attacks-work.guessing-and-reuse",
         "security.how-attacks-work.scams-and-social-engineering"
       ]

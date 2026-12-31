@@ -4020,6 +4020,23 @@
       "href": "tracks/security/01-how-attacks-work/01-phishing"
     },
     {
+      "id": "security.how-attacks-work.reading-a-link-and-a-sender",
+      "type": "lesson",
+      "label": "Reading a link and a sender",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "how-attacks-work",
+      "summary": "Take any web address or sender apart and find the one piece that decides where it goes, so a look-alike can't fool you.",
+      "href": "tracks/security/01-how-attacks-work/02-reading-a-link-and-a-sender"
+    },
+    {
+      "id": "sim.link-check",
+      "type": "sim",
+      "label": "link-check",
+      "href": "sims/link-check/index.html"
+    },
+    {
       "id": "security.how-attacks-work.guessing-and-reuse",
       "type": "lesson",
       "label": "Guessing and reuse: how passwords fall",
@@ -4028,7 +4045,7 @@
       "track": "security",
       "unit": "how-attacks-work",
       "summary": "Explain why common, short and reused passwords fail, and why length helps.",
-      "href": "tracks/security/01-how-attacks-work/02-guessing-and-reuse"
+      "href": "tracks/security/01-how-attacks-work/03-guessing-and-reuse"
     },
     {
       "id": "security.how-attacks-work.scams-and-social-engineering",
@@ -4039,7 +4056,7 @@
       "track": "security",
       "unit": "how-attacks-work",
       "summary": "Recognize when someone is using trust, fear or kindness to get around your good sense, and pause the conversation.",
-      "href": "tracks/security/01-how-attacks-work/03-scams-and-social-engineering"
+      "href": "tracks/security/01-how-attacks-work/04-scams-and-social-engineering"
     },
     {
       "id": "unit.security.accounts-and-passwords",
@@ -8944,6 +8961,21 @@
       "source": "security.how-attacks-work.phishing",
       "target": "unit.security.how-attacks-work",
       "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.reading-a-link-and-a-sender",
+      "target": "unit.security.how-attacks-work",
+      "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.phishing",
+      "target": "security.how-attacks-work.reading-a-link-and-a-sender",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.how-attacks-work.reading-a-link-and-a-sender",
+      "target": "sim.link-check",
+      "type": "uses-sim"
     },
     {
       "source": "security.how-attacks-work.guessing-and-reuse",

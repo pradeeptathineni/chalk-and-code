@@ -1,0 +1,13 @@
+/* link-check/check.css - The address strip whose pieces can be pressed, and the inbox rows. The rest of the look is the security kit's. */
+
+.safe .pieces { display: flex; flex-wrap: wrap; gap: 4px; align-items: stretch; }
+.safe .screen .pieces button { font: 0.95rem var(--mono); min-height: 44px; min-inline-size: 44px; padding: 6px 8px; background: #e9e6dc; border-color: #9aa59f; overflow-wrap: anywhere; text-align: center; }
+.safe .screen .pieces button.hit { background: #d9efdf; border-color: #1b6b3a; box-shadow: inset 0 0 0 1px #1b6b3a; font-weight: 700; }
+.safe .screen .pieces button.miss { background: #f7e1e5; border-color: #a3243b; }
+.safe .screen .link { color: #1a4fa3; text-decoration: underline; overflow-wrap: anywhere; }
+.safe .screen .from { font-weight: 700; }
+.safe .inbox button { inline-size: 100%; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; align-items: baseline; }
+.safe .inbox button .small { grid-column: 1; }
+.safe .inbox button .mark { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+.safe .saved { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 2px 16px; font-size: 0.9rem; }
+.safe .saved span { font-family: var(--mono); }
