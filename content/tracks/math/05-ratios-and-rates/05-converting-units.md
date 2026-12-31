@@ -1,7 +1,7 @@
 ---
 id: math.ratios-and-rates.converting-units
 title: "Converting units: smaller unit, bigger count"
-summary: "Change a measurement from one unit to another: decide whether the count should grow or shrink, then multiply or divide by the fact that links the two units."
+summary: "Change a measurement from one unit to another: decide whether the count should grow or shrink, then multiply or divide by the number that links the two units."
 level: 2
 tags: [math, ratios, measurement, units]
 track: math
@@ -29,27 +29,27 @@ A ribbon is 3 meters long. Jo says that is 300 centimeters. Kai says it is 0.03 
 
 It feels right because a meter really is more than a centimeter, and multiplying is how numbers get bigger.
 
-But the ribbon does not change when you change the unit. Only the count changes, and it changes the other way. A bigger unit covers more with each one, so it takes **fewer** of them to cover the same ribbon. Multiplying 450 centimeters by 100 gives 45,000 meters, a ribbon 45 kilometers long. The right move is to divide: 450 centimeters is 4.5 meters.
+But the ribbon does not change when you change the unit. Only the count changes, and it changes the other way. A bigger unit covers more with each one, so it takes **fewer** of them to cover the same ribbon. Take a different ribbon, 450 centimeters long. Multiplying 450 by 100 gives 45,000 meters, a ribbon 45 kilometers long. The right move is to divide: 450 centimeters is 4.5 meters.
 
 ## The idea
 
 **One amount, two counts.** A length, a weight or a stretch of time stays the same whatever you measure it with. Measure it in a smaller unit and you count more of them. Measure it in a bigger unit and you count fewer.
 
-**The fact that links two units.** Every conversion starts from one fact, such as 1 meter = 100 centimeters. It is a [unit rate](./02-unit-rates-and-speed.md): 100 centimeters for each meter.
+**The fact that links two units.** A conversion in this lesson starts from a fact that links two units, such as 1 meter = 100 centimeters. It is a [unit rate](./02-unit-rates-and-speed.md): 100 centimeters for each meter.
 
 **Two questions, in this order.**
 
 1. Is the new unit smaller or bigger than the old one?
 2. So should the count grow or shrink?
 
-Then use the fact. To make the count grow, multiply by it. To make the count shrink, divide by it.
+Then use the number in the fact. To make the count grow, multiply by that number. To make the count shrink, divide by it.
 
 - 3 meters in centimeters: centimeters are smaller, so the count grows. $3 \times 100 = 300$ centimeters.
 - 450 centimeters in meters: meters are bigger, so the count shrinks. $450 \div 100 = 4.5$ meters.
 
 Asking the two questions first catches a slip before it happens. If the count was meant to shrink and it grew, you multiplied when you should have divided.
 
-**Metric units.** Metric units are built on tens, so their facts are 10, 100 or 1,000. The front of the name tells you which: **kilo** means a thousand, **centi** means a hundredth and **milli** means a thousandth.
+**Metric units.** Metric units of length, mass and volume are built on tens. Each fact in this table is 10, 100 or 1,000. The front of the name tells you which: **kilo** means a thousand, **centi** means a hundredth and **milli** means a thousandth.
 
 | Fact | Used for |
 |---|---|
@@ -58,6 +58,8 @@ Asking the two questions first catches a slip before it happens. If the count wa
 | 1 centimeter = 10 millimeters | length |
 | 1 kilogram = 1,000 grams | mass |
 | 1 liter = 1,000 milliliters | volume |
+
+Mass is how much stuff something has. In everyday talk people call it weight.
 
 **US units.** The units used in the United States grew up separately, so each fact is its own number to remember.
 
@@ -78,9 +80,9 @@ Asking the two questions first catches a slip before it happens. If the count wa
 
 Both steps went to a smaller unit, so the count grew both times.
 
-**Between the two systems.** One inch is exactly 2.54 centimeters. So 10 inches is $10 \times 2.54 = 25.4$ centimeters. Other links are close but not exact: a mile is about 1.6 kilometers, and a kilogram is about 2.2 pounds.
+**Between the two systems.** One inch is exactly 2.54 centimeters. So 10 inches is $10 \times 2.54 = 25.4$ centimeters. For other links people often use a rounded number: a mile is about 1.6 kilometers, and a kilogram is about 2.2 pounds.
 
-**A real use: laps of a track.** A race is 5 kilometers long. One lap of a running track is 400 meters. To find the laps, first put both in the same unit: 5 kilometers is 5,000 meters. Then $5{,}000 \div 400 = 12.5$ laps. Dividing 5 by 400 without converting would have given a number with no meaning.
+**A real use: laps of a track.** A race is 5 kilometers long. One lap of this running track is 400 meters. To find the laps, first put both in the same unit: 5 kilometers is 5,000 meters. Then $5{,}000 \div 400 = 12.5$ laps. Dividing 5 by 400 without converting would have given 0.0125, which is not the number of laps.
 
 ## Play with it
 
@@ -94,7 +96,7 @@ Try this:
 3. Tick **Start from the smaller unit**. The bar has not moved. What changed in the "Working" row under the board, and why?
 4. Untick **Start from the smaller unit** and tick **Hide the answer**. Press **Feet and inches** and slide **How many of the bigger unit** to 4.5. Work out the inches, then untick **Hide the answer**.
 5. Tick **Hide the answer**. Press **Pounds and ounces** and slide **How many of the bigger unit** to 0.25. How many ounces is a quarter of a pound? Untick **Hide the answer** to check.
-6. Slide **How many of the bigger unit** to 1. Press each of the seven buttons in turn and read the bottom ruler under the 1. That number is the fact for the pair. Which facts are not 10, 100 or 1,000?
+6. Slide **How many of the bigger unit** to 1. Before you press each of the seven buttons, say what number will be under the 1 on the bottom ruler. Then press and check. Which of the seven are not 10, 100 or 1,000?
 
 Then away from the screen: measure your height in centimeters and write it in meters. Find a food packet marked in grams and write its mass in kilograms.
 
@@ -164,6 +166,22 @@ Inches are smaller than feet, so the count grows. $10 \times 12 = 120$ inches. $
 
 </details>
 
+6. Write 210 seconds in minutes.
+
+<details><summary>Answer</summary>
+
+3.5 minutes. Minutes are bigger, so the count shrinks: $210 \div 60 = 3.5$.
+
+</details>
+
+7. Write 66 inches in feet.
+
+<details><summary>Answer</summary>
+
+5.5 feet. Feet are bigger, so the count shrinks: $66 \div 12 = 5.5$.
+
+</details>
+
 ## Check yourself
 
 1. Why does the count get bigger when you change to a smaller unit?
@@ -180,7 +198,7 @@ Inches are smaller than feet, so the count grows. $10 \times 12 = 120$ inches. $
 
 ## Where this goes next
 
-- [Proportional relationships](./04-proportional-relationships.md) looks at pairs of amounts that keep in step, as two units do.
+- [Proportional relationships](./04-proportional-relationships.md) looks at pairs of amounts that keep in step, as the two counts in this lesson do.
 - [Scientific notation](../11-powers-and-roots/02-scientific-notation.md) writes very large and very small measurements.
 
 ## Sources and credits

@@ -3561,7 +3561,7 @@
       "levelName": "Rolling",
       "track": "math",
       "unit": "ratios-and-rates",
-      "summary": "Change a measurement from one unit to another: decide whether the count should grow or shrink, then multiply or divide by the fact that links the two units.",
+      "summary": "Change a measurement from one unit to another: decide whether the count should grow or shrink, then multiply or divide by the number that links the two units.",
       "href": "tracks/math/05-ratios-and-rates/05-converting-units"
     },
     {

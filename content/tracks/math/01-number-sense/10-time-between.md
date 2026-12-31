@@ -55,13 +55,13 @@ Sometimes a hop is missing. From 3:00 to 5:10 there is no first hop, because the
 
 **The same thing by opening an hour.** You can take away in columns if you remember what an hour holds. For 8:20 − 6:45, the minutes column runs short: 20 is less than 45. Open one hour into 60 minutes. Now 8 hours 20 minutes is 7 hours 80 minutes.
 
-80 minutes − 45 minutes = 35 minutes, and 7 hours − 6 hours = 1 hour. The answer is 1 hour 35 minutes again. It is the opening from [Subtracting on paper](./08-subtracting-on-paper.md), with 60 in place of 10. If one time is a.m. and the other is p.m., write both on the 24-hour clock first.
+80 minutes − 45 minutes = 35 minutes, and 7 hours − 6 hours = 1 hour. The answer is 1 hour 35 minutes again. It is the opening from [Subtracting on paper](./08-subtracting-on-paper.md), with 60 in place of 10.
 
 **The 24-hour clock.** Timetables often don't use a.m. and p.m. They number the hours of the day from 0 to 23 and write every time with four digits. Midnight is 00:00. Morning times from 1:00 to 9:59 get a 0 in front: 7:05 a.m. is 07:05. From 10 a.m. to noon they look the same: 10:30 a.m. is 10:30. Noon is 12:00. After noon the hours keep counting: 1 p.m. is 13:00, 2 p.m. is 14:00, and so on up to 23:59, one minute before midnight.
 
 To change a p.m. time to the 24-hour clock, add 12 to the hour: 4:30 p.m. is 16:30. To change back, take 12 away: 21:15 is 9:15 p.m. The hour from noon to 1 p.m. is already 12, so it stays as it is: 12:40 p.m. is 12:40. The hour after midnight is the other exception: 12:40 a.m. is 00:40.
 
-On the 24-hour clock, a stretch that crosses noon needs nothing special. From 10:15 to 14:05 is 45 minutes, 3 hours and 5 minutes.
+On the 24-hour clock, a stretch that crosses noon needs nothing special. From 10:15 to 14:05 the hops are 45 minutes, 3 hours and 5 minutes, which makes 3 hours 50 minutes. So when one time is a.m. and the other is p.m., write both on the 24-hour clock before you hop or take away.
 
 **Adding a length to a time.** Hops work forwards too. A bus leaves at 10:50 and the ride takes 25 minutes. Ten minutes takes you to 11:00. That leaves 15 of the 25 minutes, so the bus arrives at 11:15.
 

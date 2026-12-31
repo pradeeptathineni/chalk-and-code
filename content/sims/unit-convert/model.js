@@ -34,6 +34,8 @@ function unitConvertModel() {
   function work(set) {
     const p = pair(set.pair);
     const small = inSmall(set);
+    // With nothing to measure there is nothing to grow or shrink
+    if (set.amount === 0) return { start: withUnit(0, set.fromSmall ? p.small : p.big), end: withUnit(0, set.fromSmall ? p.big : p.small), sum: `0 ${set.fromSmall ? "÷" : "×"} ${name(p.per)} = 0`, why: "Nothing to measure: 0 of either unit", endUnit: (set.fromSmall ? p.big : p.small)[1] };
     return set.fromSmall
       ? { start: withUnit(small, p.small), end: withUnit(set.amount, p.big), sum: `${name(small)} ÷ ${name(p.per)} = ${name(set.amount)}`, why: `Bigger unit, so fewer of them: ÷ ${name(p.per)}`, endUnit: p.big[1] }
       : { start: withUnit(set.amount, p.big), end: withUnit(small, p.small), sum: `${name(set.amount)} × ${name(p.per)} = ${name(small)}`, why: `Smaller unit, so more of them: × ${name(p.per)}`, endUnit: p.small[1] };

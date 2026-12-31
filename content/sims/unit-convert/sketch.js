@@ -140,8 +140,9 @@ new p5((p) => {
     p.noStroke();
     p.fill(Chalk.yellow);
     p.rect(RULER.from, RULER.top + 14, x(set.amount) - RULER.from, RULER.bottom - RULER.top - 28);
-    ruler(RULER.top, true, (big) => M.name(big));
-    ruler(RULER.bottom, false, (big) => M.name(big * pair.per));
+    // While the answer is hidden, the ruler it would be read from keeps only its 0 and its 1
+    ruler(RULER.top, true, (big) => (hidden && set.fromSmall && big > 1 ? "" : M.name(big)));
+    ruler(RULER.bottom, false, (big) => (hidden && !set.fromSmall && big > 1 ? "" : M.name(big * pair.per)));
     p.stroke(Chalk.green);
     p.strokeWeight(3);
     p.line(x(set.amount), RULER.top - 14, x(set.amount), RULER.bottom + 14);
