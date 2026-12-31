@@ -137,7 +137,7 @@ A small security key on a lanyard, or a passkey on a school-managed laptop. Both
 
 ## Where this goes next
 
-- [Passkeys and getting back in](./03-passkeys.md)
+- [Using a password manager](./03-using-a-password-manager.md)
 
 ## Sources and credits
 

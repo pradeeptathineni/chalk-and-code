@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:82e1431ba6f7d5ed0baa6b9c26bc87e7d1c45588a349c844a7aea4497f28187e",
+  "version": "sha256:ad0972584504b25bf5a5a839188612c3fead4bbd410bc31496f540e35c5a7729",
   "units": [
     {
       "id": "math.number-sense",
@@ -728,6 +728,7 @@
       "lessons": [
         "security.accounts-and-passwords.strong-passwords",
         "security.accounts-and-passwords.two-factor",
+        "security.accounts-and-passwords.using-a-password-manager",
         "security.accounts-and-passwords.passkeys"
       ]
     },

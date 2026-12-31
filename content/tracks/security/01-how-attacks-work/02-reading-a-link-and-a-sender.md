@@ -43,7 +43,7 @@ It feels right because we read addresses the way we read sentences: from the lef
 
 ## The idea
 
-**Find the first single slash after the `//`. Go left from it to the name and its ending. That piece decides where the link goes, and nothing else does.**
+**Find the first single slash after the `//`. Go left from it to the name and its ending. That piece decides where the link goes, and nothing else does.** If there is no single slash, start from the end of the address.
 
 Here is an address with every piece it can have:
 
@@ -53,7 +53,7 @@ Here is an address with every piece it can have:
 |---|---|---|
 | How it's fetched | `https://` | Says the line is private. It says nothing about who is at the other end. A fake site can have it too. |
 | Before an @ | `lakebank.example@` | Set aside by the browser. It is almost never used honestly, so treat any @ in a link as a warning. |
-| Words in front | `news.` | A room inside the site. Whoever owns the site makes these up and can write anything. |
+| Words in front | `news.` | A room inside the site. Whoever owns the site makes these up and can write anything. Some sites rent rooms to anyone, such as free page and form builders. There the site is real and a stranger wrote the page. |
 | **The site** | **`mapleschool.example`** | **The name and its ending. This is who you reach.** |
 | The page | `/january?page=2` | Everything from the first single slash on. Named by the site's owner, so it can say anything. |
 
@@ -61,7 +61,7 @@ So the address above goes to Maple School, even though it starts with a bank's n
 
 A name is bought together with its ending. `cornershop.example` and `cornershop.test` are two different sites with two different owners. So are `lakebank.example` and `lakebank-help.example`: a hyphen and an extra word make a brand-new name that anyone can buy.
 
-Some real endings come in two parts, such as `.co.uk`. Then the name is the piece just before both parts. The rule doesn't change: the name plus its whole ending.
+Some real endings come in two parts, such as `.co.uk`. Then the name is the piece just before both parts. The rule doesn't change: the name plus its whole ending. When you aren't sure how long an ending is, don't guess. Use your own door, as below.
 
 **The ways a link lies, and they all break the same way:**
 
@@ -73,14 +73,18 @@ Some real endings come in two parts, such as `.co.uk`. Then the name is the piec
 - the ending is wrong: `cornershop.test`
 - the words you see aren't the address at all. A link's words can say `lakebank.example` and go anywhere.
 
-That last one is why you look first. On a computer, rest the pointer on a link without pressing, and the real address shows at the bottom of the window. On a phone, press and hold the link until a small window shows the address, then close it. Press and hold; don't tap.
+That last one is why you look first. On a computer, rest the pointer on a link without pressing, and the real address shows at the bottom of the window.
+
+On a phone, pressing and holding a link shows its address, but set this up first on a link you trust. Many iPhones show a live picture of the page instead, which means the page has been loaded. If that happens, press "Hide preview" once, and from then on the phone shows the address. For a message you doubt, skip all of this: don't touch the link, and go by your own door.
 
 **A sender reads the same way.** In `alerts@lakebank.example.mail-desk.example`, the part before the @ is a mailbox name, and anyone can pick any mailbox name. After the @, the rule is the one you know: the name and its ending, here `mail-desk.example`.
 
 Two more things about senders:
 
 - The name in bold at the top of a message ("Lake Bank Security") is typed in by whoever sent it. It proves nothing.
-- A wrong sender address is proof the message is fake. A right one is not proof it's real, because a sender line can be forged, and a real account can be taken over. The sender is one clue. The link is another.
+- When the sender's site isn't the one you saved, you can't tell who sent the message, so don't use it. A right one is not proof either, because a sender line can be forged, and a real account can be taken over. The sender is one clue. The link is another.
+
+**A mismatch means "can't tell", and that is enough.** Some real newsletters send their links through a mail service that counts clicks, so honest mail can show one site and go to another. You don't need to work out which kind you have. If the piece that decides isn't the site you saved, don't use the link.
 
 **Shortened links.** A link like `short.example/q7Lk` hides its real address until you've already gone there. It can't be judged, so don't try. Go to the site by your own door: type the address yourself, or use one you saved.
 
@@ -95,7 +99,7 @@ Open the sim: [Link check](../../../sims/link-check/index.html)
 Try this:
 1. Open the message from **Lake Bank Security**. Show the full sender and press the piece you think decides. If you miss, read why that piece doesn't count, then try again.
 2. Do the same for the link, then give your verdict. Read "Why" underneath.
-3. Work down the **Inbox**. Three of the twelve messages are real. One can't be judged at all.
+3. Work down the **Inbox**. Four of the twelve messages are real. One can't be judged at all.
 4. Press **Quick practice** and see how many you can get in a row without a wrong press. Say the site out loud before you press it.
 
 ## Worked example
@@ -105,10 +109,10 @@ Maya (made up) gets an email from "Riverside Clinic" asking her to confirm Thurs
 1. She shows the full sender: `reminders@riversideclinic.example`. After the @, the name and ending are `riversideclinic.example`. That matches the address on her appointment card. Good, but not proof.
 2. The link's words say `riversideclinic.example/appointments`. She presses and holds. The address underneath is `https://forms.example/riversideclinic/appointments`.
 3. She finds the first single slash: it comes right after `forms.example`. Going left, the name and ending are `forms.example`. The clinic's name is after the slash, so it is only the name of a page.
-4. The words said one site and the link goes to another. That alone settles it.
+4. The words said one site and the link goes to another. She can't tell who is behind it, so she won't use it.
 5. She closes the message, types the clinic's address from her card, and confirms the appointment there.
 
-The sender looked right and the message was still fake. The link gave it away.
+The sender looked right, and the link still didn't go to the clinic. Reading it took a few seconds.
 
 ## Your turn (faded example)
 

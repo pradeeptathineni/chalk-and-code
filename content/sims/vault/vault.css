@@ -1,0 +1,12 @@
+/* vault/vault.css - The practice vault's own pieces: a field that shows what was filled, the code clock, and the setup square. The rest of the look is the security kit's. */
+
+.safe #tabs button { min-inline-size: 44px; text-align: center; padding: 6px 10px; }
+.safe .screen .slot { display: grid; gap: 2px; font-size: 0.9rem; }
+.safe .screen .slot > span:last-child { min-height: 40px; border: 1px solid #9aa59f; border-radius: 6px; background: #ffffff; padding: 8px 10px; font: 1rem var(--mono); overflow-wrap: anywhere; display: flex; align-items: center; }
+.safe .secret { font-family: var(--mono); overflow-wrap: anywhere; }
+.safe .code { font: 700 1.6rem var(--mono); letter-spacing: 0.12em; }
+.safe .square { display: grid; grid-template-columns: repeat(9, 10px); gap: 1px; inline-size: max-content; padding: 6px; background: #ffffff; border: 1px solid #9aa59f; }
+.safe .square i { inline-size: 10px; block-size: 10px; background: #22302a; }
+.safe .square i.off { background: transparent; }
+.safe .spare { display: grid; grid-template-columns: repeat(2, max-content); gap: 2px 20px; font: 0.95rem var(--mono); }
+.safe .flagged { border-top: 1px solid var(--board-line, #2b4237); padding: 6px 0; display: grid; gap: 4px; }

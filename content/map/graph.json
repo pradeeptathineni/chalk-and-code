@@ -4086,6 +4086,23 @@
       "href": "tracks/security/02-accounts-and-passwords/02-two-factor"
     },
     {
+      "id": "security.accounts-and-passwords.using-a-password-manager",
+      "type": "lesson",
+      "label": "Using a password manager",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "accounts-and-passwords",
+      "summary": "Let a password manager make, save, and fill a different long password for every account, and treat its refusal to fill as a warning.",
+      "href": "tracks/security/02-accounts-and-passwords/03-using-a-password-manager"
+    },
+    {
+      "id": "sim.vault",
+      "type": "sim",
+      "label": "vault",
+      "href": "sims/vault/index.html"
+    },
+    {
       "id": "security.accounts-and-passwords.passkeys",
       "type": "lesson",
       "label": "Passkeys and getting back in",
@@ -4094,7 +4111,7 @@
       "track": "security",
       "unit": "accounts-and-passwords",
       "summary": "Explain what a passkey is, why a fake site can't use it, and how to plan for a lost device.",
-      "href": "tracks/security/02-accounts-and-passwords/03-passkeys"
+      "href": "tracks/security/02-accounts-and-passwords/04-passkeys"
     },
     {
       "id": "unit.security.devices-and-updates",
@@ -9016,6 +9033,26 @@
       "source": "security.accounts-and-passwords.strong-passwords",
       "target": "security.accounts-and-passwords.two-factor",
       "type": "prerequisite"
+    },
+    {
+      "source": "security.accounts-and-passwords.using-a-password-manager",
+      "target": "unit.security.accounts-and-passwords",
+      "type": "part-of"
+    },
+    {
+      "source": "security.accounts-and-passwords.strong-passwords",
+      "target": "security.accounts-and-passwords.using-a-password-manager",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.accounts-and-passwords.two-factor",
+      "target": "security.accounts-and-passwords.using-a-password-manager",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.accounts-and-passwords.using-a-password-manager",
+      "target": "sim.vault",
+      "type": "uses-sim"
     },
     {
       "source": "security.accounts-and-passwords.passkeys",
