@@ -208,7 +208,7 @@ new p5((p) => {
     }
     const legend = [walk && best ? ["yellow: downhill", Chalk.yellow] : null, hand && M.handOnWall(map) ? ["pink: hand on the wall", Chalk.pink] : null].filter(Boolean);
     legend.forEach(([text, tint], k) => words(text, k ? W - 14 : 14, H - 20, 18, tint, k ? p.RIGHT : p.LEFT));
-    if (!legend.length) words("gray squares are walls", 14, H - 20, 18, Chalk.dim);
+    if (!legend.length) words("filled squares are walls", 14, H - 20, 18, Chalk.dim);
     p.pop();
   };
 });

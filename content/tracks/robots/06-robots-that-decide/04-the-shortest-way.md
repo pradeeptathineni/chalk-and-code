@@ -60,7 +60,7 @@ If the wave stops and the robot's square has **no number**, no way exists at all
 
 Open the sim: [The shortest way](../../../sims/grid-path/index.html)
 
-The map is 8 squares wide and 6 tall. The gray squares are walls. The goal sits in the top right corner.
+The map is 8 squares wide and 6 tall. The filled squares are walls. The goal sits in the top right corner.
 
 Try this:
 1. Press **Spread one step** three times. Count the numbered squares after each press. You should see 3, then 6, then 10.
@@ -68,7 +68,7 @@ Try this:
 3. Press **Walk downhill**. Does the yellow way match yours? If it differs, count the steps in both.
 4. Press **Wall rule**. The pink way is a robot that keeps its right hand on the wall, as a maze runner might. How many steps does it take?
 5. Press **Yard 2**, then **Walk downhill** and **Wall rule**. Compare the two counts.
-6. Press **Yard 3** and **Spread all the way**. What does the robot's number say? Now tap one gray square to open a gap in the wall, and spread again.
+6. Press **Yard 3** and **Spread all the way**. What does the robot's number say? Now tap one filled square to open a gap in the wall, and spread again.
 
 ## Worked example
 
