@@ -19,11 +19,11 @@ function behind(task) {
   const spec = G.TASKS[task], made = G.unpack(task, SOLUTIONS[task])
   const name = (s) => (s[0] === "i" ? spec.inputs[Number(s.slice(1))] : `slot ${Number(s.slice(1)) + 1}`)
   const wires = []
-  made.kinds.forEach((kind, k) => kind && made.pins[k].forEach((s, i) => s && wires.push({ s, to: [spec.at[k][0] - BW / 2, spec.at[k][1] + (i - (G.KINDS[kind].pins.length - 1) / 2) * 22], words: `${name(s)} to slot ${k + 1}` })))
+  made.kinds.forEach((kind, k) => kind && made.pins[k].forEach((s, i) => s && wires.push({ s, pin: i, to: [spec.at[k][0] - BW / 2, spec.at[k][1] + (i - (G.KINDS[kind].pins.length - 1) / 2) * 22], words: `${name(s)} to slot ${k + 1}` })))
   made.outs.forEach((s, j) => s && wires.push({ s, to: [outX, spec.outs[j]], words: `${name(s)} to ${spec.outputs[j]}` }))
   const found = []
   for (const wire of wires) {
-    const route = G.wirePath(task, wire.s, wire.to)
+    const route = G.wirePath(task, wire.s, wire.to, wire.pin || 0)
     // Points along the wire. The two ends touch the edge of a box by design, so the first and last few are left out.
     const points = []
     if (route.curve) {
