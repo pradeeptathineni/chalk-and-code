@@ -54,7 +54,7 @@ Each row uses the row above it.
 
 **The flip-flop.** Slot 1 is a NOT gate on Clock. Slot 2 is a latch with D from D and Store from slot 1. Slot 3 is a latch with D from slot 2 and Store from Clock. Q comes from slot 3. One latch is always shut, so D can never run straight through.
 
-**The register bit.** Slot 1 is a multiplexer: Select from In, A from slot 2, B from Bus. Slot 2 is a flip-flop: D from slot 1, Clock from Clock. The wire from slot 2 back to slot 1 is a loop, and it is safe, because the flip-flop only looks at its D at a tick.
+**The register bit.** Slot 1 is a multiplexer: Select from In, A from slot 2, B from Bus. Slot 2 is a flip-flop: D from slot 1, Clock from Clock. The wire from slot 2 back to slot 1 is a loop, and it is safe, because the flip-flop only looks at its D at a tick. On the bench, put both parts in before you wire them, so each one can name the other. The counter has loops too, and is built the same way.
 
 **The counter.** Counting in binary has a simple rule for each bit. The ones bit flips at every tick. The twos bit flips only when the ones bit is 1. "Flip" is NOT. "Flip only when" is XOR.
 
@@ -73,8 +73,8 @@ Try this:
 2. Press **Check my circuit**. How many looks does the script take?
 3. Choose **A flip-flop**. Build it, set D to 1, and watch Q. Now flip Clock to 1. When did Q change?
 4. Break it: swap the two Store wires, so the first latch stores from Clock and the second from the NOT gate, and check. Which look fails, and what had just happened?
-5. Mend it. Choose **One bit of a register** and build it. With In at 0, set Bus to 1 and tick. Then set In to 1 and tick.
-6. Choose **A counter for two bits** and build it. Tick four times and read Twos and Ones after each tick.
+5. Mend it. Choose **One bit of a register**. Put both parts in first, then wire them. With In at 0, set Bus to 1 and tick. Then set In to 1 and tick.
+6. Choose **A counter for two bits**. Put all four parts in, then wire them. Tick four times and read Twos and Ones after each tick.
 7. When all four say "built", press **Keep these circuits**.
 
 ## Worked example
