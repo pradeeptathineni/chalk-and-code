@@ -146,6 +146,59 @@ async function toggleSound() {
   listenButton.setAttribute("aria-pressed", playing ? "true" : "false");
 }
 
+// ---- Keeping the radio ---------------------------------------------------------------------------------------------
+// Inside a lesson, the page around this frame keeps the radio in the learner's notebook, where it can go into their
+// portfolio, and hands its settings back next time so it opens still working. Nothing is kept until the page has
+// said what was there before.
+const RANGES = { picofarads: [20, 365], turns: [30, 100], meters: [1, 30] };
+let restored = false;
+
+function radioInWords() {
+  const s = state();
+  const out = PARTS.filter(([key]) => !setup[key]).map(([, label]) => label.toLowerCase());
+  return [
+    `Tuned to ${s.tuned ? `${Math.round(s.tuned / 1e3)} kHz` : "nothing"}. In the earpiece: ${hearing(s)}.`,
+    `Coil of ${setup.turns} turns, tuning capacitor at ${setup.picofarads} pF, antenna wire ${setup.meters} m long${setup.diode ? `, ${setup.diode} diode` : ""}.`,
+    out.length ? `Left out: ${out.join(", ")}.` : "Every part is in place. No battery.",
+  ].join("\n");
+}
+
+function keeping(sliders, boxes, silicon) {
+  if (window.parent === window) return;
+  const kept = document.getElementById("kept");
+  const tell = (text) => { kept.textContent = text; };
+  // The button appears once the page has answered, so a page that can't keep anything never shows a dead button
+  const button = SimKit.button(document.getElementById("buttons"), { label: "Keep my radio", onClick: () => {
+    tell("Keeping your radio…");
+    const { picofarads, turns, meters, antenna, ground, coil, capacitor, earpiece } = setup;
+    window.parent.postMessage({ sim: "keep", name: "My radio with no battery", text: radioInWords(), state: { picofarads, turns, meters, antenna, ground, coil, capacitor, earpiece, diode: setup.diode || "none" } }, "*");
+  } });
+  button.style.display = "none";
+  window.addEventListener("message", (e) => {
+    if (e.source !== window.parent || !e.data || typeof e.data !== "object") return;
+    if (e.data.sim === "restore") {
+      restored = true;
+      button.style.display = "";
+      const s = e.data.state;
+      if (!s || typeof s !== "object") return;
+      for (const [key, [low, high]] of Object.entries(RANGES)) {
+        if (typeof s[key] === "number" && s[key] >= low && s[key] <= high) { setup[key] = Math.round(s[key]); sliders[key].set(setup[key]); }
+      }
+      for (const key of ["antenna", "ground", "coil", "capacitor", "earpiece"]) {
+        if (typeof s[key] === "boolean") { setup[key] = s[key]; boxes[key].input.checked = s[key]; }
+      }
+      if (["germanium", "silicon", "none"].includes(s.diode)) {
+        setup.diode = s.diode === "none" ? null : s.diode;
+        boxes.diode.input.checked = s.diode !== "none";
+        if (s.diode !== "none") silicon.input.checked = s.diode === "silicon";
+      }
+      changed();
+      tell("Your radio from last time is back, as you left it.");
+    }
+    if (e.data.sim === "kept") tell(!e.data.ok ? "That didn't keep. Try again in a moment." : e.data.saved ? "Kept in your notebook. From there you can put it in your portfolio, and it opens still working." : "Sign in to keep your radio in your notebook.");
+  });
+}
+
 // ---- Picture -----------------------------------------------------------------------------------------------------
 
 new p5((p) => {
@@ -322,21 +375,23 @@ new p5((p) => {
       tuned: "Tuned to", hear: "You hear", coil: "Carrier on the coil, before its sound", power: "Power into the earpiece",
     });
     const controls = document.getElementById("controls");
-    SimKit.slider(controls, {
+    const sliders = {};
+    const boxes = {};
+    sliders.picofarads = SimKit.slider(controls, {
       label: "Tuning capacitor", min: 20, max: 365, step: 1, value: setup.picofarads, unit: "pF", digits: 0,
       onChange: (v) => { setup.picofarads = v; changed(); },
     });
-    SimKit.slider(controls, {
+    sliders.turns = SimKit.slider(controls, {
       label: "Turns on the coil", min: 30, max: 100, step: 1, value: setup.turns, unit: "turns", digits: 0,
       onChange: (v) => { setup.turns = v; changed(); },
     });
-    SimKit.slider(controls, {
+    sliders.meters = SimKit.slider(controls, {
       label: "Antenna wire", min: 1, max: 30, step: 1, value: setup.meters, unit: "m", digits: 0,
       onChange: (v) => { setup.meters = v; changed(); },
     });
     const parts = document.getElementById("parts");
     PARTS.forEach(([key, label]) => {
-      SimKit.checkbox(parts, {
+      boxes[key] = SimKit.checkbox(parts, {
         label, checked: true,
         onChange: (inPlace) => {
           setup[key] = key === "diode" ? (inPlace ? (silicon.value() ? "silicon" : "germanium") : null) : inPlace;
@@ -350,6 +405,7 @@ new p5((p) => {
     });
     listenButton = SimKit.button(document.getElementById("buttons"), { label: "Listen", primary: true, onClick: toggleSound });
     listenButton.setAttribute("aria-pressed", "false");
+    keeping(sliders, boxes, silicon);
     describe();
     window.radioRedraw = () => p.redraw();
     window.addEventListener("chalk-theme-change", () => p.redraw());
