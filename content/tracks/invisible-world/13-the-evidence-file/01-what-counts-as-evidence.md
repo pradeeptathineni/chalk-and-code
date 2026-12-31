@@ -48,9 +48,9 @@ So 17 against 13 is no evidence at all. But 100 against 13 is: no ordinary wobbl
 Those four habits are how every unseen thing in this course was found. Nobody saw an atom, a germ, or ultrasound first. They saw a reading that stood clear of its control.
 
 ## Play with it
-1. The background wobbles between 10 and 15. Its average is $(12 + 15 + 10) \div 3 \approx 12$.
+
 [![The field kit simulation](../../../sims/field-kit/preview.png)](../../../sims/field-kit/index.html?tool=geiger)
-3. The second rock averages $(88 + 97) \div 2 = 92.5$. The gap from the background is about 80, many times the scatter, and it showed up twice.
+
 Open the sim: [The field kit](../../../sims/field-kit/index.html?tool=geiger)
 
 Try this:
@@ -63,9 +63,9 @@ Try this:
 
 Background counts in 30 seconds: 12, 15, 10. A rock gives 14 and 16. Another gives 88 and 97. What can you claim?
 
-1. The background wobbles between 10 and 15. Its average is  \div 3 \approx 12$.
+1. The background wobbles between 10 and 15. Its average is $(12 + 15 + 10) \div 3 \approx 12$.
 2. The first rock's 14 and 16 sit at the top of that range. The gap is about 3, the same size as the scatter. No finding.
-3. The second rock averages  \div 2 = 92.5$. The gap from the background is about 80, many times the scatter, and it showed up twice.
+3. The second rock averages $(88 + 97) \div 2 = 92.5$. The gap from the background is about 80, many times the scatter, and it showed up twice.
 4. Claim: **the second rock is radioactive; the first is not shown to be.**
 
 ## Your turn (faded example)
