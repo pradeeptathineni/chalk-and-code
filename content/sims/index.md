@@ -26,6 +26,7 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [The radio bench](./radio-bench/index.html) | a crystal radio to tune, take apart, and hear: antenna, tuned circuit, diode, earpiece | the electromagnetism course's final build |
 | [Table launch](./table-launch/index.html) | a ball off a table: timing a speed, predicting a landing, and judging the prediction against the scatter of real runs | the physics course's final build |
 | [Pendulum](./pendulum/index.html) | a bob on a string with a stopwatch and a light gate: what sets the time of a swing, and how well a thumb can time it | physics: timing, error, and vibrations |
+| [String lab](./string-lab/index.html) | a string flicked or shaken at one end: pulses that reflect from a held or loose end, wave speed from tension, and standing waves | physics: making notes, echoes, standing waves |
 | [Field lines](./field-lines/index.html) | magnetic and electric fields, attraction and repulsion | [Pushes without touching](../tracks/invisible-world/01-pushes-without-touching/index.md) |
 | [Electromagnets and generators](./electromagnet/index.html) | current makes magnetism; moving magnets make current | [Magnets and electricity](../tracks/invisible-world/02-magnets-and-electricity/index.md) |
 | [Wave machine](./wave-machine/index.html) | transverse and longitudinal waves, wavelength, frequency, speed, superposition | [Waves](../tracks/invisible-world/03-waves/index.md), [Vibrations: back and forth, on time](../tracks/physics/04-waves-and-sound/01-vibrations.md) |
