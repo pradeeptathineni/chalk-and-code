@@ -111,7 +111,7 @@ new p5((p) => {
       const { head, body } = table();
       if (!body.length) return say("Mark some images first, so there is a table to keep.");
       const text = [head.join(","), ...body.map((r) => r.join(","))].join("\n");
-      window.parent.postMessage({ sim: "keep", name: `frame-by-frame-${set.scene}.csv`, text, download: true, state: { scene: set.scene, sensor: set.sensor, marks: Object.entries(marks).map(([n, x]) => `${n}:${x}`).join(" ") } }, "*");
+      window.parent.postMessage({ sim: "keep", name: `frame-by-frame-${set.scene}.csv`, text, download: true, state: { scene: set.scene, sensor: set.sensor, marks: Object.entries(marks).map(([n, x]) => `${n}:${x}`).join(" ") } }, location.origin);
     } });
     b.id = "keep";
     window.addEventListener("message", (e) => {

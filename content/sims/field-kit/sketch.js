@@ -126,7 +126,7 @@ function keeping() {
       if (books[key].words) state[`w_${key}`] = books[key].words;
     }
     say("Keeping your evidence file…");
-    window.parent.postMessage({ sim: "keep", name: "My evidence file", text: summary(), state }, "*");
+    window.parent.postMessage({ sim: "keep", name: "My evidence file", text: summary(), state }, location.origin);
   } });
   window.addEventListener("message", (e) => {
     if (e.source !== window.parent || !e.data || typeof e.data !== "object") return;
