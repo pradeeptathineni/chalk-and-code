@@ -699,6 +699,12 @@
       "href": "sims/charge-flow/index.html"
     },
     {
+      "id": "sim.rub-and-spark",
+      "type": "sim",
+      "label": "rub-and-spark",
+      "href": "sims/rub-and-spark/index.html"
+    },
+    {
       "id": "electricity.what-is-electricity.current",
       "type": "lesson",
       "label": "Current: charge on the move",
@@ -741,6 +747,12 @@
       "type": "sim",
       "label": "circuit-loop",
       "href": "sims/circuit-loop/index.html"
+    },
+    {
+      "id": "sim.circuit-kit",
+      "type": "sim",
+      "label": "circuit-kit",
+      "href": "sims/circuit-kit/index.html"
     },
     {
       "id": "electricity.making-a-circuit.batteries-and-bulbs",
@@ -1146,6 +1158,12 @@
       "type": "sim",
       "label": "field-lines",
       "href": "sims/field-lines/index.html"
+    },
+    {
+      "id": "sim.two-pulls",
+      "type": "sim",
+      "label": "two-pulls",
+      "href": "sims/two-pulls/index.html"
     },
     {
       "id": "invisible-world.pushes-without-touching.magnets",
@@ -3657,12 +3675,6 @@
       "href": "tracks/physics/02-pushes-and-pulls/04-forces-in-pairs"
     },
     {
-      "id": "sim.two-pulls",
-      "type": "sim",
-      "label": "two-pulls",
-      "href": "sims/two-pulls/index.html"
-    },
-    {
       "id": "physics.pushes-and-pulls.springs",
       "type": "lesson",
       "label": "Springs and the spring scale",
@@ -5436,6 +5448,11 @@
       "type": "uses-sim"
     },
     {
+      "source": "electricity.what-is-electricity.charge",
+      "target": "sim.rub-and-spark",
+      "type": "uses-sim"
+    },
+    {
       "source": "electricity.what-is-electricity.current",
       "target": "unit.electricity.what-is-electricity",
       "type": "part-of"
@@ -5481,6 +5498,11 @@
       "type": "uses-sim"
     },
     {
+      "source": "electricity.making-a-circuit.a-complete-loop",
+      "target": "sim.circuit-kit",
+      "type": "uses-sim"
+    },
+    {
       "source": "electricity.making-a-circuit.batteries-and-bulbs",
       "target": "unit.electricity.making-a-circuit",
       "type": "part-of"
@@ -5496,6 +5518,11 @@
       "type": "uses-sim"
     },
     {
+      "source": "electricity.making-a-circuit.batteries-and-bulbs",
+      "target": "sim.circuit-kit",
+      "type": "uses-sim"
+    },
+    {
       "source": "electricity.making-a-circuit.switches-and-broken-loops",
       "target": "unit.electricity.making-a-circuit",
       "type": "part-of"
@@ -5508,6 +5535,11 @@
     {
       "source": "electricity.making-a-circuit.switches-and-broken-loops",
       "target": "sim.circuit-loop",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.making-a-circuit.switches-and-broken-loops",
+      "target": "sim.circuit-kit",
       "type": "uses-sim"
     },
     {
@@ -5916,6 +5948,11 @@
       "type": "uses-sim"
     },
     {
+      "source": "invisible-world.pushes-without-touching.forces-at-a-distance",
+      "target": "sim.two-pulls",
+      "type": "uses-sim"
+    },
+    {
       "source": "invisible-world.pushes-without-touching.magnets",
       "target": "unit.invisible-world.pushes-without-touching",
       "type": "part-of"
@@ -5939,6 +5976,11 @@
       "source": "invisible-world.pushes-without-touching.forces-at-a-distance",
       "target": "invisible-world.pushes-without-touching.static-electricity",
       "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.pushes-without-touching.static-electricity",
+      "target": "sim.rub-and-spark",
+      "type": "uses-sim"
     },
     {
       "source": "invisible-world.pushes-without-touching.static-electricity",

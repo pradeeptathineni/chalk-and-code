@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rub and spark</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      #say { margin: 6px 0 0; min-height: 5.6em; }
+      .buttons { margin: 8px 0 0; align-items: center; }
+      .buttons span { color: var(--chalk-dim, inherit); margin-right: 4px; }
+      details { margin-top: 12px; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Rub and spark</h1>
+      <p class="hint">Rubbing moves electrons from one thing to another. Rub a balloon on a sweater and see where it goes when you let go. Then scuff across a carpet and reach for a metal doorknob.</p>
+      <div class="buttons" id="scenes" role="group" aria-label="Scene"><span>Scene</span></div>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <div class="buttons" id="buttons"></div>
+      <div class="controls" id="controls"></div>
+      <details>
+        <summary>What is exact here, and what is simplified</summary>
+        <p>Exact: rubbing makes no charge, it only moves electrons, so the two things end up with equal and opposite extra charge. The + charges stay where they are. Unlike charges attract. A charged thing attracts a neutral one by shifting the charge inside it. Dry air holds back about 3,000 volts for each millimeter before a spark crosses it.</p>
+        <p>Simplified: each − drawn stands for a huge number of electrons, and each thing really holds vastly more + and − than its few extra. The sizes of the pulls are for comparing, not measured. A thousand volts for each scuff is a typical figure for a dry day, and real walks vary a great deal with shoes, carpet, and air. Which way the electrons go depends on what the shoes and the carpet are made of; here they end up on you. On a damp day a thin film of water on everything lets charge leak away; here that is one fixed share.</p>
+      </details>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

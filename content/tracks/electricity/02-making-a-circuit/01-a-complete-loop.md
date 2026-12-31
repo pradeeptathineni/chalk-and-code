@@ -7,7 +7,7 @@ tags: [physics, electricity, circuits]
 track: electricity
 unit: making-a-circuit
 prerequisites: []
-sims: [circuit-loop]
+sims: [circuit-loop, circuit-kit]
 sources:
   - { title: "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits", url: "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "Wikipedia, Incandescent light bulb (the two contacts and the filament)", url: "https://en.wikipedia.org/wiki/Incandescent_light_bulb", license: "CC-BY-SA-4.0", use: reference }
@@ -70,6 +70,21 @@ Try this:
 1. Press **Close the switch**. Put your finger on a dot and follow it all the way round. Where does it start again?
 2. Press **Cut the wire**. Do the dots on the top wire keep moving? Why?
 3. Mend it, then **Unscrew the bulb**. Is that a gap too?
+
+### Build your own: the circuit kit
+
+[![Build a circuit simulation](../../../sims/circuit-kit/preview.png)](../../../sims/circuit-kit/index.html)
+
+Open the sim: [Build a circuit](../../../sims/circuit-kit/index.html)
+
+Nine posts, and loose parts to put between them. Choose a gap, then choose a part. The pink arrowheads show which way the current goes.
+
+1. Press **Close the switch**. Follow the arrowheads from the battery all the way around and back. How many posts does the loop pass?
+2. Choose the gap **Right side, lower gap** and press **Nothing**. The bulb is far from the gap you made. Why did it go out?
+3. Press **Clear the board**. Build the smallest loop that lights a bulb. How many gaps did it take?
+4. Add a second bulb in a gap that sticks out from your loop, joined to it at one end only. Does it light? Say why.
+
+**In your notebook:** draw the smallest loop you built. Mark the battery's + end, and draw an arrow on every part for the way the current goes.
 
 ## Worked example
 
