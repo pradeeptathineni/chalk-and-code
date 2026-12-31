@@ -700,6 +700,17 @@
       "href": "tracks/coding/14-objects-and-files/04-a-kind-of-a-kind"
     },
     {
+      "id": "coding.objects-and-files.writing-and-reading-a-file",
+      "type": "lesson",
+      "label": "Writing and reading a file",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "objects-and-files",
+      "summary": "Keep text in a file with open and with, read it back, and know when a file is wiped and when it grows.",
+      "href": "tracks/coding/14-objects-and-files/05-writing-and-reading-a-file"
+    },
+    {
       "id": "unit.coding.your-own-program",
       "type": "unit",
       "label": "your-own-program"
@@ -6601,6 +6612,21 @@
     },
     {
       "source": "coding.objects-and-files.a-kind-of-a-kind",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.objects-and-files.writing-and-reading-a-file",
+      "target": "unit.coding.objects-and-files",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.objects-and-files.a-kind-of-a-kind",
+      "target": "coding.objects-and-files.writing-and-reading-a-file",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.objects-and-files.writing-and-reading-a-file",
       "target": "sim.code-pad",
       "type": "uses-sim"
     },

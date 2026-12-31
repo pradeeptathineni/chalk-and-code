@@ -603,5 +603,21 @@ print(bill(12, 0))
 print(isinstance(ChildTicket("Child", 12), Ticket))
 print(GroupTicket("Class 6B", 12, 20))
 `,
+  "file-first": `chores = ["feed the cat", "water the plants", "take out the bins"]
+
+with open("chores.txt", "w") as f:
+    for chore in chores:
+        f.write(chore + "\\n")
+
+with open("chores.txt", "a") as f:
+    f.write("sweep the hall\\n")
+
+with open("chores.txt") as f:
+    text = f.read()
+print(text)
+
+with open("count.txt", "w") as f:
+    f.write(str(len(chores) + 1))
+`,
 //SOL-END
 };

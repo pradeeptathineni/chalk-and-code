@@ -873,6 +873,33 @@ print(GroupTicket("Class 6B", 12, 20))
     ],
     done: "Both kinds of ticket print themselves with a method they never wrote. They got it from Ticket.",
   },
+  "file-first": {
+    title: "Code pad: writing a file",
+    task: "Fix the program so chores.txt ends with four chores, one on each line. Print the file, and write the number of chores to count.txt.",
+    code: `chores = ["feed the cat", "water the plants", "take out the bins"]
+
+# Each chore should be on a line of its own. These run together.
+with open("chores.txt", "w") as f:
+    for chore in chores:
+        f.write(chore)
+
+# This should add one more chore to the end. It wipes the file instead.
+with open("chores.txt", "w") as f:
+    f.write("sweep the hall\\n")
+
+# Read chores.txt back and print its text here.
+
+# Write the number of chores, 4, to count.txt here. A file holds only text.
+`,
+    checks: [
+      { say: "chores.txt holds four chores, one on each line.", file: "chores.txt", holds: "feed the cat\nwater the plants\ntake out the bins\nsweep the hall" },
+      { say: "The program prints the file's text.", out: "feed the cat\nwater the plants\ntake out the bins\nsweep the hall" },
+      { say: "count.txt holds 4.", file: "count.txt", holds: "4" },
+      { say: "Run twice, chores.txt still holds four chores.", runs: 2, file: "chores.txt", holds: "feed the cat\nwater the plants\ntake out the bins\nsweep the hall" },
+      { say: "The fourth chore is added with \"a\".", has: "open\\(\"chores\\.txt\", ?\"a\"\\)" },
+    ],
+    done: "\"w\" started the list again on every run, and \"a\" added to it. Both letters did their job.",
+  },
 //UNIT14-END
   // ---- Unit 13: functions that call themselves
   recurse: {

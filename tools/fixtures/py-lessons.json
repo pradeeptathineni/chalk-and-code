@@ -426,7 +426,7 @@
   "n": 1,
   "src": "import random\n\nprint(random.randint(1, 6))\n",
   "typed": [],
-  "out": "5\n",
+  "out": "1\n",
   "err": "",
   "random": true
  },
@@ -1964,6 +1964,114 @@
   "src": "class Player:\n    def __init__(self, name):\n        self.name = name\n\n    def greeting(self):\n        return \"Hi, \" + self.name\n\nclass Captain(Player):\n    def greeting(self):\n        return super().greeting() + \" (captain)\"\n\nprint(Captain(\"Ana\").greeting())\n",
   "typed": [],
   "out": "Hi, Ana (captain)\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/05-writing-and-reading-a-file.md",
+  "n": 0,
+  "src": "with open(\"list.txt\", \"w\") as f:\n    f.write(\"milk\\n\")\n\nwith open(\"list.txt\", \"w\") as f:\n    f.write(\"eggs\\n\")\n\nwith open(\"list.txt\") as f:\n    print(f.read())\n",
+  "typed": [],
+  "out": "eggs\n\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/05-writing-and-reading-a-file.md",
+  "n": 1,
+  "src": "with open(\"notes.txt\", \"w\") as f:\n    f.write(\"Feed the cat\\n\")\n    f.write(\"Water the plants\\n\")\n\nwith open(\"notes.txt\") as f:\n    text = f.read()\n\nprint(text)\nprint(len(text))\n",
+  "typed": [],
+  "out": "Feed the cat\nWater the plants\n\n30\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/05-writing-and-reading-a-file.md",
+  "n": 2,
+  "src": "with open(\"notes.txt\", \"w\") as f:\n    f.write(\"one line\\n\")\n\nprint(f.closed)\nf.write(\"more\")\n",
+  "typed": [],
+  "out": "True\n",
+  "err": "ValueError: I/O operation on closed file.",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/05-writing-and-reading-a-file.md",
+  "n": 3,
+  "src": "with open(\"log.txt\", \"w\") as f:\n    f.write(\"Monday: 3 laps\\n\")\n\nwith open(\"log.txt\", \"a\") as f:\n    f.write(\"Tuesday: 5 laps\\n\")\n\nwith open(\"log.txt\") as f:\n    print(f.read())\n",
+  "typed": [],
+  "out": "Monday: 3 laps\nTuesday: 5 laps\n\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/05-writing-and-reading-a-file.md",
+  "n": 4,
+  "src": "best = 42\nwith open(\"best.txt\", \"w\") as f:\n    f.write(best)\n",
+  "typed": [],
+  "out": "",
+  "err": "TypeError: write() argument must be str, not int",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/05-writing-and-reading-a-file.md",
+  "n": 5,
+  "src": "best = 42\nwith open(\"best.txt\", \"w\") as f:\n    f.write(str(best))\n\nwith open(\"best.txt\") as f:\n    saved = f.read()\n\nprint(saved + \"1\")\nprint(int(saved) + 1)\n",
+  "typed": [],
+  "out": "421\n43\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/05-writing-and-reading-a-file.md",
+  "n": 6,
+  "src": "with open(\"nope.txt\") as f:\n    print(f.read())\n",
+  "typed": [],
+  "out": "",
+  "err": "FileNotFoundError: [Errno 2] No such file or directory: 'nope.txt'",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/05-writing-and-reading-a-file.md",
+  "n": 7,
+  "src": "def save_best(score):\n    with open(\"best.txt\", \"w\") as f:\n        f.write(str(score))\n\ndef load_best():\n    with open(\"best.txt\") as f:\n        return int(f.read())\n\nsave_best(0)\nfor score in [12, 30, 21]:\n    best = load_best()\n    if score > best:\n        save_best(score)\n        print(score, \"is a new best\")\n    else:\n        print(score, \"does not beat\", best)\n\nwith open(\"best.txt\") as f:\n    print(\"The file holds:\", f.read())\n",
+  "typed": [],
+  "out": "12 is a new best\n30 is a new best\n21 does not beat 30\nThe file holds: 30\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/05-writing-and-reading-a-file.md",
+  "n": 8,
+  "src": "with open(\"colors.txt\", \"w\") as f:\n    f.write(\"red\\n\")\n\nwith open(\"colors.txt\", \"a\") as f:\n    f.write(\"blue\\n\")\n\nwith open(\"colors.txt\") as f:\n    print(f.read())\n",
+  "typed": [],
+  "out": "red\nblue\n\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/05-writing-and-reading-a-file.md",
+  "n": 9,
+  "src": "with open(\"t.txt\", \"w\") as f:\n    f.write(\"a\")\n    f.write(\"b\\n\")\nwith open(\"t.txt\", \"a\") as f:\n    f.write(\"c\")\nwith open(\"t.txt\", \"w\") as f:\n    f.write(\"d\")\nwith open(\"t.txt\", \"a\") as f:\n    f.write(\"e\")\nwith open(\"t.txt\") as f:\n    print(f.read())\n",
+  "typed": [],
+  "out": "de\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/05-writing-and-reading-a-file.md",
+  "n": 10,
+  "src": "with open(\"count.txt\", \"w\") as f:\n    for n in range(1, 6):\n        f.write(str(n) + \"\\n\")\n\nwith open(\"count.txt\") as f:\n    print(f.read())\n",
+  "typed": [],
+  "out": "1\n2\n3\n4\n5\n\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/05-writing-and-reading-a-file.md",
+  "n": 11,
+  "src": "def add_line(name, text):\n    with open(name, \"a\") as f:\n        f.write(text + \"\\n\")\n\nadd_line(\"diary.txt\", \"Went swimming\")\nadd_line(\"diary.txt\", \"Saw a heron\")\nwith open(\"diary.txt\") as f:\n    print(f.read())\n",
+  "typed": [],
+  "out": "Went swimming\nSaw a heron\n\n",
   "err": "",
   "random": false
  },
