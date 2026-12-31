@@ -54,7 +54,7 @@ html, body {
 }
 
 .control { display: flex; flex-direction: column; gap: 2px; font-size: 0.95rem; }
-.control .row { display: flex; justify-content: space-between; }
+.control .row { display: flex; justify-content: space-between; gap: 0.5rem; }
 .control output { color: var(--chalk-yellow); font-variant-numeric: tabular-nums; }
 .control input[type="range"] { width: 100%; accent-color: var(--chalk-yellow); }
 

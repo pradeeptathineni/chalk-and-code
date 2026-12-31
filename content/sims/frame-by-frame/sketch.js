@@ -119,7 +119,7 @@ new p5((p) => {
       if (e.data.sim === "restore") {
         restored = true;
         const st = e.data.state;
-        if (touched || !st || typeof st !== "object") return;
+        if (touched || !e.data.found || !st || typeof st !== "object") return;
         if (typeof st.scene === "string" && st.scene in kinds) set.scene = st.scene;
         set.sensor = st.sensor === true;
         marks = {};

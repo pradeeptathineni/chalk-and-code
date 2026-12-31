@@ -454,7 +454,7 @@ new p5((p) => {
       if (e.data.sim === "restore") {
         restored = true;
         const s = e.data.state;
-        if (!s || typeof s !== "object") return;
+        if (!e.data.found || !s || typeof s !== "object") return;
         const within = (v, lo, hi) => typeof v === "number" && v >= lo && v <= hi;
         if (within(s.drop, 0.05, 0.3)) { set.drop = s.drop; buttons.drop.set(s.drop * 100); }
         if (within(s.table, 0.6, 1)) { set.table = s.table; buttons.table.set(s.table * 100); }
