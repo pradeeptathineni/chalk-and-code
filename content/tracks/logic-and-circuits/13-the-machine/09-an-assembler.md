@@ -198,7 +198,9 @@ One sentence to keep: an assembler changes how a program is written, never what 
 
 Keep it: Keep this program, under the simulation, puts your words in your bright notebook, and they are back in the box the next time you open this lesson.
 
-You started this course with true and false. You have now built gates from switches, an adder from gates, memory from latches, a computer from all of them, and a program for that computer in its own language. Every computer you will ever use works on this plan, with more bits, more memory, and a faster clock.
+You have built a computer and written programs for it two ways. The last unit hands you three tools that people who design computers use every day.
+
+- [Reading a datasheet](../14-real-tools/01-reading-a-datasheet.md)
 
 ## Sources and credits
 

@@ -2451,6 +2451,73 @@
       "href": "sims/assembler/index.html"
     },
     {
+      "id": "unit.logic-and-circuits.real-tools",
+      "type": "unit",
+      "label": "real-tools"
+    },
+    {
+      "id": "logic-and-circuits.real-tools.reading-a-datasheet",
+      "type": "lesson",
+      "label": "Reading a datasheet",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "logic-and-circuits",
+      "unit": "real-tools",
+      "summary": "Find a chip's pins, what it does, its limits and its timing on a datasheet, and use two of its numbers to work out how fast a clock can tick.",
+      "href": "tracks/logic-and-circuits/14-real-tools/01-reading-a-datasheet"
+    },
+    {
+      "id": "sim.datasheet",
+      "type": "sim",
+      "label": "datasheet",
+      "href": "sims/datasheet/index.html"
+    },
+    {
+      "id": "logic-and-circuits.real-tools.logic-analyzer",
+      "type": "lesson",
+      "label": "A logic analyzer: every wire, every tick",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "logic-and-circuits",
+      "unit": "real-tools",
+      "summary": "Read a recording of every control line and the bus of your machine, tick by tick, and find the first tick where a faulty machine goes wrong.",
+      "href": "tracks/logic-and-circuits/14-real-tools/02-a-logic-analyzer"
+    },
+    {
+      "id": "sim.logic-analyzer",
+      "type": "sim",
+      "label": "logic-analyzer",
+      "href": "sims/logic-analyzer/index.html"
+    },
+    {
+      "id": "logic-and-circuits.real-tools.describe-a-circuit-in-text",
+      "type": "lesson",
+      "label": "Describe a circuit in text",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "logic-and-circuits",
+      "unit": "real-tools",
+      "summary": "Write a NAND gate, a multiplexer, a decoder and one bit of the ALU in Verilog, the language chips are designed in, and let a tool check them and count their gates.",
+      "href": "tracks/logic-and-circuits/14-real-tools/03-describe-a-circuit-in-text"
+    },
+    {
+      "id": "sim.verilog-bench",
+      "type": "sim",
+      "label": "verilog-bench",
+      "href": "sims/verilog-bench/index.html"
+    },
+    {
+      "id": "logic-and-circuits.real-tools.a-flip-flop-in-one-line",
+      "type": "lesson",
+      "label": "A flip-flop in one line",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "logic-and-circuits",
+      "unit": "real-tools",
+      "summary": "Write a flip-flop, one bit of a register and a two-bit counter in Verilog, and see why every flip-flop in a block changes at the same moment.",
+      "href": "tracks/logic-and-circuits/14-real-tools/04-a-flip-flop-in-one-line"
+    },
+    {
       "id": "track.math",
       "type": "track",
       "label": "math"
@@ -7218,6 +7285,81 @@
     {
       "source": "logic-and-circuits.the-machine.assembler",
       "target": "sim.assembler",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.logic-and-circuits.real-tools",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.real-tools.reading-a-datasheet",
+      "target": "unit.logic-and-circuits.real-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.build-the-keeping-parts",
+      "target": "logic-and-circuits.real-tools.reading-a-datasheet",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-bus.one-sender",
+      "target": "logic-and-circuits.real-tools.reading-a-datasheet",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.real-tools.reading-a-datasheet",
+      "target": "sim.datasheet",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.real-tools.logic-analyzer",
+      "target": "unit.logic-and-circuits.real-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.write-your-own-program",
+      "target": "logic-and-circuits.real-tools.logic-analyzer",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.real-tools.logic-analyzer",
+      "target": "sim.logic-analyzer",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.real-tools.describe-a-circuit-in-text",
+      "target": "unit.logic-and-circuits.real-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.choosing.build-the-choosing-parts",
+      "target": "logic-and-circuits.real-tools.describe-a-circuit-in-text",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.real-tools.describe-a-circuit-in-text",
+      "target": "sim.verilog-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.real-tools.a-flip-flop-in-one-line",
+      "target": "unit.logic-and-circuits.real-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.real-tools.describe-a-circuit-in-text",
+      "target": "logic-and-circuits.real-tools.a-flip-flop-in-one-line",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.build-the-keeping-parts",
+      "target": "logic-and-circuits.real-tools.a-flip-flop-in-one-line",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.real-tools.a-flip-flop-in-one-line",
+      "target": "sim.verilog-bench",
       "type": "uses-sim"
     },
     {

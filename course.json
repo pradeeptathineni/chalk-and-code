@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:910a0e09552a985bee0f092972a605327a9ba2352426f00612b5bf8a1bd4fc55",
+  "version": "sha256:4b94613603e15926663ac8e3d2943b536df9ef74c4bc5413261964760267dd47",
   "units": [
     {
       "id": "math.number-sense",
@@ -449,6 +449,16 @@
         "logic-and-circuits.the-machine.your-first-program-in-binary",
         "logic-and-circuits.the-machine.write-your-own-program",
         "logic-and-circuits.the-machine.assembler"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.real-tools",
+      "title": "The engineer's tools (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.real-tools.reading-a-datasheet",
+        "logic-and-circuits.real-tools.logic-analyzer",
+        "logic-and-circuits.real-tools.describe-a-circuit-in-text",
+        "logic-and-circuits.real-tools.a-flip-flop-in-one-line"
       ]
     },
     {

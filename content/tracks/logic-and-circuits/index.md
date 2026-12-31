@@ -21,5 +21,6 @@ Every computer is built from a single tiny idea: a switch that is either on or o
 | 11 | [Memory](./11-memory/index.md) | sixteen bytes, an address, the memory address register, reading and storing | 7–8 | Ready |
 | 12 | [The bus](./12-the-bus/index.md) | one shared set of wires, out and in signals, moving a byte by hand | 7–8 | Ready |
 | 13 | [The machine](./13-the-machine/index.md) | fetch, instructions as numbers, control signals, jumps and flags, building the computer, writing a program in binary | 7–8 | Ready |
+| 14 | [The engineer's tools](./14-real-tools/index.md) | reading a datasheet, finding a fault with a logic analyzer, describing parts in Verilog | 7–8 | Ready |
 
 Unit 7 is where this track meets [Electricity and electronics](../electricity/index.md): the same transistor that amplifies a signal can also act as the on/off switch inside every gate.
