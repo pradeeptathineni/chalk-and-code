@@ -55,6 +55,11 @@ Try this:
 1. Press **Pulse from the left**, then quickly **Pulse from the right**. Watch the middle when they meet. How tall is the rope at that moment?
 2. Now press **Pulse from the left**, then **Upside-down pulse from the right**. What happens when they meet?
 3. After they've passed, do the pulses look any different from before they met?
+4. Now the bounce. Press **Tied to a wall**, then **Pulse from the left**. Which way up does the pulse come back?
+5. Press **Free to slide on a pole** and send another pulse. Which way up now? How high does the ring swing compared with the pulse?
+6. With the wall, watch the very end of the rope as the pulse arrives. Does it ever move? What must the rope be adding to the pulse to keep it still?
+
+**On the whiteboard:** draw a pulse heading for a wall, and the same rope a moment after the bounce. Then draw both again for the sliding ring.
 
 ## Worked example
 

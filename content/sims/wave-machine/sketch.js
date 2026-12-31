@@ -18,6 +18,7 @@ let amp, freq, speed, slinky, readouts;
 let mode = "steady"; // "steady" or "pulses"
 let t = 0; // seconds since the wave started
 let pulses = []; // {from: "left"|"right", t0, sign}
+let farEnd = "open"; // what a pulse from the left meets at the right end: "open" (it runs off), "wall" (tied fast), "ring" (free to slide)
 
 new p5((p) => {
   window.addEventListener("chalk-theme-change", () => p.redraw());
@@ -41,6 +42,15 @@ new p5((p) => {
     SimKit.button(buttons, { label: "Pulse from the left", onClick: () => addPulse("left", 1) });
     SimKit.button(buttons, { label: "Pulse from the right", onClick: () => addPulse("right", 1) });
     SimKit.button(buttons, { label: "Upside-down pulse from the right", onClick: () => addPulse("right", -1) });
+
+    // What the far end of the rope is tied to. A pulse sent from the left bounces off it.
+    const ends = document.getElementById("ends");
+    const endButtons = [];
+    for (const [value, label] of [["open", "Runs off the end"], ["wall", "Tied to a wall"], ["ring", "Free to slide on a pole"]]) {
+      endButtons.push([value, SimKit.button(ends, { label, onClick: () => { farEnd = value; mode = "pulses"; pulses = []; t = 0; mark(); } })]);
+    }
+    const mark = () => endButtons.forEach(([value, b]) => { const on = farEnd === value; b.className = on ? "primary" : ""; b.setAttribute("aria-pressed", on); });
+    mark();
 
     readouts = SimKit.readouts(document.getElementById("readouts"), { l: "Wavelength", f: "Frequency", v: "Speed", check: "Wavelength × frequency" });
   };
@@ -71,6 +81,10 @@ new p5((p) => {
       const travelled = v * (t - pl.t0);
       const centre = pl.from === "left" ? travelled - width * 2 : LEN - travelled + width * 2;
       y += pl.sign * A * Math.exp(-Math.pow((x - centre) / width, 2));
+      // The bounce: the rope moves as if a twin pulse came in from beyond the end. Tied fast, the twin is upside
+      // down, so the two always cancel at the wall and the end never moves. Free to slide, the twin is the same
+      // way up, so the end swings twice as high and the pulse comes back upright.
+      if (pl.from === "left" && farEnd !== "open") y += (farEnd === "wall" ? -1 : 1) * pl.sign * A * Math.exp(-Math.pow((x - (2 * LEN - centre)) / width, 2));
     }
     return y;
   }
@@ -79,7 +93,7 @@ new p5((p) => {
     p.scale(p.width / W);
     SimKit.grid(p, 50);
     t += Math.min(p.deltaTime, 100) / 1000; // real time, so periods are right on any screen
-    pulses = pulses.filter((pl) => speed.value() * PX_PER_M * (t - pl.t0) < LEN + 200);
+    pulses = pulses.filter((pl) => speed.value() * PX_PER_M * (t - pl.t0) < (pl.from === "left" && farEnd !== "open" ? 2 * LEN + 200 : LEN + 200));
 
     const mid = 250;
     const lambdaM = speed.value() / freq.value();
@@ -115,6 +129,25 @@ new p5((p) => {
         p.stroke(red ? Chalk.pink : Chalk.blue);
         p.strokeWeight(red ? 5 : 2);
         p.line(X0 + x + dx, mid - 60, X0 + x + dx, mid + 60);
+      }
+      p.strokeWeight(1);
+    }
+
+    // What the far end is tied to
+    if (mode === "pulses" && farEnd !== "open" && !slinky.value()) {
+      p.stroke(Chalk.chalk);
+      p.strokeWeight(4);
+      if (farEnd === "wall") {
+        p.line(X0 + LEN + 6, mid - 110, X0 + LEN + 6, mid + 110);
+        p.noStroke();
+        p.fill(Chalk.chalk);
+        p.circle(X0 + LEN, mid, 12);
+      } else {
+        p.line(X0 + LEN, mid - 130, X0 + LEN, mid + 130);
+        p.noFill();
+        p.strokeWeight(3);
+        p.stroke(Chalk.yellow);
+        p.circle(X0 + LEN, mid - displacement(LEN), 18);
       }
       p.strokeWeight(1);
     }
@@ -156,7 +189,7 @@ new p5((p) => {
     p.textAlign(p.LEFT, p.TOP);
     p.textSize(14);
     p.fill(Chalk.chalk);
-    p.text(mode === "steady" ? "Watch the red bead: it only goes " + (slinky.value() ? "back and forth." : "up and down.") + " The wave moves along; the " + (slinky.value() ? "slinky" : "rope") + " stays put." : "Pulses pass right through each other. Where they overlap, they add up.", X0, 30);
+    p.text(mode === "steady" ? "Watch the red bead: it only goes " + (slinky.value() ? "back and forth." : "up and down.") + " The wave moves along; the " + (slinky.value() ? "slinky" : "rope") + " stays put." : (farEnd === "wall" ? "Tied to a wall: the end can't move, so the pulse comes back upside down." : farEnd === "ring" ? "Free to slide: the end swings up, and the pulse comes back the same way up." : "Pulses pass right through each other. Where they overlap, they add up."), X0, 30);
 
     steadyBtn.className = mode === "steady" ? "primary" : "";
     if (mode === "steady") {

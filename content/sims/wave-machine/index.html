@@ -5,15 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Wave machine</title>
     <link rel="stylesheet" href="../lib/sim.css" />
+    <style>.buttons span { color: var(--chalk-dim, inherit); margin-right: 4px; align-self: center; } #ends { margin-top: 8px; }</style>
   </head>
   <body>
     <main class="sim">
       <h1>Wave machine</h1>
-      <p class="hint">Shake one end and a wave runs along. Watch the red bead: does it travel with the wave, or stay where it is? Change the frequency and speed and measure the wavelength, or send two pulses at each other and see what happens when they meet.</p>
+      <p class="hint">Shake one end and a wave runs along. Watch the red bead: does it travel with the wave, or stay where it is? Change the frequency and speed and measure the wavelength, or send two pulses at each other and see what happens when they meet. Tie the far end to a wall, or let it slide, and watch a pulse bounce.</p>
       <div class="stage" id="stage"></div>
       <div class="readouts" id="readouts"></div>
       <div class="controls" id="controls"></div>
       <div class="buttons" id="buttons"></div>
+      <div class="buttons" id="ends" role="group" aria-label="The far end of the rope"><span>The far end</span></div>
     </main>
     <script src="../lib/p5.min.js"></script>
     <script src="../lib/sim-kit.js"></script>
