@@ -7,7 +7,7 @@ tags: [physics, sound, echoes]
 track: physics
 unit: waves-and-sound
 prerequisites: [physics.waves-and-sound.vibrations, invisible-world.waves.waves-meet-and-bounce]
-sims: []
+sims: [string-lab]
 sources:
   - { title: "OpenStax College Physics 2e, 17.2 Speed of Sound, Frequency, and Wavelength", url: "https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["grades 5–8"]
@@ -54,6 +54,18 @@ Find a large blank wall with open ground in front, well away from roads. Go with
 4. Have a partner time 10 gaps (from the first clap to the eleventh).
 
 Each gap is one round trip. Then try clapping in a bathroom and in a carpeted bedroom, and compare the ringing.
+
+No wall nearby? Time an echo on a string. A pulse on a string reflects from its far end the way a clap reflects from a wall, and slowly enough to watch.
+
+[![String lab simulation](../../../sims/string-lab/preview.png)](../../../sims/string-lab/index.html)
+
+Open the sim: [String lab](../../../sims/string-lab/index.html)
+
+1. Press **Flick the end once**. Read **Clock since the flick** at the moment the pulse gets back to the hand. Tick **Slow motion** if it is too quick.
+2. The string is 6 m long, so the round trip is 12 m. Work out the wave's speed, then tick **Show the wave speed** to check.
+3. Look closely at the returning pulse. It left as a hump. How does it come back?
+4. Choose **Loose ring** and flick again. How does it come back now?
+5. Choose **No end**. Why is there no echo outdoors in an open field?
 
 ## Worked example
 

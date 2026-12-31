@@ -59,6 +59,7 @@ Try this:
 1. Fire at 4, then 6, then 6.8 km/s. Where does each land?
 2. Predict the shortest speed that gets all the way round. Hunt for it in steps of 0.1.
 3. Press **Set speed for a circle** and fire. Then try 8 km/s. How does the path change?
+4. Fire at the circle speed again. When the ball is partway round, untick **Gravity on**. Which way does it go: outward, or straight on? Tick it again and see what the pull does to that straight path.
 
 No screen? Swing a soft ball of socks in a stocking in slow circles, in a clear space. Your pull toward the middle plays the part of gravity. Which way does the ball head if you let go?
 

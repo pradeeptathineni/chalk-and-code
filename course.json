@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:b304437ebd5b0823be016ba78a43ce8bf5008eb85fc32107b7b34e80ffae4802",
+  "version": "sha256:8de9c6a2e66a96a1967f374288546118a32a13e80ba13f1b1ac231b375086481",
   "units": [
     {
       "id": "math.number-sense",
@@ -411,6 +411,14 @@
       ]
     },
     {
+      "id": "physics.momentum",
+      "title": "Momentum (Physics)",
+      "lessons": [
+        "physics.momentum.momentum",
+        "physics.momentum.collisions"
+      ]
+    },
+    {
       "id": "physics.energy",
       "title": "Energy (Physics)",
       "lessons": [
@@ -425,7 +433,8 @@
       "lessons": [
         "physics.waves-and-sound.vibrations",
         "physics.waves-and-sound.making-notes",
-        "physics.waves-and-sound.echoes"
+        "physics.waves-and-sound.echoes",
+        "physics.waves-and-sound.standing-waves"
       ]
     },
     {

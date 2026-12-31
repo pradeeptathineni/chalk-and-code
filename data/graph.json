@@ -2900,6 +2900,12 @@
       "href": "tracks/physics/04-waves-and-sound/01-vibrations"
     },
     {
+      "id": "sim.pendulum",
+      "type": "sim",
+      "label": "pendulum",
+      "href": "sims/pendulum/index.html"
+    },
+    {
       "id": "physics.waves-and-sound.making-notes",
       "type": "lesson",
       "label": "Making notes: strings, rulers, and bottles",
@@ -2911,6 +2917,12 @@
       "href": "tracks/physics/04-waves-and-sound/02-making-notes"
     },
     {
+      "id": "sim.string-lab",
+      "type": "sim",
+      "label": "string-lab",
+      "href": "sims/string-lab/index.html"
+    },
+    {
       "id": "physics.waves-and-sound.echoes",
       "type": "lesson",
       "label": "Echoes: timing sound",
@@ -2920,6 +2932,17 @@
       "unit": "waves-and-sound",
       "summary": "Use an echo to measure the speed of sound, and explain why some rooms ring and others don't.",
       "href": "tracks/physics/04-waves-and-sound/03-echoes"
+    },
+    {
+      "id": "physics.waves-and-sound.standing-waves",
+      "type": "lesson",
+      "label": "Standing waves: when a string picks its notes",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "waves-and-sound",
+      "summary": "Shake a string and find the few rates at which it swings wide, then work out those rates from its length and wave speed.",
+      "href": "tracks/physics/04-waves-and-sound/04-standing-waves"
     },
     {
       "id": "unit.physics.space-and-gravity",
@@ -3010,12 +3033,6 @@
       "href": "tracks/physics/06-measuring/02-timing"
     },
     {
-      "id": "sim.pendulum",
-      "type": "sim",
-      "label": "pendulum",
-      "href": "sims/pendulum/index.html"
-    },
-    {
       "id": "physics.measuring.how-sure",
       "type": "lesson",
       "label": "How sure are you?",
@@ -3025,6 +3042,39 @@
       "unit": "measuring",
       "summary": "Turn repeated readings into one number with a doubt on it, and use the doubt to decide whether two results agree.",
       "href": "tracks/physics/06-measuring/03-how-sure"
+    },
+    {
+      "id": "unit.physics.momentum",
+      "type": "unit",
+      "label": "momentum"
+    },
+    {
+      "id": "physics.momentum.momentum",
+      "type": "lesson",
+      "label": "Momentum: hard to stop",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "momentum",
+      "summary": "Give 'hard to stop' a number, see why its direction matters, and find out why a longer stop is a gentler one.",
+      "href": "tracks/physics/08-momentum/01-momentum"
+    },
+    {
+      "id": "sim.collision-track",
+      "type": "sim",
+      "label": "collision-track",
+      "href": "sims/collision-track/index.html"
+    },
+    {
+      "id": "physics.momentum.collisions",
+      "type": "lesson",
+      "label": "Collisions: what is kept",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "momentum",
+      "summary": "Run a dozen collisions, find the one number none of them changes, and use it to predict the next.",
+      "href": "tracks/physics/08-momentum/02-collisions"
     },
     {
       "id": "unit.physics.land-it",
@@ -6797,6 +6847,11 @@
       "type": "uses-sim"
     },
     {
+      "source": "physics.waves-and-sound.vibrations",
+      "target": "sim.pendulum",
+      "type": "uses-sim"
+    },
+    {
       "source": "physics.waves-and-sound.making-notes",
       "target": "unit.physics.waves-and-sound",
       "type": "part-of"
@@ -6812,6 +6867,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "physics.waves-and-sound.making-notes",
+      "target": "sim.string-lab",
+      "type": "uses-sim"
+    },
+    {
       "source": "physics.waves-and-sound.echoes",
       "target": "unit.physics.waves-and-sound",
       "type": "part-of"
@@ -6825,6 +6885,31 @@
       "source": "invisible-world.waves.waves-meet-and-bounce",
       "target": "physics.waves-and-sound.echoes",
       "type": "prerequisite"
+    },
+    {
+      "source": "physics.waves-and-sound.echoes",
+      "target": "sim.string-lab",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.waves-and-sound.standing-waves",
+      "target": "unit.physics.waves-and-sound",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.waves-and-sound.making-notes",
+      "target": "physics.waves-and-sound.standing-waves",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.waves-and-sound.echoes",
+      "target": "physics.waves-and-sound.standing-waves",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.waves-and-sound.standing-waves",
+      "target": "sim.string-lab",
+      "type": "uses-sim"
     },
     {
       "source": "unit.physics.space-and-gravity",
@@ -6914,6 +6999,46 @@
     {
       "source": "physics.measuring.how-sure",
       "target": "sim.sheet",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.physics.momentum",
+      "target": "track.physics",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.momentum.momentum",
+      "target": "unit.physics.momentum",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "physics.momentum.momentum",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.momentum.momentum",
+      "target": "sim.collision-track",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.momentum.collisions",
+      "target": "unit.physics.momentum",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.momentum.momentum",
+      "target": "physics.momentum.collisions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-in-pairs",
+      "target": "physics.momentum.collisions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.momentum.collisions",
+      "target": "sim.collision-track",
       "type": "uses-sim"
     },
     {
