@@ -7,7 +7,7 @@ tags: [physics, forces, friction]
 track: physics
 unit: pushes-and-pulls
 prerequisites: [physics.pushes-and-pulls.forces-and-balance]
-sims: [ramp]
+sims: [ramp, free-body]
 sources:
   - { title: "OpenStax College Physics 2e, 5.1 Friction", url: "https://openstax.org/books/college-physics-2e/pages/5-1-friction", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["grades 4–8"]
@@ -58,6 +58,12 @@ Try this:
 1. With grip 0.40, raise the angle one degree at a time and press **Release** each time. At what angle does the block first slide?
 2. Predict: will a 5 kg block start sliding at a smaller angle than a 2 kg block? Test it.
 3. Change the grip to 0.20, then 0.60. Find the slipping angle for each.
+
+Now push a crate on a flat floor with the [free-body builder](../../../sims/free-body/index.html):
+
+1. Set the push to 0 and press **Go**. Raise **Push to the right** one notch at a time. How big is friction while the crate stays still?
+2. At what push does it start to move? What happens to the friction arrow then?
+3. Set **Floor grip** to 0.60 and find the new push that starts it.
 
 At home, tilt a book with a coin on it, then lay a sheet of paper or a cloth over the book. Measure how high you lift the end when the coin slips.
 
