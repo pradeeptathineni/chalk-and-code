@@ -116,7 +116,7 @@ new p5((p) => {
     // Each branch's current: an arrow beside it and the size
     const side = narrow ? 34 : 30;
     const flow = (x, up, amps, name, where) => {
-      const going = Math.abs(amps) > 0.0005;
+      const going = Math.abs(amps) >= 0.00005;
       const dir = (amps >= 0) === up ? -1 : 1; // -1 draws upward on the page
       const y = where;
       if (going) SimKit.arrow(p, x, y - dir * 22, 0, dir * 44, Chalk.pink);

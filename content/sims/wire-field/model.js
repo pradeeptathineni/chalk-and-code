@@ -43,8 +43,12 @@
     if (set.mode === "coil") {
       if (set.amps === 0) return "No current, so the coil makes no field.";
       const times = coil(set.turns * 100, set.amps) / EARTH;
-      return `Inside the coil the field is the same everywhere and points to the ${set.amps > 0 ? "right" : "left"}, along the coil. It is ${times < 10 ? times.toFixed(1) : Math.round(times)} times the pull of Earth's field on a compass. Only the current and the turns in each centimeter matter.`;
+      const round = times < 10 ? times.toFixed(1) : times < 100 ? String(Math.round(times)) : `about ${Number(times.toPrecision(2)).toLocaleString("en-US")}`;
+      return `Inside the coil the field is the same everywhere and points to the ${set.amps > 0 ? "right" : "left"}, along the coil. It is ${round} times the pull of Earth's field on a compass. Only the current and the turns in each centimeter matter.`;
     }
+    if (set.earth === false) return set.amps === 0
+      ? "No current and no Earth's field, so nothing turns the needles. They are left out."
+      : `With Earth's field left out, every needle lies along a circle around the wire, pointing ${set.amps > 0 ? "counterclockwise" : "clockwise"}. None points at the wire or away from it.`;
     if (set.amps === 0) return "No current. Every needle points north, along Earth's field.";
     const turn = Math.abs(needle(set.amps, set.centimeters / 100));
     const way = set.amps > 0 ? "counterclockwise" : "clockwise";

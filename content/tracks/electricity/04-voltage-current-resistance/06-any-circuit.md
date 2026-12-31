@@ -24,7 +24,7 @@ estimatedMinutes: 40
 
 You set off on a hike from your tent, climb a ridge, drop into a valley, and wander back to the tent by another path. Add up every climb and every descent. What do you get?
 
-Zero. You are back at the height you started from, whichever path you took. Voltage is height for charges, and the same thing is true of any trip around a circuit.
+Zero. You are back at the height you started from, whichever path you took. Think of voltage as height: a battery lifts charges, and a resistor lets them down. Then the same thing is true of any trip around a circuit.
 
 ## The common wrong idea
 
@@ -57,7 +57,7 @@ Back at the start, the total is zero. It has to be: you are at the same spot, an
 
 ### Why two rules are enough
 
-Each junction gives one sum and each loop gives another. Write down enough of them and you can find every current in any circuit, however tangled, with no more than school algebra. A circuit simulator, the tool engineers use to try a design before building it, does exactly this: it writes these sums for thousands of junctions and solves them all at once.
+Each junction gives one **equation**, a sum that has to balance, and each loop gives another. Write down enough of them and you can find every current in any circuit, however tangled, with no more than school algebra. A circuit simulator, the tool engineers use to try a design before building it, does exactly this: it writes these equations for thousands of junctions and solves them all at once.
 
 ## Play with it
 
@@ -66,11 +66,11 @@ Each junction gives one sum and each loop gives another. Write down enough of th
 Open the sim: [Two loops, two rules](../../../sims/loop-walk/index.html)
 
 Try this:
-1. Read the three currents. Which flow into the top junction, and which out? Add each side.
+1. Read the three currents. Which flow into the top junction, and which out? Add each side. (The numbers are rounded, so the two sides can differ by one in the last digit.)
 2. Walk the left loop. Read the steps: one up, two down. Do they add to zero?
-3. Walk the outer loop. One of the resistors is crossed against its current. Which one, and is its step up or down?
+3. Walk the outer loop. Which battery do you cross from its positive end to its negative end? Is that step up or down?
 4. Raise battery 2 until the current in its branch stops. What is battery 2's voltage then, compared with the drop across resistor 2?
-5. Raise battery 2 further. Which way does its current flow now?
+5. Raise battery 2 further. Which way does its current flow now? Walk the outer loop again: resistor 3 is now crossed against its current. Is its step up or down?
 6. Change any resistor. Do the two rules ever fail?
 
 **On the whiteboard:** draw the circuit, and beside it the staircase for the right loop. Label each step with its part and its size.
@@ -150,9 +150,9 @@ It rises by 3 V. Current flows from high to low, so walking against it takes you
 
 ## Where this is used
 
-Every circuit simulator is built on these two rules. So is the way power companies work out how current will share itself across a grid, and the way an electrician finds a fault: if the current going out along one wire doesn't match the current coming back on the other, some of it is leaking somewhere it shouldn't. The safety switch in a bathroom socket watches for exactly that, and cuts the power in a fraction of a second.
+Every circuit simulator is built on these two rules. So is the way power companies work out how current will share itself across a grid, and the way an electrician finds a fault: if the current going out along one wire doesn't match the current coming back on the other, some of it is leaking somewhere it shouldn't. The safety switch in a bathroom outlet, called a GFCI, watches for exactly that, and cuts the power in a fraction of a second.
 
-**One thing to do today:** find a socket at home with TEST and RESET buttons, usually in a bathroom or kitchen. That is the safety switch. It compares the current going out with the current coming back.
+**One thing to do today:** find an outlet at home with TEST and RESET buttons, usually in a bathroom or kitchen. That is a GFCI outlet. It compares the current going out with the current coming back.
 
 **Worth keeping:** in equals out at every junction. Up equals down around every loop.
 

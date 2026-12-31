@@ -83,7 +83,7 @@ That is a real instrument. Before meters with dials existed, current was measure
 Open the sim: [Around a wire, inside a coil](../../../sims/wire-field/index.html)
 
 Try this:
-1. Untick **Earth's field is there too**. Which way do all the needles point? Do any point at the wire?
+1. Untick **Earth's field is there too**. Which way do all the needles point? Do any point at the wire? Look at the rings too: where are they most crowded, and what does that say about the field there?
 2. Make the current negative. What changes? Check it with your right hand.
 3. Put Earth's field back. Set 5 A and 5 cm. How far has the marked needle turned? What does that tell you about the two fields?
 4. Double the distance. Use the rule to say what the wire's field will be before you read it.
@@ -168,9 +168,9 @@ It falls to a third. Three times the distance, a third of the field.
 
 An electrician's clamp meter closes a ring around one wire and reads the current from the field circling it, without cutting anything. A hospital scanner is a coil big enough to lie in, wound from wire that carries hundreds of amps with no resistance at all. And the wires to a ship's compass light are twisted together in pairs, so that the two opposite currents make fields that cancel and leave the needle alone.
 
-**Stay safe:** never join a battery's two ends with a bare wire for more than a second or two. The wire gets hot and the battery is harmed. Never try this with a car battery or anything plugged into the wall.
+**Stay safe:** use an ordinary alkaline AA cell for this, never a rechargeable or lithium one: those can push far more current and get dangerously hot. Touch the wire to the cell for one second, then let go. Never try it with a car battery or anything plugged into the wall.
 
-**One thing to do today:** lay a compass on a table and let it settle. Hold a wire just above it, along the needle, north to south. Touch the wire's ends to an AA cell for one second. Which way does the needle kick? Swap the cell's ends and try again.
+**One thing to do today:** lay a compass on a table and let it settle. Hold a wire just above it, along the needle, north to south. Touch the wire's ends to an alkaline AA cell for one second, then let go. Which way does the needle kick? Swap the cell's ends and try again.
 
 **Worth keeping:** thumb along the current, fingers along the field. Near a wire: 20 × amps ÷ centimeters, in microteslas.
 

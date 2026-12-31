@@ -44,6 +44,9 @@ test("a weaker battery 2 has current driven backward through it, and the words s
   assert.ok(M.solve(set).i3 < 0);
   assert.match(M.say(set, "outer"), /backward/);
   assert.match(M.say({ ...set, v2: 12 }, "left"), /Both batteries/);
+  assert.match(M.say({ v1: 1, v2: 12, r1: 100, r2: 200, r3: 100 }, "left"), /Battery 1 is the weaker/);
+  assert.match(M.say({ ...set, v2: 0 }, "left"), /set to zero/);
+  assert.doesNotMatch(M.say({ ...set, v2: 0 }, "left"), /charged/);
 });
 
 test("the walk steps up at a battery and down at a resistor carrying current forward", () => {
@@ -54,9 +57,9 @@ test("the walk steps up at a battery and down at a resistor carrying current for
 });
 
 test("numbers are written the way a person would", () => {
-  assert.equal(M.tidy(0.048, "A"), "48 mA");
+  assert.equal(M.tidy(0.048, "A"), "48.0 mA");
   assert.equal(M.tidy(0.0045, "A"), "4.5 mA");
-  assert.equal(M.tidy(1.5, "A"), "1.50 A");
+  assert.equal(M.tidy(1.5, "A"), "1500.0 mA");
   assert.equal(M.tidy(7.2, "V"), "7.20 V");
-  assert.equal(M.tidy(0, "A"), "0 mA");
+  assert.equal(M.tidy(0, "A"), "0.0 mA");
 });

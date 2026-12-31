@@ -1316,6 +1316,23 @@
       "href": "sims/wire-field/index.html"
     },
     {
+      "id": "invisible-world.magnets-and-electricity.moving-charges-curve",
+      "type": "lesson",
+      "label": "Moving charges curve: auroras and old televisions",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "magnets-and-electricity",
+      "summary": "A magnetic field pushes a moving charge sideways, so it travels in a circle. See why, how big the circle is, and what that has to do with the northern lights.",
+      "href": "tracks/invisible-world/02-magnets-and-electricity/09-moving-charges-curve"
+    },
+    {
+      "id": "sim.charge-curve",
+      "type": "sim",
+      "label": "charge-curve",
+      "href": "sims/charge-curve/index.html"
+    },
+    {
       "id": "unit.invisible-world.waves",
       "type": "unit",
       "label": "waves"
@@ -5765,6 +5782,26 @@
     {
       "source": "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
       "target": "sim.wire-field",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.moving-charges-curve",
+      "target": "unit.invisible-world.magnets-and-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-push-on-a-wire",
+      "target": "invisible-world.magnets-and-electricity.moving-charges-curve",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
+      "target": "invisible-world.magnets-and-electricity.moving-charges-curve",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.moving-charges-curve",
+      "target": "sim.charge-curve",
       "type": "uses-sim"
     },
     {

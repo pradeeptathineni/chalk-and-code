@@ -63,4 +63,8 @@ test("numbers and words read the way a person would say them", () => {
   assert.match(M.say({ mode: "wire", amps: -2, centimeters: 5 }), /clockwise.*east/);
   assert.match(M.say({ mode: "coil", amps: 1, turns: 10 }), /to the right.*63 times/);
   assert.match(M.say({ mode: "wire", amps: 0, centimeters: 5 }), /north/);
+  assert.match(M.say({ mode: "wire", amps: 5, centimeters: 5, earth: false }), /lies along a circle.*counterclockwise/);
+  assert.doesNotMatch(M.say({ mode: "wire", amps: 5, centimeters: 5, earth: false }), /north/);
+  assert.doesNotMatch(M.say({ mode: "wire", amps: 0, centimeters: 5, earth: false }), /north/);
+  assert.match(M.say({ mode: "coil", amps: 10, turns: 20 }), /about 1,300 times/);
 });

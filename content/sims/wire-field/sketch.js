@@ -10,7 +10,7 @@ function describe() {
     const here = M.wire(set.amps, set.centimeters / 100);
     readouts.set("f", M.tidy(here));
     readouts.set("e", set.earth ? M.tidy(M.EARTH) : "left out");
-    readouts.set("n", set.earth ? `${Math.abs(M.needle(set.amps, set.centimeters / 100)).toFixed(0)}° from north` : "along the wire's field");
+    readouts.set("n", set.earth ? `${Math.abs(M.needle(set.amps, set.centimeters / 100)).toFixed(0)}° from north` : set.amps === 0 ? "nowhere: no field" : "along the wire's field");
   } else {
     const here = M.coil(set.turns * 100, set.amps);
     readouts.set("f", M.tidy(here));
@@ -123,7 +123,7 @@ new p5((p) => {
     const scale = (narrow ? 215 : 190) / 0.1; // pixels for each meter: 10 cm reaches the outer ring
     // Rings: the wire's own field lines, with a head showing which way they go
     p.noFill();
-    for (const cm of [2, 4, 6, 8, 10]) {
+    for (const cm of [1.5, 2.1, 3, 4.2, 6, 8.5]) { // crowded toward the wire, where the field is stronger
       p.stroke(SimKit.fade(p, Chalk.blue, set.amps === 0 ? 50 : 150));
       p.strokeWeight(1.5);
       p.circle(cx, cy, cm * 0.02 * scale);

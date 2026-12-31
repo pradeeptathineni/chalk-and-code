@@ -41,17 +41,19 @@
 
   function tidy(value, unit) {
     const size = Math.abs(value);
-    if (unit === "A") return size < 0.0005 ? "0 mA" : size < 1 ? `${(size * 1000).toFixed(size < 0.01 ? 1 : 0)} mA` : `${size.toFixed(2)} A`;
+    if (unit === "A") return `${(size * 1000).toFixed(1)} mA`; // one decimal throughout, so the three currents can be added
     return `${size.toFixed(size < 10 ? 2 : 1)} ${unit}`;
   }
 
   function say(set, loop) {
-    const { i3 } = solve(set);
+    const { i1, i3 } = solve(set);
     const steps = walk(set, loop);
     const rises = steps.filter((step) => step.change > 0.005).reduce((sum, step) => sum + step.change, 0);
     const lines = [`Walk the ${loop} loop: you climb ${tidy(rises, "V")} in all and come down ${tidy(rises, "V")} in all, back to where you began.`];
-    if (i3 < -0.0005) lines.push("Battery 2 is the weaker push here, so current is being driven backward through it. That is how a battery is charged.");
-    else if (Math.abs(i3) <= 0.0005) lines.push("Battery 2 exactly matches the voltage at the junction, so no current flows in its branch.");
+    if (i1 < -0.00005) lines.push("Battery 1 is the weaker push here, so current is being driven backward through it. That is how a battery is charged.");
+    else if (set.v2 === 0) lines.push("Battery 2 is set to zero, so its branch is only resistor 3. Battery 1's current splits at the top junction and comes down through resistors 2 and 3.");
+    else if (i3 < -0.00005) lines.push("Battery 2 is the weaker push here, so current is being driven backward through it. That is how a battery is charged.");
+    else if (Math.abs(i3) <= 0.00005) lines.push("Battery 2 exactly matches the voltage at the junction, so no current flows in its branch.");
     else lines.push("Both batteries push current up into the top junction, and all of it comes down through resistor 2.");
     return lines.join(" ");
   }
