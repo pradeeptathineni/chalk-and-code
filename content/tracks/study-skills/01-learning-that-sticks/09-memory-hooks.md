@@ -112,7 +112,7 @@ A list with "and" between the things, such as "candles and rice and soap and a k
 
 ## Practice
 
-1. Make a picture hook for the French word **pain**, said a little like "pan", which means "bread".
+1. Make a picture hook for the Spanish word **ropa**, which means "clothes".
 2. Would you use a hook or an explanation for each of these? (a) The names of the notes on the lines of the music staff. (b) Why the Moon has phases. (c) Your new locker number. (d) Why you flip the fraction when you divide by one.
 3. A friend learns the word list for a test by making a first-letter word. On the test she remembers the letters but not two of the words. What went wrong, and what should she add?
 4. You have a memory palace with eight stops and a list of sixteen things. Give one way to make it fit.
@@ -120,7 +120,7 @@ A list with "and" between the things, such as "candles and rice and soap and a k
 
 <details><summary>Answer</summary>
 
-1. One that works: a frying pan with a loaf of bread baking in it, rising until it pushes the lid off. The pan and the bread are doing something together.
+1. One that works: "ropa" starts like "rope". Picture a rope so loaded with wet clothes that it sags to the ground. The rope and the clothes are doing something together.
 2. (a) Hook: the names have no reason. (b) Explanation: there is a reason, and a hook would give you only the words. (c) Hook, or just test yourself on it. (d) Explanation.
 3. First letters only remind you of words you already know. She needed to learn the words themselves first, by testing herself, and use the letters to keep them in order.
 4. Put two things at each stop, joined in one picture. Or add eight more stops by going on to another room or out into the street.
