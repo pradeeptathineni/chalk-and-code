@@ -614,6 +614,56 @@
       "href": "sims/latch-lab/index.html"
     },
     {
+      "id": "unit.electricity.fields-and-voltage",
+      "type": "unit",
+      "label": "fields-and-voltage"
+    },
+    {
+      "id": "electricity.fields-and-voltage.field-arrows",
+      "type": "lesson",
+      "label": "Drawing the push: field arrows",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "fields-and-voltage",
+      "summary": "Draw the push on a test charge as an arrow, and add two arrows to find the push from two charges at once.",
+      "href": "tracks/electricity/08-fields-and-voltage/01-field-arrows"
+    },
+    {
+      "id": "sim.field-map",
+      "type": "sim",
+      "label": "field-map",
+      "href": "sims/field-map/index.html"
+    },
+    {
+      "id": "electricity.fields-and-voltage.voltage-as-height",
+      "type": "lesson",
+      "label": "Voltage as height",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "fields-and-voltage",
+      "summary": "Read voltage as how high a spot is for charge: the energy each unit of charge has there, and why only the difference between two spots matters.",
+      "href": "tracks/electricity/08-fields-and-voltage/03-voltage-as-height"
+    },
+    {
+      "id": "electricity.fields-and-voltage.capacitors",
+      "type": "lesson",
+      "label": "Capacitors: holding charge apart",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "fields-and-voltage",
+      "summary": "See how two plates with a gap store charge and energy, and what makes a capacitor hold more for each volt.",
+      "href": "tracks/electricity/08-fields-and-voltage/04-capacitors"
+    },
+    {
+      "id": "sim.capacitor",
+      "type": "sim",
+      "label": "capacitor",
+      "href": "sims/capacitor/index.html"
+    },
+    {
       "id": "track.invisible-world",
       "type": "track",
       "label": "invisible-world"
@@ -3228,6 +3278,61 @@
     {
       "source": "electricity.from-switches-to-computers.gates-to-a-computer",
       "target": "sim.latch-lab",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.electricity.fields-and-voltage",
+      "target": "track.electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.fields-and-voltage.field-arrows",
+      "target": "unit.electricity.fields-and-voltage",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.pushes-without-touching.static-electricity",
+      "target": "electricity.fields-and-voltage.field-arrows",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.what-is-electricity.charge",
+      "target": "electricity.fields-and-voltage.field-arrows",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.field-arrows",
+      "target": "sim.field-map",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.fields-and-voltage.voltage-as-height",
+      "target": "unit.electricity.fields-and-voltage",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.fields-and-voltage.field-arrows",
+      "target": "electricity.fields-and-voltage.voltage-as-height",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.voltage-as-height",
+      "target": "sim.field-map",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.fields-and-voltage.capacitors",
+      "target": "unit.electricity.fields-and-voltage",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.fields-and-voltage.voltage-as-height",
+      "target": "electricity.fields-and-voltage.capacitors",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.capacitors",
+      "target": "sim.capacitor",
       "type": "uses-sim"
     },
     {
