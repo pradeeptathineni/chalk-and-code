@@ -32,11 +32,11 @@ Now you are given a second wire. What changes?
 
 "Electricity goes from the battery to the bulb, so one wire is enough."
 
-It feels like a tap and a sink: water goes one way, into the sink. Charge does not end in the bulb. It has to come out of the bulb and get back to the battery.
+It feels like a faucet and a sink: water goes one way, into the sink. Charge does not end in the bulb. It has to come out of the bulb and get back to the battery.
 
 ## The idea
 
-A **circuit** is a loop that current can go all the way round.
+A **circuit** is a loop that current can go all the way around.
 
 A battery has two ends, marked **+** and **−**. A bulb has two contacts. Join them like this:
 
@@ -67,7 +67,7 @@ Open the sim: [Complete the loop](../../../sims/circuit-loop/index.html)
 The yellow dots show the current direction. You can tap the switch, the bulb or the bottom wire, or use the buttons.
 
 Try this:
-1. Press **Close the switch**. Put your finger on a dot and follow it all the way round. Where does it start again?
+1. Press **Close the switch**. Put your finger on a dot and follow it all the way around. Where does it start again?
 2. Press **Cut the wire**. Do the dots on the top wire keep moving? Why?
 3. Mend it, then **Unscrew the bulb**. Is that a gap too?
 
@@ -152,7 +152,7 @@ Metal conducts. Current goes along the wire to the lamp and comes back through t
 
 <details><summary>Answer</summary>
 
-1. A loop that current can go all the way round.
+1. A loop that current can go all the way around.
 2. Plus (+) and minus (−).
 3. The current stops everywhere in the loop.
 
