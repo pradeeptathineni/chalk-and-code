@@ -15,6 +15,7 @@ Three words run through all of electronics: voltage, current and resistance. Thi
 | 3 | [Choosing a resistor for an LED](./03-led-resistor.md) | 3 | volts, amps and ohms |
 | 4 | [Power and energy: watts and kilowatt-hours](./04-power-and-energy.md) | 3 | [power meter](../../../sims/power-meter/index.html) |
 | 5 | [Measuring with a meter without fooling yourself](./05-measuring-with-a-meter.md) | 3 | [the meter bench](../../../sims/meter-bench/index.html) |
+| 6 | [Any circuit: what goes in comes out, and every loop adds to zero](./06-any-circuit.md) | 4 | [two loops, two rules](../../../sims/loop-walk/index.html) |
 
 **Kit:** two AA cells in a holder, a red LED, a few resistors (100 Ω, 220 Ω, 1 kΩ), a small breadboard or clip wires.
 

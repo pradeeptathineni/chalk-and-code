@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:c275ccaec9387014d87160460740f877eb9491d1a9d3c0d540f07fddee6cc9bd",
+  "version": "sha256:86e11aee1b173a18e0a59fc2d67b61c5292219e7bdb9f2f9911dad24baa99b70",
   "units": [
     {
       "id": "math.number-sense",
@@ -671,7 +671,8 @@
         "electricity.voltage-current-resistance.ohms-law",
         "electricity.voltage-current-resistance.led-resistor",
         "electricity.voltage-current-resistance.power-and-energy",
-        "electricity.voltage-current-resistance.measuring-with-a-meter"
+        "electricity.voltage-current-resistance.measuring-with-a-meter",
+        "electricity.voltage-current-resistance.any-circuit"
       ]
     },
     {

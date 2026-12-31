@@ -887,6 +887,23 @@
       "href": "sims/meter-bench/index.html"
     },
     {
+      "id": "electricity.voltage-current-resistance.any-circuit",
+      "type": "lesson",
+      "label": "Any circuit: what goes in comes out, and every loop adds to zero",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "electricity",
+      "unit": "voltage-current-resistance",
+      "summary": "Two rules that hold in every circuit ever built: current into a junction equals current out, and the voltage rises and drops around any loop add to zero.",
+      "href": "tracks/electricity/04-voltage-current-resistance/06-any-circuit"
+    },
+    {
+      "id": "sim.loop-walk",
+      "type": "sim",
+      "label": "loop-walk",
+      "href": "sims/loop-walk/index.html"
+    },
+    {
       "id": "unit.electricity.parts-with-personality",
       "type": "unit",
       "label": "parts-with-personality"
@@ -5286,6 +5303,31 @@
     {
       "source": "electricity.voltage-current-resistance.measuring-with-a-meter",
       "target": "sim.meter-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.any-circuit",
+      "target": "unit.electricity.voltage-current-resistance",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.voltage-current-resistance.any-circuit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.series-and-parallel.series",
+      "target": "electricity.voltage-current-resistance.any-circuit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.series-and-parallel.parallel",
+      "target": "electricity.voltage-current-resistance.any-circuit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.any-circuit",
+      "target": "sim.loop-walk",
       "type": "uses-sim"
     },
     {
