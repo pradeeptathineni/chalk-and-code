@@ -30,11 +30,11 @@ const TripModel = (() => {
     if (id === "vpn" && !vpn) return { on: false, where: false, what: false, say: "Not in use." };
     const beforeTunnel = id === "nearby" || id === "cafe" || id === "provider";
     if (vpn && beforeTunnel) return { on: true, where: false, what: false, say: "Sees only that Dana is connected to a VPN." };
-    // Past the VPN company the packets carry its number, so a network there can tell the site and not the visitor
-    const who = vpn && id === "between" ? "someone at the VPN company" : "Dana";
+    // Past the VPN company's computer, a packet carries that computer's number and not Dana's
+    const who = vpn && id === "between" ? "someone using the VPN" : "Dana";
     return lock
       ? { on: true, where: true, what: false, say: `Sees that ${who} is visiting ${SITE}, and nothing inside.` }
-      : { on: true, where: true, what: true, say: vpn && id === "between" ? `Sees ${who} visiting ${SITE}. Can read the page and the form, and could change either.` : "Can read the page and the form Dana sends, and could change either." };
+      : { on: true, where: true, what: true, say: "Can read the page and the form Dana sends, and could change either." };
   }
   const table = (settings) => WATCHERS.map((w) => ({ ...w, ...sees(w.id, settings) }));
   // Everyone other than the site itself who can read what Dana sends, or who knows which site she is on

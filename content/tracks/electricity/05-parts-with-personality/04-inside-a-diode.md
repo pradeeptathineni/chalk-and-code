@@ -65,7 +65,7 @@ At first only a trickle gets through. Then, over a small range of voltage, the l
 
 ### The other way: the layer widens
 
-Turn the battery around. Now it pulls holes and electrons away from the junction. The empty layer gets wider, and nothing crosses. Only a tiny leak is left, millions of times smaller than the forward current.
+Turn the battery around. Now it pulls holes and electrons away from the junction. The empty layer gets wider, and nothing crosses. Only a tiny leak is left. In silicon it is millions of times smaller than the forward current. In germanium it is thousands of times smaller.
 
 ### The curve
 

@@ -36,7 +36,8 @@
   // ---- Who can see what: two switches, a list of everyone on the way, and three jobs
   function drawSee() {
     const g = T.GOALS[goal], rows = T.table(settings);
-    const cell = (yes, off) => h("span", { class: `mark ${off ? "" : yes ? "bad" : "good"}` }, off ? "\u2014" : yes ? "Yes" : "No");
+    // The site is the one Dana means to reach, so its Yes is not marked as a leak
+    const cell = (yes, off, meant) => h("span", { class: `mark ${off || meant ? "" : yes ? "bad" : "good"}` }, off ? "\u2014" : yes ? "Yes" : "No");
     return [
       h("div", { class: "card" }, h("h2", {}, `Job ${goal + 1} of ${T.GOALS.length}`), h("p", { id: "job" }, g.ask),
         switches(),
@@ -46,7 +47,7 @@
         verdict ? h("p", { class: verdict === "yes" ? "good" : "warn", id: "verdict" }, g[verdict]) : null),
       h("div", { class: "card", id: "list" }, h("h2", {}, "Everyone on the way"),
         h("div", { class: "heads" }, h("span", { style: "inline-size:auto;text-align:start" }, ""), h("span", {}, "Knows which site"), h("span", {}, "Can read what's sent")),
-        rows.map((w) => h("div", { class: `watch${w.on ? "" : " off"}` }, h("strong", {}, w.name), cell(w.where, !w.on), cell(w.what, !w.on), h("p", { class: "small" }, w.say))),
+        rows.map((w) => h("div", { class: `watch${w.on ? "" : " off"}` }, h("strong", {}, w.name), cell(w.where, !w.on, w.id === "site"), cell(w.what, !w.on, w.id === "site"), h("p", { class: "small" }, w.say))),
         h("p", { class: "small" }, "A lock on the connection says nobody on the way can read or change it. It says nothing about whether the site at the far end is honest.")),
     ];
   }

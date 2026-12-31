@@ -74,3 +74,8 @@ test("the page has no box to type in, and the model has no place for a secret", 
     assert.doesNotMatch(text, /<input|<textarea|contenteditable|"input"|"textarea"|localStorage|sessionStorage|fetch\(/, name);
   }
 });
+test("past the VPN company, the networks in between see the VPN's customer and not Dana by name", () => {
+  assert.match(T.sees("between", { lock: true, vpn: true }).say, /^Sees that someone using the VPN/);
+  assert.match(T.sees("between", { lock: true, vpn: false }).say, /^Sees that Dana/);
+  assert.match(T.sees("vpn", { lock: true, vpn: true }).say, /^Sees that Dana/);
+});
