@@ -111,7 +111,7 @@ Ideas spread faster (religion, science)
 
 <details><summary>Answer</summary>
 
-Many answers work. For line 2: "Why were books rare before the press?" For lines 3 and 4: "How did the press change who could read, and what spread because of it?" A summary: "The press made books fast and cheap to copy. More people could read, and ideas travelled faster."
+Many answers work. For line 2: "Why were books rare before the press?" For lines 3 and 4: "How did the press change who could read, and what spread because of it?" A summary: "The press made books fast and cheap to copy. More people could read, and ideas traveled faster."
 
 </details>
 

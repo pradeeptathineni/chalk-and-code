@@ -16,7 +16,7 @@
 
   // Today's cards, in an order that changes from day to day
   function start() {
-    queue = box.done ? [] : shuffled(B.due(box), box.day * 7 + box.cards.length).map(({ item }) => item);
+    queue = shuffled(B.today(box), box.day * 7 + box.cards.length).map(({ item }) => item);
     shown = false;
     tally = { right: 0, wrong: 0 };
   }
@@ -25,11 +25,11 @@
     card.pile = B.after(card.pile, right);
     tally[right ? "right" : "wrong"] += 1;
     shown = false;
-    if (!queue.length) box.done = true;
+    if (!queue.length) { box.done = true; box.late = 0; }
     changed();
     $("stage").querySelector("button.primary, button")?.focus();
   }
-  function nextDay() { box.day += 1; box.done = false; start(); changed(); }
+  function nextDay() { box.day += 1; box.done = false; box.late = 0; start(); changed(); }
 
   const pilesRow = () => { const dueNow = B.duePiles(box.day), n = B.counts(box);
     return h("div", { class: "piles", id: "piles" }, B.PILES.map((p, i) => h("div", { class: `pile${dueNow.includes(p.n) ? " due" : ""}` }, h("span", { class: "small" }, `Pile ${p.n}`), h("b", { id: `pile-${p.n}` }, String(n[i])), h("span", { class: "small" }, p.say)))); };
@@ -63,7 +63,7 @@
       h("div", { class: "days", role: "list", id: "days" }, days.map((d) => h("span", { role: "listitem", class: d === box.day ? "now" : "" }, `Day ${d}`, h("br"), B.duePiles(d).join(" "))),),
       h("p", { class: "small" }, "A card in pile 3 that you miss goes back to pile 1 and comes up the very next day."),
       h("h2", {}, "Where each card is"),
-      h("ul", { class: "plain", id: "where" }, box.cards.length ? box.cards.map((card) => h("li", {}, h("span", { class: "mark" }, `Pile ${card.pile}`), ` ${card.front} `, h("span", { class: "small" }, `next on day ${B.duePiles(box.day).includes(card.pile) && !box.done && queue.includes(card) ? box.day : B.nextSeen(card.pile, box.day)}`))) : h("li", { class: "small" }, "No cards yet."))];
+      h("ul", { class: "plain", id: "where" }, box.cards.length ? box.cards.map((card) => h("li", {}, h("span", { class: "mark" }, `Pile ${card.pile}`), ` ${card.front} `, h("span", { class: "small" }, `next on day ${queue.includes(card) ? box.day : B.nextSeen(card.pile, box.day)}`))) : h("li", { class: "small" }, "No cards yet."))];
   }
 
   function cardsTab() {

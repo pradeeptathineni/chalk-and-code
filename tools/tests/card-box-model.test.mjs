@@ -52,7 +52,7 @@ test("what is kept comes back the same, and anything else handed back is dropped
   assert.deepEqual(back, box);
   assert.ok(B.words(B.unpack({}, Array.from({ length: 60 }, (_, i) => `Pile 1 | q${i} | a`).join("\n"))).length <= 8000);
   const odd = B.unpack({ day: "9e9", done: "yes" }, "Pile 7 | a | b\n<script> | x\nPile 2 | ok | fine\nPile 2 | ok | twice");
-  assert.deepEqual(odd, { day: 1, done: false, cards: [{ front: "ok", back: "fine", pile: 2 }] });
+  assert.deepEqual(odd, { day: 1, done: false, late: 0, cards: [{ front: "ok", back: "fine", pile: 2 }] });
   const full = B.fresh("blank");
   for (let i = 0; i < B.MOST; i++) B.add(full, "q".repeat(80) + i, "a".repeat(90));
   assert.ok(B.words(full).length <= 8000);
@@ -71,4 +71,21 @@ test("no study tool can print a missing part as the word null, and the box asks 
   }
   const box = readFileSync(new URL("../../content/sims/card-box/box.js", import.meta.url), "utf8");
   assert.ok(box.includes("pending !== deck") && box.includes("Press the button again"));
+});
+
+test("a card written after today's review is finished still comes up today, and only that card", () => {
+  const box = B.fresh();
+  for (const card of B.today(box)) card.pile = B.after(card.pile, true);
+  box.done = true;
+  assert.deepEqual(B.today(box), []);
+  assert.equal(B.add(box, "Why do clouds form high up?", "It is colder there"), "");
+  assert.equal(B.add(box, "How does rain start?", "Drops join and get heavy"), "");
+  assert.deepEqual(B.today(box).map((card) => card.front), ["Why do clouds form high up?", "How does rain start?"]);
+  const back = B.unpack(B.pack(box), B.words(box));
+  assert.deepEqual(B.today(back).map((card) => card.front), ["Why do clouds form high up?", "How does rain start?"]);
+  assert.equal(B.unpack({ day: 1, done: true, late: 99 }, "Pile 1 | a | b").late, 1);
+  assert.equal(B.unpack({ day: 1, done: false, late: 3 }, "Pile 1 | a | b").late, 0);
+  const early = B.fresh();
+  B.add(early, "A new one?", "Yes");
+  assert.equal(B.today(early).length, 13);
 });

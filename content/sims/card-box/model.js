@@ -26,7 +26,7 @@
     blank: { name: "My own cards", cards: [] },
   };
 
-  const fresh = (deck = "learning") => ({ day: 1, done: false, cards: (DECKS[deck] ?? DECKS.blank).cards.map(([front, back]) => ({ front, back, pile: 1 })) });
+  const fresh = (deck = "learning") => ({ day: 1, done: false, late: 0, cards: (DECKS[deck] ?? DECKS.blank).cards.map(([front, back]) => ({ front, back, pile: 1 })) });
 
   // The piles that come up on a day, counting days from 1
   const duePiles = (day) => PILES.filter((p) => day % p.every === 0).map((p) => p.n);
@@ -43,12 +43,15 @@
     if (box.cards.length >= MOST) return `The box holds ${MOST} cards. Take one out first.`;
     if (box.cards.some((c) => c.front === card.front)) return "That question is already in the box.";
     box.cards.push(card);
+    if (box.done) box.late = (box.late ?? 0) + 1; // written after today's review was finished: it still comes up today
     return "";
   }
 
   // What is kept: the day and whether today's review is finished go in the state, the cards go in the words, one a line
   const words = (box) => box.cards.map((card) => `Pile ${card.pile} | ${card.front} | ${card.back}`).join("\n");
-  const pack = (box) => ({ day: box.day, done: box.done });
+  // Today's cards: the piles that are due, or, once the review is finished, only the cards written since
+  const today = (box) => (box.done ? box.cards.slice(box.cards.length - Math.min(box.late ?? 0, box.cards.length)).filter((card) => card.pile === 1) : due(box));
+  const pack = (box) => ({ day: box.day, done: box.done, late: box.late ?? 0 });
   function unpack(state, text) {
     const box = { day: 1, done: false, cards: [] };
     const day = Number(state?.day);
@@ -60,8 +63,10 @@
       const front = clean(found[2]), back = clean(found[3]);
       if (front && back && !box.cards.some((c) => c.front === front)) box.cards.push({ front, back, pile: Number(found[1]) });
     }
+    const late = Number(state?.late);
+    box.late = box.done && Number.isInteger(late) && late >= 0 ? Math.min(late, box.cards.length) : 0;
     return box;
   }
 
-  globalThis.BoxModel = { PILES, MOST, LONG, DECKS, clean, fresh, duePiles, due, nextSeen, after, counts, add, words, pack, unpack };
+  globalThis.BoxModel = { PILES, MOST, LONG, DECKS, clean, fresh, duePiles, due, nextSeen, after, counts, add, today, words, pack, unpack };
 })();
