@@ -481,6 +481,23 @@
       "href": "tracks/electricity/04-voltage-current-resistance/03-led-resistor"
     },
     {
+      "id": "electricity.voltage-current-resistance.power-and-energy",
+      "type": "lesson",
+      "label": "Power and energy: watts and kilowatt-hours",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "voltage-current-resistance",
+      "summary": "Work out how fast a circuit uses energy, how much it uses over time, and what that costs on a bill.",
+      "href": "tracks/electricity/04-voltage-current-resistance/04-power-and-energy"
+    },
+    {
+      "id": "sim.power-meter",
+      "type": "sim",
+      "label": "power-meter",
+      "href": "sims/power-meter/index.html"
+    },
+    {
       "id": "unit.electricity.parts-with-personality",
       "type": "unit",
       "label": "parts-with-personality"
@@ -3138,6 +3155,21 @@
     {
       "source": "electricity.voltage-current-resistance.led-resistor",
       "target": "sim.ohms-law",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.power-and-energy",
+      "target": "unit.electricity.voltage-current-resistance",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.voltage-current-resistance.power-and-energy",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.power-and-energy",
+      "target": "sim.power-meter",
       "type": "uses-sim"
     },
     {
