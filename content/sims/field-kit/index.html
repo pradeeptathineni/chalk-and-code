@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The field kit</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      #say, #verdict { margin: 6px 0 0; min-height: 2.8em; }
+      .pick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+      .buttons button[aria-pressed="true"] { border-color: var(--chalk-yellow); box-shadow: inset 0 -3px 0 var(--chalk-yellow); }
+      #ask { font-size: 1.1rem; margin: 0; }
+      #book table, #file table { border-collapse: collapse; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+      #book th, #book td, #file th, #file td { text-align: left; padding: 2px 12px 2px 0; vertical-align: top; overflow-wrap: anywhere; }
+      #book table, #file table { width: 100%; table-layout: auto; }
+      @media (max-width: 480px) { #file th:nth-child(2), #file td:nth-child(2) { display: none; } #book th, #book td, #file th, #file td { padding-right: 8px; font-size: 0.9rem; } }
+      #book th, #file th { font-weight: 600; color: var(--chalk-dim); }
+      .claim { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+      .claim select, .claim input { font: inherit; padding: 5px 8px; border-radius: 6px; border: 1px solid var(--chalk-dim); background: transparent; color: var(--chalk); }
+      .claim select option { color: #1f2a24; }
+      .claim input { flex: 1 1 16rem; min-width: 0; }
+      .claim label { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; flex: 1 1 100%; }
+      h2 { font-size: 1.05rem; margin: 8px 0 0; font-weight: 600; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>The field kit</h1>
+      <p class="hint">An ordinary room hides six things nobody can see. You have six instruments. For each one, measure a control, measure the suspects, and file what the readings show. Five findings fill the file.</p>
+      <div class="pick buttons" id="stations" role="group" aria-label="Instrument"></div>
+      <p id="ask"></p>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="pick buttons" id="targets" role="group" aria-label="Point the instrument at"></div>
+      <div id="book"></div>
+      <div class="claim">
+        <label>The readings say it is <select id="claim" aria-label="What the readings say it is"></select></label>
+        <label>Why that counts, in your words <input id="words" maxlength="160" autocomplete="off" /></label>
+        <span class="buttons"><button type="button" class="primary" id="fileIt">File this finding</button><button type="button" id="clear">Clear this logbook</button></span>
+      </div>
+      <p class="hint" id="verdict" aria-live="polite"></p>
+      <h2>The evidence file</h2>
+      <div id="file"></div>
+      <div class="buttons" id="keep"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

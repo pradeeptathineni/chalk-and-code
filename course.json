@@ -637,12 +637,30 @@
       ]
     },
     {
+      "id": "invisible-world.lenses",
+      "title": "Lenses: small things and far things (The invisible world)",
+      "lessons": [
+        "invisible-world.lenses.bending-light",
+        "invisible-world.lenses.lenses-and-the-magnifier",
+        "invisible-world.lenses.the-microscope"
+      ]
+    },
+    {
       "id": "invisible-world.radioactivity",
       "title": "Radioactivity (The invisible world)",
       "lessons": [
         "invisible-world.radioactivity.unstable-atoms",
         "invisible-world.radioactivity.half-life",
         "invisible-world.radioactivity.living-with-radiation"
+      ]
+    },
+    {
+      "id": "invisible-world.the-evidence-file",
+      "title": "The evidence file (The invisible world)",
+      "lessons": [
+        "invisible-world.the-evidence-file.what-counts-as-evidence",
+        "invisible-world.the-evidence-file.work-the-room",
+        "invisible-world.the-evidence-file.write-the-file"
       ]
     },
     {
