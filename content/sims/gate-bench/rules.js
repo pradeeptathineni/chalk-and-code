@@ -58,7 +58,9 @@ const TASKS = {
     group: "choosing", title: "One bit of the ALU", made: "one slice of the ALU",
     goal: "Sum and Carry out add A, B and Carry in. When Subtract is 1, B is flipped first.",
     inputs: ["A", "B", "Carry in", "Subtract"], outputs: ["Sum", "Carry out"], offer: ["NOT", "AND", "OR", "XOR"],
-    H: 520, ins: [70, 190, 310, 430], outs: [130, 390], at: [[160, 130], [160, 390], [290, 130], [290, 390], [420, 130], [420, 390]],
+    // Laid out by depth, so every wire runs left to right in a gap and none passes behind a box: slot 1 feeds the middle
+    // column, the middle column feeds the right one, and the carry's OR gate sits under the gate that feeds it.
+    H: 520, ins: [150, 410, 50, 470], outs: [90, 400], at: [[148, 440], [268, 230], [388, 90], [268, 380], [388, 190], [388, 400]],
     want: ({ A, B, "Carry in": c, Subtract }) => { const b = B ^ Subtract; return { Sum: A ^ b ^ c, "Carry out": (A & b) | (c & (A ^ b)) }; },
   },
   latch: {
@@ -261,7 +263,29 @@ function wiring(task, circuit) {
   return [...lines, ...spec.outputs.map((name, j) => `${name} comes from ${from(circuit.outs[j])}.`)];
 }
 
-const GateBench = { KINDS, TASKS, tasksIn, blank, fresh, settle, check, pack, unpack, wiring, inputWords };
+// The bench's picture: its width, the size of a slot's box, and where a wire leaves an input lamp and reaches an output lamp
+const LAYOUT = { W: 540, w: 96, h: 70, inX: 72, outX: 468 };
+// Where a wire from a source starts: the right edge of an input lamp or of a slot's box
+const wireStart = (task, source) => (source[0] === "i" ? [LAYOUT.inX, TASKS[task].ins[Number(source.slice(1))]] : [TASKS[task].at[Number(source.slice(1))][0] + LAYOUT.w / 2, TASKS[task].at[Number(source.slice(1))][1]]);
+// True when the straight piece from a to b (level or upright) passes behind any slot's box
+const blocked = (task, a, b) => TASKS[task].at.some(([x, y]) => Math.max(a[0], b[0]) > x - LAYOUT.w / 2 && Math.min(a[0], b[0]) < x + LAYOUT.w / 2 && Math.max(a[1], b[1]) > y - LAYOUT.h / 2 && Math.min(a[1], b[1]) < y + LAYOUT.h / 2);
+
+// The path of a wire from a source to the point `to`, as { curve: [four points] } or { line: [points] }.
+// A wire that runs forward is one smooth curve that never doubles back. A wire that has to run back, to a slot beside or
+// behind its source, steps out to the right, travels along a level lane that is clear of every box, and comes in from the left.
+function wirePath(task, source, to) {
+  const from = wireStart(task, source);
+  const across = to[0] - from[0];
+  if (across > 0) return { curve: [from, [from[0] + across / 2, from[1]], [to[0] - across / 2, to[1]], to] };
+  const out = from[0] + 13, back = to[0] - 13, middle = (from[1] + to[1]) / 2;
+  // Lanes to try: halfway between the two ends, then just above and just below every box, nearest first
+  const lanes = [middle, ...TASKS[task].at.flatMap(([, y]) => [y - LAYOUT.h / 2 - 12, y + LAYOUT.h / 2 + 12])].sort((a, b) => Math.abs(a - middle) - Math.abs(b - middle));
+  const clear = (lane) => !blocked(task, [out, from[1]], [out, lane]) && !blocked(task, [out, lane], [back, lane]) && !blocked(task, [back, lane], [back, to[1]]);
+  const lane = lanes.find(clear) ?? middle;
+  return { line: [from, [out, from[1]], [out, lane], [back, lane], [back, to[1]], to] };
+}
+
+const GateBench = { KINDS, TASKS, LAYOUT, tasksIn, blank, fresh, settle, check, pack, unpack, wiring, inputWords, wirePath };
 
 // Lets a test load this file with Node; in a page it is a plain script and `GateBench` is a global
 if (typeof module !== "undefined") module.exports = GateBench;
