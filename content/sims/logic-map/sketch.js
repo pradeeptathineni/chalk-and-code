@@ -14,14 +14,14 @@ const W = 540;
 function heightNow() {
   if (view === "table") return TV.top + M.rowsOf(n) * TV.step - 8;
   if (view === "rules") return RV.top + M.rowsOf(rule.inputs) * RV.step + 6;
-  return MV.y + M.mapShape(n).rows * MV.cell + 72 + (n === 4 ? 6 : 4) * 26;
+  return MV.y + M.mapShape(n).rows * MV.cell + 76 + (n === 4 ? 6 : 4) * 32;
 }
 // Table view: input columns, the output column, then the gates
 const TV = { top: 76, step: 56, ins: [36, 76, 116, 156], q: 208, and: 336, or: 440, lamp: 506 };
 // Map view: where the grid starts and the size of a cell
-const MV = { x: 150, y: 112, cell: 78 };
+const MV = { x: 122, y: 112, cell: 100 };
 // Rules view: the row of headings and the rows under it
-const RV = { top: 150, step: 36, ins: [60, 100, 140], left: 250, right: 370, mark: 470 };
+const RV = { top: 168, step: 46, ins: [50, 100, 150], left: 258, right: 366, mark: 468 };
 
 const M = LogicMap;
 const VIEWS = ["table", "rules", "map"];
@@ -31,9 +31,9 @@ const TITLES = {
   map: "The map that shrinks a circuit",
 };
 const HINTS = {
-  table: "Tap a row's output to flip it between 0 and 1. Every row that is 1 gets its own AND gate. A letter with a bar over it goes in through a NOT. Tap a row's inputs, or use the input buttons, to send those inputs through the circuit.",
-  rules: "Two circuits, written in words. Choose a pair, then test rows: tap a row, or use the input buttons. A row fills in when you test it. <b>T</b> tests every row.",
-  map: "The same table, laid out so that neighbors differ in one input. Tap cells to pick them, then press <b>Circle the picked cells</b>. A circle holds only 1s, in a rectangle of 1, 2, 4, 8 or 16 cells, and may wrap around an edge. Keys: arrows move, <b>Space</b> picks, <b>Enter</b> circles, <b>U</b> undoes, <b>S</b> starts over.",
+  table: "Tap an output to flip it. Each row that is 1 gets its own AND gate; a bar over a letter means it goes in through a NOT. Tap a row's inputs to send them through the circuit.",
+  rules: "Two circuits. Choose a pair, then tap a row to test it. <b>T</b> tests every row.",
+  map: "Tap 1s to pick them, then press <b>Circle the picked cells</b>. A circle is a rectangle of 1, 2, 4, 8 or 16 cells, all 1s, and may wrap around an edge. Keys: arrows, <b>Space</b> picks, <b>Enter</b> circles.",
 };
 const START = { table: "vote", map: "vote" };
 
@@ -407,7 +407,7 @@ new p5((p) => {
     const ys = [...Array(rows).keys()].map((r) => TV.top + r * TV.step);
     p.noStroke();
     p.textAlign(p.CENTER, p.CENTER);
-    p.textSize(20);
+    p.textSize(24);
     p.fill(Chalk.blue);
     for (let i = 0; i < n; i++) p.text(M.NAMES[i], TV.ins[i], 30);
     p.fill(Chalk.yellow);
@@ -449,12 +449,12 @@ new p5((p) => {
       }
       p.noStroke();
       p.textAlign(p.CENTER, p.CENTER);
-      p.textSize(22);
+      p.textSize(26);
       p.fill(here ? Chalk.chalk : Chalk.dim);
       for (let i = 0; i < n; i++) p.text(M.bitOf(r, i, n), TV.ins[i], y);
       cell(TV.q, y, outputs[r], Chalk.yellow, 44, 38, outputs[r] === 1);
       if (!outputs[r]) return;
-      barred(M.termOfRow(r, n), TV.and - 60, y, 19, here ? Chalk.yellow : Chalk.chalk);
+      barred(M.termOfRow(r, n), TV.and - 62, y, 22, here ? Chalk.yellow : Chalk.chalk);
       p.stroke(here ? Chalk.yellow : Chalk.dim);
       p.strokeWeight(2);
       p.line(TV.and - 30, y, TV.and - 20, y);
@@ -500,28 +500,28 @@ new p5((p) => {
     const rows = M.rowsOf(rule.inputs);
     p.noStroke();
     p.textAlign(p.LEFT, p.TOP);
-    p.textSize(17);
+    p.textSize(18);
     p.fill(Chalk.dim);
-    p.text("Left", 24, 14);
-    p.text("Right", 24, 60);
-    p.textSize(21);
+    p.text("Left", 24, 10);
+    p.text("Right", 24, 64);
+    p.textSize(24);
     p.fill(Chalk.blue);
-    p.text(rule.left, 24, 36);
+    p.text(rule.left, 24, 32);
     p.fill(Chalk.pink);
-    p.text(rule.right, 24, 80);
+    p.text(rule.right, 24, 86);
     p.textAlign(p.CENTER, p.CENTER);
-    p.textSize(19);
+    p.textSize(22);
     p.fill(Chalk.chalk);
-    for (let i = 0; i < rule.inputs; i++) p.text(M.NAMES[i], RV.ins[i], RV.top - 32);
+    for (let i = 0; i < rule.inputs; i++) p.text(M.NAMES[i], RV.ins[i], RV.top - 36);
     p.fill(Chalk.blue);
-    p.text("Left", RV.left, RV.top - 32);
+    p.text("Left", RV.left, RV.top - 36);
     p.fill(Chalk.pink);
-    p.text("Right", RV.right, RV.top - 32);
+    p.text("Right", RV.right, RV.top - 36);
     p.fill(Chalk.dim);
-    p.text("Same?", RV.mark, RV.top - 32);
+    p.text("Same?", RV.mark, RV.top - 36);
     p.stroke(Chalk.dim);
     p.strokeWeight(1);
-    p.line(30, RV.top - 16, W - 30, RV.top - 16);
+    p.line(20, RV.top - 20, W - 20, RV.top - 20);
     for (let r = 0; r < rows; r++) {
       const y = RV.top + r * RV.step;
       const here = r === row;
@@ -530,11 +530,11 @@ new p5((p) => {
       if (here) {
         p.noStroke();
         p.fill(SimKit.fade(p, Chalk.yellow, 34));
-        p.rect(30, y - RV.step / 2 + 2, W - 60, RV.step - 4, 8);
+        p.rect(16, y - RV.step / 2 + 2, W - 32, RV.step - 4, 8);
       }
       p.noStroke();
       p.textAlign(p.CENTER, p.CENTER);
-      p.textSize(21);
+      p.textSize(26);
       p.fill(here ? Chalk.chalk : Chalk.dim);
       got.ins.forEach((v, i) => p.text(v, RV.ins[i], y));
       p.fill(known ? Chalk.blue : Chalk.dim);
@@ -543,7 +543,7 @@ new p5((p) => {
       p.text(known ? got.right : "?", RV.right, y);
       if (known) {
         p.fill(got.same ? Chalk.green : Chalk.yellow);
-        p.textSize(17);
+        p.textSize(21);
         p.text(got.same ? "same" : "differs", RV.mark, y);
       }
     }
@@ -557,12 +557,12 @@ new p5((p) => {
     p.noStroke();
     p.textAlign(p.CENTER, p.CENTER);
     p.fill(Chalk.blue);
-    p.textSize(19);
-    p.text(names.slice(side), x0 + (cols * s) / 2, y0 - 68);
-    p.text(names.slice(0, side), x0 - 96, y0 + (rows * s) / 2);
+    p.textSize(24);
+    p.text(names.slice(side), x0 + (cols * s) / 2, y0 - 76);
+    p.text(names.slice(0, side), x0 - 94, y0 + (rows * s) / 2);
     p.fill(Chalk.chalk);
-    p.textSize(18);
-    labels.top.forEach((t, x) => p.text(t, x0 + x * s + s / 2, y0 - 26));
+    p.textSize(24);
+    labels.top.forEach((t, x) => p.text(t, x0 + x * s + s / 2, y0 - 30));
     labels.side.forEach((t, y) => p.text(t, x0 - 40, y0 + y * s + s / 2));
     const tints = [Chalk.blue, Chalk.pink, Chalk.green, Chalk.yellow];
     for (let y = 0; y < rows; y++) {
@@ -575,7 +575,7 @@ new p5((p) => {
         p.rect(cx, cy, s, s);
         p.noStroke();
         p.fill(outputs[r] ? Chalk.chalk : Chalk.dim);
-        p.textSize(outputs[r] ? 30 : 24);
+        p.textSize(outputs[r] ? 40 : 32);
         p.textAlign(p.CENTER, p.CENTER);
         p.text(outputs[r], cx + s / 2, cy + s / 2);
       }
@@ -585,7 +585,7 @@ new p5((p) => {
     // at the far edge, which is how a circle that wraps around is shown.
     circles.forEach((term, k) => {
       const has = (y, x) => M.termIs(term, M.rowAt(y, x, n), n);
-      const inset = 5 + (k % 4) * 4;
+      const inset = 6 + (k % 4) * 5;
       p.stroke(tints[k % 4]);
       p.strokeWeight(3);
       for (let y = 0; y < rows; y++) {
@@ -625,22 +625,22 @@ new p5((p) => {
     const listY = y0 + rows * s + 34;
     p.noStroke();
     p.textAlign(p.LEFT, p.CENTER);
-    p.textSize(16);
+    p.textSize(21);
     p.fill(Chalk.dim);
     p.text(circles.length ? "Each circle is one AND gate:" : "No circles yet.", 30, listY);
     circles.slice(0, n === 4 ? 5 : 4).forEach((term, k) => {
-      const y = listY + 28 + k * 26;
+      const y = listY + 34 + k * 32;
       p.noStroke();
       p.fill(tints[k % 4]);
       p.rect(30, y - 8, 16, 16, 3);
       p.fill(Chalk.chalk);
-      p.textSize(17);
+      p.textSize(21);
       p.text(`${M.termText(term)}   (${plural(M.rowsOfTerm(term, n).length, "cell")})`, 56, y);
     });
     const shown = n === 4 ? 5 : 4;
     if (circles.length > shown) {
       p.fill(Chalk.dim);
-      p.text(`and ${circles.length - shown} more, listed under the drawing`, 56, listY + 28 + shown * 26);
+      p.text(`and ${circles.length - shown} more, listed under the drawing`, 56, listY + 34 + shown * 32);
     }
   }
 
