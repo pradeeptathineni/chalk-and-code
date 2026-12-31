@@ -5,8 +5,9 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
+import { SOLUTIONS } from "./fixtures/pad-solutions.mjs";
 
-for (const f of ["py-read", "py-run", "turtle", "starters"]) await import(new URL(`../content/sims/code-pad/${f}.js`, import.meta.url));
+for (const f of ["py-read", "py-run", "turtle", "starters", "checks"]) await import(new URL(`../content/sims/code-pad/${f}.js`, import.meta.url));
 const { Py } = globalThis;
 const cases = JSON.parse(readFileSync(new URL("./fixtures/py-cases.json", import.meta.url), "utf8"));
 const error = (source, options) => { const e = Py.run(source, options).error; return e ? `${e.type}@${e.line}` : "none"; };
@@ -107,5 +108,32 @@ test("every lesson program runs here, passes its own tests, and is Python that r
     if (!s.broken) assert.ok(!r.error || r.error.type === "EOFError", `${mode}: ${r.error?.type}: ${r.error?.message} (line ${r.error?.line})`);
     if (r.machine && !s.broken) for (const name of r.machine.names().functions.filter((n) => n.startsWith("test_"))) if (!s.failing) assert.equal(Py.callIn(r.machine, name, []).error, null, `${mode}: ${name}`);
     if (python && !s.broken) assert.equal(spawnSync("python3", ["-c", "import ast, sys; ast.parse(sys.stdin.read())"], { input: s.code }).status, 0, `${mode} is not valid Python`);
+  }
+});
+
+test("every exercise can be finished, and isn't finished before the learner starts", () => {
+  const { check } = globalThis.PadChecks;
+  for (const [mode, s] of Object.entries(globalThis.PAD_STARTERS)) {
+    if (!s.checks || mode === "project") continue;
+    assert.ok(SOLUTIONS[mode], `${mode} has checks but no solution in tools/fixtures/pad-solutions.mjs`);
+    for (const c of s.checks) { const r = check(c, SOLUTIONS[mode], s); assert.ok(r.pass, `${mode}: the solution fails "${c.say}" ${r.note ?? ""}`); }
+    assert.ok(s.checks.some((c) => !check(c, s.code, s).pass), `${mode}: the starting program already passes every check`);
+  }
+  const project = globalThis.PAD_STARTERS.project;
+  assert.ok(project.checks.some((c) => !check(c, project.code, project).pass));
+  for (const c of project.checks) for (const example of ["project-quiz", "project-catch"]) { const e = globalThis.PAD_STARTERS[example]; if (!c.lacks) assert.ok(check(c, e.code, e).pass, `${example} fails "${c.say}"`); }
+});
+
+test("every Python example in the coding lessons does in the pad what it does in real Python", () => {
+  const lessons = JSON.parse(readFileSync(new URL("./fixtures/py-lessons.json", import.meta.url), "utf8"));
+  assert.ok(lessons.length > 50);
+  for (const c of lessons) {
+    const r = Py.run(c.src, { inputs: c.typed, seed: 1 }), where = `${c.file} example ${c.n}`;
+    if (c.skip) { assert.ok(!r.error || r.error.type !== "SyntaxError", `${where}: ${r.error?.message}`); continue; }
+    const mine = r.error ? r.error.type : "", theirs = c.err.split(":")[0];
+    if (theirs === "ModuleNotFoundError" || theirs === "FileNotFoundError") continue;
+    assert.equal(mine, theirs, `${where}: Python says "${c.err}", the pad says "${mine}: ${r.error?.message}" (line ${r.error?.line})`);
+    // What a person types shows on the pad's screen but not in Python's own output
+    if (!c.random && !c.typed.length) assert.equal(r.out, c.out, where);
   }
 });

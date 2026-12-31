@@ -16,6 +16,115 @@ for count in range(3):
 `,
   },
 
+  // ---- Unit 8: lists and text
+  lists: {
+    title: "Code pad: a list of scores",
+    task: "Do the three tasks in the comments, then press Check my work. Step shows the list after every line.",
+    code: `scores = [7, 3, 8]
+print(scores[0])
+print(len(scores))
+
+# 1. Add 9 to the end of the list.
+
+# 2. Change the first score to 10.
+
+# 3. Print the last score.
+`,
+    checks: [
+      { say: "scores ends up as [10, 3, 8, 9].", name: "scores", want: [10, 3, 8, 9] },
+      { say: "The last thing printed is the last score, 9.", prints: "(^|\\n)9\\n$" },
+    ],
+    done: "You made a list longer, changed an item in place, and read from the end.",
+  },
+
+  "list-loops": {
+    title: "Code pad: total and biggest",
+    task: "biggest has a bug, and total is not written yet. Fix one, write the other, without using sum or max.",
+    code: `def biggest(numbers):
+    best = 0
+    for n in numbers:
+        if n > best:
+            best = n
+    return best
+
+
+def total(numbers):
+    # Write this one. Start at 0 and add each number.
+    return 0
+
+
+print(biggest([3, 9, 2]))
+print(total([3, 4, 5]))
+`,
+    checks: [
+      { say: "biggest([3, 9, 2]) gives 9.", call: "biggest", args: [[3, 9, 2]], want: 9 },
+      { say: "biggest([-5, -2, -9]) gives -2.", call: "biggest", args: [[-5, -2, -9]], want: -2 },
+      { say: "total([3, 4, 5]) gives 12.", call: "total", args: [[3, 4, 5]], want: 12 },
+      { say: "total([]) gives 0.", call: "total", args: [[]], want: 0 },
+      { say: "It doesn't lean on sum or max.", lacks: "\\b(sum|max)\\(" },
+    ],
+    done: "Total and best-so-far are two of the four patterns. You will use them in every program from here on.",
+  },
+
+  text: {
+    title: "Code pad: cleaning up text",
+    task: "Make same ignore capitals and spaces around an answer, and write initials. Then press Check my work.",
+    code: `def same(answer, expected):
+    return answer == expected
+
+
+def initials(name):
+    # "ada lovelace" should give "AL"
+    return ""
+
+
+print(same("Paris", " paris "))
+print(initials("ada lovelace"))
+`,
+    checks: [
+      { say: 'same("Paris", " paris ") gives True.', call: "same", args: ["Paris", " paris "], want: true },
+      { say: 'same("Paris", "London") gives False.', call: "same", args: ["Paris", "London"], want: false },
+      { say: 'initials("ada lovelace") gives "AL".', call: "initials", args: ["ada lovelace"], want: "AL" },
+      { say: 'initials("Katherine Coleman Johnson") gives "KCJ".', call: "initials", args: ["Katherine Coleman Johnson"], want: "KCJ" },
+    ],
+    done: "strip, lower, and split are the three methods you will reach for most.",
+  },
+
+  grids: {
+    title: "Code pad: a board of squares",
+    task: "Step to watch row and col. Then make count_in count a mark, and write show to print the board.",
+    code: `grid = [
+    ["X", "O", "X"],
+    [".", "X", "O"],
+    ["O", ".", "X"],
+]
+
+for row in range(3):
+    for col in range(3):
+        print(row, col, grid[row][col])
+
+
+def count_in(grid, mark):
+    # Count the squares that hold mark.
+    return 0
+
+
+def show(grid):
+    # Print each row on its own line, like XOX
+    pass
+
+
+show(grid)
+print(count_in(grid, "X"))
+`,
+    checks: [
+      { say: 'count_in(grid, "X") gives 4.', call: "count_in", args: [[["X", "O", "X"], [".", "X", "O"], ["O", ".", "X"]], "X"], want: 4 },
+      { say: 'count_in works on a board of another size.', call: "count_in", args: [[["O", "O"], ["O", "X"], ["O", "O"]], "O"], want: 5 },
+      { say: "show prints the three rows as XOX, .XO, and O.X.", prints: "XOX\\n\\.XO\\nO\\.X\\n" },
+    ],
+    done: "Rows first, then columns. Every board game, picture, and spreadsheet is a grid like this one.",
+  },
+
   // ---- The final project. The course ends with a program of the learner's own, shaped like this
   project: {
     title: "Your own program",

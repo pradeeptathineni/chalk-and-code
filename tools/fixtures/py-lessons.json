@@ -1,0 +1,776 @@
+[
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/01-print.md",
+  "n": 0,
+  "src": "print(\"2 + 3\")\nprint(2 + 3)\n",
+  "typed": [],
+  "out": "2 + 3\n5\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/01-print.md",
+  "n": 1,
+  "src": "print(\"2 + 3\")\nprint(2 + 3)\nprint(\"Total:\", 4 * 5)\n",
+  "typed": [],
+  "out": "2 + 3\n5\nTotal: 20\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/01-print.md",
+  "n": 2,
+  "src": "print(2 * 3, \"cats\")\nprint(4 + 5)\nprint(\"Done\")\n",
+  "typed": [],
+  "out": "6 cats\n9\nDone\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/01-print.md",
+  "n": 3,
+  "src": "print(\"+----+\")\nprint(\"|    |\")\nprint(\"+----+\")\n",
+  "typed": [],
+  "out": "+----+\n|    |\n+----+\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/02-variables.md",
+  "n": 0,
+  "src": "score = 0\nscore = score + 5\nscore += 2\nprint(\"score is\", score)\n",
+  "typed": [],
+  "out": "score is 7\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/02-variables.md",
+  "n": 1,
+  "src": "a = 4\nb = a\na = 9\nprint(a, b)\n",
+  "typed": [],
+  "out": "9 4\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/02-variables.md",
+  "n": 2,
+  "src": "coins = 10\nsaved = coins\ncoins -= 3\ncoins = coins * 2\nprint(coins, saved)\n",
+  "typed": [],
+  "out": "14 10\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/02-variables.md",
+  "n": 3,
+  "src": "a = \"3\"\nb = \"4\"\nprint(a + b)\nprint(int(a) + int(b))\n",
+  "typed": [],
+  "out": "34\n7\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/02-variables.md",
+  "n": 4,
+  "src": "left = 1\nright = 2\nspare = left\nleft = right\nright = spare\nprint(left, right)\n",
+  "typed": [],
+  "out": "2 1\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/03-if.md",
+  "n": 0,
+  "src": "score = 82\n\nif score >= 95:\n    print(\"gold\")\nelif score >= 70:\n    print(\"silver\")\nelse:\n    print(\"try again\")\nprint(\"done\")\n",
+  "typed": [],
+  "out": "silver\ndone\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/03-if.md",
+  "n": 1,
+  "src": "n = 14\n\nif n % 2 == 0:\n    print(\"even\")\nelse:\n    print(\"odd\")\n\nif n > 10:\n    print(\"big\")\n",
+  "typed": [],
+  "out": "even\nbig\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/03-if.md",
+  "n": 2,
+  "src": "age = 10\nif age < 8:\n    print(\"shallow\")\nelif age <= 10:\n    print(\"middle\")\nelse:\n    print(\"deep\")\n",
+  "typed": [],
+  "out": "middle\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/03-if.md",
+  "n": 3,
+  "src": "age = 12\nif age < 5:\n    print(\"free\")\nelif age <= 12:\n    print(\"USD 3\")\nelse:\n    print(\"USD 6\")\n",
+  "typed": [],
+  "out": "USD 3\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/03-if.md",
+  "n": 4,
+  "src": "x = 0\nif x > 0:\n    print(\"positive\")\nelif x < 0:\n    print(\"negative\")\nelse:\n    print(\"zero\")\n",
+  "typed": [],
+  "out": "zero\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/03-if.md",
+  "n": 5,
+  "src": "for year in [2024, 2100, 2000]:\n    if year % 400 == 0:\n        print(year, \"leap\")\n    elif year % 100 == 0:\n        print(year, \"not leap\")\n    elif year % 4 == 0:\n        print(year, \"leap\")\n    else:\n        print(year, \"not leap\")\n",
+  "typed": [],
+  "out": "2024 leap\n2100 not leap\n2000 leap\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/04-for-and-while.md",
+  "n": 0,
+  "src": "for i in range(5):\n    print(i, end=\" \")\nprint()\nfor i in range(1, 6):\n    print(i, end=\" \")\nprint()\n",
+  "typed": [],
+  "out": "0 1 2 3 4 \n1 2 3 4 5 \n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/04-for-and-while.md",
+  "n": 1,
+  "src": "time_left = 3\nwhile time_left > 0:\n    print(time_left)\n    time_left -= 1\nprint(\"Time!\")\n",
+  "typed": [],
+  "out": "3\n2\n1\nTime!\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/04-for-and-while.md",
+  "n": 2,
+  "src": "total = 0\nfor n in range(1, 5):\n    total += n\n    print(n, total)\n",
+  "typed": [],
+  "out": "1 1\n2 3\n3 6\n4 10\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/04-for-and-while.md",
+  "n": 3,
+  "src": "total = 0\nn = 1\nwhile n <= 4:\n    total += n\n    n += 1\nprint(total)\n",
+  "typed": [],
+  "out": "10\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/04-for-and-while.md",
+  "n": 4,
+  "src": "n = 1\ndoubles = 0\nwhile n <= 100:\n    n = n * 2\n    doubles += 1\nprint(n, doubles)\n",
+  "typed": [],
+  "out": "128 7\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/04-for-and-while.md",
+  "n": 5,
+  "src": "for i in range(3):\n    print(\"*\" * (i + 1))\n",
+  "typed": [],
+  "out": "*\n**\n***\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/04-for-and-while.md",
+  "n": 6,
+  "src": "for k in range(1, 11):\n    print(7, \"x\", k, \"=\", 7 * k)\n",
+  "typed": [],
+  "out": "7 x 1 = 7\n7 x 2 = 14\n7 x 3 = 21\n7 x 4 = 28\n7 x 5 = 35\n7 x 6 = 42\n7 x 7 = 49\n7 x 8 = 56\n7 x 9 = 63\n7 x 10 = 70\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/04-for-and-while.md",
+  "n": 7,
+  "src": "for n in range(10, -1, -1):\n    print(n, end=\" \")\nprint()\n",
+  "typed": [],
+  "out": "10 9 8 7 6 5 4 3 2 1 0 \n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/01-naming-steps.md",
+  "n": 0,
+  "src": "def cheer():\n    print(\"Hip hip\")\n    print(\"Hooray!\")\n\nprint(\"start\")\ncheer()\ncheer()\nprint(\"end\")\n",
+  "typed": [],
+  "out": "start\nHip hip\nHooray!\nHip hip\nHooray!\nend\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/01-naming-steps.md",
+  "n": 1,
+  "src": "def chorus():\n    print(\"Row, row\")\n    print(\"down the stream\")\n\nprint(\"Verse one\")\nchorus()\nprint(\"Verse two\")\nchorus()\n",
+  "typed": [],
+  "out": "Verse one\nRow, row\ndown the stream\nVerse two\nRow, row\ndown the stream\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/01-naming-steps.md",
+  "n": 2,
+  "src": "def line():\n    print(\"-\" * 10)\n\nline()\nprint(\"menu\")\nline()\n",
+  "typed": [],
+  "out": "----------\nmenu\n----------\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/01-naming-steps.md",
+  "n": 3,
+  "src": "def a():\n    print(\"A\")\n\ndef b():\n    a()\n    print(\"B\")\n\nb()\na()\n",
+  "typed": [],
+  "out": "A\nB\nA\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/01-naming-steps.md",
+  "n": 4,
+  "src": "def stairs():\n    for i in range(1, 4):\n        print(\"#\" * i)\n\nstairs()\nstairs()\n",
+  "typed": [],
+  "out": "#\n##\n###\n#\n##\n###\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/01-naming-steps.md",
+  "n": 5,
+  "src": "def wash():\n    print(\"brush teeth\")\n\ndef dress():\n    print(\"put on clothes\")\n\ndef pack():\n    print(\"pack bag\")\n\ndef main():\n    wash()\n    dress()\n    pack()\n\nmain()\n",
+  "typed": [],
+  "out": "brush teeth\nput on clothes\npack bag\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/02-inputs-and-outputs.md",
+  "n": 0,
+  "src": "def area(width, height):\n    return width * height\n\nroom = area(4, 3)\nrug = area(2, 1)\nprint(room - rug)\n",
+  "typed": [],
+  "out": "10\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/02-inputs-and-outputs.md",
+  "n": 1,
+  "src": "def price(tickets):\n    total = 8 * tickets\n    if tickets >= 4:\n        total -= 5\n    return total\n\nprint(price(3))\nprint(price(4))\n",
+  "typed": [],
+  "out": "24\n27\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/02-inputs-and-outputs.md",
+  "n": 2,
+  "src": "def bigger(a, b):\n    if a > b:\n        return a\n    return b\n\nprint(bigger(3, 9), bigger(7, 2))\n",
+  "typed": [],
+  "out": "9 7\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/02-inputs-and-outputs.md",
+  "n": 3,
+  "src": "def half(n):\n    print(\"halving\", n)\n    return n / 2\n\nx = half(10)\nprint(x)\n",
+  "typed": [],
+  "out": "halving 10\n5.0\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/02-inputs-and-outputs.md",
+  "n": 4,
+  "src": "def is_even(n):\n    return n % 2 == 0\n\nprint(is_even(6), is_even(7))\n",
+  "typed": [],
+  "out": "True False\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/02-inputs-and-outputs.md",
+  "n": 5,
+  "src": "def to_fahrenheit(c):\n    return c * 9 / 5 + 32\n\nfor c in [0, 100, -40]:\n    print(c, to_fahrenheit(c))\n",
+  "typed": [],
+  "out": "0 32.0\n100 212.0\n-40 -40.0\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/02-inputs-and-outputs.md",
+  "n": 6,
+  "src": "def stars(n):\n    return \"*\" * n\n\nfor row in range(1, 5):\n    print(stars(row))\n",
+  "typed": [],
+  "out": "*\n**\n***\n****\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/03-reusing-code.md",
+  "n": 0,
+  "src": "def area(width, height):\n    return width * height\n\ndef paint_tins(wall_area, covers):\n    return (wall_area + covers - 1) // covers\n",
+  "typed": [],
+  "out": "",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/03-reusing-code.md",
+  "n": 1,
+  "src": "import random\n\nprint(random.randint(1, 6))\n",
+  "typed": [],
+  "out": "4\n",
+  "err": "",
+  "random": true
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/03-reusing-code.md",
+  "n": 2,
+  "src": "def clamp(n, low, high):\n    if n < low:\n        return low\n    if n > high:\n        return high\n    return n\n\nassert clamp(5, 0, 10) == 5\nassert clamp(-3, 0, 10) == 0\nassert clamp(12, 0, 10) == 10\nassert clamp(10, 0, 10) == 10\n\ndef heal(health, bonus):\n    return clamp(health + bonus, 0, 100)\n\nassert heal(90, 30) == 100\nprint(\"all checks passed\")\n",
+  "typed": [],
+  "out": "all checks passed\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/03-reusing-code.md",
+  "n": 3,
+  "src": "def square(n):\n    return n * n\n\ndef hypot_squared(a, b):\n    return square(a) + square(b)\n\nassert hypot_squared(3, 4) == 25\nprint(hypot_squared(6, 8))\n",
+  "typed": [],
+  "out": "100\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/03-reusing-code.md",
+  "n": 4,
+  "src": "def average(numbers):\n    return sum(numbers) / len(numbers)\n\nassert average([4, 6, 11]) == 7\nprint(average([4, 6, 11]))\n",
+  "typed": [],
+  "out": "7.0\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/03-reusing-code.md",
+  "n": 5,
+  "src": "import random\n\ndef roll(sides):\n    return random.randint(1, sides)\n\ndef roll_many(count, sides):\n    total = 0\n    for i in range(count):\n        total += roll(sides)\n    return total\n",
+  "typed": [],
+  "out": "",
+  "err": "",
+  "random": true
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/01-lists.md",
+  "n": 0,
+  "src": "scores = [7, 3, 8]\nprint(scores)\nprint(scores[0])\nprint(scores[2])\nprint(len(scores))\n",
+  "typed": [],
+  "out": "[7, 3, 8]\n7\n8\n3\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/01-lists.md",
+  "n": 1,
+  "src": "scores = [7, 3, 8]\nscores[1] = 5\nscores.append(9)\nprint(scores)\nscores.remove(7)\nlast = scores.pop()\nprint(scores, last)\n",
+  "typed": [],
+  "out": "[7, 5, 8, 9]\n[5, 8] 9\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/01-lists.md",
+  "n": 2,
+  "src": "names = [\"Ana\", \"Bo\", \"Cy\"]\nprint(\"Bo\" in names, \"Di\" in names)\n",
+  "typed": [],
+  "out": "True False\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/01-lists.md",
+  "n": 3,
+  "src": "shopping = [\"milk\", \"eggs\"]\nshopping.append(\"rice\")\nshopping.append(\"tea\")\nshopping.remove(\"eggs\")\nprint(shopping)\nprint(len(shopping), \"things left. First:\", shopping[0])\n",
+  "typed": [],
+  "out": "['milk', 'rice', 'tea']\n3 things left. First: milk\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/01-lists.md",
+  "n": 4,
+  "src": "runners = [\"Kai\", \"Lena\", \"Mo\", \"Nia\"]\nfirst = runners[0]\nlast = runners[-1]\nprint(first, last, len(runners))\n",
+  "typed": [],
+  "out": "Kai Nia 4\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/01-lists.md",
+  "n": 5,
+  "src": "nums = [1, 2, 3]\nnums.append(nums[0] + nums[2])\nnums[0] = 10\nprint(nums)\n",
+  "typed": [],
+  "out": "[10, 2, 3, 4]\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/01-lists.md",
+  "n": 6,
+  "src": "a = [1, 2]\nb = a\nb.append(3)\nprint(a)\n",
+  "typed": [],
+  "out": "[1, 2, 3]\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/02-walking-through-a-list.md",
+  "n": 0,
+  "src": "scores = [7, 3, 8]\nfor score in scores:\n    print(score, \"points\")\n",
+  "typed": [],
+  "out": "7 points\n3 points\n8 points\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/02-walking-through-a-list.md",
+  "n": 1,
+  "src": "scores = [7, 3, 8]\ntotal = 0\nfor score in scores:\n    total = total + score\nprint(total)\n",
+  "typed": [],
+  "out": "18\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/02-walking-through-a-list.md",
+  "n": 2,
+  "src": "scores = [7, 3, 8]\nhigh = 0\nfor score in scores:\n    if score >= 7:\n        high += 1\nprint(high)\n",
+  "typed": [],
+  "out": "2\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/02-walking-through-a-list.md",
+  "n": 3,
+  "src": "temps = [-5, -2, -9]\nwarmest = temps[0]\nfor temp in temps:\n    if temp > warmest:\n        warmest = temp\nprint(warmest)\n",
+  "typed": [],
+  "out": "-2\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/02-walking-through-a-list.md",
+  "n": 4,
+  "src": "scores = [7, 3, 8]\ndoubled = []\nfor score in scores:\n    doubled.append(score * 2)\nprint(doubled)\n",
+  "typed": [],
+  "out": "[14, 6, 16]\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/02-walking-through-a-list.md",
+  "n": 5,
+  "src": "names = [\"Ana\", \"Bo\"]\nfor place, name in enumerate(names):\n    print(place + 1, name)\n",
+  "typed": [],
+  "out": "1 Ana\n2 Bo\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/02-walking-through-a-list.md",
+  "n": 6,
+  "src": "marks = [8, 0, 6, 10, 0]\ntotal = 0\ncount = 0\nfor mark in marks:\n    if mark != 0:\n        total += mark\n        count += 1\nprint(total / count)\n",
+  "typed": [],
+  "out": "8.0\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/02-walking-through-a-list.md",
+  "n": 7,
+  "src": "def short_words(words):\n    found = []\n    for word in words:\n        if len(word) < 5:\n            found.append(word)\n    return found\n\nprint(short_words([\"tree\", \"mountain\", \"sky\", \"river\"]))\n",
+  "typed": [],
+  "out": "['tree', 'sky']\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/02-walking-through-a-list.md",
+  "n": 8,
+  "src": "total = 0\nfor n in [4, 5, 6]:\n    total += n\n    print(total)\n",
+  "typed": [],
+  "out": "4\n9\n15\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/02-walking-through-a-list.md",
+  "n": 9,
+  "src": "def has_negative(numbers):\n    for n in numbers:\n        if n < 0:\n            return True\n        else:\n            return False\n",
+  "typed": [],
+  "out": "",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/02-walking-through-a-list.md",
+  "n": 10,
+  "src": "count = 0\nfor name in [\"Ana\", \"Bo\", \"Christopher\", \"Di\"]:\n    if len(name) > 2:\n        count += 1\nprint(count)\n",
+  "typed": [],
+  "out": "2\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/02-walking-through-a-list.md",
+  "n": 11,
+  "src": "def smallest(numbers):\n    best = numbers[0]\n    for n in numbers:\n        if n < best:\n            best = n\n    return best\n\nprint(smallest([4, -1, 7]))\n",
+  "typed": [],
+  "out": "-1\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/02-walking-through-a-list.md",
+  "n": 12,
+  "src": "squares = []\nfor n in range(1, 6):\n    squares.append(n * n)\nprint(squares)\n",
+  "typed": [],
+  "out": "[1, 4, 9, 16, 25]\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/02-walking-through-a-list.md",
+  "n": 13,
+  "src": "def has_negative(numbers):\n    for n in numbers:\n        if n < 0:\n            return True\n    return False\n\nprint(has_negative([3, -1, 2]), has_negative([3, 2]))\n",
+  "typed": [],
+  "out": "True False\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/03-working-with-text.md",
+  "n": 0,
+  "src": "name = \"ana\"\nname.upper()\nprint(name)\nname = name.upper()\nprint(name)\n",
+  "typed": [],
+  "out": "ana\nANA\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/03-working-with-text.md",
+  "n": 1,
+  "src": "word = \"python\"\nprint(len(word), word[0], word[-1])\nfor letter in \"abc\":\n    print(letter)\n",
+  "typed": [],
+  "out": "6 p n\na\nb\nc\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/03-working-with-text.md",
+  "n": 2,
+  "src": "word = \"python\"\nprint(word[0:2], word[2:], word[:3], word[-3:])\n",
+  "typed": [],
+  "out": "py thon pyt hon\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/03-working-with-text.md",
+  "n": 3,
+  "src": "answer = \"  Paris \"\nprint(answer.strip())\nprint(answer.strip().lower())\nprint(\"a-b-c\".replace(\"-\", \" \"))\nprint(\"banana\".count(\"a\"), \"banana\".find(\"n\"))\nprint(\"wow\".startswith(\"w\"), \"42\".isdigit())\n",
+  "typed": [],
+  "out": "Paris\nparis\na b c\n3 2\nTrue True\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/03-working-with-text.md",
+  "n": 4,
+  "src": "sentence = \"the quick brown fox\"\nwords = sentence.split()\nprint(words, len(words))\nprint(\"-\".join(words))\nprint(\"2026-12-31\".split(\"-\"))\n",
+  "typed": [],
+  "out": "['the', 'quick', 'brown', 'fox'] 4\nthe-quick-brown-fox\n['2026', '12', '31']\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/03-working-with-text.md",
+  "n": 5,
+  "src": "name = \"Ana\"\nscore = 7\nprint(f\"{name} has {score} points, {10 - score} to go.\")\n",
+  "typed": [],
+  "out": "Ana has 7 points, 3 to go.\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/03-working-with-text.md",
+  "n": 6,
+  "src": "def is_palindrome(text):\n    letters = text.lower().replace(\" \", \"\")\n    return letters == letters[::-1]\n\nprint(is_palindrome(\"Level\"))\nprint(is_palindrome(\"Never odd or even\"))\nprint(is_palindrome(\"Python\"))\n",
+  "typed": [],
+  "out": "True\nTrue\nFalse\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/03-working-with-text.md",
+  "n": 7,
+  "src": "def count_vowels(text):\n    count = 0\n    for letter in text.lower():\n        if letter in \"aeiou\":\n            count += 1\n    return count\n\nprint(count_vowels(\"Education\"))\n",
+  "typed": [],
+  "out": "5\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/03-working-with-text.md",
+  "n": 8,
+  "src": "text = \"Hello\"\ntext.replace(\"H\", \"J\")\nprint(text)\nprint(text.replace(\"H\", \"J\"))\n",
+  "typed": [],
+  "out": "Hello\nJello\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/03-working-with-text.md",
+  "n": 9,
+  "src": "print(\"milk, eggs, rice\".split(\", \"))\n",
+  "typed": [],
+  "out": "['milk', 'eggs', 'rice']\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/03-working-with-text.md",
+  "n": 10,
+  "src": "def shout(text):\n    return text.upper() + \"!\"\n\nprint(shout(\"stop\"))\n",
+  "typed": [],
+  "out": "STOP!\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/03-working-with-text.md",
+  "n": 11,
+  "src": "def longest(words):\n    best = words[0]\n    for word in words:\n        if len(word) > len(best):\n            best = word\n    return best\n\nprint(longest(\"the quick brown fox jumped\".split()))\n",
+  "typed": [],
+  "out": "jumped\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/04-loops-inside-loops.md",
+  "n": 0,
+  "src": "for row in range(3):\n    for col in range(3):\n        print(row, col)\n",
+  "typed": [],
+  "out": "0 0\n0 1\n0 2\n1 0\n1 1\n1 2\n2 0\n2 1\n2 2\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/04-loops-inside-loops.md",
+  "n": 1,
+  "src": "for row in range(1, 4):\n    for col in range(1, 4):\n        print(row * col, end=\" \")\n    print()\n",
+  "typed": [],
+  "out": "1 2 3 \n2 4 6 \n3 6 9 \n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/04-loops-inside-loops.md",
+  "n": 2,
+  "src": "board = [\n    [\"X\", \"O\", \"X\"],\n    [\" \", \"X\", \"O\"],\n    [\"O\", \" \", \"X\"],\n]\nprint(board[0])\nprint(board[1][2])\nprint(len(board), len(board[0]))\n",
+  "typed": [],
+  "out": "['X', 'O', 'X']\nO\n3 3\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/04-loops-inside-loops.md",
+  "n": 3,
+  "src": "board = [[\"X\", \"O\", \"X\"], [\" \", \"X\", \"O\"], [\"O\", \" \", \"X\"]]\ncount = 0\nfor row in board:\n    for square in row:\n        if square == \"X\":\n            count += 1\nprint(count)\n",
+  "typed": [],
+  "out": "4\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/04-loops-inside-loops.md",
+  "n": 4,
+  "src": "for row in range(1, 5):\n    for star in range(row):\n        print(\"*\", end=\"\")\n    print()\n",
+  "typed": [],
+  "out": "*\n**\n***\n****\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/04-loops-inside-loops.md",
+  "n": 5,
+  "src": "for first in range(1, 7):\n    for second in range(1, 7):\n        if first + second == 7:\n            print(first, second)\n",
+  "typed": [],
+  "out": "1 6\n2 5\n3 4\n4 3\n5 2\n6 1\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/04-loops-inside-loops.md",
+  "n": 6,
+  "src": "for a in range(4):\n    for b in range(5):\n        print(a, b)\n",
+  "typed": [],
+  "out": "0 0\n0 1\n0 2\n0 3\n0 4\n1 0\n1 1\n1 2\n1 3\n1 4\n2 0\n2 1\n2 2\n2 3\n2 4\n3 0\n3 1\n3 2\n3 3\n3 4\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/04-loops-inside-loops.md",
+  "n": 7,
+  "src": "row = [0, 0, 0]\ngrid = [row, row]\ngrid[0][0] = 5\nprint(grid)\n",
+  "typed": [],
+  "out": "[[5, 0, 0], [5, 0, 0]]\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/04-loops-inside-loops.md",
+  "n": 8,
+  "src": "for row in range(3):\n    for col in range(5):\n        print(\"#\", end=\"\")\n    print()\n",
+  "typed": [],
+  "out": "#####\n#####\n#####\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/04-loops-inside-loops.md",
+  "n": 9,
+  "src": "total = 0\nfor row in [[1, 2, 3], [4, 5, 6], [7, 8, 9]]:\n    for n in row:\n        total += n\nprint(total)\n",
+  "typed": [],
+  "out": "45\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/08-lists-and-text/04-loops-inside-loops.md",
+  "n": 10,
+  "src": "grid = []\nfor r in range(2):\n    grid.append([0, 0, 0])\ngrid[0][0] = 5\nprint(grid)\n",
+  "typed": [],
+  "out": "[[5, 0, 0], [0, 0, 0]]\n",
+  "err": "",
+  "random": false
+ }
+]
