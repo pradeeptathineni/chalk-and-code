@@ -26,7 +26,7 @@ How big is the real room? And here is the one that catches people: how many time
 
 ## The common wrong idea
 
-"If every length is doubled, the area is doubled too." It feels right because one number went in, so one number should come out.
+"If every length is doubled, the area is doubled too." People believe it because one number went in, so one number should come out.
 
 Doubling stretches the shape in **two** directions. A 1 by 1 square becomes 2 by 2, which holds four of the original. Lengths go up by the scale factor. Areas go up by the scale factor **squared**.
 
@@ -54,6 +54,8 @@ Two shapes are **similar** when one can be carried onto the other by an enlargem
 **The scale ruler as a tool.** Architects use a ruler printed with several scales, so that they can read real meters straight off the paper. You can make one: mark a strip of card every centimeter, and number the marks 0, 2, 4, 6, ... for a "1 cm to 2 m" plan. Then you measure the drawing and read the real length, with no multiplying.
 
 **Areas on a scale drawing.** At 1 cm to 2 m, one square centimeter of paper stands for $2 \times 2 = 4$ square meters. Convert the lengths first, then multiply.
+
+Now the bedroom from the start. It is 4 m by 3 m, so 12 m². And 2 m is 200 cm, so the scale factor is 200: every real length is 200 times its drawn length. The real area is $200 \times 200 = 40{,}000$ times the drawing's.
 
 ## Play with it
 

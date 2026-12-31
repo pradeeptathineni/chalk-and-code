@@ -135,6 +135,7 @@ Nothing did. The bag was already moving with the bus. The brakes slowed the bus,
 
 ## Where this goes next
 
+- [Springs and the spring scale](./05-springs.md), for how a force gets its number
 - [Friction](./02-friction.md), the force that usually stops things
 - [Forces at a distance](../../invisible-world/01-pushes-without-touching/01-forces-at-a-distance.md): pushes and pulls that don't need touching
 

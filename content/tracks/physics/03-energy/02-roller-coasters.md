@@ -55,6 +55,7 @@ Try this:
 1. Release from 6 m with a 4 m hill and no friction. Where is the green bar tallest?
 2. Raise the middle hill to 7 m. Predict what the cart does, then release.
 3. Set friction to 0.05. Watch the pink bar. Where does the cart finally rest?
+4. Put friction back to 0. Note the top speed, then raise **Mass of the car and riders** from 100 to 400 kg and release again. Predict first: faster, slower, or the same? Then look at the energy readings. What did change?
 
 At home, curve a strip of card or a length of foam pipe insulation cut in half, and roll a marble. Keep marbles away from small children, who can choke on them.
 

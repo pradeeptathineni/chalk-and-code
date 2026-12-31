@@ -6,7 +6,7 @@ level: 3
 tags: [math, functions, linear, nonlinear, growth]
 track: math
 unit: graphs-and-functions
-prerequisites: [math.graphs-and-functions.slope-and-lines, math.powers-and-roots.exponents]
+prerequisites: [math.graphs-and-functions.slope-and-lines]
 sims: [straight-or-curved]
 sources: []
 audience: ["grade 8"]
@@ -20,22 +20,24 @@ defaultView: learn
 
 ## Start here
 
-You're offered a job for 30 days and two ways to be paid:
+Two piles of paper grow for 20 steps:
 
-- **Offer 1:** USD 1,000 every day.
-- **Offer 2:** 1 cent on day one, 2 cents on day two, 4 cents on day three, doubling every day.
+- **Pile 1:** add 1,000 sheets at every step.
+- **Pile 2:** start with one sheet. At every step, cut the pile in half and stack the halves, so it's twice as thick.
 
-Choose now, on instinct. Then work out what Offer 2 pays on day 10 alone, and on day 20 alone.
+Choose which pile ends up taller, on instinct. Then work out how many sheets thick Pile 2 is after step 10, and after step 20.
 
 ## The common wrong idea
 
 "If it goes up, it goes up in a straight line." Most people picture every growing thing as steady: so much more each step.
 
-Steady growth is one kind. Offer 2 is another kind, and after 10 days it still looks pathetic: USD 5.12 that day. On day 20 it pays about USD 5,243 for the day. On day 30 alone it pays over USD 5 million. Straight-line thinking misses this completely.
+Steady growth is one kind. Pile 2 is another kind, and after 10 steps it still looks hopeless: 1,024 sheets against 10,000. After 20 steps it's 1,048,576 sheets against 20,000. At a tenth of a millimeter a sheet, that's about 105 meters of paper beside a pile 2 meters tall. Straight-line thinking misses this completely.
 
 ## The idea
 
 **The step test.** Make a table where $x$ goes up by 1 each row. Then look at how much $y$ changes from each row to the next.
+
+Two of the rules below use a small raised number. $x^2$ means $x \times x$. $2^x$ means $x$ twos multiplied together, so $2^3 = 2 \times 2 \times 2 = 8$.
 
 | $x$ | $y = 3x$ | step | $y = x^2$ | step | $y = 2^x$ | step |
 |---|---|---|---|---|---|---|
@@ -51,7 +53,7 @@ Steady growth is one kind. Offer 2 is another kind, and after 10 days it still l
 Two bending rules worth knowing by sight:
 
 - **Squaring**, $y = x^2$. The steps go up evenly (1, 3, 5, 7). It's the area of a square of side $x$.
-- **Doubling**, $y = 2^x$. Each value is the one before **times** 2, so the steps themselves double. Slow at first, then faster than anything.
+- **Doubling**, $y = 2^x$. Each value is the one before **times** 2, so the steps themselves double. Slow at first, then faster than either of the others.
 
 **Adding or multiplying?** That's the question to ask of any growing thing. Add the same amount each time and you get a line. Multiply by the same amount each time and you get a curve that runs away.
 
@@ -63,7 +65,7 @@ Open the sim: [Straight or curved](../../../sims/straight-or-curved/index.html)
 
 1. Turn on only "Add 3 each step". Read the steps column. What do you notice?
 2. Add "Square it". At which $x$ does it pass the line? Could the line ever catch up again?
-3. Add "Double each step". For small $x$ it's the lowest of the three. Slide $x$ onward and find where it passes each of the others.
+3. Add "Double each step" and slide $x$ from 1 onward. At which $x$ is doubling the lowest of the three? Where does it pass each of the others for good?
 4. Look at the steps for the doubling rule. What rule do the steps themselves follow?
 5. Before you move the slider to 10, predict all three values. Then check.
 
@@ -132,19 +134,19 @@ Perimeter is $4x$, linear. Area is $x^2$, not linear.
 
 </details>
 
-**5.** In the job offer, on which day does Offer 2's pay for that single day first beat USD 1,000?
+**5.** In the two paper piles, after which step is Pile 2 first the taller one?
 
 <details><summary>Answer</summary>
 
-Day 18. Day $n$ pays $2^{n-1}$ cents. Day 17 pays 65,536 cents (USD 655.36) and day 18 pays 131,072 cents (USD 1,310.72).
+Step 14. After step $n$, Pile 1 has $1{,}000n$ sheets and Pile 2 has $2^n$. After step 13 that's 13,000 against 8,192. After step 14 it's 14,000 against 16,384.
 
 </details>
 
-**6.** A pond weed doubles the area it covers every day and covers the whole pond on day 30. On which day did it cover half the pond?
+**6.** One jar holds 5, 10, 20, then 40 coins in weeks 1 to 4. Another holds 5, 20, 35, then 50. Which jar grows by adding and which by multiplying? If each carries on the same way, what does it hold in week 7?
 
 <details><summary>Answer</summary>
 
-Day 29. One doubling earlier.
+The first multiplies by 2 each week: 80, 160, then 320 in week 7. The second adds 15 each week: 65, 80, then 95 in week 7.
 
 </details>
 

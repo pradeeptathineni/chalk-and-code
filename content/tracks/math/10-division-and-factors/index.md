@@ -14,7 +14,8 @@ This unit comes second in the course, straight after [Number sense](../01-number
 | 2 | [Remainders: when it doesn't come out even](./02-remainders.md) | 1 | sharing and grouping |
 | 3 | [Long division by chunks](./03-long-division.md) | 2 | sharing and grouping |
 | 4 | [Factors, multiples, and primes](./04-factors-and-primes.md) | 2 | prime sieve |
-| 5 | [Order of operations and the calculator](./05-order-of-operations.md) | 2 | two calculators |
+| 5 | [Prime factors, common factors, and common multiples](./06-prime-factors.md) | 2 | prime sieve |
+| 6 | [Order of operations and the calculator](./05-order-of-operations.md) | 2 | two calculators |
 
 **Before you start:** know the multiplication facts to $10 \times 10$, or keep a table beside you. Bring 30 coins or beans and, for lesson 5, a pocket calculator and a phone.
 

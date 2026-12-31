@@ -40,6 +40,8 @@ Near a positive charge, a positive test charge is pushed away. To carry it close
 
 So every spot has a height for charge. Close to a positive charge is high ground. Close to a negative charge is a pit. That height is called **voltage**, and it is measured in **volts** (V).
 
+The hill is drawn for a positive charge, which is pushed downhill. A negative charge is pushed the other way: uphill, toward higher voltage. The electrons that move in a wire are negative, so they go from the low-voltage end toward the high one.
+
 A volt has an exact meaning. Energy is measured in joules: lifting an apple one meter takes about one joule. Charge is measured in coulombs. One volt is one joule of energy for each coulomb of charge:
 
 - between two spots 1.5 V apart, every coulomb that moves gains or gives up 1.5 joules

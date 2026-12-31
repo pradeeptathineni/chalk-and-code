@@ -7,7 +7,7 @@ tags: [physics, forces, newton]
 track: physics
 unit: pushes-and-pulls
 prerequisites: [physics.pushes-and-pulls.force-mass-acceleration]
-sims: []
+sims: [two-pulls]
 sources:
   - { title: "OpenStax College Physics 2e, 4.4 Newton's Third Law of Motion: Symmetry in Forces", url: "https://openstax.org/books/college-physics-2e/pages/4-4-newtons-third-law-of-motion-symmetry-in-forces", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["grades 5–8"]
@@ -56,6 +56,16 @@ You need a balloon, a straw, tape, and a long piece of string.
 3. Before letting go, say which way it will go, and name both forces.
 
 Let go. Try a fuller balloon. Ask a grown-up first if anyone nearby has a latex allergy, and throw away burst pieces, which are a choking risk for small children.
+
+Then a pair you can't feel: the Earth and the Moon.
+
+[![Two pulls simulation](../../../sims/two-pulls/preview.png)](../../../sims/two-pulls/index.html)
+
+Open the sim: [Two pulls](../../../sims/two-pulls/index.html)
+
+4. Before you touch anything: the Earth is 81 times as massive as the Moon. Which pulls harder on the other? Read **Pull on A** and **Pull on B**.
+5. Slide **Mass of B, in Moons** up to 10. Did one arrow grow, or both?
+6. Tick **Show what the pull does to each**. The forces are equal. Why isn't the result?
 
 ## Worked example
 
@@ -128,7 +138,7 @@ Your foot pushes the boat backward as the boat pushes you forward. A small boat 
 
 ## Where this goes next
 
-- [Unit 3: Energy](../03-energy/index.md)
+- [Splitting an arrow: across and up](../07-two-directions/01-splitting-an-arrow.md), for forces and velocities that point anywhere
 - [Air pushes](../../invisible-world/07-air-and-pressure/01-air-pushes.md), a push you can't see
 
 ## Sources and credits

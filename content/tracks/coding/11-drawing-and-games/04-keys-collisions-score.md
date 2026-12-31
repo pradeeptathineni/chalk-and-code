@@ -1,0 +1,223 @@
+---
+id: coding.drawing-and-games.keys-collisions-score
+title: "Keys, collisions, and a score"
+summary: "Steer with the keyboard, detect when two things touch by measuring the distance between them, keep score, and read a whole small game."
+level: 3
+tags: [coding, python, turtle, games, events]
+track: coding
+unit: drawing-and-games
+prerequisites: [coding.drawing-and-games.make-it-move]
+sims: [code-pad]
+sources:
+  - { title: "Python Standard Library, turtle", url: "https://docs.python.org/3/library/turtle.html", license: "PSF-2.0", use: reference }
+audience: ["grades 6–8"]
+defaultView: learn
+---
+
+> **After this lesson you can:**
+> - run a function when a key is pressed
+> - tell when two things on screen are touching
+> - keep a score and show it
+> - read a complete game and say what each function is for
+
+## Start here
+
+Think of the simplest game you know. Something moves. You steer something. When two things meet, a number changes. At some point it ends.
+
+That is four parts: movement, control, collision, and score. You built movement in the last lesson. This lesson adds the other three, and then you read a finished game that is nothing but those four parts, in about a hundred lines.
+
+## The common wrong idea
+
+"The program has to keep asking 'is a key pressed?'"
+
+It feels right because that is how you would do it by hand: keep looking. Games work the other way around. You tell the screen once, "when the Left key is pressed, call this function", and get on with other things. The screen calls your function when it happens. You met this in Scratch as the `when key pressed` block. It is called an **event**, and the function is its **handler**.
+
+## The idea
+
+**Keys.** Write a function for what the key should do. Hand it to the screen with the key's name. Then tell the screen to listen.
+
+```python
+import turtle
+
+screen = turtle.Screen()
+player = turtle.Turtle()
+player.shape("turtle")
+player.penup()
+
+def go_left():
+    player.setx(player.xcor() - 20)
+
+def go_right():
+    player.setx(player.xcor() + 20)
+
+screen.onkeypress(go_left, "Left")
+screen.onkeypress(go_right, "Right")
+screen.listen()
+screen.mainloop()
+```
+
+Key names are `"Left"`, `"Right"`, `"Up"`, `"Down"`, `"space"`, and single letters such as `"a"`. As with timers, there are no brackets after `go_left`: you hand over the function for the screen to call later.
+
+In the code pad, click the drawing board first so it hears the keys. On a phone, the pad shows a button for each key your program listens for.
+
+**Collisions.** Two things touch when the distance between their middles is less than some amount. The distance between (x1, y1) and (x2, y2) comes from Pythagoras: square the difference in x, square the difference in y, add them, and take the square root.
+
+```python
+def touching(x1, y1, x2, y2):
+    distance = ((x1 - x2) ** 2 + (y1 - y2) ** 2) ** 0.5
+    return distance < 20
+
+print(touching(0, 0, 10, 10), touching(0, 0, 30, 0))
+```
+
+It prints:
+
+```text
+True False
+```
+
+`** 0.5` is the square root. `touching` takes four numbers and returns `True` or `False`, with no turtles in it at all, so it can be tested like any function from Unit 10. Turtles can also do the sum themselves: `player.distance(star)` gives the distance between two turtles.
+
+**Score.** Keep the number in a dictionary, as with the steps in the last lesson, and use a hidden turtle as a pen to write it:
+
+```python
+import turtle
+
+pen = turtle.Turtle()
+pen.hideturtle()
+pen.penup()
+pen.goto(-185, 170)
+game = {"score": 0}
+
+def show_score():
+    pen.clear()
+    pen.write("Score " + str(game["score"]), font=("Arial", 12, "bold"))
+
+game["score"] += 1
+show_score()
+```
+
+`pen.clear()` wipes what this pen wrote before, so the old score doesn't show through the new one.
+
+**Putting it together.** The frame function from the last lesson gains a check: if the player is touching the star, add to the score, move the star somewhere new, and show the score.
+
+## Play with it
+
+[![Code pad simulation, collect the stars](../../../sims/code-pad/preview.png)](../../../sims/code-pad/index.html?mode=collect)
+
+Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=collect)
+
+Try this:
+1. Run it, click the board, and press the left and right arrow keys. The player can't go up or down, and touching the star does nothing.
+2. Write `go_up` and `go_down` and wire them to `"Up"` and `"Down"`.
+3. Finish `touching` with the distance sum. Collect some stars. Press **Check my work**.
+4. Make the game harder: a smaller touching distance, or a star that moves by itself.
+
+## Worked example
+
+A complete game: catch the falling apple. Open it, play it, then read it from the top.
+
+[![Code pad simulation, catch the apple](../../../sims/code-pad/preview.png)](../../../sims/code-pad/index.html?mode=project-catch)
+
+Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=project-catch)
+
+How it is built:
+
+1. **The setup** at the top makes the screen, the basket, the apple, and a pen for the score, and one dictionary, `game`, that holds the score, the misses, and the apple's speed.
+2. **`main`** is seven lines: drop an apple, show the score, wire two keys, listen, start the frames, stay alive. Read it and you know the whole game.
+3. **Three small functions return values and touch no turtles:** `clamp` keeps a number between two limits, so the basket can't leave the board. `caught` says whether an apple at one place is touching a basket at another. `next_speed` says how fast apples fall at a given score. Each has a test, and **Run tests** runs them without playing the game.
+4. **`frame`** is the loop: move the apple down, check for a catch or a miss, draw, and ask for the next frame, unless three apples have been missed. Then it writes "Game over" and simply doesn't ask again. That is how the game ends.
+
+Notice what was done to make a game testable: the rules (`caught`, `next_speed`, `clamp`) are kept apart from the drawing. The drawing is hard to test. The rules are easy.
+
+## Your turn (faded example)
+
+Finish `clamp` and its test.
+
+```text
+def clamp(x, low, high):
+    if x < low:
+        return ______
+    if x > high:
+        return ______
+    return x
+
+def test_clamp():
+    assert clamp(5, 0, 10) == 5
+    assert clamp(-3, 0, 10) == ______
+    assert clamp(99, 0, 10) == ______
+
+test_clamp()
+print(clamp(250, -180, 180))
+```
+
+<details><summary>Answer</summary>
+
+```python
+def clamp(x, low, high):
+    if x < low:
+        return low
+    if x > high:
+        return high
+    return x
+
+def test_clamp():
+    assert clamp(5, 0, 10) == 5
+    assert clamp(-3, 0, 10) == 0
+    assert clamp(99, 0, 10) == 10
+
+test_clamp()
+print(clamp(250, -180, 180))
+```
+
+It prints:
+
+```text
+180
+```
+
+The game writes the same thing in one line with `max(low, min(high, x))`.
+
+</details>
+
+## Practice
+
+1. How far apart are (0, 0) and (30, 40)? Are they touching if the limit is 60?
+2. In the catching game, find the line that decides how fast the apple falls. Make it start slower and speed up more quickly.
+3. Add a key: pressing `"space"` moves the basket back to the middle.
+4. The game ends after three misses. Change it so that it ends when the score reaches 10, with the message "You win".
+5. Add a second kind of falling thing that should **not** be caught, and takes a point away if it is. List the functions you need to change or add before writing any code.
+
+<details><summary>Answer</summary>
+
+1. 30 squared is 900 and 40 squared is 1,600. Together 2,500, whose square root is 50. Yes, 50 is less than 60.
+2. `next_speed`. For example `return 2 + score // 2`. Change its test to match, and run the tests.
+3. Write a function that calls `basket.setx(0)` and wire it with `screen.onkeypress(to_middle, "space")`.
+4. In `frame`, the game carries on while `game["misses"] < 3`. Add a check of the score before it, write the winning message, and don't ask for another frame.
+5. One plan: a new turtle for the rock; `drop_rock` to place it; a few lines in `frame` to move it and check `caught` for it; a change to the score when it is caught. `caught` itself doesn't change, because it only knows about positions. That is the reward for keeping the rules apart from the drawing.
+
+</details>
+
+## Check yourself
+
+1. What is a handler?
+2. How does the program decide two things are touching?
+3. Why keep rules such as `caught` apart from the drawing code?
+
+<details><summary>Answer</summary>
+
+1. A function you hand to the screen, to be called when a key is pressed or a timer runs out.
+2. It works out the distance between them and compares it with a limit.
+3. Rules that only take and return values can be tested. Drawing can't, easily.
+
+</details>
+
+## Where this goes next
+
+You have every piece of a game. In [Your own program](../14-your-own-program/index.md) you can build one of your own.
+
+- [A programmer's tools](../12-a-programmers-tools/index.md)
+
+## Sources and credits
+
+The programs, the game, and the exercises are original. Listed in the front matter and in [Credits](../../../credits.md).

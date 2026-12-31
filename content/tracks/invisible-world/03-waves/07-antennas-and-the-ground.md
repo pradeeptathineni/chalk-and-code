@@ -50,7 +50,7 @@ An 8 meter wire in that wave gets 0.005 × 4 = 0.02 volts. That is 20 thousandth
 
 The wire and the earth are two conductors with a gap between them. That is a capacitor, a small one. The wave drives charge up the wire and back down, and the same amount has to flow in and out of the earth at the bottom.
 
-Connect the bottom of the radio to the earth with a **ground wire**, to a metal rod in damp soil or a cold-water pipe, and the charge has an easy path: up the wire, down through the set, into the earth, and back. Take the ground wire off, and the only way to the earth is through the tiny capacitor the set itself makes with the floor. The current drops to a fraction.
+Connect the bottom of the radio to the earth with a **ground wire**, to a metal rod in damp soil or a metal cold-water pipe, and the charge has an easy path: up the wire, down through the set, into the earth, and back. Take the ground wire off, and the only way to the earth is through the tiny capacitor the set itself makes with the floor. The current drops to a fraction.
 
 So the antenna and the ground are two halves of one thing. Radio builders say: a good ground is worth as much as a good antenna.
 
@@ -152,7 +152,7 @@ It more than doubles. The voltage doubles, and the longer wire is also a bigger 
 
 Every radio, phone, router, and car key has an antenna sized to its wave. A phone's waves are 10 to 40 centimeters long, so its antennas are a few centimeters and fit inside the case. A broadcast tower for 1,000 kHz stands 75 meters tall, and has wires buried in the soil all around its foot for a ground.
 
-**Stay safe:** never put up an antenna wire anywhere near a power line, or where it could fall on one. People are killed this way. Take an outdoor wire down, or disconnect it and move away from it, when there is lightning about. Clamp a ground wire only to a cold-water pipe or a ground rod, never to a gas pipe or to anything in a wall socket.
+**Stay safe:** never put up an antenna wire anywhere near a power line, or where it could fall on one. People are killed this way. Take an outdoor wire down, or disconnect it, before a storm arrives. Once you hear thunder, leave it alone and stay indoors. Clamp a ground wire only to a metal cold-water pipe or a ground rod (a plastic pipe is no ground at all), never to a gas pipe or to anything in a wall socket.
 
 **One thing to do today:** tune a portable AM radio to a faint station and turn the whole radio slowly around. The signal fades and returns. Its antenna is a coil inside, and it catches the wave best when it faces the right way.
 

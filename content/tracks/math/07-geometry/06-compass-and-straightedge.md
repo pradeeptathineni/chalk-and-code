@@ -26,7 +26,7 @@ You may fold nothing and read no numbers off a ruler. All you have is a compass 
 
 ## The common wrong idea
 
-"A compass is for drawing circles." It feels right because that's what comes out of it.
+"A compass is for drawing circles." It's tempting because that's what comes out of it.
 
 A compass is really a **distance copier**. Set it to a gap and it remembers that gap. Every point it draws is exactly that far from the needle. A circle is just "all the points at this distance", and that is the fact every construction uses.
 
@@ -63,7 +63,7 @@ Why it works: C is equally far from A and B. So is D. So is every point on the l
 2. Draw a circle around A through B, and one around B through A. Call the crossing farther from V point C.
 3. Draw the line VC.
 
-Why it works: triangles VAC and VBC have the same three side lengths (VA and VB, AC and BC, and VC shared), so they are the same triangle flipped over. The two angles at V must match.
+Why it works: three sticks make only one triangle. Join three sticks at their ends and the shape is fixed: it can't be pushed into another one, which is why bridges and roof frames are built from triangles. Triangles VAC and VBC have the same three side lengths (VA and VB, AC and BC, and VC shared), so they are the same triangle flipped over. The two angles at V must match.
 
 ## Play with it
 

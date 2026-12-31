@@ -191,6 +191,16 @@ const ParkModel = (() => {
     return points.reduce((s, { x, y }) => s + Math.abs(y - slope * x), 0) / points.length;
   }
 
+  // The same misses as a share of the predicted times: all the seconds missed over all the seconds predicted.
+  // A slow walker is slow the whole way, so misses grow with distance, and a share fits a route of any length.
+  function missShare(points, slope) {
+    const predicted = points.reduce((s, { x }) => s + slope * x, 0);
+    return predicted > 0 ? points.reduce((s, { x, y }) => s + Math.abs(y - slope * x), 0) / predicted : 0;
+  }
+  // An honest give or take for a predicted time: twice the typical miss. The typical miss is an average,
+  // so about half of all walks miss by more than it; most land inside twice it.
+  const giveOrTake = (points, slope, predicted) => 2 * missShare(points, slope) * predicted;
+
   // ---------- keeping a park ----------
   // A park as a few short values, small enough to be kept beside a notebook entry, and back again.
   // One part is a letter for its kind, then its place and size as single characters (0-9, a-z for 10 to 35).
@@ -216,7 +226,7 @@ const ParkModel = (() => {
 
   // Anything can arrive here, so every value is checked and a part that doesn't fit is left out
   function unpack(kept) {
-    const park = { scale: 2, fenced: false, budget: 40000, slope: 1, items: [], route: [] };
+    const park = { scale: 2, fenced: false, budget: 20000, slope: 1, items: [], route: [] };
     if (!kept || typeof kept !== "object") return park;
     if ([1, 2, 5].includes(Number(kept.scale))) park.scale = Number(kept.scale);
     park.fenced = kept.fenced === true;
@@ -250,7 +260,7 @@ const ParkModel = (() => {
     pack, unpack,
     COLS, ROWS, KINDS, FENCE_PRICE,
     shapeOf, area, edge, lines, bill, box, inside, overlap, clash, allowed, place, cover,
-    routeLength, random, timedWalk, bestSlope, bestLine, typicalMiss,
+    routeLength, random, timedWalk, bestSlope, bestLine, typicalMiss, missShare, giveOrTake,
   };
 })();
 

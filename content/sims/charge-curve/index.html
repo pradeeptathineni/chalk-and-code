@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>A charge crossing a magnetic field</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      #say { margin: 6px 0 0; min-height: 4.2em; }
+      .buttons { margin: 8px 0 0; align-items: center; }
+      .buttons span { color: var(--chalk-dim, inherit); margin-right: 4px; }
+      details { margin-top: 12px; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>A charge crossing a magnetic field</h1>
+      <p class="hint">An electron is fired to the right, from the middle of the screen, across a magnetic field that points straight out of the screen or into it. Change its speed, the field, and its charge, and watch the path it takes.</p>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <div class="buttons" id="modes" role="group" aria-label="Fire"><span>Fire</span></div>
+      <div class="controls" id="controls"></div>
+      <details>
+        <summary>What is exact here, and what is simplified</summary>
+        <p>Exact: the sideways push, the radius of the circle, the time to go around, and which way the path bends for each charge and each direction of the field.</p>
+        <p>Simplified: the field is the same everywhere, and the particle is in empty space, so nothing slows it. It moves about a hundred million times slower on screen than in life. At these speeds an electron is a little heavier than at rest, by about 1 part in 100, and that is left out. A real beam is millions of electrons, which also push each other apart.</p>
+      </details>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

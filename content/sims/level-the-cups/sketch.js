@@ -26,7 +26,7 @@ new p5((p) => {
     const buttons = document.getElementById("buttons");
     SimKit.button(buttons, { label: "Open the pipes", onClick: () => { open = true; refresh(); } });
     SimKit.button(buttons, { label: "Close the pipes", onClick: () => { open = false; refresh(); } });
-    SimKit.button(buttons, { label: "Add a cup", onClick: () => { if (cups.length < 7) cups.push(3); resize(); } });
+    SimKit.button(buttons, { label: "Add a cup", onClick: () => { if (cups.length < 7) { cups.push(3); pick.input.max = cups.length; pick.set(cups.length); } resize(); } });
     SimKit.button(buttons, { label: "Take a cup away", onClick: () => { if (cups.length > 2) cups.pop(); resize(); } });
     readouts = SimKit.readouts(document.getElementById("readouts"), { total: "All the water", mean: "Mean", median: "Median", guess: "My guess" });
     refresh();
@@ -36,7 +36,7 @@ new p5((p) => {
   function resize() {
     const input = pick.input || document.querySelector("#controls input[type=range]");
     if (input) input.max = cups.length;
-    if (pick.value() > cups.length) pick.set(cups.length);
+    pick.set(Math.min(pick.value(), cups.length));
     amount.set(cups[pick.value() - 1]);
     refresh();
   }

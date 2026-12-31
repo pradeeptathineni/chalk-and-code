@@ -20,17 +20,17 @@ defaultView: learn
 
 ## Start here
 
-A small shop has nine workers. A job advert says: "Average weekly pay here is USD 592."
+A small shop has nine workers. A job ad says: "Average weekly pay here is USD 592."
 
 Here is what the nine are paid each week, in dollars:
 
 380, 400, 410, 420, 430, 450, 460, 480, 1,900
 
-Check the advert's sum. Is it honest? Would you expect USD 592 if you took the job? Who is the 1,900?
+Check the ad's arithmetic. Is it honest? Would you expect USD 592 if you took the job? Who is the 1,900?
 
 ## The common wrong idea
 
-"The average tells you what's typical." The advert's number is correct arithmetic and a bad description. Eight of the nine workers earn less than it.
+"The average tells you what's typical." The ad's number is correct arithmetic and a bad description. Eight of the nine workers earn less than it.
 
 One number can't describe a set. Two sets can share a mean and be nothing alike: 49, 50, 51 and 0, 50, 100 both average 50. You need to say where the middle is **and** how spread out the values are.
 

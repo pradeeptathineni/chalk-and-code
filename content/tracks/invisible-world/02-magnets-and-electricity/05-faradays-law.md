@@ -24,7 +24,7 @@ estimatedMinutes: 30
 
 A bicycle light that runs off the wheel is bright when you ride fast. What does it do when you stop?
 
-It goes out, and you knew that. The magnet inside is still there and just as strong. So a magnet alone isn't enough. Something about the *moving* matters. This lesson says exactly what.
+It goes out, and you knew that. The magnet inside is still there and just as strong. So a magnet alone isn't enough. Something about the *moving* matters. In Motors and generators you saw that it happens. This lesson says exactly what matters, and how much voltage you get.
 
 ## The common wrong idea
 
@@ -152,7 +152,7 @@ About 216 mV. The flux changes four times as fast, so the voltage is four times 
 
 ## Where this is used
 
-Every power station spins magnets past coils, or coils past magnets, to make the flux change again and again. So does the generator on a bicycle and the one in a wind turbine. A guitar pickup is a coil around a magnet: the steel string shakes the field and a small voltage copies the string's motion. A wireless phone charger changes the field through a coil in the phone thousands of times a second. And a radio antenna works because a radio wave is a changing field arriving from far away.
+Most power stations spin magnets past coils, or coils past magnets, to make the flux change again and again. So does the generator on a bicycle and the one in a wind turbine. (Solar panels are the exception: nothing in them turns.) A guitar pickup is a coil around a magnet: the steel string shakes the field and a small voltage copies the string's motion. A wireless phone charger changes the field through a coil in the phone thousands of times a second. And a radio antenna works because a radio wave is a changing field arriving from far away.
 
 **Stay safe:** this experiment is safe with a small magnet and a coil of thin wire. Strong magnets snap together hard enough to pinch skin and chip. Keep them away from phones, cards, and anyone with a pacemaker.
 

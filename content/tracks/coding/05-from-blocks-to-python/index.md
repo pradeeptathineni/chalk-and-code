@@ -12,8 +12,9 @@ You already know sequence, loops, decisions, and variables. Python writes them a
 | 2 | [Variables and input](./02-variables.md) | 1 |
 | 3 | [Decisions in Python](./03-if.md) | 2 |
 | 4 | [for and while](./04-for-and-while.md) | 2 |
+| 5 | [Asking questions with input](./05-asking-questions.md) | 2 |
 
-**Before you start:** you need Python 3. The installer from [python.org](https://www.python.org/downloads/) includes IDLE, a simple editor: choose File, New File, type, save with a name ending in `.py`, then Run, Run Module. Ask an adult before installing software.
+**Before you start:** there is nothing to install. Every lesson has a code pad on the page: type Python, press Run, and see what it does. To run Python on a computer of your own later, see [Keep it and run it on your own computer](../14-your-own-program/04-keep-and-run.md).
 
 **Unit check:** write a guessing game that stores a secret number, asks until the guess is right, says "higher" or "lower", and counts the tries.
 

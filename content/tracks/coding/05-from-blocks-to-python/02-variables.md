@@ -7,7 +7,7 @@ tags: [coding, python, variables]
 track: coding
 unit: from-blocks-to-python
 prerequisites: [coding.from-blocks-to-python.print]
-sims: []
+sims: [code-pad]
 sources:
   - { title: "OpenStax Introduction to Python Programming, 1.3 Variables", url: "https://openstax.org/books/introduction-python-programming/pages/1-3-variables", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "The Python Standard Library, Built-in Functions", url: "https://docs.python.org/3/library/functions.html", license: "PSF-2.0", use: reference }
@@ -68,7 +68,11 @@ Names can use letters, digits, and `_`, but can't start with a digit. `Score` an
 
 ## Play with it
 
-Type the age program.
+[![Code pad simulation, variables and input](../../../sims/code-pad/preview.png)](../../../sims/code-pad/index.html?mode=variables)
+
+Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=variables)
+
+The program is already in the code pad. Press **Run**.
 
 Try this:
 1. Remove `int(...)` so the line says `age + 1`. Read the error. Which two kinds of thing did it try to add?

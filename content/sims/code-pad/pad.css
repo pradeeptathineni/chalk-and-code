@@ -1,0 +1,58 @@
+/* code-pad/pad.css - The code pad's layout: editor with line numbers, buttons, output, variables, and the drawing board. */
+
+.pad { --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; --line: 1.5; --code-size: 16px; }
+.pad [hidden] { display: none !important; }
+.pad { --paper: color-mix(in srgb, var(--chalk) 7%, var(--board)); }
+.pad h2 { font-size: 0.95rem; margin: 10px 0 4px; color: var(--chalk-dim); font-weight: 600; }
+.pad .small { font-size: 0.85rem; }
+.pad-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+@media (min-width: 760px) { .pad-grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: start; } }
+
+/* The editor is a plain text box over a colored copy of the same text, so typing, selecting, and screen readers work as usual */
+.editor { display: flex; border: 1px solid var(--board-line, #2b4237); border-radius: 8px; background: var(--paper); overflow: hidden; height: 14em; }
+.editor:focus-within { outline: 2px solid var(--chalk-blue); outline-offset: 1px; }
+.gutter { flex: none; min-width: 2.6em; padding: 10px 6px 10px 4px; text-align: right; color: var(--chalk-dim); font: var(--code-size) / var(--line) var(--mono); user-select: none; white-space: pre; overflow: hidden; }
+.gutter span { display: block; }
+.gutter .now { background: var(--chalk-yellow); color: var(--ink, #1f2f28); border-radius: 4px; font-weight: 700; }
+.gutter .bad { background: var(--chalk-pink); color: var(--ink, #1f2f28); border-radius: 4px; font-weight: 700; }
+.sheet { position: relative; flex: 1; min-width: 0; height: 100%; }
+.paint, #code { margin: 0; padding: 10px; border: 0; font: var(--code-size) / var(--line) var(--mono); tab-size: 4; white-space: pre; letter-spacing: 0; }
+.paint { position: absolute; inset: 0; overflow: hidden; pointer-events: none; color: var(--chalk); }
+#code { position: relative; display: block; width: 100%; height: 100%; resize: none; background: transparent; color: transparent; caret-color: var(--chalk); overflow: auto; outline: none; }
+#code::selection { background: color-mix(in srgb, var(--chalk-blue) 40%, transparent); }
+.paint .kw { color: var(--chalk-blue); }
+.paint .str { color: var(--chalk-green); }
+.paint .num { color: var(--chalk-yellow); }
+.paint .com { color: var(--chalk-dim); font-style: italic; }
+.paint .def { color: var(--chalk-pink); }
+.paint .row.now { background: color-mix(in srgb, var(--chalk-yellow) 22%, transparent); display: inline-block; min-width: 100%; }
+.paint .row.bad { background: color-mix(in srgb, var(--chalk-pink) 25%, transparent); display: inline-block; min-width: 100%; }
+
+.pad .buttons button:disabled { opacity: 0.45; cursor: default; }
+.output { margin: 0; min-height: 4.5em; max-height: 18em; overflow: auto; padding: 10px; border: 1px solid var(--board-line, #2b4237); border-radius: 8px; background: var(--paper); color: var(--chalk);
+  font: 0.95rem / 1.45 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+.output:empty::before { content: "What your program prints shows here."; color: var(--chalk-dim); font-family: inherit; }
+.output .typed { color: var(--chalk-blue); }
+.error { border: 2px solid var(--chalk-pink); border-radius: 8px; padding: 10px; margin-bottom: 4px; }
+.error b { color: var(--chalk-pink); }
+.error p { margin: 4px 0 0; }
+.error code, .results code, .names code { font-family: var(--mono); }
+.typing { margin-top: 8px; display: grid; gap: 4px; }
+.typing .row { display: flex; gap: 8px; }
+.typing input { flex: 1; min-width: 0; font: 1rem var(--mono); padding: 8px; border-radius: 8px; border: 2px solid var(--chalk-yellow); background: var(--paper); color: var(--chalk); }
+.typing button { font: inherit; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--chalk-yellow); background: var(--chalk-yellow); color: var(--ink, #1f2f28); cursor: pointer; }
+.results { margin-top: 8px; border: 1px solid var(--board-line, #2b4237); border-radius: 8px; padding: 8px 10px; }
+.results ul { margin: 4px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+.results .pass b { color: var(--chalk-green); }
+.results .fail b { color: var(--chalk-pink); }
+.names table { border-collapse: collapse; width: 100%; font: 0.9rem / 1.4 var(--mono); }
+.names th { text-align: left; font: 600 0.85rem inherit; color: var(--chalk-dim); padding: 2px 8px 2px 0; }
+.names td { padding: 2px 8px 2px 0; border-top: 1px solid var(--board-line, #2b4237); vertical-align: top; overflow-wrap: anywhere; }
+.names td.kind { color: var(--chalk-dim); }
+.names tr.changed td.value { color: var(--chalk-yellow); font-weight: 700; }
+.names .where { margin: 6px 0 2px; font-size: 0.85rem; color: var(--chalk-dim); }
+.board { margin-bottom: 8px; }
+.board canvas { display: block; width: 100%; max-width: 400px; aspect-ratio: 1; margin: 0 auto; border-radius: 8px; border: 1px solid var(--board-line, #2b4237); touch-action: none; }
+.board canvas:focus-visible { outline: 2px solid var(--chalk-blue); outline-offset: 2px; }
+.board .keys { justify-content: center; margin-top: 8px; }
+.board .keys button { min-width: 48px; min-height: 44px; touch-action: manipulation; }

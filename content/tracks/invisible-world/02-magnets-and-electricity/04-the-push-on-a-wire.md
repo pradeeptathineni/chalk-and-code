@@ -24,7 +24,7 @@ estimatedMinutes: 30
 
 Two magnets push and pull each other without touching. A wire with a current in it acts like a magnet. So what should happen when you put that wire next to a real magnet?
 
-It gets pushed. You could have guessed that from what you know already. The surprise is the direction, and that is where this lesson starts.
+It gets pushed. You could have guessed that from what you know already. The surprise is the direction, and that is where this lesson starts. In Motors and generators you saw a motor spin. Here you find what pushes it, which way, and how hard.
 
 ## The common wrong idea
 

@@ -13,6 +13,7 @@ Every phone call, text, video and map on your phone travels as invisible light. 
 | 1 | [A message on a wave: on-off, AM and FM](./01-a-message-on-a-wave.md) | 2 | message on a wave |
 | 2 | [Wifi and Bluetooth: invisible light all through your house](./02-wifi-and-bluetooth.md) | 2 | message on a wave |
 | 3 | [GPS: finding yourself with clocks in space](./03-gps.md) | 2 | GPS |
+| 4 | [Getting the message back: the diode and the earpiece](./04-getting-the-message-back.md) | 3 | getting the message back, the radio bench |
 
 **Before you start:** [Measuring waves](../03-waves/02-measuring-waves.md) and [The electromagnetic spectrum](../04-light-we-cant-see/02-the-spectrum.md).
 

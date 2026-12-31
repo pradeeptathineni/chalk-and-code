@@ -109,11 +109,11 @@ Same height. From $-2$ to 0 is 2 steps, then 4 more, so 6.
 
 </details>
 
-5. How far is it, in a straight line, from $(1, 1)$ to $(4, 5)$?
+5. How far is it from $(1, 1)$ to $(4, 1)$? And from $(4, 1)$ up to $(4, 5)$?
 
 <details><summary>Answer</summary>
 
-Across is 3 and up is 4, two sides of a right triangle. $9 + 16 = 25$, so the distance is 5. See [the Pythagorean theorem](../07-geometry/04-pythagorean-theorem.md).
+The first is level: only $x$ changes, from 1 to 4, so it is 3. The second is upright: only $y$ changes, from 1 to 5, so it is 4. The slanted distance straight from $(1, 1)$ to $(4, 5)$ needs [the Pythagorean theorem](../07-geometry/04-pythagorean-theorem.md), in the geometry unit.
 
 </details>
 

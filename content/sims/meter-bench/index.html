@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The meter bench</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      #say { margin: 6px 0 0; min-height: 4.2em; }
+      .buttons { margin: 8px 0 0; align-items: center; }
+      .buttons span { color: var(--chalk-dim, inherit); margin-right: 4px; }
+      details { margin-top: 12px; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>The meter bench</h1>
+      <p class="hint">A 9 volt battery drives current around a loop with two equal resistors. Set the meter to volts or amps, choose where its two leads go, and compare what it reads with what was there before you connected it. The pink lead is the meter's red one, and the blue lead is its black one.</p>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <div class="buttons" id="modes" role="group" aria-label="Meter set to"><span>Meter set to</span></div>
+      <div class="buttons" id="places" role="group" aria-label="Leads go"><span>Leads go</span></div>
+      <div class="buttons" id="sizes" role="group" aria-label="Each resistor is"><span>Each resistor is</span></div>
+      <div class="controls" id="controls"></div>
+      <details>
+        <summary>What is exact here, and what is simplified</summary>
+        <p>Exact: every reading is worked out from the whole circuit with the meter in it. Set to volts, the meter is a resistance of 10 million ohms (the digital one) or 200 thousand ohms (the needle one). Set to amps, it is 1 ohm with a fuse that blows above 0.4 amps. The battery has 1 ohm inside it.</p>
+        <p>Simplified: a real meter has several ranges and its resistance on amps changes with the range. A real needle meter's resistance on volts changes with the range too. A real battery shorted for long sags and heats. The meter here never wears out, and its fuse mends itself when you move the leads.</p>
+      </details>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="../lib/circuit-parts.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

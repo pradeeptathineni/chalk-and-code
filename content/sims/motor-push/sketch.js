@@ -13,7 +13,7 @@ function describe() {
   const force = M.push(set.teslas, set.amps);
   readouts.set("f", force === 0 ? "none" : `${milli(Math.abs(force), "N")}${set.loop ? "" : force > 0 ? ", up" : ", down"}`);
   readouts.set("t", set.loop ? `${(Math.abs(M.turning(set.teslas, set.amps, angle, set.commutator)) * 1000).toFixed(2)} mN·m` : "bend the wire into a loop");
-  readouts.set("s", set.loop && !still ? `${Math.abs(spin.speed / (2 * Math.PI)).toFixed(1)} turns a second` : set.loop ? "turn it by hand below" : "–");
+  readouts.set("s", set.loop && !still ? `${Math.abs(spin.speed / (2 * Math.PI)).toFixed(1)} turns a second${Math.abs(spin.speed) < 0.3 ? "" : spin.speed > 0 ? ", counterclockwise" : ", clockwise"}` : set.loop ? "turn it by hand below" : "–");
 }
 
 new p5((p) => {

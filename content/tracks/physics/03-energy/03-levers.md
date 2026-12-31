@@ -128,7 +128,7 @@ Lifting straight up takes $200 \times 1 = 200$ J. Along the ramp the same energy
 
 ## Where this goes next
 
-- [Unit 4: Waves and sound](../04-waves-and-sound/index.md), where energy travels
+- [Waves and sound](../04-waves-and-sound/index.md), where energy travels
 
 ## Sources and credits
 

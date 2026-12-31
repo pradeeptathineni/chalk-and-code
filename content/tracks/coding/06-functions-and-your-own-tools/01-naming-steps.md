@@ -7,7 +7,7 @@ tags: [coding, python, functions]
 track: coding
 unit: functions-and-tools
 prerequisites: [coding.from-blocks-to-python.for-and-while]
-sims: []
+sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, More Control Flow Tools", url: "https://docs.python.org/3/tutorial/controlflow.html", license: "PSF-2.0", use: reference }
   - { title: "OpenStax Introduction to Python Programming, 6.1 Defining functions", url: "https://openstax.org/books/introduction-python-programming/pages/6-1-defining-functions", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -63,7 +63,11 @@ The indented lines are the **body**. At a call, Python jumps into the body, runs
 
 ## Play with it
 
-Run the program.
+[![Code pad simulation, naming steps](../../../sims/code-pad/preview.png)](../../../sims/code-pad/index.html?mode=naming)
+
+Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=naming)
+
+The program is already in the code pad. Press **Run**.
 
 Try this:
 1. Delete both calls. What prints?

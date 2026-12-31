@@ -23,7 +23,7 @@
     <main class="sim">
       <h1>Two calculators</h1>
       <p class="hint">Type a sum or press the keys. One calculator works out each step the moment you press. The other waits and follows the order of operations. When do they disagree?</p>
-      <label class="control"><span>The sum</span><input class="entry" id="entry" inputmode="text" autocomplete="off" spellcheck="false" value="3 + 4 × 2" /></label>
+      <label class="control"><span>The expression</span><input class="entry" id="entry" inputmode="text" autocomplete="off" spellcheck="false" value="3 + 4 × 2" /></label>
       <div class="buttons keys" id="keys"></div>
       <div class="buttons" id="tries"></div>
       <div class="pair" data-stage>
@@ -35,7 +35,7 @@
         </section>
         <section class="calc">
           <h2>Follows the order of operations</h2>
-          <p>Like a scientific calculator or a spreadsheet: brackets, then powers, then × and ÷, then + and −.</p>
+          <p>Like a scientific calculator or a spreadsheet: parentheses, then powers, then × and ÷, then + and −.</p>
           <output id="ordered" aria-live="polite"></output>
           <ol id="ordered-steps"></ol>
         </section>

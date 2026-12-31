@@ -6,7 +6,7 @@ level: 2
 tags: [physics, kinematics, vectors, two-dimensions]
 track: physics
 unit: motion
-prerequisites: [physics.motion.speeding-up]
+prerequisites: [physics.motion.speeding-up, physics.two-directions.splitting-an-arrow]
 sims: [projectile-motion]
 sources:
   - { title: "OpenStax College Physics 2e, 3.4 Projectile Motion", url: "https://openstax.org/books/college-physics-2e/pages/3-4-projectile-motion", license: "CC-BY-NC-SA-4.0", use: reference }

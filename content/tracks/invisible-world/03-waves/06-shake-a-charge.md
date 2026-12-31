@@ -158,7 +158,7 @@ Radio, television, wifi, phone signals, radar, microwaves, heat lamps, light, an
 
 **Stay safe:** nothing to build here. Never go near or touch a transmitting antenna: the same currents that make the wave can burn.
 
-**One thing to do today:** switch a lamp on and off near an AM radio tuned between stations. The click you hear is a wave made by charges jerked in the switch. That is how Hertz did it.
+**One thing to do today:** switch a lamp on and off near an AM radio tuned between stations. You may hear a click: a wave made by charges jerked in the switch. Hertz made his first waves much the same way, with a spark. No AM radio? Watch a far-off thunderstorm from indoors. The flash reaches you at once and the thunder seconds later. The flash is this wave, and nothing arrives sooner.
 
 **Worth keeping:** shake a charge and a wave leaves at the speed of light, with wavelength = speed ÷ frequency.
 

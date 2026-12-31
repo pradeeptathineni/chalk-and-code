@@ -5,7 +5,8 @@
 //     different slopes   one crossing point: one solution
 //     same slope, different b   parallel lines: no solution
 //     same slope, same b   the same line twice: every point on it is a solution
-// Open with ?mode=plans for the phone-plan story from the lesson.
+// Open with ?mode=plans for the phone-plan story from the lesson: two plans, a monthly price and a price for each GB,
+// drawn where both are zero or more (0 to 20 GB across, USD 0 to 60 up).
 
 const story = new URLSearchParams(location.search).get("mode") === "plans";
 let m1, b1, m2, b2, readouts;
@@ -24,11 +25,15 @@ new p5((p) => {
     p.noLoop();
     document.getElementById("hint").textContent = "Each line is every pair (x, y) that fits its equation. Move the sliders. Where is the pair that fits both?";
     const controls = document.getElementById("controls");
-    m1 = SimKit.slider(controls, { label: "Blue line: slope", min: -3, max: 3, step: 0.5, value: story ? 2 : 1, digits: 1, onChange: refresh });
-    b1 = SimKit.slider(controls, { label: "Blue line: starts at", min: -8, max: 8, step: 1, value: story ? 1 : 1, digits: 0, onChange: refresh });
-    m2 = SimKit.slider(controls, { label: "Pink line: slope", min: -3, max: 3, step: 0.5, value: story ? 0.5 : -1, digits: 1, onChange: refresh });
-    b2 = SimKit.slider(controls, { label: "Pink line: starts at", min: -8, max: 8, step: 1, value: story ? 4 : 5, digits: 0, onChange: refresh });
-    readouts = SimKit.readouts(document.getElementById("readouts"), { a: "Blue", b: "Pink", c: "Both true at" });
+    const pair = (name, slope, start) => story
+      ? [SimKit.slider(controls, { label: `${name}: price for each GB`, min: 0, max: 5, step: 0.5, value: slope, digits: 1, onChange: refresh }),
+         SimKit.slider(controls, { label: `${name}: monthly price`, min: 0, max: 50, step: 5, value: start, digits: 0, onChange: refresh })]
+      : [SimKit.slider(controls, { label: `${name} line: slope`, min: -3, max: 3, step: 0.5, value: slope, digits: 1, onChange: refresh }),
+         SimKit.slider(controls, { label: `${name} line: starts at`, min: -8, max: 8, step: 1, value: start, digits: 0, onChange: refresh })];
+    [m1, b1] = story ? pair("Plan A", 2, 10) : pair("Blue", 1, 1);
+    [m2, b2] = story ? pair("Plan B", 0.5, 25) : pair("Pink", -1, 5);
+    if (story) document.getElementById("hint").textContent = "Plan A is blue and Plan B is pink. Across is GB used in a month, up is the bill in USD. Where do the two bills match?";
+    readouts = SimKit.readouts(document.getElementById("readouts"), story ? { a: "Plan A", b: "Plan B", c: "Same bill at" } : { a: "Blue", b: "Pink", c: "Both true at" });
     refresh();
   };
 
@@ -42,7 +47,11 @@ new p5((p) => {
     readouts.set("a", rule(m1.value(), b1.value()));
     readouts.set("b", rule(m2.value(), b2.value()));
     const at = crossing();
-    readouts.set("c", at ? `(${num(at.x)}, ${num(at.y)})` : b1.value() === b2.value() ? "every point: they are the same line" : "nowhere: the lines are parallel");
+    if (story) {
+      readouts.set("a", `USD ${num(b1.value())} + ${num(m1.value())} for each GB`);
+      readouts.set("b", `USD ${num(b2.value())} + ${num(m2.value())} for each GB`);
+    }
+    readouts.set("c", at && story ? (at.x < 0 ? "never: one plan is always cheaper" : `${num(at.x)} GB, where both cost USD ${num(at.y)}`) : at ? `(${num(at.x)}, ${num(at.y)})` : b1.value() === b2.value() ? "every point: they are the same line" : "nowhere: the lines are parallel");
     SimKit.fit(p, stage, (stage.clientWidth || 800) < 600 ? 1 : 1.6);
     p.redraw();
   }
@@ -50,6 +59,7 @@ new p5((p) => {
 
   p.draw = () => {
     p.background(Chalk.board);
+    if (story) return plans();
     const span = 10, u = Math.min(p.width, p.height) / (2 * span + 1), cx = p.width / 2, cy = p.height / 2;
     const X = (x) => cx + x * u, Y = (y) => cy - y * u, wide = Math.ceil(p.width / u / 2);
     p.strokeWeight(1);
@@ -87,4 +97,42 @@ new p5((p) => {
       p.text(`They cross off the picture, at (${num(at.x)}, ${num(at.y)})`, p.width / 2, 8);
     }
   };
+
+  // The phone plans: only the corner where GB and dollars are zero or more, with its own scale on each axis
+  function plans() {
+    const left = 44, right = p.width - 14, top = 14, bottom = p.height - 40, GB = 20, USD = 60;
+    const X = (x) => left + (x / GB) * (right - left), Y = (y) => bottom - (y / USD) * (bottom - top);
+    p.strokeWeight(1); p.textSize(11);
+    for (let x = 0; x <= GB; x += 2) { p.stroke(x ? Chalk.grid : Chalk.chalk); p.line(X(x), top, X(x), bottom); }
+    for (let y = 0; y <= USD; y += 10) { p.stroke(y ? Chalk.grid : Chalk.chalk); p.line(left, Y(y), right, Y(y)); }
+    p.noStroke(); p.fill(Chalk.dim);
+    p.textAlign(p.CENTER, p.TOP); for (let x = 0; x <= GB; x += 4) p.text(`${x}`, X(x), bottom + 4);
+    p.textAlign(p.RIGHT, p.CENTER); for (let y = 10; y < USD; y += 10) p.text(`${y}`, left - 5, Y(y));
+    p.fill(Chalk.chalk); p.textSize(12);
+    p.textAlign(p.CENTER, p.TOP); p.text("GB used in a month", (left + right) / 2, bottom + 20);
+    p.textAlign(p.LEFT, p.TOP); p.text("USD", 4, top - 6);
+    // Each bill, cut off where it leaves the picture
+    const bill = (m, b, color, dashed) => {
+      const end = m > 0 ? Math.min(GB, (USD - b) / m) : GB;
+      p.stroke(color); p.strokeWeight(3);
+      if (dashed) p.drawingContext.setLineDash([10, 10]);
+      p.line(X(0), Y(b), X(end), Y(m * end + b));
+      p.drawingContext.setLineDash([]);
+    };
+    bill(m1.value(), b1.value(), Chalk.blue);
+    bill(m2.value(), b2.value(), Chalk.pink, m1.value() === m2.value() && b1.value() === b2.value());
+    const at = crossing();
+    if (at && at.x >= 0 && at.x <= GB && at.y <= USD) {
+      p.stroke(Chalk.yellow); p.strokeWeight(1); p.drawingContext.setLineDash([4, 4]);
+      p.line(X(at.x), Y(at.y), X(at.x), bottom); p.line(X(at.x), Y(at.y), left, Y(at.y));
+      p.drawingContext.setLineDash([]);
+      p.stroke(Chalk.board); p.strokeWeight(2); p.fill(Chalk.yellow); p.circle(X(at.x), Y(at.y), 13);
+      p.strokeWeight(4); p.textSize(14);
+      const words = `${num(at.x)} GB, USD ${num(at.y)}`, onLeft = X(at.x) + 9 + p.textWidth(words) > right;
+      p.textAlign(onLeft ? p.RIGHT : p.LEFT, p.TOP); p.text(words, X(at.x) + (onLeft ? -9 : 9), Y(at.y) + 9);
+    } else if (at && at.x > GB) {
+      p.noStroke(); p.fill(Chalk.yellow); p.textSize(13); p.textAlign(p.CENTER, p.TOP);
+      p.text(`The bills match off the picture, at ${num(at.x)} GB`, (left + right) / 2, top + 2);
+    }
+  }
 });

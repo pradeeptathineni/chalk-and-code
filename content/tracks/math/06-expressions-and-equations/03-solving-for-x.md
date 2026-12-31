@@ -43,7 +43,7 @@ With $x$ on **both** sides, first take the same number of $x$s off both sides, s
 
 Finish every time with a **check** in the original equation.
 
-With brackets, such as $3(x + 2) = 21$, either divide both sides by 3 or multiply out first: $3x + 6 = 21$.
+With parentheses, such as $3(x + 2) = 21$, either divide both sides by 3 or multiply out first: $3x + 6 = 21$.
 
 ## Play with it
 

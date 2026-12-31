@@ -19,6 +19,7 @@ const SCALE = 130 / EARTH; // pixels per metre
 const SECONDS_PER_FRAME = 40;
 
 let speed, readouts;
+let gravityOn = true; // the switch: with gravity off, nothing bends the path
 let ball = null; // {x, y, vx, vy, t, trail, turned, lastAngle, state}
 const old = []; // earlier paths
 
@@ -34,7 +35,7 @@ function newBall(v) {
 function step(b, dt) {
   const pull = () => {
     const r = Math.hypot(b.x, b.y);
-    const k = GM / (r * r * r);
+    const k = gravityOn ? GM / (r * r * r) : 0;
     return [-k * b.x, -k * b.y];
   };
   let [ax, ay] = pull();
@@ -58,7 +59,7 @@ function step(b, dt) {
 
 // True when the ball is moving too fast for Earth to pull it back.
 function escaping(b) {
-  return b.vx ** 2 + b.vy ** 2 >= (2 * GM) / Math.hypot(b.x, b.y);
+  return !gravityOn || b.vx ** 2 + b.vy ** 2 >= (2 * GM) / Math.hypot(b.x, b.y);
 }
 
 new p5((p) => {
@@ -73,6 +74,8 @@ new p5((p) => {
 
     const c = document.getElementById("controls");
     speed = SimKit.slider(c, { label: "Sideways launch speed", min: 0, max: 11, step: 0.05, value: 4, unit: "km/s", digits: 2 });
+
+    SimKit.checkbox(c, { label: "Gravity on", checked: true, onChange: (on) => (gravityOn = on) });
 
     const b = document.getElementById("buttons");
     SimKit.button(b, { label: "Fire", primary: true, onClick: () => fire() });
@@ -127,7 +130,7 @@ new p5((p) => {
       p.circle(CX + ball.x * SCALE, CY - ball.y * SCALE, 14);
       // Arrow for the pull of gravity, always toward the centre.
       const r = Math.hypot(ball.x, ball.y);
-      if (ball.state === "flying") SimKit.arrow(p, CX + ball.x * SCALE, CY - ball.y * SCALE, (-ball.x / r) * 46, (ball.y / r) * 46, Chalk.blue);
+      if (ball.state === "flying" && gravityOn) SimKit.arrow(p, CX + ball.x * SCALE, CY - ball.y * SCALE, (-ball.x / r) * 46, (ball.y / r) * 46, Chalk.blue);
     }
 
     let what = "Press Fire";
@@ -135,6 +138,7 @@ new p5((p) => {
       const laps = Math.floor(Math.abs(ball.turned) / (2 * Math.PI));
       if (ball.state === "landed") what = "It hit the ground";
       else if (ball.state === "gone") what = escaping(ball) ? "It escaped" : "Far out of view";
+      else if (!gravityOn) what = "No pull: straight on";
       else if (laps > 0) what = "In orbit";
       else what = "Flying";
       readouts.set("h", `${Math.max(0, Math.round((Math.hypot(ball.x, ball.y) - EARTH) / 1000)).toLocaleString("en-US")} km`);

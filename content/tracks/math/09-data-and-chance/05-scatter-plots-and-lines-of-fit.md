@@ -42,15 +42,15 @@ A second wrong idea, and a more dangerous one: "If two things rise together, one
 
 | The dots | Called | Example |
 |---|---|---|
-| rise from left to right | positive link | height and arm span |
-| fall from left to right | negative link | a car's age and its price |
-| form a shapeless blob | no link | shoe size and test score |
+| rise from left to right | positive link, called a **positive association** | height and arm span |
+| fall from left to right | negative link, a **negative association** | a car's age and its price |
+| form a shapeless blob | no link, **no association** | shoe size and test score |
 
 A thin cloud is a **strong** link. A fat one is **weak**.
 
 **Line of fit.** A straight line through the middle of the cloud. It has a rule, $y = mx + b$, like any line.
 
-- The **slope** says how much $y$ changes, on average, for one more of $x$. A slope of −1.5 on the car plot means about USD 1,500 lost per year of age.
+- The **slope** says how much $y$ changes, on average, for one more of $x$. For a car plot with price in thousands of dollars, a slope of −1.5 means about USD 1,500 lost per year of age.
 - A **miss** is how far a dot sits above or below the line. A good line keeps the misses small and balanced.
 
 **Predict.** Put a new $x$ into the rule. The typical miss tells you how far off to expect to be.
@@ -72,7 +72,7 @@ Open the sim: [Scatter and fit](../../../sims/scatter-fit/index.html)
 
 ## Worked example
 
-**A line of fit for study time and test score is $y = 0.45x + 38$, where $x$ is minutes studied. The typical miss is 7 points.**
+**One class's line of fit for study time and test score is $y = 0.45x + 38$, where $x$ is minutes studied. The typical miss is 7 points. (This is a different class from the one in the sim, so its line is different.)**
 
 **What does it predict for 60 minutes?**
 
@@ -86,7 +86,7 @@ Open the sim: [Scatter and fit](../../../sims/scatter-fit/index.html)
 
 ## Your turn (faded example)
 
-**A line of fit for car age and price is $y = -1.5x + 24$, with $y$ in thousands of dollars.**
+**A line of fit for car age and price at one dealer is $y = -1.5x + 24$, with $y$ in thousands of dollars. (The sim's cars are a different set.)**
 
 1. For a 6-year-old car: $y = -1.5 \times \square + 24 = \square$ thousand dollars.
 2. The slope means each year of age goes with about $\square$ dollars $\square$ (more / less).

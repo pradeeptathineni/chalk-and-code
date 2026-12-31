@@ -51,14 +51,23 @@ new p5((p) => {
     const len = (k) => (k === "x" ? xs.value() : k === "y" ? ys.value() : 1);
     // One unit of length, so the longest row there can be still fits: wrap onto rows of at most `per` units
     const total = order.reduce((s, k) => s + len(k), 0), rowsWanted = p.width < 480 ? 4 : 2;
-    const per = Math.max(12, Math.ceil(total / rowsWanted), ...order.map(len)), u = (p.width - 2 * m) / per, tall = Math.min(34, Math.max(20, u * 1.4));
+    // Rows of bars must stay above the total line: with many long bars, use more, thinner rows
+    const base = p.height - 34, space = base - m - 14;
+    let rowsFit = rowsWanted, per, u, tall;
+    for (;;) {
+      per = Math.max(12, Math.ceil(total / rowsFit) + Math.max(...order.map(len), 1), ...order.map(len)); u = (p.width - 2 * m) / per;
+      tall = Math.min(34, Math.max(12, u * 1.4), space / rowsFit - 8);
+      const rows = Math.ceil(total / (per - Math.max(...order.map(len), 1) + 1));
+      if (rows <= rowsFit || rowsFit >= 8) break;
+      rowsFit++;
+    }
     let x = 0, row = 0;
     const colors = { x: Chalk.blue, y: Chalk.green, 1: Chalk.yellow };
     p.textAlign(p.CENTER, p.CENTER); p.textSize(14);
     for (const k of order) {
       const w = len(k);
       if (x + w > per + 0.001) { x = 0; row++; }
-      const px = m + x * u, py = m + 6 + row * (tall + 12);
+      const px = m + x * u, py = m + 6 + row * (tall + 8);
       p.stroke(Chalk.board); p.strokeWeight(2); p.fill(colors[k]);
       // A letter that stands for 0 still shows, as a sliver, so the piece doesn't vanish
       p.rect(px, py, Math.max(w * u, 5), tall, 4);
@@ -67,7 +76,6 @@ new p5((p) => {
     }
     if (!order.length) { p.noStroke(); p.fill(Chalk.dim); p.textAlign(p.LEFT, p.TOP); p.text("No pieces yet.", m, m + 6); }
     // The whole length, as a ruler line underneath
-    const base = p.height - 34;
     p.stroke(Chalk.dim); p.strokeWeight(1.5); p.line(m, base, p.width - m, base);
     p.noStroke(); p.fill(Chalk.chalk); p.textAlign(p.LEFT, p.TOP); p.textSize(13);
     p.text(`Total length: ${T.value(tiles, xs.value(), ys.value())}   (x is ${xs.value()}, y is ${ys.value()})`, m, base + 8);
