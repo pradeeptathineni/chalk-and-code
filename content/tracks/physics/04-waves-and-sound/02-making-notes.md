@@ -6,7 +6,7 @@ level: 2
 tags: [physics, sound, music]
 track: physics
 unit: waves-and-sound
-prerequisites: [physics.waves-and-sound.vibrations, invisible-world.sound-you-cant-hear.sound-is-a-wave]
+prerequisites: [physics.waves-and-sound.vibrations]
 sims: [string-lab]
 sources:
   - { title: "OpenStax College Physics 2e, 17.2 Speed of Sound, Frequency, and Wavelength", url: "https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -21,7 +21,7 @@ estimatedMinutes: 35
 > - make a note louder without changing its pitch
 > - say what is vibrating in each
 
-This lesson builds on [Sound is a wave](../../invisible-world/06-sound-you-cant-hear/01-sound-is-a-wave.md): pitch goes with frequency, and loudness with amplitude. Here you take charge of both.
+From [Vibrations](./01-vibrations.md) you have frequency, the number of cycles each second, and amplitude, how far the thing swings. For a sound, a higher frequency is heard as a higher **pitch**, and a bigger amplitude as a louder note. Here you take charge of both. [Sound is a wave](../../invisible-world/06-sound-you-cant-hear/01-sound-is-a-wave.md), in The invisible world, shows the wave that carries the note to your ear.
 
 ## Start here
 

@@ -7121,11 +7121,6 @@
       "type": "part-of"
     },
     {
-      "source": "invisible-world.waves.what-is-a-wave",
-      "target": "invisible-world.sound-you-cant-hear.sound-is-a-wave",
-      "type": "prerequisite"
-    },
-    {
       "source": "invisible-world.sound-you-cant-hear.sound-is-a-wave",
       "target": "sim.hearing-range",
       "type": "uses-sim"
@@ -9776,11 +9771,6 @@
       "type": "prerequisite"
     },
     {
-      "source": "invisible-world.sound-you-cant-hear.sound-is-a-wave",
-      "target": "physics.waves-and-sound.making-notes",
-      "type": "prerequisite"
-    },
-    {
       "source": "physics.waves-and-sound.making-notes",
       "target": "sim.string-lab",
       "type": "uses-sim"
@@ -9792,11 +9782,6 @@
     },
     {
       "source": "physics.waves-and-sound.vibrations",
-      "target": "physics.waves-and-sound.echoes",
-      "type": "prerequisite"
-    },
-    {
-      "source": "invisible-world.waves.waves-meet-and-bounce",
       "target": "physics.waves-and-sound.echoes",
       "type": "prerequisite"
     },

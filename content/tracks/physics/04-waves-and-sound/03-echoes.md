@@ -6,7 +6,7 @@ level: 2
 tags: [physics, sound, echoes]
 track: physics
 unit: waves-and-sound
-prerequisites: [physics.waves-and-sound.vibrations, invisible-world.waves.waves-meet-and-bounce]
+prerequisites: [physics.waves-and-sound.vibrations]
 sims: [string-lab]
 sources:
   - { title: "OpenStax College Physics 2e, 17.2 Speed of Sound, Frequency, and Wavelength", url: "https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -20,7 +20,7 @@ estimatedMinutes: 30
 > - work out a distance from an echo time
 > - say why soft things make a room quieter
 
-You already know that [an echo is reflected sound](../../invisible-world/03-waves/03-waves-meet-and-bounce.md). Now you'll measure with one.
+An **echo** is sound that has bounced off a surface and come back, the way a ball comes back off a wall. [Waves meet and bounce](../../invisible-world/03-waves/03-waves-meet-and-bounce.md), in Electromagnetism, shows any wave doing it. Here you'll measure with one.
 
 ## Start here
 
