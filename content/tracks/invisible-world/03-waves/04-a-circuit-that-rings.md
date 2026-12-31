@@ -57,6 +57,14 @@ With henries and farads, the answer is in hertz. You don't need to memorize it. 
 - a **bigger capacitor** rings more slowly. It takes more charge to fill.
 - to **halve** the frequency you need **four times** the coil or four times the capacitor, because of the square root.
 
+| Capacitor (or coil) made | Frequency becomes |
+|---|---|
+| 1 time as big | 1 times: no change |
+| 4 times as big | 1/2 |
+| 9 times as big | 1/3 |
+
+It works the other way too: a quarter of the capacitor gives twice the frequency.
+
 A 20 H coil with a 0.005 F capacitor: 20 × 0.005 = 0.1, and √0.1 is about 0.316. Then 2 × π × 0.316 is about 1.99, and 1 ÷ 1.99 is about 0.5 Hz. One swing every two seconds.
 
 ### Why it dies away

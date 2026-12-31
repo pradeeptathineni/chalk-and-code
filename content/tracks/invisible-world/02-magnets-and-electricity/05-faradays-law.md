@@ -24,7 +24,7 @@ estimatedMinutes: 30
 
 A bicycle light that runs off the wheel is bright when you ride fast. What does it do when you stop?
 
-It goes out, and you knew that. The magnet inside is still there and just as strong. So a magnet alone isn't enough. Something about the *moving* matters. This lesson says exactly what.
+It goes out, and you knew that. The magnet inside is still there and just as strong. So a magnet alone isn't enough. Something about the *moving* matters. In Motors and generators you saw that it happens. This lesson says exactly what matters, and how much voltage you get.
 
 ## The common wrong idea
 
