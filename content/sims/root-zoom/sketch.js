@@ -38,6 +38,7 @@ new p5((p) => {
   p.setup = () => {
     stage = document.getElementById("stage");
     p.createCanvas(600, 300).parent(stage);
+    if (SimKit.keepWords && !p.wordsFloor) SimKit.keepWords(p);
     p.textFont("Helvetica");
     p.noLoop();
     document.getElementById("hint").textContent = "Which number, times itself, makes the target? Blue marks square to less than the target and pink marks to more. Zoom into the gap between them.";
