@@ -43,7 +43,9 @@ function refresh() {
   readouts.row("second").style.display = !m && !table && second.on ? "" : "none";
   for (const key of ["mystery", "answer", "score"]) readouts.row(key).style.display = m ? "" : "none";
   document.getElementById("hint").textContent = m
-    ? `${m.name}: someone wrote down ${m.across} and ${m.up}. Work out the second amount ÷ the first for each pair, then say whether they are proportional.`
+    ? table
+      ? `${m.name}: someone wrote down ${m.across} and ${m.up}. Work out the second amount ÷ the first for each pair, then say whether they are proportional.`
+      : `${m.name}: someone plotted ${m.across} across and ${m.up} up. Do the dots sit on a straight line through zero?`
     : table
       ? "A tap runs into a bucket. Choose how fast it runs and how much water was in the bucket already, then read liters ÷ minutes down the last column."
       : "The same tap as a graph: minutes across, liters up. Look at where the line starts, and at the ring around zero.";
@@ -176,16 +178,16 @@ new p5((p) => {
   const acrossTo = (x, most) => PLOT.left + (x / most) * (PLOT.right - PLOT.left);
   const upTo = (y, most) => PLOT.bottom - (y / most) * (PLOT.bottom - PLOT.top);
 
-  function axes(mostX, mostY, across, up) {
+  function axes(mostX, mostY, across, up, stepX = M.step(mostX)) {
     p.stroke(Chalk.grid);
     p.strokeWeight(1);
-    for (let x = M.step(mostX); x <= mostX; x += M.step(mostX)) p.line(acrossTo(x, mostX), PLOT.top, acrossTo(x, mostX), PLOT.bottom);
+    for (let x = stepX; x <= mostX; x += stepX) p.line(acrossTo(x, mostX), PLOT.top, acrossTo(x, mostX), PLOT.bottom);
     for (let y = M.step(mostY); y <= mostY; y += M.step(mostY)) p.line(PLOT.left, upTo(y, mostY), PLOT.right, upTo(y, mostY));
     p.stroke(Chalk.chalk);
     p.strokeWeight(2);
     p.line(PLOT.left, PLOT.bottom, PLOT.right, PLOT.bottom);
     p.line(PLOT.left, PLOT.top, PLOT.left, PLOT.bottom);
-    for (let x = 0; x <= mostX; x += M.step(mostX)) words(M.tidy(x), acrossTo(x, mostX), PLOT.bottom + 20, 18, Chalk.chalk);
+    for (let x = 0; x <= mostX; x += stepX) words(M.tidy(x), acrossTo(x, mostX), PLOT.bottom + 20, 18, Chalk.chalk);
     for (let y = M.step(mostY); y <= mostY; y += M.step(mostY)) words(M.tidy(y), PLOT.left - 8, upTo(y, mostY), 18, Chalk.chalk, p.RIGHT);
     words(up, 8, 18, 19, Chalk.chalk, p.LEFT);
     words(across, PLOT.right, H - 16, 19, Chalk.chalk, p.RIGHT);
@@ -225,12 +227,17 @@ new p5((p) => {
       const mostY = M.top(Math.max(...m.pairs.map(([, y]) => y)));
       axes(mostX, mostY, m.across, m.up);
       if (said !== null) {
-        // A straight line from zero through the first pair that isn't at zero: proportional pairs all sit on it
-        const [x, y] = m.pairs.find(([first]) => first !== 0);
-        const far = Math.min(mostX, (mostY * x) / y);
         p.stroke(Chalk.dim);
         p.strokeWeight(2);
-        p.line(acrossTo(0, mostX), upTo(0, mostY), acrossTo(far, mostX), upTo((far * y) / x, mostY));
+        if (m.proportional) {
+          // A straight line from zero through the first pair: proportional pairs all sit on it
+          const [x, y] = m.pairs[0];
+          const far = Math.min(mostX, (mostY * x) / y);
+          p.line(acrossTo(0, mostX), upTo(0, mostY), acrossTo(far, mostX), upTo((far * y) / x, mostY));
+        } else {
+          // The pairs joined in order, so a bend or a start away from zero can be seen
+          m.pairs.slice(1).forEach(([x, y], i) => p.line(acrossTo(m.pairs[i][0], mostX), upTo(m.pairs[i][1], mostY), acrossTo(x, mostX), upTo(y, mostY)));
+        }
         ring(m.proportional, mostX, mostY);
       }
       dots(m.pairs, mostX, mostY, Chalk.yellow);
@@ -238,7 +245,7 @@ new p5((p) => {
       words(said === null ? "Straight through zero?" : m.proportional ? "Straight, and through zero" : "Not straight through zero", PLOT.right, 18, 19, tint, p.RIGHT);
     } else {
       const mostY = M.TOP;
-      axes(M.LAST, mostY, "minutes", "liters");
+      axes(M.LAST, mostY, "minutes", "liters", 1);
       // Each line stops where it reaches the top of the graph, and so do its points
       const line = (tap) => p.line(acrossTo(0, M.LAST), upTo(tap.already, mostY), acrossTo(M.leaves(tap), M.LAST), upTo(M.liters(tap, M.leaves(tap)), mostY));
       const points = (tap) => Array.from({ length: M.LAST + 1 }, (_, x) => [x, M.liters(tap, x)]).filter(([, y]) => y <= mostY);

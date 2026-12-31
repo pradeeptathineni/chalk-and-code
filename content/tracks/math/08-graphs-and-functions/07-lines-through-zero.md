@@ -27,7 +27,7 @@ Two taps fill two buckets, and someone graphs the liters against the minutes. Bo
 
 "A straight line means the amounts are proportional."
 
-It feels right because every proportional graph you have seen was straight.
+It feels right because proportional graphs are straight, so it is easy to turn the sentence around.
 
 Straight is only half of it. A straight line says that equal steps across always add the same amount up. A proportional pair must also start from nothing, so its line passes through the point $(0, 0)$. A straight line that starts partway up the side has a head start added on, and adding breaks the multiplying.
 
@@ -60,10 +60,10 @@ A proportional pair always draws a straight line through $(0, 0)$, and a straigh
 Open the sim: [Proportional or not, as a graph](../../../sims/proportional/index.html?mode=graph)
 
 Try this:
-1. The tap opens at 2 liters each minute into an empty bucket, and the ring at zero is filled in. Find the point above 1 minute. How high is it?
+1. The tap opens at 2 liters each minute into an empty bucket, and the ring at zero is filled in. Find the dot above 5 minutes. How high is it? Divide that height by 5.
 2. Slide **Liters each minute** up to 6 and down to 0.5. What happens to the line? Which point never moves?
 3. Set the tap to 2 and slide **Already in the bucket** to 3. Predict first: will the line get steeper, or slide up? What happens to the ring?
-4. Empty the bucket. Tick **Add a second tap** and set "Speed of the second tap" to 4. Which line is steeper? Read how much each bucket holds at 5 minutes.
+4. Empty the bucket. Tick **Add a second tap** and set "Speed of the second tap" to 4. Which line is steeper? Read how much each bucket holds at 5 minutes, from the dot and the square above the 5.
 5. Now give the first tap 4 liters each minute and 4 liters already in the bucket. The two lines are equally steep. Will they ever meet?
 6. Press **New mystery**. Judge each one from its dots before you press "Yes, proportional" or "No, not proportional". Which mystery bends? Which ones are straight but miss zero?
 
@@ -77,7 +77,7 @@ A walker's graph of meters against minutes is a straight line through $(0, 0)$ a
 2. Divide up by across at the known point: $300 \div 4 = 75$.
 3. The constant is 75 meters for each minute, so the rule is $y = 75x$.
 4. At $x = 10$: $75 \times 10 = 750$, so 750 meters.
-5. Check with the other point on the line: $(1, 75)$ should be on it, and $75 \times 1 = 75$.
+5. Check with the point you were given: $75 \times 4 = 300$.
 
 ## Your turn (faded example)
 

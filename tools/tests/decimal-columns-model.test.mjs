@@ -45,6 +45,8 @@ test("the first lesson's numbers", () => {
   assert.deepEqual(M.lastDigits(3200, 450), { first: "tenths", second: "hundredths" })
   assert.equal(M.lastDigits(3250, 450), null)
   assert.equal(M.work(set(1250, 2000, true)).done, null)
+  assert.equal(M.estimate(set(1250, 2000, true)), "–")
+  assert.equal(M.estimate(set(1400, 1250, true)), "1 − 1 = 0")
 })
 
 test("a fraction's digits come from dividing, and multiplying back gives the top again", () => {

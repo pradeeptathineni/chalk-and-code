@@ -29,7 +29,7 @@ Write $3.2 + 0.45$ the way you would write $32 + 45$, with the last digits under
 
 It feels right because it has always worked. In whole numbers the last digit is always the ones, so lining up the last digits puts ones under ones.
 
-In a decimal the last digit can be anything. In 3.2 it is tenths. In 0.45 it is hundredths. Put them under each other and you are adding tenths to hundredths, like adding 2 dimes to 5 pennies and calling it 7 coins' worth. What always sits in the same place is the **point**. Line up the points and every column holds one size of piece.
+In a decimal the last digit can be anything. In 3.2 it is tenths. In 0.45 it is hundredths. Put them under each other and you are adding tenths to hundredths, like adding 2 dimes to 5 pennies and calling it 7 pennies. What always sits in the same place is the **point**. Line up the points and every column holds one size of piece.
 
 ## The idea
 
@@ -39,7 +39,7 @@ In a decimal the last digit can be anything. In 3.2 it is tenths. In 0.45 it is 
 |---|---|---|---|---|
 | 2 | . | 3 | 7 | 5 |
 
-So 2.375 is 2 ones, 3 tenths, 7 hundredths and 5 thousandths.
+So 2.375 is 2 ones, 3 tenths, 7 hundredths and 5 thousandths. The board in this lesson heads each column with the size of its piece: 1, 1/10, 1/100, 1/1000.
 
 **Comparing.** Start at the left and go column by column. The first column where the digits differ decides it. Take 0.5 and 0.375: 5 tenths beats 3 tenths, and nothing further right can make up the difference. If you like, fill the empty places with zeros so both have the same length: 0.500 against 0.375 is 500 thousandths against 375.
 
@@ -67,7 +67,7 @@ There are no thousandths to take 5 from, so open a bigger piece: one of the 5 on
 
 **Estimate first.** Round each number to the nearest whole and do that sum in your head. For $4.875 + 2.625$ that is $5 + 3 = 8$, so the answer should be near 8. It is 7.5. An answer of 75 or 0.75 would mean the point slipped.
 
-**A real tool: a tape measure.** A meter is 1,000 millimeters, so each millimeter is a thousandth of a meter. A length of 1.375 m is 1 meter, 37 centimeters and 5 millimeters. Every length you add on a tape is a decimal sum, and the tape gives you the answer to check against.
+**A real tool: a tape measure.** A meter is 1,000 millimeters, so each millimeter is a thousandth of a meter. A length of 1.375 m is 1 meter, 37 centimeters and 5 millimeters. Every length you add on a metric tape is a decimal sum, and the tape gives you an answer to check against. The two should agree to within a few millimeters.
 
 ## Play with it
 
@@ -79,10 +79,10 @@ Try this:
 1. The board opens with 3.2 + 0.45. One zero is pale. What is it doing there, and does it change the number?
 2. Tick **Write it the wrong way, last digits in line**. Which pieces now sit over which? Untick it again.
 3. Use the four sliders to make 2.75 + 1.5. Before you finish, predict which column will get a +1 over it.
-4. Make 5 − 1.375: set **First number: ones** to 5 and **First number: after the point** to 0, then tick **Take the second number away**. How many columns had to give one away? Check the answer by adding 1.375 back in your head.
+4. Make 5 − 1.375: set **First number: ones** to 5 and **First number: after the point** to 0, set **Second number: ones** to 1 and **Second number: after the point** to 0.375, then tick **Take the second number away**. How many columns had to give one away? Check the answer by adding 1.375 back in your head.
 5. Untick it and make 4.875 + 2.625. Read "To the nearest whole first", then the answer. Why are the last two digits of the answer pale zeros?
 6. Find two numbers that each have three digits after the point and add up to a whole number.
-7. Take a bigger number away from a smaller one. What does the board say?
+7. Tick **Take the second number away** again and make the second number bigger than the first. What does the board say?
 
 Then with a tape measure: measure two things in meters, to the millimeter, such as a table's width and a chair's. Add the two lengths on paper. Then put the things side by side and measure across both to check.
 

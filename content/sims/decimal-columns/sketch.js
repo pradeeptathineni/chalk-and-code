@@ -164,7 +164,7 @@ new p5((p) => {
     }
     const shown = Math.max(w.shown, w.done ? M.places(w.done.total) : 0);
     M.COLUMNS.forEach((head, i) => {
-      if (i >= 2 + shown) return;
+      if (i >= 2 + shown || (i === 0 && ![w.first, w.second, w.done ? w.done.total : 0].some((n) => n >= 10000))) return;
       words(head, COLS[i], ROWS.head, 19, Chalk.dim);
     });
     inColumns(w.first, ROWS.first, shown, Chalk.chalk);
@@ -181,7 +181,7 @@ new p5((p) => {
     w.done.marks.forEach((marked, i) => marked && words(sum.takeAway ? "−1" : "+1", COLS[i], ROWS.marks, 19, Chalk.yellow));
     inColumns(w.done.total, ROWS.answer, shown, Chalk.green);
     const any = w.done.marks.some(Boolean);
-    words(!any ? "Every column worked by itself" : sum.takeAway ? "−1: that column gave one to its right" : "+1: ten of the column on its right", W / 2, ROWS.note, 19, Chalk.yellow);
+    words(!any ? "Every column worked by itself" : sum.takeAway ? "−1: that column gave one to its right" : "+1: carried, from ten in the column to its right", W / 2, ROWS.note, 19, Chalk.yellow);
   }
 
   function drawDivide() {

@@ -74,12 +74,12 @@ Open the sim: [Proportional or not](../../../sims/proportional/index.html?mode=t
 Try this:
 1. The tap opens at 2 liters each minute into an empty bucket. Read down the last column. Then slide **Liters each minute** to 3.5, but first predict the liters at 10 minutes.
 2. Put the tap back to 2 and set **Already in the bucket** to 3. Which row has the biggest number in the last column? The numbers shrink toward 2. Will they ever reach it?
-3. Look at the liters column now: 3, 5, 7, 9. It still climbs by 2 each minute. Say in your own words why that isn't enough.
+3. Look at the liters column now: 3, 5, 7, 9, then 13 at 5 minutes and 23 at 10. It still climbs by 2 for every minute. Say in your own words why that isn't enough.
 4. Empty the bucket again. Find the speed that puts 15 liters in the bucket at 10 minutes. What will the row for 3 minutes say? Check.
 5. Press **New mystery**. Divide for every row yourself before you press "Yes, proportional" or "No, not proportional". Do all nine.
 6. The taxi ride costs the same extra for each extra kilometer, and it still isn't proportional. Which number in its story breaks it?
 
-Then with a real tap: run it gently into a measuring jug and read the level every 10 seconds, for a minute. Start once with the jug empty and once with some water already in it. Divide each reading by its seconds. Which run comes out close to one number?
+Then with a real tap: run a thin trickle into a measuring jug and read the level every 10 seconds, for a minute. Stop early if the jug is nearly full. Start once with the jug empty and once with some water already in it. Divide each reading by its seconds. Which run comes out close to one number?
 
 ## Worked example
 
@@ -157,14 +157,14 @@ $150 \div 6 = 25$, so 25 g for each pancake. Fifteen need $25 \times 15 = 375$ g
 <details><summary>Answer</summary>
 
 1. How much of the second amount goes with each 1 of the first. It is the unit rate.
-2. Whether it starts from nothing, or what the second amount ÷ the first is in each row. A steady climb from a head start isn't proportional.
+2. What the second amount ÷ the first is in each row. Only if that is the same every time are the amounts proportional. A steady climb from a head start isn't.
 3. Divide that row's second amount by its first.
 
 </details>
 
 ## Where this goes next
 
-- [Letters for numbers](../06-expressions-and-equations/01-letters-for-numbers.md) writes rules like this one with variables. This one becomes $y = kx$.
+- [Letters for numbers](../06-expressions-and-equations/01-letters-for-numbers.md) starts writing rules with letters. Later you will write this rule with letters too.
 - [Lines through zero](../08-graphs-and-functions/07-lines-through-zero.md) shows what a proportional pair looks like as a graph.
 
 ## Sources and credits

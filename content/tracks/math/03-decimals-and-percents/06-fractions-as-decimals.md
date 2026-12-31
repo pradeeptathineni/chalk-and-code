@@ -21,7 +21,7 @@ estimatedMinutes: 35
 
 ## Start here
 
-On a calculator, 1 ÷ 3 shows 0.3333333 and 2 ÷ 3 shows 0.6666667. Two thirds is twice one third. So where did that 7 come from?
+On many calculators, 1 ÷ 3 shows 0.3333333 and 2 ÷ 3 shows 0.6666667. Two thirds is twice one third. So where did that 7 come from?
 
 ## The common wrong idea
 
@@ -29,7 +29,7 @@ On a calculator, 1 ÷ 3 shows 0.3333333 and 2 ÷ 3 shows 0.6666667. Two thirds i
 
 It feels right because 0.33 is what we write on price tags and what a short screen shows.
 
-Three thirds make a whole, but $3 \times 0.33 = 0.99$. Something is missing. One third is 0.333… with threes that never stop, and any decimal that stops is a little short of it. The calculator ran out of screen. It rounded the last digit it could show, which is why two thirds ends in a 7.
+Three thirds make a whole, but $3 \times 0.33 = 0.99$. Something is missing. One third is 0.333… with threes that never stop, and any string of 3s that stops is a little short of it. The calculator ran out of screen. Many round the last digit they can show, which is why two thirds can end in a 7. Some just cut the digits off and show 0.6666666.
 
 ## The idea
 
@@ -53,7 +53,7 @@ The leftover is 1 again, so the next step is the same step, and the one after. T
 
 **Why it must end or repeat.** A leftover is always smaller than the number you divide by. Dividing by 7, the only leftovers are 1 to 6. So within 6 steps either nothing is left, or a leftover comes round again and the digits loop. $\frac{1}{7}$ is 0.142857142857…, a block of six digits.
 
-**Which ones end.** A decimal that ends is a count of tenths, hundredths or thousandths. So the fraction must be able to change its bottom into 10, 100, 1000 and so on. Those numbers are built only from 2s and 5s, because $10 = 2 \times 5$. So:
+**Which ones end.** A decimal that ends is a count of tenths, hundredths, thousandths, and so on. So the fraction must be able to change its bottom into 10, 100, 1000 and so on. Those numbers are built only from 2s and 5s, because $10 = 2 \times 5$. So:
 
 > Put the fraction in lowest terms. If the bottom is built only from 2s and 5s, the decimal ends. If any other prime is in there, it repeats.
 
@@ -63,7 +63,7 @@ $\frac{3}{8}$ ends because $8 = 2 \times 2 \times 2$. In fact $8 \times 125 = 10
 
 **Back again.** A decimal that ends turns into a fraction by reading its last column: 0.375 is 375 thousandths, $\frac{375}{1000}$, and dividing top and bottom by 125 gives $\frac{3}{8}$.
 
-**A real tool: the calculator's screen.** A calculator can only show so many digits, so it cuts a repeating decimal off and rounds the last one. The number is not wrong. It is the nearest one that fits.
+**A real tool: the calculator's screen.** A calculator can only show so many digits, so it cuts a repeating decimal off, and many round the last digit. What it shows is very close, but not exact.
 
 ## Play with it
 
@@ -80,7 +80,7 @@ Try this:
 6. Make 9 over 12. The bottom has a 3 in it, and the decimal still ends. Read "Why".
 7. Make a fraction that comes to 1.75. Then make three different fractions that come to exactly 3.
 
-Then on a real calculator: work out 1 ÷ 7 and write down what the screen shows. Multiply that by 7. Do you get exactly 1? Try it on a phone and on a pocket calculator. They may not agree.
+Then on a real calculator: work out 1 ÷ 7 and write down what the screen shows. Clear the calculator, type in the number you wrote down, and multiply it by 7. Do you get exactly 1? Try it on a phone and on a pocket calculator. They may not agree.
 
 ## Worked example
 
@@ -167,7 +167,6 @@ $\frac{5}{8}$ is 0.625, and 0.625 is bigger than 0.600.
 
 ## Where this goes next
 
-- [Percent](./02-percent.md) and [Discounts and tips](./03-discounts-and-tips.md) use these decimals as multipliers.
 - [Square roots and irrational numbers](../11-powers-and-roots/03-square-roots.md) meets decimals that neither end nor repeat.
 
 ## Sources and credits

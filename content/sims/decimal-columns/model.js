@@ -60,6 +60,8 @@ function decimalColumnsModel() {
   function estimate(set) {
     const { first, second, sign } = work(set);
     const [a, b] = [nearest(first), nearest(second)];
+    // Negatives come later in the course, so a take-away that would go below zero shows no rounded sum
+    if (set.takeAway && b > a) return "–";
     return `${a} ${sign} ${b} = ${set.takeAway ? a - b : a + b}`;
   }
 
