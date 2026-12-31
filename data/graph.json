@@ -1730,6 +1730,23 @@
       "href": "tracks/invisible-world/07-air-and-pressure/03-pressure-and-weather"
     },
     {
+      "id": "invisible-world.air-and-pressure.why-things-float",
+      "type": "lesson",
+      "label": "Why things float: the push from below",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "invisible-world",
+      "unit": "air-and-pressure",
+      "summary": "Explain where a liquid's upward push comes from, predict whether a thing floats from its density, and work out how deep it sits.",
+      "href": "tracks/invisible-world/07-air-and-pressure/04-why-things-float"
+    },
+    {
+      "id": "sim.float-or-sink",
+      "type": "sim",
+      "label": "float-or-sink",
+      "href": "sims/float-or-sink/index.html"
+    },
+    {
       "id": "unit.invisible-world.heat-and-atoms",
       "type": "unit",
       "label": "heat-and-atoms"
@@ -7150,6 +7167,21 @@
     {
       "source": "invisible-world.air-and-pressure.pressure-and-weather",
       "target": "sim.air-pressure",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.air-and-pressure.why-things-float",
+      "target": "unit.invisible-world.air-and-pressure",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.air-and-pressure.air-pushes",
+      "target": "invisible-world.air-and-pressure.why-things-float",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.air-and-pressure.why-things-float",
+      "target": "sim.float-or-sink",
       "type": "uses-sim"
     },
     {

@@ -109,6 +109,7 @@ Sound is squeezed and stretched air (or water, or rock). Space is almost empty, 
 
 - [Too high to hear: ultrasound](./02-ultrasound.md)
 - [Too low to hear: infrasound](./03-infrasound.md)
+- How a vibration becomes a sound, and how sound is timed and measured, in Physics: [Vibrations](../../physics/04-waves-and-sound/01-vibrations.md) and [Echoes](../../physics/04-waves-and-sound/03-echoes.md)
 
 ## Sources and credits
 

@@ -24,9 +24,11 @@ estimatedMinutes: 40
 
 A child has swallowed a coin. The doctor needs to know where it is.
 
-One X-ray picture, taken from the front, shows the coin clearly in the middle of the chest. Is it in the windpipe, where it is an emergency, or in the food pipe just behind, where it usually isn't?
+One X-ray picture, taken from the front, shows the coin clearly in the middle of the chest. Is it in the windpipe, where it is an emergency, or in the food pipe just behind, where it is less urgent?
 
 The picture can't say. Why not, and what would you do about it?
+
+(If a child really does swallow a coin or a small battery, get medical help at once. A button battery is about the size of a coin and can do severe damage within two hours. In the US, Poison Control is 1-800-222-1222.)
 
 ## The common wrong idea
 
@@ -38,7 +40,7 @@ A photograph is made from light that bounced off the front of something. An X-ra
 
 ## The idea
 
-**X-rays are light with very short waves.** From [Ultraviolet and beyond](../04-light-we-cant-see/04-ultraviolet-and-beyond.md), each packet of X-ray light carries enough energy to pass through things that stop ordinary light. Wilhelm Röntgen found them in November 1895, when a screen across his dark laboratory glowed although the tube he was working with was wrapped in black card. He called them X, for unknown. Within weeks he had a picture of the bones in his wife's hand, with her ring on it. Within a year doctors were using X-rays to find bullets and set broken bones.
+**X-rays are light with very short waves.** From [Ultraviolet and beyond](../04-light-we-cant-see/04-ultraviolet-and-beyond.md), each packet of X-ray light carries enough energy to pass through things that stop ordinary light. Wilhelm Röntgen found them in November 1895, when a screen across his dark laboratory glowed although the tube he was working with was wrapped in black cardboard. He called them X, for unknown. Within weeks he had a picture of the bones in his wife's hand, with her ring on it. Within a year doctors were using X-rays to find bullets and set broken bones.
 
 **What stops them.** Some rays get through and some are stopped, and how many depends on what is in the way.
 
@@ -48,7 +50,7 @@ A photograph is made from light that bounced off the front of something. An X-ra
 | lung, which is mostly air | about 14 cm |
 | flesh, which is mostly water | about 3.5 cm |
 | bone | about 1.4 cm |
-| metal | less than 2 mm |
+| steel | less than 2 mm |
 
 Bone stops more because it is denser and because it holds calcium, a heavier atom than the ones in water. It is the same halving pattern as lead and gamma rays in [The Geiger counter](../10-radioactivity/05-the-geiger-counter.md): each extra halving thickness halves what is left.
 
@@ -56,9 +58,9 @@ Bone stops more because it is denser and because it holds calcium, a heavier ato
 
 **What one shadow can't say.** Every spot on the film adds up everything along its ray. A thick piece of flesh and a thin piece of bone can stop the same amount. And two things one behind the other fall on the same spot. The shadow says how much stood in the way. It doesn't say where along the ray it stood.
 
-**A second view.** Turn the tube a quarter of the way round and take another shadow. Now the things that were one behind the other are side by side. This is why a broken arm is usually pictured twice, from the front and from the side.
+**A second view.** Turn the tube a quarter of the way around and take another shadow. Now the things that were one behind the other are side by side. This is why a broken arm is usually pictured twice, from the front and from the side.
 
-**Many views make a slice.** Take shadows from every direction around the body and a computer can work backward to the one arrangement that would cast all of them. The result is a picture of a slice through the body, as if it had been cut across and looked at from the end. This is a CT scan. Allan Cormack worked out the sums in the 1960s, Godfrey Hounsfield built the machine, and the first patient was scanned in 1971.
+**Many views make a slice.** Take shadows from every direction around the body and a computer can work backward to the one arrangement that would cast all of them. The result is a picture of a slice through the body, as if it had been cut across and looked at from the end. This is a CT scan. Allan Cormack worked out the mathematics in the 1960s, Godfrey Hounsfield built the machine, and the first patient was scanned in 1971.
 
 **The cost.** X-rays are ionizing radiation, the kind from [Living with radiation](../10-radioactivity/03-living-with-radiation.md): they can damage the molecules in living cells. One chest picture gives about what you get from natural background in ten days. A CT scan of the chest is made from hundreds of shadows and gives about two years' worth. That is why nobody is scanned without a reason, and why the person taking the picture steps behind a screen: the patient gets one dose, and they would get one from every patient, all day.
 
@@ -74,7 +76,7 @@ Try this:
 3. Choose the sealed parcel. It is covered. With the tube at 0°, how many things does the shadow show? Now turn to 90°. How many now? Tick **Show what is inside** to check.
 4. Go back to the leg and press **Clear the shadows**. Press **Take this shadow** once and look at the picture on the right. Why is it only stripes?
 5. Turn the tube 45° at a time, taking a shadow each time. What happens where the stripes cross?
-6. Press **Take 36 shadows all the way round**. Compare the built picture with the slice. Then do the same for the chest. Can you find the lungs, the backbone, and the breastbone?
+6. Press **Take 36 shadows all the way around**. Compare the built picture with the slice. Then do the same for the chest. Can you find the lungs, the backbone, and the breastbone?
 
 **Try it with light.** Never look into a bright light, and use only a phone's flashlight for this: a lamp bulb can burn skin and a laser pointer can damage eyes. In a dark room, press your fingertips together over the phone's flashlight. Your fingers glow red, so some light does get through flesh. But you can't see your bones. Light bounces around so much inside flesh that it loses all trace of where it has been. X-rays mostly go straight or are stopped, which is why they cast sharp shadows.
 
@@ -117,7 +119,7 @@ A picture from the side. From the front the two pipes lie one behind the other, 
 
 <details><summary>Answer</summary>
 
-Metal stops far more X-rays than bone does, so almost no rays reach the film behind the ring, and film that no rays reach stays pale.
+Gold stops far more X-rays than bone does, so almost no rays reach the film behind the ring, and film that no rays reach stays pale.
 
 </details>
 
