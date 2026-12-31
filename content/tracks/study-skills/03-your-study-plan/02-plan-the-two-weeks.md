@@ -35,7 +35,7 @@ Here are two plans. Which would you trust?
 
 "Plan A is fine. It'll all be fresh on day 14."
 
-It will be fairly fresh. The planner puts Plan A at 88% ready on day 14. But it puts it at 3% a month later, and if day 13 goes wrong, at 20% on the day itself. Plan A works only if nothing goes wrong, and then only until the day after.
+It will be fairly fresh. The planner puts Plan A at 91% ready on day 14. But it puts it at 37% a month later, and if day 13 goes wrong, at 42% on the day itself. Plan A works only if nothing goes wrong, and most of it doesn't last.
 
 ## The idea
 
@@ -80,7 +80,7 @@ Try this:
 
 <details><summary>What the planner shows for the example</summary>
 
-The first draft gives 99% ready and 72% a month later, with 7 of 7 checks. "Word problems", learned on day 7, has the fewest days to come back. A slow start costs the most a month later, 51%, with the lost weekend close behind at 53%. In the lost weekend, day 7's piece moves to the spare day. In step 6 there is no spare day, so that piece has nowhere to go, it is never learned, and the plan is 74% ready.
+The first draft gives 99% ready and 84% a month later, with 7 of 7 checks. "Word problems", learned on day 7, has the fewest days to come back. A slow start and a lost weekend cost the most a month later: each leaves 71%. In the lost weekend, day 7's piece moves to the spare day. In step 6 there is no spare day, so that piece has nowhere to go, it is never learned, and the plan is 75% ready.
 
 </details>
 
@@ -98,9 +98,9 @@ Noor's four pieces, as the first draft lays them out:
 | 6 | Quiz from memory | 13 | Practice teaching it |
 | 7 | Learn: Word problems | 14 | Teach it |
 
-1. **Checks:** 7 of 7. Ready on day 14: 99%. A month later: 72%.
-2. **Her real fortnight:** she is away on days 6 and 7. She runs "A lost weekend": day 7's piece moves to the spare day, day 12. That is after day 10, which she doesn't like.
-3. **Her fix:** she pulls the first three pieces earlier, to days 1, 2, and 4, with quizzes on days 3 and 5. "Word problems" goes on day 8, with quizzes on days 9 and 10. Days 6 and 7 are now empty, the checks still read 7 of 7, and the spare day is still spare. The planner reads 99% and 70%, and losing the weekend changes nothing.
+1. **Checks:** 7 of 7. Ready on day 14: 99%. A month later: 84%.
+2. **Her real two weeks:** she is away on days 6 and 7. She runs "A lost weekend": day 7's piece moves to the spare day, day 12. That is after day 10, which she doesn't like.
+3. **Her fix:** she pulls the first three pieces earlier, to days 1, 2, and 4, with quizzes on days 3 and 5. "Word problems" goes on day 8, with quizzes on days 9 and 10. Days 6 and 7 are now empty, the checks still read 7 of 7, and the spare day is still spare. The planner reads 99% and 83%, and losing the weekend changes nothing.
 4. **Each day** is one 20-minute block, placed in her week the way [Planning a week](../02-habits-that-carry-it/04-planning-a-week.md) showed.
 
 She tested the plan against the trouble she could see coming, and changed it before it happened.
@@ -116,7 +116,7 @@ A plan for three pieces has these jobs: day 1 learn piece 1, day 5 learn piece 2
 
 <details><summary>Answer</summary>
 
-Piece 3 comes back once, at the practice run on day 13. The plan fails "comes back at least twice", "first quiz within two days", "mixed practice in the second week", and "a spare day". The planner puts it at 69% ready and 0% a month later. A good first change: put a quiz on the day after each new piece.
+Piece 3 comes back once, at the practice run on day 13. The plan fails "comes back at least twice", "first quiz within two days", "mixed practice in the second week", and "a spare day". The planner puts it at 92% ready and 38% a month later: fine on the day, and most of it gone soon after. A good first change: put a quiz on the day after each new piece.
 
 </details>
 

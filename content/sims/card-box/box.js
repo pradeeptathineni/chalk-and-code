@@ -7,6 +7,7 @@
   const asked = new URLSearchParams(location.search).get("show");
   let tab = TABS.some((t) => t.id === asked) ? asked : "review";
   let box = B.fresh(), queue = [], shown = false, tally = { right: 0, wrong: 0 }, note = "";
+  let pending = ""; // which reset was pressed once and is waiting for a second press
 
   const keep = keeper({ name: "Card box", onStatus: (say) => { $("status").textContent = say; },
     onRestore: (state, text) => { const kept = B.unpack(state, text); if (kept.cards.length) { box = kept; start(); draw(); $("status").textContent = "These are your cards from last time."; } } });
@@ -68,15 +69,21 @@
   function cardsTab() {
     const front = h("input", { type: "text", id: "new-front", maxlength: String(B.LONG), autocomplete: "off" });
     const back = h("textarea", { id: "new-back", maxlength: String(B.LONG), rows: "2" });
-    const addCard = () => { note = B.add(box, front.value, back.value); if (!note) { start(); note = "Added to pile 1."; } changed(); $("new-front")?.focus(); };
-    const swap = (deck) => { box = B.fresh(deck); start(); note = deck === "blank" ? "The box is empty and ready for your cards." : "The ready-made cards are back in pile 1, on day 1."; changed(); };
+    const addCard = () => { pending = ""; note = B.add(box, front.value, back.value); if (!note) { start(); note = "Added to pile 1."; } changed(); $("new-front")?.focus(); };
+    // Cards the learner wrote are never thrown away on one press: the first press says how many would go, the second does it
+    const own = box.cards.filter((card) => !B.DECKS.learning.cards.some(([made]) => made === card.front)).length;
+    const swap = (deck) => {
+      if (own && pending !== deck) { pending = deck; note = ""; draw(); $(deck === "blank" ? "empty" : "ready")?.focus(); return; }
+      pending = ""; box = B.fresh(deck); start(); note = deck === "blank" ? "The box is empty and ready for your cards." : "The ready-made cards are back in pile 1, on day 1."; changed();
+    };
     return [
       h("p", { class: "small" }, `${box.cards.length} of ${B.MOST} cards. Write the question so that it has one short answer.`),
       h("div", { class: "card" }, h("label", { class: "field" }, "Question (front)", front), h("label", { class: "field" }, "Answer (back)", back),
         h("button", { type: "button", class: "primary", id: "add", onclick: addCard }, "Add the card"), note ? h("p", { class: "small", id: "note", role: "status" }, note) : null),
       h("ul", { class: "plain", id: "cards" }, box.cards.map((card, i) => h("li", { class: "cardrow" }, h("span", {}, h("b", {}, card.front), h("br"), h("span", { class: "small" }, card.back)),
         h("button", { type: "button", "aria-label": `Take out: ${card.front}`, onclick: () => { box.cards.splice(i, 1); start(); note = ""; changed(); } }, "Take out")))),
-      h("div", { class: "row" }, h("button", { type: "button", id: "empty", onclick: () => swap("blank") }, "Start with an empty box"), h("button", { type: "button", id: "ready", onclick: () => swap("learning") }, "Start again with the ready-made cards"))];
+      h("div", { class: "row" }, h("button", { type: "button", id: "empty", onclick: () => swap("blank") }, "Start with an empty box"), h("button", { type: "button", id: "ready", onclick: () => swap("learning") }, "Start again with the ready-made cards")),
+      pending ? h("p", { class: "warn", id: "ask", role: "alert" }, `This throws away the ${own} card${own === 1 ? "" : "s"} you wrote. Press the button again to do it, or carry on to keep them.`) : null];
   }
 
   function draw() {

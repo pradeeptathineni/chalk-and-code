@@ -30,7 +30,7 @@ If the second date was later, you're in good company. Hold that thought.
 
 ## The common wrong idea
 
-"I'll do it at the weekend, when I have time."
+"I'll do it on the weekend, when I have time."
 
 The weekend looks empty from Monday. By Saturday it has filled up, and now one day has to carry the whole week. Even when it works, everything was done in one sitting, which is the way that is forgotten fastest.
 
@@ -92,7 +92,7 @@ Saturday is empty on purpose. It is where the week's overruns go, and if there a
 
 ## Your turn (faded example)
 
-Priya has 40 free minutes on each school day and none at the weekend. She needs 4 blocks of science and 2 of French.
+Priya has 40 free minutes on each school day and none on the weekend. She needs 4 blocks of science and 2 of French.
 
 1. Free time in the week: $5 \times 40 = 200$ minutes.
 2. Minutes planned: $6 \times 20 = \square$ minutes.
@@ -131,7 +131,7 @@ Nearly everything takes longer than planned. With no spare blocks, the first ove
 
 </details>
 
-4. Transfer: a football team has a match on Saturday. The coach can train the team for three hours on Friday, or one hour on Monday, Wednesday, and Friday. Which fits this lesson, and why?
+4. Transfer: a soccer team has a game on Saturday. The coach can train the team for three hours on Friday, or one hour on Monday, Wednesday, and Friday. Which fits this lesson, and why?
 
 <details><summary>Answer</summary>
 

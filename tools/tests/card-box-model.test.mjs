@@ -2,6 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { Script } from "node:vm";
 import "../../content/sims/card-box/model.js";
 const B = globalThis.BoxModel;
 const folder = new URL("../../content/sims/card-box/", import.meta.url);
@@ -59,4 +60,15 @@ test("what is kept comes back the same, and anything else handed back is dropped
 test("the page loads the shared look and its own files", () => {
   const page = readFileSync(new URL("index.html", folder), "utf8");
   for (const file of ["../safety-plan/kit.js", "model.js", "box.js", "darkreader-lock", "data-stage"]) assert.ok(page.includes(file), file);
+});
+
+test("no study tool can print a missing part as the word null, and the box asks before it throws away a learner's cards", () => {
+  for (const [tool, file] of [["card-box", "box.js"], ["memory-lab", "lab.js"], ["name-the-method", "method.js"], ["sure-or-not", "sure.js"], ["focus-block", "focus.js"], ["week-planner", "planner.js"]]) {
+    const code = readFileSync(new URL(`../../content/sims/${tool}/${file}`, import.meta.url), "utf8");
+    assert.doesNotThrow(() => new Script(code), `${tool} has a syntax error`);
+    const calls = code.split("\n").filter((line) => line.includes("replaceChildren(") && !/replaceChildren\(\.\.\.[A-Z]+\.map\(/.test(line)); // a list of tabs has no missing part
+    assert.ok(calls.length > 0 && calls.every((line) => line.includes(".filter(Boolean)")), `${tool}: ${calls.find((line) => !line.includes(".filter(Boolean)"))}`);
+  }
+  const box = readFileSync(new URL("../../content/sims/card-box/box.js", import.meta.url), "utf8");
+  assert.ok(box.includes("pending !== deck") && box.includes("Press the button again"));
 });

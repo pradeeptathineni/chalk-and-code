@@ -65,16 +65,16 @@ Try this:
 1. It opens with three reviews on day 6, the night before a test on day 7. Read **On test day** and **A month after the test**.
 2. Press **Gaps that grow**. The same three reviews are now on days 1, 3, and 6. Read both numbers again.
 3. Change **Each review is** to reading it again. The days don't move. Which number drops more?
-4. Set the test to day 30 and press **Evenly spread**. The first review lands on day 10. Look at the line before it, then move review 1 earlier until it is on day 2.
-5. Still with the test on day 30, find three review days that leave at least 80 of 100 a month later.
+4. Set the test to day 30 and press **All on the night before**. Read both numbers. Then press **Evenly spread** and read them again.
+5. Press **Take one away** twice, so one review is left on day 10. What did the other two reviews add?
 
 <details><summary>What the lab shows</summary>
 
-1. 81 on test day, 0 a month later.
-2. 98 and 48.
-3. Reading again gives 95 and 20. The test-day number barely moves. The month-later number falls by more than half.
-4. With the first review on day 10 almost everything has gone by then, so that review is learning it again: 61 and 0. With review 1 on day 2 it is 99 and 74.
-5. Days 2, 9, and 29 give 99 and 82. Other answers are close. They all start early and stretch the gaps.
+1. 94 on test day, 44 a month later. Cramming works for the next morning.
+2. 99 and 72. The test-day number rises a little. The month-later number rises a lot.
+3. Reading again gives 94 and 43. The test-day number drops by 5 and the month-later number by 29.
+4. The night before: 92 and 37. Evenly spread, on days 10, 19, and 29: 99 and 75, about twice as much a month later.
+5. One review on day 10 gives 45 and 30. The two later reviews added more than half of the test-day number.
 
 </details>
 

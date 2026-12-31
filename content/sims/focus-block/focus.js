@@ -35,14 +35,15 @@
 
   function draw() {
     const stageEl = $("stage");
+    const put = (...kids) => stageEl.replaceChildren(...kids.flat().filter(Boolean)); // a missing part is left out, never printed as "null"
     if (stage === "plan") {
       const s = F.sum(log);
-      stageEl.replaceChildren(
+      put(
         h("label", { class: "field" }, "The task", h("input", { type: "text", id: "task", maxlength: String(F.LONG), autocomplete: "off", value: p.task, placeholder: "History essay" })),
         h("label", { class: "field" }, "The first step, small enough to start in two minutes", h("input", { type: "text", id: "step", maxlength: String(F.LONG), autocomplete: "off", value: p.step, placeholder: "Write the title and three headings" })),
         h("label", { class: "field" }, "When", h("select", { id: "cue" }, F.CUES.map((c) => h("option", { value: c, selected: c === p.cue }, c)))),
         h("label", { class: "field" }, "For how long", h("select", { id: "minutes" }, F.LENGTHS.map((l) => h("option", { value: String(l.id), selected: l.id === p.minutes }, l.name)))),
-        h("p", { class: "small" }, "Before you start: phone out of reach and out of sight, and only what the task needs on the desk."),
+        h("p", { class: "small" }, "Press Start the clock when that moment comes: the clock runs from the press. Before you start: phone out of reach and out of sight, and only what the task needs on the desk."),
         note ? h("p", { class: "warn", id: "note", role: "alert" }, note) : null,
         h("button", { type: "button", class: "primary", id: "start", onclick: start }, "Start the clock"),
         log.length ? h("div", { class: "card", id: "log", tabindex: "-1" }, h("h3", {}, "Your blocks"), h("p", { id: "sum" }, `${s.blocks} block${s.blocks === 1 ? "" : "s"}, ${s.minutes} minute${s.minutes === 1 ? "" : "s"} on task, ${s.drifts} drift${s.drifts === 1 ? "" : "s"}, ${s.finished} first step${s.finished === 1 ? "" : "s"} finished.`),
@@ -50,7 +51,7 @@
       return;
     }
     if (stage === "run") {
-      stageEl.replaceChildren(h("p", { class: "doing", id: "doing" }, h("b", {}, p.task), h("br"), F.sentence(p)),
+      put(h("p", { class: "doing", id: "doing" }, h("b", {}, p.task), h("br"), F.sentence(p)),
         h("p", { class: "clock", id: "clock", role: "timer" }, F.face(F.left(began, Date.now(), p.minutes))),
         h("div", { class: "meter time", "aria-hidden": "true" }, h("span", { id: "bar", style: "inline-size:0%" })),
         h("button", { type: "button", class: "drift", id: "drift", onclick: () => { drifts += 1; $("drifts").textContent = `Drifted ${drifts} time${drifts === 1 ? "" : "s"}. Back to it.`; } }, "I drifted. Back to the task."),
@@ -58,7 +59,7 @@
         h("button", { type: "button", id: "stop", onclick: stop }, "Stop early"));
       return;
     }
-    stageEl.replaceChildren(h("h2", {}, over ? "Time." : "Stopped."),
+    put(h("h2", {}, over ? "Time." : "Stopped."),
       h("p", { id: "ended" }, `${used} minute${used === 1 ? "" : "s"} on ${p.task}. You noticed yourself drifting ${drifts} time${drifts === 1 ? "" : "s"}.`),
       h("p", {}, `The first step was: ${p.step}. How far did you get?`),
       h("div", { class: "stack" }, F.ENDS.map((e) => h("button", { type: "button", id: `end-${e.id}`, onclick: () => finish(e.id) }, e.say))),

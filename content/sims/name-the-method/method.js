@@ -26,8 +26,9 @@
 
   function draw() {
     const stageEl = $("stage");
+    const put = (...kids) => stageEl.replaceChildren(...kids.flat().filter(Boolean)); // a missing part is left out, never printed as "null"
     if (stage === "ready") {
-      stageEl.replaceChildren(h("h2", {}, NAME[ORDER[round]]),
+      put(h("h2", {}, NAME[ORDER[round]]),
         h("p", {}, round === 0 ? `${M.EACH * 3} problems, four of one kind, then four of the next. Choose the method for each.` : `${M.EACH * 3} new problems, in a shuffled order. Choose the method for each.`),
         h("ul", { class: "plain" }, M.METHODS.map((m) => h("li", {}, h("b", {}, m.name), `: ${m.say}`))),
         h("button", { type: "button", class: "primary", id: "start", onclick: () => { stage = "play"; began = performance.now(); draw(); $("stage").querySelector(".methods button")?.focus(); } }, round === 0 ? "Start round 1" : "Start round 2"));
@@ -35,7 +36,7 @@
     }
     if (stage === "play") {
       const p = problems()[at], right = M.METHODS.find((m) => m.id === p.method);
-      stageEl.replaceChildren(h("p", { class: "small", id: "count" }, `${NAME[ORDER[round]]}. Problem ${at + 1} of ${problems().length}.`),
+      put(h("p", { class: "small", id: "count" }, `${NAME[ORDER[round]]}. Problem ${at + 1} of ${problems().length}.`),
         h("p", { class: "ask", id: "problem" }, p.words),
         h("div", { class: "methods", role: "group", "aria-label": "The method" }, M.METHODS.map((m) => h("button", { type: "button", id: `pick-${m.id}`, disabled: Boolean(said), "aria-pressed": said && m.id === p.method ? "true" : null, onclick: () => choose(m.id) }, m.name))),
         said ? h("p", { id: "said" }, h("span", { class: `mark ${said.right ? "good" : "bad"}` }, said.right ? "Yes." : `No: ${right.name.toLowerCase()}.`), ` ${p.why}`) : h("p", { class: "small" }, "Area covers a surface. Perimeter goes around an edge. Volume fills a space."),
@@ -43,7 +44,7 @@
       return;
     }
     const b = M.sum(results.blocked), m = M.sum(results.mixed);
-    stageEl.replaceChildren(h("h2", {}, "The two rounds"),
+    put(h("h2", {}, "The two rounds"),
       h("table", { class: "compare", id: "compare" }, h("thead", {}, h("tr", {}, h("th", {}, ""), h("th", {}, "In blocks"), h("th", {}, "Mixed"))),
         h("tbody", {}, h("tr", {}, h("th", {}, "Right"), h("td", { id: "b-right" }, `${b.right} of ${b.of}`), h("td", { id: "m-right" }, `${m.right} of ${m.of}`)),
           h("tr", {}, h("th", {}, "Seconds a problem"), h("td", { id: "b-sec" }, String(b.seconds)), h("td", { id: "m-sec" }, String(m.seconds))))),

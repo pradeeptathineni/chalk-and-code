@@ -54,11 +54,11 @@ test("the first draft passes every check for three to six pieces", () => {
   for (const n of [3, 4, 5, 6]) {
     const p = project(n);
     assert.deepEqual(failing(W.planChecks(p)), [], String(n));
-    assert.ok(W.readyAll(p) >= 98 && W.keepsAll(p) >= 60, `${n}: ${W.readyAll(p)} ${W.keepsAll(p)}`);
+    assert.ok(W.readyAll(p) >= 98 && W.keepsAll(p) >= 75, `${n}: ${W.readyAll(p)} ${W.keepsAll(p)}`);
   }
   assert.equal(project(4).days.join(""), "aqbqcqdq-qmrt");
   assert.equal(W.readyAll(project(4)), 99);
-  assert.equal(W.keepsAll(project(4)), 72);
+  assert.equal(W.keepsAll(project(4)), 84);
 });
 test("the plan's checks each fail for their own reason", () => {
   assert.deepEqual(failing(W.planChecks(project(2))), ["pieces"]);
@@ -69,20 +69,29 @@ test("the plan's checks each fail for their own reason", () => {
   assert.deepEqual(failing(W.planChecks(project(3, "aqbqcqmq-q-rt"))), []);
   assert.deepEqual(failing(W.planChecks(project(3, "aqbqcq-q-q-rt"))), ["mixed"]);
 });
-test("cramming at the end is nearly ready on day 14 and gone a month later", () => {
+test("cramming at the end is nearly ready on day 14 and mostly gone a month later", () => {
   const late = project(3, "---------abct"), spread = project(3);
-  assert.equal(W.readyAll(late), 89);
-  assert.equal(W.keepsAll(late), 3);
-  assert.equal(W.keepsAll(spread), 77);
-  assert.equal(W.readyAll(project(3, "abc----------")), 0);
+  assert.equal(W.readyAll(late), 91);
+  assert.equal(W.keepsAll(late), 37);
+  assert.equal(W.keepsAll(spread), 86);
+  assert.equal(W.readyAll(project(3, "abc----------")), 23);
+});
+test("the numbers the lesson quotes are the planner's own", () => {
+  const planA = project(4, "--------abcdt"), noor = project(4, "abqcq--dqqmrt"), three = project(3, "a---b---c---t"), draft = project(4);
+  assert.deepEqual([W.readyAll(planA), W.keepsAll(planA), W.lose(planA, [13]).ready], [91, 37, 42]);
+  assert.deepEqual([W.readyAll(noor), W.keepsAll(noor), W.lose(noor, [6, 7]).ready, W.lose(noor, [6, 7]).keeps], [99, 83, 99, 83]);
+  assert.deepEqual(failing(W.planChecks(noor)), []);
+  assert.deepEqual([W.readyAll(three), W.keepsAll(three)], [92, 38]);
+  assert.deepEqual(W.TROUBLES.map((t) => W.lose(draft, t.lost).keeps), [86, 71, 71, 79]);
+  assert.equal(W.lose(project(4, "aqbqcqdq-qmqt"), [6, 7]).ready, 75);
 });
 test("lost work moves to a spare day, new pieces first, or is dropped", () => {
   const p = project(4), weekend = W.lose(p, [6, 7]);
   assert.equal(weekend.days.join(""), "aqbqc--q-qmdt");
   assert.deepEqual(weekend.moved, [{ code: "d", from: 7, to: 12 }]);
   assert.deepEqual(weekend.dropped, [{ code: "q", from: 6 }]);
-  assert.equal(weekend.ready, 96);
-  assert.equal(weekend.keeps, 53);
+  assert.equal(weekend.ready, 97);
+  assert.equal(weekend.keeps, 71);
   const none = project(4, "aqbqcqdq-qmqt");
   assert.equal(W.lose(none, [7]).each[3].ready, 0);
   assert.equal(W.lose(p, [4]).dropped.length, 0);
@@ -139,5 +148,5 @@ test("the ready-made example is a goal that passes step 1 and whose first draft 
   assert.deepEqual(failing(W.goalChecks(p)), []);
   p.days = W.draft(p);
   assert.deepEqual(failing(W.planChecks(p)), []);
-  assert.deepEqual([W.readyAll(p), W.keepsAll(p)], [99, 72]);
+  assert.deepEqual([W.readyAll(p), W.keepsAll(p)], [99, 84]);
 });

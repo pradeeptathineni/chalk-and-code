@@ -43,7 +43,7 @@ Following is easy when the page does the thinking. Each step looks fine as you r
 
 Your answer should link the new thing to something you already know. For the metal and wood: both are at room temperature, and your hand is warmer. Metal carries heat away from your skin quickly, wood slowly. Your skin feels the heat leaving, so the metal feels colder.
 
-In one study, eighth graders read a text about how blood moves through the heart. Half were asked to explain each line to themselves as they read. They ended up understanding the heart much better than the students who read the text twice. A large review rates both kinds of explaining as helpful, with one warning: it works when you know enough to make an explanation. On a brand-new topic, read a little first.
+In one study, eighth graders read a text about how blood moves through the heart. One group was asked to explain each line to themselves as they read. They ended up understanding the heart much better than the students who read the text twice. A large review rates both kinds of explaining as helpful, with one warning: it works when you know enough to make an explanation. On a brand-new topic, read a little first.
 
 Three rules keep it honest:
 

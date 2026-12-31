@@ -65,10 +65,10 @@ Open the sim: [Card box](../../../sims/card-box/index.html?show=cards)
 You need one page of your own notes, from any subject.
 
 Try this:
-1. Press **Start with an empty box**.
+1. The box opens on **Cards**, with every card you have kept so far. Leave them in.
 2. Take the first idea on your page. Write the question it answers in **Question (front)** and a short answer in **Answer (back)**. Press **Add the card**.
-3. Make five cards. At least two should start with "Why" or "How".
-4. Put the notes away. Open **Today** and answer your five cards.
+3. Add five cards. At least two should start with "Why" or "How".
+4. Put the notes away. Open **Today** and answer the cards that are due, your five among them.
 5. For each miss, look at the notes. Was the note unclear, or had you only copied it?
 
 ## Worked example

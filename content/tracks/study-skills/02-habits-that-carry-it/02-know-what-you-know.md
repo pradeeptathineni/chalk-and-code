@@ -80,7 +80,7 @@ Dev plays a round. He guessed 10 of 12 and got 8.
 
 1. His guesses were right half the time, and "fairly sure" three times in four. Both are where they should be.
 2. "Certain" was right 4 times in 6. It should be 6 in 6. His "certain" is really "fairly sure".
-3. Average sureness: $(2 \times 50 + 4 \times 75 + 6 \times 100) \div 12 = 1000 \div 12$, about 83%. He was right 8 of 12 times, about 67%. He felt about 16 points surer than he was.
+3. Average sureness: $(2 \times 50 + 4 \times 75 + 6 \times 100) \div 12 = 1000 \div 12$, about 83%. He was right 8 of 12 times, about 67%. He felt about 17 points surer than he was.
 4. The two statements he was certain of and got wrong are the ones he writes on cards.
 
 His rule from now on: "certain" has to be earned by getting it right with the answer hidden.

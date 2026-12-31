@@ -1,18 +1,22 @@
 // memory-lab/model.js - A small model of forgetting and review, for the memory lab.
-// It is built to follow three findings, not to predict a person: memory fades quickly at first and then slowly;
-// a review does more when some has been forgotten (spacing), unless nearly all of it has gone;
+// It is built to follow four findings, not to predict a person: memory fades quickly at first and then slowly, with a long tail;
+// a review does more when some has been forgotten (spacing); repeats in one sitting add little after the first;
 // and recalling from memory does more than reading again, mostly at long delays (the testing effect).
-// Sources for the pattern: Cepeda and others (2006, 2008); Roediger and Karpicke (2006). The numbers are ours.
+// It is set to one study: a week after one reading, students who read once more at once recalled 42% and students who recalled
+// at once 56% (Roediger and Karpicke 2006). Pattern of spacing: Cepeda and others (2006, 2008). The other numbers are ours.
 
 (() => {
-  const FIRST = 2;                       // how long the first learning lasts, in days, before a review
-  const GAIN = { quiz: 6, reread: 2.5 }; // how much a review stretches memory when a lot had slipped
-  const BASE = 1.3;                      // the stretch from a review when nothing had slipped yet
-  const LOST = 0.3;                      // below this share remembered, a review is mostly learning it again
+  const FIRST = 0.7;                        // how strong the first learning is: half is left after about two days
+  const POWER = 0.5;                        // the shape of forgetting: a fast start and a long tail
+  const BASE = { quiz: 3.9, reread: 1.15 }; // what a review adds when nothing had slipped yet
+  const GAIN = { quiz: 6, reread: 1.5 };    // what it adds on top for each part that had slipped
+  const SAME = 0.15;                        // a repeat in the same sitting adds this share of the one before
+  const ROOM = 5;                           // a memory this strong gains half as much from a review
+  const LOST = 0.3;                         // below this share remembered, a review is partly learning it again
   const TESTS = [7, 14, 30], MOST = 4, AFTER = 30;
 
-  // The share still recalled, t days after the last study, when memory lasts `strength` days
-  const recall = (strength, t) => Math.exp(-t / strength);
+  // The share still recalled, t days after the last study, for a memory of this strength
+  const recall = (strength, t) => (1 + t / strength) ** -POWER;
 
   // Follow one plan. reviews: days after day 0, any order; sessions on the same day follow each other within the hour.
   // Returns the strength after each review and a function giving the share recalled on any day.
@@ -21,9 +25,9 @@
     const marks = [{ day: 0, strength: FIRST, before: 0 }];
     let strength = FIRST, last = 0;
     days.forEach((day, i) => {
-      const at = day + (days.slice(0, i).filter((d) => d === day).length) * 0.03;
+      const sitting = days.slice(0, i).filter((d) => d === day).length, at = day + sitting * 0.03;
       const had = recall(strength, at - last);
-      strength = Math.max(FIRST, strength * (BASE + GAIN[kind] * (1 - had)) * Math.min(1, had / LOST));
+      strength *= 1 + ((BASE[kind] * SAME ** sitting + GAIN[kind] * (1 - had)) * Math.min(1, had / LOST)) / (1 + strength / ROOM);
       last = at;
       marks.push({ day: at, strength, before: had });
     });
@@ -56,5 +60,5 @@
     const days = String(state?.days ?? "").split(",").map(Number).filter((d) => Number.isInteger(d) && d >= 1 && d < test).slice(0, MOST);
     return { test, kind, days: days.length ? days : PLANS.cram(test, 3) };
   };
-  globalThis.MemoryModel = { FIRST, GAIN, TESTS, MOST, AFTER, recall, run, score, PLANS, best, clean };
+  globalThis.MemoryModel = { FIRST, POWER, BASE, GAIN, TESTS, MOST, AFTER, recall, run, score, PLANS, best, clean };
 })();

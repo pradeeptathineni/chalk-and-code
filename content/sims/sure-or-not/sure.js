@@ -25,15 +25,16 @@
 
   function draw() {
     const stageEl = $("stage");
+    const put = (...kids) => stageEl.replaceChildren(...kids.flat().filter(Boolean)); // a missing part is left out, never printed as "null"
     if (stage === "ready") {
-      stageEl.replaceChildren(
+      put(
         h("label", { class: "field" }, `Before you start: how many of the ${S.SIZE} will you get right?`, h("select", { id: "guess", onchange: (e) => { guess = Number(e.target.value); } }, Array.from({ length: S.SIZE + 1 }, (_, n) => h("option", { value: String(n), selected: n === guess }, String(n))))),
         h("button", { type: "button", class: "primary", id: "start", onclick: begin }, "Start"),
         log.length ? h("div", { class: "card" }, h("h3", {}, "Your rounds so far"), h("ul", { class: "plain", id: "log" }, log.map((l) => h("li", { class: "small" }, l)))) : null);
       return;
     }
     if (stage === "play") {
-      stageEl.replaceChildren(h("p", { class: "small", id: "count" }, `Statement ${at + 1} of ${set.length}`), h("p", { class: "ask", id: "statement" }, set[at].words),
+      put(h("p", { class: "small", id: "count" }, `Statement ${at + 1} of ${set.length}`), h("p", { class: "ask", id: "statement" }, set[at].words),
         said === null
           ? h("div", { class: "two", role: "group", "aria-label": "Your answer" }, h("button", { type: "button", id: "say-true", onclick: () => { said = true; draw(); $("sure-75")?.focus(); } }, "True"), h("button", { type: "button", id: "say-false", onclick: () => { said = false; draw(); $("sure-75")?.focus(); } }, "False"))
           : h("div", { class: "stack" }, h("p", {}, `You said ${said ? "true" : "false"}. How sure are you?`),
@@ -43,7 +44,7 @@
       return;
     }
     const r = S.result(answers);
-    stageEl.replaceChildren(h("h2", {}, "How it went"),
+    put(h("h2", {}, "How it went"),
       h("p", { id: "score" }, h("b", {}, `${r.right} of ${r.of} right.`), ` You guessed ${guess}.`),
       h("p", { id: "verdict" }, S.verdict(r)),
       h("div", { class: "stack", id: "levels" }, r.levels.map((l) => h("div", { class: "level" }, h("span", {}, h("b", {}, l.name), l.said ? `: right ${l.right} of ${l.said}` : ": not used"), l.said ? h("span", { class: "small" }, `${l.pct}% right`) : null,

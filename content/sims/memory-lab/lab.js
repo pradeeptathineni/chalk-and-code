@@ -34,7 +34,7 @@
     const s = M.score(plan.days, plan.kind, plan.test), otherKind = plan.kind === "quiz" ? "reread" : "quiz", o = M.score(plan.days, otherKind, plan.test);
     top = Math.max(top, s.later);
     const move = (i, by) => set(() => { plan.days[i] = Math.min(plan.test - 1, Math.max(1, plan.days[i] + by)); });
-    $("stage").replaceChildren(
+    ((...kids) => $("stage").replaceChildren(...kids.flat().filter(Boolean)))(
       h("div", { class: "row" },
         h("label", { class: "field" }, "The test is on", h("select", { id: "test", onchange: (e) => set(() => { const was = plan.test; plan.test = Number(e.target.value); plan.days = plan.days.map((d) => Math.min(plan.test - 1, Math.max(1, Math.round((d * (plan.test - 1)) / (was - 1))))); }) }, M.TESTS.map((t) => h("option", { value: String(t), selected: t === plan.test }, `day ${t}`)))),
         h("label", { class: "field" }, "Each review is", h("select", { id: "kind", onchange: (e) => set(() => { plan.kind = e.target.value; }) }, h("option", { value: "quiz", selected: plan.kind === "quiz" }, "a quiz from memory"), h("option", { value: "reread", selected: plan.kind === "reread" }, "reading it again")))),
