@@ -7,7 +7,7 @@ tags: [static-electricity, charge, electric-force]
 track: invisible-world
 unit: pushes-without-touching
 prerequisites: [invisible-world.pushes-without-touching.forces-at-a-distance]
-sims: [field-lines]
+sims: [rub-and-spark, field-lines]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 18 (Electric Charge and Electric Field) and 22 (Magnetism)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "NOAA National Weather Service, Understanding Lightning", url: "https://www.weather.gov/safety/lightning-science-overview", license: "public domain (US government work)", use: reference }
@@ -42,6 +42,26 @@ Rubbing doesn't create anything. Everything is already full of electric charges:
 - When enough charge builds up, it can jump through the air all at once: a **spark**. Touching a doorknob after shuffling across a carpet gives a tiny spark. A thundercloud builds up so much charge that the spark is a mile long: **lightning**.
 
 ## Play with it
+
+[![Rub and spark simulation](../../../sims/rub-and-spark/preview.png)](../../../sims/rub-and-spark/index.html)
+
+Open the sim: [Rub and spark](../../../sims/rub-and-spark/index.html)
+
+Each + and − drawn stands for a huge number of real ones.
+
+Try this:
+1. Before you rub anything, press **Let go**. What does the balloon do? Why does nothing pull it?
+2. Press **Rub the balloon on the sweater** twice. Count the − on the sweater and on the balloon. How many moved? Did any + move?
+3. Read "Together". Rub again. Does that line ever change?
+4. Slide the balloon to 30 and press **Let go**. Then slide it to 90 and let go. Where does it end up each time?
+5. The wall has no extra charge. Hold the balloon at 95 and look at the − signs in the wall. What did the balloon do to them?
+6. Press **Start again**, rub once, and let go at 95. Why does the balloon slide down this time?
+7. Switch to **Carpet and doorknob**. Scuff 6 times. How close must your hand get before the spark jumps? Predict from the numbers, then move your hand.
+8. Tick **A damp day** and scuff 6 times again. What changed?
+
+**In your notebook:** draw the sweater and the balloon before and after rubbing, with their + and −. Write the totals under each drawing.
+
+### See the pushes: field lines
 
 [![Field lines simulation](../../../sims/field-lines/preview.png)](../../../sims/field-lines/index.html?mode=charges)
 

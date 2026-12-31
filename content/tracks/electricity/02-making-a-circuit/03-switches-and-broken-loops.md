@@ -7,7 +7,7 @@ tags: [physics, electricity, circuits]
 track: electricity
 unit: making-a-circuit
 prerequisites: [electricity.making-a-circuit.batteries-and-bulbs]
-sims: [circuit-loop]
+sims: [circuit-loop, circuit-kit]
 sources:
   - { title: "Wikipedia, Switch", url: "https://en.wikipedia.org/wiki/Switch", license: "CC-BY-SA-4.0", use: reference }
   - { title: "Wikipedia, Short circuit", url: "https://en.wikipedia.org/wiki/Short_circuit", license: "CC-BY-SA-4.0", use: reference }
@@ -65,6 +65,21 @@ Try this:
 1. Open and close the switch. What do the readouts say each time?
 2. Make two faults at once: cut the wire and unscrew the bulb. Fix only one. Does it light?
 3. Have someone else set up one fault while you look away. Name it before you read the message at the top.
+
+### Build your own: the circuit kit
+
+[![Build a circuit simulation](../../../sims/circuit-kit/preview.png)](../../../sims/circuit-kit/index.html)
+
+Open the sim: [Build a circuit](../../../sims/circuit-kit/index.html)
+
+Nine posts, and loose parts to put between them. Choose a gap, then choose a part. The pink arrowheads show which way the current goes.
+
+1. Choose **Bottom row, left gap** and press **Switch**. There are now two switches in the loop. Which ones must be closed for the bulb to light? Try all four ways.
+2. Close both. Now put a **Wire** in **Middle line, upper gap** and another in **Middle row, left gap**. Read the words under the picture. Trace the path that has no bulb in it.
+3. Take one of those two wires out again. What came back?
+4. Have someone take out one wire, or open one switch, while you look away. Find the gap by following the loop post by post.
+
+A short circuit is the fault that is the opposite of a gap: the loop is complete, but the current has an easy way around the bulb. With a real battery, the wire and the battery get hot. Never join the two ends of a battery with a bare wire.
 
 **Make a switch.** Push two brass paper fasteners through cardboard, a paper clip's length apart. Put the clip under the head of one. Fold the legs flat underneath and clip a circuit wire to each fastener's legs. Swing the clip to touch the second head, and the loop closes. Unhook the battery while you build.
 

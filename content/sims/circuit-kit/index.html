@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Build a circuit</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      #say { margin: 6px 0 0; min-height: 4.2em; }
+      #list { margin: 4px 0 0; }
+      .buttons { margin: 8px 0 0; align-items: center; }
+      .buttons span { color: var(--chalk-dim, inherit); margin-right: 4px; }
+      .pick { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0 0; }
+      .pick select { font: inherit; padding: 8px 10px; min-height: 44px; border-radius: 8px; background: var(--board, #1f2f28); color: var(--chalk, #f4f1e8); border: 1px solid var(--chalk-dim, #aab8b0); max-width: 100%; }
+      details { margin-top: 12px; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Build a circuit</h1>
+      <p class="hint">Nine posts, and a gap between each pair of neighbors. Choose a gap, then put a part in it: a wire, a battery, a bulb, or a switch. Build any shape you like and see what lights.</p>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <label class="pick"><span>Gap</span> <select id="gap"></select></label>
+      <div class="buttons" id="parts" role="group" aria-label="Put in this gap"><span>Put in this gap</span></div>
+      <div class="buttons" id="buttons"></div>
+      <p class="hint" id="list"></p>
+      <div class="controls" id="controls"></div>
+      <details>
+        <summary>What is exact here, and what is simplified</summary>
+        <p>Exact: the current into every post equals the current out of it, and each part carries a current set by the voltage across it and its resistance. Any shape you build is worked out from those two rules. A battery pushes with 1.5 volts.</p>
+        <p>Simplified: a bulb is treated as a steady 10 ohms, though a real filament's resistance rises as it heats. A battery has a small resistance inside it, 0.3 ohms, and never runs down. Wires and closed switches have a tiny resistance, so a short circuit shows a large current that is not endless. Nothing burns out.</p>
+      </details>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>
