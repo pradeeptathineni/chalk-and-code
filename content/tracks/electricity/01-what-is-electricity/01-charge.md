@@ -7,7 +7,7 @@ tags: [physics, electricity, charge]
 track: electricity
 unit: what-is-electricity
 prerequisites: []
-sims: [charge-flow]
+sims: [charge-flow, rub-and-spark]
 sources:
   - { title: "OpenStax College Physics 2e, 18.1 Static Electricity and Charge: Conservation of Charge", url: "https://openstax.org/books/college-physics-2e/pages/18-1-static-electricity-and-charge-conservation-of-charge", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "OpenStax College Physics 2e, 18.2 Conductors and Insulators", url: "https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -58,6 +58,17 @@ Try this:
 1. Leave the battery at **0 cells** and pick **Metal wire**. Which charges move? Which never do?
 2. Count the + signs and the − signs you can see in a few columns. Is one kind missing from the wire?
 3. Press **Plastic**. The charges are still there. What changed about the electrons?
+
+### Moving charge by rubbing
+
+[![Rub and spark simulation](../../../sims/rub-and-spark/preview.png)](../../../sims/rub-and-spark/index.html)
+
+Open the sim: [Rub and spark](../../../sims/rub-and-spark/index.html)
+
+1. The sweater and the balloon start neutral. Count the + and the − on each to check.
+2. Press **Rub the balloon on the sweater** three times. Which is now positive, and which is negative? By how much each?
+3. Read "Together". Was any charge made, or lost?
+4. Switch to **Carpet and doorknob**. Scuff 9 times, then bring your hand in slowly. Where do your extra electrons go when the spark jumps?
 
 ## Worked example
 

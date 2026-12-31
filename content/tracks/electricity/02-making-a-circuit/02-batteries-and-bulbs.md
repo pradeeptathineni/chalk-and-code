@@ -7,7 +7,7 @@ tags: [physics, electricity, batteries]
 track: electricity
 unit: making-a-circuit
 prerequisites: [electricity.making-a-circuit.a-complete-loop]
-sims: [circuit-loop]
+sims: [circuit-loop, circuit-kit]
 sources:
   - { title: "OpenStax College Physics 2e, 21.2 Electromotive Force: Terminal Voltage", url: "https://openstax.org/books/college-physics-2e/pages/21-2-electromotive-force-terminal-voltage", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "Wikipedia, Electric battery", url: "https://en.wikipedia.org/wiki/Electric_battery", license: "CC-BY-SA-4.0", use: reference }
@@ -64,6 +64,21 @@ Try this:
 1. Close the switch. Compare one cell with two. What happens to the glow and to the speed of the dots?
 2. With two cells, tick **Turn one cell around**. Explain what you see.
 3. Use one cell and turn it around. Does the bulb light? Which way do the dots go now?
+
+### Build your own: the circuit kit
+
+[![Build a circuit simulation](../../../sims/circuit-kit/preview.png)](../../../sims/circuit-kit/index.html)
+
+Open the sim: [Build a circuit](../../../sims/circuit-kit/index.html)
+
+Nine posts, and loose parts to put between them. Choose a gap, then choose a part. The pink arrowheads show which way the current goes.
+
+1. Press **Close the switch**. Read "Through the battery".
+2. Choose **Left side, lower gap** and press **Battery**. Two batteries now push the same way. What happened to the bulb, and to the current?
+3. Press **Turn the battery around**. Explain what you see, using the word "push".
+4. Turn it back. Now choose **Top row, middle gap** and press **Bulb**, so two bulbs share one loop. Are they brighter or dimmer than one bulb was? Did the current go up or down?
+
+**In your notebook:** make a table with a row for each board you built: batteries, bulbs, the current, and how bright. Write one line saying what a second battery does and what a second bulb does.
 
 ## Worked example
 
