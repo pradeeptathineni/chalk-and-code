@@ -81,7 +81,7 @@ Try this:
 
 Assemble this by hand, the way the tool does.
 
-```
+```text
 LOAD five
 again: OUT
 JUMP again
@@ -101,7 +101,7 @@ The assembler read the whole program once to find the names before it made any b
 
 ## Your turn (faded example)
 
-```
+```text
 LOAD n
 SUB n
 OUT
@@ -165,7 +165,7 @@ The address part of an instruction is four bits, and four bits hold 0 to 15. 16 
 
 One way:
 
-```
+```text
 again: ADD three
 OUT
 JUMP again
