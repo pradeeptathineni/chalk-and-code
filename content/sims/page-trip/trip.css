@@ -1,0 +1,27 @@
+/* page-trip/trip.css - The step list, the who-can-see list, and the router map. The rest of the look is the security kit's. */
+
+.safe ol.trip { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; counter-reset: step; }
+.safe ol.trip li { counter-increment: step; display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 8px; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--board-line, #2b4237); }
+.safe ol.trip li::before { content: counter(step); font-weight: 700; text-align: center; }
+.safe ol.trip li.now { border-color: var(--chalk-yellow); background: var(--paper); }
+.safe ol.trip li.later { opacity: 0.6; }
+.safe .packets { display: flex; flex-wrap: wrap; gap: 6px; }
+.safe .packet { font: 13px / 1.4 var(--mono); border: 1px solid var(--chalk-dim); border-radius: 6px; padding: 4px 6px; display: grid; }
+.safe .packet .inside { color: var(--chalk-yellow); overflow-wrap: anywhere; }
+.safe .switches { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.safe .watch { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 2px 12px; align-items: center; padding: 8px 0; border-top: 1px solid var(--board-line, #2b4237); }
+.safe .watch .small { grid-column: 1 / -1; }
+.safe .watch.off { opacity: 0.55; }
+.safe .heads { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 12px; font-size: 0.9rem; color: var(--chalk-dim); }
+.safe .heads span, .safe .watch .mark { inline-size: 4.6rem; text-align: center; }
+.safe svg.map { inline-size: 100%; max-inline-size: 520px; block-size: auto; justify-self: center; }
+.safe svg.map text { font: 600 14px "Source Sans 3", system-ui, sans-serif; fill: var(--chalk); }
+.safe svg.map line { stroke: var(--chalk-dim); stroke-width: 2; }
+.safe svg.map line.used { stroke: var(--chalk-yellow); stroke-width: 5; }
+.safe svg.map line.dead { stroke-dasharray: 3 5; opacity: 0.5; }
+.safe svg.map circle, .safe svg.map rect { fill: var(--board); stroke: var(--chalk); stroke-width: 2; }
+.safe svg.map .used circle, .safe svg.map .used rect { stroke: var(--chalk-yellow); stroke-width: 4; }
+.safe svg.map .off circle, .safe svg.map .off rect { stroke-dasharray: 3 4; opacity: 0.5; }
+.safe svg.map .off text { opacity: 0.6; }
+.safe .routers { display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 6px; }
+.safe .routers button { text-align: center; }

@@ -5287,6 +5287,23 @@
       "href": "sims/code-breaker/index.html"
     },
     {
+      "id": "security.underneath.how-a-page-reaches-you",
+      "type": "lesson",
+      "label": "How a page reaches you",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "security",
+      "unit": "underneath",
+      "summary": "Follow one page from a name to a number, through packets and routers, and back, and say who along the way can see what.",
+      "href": "tracks/security/06-underneath/06-how-a-page-reaches-you"
+    },
+    {
+      "id": "sim.page-trip",
+      "type": "sim",
+      "label": "page-trip",
+      "href": "sims/page-trip/index.html"
+    },
+    {
       "id": "unit.security.when-something-goes-wrong",
       "type": "unit",
       "label": "when-something-goes-wrong"
@@ -11611,6 +11628,21 @@
     {
       "source": "security.underneath.breaking-a-code-by-counting",
       "target": "sim.code-breaker",
+      "type": "uses-sim"
+    },
+    {
+      "source": "security.underneath.how-a-page-reaches-you",
+      "target": "unit.security.underneath",
+      "type": "part-of"
+    },
+    {
+      "source": "security.underneath.certificates",
+      "target": "security.underneath.how-a-page-reaches-you",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.underneath.how-a-page-reaches-you",
+      "target": "sim.page-trip",
       "type": "uses-sim"
     },
     {
