@@ -343,7 +343,8 @@
       status.textContent = "This is your program from last time. \"Start over\" brings back the starting one.";
     } else if (data.sim === "kept" && asked) {
       asked = false;
-      if (data.saved === true) status.textContent += " It is also in your notebook.";
+      if (data.handed === false) status.textContent = "No file was saved this time. Press Keep a copy again in a moment.";
+      if (data.saved === true) status.textContent += " Your program is in your notebook.";
     }
   });
 
