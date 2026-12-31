@@ -4,8 +4,9 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { spawnSync } from "node:child_process";
 
-for (const f of ["py-read", "py-run", "turtle"]) await import(new URL(`../content/sims/code-pad/${f}.js`, import.meta.url));
+for (const f of ["py-read", "py-run", "turtle", "starters"]) await import(new URL(`../content/sims/code-pad/${f}.js`, import.meta.url));
 const { Py } = globalThis;
 const cases = JSON.parse(readFileSync(new URL("./fixtures/py-cases.json", import.meta.url), "utf8"));
 const error = (source, options) => { const e = Py.run(source, options).error; return e ? `${e.type}@${e.line}` : "none"; };
@@ -78,4 +79,14 @@ screen.mainloop()`);
   assert.equal(game.machine.globals.vars.get("ticks"), 10);
   assert.equal(game.machine.turtle.turtles[1].x, -20);
   assert.equal(Py.turtle.alive(game.machine.turtle), true);
+});
+
+test("every lesson program runs here, passes its own tests, and is Python that real Python accepts", () => {
+  const python = spawnSync("python3", ["--version"]).status === 0;
+  for (const [mode, s] of Object.entries(globalThis.PAD_STARTERS)) {
+    const r = Py.run(s.code, { inputs: s.inputs ?? [], seed: 1 });
+    if (!s.broken) assert.ok(!r.error || r.error.type === "EOFError", `${mode}: ${r.error?.type}: ${r.error?.message} (line ${r.error?.line})`);
+    if (r.machine && !s.broken) for (const name of r.machine.names().functions.filter((n) => n.startsWith("test_"))) if (!s.failing) assert.equal(Py.callIn(r.machine, name, []).error, null, `${mode}: ${name}`);
+    if (python && !s.broken) assert.equal(spawnSync("python3", ["-c", "import ast, sys; ast.parse(sys.stdin.read())"], { input: s.code }).status, 0, `${mode} is not valid Python`);
+  }
 });

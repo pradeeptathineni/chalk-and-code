@@ -147,6 +147,23 @@ nums += [1]
 big = nums
 big.append(0)
 print(nums, nums == big, nums is big, nums[:] is nums, tuple(nums), list("hey"), dict(a=1), [1, [2, 3]][1][0])
+====
+CARDS = {
+    "a": 1,
+    "b": [
+        2,
+        3,
+    ],
+}
+def total(
+    cards,
+    extra=0,
+):
+    return sum(v if isinstance(v, int) else sum(v) for v in cards.values()) + extra
+print(total(CARDS), total(
+    CARDS,
+    extra=4,
+))
 '''
 import subprocess, json, sys
 cases = [c.strip("\n") + "\n" for c in CASES.split("====")]

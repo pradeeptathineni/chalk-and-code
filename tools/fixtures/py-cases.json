@@ -53,5 +53,10 @@
   "src": "def test_add():\n    assert 1 + 1 == 2\n    assert 2 * 2 == 5, \"math is broken\"\ntry:\n    test_add()\nexcept AssertionError as e:\n    print(\"failed:\", e)\nx = 5\nx += 2; x *= 3; x //= 2; x **= 2; x %= 7; x -= 1\nprint(x, -x, +x, - -x, -2 ** 2, (-2) ** 2, 2 ** 3 ** 2, 7 - 2 - 1, 2 * 3 + 4 * 5, 10 / 4 * 2)\ntext = \"\"\"line one\nline two\"\"\"\nprint(text.splitlines(), len(text), 'a' 'b', \"tab\\there\", r\"raw\\n\")\nnums = [5, 3, 8]\nnums += [1]\nbig = nums\nbig.append(0)\nprint(nums, nums == big, nums is big, nums[:] is nums, tuple(nums), list(\"hey\"), dict(a=1), [1, [2, 3]][1][0])\n",
   "out": "failed: math is broken\n1 -1 1 1 -4 4 512 4 26 5.0\n['line one', 'line two'] 17 ab tab\there raw\\n\n[5, 3, 8, 1, 0] True True False (5, 3, 8, 1, 0) ['h', 'e', 'y'] {'a': 1} 2\n",
   "err": ""
+ },
+ {
+  "src": "CARDS = {\n    \"a\": 1,\n    \"b\": [\n        2,\n        3,\n    ],\n}\ndef total(\n    cards,\n    extra=0,\n):\n    return sum(v if isinstance(v, int) else sum(v) for v in cards.values()) + extra\nprint(total(CARDS), total(\n    CARDS,\n    extra=4,\n))\n",
+  "out": "6 10\n",
+  "err": ""
  }
 ]

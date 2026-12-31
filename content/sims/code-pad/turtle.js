@@ -41,7 +41,7 @@
     return { size: 400, bg: "white", items: [], turtles: [], tracer: true, timers: [], keys: new Map(), releases: new Map(), click: null, listening: false, queue: [], clock: 0, loop: false, title: "" };
   }
   function newTurtle(scene) {
-    const t = { id: scene.turtles.length, x: 0, y: 0, heading: 0, down: true, pen: "black", fill: "black", width: 1, visible: true, shape: "classic", sx: 1, sy: 1, speed: 3, filling: null };
+    const t = { id: scene.turtles.length, x: 0, y: 0, heading: 0, down: true, pen: "black", fill: "black", width: 1, visible: true, shape: "classic", sx: 1, sy: 1, speed: 3, filling: null, used: true };
     scene.turtles.push(t);
     return t;
   }
@@ -154,7 +154,10 @@
 
   MODULES.turtle = (m) => {
     const scene = (m.turtle = newScene());
-    const screen = screenApi(m, scene), first = turtleApi(m, scene, newTurtle(scene));
+    const screen = screenApi(m, scene), pen = newTurtle(scene), first = turtleApi(m, scene, pen);
+    // As in Python, the first turtle only appears once a program uses turtle.forward() and the like, not when it makes its own turtles
+    pen.used = false;
+    for (const [name, f] of Object.entries(first)) first[name] = new PyBuiltin(f.name, (a, kw, mm) => { pen.used = true; return f.fn(a, kw, mm); }, { gen: f.gen });
     const make = (kind, attrs, state) => { const o = new PyObject(kind, new Map(Object.entries(attrs))); o.state = state; return o; };
     return {
       ...first, ...screen,

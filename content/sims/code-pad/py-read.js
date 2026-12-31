@@ -50,6 +50,8 @@
         if (!open.length && out.length && out[out.length - 1].k !== "nl") push("nl");
         i++; line++; lineStart = true; continue;
       }
+      // Inside brackets a line's start means nothing, and the bracket may close on this very line
+      lineStart = false;
       if (c === " " || c === "\t") { i++; continue; }
       if (c === "#") { while (i < text.length && text[i] !== "\n") i++; continue; }
       if (c === "\\" && text[i + 1] === "\n") { i += 2; line++; continue; }
