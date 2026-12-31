@@ -7,7 +7,7 @@ tags: [math, data, charts]
 track: math
 unit: data-and-chance
 prerequisites: [math.data-and-chance.averages]
-sims: []
+sims: [spread]
 sources:
   - { title: "Illustrative Mathematics, Grade 6 Unit 8: Data Sets and Distributions", url: "https://im.kendallhunt.com/MS/teachers/1/8/index.html", license: "CC-BY-4.0", use: reference }
   - { title: "OpenStax Introductory Statistics 2e, 2.1 Stem-and-Leaf Graphs, Line Graphs, and Bar Graphs", url: "https://openstax.org/books/introductory-statistics-2e/pages/2-1-stem-and-leaf-graphs-stemplots-line-graphs-and-bar-graphs", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -46,6 +46,18 @@ Before reading any chart, read the **title**, both **axes** and their **units**,
 A **circle chart**, also called a pie chart, shows parts of one whole. The full circle is 360°, so a group that is one quarter of the total gets a slice of $360° \div 4 = 90°$.
 
 ## Play with it
+
+[![Middle and spread simulation](../../../sims/spread/preview.png)](../../../sims/spread/index.html)
+
+Open the sim: [Middle and spread](../../../sims/spread/index.html)
+
+Try this:
+1. Choose **Quiz scores**. Each dot is one score. Find the tallest stack: that is the mode. There can be more than one.
+2. Slide **A new value** to a score and press **Add the new value**. Watch one dot land on the line.
+3. Add a value far from all the others. Does the picture show it at a glance? Would a list of numbers?
+4. Press **Start over**. The box drawn under the dots comes in a later lesson; for now, read only the dots.
+
+Then draw one yourself.
 
 Ask eight people how many siblings they have, or use this set: 0, 1, 1, 1, 2, 2, 3, 5. Draw a number line from 0 to 5 and put one dot above the number for every person.
 

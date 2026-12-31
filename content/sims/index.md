@@ -70,6 +70,9 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Spreadsheet](./sheet/index.html) | cell names, formulas, and filling a rule down a column | [A spreadsheet does the arithmetic](../tracks/math/08-graphs-and-functions/04-spreadsheets.md) |
 | [Two lines](./two-lines/index.html) | the one point that makes two line rules true | [Two equations at once](../tracks/math/08-graphs-and-functions/05-two-equations-at-once.md) |
 | [Straight or curved](./straight-or-curved/index.html) | adding, squaring, and doubling rules side by side | [Straight or curved](../tracks/math/08-graphs-and-functions/06-straight-or-curved.md) |
+| [Expression pieces](./expression-tiles/index.html) | letters as lengths, like terms, and putting numbers in | [Letters for numbers](../tracks/math/06-expressions-and-equations/01-letters-for-numbers.md) |
+| [Level the cups](./level-the-cups/index.html) | the mean as the level after sharing out, beside the median | [Averages: mean, median and mode](../tracks/math/09-data-and-chance/01-averages.md) |
+| [Two thermometers](./thermometers/index.html) | comparing negative numbers and distance from zero | [Below zero: temperature, debt and the number line](../tracks/math/04-negative-numbers/01-below-zero.md) |
 | [Middle and spread](./spread/index.html) | median, quartiles, box plots, and what one extreme value does | [Spread, quartiles, and box plots](../tracks/math/09-data-and-chance/04-median-spread-and-box-plots.md) |
 | [Scatter and fit](./scatter-fit/index.html) | scatter plots, a line of fit, misses, and prediction | [Scatter plots and lines of fit](../tracks/math/09-data-and-chance/05-scatter-plots-and-lines-of-fit.md) |
 | [Park planner](./park-planner/index.html) | a park to plan to scale, price against a budget, and test a prediction on | [Build a park](../tracks/math/12-build-a-park/index.md) |
