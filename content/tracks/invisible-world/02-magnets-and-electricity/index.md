@@ -17,8 +17,9 @@ Electricity and magnetism look like separate subjects until you put a compass ne
 | 5 | [Moving charges curve: auroras and old televisions](./09-moving-charges-curve.md) | 3 | [a charge crossing a magnetic field](../../../sims/charge-curve/index.html) |
 | 6 | [Motors, speakers and generators](./03-motors-and-generators.md) | 2 | electromagnet |
 | 7 | [Faraday's law: a changing field makes a voltage](./05-faradays-law.md) | 3 | magnet and coil |
-| 8 | [Alternating current: back and forth](./06-alternating-current.md) | 3 | turning coil |
-| 9 | [Inductors: coils that resist a change](./07-inductors.md) | 3 | coil and current |
+| 8 | [The field pushes back: a magnet falling slowly through a copper pipe](./10-the-field-pushes-back.md) | 3 | [a magnet dropped down a pipe](../../../sims/pipe-drop/index.html) |
+| 9 | [Alternating current: back and forth](./06-alternating-current.md) | 3 | turning coil |
+| 10 | [Inductors: coils that resist a change](./07-inductors.md) | 3 | coil and current |
 
 **Before you start:** [Magnets and their fields](../01-pushes-without-touching/02-magnets.md).
 

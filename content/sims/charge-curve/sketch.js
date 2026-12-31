@@ -60,8 +60,8 @@ new p5((p) => {
     readouts = SimKit.readouts(document.getElementById("readouts"), { r: "Radius of the circle", t: "Once around takes", f: "Sideways push" });
     for (const [sign, label] of [[-1, "An electron"], [1, "Its positive twin"]]) buttons.push([sign, SimKit.button(document.getElementById("modes"), { label, onClick: () => { set.sign = sign; changed(); } })]);
     const controls = document.getElementById("controls");
-    SimKit.slider(controls, { label: "Speed, thousands of km each second", min: 10, max: 50, step: 5, value: set.fast, unit: "", digits: 0, onChange: (v) => { set.fast = v; changed(); } });
-    SimKit.slider(controls, { label: "Field (minus points into the screen)", min: -6, max: 6, step: 0.5, value: set.milli, unit: "mT", digits: 1, onChange: (v) => { set.milli = v; changed(); } });
+    SimKit.slider(controls, { label: "Speed, thousands of km each second", min: 20, max: 50, step: 5, value: set.fast, unit: "", digits: 0, onChange: (v) => { set.fast = v; changed(); } });
+    SimKit.slider(controls, { label: "Field (minus points into the screen)", min: -4, max: 4, step: 0.5, value: set.milli, unit: "mT", digits: 1, onChange: (v) => { set.milli = v; changed(); } });
     if (!still) SimKit.button(document.getElementById("modes"), { label: "Fire again", onClick: () => changed() });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     if (still) p.noLoop();
@@ -138,16 +138,17 @@ new p5((p) => {
     p.stroke(Chalk.chalk);
     p.strokeWeight(2);
     p.fill(s.sign < 0 ? Chalk.blue : Chalk.pink);
-    p.circle(spot.x, spot.y, narrow ? 20 : 18);
-    words(s.sign < 0 ? "–" : "+", spot.x, spot.y - 1, Chalk.board, 13);
+    p.circle(spot.x, spot.y, narrow ? 16 : 14);
+    words(s.sign < 0 ? "–" : "+", spot.x, spot.y - 1, Chalk.board, 11);
+    if (spot.x < -10 || spot.x > W + 10 || spot.y < -10 || spot.y > H + 10) plate("off the screen: it will come back around", W / 2, H / 2 + (way > 0 ? 70 : -70), Chalk.yellow, 12);
     // Where it was fired from
     p.noStroke();
     p.fill(Chalk.dim);
     p.circle(x0, y0, 7);
-    plate("fired from here, to the right", x0 - (narrow ? 110 : 110), y0 + (way > 0 ? 1 : -1) * (narrow ? 26 : 20), Chalk.dim, 11);
+    plate("fired from here, to the right", x0 - (narrow ? 90 : 110), y0 + (way > 0 ? 1 : -1) * (narrow ? 44 : 36), Chalk.dim, 11);
     // Key
     const ky = H - (narrow ? 26 : 18);
-    words("yellow arrow: the way it is going", W * 0.27, ky, Chalk.yellow, 11);
-    words("pink arrow: the push on it", W * 0.75, ky, Chalk.pink, 11);
+    words("yellow arrow: the way it is going", narrow ? W / 2 : W * 0.27, narrow ? ky - 30 : ky, Chalk.yellow, 11);
+    words("pink arrow: the push on it", narrow ? W / 2 : W * 0.75, ky, Chalk.pink, 11);
   };
 });

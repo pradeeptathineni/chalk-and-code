@@ -46,6 +46,7 @@ test("a weaker battery 2 has current driven backward through it, and the words s
   assert.match(M.say({ ...set, v2: 12 }, "left"), /Both batteries/);
   assert.match(M.say({ v1: 1, v2: 12, r1: 100, r2: 200, r3: 100 }, "left"), /Battery 1 is the weaker/);
   assert.match(M.say({ ...set, v2: 0 }, "left"), /set to zero/);
+  assert.match(M.say({ v1: 8, v2: 12, r1: 100, r2: 200, r3: 100 }, "left"), /Battery 1 exactly matches/);
   assert.doesNotMatch(M.say({ ...set, v2: 0 }, "left"), /charged/);
 });
 

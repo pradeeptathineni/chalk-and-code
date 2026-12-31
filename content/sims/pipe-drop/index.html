@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>A magnet dropped down a pipe</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      #say { margin: 6px 0 0; min-height: 4.2em; }
+      .buttons { margin: 8px 0 0; align-items: center; }
+      .buttons span { color: var(--chalk-dim, inherit); margin-right: 4px; }
+      details { margin-top: 12px; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>A magnet dropped down a pipe</h1>
+      <p class="hint">One magnet is dropped down a pipe a meter long. Its twin is dropped beside the pipe at the same moment. Choose what the pipe is made of and how strong the magnet is, and count the seconds.</p>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <div class="buttons" id="pipes" role="group" aria-label="The pipe is"><span>The pipe is</span></div>
+      <div class="buttons" id="magnets" role="group" aria-label="The magnet is"><span>The magnet is</span></div>
+      <div class="controls" id="controls"></div>
+      <details>
+        <summary>What is exact here, and what is simplified</summary>
+        <p>Exact: the braking push goes in step with the magnet's speed, with how well the pipe conducts, and with the square of the magnet's strength. The magnet settles at the speed where that push equals its weight, and the energy it gives up in falling is all accounted for as motion and as heat in the pipe.</p>
+        <p>Simplified: the size of the braking push for the strong magnet in copper is chosen to match a real demonstration, with a thick-walled pipe that fits the magnet closely. It is not worked out from the pipe's shape. The magnet falls straight without tumbling or rubbing, air is left out, and the pipe's ends are treated like its middle. The rings drawn in the wall stand for currents that are really spread along it.</p>
+      </details>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>
