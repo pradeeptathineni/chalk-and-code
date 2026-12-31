@@ -16,6 +16,8 @@ const PARTS = [
 
 let readouts;
 let sound = null; // { context, node, send }
+let starting = null; // the one start of the sound, which every press waits for
+let listening = false; // what the last press asked for
 let listenButton;
 const CURVE = 600; // points along the dial: 2 kHz apart, finer than the sharpest peak
 let cache = null; // what the model says for the setup as it stands
@@ -101,6 +103,8 @@ function soundLoop(model) {
 
 async function startSound() {
   const context = new (window.AudioContext || window.webkitAudioContext)();
+  // Safari starts sound only in answer to the press itself, so ask before anything is waited for
+  context.resume().catch(() => {});
   let node;
   let send;
   try {
@@ -133,17 +137,25 @@ async function startSound() {
   sound = { context, node, send };
 }
 
+function showListening() {
+  listenButton.textContent = listening ? "Stop the sound" : "Listen";
+  listenButton.setAttribute("aria-pressed", String(listening));
+}
+
+// The button follows the press, not the browser's sound, which can take a moment to say it is running
 async function toggleSound() {
+  listening = !listening;
+  showListening();
   try {
-    if (!sound) await startSound();
-    else if (sound.context.state === "running") await sound.context.suspend();
-    else await sound.context.resume();
+    starting ??= startSound();
+    await starting;
+    await (listening ? sound.context.resume() : sound.context.suspend());
   } catch (e) {
     /* no sound available: the pictures still show what the earpiece gets */
+    starting = null;
+    listening = false;
+    showListening();
   }
-  const playing = sound && sound.context.state === "running";
-  listenButton.textContent = playing ? "Stop the sound" : "Listen";
-  listenButton.setAttribute("aria-pressed", playing ? "true" : "false");
 }
 
 // ---- Keeping the radio ---------------------------------------------------------------------------------------------
