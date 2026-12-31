@@ -302,7 +302,7 @@ new p5((p) => {
       else {
         const name = KINDS[kind].name.split(" ");
         // A long name is set a little smaller, so it stays clear of the box's edge
-        name.forEach((part, n) => words(part, x + 6, y + 2 + (n - (name.length - 1) / 2) * 18, part.length > 9 ? 14 : 16, Chalk.chalk));
+        name.forEach((part, n) => words(part, part.length > 9 ? x : x + 6, y + 2 + (n - (name.length - 1) / 2) * 18, part.length > 9 ? 13 : 16, Chalk.chalk));
         KINDS[kind].pins.forEach((_, i) => {
           const [px, py] = pinAt(k, i, KINDS[kind].pins.length);
           p.stroke(picked && pin === i ? Chalk.pink : Chalk.chalk);
