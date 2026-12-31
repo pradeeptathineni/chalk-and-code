@@ -13,7 +13,7 @@
 .editor:focus-within { outline: 2px solid var(--chalk-blue); outline-offset: 1px; }
 .gutter { flex: none; min-width: 2.6em; padding: 10px 6px 10px 4px; text-align: right; color: var(--chalk-dim); font: var(--code-size) / var(--line) var(--mono); user-select: none; white-space: pre; overflow: hidden; }
 .gutter span { display: block; }
-.gutter .now { background: var(--chalk-yellow); color: var(--ink, #1f2f28); border-radius: 4px; font-weight: 700; }
+.gutter .now { background: var(--chalk-yellow); color: var(--on-yellow, var(--ink, #1f2f28)); border-radius: 4px; font-weight: 700; }
 .gutter .bad { background: var(--chalk-pink); color: var(--ink, #1f2f28); border-radius: 4px; font-weight: 700; }
 .sheet { position: relative; flex: 1; min-width: 0; height: 100%; }
 .paint, #code { margin: 0; padding: 10px; border: 0; font: var(--code-size) / var(--line) var(--mono); tab-size: 4; white-space: pre; letter-spacing: 0; }
@@ -40,7 +40,7 @@
 .typing { margin-top: 8px; display: grid; gap: 4px; }
 .typing .row { display: flex; gap: 8px; }
 .typing input { flex: 1; min-width: 0; font: 1rem var(--mono); padding: 8px; border-radius: 8px; border: 2px solid var(--chalk-yellow); background: var(--paper); color: var(--chalk); }
-.typing button { font: inherit; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--chalk-yellow); background: var(--chalk-yellow); color: var(--ink, #1f2f28); cursor: pointer; }
+.typing button { font: inherit; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--chalk-yellow); background: var(--chalk-yellow); color: var(--on-yellow, var(--ink, #1f2f28)); cursor: pointer; }
 .results { margin-top: 8px; border: 1px solid var(--board-line, #2b4237); border-radius: 8px; padding: 8px 10px; }
 .results ul { margin: 4px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; }
 .results .pass b { color: var(--chalk-green); }
