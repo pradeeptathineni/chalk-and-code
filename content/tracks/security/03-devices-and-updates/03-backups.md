@@ -138,7 +138,7 @@ Keep the cards (1), photograph them into a computer or phone (2), and put a copy
 
 ## Where this goes next
 
-- [Screen locks and lost devices](./03-locks-and-lost-devices.md)
+- [Screen locks and lost devices](./04-locks-and-lost-devices.md)
 
 ## Sources and credits
 

@@ -4130,6 +4130,23 @@
       "href": "tracks/security/03-devices-and-updates/01-updates"
     },
     {
+      "id": "security.devices-and-updates.harmful-software",
+      "type": "lesson",
+      "label": "Harmful software and how it gets in",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "devices-and-updates",
+      "summary": "Name the main kinds of harmful software, the few doors they come in by, and the habits that shut each door.",
+      "href": "tracks/security/03-devices-and-updates/02-harmful-software"
+    },
+    {
+      "id": "sim.restore-test",
+      "type": "sim",
+      "label": "restore-test",
+      "href": "sims/restore-test/index.html"
+    },
+    {
       "id": "security.devices-and-updates.backups",
       "type": "lesson",
       "label": "Backups you can get back",
@@ -4138,13 +4155,7 @@
       "track": "security",
       "unit": "devices-and-updates",
       "summary": "Plan copies that survive a lost device, a mistake or a harmful program, and test that they restore.",
-      "href": "tracks/security/03-devices-and-updates/02-backups"
-    },
-    {
-      "id": "sim.restore-test",
-      "type": "sim",
-      "label": "restore-test",
-      "href": "sims/restore-test/index.html"
+      "href": "tracks/security/03-devices-and-updates/03-backups"
     },
     {
       "id": "security.devices-and-updates.locks-and-lost-devices",
@@ -4155,7 +4166,24 @@
       "track": "security",
       "unit": "devices-and-updates",
       "summary": "Choose a good screen lock and follow a calm plan when a device is lost or stolen.",
-      "href": "tracks/security/03-devices-and-updates/03-locks-and-lost-devices"
+      "href": "tracks/security/03-devices-and-updates/04-locks-and-lost-devices"
+    },
+    {
+      "id": "security.devices-and-updates.your-home-network",
+      "type": "lesson",
+      "label": "Your home network",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "devices-and-updates",
+      "summary": "Set up a home Wi-Fi box so that strangers stay out, visitors and smart gadgets are kept apart, and the box keeps itself up to date.",
+      "href": "tracks/security/03-devices-and-updates/05-your-home-network"
+    },
+    {
+      "id": "sim.home-network",
+      "type": "sim",
+      "label": "home-network",
+      "href": "sims/home-network/index.html"
     },
     {
       "id": "unit.security.privacy",
@@ -9081,6 +9109,26 @@
       "type": "part-of"
     },
     {
+      "source": "security.devices-and-updates.harmful-software",
+      "target": "unit.security.devices-and-updates",
+      "type": "part-of"
+    },
+    {
+      "source": "security.devices-and-updates.updates",
+      "target": "security.devices-and-updates.harmful-software",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.how-attacks-work.phishing",
+      "target": "security.devices-and-updates.harmful-software",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.devices-and-updates.harmful-software",
+      "target": "sim.restore-test",
+      "type": "uses-sim"
+    },
+    {
       "source": "security.devices-and-updates.backups",
       "target": "unit.security.devices-and-updates",
       "type": "part-of"
@@ -9094,6 +9142,26 @@
       "source": "security.devices-and-updates.locks-and-lost-devices",
       "target": "unit.security.devices-and-updates",
       "type": "part-of"
+    },
+    {
+      "source": "security.devices-and-updates.your-home-network",
+      "target": "unit.security.devices-and-updates",
+      "type": "part-of"
+    },
+    {
+      "source": "security.devices-and-updates.updates",
+      "target": "security.devices-and-updates.your-home-network",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.accounts-and-passwords.strong-passwords",
+      "target": "security.devices-and-updates.your-home-network",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.devices-and-updates.your-home-network",
+      "target": "sim.home-network",
+      "type": "uses-sim"
     },
     {
       "source": "unit.security.privacy",

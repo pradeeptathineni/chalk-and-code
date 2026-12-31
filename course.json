@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:d6b93753a878f8faaba048e9cc977c42ce0820a46582de732ca958bb6fd874d3",
+  "version": "sha256:238c8b462f55851930829d801e6ada70cafa3bc06a206813b346d29ab300bb48",
   "units": [
     {
       "id": "math.number-sense",
@@ -737,8 +737,10 @@
       "title": "Devices and updates (Security)",
       "lessons": [
         "security.devices-and-updates.updates",
+        "security.devices-and-updates.harmful-software",
         "security.devices-and-updates.backups",
-        "security.devices-and-updates.locks-and-lost-devices"
+        "security.devices-and-updates.locks-and-lost-devices",
+        "security.devices-and-updates.your-home-network"
       ]
     },
     {
