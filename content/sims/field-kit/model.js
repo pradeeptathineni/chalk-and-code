@@ -79,7 +79,7 @@ function fieldKitModel() {
     if (station === "heat") return { value: Math.round((here.room + (hot ? here.extra : 0) + 0.25 * bell(r)) * 10) / 10 };
     if (station === "micro") return { value: poisson(hot ? here.crowd : 0.4, r) };
     if (station === "gauge") return { value: Math.round(((hot ? here.low : here.air) + 0.2 * bell(r)) * 10) / 10 };
-    // The spectroscope: the mystery tube is target 99, the filament bulb is the control, a suspect is a labelled lamp
+    // The spectroscope: the mystery tube is target 99, the filament bulb is the control, a suspect is a labeled lamp
     if (target === -1) return { value: 0, lines: [], rainbow: true };
     const gas = target === 99 ? here.gas : Object.keys(gases)[target];
     return { value: gases[gas].lines[0], lines: gases[gas].lines.slice() };
@@ -99,11 +99,11 @@ function fieldKitModel() {
     if (station === "scope") {
       const tube = of(99);
       if (!tube.length) return { grade: "none", why: "You haven't looked at the glowing tube yet." };
-      if (!claimed.length) return { grade: "none", why: `You haven't looked at a labelled ${name.toLowerCase()} lamp, so there is nothing to compare the tube with.` };
+      if (!claimed.length) return { grade: "none", why: `You haven't looked at a labeled ${name.toLowerCase()} lamp, so there is nothing to compare the tube with.` };
       if (!same(tube[0].lines, claimed[0].lines)) return { grade: "none", why: `The tube's lines don't sit where ${name.toLowerCase()}'s do. Compare them line by line.` };
       const others = new Set(log.filter((x) => x.target >= 0 && x.target < 99 && x.target !== claim).map((x) => x.target)).size;
       if (control.length && others >= 2) return { grade: "strong", why: `Every line of the tube matches ${name.toLowerCase()}, a filament bulb shows what light with no gaps looks like, and ${others} other gases were checked and don't match.` };
-      return { grade: "holds", why: `Every line of the tube matches the labelled ${name.toLowerCase()} lamp. To make it strong, look at the filament bulb and rule out two other gases.` };
+      return { grade: "holds", why: `Every line of the tube matches the labeled ${name.toLowerCase()} lamp. To make it strong, look at the filament bulb and rule out two other gases.` };
     }
     if (!control.length) return { grade: "none", why: `No control yet. Without a reading from "${s.control}" nobody can tell what an ordinary reading looks like.` };
     if (!claimed.length) return { grade: "none", why: `You haven't measured ${name}.` };
@@ -118,9 +118,9 @@ function fieldKitModel() {
   // Is the claim what the room really holds? Used only by the checks, never shown to the learner.
   const truth = (place, station) => (station === "scope" ? Object.keys(gases).indexOf(place.scope.gas) : place[station].hot);
 
-  // The logbook, packed into one short line for keeping, and unpacked again. Only the newest 14 readings fit.
+  // The logbook, packed into one short line for keeping, and unpacked again. The logbook holds three readings for each place, so all of them fit.
   function pack(log, claim) {
-    const rows = log.slice(-14).map((x) => `${x.target}:${x.value}`).join(",");
+    const rows = log.slice(-21).map((x) => `${x.target}:${x.value}${x.pitch ? `@${x.pitch}` : ""}`).join(",");
     return `${claim === null || claim === undefined ? "" : claim}|${rows}`.slice(0, 200);
   }
   function unpack(station, text) {
@@ -129,11 +129,12 @@ function fieldKitModel() {
     const claim = /^\d$/.test(head) && Number(head) < s.suspects.length ? Number(head) : null;
     const log = [];
     for (const row of rows.split(",")) {
-      const found = /^(-1|\d{1,2}):(-?\d{1,4}(?:\.\d)?)$/.exec(row);
+      const found = /^(-1|\d{1,2}):(-?\d{1,4}(?:\.\d)?)(?:@(\d{2}))?$/.exec(row);
       if (!found) continue;
       const target = Number(found[1]);
       if (!(target === -1 || target < s.suspects.length || (station === "scope" && target === 99))) continue;
       const entry = { target, value: Number(found[2]) };
+      if (station === "mic" && found[3]) entry.pitch = Number(found[3]);
       if (station === "scope") {
         const gas = Object.values(gases).find((g) => g.lines[0] === entry.value);
         entry.lines = target === -1 || !gas ? [] : gas.lines.slice();

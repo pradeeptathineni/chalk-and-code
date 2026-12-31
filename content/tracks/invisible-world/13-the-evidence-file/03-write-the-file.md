@@ -33,7 +33,7 @@ Both are right. Which one would you believe if you had not been there? Why?
 
 "If the answer is right, the work is done."
 
-It feels right because in a quiz, a right answer gets the mark.
+It feels right because in a quiz, a right answer gets the point.
 
 Out in the world nobody has the answer key. The only way anyone, you included, can tell a right claim from a lucky guess is the evidence written beside it. File A can't be checked. File B can be checked by anyone with a thermal camera.
 
@@ -63,7 +63,7 @@ Try this:
 1. For each instrument, choose what the readings say in the list, and press **File this finding**. If the sim says *not yet*, read why, take the readings that are missing, and file again.
 2. In **Why that counts, in your words**, write one sentence for each finding. Use the three parts: claim, readings, reason.
 3. Bring at least five findings to *holds*. Try to make three of them *strong*.
-4. Inside a lesson you'll see a button to keep the file. Press it. The file goes to your notebook with every reading, and it opens again, still working.
+4. Inside a lesson you'll see a button to keep the file. Press it. The file goes to your notebook with its readings, and it opens again, still working.
 
 **Use the whiteboard:** before you write, sketch the room and mark where each control and each suspect was measured. A reader should be able to repeat your work from the sketch alone.
 
@@ -106,7 +106,7 @@ Something like: "Jar 3 holds living things. A clean slide showed 0 and 1 moving 
 
 <details><summary>Answer</summary>
 
-Glowing red is not a comparison. Hydrogen's strongest line is red too. The reason has to be that every line of the tube sits where a labelled neon lamp's lines sit, and that other gases were checked and don't match.
+Glowing red is not a comparison. Hydrogen's strongest line is red too. The reason has to be that every line of the tube sits where a labeled neon lamp's lines sit, and that other gases were checked and don't match.
 
 </details>
 

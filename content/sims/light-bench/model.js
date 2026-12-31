@@ -18,7 +18,7 @@ function lightBenchModel() {
     const s = (materials[from].index / materials[to].index) * Math.sin(rad(angle));
     return Math.abs(s) > 1 ? null : deg(Math.asin(s));
   }
-  // The steepest angle at which any light still escapes into the thinner material
+  // The largest angle from the straight-out line at which any light still escapes into the thinner material
   function critical(from, to) {
     const ratio = materials[to].index / materials[from].index;
     return ratio >= 1 ? null : deg(Math.asin(ratio));
@@ -45,6 +45,10 @@ function lightBenchModel() {
   // How much bigger a magnifier of focal length f makes a thing look than the bare eye can manage at 25 cm,
   // the nearest most eyes focus comfortably
   const magnifier = (f) => 25 / f;
+  // A thing held `object` cm from a lens, inside its focal length, seen by an eye close to the lens: how many
+  // times bigger it looks than it would at 25 cm with no lens. Only true when the image is 25 cm away or more:
+  // nearer than that, most eyes can't focus on it
+  const looks = (object) => 25 / object;
 
   // A telescope for far things: the front lens (or mirror) makes a small image one focal length behind it,
   // and the eyepiece sits its own focal length beyond that image.
@@ -61,7 +65,7 @@ function lightBenchModel() {
   // The same ray after travelling `far` cm along the bench
   const carry = (ray, far) => ({ y: ray.y + ray.slope * far, slope: ray.slope });
 
-  return { materials, bend, critical, lens, pair, magnifier, telescope, bucket, turn, carry };
+  return { materials, bend, critical, lens, pair, magnifier, looks, telescope, bucket, turn, carry };
 }
 
 globalThis.LightBenchModel = lightBenchModel();

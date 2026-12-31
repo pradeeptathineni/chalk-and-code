@@ -66,3 +66,9 @@ test("rays that arrive side by side leave the eyepiece side by side, slanting mo
     for (const y of [3, 0, -3]) near(L.carry(L.turn({ y, slope: -0.02 }, front), front).y, -0.02 * front, 1e-9);
   }
 });
+
+test("how much bigger a thing looks through a magnifier follows the rule of thumb, not the image's height", () => {
+  near(L.looks(9.5), 2.63);
+  near(L.magnifier(10), 2.5);
+  assert.ok(Math.abs(L.lens(10, 9.5).times) > 19);
+});
