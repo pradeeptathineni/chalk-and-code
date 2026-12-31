@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:30b9732bd82b79bd84618634f80ff61757347f6fe859e119bd723839592396b3",
+  "version": "sha256:b1a8eab2a900775abdf49d79d2968ef6667972adce452a33d93c17cadb512e1f",
   "units": [
     {
       "id": "math.number-sense",
@@ -324,6 +324,15 @@
         "robots.decide.if-and-else",
         "robots.decide.tic-tac-toe",
         "robots.decide.maze-runner"
+      ]
+    },
+    {
+      "id": "robots.measure",
+      "title": "Measure before you trust (Robots)",
+      "lessons": [
+        "robots.measure.noisy-numbers",
+        "robots.measure.keep-a-log",
+        "robots.measure.where-am-i"
       ]
     },
     {

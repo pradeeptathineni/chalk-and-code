@@ -27,7 +27,7 @@ A robot is sent into a building to find someone and come back out. Three people 
 
 ## The common wrong idea
 
-"The robot with the highest top speed finishes first." It feels right because a race on an empty floor works that way. A job is not an empty floor. A trip time depends on how far the robot must go, what the floor is like on the way, and how long its turns take. A fast robot that has to go the long way round can lose to a slower one that goes straight.
+"The robot with the highest top speed finishes first." It feels right because a race on an empty floor works that way. A job is not an empty floor. A trip time depends on how far the robot must go, what the floor is like on the way, and how long its turns take. A fast robot that has to go the long way around can lose to a slower one that goes straight.
 
 ## The idea
 
@@ -116,7 +116,7 @@ Here are the three predictions side by side, with what the yard measured.
 
 The fast robot is the slowest of the three. It wins on the floor by a wide margin and then crawls through 20 cm of gravel for almost 17 seconds. The measured times agree with the predictions to within a few tenths of a second, so the arithmetic can be trusted for the next question.
 
-Could the fast robot skip the gravel? There is a long way round: up the first room, across the top of the short wall, down again, and through the gap under the tall wall. It is about 332 cm, with five quarter turns in place of one.
+Could the fast robot skip the gravel? There is a long way around: up the first room, across the top of the short wall, down again, and through the gap under the tall wall. It is about 332 cm, with five quarter turns in place of one.
 
 - Fast, the long way: 332 cm at 24 cm/s takes about 13.8 seconds, and five turns of 0.4 seconds add 2.0. About 15.8 seconds. The yard measured 15.5 to 16.2.
 - Balanced, the short way: 13.4 seconds.

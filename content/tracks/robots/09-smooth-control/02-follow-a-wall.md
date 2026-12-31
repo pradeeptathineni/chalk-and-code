@@ -33,7 +33,7 @@ Walk down a dark hallway with one hand held out toward the wall, not touching it
 
 The last lesson controlled speed. This one controls **steering** with the same three lines.
 
-The robot drives with the wall on its right. Its right obstacle sensor reads bigger when the wall is closer. Pick a target reading and take the error the other way round from last time, so that a positive error means "too close".
+The robot drives with the wall on its right. Its right obstacle sensor reads bigger when the wall is closer. Pick a target reading and take the error the other way around from last time, so that a positive error means "too close".
 
 ```python
 error = getObstacle("right") - target
@@ -85,7 +85,7 @@ Follow it through the first seconds.
 
 1. At the start the right sensor reads 5319. The error is $5319 - 3000 = 2319$: far too close.
 2. The turn would be 2319 times 0.0005, which is about 1.16. The limit cuts it to 0.5, so the robot swings left as hard as the program allows.
-3. As the gap opens the reading falls toward 3000, the error shrinks, and the turn shrinks with it. From about 4 seconds on, the error stays within 300 of zero.
+3. The robot is heavy, so it swings too far. Within a second the wall is out of the sensor's sight, the reading is 0, and the error is −3000. The turn changes sign and brings the robot back. Each swing is smaller than the one before, and from about 4 seconds on the error stays within 300 of zero.
 4. At the step the wall is suddenly further away. The reading drops, the error goes negative, and the robot swings right to close the gap. About 4 seconds later it is steady again.
 
 Nobody told the program about the step. A loop that measures and corrects handles surprises it was never told about.

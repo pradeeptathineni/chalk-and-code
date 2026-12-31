@@ -814,6 +814,18 @@ function makeBuiltins(world, out) {
   add("max", 1, 12, function* (args, line) { return Math.max(...numbers(args, line)); });
   add("min", 1, 12, function* (args, line) { return Math.min(...numbers(args, line)); });
   add("abs", 1, 1, function* ([v], line) { return Math.abs(n(v, line)); });
+  // A new list with the same numbers, smallest first. The list it was given is left as it was
+  add("sorted", 1, 1, function* ([v], line) {
+    if (!Array.isArray(v)) fail("TypeError", "sorted() needs a list", line);
+    return v.map((x) => n(x, line)).sort((a, b) => a - b);
+  });
+  // Python rounds a number that ends in exactly .5 to the even neighbor
+  add("round", 1, 2, function* ([v, places], line) {
+    const scale = 10 ** (places === undefined ? 0 : n(places, line));
+    const x = n(v, line) * scale;
+    const whole = Math.abs(x % 1) === 0.5 ? 2 * Math.round(x / 2) : Math.round(x);
+    return whole / scale;
+  });
   add("int", 1, 1, function* ([v], line) { return Math.trunc(n(Number(v), line)); });
   add("str", 1, 1, function* ([v]) { return show(v); });
   return commands;
@@ -1437,6 +1449,10 @@ function logText(world) {
   return "time,name,value\n" + world.log.map((r) => `${r.t},${r.name},${Math.round(r.value * 1000) / 1000}`).join("\n") + "\n";
 }
 
+// The design menus belong to the rescue run. Every other yard keeps the robot it was drawn for, such as the hall's
+// side sensors at 70 degrees, whatever the hidden menus happen to hold
+const designFor = (scene, gear, side) => (scene === "rescue" ? { gear: gear || undefined, side: side || undefined } : {});
+
 // A kept rescue robot reopening on a page. If the page's starter has stages the kept program lacks (the next
 // lesson of a staged build), the starter stays and only the measured quarter turn comes along.
 function carryOver(kept, starter) {
@@ -1446,7 +1462,7 @@ function carryOver(kept, starter) {
   return { code: line ? starter.replace(/^quarter = [0-9.]+/m, line[0]) : starter, whole: false };
 }
 
-if (typeof module !== "undefined") module.exports = { parse, makeWorld, makeRunner, camera, PROGRAMS, show, move, coasting, lightSensors, obstacleSensors, logText, carryOver, GEARS, SCENES, CARD_SPOTS, RUN_LIMIT };
+if (typeof module !== "undefined") module.exports = { parse, makeWorld, makeRunner, camera, PROGRAMS, show, move, coasting, lightSensors, obstacleSensors, logText, carryOver, designFor, GEARS, SCENES, CARD_SPOTS, RUN_LIMIT };
 
 // ---------------------------------------------------------------- the page
 
@@ -1463,7 +1479,7 @@ if (typeof window !== "undefined") {
     const design = document.getElementById("design");
     const status = document.getElementById("status");
     const table = document.getElementById("tests");
-    const options = (seed) => ({ seed, shuffle: true, gear: gear ? gear.value : undefined, side: side ? Number(side.value) : undefined });
+    const options = (seed) => ({ seed, shuffle: true, ...designFor(scene, gear && gear.value, side && Number(side.value)) });
     const code = document.getElementById("code");
     const output = document.getElementById("console");
     const answers = document.getElementById("answers");

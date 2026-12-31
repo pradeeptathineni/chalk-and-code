@@ -148,3 +148,18 @@ test("a kept robot from an earlier stage brings its quarter turn, and a finished
   assert.equal(yard.carryOver(rescue.code, rescue.code).code, rescue.code);
   assert.equal(yard.carryOver(early, rescue1.code).code, early);
 });
+
+test("sorted gives a new list in order, and round follows Python", () => {
+  const lines = [];
+  const out = { print: (text) => lines.push(text), beep() {}, speak() {}, picture() {} };
+  play(yard, "open", "r = [3, 0, 2]\ns = sorted(r)\nprint(r, s, s[len(s) // 2])\nprint(round(2.5), round(3.5), round(3.14159, 2), round(-7.4))", { out });
+  assert.deepEqual(lines, ["[3, 0, 2] [0, 2, 3] 2", "2 4 3.14 -7"]);
+});
+
+test("only the rescue run takes its design from the menus: the hall keeps its own side sensors", () => {
+  assert.deepEqual(yard.designFor("hall", "balanced", 40), {});
+  assert.deepEqual(yard.designFor("rescue", "strong", 70), { gear: "strong", side: 70 });
+  const hall = yard.makeWorld("hall", { seed: 1, ...yard.designFor("hall", "balanced", 40) });
+  assert.equal(hall.side, 70);
+  assert.equal(yard.obstacleSensors(hall)[2], 5319, "the reading Follow a wall starts from");
+});

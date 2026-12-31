@@ -6,7 +6,7 @@ level: 3
 tags: [robots, python, control, sensors]
 track: robots
 unit: smooth-control
-prerequisites: [robots.sensing-the-world.stop-before-the-wall, robots.decide.if-and-else]
+prerequisites: [robots.sensing-the-world.stop-before-the-wall, robots.decide.if-and-else, robots.measure.keep-a-log]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -96,7 +96,7 @@ Now the gain. In the yard, three gains give three different runs.
 |---|---|---|
 | 0.0001 | It crawls. After 15 seconds it is still about 3 cm short. | A long, slow slope that never reaches zero |
 | 0.0003 | It glides in, passes the target by about 1 cm, and settles on it in about 9 seconds. | A smooth slide down that just touches below zero |
-| 0.003 | It arrives fast, rolls about 4 cm too far, backs up, rolls forward again. | The line dips below zero and crosses it six times before it settles |
+| 0.003 | It arrives fast, rolls about 4 cm too far, backs up, rolls forward again. | The line dips below zero and swings across it several times before it settles |
 
 Too small a gain is safe and slow. Too big a gain overshoots, because the robot is still moving fast when it gets close. Finding the gain between them is called **tuning**, and you tune by running, reading the chart and changing one number.
 
@@ -135,11 +135,11 @@ The error is $6000 - 6400 = -400$. The speed is $-0.12$, so the robot backs up s
 
 </details>
 
-3. In the yard, set the gain to 0.003 and run. Count how many times the chart crosses the zero line before it settles. Then try 0.001. Which crosses fewer times?
+3. In the yard, set the gain to 0.003 and run. Watch the chart swing back and forth across the zero line before it settles. Then try 0.001. Which swings fewer times?
 
 <details><summary>Answer</summary>
 
-0.001 crosses twice and 0.003 crosses six times. A smaller gain reacts less sharply near the target, so each overshoot is smaller and dies out sooner.
+0.001 swings across zero about twice and 0.003 several times. A smaller gain reacts less sharply near the target, so each overshoot is smaller and dies out sooner.
 
 </details>
 

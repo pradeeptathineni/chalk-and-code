@@ -58,24 +58,30 @@ The range matters as much as the mean. A robot with a mean of 42 seconds and a w
 
 ### Read the rows, not only the summary
 
-Look down the Time column. The three quickest runs, all near 34 seconds with no bumps, are the ones where the red plate hung at the bottom of the wall, with a straight line home. The runs with the plate at the top took 48 to 56 seconds: the robot had to get round the tall wall, and that is where it bumps. The middle place gave times in between.
+Look down the Time column. The three quickest runs, all near 34 seconds with no bumps, are the ones where the red plate hung at the bottom of the wall, with a straight line home. The runs with the plate at the top took 48 to 56 seconds: the robot had to get around the tall wall, and that is where it bumps. The middle place gave times in between.
 
 So most of the spread is not luck. It is three different jobs taking turns. A table shows you that. A mean alone hides it.
 
 ### The same robot, tested again
 
-Press **Test 10 runs** a second time without touching anything and the numbers move. Six tests of this one robot gave these:
+Press **Test 10 runs** a second time without touching anything and the numbers move. This robot was tested 30 times, ten runs each, with nothing changed. It came home in 10 of 10 every time. The other two numbers did this:
 
-| Test | Home | Mean time | Bumps in ten runs |
+| | Lowest test | A usual test | Highest test |
 |---|---|---|---|
-| A | 10 of 10 | 42.3 s | 40 |
-| B | 10 of 10 | 44.8 s | 47 |
-| C | 10 of 10 | 44.5 s | 45 |
-| D | 10 of 10 | 43.9 s | 45 |
-| E | 10 of 10 | 43.9 s | 45 |
-| F | 10 of 10 | 46.8 s | 62 |
+| Mean time | 37.6 s | 42 s | 46.8 s |
+| Bumps in ten runs | 12 | 34 | 56 |
 
-Nothing changed between test A and test F, and yet F looks 4 seconds slower and half again as bumpy. Remember this table. If you change the program and the mean moves by 3 seconds, you have learned nothing yet, because the robot does that by itself.
+One test of the same robot said 12 bumps and another said 56. The reason is in the rows you just read. Sorted by where the red plate hung, the runs look like this:
+
+| Red plate | Usual time | Usual bumps in a run |
+|---|---|---|
+| bottom | 33 s | 0 |
+| middle | 40 s | 4 |
+| top | 53 s | 7 |
+
+The plates are shuffled, so one test of ten runs may get the top place five times and the next only once. The robot is the same. The jobs it was handed are not.
+
+Remember the first table. If you change the program and the bumps go from 34 to 25, or the mean moves by 3 seconds, you have learned nothing yet, because the robot does that by itself.
 
 ### One change at a time
 
@@ -106,7 +112,7 @@ Try this:
 
 ## Worked example
 
-**Baseline.** Home in 10 of 10, about 44 seconds, 40 to 62 bumps in ten runs.
+**Baseline.** Home in 10 of 10, about 42 seconds, and usually between 30 and 45 bumps in ten runs.
 
 **A reason.** All of the bumps happen at one spot: the end of the tall wall, clipped as the robot turns for home. The front sensor looks straight ahead and misses a corner that is off to one side. The side sensors might see it.
 
@@ -121,20 +127,24 @@ Try this:
 
 Something close on the right: curve left. Something close on the left: curve right.
 
-**Test again.** Then change where the sensors point, which is a second change, and so gets its own tests. Each row is two tests of ten runs.
+**Test again.** Then change where the sensors point, which is a second change, and so gets its own tests. Each robot below was tested 30 times, ten runs each.
 
-| Robot | Home | Mean time | Bumps in ten runs |
-|---|---|---|---|
-| no side rule, sensors at 40° | 10 of 10 | 42 to 47 s | 40 to 62 |
-| side rule, sensors at 20° | 10 of 10 | 46 to 51 s | 55 to 76 |
-| side rule, sensors at 40° | 10 of 10 | 41 to 42 s | 6 to 7 |
-| side rule, sensors at 70° | 10 of 10 | 44 s | 0 to 4 |
+| Robot | Home | Mean time | Bumps in ten runs | A usual test |
+|---|---|---|---|---|
+| no side rule, sensors at 40° | 10 of 10 | 38 to 47 s | 12 to 56 | 34 bumps |
+| side rule, sensors at 20° | 10 of 10 | 42 to 55 s | 27 to 101 | 57 bumps |
+| side rule, sensors at 40° | 10 of 10 | 40 to 45 s | 1 to 18 | 9 bumps |
+| side rule, sensors at 70° | 10 of 10 | 40 to 48 s | 0 to 6 | 0 bumps |
 
-**Decide.** With the sensors at 40° the bumps fall from about 45 to about 6. That is far outside the robot's own spread of 40 to 62, so the rule helped. At 70° they nearly vanish. At 20° the same rule makes the robot worse than having no rule at all: sensors that point almost forward mostly see what the front sensor already sees, and the rule fires in the wrong places.
+**Decide.** With the sensors at 70° the worst test of thirty had 6 bumps. The unchanged robot never did better than 12. The two do not overlap at all, so the rule with that angle helped, and one test is enough to see it.
 
-Suppose you had added the rule and set the sensors to 20° in one step. The test would have said "worse", and you would have thrown out a good rule because of a bad angle. Two changes at once give one answer, and you cannot tell which change it belongs to.
+At 40° a usual test falls from 34 bumps to 9. The ranges touch only at their ends, 18 against 12, so two or three tests settle it.
 
-Now the times. 41 to 42 seconds at 40° against 44 at 70° looks like a win for 40°. But the baseline robot moved between 42 and 47 with no change at all, so a gap of 2 or 3 seconds in two tests is not proof. Forty runs of each made it clearer: 41.9 seconds and 34 bumps at 40°, 44.4 seconds and 4 bumps at 70°. The trade is real and small: about 2.5 seconds for nearly no bumps. Which to take depends on whether the job cares more about time or about what the robot hits. A robot that works near people or anything fragile would take 70°.
+At 20° the same rule makes the robot worse: a usual test has 57 bumps against 34. Sensors that point almost forward mostly see what the front sensor already sees, and the rule fires in the wrong places. But look at the ranges. They overlap from 27 to 56, so a single test of each could easily show the worse robot ahead. A difference this size needs several tests before you can call it.
+
+Suppose you had added the rule and set the sensors to 20° in one step. The tests would have said "worse", and you would have thrown out a good rule because of a bad angle. Two changes at once give one answer, and you cannot tell which change it belongs to.
+
+Now the times. The mean times of the four robots overlap almost completely, apart from the 20° robot being a few seconds slower. Time does not tell the 40° and 70° robots apart. Bumps do: about 9 in ten runs against about none. A robot that works near people or anything fragile would take 70°.
 
 **The fast robot.** In [Design it](./01-design-it.md) the fast robot by the long way was predicted to reach the far room in 15.8 seconds, close behind balanced. Here is what four tests of the whole rescue said.
 
@@ -192,7 +202,7 @@ The first. Its worst run is far inside the limit. The second came within 10 seco
 
 <details><summary>Answer</summary>
 
-You cannot say. The same robot gave anything from 40 to 62 with no change, so 41 is inside its own spread. Test more runs, or look for a bigger effect.
+You cannot say. The same robot gave anything from 12 to 56 with no change, so 41 is inside its own spread. Test several more times, or look for a bigger effect.
 
 </details>
 

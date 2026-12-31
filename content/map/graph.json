@@ -3674,6 +3674,44 @@
       "href": "tracks/robots/06-robots-that-decide/03-maze-runner"
     },
     {
+      "id": "unit.robots.measure",
+      "type": "unit",
+      "label": "measure"
+    },
+    {
+      "id": "robots.measure.noisy-numbers",
+      "type": "lesson",
+      "label": "Noisy numbers",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "robots",
+      "unit": "measure",
+      "summary": "One sensor reading can be badly wrong. Collect several in a list and take the middle one for an answer you can trust.",
+      "href": "tracks/robots/07-measure/01-noisy-numbers"
+    },
+    {
+      "id": "robots.measure.keep-a-log",
+      "type": "lesson",
+      "label": "Keep a log",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "robots",
+      "unit": "measure",
+      "summary": "Write readings down as the robot runs, chart them, and build the table that turns a sensor's number into centimeters.",
+      "href": "tracks/robots/07-measure/02-keep-a-log"
+    },
+    {
+      "id": "robots.measure.where-am-i",
+      "type": "lesson",
+      "label": "Where am I?",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "robots",
+      "unit": "measure",
+      "summary": "A robot can keep track of its place by adding up its own moves. See how fast that goes wrong, and how one look at a wall puts it right.",
+      "href": "tracks/robots/07-measure/03-where-am-i"
+    },
+    {
       "id": "unit.robots.smooth-control",
       "type": "unit",
       "label": "smooth-control"
@@ -8224,6 +8262,66 @@
       "type": "uses-sim"
     },
     {
+      "source": "unit.robots.measure",
+      "target": "track.robots",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.measure.noisy-numbers",
+      "target": "unit.robots.measure",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.sensing-the-world.stop-before-the-wall",
+      "target": "robots.measure.noisy-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.loops-that-dance.build-your-moves",
+      "target": "robots.measure.noisy-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.measure.noisy-numbers",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.measure.keep-a-log",
+      "target": "unit.robots.measure",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.measure.noisy-numbers",
+      "target": "robots.measure.keep-a-log",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.measure.keep-a-log",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.measure.where-am-i",
+      "target": "unit.robots.measure",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.measure.keep-a-log",
+      "target": "robots.measure.where-am-i",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.driving.never-quite-square",
+      "target": "robots.measure.where-am-i",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.measure.where-am-i",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.robots.smooth-control",
       "target": "track.robots",
       "type": "part-of"
@@ -8240,6 +8338,11 @@
     },
     {
       "source": "robots.decide.if-and-else",
+      "target": "robots.smooth-control.bigger-error-bigger-move",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.measure.keep-a-log",
       "target": "robots.smooth-control.bigger-error-bigger-move",
       "type": "prerequisite"
     },

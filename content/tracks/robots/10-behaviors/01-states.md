@@ -44,14 +44,14 @@ A **state diagram** is that table as a drawing. Each state is a circle. Each cha
 
 ```text
              wall ahead
- (search) --------------> (turn)
-    ^  |                     |
-    |  | bright light        |
-    |  v        beeped       |
-    | (found) ---------> (done)
-    |                        |
-    +------------------------+  (from turn back to search)
-          turn finished
+          +-------------> (turn)
+          |                  |
+       (search) <------------+
+          |      turn finished
+          | bright light
+          v
+       (found) -----------> (done)
+                 beeped
 ```
 
 Draw the diagram before you write any code. If you cannot say what moves the robot out of a state, the robot will be stuck in it.
@@ -109,7 +109,7 @@ stop()
 
 Follow the first few seconds.
 
-1. The state is "search". The robot drives. The light is dim and nothing is close, so the state stays "search" and the loop comes round again.
+1. The state is "search". The robot drives. The light is dim and nothing is close, so the state stays "search" and the loop comes around again.
 2. After about 2.5 seconds the long wall is close. The second test is true, so the state becomes "turn".
 3. On the next pass the "turn" branch runs: a left turn of 75 degrees. Then the state goes straight back to "search".
 4. This repeats. In the yard the robot turns 6 times, and after about 28 seconds the center light reading drops below 500. The state becomes "found", the robot beeps, and "done" ends the loop.
@@ -165,7 +165,7 @@ Near the lamp both tests can be true at once. With the light test first, the rob
 
 <details><summary>Answer</summary>
 
-Two circles: "wait" and "drive". An arrow from "wait" to "drive" labelled "clap heard", and an arrow from "drive" back to "wait" labelled "3 seconds passed".
+Two circles: "wait" and "drive". An arrow from "wait" to "drive" labeled "clap heard", and an arrow from "drive" back to "wait" labeled "3 seconds passed".
 
 </details>
 

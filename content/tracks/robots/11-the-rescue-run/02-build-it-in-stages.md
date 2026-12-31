@@ -119,7 +119,7 @@ Homing is built in three versions. Each adds one rule, and each was tested befor
             move(0.7, max(-0.5, min(0.5, turn)))
 ```
 
-Test: home in 7 of 20 runs. Every one of the 7 was a run where the red plate hung at the bottom of the wall, with a straight line back to the lamp. From the other two places the tall wall is in the way. The robot drives into it and stays there, pushing, until the time runs out.
+Test: home in 7 of 20 runs, about one in three. Every one of the 7 was a run where the red plate hung at the bottom of the wall, with a straight line back to the lamp. From the other two places the tall wall is in the way. The robot drives into it and stays there, pushing, until the time runs out.
 
 **Version 2: add an escape.** A stall check goes above the seeking, because it is more urgent. This is the order from [Which behavior wins](../10-behaviors/02-which-behavior-wins.md).
 
@@ -129,7 +129,7 @@ Test: home in 7 of 20 runs. Every one of the 7 was a run where the red plate hun
             turnLeft(0.5, quarter / 2)
 ```
 
-Test: home in 20 of 20 runs. Requirement R4 is met. But the robot gets home by hitting the wall, backing off, and hitting it again a little further along: about 12 bumps in every run. It passes the "must" and does badly on the "should".
+Test: home in 20 of 20 runs. Requirement R4 is met. But the robot gets home by hitting the wall, backing off, and hitting it again a little further along: 10 to 12 bumps in every run. It passes the "must" and does badly on the "should".
 
 **Version 3: add a wall rule.** See the wall before touching it. If something is close ahead, turn left until the way is clear, then drive on for a while before looking for the lamp again.
 
@@ -144,13 +144,13 @@ Test: home in 20 of 20 runs. Requirement R4 is met. But the robot gets home by h
             stop()
 ```
 
-This goes below the stall check and above the seeking. Test: home in 40 of 40 runs, in about 44 seconds, with 4 or 5 bumps a run.
+This goes below the stall check and above the seeking. Test: home in 40 of 40 runs, in about 42 seconds, with 3 to 5 bumps a run.
 
 | Version | Home | Bumps in a run | What the test showed |
 |---|---|---|---|
 | 1: seek | 7 of 20 | under 1 | trapped behind the tall wall |
-| 2: seek and escape | 20 of 20 | about 12 | gets home by bumping along the wall |
-| 3: seek, escape, wall rule | 40 of 40 | 4 or 5 | goes round the wall, clips its end |
+| 2: seek and escape | 20 of 20 | 10 to 12 | gets home by bumping along the wall |
+| 3: seek, escape, wall rule | 40 of 40 | 3 to 5 | goes around the wall, clips its end |
 
 Two things in version 3 are worth a second look.
 
