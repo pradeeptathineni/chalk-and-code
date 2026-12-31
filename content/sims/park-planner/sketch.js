@@ -307,7 +307,7 @@ new p5((p) => {
 
   function keeping() {
     if (window.parent === window) return;
-    const send = (message) => window.parent.postMessage({ sim: "keep", name: "My park", ...message }, "*");
+    const send = (message) => window.parent.postMessage({ sim: "keep", name: "My park", ...message }, location.origin);
     el("keep").hidden = false;
     SimKit.button(el("keep"), { label: "Keep this park", primary: true, onClick: () => { say("Keeping your park…"); send({ text: summary(), state: M.pack(state) }); } });
     SimKit.button(el("keep"), { label: "Save a picture of the plan", onClick: () => {

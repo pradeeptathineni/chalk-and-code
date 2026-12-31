@@ -447,7 +447,7 @@ new p5((p) => {
     SimKit.button(el, { label: "Keep this experiment", primary: true, onClick: () => {
       if (!restored) return say("One moment: still opening your notebook.");
       say("Keeping your experiment…");
-      window.parent.postMessage({ sim: "keep", name: "My table launch", text: summary(), state: { drop: set.drop, table: set.table, thing: set.thing, timer: set.timer, cup: set.cup } }, "*");
+      window.parent.postMessage({ sim: "keep", name: "My table launch", text: summary(), state: { drop: set.drop, table: set.table, thing: set.thing, timer: set.timer, cup: set.cup } }, location.origin);
     } });
     window.addEventListener("message", (e) => {
       if (e.source !== window.parent || !e.data || typeof e.data !== "object") return;

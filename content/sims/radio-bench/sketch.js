@@ -171,7 +171,7 @@ function keeping(sliders, boxes, silicon) {
   const button = SimKit.button(document.getElementById("buttons"), { label: "Keep my radio", onClick: () => {
     tell("Keeping your radio…");
     const { picofarads, turns, meters, antenna, ground, coil, capacitor, earpiece } = setup;
-    window.parent.postMessage({ sim: "keep", name: "My radio with no battery", text: radioInWords(), state: { picofarads, turns, meters, antenna, ground, coil, capacitor, earpiece, diode: setup.diode || "none" } }, "*");
+    window.parent.postMessage({ sim: "keep", name: "My radio with no battery", text: radioInWords(), state: { picofarads, turns, meters, antenna, ground, coil, capacitor, earpiece, diode: setup.diode || "none" } }, location.origin);
   } });
   button.style.display = "none";
   window.addEventListener("message", (e) => {
