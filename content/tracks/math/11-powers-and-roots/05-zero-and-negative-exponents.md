@@ -22,7 +22,7 @@ defaultView: learn
 
 You know $2^3$ means three 2s multiplied. So what could $2^0$ mean? No 2s at all, multiplied?
 
-Write down a guess. Most people say 0. Then fill in this row from right to left, and watch what each step does:
+Write down a guess. Most people say 0. Then read this row from left to right, and watch what each step does:
 
 | $2^4$ | $2^3$ | $2^2$ | $2^1$ | $2^0$ |
 |---|---|---|---|---|
