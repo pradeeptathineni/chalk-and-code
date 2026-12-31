@@ -26,7 +26,7 @@ estimatedMinutes: 40
 
 A bucket has three holes: one the size of a coin, two the size of a pin. Which do you plug first?
 
-You already know this one: the big one. A plan works the same way, and the page will tell you which hole is the big one.
+The big one, of course. A plan works the same way, and the page will tell you which hole is the big one.
 
 ## The common wrong idea
 
