@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The radio bench</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      .parts { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+      .sim details { color: var(--chalk-dim); font-size: 0.95rem; }
+      .sim details summary { cursor: pointer; color: var(--chalk); }
+      .sim details li { margin: 4px 0; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>The radio bench</h1>
+      <p class="hint">A radio with no battery. Three stations are in the air at once. Turn the tuning capacitor until one of them builds up on the coil, then press Listen. Take a part out and see, and hear, what it was for.</p>
+      <div class="stage" id="stage"></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+      <div class="controls" id="controls"></div>
+      <div class="parts" id="parts" role="group" aria-label="Parts in the radio"></div>
+      <div class="buttons" id="buttons"></div>
+      <details>
+        <summary>What is exact here, and what is simplified</summary>
+        <ul>
+          <li>Worked out in full: the coil's size from its turns, the frequency the coil and capacitor ring at, how much of each station builds up, how the diode turns swings into a one-way current (an ideal diode's own curve, averaged over the fast swings), and how the earpiece smooths it.</li>
+          <li>The antenna is a straight wire standing up, far shorter than the wave, with a good ground. A real wire is strung sideways and picks up less.</li>
+          <li>The stations are made up, and about as strong as a big station across town. Their tunes are old melodies.</li>
+          <li>The strips slow the carrier down: about 36 swings are drawn where there are thousands.</li>
+          <li>Weak stations are played louder than a real earpiece would manage, so they can be heard. The numbers show the real size.</li>
+          <li>Left out: the coil's own stray capacitance, losses in the capacitor, noise, fading, and how the tuned circuit trims the highest notes.</li>
+        </ul>
+      </details>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="../lib/circuit-parts.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>
