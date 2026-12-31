@@ -3701,6 +3701,44 @@
       "href": "tracks/robots/09-smooth-control/02-follow-a-wall"
     },
     {
+      "id": "unit.robots.behaviors",
+      "type": "unit",
+      "label": "behaviors"
+    },
+    {
+      "id": "robots.behaviors.states",
+      "type": "lesson",
+      "label": "States",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "robots",
+      "unit": "behaviors",
+      "summary": "Give a robot a few named states, draw how it moves between them, and turn the drawing into a loop.",
+      "href": "tracks/robots/10-behaviors/01-states"
+    },
+    {
+      "id": "robots.behaviors.which-behavior-wins",
+      "type": "lesson",
+      "label": "Which behavior wins",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "robots",
+      "unit": "behaviors",
+      "summary": "Build a robot from small behaviors, put them in order of importance, and see what the order changes.",
+      "href": "tracks/robots/10-behaviors/02-which-behavior-wins"
+    },
+    {
+      "id": "robots.behaviors.safe-stops",
+      "type": "lesson",
+      "label": "Safe stops",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "robots",
+      "unit": "behaviors",
+      "summary": "Make every loop able to end three ways: the goal, a stall, or a time limit, so a broken sensor cannot keep the motors pushing.",
+      "href": "tracks/robots/10-behaviors/03-safe-stops"
+    },
+    {
       "id": "track.security",
       "type": "track",
       "label": "security"
@@ -8184,6 +8222,61 @@
     },
     {
       "source": "robots.smooth-control.follow-a-wall",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.robots.behaviors",
+      "target": "track.robots",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.behaviors.states",
+      "target": "unit.robots.behaviors",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.decide.maze-runner",
+      "target": "robots.behaviors.states",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.behaviors.states",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.behaviors.which-behavior-wins",
+      "target": "unit.robots.behaviors",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.behaviors.states",
+      "target": "robots.behaviors.which-behavior-wins",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.smooth-control.follow-a-wall",
+      "target": "robots.behaviors.which-behavior-wins",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.behaviors.which-behavior-wins",
+      "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.behaviors.safe-stops",
+      "target": "unit.robots.behaviors",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.behaviors.which-behavior-wins",
+      "target": "robots.behaviors.safe-stops",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.behaviors.safe-stops",
       "target": "sim.robot-yard",
       "type": "uses-sim"
     },

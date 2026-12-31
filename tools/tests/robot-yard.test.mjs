@@ -10,7 +10,7 @@ const fixture = (name) => readFileSync(new URL(`../fixtures/${name}`, import.met
 test("every starter program runs to its end without an error", () => {
   for (const [key, program] of Object.entries(yard.PROGRAMS)) {
     if (key === "tictactoe") continue; // waits for an answer
-    const world = play(yard, program.scene, program.code, { seed: 7, shuffle: true, noise: Boolean(program.noise), heavy: Boolean(program.heavy), seconds: 185 });
+    const world = play(yard, program.scene, program.code, { seed: 7, shuffle: true, noise: Boolean(program.noise), heavy: Boolean(program.heavy), unplugged: Boolean(program.unplugged), seconds: key === "unsafe" ? 20 : 185 });
     assert.ok(world.time > 0, key);
   }
 });
@@ -123,4 +123,17 @@ test("the search finds the lamp, the posts are passed, and the long wall traps",
   assert.ok(at("states", 1) < 60);
   assert.ok(at("wins", 1) < 40);
   assert.ok(at("trap", 1) > 80);
+});
+
+test("with the front sensor unplugged, the unchecked program pushes on the wall and the checked one lets go", () => {
+  const said = [];
+  const out = { print: (text) => said.push(text), beep() {}, speak() {}, picture() {} };
+  const blind = play(yard, "bench", yard.PROGRAMS.unsafe.code, { seed: 1, unplugged: true, seconds: 20, out });
+  assert.ok(blind.stall && blind.left > 0, "still pushing after 20 seconds");
+  const safe = play(yard, "bench", yard.PROGRAMS.safety.code, { seed: 1, unplugged: true, seconds: 20, out });
+  assert.ok(!safe.left && !safe.right && safe.time < 5);
+  assert.equal(said.at(-1), "Stopped: stalled");
+  const sees = play(yard, "bench", yard.PROGRAMS.safety.code, { seed: 1, seconds: 20, out });
+  assert.equal(said.at(-1), "Stopped: reached the wall");
+  assert.equal(sees.bumps, 0);
 });

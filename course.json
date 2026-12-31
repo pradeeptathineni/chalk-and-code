@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:c12dde1c0f17345f50051c0d858ff633258b6e6d4d473f6de7c4eaf5a07fd4b8",
+  "version": "sha256:46951af54a5eb24166107e3b5f33b54dba093d30c1bc4101dd5ef269a18765e0",
   "units": [
     {
       "id": "math.number-sense",
@@ -332,6 +332,15 @@
       "lessons": [
         "robots.smooth-control.bigger-error-bigger-move",
         "robots.smooth-control.follow-a-wall"
+      ]
+    },
+    {
+      "id": "robots.behaviors",
+      "title": "Behaviors (Robots)",
+      "lessons": [
+        "robots.behaviors.states",
+        "robots.behaviors.which-behavior-wins",
+        "robots.behaviors.safe-stops"
       ]
     },
     {

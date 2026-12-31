@@ -479,6 +479,7 @@ function makeWorld(sceneName, options = {}) {
     rand,
     noise: false,
     heavy: false,
+    unplugged: false,
     spin: [0, 0],
     gear: Object.hasOwn(GEARS, options.gear) ? options.gear : "balanced",
     side: SIDE_ANGLES.includes(options.side) ? options.side : scene.side || 40,
@@ -634,7 +635,8 @@ const irSensors = (world) => [25, -25].map((d) => (toward(world, d) < 15 ? 0 : 1
 
 // The three obstacle sensors: 0 means nothing seen, bigger means closer
 function obstacleSensors(world) {
-  return [[world.side], [-15, 0, 15], [-world.side]].map((angles) => {
+  return [[world.side], [-15, 0, 15], [-world.side]].map((angles, i) => {
+    if (world.unplugged && i === 1) return 0; // a sensor with its wire out says "nothing there"
     const distance = Math.max(0, Math.min(...angles.map((d) => toward(world, d))));
     return distance >= 60 ? 0 : Math.round(7000 * (1 - distance / 60));
   });
@@ -1174,12 +1176,23 @@ if getLight("center") < 300:
 else:
     print("Time is up, and no light reached")`,
   },
-  safety: {
-    label: "Safe stops",
-    scene: "bench", noise: true,
+  unsafe: {
+    label: "Stop before the wall, with no checks",
+    scene: "bench", unplugged: true,
     code: `from myro import *
 
-# drive up to the wall. Three checks can each end the run.
+# the program from Sensing the world, on a robot whose front sensor has come unplugged
+while getObstacle("center") < 5500:
+    forward(0.6)
+stop()
+print("Stopped at the wall")`,
+  },
+  safety: {
+    label: "Safe stops",
+    scene: "bench", unplugged: true,
+    code: `from myro import *
+
+# drive up to the wall. Three things can each end the run.
 start = currentTime()
 why = "reached the wall"
 while getObstacle("center") < 5500:
@@ -1435,7 +1448,7 @@ if (typeof window !== "undefined") {
 
   new p5((p) => {
   window.addEventListener("chalk-theme-change", () => p.redraw());
-    let stage, world, runner, readouts, wobble, noise, heavy, sound, dragging, picture, bubble, audio, gear, side, starter, shown, drawn, results, restored;
+    let stage, world, runner, readouts, wobble, noise, heavy, unplugged, sound, dragging, picture, bubble, audio, gear, side, starter, shown, drawn, results, restored;
     const framed = window.parent !== window;
     const chart = document.getElementById("chart");
     const design = document.getElementById("design");
@@ -1491,6 +1504,7 @@ if (typeof window !== "undefined") {
       world.name = name;
       world.noise = noise ? noise.value() : false;
       world.heavy = heavy ? heavy.value() : false;
+      world.unplugged = unplugged ? unplugged.value() : false;
       shown = world.log;
       picture = null;
       bubble = null;
@@ -1506,6 +1520,7 @@ if (typeof window !== "undefined") {
       scene = chosen.scene;
       if (noise) noise.input.checked = Boolean(chosen.noise);
       if (heavy) heavy.input.checked = Boolean(chosen.heavy);
+      if (unplugged) unplugged.input.checked = Boolean(chosen.unplugged);
       if (wobble) wobble.input.checked = scene === "rescue";
       const rescue = scene === "rescue";
       design.hidden = !rescue;
@@ -1533,6 +1548,7 @@ if (typeof window !== "undefined") {
       world.wobble = wobble.value();
       world.noise = noise.value();
       world.heavy = heavy.value();
+      world.unplugged = unplugged.value();
       shown = world.log;
       told = false;
       picture = null;
@@ -1802,6 +1818,7 @@ if (typeof window !== "undefined") {
       const controls = document.getElementById("controls");
       wobble = SimKit.checkbox(controls, { label: "Real-robot wobble (motors are never exact)", onChange: (on) => (world.wobble = on) });
       noise = SimKit.checkbox(controls, { label: "Sensor noise (readings jitter, and now and then one is wrong)", onChange: (on) => (world.noise = on) });
+      unplugged = SimKit.checkbox(controls, { label: "Front sensor unplugged (it always reads 0)", onChange: (on) => (world.unplugged = on) });
       heavy = SimKit.checkbox(controls, { label: "Heavy robot (wheels take time to speed up and slow down)", onChange: (on) => (world.heavy = on) });
       sound = SimKit.checkbox(controls, { label: "Play sounds" });
 
