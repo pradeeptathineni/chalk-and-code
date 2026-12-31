@@ -4141,6 +4141,12 @@
       "href": "tracks/security/03-devices-and-updates/02-backups"
     },
     {
+      "id": "sim.restore-test",
+      "type": "sim",
+      "label": "restore-test",
+      "href": "sims/restore-test/index.html"
+    },
+    {
       "id": "security.devices-and-updates.locks-and-lost-devices",
       "type": "lesson",
       "label": "Screen locks and lost devices",
@@ -9078,6 +9084,11 @@
       "source": "security.devices-and-updates.backups",
       "target": "unit.security.devices-and-updates",
       "type": "part-of"
+    },
+    {
+      "source": "security.devices-and-updates.backups",
+      "target": "sim.restore-test",
+      "type": "uses-sim"
     },
     {
       "source": "security.devices-and-updates.locks-and-lost-devices",
