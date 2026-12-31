@@ -99,9 +99,9 @@ new p5((p) => {
     if (b.hollow > 0) { const inner = bw * Math.cbrt(b.hollow); p.stroke(Chalk.dim); p.strokeWeight(1.5); p.fill(Chalk.board); p.rect(bx + (bw - inner) / 2, top + (bw - inner) / 2, inner, inner, 2); }
     // The two forces: the block's weight down, the liquid's push up
     const m = F.mass(b.size, b.material, b.hollow), wet = Math.max(0, Math.min(s, state.depth)) * s * s, up = F.aside(wet, set.liquid);
-    const room = sy + th - 6 - (top + bw / 2), long = (g) => Math.min(narrow ? 110 : 120, 26 * Math.sqrt(g / 100));
+    const long = F.arrows(m, up, narrow ? 110 : 120, Math.max(20, sy + th - 6 - (top + bw / 2)));
     const ax = bx + bw + 26;
-    arrow(ax, top + bw / 2, Math.min(long(m), room), Chalk.pink); arrow(ax + 28, top + bw / 2, -long(up), Chalk.blue);
+    arrow(ax, top + bw / 2, long.down, Chalk.pink); arrow(ax + 28, top + bw / 2, -long.up, Chalk.blue);
     words(`weight ${grams(m)}`, ax + 44, top + bw / 2 + 22, size, Chalk.pink);
     words(set.material === "mystery" ? "push" : `push ${grams(up)}`, ax + 44, top + bw / 2 - 12, size, Chalk.blue);
     if (set.pushes && state.depth > 0) {

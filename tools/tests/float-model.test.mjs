@@ -75,3 +75,17 @@ test("dropped in, a block settles where the sums say: floating at its share, or 
   near(settle("steel", 0.9, "fresh").depth, 8 * 0.78, 0.05);
   assert.ok(Math.abs(settle("cork", 0, "dead").speed) < 0.01);
 });
+
+test("the greater force always has the longer arrow: every solid block that sinks, in every liquid and size, on both layouts", () => {
+  for (const [px, most, sy] of [[8.5, 110, 112], [8, 120, 104]]) {
+    for (const material of Object.keys(F.materials)) for (const liquid of Object.keys(F.liquids)) for (let size = 100; size <= 1000; size += 50) {
+      if (F.floats(material, 0, liquid)) continue;
+      const side = Math.cbrt(size), bottom = sy + 25 * px, middle = bottom - (side * px) / 2, room = Math.max(20, sy + 30 * px - 6 - middle);
+      const { down, up } = F.arrows(F.mass(size, material), F.aside(size, liquid), most, room);
+      assert.ok(down > up * 1.02, `${material} ${size} in ${liquid}: ${down} against ${up}`);
+      assert.ok(down <= most + 1e-9 && down <= room + 1e-9 && down >= 3);
+    }
+  }
+  const even = F.arrows(250, 250, 110, 200);
+  near(even.down, even.up);
+});
