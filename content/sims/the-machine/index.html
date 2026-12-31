@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The machine: a computer you can step one tick at a time</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+  </head>
+  <body>
+    <main class="sim">
+      <h1>The machine: a computer you can step one tick at a time</h1>
+      <p class="hint">Pick a program, then press <b>Tick the clock</b> (<b>T</b>) and watch one value cross the bus. <b>R</b> runs and pauses, <b>S</b> starts over. To change memory, click or tap a bit, or press <b>0</b> or <b>1</b> to type bits one after another. With the picture focused, the arrow keys choose a bit. Nothing needs dragging.</p>
+      <div class="buttons" id="modes"></div>
+      <div class="stage" id="stage"></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+      <div class="buttons" id="buttons"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="machine.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>
