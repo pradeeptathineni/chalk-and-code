@@ -110,7 +110,7 @@ The motor has stopped. The switch is on, and the amps setting reads 0.00 A. Find
 
 Three readings, and no wire was unplugged or guessed at. Checking each wire in turn would have taken four readings to reach this one, and up to six for the last.
 
-## Your turn
+## Your turn (faded example)
 
 Another break. Power is off and the dial is on continuity. Fill in the blanks.
 

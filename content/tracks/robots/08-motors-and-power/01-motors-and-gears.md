@@ -113,7 +113,7 @@ A robot must cross a rug that drags on the wheel with 0.3 N. Which of the three 
 
 Balanced wins. Look at what is special about it: the drag, 0.3 N, is exactly half of its most push, 0.6 N. That is a pattern worth knowing. A gearing is at its best against a drag of about half its most push. Gear lower than that and you give away speed you did not need to. Gear higher and the drag eats most of your speed.
 
-## Your turn
+## Your turn (faded example)
 
 Thick carpet drags with 0.2 N. Fill in the blanks for the same three gearings.
 
