@@ -24,7 +24,7 @@ estimatedMinutes: 35
 
 A steel sewing pin weighs less than a gram. Drop it in a bowl of water and it goes straight to the bottom.
 
-A cargo ship is made of the same steel and weighs two hundred thousand tonnes. It floats.
+One of the biggest cargo ships, loaded, is made of the same steel and weighs about 200,000 tons. It floats.
 
 What is the water doing for the ship that it isn't doing for the pin?
 
@@ -61,6 +61,7 @@ It feels right because the things we see sink, such as stones and coins, feel he
 | brick | 1.9 | sinks |
 | aluminum | 2.7 | sinks |
 | steel | 7.8 | sinks |
+| brass | 8.5 | sinks |
 | gold | 19.3 | sinks |
 
 **How deep a floating thing sits.** A floating thing sinks in until the liquid it has pushed aside weighs exactly what it does. Then the two forces balance and it stops. So
@@ -73,7 +74,7 @@ Pine, at half the density of water, floats half under. Ice floats with 92% under
 
 **A denser liquid pushes harder.** Sea water has salt dissolved in it and is a little denser than fresh, so ships ride slightly higher at sea than in a river. The water of the Dead Sea is so salty, at 1.24 grams in each cm³, that people float in it with their arms and legs out of the water.
 
-**Air does it too.** Air is a fluid, and it pushes up on everything in it with the weight of the air pushed aside. For you that is about the weight of a few coins, too little to notice. A hot-air balloon is big enough to notice. Hot air is less dense than cool air, so a huge bag of it weighs less than the cool air it pushes aside, and up it goes.
+**Air does it too.** Air is a fluid, and it pushes up on everything in it with the weight of the air pushed aside. For you that is about the weight of an egg, too little to notice. A hot-air balloon is big enough to notice. Hot air is less dense than cool air, so a huge bag of it weighs less than the cool air it pushes aside, and up it goes.
 
 ## Play with it
 
@@ -86,11 +87,11 @@ Try this:
 2. Slide **Size of the block** from smallest to largest. The block gets heavier. Does the share under the surface change?
 3. Predict first, then try: ice, brick, and steel. Tick **Show the liquid's pushes on the block** and compare the arrows on the bottom and top of a sunk block.
 4. Choose steel and slide **Hollow inside** up 5% at a time. When does it first float? Read the block's density there.
-5. Put ice in cooking oil, then in Dead Sea water. Put steel in mercury. Explain each from the two densities.
+5. Put ice in rubbing alcohol, then in Dead Sea water. Put steel in mercury. Explain each from the two densities.
 6. Choose aluminum, 200 cm³, in fresh water. Read the scale in air and held under. How many grams did it lose? How does that compare with its size?
-7. Choose the mystery metal in fresh water. From the two scale readings, work out its size, then its density, then what it is. Press **Check my answer**.
+7. Choose the mystery metal in fresh water. It is solid, so the size and hollow sliders are switched off. From the two scale readings, work out its size, then its density, then what it is from the table above. Press **Check my answer**.
 
-**Make clay float.** Do this at a sink or over a tray, keep water away from anything electrical, and wipe up spills so nobody slips. Roll a lump of modeling clay into a ball and put it in a bowl of water. It sinks. Take the same lump, press it into a wide bowl shape with thin walls, and set it gently on the water. It floats. The clay weighs the same as before. What changed? Add coins one at a time and count how many it carries before it goes under.
+**Make clay float.** Do this at a sink or over a tray, keep water away from anything electrical, wipe up spills so nobody slips, and keep coins away from small children. Roll a lump of modeling clay into a ball and put it in a bowl of water. It sinks. Take the same lump, press it into a wide bowl shape with thin walls, and set it gently on the water. It floats. The clay weighs the same as before. What changed? Add coins one at a time and count how many it carries before it goes under.
 
 **Use the whiteboard:** draw a block under water with an arrow for the push on each of its six faces, and circle the two that don't cancel.
 

@@ -25,7 +25,7 @@ test("what decides is density, not weight: a big block of pine floats and a smal
 });
 
 test("a floating block sinks in until it has pushed aside its own weight", () => {
-  for (const [material, liquid] of [["pine", "fresh"], ["ice", "fresh"], ["ice", "sea"], ["cork", "oil"], ["steel", "mercury"]]) {
+  for (const [material, liquid] of [["pine", "fresh"], ["ice", "fresh"], ["ice", "sea"], ["cork", "alcohol"], ["steel", "mercury"]]) {
     const share = F.under(material, 0, liquid);
     near(F.aside(400 * share, liquid), F.mass(400, material));
   }
@@ -43,8 +43,8 @@ test("a hollow steel box floats once enough of it is air", () => {
   near(F.mass(1000, "steel", 0.9), 780);
 });
 
-test("ice floats on water and sinks in oil; an egg-like thing floats in the Dead Sea; steel floats on mercury", () => {
-  assert.ok(F.floats("ice", 0, "fresh") && !F.floats("ice", 0, "oil"));
+test("ice floats on water and sinks in rubbing alcohol; an egg-like thing floats in the Dead Sea; steel floats on mercury", () => {
+  assert.ok(F.floats("ice", 0, "fresh") && !F.floats("ice", 0, "alcohol"));
   assert.ok(F.floats("steel", 0, "mercury") && !F.floats("gold", 0, "mercury"));
 });
 
@@ -71,6 +71,7 @@ test("dropped in, a block settles where the sums say: floating at its share, or 
   near(settle("pine", 0, "fresh").depth, 4, 0.05);
   near(settle("ice", 0, "fresh").depth, 8 * 0.92, 0.05);
   near(settle("steel", 0, "fresh").depth, 30, 1e-9);
+  near(settle("gold", 0, "mercury").depth, 30, 1e-9);
   near(settle("steel", 0.9, "fresh").depth, 8 * 0.78, 0.05);
   assert.ok(Math.abs(settle("cork", 0, "dead").speed) < 0.01);
 });

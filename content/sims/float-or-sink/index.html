@@ -9,23 +9,23 @@
     <style>
       /* Nothing below the picture may change height while it runs: the page around it must not jump */
       #say { margin: 6px 0 0; min-height: 4.4em; }
-      #verdict { margin: 4px 0 0; min-height: 2.9em; }
+      #verdict { margin: 4px 0 0; min-height: 4.4em; }
       .pick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 4px 0; }
       .pick > span { font-size: 0.95rem; min-width: 7em; }
       .pick select { font: inherit; padding: 6px 8px; min-height: 44px; max-width: 100%; }
-      @media (max-width: 560px) { #say { min-height: 9em; } #verdict { min-height: 5.8em; } .readouts { display: grid; grid-template-columns: 1fr; } .readouts > * { white-space: nowrap; } }
+      @media (max-width: 560px) { #say { min-height: 9em; } #verdict { min-height: 8.7em; } .readouts { display: grid; grid-template-columns: 1fr; } .readouts > * { white-space: nowrap; } }
     </style>
   </head>
   <body>
     <main class="sim">
       <h1>Float or sink</h1>
-      <p class="hint">Lower a block into a tank. The liquid pushes up on it with a force equal to the weight of the liquid it pushes aside. Change what the block is made of, its size, how hollow it is, and the liquid, and predict what it will do before you drop it.</p>
+      <p class="hint">Lower a block into a tank. The liquid pushes up on it with a force equal to the weight of the liquid it pushes aside. Change what the block is made of, its size, how hollow it is, and the liquid, and predict what it will do before you drop it. The longer arrow wins. The arrows' lengths are not to scale.</p>
       <div class="stage" id="stage"></div>
       <p class="hint" id="say" aria-live="polite"></p>
       <div class="readouts" id="readouts"></div>
       <div class="controls" id="controls"></div>
       <div class="controls" id="judge"></div>
-      <p class="hint" id="verdict" aria-live="polite">For the mystery block: read the scale in air and held under fresh water, work out its density, and say what it is made of.</p>
+      <p class="hint" id="verdict" aria-live="polite">For the mystery block: read the scale in air and held under fresh water, work out its density, and say what it is made of. Aluminum has 2.7 grams in each cubic centimeter, steel 7.8, brass 8.5, and gold 19.3.</p>
     </main>
     <script src="../lib/p5.min.js"></script>
     <script src="../lib/sim-kit.js"></script>
