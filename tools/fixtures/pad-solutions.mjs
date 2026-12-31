@@ -408,4 +408,19 @@ numbers = list(range(150))
 print(has_repeat(numbers), looks)
 print(has_repeat([4, 7, 4]), looks)
 `,
+  ask: `name = input("What is your name? ")
+print("Hello,", name)
+minutes = input("How many minutes can you hold a plank? ")
+seconds = int(minutes) * 60
+print(name, "can plank for", seconds, "seconds")
+`,
+  step: `def change(paid, first, second):
+    spent = first
+    spent = spent + second
+    return paid - spent
+
+
+left = change(50, 20, 5)
+print("Change:", left)
+`,
 };

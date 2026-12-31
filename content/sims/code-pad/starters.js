@@ -16,6 +16,115 @@ for count in range(3):
 `,
   },
 
+  // ---- Units 5 and 6: the first Python lessons
+  print: {
+    title: "Code pad: your first program",
+    task: "Press Run. Then change it and run it again.",
+    code: `print("2 + 3")
+print(2 + 3)
+print("Total:", 4 * 5)
+`,
+  },
+  variables: {
+    title: "Code pad: variables and input",
+    task: "Press Run and answer the question in the box under the output.",
+    code: `age = input("How old are you? ")
+print("Next year:", int(age) + 1)
+`,
+  },
+  "if": {
+    title: "Code pad: decisions",
+    task: "Press Run. Change the score and predict the word before each run.",
+    code: `score = 82
+
+if score >= 95:
+    print("gold")
+elif score >= 70:
+    print("silver")
+else:
+    print("try again")
+print("done")
+`,
+  },
+  loops: {
+    title: "Code pad: for and while",
+    task: "Press Step again and again and watch i and time_left change.",
+    code: `for i in range(1, 6):
+    print(i, end=" ")
+print()
+
+time_left = 3
+while time_left > 0:
+    print(time_left)
+    time_left -= 1
+print("Time!")
+`,
+  },
+  naming: {
+    title: "Code pad: naming steps",
+    task: "Press Step and watch the marked line jump into cheer and back.",
+    code: `def cheer():
+    print("Hip hip")
+    print("Hooray!")
+
+print("start")
+cheer()
+cheer()
+print("end")
+`,
+  },
+  inputs: {
+    title: "Code pad: inputs and outputs",
+    task: "Press Step and watch width and height appear inside area, then vanish.",
+    code: `def area(width, height):
+    return width * height
+
+room = area(4, 3)
+rug = area(2, 1)
+print(room - rug)
+`,
+  },
+  ask: {
+    title: "Code pad: ask, work out, answer",
+    task: "The program asks for a name and stops there. Make it ask for a number of minutes too, and print the name with the time in seconds.",
+    inputs: ["Ana", "3"],
+    code: `name = input("What is your name? ")
+print("Hello,", name)
+
+# 1. Ask how many minutes they can hold a plank, and keep the answer.
+
+# 2. Turn the answer into a number and work out the seconds.
+
+# 3. Print a line such as: Ana can plank for 180 seconds
+`,
+    checks: [
+      { say: 'With Ana and 3 typed, it prints "Ana can plank for 180 seconds".', prints: "Ana can plank for 180 seconds\\s*$" },
+      { say: 'With Bo and 10 typed, it prints "Bo can plank for 600 seconds".', inputs: ["Bo", "10"], prints: "Bo can plank for 600 seconds\\s*$" },
+      { say: "It asks two questions.", has: "(input\\([\\s\\S]*){2}" },
+    ],
+    done: "Ask, turn the text into a number, work it out, answer. Most programs that talk to a person have that shape.",
+  },
+
+  step: {
+    title: "Code pad: step through it",
+    task: "The change is wrong: 50 take away 20 and 5 should leave 25. Press Step, watch the names, find the line, and fix it.",
+    code: `def change(paid, first, second):
+    spent = first
+    spent = second
+    return paid - spent
+
+
+left = change(50, 20, 5)
+print("Change:", left)
+`,
+    checks: [
+      { say: "change(50, 20, 5) gives 25.", call: "change", args: [50, 20, 5], want: 25 },
+      { say: "change(10, 4, 6) gives 0.", call: "change", args: [10, 4, 6], want: 0 },
+      { say: 'It prints "Change: 25".', prints: "^Change: 25$" },
+    ],
+    done: "You found it by watching a value go wrong on one line. No guessing was needed.",
+  },
+
   // ---- Unit 8: lists and text
   lists: {
     title: "Code pad: a list of scores",

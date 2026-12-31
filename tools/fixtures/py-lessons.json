@@ -207,6 +207,94 @@
   "random": false
  },
  {
+  "file": "content/tracks/coding/05-from-blocks-to-python/05-asking-questions.md",
+  "n": 0,
+  "src": "name = input(\"What is your name? \")\nprint(\"Hello,\", name)\n",
+  "typed": [
+   "Ana"
+  ],
+  "out": "What is your name? Hello, Ana\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/05-asking-questions.md",
+  "n": 1,
+  "src": "age = int(input(\"How old are you? \"))\nprint(\"In ten years you will be\", age + 10)\n",
+  "typed": [
+   "11"
+  ],
+  "out": "How old are you? In ten years you will be 21\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/05-asking-questions.md",
+  "n": 2,
+  "src": "name = \"Ana\"\nseconds = 3 * 60\nprint(name, \"can plank for\", seconds, \"seconds\")\n",
+  "typed": [],
+  "out": "Ana can plank for 180 seconds\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/05-asking-questions.md",
+  "n": 3,
+  "src": "bill = float(input(\"How much was the bill? \"))\npeople = int(input(\"How many people? \"))\neach = bill / people\nprint(\"Each person pays\", round(each, 2))\n",
+  "typed": [
+   "36.60",
+   "3"
+  ],
+  "out": "How much was the bill? How many people? Each person pays 12.2\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/05-asking-questions.md",
+  "n": 4,
+  "src": "number = int(input(\"Give me a number: \"))\nprint(\"Double that is\", number * 2)\n",
+  "typed": [
+   "21"
+  ],
+  "out": "Give me a number: Double that is 42\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/05-asking-questions.md",
+  "n": 5,
+  "src": "name = input(\"Your first name? \")\nfood = input(\"Your favorite food? \")\nprint(name, \"would eat\", food, \"every day.\")\n",
+  "typed": [
+   "Ana",
+   "noodles"
+  ],
+  "out": "Your first name? Your favorite food? Ana would eat noodles every day.\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/05-asking-questions.md",
+  "n": 6,
+  "src": "meters = float(input(\"Length in meters? \"))\nprint(\"That is\", meters * 100, \"centimeters\")\n",
+  "typed": [
+   "1.5"
+  ],
+  "out": "Length in meters? That is 150.0 centimeters\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/05-from-blocks-to-python/05-asking-questions.md",
+  "n": 7,
+  "src": "count = int(input(\"Count down from? \"))\nwhile count > 0:\n    print(count)\n    count -= 1\nprint(\"Lift off!\")\n",
+  "typed": [
+   "3"
+  ],
+  "out": "Count down from? 3\n2\n1\nLift off!\n",
+  "err": "",
+  "random": false
+ },
+ {
   "file": "content/tracks/coding/06-functions-and-your-own-tools/01-naming-steps.md",
   "n": 0,
   "src": "def cheer():\n    print(\"Hip hip\")\n    print(\"Hooray!\")\n\nprint(\"start\")\ncheer()\ncheer()\nprint(\"end\")\n",
@@ -337,7 +425,7 @@
   "n": 1,
   "src": "import random\n\nprint(random.randint(1, 6))\n",
   "typed": [],
-  "out": "6\n",
+  "out": "5\n",
   "err": "",
   "random": true
  },
@@ -376,6 +464,33 @@
   "out": "",
   "err": "",
   "random": true
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/04-step-through-it.md",
+  "n": 0,
+  "src": "def area(width, height):\n    result = width * height\n    return result\n\nroom = area(4, 3)\nprint(room)\n",
+  "typed": [],
+  "out": "12\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/04-step-through-it.md",
+  "n": 1,
+  "src": "def add_up(limit):\n    total = 0\n    for n in range(1, limit + 1):\n        total = total + n\n    return total\n\nprint(add_up(4))\n",
+  "typed": [],
+  "out": "10\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/04-step-through-it.md",
+  "n": 2,
+  "src": "def countdown(start):\n    n = start\n    while n > 0:\n        n = n - 2\n    return n\n\nprint(countdown(5))\n",
+  "typed": [],
+  "out": "-1\n",
+  "err": "",
+  "random": false
  },
  {
   "file": "content/tracks/coding/08-lists-and-text/01-lists.md",
