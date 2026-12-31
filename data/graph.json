@@ -1370,6 +1370,50 @@
       "href": "tracks/invisible-world/10-radioactivity/03-living-with-radiation"
     },
     {
+      "id": "unit.invisible-world.lenses",
+      "type": "unit",
+      "label": "lenses"
+    },
+    {
+      "id": "invisible-world.lenses.bending-light",
+      "type": "lesson",
+      "label": "Bending light: why a straw looks broken",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "invisible-world",
+      "unit": "lenses",
+      "summary": "Predict which way light turns when it crosses from one clear material into another, and explain why it sometimes can't get out at all.",
+      "href": "tracks/invisible-world/11-lenses/01-bending-light"
+    },
+    {
+      "id": "sim.light-bench",
+      "type": "sim",
+      "label": "light-bench",
+      "href": "sims/light-bench/index.html"
+    },
+    {
+      "id": "invisible-world.lenses.lenses-and-the-magnifier",
+      "type": "lesson",
+      "label": "Lenses and the magnifier",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "invisible-world",
+      "unit": "lenses",
+      "summary": "Explain how a curved piece of glass gathers light to a point, and predict when a lens makes a small upside-down image and when it magnifies.",
+      "href": "tracks/invisible-world/11-lenses/02-lenses-and-the-magnifier"
+    },
+    {
+      "id": "invisible-world.lenses.the-microscope",
+      "type": "lesson",
+      "label": "The microscope: two lenses and a new world",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "lenses",
+      "summary": "Explain how two lenses in a tube multiply their magnifications, work out a microscope's total, and say why light itself sets a limit.",
+      "href": "tracks/invisible-world/11-lenses/03-the-microscope"
+    },
+    {
       "id": "unit.invisible-world.the-evidence-file",
       "type": "unit",
       "label": "the-evidence-file"
@@ -5384,6 +5428,56 @@
     {
       "source": "invisible-world.radioactivity.living-with-radiation",
       "target": "sim.half-life",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.invisible-world.lenses",
+      "target": "track.invisible-world",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.lenses.bending-light",
+      "target": "unit.invisible-world.lenses",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.colour-and-seeing.how-we-see",
+      "target": "invisible-world.lenses.bending-light",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.lenses.bending-light",
+      "target": "sim.light-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.lenses.lenses-and-the-magnifier",
+      "target": "unit.invisible-world.lenses",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.lenses.bending-light",
+      "target": "invisible-world.lenses.lenses-and-the-magnifier",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.lenses.lenses-and-the-magnifier",
+      "target": "sim.light-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.lenses.the-microscope",
+      "target": "unit.invisible-world.lenses",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.lenses.lenses-and-the-magnifier",
+      "target": "invisible-world.lenses.the-microscope",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.lenses.the-microscope",
+      "target": "sim.light-bench",
       "type": "uses-sim"
     },
     {

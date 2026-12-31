@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:c4badd5d06fab8b62244be3f13ad104933f2acd95f4132cc8096f98cfc3fd42f",
+  "version": "sha256:d0a455587fe33f8cfb81554835e822f60adf007d942a91482092adca7899f6ed",
   "units": [
     {
       "id": "math.number-sense",
@@ -555,6 +555,15 @@
         "invisible-world.colour-and-seeing.how-we-see",
         "invisible-world.colour-and-seeing.mixing-colours",
         "invisible-world.colour-and-seeing.why-things-have-colour"
+      ]
+    },
+    {
+      "id": "invisible-world.lenses",
+      "title": "Lenses: small things and far things (The invisible world)",
+      "lessons": [
+        "invisible-world.lenses.bending-light",
+        "invisible-world.lenses.lenses-and-the-magnifier",
+        "invisible-world.lenses.the-microscope"
       ]
     },
     {
