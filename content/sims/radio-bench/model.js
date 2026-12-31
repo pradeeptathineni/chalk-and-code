@@ -46,7 +46,7 @@ function radioModel() {
 
   const DEFAULTS = {
     antenna: true, meters: 8, ground: true, coil: true, turns: 44,
-    capacitor: true, picofarads: 150, diode: "germanium", earpiece: true,
+    capacitor: true, picofarads: 200, diode: "germanium", earpiece: true,
   };
 
   // ln of the modified Bessel function I0 (Abramowitz and Stegun 9.8.1 and 9.8.2)

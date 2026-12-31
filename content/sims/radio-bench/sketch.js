@@ -17,6 +17,7 @@ const PARTS = [
 let readouts;
 let sound = null; // { context, node, send }
 let listenButton;
+const CURVE = 600; // points along the dial: 2 kHz apart, finer than the sharpest peak
 let cache = null; // what the model says for the setup as it stands
 
 // Work the model out once per change, not once per frame
@@ -27,7 +28,7 @@ function state() {
   const base = M.carriers(setup, load);
   const settled = M.detector(setup, 1).settle(base);
   const curve = [];
-  for (let i = 0; i <= 160; i++) curve.push(M.gain(setup, 500e3 + (i / 160) * 1200e3, load));
+  for (let i = 0; i <= CURVE; i++) curve.push(M.gain(setup, 500e3 + (i / CURVE) * 1200e3, load));
   cache = { key, load, base, settled, curve, tuned: M.tunedTo(setup), top: base.indexOf(Math.max(...base)) };
   return cache;
 }
@@ -176,7 +177,7 @@ new p5((p) => {
     for (let khz = 500; khz <= 1700; khz += 100) {
       p.stroke(Chalk.dim);
       p.line(at(khz * 1e3), floor, at(khz * 1e3), floor + 5);
-      if (narrow ? khz % 400 === 100 : true) words(khz === 1700 ? "1700 kHz" : `${khz}`, at(khz * 1e3), floor + 20, Chalk.dim, 13, khz === 1700 ? p.RIGHT : p.CENTER);
+      if (narrow ? khz % 400 === 100 : khz !== 1600) words(khz === 1700 ? "1700 kHz" : `${khz}`, at(khz * 1e3), floor + 20, Chalk.dim, 13, khz === 1700 ? p.RIGHT : p.CENTER);
     }
     const tall = h - (narrow ? 84 : 58);
     const strongest = Math.max(...M.STATIONS.map((st) => st.field));
@@ -192,7 +193,7 @@ new p5((p) => {
     p.stroke(Chalk.yellow);
     p.strokeWeight(2.5);
     p.beginShape();
-    s.curve.forEach((g, i) => p.vertex(left + (i / 160) * (right - left), floor - (tall * g) / Math.max(peak, 1)));
+    s.curve.forEach((g, i) => p.vertex(left + (i / CURVE) * (right - left), floor - (tall * g) / Math.max(peak, 1)));
     p.endShape();
     if (s.tuned > 500e3 && s.tuned < 1700e3) {
       p.fill(Chalk.yellow);
@@ -246,6 +247,8 @@ new p5((p) => {
     p.stroke(Chalk.chalk);
     p.strokeWeight(2.5);
     CircuitParts.resistor(p, x6, T, x6, B, Math.min(48, (B - T) * 0.6));
+    words(narrow ? "resistor" : "resistor: lets the", x6 + (narrow ? 0 : 6), narrow ? T - 10 : y + h * 0.12, Chalk.chalk, 14, p.RIGHT);
+    if (!narrow) words("earpiece empty", x6 + 6, y + h * 0.12 + 18, Chalk.chalk, 14, p.RIGHT);
   }
 
   // One strip of an oscilloscope: values from -1 to 1 (or 0 to 1) drawn across a box
@@ -254,8 +257,8 @@ new p5((p) => {
     words(note, x, y + 32, Chalk.dim, 13);
     const top = y + 42;
     const tall = h - 50;
-    const zero = oneWay ? top + tall - 4 : top + tall / 2;
-    const reach = oneWay ? tall - 10 : tall / 2 - 4;
+    const zero = oneWay ? top + tall - 6 : top + tall / 2;
+    const reach = oneWay ? tall - 14 : tall / 2 - 4;
     p.stroke(Chalk.grid);
     p.strokeWeight(1);
     p.noFill();
@@ -296,8 +299,8 @@ new p5((p) => {
     const po = peak(one);
     const pe = Math.max(peak(ear), 1e-4);
     const strips = [
-      ["1. On the coil", `swings both ways, up to ${nice(peak(coil))}`, coil.map((v) => v / pc), Chalk.blue, false],
-      ["2. After the diode", po > 1e-11 ? "one way only, in bursts" : "nothing gets through", one.map((v) => v / Math.max(po, 1e-11)), Chalk.pink, true],
+      ["1. On the coil", `with the sound on it, peaks at ${nice(peak(coil))}`, coil.map((v) => v / pc), Chalk.blue, false],
+      ["2. After the diode", po > 1e-11 ? "one way only, in bursts" : "nothing gets through", one.map((v) => Math.max(0, v) / Math.max(po, 1e-11)), Chalk.pink, true],
       ["3. In the earpiece", setup.earpiece ? `the sound, up to ${nice(peak(ear))}` : "no earpiece", ear.map((v) => v / pe), Chalk.green, true],
     ];
     strips.forEach(([title, note, values, color, oneWay], i) => {
@@ -309,11 +312,12 @@ new p5((p) => {
   p.setup = () => {
     stage = document.getElementById("stage");
     const canvas = p.createCanvas(W, H);
+    p.textFont(getComputedStyle(document.body).fontFamily); // the page's own typeface
     canvas.parent(stage);
     canvas.elt.setAttribute("role", "img");
     canvas.elt.setAttribute("aria-label", "The stations in the air, the radio's circuit, and the signal at three points in it. The numbers below say the same.");
     readouts = SimKit.readouts(document.getElementById("readouts"), {
-      tuned: "Tuned to", hear: "You hear", coil: "Strongest signal on the coil", power: "Power into the earpiece",
+      tuned: "Tuned to", hear: "You hear", coil: "Carrier on the coil, before its sound", power: "Power into the earpiece",
     });
     const controls = document.getElementById("controls");
     SimKit.slider(controls, {
