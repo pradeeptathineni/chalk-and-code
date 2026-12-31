@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:0cb4506fde9c8779bb89f5f030f569f264dd94b19be224d7163bf69e2af90cde",
+  "version": "sha256:67069c67ad6a5bb0c7430cec52cab4a40f1c656da0d389c0955c8ba52c2a7000",
   "units": [
     {
       "id": "math.number-sense",
@@ -15,7 +15,19 @@
         "math.number-sense.place-value",
         "math.number-sense.mental-math",
         "math.number-sense.estimating",
-        "math.number-sense.multiplication-as-area"
+        "math.number-sense.multiplication-as-area",
+        "math.number-sense.the-abacus"
+      ]
+    },
+    {
+      "id": "math.division-and-factors",
+      "title": "Division and factors (Math)",
+      "lessons": [
+        "math.division-and-factors.what-division-means",
+        "math.division-and-factors.remainders",
+        "math.division-and-factors.long-division",
+        "math.division-and-factors.factors-and-primes",
+        "math.division-and-factors.order-of-operations"
       ]
     },
     {
@@ -25,7 +37,8 @@
         "math.fractions.what-a-fraction-is",
         "math.fractions.equivalent-fractions",
         "math.fractions.adding-fractions",
-        "math.fractions.multiplying-fractions"
+        "math.fractions.multiplying-fractions",
+        "math.fractions.dividing-fractions"
       ]
     },
     {
@@ -34,7 +47,8 @@
       "lessons": [
         "math.decimals-and-percents.tenths-and-hundredths",
         "math.decimals-and-percents.percent",
-        "math.decimals-and-percents.discounts-and-tips"
+        "math.decimals-and-percents.discounts-and-tips",
+        "math.decimals-and-percents.multiplying-and-dividing-decimals"
       ]
     },
     {
@@ -43,7 +57,8 @@
       "lessons": [
         "math.negative-numbers.below-zero",
         "math.negative-numbers.adding-negatives",
-        "math.negative-numbers.subtracting-negatives"
+        "math.negative-numbers.subtracting-negatives",
+        "math.negative-numbers.multiplying-and-dividing-negatives"
       ]
     },
     {
@@ -61,7 +76,8 @@
       "lessons": [
         "math.expressions-and-equations.letters-for-numbers",
         "math.expressions-and-equations.keeping-the-balance",
-        "math.expressions-and-equations.solving-for-x"
+        "math.expressions-and-equations.solving-for-x",
+        "math.expressions-and-equations.inequalities"
       ]
     },
     {
@@ -71,7 +87,22 @@
         "math.geometry.area-and-perimeter",
         "math.geometry.volume",
         "math.geometry.angles",
-        "math.geometry.pythagorean-theorem"
+        "math.geometry.pythagorean-theorem",
+        "math.geometry.circles-and-pi",
+        "math.geometry.compass-and-straightedge",
+        "math.geometry.moving-and-turning-shapes",
+        "math.geometry.similar-shapes-and-scale",
+        "math.geometry.cylinders-cones-spheres"
+      ]
+    },
+    {
+      "id": "math.powers-and-roots",
+      "title": "Powers and roots (Math)",
+      "lessons": [
+        "math.powers-and-roots.exponents",
+        "math.powers-and-roots.scientific-notation",
+        "math.powers-and-roots.square-roots",
+        "math.powers-and-roots.the-slide-rule"
       ]
     },
     {
@@ -80,7 +111,10 @@
       "lessons": [
         "math.graphs-and-functions.the-coordinate-plane",
         "math.graphs-and-functions.rules-tables-graphs",
-        "math.graphs-and-functions.slope-and-lines"
+        "math.graphs-and-functions.slope-and-lines",
+        "math.graphs-and-functions.spreadsheets",
+        "math.graphs-and-functions.two-equations-at-once",
+        "math.graphs-and-functions.straight-or-curved"
       ]
     },
     {
@@ -89,7 +123,18 @@
       "lessons": [
         "math.data-and-chance.averages",
         "math.data-and-chance.charts",
-        "math.data-and-chance.chance"
+        "math.data-and-chance.chance",
+        "math.data-and-chance.median-spread-and-box-plots",
+        "math.data-and-chance.scatter-plots-and-lines-of-fit"
+      ]
+    },
+    {
+      "id": "math.build-a-park",
+      "title": "Build a park (Math)",
+      "lessons": [
+        "math.build-a-park.draw-it-to-scale",
+        "math.build-a-park.price-it",
+        "math.build-a-park.test-a-prediction"
       ]
     },
     {

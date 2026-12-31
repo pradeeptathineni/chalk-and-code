@@ -14,6 +14,7 @@ Fractions make sense when you can see the pieces. Cut a whole into equal parts, 
 | 2 | [Equivalent fractions](./02-equivalent-fractions.md) | 2 |
 | 3 | [Adding fractions](./03-adding-fractions.md) | 2 |
 | 4 | [Multiplying fractions](./04-multiplying-fractions.md) | 2 |
+| 5 | [Dividing fractions](./05-dividing-fractions.md) | 2 | none, uses paper strips |
 
 **Before you start:** know your times tables reasonably well. Bring paper strips, colored pencils and squared paper.
 

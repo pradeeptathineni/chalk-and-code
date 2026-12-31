@@ -1,6 +1,6 @@
 ---
 title: "Math"
-summary: "Grade school and middle school math, taught with pictures you can move: numbers, fractions, ratios, equations and graphs."
+summary: "Grade school and middle school math, taught with pictures you can move and tools you can use: numbers, fractions, equations, geometry, graphs, and data, ending in a park you plan and price."
 tags: [math]
 ---
 
@@ -8,14 +8,21 @@ I have tutored math from early grade school through middle school. The aim is al
 
 | # | Unit | What it covers | Interactive | Grades | Status |
 |---|---|---|---|---|---|
-| 1 | [Number sense](./01-number-sense/index.md) | place value, mental math, estimating, multiplication as area | base-ten blocks you can break apart | K–4 | Ready |
-| 2 | [Fractions](./02-fractions/index.md) | what a fraction is, equivalent fractions, adding and multiplying them | fraction bars and pizzas | 3–6 | Ready |
-| 3 | [Decimals and percents](./03-decimals-and-percents/index.md) | tenths and hundredths, percent as "out of 100", discounts and tips | hundred grid | 4–7 | Ready |
-| 4 | [Negative numbers](./04-negative-numbers/index.md) | the number line, temperature and debt, adding and subtracting negatives | walk the number line | 6–7 | Ready |
-| 5 | [Ratios and rates](./05-ratios-and-rates/index.md) | ratio tables, unit rates, speed as a rate, scaling recipes and maps | double number line | 6–7 | Ready |
-| 6 | [Expressions and equations](./06-expressions-and-equations/index.md) | variables, balancing equations, solving for x | balance scale | 6–8 | Ready |
-| 7 | [Geometry](./07-geometry/index.md) | area, perimeter, volume, angles, the Pythagorean theorem | shapes you can stretch | 4–8 | Ready |
-| 8 | [Graphs and functions](./08-graphs-and-functions/index.md) | the coordinate plane, plotting points, lines and slope | slider-driven line plotter | 6–8 | Ready |
-| 9 | [Data and chance](./09-data-and-chance/index.md) | averages, charts, probability with coins and dice | thousands of dice rolled at once | 4–8 | Ready |
+| 1 | [Number sense](./01-number-sense/index.md) | place value, mental math, estimating, multiplication as area, the abacus | base-ten blocks, an abacus | K–5 | Ready |
+| 2 | [Division and factors](./10-division-and-factors/index.md) | what division means, remainders, long division, primes, order of operations | sharing and grouping, a prime sieve, two calculators | 3–6 | Ready |
+| 3 | [Fractions](./02-fractions/index.md) | what a fraction is, equivalent fractions, adding, multiplying, and dividing them | fraction bars and pizzas | 3–6 | Ready |
+| 4 | [Decimals and percents](./03-decimals-and-percents/index.md) | tenths and hundredths, percent, discounts and tips, multiplying and dividing decimals | hundred grid | 4–7 | Ready |
+| 5 | [Negative numbers](./04-negative-numbers/index.md) | the number line, adding, subtracting, multiplying, and dividing negatives | walk the number line | 6–7 | Ready |
+| 6 | [Ratios and rates](./05-ratios-and-rates/index.md) | ratio tables, unit rates, speed as a rate, scaling recipes and maps | double number line | 6–7 | Ready |
+| 7 | [Expressions and equations](./06-expressions-and-equations/index.md) | variables, balancing equations, solving for x, inequalities | balance scale | 6–8 | Ready |
+| 8 | [Geometry](./07-geometry/index.md) | area, volume, angles, Pythagoras, circles, constructions, moving shapes, scale, round solids | compass and straightedge, shapes you can stretch and move | 4–8 | Ready |
+| 9 | [Powers and roots](./11-powers-and-roots/index.md) | exponents, scientific notation, square roots, the slide rule | a ruler from atoms to galaxies, a slide rule | 6–8 | Ready |
+| 10 | [Graphs and functions](./08-graphs-and-functions/index.md) | the coordinate plane, slope, spreadsheets, two equations at once, straight and curved rules | line plotter, a working spreadsheet | 6–8 | Ready |
+| 11 | [Data and chance](./09-data-and-chance/index.md) | averages, charts, chance, spread and box plots, scatter plots and lines of fit | thousands of dice, data you can add to | 4–8 | Ready |
+| 12 | [Build a park](./12-build-a-park/index.md) | the final project: plan a park to scale, price it, and test a prediction | park planner | 6–8 | Ready |
 
-Units 5 and 8 lead straight into [Physics: Motion](../physics/01-motion/index.md), where speed is a rate and the slope of a graph is a velocity.
+Take the units in this order. The folder numbers show when each unit was written, not where it comes in the course.
+
+The course teaches with real tools where a topic has one: an abacus, a pocket calculator, a compass and straightedge, a slide rule, a spreadsheet, and a scale drawing. It ends with something you build: a small park, planned, priced, and tested.
+
+The units on ratios and on graphs lead straight into [Physics: Motion](../physics/01-motion/index.md), where speed is a rate and the slope of a graph is a velocity.
