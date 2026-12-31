@@ -173,6 +173,7 @@ $35 \div 0.07 = 3{,}500 \div 7 = 500$ kilometers.
 
 ## Where this goes next
 
+- [Fractions as decimals](./06-fractions-as-decimals.md) uses division to turn any fraction into a decimal.
 - [Percent](./02-percent.md) and [Discounts and tips](./03-discounts-and-tips.md): percent sums are decimal multiplications.
 - [Scientific notation](../11-powers-and-roots/02-scientific-notation.md)
 

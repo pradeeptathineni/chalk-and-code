@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:15c61f6dcdac6e9a9fb82577ab1032c7eb65338cca3b497e8cfc3bd580fe54a7",
+  "version": "sha256:b85b105dfb84eeeec572f9a5238f315b319ccd784053fe262d398626911f089d",
   "units": [
     {
       "id": "math.number-sense",
@@ -49,9 +49,11 @@
       "title": "Decimals and percents (Math)",
       "lessons": [
         "math.decimals-and-percents.tenths-and-hundredths",
+        "math.decimals-and-percents.adding-and-subtracting-decimals",
         "math.decimals-and-percents.percent",
         "math.decimals-and-percents.discounts-and-tips",
-        "math.decimals-and-percents.multiplying-and-dividing-decimals"
+        "math.decimals-and-percents.multiplying-and-dividing-decimals",
+        "math.decimals-and-percents.fractions-as-decimals"
       ]
     },
     {

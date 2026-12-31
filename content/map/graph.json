@@ -3309,6 +3309,34 @@
       "href": "tracks/math/03-decimals-and-percents/04-multiplying-and-dividing-decimals"
     },
     {
+      "id": "math.decimals-and-percents.adding-and-subtracting-decimals",
+      "type": "lesson",
+      "label": "Adding and subtracting decimals: line up the point",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "decimals-and-percents",
+      "summary": "Read thousandths, compare decimals of different lengths, and add or subtract them with the points in line.",
+      "href": "tracks/math/03-decimals-and-percents/05-adding-and-subtracting-decimals"
+    },
+    {
+      "id": "sim.decimal-columns",
+      "type": "sim",
+      "label": "decimal-columns",
+      "href": "sims/decimal-columns/index.html"
+    },
+    {
+      "id": "math.decimals-and-percents.fractions-as-decimals",
+      "type": "lesson",
+      "label": "Fractions as decimals: ending and repeating",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "decimals-and-percents",
+      "summary": "Turn a fraction into a decimal by dividing, see why some decimals end and others repeat forever, and tell which will happen before you divide.",
+      "href": "tracks/math/03-decimals-and-percents/06-fractions-as-decimals"
+    },
+    {
       "id": "unit.math.negative-numbers",
       "type": "unit",
       "label": "negative-numbers"
@@ -9624,6 +9652,41 @@
       "source": "math.division-and-factors.long-division",
       "target": "math.decimals-and-percents.multiplying-and-dividing-decimals",
       "type": "prerequisite"
+    },
+    {
+      "source": "math.decimals-and-percents.adding-and-subtracting-decimals",
+      "target": "unit.math.decimals-and-percents",
+      "type": "part-of"
+    },
+    {
+      "source": "math.decimals-and-percents.tenths-and-hundredths",
+      "target": "math.decimals-and-percents.adding-and-subtracting-decimals",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.decimals-and-percents.adding-and-subtracting-decimals",
+      "target": "sim.decimal-columns",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.decimals-and-percents.fractions-as-decimals",
+      "target": "unit.math.decimals-and-percents",
+      "type": "part-of"
+    },
+    {
+      "source": "math.decimals-and-percents.multiplying-and-dividing-decimals",
+      "target": "math.decimals-and-percents.fractions-as-decimals",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.prime-factors",
+      "target": "math.decimals-and-percents.fractions-as-decimals",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.decimals-and-percents.fractions-as-decimals",
+      "target": "sim.decimal-columns",
+      "type": "uses-sim"
     },
     {
       "source": "unit.math.negative-numbers",

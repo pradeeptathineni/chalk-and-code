@@ -138,6 +138,7 @@ The smallest time wins: 12.38. As hundredths of a second the times are 1240, 123
 
 ## Where this goes next
 
+- [Adding and subtracting decimals](./05-adding-and-subtracting-decimals.md) adds one more column, the thousandths.
 - [Percent: out of 100](./02-percent.md)
 
 ## Sources and credits

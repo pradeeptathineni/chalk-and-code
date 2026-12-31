@@ -11,9 +11,11 @@ One square split into a hundred small ones explains decimals, fractions and perc
 | # | Lesson | Level |
 |---|---|---|
 | 1 | [Tenths and hundredths](./01-tenths-and-hundredths.md) | 1 |
-| 2 | [Percent: out of 100](./02-percent.md) | 2 |
-| 3 | [Discounts and tips](./03-discounts-and-tips.md) | 3 |
-| 4 | [Multiplying and dividing decimals](./04-multiplying-and-dividing-decimals.md) | 2 | none, uses a calculator and squared paper |
+| 2 | [Adding and subtracting decimals: line up the point](./05-adding-and-subtracting-decimals.md) | 1 |
+| 3 | [Percent: out of 100](./02-percent.md) | 2 |
+| 4 | [Discounts and tips](./03-discounts-and-tips.md) | 3 |
+| 5 | [Multiplying and dividing decimals](./04-multiplying-and-dividing-decimals.md) | 2 |
+| 6 | [Fractions as decimals: ending and repeating](./06-fractions-as-decimals.md) | 2 |
 
 **Before you start:** know [what a fraction is](../02-fractions/01-what-a-fraction-is.md). Bring squared paper.
 
