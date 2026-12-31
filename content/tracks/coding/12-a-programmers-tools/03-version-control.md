@@ -77,7 +77,7 @@ nothing added to commit but untracked files present (use "git add" to track)
 
 Git keeps its records in a hidden folder called `.git` inside the project. `ls -a` shows it. Leave it alone and it looks after itself.
 
-**A good message** says what changed, as a short instruction: "Add the guessing game", "Fix rating for exactly 3 guesses", "Count only valid guesses". In six months "stuff" and "fixed it" tell you nothing. Commit small and often: after each step that works, which is the same rhythm as the build loop in [Your own program](../14-your-own-program/index.md).
+**A good message** says what changed, as a short instruction: "Add the guessing game", "Fix rating for exactly 3 guesses", "Count only valid guesses". In six months "stuff" and "fixed it" tell you nothing. Commit small and often: after each step that works, which is the same rhythm as the build loop in [Your own program](../15-your-own-program/index.md).
 
 **Sharing.** A repository can be copied to a website such as GitHub or GitLab and kept in step with `git push` and `git pull`. That is how projects are backed up and how people work on one together. It needs an account, and for younger learners a parent's say-so. Everything in this lesson works without it, on your own computer.
 

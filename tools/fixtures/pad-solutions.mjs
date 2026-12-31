@@ -468,4 +468,18 @@ print(name, "can plank for", seconds, "seconds")
 left = change(50, 20, 5)
 print("Change:", left)
 `,
+  "class-first": `class Book:
+    def __init__(self, title, pages):
+        self.title = title
+        self.pages = pages
+
+
+first = Book("Holes", 233)
+second = Book("Hatchet", 186)
+print(first.title)
+print(first.pages + second.pages)
+third = Book("Wonder", 310)
+print(third.title)
+`,
+//SOL-END
 };

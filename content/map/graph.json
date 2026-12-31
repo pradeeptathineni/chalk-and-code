@@ -651,6 +651,22 @@
       "href": "tracks/coding/13-under-the-hood/04-recursion-that-draws"
     },
     {
+      "id": "unit.coding.objects-and-files",
+      "type": "unit",
+      "label": "objects-and-files"
+    },
+    {
+      "id": "coding.objects-and-files.a-class-of-your-own",
+      "type": "lesson",
+      "label": "A class: your own kind of thing",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "objects-and-files",
+      "summary": "Write a class, make objects from it, and read and change what each object holds.",
+      "href": "tracks/coding/14-objects-and-files/01-a-class-of-your-own"
+    },
+    {
       "id": "unit.coding.your-own-program",
       "type": "unit",
       "label": "your-own-program"
@@ -664,7 +680,7 @@
       "track": "coding",
       "unit": "your-own-program",
       "summary": "Choose a program you can finish, say what it does in one line, and break it into a main function and a few small functions before writing any code.",
-      "href": "tracks/coding/14-your-own-program/01-plan-it-small"
+      "href": "tracks/coding/15-your-own-program/01-plan-it-small"
     },
     {
       "id": "coding.your-own-program.build-in-steps",
@@ -675,7 +691,7 @@
       "track": "coding",
       "unit": "your-own-program",
       "summary": "Turn the plan into a program by adding one small function at a time, each with a test, so the program works at the end of every step.",
-      "href": "tracks/coding/14-your-own-program/02-build-in-steps"
+      "href": "tracks/coding/15-your-own-program/02-build-in-steps"
     },
     {
       "id": "coding.your-own-program.let-someone-use-it",
@@ -686,7 +702,7 @@
       "track": "coding",
       "unit": "your-own-program",
       "summary": "Watch another person run your program without helping, write down where they get stuck, and fix the program instead of explaining it.",
-      "href": "tracks/coding/14-your-own-program/03-let-someone-use-it"
+      "href": "tracks/coding/15-your-own-program/03-let-someone-use-it"
     },
     {
       "id": "coding.your-own-program.keep-and-run",
@@ -697,7 +713,7 @@
       "track": "coding",
       "unit": "your-own-program",
       "summary": "Save your program as a file, run it with real Python from a terminal, run its tests with pytest, and see what Python on a computer can do that the code pad can't.",
-      "href": "tracks/coding/14-your-own-program/04-keep-and-run"
+      "href": "tracks/coding/15-your-own-program/04-keep-and-run"
     },
     {
       "id": "track.electricity",
@@ -6482,6 +6498,26 @@
     },
     {
       "source": "coding.under-the-hood.recursion-that-draws",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.coding.objects-and-files",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.objects-and-files.a-class-of-your-own",
+      "target": "unit.coding.objects-and-files",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.when-things-go-wrong.reading-errors",
+      "target": "coding.objects-and-files.a-class-of-your-own",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.objects-and-files.a-class-of-your-own",
       "target": "sim.code-pad",
       "type": "uses-sim"
     },

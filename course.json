@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:60455d288e2f63f9c382d6268b8384c769751385b5e317dd0350bc7ac1462b26",
+  "version": "sha256:709be9917aa8d0bb01fb1144e8284009218081ca76c3f7f69a06c77ee9bf805c",
   "units": [
     {
       "id": "math.number-sense",
@@ -268,6 +268,13 @@
         "coding.under-the-hood.counting-steps",
         "coding.under-the-hood.recursion",
         "coding.under-the-hood.recursion-that-draws"
+      ]
+    },
+    {
+      "id": "coding.objects-and-files",
+      "title": "Objects and files (Coding)",
+      "lessons": [
+        "coding.objects-and-files.a-class-of-your-own"
       ]
     },
     {

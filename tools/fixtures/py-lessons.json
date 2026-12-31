@@ -426,7 +426,7 @@
   "n": 1,
   "src": "import random\n\nprint(random.randint(1, 6))\n",
   "typed": [],
-  "out": "5\n",
+  "out": "3\n",
   "err": "",
   "random": true
  },
@@ -1608,7 +1608,97 @@
   "skip": true
  },
  {
-  "file": "content/tracks/coding/14-your-own-program/01-plan-it-small.md",
+  "file": "content/tracks/coding/14-objects-and-files/01-a-class-of-your-own.md",
+  "n": 0,
+  "src": "rex = {\"name\": \"Rex\", \"age\": 3}\ntom = {\"name\": \"Tom\", \"agee\": 5}\nprint(rex[\"age\"] + tom[\"age\"])\n",
+  "typed": [],
+  "out": "",
+  "err": "KeyError: 'age'",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/01-a-class-of-your-own.md",
+  "n": 1,
+  "src": "class Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\nprint(Pet.name)\n",
+  "typed": [],
+  "out": "",
+  "err": "AttributeError: type object 'Pet' has no attribute 'name'",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/01-a-class-of-your-own.md",
+  "n": 2,
+  "src": "class Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\nrex = Pet(\"Rex\", 3)\ntom = Pet(\"Tom\", 5)\nprint(rex.name)\nprint(rex.age + tom.age)\n",
+  "typed": [],
+  "out": "Rex\n8\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/01-a-class-of-your-own.md",
+  "n": 3,
+  "src": "class Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\nrex = Pet(\"Rex\", 3)\ntom = Pet(\"Tom\", 5)\nrex.age = rex.age + 1\nprint(rex.age, tom.age)\nprint(type(rex).__name__)\n",
+  "typed": [],
+  "out": "4 5\nPet\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/01-a-class-of-your-own.md",
+  "n": 4,
+  "src": "class Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\ntom = Pet(\"Tom\")\n",
+  "typed": [],
+  "out": "",
+  "err": "TypeError: Pet.__init__() missing 1 required positional argument: 'age'",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/01-a-class-of-your-own.md",
+  "n": 5,
+  "src": "class Player:\n    def __init__(self, name):\n        self.name = name\n        self.score = 0\n\nana = Player(\"Ana\")\nbo = Player(\"Bo\")\nana.score = ana.score + 10\nana.score = ana.score + 5\nbo.score = bo.score + 7\n\nif ana.score > bo.score:\n    print(ana.name, \"leads by\", ana.score - bo.score)\nelse:\n    print(bo.name, \"leads by\", bo.score - ana.score)\n",
+  "typed": [],
+  "out": "Ana leads by 8\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/01-a-class-of-your-own.md",
+  "n": 6,
+  "src": "class City:\n    def __init__(self, name, high):\n        self.name = name\n        self.high = high\n\nlima = City(\"Lima\", 18)\nprint(lima.name, lima.high)\n",
+  "typed": [],
+  "out": "Lima 18\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/01-a-class-of-your-own.md",
+  "n": 7,
+  "src": "class Box:\n    def __init__(self, wide, tall):\n        self.wide = wide\n        self.tall = tall\n\na = Box(2, 5)\nb = Box(4, 1)\na.wide = b.wide\nprint(a.wide * a.tall, b.wide * b.tall)\n",
+  "typed": [],
+  "out": "20 4\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/01-a-class-of-your-own.md",
+  "n": 8,
+  "src": "class Song:\n    def __init__(self, title, seconds):\n        self.title = title\n        self.seconds = seconds\n\nsong = Song(\"Blue Sky\", 215)\nprint(song.seconds // 60)\n",
+  "typed": [],
+  "out": "3\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/01-a-class-of-your-own.md",
+  "n": 9,
+  "src": "class Counter:\n    def __init__(self):\n        self.count = 0\n\nfirst = Counter()\nsecond = Counter()\nfor i in range(3):\n    first.count = first.count + 1\nprint(first.count, second.count)\n",
+  "typed": [],
+  "out": "3 0\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/15-your-own-program/01-plan-it-small.md",
   "n": 0,
   "src": "# Guess my number: the program picks a number from 1 to 20 and tells you higher or lower.\n#\n# Plan:\n#   1. Pick a secret number.\n#   2. Ask for a guess until it is right.\n#   3. After each guess say \"higher\", \"lower\", or \"got it\".\n#   4. At the end say how many guesses it took.\n#\n# Functions:\n#   hint(guess, secret)   two numbers in; \"higher\", \"lower\", or \"got it\" out\n#   to_number(text)       text in; a whole number out, or None\n#   rating(count)         a number of guesses in; a short remark out\n#   main()                runs the game\n#\n# Later: choose the range, keep a best score.\n\ndef main():\n    print(\"Guess my number. The game is not built yet.\")\n\nmain()\n",
   "typed": [],
@@ -1617,7 +1707,7 @@
   "random": false
  },
  {
-  "file": "content/tracks/coding/14-your-own-program/02-build-in-steps.md",
+  "file": "content/tracks/coding/15-your-own-program/02-build-in-steps.md",
   "n": 0,
   "src": "def hint(guess, secret):\n    if guess < secret:\n        return \"higher\"\n    if guess > secret:\n        return \"lower\"\n    return \"got it\"\n\ndef test_hint():\n    assert hint(3, 10) == \"higher\"\n    assert hint(15, 10) == \"lower\"\n    assert hint(10, 10) == \"got it\"\n\ndef main():\n    print(hint(3, 10))\n\ntest_hint()\nmain()\n",
   "typed": [],
@@ -1626,7 +1716,7 @@
   "random": false
  },
  {
-  "file": "content/tracks/coding/14-your-own-program/02-build-in-steps.md",
+  "file": "content/tracks/coding/15-your-own-program/02-build-in-steps.md",
   "n": 1,
   "src": "def hint(guess, secret):\n    if guess < secret:\n        return \"higher\"\n    if guess > secret:\n        return \"lower\"\n    return \"got it\"\n\ndef to_number(text):\n    try:\n        return int(text)\n    except ValueError:\n        return None\n\ndef test_hint():\n    assert hint(3, 10) == \"higher\"\n    assert hint(15, 10) == \"lower\"\n    assert hint(10, 10) == \"got it\"\n\ndef test_to_number():\n    assert to_number(\"12\") == 12\n    assert to_number(\"ten\") is None\n\ndef main():\n    secret = 12\n    count = 0\n    while True:\n        guess = to_number(input(\"Your guess: \"))\n        if guess is None:\n            print(\"Type a whole number.\")\n            continue\n        count += 1\n        print(hint(guess, secret))\n        if guess == secret:\n            break\n    print(\"That took\", count, \"guesses.\")\n\ntest_hint()\ntest_to_number()\nmain()\n",
   "typed": [
@@ -1639,7 +1729,7 @@
   "random": false
  },
  {
-  "file": "content/tracks/coding/14-your-own-program/02-build-in-steps.md",
+  "file": "content/tracks/coding/15-your-own-program/02-build-in-steps.md",
   "n": 2,
   "src": "def rating(count):\n    if count <= 3:\n        return \"Sharp!\"\n    if count <= 6:\n        return \"Good.\"\n    return \"Got there.\"\n\ndef test_rating():\n    assert rating(1) == \"Sharp!\"\n    assert rating(3) == \"Sharp!\"\n    assert rating(4) == \"Good.\"\n    assert rating(7) == \"Got there.\"\n\ntest_rating()\nprint(rating(5))\n",
   "typed": [],
@@ -1648,7 +1738,7 @@
   "random": false
  },
  {
-  "file": "content/tracks/coding/14-your-own-program/03-let-someone-use-it.md",
+  "file": "content/tracks/coding/15-your-own-program/03-let-someone-use-it.md",
   "n": 0,
   "src": "LOW = 1\nHIGH = 20\n\ndef to_number(text):\n    try:\n        return int(text)\n    except ValueError:\n        return None\n\ndef in_range(number):\n    return LOW <= number <= HIGH\n\ndef test_in_range():\n    assert in_range(1) and in_range(20)\n    assert not in_range(0) and not in_range(21)\n\ndef main():\n    secret = 12\n    print(\"I am thinking of a number from\", LOW, \"to\", HIGH)\n    while True:\n        guess = to_number(input(\"Your guess (\" + str(LOW) + \" to \" + str(HIGH) + \"): \"))\n        if guess is None or not in_range(guess):\n            print(\"Type a whole number from\", LOW, \"to\", HIGH)\n            continue\n        if guess == secret:\n            break\n        if guess < secret:\n            print(\"higher\")\n        else:\n            print(\"lower\")\n    print(\"Got it! Thanks for playing.\")\n\ntest_in_range()\nmain()\n",
   "typed": [
@@ -1660,7 +1750,7 @@
   "random": false
  },
  {
-  "file": "content/tracks/coding/14-your-own-program/03-let-someone-use-it.md",
+  "file": "content/tracks/coding/15-your-own-program/03-let-someone-use-it.md",
   "n": 1,
   "src": "def wants_again(text):\n    text = text.strip().lower()\n    return text.startswith(\"y\")\n\nprint(wants_again(\"y\"), wants_again(\"Yes please\"), wants_again(\" no\"), wants_again(\"\"))\n",
   "typed": [],
@@ -1669,7 +1759,7 @@
   "random": false
  },
  {
-  "file": "content/tracks/coding/14-your-own-program/04-keep-and-run.md",
+  "file": "content/tracks/coding/15-your-own-program/04-keep-and-run.md",
   "n": 0,
   "src": "def main():\n    print(\"The program runs here.\")\n\nif __name__ == \"__main__\":\n    main()\n",
   "typed": [],

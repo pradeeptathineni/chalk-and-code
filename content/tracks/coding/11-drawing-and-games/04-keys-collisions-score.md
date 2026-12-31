@@ -214,7 +214,7 @@ The game writes the same thing in one line with `max(low, min(high, x))`.
 
 ## Where this goes next
 
-You have every piece of a game. In [Your own program](../14-your-own-program/index.md) you can build one of your own.
+You have every piece of a game. In [Your own program](../15-your-own-program/index.md) you can build one of your own.
 
 - [A programmer's tools](../12-a-programmers-tools/index.md)
 

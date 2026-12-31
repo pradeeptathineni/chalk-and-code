@@ -700,6 +700,31 @@ print(has_repeat([4, 7, 4]), looks)
     done: "From 22,500 looks to 150. For a million items that is the difference between hours and a blink.",
   },
 
+  // ---- Unit 14: objects and files
+  "class-first": {
+    title: "Code pad: a first class",
+    task: "Write __init__ so a book keeps its title and its pages. Then make a third book of your own and print its title.",
+    stops: "TypeError",
+    code: `class Book:
+    # Write __init__ here. A book keeps its title and its pages.
+    pass
+
+
+first = Book("Holes", 233)
+second = Book("Hatchet", 186)
+print(first.title)
+print(first.pages + second.pages)
+# Make a third book of your own here and print its title.
+`,
+    checks: [
+      { say: "It prints Holes, then 419.", prints: "^Holes\\n419\\n" },
+      { say: "__init__ stores the title on the object.", has: "self\\.title\\s*=" },
+      { say: "__init__ stores the pages on the object.", has: "self\\.pages\\s*=" },
+      { say: "A third book's title is printed.", prints: "^Holes\\n419\\n.+" },
+    ],
+    done: "One class, three books. Each object carries its own title and pages.",
+  },
+//UNIT14-END
   // ---- Unit 13: functions that call themselves
   recurse: {
     title: "Code pad: a function that calls itself",

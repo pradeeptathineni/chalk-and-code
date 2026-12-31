@@ -1,0 +1,17 @@
+---
+title: "Unit 14: Objects and files"
+summary: "Make your own kinds of things with classes, then write programs that save their data in a file and find it again the next time they run."
+tags: [coding, python, classes, objects, files]
+---
+
+Two things have been missing from every program so far. The data had no shape of its own: a pet was a dictionary that only you knew was a pet. And everything was forgotten the moment the program stopped. This unit fixes both. A class gives your data a shape and the functions that belong with it. A file keeps it after the program ends.
+
+| # | Lesson | Level |
+|---|---|---|
+| 1 | [A class: your own kind of thing](./01-a-class-of-your-own.md) | 3 |
+
+**Before you start:** finish [Unit 9](../09-keeping-and-finding-data/index.md) and [Unit 10](../10-when-things-go-wrong/index.md).
+
+**Unit check:** write a program that keeps a list of books you have read. Each book is an object with a title and a rating. The program adds one book each time it runs, saves the list in a file, and prints every book from best to worst. Run it three times and see three books.
+
+Return to the [Coding track](../index.md).
