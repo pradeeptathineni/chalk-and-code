@@ -102,7 +102,7 @@ new p5((p) => {
     p.textAlign(p.CENTER, p.BOTTOM); p.text(`${d} cm wide`, Math.max(x, m + p.textWidth(`${d} cm wide`) / 2), ground - 2 * r - 6);
     if (t === 1) {
       p.fill(Chalk.yellow); p.textAlign(p.RIGHT, p.BOTTOM);
-      p.text(`one turn = ${(Math.PI).toFixed(2)} widths`, x - 6, ground - 2 * r - 8);
+      p.text(`one turn = ${(Math.PI).toFixed(2)} widths`, x - r - 8, ground - r);
     }
   }
 
