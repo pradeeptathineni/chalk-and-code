@@ -50,9 +50,9 @@ A **polygon** is a closed flat shape with straight sides that don't cross. It is
 - A **trapezoid** has at least one pair of parallel sides. Some books say exactly one.
 - A **kite** has two pairs of equal sides, with the equal ones next to each other.
 
-**Angle sums.** Pick one corner of a polygon with no dents. Draw a line to every other corner that is not already joined to it. The shape falls into triangles, and their angles together make up the angles of the polygon.
+**Angle sums.** A shape with a dent has the same sum, but you may have to cut it into triangles another way. Pick one corner of a polygon with no dents. Draw a line to every other corner that is not already joined to it. The shape falls into triangles, and their angles together make up the angles of the polygon.
 
-A shape with 4 sides makes 2 triangles. One with 5 sides makes 3. There are always two fewer triangles than sides:
+A shape with 4 sides makes 2 triangles, so its corners add to 360°. That is why your four torn corners fit exactly: 360° is a full turn. One with 5 sides makes 3. There are always two fewer triangles than sides:
 
 $$\text{angle sum} = (n - 2) \times 180°$$
 
@@ -72,6 +72,12 @@ Try this:
 3. Tick **Make the sides uneven**. Does the angle sum change? Why not?
 4. Untick **Make the sides uneven** and tick **Hide the answer**. Slide **Number of sides** to 8. Work out one angle of a regular octagon, then untick.
 5. Slide **Number of sides** from 3 to 12 and watch **Each angle**. If you could keep adding sides, which number would it creep toward, and could it get there?
+
+<details><summary>Answer to step 5</summary>
+
+Each angle creeps toward 180° and never gets there, because a corner of 180° would be flat.
+
+</details>
 
 At home, find polygons on signs, tiles, nuts, and bolts. Name each and say what its angles add to.
 
@@ -109,7 +115,7 @@ Isosceles: two sides are equal.
 
 </details>
 
-2. A quadrilateral has four equal sides and no right angle. What is it?
+2. A quadrilateral has four equal sides and no right angle. What is its most exact name?
 
 <details><summary>Answer</summary>
 
@@ -117,40 +123,40 @@ A rhombus. It is not a square, since a square needs right angles.
 
 </details>
 
-3. What do the angles of a decagon add to?
+3. A quadrilateral has exactly one pair of parallel sides. What is it?
 
 <details><summary>Answer</summary>
 
-1,440°. Ten sides make 8 triangles, and $8 \times 180 = 1{,}440$.
+A trapezoid.
 
 </details>
 
-4. Find each angle of a regular hexagon.
+4. Find each angle of a regular 18-sided polygon.
 
 <details><summary>Answer</summary>
 
-120°. The sum is 720°, and $720 \div 6 = 120$.
+160°. The sum is $16 \times 180 = 2{,}880°$, and $2{,}880 \div 18 = 160$.
 
 </details>
 
-5. A polygon's angles add to 900°. How many sides does it have?
+5. A polygon's angles add to 2,520°. How many sides does it have?
 
 <details><summary>Answer</summary>
 
-7 sides. $900 \div 180 = 5$ triangles, and two more than 5 is 7.
+16 sides. $2{,}520 \div 180 = 14$ triangles, and two more than 14 is 16.
 
 </details>
 
 ## Check yourself
 
 1. Is every square a rectangle?
-2. How many triangles come from one corner of a 12-sided shape?
+2. How many triangles come from one corner of a 25-sided shape?
 3. Can a triangle have two obtuse angles?
 
 <details><summary>Answer</summary>
 
 1. Yes. It is a parallelogram with four right angles.
-2. 10.
+2. 23.
 3. No. Two angles above 90° would already be more than 180°.
 
 </details>

@@ -50,14 +50,14 @@ function refresh() {
     : "Lines from one corner cut a polygon into triangles. Each triangle's angles add to 180°.";
   if (fold) {
     readouts.set("shape", M.shape(key).name);
-    readouts.set("fits", M.fits(key, tilt) ? "yes, the halves match" : "no, the halves do not match");
+    readouts.set("fits", M.fits(key, tilt) ? "yes, the fold lands on the shape" : "no, the fold does not land on it");
     readouts.set("lines", showAll ? list(M.lines(key)) : "hidden");
     readouts.set("turns", showAll ? String(M.turns(key)) : "hidden");
   } else {
     readouts.set("polygon", `${M.NAMES[sides]}, ${sides} sides`);
     readouts.set("triangles", hidden ? "hidden" : String(M.triangles(sides)));
     readouts.set("sum", hidden ? "hidden" : `${M.angleSum(sides).toLocaleString("en-US")}°`);
-    readouts.set("each", uneven ? "they differ in this shape" : hidden ? "hidden" : `${M.eachAngle(sides)}°`);
+    readouts.set("each", uneven ? "they differ in this shape" : hidden ? "hidden" : `${M.angleSum(sides) % sides ? "about " : ""}${M.eachAngle(sides)}°`);
   }
 }
 
@@ -87,7 +87,7 @@ new p5((p) => {
       }),
     );
     const box = document.getElementById("readouts");
-    const labels = { shape: "Shape", fits: "Line of symmetry here", lines: "Lines of symmetry", turns: "Fits itself in one full turn, times", polygon: "Polygon", triangles: "Triangles", sum: "Angles add to", each: "Each angle, if all are equal" };
+    const labels = { shape: "Shape", fits: "Line of symmetry here", lines: "Lines of symmetry", turns: "Matches in one full turn", polygon: "Polygon", triangles: "Triangles", sum: "Angles add to", each: "Each angle, if all are equal" };
     readouts = SimKit.readouts(box, labels);
     const rows = [...box.children];
     readouts.row = (k) => rows[Object.keys(labels).indexOf(k)];
