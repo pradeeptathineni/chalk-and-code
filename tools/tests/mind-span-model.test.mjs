@@ -10,6 +10,7 @@ test("plain digits have the asked length, the same for the same seed, and no rep
     assert.match(d, new RegExp(`^\\d{${n}}$`));
     assert.equal(d, S.digits(seed, n));
     for (let i = 1; i < n; i++) assert.notEqual(d[i], d[i - 1], d);
+    for (let i = 0; i + 3 <= n; i++) assert.equal(d.indexOf(d.slice(i, i + 3)), i, d); // no group of three comes twice
     for (let i = 2; i < n; i++) { assert.notEqual(d[i], d[i - 2], d); const a = +d[i - 2], b = +d[i - 1], c = +d[i]; assert.ok(!(b - a === c - b && Math.abs(b - a) <= 2), d); }
   }
 });

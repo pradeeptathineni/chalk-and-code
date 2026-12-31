@@ -18,7 +18,9 @@
   // n digits with no pattern to lean on, the same for the same seed
   function digits(seed, n) {
     const next = rng(seed), out = [];
-    while (out.length < n) { out.push(Math.floor(next() * 10)); if (easy(out)) out.pop(); }
+    // a group of three that has already appeared would be a pattern too, so the digit that completes one is drawn again
+    const again = () => out.length > 3 && out.slice(0, -1).join("").includes(out.slice(-3).join(""));
+    while (out.length < n) { out.push(Math.floor(next() * 10)); if (easy(out) || again()) out.pop(); }
     return out.join("");
   }
   // Three numbers from KNOWN, twelve digits in all
