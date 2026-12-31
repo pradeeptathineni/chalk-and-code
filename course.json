@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:007567fdd843da61634eb35ab497080c4a62fac9efe7122792a562096a12a188",
+  "version": "sha256:c188bc1115acf7d7301bf0904ab389b60883c3fe32a9ddc23cc99b6577c8e8bf",
   "units": [
     {
       "id": "math.number-sense",
@@ -564,6 +564,15 @@
         "invisible-world.radioactivity.unstable-atoms",
         "invisible-world.radioactivity.half-life",
         "invisible-world.radioactivity.living-with-radiation"
+      ]
+    },
+    {
+      "id": "invisible-world.the-evidence-file",
+      "title": "The evidence file (The invisible world)",
+      "lessons": [
+        "invisible-world.the-evidence-file.what-counts-as-evidence",
+        "invisible-world.the-evidence-file.work-the-room",
+        "invisible-world.the-evidence-file.write-the-file"
       ]
     },
     {
