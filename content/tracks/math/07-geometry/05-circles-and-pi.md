@@ -30,7 +30,7 @@ Divide the first number by the second, on a calculator. Do it for all three. Wha
 
 But area grows in two directions at once. A pizza twice as wide is four times as much pizza. The formula says so: the radius is multiplied in twice.
 
-A second slip: mixing up the two formulas, $2 \pi r$ and $\pi r^2$. The check is the units. A distance around is a length (cm), so it has one $r$. An area is in square centimeters, so it needs $r \times r$.
+One more to watch for: mixing up the two formulas, $2 \pi r$ and $\pi r^2$. The check is the units. A distance around is a length (cm), so it has one $r$. An area is in square centimeters, so it needs $r \times r$.
 
 ## The idea
 

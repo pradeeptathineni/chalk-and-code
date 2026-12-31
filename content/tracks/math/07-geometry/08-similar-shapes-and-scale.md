@@ -26,7 +26,7 @@ How big is the real room? And here is the one that catches people: how many time
 
 ## The common wrong idea
 
-"If every length is doubled, the area is doubled too." It feels right because one number went in, so one number should come out.
+"If every length is doubled, the area is doubled too." People believe it because one number went in, so one number should come out.
 
 Doubling stretches the shape in **two** directions. A 1 by 1 square becomes 2 by 2, which holds four of the original. Lengths go up by the scale factor. Areas go up by the scale factor **squared**.
 

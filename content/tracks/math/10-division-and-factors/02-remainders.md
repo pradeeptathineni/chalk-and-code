@@ -28,9 +28,9 @@ The division is the same. Are the answers?
 
 ## The common wrong idea
 
-"The answer to a division is whatever the calculator says, so 23 ÷ 4 is 5.75 cars." It feels right because the arithmetic is correct.
+"The answer to a division is whatever the calculator says." Type 23 ÷ 4 and it shows 5.75, a number between 5 and 6 (the decimals unit explains the part after the point). So is the answer "5 and a bit" cars? The arithmetic is correct, which is why this is tempting.
 
-But nobody drives 0.75 of a car. A division gives you numbers; the **story** decides what to do with the leftover.
+But nobody drives part of a car. A division gives you numbers; the **story** decides what to do with the leftover.
 
 ## The idea
 
@@ -54,7 +54,7 @@ What the remainder means depends on the question:
 | How many cars are needed? | Round **up**: the leftover people still need a car | 6 cars |
 | How many full boxes can be sold? | Round **down**: a part box doesn't count | 5 boxes |
 | How many cookies are left on the table? | The answer **is** the remainder | 3 cookies |
-| How much pizza does each person get? | **Share the remainder too**, as a fraction | $5\tfrac{3}{4}$ |
+| How much pizza does each person get? | **Share the remainder too**: cut the 3 left over into pieces | 5 whole pizzas and a share of 3 more |
 
 ## Play with it
 

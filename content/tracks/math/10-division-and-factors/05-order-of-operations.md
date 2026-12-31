@@ -32,7 +32,7 @@ One says 14. The other says 11. Neither is broken. Which one would you trust wit
 
 But a written expression isn't a list of key presses. $3 + 4 \times 2$ means "3, and also four 2s". The four 2s are one thing, and they have to be worked out before they can be added to anything.
 
-A second slip comes from the memory word some people learn (PEMDAS or BODMAS): thinking multiplication always comes before division because M is before D, or addition before subtraction. It doesn't. They are **partners of equal rank**, done left to right.
+Another trap comes from the memory word some people learn (PEMDAS or BODMAS): thinking multiplication always comes before division because M is before D, or addition before subtraction. It doesn't. They are **partners of equal rank**, done left to right.
 
 ## The idea
 

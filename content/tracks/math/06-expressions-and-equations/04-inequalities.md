@@ -32,7 +32,7 @@ An equation has one answer. This question has several, and "0 rides" is one of t
 
 That's the edge, not the answer. The answer is everything on one side of the edge: any $x$ up to 7.5. For rides, which come in whole numbers, that's 0, 1, 2, 3, 4, 5, 6, or 7.
 
-A second slip: reading $<$ and $>$ backward. The small, pointed end always points at the smaller number: $3 < 8$.
+Another trap: reading $<$ and $>$ backward. The small, pointed end always points at the smaller number: $3 < 8$.
 
 ## The idea
 

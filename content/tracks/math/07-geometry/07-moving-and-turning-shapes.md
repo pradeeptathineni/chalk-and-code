@@ -26,11 +26,11 @@ How could you describe to someone on the phone **exactly** how to get from the f
 
 ## The common wrong idea
 
-"A flipped shape is a different shape." It feels right because a flipped L looks wrong, the way writing looks wrong in a mirror.
+"A flipped shape is a different shape." That seems sensible, because a flipped L looks wrong, the way writing looks wrong in a mirror.
 
 In geometry, two shapes are the same (**congruent**) when every side and every angle matches. A flip changes which way the shape faces. It doesn't change any length or any angle.
 
-A second slip: turning a shape "about its own middle" when the question says "about the origin". A turn always has a center, and the whole plane swings around that point.
+Another trap: turning a shape "about its own middle" when the question says "about the origin". A turn always has a center, and the whole plane swings around that point.
 
 ## The idea
 

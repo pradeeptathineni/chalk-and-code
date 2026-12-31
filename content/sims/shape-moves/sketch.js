@@ -42,7 +42,7 @@ new p5((p) => {
     const controls = document.getElementById("controls"), buttons = document.getElementById("buttons");
     dx = SimKit.slider(controls, { label: "Slide across", min: -6, max: 6, step: 1, value: 3, digits: 0 });
     dy = SimKit.slider(controls, { label: "Slide up", min: -6, max: 6, step: 1, value: -2, digits: 0 });
-    grow = SimKit.slider(controls, { label: "Enlarge by", min: 0.5, max: 3, step: 0.5, value: 2, digits: 1 });
+    grow = SimKit.slider(controls, { label: "Enlarge by", min: 0.5, max: 2, step: 0.5, value: 2, digits: 1 });
     SimKit.button(buttons, { label: "Slide", primary: true, onClick: () => move(`slide by (${num(dx.value())}, ${num(dy.value())})`, (q) => ({ x: q.x + dx.value(), y: q.y + dy.value() })) });
     SimKit.button(buttons, { label: "Flip over the x-axis", onClick: () => move("flip over the x-axis", (q) => ({ x: q.x, y: -q.y })) });
     SimKit.button(buttons, { label: "Flip over the y-axis", onClick: () => move("flip over the y-axis", (q) => ({ x: -q.x, y: q.y })) });

@@ -26,7 +26,7 @@ You may fold nothing and read no numbers off a ruler. All you have is a compass 
 
 ## The common wrong idea
 
-"A compass is for drawing circles." It feels right because that's what comes out of it.
+"A compass is for drawing circles." It's tempting because that's what comes out of it.
 
 A compass is really a **distance copier**. Set it to a gap and it remembers that gap. Every point it draws is exactly that far from the needle. A circle is just "all the points at this distance", and that is the fact every construction uses.
 

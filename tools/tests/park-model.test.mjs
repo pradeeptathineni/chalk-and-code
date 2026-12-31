@@ -139,7 +139,7 @@ test("a full plot of trees still fits in what can be kept", () => {
 });
 test("what comes back is checked: nonsense, overlaps, and parts off the plot are dropped", () => {
   assert.deepEqual(M.unpack(null).items, []);
-  assert.deepEqual(M.unpack({ parts1: "<script>.l2286.l3344.tzz.o115.q1111", scale: 7, budget: "lots", route: "zz00" }), { scale: 2, fenced: false, budget: 40000, slope: 1, items: [{ kind: "lawn", x: 2, y: 2, w: 8, h: 6 }], route: [{ x: 0, y: 0 }] });
+  assert.deepEqual(M.unpack({ parts1: "<script>.l2286.l3344.tzz.o115.q1111", scale: 7, budget: "lots", route: "zz00" }), { scale: 2, fenced: false, budget: 20000, slope: 1, items: [{ kind: "lawn", x: 2, y: 2, w: 8, h: 6 }], route: [{ x: 0, y: 0 }] });
 });
 
 test("the typical miss as a share, and a give or take most honest walks land inside", () => {

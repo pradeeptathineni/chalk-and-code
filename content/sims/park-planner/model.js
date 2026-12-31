@@ -226,7 +226,7 @@ const ParkModel = (() => {
 
   // Anything can arrive here, so every value is checked and a part that doesn't fit is left out
   function unpack(kept) {
-    const park = { scale: 2, fenced: false, budget: 40000, slope: 1, items: [], route: [] };
+    const park = { scale: 2, fenced: false, budget: 20000, slope: 1, items: [], route: [] };
     if (!kept || typeof kept !== "object") return park;
     if ([1, 2, 5].includes(Number(kept.scale))) park.scale = Number(kept.scale);
     park.fenced = kept.fenced === true;

@@ -32,7 +32,7 @@ A spreadsheet is the tool that makes the second table take one second. People ru
 
 The point of a sheet is that a cell can hold a **formula**, an instruction that says where its number comes from. Type the number 14 and the cell is stuck at 14. Type the formula `=3*A2+2` and the cell works itself out again every time A2 changes.
 
-A second slip: thinking the sheet "knows" what you meant. It does exactly what the formula says, in the usual order of operations, and nothing more.
+One more to watch for: thinking the sheet "knows" what you meant. It does exactly what the formula says, in the usual order of operations, and nothing more.
 
 ## The idea
 

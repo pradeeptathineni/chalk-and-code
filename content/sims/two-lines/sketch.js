@@ -107,7 +107,7 @@ new p5((p) => {
     for (let y = 0; y <= USD; y += 10) { p.stroke(y ? Chalk.grid : Chalk.chalk); p.line(left, Y(y), right, Y(y)); }
     p.noStroke(); p.fill(Chalk.dim);
     p.textAlign(p.CENTER, p.TOP); for (let x = 0; x <= GB; x += 4) p.text(`${x}`, X(x), bottom + 4);
-    p.textAlign(p.RIGHT, p.CENTER); for (let y = 10; y <= USD; y += 10) p.text(`${y}`, left - 5, Y(y));
+    p.textAlign(p.RIGHT, p.CENTER); for (let y = 10; y < USD; y += 10) p.text(`${y}`, left - 5, Y(y));
     p.fill(Chalk.chalk); p.textSize(12);
     p.textAlign(p.CENTER, p.TOP); p.text("GB used in a month", (left + right) / 2, bottom + 20);
     p.textAlign(p.LEFT, p.TOP); p.text("USD", 4, top - 6);

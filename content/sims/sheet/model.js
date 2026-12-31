@@ -76,7 +76,7 @@ const SheetModel = (() => {
         const unary = () => (peek() === "-" ? (take(), -unary()) : atom());
         const atom = () => {
           const t = take();
-          if (t === undefined) fail("the formula stops too soon");
+          if (t === undefined) fail("stops too soon");
           if (t === "(") { const v = sum(); expect(")"); return v; }
           if (/^[\d.]/.test(t)) return Number(t);
           if (/^[A-Z]+\d+$/.test(t)) return valueOf(t);
