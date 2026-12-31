@@ -219,6 +219,7 @@ The error grows with the distance, so over 60 m it could be off by meters. Marke
 
 ## Where this goes next
 
+- [Motors and gears](../08-motors-and-power/01-motors-and-gears.md): what decides how fast and how hard the wheels can turn.
 - [Bigger error, bigger move](../09-smooth-control/01-bigger-error-bigger-move.md): use a measurement to steer, not only to stop.
 
 ## Sources and credits

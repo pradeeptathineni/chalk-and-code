@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:b1a8eab2a900775abdf49d79d2968ef6667972adce452a33d93c17cadb512e1f",
+  "version": "sha256:2cb0a6ee264d111531e413e311bfe69010f22927f39c1f83bb15effaddcf2fec",
   "units": [
     {
       "id": "math.number-sense",
@@ -333,6 +333,14 @@
         "robots.measure.noisy-numbers",
         "robots.measure.keep-a-log",
         "robots.measure.where-am-i"
+      ]
+    },
+    {
+      "id": "robots.motors-and-power",
+      "title": "Motors and power (Robots)",
+      "lessons": [
+        "robots.motors-and-power.motors-and-gears",
+        "robots.motors-and-power.the-meter-and-the-battery"
       ]
     },
     {

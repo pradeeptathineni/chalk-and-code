@@ -1,0 +1,200 @@
+---
+id: robots.motors-and-power.motors-and-gears
+title: "Motors and gears"
+summary: "Count teeth to find a gear ratio, see how it trades speed for push, and pick the gearing that crosses rough ground fastest."
+level: 3
+tags: [robots, engineering, gears, ratio]
+track: robots
+unit: motors-and-power
+prerequisites: [robots.measure.keep-a-log]
+sims: [robot-bench]
+sources: []
+audience: ["grades 6–8"]
+defaultView: learn
+estimatedMinutes: 45
+---
+
+> **After this lesson you can:**
+> - find a gear ratio by counting teeth
+> - work out a wheel's top speed and its most push from the ratio
+> - predict a wheel's speed against a drag, and choose the gearing that is fastest there
+
+## Start here
+
+On a bicycle, the low gear makes a hill easy, but your feet spin fast and the bike moves slowly. The high gear is hard to push, and the bike flies on flat road. Your legs are the same in both. So what does changing gear change?
+
+## The common wrong idea
+
+"Gearing down makes the robot more powerful." It feels right because a geared-down robot can push things a fast one cannot. But the motor is the same motor, and it gives the same power. Gears swap one thing for another: every bit of extra push is paid for in speed. This lesson shows the exact price.
+
+## The idea
+
+### Count the teeth
+
+Two gears that mesh move one tooth at a time, together. Suppose the motor's gear has 12 teeth and the wheel's gear has 36. One full turn of the motor's gear moves 12 teeth past the meeting point, and that is only a third of the way around the big gear. The motor must turn 3 times to turn the wheel once.
+
+**Gear ratio = teeth on the wheel's gear ÷ teeth on the motor's gear**
+
+Here that is 36 ÷ 12 = 3, written "3 to 1". The ratio is how many turns of the motor make one turn of the wheel. Meshed gears also turn opposite ways, which is why the marks on the bench move in opposite directions.
+
+### What the ratio does to speed
+
+The bench motor turns 3 times a second when it has nothing to push. The wheel is 20 cm around, so each turn of the wheel carries the robot 20 cm.
+
+- Wheel turns each second = motor turns ÷ ratio = 3 ÷ 3 = 1
+- Top speed = wheel turns × distance around = 1 × 20 = 20 cm/s
+
+A bigger ratio means fewer wheel turns, so the speed **divides** by the ratio.
+
+### What the ratio does to push
+
+A gear is a lever that goes all the way around. The big gear's teeth sit farther from its center, so the small gear's push on them turns the wheel with more force, the way a long wrench turns a tight bolt. The push **multiplies** by the ratio.
+
+With the gears 1 to 1, the bench motor could push with 0.2 newtons at the wheel's rim before it stopped turning. (A newton, N, is the unit of force. A small apple resting on your hand presses down with about 1 N.) At 3 to 1 the most push is 3 × 0.2 = 0.6 N.
+
+Here are the three gearings of the rescue robot, which you will choose between in the last unit:
+
+| Gearing | Teeth (motor, wheel) | Ratio | Top speed | Most push |
+|---|---|---|---|---|
+| Fast | 12, 24 | 2 to 1 | 30 cm/s | 0.4 N |
+| Balanced | 12, 36 | 3 to 1 | 20 cm/s | 0.6 N |
+| Strong | 12, 60 | 5 to 1 | 12 cm/s | 1.0 N |
+
+Multiply top speed by most push in each row: 30 × 0.4, 20 × 0.6, 12 × 1.0. Every row gives 12. That is the price list. Gears can move the motor's effort toward speed or toward push, and they cannot make more of it.
+
+### Speed against a drag
+
+Top speed is the speed with nothing to push. Most push is the push with no speed at all, when the wheel is held still. That state is called a **stall**. Real driving is in between, and a motor slows in step with how hard it has to push:
+
+**Speed = top speed × (1 − drag ÷ most push)**
+
+On smooth floor the drag is small and every gearing runs near its top speed, so Fast wins. Now put 0.38 N of drag on the wheel, about what rough gravel does:
+
+| Gearing | Most push | Share of top speed it keeps | Speed against 0.38 N |
+|---|---|---|---|
+| Fast | 0.4 N | 1 − 0.38 ÷ 0.4 = 0.05 | 0.05 × 30 = 1.5 cm/s |
+| Balanced | 0.6 N | 1 − 0.38 ÷ 0.6 = 0.37 | 0.37 × 20 = 7.3 cm/s |
+| Strong | 1.0 N | 1 − 0.38 ÷ 1.0 = 0.62 | 0.62 × 12 = 7.4 cm/s |
+
+The order has turned over. The fast robot is nearly stalled and crawls, and the strong robot, the slowest on the floor, is now the quickest of the three.
+
+The robot yard uses a simpler picture of the same thing. On its gravel the fast robot keeps 5 in 100 of its speed, the balanced robot a quarter, and the strong robot all of it. The bench's numbers for Balanced and Strong differ from those, because the bench works the drag out and the yard uses three fixed shares. Both agree on what matters for a design: the order, and the fast robot's crawl.
+
+## Play with it
+
+[![Robot bench simulation](../../../sims/robot-bench/preview.png)](../../../sims/robot-bench/index.html?mode=gears)
+
+Open the sim: [Robot bench](../../../sims/robot-bench/index.html?mode=gears)
+
+Try this:
+1. Press **Turn the motor once** three times and watch the marked tooth on each gear. Read **Turns so far**. How far has the wheel's gear gone?
+2. Predict first: with 12 teeth on the motor and 60 on the wheel, how many presses bring the wheel's mark back to where it started? Set the teeth and count.
+3. Choose each of the rescue robot's gearings in turn and check the table above against **Top speed** and **Most push**.
+4. Leave the gearing on **Fast** and slide **Drag on the wheel** up slowly. Find the drag at which the wheel stalls. Do the same for **Strong**.
+5. Set the drag to 0.30 N. Which of the three gearings has the highest **Speed now**? Try gear pairs of your own and see whether any beats it.
+
+## Worked example
+
+A robot must cross a rug that drags on the wheel with 0.3 N. Which of the three gearings crosses it fastest?
+
+**Step 1: the most push for each.** From the table: 0.4 N, 0.6 N, and 1.0 N. All three are more than 0.3 N, so none stalls.
+
+**Step 2: the share of top speed each keeps.**
+
+- Fast: 1 − 0.3 ÷ 0.4 = 1 − 0.75 = 0.25
+- Balanced: 1 − 0.3 ÷ 0.6 = 1 − 0.5 = 0.5
+- Strong: 1 − 0.3 ÷ 1.0 = 0.7
+
+**Step 3: the speed.**
+
+- Fast: 0.25 × 30 = 7.5 cm/s
+- Balanced: 0.5 × 20 = 10 cm/s
+- Strong: 0.7 × 12 = 8.4 cm/s
+
+Balanced wins. Look at what is special about it: the drag, 0.3 N, is exactly half of its most push, 0.6 N. That is a pattern worth knowing. A gearing is at its best against a drag of about half its most push. Gear lower than that and you give away speed you did not need to. Gear higher and the drag eats most of your speed.
+
+## Your turn
+
+Thick carpet drags with 0.2 N. Fill in the blanks for the same three gearings.
+
+```text
+Fast:      1 − 0.2 ÷ 0.4 = ____     ____ × 30 = ____ cm/s
+Balanced:  1 − 0.2 ÷ 0.6 = ____     ____ × 20 = ____ cm/s
+Strong:    1 − 0.2 ÷ 1.0 = ____     ____ × 12 = ____ cm/s
+Fastest: ____
+```
+
+<details><summary>Answer</summary>
+
+Fast: 0.5, then 0.5 × 30 = 15 cm/s. Balanced: 0.67, then 0.67 × 20 = 13.3 cm/s. Strong: 0.8, then 0.8 × 12 = 9.6 cm/s. Fast is the fastest, and 0.2 N is half of its most push, as the pattern says.
+
+</details>
+
+## Practice
+
+1. A motor's gear has 8 teeth and the wheel's gear has 48. What is the ratio, and how many times does the motor turn while the wheel turns twice?
+
+<details><summary>Answer</summary>
+
+48 ÷ 8 = 6, so 6 to 1. Two turns of the wheel take 12 turns of the motor.
+
+</details>
+
+2. With the bench motor and wheel, what are the top speed and the most push at 6 to 1?
+
+<details><summary>Answer</summary>
+
+Wheel turns each second: 3 ÷ 6 = 0.5. Top speed: 0.5 × 20 = 10 cm/s. Most push: 6 × 0.2 = 1.2 N. Check: 10 × 1.2 = 12.
+
+</details>
+
+3. Someone puts 24 teeth on the motor and 12 on the wheel. What happens to the speed and the push?
+
+<details><summary>Answer</summary>
+
+The ratio is 12 ÷ 24 = 0.5. The wheel turns twice for each turn of the motor, so the top speed is 3 ÷ 0.5 × 20 = 120 cm/s. The most push is only 0.5 × 0.2 = 0.1 N, so almost any drag stalls it.
+
+</details>
+
+4. A wheel with a most push of 0.6 N meets a drag of 0.75 N. What is its speed?
+
+<details><summary>Answer</summary>
+
+Zero. The drag is more than the most push, so the wheel stalls. The formula would give a negative number, and a stalled wheel does not go backward. It stops.
+
+</details>
+
+5. A robot spends nearly all its time on a surface that drags with 0.5 N. About what most push should you gear for, and which bench ratio gives it?
+
+<details><summary>Answer</summary>
+
+About twice the drag: 1.0 N. That is 1.0 ÷ 0.2 = 5 to 1, the Strong gearing, for example 12 and 60 teeth.
+
+</details>
+
+## Check yourself
+
+1. How do you find a gear ratio?
+2. When the ratio doubles, what happens to the top speed and to the most push?
+3. What is a stall?
+
+<details><summary>Answer</summary>
+
+1. Divide the teeth on the wheel's gear by the teeth on the motor's gear.
+2. The top speed halves and the most push doubles.
+3. The wheel is being told to turn and cannot, because the drag is as much as its most push or more.
+
+</details>
+
+## Away from the screen
+
+Turn a bicycle upside down, with an adult nearby, and keep fingers, hair, and sleeves away from the chain and the spokes. Count the teeth on the front ring and on one back sprocket. Mark the tire with tape, turn the pedals once by hand, and count the wheel's turns. A bicycle is geared the other way from a robot: the big ring drives the small one, so the wheel turns more times than the pedals. Check your count against front teeth ÷ back teeth.
+
+## Where this goes next
+
+- [The meter and the battery](./02-the-meter-and-the-battery.md): what a stalled motor does to the battery, and how to see it with a meter.
+- [Design it](../11-the-rescue-run/01-design-it.md): choose a gearing for a yard with gravel across the short way.
+
+## Sources and credits
+
+The bench, its motor, the tables, and the problems are original. See [Credits](../../../credits.md).
