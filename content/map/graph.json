@@ -3526,6 +3526,34 @@
       "href": "sims/flip-the-sign/index.html"
     },
     {
+      "id": "math.expressions-and-equations.opening-brackets",
+      "type": "lesson",
+      "label": "Opening brackets: one height, two parts",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "expressions-and-equations",
+      "summary": "See a number times a bracket as a rectangle in two parts, open the brackets with adding and taking away, and use the same move for sums in your head.",
+      "href": "tracks/math/06-expressions-and-equations/05-opening-brackets"
+    },
+    {
+      "id": "sim.bracket-area",
+      "type": "sim",
+      "label": "bracket-area",
+      "href": "sims/bracket-area/index.html"
+    },
+    {
+      "id": "math.expressions-and-equations.factoring",
+      "type": "lesson",
+      "label": "Factoring: putting the brackets back",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "expressions-and-equations",
+      "summary": "Take the greatest common factor out of an expression, check it by opening the brackets again, and know when nothing can come out.",
+      "href": "tracks/math/06-expressions-and-equations/06-factoring"
+    },
+    {
       "id": "unit.math.geometry",
       "type": "unit",
       "label": "geometry"
@@ -9886,6 +9914,46 @@
     {
       "source": "math.expressions-and-equations.inequalities",
       "target": "sim.flip-the-sign",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.expressions-and-equations.opening-brackets",
+      "target": "unit.math.expressions-and-equations",
+      "type": "part-of"
+    },
+    {
+      "source": "math.expressions-and-equations.letters-for-numbers",
+      "target": "math.expressions-and-equations.opening-brackets",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.multiplication-as-area",
+      "target": "math.expressions-and-equations.opening-brackets",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.expressions-and-equations.opening-brackets",
+      "target": "sim.bracket-area",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.expressions-and-equations.factoring",
+      "target": "unit.math.expressions-and-equations",
+      "type": "part-of"
+    },
+    {
+      "source": "math.expressions-and-equations.opening-brackets",
+      "target": "math.expressions-and-equations.factoring",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.prime-factors",
+      "target": "math.expressions-and-equations.factoring",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.expressions-and-equations.factoring",
+      "target": "sim.bracket-area",
       "type": "uses-sim"
     },
     {

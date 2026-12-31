@@ -151,6 +151,7 @@ You get your number back. In letters: $n + 4$, then $3n + 12$, then $3n$, then $
 
 ## Where this goes next
 
+- [Opening brackets](./05-opening-brackets.md) shows why both parts inside get multiplied.
 - [Keeping the balance](./02-keeping-the-balance.md)
 
 ## Sources and credits

@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:1980184d5c1e8ae61f6455fa7e89a1c3a34558d03fb86c3b2fa055cc5112837a",
+  "version": "sha256:1ddfd4a7f660c709e1c76c3e9d075a83cd189e98becf140a3c9103b976e04d63",
   "units": [
     {
       "id": "math.number-sense",
@@ -81,6 +81,8 @@
       "title": "Expressions and equations (Math)",
       "lessons": [
         "math.expressions-and-equations.letters-for-numbers",
+        "math.expressions-and-equations.opening-brackets",
+        "math.expressions-and-equations.factoring",
         "math.expressions-and-equations.keeping-the-balance",
         "math.expressions-and-equations.solving-for-x",
         "math.expressions-and-equations.inequalities"
