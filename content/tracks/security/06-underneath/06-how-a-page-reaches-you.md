@@ -177,7 +177,7 @@ It tells you nobody on the way can read what you send. It doesn't tell you the s
 - [When something goes wrong](../07-when-something-goes-wrong/index.md)
 - [Security track](../index.md)
 
-**Do today:** open a site you use often and find `https` or the lock in the address bar. Tap it and see whose name the certificate shows.
+**Do today:** open a site you use often and find `https` or the lock in the address bar. Tap it and read what your browser says about the connection.
 
 ## Sources and credits
 

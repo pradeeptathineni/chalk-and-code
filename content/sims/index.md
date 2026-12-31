@@ -132,7 +132,7 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 ```
 sims/
 ├── lib/
-│   ├── p5.min.js       p5.js 1.11.1 (LGPL-2.1, unmodified; license in p5.LICENSE.txt)
+│   ├── p5.min.js       p5.js 1.11.1 (LGPL-2.1; one expression changed on January 1, 2027, so it logs no error in a sandboxed frame on an iPhone; license in p5.LICENSE.txt)
 │   ├── sim-kit.js      shared sliders, buttons, arrows and the chalkboard look
 │   └── sim.css
 └── projectile-motion/

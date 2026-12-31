@@ -38,7 +38,7 @@ Most false posts have nothing wrong in them to spot. The photo is real, and it's
 
 **The post can't vouch for itself. Check it somewhere the poster doesn't control.**
 
-This is the same move as the last three lessons. A link is checked against the address you saved. A caller is checked by ringing back on a number you already had. A claim is checked by leaving it.
+This is the same move as earlier in this unit. A link is checked against the address you saved. A caller is checked by ringing back on a number you already had. A claim is checked by leaving it.
 
 ### First, stop
 
@@ -88,12 +88,12 @@ Try this:
 
 A post says: "Mayor Okafor at last night's meeting: 'We will close every library.'"
 
-1. Stop. The post wants anger, and it mentions an election. That's a cue to check.
+1. Stop. The post wants anger. That's a cue to check.
 2. Who is behind it? An account that always takes one side. That's a reason for care. It isn't proof of anything.
 3. Where did it start? The town's record of the meeting has the full sentence: "We will close every library on the holiday Monday and open again Tuesday."
 4. Verdict: real thing, wrong story. The words were said. The meaning was cut off with the rest of the sentence.
 
-The second check raised a doubt and the third one settled it.
+Asking who is behind it raised a doubt. Finding where it started settled it.
 
 ## Your turn (faded example)
 

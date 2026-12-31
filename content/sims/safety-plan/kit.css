@@ -10,7 +10,8 @@
 /* contain: in WebKit (Safari) a long choice cut off by the box still made the page wider */
 .safe select { background: var(--board); max-width: 100%; inline-size: 100%; text-overflow: ellipsis; contain: paint; }
 .safe button { cursor: pointer; text-align: start; }
-.safe button.primary { background: var(--chalk-yellow); color: var(--on-yellow, var(--ink, #1f2a24)); border-color: var(--chalk-yellow); font-weight: 600; }
+/* The page's own color for a main button comes with the color of the words on it; chalk yellow does not */
+.safe button.primary { background: var(--sim-accent, var(--chalk-yellow)); color: var(--on-yellow, var(--ink, #1f2a24)); border-color: var(--sim-accent, var(--chalk-yellow)); font-weight: 600; }
 .safe button[aria-pressed="true"], .safe button[aria-current="step"] { border-color: var(--chalk-yellow); box-shadow: inset 0 0 0 1px var(--chalk-yellow); font-weight: 600; }
 .safe button:disabled { opacity: 0.8; cursor: default; }
 .safe :focus-visible { outline: 2px solid var(--chalk-blue); outline-offset: 2px; }

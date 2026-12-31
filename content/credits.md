@@ -23,7 +23,7 @@ You're welcome to teach with, adapt and share this material:
 
 | Project | Licence | Use |
 |---|---|---|
-| [p5.js](https://p5js.org) 1.11.1 | LGPL-2.1 | copy (unmodified, in `content/sims/lib/`, licence alongside) |
+| [p5.js](https://p5js.org) 1.11.1 | LGPL-2.1 | copy (in `content/sims/lib/`, licence alongside; one expression changed on January 1, 2027, as `content/sims/index.md` says) |
 | [Quartz](https://github.com/jackyzha0/quartz) 4.5.2 | MIT | copy (site generator in `site/`, licence in `site/LICENSE.txt`) |
 | [KaTeX](https://katex.org) (through Quartz) | MIT | dependency, for equations |
 
