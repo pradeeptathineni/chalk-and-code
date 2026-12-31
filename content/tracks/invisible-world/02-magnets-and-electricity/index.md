@@ -14,6 +14,7 @@ Electricity and magnetism look like separate subjects until you put a compass ne
 | 2 | [Electromagnets: magnets you can switch on and off](./02-electromagnets.md) | 2 | electromagnet |
 | 3 | [The push on a wire: how a motor turns](./04-the-push-on-a-wire.md) | 3 | the push on a wire |
 | 4 | [Motors, speakers and generators](./03-motors-and-generators.md) | 2 | electromagnet |
+| 5 | [Faraday's law: a changing field makes a voltage](./05-faradays-law.md) | 3 | magnet and coil |
 
 **Before you start:** [Magnets and their fields](../01-pushes-without-touching/02-magnets.md).
 

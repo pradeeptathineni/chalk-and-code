@@ -808,6 +808,23 @@
       "href": "sims/motor-push/index.html"
     },
     {
+      "id": "invisible-world.magnets-and-electricity.faradays-law",
+      "type": "lesson",
+      "label": "Faraday's law: a changing field makes a voltage",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "magnets-and-electricity",
+      "summary": "Move a magnet through a coil, see when a voltage appears, and work out how big it is from how fast the field through the coil changes.",
+      "href": "tracks/invisible-world/02-magnets-and-electricity/05-faradays-law"
+    },
+    {
+      "id": "sim.induction",
+      "type": "sim",
+      "label": "induction",
+      "href": "sims/induction/index.html"
+    },
+    {
       "id": "unit.invisible-world.waves",
       "type": "unit",
       "label": "waves"
@@ -3529,6 +3546,21 @@
     {
       "source": "invisible-world.magnets-and-electricity.the-push-on-a-wire",
       "target": "sim.motor-push",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.faradays-law",
+      "target": "unit.invisible-world.magnets-and-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.motors-and-generators",
+      "target": "invisible-world.magnets-and-electricity.faradays-law",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.faradays-law",
+      "target": "sim.induction",
       "type": "uses-sim"
     },
     {
