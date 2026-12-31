@@ -35,6 +35,7 @@ new p5((p) => {
   p.setup = () => {
     stage = document.getElementById("stage");
     p.createCanvas(600, 400).parent(stage);
+    if (SimKit.keepWords && !p.wordsFloor) SimKit.keepWords(p);
     p.textFont("Helvetica");
     p.noLoop();
     document.getElementById("hint").textContent = "The blue shape is the original. Each button moves the pink image. Watch what happens to corner A, the side lengths, and the area.";
@@ -74,10 +75,14 @@ new p5((p) => {
     p.strokeWeight(1); p.textSize(11);
     for (let i = -span; i <= span; i++) { p.stroke(i === 0 ? Chalk.chalk : Chalk.grid); p.line(X(i), 0, X(i), p.height); }
     for (let j = -rows; j <= rows; j++) { p.stroke(j === 0 ? Chalk.chalk : Chalk.grid); p.line(0, Y(j), p.width, Y(j)); }
+    // Where the corner letters will go, so a number on an axis gives way to a letter that lands on it
+    const mid = { x: shape.reduce((s, q) => s + q.x, 0) / 6, y: shape.reduce((s, q) => s + q.y, 0) / 6 };
+    const letterAt = (q) => { const d = Math.hypot(q.x - mid.x, q.y - mid.y) || 1; return { x: X(q.x) + ((q.x - mid.x) / d) * 11, y: Y(q.y) - ((q.y - mid.y) / d) * 11 }; };
+    const taken = (x, y) => shape.some((q) => { const at = letterAt(q); return Math.abs(at.x - x) < 22 && Math.abs(at.y - y) < 18; });
     p.noStroke(); p.fill(Chalk.dim); p.textAlign(p.CENTER, p.TOP);
-    for (let i = -span + 1; i < span; i++) if (i % 2 === 0 && i) p.text(num(i), X(i), Y(0) + 3);
+    for (let i = -span + 1; i < span; i++) if (i % 2 === 0 && i && !taken(X(i), Y(0) + 9)) p.text(num(i), X(i), Y(0) + 3);
     p.textAlign(p.RIGHT, p.CENTER);
-    for (let j = -rows + 1; j < rows; j++) if (j % 2 === 0 && j) p.text(num(j), X(0) - 4, Y(j));
+    for (let j = -rows + 1; j < rows; j++) if (j % 2 === 0 && j && !taken(X(0) - 10, Y(j))) p.text(num(j), X(0) - 4, Y(j));
     p.textAlign(p.RIGHT, p.TOP); p.text("O", X(0) - 4, Y(0) + 3);
 
     const draw = (pts, color, alpha, weight) => {
@@ -87,12 +92,11 @@ new p5((p) => {
     draw(START.map(([x, y]) => ({ x, y })), Chalk.blue, 50, 1.5);
     if (moves.length) draw(shape, Chalk.pink, 90, 2.5);
     // Letters on the image's corners, pushed away from the middle of the shape
-    const mid = { x: shape.reduce((s, q) => s + q.x, 0) / 6, y: shape.reduce((s, q) => s + q.y, 0) / 6 };
     p.textSize(13); p.textAlign(p.CENTER, p.CENTER);
     shape.forEach((q, i) => {
-      const d = Math.hypot(q.x - mid.x, q.y - mid.y) || 1;
+      const at = letterAt(q);
       p.stroke(Chalk.board); p.strokeWeight(3); p.fill(i === 0 ? Chalk.yellow : Chalk.chalk);
-      p.text(LETTERS[i], X(q.x) + ((q.x - mid.x) / d) * 11, Y(q.y) - ((q.y - mid.y) / d) * 11);
+      p.text(LETTERS[i], at.x, at.y);
     });
     p.noStroke(); p.fill(Chalk.yellow); p.circle(X(shape[0].x), Y(shape[0].y), 7);
   };
