@@ -52,9 +52,9 @@ That's a line through the origin, since no distance takes no time. The slope is 
 
 ## Play with it
 
-[![Park planner, testing](../../../sims/park-planner/preview.png)](../../../sims/park-planner/index.html?mode=test)
+[![Park planner, testing](../../../sims/park-planner/preview.png)](../../../sims/park-planner/index.html?step=test)
 
-Open the sim: [Park planner: test](../../../sims/park-planner/index.html?mode=test)
+Open the sim: [Park planner: test](../../../sims/park-planner/index.html?step=test)
 
 1. Choose **3. Test**. Tap corners of squares to draw a walking route through your park, or use the route around the fence line. Read its length.
 2. Press **Time 5 walkers**. Five dots appear. Press it twice more. What shape is the cloud?

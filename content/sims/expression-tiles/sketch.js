@@ -1,0 +1,75 @@
+// content/sims/expression-tiles/sketch.js - build an expression from pieces, collect the like ones, and put numbers in for the letters.
+//
+// A blue bar is one x, a green bar is one y, a yellow square is 1. A bar's length is the number its letter stands for,
+// so the whole row's length is the expression's value: change x and every x bar changes together.
+
+const T = TilesModel;
+const GOALS = [{ x: 3, y: 0, 1: 2 }, { x: 2, y: 1, 1: 4 }, { x: 1, y: 2, 1: 0 }, { x: 4, y: 0, 1: 1 }, { x: 2, y: 2, 1: 3 }, { x: 0, y: 3, 1: 5 }];
+let tiles = ["x", "1", "x", "1", "1"], grouped = false, goal = 0, xs, ys, readouts;
+
+new p5((p) => {
+  window.addEventListener("chalk-theme-change", () => p.redraw());
+  let stage;
+  const say = (text) => { document.getElementById("say").textContent = text; };
+  const goalText = () => T.collected([...Array(GOALS[goal].x).fill("x"), ...Array(GOALS[goal].y).fill("y"), ...Array(GOALS[goal][1]).fill("1")]);
+
+  p.setup = () => {
+    stage = document.getElementById("stage");
+    p.createCanvas(600, 300).parent(stage);
+    if (SimKit.keepWords && !p.wordsFloor) SimKit.keepWords(p);
+    p.textFont("Helvetica");
+    p.noLoop();
+    document.getElementById("hint").textContent = "Add pieces to build an expression. A bar's length is the number its letter stands for.";
+    const modes = document.getElementById("modes");
+    for (const k of T.KINDS) SimKit.button(modes, { label: `Add ${k === "1" ? "a 1" : `an ${k}`.replace("an y", "a y")}`, onClick: () => { if (tiles.length < 14) tiles.push(k); else say("The row is full. Take a piece away first."); refresh(); } });
+    const controls = document.getElementById("controls");
+    SimKit.checkbox(controls, { label: "Collect like pieces", onChange: (on) => { grouped = on; refresh(); } });
+    xs = SimKit.slider(controls, { label: "x stands for", min: 0, max: 8, step: 1, value: 3, digits: 0, onChange: refresh });
+    ys = SimKit.slider(controls, { label: "y stands for", min: 0, max: 8, step: 1, value: 5, digits: 0, onChange: refresh });
+    const buttons = document.getElementById("buttons");
+    SimKit.button(buttons, { label: "Take away the last piece", onClick: () => { tiles.pop(); refresh(); } });
+    SimKit.button(buttons, { label: "Clear", onClick: () => { tiles = []; refresh(); } });
+    SimKit.button(buttons, { label: "New goal", onClick: () => { goal = (goal + 1) % GOALS.length; tiles = []; refresh(); } });
+    readouts = SimKit.readouts(document.getElementById("readouts"), { goal: "Goal", written: "Written out", collected: "Collected", value: "Its value" });
+    refresh();
+  };
+
+  function refresh() {
+    readouts.set("goal", `build ${goalText()}`);
+    readouts.set("written", T.written(tiles));
+    readouts.set("collected", T.collected(tiles));
+    readouts.set("value", T.worked(tiles, xs.value(), ys.value()));
+    say(T.same(tiles, GOALS[goal]) ? `That is ${goalText()}. However you order the pieces, it collects to the same thing.` : "");
+    SimKit.fit(p, stage, (stage.clientWidth || 800) < 600 ? 1.7 : 2.6);
+    p.redraw();
+  }
+  p.windowResized = refresh;
+
+  p.draw = () => {
+    p.background(Chalk.board);
+    const m = 14, order = grouped ? [...tiles].sort((a, b) => T.KINDS.indexOf(a) - T.KINDS.indexOf(b)) : tiles;
+    const len = (k) => (k === "x" ? xs.value() : k === "y" ? ys.value() : 1);
+    // One unit of length, so the longest row there can be still fits: wrap onto rows of at most `per` units
+    const total = order.reduce((s, k) => s + len(k), 0), rowsWanted = p.width < 480 ? 4 : 2;
+    const per = Math.max(12, Math.ceil(total / rowsWanted), ...order.map(len)), u = (p.width - 2 * m) / per, tall = Math.min(34, Math.max(20, u * 1.4));
+    let x = 0, row = 0;
+    const colors = { x: Chalk.blue, y: Chalk.green, 1: Chalk.yellow };
+    p.textAlign(p.CENTER, p.CENTER); p.textSize(14);
+    for (const k of order) {
+      const w = len(k);
+      if (x + w > per + 0.001) { x = 0; row++; }
+      const px = m + x * u, py = m + 6 + row * (tall + 12);
+      p.stroke(Chalk.board); p.strokeWeight(2); p.fill(colors[k]);
+      // A letter that stands for 0 still shows, as a sliver, so the piece doesn't vanish
+      p.rect(px, py, Math.max(w * u, 5), tall, 4);
+      if (w * u >= 14) { p.noStroke(); p.fill(Chalk.board); p.text(k, px + (w * u) / 2, py + tall / 2); }
+      x += Math.max(w, 5 / u);
+    }
+    if (!order.length) { p.noStroke(); p.fill(Chalk.dim); p.textAlign(p.LEFT, p.TOP); p.text("No pieces yet.", m, m + 6); }
+    // The whole length, as a ruler line underneath
+    const base = p.height - 34;
+    p.stroke(Chalk.dim); p.strokeWeight(1.5); p.line(m, base, p.width - m, base);
+    p.noStroke(); p.fill(Chalk.chalk); p.textAlign(p.LEFT, p.TOP); p.textSize(13);
+    p.text(`Total length: ${T.value(tiles, xs.value(), ys.value())}   (x is ${xs.value()}, y is ${ys.value()})`, m, base + 8);
+  };
+});

@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:600af69791febeda5827c8579b39eb88f95dba49f896175f22d892a09355f0c1",
+  "version": "sha256:b999f99aaf266b6e9c62a21770d670b49ac6c24408657584301d72df9069895e",
   "units": [
     {
       "id": "math.number-sense",
@@ -316,6 +316,63 @@
         "logic-and-circuits.gates-from-transistors.transistor-as-a-switch",
         "logic-and-circuits.gates-from-transistors.making-not",
         "logic-and-circuits.gates-from-transistors.making-and"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.taking-away",
+      "title": "Taking away (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.taking-away.numbers-below-zero",
+        "logic-and-circuits.taking-away.subtracting-with-an-adder",
+        "logic-and-circuits.taking-away.two-flags-zero-and-carry"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.choosing",
+      "title": "Choosing (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.choosing.multiplexer",
+        "logic-and-circuits.choosing.decoder",
+        "logic-and-circuits.choosing.alu"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.keeping-time",
+      "title": "Remembering and keeping time (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.keeping-time.d-latch",
+        "logic-and-circuits.keeping-time.clock-and-flip-flop",
+        "logic-and-circuits.keeping-time.register",
+        "logic-and-circuits.keeping-time.counter"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.memory",
+      "title": "Memory (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.memory.sixteen-bytes"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.the-bus",
+      "title": "The bus (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.the-bus.one-sender",
+        "logic-and-circuits.the-bus.moving-a-byte"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.the-machine",
+      "title": "The machine (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.the-machine.fetch",
+        "logic-and-circuits.the-machine.instructions-are-numbers",
+        "logic-and-circuits.the-machine.steps-and-control-signals",
+        "logic-and-circuits.the-machine.jumps-and-flags",
+        "logic-and-circuits.the-machine.put-the-machine-together",
+        "logic-and-circuits.the-machine.your-first-program-in-binary",
+        "logic-and-circuits.the-machine.write-your-own-program",
+        "logic-and-circuits.the-machine.assembler"
       ]
     },
     {

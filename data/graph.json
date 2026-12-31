@@ -1597,6 +1597,291 @@
       "href": "tracks/logic-and-circuits/07-gates-from-transistors/03-making-and"
     },
     {
+      "id": "unit.logic-and-circuits.taking-away",
+      "type": "unit",
+      "label": "taking-away"
+    },
+    {
+      "id": "logic-and-circuits.taking-away.numbers-below-zero",
+      "type": "lesson",
+      "label": "Numbers below zero",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "taking-away",
+      "summary": "Read four bits as a number that can be negative, and make the opposite of any number by flipping its bits and adding one.",
+      "href": "tracks/logic-and-circuits/07-taking-away/01-numbers-below-zero"
+    },
+    {
+      "id": "sim.take-away",
+      "type": "sim",
+      "label": "take-away",
+      "href": "sims/take-away/index.html"
+    },
+    {
+      "id": "logic-and-circuits.taking-away.subtracting-with-an-adder",
+      "type": "lesson",
+      "label": "Subtracting with an adder",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "taking-away",
+      "summary": "Turn A − B into an addition by flipping every bit of B and setting the carry in to 1, with one switch and four XOR gates.",
+      "href": "tracks/logic-and-circuits/07-taking-away/02-subtracting-with-an-adder"
+    },
+    {
+      "id": "logic-and-circuits.taking-away.two-flags-zero-and-carry",
+      "type": "lesson",
+      "label": "Two flags: zero and carry",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "taking-away",
+      "summary": "Read the zero and carry wires of the adder to tell, without looking at the answer, whether two numbers are equal and which is larger.",
+      "href": "tracks/logic-and-circuits/07-taking-away/03-two-flags-zero-and-carry"
+    },
+    {
+      "id": "unit.logic-and-circuits.choosing",
+      "type": "unit",
+      "label": "choosing"
+    },
+    {
+      "id": "logic-and-circuits.choosing.multiplexer",
+      "type": "lesson",
+      "label": "The multiplexer: picking one input",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "choosing",
+      "summary": "Build a circuit from AND, OR and NOT that lets one of its inputs through, chosen by a select bit, and widen it to four inputs.",
+      "href": "tracks/logic-and-circuits/08-choosing/01-the-multiplexer"
+    },
+    {
+      "id": "sim.logic-parts",
+      "type": "sim",
+      "label": "logic-parts",
+      "href": "sims/logic-parts/index.html"
+    },
+    {
+      "id": "logic-and-circuits.choosing.decoder",
+      "type": "lesson",
+      "label": "The decoder: one line out of many",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "choosing",
+      "summary": "Turn a binary number into exactly one live wire, and build each output line from one AND gate and some NOT gates.",
+      "href": "tracks/logic-and-circuits/08-choosing/02-the-decoder"
+    },
+    {
+      "id": "logic-and-circuits.choosing.alu",
+      "type": "lesson",
+      "label": "The ALU: one part that adds, subtracts and reports",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "choosing",
+      "summary": "Treat the adder, its subtract switch and its two flags as one part with two number inputs, one control wire, an answer and two flags.",
+      "href": "tracks/logic-and-circuits/08-choosing/03-the-alu"
+    },
+    {
+      "id": "unit.logic-and-circuits.keeping-time",
+      "type": "unit",
+      "label": "keeping-time"
+    },
+    {
+      "id": "logic-and-circuits.keeping-time.d-latch",
+      "type": "lesson",
+      "label": "The D latch: what to store, and when",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "keeping-time",
+      "summary": "Put two AND gates and a NOT gate in front of the SR latch, so one wire carries the bit to remember and another says when to take it.",
+      "href": "tracks/logic-and-circuits/09-keeping-time/01-the-d-latch"
+    },
+    {
+      "id": "logic-and-circuits.keeping-time.clock-and-flip-flop",
+      "type": "lesson",
+      "label": "The clock and the flip-flop",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "keeping-time",
+      "summary": "Use a clock wire to give a whole circuit one shared moment, and a flip-flop to take a bit at that moment and at no other time.",
+      "href": "tracks/logic-and-circuits/09-keeping-time/02-the-clock-and-the-flip-flop"
+    },
+    {
+      "id": "logic-and-circuits.keeping-time.register",
+      "type": "lesson",
+      "label": "The register: holding a byte",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "keeping-time",
+      "summary": "Line up eight flip-flops on one clock, add an in signal, and hold one byte until the register is told to take a new one.",
+      "href": "tracks/logic-and-circuits/09-keeping-time/03-the-register"
+    },
+    {
+      "id": "logic-and-circuits.keeping-time.counter",
+      "type": "lesson",
+      "label": "The counter: a register that counts",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "keeping-time",
+      "summary": "Feed a register its own value plus one, so it counts ticks, and keep its in signal so it can still be given a new number.",
+      "href": "tracks/logic-and-circuits/09-keeping-time/04-the-counter"
+    },
+    {
+      "id": "unit.logic-and-circuits.memory",
+      "type": "unit",
+      "label": "memory"
+    },
+    {
+      "id": "logic-and-circuits.memory.sixteen-bytes",
+      "type": "lesson",
+      "label": "Memory: sixteen bytes and an address",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "memory",
+      "summary": "Line up sixteen registers, pick one with a four-bit address and a decoder, and read or store one byte at a time.",
+      "href": "tracks/logic-and-circuits/10-memory/01-sixteen-bytes-and-an-address"
+    },
+    {
+      "id": "unit.logic-and-circuits.the-bus",
+      "type": "unit",
+      "label": "the-bus"
+    },
+    {
+      "id": "logic-and-circuits.the-bus.one-sender",
+      "type": "lesson",
+      "label": "The bus: one sender at a time",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "the-bus",
+      "summary": "Join every part of the computer to one shared set of eight wires, and use out signals so that only one part puts its byte there at a time.",
+      "href": "tracks/logic-and-circuits/11-the-bus/01-one-sender-at-a-time"
+    },
+    {
+      "id": "logic-and-circuits.the-bus.moving-a-byte",
+      "type": "lesson",
+      "label": "Moving a byte across the bus",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "the-bus",
+      "summary": "Copy a byte from one register to another by hand: one out signal, one in signal, one tick.",
+      "href": "tracks/logic-and-circuits/11-the-bus/02-moving-a-byte"
+    },
+    {
+      "id": "unit.logic-and-circuits.the-machine",
+      "type": "unit",
+      "label": "the-machine"
+    },
+    {
+      "id": "logic-and-circuits.the-machine.fetch",
+      "type": "lesson",
+      "label": "Fetch: how a computer finds its next instruction",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Follow the program counter as it sends an address to memory and an instruction comes back, two clock ticks at a time.",
+      "href": "tracks/logic-and-circuits/12-the-machine/01-fetch"
+    },
+    {
+      "id": "sim.the-machine",
+      "type": "sim",
+      "label": "the-machine",
+      "href": "sims/the-machine/index.html"
+    },
+    {
+      "id": "logic-and-circuits.the-machine.instructions-are-numbers",
+      "type": "lesson",
+      "label": "Instructions are numbers",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Split a byte into what to do and where, and read it as an instruction the way the machine does.",
+      "href": "tracks/logic-and-circuits/12-the-machine/02-instructions-are-numbers"
+    },
+    {
+      "id": "logic-and-circuits.the-machine.steps-and-control-signals",
+      "type": "lesson",
+      "label": "Steps and control signals",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Carry out an instruction by hand, one clock tick at a time, by choosing which parts send and which parts take.",
+      "href": "tracks/logic-and-circuits/12-the-machine/03-steps-and-control-signals"
+    },
+    {
+      "id": "logic-and-circuits.the-machine.jumps-and-flags",
+      "type": "lesson",
+      "label": "Jumps and flags",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Trace a program that goes back, repeats, and stops by itself, and say what the program counter and the zero flag do at each jump.",
+      "href": "tracks/logic-and-circuits/12-the-machine/04-jumps-and-flags"
+    },
+    {
+      "id": "logic-and-circuits.the-machine.put-the-machine-together",
+      "type": "lesson",
+      "label": "Put the machine together",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Build the whole computer from a counter, registers, memory, an ALU and two flip-flops, and find a missing part from what the machine fails to do.",
+      "href": "tracks/logic-and-circuits/12-the-machine/05-put-the-machine-together"
+    },
+    {
+      "id": "logic-and-circuits.the-machine.your-first-program-in-binary",
+      "type": "lesson",
+      "label": "Your first program in binary",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Plan a short program, turn each instruction into a byte, enter the bytes in memory, and watch the machine run what you wrote.",
+      "href": "tracks/logic-and-circuits/12-the-machine/06-your-first-program-in-binary"
+    },
+    {
+      "id": "logic-and-circuits.the-machine.write-your-own-program",
+      "type": "lesson",
+      "label": "Write your own program",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Write programs that loop and decide, test them, and fix them by finding the first thing that went wrong.",
+      "href": "tracks/logic-and-circuits/12-the-machine/07-write-your-own-program"
+    },
+    {
+      "id": "logic-and-circuits.the-machine.assembler",
+      "type": "lesson",
+      "label": "An assembler: words in, bytes out",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Write the machine's programs as words and names, and let an assembler do the lookups and the address counting you have been doing by hand.",
+      "href": "tracks/logic-and-circuits/12-the-machine/08-an-assembler"
+    },
+    {
+      "id": "sim.assembler",
+      "type": "sim",
+      "label": "assembler",
+      "href": "sims/assembler/index.html"
+    },
+    {
       "id": "track.math",
       "type": "track",
       "label": "math"
@@ -1817,6 +2102,12 @@
       "href": "sims/number-line-walk/index.html"
     },
     {
+      "id": "sim.thermometers",
+      "type": "sim",
+      "label": "thermometers",
+      "href": "sims/thermometers/index.html"
+    },
+    {
       "id": "math.negative-numbers.adding-negatives",
       "type": "lesson",
       "label": "Adding negative numbers",
@@ -1908,6 +2199,12 @@
       "unit": "expressions-and-equations",
       "summary": "Write an expression with a variable, find its value and collect like terms.",
       "href": "tracks/math/06-expressions-and-equations/01-letters-for-numbers"
+    },
+    {
+      "id": "sim.expression-tiles",
+      "type": "sim",
+      "label": "expression-tiles",
+      "href": "sims/expression-tiles/index.html"
     },
     {
       "id": "math.expressions-and-equations.keeping-the-balance",
@@ -2194,6 +2491,12 @@
       "href": "tracks/math/09-data-and-chance/01-averages"
     },
     {
+      "id": "sim.level-the-cups",
+      "type": "sim",
+      "label": "level-the-cups",
+      "href": "sims/level-the-cups/index.html"
+    },
+    {
       "id": "math.data-and-chance.charts",
       "type": "lesson",
       "label": "Charts that tell the truth",
@@ -2203,6 +2506,12 @@
       "unit": "data-and-chance",
       "summary": "Choose, read and question bar charts, dot plots and line graphs.",
       "href": "tracks/math/09-data-and-chance/02-charts"
+    },
+    {
+      "id": "sim.spread",
+      "type": "sim",
+      "label": "spread",
+      "href": "sims/spread/index.html"
     },
     {
       "id": "math.data-and-chance.chance",
@@ -2231,12 +2540,6 @@
       "unit": "data-and-chance",
       "summary": "Describe how spread out a set of numbers is, draw it as a box plot, and spot a value that doesn't belong.",
       "href": "tracks/math/09-data-and-chance/04-median-spread-and-box-plots"
-    },
-    {
-      "id": "sim.spread",
-      "type": "sim",
-      "label": "spread",
-      "href": "sims/spread/index.html"
     },
     {
       "id": "math.data-and-chance.scatter-plots-and-lines-of-fit",
@@ -4963,6 +5266,361 @@
       "type": "uses-sim"
     },
     {
+      "source": "unit.logic-and-circuits.taking-away",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.numbers-below-zero",
+      "target": "unit.logic-and-circuits.taking-away",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.a-machine-that-adds.four-bit-adder",
+      "target": "logic-and-circuits.taking-away.numbers-below-zero",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.numbers-below-zero",
+      "target": "sim.take-away",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.subtracting-with-an-adder",
+      "target": "unit.logic-and-circuits.taking-away",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.numbers-below-zero",
+      "target": "logic-and-circuits.taking-away.subtracting-with-an-adder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.subtracting-with-an-adder",
+      "target": "sim.take-away",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.two-flags-zero-and-carry",
+      "target": "unit.logic-and-circuits.taking-away",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.subtracting-with-an-adder",
+      "target": "logic-and-circuits.taking-away.two-flags-zero-and-carry",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.two-flags-zero-and-carry",
+      "target": "sim.take-away",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.logic-and-circuits.choosing",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.choosing.multiplexer",
+      "target": "unit.logic-and-circuits.choosing",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.two-flags-zero-and-carry",
+      "target": "logic-and-circuits.choosing.multiplexer",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.multiplexer",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.choosing.decoder",
+      "target": "unit.logic-and-circuits.choosing",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.choosing.multiplexer",
+      "target": "logic-and-circuits.choosing.decoder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.decoder",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.choosing.alu",
+      "target": "unit.logic-and-circuits.choosing",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.choosing.decoder",
+      "target": "logic-and-circuits.choosing.alu",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.alu",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.logic-and-circuits.keeping-time",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.d-latch",
+      "target": "unit.logic-and-circuits.keeping-time",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.choosing.alu",
+      "target": "logic-and-circuits.keeping-time.d-latch",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.remembering.sr-latch",
+      "target": "logic-and-circuits.keeping-time.d-latch",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.d-latch",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.clock-and-flip-flop",
+      "target": "unit.logic-and-circuits.keeping-time",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.d-latch",
+      "target": "logic-and-circuits.keeping-time.clock-and-flip-flop",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.clock-and-flip-flop",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.register",
+      "target": "unit.logic-and-circuits.keeping-time",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.clock-and-flip-flop",
+      "target": "logic-and-circuits.keeping-time.register",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.register",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.counter",
+      "target": "unit.logic-and-circuits.keeping-time",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.register",
+      "target": "logic-and-circuits.keeping-time.counter",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.counter",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.logic-and-circuits.memory",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.memory.sixteen-bytes",
+      "target": "unit.logic-and-circuits.memory",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.counter",
+      "target": "logic-and-circuits.memory.sixteen-bytes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.decoder",
+      "target": "logic-and-circuits.memory.sixteen-bytes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.memory.sixteen-bytes",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.logic-and-circuits.the-bus",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-bus.one-sender",
+      "target": "unit.logic-and-circuits.the-bus",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.memory.sixteen-bytes",
+      "target": "logic-and-circuits.the-bus.one-sender",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-bus.one-sender",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.the-bus.moving-a-byte",
+      "target": "unit.logic-and-circuits.the-bus",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-bus.one-sender",
+      "target": "logic-and-circuits.the-bus.moving-a-byte",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-bus.moving-a-byte",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.logic-and-circuits.the-machine",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.fetch",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-bus.moving-a-byte",
+      "target": "logic-and-circuits.the-machine.fetch",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.fetch",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.instructions-are-numbers",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.fetch",
+      "target": "logic-and-circuits.the-machine.instructions-are-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.instructions-are-numbers",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.steps-and-control-signals",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.instructions-are-numbers",
+      "target": "logic-and-circuits.the-machine.steps-and-control-signals",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.steps-and-control-signals",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.jumps-and-flags",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.steps-and-control-signals",
+      "target": "logic-and-circuits.the-machine.jumps-and-flags",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.jumps-and-flags",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.put-the-machine-together",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.jumps-and-flags",
+      "target": "logic-and-circuits.the-machine.put-the-machine-together",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.put-the-machine-together",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.your-first-program-in-binary",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.put-the-machine-together",
+      "target": "logic-and-circuits.the-machine.your-first-program-in-binary",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.your-first-program-in-binary",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.write-your-own-program",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.your-first-program-in-binary",
+      "target": "logic-and-circuits.the-machine.write-your-own-program",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.write-your-own-program",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.assembler",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.write-your-own-program",
+      "target": "logic-and-circuits.the-machine.assembler",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.assembler",
+      "target": "sim.assembler",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.math.number-sense",
       "target": "track.math",
       "type": "part-of"
@@ -5223,6 +5881,11 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.negative-numbers.below-zero",
+      "target": "sim.thermometers",
+      "type": "uses-sim"
+    },
+    {
       "source": "math.negative-numbers.adding-negatives",
       "target": "unit.math.negative-numbers",
       "type": "part-of"
@@ -5321,6 +5984,11 @@
       "source": "math.expressions-and-equations.letters-for-numbers",
       "target": "unit.math.expressions-and-equations",
       "type": "part-of"
+    },
+    {
+      "source": "math.expressions-and-equations.letters-for-numbers",
+      "target": "sim.expression-tiles",
+      "type": "uses-sim"
     },
     {
       "source": "math.expressions-and-equations.keeping-the-balance",
@@ -5648,6 +6316,11 @@
       "type": "part-of"
     },
     {
+      "source": "math.data-and-chance.averages",
+      "target": "sim.level-the-cups",
+      "type": "uses-sim"
+    },
+    {
       "source": "math.data-and-chance.charts",
       "target": "unit.math.data-and-chance",
       "type": "part-of"
@@ -5656,6 +6329,11 @@
       "source": "math.data-and-chance.averages",
       "target": "math.data-and-chance.charts",
       "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.charts",
+      "target": "sim.spread",
+      "type": "uses-sim"
     },
     {
       "source": "math.data-and-chance.chance",

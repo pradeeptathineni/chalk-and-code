@@ -64,7 +64,7 @@ The digits 1, 2, 4 land above the hundreds, tens, and ones: 124.
 Open the sim: [Sharing and grouping](../../../sims/sharing-and-grouping/index.html?mode=chunks)
 
 Try this:
-1. Divide 868 by 7 using as **few** presses as you can. Then press **Start over** and do it a slower way. Is the answer the same?
+1. Divide 868 by 7 using as few presses as you can. Then press **Start over** and do it a slower way. Is the answer the same?
 2. Set 500 and 6. Estimate first: more or less than 100? Then divide. What is left at the end, and why can't you take another group?
 3. Set a number below 70 with a group size of 7. Why does **Take 10 groups** refuse?
 

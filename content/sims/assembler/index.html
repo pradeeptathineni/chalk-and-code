@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Assembler: a program in words, turned into bytes</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      /* The program is typed, so it needs a text box: the board's own colors, and letters of one width so columns line up */
+      #source { display: block; width: 100%; max-width: 620px; box-sizing: border-box; min-height: 16.5em; padding: 0.6em 0.7em; font: 1rem/1.45 ui-monospace, Menlo, Consolas, monospace; color: var(--chalk, #f4f1e8); background: var(--board, #1f2f28); border: 2px solid var(--chalk-dim, #aab8b0); border-radius: 10px; resize: vertical; }
+      #source:focus-visible { outline: 3px solid var(--chalk-yellow, #f2d46b); outline-offset: 2px; }
+      label[for="source"] { display: block; margin: 0.4em 0; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1 id="title">Assembler: a program in words, turned into bytes</h1>
+      <p class="hint" id="hint">Write one instruction on each line. The assembler turns every line into its byte and shows memory below. A number alone is data, <b>at 14</b> moves to address 14, a word with a colon names a line, and anything after a semicolon is a note.</p>
+      <label for="source">Your program</label>
+      <textarea id="source" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" wrap="off"></textarea>
+      <div class="buttons" id="buttons"></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+      <div class="stage" id="stage"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="../the-machine/machine.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>
