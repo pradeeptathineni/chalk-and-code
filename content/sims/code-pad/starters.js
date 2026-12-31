@@ -517,6 +517,37 @@ screen.mainloop()
     done: "Keys, movement, touching, score. You have every piece of the catching game, and of your own.",
   },
 
+  "ai-check": {
+    title: "Code pad: check the assistant's work",
+    task: "An AI assistant wrote median and said it works. Its one test passes. Write tests that find what is wrong, then fix it.",
+    code: `def median(numbers):
+    """Return the middle value of a list of numbers."""
+    middle = len(numbers) // 2
+    return numbers[middle]
+
+
+def test_three_numbers():
+    assert median([1, 2, 3]) == 2
+
+
+# Your tests go here. Try a list that is out of order, and a list with an even number of items.
+
+
+scores = [3, 1, 2]
+print(median(scores))
+print(scores)
+`,
+    checks: [
+      { say: "median([3, 1, 2]) gives 2: the middle by size, not by position.", call: "median", args: [[3, 1, 2]], want: 2 },
+      { say: "median([1, 2, 3, 4]) gives 2.5: halfway between the middle two.", call: "median", args: [[1, 2, 3, 4]], want: 2.5 },
+      { say: "median([5]) gives 5.", call: "median", args: [[5]], want: 5 },
+      { say: "The list it was given is left in the order it came in.", prints: "\\n\\[3, 1, 2\\]\\n$" },
+      { say: "There are at least three tests.", has: "(^def test_\\w+\\s*\\([\\s\\S]*){3}" },
+      { say: "Every test passes.", tests: true },
+    ],
+    done: "The code looked right, came with a confident note, and was wrong in two ways. Your tests found both. That is how to use an assistant.",
+  },
+
   project: {
     title: "Your own program",
     task: "Build your program here. It needs a main function, at least three other functions, and tests that pass. Keep a copy when it works.",

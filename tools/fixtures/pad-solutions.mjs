@@ -364,4 +364,29 @@ screen.listen()
 frame()
 screen.mainloop()
 `,
+  "ai-check": `def median(numbers):
+    """Return the middle value of a list of numbers."""
+    ordered = sorted(numbers)
+    middle = len(ordered) // 2
+    if len(ordered) % 2 == 1:
+        return ordered[middle]
+    return (ordered[middle - 1] + ordered[middle]) / 2
+
+
+def test_three_numbers():
+    assert median([1, 2, 3]) == 2
+
+
+def test_out_of_order():
+    assert median([3, 1, 2]) == 2
+
+
+def test_even_count():
+    assert median([1, 2, 3, 4]) == 2.5
+
+
+scores = [3, 1, 2]
+print(median(scores))
+print(scores)
+`,
 };

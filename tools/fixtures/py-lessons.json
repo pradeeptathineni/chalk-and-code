@@ -337,7 +337,7 @@
   "n": 1,
   "src": "import random\n\nprint(random.randint(1, 6))\n",
   "typed": [],
-  "out": "3\n",
+  "out": "6\n",
   "err": "",
   "random": true
  },
@@ -1330,6 +1330,33 @@
   "src": "def clamp(x, low, high):\n    if x < low:\n        return low\n    if x > high:\n        return high\n    return x\n\ndef test_clamp():\n    assert clamp(5, 0, 10) == 5\n    assert clamp(-3, 0, 10) == 0\n    assert clamp(99, 0, 10) == 10\n\ntest_clamp()\nprint(clamp(250, -180, 180))\n",
   "typed": [],
   "out": "180\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/12-a-programmers-tools/05-ai-assistants.md",
+  "n": 0,
+  "src": "def median(numbers):\n    middle = len(numbers) // 2\n    return numbers[middle]\n\nprint(median([1, 2, 3]))\n",
+  "typed": [],
+  "out": "2\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/12-a-programmers-tools/05-ai-assistants.md",
+  "n": 1,
+  "src": "def is_strong(password):\n    has_digit = False\n    for letter in password:\n        if letter.isdigit():\n            has_digit = True\n    return len(password) >= 8 and has_digit\n\ndef test_long_with_digit():\n    assert is_strong(\"chalkboard7\")\n\ndef test_too_short():\n    assert not is_strong(\"abc1\")\n\ndef test_no_digit():\n    assert not is_strong(\"chalkboard\")\n\ndef test_exactly_eight():\n    assert is_strong(\"abcdefg1\")\n\ndef test_empty():\n    assert not is_strong(\"\")\n\ntest_long_with_digit()\ntest_too_short()\ntest_no_digit()\ntest_exactly_eight()\ntest_empty()\nprint(\"all passed\")\n",
+  "typed": [],
+  "out": "all passed\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/12-a-programmers-tools/05-ai-assistants.md",
+  "n": 2,
+  "src": "def largest(numbers):\n    best = numbers[0]\n    for n in numbers:\n        if n > best:\n            best = n\n    return best\n\ndef test_ordinary():\n    assert largest([3, 9, 2]) == 9\n\ndef test_all_negative():\n    assert largest([-5, -2, -9]) == -2\n\ntest_ordinary()\ntest_all_negative()\nprint(\"all passed\")\n",
+  "typed": [],
+  "out": "all passed\n",
   "err": "",
   "random": false
  },
