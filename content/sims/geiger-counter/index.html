@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Geiger counter</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      /* Nothing below the picture may change height while it runs: the page around it must not jump */
+      #say { margin: 6px 0 0; min-height: 2.9em; }
+      .pick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 6px 0; }
+      .pick label { display: inline-flex; align-items: center; gap: 6px; font-size: 0.95rem; }
+      .pick select { font: inherit; padding: 4px 8px; border-radius: 8px; background: var(--board); color: var(--chalk); border: 1px solid var(--chalk-dim); max-width: 100%; }
+      table { border-collapse: collapse; width: 100%; font-size: 0.9rem; margin-top: 8px; table-layout: fixed; }
+      th, td { text-align: left; padding: 3px 6px; border-bottom: 1px solid var(--board-line); overflow-wrap: anywhere; }
+      th { color: var(--chalk-dim); font-weight: 500; }
+      td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+      #log { min-height: 15.5em; }
+      #guess { border: 1px solid var(--board-line); border-radius: 10px; padding: 8px 12px; margin-top: 10px; }
+      #guess h2 { font-size: 1rem; margin: 0 0 4px; }
+      #verdict { margin: 6px 0 0; min-height: 2.8em; }
+      @media (max-width: 560px) { #say { min-height: 7.2em; } .readouts { display: grid; grid-template-columns: 1fr; } .wide { display: none; } #verdict { min-height: 5.6em; } }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>The Geiger counter</h1>
+      <p class="hint">A counter clicks once for each bit of radiation that gets into its tube. Choose a source, a distance, and something to put in the way, then count for a set time. Count with nothing there first: the room is never silent.</p>
+      <div class="pick" id="pick"></div>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <div class="controls" id="controls"></div>
+      <div id="log">
+        <table aria-label="Counts so far">
+          <thead><tr><th>Source</th><th class="n">cm</th><th>In the way</th><th class="n wide">Seconds</th><th class="n">Counts</th><th class="n">A minute</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <section id="guess" aria-labelledby="guess-title">
+        <h2 id="guess-title">What does the mystery source give out?</h2>
+        <div class="pick" id="kinds"></div>
+        <div class="pick buttons" id="judge"></div>
+        <p class="hint" id="verdict" aria-live="polite"></p>
+      </section>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="../field-kit/model.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

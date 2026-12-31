@@ -697,7 +697,19 @@
       "lessons": [
         "invisible-world.radioactivity.unstable-atoms",
         "invisible-world.radioactivity.half-life",
-        "invisible-world.radioactivity.living-with-radiation"
+        "invisible-world.radioactivity.living-with-radiation",
+        "invisible-world.radioactivity.the-cloud-chamber",
+        "invisible-world.radioactivity.the-geiger-counter",
+        "invisible-world.radioactivity.splitting-and-joining-atoms"
+      ]
+    },
+    {
+      "id": "invisible-world.seeing-inside",
+      "title": "Seeing inside (The invisible world)",
+      "lessons": [
+        "invisible-world.seeing-inside.x-ray-shadows",
+        "invisible-world.seeing-inside.a-picture-from-echoes",
+        "invisible-world.seeing-inside.listening-to-water"
       ]
     },
     {

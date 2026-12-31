@@ -118,6 +118,7 @@ Radon is a radioactive gas from rocks and soil that can collect in low, closed s
 
 ## Where this goes next
 
+- The instruments that make radiation show itself: [The cloud chamber](./04-the-cloud-chamber.md) and [The Geiger counter](./05-the-geiger-counter.md)
 - [The light we can't see](../04-light-we-cant-see/index.md), for gamma rays as part of the spectrum
 - [Electricity and electronics](../../electricity/index.md)
 

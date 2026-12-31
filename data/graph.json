@@ -1891,6 +1891,57 @@
       "href": "tracks/invisible-world/10-radioactivity/03-living-with-radiation"
     },
     {
+      "id": "invisible-world.radioactivity.the-cloud-chamber",
+      "type": "lesson",
+      "label": "The cloud chamber: the trail a single particle leaves",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "radioactivity",
+      "summary": "Explain how a cloud chamber makes the path of one charged particle visible, and tell alpha, beta, and particles from space apart by their tracks.",
+      "href": "tracks/invisible-world/10-radioactivity/04-the-cloud-chamber"
+    },
+    {
+      "id": "sim.cloud-chamber",
+      "type": "sim",
+      "label": "cloud-chamber",
+      "href": "sims/cloud-chamber/index.html"
+    },
+    {
+      "id": "invisible-world.radioactivity.the-geiger-counter",
+      "type": "lesson",
+      "label": "The Geiger counter: counting what you can't see",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "radioactivity",
+      "summary": "Use a count, a background count, distance, and shields to say how much radiation a source gives and of which kind, and say how far to trust a count.",
+      "href": "tracks/invisible-world/10-radioactivity/05-the-geiger-counter"
+    },
+    {
+      "id": "sim.geiger-counter",
+      "type": "sim",
+      "label": "geiger-counter",
+      "href": "sims/geiger-counter/index.html"
+    },
+    {
+      "id": "invisible-world.radioactivity.splitting-and-joining-atoms",
+      "type": "lesson",
+      "label": "Splitting and joining atoms: chain reactions and the Sun",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "radioactivity",
+      "summary": "Explain how splitting a heavy nucleus can set off a chain reaction, what decides whether it dies, holds, or runs away, and how joining light nuclei powers the Sun.",
+      "href": "tracks/invisible-world/10-radioactivity/06-splitting-and-joining-atoms"
+    },
+    {
+      "id": "sim.chain-reaction",
+      "type": "sim",
+      "label": "chain-reaction",
+      "href": "sims/chain-reaction/index.html"
+    },
+    {
       "id": "unit.invisible-world.lenses",
       "type": "unit",
       "label": "lenses"
@@ -1961,6 +2012,50 @@
       "type": "sim",
       "label": "spectroscope",
       "href": "sims/spectroscope/index.html"
+    },
+    {
+      "id": "unit.invisible-world.seeing-inside",
+      "type": "unit",
+      "label": "seeing-inside"
+    },
+    {
+      "id": "invisible-world.seeing-inside.x-ray-shadows",
+      "type": "lesson",
+      "label": "X-ray shadows: from one picture to a slice",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "seeing-inside",
+      "summary": "Explain an X-ray picture as a shadow, say what a single shadow can't tell you, and show how shadows from many sides add up to a slice through the body.",
+      "href": "tracks/invisible-world/12-seeing-inside/01-x-ray-shadows"
+    },
+    {
+      "id": "sim.see-inside",
+      "type": "sim",
+      "label": "see-inside",
+      "href": "sims/see-inside/index.html"
+    },
+    {
+      "id": "invisible-world.seeing-inside.a-picture-from-echoes",
+      "type": "lesson",
+      "label": "A picture from echoes",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "seeing-inside",
+      "summary": "Explain how an ultrasound scanner turns the timing of echoes into a picture, work out a depth from an echo time, and say why a higher pitch sees finer detail but not as deep.",
+      "href": "tracks/invisible-world/12-seeing-inside/02-a-picture-from-echoes"
+    },
+    {
+      "id": "invisible-world.seeing-inside.listening-to-water",
+      "type": "lesson",
+      "label": "MRI: listening to water",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "seeing-inside",
+      "summary": "Explain how an MRI scanner uses a strong magnet and a radio to find where the water in a body is, and why the pitch of the answer tells the place it came from.",
+      "href": "tracks/invisible-world/12-seeing-inside/03-listening-to-water"
     },
     {
       "id": "unit.invisible-world.the-evidence-file",
@@ -7027,6 +7122,51 @@
       "type": "uses-sim"
     },
     {
+      "source": "invisible-world.radioactivity.the-cloud-chamber",
+      "target": "unit.invisible-world.radioactivity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.radioactivity.unstable-atoms",
+      "target": "invisible-world.radioactivity.the-cloud-chamber",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.radioactivity.the-cloud-chamber",
+      "target": "sim.cloud-chamber",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.radioactivity.the-geiger-counter",
+      "target": "unit.invisible-world.radioactivity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.radioactivity.living-with-radiation",
+      "target": "invisible-world.radioactivity.the-geiger-counter",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.radioactivity.the-geiger-counter",
+      "target": "sim.geiger-counter",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.radioactivity.splitting-and-joining-atoms",
+      "target": "unit.invisible-world.radioactivity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.radioactivity.half-life",
+      "target": "invisible-world.radioactivity.splitting-and-joining-atoms",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.radioactivity.splitting-and-joining-atoms",
+      "target": "sim.chain-reaction",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.invisible-world.lenses",
       "target": "track.invisible-world",
       "type": "part-of"
@@ -7109,6 +7249,56 @@
     {
       "source": "invisible-world.lenses.the-spectroscope",
       "target": "sim.spectroscope",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.invisible-world.seeing-inside",
+      "target": "track.invisible-world",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.seeing-inside.x-ray-shadows",
+      "target": "unit.invisible-world.seeing-inside",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.radioactivity.the-geiger-counter",
+      "target": "invisible-world.seeing-inside.x-ray-shadows",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.seeing-inside.x-ray-shadows",
+      "target": "sim.see-inside",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.seeing-inside.a-picture-from-echoes",
+      "target": "unit.invisible-world.seeing-inside",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.sound-you-cant-hear.ultrasound",
+      "target": "invisible-world.seeing-inside.a-picture-from-echoes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.seeing-inside.a-picture-from-echoes",
+      "target": "sim.see-inside",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.seeing-inside.listening-to-water",
+      "target": "unit.invisible-world.seeing-inside",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.seeing-inside.x-ray-shadows",
+      "target": "invisible-world.seeing-inside.listening-to-water",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.seeing-inside.listening-to-water",
+      "target": "sim.see-inside",
       "type": "uses-sim"
     },
     {
