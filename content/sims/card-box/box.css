@@ -13,3 +13,4 @@
 .safe textarea { font: inherit; font-size: 16px; inline-size: 100%; box-sizing: border-box; border-radius: 8px; border: 1px solid var(--chalk-dim); background: transparent; color: var(--chalk); padding: 6px 10px; min-block-size: 44px; resize: vertical; }
 .safe input[type="text"] { inline-size: 100%; box-sizing: border-box; }
 .safe li.cardrow { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center; border-top: 1px solid var(--board-line, #2b4237); padding-top: 6px; overflow-wrap: anywhere; }
+.safe #cards, .safe #where { max-block-size: 24rem; overflow-y: auto; padding-inline-end: 4px; }
