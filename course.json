@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:7e8e320b171ea47181e01901529d8882083f646e50bcea5c53894a98b1cdeca5",
+  "version": "sha256:f3eff4a9cf733ca009aaf1135e1859c814084f35f2d8dd14c40dacc68b393eda",
   "units": [
     {
       "id": "math.number-sense",
@@ -661,7 +661,8 @@
         "invisible-world.light-we-cant-see.ultraviolet-and-beyond",
         "invisible-world.light-we-cant-see.two-slits",
         "invisible-world.light-we-cant-see.measure-light-with-a-ruler",
-        "invisible-world.light-we-cant-see.light-comes-in-packets"
+        "invisible-world.light-we-cant-see.light-comes-in-packets",
+        "invisible-world.light-we-cant-see.polarized-light"
       ]
     },
     {

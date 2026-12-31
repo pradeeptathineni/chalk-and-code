@@ -189,6 +189,7 @@ It takes a packet of at least a certain energy, like freeing an electron from a 
 
 ## Where this goes next
 
+- [Polarized light: which way the wave shakes](./08-polarized-light.md)
 - [The spectroscope](../11-lenses/05-the-spectroscope.md), where each line of color is packets of one size
 - [Radioactivity](../10-radioactivity/index.md), where the packets are gamma rays
 

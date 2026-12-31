@@ -145,10 +145,10 @@ new p5((p) => {
       words(text, 20, y, 19, tint);
       p.noStroke();
       p.fill(tint);
-      p.rect(20, y + 12, eV * scale, 10, 2);
+      p.rect(20, y + 19, eV * scale, 10, 2);
     };
-    bar(316, `one packet carries ${two(M.energy(set.nm))} eV`, M.energy(set.nm), Chalk.yellow);
-    bar(360, `freeing an electron takes ${two(M.METALS[set.metal].needs)} eV`, M.METALS[set.metal].needs, Chalk.chalk);
+    bar(304, `one packet carries ${two(M.energy(set.nm))} eV`, M.energy(set.nm), Chalk.yellow);
+    bar(352, `freeing an electron takes ${two(M.METALS[set.metal].needs)} eV`, M.METALS[set.metal].needs, Chalk.chalk);
     p.pop();
   };
 });
