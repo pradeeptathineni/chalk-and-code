@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:fc8ef1b57a30273828fa530026b9d6ba954d5c00dbe3ea016ef070f8597a2087",
+  "version": "sha256:4c7cb5b40ef871af0ebaf4b9d8c234d85c840d304e0177472cb84c8e83c97c26",
   "units": [
     {
       "id": "math.number-sense",
@@ -473,6 +473,13 @@
       "lessons": [
         "electricity.from-switches-to-computers.signals-and-chips",
         "electricity.from-switches-to-computers.gates-to-a-computer"
+      ]
+    },
+    {
+      "id": "electricity.fields-and-voltage",
+      "title": "Fields and voltage (Electricity and electronics)",
+      "lessons": [
+        "electricity.fields-and-voltage.field-arrows"
       ]
     },
     {

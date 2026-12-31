@@ -1,0 +1,19 @@
+---
+title: "Unit 8: Fields and voltage"
+summary: "Draw the push around charges as arrows, see voltage as height, and store charge in a capacitor."
+tags: [physics, electricity, electric-field, voltage]
+---
+
+A battery's label says 1.5 volts. Volts of what? This unit answers that by mapping the push around charges first, then turning the map into a landscape of hills and valleys. It uses the [field map](../../../sims/field-map/index.html) simulation throughout.
+
+**Who it's for:** grades 8 to 12. It needs the two kinds of charge and nothing more. The sums are multiplying, dividing, and one 3-4-5 triangle.
+
+| # | Lesson | Level | Sim |
+|---|---|---|---|
+| 1 | [Drawing the push: field arrows](./01-field-arrows.md) | 3 | field map |
+
+More lessons are on the way: field lines and shielding, voltage as height, and capacitors.
+
+**Hands on:** a balloon and a thin stream of tap water.
+
+**Unit check:** if you can find, without the simulation, the spot between two equal charges where a test charge feels no push, and say why, you have lesson 1.

@@ -11,6 +11,8 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Projectile motion](./projectile-motion/index.html) | independent horizontal and vertical motion, range, air drag | [Projectile motion](../tracks/physics/01-motion/04-projectile-motion.md) |
 | [River crossing](./river-crossing/index.html) | relative velocity as vector addition | [Relative velocity](../tracks/physics/01-motion/05-relative-velocity.md) |
 | [The light spectrum](./light-spectrum/index.html) | every kind of light from radio to gamma rays: wavelength, frequency, uses and safety | [The light we can't see](../tracks/invisible-world/04-light-we-cant-see/index.md), all four lessons |
+| [Field map](./field-map/index.html) | the push on a test charge as an arrow, and adding the arrows from two charges | [Drawing the push: field arrows](../tracks/electricity/08-fields-and-voltage/01-field-arrows.md) |
+| [The radio bench](./radio-bench/index.html) | a crystal radio to tune, take apart, and hear: antenna, tuned circuit, diode, earpiece | the electromagnetism course's final build |
 | [Field lines](./field-lines/index.html) | magnetic and electric fields, attraction and repulsion | [Pushes without touching](../tracks/invisible-world/01-pushes-without-touching/index.md) |
 | [Electromagnets and generators](./electromagnet/index.html) | current makes magnetism; moving magnets make current | [Magnets and electricity](../tracks/invisible-world/02-magnets-and-electricity/index.md) |
 | [Wave machine](./wave-machine/index.html) | transverse and longitudinal waves, wavelength, frequency, speed, superposition | [Waves](../tracks/invisible-world/03-waves/index.md), [Vibrations: back and forth, on time](../tracks/physics/04-waves-and-sound/01-vibrations.md) |
