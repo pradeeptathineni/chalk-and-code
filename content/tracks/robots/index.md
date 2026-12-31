@@ -13,10 +13,10 @@ For middle schoolers, nothing beats code that makes something roll across the fl
 | 3 | [Loops that dance](./03-loops-that-dance/index.md) | repeat, sequences of moves, a robot dance set to beeps | 5–8 | Ready |
 | 4 | [Sensing the world](./04-sensing-the-world/index.md) | light sensors and infrared obstacle sensors; follow a light, stop before a wall | 6–8 | Ready |
 | 5 | [The robot's eye](./05-the-robots-eye/index.md) | taking pictures, pixels as numbers, finding a color | 6–8 | Ready |
-| 6 | [Robots that decide](./06-robots-that-decide/index.md) | if / else with sensors, a simple tic-tac-toe player, a maze runner | 6–8 | Ready |
+| 6 | [Robots that decide](./06-robots-that-decide/index.md) | if / else with sensors, a simple tic-tac-toe player, a maze runner, the shortest way across a map | 6–8 | Ready |
 | 7 | [Measure before you trust](./07-measure/index.md) | sensor noise, the mean and the middle value, a data log, calibration, dead reckoning and drift | 6–8 | Ready |
 | 8 | [Motors and power](./08-motors-and-power/index.md) | gear ratios, speed against push, stall, a battery under load, finding a broken wire with a meter | 6–8 | Ready |
-| 9 | [Smooth control](./09-smooth-control/index.md) | error and gain, stopping a heavy robot on the mark, following a wall | 6–8 | Ready |
+| 9 | [Smooth control](./09-smooth-control/index.md) | error and gain, stopping a heavy robot on the mark, following a wall and a line, the three terms P, I and D | 6–8 | Ready |
 | 10 | [Behaviors](./10-behaviors/index.md) | states, behaviors in order of importance, stops that work when a part fails | 6–8 | Ready |
 | 11 | [The rescue run](./11-the-rescue-run/index.md) | the final project: requirements, a design with a cost, a staged build, ten-run tests | 6–8 | Ready |
 

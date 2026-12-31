@@ -4649,6 +4649,23 @@
       "href": "tracks/robots/06-robots-that-decide/03-maze-runner"
     },
     {
+      "id": "robots.decide.the-shortest-way",
+      "type": "lesson",
+      "label": "The shortest way",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "robots",
+      "unit": "decide",
+      "summary": "Give the robot a map, number the squares outward from the goal, and walk downhill: the shortest way, or proof that there is none.",
+      "href": "tracks/robots/06-robots-that-decide/04-the-shortest-way"
+    },
+    {
+      "id": "sim.grid-path",
+      "type": "sim",
+      "label": "grid-path",
+      "href": "sims/grid-path/index.html"
+    },
+    {
       "id": "unit.robots.measure",
       "type": "unit",
       "label": "measure"
@@ -4745,6 +4762,34 @@
       "unit": "smooth-control",
       "summary": "Steer with the error: hold a set distance from a wall, through a step in the wall, and tune the gain from the chart.",
       "href": "tracks/robots/09-smooth-control/02-follow-a-wall"
+    },
+    {
+      "id": "robots.smooth-control.follow-a-line",
+      "type": "lesson",
+      "label": "Follow a line",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "robots",
+      "unit": "smooth-control",
+      "summary": "Steer along a dark line with a row of sensors: why on-off steering weaves, what a bend asks of the gain, and why a faster robot needs more.",
+      "href": "tracks/robots/09-smooth-control/03-follow-a-line"
+    },
+    {
+      "id": "sim.line-track",
+      "type": "sim",
+      "label": "line-track",
+      "href": "sims/line-track/index.html"
+    },
+    {
+      "id": "robots.smooth-control.three-terms",
+      "type": "lesson",
+      "label": "Three terms: P, I and D",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "robots",
+      "unit": "smooth-control",
+      "summary": "Add the two missing terms of smooth control: one that removes an error that will not go away, and one that calms a robot that swings.",
+      "href": "tracks/robots/09-smooth-control/04-three-terms"
     },
     {
       "id": "unit.robots.behaviors",
@@ -10779,6 +10824,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "robots.decide.the-shortest-way",
+      "target": "unit.robots.decide",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.decide.maze-runner",
+      "target": "robots.decide.the-shortest-way",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.decide.the-shortest-way",
+      "target": "sim.grid-path",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.robots.measure",
       "target": "track.robots",
       "type": "part-of"
@@ -10916,6 +10976,36 @@
     {
       "source": "robots.smooth-control.follow-a-wall",
       "target": "sim.robot-yard",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.smooth-control.follow-a-line",
+      "target": "unit.robots.smooth-control",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.smooth-control.follow-a-wall",
+      "target": "robots.smooth-control.follow-a-line",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.smooth-control.follow-a-line",
+      "target": "sim.line-track",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.smooth-control.three-terms",
+      "target": "unit.robots.smooth-control",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.smooth-control.follow-a-line",
+      "target": "robots.smooth-control.three-terms",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.smooth-control.three-terms",
+      "target": "sim.line-track",
       "type": "uses-sim"
     },
     {

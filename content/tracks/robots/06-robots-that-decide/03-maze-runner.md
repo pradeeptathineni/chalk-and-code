@@ -151,7 +151,8 @@ One version: if there is room on the right, turn right and drive forward a littl
 
 ## Where this goes next
 
-- [Measure](../07-measure/index.md): the maze runner trusted every reading. Next you find out how far a reading can be trusted.
+- The maze runner found a way. The next lesson, [The shortest way](./04-the-shortest-way.md), gives the robot a map and finds the best one.
+- [Measure](../07-measure/index.md): the maze runner trusted every reading. After that you find out how far a reading can be trusted.
 - [The invisible world](../../invisible-world/index.md) shows how sensors like these work, and [Logic and circuits](../../logic-and-circuits/index.md) shows how a machine decides underneath.
 
 ## Sources and credits

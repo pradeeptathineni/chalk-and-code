@@ -176,6 +176,7 @@ The error is $-3000$, so the robot turns right as hard as the limit allows, look
 
 ## Where this goes next
 
+- The next lesson, [Follow a line](./03-follow-a-line.md), steers with the same three lines along a painted line, and shows what a bend asks of the gain.
 - The robot bumped at the corner because a wall straight ahead is not the side sensor's job. Unit 10 gives the robot several behaviors and a rule for which one wins.
 
 ## Sources and credits

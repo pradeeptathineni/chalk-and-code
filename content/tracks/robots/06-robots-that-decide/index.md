@@ -11,6 +11,7 @@ Sensing is only half. This unit is about rules: which to check first, what to do
 | 1 | [If, elif and else](./01-if-and-else.md) | 2 |
 | 2 | [A tic-tac-toe player](./02-tic-tac-toe.md) | 3 |
 | 3 | [A maze runner](./03-maze-runner.md) | 3 |
+| 4 | [The shortest way](./04-the-shortest-way.md) | 3 |
 
 **Before you start:** the sensing unit and functions from Loops that dance. Squared paper for mazes and game boards.
 
