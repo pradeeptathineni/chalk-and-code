@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:07c05077dc4ef025607fb9f8a55829df7ad1625cbb1d35f325e2a6202c33a7b7",
+  "version": "sha256:b5989f767d1401b5c187e705c64e8f05681ff8fb972a5b9991725b3195cb9499",
   "units": [
     {
       "id": "math.number-sense",
@@ -122,6 +122,8 @@
         "math.geometry.nets-and-surface-area",
         "math.geometry.angles",
         "math.geometry.parallel-lines",
+        "math.geometry.polygon-angles",
+        "math.geometry.symmetry",
         "math.geometry.pythagorean-theorem",
         "math.geometry.circles-and-pi",
         "math.geometry.compass-and-straightedge",

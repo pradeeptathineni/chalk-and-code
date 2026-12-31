@@ -1,6 +1,6 @@
 ---
 title: "Unit 7: Geometry"
-summary: "Measure around, inside and across shapes: perimeter, area, volume, angles and the Pythagorean theorem."
+summary: "Measure around, inside and across shapes: perimeter, area, volume, angles, polygons, symmetry and the Pythagorean theorem."
 tags: [math, geometry]
 ---
 
@@ -13,14 +13,16 @@ Draw it, cut it out, build it from cubes. Most geometry formulas are short ways 
 | 3 | [Nets and surface area: unfold it](./11-nets-and-surface-area.md) | 2 | fold a net |
 | 4 | [Angles](./03-angles.md) | 2 | stretchy shapes |
 | 5 | [Angles and parallel lines](./10-angles-and-parallel-lines.md) | 2 | lines that never meet |
-| 6 | [The Pythagorean theorem](./04-pythagorean-theorem.md) | 3 | stretchy shapes |
-| 7 | [Circles and pi](./05-circles-and-pi.md) | 2 | unroll a circle |
-| 8 | [Compass and straightedge](./06-compass-and-straightedge.md) | 2 | compass and straightedge |
-| 9 | [Moving and turning shapes](./07-moving-and-turning-shapes.md) | 3 | move a shape |
-| 10 | [Similar shapes and scale drawings](./08-similar-shapes-and-scale.md) | 3 | move a shape |
-| 11 | [Cylinders, cones, and spheres](./09-cylinders-cones-spheres.md) | 3 | round solids |
+| 6 | [Polygons: names and angle sums](./12-polygons-and-angle-sums.md) | 3 | fold, turn, and split |
+| 7 | [Symmetry: fold it, turn it](./13-symmetry.md) | 2 | fold, turn, and split |
+| 8 | [The Pythagorean theorem](./04-pythagorean-theorem.md) | 3 | stretchy shapes |
+| 9 | [Circles and pi](./05-circles-and-pi.md) | 2 | unroll a circle |
+| 10 | [Compass and straightedge](./06-compass-and-straightedge.md) | 2 | compass and straightedge |
+| 11 | [Moving and turning shapes](./07-moving-and-turning-shapes.md) | 3 | move a shape |
+| 12 | [Similar shapes and scale drawings](./08-similar-shapes-and-scale.md) | 3 | move a shape |
+| 13 | [Cylinders, cones, and spheres](./09-cylinders-cones-spheres.md) | 3 | round solids |
 
-**Who it's for:** lessons 1 and 2 work from about grade 4, lessons 3 and 4 from grade 5, and the Pythagorean theorem is for grade 8 or a learner ready for squares and square roots.
+**Who it's for:** lessons 1 and 2 work from about grade 4, lessons 3 to 7 from grade 4 or 5, and the Pythagorean theorem is for grade 8 or a learner ready for squares and square roots.
 
 **Before you start:** bring squared paper, a pencil, scissors, a ruler, a compass, and some string. Cubes or sugar lumps help for volume.
 

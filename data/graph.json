@@ -3890,6 +3890,34 @@
       "href": "sims/fold-a-net/index.html"
     },
     {
+      "id": "math.geometry.polygon-angles",
+      "type": "lesson",
+      "label": "Polygons: names and angle sums",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Name triangles and quadrilaterals by their sides and angles, and find what the angles of any polygon add to.",
+      "href": "tracks/math/07-geometry/12-polygons-and-angle-sums"
+    },
+    {
+      "id": "sim.shape-mirror",
+      "type": "sim",
+      "label": "shape-mirror",
+      "href": "sims/shape-mirror/index.html"
+    },
+    {
+      "id": "math.geometry.symmetry",
+      "type": "lesson",
+      "label": "Symmetry: fold it, turn it",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Find the lines a shape folds along and the turns that leave it looking the same.",
+      "href": "tracks/math/07-geometry/13-symmetry"
+    },
+    {
       "id": "unit.math.graphs-and-functions",
       "type": "unit",
       "label": "graphs-and-functions"
@@ -10571,6 +10599,36 @@
     {
       "source": "math.geometry.nets-and-surface-area",
       "target": "sim.fold-a-net",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.polygon-angles",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.angles",
+      "target": "math.geometry.polygon-angles",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.polygon-angles",
+      "target": "sim.shape-mirror",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.symmetry",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.polygon-angles",
+      "target": "math.geometry.symmetry",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.symmetry",
+      "target": "sim.shape-mirror",
       "type": "uses-sim"
     },
     {

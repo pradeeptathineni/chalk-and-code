@@ -155,6 +155,7 @@ They add to 180°. Three equal parts make 180°, so one part is 60°. The angles
 
 ## Where this goes next
 
+- [Polygons](./12-polygons-and-angle-sums.md) uses the triangle sum on shapes with more sides.
 - [The Pythagorean theorem](./04-pythagorean-theorem.md) studies the triangle with a right angle.
 - [Moving and turning shapes](./07-moving-and-turning-shapes.md) shows that a slide keeps every angle the same, which is why corresponding angles match.
 
