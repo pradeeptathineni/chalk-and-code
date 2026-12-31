@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:1f043c3ee501d50bbc6b74f6b9a9efea2ef9dd90940b9c5ec986b84b7e1defed",
+  "version": "sha256:f9fb4f9d9e37d7ed9cb36cccc52091cfe4b0471fd96977fbb64a3aaaf3147c91",
   "units": [
     {
       "id": "math.number-sense",
@@ -924,7 +924,8 @@
         "study-skills.learning-that-sticks.worked-examples-first",
         "study-skills.learning-that-sticks.getting-unstuck",
         "study-skills.learning-that-sticks.exam-strategy",
-        "study-skills.learning-that-sticks.explain-it-to-yourself"
+        "study-skills.learning-that-sticks.explain-it-to-yourself",
+        "study-skills.learning-that-sticks.only-a-few-things-at-once"
       ]
     },
     {

@@ -143,7 +143,7 @@ After each rule, say back why the rule is there or what it stops: "You can't pla
 
 ## Where this goes next
 
-[Notes you can test yourself from](../02-habits-that-carry-it/01-notes-you-can-test-yourself-from.md) puts your "why" questions where you'll meet them again.
+[Only a few things at once](./08-only-a-few-things-at-once.md) is about why new things feel crowded, and what to do about it.
 
 ## Sources and credits
 

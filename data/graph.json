@@ -5570,6 +5570,23 @@
       "href": "tracks/study-skills/01-learning-that-sticks/07-explain-it-to-yourself"
     },
     {
+      "id": "study-skills.learning-that-sticks.only-a-few-things-at-once",
+      "type": "lesson",
+      "label": "Only a few things at once",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "study-skills",
+      "unit": "learning-that-sticks",
+      "summary": "Measure how little you can hold in mind at one time, and study so that the limit stops getting in your way.",
+      "href": "tracks/study-skills/01-learning-that-sticks/08-only-a-few-things-at-once"
+    },
+    {
+      "id": "sim.mind-span",
+      "type": "sim",
+      "label": "mind-span",
+      "href": "sims/mind-span/index.html"
+    },
+    {
       "id": "unit.study-skills.habits-that-carry-it",
       "type": "unit",
       "label": "habits-that-carry-it"
@@ -12030,6 +12047,21 @@
       "source": "study-skills.learning-that-sticks.worked-examples-first",
       "target": "study-skills.learning-that-sticks.explain-it-to-yourself",
       "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.only-a-few-things-at-once",
+      "target": "unit.study-skills.learning-that-sticks",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.test-yourself",
+      "target": "study-skills.learning-that-sticks.only-a-few-things-at-once",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.only-a-few-things-at-once",
+      "target": "sim.mind-span",
+      "type": "uses-sim"
     },
     {
       "source": "unit.study-skills.habits-that-carry-it",

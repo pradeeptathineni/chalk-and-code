@@ -17,6 +17,7 @@ Three units. The first is about what to do in a study session, the second about 
 | 5 | [Getting unstuck](./01-learning-that-sticks/05-getting-unstuck.md) | Draw it, name the knowns and unknowns, try a simpler version | Ready |
 | 6 | [Exam strategy](./01-learning-that-sticks/06-exam-strategy.md) | Reading the question, budgeting time, checking units and signs | Ready |
 | 7 | [Explain it to yourself](./01-learning-that-sticks/07-explain-it-to-yourself.md) | Ask why each fact is true and what each step is for | Ready |
+| 8 | [Only a few things at once](./01-learning-that-sticks/08-only-a-few-things-at-once.md) | You can hold about four things in mind, so build bigger pieces and let paper hold the rest | Ready |
 
 ## [Unit 2: Habits that carry it](./02-habits-that-carry-it/index.md)
 
@@ -35,6 +36,6 @@ Three units. The first is about what to do in a study session, the second about 
 | 2 | [Plan the two weeks](./03-your-study-plan/02-plan-the-two-weeks.md) | Every day gets a job and every piece comes back | Ready |
 | 3 | [Teach it](./03-your-study-plan/03-teach-it.md) | Teach from memory, and study what you couldn't explain | Ready |
 
-Six practice tools go with the lessons: a [card box](../../sims/card-box/index.html), a [memory lab](../../sims/memory-lab/index.html), [Name the method](../../sims/name-the-method/index.html), [Sure or not](../../sims/sure-or-not/index.html), a [focus block](../../sims/focus-block/index.html) timer, and a [study planner](../../sims/week-planner/index.html).
+Seven practice tools go with the lessons: a [card box](../../sims/card-box/index.html), a [memory lab](../../sims/memory-lab/index.html), [Name the method](../../sims/name-the-method/index.html), [Sure or not](../../sims/sure-or-not/index.html), a [focus block](../../sims/focus-block/index.html) timer, a [study planner](../../sims/week-planner/index.html), and [Hold it in mind](../../sims/mind-span/index.html).
 
 Every lesson in this site already uses these ideas: **Check yourself** is retrieval practice, and **Your turn** is a faded worked example.

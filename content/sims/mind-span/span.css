@@ -1,0 +1,13 @@
+/* mind-span/span.css - The card that shows the digits, the row of what has been pressed, and the keypad. */
+
+.safe .show { border: 2px solid var(--chalk-yellow); border-radius: 12px; background: var(--paper); min-block-size: 110px; display: grid; place-items: center; font: 600 2.6rem var(--mono); letter-spacing: 0.06em; text-align: center; padding: 8px; }
+.safe .show.all { font-size: 1.7rem; line-height: 1.5; }
+.safe .slots { display: flex; flex-wrap: wrap; gap: 4px; font: 600 1.25rem var(--mono); min-block-size: 40px; }
+.safe .slots span { inline-size: 1.5em; block-size: 1.9em; display: grid; place-items: center; border-bottom: 2px solid var(--chalk-dim); }
+.safe .slots span.right { color: var(--chalk-green); border-color: var(--chalk-green); }
+.safe .slots span.miss { color: var(--chalk-pink); border-color: var(--chalk-pink); text-decoration: underline; }
+.safe .pad { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.safe .pad button, .safe .two button { text-align: center; padding: 8px 2px; font-weight: 600; }
+.safe .pad button { font-size: 1.15rem; }
+.safe .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.safe .tests { display: grid; gap: 6px; }
