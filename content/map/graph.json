@@ -825,6 +825,23 @@
       "href": "sims/induction/index.html"
     },
     {
+      "id": "invisible-world.magnets-and-electricity.alternating-current",
+      "type": "lesson",
+      "label": "Alternating current: back and forth",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "magnets-and-electricity",
+      "summary": "See why a turning coil makes a voltage that keeps reversing, and measure it by its frequency and its peak.",
+      "href": "tracks/invisible-world/02-magnets-and-electricity/06-alternating-current"
+    },
+    {
+      "id": "sim.alternating-current",
+      "type": "sim",
+      "label": "alternating-current",
+      "href": "sims/alternating-current/index.html"
+    },
+    {
       "id": "unit.invisible-world.waves",
       "type": "unit",
       "label": "waves"
@@ -3975,6 +3992,21 @@
     {
       "source": "invisible-world.magnets-and-electricity.faradays-law",
       "target": "sim.induction",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.alternating-current",
+      "target": "unit.invisible-world.magnets-and-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.faradays-law",
+      "target": "invisible-world.magnets-and-electricity.alternating-current",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.alternating-current",
+      "target": "sim.alternating-current",
       "type": "uses-sim"
     },
     {

@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:67069c67ad6a5bb0c7430cec52cab4a40f1c656da0d389c0955c8ba52c2a7000",
+  "version": "sha256:db3879417390267f3043f37767887eed72f73052950e22d651a5908217565f90",
   "units": [
     {
       "id": "math.number-sense",
@@ -384,7 +384,8 @@
         "invisible-world.magnets-and-electricity.electromagnets",
         "invisible-world.magnets-and-electricity.the-push-on-a-wire",
         "invisible-world.magnets-and-electricity.motors-and-generators",
-        "invisible-world.magnets-and-electricity.faradays-law"
+        "invisible-world.magnets-and-electricity.faradays-law",
+        "invisible-world.magnets-and-electricity.alternating-current"
       ]
     },
     {
