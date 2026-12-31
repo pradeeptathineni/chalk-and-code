@@ -5889,6 +5889,11 @@
       "type": "uses-sim"
     },
     {
+      "source": "physics.pushes-and-pulls.friction",
+      "target": "sim.free-body",
+      "type": "uses-sim"
+    },
+    {
       "source": "physics.pushes-and-pulls.force-mass-acceleration",
       "target": "unit.physics.pushes-and-pulls",
       "type": "part-of"
