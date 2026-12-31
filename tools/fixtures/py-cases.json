@@ -1,0 +1,57 @@
+[
+ {
+  "src": "print(7 / 2, 7 // 2, 7 % 2, -7 // 2, -7 % 2, 2 ** 10, 2 ** -1, 4 / 2, 2 ** 100)\nprint(0.1 + 0.2, 1e16, 1.5e-7, 3.0, 10 / 3, round(2.5), round(3.5), round(2.675, 2), 1_000)\nprint(\"a\" + \"b\", \"ab\" * 3, [1, 2] + [3], [0] * 3, (1,), (1, 2), {\"a\": 1, 2: [3]}, None, True)\n",
+  "out": "3.5 3 1 -4 1 1024 0.5 2.0 1267650600228229401496703205376\n0.30000000000000004 1e+16 1.5e-07 3.0 3.3333333333333335 2 4 2.67 1000\nab ababab [1, 2, 3] [0, 0, 0] (1,) (1, 2) {'a': 1, 2: [3]} None True\n",
+  "err": ""
+ },
+ {
+  "src": "x = [3, 1, 2]\nx.append(5); x.sort(); print(x, len(x), x[-1], x[1:3], x[::-1], x[::2])\nx[0] = 9; x[1:2] = [7, 7]; print(x, sum(x), min(x), max(x), sorted(x, reverse=True))\ndel x[0]; print(x, x.pop(), x.index(7), 7 in x, 4 not in x)\n",
+  "out": "[1, 2, 3, 5] 4 5 [2, 3] [5, 3, 2, 1] [1, 3]\n[9, 7, 7, 3, 5] 31 3 9 [9, 7, 7, 5, 3]\n[7, 7, 3] 5 0 True True\n",
+  "err": ""
+ },
+ {
+  "src": "s = \"Hello, World\"\nprint(s.upper(), s.lower(), s.split(\", \"), s[0], s[-1], s[2:5], len(s), s.replace(\"l\", \"L\"), s.find(\"W\"), s.count(\"o\"))\nprint(\"  hi \".strip() + \"!\", \",\".join([\"a\", \"b\"]), \"a b  c\".split(), \"abc\".isalpha(), \"12\".isdigit(), s.startswith(\"He\"), \"x\".center(5, \"*\"), \"7\".zfill(3))\nfor ch in \"abc\":\n    print(ch, end=\"-\")\nprint()\nprint(repr(\"it's\"), repr('say \"hi\"'), repr(\"a\\nb\"), str(3.0), repr(1.0), \"Title case here\".title())\n",
+  "out": "HELLO, WORLD hello, world ['Hello', 'World'] H d llo 12 HeLLo, WorLd 7 2\nhi! a,b ['a', 'b', 'c'] True True True **x** 007\na-b-c-\n\"it's\" 'say \"hi\"' 'a\\nb' 3.0 1.0 Title Case Here\n",
+  "err": ""
+ },
+ {
+  "src": "d = {\"apple\": 3, \"pear\": 5}\nd[\"fig\"] = 1\nfor k in d:\n    print(k, d[k])\nfor k, v in d.items():\n    print(f\"{k:>6}|{v:03d}|{v / 3:.2f}|{v:<4}|{k!r}|{1234567:,}|{0.256:.1%}\")\nprint(d.get(\"kiwi\"), d.get(\"kiwi\", 0), \"apple\" in d, len(d), list(d.keys()), sorted(d.values()), d.pop(\"fig\"), d)\n",
+  "out": "apple 3\npear 5\nfig 1\n apple|003|1.00|3   |'apple'|1,234,567|25.6%\n  pear|005|1.67|5   |'pear'|1,234,567|25.6%\n   fig|001|0.33|1   |'fig'|1,234,567|25.6%\nNone 0 True 3 ['apple', 'pear', 'fig'] [1, 3, 5] 1 {'apple': 3, 'pear': 5}\n",
+  "err": ""
+ },
+ {
+  "src": "def fib(n):\n    if n < 2:\n        return n\n    return fib(n - 1) + fib(n - 2)\nprint([fib(i) for i in range(12)], [x * x for x in range(6) if x % 2 == 0])\ndef greet(name, greeting=\"Hello\", punct=\"!\"):\n    return f\"{greeting}, {name}{punct}\"\nprint(greet(\"Ana\"), greet(\"Bo\", \"Hi\"), greet(\"Cy\", punct=\"?\"), greet(name=\"Di\"))\n",
+  "out": "[0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89] [0, 4, 16]\nHello, Ana! Hi, Bo! Hello, Cy? Hello, Di!\n",
+  "err": ""
+ },
+ {
+  "src": "total = 0\nfor i in range(1, 11):\n    if i % 2 == 0:\n        continue\n    if i > 7:\n        break\n    total += i\nelse:\n    print(\"no break\")\nprint(total)\nn = 3\nwhile n > 0:\n    print(n, end=\" \")\n    n -= 1\nprint(\"go\")\nfor i in range(10, 0, -3):\n    print(i)\nprint(list(range(5)), list(range(2, 8, 2)), range(3), len(range(0, 10, 3)))\n",
+  "out": "16\n3 2 1 go\n10\n7\n4\n1\n[0, 1, 2, 3, 4] [2, 4, 6] range(0, 3) 4\n",
+  "err": ""
+ },
+ {
+  "src": "count = 0\ndef bump():\n    global count\n    count += 1\nbump(); bump()\nprint(count)\ndef outer():\n    x = 1\n    def inner():\n        return x + 1\n    return inner()\nprint(outer())\na, b = 1, 2\na, b = b, a\nprint(a, b)\nfor i, (p, q) in enumerate([(1, 2), (3, 4)]):\n    print(i, p, q)\nprint(list(zip(\"ab\", [1, 2])), list(enumerate(\"xy\", 1)))\n",
+  "out": "2\n2\n2 1\n0 1 2\n1 3 4\n[('a', 1), ('b', 2)] [(1, 'x'), (2, 'y')]\n",
+  "err": ""
+ },
+ {
+  "src": "try:\n    print(int(\"12\") + 1)\n    print(int(\"x\"))\nexcept ValueError as e:\n    print(\"bad:\", e)\ntry:\n    print(1 / 0)\nexcept ZeroDivisionError as e:\n    print(e)\ntry:\n    [1][5]\nexcept IndexError as e:\n    print(e)\ntry:\n    {}[\"k\"]\nexcept KeyError as e:\n    print(e)\ntry:\n    \"a\" + 1\nexcept TypeError as e:\n    print(e)\ntry:\n    1 + \"a\"\nexcept TypeError as e:\n    print(e)\ntry:\n    raise ValueError(\"my message\")\nexcept Exception as e:\n    print(type(e).__name__ if False else \"caught\", e)\nfinally:\n    print(\"done\")\ndef f():\n    try:\n        return 1\n    finally:\n        print(\"cleanup\")\nprint(f())\n",
+  "out": "13\nbad: invalid literal for int() with base 10: 'x'\ndivision by zero\nlist index out of range\n'k'\ncan only concatenate str (not \"int\") to str\nunsupported operand type(s) for +: 'int' and 'str'\ncaught my message\ndone\ncleanup\n1\n",
+  "err": ""
+ },
+ {
+  "src": "print(1 < 2 < 3, 1 < 3 < 2, \"a\" < \"b\", [1, 2] < [1, 3], 1 == 1.0, True + 1, not 0, 0 or \"x\", 1 and 2, None is None, \"\" or [] or 0)\nprint(int(3.9), int(-3.9), float(\"2.5\"), str(12) + \"3\", bool(\"\"), bool(\"0\"), abs(-3), abs(-2.5), divmod(17, 5), max(\"apple\", \"pear\"), min([3, 1]))\nprint(type(1), type(\"a\"), type(1.0), type([]), type(None), isinstance(3, int), isinstance(\"a\", (int, str)))\nprint(10 if 3 > 2 else 20, chr(65), ord(\"a\"), any([0, 1]), all([1, 0]), list(map(str, [1, 2])), list(reversed([1, 2, 3])))\n",
+  "out": "True False True True True 2 True x 2 True 0\n3 -3 2.5 123 False True 3 2.5 (3, 2) pear 1\n<class 'int'> <class 'str'> <class 'float'> <class 'list'> <class 'NoneType'> True True\n10 A 97 True False ['1', '2'] [3, 2, 1]\n",
+  "err": ""
+ },
+ {
+  "src": "import math\nprint(math.sqrt(16), math.floor(2.7), math.ceil(2.1), round(math.pi, 4), math.hypot(3, 4), math.gcd(12, 18), math.factorial(20), math.factorial(25))\nwords = [\"pear\", \"Apple\", \"fig\"]\nprint(sorted(words), sorted(words, key=len), sorted(words, key=lambda w: w.lower()), sorted([3, 1, 2], reverse=True))\nwords.sort(key=len, reverse=True)\nprint(words)\ngrid = [[0] * 3 for _ in range(2)]\ngrid[1][2] = 5\nfor row in grid:\n    print(\" \".join(str(c) for c in row))\nprint(\"{} and {}\".format(1, \"two\"), \"{0}{1}{0}\".format(\"a\", \"b\"), \"{n:.1f}\".format(n=2.25), \"%\" , f\"{{x}} {3 + 4} {'q'}\")\n",
+  "out": "4.0 2 3 3.1416 5.0 6 2432902008176640000 15511210043330985984000000\n['Apple', 'fig', 'pear'] ['fig', 'pear', 'Apple'] ['Apple', 'fig', 'pear'] [3, 2, 1]\n['Apple', 'pear', 'fig']\n0 0 0\n0 0 5\n1 and two aba 2.2 % {x} 7 q\n",
+  "err": ""
+ },
+ {
+  "src": "def test_add():\n    assert 1 + 1 == 2\n    assert 2 * 2 == 5, \"math is broken\"\ntry:\n    test_add()\nexcept AssertionError as e:\n    print(\"failed:\", e)\nx = 5\nx += 2; x *= 3; x //= 2; x **= 2; x %= 7; x -= 1\nprint(x, -x, +x, - -x, -2 ** 2, (-2) ** 2, 2 ** 3 ** 2, 7 - 2 - 1, 2 * 3 + 4 * 5, 10 / 4 * 2)\ntext = \"\"\"line one\nline two\"\"\"\nprint(text.splitlines(), len(text), 'a' 'b', \"tab\\there\", r\"raw\\n\")\nnums = [5, 3, 8]\nnums += [1]\nbig = nums\nbig.append(0)\nprint(nums, nums == big, nums is big, nums[:] is nums, tuple(nums), list(\"hey\"), dict(a=1), [1, [2, 3]][1][0])\n",
+  "out": "failed: math is broken\n1 -1 1 1 -4 4 512 4 26 5.0\n['line one', 'line two'] 17 ab tab\there raw\\n\n[5, 3, 8, 1, 0] True True False (5, 3, 8, 1, 0) ['h', 'e', 'y'] {'a': 1} 2\n",
+  "err": ""
+ }
+]
