@@ -65,4 +65,109 @@ def show(grid):
 show(grid)
 print(count_in(grid, "X"))
 `,
+  dicts: `def count_letters(word):
+    counts = {}
+    for letter in word:
+        counts[letter] = counts.get(letter, 0) + 1
+    return counts
+
+
+def most_common(counts):
+    best = ""
+    most = 0
+    for key in counts:
+        if counts[key] > most:
+            most = counts[key]
+            best = key
+    return best
+
+
+counts = count_letters("banana")
+print(counts)
+print(most_common(counts))
+`,
+  table: `TABLE = """day,high,low
+Mon,21,12
+Tue,19,11
+Wed,24,14
+Thu,9,3
+Fri,17,8"""
+
+
+def read_table(text):
+    lines = text.split("\\n")
+    columns = lines[0].split(",")
+    rows = []
+    for line in lines[1:]:
+        values = line.split(",")
+        row = {}
+        for i in range(len(columns)):
+            row[columns[i]] = values[i]
+        rows.append(row)
+    return rows
+
+
+def warmest(rows):
+    best = rows[0]
+    for row in rows:
+        if int(row["high"]) > int(best["high"]):
+            best = row
+    return best["day"]
+
+
+def average(rows, column):
+    total = 0
+    for row in rows:
+        total += int(row[column])
+    return total / len(rows)
+
+
+rows = read_table(TABLE)
+print(warmest(rows))
+print(average(rows, "high"))
+`,
+  search: `looks = 0
+
+
+def find(items, target):
+    global looks
+    looks = 0
+    low = 0
+    high = len(items) - 1
+    while low <= high:
+        middle = (low + high) // 2
+        looks += 1
+        if items[middle] == target:
+            return middle
+        if items[middle] < target:
+            low = middle + 1
+        else:
+            high = middle - 1
+    return -1
+
+
+numbers = list(range(0, 2000, 2))
+print(find(numbers, 1998), looks)
+print(find(numbers, 7), looks)
+`,
+  sort: `def smallest_at(items):
+    best = 0
+    for i in range(len(items)):
+        if items[i] < items[best]:
+            best = i
+    return best
+
+
+def in_order(items):
+    left = list(items)
+    result = []
+    while left:
+        result.append(left.pop(smallest_at(left)))
+    return result
+
+
+scores = [31, 8, 19, 8, 2]
+print(in_order(scores))
+print(scores)
+`,
 };

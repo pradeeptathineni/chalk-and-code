@@ -126,6 +126,147 @@ print(count_in(grid, "X"))
   },
 
   // ---- The final project. The course ends with a program of the learner's own, shaped like this
+  dicts: {
+    title: "Code pad: counting letters",
+    task: "count_letters stops with a KeyError. Fix it with .get, then write most_common.",
+    stops: "KeyError",
+    code: `def count_letters(word):
+    counts = {}
+    for letter in word:
+        counts[letter] = counts[letter] + 1
+    return counts
+
+
+def most_common(counts):
+    # Give back the key with the largest count.
+    return ""
+
+
+counts = count_letters("banana")
+print(counts)
+print(most_common(counts))
+`,
+    checks: [
+      { say: 'count_letters("banana") gives {"b": 1, "a": 3, "n": 2}.', call: "count_letters", args: ["banana"], want: { b: 1, a: 3, n: 2 } },
+      { say: 'count_letters("") gives an empty dictionary.', call: "count_letters", args: [""], want: {} },
+      { say: 'most_common({"b": 1, "a": 3, "n": 2}) gives "a".', call: "most_common", args: [{ b: 1, a: 3, n: 2 }], want: "a" },
+      { say: 'most_common({"x": 2, "y": 5}) gives "y".', call: "most_common", args: [{ x: 2, y: 5 }], want: "y" },
+    ],
+    done: "Counting with a dictionary and .get is a pattern you will reach for whenever a question starts with \"how many of each\".",
+  },
+  table: {
+    title: "Code pad: reading a table",
+    task: "warmest compares text, so it names the wrong day. Fix it, then write average.",
+    code: `TABLE = """day,high,low
+Mon,21,12
+Tue,19,11
+Wed,24,14
+Thu,9,3
+Fri,17,8"""
+
+
+def read_table(text):
+    lines = text.split("\\n")
+    columns = lines[0].split(",")
+    rows = []
+    for line in lines[1:]:
+        values = line.split(",")
+        row = {}
+        for i in range(len(columns)):
+            row[columns[i]] = values[i]
+        rows.append(row)
+    return rows
+
+
+def warmest(rows):
+    best = rows[0]
+    for row in rows:
+        if row["high"] > best["high"]:
+            best = row
+    return best["day"]
+
+
+def average(rows, column):
+    # Add up the column as numbers, then divide by how many rows there are.
+    return 0
+
+
+rows = read_table(TABLE)
+print(warmest(rows))
+print(average(rows, "high"))
+`,
+    checks: [
+      { say: "warmest gives Wed for the week in TABLE.", prints: "^Wed\\n" },
+      { say: "warmest gives Mon when Mon is 21, Tue is 19, and Thu is 9.", call: "warmest", args: [[{"day":"Mon","high":"21","low":"12"},{"day":"Tue","high":"19","low":"11"},{"day":"Thu","high":"9","low":"3"}]], want: "Mon" },
+      { say: 'average of "high" for the week is 18.0.', prints: "\\n18\\.0\\n$" },
+      { say: 'average of "low" for Mon, Tue, and Thu is 8.666666666666666.', call: "average", args: [[{"day":"Mon","high":"21","low":"12"},{"day":"Tue","high":"19","low":"11"},{"day":"Thu","high":"9","low":"3"}], "low"], want: 8.666666666666666 },
+    ],
+    done: "Text to rows, rows to answers. That is most of what a data program does.",
+  },
+  search: {
+    title: "Code pad: halving search",
+    task: "find looks at every item. Rewrite it to halve the list each time, and keep the count of looks honest.",
+    code: `looks = 0
+
+
+def find(items, target):
+    # Gives the position of target in a sorted list, or -1.
+    global looks
+    looks = 0
+    for i in range(len(items)):
+        looks += 1
+        if items[i] == target:
+            return i
+    return -1
+
+
+numbers = list(range(0, 2000, 2))
+print(find(numbers, 1998), looks)
+print(find(numbers, 7), looks)
+`,
+    checks: [
+      { say: "find([1, 3, 5, 7, 9], 7) gives 3.", call: "find", args: [[1, 3, 5, 7, 9], 7], want: 3 },
+      { say: "find([1, 3, 5, 7, 9], 9) gives 4.", call: "find", args: [[1, 3, 5, 7, 9], 9], want: 4 },
+      { say: "find([1, 3, 5, 7, 9], 4) gives -1.", call: "find", args: [[1, 3, 5, 7, 9], 4], want: -1 },
+      { say: "find([], 4) gives -1.", call: "find", args: [[], 4], want: -1 },
+      { say: "It finds 1998 among 1,000 numbers in 10 looks or fewer.", prints: "^999 ([1-9]|10)\\n" },
+      { say: "It still counts its looks.", has: "looks \\+= 1" },
+    ],
+    done: "A thousand items in ten looks, a million in twenty. That only works because the list is sorted.",
+  },
+  sort: {
+    title: "Code pad: sorting by hand",
+    task: "Finish in_order so it gives back a sorted copy, by finding the smallest item again and again.",
+    code: `def smallest_at(items):
+    # The position of the smallest item.
+    best = 0
+    for i in range(len(items)):
+        if items[i] < items[best]:
+            best = i
+    return best
+
+
+def in_order(items):
+    left = list(items)   # a copy, so the list you were given stays as it was
+    result = []
+    # While anything is left: find the smallest, pop it out of left, append it to result.
+    return result
+
+
+scores = [31, 8, 19, 8, 2]
+print(in_order(scores))
+print(scores)
+`,
+    checks: [
+      { say: "in_order([31, 8, 19, 8, 2]) gives [2, 8, 8, 19, 31].", call: "in_order", args: [[31, 8, 19, 8, 2]], want: [2, 8, 8, 19, 31] },
+      { say: 'in_order(["pear", "fig", "apple"]) gives ["apple", "fig", "pear"].', call: "in_order", args: [["pear", "fig", "apple"]], want: ["apple", "fig", "pear"] },
+      { say: "in_order([]) gives [].", call: "in_order", args: [[]], want: [] },
+      { say: "The list it was given is left alone.", prints: "\\n\\[31, 8, 19, 8, 2\\]\\n$" },
+      { say: "It doesn't lean on sorted, .sort, or min.", lacks: "\\b(sorted|min)\\(|\\.sort\\(" },
+    ],
+    done: "That is selection sort. Python's own sorted does the same job far faster, and now you know what it is doing for you.",
+  },
+
   project: {
     title: "Your own program",
     task: "Build your program here. It needs a main function, at least three other functions, and tests that pass. Keep a copy when it works.",

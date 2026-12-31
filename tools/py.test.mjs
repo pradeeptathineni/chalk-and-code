@@ -105,7 +105,9 @@ test("every lesson program runs here, passes its own tests, and is Python that r
   const python = spawnSync("python3", ["--version"]).status === 0;
   for (const [mode, s] of Object.entries(globalThis.PAD_STARTERS)) {
     const r = Py.run(s.code, { inputs: s.inputs ?? [], seed: 1 });
-    if (!s.broken) assert.ok(!r.error || r.error.type === "EOFError", `${mode}: ${r.error?.type}: ${r.error?.message} (line ${r.error?.line})`);
+    // An exercise may start with a program that stops on purpose; it names the error it stops with
+    if (s.stops) assert.equal(r.error?.type, s.stops, `${mode} should stop with ${s.stops}`);
+    else if (!s.broken) assert.ok(!r.error || r.error.type === "EOFError", `${mode}: ${r.error?.type}: ${r.error?.message} (line ${r.error?.line})`);
     if (r.machine && !s.broken) for (const name of r.machine.names().functions.filter((n) => n.startsWith("test_"))) if (!s.failing) assert.equal(Py.callIn(r.machine, name, []).error, null, `${mode}: ${name}`);
     if (python && !s.broken) assert.equal(spawnSync("python3", ["-c", "import ast, sys; ast.parse(sys.stdin.read())"], { input: s.code }).status, 0, `${mode} is not valid Python`);
   }

@@ -337,7 +337,7 @@
   "n": 1,
   "src": "import random\n\nprint(random.randint(1, 6))\n",
   "typed": [],
-  "out": "4\n",
+  "out": "5\n",
   "err": "",
   "random": true
  },
@@ -770,6 +770,150 @@
   "src": "grid = []\nfor r in range(2):\n    grid.append([0, 0, 0])\ngrid[0][0] = 5\nprint(grid)\n",
   "typed": [],
   "out": "[[5, 0, 0], [0, 0, 0]]\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/09-keeping-and-finding-data/01-dictionaries.md",
+  "n": 0,
+  "src": "scores = {\"Ana\": 7, \"Bo\": 3, \"Cy\": 8}\nprint(scores[\"Bo\"])\nscores[\"Bo\"] = 5\nscores[\"Di\"] = 9\nprint(scores)\nprint(len(scores), \"Ana\" in scores, \"Zed\" in scores)\n",
+  "typed": [],
+  "out": "3\n{'Ana': 7, 'Bo': 5, 'Cy': 8, 'Di': 9}\n4 True False\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/09-keeping-and-finding-data/01-dictionaries.md",
+  "n": 1,
+  "src": "scores = {\"Ana\": 7}\nprint(scores.get(\"Zed\"))\nprint(scores.get(\"Zed\", 0))\n",
+  "typed": [],
+  "out": "None\n0\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/09-keeping-and-finding-data/01-dictionaries.md",
+  "n": 2,
+  "src": "scores = {\"Ana\": 7, \"Bo\": 3}\nfor name in scores:\n    print(name, scores[name])\nfor name, score in scores.items():\n    print(f\"{name}: {score}\")\n",
+  "typed": [],
+  "out": "Ana 7\nBo 3\nAna: 7\nBo: 3\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/09-keeping-and-finding-data/01-dictionaries.md",
+  "n": 3,
+  "src": "sentence = \"the cat and the hat and the bat\"\ncounts = {}\nfor word in sentence.split():\n    counts[word] = counts.get(word, 0) + 1\nprint(counts)\nprint(counts[\"the\"])\n",
+  "typed": [],
+  "out": "{'the': 3, 'cat': 1, 'and': 2, 'hat': 1, 'bat': 1}\n3\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/09-keeping-and-finding-data/01-dictionaries.md",
+  "n": 4,
+  "src": "prices = {\"apple\": 2, \"melon\": 5}\nbasket = {\"apple\": 3, \"melon\": 1}\nfor fruit in basket:\n    cost = prices[fruit] * basket[fruit]\n    print(fruit, cost)\n",
+  "typed": [],
+  "out": "apple 6\nmelon 5\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/09-keeping-and-finding-data/01-dictionaries.md",
+  "n": 5,
+  "src": "stock = {\"pens\": 4}\nstock[\"pens\"] = stock[\"pens\"] - 1\nstock[\"ink\"] = 2\nprint(stock)\n",
+  "typed": [],
+  "out": "{'pens': 3, 'ink': 2}\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/09-keeping-and-finding-data/01-dictionaries.md",
+  "n": 6,
+  "src": "for name, score in {\"Ana\": 7, \"Bo\": 3, \"Cy\": 8}.items():\n    if score >= 7:\n        print(name)\n",
+  "typed": [],
+  "out": "Ana\nCy\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/09-keeping-and-finding-data/01-dictionaries.md",
+  "n": 7,
+  "src": "def most_common(text):\n    counts = {}\n    for letter in text:\n        counts[letter] = counts.get(letter, 0) + 1\n    best = text[0]\n    for letter in counts:\n        if counts[letter] > counts[best]:\n            best = letter\n    return best\n\nprint(most_common(\"banana\"))\n",
+  "typed": [],
+  "out": "a\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/09-keeping-and-finding-data/02-reading-a-table.md",
+  "n": 0,
+  "src": "table = \"\"\"day,high,low\nMon,21,12\nTue,19,11\nWed,24,14\"\"\"\n\nlines = table.split(\"\\n\")\nprint(lines[0])\nprint(lines[1].split(\",\"))\n",
+  "typed": [],
+  "out": "day,high,low\n['Mon', '21', '12']\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/09-keeping-and-finding-data/02-reading-a-table.md",
+  "n": 1,
+  "src": "table = \"\"\"day,high,low\nMon,21,12\nTue,19,11\nWed,24,14\"\"\"\n\nlines = table.split(\"\\n\")\ncolumns = lines[0].split(\",\")\nrows = []\nfor line in lines[1:]:\n    values = line.split(\",\")\n    row = {}\n    for i in range(len(columns)):\n        row[columns[i]] = values[i]\n    rows.append(row)\n\nprint(rows[0])\nprint(rows[2][\"day\"], int(rows[2][\"high\"]) - int(rows[2][\"low\"]))\n",
+  "typed": [],
+  "out": "{'day': 'Mon', 'high': '21', 'low': '12'}\nWed 10\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/09-keeping-and-finding-data/02-reading-a-table.md",
+  "n": 2,
+  "src": "rows = [\n    {\"day\": \"Mon\", \"high\": \"21\"},\n    {\"day\": \"Tue\", \"high\": \"19\"},\n    {\"day\": \"Wed\", \"high\": \"24\"},\n]\nwarm = []\ntotal = 0\nfor row in rows:\n    high = int(row[\"high\"])\n    total += high\n    if high > 20:\n        warm.append(row[\"day\"])\nprint(warm)\nprint(round(total / len(rows), 1))\n",
+  "typed": [],
+  "out": "['Mon', 'Wed']\n21.3\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/09-keeping-and-finding-data/02-reading-a-table.md",
+  "n": 3,
+  "src": "def column(rows, name):\n    values = []\n    for row in rows:\n        values.append(int(row[name]))\n    return values\n\nrows = [{\"day\": \"Mon\", \"high\": \"21\"}, {\"day\": \"Tue\", \"high\": \"19\"}]\nprint(column(rows, \"high\"))\n",
+  "typed": [],
+  "out": "[21, 19]\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/09-keeping-and-finding-data/02-reading-a-table.md",
+  "n": 4,
+  "src": "print(\"21\" + \"19\", int(\"21\") + int(\"19\"), \"9\" > \"10\", 9 > 10)\n",
+  "typed": [],
+  "out": "2119 40 True False\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/09-keeping-and-finding-data/02-reading-a-table.md",
+  "n": 5,
+  "src": "rows = [{\"day\": \"Mon\", \"high\": \"21\"}, {\"day\": \"Tue\", \"high\": \"19\"}]\nfor row in rows:\n    print(f\"{row['day']}: {row['high']}\")\n",
+  "typed": [],
+  "out": "Mon: 21\nTue: 19\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/09-keeping-and-finding-data/02-reading-a-table.md",
+  "n": 6,
+  "src": "def count_where(rows, column, value):\n    count = 0\n    for row in rows:\n        if row[column] == value:\n            count += 1\n    return count\n\npets = [{\"name\": \"Rex\", \"kind\": \"dog\"}, {\"name\": \"Tom\", \"kind\": \"cat\"}, {\"name\": \"Fido\", \"kind\": \"dog\"}]\nprint(count_where(pets, \"kind\", \"dog\"))\n",
+  "typed": [],
+  "out": "2\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/09-keeping-and-finding-data/02-reading-a-table.md",
+  "n": 7,
+  "src": "rows = [{\"day\": \"Wed\", \"high\": \"24\"}, {\"day\": \"Thu\", \"high\": \"\"}]\ntotal = 0\ncount = 0\nfor row in rows:\n    if row[\"high\"] == \"\":\n        continue\n    total += int(row[\"high\"])\n    count += 1\nprint(total / count)\n",
+  "typed": [],
+  "out": "24.0\n",
   "err": "",
   "random": false
  }
