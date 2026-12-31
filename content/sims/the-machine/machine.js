@@ -335,7 +335,7 @@ function apply(m, signals) {
   take("pcIn", "pc", () => (m.pc = seen & 15));
   if (on("pcCount")) {
     if (!working(m, "pc")) gaps.push(`Nothing counted up, because ${whyNot(m, "pc")}.`);
-    else if (m.build && m.build.pc.kind !== "counter") gaps.push("The part in the program counter's place is a register. It was told to count up and cannot, so the same instruction will come round again.");
+    else if (m.build && m.build.pc.kind !== "counter") gaps.push("The part in the program counter's place is a register. It was told to count up and cannot, so the same instruction will come around again.");
     else m.pc = (m.pc + 1) & 15;
   }
   if (on("halt")) m.halted = true;

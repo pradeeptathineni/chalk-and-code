@@ -44,7 +44,7 @@ const flipFlop = (q, d, clockBefore, clockNow) => (!clockBefore && clockNow ? d 
 // A register on a clock tick: takes the incoming value when its "in" signal is on, and otherwise keeps its own
 const registerTick = (value, incoming, takeIn, width = 8) => (takeIn ? incoming & ((1 << width) - 1) : value);
 // A counter on a clock tick: takes a new value when "in" is on, and if not, counts up by one when "count" is on.
-// Past its largest value it goes round to zero.
+// Past its largest value it goes around to zero.
 function counterTick(value, { count, takeIn, incoming }, width = 4) {
   const mask = (1 << width) - 1;
   if (takeIn) return incoming & mask;

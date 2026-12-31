@@ -119,7 +119,7 @@ const TASKS = {
       ...tickOf("Clock", { Twos: 0, Ones: 1 }, "the first tick: 00 should become 01"),
       ...tickOf("Clock", { Twos: 1, Ones: 0 }, "the second tick: 01 should become 10"),
       ...tickOf("Clock", { Twos: 1, Ones: 1 }, "the third tick: 10 should become 11"),
-      ...tickOf("Clock", { Twos: 0, Ones: 0 }, "the fourth tick: 11 should go round to 00"),
+      ...tickOf("Clock", { Twos: 0, Ones: 0 }, "the fourth tick: 11 should go around to 00"),
       ...tickOf("Clock", { Twos: 0, Ones: 1 }, "the fifth tick: 00 should become 01"),
     ],
   },

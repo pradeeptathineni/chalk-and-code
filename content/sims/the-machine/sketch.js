@@ -548,7 +548,7 @@ new p5((p) => {
     const edits = ["run", "decode", "challenge"].includes(mode);
     if (edits) {
       const e = group("editor", "Change one byte of memory");
-      // These two go round: one press of Previous from address 0 reaches the numbers at the end of memory
+      // These two go around: one press of Previous from address 0 reaches the numbers at the end of memory
       SimKit.button(e, { label: "Previous address", onClick: () => moveCursor(cursor.row === 0 ? 15 : -1, 0) });
       SimKit.button(e, { label: "Next address", onClick: () => moveCursor(cursor.row === 15 ? -15 : 1, 0) });
       const byte = document.createElement("div");
