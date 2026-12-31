@@ -12,9 +12,12 @@ A battery's label says 1.5 volts. Volts of what? This unit answers that by mappi
 |---|---|---|---|
 | 1 | [Drawing the push: field arrows](./01-field-arrows.md) | 3 | field map |
 | 2 | [Voltage as height](./03-voltage-as-height.md) | 3 | field map |
+| 3 | [Capacitors: holding charge apart](./04-capacitors.md) | 3 | capacitor |
 
-More lessons are on the way: field lines and shielding, and capacitors.
+One more lesson is on the way: field lines, and why a metal box keeps a field out.
 
 **Hands on:** a balloon and a thin stream of tap water.
+
+**Safety:** never open a camera flash, a microwave oven, or a power supply. Their capacitors can stay charged long after the power is off.
 
 **Unit check:** if you can find, without the simulation, the spot between two equal charges where a test charge feels no push, and say why, you have lesson 1. If you can say why a bird is safe on one power line, you have lesson 2.

@@ -158,7 +158,7 @@ A **voltmeter** has two leads for exactly this reason: it reads the difference i
 ## Where this goes next
 
 - [Drawing the push: field arrows](./01-field-arrows.md) is the same map as arrows.
-- Next in this unit, a capacitor holds charge apart and stores the energy of the climb.
+- [Capacitors: holding charge apart](./04-capacitors.md) stores the energy of the climb.
 
 ## Sources and credits
 
