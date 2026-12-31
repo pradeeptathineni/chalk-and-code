@@ -93,7 +93,7 @@ Displacement is $-2\text{ m}$ (the cat ended 2 m on the negative side of where i
 
 ## Practice
 
-1. A lift goes from floor 3 up to floor 9, then down to floor 1. Each floor is 3 m. Find the distance and the displacement, taking up as positive.
+1. An elevator goes from floor 3 up to floor 9, then down to floor 1. Each floor is 3 m. Find the distance and the displacement, taking up as positive.
 
 <details><summary>Answer</summary>
 

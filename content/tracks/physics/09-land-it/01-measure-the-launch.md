@@ -70,7 +70,7 @@ Five runs with light gates give 0.305, 0.302, 0.306, 0.302, and 0.300 s.
 2. Average: $1.515 / 5 = 0.303$ s.
 3. Speed: $0.500 / 0.303 \approx 1.65$ m/s.
 
-The readings run from 0.300 to 0.306 s, so the average is good to about 0.003 s. That is 1 part in 100 of the time, so the speed is good to 1 part in 100 as well:
+The readings run from 0.300 to 0.306 s. A quick, cautious doubt is half of that range: 0.003 s. The rule from [How sure are you?](../06-measuring/03-how-sure.md) gives a smaller one, about 0.001 s, but five runs are few, and a prediction is safer carrying the cautious figure. It is 1 part in 100 of the time, so the speed is good to 1 part in 100 as well:
 
 $$\text{speed} = 1.65 \pm 0.02 \text{ m/s}$$
 

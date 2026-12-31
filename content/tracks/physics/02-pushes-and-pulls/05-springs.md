@@ -41,7 +41,7 @@ That gives 32 cm, and the real spring shows 20 cm. The spring's whole length doe
 
 $$\text{force} = k \times \text{stretch}$$
 
-The number $k$ is the **spring constant**. It says how stiff the spring is: how many newtons it takes for each centimeter of stretch. A soft spring might have $k = 0.1$ N/cm. A car's spring has thousands.
+The number $k$ is the **spring constant**. It says how stiff the spring is: how many newtons it takes for each centimeter of stretch. A soft spring might have $k = 0.1$ N/cm. A car's spring has hundreds.
 
 Find $k$ once, by hanging a weight you know:
 

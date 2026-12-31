@@ -38,7 +38,7 @@ $$\text{turning effect} = \text{force} \times \text{distance from the pivot}$$
 
 The lever balances when the turning effects on the two sides match. So a small force far from the pivot can hold a big force close to it.
 
-The energy you give by pushing is called **work**: force × distance moved in the direction of the force.
+The energy you give by pushing is **work**, as on the ramp in [Work and power](./04-work-and-power.md): force × distance moved in the direction of the force.
 
 Other **simple machines** make the same trade: ramps, pulleys, wheels and axles, wedges, and screws.
 
@@ -104,11 +104,11 @@ $600 \times 0.2 = 120$ N m, so $F = 120 / 1.0 = 120$ N. A little more lifts it.
 
 </details>
 
-4. A ramp 4 m long rises 1 m. Ignoring friction, what force along it pushes up a 200 N box?
+4. A set of pulleys lets you raise a 300 N engine by pulling the rope with 60 N. Ignoring friction, how much rope do you pull through to raise the engine 0.5 m?
 
 <details><summary>Answer</summary>
 
-Lifting straight up takes $200 \times 1 = 200$ J. Along the ramp the same energy is spread over 4 m, so $F = 200 / 4 = 50$ N. A real ramp needs more because of friction.
+The engine gains $300 \times 0.5 = 150$ J. Your pull gives the same energy over a longer distance: $150 / 60 = 2.5$ m of rope. A fifth of the force, five times the distance.
 
 </details>
 

@@ -23,19 +23,19 @@ estimatedMinutes: 40
 
 You know the ball's speed as it leaves: 1.65 m/s, give or take 0.02. The table is 80 cm high.
 
-Here is a question to settle before any arithmetic. Two balls leave the same table at the same moment. One rolls off at 1.65 m/s. The other is nudged off the edge and drops straight down. Which one hits the floor first?
+You settled one thing in [Projectile motion](../01-motion/04-projectile-motion.md): a ball that rolls off a table and a ball dropped from its edge hit the floor together. Gravity pulls down, and only down, so the fall is a clock. It runs for the same time whatever the ball's speed, and that time is how long the ball has to travel sideways.
+
+Here is a new question to settle before any arithmetic. You move the whole launch to a table twice as high. Does the ball land twice as far out?
 
 Decide, and say why, before you read on.
 
 ## The common wrong idea
 
-"The fast one stays up longer, because it has farther to go."
+"Twice the height, twice the reach."
 
-It feels right because a longer path usually takes more time.
+It feels right because twice the drop ought to take twice as long.
 
-But they land together. Gravity pulls down, and only down. It neither knows nor cares how fast a ball is moving sideways. The rolling ball falls exactly as the dropped one does, and while it falls it also keeps going sideways at the speed it left with.
-
-So the fall is a clock. It runs for the same time whatever the ball's speed, and that time is how long the ball has to travel sideways.
+But a falling ball keeps gaining speed, so it covers the second half of a drop much faster than the first. Twice the height takes only about 1.4 times as long, and the reach grows by the same 1.4. To double the reach you would need a table four times as high. The rule below says exactly how the time goes with the height.
 
 ## The idea
 
@@ -127,7 +127,7 @@ Both double. The time goes with the square root of the height, and the square ro
 
 <details><summary>Answer</summary>
 
-Roll two balls of the same size and different mass from the same height on the ramp. They leave at the same speed and take the same time to fall, so they land in the same place. Mass is in neither formula.
+Roll two solid balls of the same size, one steel and one wood, from the same height on the ramp. They leave at the same speed and take the same time to fall, so they land in the same place. Mass is in neither formula.
 
 </details>
 

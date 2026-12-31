@@ -85,7 +85,7 @@ The thumb didn't get better. Its error was shared among ten swings.
 
 ## Your turn (faded example)
 
-A ruler falls 20 cm before you catch it. Things fall a distance $\tfrac{1}{2} g t^2$, with $g = 9.81$ m/s², so $t = \sqrt{2 \times \text{distance} / g}$.
+This one looks ahead, to a rule that [Speeding up](../01-motion/03-speeding-up.md) explains. Here, only use it. A ruler falls 20 cm before you catch it. Things fall a distance $\tfrac{1}{2} g t^2$, with $g = 9.81$ m/s², so $t = \sqrt{2 \times \text{distance} / g}$.
 
 1. $2 \times 0.20 = \square$
 2. $\square / 9.81 \approx \square$

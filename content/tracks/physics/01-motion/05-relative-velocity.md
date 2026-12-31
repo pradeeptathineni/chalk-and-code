@@ -16,7 +16,7 @@ estimatedMinutes: 40
 ---
 
 > **After this lesson you can:**
-> - write a velocity "relative to" something, and add velocities as vectors
+> - write a velocity "relative to" something, and add velocities as vectors (a vector is an arrow: a size with a direction)
 > - find the fastest way across a river and the way that lands straight opposite
 > - explain why those two are different headings
 
@@ -87,7 +87,7 @@ $\theta \approx -53.1°$ (53.1° upstream), so the across speed is $3\text{ m/s}
 
 <details><summary>Answer</summary>
 
-$\sqrt{200^2 + 50^2} \approx 206\text{ km/h}$, at $\tan^{-1}(50/200) \approx 14°$ east of north.
+$\sqrt{200^2 + 50^2} \approx 206\text{ km/h}$, at $\tan^{-1}(50/200) \approx 14°$ east of north. The calculator's $\tan^{-1}$ key turns the ratio of the two parts, up over across, back into an angle.
 
 </details>
 
