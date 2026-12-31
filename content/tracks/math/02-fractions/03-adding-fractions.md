@@ -138,7 +138,7 @@ In twelfths: $\frac{8}{12} - \frac{6}{12} + \frac{3}{12} = \frac{5}{12}$ full. A
 
 ## Where this goes next
 
-- [Multiplying fractions](./04-multiplying-fractions.md)
+- [Adding and subtracting mixed numbers](./07-adding-mixed-numbers.md)
 
 ## Sources and credits
 

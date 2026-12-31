@@ -3144,6 +3144,34 @@
       "href": "sims/strips-that-fit/index.html"
     },
     {
+      "id": "math.fractions.fractions-greater-than-one",
+      "type": "lesson",
+      "label": "Fractions greater than 1: mixed numbers",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "fractions",
+      "summary": "Count parts past one whole, write the amount as one fraction or as a mixed number, and read it on a number line and on a ruler.",
+      "href": "tracks/math/02-fractions/06-fractions-greater-than-one"
+    },
+    {
+      "id": "sim.fraction-line",
+      "type": "sim",
+      "label": "fraction-line",
+      "href": "sims/fraction-line/index.html"
+    },
+    {
+      "id": "math.fractions.adding-mixed-numbers",
+      "type": "lesson",
+      "label": "Adding and subtracting mixed numbers",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "fractions",
+      "summary": "Add wholes to wholes and parts to parts, trade parts for a whole when they pass 1, and open a whole when there are too few parts to take away.",
+      "href": "tracks/math/02-fractions/07-adding-mixed-numbers"
+    },
+    {
       "id": "unit.math.decimals-and-percents",
       "type": "unit",
       "label": "decimals-and-percents"
@@ -9206,6 +9234,46 @@
     {
       "source": "math.fractions.dividing-fractions",
       "target": "sim.strips-that-fit",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.fractions.fractions-greater-than-one",
+      "target": "unit.math.fractions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.fractions.equivalent-fractions",
+      "target": "math.fractions.fractions-greater-than-one",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.remainders",
+      "target": "math.fractions.fractions-greater-than-one",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.fractions-greater-than-one",
+      "target": "sim.fraction-line",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.fractions.adding-mixed-numbers",
+      "target": "unit.math.fractions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.fractions.fractions-greater-than-one",
+      "target": "math.fractions.adding-mixed-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.adding-fractions",
+      "target": "math.fractions.adding-mixed-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.adding-mixed-numbers",
+      "target": "sim.fraction-line",
       "type": "uses-sim"
     },
     {

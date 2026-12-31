@@ -132,7 +132,7 @@ $\frac{9}{12} = \frac{3}{4} = \frac{15}{20}$, which beats $\frac{14}{20}$. The f
 
 ## Where this goes next
 
-- [Adding fractions](./03-adding-fractions.md)
+- [Fractions greater than 1: mixed numbers](./06-fractions-greater-than-one.md)
 
 ## Sources and credits
 

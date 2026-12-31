@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:f3eff4a9cf733ca009aaf1135e1859c814084f35f2d8dd14c40dacc68b393eda",
+  "version": "sha256:e8af6932e5e51bc5eb5c5504de9c9ae1938dae5b1aa4c8d265ab37dee0286cc1",
   "units": [
     {
       "id": "math.number-sense",
@@ -37,7 +37,9 @@
       "lessons": [
         "math.fractions.what-a-fraction-is",
         "math.fractions.equivalent-fractions",
+        "math.fractions.fractions-greater-than-one",
         "math.fractions.adding-fractions",
+        "math.fractions.adding-mixed-numbers",
         "math.fractions.multiplying-fractions",
         "math.fractions.dividing-fractions"
       ]
