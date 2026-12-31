@@ -12,7 +12,8 @@ function describe() {
   out = D.trace(set);
   readouts.set("k", set.diode ? `${D.KNEES[set.diode]} V` : "no diode");
   readouts.set("s", `${D.sound(set).toFixed(2)} V up and down`);
-  readouts.set("c", `${Math.max(0, Math.round(D.follows(set) * 100))} in 100`);
+  readouts.set("c", `${Math.round(D.copy(set) * 100)} in 100`);
+  readouts.set("r", `${(D.size(set.volts, 1.5)).toFixed(2)} V to ${(D.size(set.volts, 0.5)).toFixed(2)} V`);
   const say = document.getElementById("say");
   const text = D.say(set);
   if (say.textContent !== text) say.textContent = text;
@@ -46,10 +47,10 @@ new p5((p) => {
     p.textFont(getComputedStyle(document.body).fontFamily.split(",").map((name) => name.trim()).find((name) => !/[\s"]/.test(name)) || "sans-serif");
     canvas.elt.setAttribute("role", "img");
     canvas.elt.setAttribute("aria-label", "A circuit: the signal goes through a diode to a capacitor and an earpiece side by side. Three charts over six seconds: the fast swings coming in, what is left after the diode, and the voltage at the earpiece beside the shape of the message. The numbers below say the same.");
-    readouts = SimKit.readouts(document.getElementById("readouts"), { k: "The diode's step", s: "Sound at the earpiece", c: "How well it copies the message" });
+    readouts = SimKit.readouts(document.getElementById("readouts"), { r: "Size of the swings", k: "The diode's step", s: "Sound at the earpiece", c: "How well it copies the message" });
     buttons = CHOICES.map(([kind, label]) => SimKit.button(document.getElementById("diodes"), { label, onClick: () => { set.diode = kind; changed(); } }));
     const controls = document.getElementById("controls");
-    SimKit.slider(controls, { label: "Strength of the signal", min: 0.1, max: 2, step: 0.1, value: set.volts, unit: "V", digits: 1, onChange: (v) => { set.volts = v; changed(); } });
+    SimKit.slider(controls, { label: "Middle size of the swings", min: 0.1, max: 2, step: 0.1, value: set.volts, unit: "V", digits: 1, onChange: (v) => { set.volts = v; changed(); } });
     SimKit.slider(controls, { label: "Smoothing time", min: 0.02, max: 2, step: 0.02, value: set.smooth, unit: "s", digits: 2, onChange: (v) => { set.smooth = v; changed(); } });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     p.noLoop();

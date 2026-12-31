@@ -33,6 +33,14 @@ test("with a diode and the right smoothing the earpiece follows the message", ()
   assert.ok(D.follows(good) > 0.95, `${D.follows(good)}`);
 });
 
+test("a copy with its bottom cut off scores well below a whole one", () => {
+  const whole = D.copy(good);
+  const cut = D.copy({ volts: 1, diode: "silicon", smooth: 0.3 });
+  assert.ok(whole > 0.75, `${whole}`);
+  assert.ok(cut < 0.8 * whole, `${cut} against ${whole}`);
+  assert.ok(D.copy({ volts: 1, diode: null, smooth: 0.3 }) < 0.02);
+});
+
 test("too little smoothing leaves big bumps, more smoothing leaves small ones", () => {
   assert.ok(D.ripple({ ...good, smooth: 0.02 }) > 0.4);
   assert.ok(D.ripple(good) < 0.2);

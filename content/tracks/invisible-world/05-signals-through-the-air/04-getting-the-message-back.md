@@ -46,7 +46,7 @@ You met a diode as an LED: current goes through one way and not the other. Put a
 
 Now the average is no longer zero. Big swings give a big average, and small swings give a small one. The average rises and falls with the message.
 
-A diode also takes a step off the top. A **germanium** diode needs about 0.2 volts before much gets through. A **silicon** diode needs about 0.6 volts. A radio with no battery has only what the antenna brings in, a small fraction of a volt, so it needs the diode with the lowest step. That is why crystal radios use germanium.
+A diode also takes a step off the top. A **germanium** diode needs about 0.2 volts before much gets through. A **silicon** diode needs about 0.6 volts. The step isn't a sharp wall: a real diode lets a little through below it, and more and more above it. That is why a faint station can still be heard through germanium. In this lesson's sums, treat the step as a wall. A radio with no battery has only what the antenna brings in, a small fraction of a volt, so it needs the diode with the lowest step. That is why crystal radios use germanium.
 
 ### The capacitor: smoothing
 
@@ -84,7 +84,7 @@ Try this:
 2. Press **Germanium diode**. What changed in chart 2? What does chart 3 follow now?
 3. Slide **Smoothing time** all the way down. What do you see at the earpiece? Then slide it all the way up. What goes wrong at each end?
 4. Find the smoothing time that copies the message best. Read the score.
-5. Turn the signal down to 0.5 V and press **Silicon diode**. Which part of the message is lost? Switch back to germanium and compare.
+5. Turn the size of the swings down to 0.5 V and press **Silicon diode**. Which part of the message is lost? Switch back to germanium and compare.
 6. With silicon, how weak can the signal get before nothing gets through at all?
 
 ### Build it: the radio bench
@@ -118,7 +118,7 @@ It fits.
 
 ## Your turn (faded example)
 
-A signal's swings reach 0.5 volts at their biggest.
+A signal's swings reach 0.5 volts at their biggest. Treat each diode's step as a sharp wall.
 
 1. Through a germanium diode (step 0.2 V), the tops that get through reach 0.5 − ___ = ___ V.
 2. Through a silicon diode (step 0.6 V), the tops reach ___.
@@ -127,7 +127,7 @@ A signal's swings reach 0.5 volts at their biggest.
 <details><summary>Answer</summary>
 
 1. 0.5 − 0.2 = 0.3 V.
-2. Nothing. 0.5 V never clears a 0.6 V step.
+2. Nothing, with the step as a wall. In a real silicon diode a trace leaks through, far too little to hear.
 3. Germanium.
 
 </details>
@@ -142,7 +142,7 @@ The swings go up as much as down, far too fast for the earpiece to follow, so it
 
 </details>
 
-2. The swings reach 0.9 volts. How high do the tops reach after a silicon diode with a 0.6 volt step?
+2. The swings reach 0.9 volts. With the step as a sharp wall, how high do the tops reach after a silicon diode with a 0.6 volt step?
 
 <details><summary>Answer</summary>
 

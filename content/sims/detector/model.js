@@ -72,6 +72,13 @@
     return a < 1e-12 ? 0 : top / Math.sqrt(a * b);
   }
 
+  // How well the earpiece copies the message, from 0 to 1: the right shape, and all of its rise and fall.
+  // A copy with its bottom cut off has nearly the right shape but less swing than the message had
+  function copy(setup) {
+    const whole = setup.volts * DEPTH;
+    return Math.max(0, follows(setup)) * Math.min(1, sound(setup) / whole);
+  }
+
   // How big the sound is: half the swing of the earpiece voltage over the last four seconds, in volts
   function sound(setup) {
     const xs = trace(setup).slice(Math.round(2 / STEP));
@@ -101,5 +108,5 @@
     return "The line at the earpiece rises and falls with the message. That is the sound.";
   }
 
-  globalThis.DetectorModel = { CARRIER, MESSAGE, DEPTH, KNEES, SPAN, STEP, message, size, incoming, afterDiode, trace, mean, follows, sound, ripple, say };
+  globalThis.DetectorModel = { CARRIER, MESSAGE, DEPTH, KNEES, SPAN, STEP, message, size, incoming, afterDiode, trace, mean, follows, copy, sound, ripple, say };
 })();
