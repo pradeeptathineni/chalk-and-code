@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:65c329bef658b2c435c53f634f2be7e2e3ec58664071d3af75a1a089d75fdc8c",
+  "version": "sha256:3c104ac94080df73dc92b806a6f97a32b9562621eb5948570f2d4107d64bb4dd",
   "units": [
     {
       "id": "math.number-sense",
@@ -593,6 +593,7 @@
       "title": "Fields and voltage (Electricity and electronics)",
       "lessons": [
         "electricity.fields-and-voltage.field-arrows",
+        "electricity.fields-and-voltage.field-lines-and-shielding",
         "electricity.fields-and-voltage.voltage-as-height",
         "electricity.fields-and-voltage.capacitors",
         "electricity.fields-and-voltage.filling-and-emptying"

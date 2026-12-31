@@ -22,7 +22,7 @@ estimatedMinutes: 30
 
 ## Start here
 
-A rubbed balloon lifts a scrap of paper off the table from a few centimeters up. Hold the balloon twice as high. Is the pull on the paper half as strong?
+Rub two balloons on your hair and hang them side by side on threads. They push each other apart and hang at an angle. Now hold the threads twice as far apart. Is the push half as strong?
 
 It is weaker than that. Much weaker. This lesson finds out by how much.
 
@@ -171,7 +171,7 @@ A photocopier and a laser printer place toner with charge. Paint sprayers charge
 
 **Stay safe:** rubbing balloons and cloth is safe. The charges in this lesson are tiny.
 
-**One thing to do today:** rub a balloon on your hair and bring it slowly toward a thin stream of water from a tap. Find the distance at which the stream first bends. Then halve the distance and watch how much more it bends.
+**One thing to do today:** rub a balloon on your hair and bring it slowly toward a thin stream of water from a faucet. Find the distance at which the stream first bends. Then halve the distance and watch how much more it bends. It grows even faster than this lesson's rule says, and here is why: the water has no charge of its own. The balloon pulls the water's two kinds of charge slightly apart, and then pulls the near kind a little harder than it pushes the far kind. That leftover pull dies away with distance much faster than the push between two charged things.
 
 **Worth keeping:** twice as far, a quarter of the push. Three times as far, a ninth.
 

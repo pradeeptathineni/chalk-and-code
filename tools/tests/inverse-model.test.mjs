@@ -44,6 +44,7 @@ test("forces are named by an everyday weight", () => {
   assert.equal(I.about(0.09), "about 2 times the weight of a sheet of paper");
   assert.equal(I.about(0.00225), "about a quarter of the weight of a paperclip");
   assert.equal(I.about(0.000104), "about half the weight of a grain of rice");
+  assert.equal(I.about(0.00167), "about a sixth of the weight of a paperclip");
   assert.equal(I.about(0), "nothing at all");
   assert.match(I.about(1e-9), /far less/);
 });

@@ -7,6 +7,12 @@ const MODES = {
   masses: { label: "Two masses", near: 2, far: 10, unit: "m", per: 1, left: 5, right: 5, apart: 4 },
 };
 let mode = "charges";
+// The amounts as they were before the last change, so the chart can show the old curve beside the new one
+const before = { charges: null, masses: null };
+function amount(side, value) {
+  before[mode] = { left: now().left, right: now().right };
+  now()[side] = value;
+}
 let readouts;
 
 const now = () => MODES[mode];
@@ -61,12 +67,12 @@ new p5((p) => {
     readouts = SimKit.readouts(document.getElementById("readouts"), { f: "Force on each", w: "That is", d: "Distance apart" });
     buttons = Object.entries(MODES).map(([key, m]) => SimKit.button(document.getElementById("modes"), { label: m.label, onClick: () => { mode = key; changed(); } }));
     const c = document.getElementById("charges");
-    SimKit.slider(c, { label: "Left charge", min: -100, max: 100, step: 10, value: MODES.charges.left, unit: "nC", digits: 0, onChange: (v) => { MODES.charges.left = v; changed(); } });
-    SimKit.slider(c, { label: "Right charge", min: -100, max: 100, step: 10, value: MODES.charges.right, unit: "nC", digits: 0, onChange: (v) => { MODES.charges.right = v; changed(); } });
+    SimKit.slider(c, { label: "Left charge", min: -100, max: 100, step: 10, value: MODES.charges.left, unit: "nC", digits: 0, onChange: (v) => { amount("left", v); changed(); } });
+    SimKit.slider(c, { label: "Right charge", min: -100, max: 100, step: 10, value: MODES.charges.right, unit: "nC", digits: 0, onChange: (v) => { amount("right", v); changed(); } });
     SimKit.slider(c, { label: "Distance apart", min: 5, max: 30, step: 1, value: MODES.charges.apart * 100, unit: "cm", digits: 0, onChange: (v) => { MODES.charges.apart = v / 100; changed(); } });
     const m = document.getElementById("masses");
-    SimKit.slider(m, { label: "Left mass", min: 1, max: 10, step: 1, value: MODES.masses.left, unit: "tonnes", digits: 0, onChange: (v) => { MODES.masses.left = v; changed(); } });
-    SimKit.slider(m, { label: "Right mass", min: 1, max: 10, step: 1, value: MODES.masses.right, unit: "tonnes", digits: 0, onChange: (v) => { MODES.masses.right = v; changed(); } });
+    SimKit.slider(m, { label: "Left mass", min: 1, max: 10, step: 1, value: MODES.masses.left, unit: "metric tons", digits: 0, onChange: (v) => { amount("left", v); changed(); } });
+    SimKit.slider(m, { label: "Right mass", min: 1, max: 10, step: 1, value: MODES.masses.right, unit: "metric tons", digits: 0, onChange: (v) => { amount("right", v); changed(); } });
     SimKit.slider(m, { label: "Distance apart", min: 2, max: 10, step: 0.5, value: MODES.masses.apart, unit: "m", digits: 1, onChange: (v) => { MODES.masses.apart = v; changed(); } });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     p.noLoop();
@@ -107,18 +113,21 @@ new p5((p) => {
     const mid = y + h * 0.46;
     const left = x + (narrow ? 96 : 120);
     const span = w - (narrow ? 192 : 240);
-    const right = left + 90 + ((m.apart - m.near) / (m.far - m.near)) * (span - 90);
+    const least = narrow ? 116 : 90; // the closest the two are drawn, so their labels stay apart
+    const right = left + least + ((m.apart - m.near) / (m.far - m.near)) * (span - least);
     const f = force();
     // Arrow length grows with the square root of the force, so a small force can still be seen
     const top = Math.abs(mode === "charges" ? I.charges(100e-9, 100e-9, m.near) : I.masses(1e4, 1e4, m.near));
     const len = f === 0 ? 0 : Math.min(narrow ? 80 : 100, Math.max(16, Math.sqrt(Math.abs(f) / top) * 170));
     const out = f > 0 ? 1 : -1;
+    // Two arrows that point at each other stop short of the middle, so they stay two arrows
+    const room = out < 0 ? Math.max(12, (right - left) / 2 - 12) : Infinity;
     body(left, mid, m.left);
     body(right, mid, m.right);
     if (len) {
       const lift = narrow ? 50 : 44;
-      SimKit.arrow(p, left, mid - lift, -out * len, 0, Chalk.yellow);
-      SimKit.arrow(p, right, mid - lift, out * len, 0, Chalk.yellow);
+      SimKit.arrow(p, left, mid - lift, -out * Math.min(len, room), 0, Chalk.yellow);
+      SimKit.arrow(p, right, mid - lift, out * Math.min(len, room), 0, Chalk.yellow);
     }
     // The distance, marked under the two
     const rule = mid + (narrow ? 104 : 86);
@@ -138,13 +147,30 @@ new p5((p) => {
     const right = x + w - (narrow ? 30 : 34);
     const top = y + (narrow ? 52 : 40);
     const bottom = y + h - (narrow ? 50 : 40);
-    const full = Math.abs(forceAt(m.near));
+    // The force at a distance for other amounts: the curve as it was before the last change
+    const old = before[mode];
+    const oldAt = (meters) => (old ? (mode === "charges" ? I.charges(old.left * 1e-9, old.right * 1e-9, meters) : I.masses(old.left * 1000, old.right * 1000, meters)) : 0);
+    const full = Math.max(Math.abs(forceAt(m.near)), Math.abs(oldAt(m.near)));
     const dx = (meters) => left + ((meters - m.near) / (m.far - m.near)) * (right - left);
     const fy = (newtons) => bottom - (full === 0 ? 0 : Math.abs(newtons) / full) * (bottom - top);
     p.stroke(Chalk.dim);
     p.strokeWeight(1.5);
     p.line(left, bottom, right, bottom);
     p.line(left, bottom, left, top);
+    p.noFill();
+    if (old && Math.abs(oldAt(m.near)) !== Math.abs(forceAt(m.near))) {
+      p.stroke(Chalk.dim);
+      p.strokeWeight(2);
+      p.drawingContext.setLineDash([6, 6]);
+      p.beginShape();
+      for (let k = 0; k <= 200; k++) {
+        const meters = m.near + (k / 200) * (m.far - m.near);
+        p.vertex(dx(meters), fy(oldAt(meters)));
+      }
+      p.endShape();
+      p.drawingContext.setLineDash([]);
+      words("dashes: before the change", right, y + (narrow ? 22 : 16), Chalk.dim, 12, p.RIGHT);
+    }
     p.noFill();
     p.stroke(Chalk.yellow);
     p.strokeWeight(2.5);

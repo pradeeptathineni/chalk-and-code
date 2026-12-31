@@ -35,7 +35,7 @@
     if (times > 0.7 && times < 1.5) return `about the weight of ${best[1]}`;
     if (times >= 1.5) return `about ${Math.round(times)} times the weight of ${best[1]}`;
     const part = Math.round(1 / times);
-    return `about ${["", "", "half", "a third of", "a quarter of"][part] ?? `one ${part}th of`} the weight of ${best[1]}`;
+    return `about ${["", "", "half", "a third of", "a quarter of", "a fifth of", "a sixth of", "a seventh of", "an eighth of", "a ninth of", "a tenth of"][part] ?? `one ${part}th of`} the weight of ${best[1]}`;
   }
 
   // A force written with a sensible unit

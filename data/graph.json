@@ -653,6 +653,23 @@
       "href": "sims/field-map/index.html"
     },
     {
+      "id": "electricity.fields-and-voltage.field-lines-and-shielding",
+      "type": "lesson",
+      "label": "Field lines, and why a metal box keeps a field out",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "fields-and-voltage",
+      "summary": "Join the field arrows into lines, read what the lines tell you, and see why there is no push inside a hollow piece of metal.",
+      "href": "tracks/electricity/08-fields-and-voltage/02-field-lines-and-shielding"
+    },
+    {
+      "id": "sim.shield",
+      "type": "sim",
+      "label": "shield",
+      "href": "sims/shield/index.html"
+    },
+    {
       "id": "electricity.fields-and-voltage.voltage-as-height",
       "type": "lesson",
       "label": "Voltage as height",
@@ -4245,6 +4262,21 @@
     {
       "source": "electricity.fields-and-voltage.field-arrows",
       "target": "sim.field-map",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.fields-and-voltage.field-lines-and-shielding",
+      "target": "unit.electricity.fields-and-voltage",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.fields-and-voltage.field-arrows",
+      "target": "electricity.fields-and-voltage.field-lines-and-shielding",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.field-lines-and-shielding",
+      "target": "sim.shield",
       "type": "uses-sim"
     },
     {
