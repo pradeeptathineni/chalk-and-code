@@ -177,7 +177,7 @@ new p5((p) => {
     }
     if (hidden) {
       words("?", COLS[4], ROWS.answer, 30, Chalk.yellow);
-      words("Work it out on paper, then untick Hide the answer", W / 2, ROWS.note, 19, Chalk.chalk);
+      words("Work it out on paper first", W / 2, ROWS.note, 19, Chalk.chalk);
       return;
     }
     const any = w.done.marks.some(Boolean);
@@ -205,7 +205,7 @@ new p5((p) => {
     words(`${M.name(n)} to the nearest ${kind}`, W / 2, 34, 22, Chalk.chalk);
     if (r.exact) {
       words(M.name(n), W / 2, LINE.y, 30, Chalk.green);
-      words(`Already a whole number of ${kind}s: nothing to round`, W / 2, ROWS.note, 19, Chalk.chalk);
+      words(`Already a whole number of ${kind}s`, W / 2, ROWS.note, 19, Chalk.chalk);
       return;
     }
     const x = LINE.from + ((LINE.to - LINE.from) * r.below) / rounding.place;
@@ -225,7 +225,7 @@ new p5((p) => {
     p.circle(x, LINE.y, 14);
     words(M.name(n), Math.max(LINE.from + 10, Math.min(LINE.to - 10, x)), LINE.y - 34, 22, Chalk.yellow);
     if (hidden) {
-      words("Which end is nearer? Decide, then untick Hide the answer", W / 2, ROWS.note, 19, Chalk.chalk);
+      words("Which end is nearer? Decide first", W / 2, ROWS.note, 19, Chalk.chalk);
       return;
     }
     words(`${r.below} above ${M.name(r.low)}`, LINE.from - 30, LINE.y + 74, 19, Chalk.chalk, p.LEFT);
