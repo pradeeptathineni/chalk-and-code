@@ -237,9 +237,9 @@ new p5((p) => {
     });
     name("ground", setup.ground, xa + 20, B + (narrow ? 44 : 26), p.LEFT);
     part(setup.coil, () => CircuitParts.coil(p, x1, T, x1, B, { size: (B - T) * 0.7 }));
-    name("coil", setup.coil, x1, B + 22);
+    name("coil", setup.coil, x1 + 16, B + 22, p.RIGHT);
     part(setup.capacitor, () => CircuitParts.capacitor(p, x2, T, x2, B, { variable: true }));
-    name("capacitor", setup.capacitor, x2, B + 22);
+    name("capacitor", setup.capacitor, x2 - 20, B + 22, p.LEFT);
     part(!!setup.diode, () => CircuitParts.diode(p, x3, T, x4, T));
     name(setup.diode === "silicon" ? "silicon diode" : "diode", !!setup.diode, (x3 + x4) / 2, T - 20);
     part(setup.earpiece, () => CircuitParts.earpiece(p, x5, T, x5, B));
