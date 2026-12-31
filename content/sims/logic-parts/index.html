@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Parts of a computer: choosing, remembering, memory, and the bus</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+  </head>
+  <body>
+    <main class="sim">
+      <h1 id="title">Parts of a computer</h1>
+      <p class="hint" id="hint"></p>
+      <div class="stage" id="stage"></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+      <div class="buttons" id="views"></div>
+      <div id="controls"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="rules.js"></script>
+    <script src="kit.js"></script>
+    <script src="choosing.js"></script>
+    <script>Parts.open();</script>
+  </body>
+</html>

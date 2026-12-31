@@ -16,6 +16,7 @@ Every computer is built from a single tiny idea: a switch that is either on or o
 | 6 | [Remembering](./06-remembering/index.md) | a latch that holds one bit; how memory starts | 7–8 | Ready |
 | 7 | [Gates are made of transistors](./07-gates-from-transistors/index.md) | the transistor as a switch controlled by electricity; building NOT and AND from them | 7–8 | Ready |
 | 7 | [Taking away](./07-taking-away/index.md) | numbers below zero in bits, subtracting with the adder, the zero and carry flags | 7–8 | Ready |
+| 8 | [Choosing](./08-choosing/index.md) | the multiplexer, the decoder, and the ALU with its control wire | 7–8 | Ready |
 | 12 | [The machine](./12-the-machine/index.md) | fetch, instructions as numbers, control signals, jumps and flags, building the computer, writing a program in binary | 7–8 | In progress |
 
 Unit 7 is where this track meets [Electricity and electronics](../electricity/index.md): the same transistor that amplifies a signal can also act as the on/off switch inside every gate.

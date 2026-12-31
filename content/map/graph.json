@@ -1448,6 +1448,50 @@
       "href": "tracks/logic-and-circuits/07-taking-away/03-two-flags-zero-and-carry"
     },
     {
+      "id": "unit.logic-and-circuits.choosing",
+      "type": "unit",
+      "label": "choosing"
+    },
+    {
+      "id": "logic-and-circuits.choosing.multiplexer",
+      "type": "lesson",
+      "label": "The multiplexer: picking one input",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "choosing",
+      "summary": "Build a circuit from AND, OR and NOT that lets one of its inputs through, chosen by a select bit, and widen it to four inputs.",
+      "href": "tracks/logic-and-circuits/08-choosing/01-the-multiplexer"
+    },
+    {
+      "id": "sim.logic-parts",
+      "type": "sim",
+      "label": "logic-parts",
+      "href": "sims/logic-parts/index.html"
+    },
+    {
+      "id": "logic-and-circuits.choosing.decoder",
+      "type": "lesson",
+      "label": "The decoder: one line out of many",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "choosing",
+      "summary": "Turn a binary number into exactly one live wire, and build each output line from one AND gate and some NOT gates.",
+      "href": "tracks/logic-and-circuits/08-choosing/02-the-decoder"
+    },
+    {
+      "id": "logic-and-circuits.choosing.alu",
+      "type": "lesson",
+      "label": "The ALU: one part that adds, subtracts and reports",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "choosing",
+      "summary": "Treat the adder, its subtract switch and its two flags as one part with two number inputs, one control wire, an answer and two flags.",
+      "href": "tracks/logic-and-circuits/08-choosing/03-the-alu"
+    },
+    {
       "id": "unit.logic-and-circuits.the-machine",
       "type": "unit",
       "label": "the-machine"
@@ -4320,6 +4364,56 @@
     {
       "source": "logic-and-circuits.taking-away.two-flags-zero-and-carry",
       "target": "sim.take-away",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.logic-and-circuits.choosing",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.choosing.multiplexer",
+      "target": "unit.logic-and-circuits.choosing",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.two-flags-zero-and-carry",
+      "target": "logic-and-circuits.choosing.multiplexer",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.multiplexer",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.choosing.decoder",
+      "target": "unit.logic-and-circuits.choosing",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.choosing.multiplexer",
+      "target": "logic-and-circuits.choosing.decoder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.decoder",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.choosing.alu",
+      "target": "unit.logic-and-circuits.choosing",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.choosing.decoder",
+      "target": "logic-and-circuits.choosing.alu",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.alu",
+      "target": "sim.logic-parts",
       "type": "uses-sim"
     },
     {
