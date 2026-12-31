@@ -57,7 +57,7 @@ Try this:
 1. The board opens with a rectangle and a fold line at 30°. Slide **Tilt of the fold line, in degrees** until the mirror image lands on the shape. How many tilts from 0 to 179 work? (180 is the same line as 0.)
 2. Press **Regular hexagon**. Predict how many tilts will work, find them, then tick **Show every line of symmetry**. Then untick it.
 3. Press **Isosceles triangle**, then **Scalene triangle**. Which has a fold line?
-4. Press **Parallelogram**. Look for a fold line. Then tick **Show every line of symmetry** and read both counts. What can this shape do that a fold can't show? Trace it on paper, hold the middle with a pencil point, and give the tracing a half turn. Untick the box.
+4. Press **Parallelogram**. Look for a fold line. Then tick **Show every line of symmetry** and read both counts. Trace it on paper, hold the middle with a pencil point, and give the tracing a half turn. What can this shape do that a fold can't show? Untick the box.
 5. Slide the tilt to 20, press **Kite**, and predict both counts for this kite before you tick the box.
 
 At home, fold paper shapes, or hold a small mirror upright on a picture and look for the line where it looks unchanged.

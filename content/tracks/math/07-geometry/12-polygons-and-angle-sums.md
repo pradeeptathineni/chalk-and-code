@@ -50,13 +50,13 @@ A **polygon** is a closed flat shape with straight sides that don't cross. It is
 - A **trapezoid** has at least one pair of parallel sides. Some books say exactly one.
 - A **kite** has two pairs of equal sides, with the equal ones next to each other.
 
-**Angle sums.** A shape with a dent has the same sum, but you may have to cut it into triangles another way. Pick one corner of a polygon with no dents. Draw a line to every other corner that is not already joined to it. The shape falls into triangles, and their angles together make up the angles of the polygon.
+**Angle sums.** Pick one corner of a polygon with no dents. Draw a line to every other corner that is not already joined to it. The shape falls into triangles, and their angles together make up the angles of the polygon.
 
 A shape with 4 sides makes 2 triangles, so its corners add to 360°. That is why your four torn corners fit exactly: 360° is a full turn. One with 5 sides makes 3. There are always two fewer triangles than sides:
 
 $$\text{angle sum} = (n - 2) \times 180°$$
 
-where $n$ is the number of sides.
+where $n$ is the number of sides. A shape with a dent has the same sum, but you may have to cut it into triangles another way.
 
 **Equal angles.** A polygon is **regular** when all its sides and all its angles are equal. Then each angle is the sum divided by the number of sides. A regular pentagon: $540° \div 5 = 108°$.
 
