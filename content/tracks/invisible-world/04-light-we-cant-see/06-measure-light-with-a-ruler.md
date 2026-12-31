@@ -171,6 +171,7 @@ Keep your three mystery lamp measurements in your notebook, with the spacing, th
 
 ## Where this goes next
 
+- [Light comes in packets](./07-light-comes-in-packets.md), the experiment a wave can't explain
 - [The spectroscope](../11-lenses/05-the-spectroscope.md), which spreads light into its colors to find out what a lamp or a star is made of
 
 ## Sources and credits
