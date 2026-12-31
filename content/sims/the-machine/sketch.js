@@ -57,8 +57,7 @@ if (/^[0-9a-f]{32}$/i.test(kept)) saved = kept.match(/../g).map((pair) => parseI
 // things ignores the message. Only words and a few short values are sent.
 const inFrame = window.parent !== window;
 function keep(name, text, state) {
-  // nosemgrep: wildcard-postmessage-configuration (a sandboxed frame has no origin to name; nothing private is sent)
-  window.parent.postMessage({ sim: "keep", name, text, state }, "*");
+  window.parent.postMessage({ sim: "keep", name, text, state }, location.origin);
 }
 // The program in memory: its sixteen bytes as words, and as 32 hex digits that put it back exactly
 function keepProgram() {
