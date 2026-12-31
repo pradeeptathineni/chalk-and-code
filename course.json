@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:718df85b9415b13b6195b8737d8ed20f27f2b1ba1942c9641d546b4c98a7441c",
+  "version": "sha256:6e997c9fd41a3bad44e50fc11aedbfc4481049be612b96281e567007b38ff0c4",
   "units": [
     {
       "id": "math.number-sense",
@@ -558,6 +558,7 @@
         "invisible-world.magnets-and-electricity.faradays-law",
         "invisible-world.magnets-and-electricity.the-field-pushes-back",
         "invisible-world.magnets-and-electricity.alternating-current",
+        "invisible-world.magnets-and-electricity.transformers",
         "invisible-world.magnets-and-electricity.inductors"
       ]
     },

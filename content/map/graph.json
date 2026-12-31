@@ -1350,6 +1350,23 @@
       "href": "sims/pipe-drop/index.html"
     },
     {
+      "id": "invisible-world.magnets-and-electricity.transformers",
+      "type": "lesson",
+      "label": "Transformers: how power crosses a country",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "magnets-and-electricity",
+      "summary": "Two coils on an iron core trade voltage for current. See why that needs alternating current, and why power lines run at hundreds of thousands of volts.",
+      "href": "tracks/invisible-world/02-magnets-and-electricity/11-transformers"
+    },
+    {
+      "id": "sim.power-line",
+      "type": "sim",
+      "label": "power-line",
+      "href": "sims/power-line/index.html"
+    },
+    {
       "id": "unit.invisible-world.waves",
       "type": "unit",
       "label": "waves"
@@ -5839,6 +5856,31 @@
     {
       "source": "invisible-world.magnets-and-electricity.the-field-pushes-back",
       "target": "sim.pipe-drop",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.transformers",
+      "target": "unit.invisible-world.magnets-and-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.alternating-current",
+      "target": "invisible-world.magnets-and-electricity.transformers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.faradays-law",
+      "target": "invisible-world.magnets-and-electricity.transformers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.power-and-energy",
+      "target": "invisible-world.magnets-and-electricity.transformers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.transformers",
+      "target": "sim.power-line",
       "type": "uses-sim"
     },
     {
