@@ -88,7 +88,7 @@ Try this:
 4. Press **Check my circuit**. How many combinations did it try?
 5. Now break it. Change slot 2's second pin so it comes from Select, and check again. Which combination does the bench name?
 6. Mend it, then choose **A decoder for two bits** and build it without a table. The goal line says what it must do.
-7. Choose **One bit of the ALU** and build it from the table. Set A to 1 and B to 1 and read Sum and Carry out. Then turn **Subtract** on.
+7. Choose **One bit of the ALU** and build it from the table. Set A to 1 and B to 1 and read Sum and Carry out. Then turn Subtract on.
 8. When all three say "built", press **Keep these circuits**.
 
 ## Worked example

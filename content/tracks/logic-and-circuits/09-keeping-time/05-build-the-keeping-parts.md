@@ -66,12 +66,12 @@ Testing changes too. A multiplexer gives the same output for the same inputs eve
 
 Open the sim: [Gate bench: the keeping parts](../../../sims/gate-bench/index.html?mode=keeping)
 
-The bench works as it did in Unit 8. The **Put in** buttons now offer blocks as well as gates, and each block has named pins. Flip **Clock** from 0 to 1 yourself to make a tick.
+The bench works as it did in Unit 8. The **Put in** buttons now offer blocks as well as gates, and each block has named pins. Flip Clock from 0 to 1 yourself to make a tick.
 
 Try this:
 1. Choose **A D latch** and build it from the table. Set Store to 1 and flip **D**. Then set Store to 0 and flip D again. What does Q do each time?
 2. Press **Check my circuit**. How many looks does the script take?
-3. Choose **A flip-flop**. Build it, set D to 1, and watch Q. Now flip **Clock** to 1. When did Q change?
+3. Choose **A flip-flop**. Build it, set D to 1, and watch Q. Now flip Clock to 1. When did Q change?
 4. Break it: swap the two Store wires, so the first latch stores from Clock and the second from the NOT gate, and check. Which look fails, and what had just happened?
 5. Mend it. Choose **One bit of a register** and build it. With In at 0, set Bus to 1 and tick. Then set In to 1 and tick.
 6. Choose **A counter for two bits** and build it. Tick four times and read Twos and Ones after each tick.
