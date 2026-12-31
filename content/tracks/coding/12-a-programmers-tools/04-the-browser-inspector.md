@@ -25,7 +25,7 @@ defaultView: learn
 
 Every web page you have ever looked at arrived as text: instructions your browser read and turned into the page. The browser still has that text, and it will show it to you. Every desktop browser has a set of tools for looking inside any page, built in and free. Web developers have them open all day.
 
-This lesson needs a desktop or laptop browser: Chrome, Edge, Firefox, or Safari. Phone and tablet browsers leave these tools out. If you only have a phone today, read the lesson and do it later on a computer.
+The real tools are in desktop and laptop browsers: Chrome, Edge, Firefox, and Safari. Phone and tablet browsers leave them out. So this lesson comes with a practice inspector that works on any screen, and everything in it can be done again on a real page when you are at a computer.
 
 ## The common wrong idea
 
@@ -79,6 +79,8 @@ Try this:
 3. In **Styles**, change the `color`. Then switch a rule off with its check box and watch the page.
 4. Press **Reload the page**. What is left of your changes?
 5. Open the **Console**. Type `2 + 2`, then `document.title`, then `document.title = "Mine"`, and look at the tab above the page.
+
+Then talk to the page from the Console, one line at a time: [Practice inspector, talk to the page](../../../sims/inspector/index.html?mode=console)
 
 On a desktop browser, do the same to this page: right-click the lesson's title, choose Inspect, change it, and reload.
 
