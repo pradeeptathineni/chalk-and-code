@@ -66,11 +66,11 @@ Try this:
 
 ## Worked example
 
-The Okafors start with the four things from last lesson and nothing chosen. The page reads **Gaps closed: 0%**, and the top gap is the main email's sign-in.
+The Okafors start with the four starting things and the shopping account ticked, and nothing chosen. The page reads **Gaps closed: 0%**, and the top gap is the main email's sign-in.
 
 1. They are honest: the email uses a password also used somewhere else. The gap stays.
 2. They decide to fix it this week, and choose what it will be: a passkey, with recovery codes on paper in the desk drawer.
-3. **What falls?** with the shopping account in a stranger's hands used to take the email. Now the email holds.
+3. **What falls?** with the shopping account in a stranger's hands used to take the email. Now the email holds. The bank and the photos still fall, because they share the shopping account's password. Those are the next gaps.
 4. They tick the call-back rule, and choose the paper card at home for the bank's number.
 
 They changed one account and one rule, and the chain that reached the email is broken.

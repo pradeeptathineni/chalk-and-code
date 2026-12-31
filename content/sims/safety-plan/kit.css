@@ -39,7 +39,7 @@
 .safe .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
 .safe .steps button { text-align: center; padding: 6px 4px; }
 @media print { html, body { background: #ffffff !important; } .safe > :not(.printable) { display: none !important; } }
-.safe button.fold { inline-size: 100%; border: 0; padding: 4px 0; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; justify-content: space-between; }
+.safe button.fold { inline-size: 100%; border: 0; padding: 4px 0; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; justify-content: space-between; min-height: 36px; }
 .safe button.fold::after { content: "+"; font-weight: 700; margin-inline-start: auto; }
 .safe button.fold[aria-expanded="true"]::after { content: "\2212"; }
 .safe .have { border-top: 1px solid var(--board-line, #2b4237); padding: 2px 0 6px; display: grid; gap: 4px; }

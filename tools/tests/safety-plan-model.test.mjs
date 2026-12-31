@@ -77,6 +77,18 @@ test("a moved phone number weakens text codes, and an unlocked phone opens what 
   const open = P.falls(plan, "phone").fallen.map((x) => x.id);
   assert.ok(open.includes("email") && open.includes("photos") && !open.includes("bank") && !open.includes("manager"));
 });
+test("an unlocked phone carries the codes with it, so only a passkey still holds", () => {
+  const plan = full(true);
+  plan.things.phone.answers.lock = "n";
+  plan.things.email.answers.signin = "a";
+  plan.things.bank.answers.signin = "t";
+  const chain = P.falls(plan, "phone");
+  assert.match(chain.fallen.find((x) => x.id === "bank").why, /its code comes to this phone/);
+  assert.ok(chain.held.includes("manager") && chain.held.includes("phonenum"));
+  plan.things.phone.answers.lock = "y";
+  assert.deepEqual(P.falls(plan, "phone").fallen.map((x) => x.id), ["phone"]);
+  assert.ok(P.falls(plan, "email").held.includes("bank"));
+});
 test("every drill has three choices with the right one first, and an ending for any plan", () => {
   assert.equal(P.SCENES.length, 6);
   for (const scene of P.SCENES) {
