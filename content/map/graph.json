@@ -903,6 +903,23 @@
       "href": "tracks/invisible-world/03-waves/03-waves-meet-and-bounce"
     },
     {
+      "id": "invisible-world.waves.a-circuit-that-rings",
+      "type": "lesson",
+      "label": "A circuit that rings",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "waves",
+      "summary": "Join a capacitor to a coil and watch energy swing between them at a frequency the two parts set.",
+      "href": "tracks/invisible-world/03-waves/04-a-circuit-that-rings"
+    },
+    {
+      "id": "sim.ringing",
+      "type": "sim",
+      "label": "ringing",
+      "href": "sims/ringing/index.html"
+    },
+    {
       "id": "unit.invisible-world.light-we-cant-see",
       "type": "unit",
       "label": "light-we-cant-see"
@@ -4084,6 +4101,26 @@
     {
       "source": "invisible-world.waves.waves-meet-and-bounce",
       "target": "sim.wave-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.waves.a-circuit-that-rings",
+      "target": "unit.invisible-world.waves",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.inductors",
+      "target": "invisible-world.waves.a-circuit-that-rings",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.filling-and-emptying",
+      "target": "invisible-world.waves.a-circuit-that-rings",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.a-circuit-that-rings",
+      "target": "sim.ringing",
       "type": "uses-sim"
     },
     {
