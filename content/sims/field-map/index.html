@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Field map</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      .parts { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+      .check input { accent-color: var(--chalk-yellow); }
+      .sim .stage { position: relative; }
+      .handle { position: absolute; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; border: 0; background: transparent; cursor: grab; touch-action: none; }
+      .handle:focus-visible { outline: 3px solid var(--chalk-yellow); outline-offset: 2px; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Field map</h1>
+      <p class="hint">The small ring is a test point: one unit of positive charge you carry around. The arrow on it shows which way it is pushed there, and how hard. Drag the ring or a charge, or move to one with Tab and use the arrow keys.</p>
+      <div class="stage" id="stage"></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+      <div class="controls" id="controls"></div>
+      <div class="parts" id="parts"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>
