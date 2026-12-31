@@ -68,6 +68,8 @@ Try this:
 4. Now untick **Battery connected**. The charge is stuck on the plates. Pull the plates apart, from 2 mm to 4 mm. What happens to the voltage? Where did the extra energy come from?
 5. With the battery still away, change the area. Does the charge change? What does?
 
+**In your notebook:** make a table with three rows: battery raised, area doubled, gap halved. For each, write what happened to the charge and to "Holds per volt", with the battery connected.
+
 ## Worked example
 
 A 100 µF capacitor is connected to a 9 V battery. How much charge does it hold?

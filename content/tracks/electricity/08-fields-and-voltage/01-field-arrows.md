@@ -68,6 +68,8 @@ Try this:
 4. Make both charges +2. Hunt for the spot where the push is zero. Where is it, and why there?
 5. Tick **Show the push everywhere**. Follow the small arrows from A. Where do they lead?
 
+**On the whiteboard:** draw one positive charge and six spots around it, some near and some far. Draw the push arrow at each spot. Make the near arrows long and the far ones short, and check two of them against the field map.
+
 ## Worked example
 
 Charge A is +2 nC (the n means a billionth, so 2 nC is two billionths of a coulomb). Charge B is –2 nC, 6 squares (30 cm) to A's right. The test charge sits midway between them and 4 squares (20 cm) up. What is the push there?
