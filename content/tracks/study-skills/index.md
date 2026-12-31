@@ -28,6 +28,7 @@ Three units. The first is about what to do in a study session, the second about 
 | 2 | [Know what you know](./02-habits-that-carry-it/02-know-what-you-know.md) | Feeling sure isn't being right, so ask a test | Ready |
 | 3 | [Starting, and staying with it](./02-habits-that-carry-it/03-starting-and-staying-with-it.md) | A tiny first step, a when-then plan, and a timed block | Ready |
 | 4 | [Planning a week](./02-habits-that-carry-it/04-planning-a-week.md) | Short blocks on real days, spread out, with room to slip | Ready |
+| 5 | [Sleep on it](./02-habits-that-carry-it/05-sleep-on-it.md) | Sleep keeps the day's learning, so plan your hours and don't trade them for study | Ready |
 
 ## [Unit 3: Your study plan](./03-your-study-plan/index.md)
 

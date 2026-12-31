@@ -155,7 +155,7 @@ Three separate hours. Skills practiced on separate days hold better than one lon
 
 ## Where this goes next
 
-[Your study plan](../03-your-study-plan/index.md) puts the whole course to work: two weeks, one hard thing, and then you teach it.
+[Sleep on it](./05-sleep-on-it.md) is about the hours between your study blocks, which do more than you'd think.
 
 ## Sources and credits
 
