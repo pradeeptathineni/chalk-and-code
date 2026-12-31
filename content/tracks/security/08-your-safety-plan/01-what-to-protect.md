@@ -56,11 +56,11 @@ The plan you start here is yours to keep. It holds choices and first names only.
 Open the sim: [Safety plan](../../../sims/safety-plan/index.html?step=list)
 
 Try this:
-1. The plan starts with four things ticked: main email, bank and money, photos and files, and phone. Scroll to **What falls?** It puts the main email in a stranger's hands. Read the count.
-2. Change the box to **Bank and money**. Does the count change? Read the reason beside each line.
-3. Tick **Shopping accounts** near the top, then put that in a stranger's hands.
-4. Add the first names of the people the plan is for.
-5. Untick what you don't have and tick what you do. For each, choose what losing it would cost.
+1. The plan starts with four things ticked: main email, bank and money, photos and files, and phone. Press **What falls?** to open it. It puts the main email in a stranger's hands. Read the count.
+2. Change the box to the bank. Does the count change? Read the reason beside each line.
+3. Open **What do you have?** and tick the shopping accounts. Then open What falls? and put the shopping accounts in a stranger's hands.
+4. Open **Who is this plan for?** and add the first names of the people the plan is for.
+5. In What do you have?, untick what you don't have and tick what you do. For each, choose what losing it would cost.
 
 ## Worked example
 

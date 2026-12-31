@@ -57,12 +57,12 @@ Open the sim: [Safety plan](../../../sims/safety-plan/index.html?step=plan)
 
 Try this:
 1. Read **Gaps closed** at the top, and the three gaps listed under it.
-2. Press the first gap. The page takes you to that row. Choose the answer that is true today, even if it's the weak one.
+2. Press the first gap. The page opens that row. Choose the answer that is true today, even if it's the weak one.
 3. Go through the other rows the same way. An honest weak answer is worth more than a hopeful strong one.
-4. Tick the rules your home or team will really follow.
-5. Fill in **On a bad day**.
-6. Scroll to **What falls?** and put the main email in a stranger's hands again. Compare it with last lesson.
-7. Read **The page** at the bottom. That is your plan in plain words. **Keep a copy** hands it to you as a file.
+4. Open **Our rules** and tick the ones your home or team will really follow.
+5. Open **On a bad day** and fill it in.
+6. Open **What falls?** and put the main email in a stranger's hands again. Compare it with last lesson.
+7. Open **The page**. That is your plan in plain words. **Keep a copy** hands it to you as a file.
 
 ## Worked example
 

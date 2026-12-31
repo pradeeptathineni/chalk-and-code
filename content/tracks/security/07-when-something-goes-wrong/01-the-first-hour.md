@@ -60,7 +60,7 @@ Open the sim: [Safety plan](../../../sims/safety-plan/index.html?step=drill)
 Try this:
 1. Choose **Someone is in the email**. Make the three choices. Read the reason under each one you pick.
 2. Choose **The bank text that wasn't**. Before you press anything, say out loud what you would do first.
-3. Read **How the plan held up** after each. If you haven't written a plan yet, the page assumes the weakest, and that's fine for now: it shows what the first hour is like without one.
+3. Read "How the plan held up" after each. If you haven't written a plan yet, the page assumes the weakest, and that's fine for now: it shows what the first hour is like without one.
 
 ## Worked example
 

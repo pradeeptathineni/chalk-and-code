@@ -11,7 +11,7 @@ const SafeKit = {
       else if (key in node && typeof value === "boolean") node[key] = value;
       else node.setAttribute(key, value === true ? "" : value);
     }
-    for (const child of children.flat()) if (child !== null && child !== undefined && child !== false) node.append(child);
+    for (const child of children.flat(Infinity)) if (child !== null && child !== undefined && child !== false) node.append(child);
     return node;
   },
   // The same order every time for the same seed, so a page doesn't jump when it is drawn again

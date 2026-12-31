@@ -53,8 +53,8 @@ Open the sim: [Safety plan](../../../sims/safety-plan/index.html?step=drill)
 
 Try this:
 1. Choose **The phone is in the lake**. Make the three choices.
-2. Read **How the plan held up**. Count the lines that held.
-3. Press **Fix the plan**. The page takes you to the weakest row. Change one thing you will really do.
+2. Read "How the plan held up". Count the lines that held.
+3. Press "Fix the plan". The page opens the weakest row. Change one thing you will really do.
 4. Come back and press the same bad day again. Compare the count.
 5. Run the other five. The page keeps count of the drills you have run.
 6. With your family or team, run one out loud: one person reads, the others answer before anyone presses.

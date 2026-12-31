@@ -25,20 +25,29 @@
   const people = () => plan.people.map((name, i) => [String(i), name]);
   const whoPick = (label, value, onPick) => (plan.people.length ? pick(label, value, people(), onPick, "Nobody yet") : h("p", { class: "small" }, `${label}: add a name in step 1 first.`));
 
+  // One part of a step, folded shut until its heading is pressed, so the page stays short. One part is open at a time.
+  const open = { list: "", plan: "", drill: "" };
+  const fold = (id, title, note, body) => {
+    const shown = open[step] === id;
+    return h("section", { class: "card", id: `fold-${id}`, tabindex: "-1", "aria-label": title },
+      h("button", { type: "button", class: "fold", "aria-expanded": String(shown), onclick: () => { open[step] = shown ? "" : id; draw(); } }, h("b", {}, title), note ? h("span", { class: "small" }, ` ${note}`) : null),
+      shown ? body() : null);
+  };
+
   // What falls when one thing is in a stranger's hands
   function fallsCard() {
     const ids = Object.keys(plan.things);
     if (!ids.includes(start)) start = ids[0] ?? "";
-    if (!start) return h("section", { class: "card" }, h("h2", {}, "What falls?"), h("p", { class: "small" }, "Tick at least one thing above first."));
+    if (!start) return [h("p", { class: "small" }, "Tick at least one thing first.")];
     const chain = P.falls(plan, start), total = ids.length;
     const line = (mark, tone, id, why) => h("li", {}, h("span", { class: `mark ${tone}` }, mark), " ", h("b", {}, P.byId[id].name), why ? `: ${why}` : "");
-    return h("section", { class: "card", "aria-label": "What falls" },
-      h("h2", {}, "What falls?"),
+    return [
       pick("Put one thing in a stranger's hands", start, ids.map((id) => [id, P.byId[id].name]), (id) => { start = id || start; draw(); }),
       h("p", { id: "fall-count" }, h("b", {}, `${chain.fallen.length} of ${total} fall.`), chain.weak.length ? ` ${chain.weak.length} left weaker.` : ""),
       h("ul", { class: "plain" }, chain.fallen.map(({ id, why }) => line("Falls", "bad", id, why)), chain.weak.map(({ id, why }) => line("Weaker", "warn", id, why)), chain.held.map((id) => line("Holds", "good", id, ""))),
-      h("p", { class: "small" }, "Where the plan has no answer yet, this assumes the weakest: one shared password, no second step, no lock."));
+      h("p", { class: "small" }, "Where the plan has no answer yet, this assumes the weakest: one shared password, no second step, no lock.")];
   }
+  const fallsFold = () => fold("falls", "What falls?", "", fallsCard);
 
   // ---- Step 1: who, what, and how much each thing matters
   function listStep() {
@@ -52,20 +61,22 @@
       plan.first = shift(plan.first);
       changed();
     };
+    const count = Object.keys(plan.things).length;
     return [
-      h("section", { class: "card" }, h("h2", {}, "Who is this plan for?"),
+      fold("who", "Who is this plan for?", plan.people.length ? plan.people.join(", ") : "", () => [
         h("div", { class: "row" }, [["family", "A home"], ["team", "A small team"]].map(([id, say]) => h("button", { type: "button", "aria-pressed": String(plan.home === id), onclick: () => { plan.home = id; changed(); } }, say))),
         h("p", { class: "small" }, "First names only, up to six. Letters are all a name can hold here."),
         h("div", { class: "row" }, input, h("button", { type: "button", id: "add-name", onclick: addName, disabled: plan.people.length >= 6 }, "Add")),
-        h("ul", { class: "plain", id: "people" }, plan.people.map((name, i) => h("li", { class: "row" }, h("b", {}, name), h("button", { type: "button", "aria-label": `Take ${name} off the plan`, onclick: () => drop(i) }, "Remove"))))),
-      h("section", { class: "stack", "aria-label": "What you have" }, h("h2", {}, "What do you have, and what would losing it cost?"),
+        h("ul", { class: "plain", id: "people" }, plan.people.map((name, i) => h("li", { class: "row" }, h("b", {}, name), h("button", { type: "button", "aria-label": `Take ${name} off the plan`, onclick: () => drop(i) }, "Remove"))))]),
+      fold("have", "What do you have?", `${count} ticked`, () => [
+        h("p", { class: "small" }, "Tick what you have. For each, choose what losing it would cost."),
         P.THINGS.map((thing) => {
           const row = plan.things[thing.id];
-          return h("div", { class: "card", id: `have-${thing.id}` },
-            h("label", { class: "tick" }, h("input", { type: "checkbox", checked: Boolean(row), onchange: (event) => { if (event.target.checked) P.add(plan, thing.id); else delete plan.things[thing.id]; changed(); } }), h("span", {}, h("b", {}, thing.name), h("br"), h("span", { class: "small" }, thing.note))),
+          return h("div", { class: "have", id: `have-${thing.id}` },
+            h("label", { class: "tick" }, h("input", { type: "checkbox", checked: Boolean(row), onchange: (event) => { if (event.target.checked) P.add(plan, thing.id); else delete plan.things[thing.id]; changed(); } }), h("span", {}, h("b", {}, thing.name), row ? [h("br"), h("span", { class: "small" }, thing.note)] : null)),
             row && pick("If it were lost or taken", row.weight, [[1, "A nuisance"], [2, "Costly, or days of work"], [3, "Can't be replaced, or opens the rest"]], (value) => { row.weight = Number(value) || row.weight; changed(); }, "Choose\u2026"));
-        })),
-      fallsCard(),
+        })]),
+      fallsFold(),
       h("div", { class: "row" }, h("button", { type: "button", class: "primary", onclick: () => go("plan") }, "Next: the plan")),
     ];
   }
@@ -73,7 +84,7 @@
   // ---- Step 2: the plan
   function planStep() {
     const gaps = P.gaps(plan), percent = P.covered(plan);
-    const jump = (gap) => { focus = gap.thing ? `row-${gap.thing}` : gap.field === "rules" ? "rules" : "badday"; draw(); };
+    const jump = (gap) => { open.plan = gap.thing || (gap.field === "rules" ? "rules" : "badday"); focus = `fold-${open.plan}`; draw(); };
     const page = h("pre", { class: "page printable", id: "page", tabindex: "0", "aria-label": "The plan as a page" }, P.words(plan));
     return [
       h("section", { class: "card", "aria-label": "How much is covered" },
@@ -81,26 +92,28 @@
         h("div", { class: "meter", role: "img", "aria-label": `${percent} percent of gaps closed` }, h("span", { style: `inline-size:${percent}%` })),
         gaps.length ? h("p", {}, "Weakest first. Fix the top one, then look again.") : h("p", {}, "No gaps left on the page. The drill is the next test."),
         h("ul", { class: "plain", id: "gaps" }, gaps.slice(0, 3).map((gap) => h("li", {}, h("button", { type: "button", onclick: () => jump(gap) }, h("b", {}, nameOf(gap.thing)), `: ${gap.say}`))))),
-      Object.entries(plan.things).map(([id, row]) => h("section", { class: "card", id: `row-${id}`, tabindex: "-1", "aria-label": P.byId[id].name },
-        h("h3", {}, P.byId[id].name),
-        P.fieldsOf(id).map((field) => pick(field.ask, row.answers[field.id], field.options.map((option) => [option.id, option.say]), (value) => { row.answers[field.id] = value; changed(); })),
-        whoPick("Looked after by", row.who, (value) => { row.who = value; changed(); }))),
-      h("section", { class: "card", id: "rules", tabindex: "-1", "aria-label": "Our rules" }, h("h3", {}, "Our rules"),
+      Object.entries(plan.things).map(([id, row]) => {
+        const left = gaps.filter((gap) => gap.thing === id).length;
+        return fold(id, P.byId[id].name, left ? `${left} to fix` : "no gaps", () => [
+          P.fieldsOf(id).map((field) => pick(field.ask, row.answers[field.id], field.options.map((option) => [option.id, option.say]), (value) => { row.answers[field.id] = value; changed(); })),
+          whoPick("Looked after by", row.who, (value) => { row.who = value; changed(); })]);
+      }),
+      fold("rules", "Our rules", `${plan.rules.length} of ${P.RULES.length}`, () =>
         P.RULES.map((rule) => h("label", { class: "tick" }, h("input", { type: "checkbox", checked: plan.rules.includes(rule.id), onchange: (event) => { plan.rules = P.RULES.map((r) => r.id).filter((r) => (r === rule.id ? event.target.checked : plan.rules.includes(r))); changed(); } }), h("span", {}, rule.say)))),
-      h("section", { class: "card", id: "badday", tabindex: "-1", "aria-label": "On a bad day" }, h("h3", {}, "On a bad day"),
+      fold("badday", "On a bad day", "", () => [
         whoPick("Tell first", plan.first, (value) => { plan.first = value; changed(); }),
         pick("The bank's and phone company's real numbers", plan.numbers, P.NUMBERS.map((option) => [option.id, option.say]), (value) => { plan.numbers = value; changed(); }),
         pick("We look at this plan again every", plan.review, P.MONTHS.map((say, i) => [String(i), say]), (value) => { plan.review = value; changed(); }),
-        h("p", { class: "small" }, "Write the numbers themselves by hand on the paper card. They don't go in here.")),
-      fallsCard(),
-      h("section", { class: "stack", "aria-label": "The page" }, h("h2", {}, "The page"), page,
-        h("div", { class: "row" },
-          h("button", { type: "button", id: "copy", onclick: () => {
-            if (keep.framed) keep.keep(P.pack(plan), P.words(plan), true);
-            else { const a = h("a", { href: URL.createObjectURL(new Blob([P.words(plan) + "\n"], { type: "text/plain" })), download: "safety-plan.txt" }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); $("status").textContent = "Look for safety-plan.txt in your downloads."; }
-          } }, "Keep a copy"),
-          !keep.framed && h("button", { type: "button", onclick: () => window.print() }, "Print"),
-          h("button", { type: "button", class: "primary", onclick: () => go("drill") }, "Next: the drill"))),
+        h("p", { class: "small" }, "Write the numbers themselves by hand on the paper card. They don't go in here.")]),
+      fallsFold(),
+      fold("page", "The page", "your plan in plain words", () => [page]),
+      h("div", { class: "row" },
+        h("button", { type: "button", id: "copy", onclick: () => {
+          if (keep.framed) keep.keep(P.pack(plan), P.words(plan), true);
+          else { const a = h("a", { href: URL.createObjectURL(new Blob([P.words(plan) + "\n"], { type: "text/plain" })), download: "safety-plan.txt" }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); $("status").textContent = "Look for safety-plan.txt in your downloads."; }
+        } }, "Keep a copy"),
+        !keep.framed && h("button", { type: "button", onclick: () => { open.plan = "page"; draw(); window.print(); } }, "Print"),
+        h("button", { type: "button", class: "primary", onclick: () => go("drill") }, "Next: the drill")),
     ];
   }
 
@@ -123,7 +136,7 @@
     s.moves.slice(0, scene.move + 1).forEach((move, m) => {
       const live = m === scene.move, tried = scene.picked[m] ?? [];
       out.push(h("section", { class: "card", "aria-label": `Choice ${m + 1} of 3` }, h("h3", {}, `${m + 1} of 3. ${move.ask}`),
-        h("div", { class: "stack" }, shuffled(move.options, scene.at * 7 + m + 1).map(({ item: [say, why], at }) => {
+        h("div", { class: "stack" }, shuffled(move.options, scene.at * 7 + m + 1).filter(({ at }) => live || at === 0).map(({ item: [say, why], at }) => {
           const seen = tried.includes(at);
           return h("div", { class: "stack" },
             h("button", { type: "button", "aria-pressed": String(seen), disabled: !live || seen, onclick: () => {
@@ -141,7 +154,7 @@
         h("p", { id: "held-count" }, h("b", {}, `${end.length - missed.length} of ${end.length} held.`), ` You chose ${scene.right} of 3 right on the first try.`),
         h("ul", { class: "plain" }, end.map((line) => h("li", {}, h("span", { class: `mark ${line.held ? "good" : "bad"}` }, line.held ? "Held" : "Didn't hold"), " ", h("b", {}, nameOf(line.id)), `: ${line.say}`))),
         h("div", { class: "row" },
-          missed.length ? h("button", { type: "button", class: "primary", id: "fix", onclick: () => { focus = weakest ? `row-${weakest.id}` : missed.some((line) => /number/.test(line.say)) ? "badday" : "rules"; scene = null; go("plan"); } }, "Fix the plan") : null,
+          missed.length ? h("button", { type: "button", class: "primary", id: "fix", onclick: () => { open.plan = weakest ? weakest.id : missed.some((line) => /number/.test(line.say)) ? "badday" : "rules"; focus = `fold-${open.plan}`; scene = null; go("plan"); } }, "Fix the plan") : null,
           h("button", { type: "button", onclick: () => { scene = { at: scene.at, move: 0, picked: [], right: 0 }; draw(); } }, "Run it again"),
           h("button", { type: "button", id: "other", onclick: () => { scene = null; draw(); } }, "Another bad day"))));
     }
