@@ -117,7 +117,7 @@ Try this:
 
 ## Worked example
 
-The flash-card example from the first lesson of this unit, kept as `flash_cards.py`, on a computer. What is typed after each `$` is a command. The rest is what the computer answers.
+The flash-card example from the first lesson of this unit, kept as `flash_cards.py`, on a computer. What is typed after each dollar sign is a command. The rest is what the computer answers.
 
 ```text
 $ python3 flash_cards.py

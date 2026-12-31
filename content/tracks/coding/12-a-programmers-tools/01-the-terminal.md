@@ -48,7 +48,7 @@ A **path** is the way to a file through the folders, with `/` between them: `pro
 - `~` is your home folder, where your own files live. `cd ~` goes home from anywhere.
 - `.` is the folder you are standing in.
 
-The line you type on begins with a **prompt**, which shows where you are and ends in `$`. You type after it. In this course, a line that starts with `$` is one you type, without the `$`.
+The line you type on begins with a **prompt**, which shows where you are and ends in a dollar sign. You type after it. In this course, a line that starts with `$` is one you type, without the `$`.
 
 ```text
 ~ $ pwd

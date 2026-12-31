@@ -7,7 +7,7 @@ tags: [coding, python, machine-language, processor, interpreter]
 track: coding
 unit: under-the-hood
 prerequisites: [coding.keeping-and-finding-data.sorting]
-sims: [the-machine, code-pad]
+sims: [the-machine]
 sources:
   - { title: "Python documentation, dis: Disassembler for Python bytecode", url: "https://docs.python.org/3/library/dis.html", license: "PSF-2.0", use: reference }
   - { title: "Python documentation, Glossary: interpreted, bytecode, virtual machine", url: "https://docs.python.org/3/glossary.html", license: "PSF-2.0", use: reference }

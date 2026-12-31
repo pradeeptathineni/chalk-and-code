@@ -14,6 +14,7 @@
     "charge-flow": 720,
     "circle-unroll": 760,
     "circuit-loop": 720,
+    "code-pad": 980,
     "coil-current": 1160,
     "colour-mixing": 820,
     "compass-and-straightedge": 900,
@@ -37,7 +38,6 @@
     "line-plotter": 700,
     "logic-gates": 760,
     "logic-parts": 940,
-    "map": 560,
     "motion-graphs": 760,
     "motor-push": 1000,
     "number-line-walk": 660,
@@ -69,6 +69,7 @@
     "straight-or-curved": 800,
     "stretchy-shapes": 700,
     "take-away": 900,
+    "terminal": 820,
     "the-machine": 1180,
     "transistor-control": 720,
     "transistor-switch": 760,
@@ -76,6 +77,7 @@
     "tuning": 960,
     "two-calculators": 900,
     "two-lines": 900,
-    "wave-machine": 840
+    "wave-machine": 840,
+    "map": 560
   }
 }
