@@ -791,6 +791,23 @@
       "href": "tracks/invisible-world/02-magnets-and-electricity/03-motors-and-generators"
     },
     {
+      "id": "invisible-world.magnets-and-electricity.the-push-on-a-wire",
+      "type": "lesson",
+      "label": "The push on a wire: how a motor turns",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "magnets-and-electricity",
+      "summary": "See a magnet push a wire that carries current, work out how hard, and turn two pushes into a spinning motor.",
+      "href": "tracks/invisible-world/02-magnets-and-electricity/04-the-push-on-a-wire"
+    },
+    {
+      "id": "sim.motor-push",
+      "type": "sim",
+      "label": "motor-push",
+      "href": "sims/motor-push/index.html"
+    },
+    {
       "id": "unit.invisible-world.waves",
       "type": "unit",
       "label": "waves"
@@ -3497,6 +3514,21 @@
     {
       "source": "invisible-world.magnets-and-electricity.motors-and-generators",
       "target": "sim.electromagnet",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-push-on-a-wire",
+      "target": "unit.invisible-world.magnets-and-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.electromagnets",
+      "target": "invisible-world.magnets-and-electricity.the-push-on-a-wire",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-push-on-a-wire",
+      "target": "sim.motor-push",
       "type": "uses-sim"
     },
     {

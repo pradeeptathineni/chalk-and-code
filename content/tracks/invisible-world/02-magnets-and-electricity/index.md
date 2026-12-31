@@ -12,7 +12,8 @@ Electricity and magnetism look like separate subjects until you put a compass ne
 |---|---|---|---|
 | 1 | [A wire makes a magnet: the compass that twitched](./01-a-wire-makes-a-magnet.md) | 1 | electromagnet |
 | 2 | [Electromagnets: magnets you can switch on and off](./02-electromagnets.md) | 2 | electromagnet |
-| 3 | [Motors, speakers and generators](./03-motors-and-generators.md) | 2 | electromagnet |
+| 3 | [The push on a wire: how a motor turns](./04-the-push-on-a-wire.md) | 3 | the push on a wire |
+| 4 | [Motors, speakers and generators](./03-motors-and-generators.md) | 2 | electromagnet |
 
 **Before you start:** [Magnets and their fields](../01-pushes-without-touching/02-magnets.md).
 

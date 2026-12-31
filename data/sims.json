@@ -31,6 +31,7 @@
     "logic-gates": 760,
     "map": 560,
     "motion-graphs": 760,
+    "motor-push": 1000,
     "number-line-walk": 660,
     "ohms-law": 720,
     "orbit-sandbox": 820,

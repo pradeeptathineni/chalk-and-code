@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:b0b19f3c486fa46ddc9c39fd134b143e80d3e02e5703e4e51f2f78dc42c3a0fb",
+  "version": "sha256:12bcaa8160af4f63e08aff04b60d591492ce4ba33b252cb19a89537cd481b4fd",
   "units": [
     {
       "id": "math.number-sense",
@@ -337,6 +337,7 @@
       "lessons": [
         "invisible-world.magnets-and-electricity.a-wire-makes-a-magnet",
         "invisible-world.magnets-and-electricity.electromagnets",
+        "invisible-world.magnets-and-electricity.the-push-on-a-wire",
         "invisible-world.magnets-and-electricity.motors-and-generators"
       ]
     },
