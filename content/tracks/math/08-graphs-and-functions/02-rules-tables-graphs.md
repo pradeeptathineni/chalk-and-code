@@ -139,6 +139,7 @@ $2d + 4 = 20$ gives $d = 8$ km.
 
 ## Where this goes next
 
+- [Lines through zero](./07-lines-through-zero.md) looks at the simplest straight lines, the ones that start from nothing.
 - [Slope and straight lines](./03-slope-and-lines.md)
 
 ## Sources and credits

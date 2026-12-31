@@ -10,10 +10,11 @@ A table of numbers hides its pattern. Plot it and the pattern is often visible a
 |---|---|---|---|
 | 1 | [The coordinate plane](./01-the-coordinate-plane.md) | 1 | line plotter |
 | 2 | [Functions: rules, tables and graphs](./02-rules-tables-graphs.md) | 2 | line plotter |
-| 3 | [Slope and straight lines](./03-slope-and-lines.md) | 2 | line plotter |
-| 4 | [A spreadsheet does the arithmetic](./04-spreadsheets.md) | 2 | spreadsheet |
-| 5 | [Two equations at once](./05-two-equations-at-once.md) | 3 | two lines |
-| 6 | [Straight or curved](./06-straight-or-curved.md) | 3 | straight or curved |
+| 3 | [Lines through zero: proportional graphs](./07-lines-through-zero.md) | 2 | proportional or not |
+| 4 | [Slope and straight lines](./03-slope-and-lines.md) | 2 | line plotter |
+| 5 | [A spreadsheet does the arithmetic](./04-spreadsheets.md) | 2 | spreadsheet |
+| 6 | [Two equations at once](./05-two-equations-at-once.md) | 3 | two lines |
+| 7 | [Straight or curved](./06-straight-or-curved.md) | 3 | straight or curved |
 
 **Before you start:** know negative numbers on a number line and how to put a value into an expression such as $2x + 1$. Squared paper and a ruler help.
 

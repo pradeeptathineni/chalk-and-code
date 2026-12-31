@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:d8093f37a767dbec1436bad60df9963bd0682b528e652d8508b25eeb4d063591",
+  "version": "sha256:15c61f6dcdac6e9a9fb82577ab1032c7eb65338cca3b497e8cfc3bd580fe54a7",
   "units": [
     {
       "id": "math.number-sense",
@@ -70,7 +70,8 @@
       "lessons": [
         "math.ratios-and-rates.ratio-tables",
         "math.ratios-and-rates.unit-rates-and-speed",
-        "math.ratios-and-rates.recipes-and-maps"
+        "math.ratios-and-rates.recipes-and-maps",
+        "math.ratios-and-rates.proportional-relationships"
       ]
     },
     {
@@ -89,6 +90,7 @@
       "lessons": [
         "math.graphs-and-functions.the-coordinate-plane",
         "math.graphs-and-functions.rules-tables-graphs",
+        "math.graphs-and-functions.lines-through-zero",
         "math.graphs-and-functions.slope-and-lines",
         "math.graphs-and-functions.spreadsheets",
         "math.graphs-and-functions.two-equations-at-once",

@@ -3414,6 +3414,23 @@
       "href": "tracks/math/05-ratios-and-rates/03-recipes-and-maps"
     },
     {
+      "id": "math.ratios-and-rates.proportional-relationships",
+      "type": "lesson",
+      "label": "Proportional relationships: in step",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "ratios-and-rates",
+      "summary": "Tell when two amounts are proportional, find the constant that links them, and write the rule that gives every row.",
+      "href": "tracks/math/05-ratios-and-rates/04-proportional-relationships"
+    },
+    {
+      "id": "sim.proportional",
+      "type": "sim",
+      "label": "proportional",
+      "href": "sims/proportional/index.html"
+    },
+    {
       "id": "unit.math.expressions-and-equations",
       "type": "unit",
       "label": "expressions-and-equations"
@@ -3708,6 +3725,17 @@
       "type": "sim",
       "label": "straight-or-curved",
       "href": "sims/straight-or-curved/index.html"
+    },
+    {
+      "id": "math.graphs-and-functions.lines-through-zero",
+      "type": "lesson",
+      "label": "Lines through zero: proportional graphs",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "graphs-and-functions",
+      "summary": "See why a proportional pair draws a straight line through zero, read its constant from the graph, and spot the graphs that are not proportional.",
+      "href": "tracks/math/08-graphs-and-functions/07-lines-through-zero"
     },
     {
       "id": "unit.math.data-and-chance",
@@ -9713,6 +9741,26 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.ratios-and-rates.proportional-relationships",
+      "target": "unit.math.ratios-and-rates",
+      "type": "part-of"
+    },
+    {
+      "source": "math.ratios-and-rates.unit-rates-and-speed",
+      "target": "math.ratios-and-rates.proportional-relationships",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.ratios-and-rates.recipes-and-maps",
+      "target": "math.ratios-and-rates.proportional-relationships",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.ratios-and-rates.proportional-relationships",
+      "target": "sim.proportional",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.math.expressions-and-equations",
       "target": "track.math",
       "type": "part-of"
@@ -10040,6 +10088,26 @@
     {
       "source": "math.graphs-and-functions.straight-or-curved",
       "target": "sim.straight-or-curved",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.graphs-and-functions.lines-through-zero",
+      "target": "unit.math.graphs-and-functions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.graphs-and-functions.rules-tables-graphs",
+      "target": "math.graphs-and-functions.lines-through-zero",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.ratios-and-rates.proportional-relationships",
+      "target": "math.graphs-and-functions.lines-through-zero",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.lines-through-zero",
+      "target": "sim.proportional",
       "type": "uses-sim"
     },
     {

@@ -137,6 +137,7 @@ No. Both sides are 50 times as long, so the area is $50 \times 50 = 2500$ times 
 
 ## Where this goes next
 
+- [Proportional relationships](./04-proportional-relationships.md) asks when two amounts keep in step like this, and when they only look as if they do.
 - [Letters for numbers](../06-expressions-and-equations/01-letters-for-numbers.md) writes these rules with variables.
 - [Area and perimeter](../07-geometry/01-area-and-perimeter.md) explains why area grows so fast.
 
