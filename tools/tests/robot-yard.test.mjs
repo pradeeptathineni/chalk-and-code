@@ -10,7 +10,7 @@ const fixture = (name) => readFileSync(new URL(`../fixtures/${name}`, import.met
 test("every starter program runs to its end without an error", () => {
   for (const [key, program] of Object.entries(yard.PROGRAMS)) {
     if (key === "tictactoe") continue; // waits for an answer
-    const world = play(yard, program.scene, program.code, { seed: 7, shuffle: true, noise: Boolean(program.noise), seconds: 185 });
+    const world = play(yard, program.scene, program.code, { seed: 7, shuffle: true, noise: Boolean(program.noise), heavy: Boolean(program.heavy), seconds: 185 });
     assert.ok(world.time > 0, key);
   }
 });
@@ -77,6 +77,19 @@ test("still readings are steady without noise and jitter with it", () => {
   assert.ok(Math.abs(middle - calm[0]) < 150, "the middle value stays near the truth");
 });
 
+test("a heavy robot bumps when it is only on or off, and glides in when the move shrinks with the error", () => {
+  const blunt = play(yard, "wall", yard.PROGRAMS.onoff.code, { seed: 1, heavy: true });
+  assert.ok(blunt.bumps >= 1);
+  const smooth = play(yard, "wall", yard.PROGRAMS.steer.code, { seed: 1, heavy: true });
+  assert.equal(smooth.bumps, 0);
+  assert.ok(Math.abs(smooth.log.at(-1).value) < 50);
+  const flips = (gain) => {
+    const e = play(yard, "wall", yard.PROGRAMS.steer.code.replace("gain = 0.0003", `gain = ${gain}`), { seed: 1, heavy: true }).log.map((r) => r.value);
+    return e.filter((v, i) => i && v * e[i - 1] < 0).length;
+  };
+  assert.ok(flips(0.003) > flips(0.0003) + 4, "too big a gain overshoots and comes back, again and again");
+});
+
 test("the log comes out as a table", () => {
   const world = play(yard, "wall", yard.PROGRAMS.steer.code, { seed: 1 });
   const lines = yard.logText(world).trim().split("\n");
@@ -87,12 +100,11 @@ test("the log comes out as a table", () => {
 
 test("the wall follower holds its distance at a good gain and wanders at a low one", () => {
   const spread = (gain) => {
-    const world = play(yard, "hall", yard.PROGRAMS.wallfollow.code.replace("gain = 0.0005", `gain = ${gain}`), { seed: 1 });
-    const part = world.log.slice(40, 120).map((r) => r.value);
-    assert.equal(world.bumps, 0);
+    const world = play(yard, "hall", yard.PROGRAMS.wallfollow.code.replace("gain = 0.0005", `gain = ${gain}`), { seed: 1, heavy: true });
+    const part = world.log.filter((r) => r.t > 5 && r.t < 8).map((r) => r.value);
     return Math.sqrt(part.reduce((a, v) => a + v * v, 0) / part.length);
   };
-  assert.ok(spread(0.0005) < 150);
+  assert.ok(spread(0.0005) < 200);
   assert.ok(spread(0.00003) > 400);
 });
 

@@ -420,6 +420,7 @@ const BLUE = [40, 80, 220];
 // Three coloured plates on the far wall of the rescue yard: the corner of each, 6 cm deep and 14 cm wide
 const CARD_SPOTS = [[207, 124], [207, 68], [207, 10]];
 const plate = (x, y, color) => ({ x, y, w: 6, h: 14, color });
+const HEAVY_TIME = 0.6; // seconds a heavy robot's wheels take to close most of the gap to a new speed
 const RUN_LIMIT = 180; // seconds a rescue run may take
 
 const SCENES = {
@@ -477,6 +478,8 @@ function makeWorld(sceneName, options = {}) {
     left: 0, right: 0, stall: false,
     rand,
     noise: false,
+    heavy: false,
+    spin: [0, 0],
     gear: Object.hasOwn(GEARS, options.gear) ? options.gear : "balanced",
     side: SIDE_ANGLES.includes(options.side) ? options.side : scene.side || 40,
     rough: scene.rough || [],
@@ -509,8 +512,14 @@ function move(world, dt) {
   world.time += dt;
   const gear = GEARS[world.gear];
   const grip = onRough(world) ? gear.rough : 1;
-  const l = world.left * world.bias[0];
-  const r = world.right * world.bias[1];
+  // A heavy robot's wheels take a moment to reach the speed they are told: each closes part of the gap every instant
+  if (world.heavy) {
+    const share = 1 - Math.exp(-dt / HEAVY_TIME);
+    world.spin[0] += (world.left - world.spin[0]) * share;
+    world.spin[1] += (world.right - world.spin[1]) * share;
+  } else world.spin = [world.left, world.right];
+  const l = world.spin[0] * world.bias[0];
+  const r = world.spin[1] * world.bias[1];
   const wanted = ((l + r) / 2) * TOP_SPEED * gear.speed;
   const speed = wanted * grip;
   world.heading += (((r - l) / 2) * TOP_TURN * gear.speed * grip * Math.PI * dt) / 180;
@@ -533,6 +542,9 @@ function move(world, dt) {
     if (world.trail.length > 3000) world.trail.shift();
   }
 }
+
+// True while a heavy robot is still rolling after its program has let go
+const coasting = (world) => world.heavy && Math.abs(world.spin[0]) + Math.abs(world.spin[1]) > 0.02;
 
 // The rescue run's referee: which stages are done, and when the run is over
 function referee(world) {
@@ -1005,12 +1017,24 @@ for side in range(4):
 
 print("I think I am at", x, y)`,
   },
-  steer: {
-    label: "Bigger error, bigger move",
-    scene: "wall",
+  onoff: {
+    label: "Stop at the wall, on or off",
+    scene: "wall", heavy: true,
     code: `from myro import *
 
-target = 4500         # the reading where the robot should stop
+target = 6000         # the reading where the robot should stop
+
+while getObstacle("center") < target:
+    forward(1)
+    log("error", target - getObstacle("center"))
+stop()`,
+  },
+  steer: {
+    label: "Bigger error, bigger move",
+    scene: "wall", heavy: true,
+    code: `from myro import *
+
+target = 6000         # the reading where the robot should stop
 gain = 0.0003
 
 while timeRemaining(15):
@@ -1022,7 +1046,7 @@ stop()`,
   },
   wallfollow: {
     label: "Follow a wall",
-    scene: "hall",
+    scene: "hall", heavy: true,
     code: `from myro import *
 
 target = 3000         # the side reading to hold
@@ -1400,7 +1424,7 @@ function logText(world) {
   return "time,name,value\n" + world.log.map((r) => `${r.t},${r.name},${Math.round(r.value * 1000) / 1000}`).join("\n") + "\n";
 }
 
-if (typeof module !== "undefined") module.exports = { parse, makeWorld, makeRunner, camera, PROGRAMS, show, move, lightSensors, obstacleSensors, logText, GEARS, SCENES, CARD_SPOTS, RUN_LIMIT };
+if (typeof module !== "undefined") module.exports = { parse, makeWorld, makeRunner, camera, PROGRAMS, show, move, coasting, lightSensors, obstacleSensors, logText, GEARS, SCENES, CARD_SPOTS, RUN_LIMIT };
 
 // ---------------------------------------------------------------- the page
 
@@ -1411,7 +1435,7 @@ if (typeof window !== "undefined") {
 
   new p5((p) => {
   window.addEventListener("chalk-theme-change", () => p.redraw());
-    let stage, world, runner, readouts, wobble, noise, sound, dragging, picture, bubble, audio, gear, side, starter, shown, drawn, results, restored;
+    let stage, world, runner, readouts, wobble, noise, heavy, sound, dragging, picture, bubble, audio, gear, side, starter, shown, drawn, results, restored;
     const framed = window.parent !== window;
     const chart = document.getElementById("chart");
     const design = document.getElementById("design");
@@ -1466,6 +1490,7 @@ if (typeof window !== "undefined") {
       world = makeWorld(scene, options());
       world.name = name;
       world.noise = noise ? noise.value() : false;
+      world.heavy = heavy ? heavy.value() : false;
       shown = world.log;
       picture = null;
       bubble = null;
@@ -1480,6 +1505,7 @@ if (typeof window !== "undefined") {
       code.rows = Math.min(16, chosen.code.split("\n").length + 1);
       scene = chosen.scene;
       if (noise) noise.input.checked = Boolean(chosen.noise);
+      if (heavy) heavy.input.checked = Boolean(chosen.heavy);
       if (wobble) wobble.input.checked = scene === "rescue";
       const rescue = scene === "rescue";
       design.hidden = !rescue;
@@ -1506,6 +1532,7 @@ if (typeof window !== "undefined") {
       if (dragged) Object.assign(world, keep, { trail: [[keep.x, keep.y]] });
       world.wobble = wobble.value();
       world.noise = noise.value();
+      world.heavy = heavy.value();
       shown = world.log;
       told = false;
       picture = null;
@@ -1655,27 +1682,31 @@ if (typeof window !== "undefined") {
       const t1 = Math.max(t0 + 1, rows[rows.length - 1].t);
       let low = Math.min(0, ...rows.map((r) => r.value));
       let high = Math.max(1, ...rows.map((r) => r.value));
-      const X = (t) => 52 + ((t - t0) / (t1 - t0)) * (w - 64);
-      const Y = (v) => h - 26 - ((v - low) / (high - low)) * (h - 44);
+      const X = (t) => 70 + ((t - t0) / (t1 - t0)) * (w - 84);
+      const Y = (v) => h - 30 - ((v - low) / (high - low)) * (h - 58);
       ctx.fillStyle = Chalk.board;
       ctx.fillRect(0, 0, w, h);
       ctx.strokeStyle = Chalk.grid;
       ctx.fillStyle = Chalk.dim;
-      ctx.font = "13px Helvetica, Arial, sans-serif";
+      ctx.font = "18px Helvetica, Arial, sans-serif";
       ctx.lineWidth = 1;
       ctx.textAlign = "right";
-      for (const v of [low, (low + high) / 2, high, 0]) {
+      // The top and bottom values, and the zero line when it is far enough from both to read
+      const lines = [low, high];
+      if (low < 0 && Math.min(-low, high) > (high - low) * 0.15) lines.push(0);
+      for (const v of lines) {
         ctx.beginPath();
-        ctx.moveTo(52, Y(v));
-        ctx.lineTo(w - 12, Y(v));
+        ctx.moveTo(70, Y(v));
+        ctx.lineTo(w - 14, Y(v));
         ctx.stroke();
-        ctx.fillText(String(Math.round(v)), 46, Y(v) + 4);
+        ctx.fillText(String(Math.round(v)), 64, Y(v) + 6);
       }
       ctx.textAlign = "center";
       for (let i = 0; i <= 4; i++) {
         const t = t0 + ((t1 - t0) * i) / 4;
         ctx.textAlign = i === 4 ? "right" : i === 0 ? "left" : "center";
         ctx.fillText(`${t.toFixed(1)} s`, X(t), h - 8);
+        if (i === 0) i = 3; // on a narrow chart only the first and last times fit
       }
       const colors = [Chalk.yellow, Chalk.blue, Chalk.pink, Chalk.green];
       ctx.textAlign = "left";
@@ -1692,7 +1723,7 @@ if (typeof window !== "undefined") {
           first = false;
         }
         ctx.stroke();
-        ctx.fillText(name, 58 + i * 110, 14);
+        ctx.fillText(name, 76 + i * 130, 18);
       });
     }
 
@@ -1771,6 +1802,7 @@ if (typeof window !== "undefined") {
       const controls = document.getElementById("controls");
       wobble = SimKit.checkbox(controls, { label: "Real-robot wobble (motors are never exact)", onChange: (on) => (world.wobble = on) });
       noise = SimKit.checkbox(controls, { label: "Sensor noise (readings jitter, and now and then one is wrong)", onChange: (on) => (world.noise = on) });
+      heavy = SimKit.checkbox(controls, { label: "Heavy robot (wheels take time to speed up and slow down)", onChange: (on) => (world.heavy = on) });
       sound = SimKit.checkbox(controls, { label: "Play sounds" });
 
       readouts = SimKit.readouts(document.getElementById("readouts"), { t: "Time", moved: "Moved from the start", light: "getLight()", ir: "getIR()", obstacle: "getObstacle()", stall: "getStall()" });
@@ -1809,7 +1841,7 @@ if (typeof window !== "undefined") {
         try {
           if (runner.asking && !answers.childElementCount) ask(runner.asking);
           runner.advance(Math.min(p.deltaTime / 1000, 0.05));
-          if (runner && runner.done && !world.left && !world.right) {
+          if (runner && runner.done && !world.left && !world.right && !coasting(world)) {
             runner = null;
             finish();
           }
@@ -1817,6 +1849,7 @@ if (typeof window !== "undefined") {
           report(error);
         }
       }
+      if (!runner && coasting(world)) move(world, Math.min(p.deltaTime / 1000, 0.05));
       if (world.flag && !world.found && Math.hypot(world.x - world.flag[0], world.y - world.flag[1]) < 14) {
         world.found = true;
         out.print(`Reached the flag after ${world.time.toFixed(1)} s`);

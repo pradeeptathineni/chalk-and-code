@@ -33,7 +33,7 @@
   <body>
     <main class="sim">
       <h1>Robot yard</h1>
-      <p class="hint">An on-screen robot that understands a small part of Python and the Myro commands used in the lessons. Pick a program, press Run, then change a number. Drag the robot or the lamp to move them (keyboard: click the yard, arrow keys move the robot, Shift with arrows moves the lamp).</p>
+      <p class="hint">An on-screen robot that understands a small part of Python and the Myro commands used in the lessons. Pick a program, press Run, then change a number. A program can also write numbers down with log("name", number), and the yard draws them as a chart. Drag the robot or the lamp to move them (keyboard: click the yard, arrow keys move the robot, Shift with arrows moves the lamp).</p>
       <label class="label" for="example">Program</label>
       <select id="example"></select>
       <div class="stage" id="stage" tabindex="0" role="application" aria-label="Robot yard. Arrow keys move the robot, Shift and arrows move the lamp."></div>
@@ -41,7 +41,7 @@
       <div class="buttons" id="buttons"></div>
       <p class="hint" id="status" aria-live="polite"></p>
       <table id="tests" hidden></table>
-      <canvas id="chart" width="640" height="200" hidden role="img" aria-label="A chart of the numbers the program logged, against time"></canvas>
+      <canvas id="chart" width="640" height="240" hidden role="img" aria-label="A chart of the numbers the program logged, against time"></canvas>
       <div class="buttons" id="answers"></div>
       <div class="readouts" id="readouts"></div>
       <label class="label" for="code">Your code (indent with spaces)</label>
