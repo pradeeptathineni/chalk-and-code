@@ -954,6 +954,23 @@
       "href": "sims/shake-a-charge/index.html"
     },
     {
+      "id": "invisible-world.waves.antennas-and-the-ground",
+      "type": "lesson",
+      "label": "Antennas and the ground",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "waves",
+      "summary": "See how a plain wire catches a radio wave, why a longer wire catches more, and why the wire needs a ground to be any use.",
+      "href": "tracks/invisible-world/03-waves/07-antennas-and-the-ground"
+    },
+    {
+      "id": "sim.antenna-wire",
+      "type": "sim",
+      "label": "antenna-wire",
+      "href": "sims/antenna-wire/index.html"
+    },
+    {
       "id": "unit.invisible-world.light-we-cant-see",
       "type": "unit",
       "label": "light-we-cant-see"
@@ -4195,6 +4212,26 @@
     {
       "source": "invisible-world.waves.shake-a-charge",
       "target": "sim.shake-a-charge",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.waves.antennas-and-the-ground",
+      "target": "unit.invisible-world.waves",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.waves.shake-a-charge",
+      "target": "invisible-world.waves.antennas-and-the-ground",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.capacitors",
+      "target": "invisible-world.waves.antennas-and-the-ground",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.antennas-and-the-ground",
+      "target": "sim.antenna-wire",
       "type": "uses-sim"
     },
     {

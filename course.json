@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:2d7db4ab2b3c1cf1c00bf3f94e0f3eb75d651b81b57e8e96a5237aba6d5fed28",
+  "version": "sha256:100fe108c433f1ff46e12e5c2396c364b93e231ef5a430d21d5d4c2ddfe23c0b",
   "units": [
     {
       "id": "math.number-sense",
@@ -398,7 +398,8 @@
         "invisible-world.waves.waves-meet-and-bounce",
         "invisible-world.waves.a-circuit-that-rings",
         "invisible-world.waves.tuning",
-        "invisible-world.waves.shake-a-charge"
+        "invisible-world.waves.shake-a-charge",
+        "invisible-world.waves.antennas-and-the-ground"
       ]
     },
     {
