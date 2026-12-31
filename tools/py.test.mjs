@@ -140,3 +140,15 @@ test("every Python example in the coding lessons does in the pad what it does in
     if (!c.random && !c.typed.length) assert.equal(r.out, c.out, where);
   }
 });
+
+test("no check's pattern is slow on a long program that doesn't fit it", () => {
+  // A test function with a long body and no assert once took a pattern over half a minute: the page froze on Check my work
+  const body = Array.from({ length: 60 }, (_, i) => `    value_${i} = ${i} + 1   # a line with    several   gaps`).join("\n");
+  const long = Array.from({ length: 6 }, (_, i) => `def test_${i}():\n${body}\n\n\ndef helper_${i}(a, b):\n${body}\n    pass\n`).join("\n") + "\n" + "x = 1\n".repeat(200);
+  for (const [mode, starter] of Object.entries(globalThis.PAD_STARTERS)) for (const c of starter.checks ?? []) for (const pattern of [c.has, c.lacks]) {
+    if (!pattern) continue;
+    const began = performance.now();
+    new RegExp(pattern, "m").test(long);
+    assert.ok(performance.now() - began < 200, `${mode}: "${c.say}" took ${Math.round(performance.now() - began)} ms`);
+  }
+});
