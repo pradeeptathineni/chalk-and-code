@@ -35,6 +35,15 @@ On the canvas, `(0, 0)` is the **top left** corner. x grows to the right and y g
 
 ## The idea
 
+This unit is written in **JavaScript**, the language every web page runs, with a drawing library called p5.js. The ideas are the ones you used in Python. The writing differs in four places.
+
+| Python | JavaScript |
+|---|---|
+| `def draw():` starts a function | `function draw() {` starts one, and `}` ends it |
+| indentation marks the inside of a block | curly brackets `{ }` mark it, and the indentation is only for the reader |
+| an instruction ends where the line ends | an instruction ends with `;` |
+| `x = 20` makes a name | `let x = 20;` makes it the first time, and `x = 21;` changes it later |
+
 ```javascript
 function setup() {
   createCanvas(400, 300);

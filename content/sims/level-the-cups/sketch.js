@@ -44,7 +44,7 @@ new p5((p) => {
   function refresh() {
     readouts.set("total", `${cups.join(" + ")} = ${total()}`);
     readouts.set("mean", open ? `${total()} ÷ ${cups.length} = ${num(mean())}` : "open the pipes to see");
-    readouts.set("median", sorted ? `${num(median())}, the middle of ${[...cups].sort((a, b) => a - b).join(", ")}` : "line up by size to see");
+    readouts.set("median", sorted ? `${num(median())}, ${cups.length % 2 ? "the middle of" : "halfway between the two middle values of"} ${[...cups].sort((a, b) => a - b).join(", ")}` : "line up by size to see");
     const off = Math.abs(guess.value() - mean());
     readouts.set("guess", open ? (off < 0.26 ? `${guess.value()}: right on the level` : `${guess.value()}: off by ${num(Math.round(off * 100) / 100)}`) : `${guess.value()}`);
     document.getElementById("say").textContent = open ? "No water was added or lost. The mean is the level when it is shared out evenly." : "";

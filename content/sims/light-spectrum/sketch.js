@@ -13,7 +13,7 @@ const LOG_SHORT = -12; // right end of the bar: 10^-12 m = 1 picometre
 const BANDS = [
   { name: "Radio", min: 1, color: "#c9a26b", meet: "AM and FM radio, TV broadcasts, walkie-talkies" },
   { name: "Microwave", min: 1e-3, color: "#d98f6b", meet: "wifi, Bluetooth, phones, GPS, microwave ovens, weather radar" },
-  { name: "Infrared", min: 7e-7, color: "#e0736b", meet: "TV remotes, the warmth from your skin or a stove, night-vision and heat cameras" },
+  { name: "Infrared", min: 7.5e-7, color: "#e0736b", meet: "TV remotes, the warmth from your skin or a stove, night-vision and heat cameras" },
   { name: "Visible", min: 3.8e-7, color: "#f4f1e8", meet: "everything your eyes can see: the colors of the rainbow" },
   { name: "Ultraviolet", min: 1e-8, color: "#b38cf2", meet: "sunburn, black lights, lamps that clean water and air" },
   { name: "X-ray", min: 1e-11, color: "#8fb5f2", meet: "X-rays at the doctor and dentist, airport bag scanners" },

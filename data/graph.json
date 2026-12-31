@@ -22,6 +22,12 @@
       "href": "tracks/coding/01-telling-a-computer/01-instructions-in-order"
     },
     {
+      "id": "sim.card-robot",
+      "type": "sim",
+      "label": "card-robot",
+      "href": "sims/card-robot/index.html"
+    },
+    {
       "id": "coding.telling-a-computer.acting-and-debugging",
       "type": "lesson",
       "label": "Acting out a program and debugging",
@@ -5327,6 +5333,11 @@
       "type": "part-of"
     },
     {
+      "source": "coding.telling-a-computer.instructions-in-order",
+      "target": "sim.card-robot",
+      "type": "uses-sim"
+    },
+    {
       "source": "coding.telling-a-computer.acting-and-debugging",
       "target": "unit.coding.telling-a-computer",
       "type": "part-of"
@@ -5337,6 +5348,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.telling-a-computer.acting-and-debugging",
+      "target": "sim.card-robot",
+      "type": "uses-sim"
+    },
+    {
       "source": "coding.telling-a-computer.arrow-card-routes",
       "target": "unit.coding.telling-a-computer",
       "type": "part-of"
@@ -5345,6 +5361,11 @@
       "source": "coding.telling-a-computer.acting-and-debugging",
       "target": "coding.telling-a-computer.arrow-card-routes",
       "type": "prerequisite"
+    },
+    {
+      "source": "coding.telling-a-computer.arrow-card-routes",
+      "target": "sim.card-robot",
+      "type": "uses-sim"
     },
     {
       "source": "unit.coding.loops-and-patterns",
@@ -5362,6 +5383,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.loops-and-patterns.repeat-blocks",
+      "target": "sim.card-robot",
+      "type": "uses-sim"
+    },
+    {
       "source": "coding.loops-and-patterns.spotting-patterns",
       "target": "unit.coding.loops-and-patterns",
       "type": "part-of"
@@ -5372,6 +5398,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.loops-and-patterns.spotting-patterns",
+      "target": "sim.card-robot",
+      "type": "uses-sim"
+    },
+    {
       "source": "coding.loops-and-patterns.drawing-shapes",
       "target": "unit.coding.loops-and-patterns",
       "type": "part-of"
@@ -5380,6 +5411,11 @@
       "source": "coding.loops-and-patterns.spotting-patterns",
       "target": "coding.loops-and-patterns.drawing-shapes",
       "type": "prerequisite"
+    },
+    {
+      "source": "coding.loops-and-patterns.drawing-shapes",
+      "target": "sim.card-robot",
+      "type": "uses-sim"
     },
     {
       "source": "unit.coding.events-and-games",
@@ -7185,11 +7221,6 @@
       "source": "invisible-world.sound-you-cant-hear.sound-is-a-wave",
       "target": "unit.invisible-world.sound-you-cant-hear",
       "type": "part-of"
-    },
-    {
-      "source": "invisible-world.waves.what-is-a-wave",
-      "target": "invisible-world.sound-you-cant-hear.sound-is-a-wave",
-      "type": "prerequisite"
     },
     {
       "source": "invisible-world.sound-you-cant-hear.sound-is-a-wave",
@@ -9887,11 +9918,6 @@
       "type": "prerequisite"
     },
     {
-      "source": "invisible-world.sound-you-cant-hear.sound-is-a-wave",
-      "target": "physics.waves-and-sound.making-notes",
-      "type": "prerequisite"
-    },
-    {
       "source": "physics.waves-and-sound.making-notes",
       "target": "sim.string-lab",
       "type": "uses-sim"
@@ -9903,11 +9929,6 @@
     },
     {
       "source": "physics.waves-and-sound.vibrations",
-      "target": "physics.waves-and-sound.echoes",
-      "type": "prerequisite"
-    },
-    {
-      "source": "invisible-world.waves.waves-meet-and-bounce",
       "target": "physics.waves-and-sound.echoes",
       "type": "prerequisite"
     },

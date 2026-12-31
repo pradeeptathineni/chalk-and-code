@@ -7,7 +7,7 @@ tags: ["coding", "algorithms", "debugging"]
 track: "coding"
 unit: "telling-a-computer"
 prerequisites: ["coding.telling-a-computer.instructions-in-order"]
-sims: []
+sims: ["card-robot"]
 sources: []
 audience: ["grades K–3"]
 defaultView: "learn"
@@ -64,13 +64,18 @@ Write down the goal and the starting position and direction. Trace each card. Co
 
 ## Play with it
 
-Use a four by four grid numbered from 0 to 3 across and up. Make cards for FORWARD, RIGHT, and LEFT. A forward move takes one square. A turn rotates the arrow one quarter turn in place.
+[![Card robot simulation, find the first wrong step](../../../sims/card-robot/preview.png)](../../../sims/card-robot/index.html?mode=debug)
 
-1. Ask a partner to read the opening cards one at a time while you move a counter.
-2. Record the square and direction after each card. Compare them with a route you planned to reach (2, 2) facing east.
-3. Change the cards, reset to (1, 1) facing north, and trace again. Swap roles and check the result.
+Open the sim: [Card robot](../../../sims/card-robot/index.html?mode=debug)
 
-Working alone? Draw an arrow after each card and keep the old trace beside the new one.
+The board opens with the cards from Start here and the goal marked.
+
+Try this:
+1. Before you step, write the plan: north to (1, 2), turn right, east to (2, 2). Press **Step** and stop at the first row of the trace that differs from the plan.
+2. Change the cards to follow the plan. Every change sends the robot back to its start, so step through the whole sequence again and check the square and the direction.
+3. Add a LEFT card to the end of your fixed sequence. The robot still finishes on the goal square. Why does the board say the goal is not met?
+
+With a partner and paper: one reads the cards one at a time while the other moves a counter on a four by four grid and records the square and direction. Then swap roles.
 
 ## Worked example
 

@@ -6,7 +6,7 @@
 //     bottom ÷ top = rate   (the unit rate)
 
 const SCENES = {
-  walk: { name: "Walking", top: "seconds", one: "second", bottom: "metres", min: 0.5, max: 3, start: 1.5 },
+  walk: { name: "Walking", top: "seconds", one: "second", bottom: "meters", min: 0.5, max: 3, start: 1.5 },
   recipe: { name: "Pancakes", top: "cups of flour", one: "cup of flour", bottom: "pancakes", min: 2, max: 8, start: 4 },
   map: { name: "Map", top: "cm on the map", one: "cm on the map", bottom: "km on the ground", min: 0.5, max: 5, start: 2 },
 };

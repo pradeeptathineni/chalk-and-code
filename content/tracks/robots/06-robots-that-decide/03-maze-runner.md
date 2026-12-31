@@ -151,7 +151,8 @@ One version: if there is room on the right, turn right and drive forward a littl
 
 ## Where this goes next
 
-- That is the Robots track. Try [The invisible world](../../invisible-world/index.md) to see how sensors like these work, or [Logic and circuits](../../logic-and-circuits/index.md) to see how a machine decides underneath.
+- [Measure](../07-measure/index.md): the maze runner trusted every reading. Next you find out how far a reading can be trusted.
+- [The invisible world](../../invisible-world/index.md) shows how sensors like these work, and [Logic and circuits](../../logic-and-circuits/index.md) shows how a machine decides underneath.
 
 ## Sources and credits
 
