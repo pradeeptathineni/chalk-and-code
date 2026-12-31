@@ -51,7 +51,8 @@ module mux(
   input sel, a, b,
   output y
 );
-  assign y = (a & ~sel) | (b & sel);
+  assign y = (a & ~sel)
+           | (b & sel);
 endmodule
 ```
 
@@ -70,7 +71,7 @@ An `assign` line says what a wire always carries. The marks on the right side ar
 
 A wire inside the part, one that is neither an input nor an output, is declared with the word `wire` and then given its own `assign` line.
 
-Two rules catch most mistakes. Every line ends with a semicolon. And a wire has one sender: two `assign` lines for the same wire are refused, for the same reason two parts may not send on the bus at once.
+Two rules catch most mistakes. Every `assign` line ends with a semicolon, and it may run over two lines of the page before it gets there. And a wire has one sender. This bench refuses two `assign` lines for the same wire, for the same reason two parts may not send on the bus at once. A real simulator may let the two lines through, and then shows the wire as x, its mark for "unknown", whenever the two senders disagree.
 
 ## Play with it
 
@@ -149,7 +150,7 @@ Three: two NOT gates and one AND gate. Each mark is one gate.
 
 </details>
 
-4. A module has these two lines. What does the tool say, and why?
+4. A module has these two lines. What does this bench say, and why?
 
 ```text
 assign y = a;
@@ -158,7 +159,7 @@ assign y = b;
 
 <details><summary>Answer</summary>
 
-It refuses the second line, because y already has a sender. If a were 1 and b were 0, the wire would be driven both ways at once, like two parts sending on the bus.
+It refuses the second line, because y already has a sender. If a were 1 and b were 0, the wire would be driven both ways at once, like two parts sending on the bus. A real simulator may accept the text and show y as x, for unknown, in that case.
 
 </details>
 

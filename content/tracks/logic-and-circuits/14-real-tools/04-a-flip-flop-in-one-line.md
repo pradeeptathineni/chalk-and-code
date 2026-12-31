@@ -71,7 +71,7 @@ When load is 0 the line does nothing, so q keeps what it has. That is the regist
 
 Several regs can share one block. The words `begin` and `end` group their lines. All the right sides are read first, using the values from before the tick. Then all the regs change together. That is the clap.
 
-One honest difference from a real chip: on this bench every reg starts at 0. A real flip-flop wakes up holding 0 or 1 by chance. That is why real parts have a reset pin, like MR on the counter's datasheet.
+One honest difference from a real chip: on this bench every reg starts at 0. A real flip-flop wakes up holding 0 or 1 by chance. A real simulator is stricter still: it starts every reg at x, its mark for "unknown", and this lesson's counter would show x at every tick there, because flipping an unknown bit gives an unknown bit. That is why real parts have a reset pin, like MR on the counter's datasheet, and real designs use it before anything else.
 
 ## Play with it
 
@@ -87,7 +87,7 @@ Try this:
 3. Add the test for load, as in this lesson, and check again. What does "As gates" say now?
 4. Press **A counter for two bits**. The ones bit is written. Add the line for twos: it flips only when ones is 1.
 5. Swap your two lines inside the block, so twos comes first. Check again. Does the counter still count?
-6. In the flip-flop, change `<=` to `=` and read what the bench says. Change it back.
+6. In the flip-flop, change `<=` to `=` and read what the bench says. Real Verilog allows `=` there, but it takes effect at once, line by line, which is the one-at-a-time circle. So this bench asks for `<=`. Change it back.
 
 ## Worked example
 
@@ -162,7 +162,7 @@ The word reg. q is set at a tick, so it has to remember between ticks: `output r
 
 </details>
 
-5. Stretch. Write a register bit that also has a clear input: at a tick, if clear is 1 then q becomes 0, otherwise if load is 1 then q takes d.
+5. Stretch, on paper, since the bench's parts have no clear input. Write a register bit that also has one: at a tick, if clear is 1 then q becomes 0, otherwise if load is 1 then q takes d.
 
 <details><summary>Answer</summary>
 

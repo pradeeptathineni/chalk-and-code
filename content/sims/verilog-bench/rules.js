@@ -315,7 +315,7 @@ const TASKS = {
     group: "wires", title: "A multiplexer", inputs: ["sel", "a", "b"], outputs: ["y"],
     goal: "When sel is 0, y copies a. When sel is 1, y copies b.",
     starter: "module mux(\n  input sel, a, b,\n  output y\n);\n  // write the right side\n  assign y = 0;\nendmodule",
-    answer: "module mux(\n  input sel, a, b,\n  output y\n);\n  assign y = (a & ~sel) | (b & sel);\nendmodule",
+    answer: "module mux(\n  input sel, a, b,\n  output y\n);\n  assign y = (a & ~sel)\n           | (b & sel);\nendmodule",
     want: ({ sel, a, b }) => ({ y: sel ? b : a }),
   },
   decoder: {

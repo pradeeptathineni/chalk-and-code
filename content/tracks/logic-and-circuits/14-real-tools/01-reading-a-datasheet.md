@@ -82,7 +82,7 @@ Try this:
 3. Press **What it does**. OE is 1 and the clock rises. What do the outputs do?
 4. Press **Limits**. Could this part run straight from a 9 V battery?
 5. Press **Timing**. Read the setup time in the 4.5 V column. Now drag the first slider down slowly. At what number does the band turn pink?
-6. Choose the 2 V supply. What happened to every time on the sheet?
+6. Choose the 2 V supply. What happened to the delay and the setup time?
 7. Go back to 4.5 V and choose the experiment with two parts. Drag the slider down until it stops working. What is the smallest time between rises that works?
 8. Press **Counter**, then **Pins**. Which pin loads a new value, and which pins must be 1 for it to count?
 
