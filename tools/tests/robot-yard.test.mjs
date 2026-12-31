@@ -1,0 +1,114 @@
+// The robot yard's model: every lesson program runs, and the rescue run can be finished
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { loadYard, play } from "./yard-load.mjs";
+
+const yard = loadYard();
+const fixture = (name) => readFileSync(new URL(`../fixtures/${name}`, import.meta.url), "utf8");
+
+test("every starter program runs to its end without an error", () => {
+  for (const [key, program] of Object.entries(yard.PROGRAMS)) {
+    if (key === "tictactoe") continue; // waits for an answer
+    const world = play(yard, program.scene, program.code, { seed: 7, shuffle: true, noise: Boolean(program.noise), seconds: 185 });
+    assert.ok(world.time > 0, key);
+  }
+});
+
+test("the same seed gives the same run, noise and wobble included", () => {
+  const run = () => play(yard, "rescue", yard.PROGRAMS.rescue.code, { seed: 11, shuffle: true, noise: true, wobble: true });
+  const [a, b] = [run(), run()];
+  assert.equal(a.x, b.x);
+  assert.equal(a.score.time, b.score.time);
+});
+
+function passes(code, gear, runs) {
+  let home = 0;
+  for (let seed = 1; seed <= runs; seed++) {
+    const world = play(yard, "rescue", code, { seed, shuffle: true, gear, noise: true, wobble: true, seconds: 185 });
+    if (world.score.home && world.score.falseAlarms === 0) home++;
+  }
+  return home;
+}
+
+test("the full rescue robot comes home with wobble and noise on, balanced and strong", () => {
+  assert.ok(passes(yard.PROGRAMS.rescue.code, "balanced", 20) >= 18);
+  assert.ok(passes(fixture("rescue-strong.py"), "strong", 20) >= 18);
+});
+
+test("a fast robot can finish by the long way, less surely", () => {
+  assert.ok(passes(fixture("rescue-fast.py"), "fast", 20) >= 12);
+});
+
+test("a fast robot sticks on the gravel and a strong one does not slow", () => {
+  const drive = "while timeRemaining(6):\n    forward(1)\nstop()";
+  const fast = play(yard, "rescue", drive, { seed: 1, gear: "fast" });
+  const strong = play(yard, "rescue", drive, { seed: 1, gear: "strong" });
+  assert.ok(fast.x < 72 && fast.bumps >= 1);
+  assert.ok(strong.x > 95);
+});
+
+test("the earlier stages stop where their lessons say", () => {
+  const one = play(yard, "rescue", yard.PROGRAMS.rescue1.code, { seed: 3, shuffle: true });
+  assert.ok(one.score.crossed && !one.score.signalled);
+  const two = play(yard, "rescue", yard.PROGRAMS.rescue2.code, { seed: 3, shuffle: true });
+  assert.ok(two.score.signalled && !two.score.home);
+});
+
+test("a beep at the wrong card is a false alarm", () => {
+  const world = yard.makeWorld("rescue", { seed: 2, shuffle: true });
+  const wrong = yard.CARD_SPOTS.find(([x, y]) => x + 3 !== world.red[0] || y + 7 !== world.red[1]);
+  world.x = wrong[0] - 20;
+  world.y = wrong[1] + 7;
+  const runner = yard.makeRunner("beep(0.2, 880)", world, { print() {}, beep() {}, speak() {}, picture() {} });
+  for (let i = 0; i < 60; i++) runner.advance(1 / 60);
+  assert.equal(world.score.falseAlarms, 1);
+  assert.equal(world.score.signalled, false);
+});
+
+test("still readings are steady without noise and jitter with it", () => {
+  const code = "for i in range(40):\n    log(\"front\", getObstacle(\"center\"))";
+  const calm = play(yard, "bench", code, { seed: 4 }).log.map((r) => r.value);
+  const noisy = play(yard, "bench", code, { seed: 4, noise: true }).log.map((r) => r.value);
+  assert.equal(new Set(calm).size, 1);
+  assert.ok(new Set(noisy).size > 20);
+  assert.ok(noisy.includes(0), "now and then a reading is missed");
+  const middle = noisy.slice().sort((a, b) => a - b)[20];
+  assert.ok(Math.abs(middle - calm[0]) < 150, "the middle value stays near the truth");
+});
+
+test("the log comes out as a table", () => {
+  const world = play(yard, "wall", yard.PROGRAMS.steer.code, { seed: 1 });
+  const lines = yard.logText(world).trim().split("\n");
+  assert.equal(lines[0], "time,name,value");
+  assert.equal(lines.length, world.log.length + 1);
+  assert.ok(Math.abs(world.log.at(-1).value) < 100, "the error has shrunk to nearly nothing");
+});
+
+test("the wall follower holds its distance at a good gain and wanders at a low one", () => {
+  const spread = (gain) => {
+    const world = play(yard, "hall", yard.PROGRAMS.wallfollow.code.replace("gain = 0.0005", `gain = ${gain}`), { seed: 1 });
+    const part = world.log.slice(40, 120).map((r) => r.value);
+    assert.equal(world.bumps, 0);
+    return Math.sqrt(part.reduce((a, v) => a + v * v, 0) / part.length);
+  };
+  assert.ok(spread(0.0005) < 150);
+  assert.ok(spread(0.00003) > 400);
+});
+
+test("the square brings the robot back, and wobble leaves it somewhere else", () => {
+  const steady = play(yard, "mark", yard.PROGRAMS.where.code, { seed: 1 });
+  assert.ok(Math.hypot(steady.x - steady.start[0], steady.y - steady.start[1]) < 1);
+  const shaky = play(yard, "mark", yard.PROGRAMS.where.code, { seed: 1, wobble: true });
+  assert.ok(Math.hypot(shaky.x - shaky.start[0], shaky.y - shaky.start[1]) > 2);
+});
+
+test("the search finds the lamp, the posts are passed, and the long wall traps", () => {
+  const at = (key, seed) => {
+    const world = play(yard, yard.PROGRAMS[key].scene, yard.PROGRAMS[key].code, { seed, seconds: 70 });
+    return Math.hypot(world.x - world.lamp[0], world.y - world.lamp[1]);
+  };
+  assert.ok(at("states", 1) < 60);
+  assert.ok(at("wins", 1) < 40);
+  assert.ok(at("trap", 1) > 80);
+});

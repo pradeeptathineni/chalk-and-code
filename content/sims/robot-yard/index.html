@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="darkreader-lock" />
     <title>Robot yard</title>
     <link rel="stylesheet" href="../lib/sim.css" />
     <style>
@@ -21,6 +22,12 @@
       .sim .stage { touch-action: none; }
       .sim .stage:focus-visible, .sim textarea:focus-visible, .sim select:focus-visible { outline: 2px solid var(--chalk-blue); outline-offset: 2px; }
       .sim .label { font-size: 0.95rem; color: var(--chalk-dim); }
+      .sim .design { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 8px; }
+      .sim .design[hidden], .sim table[hidden], .sim canvas[hidden] { display: none; }
+      .sim .design .label { display: grid; gap: 4px; }
+      .sim #chart { width: 100%; height: auto; border-radius: 8px; }
+      .sim table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+      .sim th, .sim td { border-bottom: 1px solid var(--board-line); padding: 4px 6px; text-align: left; }
     </style>
   </head>
   <body>
@@ -30,7 +37,11 @@
       <label class="label" for="example">Program</label>
       <select id="example"></select>
       <div class="stage" id="stage" tabindex="0" role="application" aria-label="Robot yard. Arrow keys move the robot, Shift and arrows move the lamp."></div>
+      <div class="design" id="design" hidden></div>
       <div class="buttons" id="buttons"></div>
+      <p class="hint" id="status" aria-live="polite"></p>
+      <table id="tests" hidden></table>
+      <canvas id="chart" width="640" height="200" hidden role="img" aria-label="A chart of the numbers the program logged, against time"></canvas>
       <div class="buttons" id="answers"></div>
       <div class="readouts" id="readouts"></div>
       <label class="label" for="code">Your code (indent with spaces)</label>
