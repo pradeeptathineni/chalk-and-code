@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:f2c647dafc685297035bbc7b115d4acf8478ab663e6da79a91688880707ca54f",
+  "version": "sha256:5aa6d59442f4571a8539f187b3e3c4695e60ef2bcf321a8ec14996adafbfa145",
   "units": [
     {
       "id": "math.number-sense",
@@ -289,6 +289,16 @@
         "logic-and-circuits.choosing.multiplexer",
         "logic-and-circuits.choosing.decoder",
         "logic-and-circuits.choosing.alu"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.keeping-time",
+      "title": "Remembering and keeping time (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.keeping-time.d-latch",
+        "logic-and-circuits.keeping-time.clock-and-flip-flop",
+        "logic-and-circuits.keeping-time.register",
+        "logic-and-circuits.keeping-time.counter"
       ]
     },
     {

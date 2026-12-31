@@ -1492,6 +1492,55 @@
       "href": "tracks/logic-and-circuits/08-choosing/03-the-alu"
     },
     {
+      "id": "unit.logic-and-circuits.keeping-time",
+      "type": "unit",
+      "label": "keeping-time"
+    },
+    {
+      "id": "logic-and-circuits.keeping-time.d-latch",
+      "type": "lesson",
+      "label": "The D latch: what to store, and when",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "keeping-time",
+      "summary": "Put two AND gates and a NOT gate in front of the SR latch, so one wire carries the bit to remember and another says when to take it.",
+      "href": "tracks/logic-and-circuits/09-keeping-time/01-the-d-latch"
+    },
+    {
+      "id": "logic-and-circuits.keeping-time.clock-and-flip-flop",
+      "type": "lesson",
+      "label": "The clock and the flip-flop",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "keeping-time",
+      "summary": "Use a clock wire to give a whole circuit one shared moment, and a flip-flop to take a bit at that moment and at no other time.",
+      "href": "tracks/logic-and-circuits/09-keeping-time/02-the-clock-and-the-flip-flop"
+    },
+    {
+      "id": "logic-and-circuits.keeping-time.register",
+      "type": "lesson",
+      "label": "The register: holding a byte",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "keeping-time",
+      "summary": "Line up eight flip-flops on one clock, add an in signal, and hold one byte until the register is told to take a new one.",
+      "href": "tracks/logic-and-circuits/09-keeping-time/03-the-register"
+    },
+    {
+      "id": "logic-and-circuits.keeping-time.counter",
+      "type": "lesson",
+      "label": "The counter: a register that counts",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "keeping-time",
+      "summary": "Feed a register its own value plus one, so it counts ticks, and keep its in signal so it can still be given a new number.",
+      "href": "tracks/logic-and-circuits/09-keeping-time/04-the-counter"
+    },
+    {
       "id": "unit.logic-and-circuits.the-machine",
       "type": "unit",
       "label": "the-machine"
@@ -4413,6 +4462,76 @@
     },
     {
       "source": "logic-and-circuits.choosing.alu",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.logic-and-circuits.keeping-time",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.d-latch",
+      "target": "unit.logic-and-circuits.keeping-time",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.choosing.alu",
+      "target": "logic-and-circuits.keeping-time.d-latch",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.remembering.sr-latch",
+      "target": "logic-and-circuits.keeping-time.d-latch",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.d-latch",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.clock-and-flip-flop",
+      "target": "unit.logic-and-circuits.keeping-time",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.d-latch",
+      "target": "logic-and-circuits.keeping-time.clock-and-flip-flop",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.clock-and-flip-flop",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.register",
+      "target": "unit.logic-and-circuits.keeping-time",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.clock-and-flip-flop",
+      "target": "logic-and-circuits.keeping-time.register",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.register",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.counter",
+      "target": "unit.logic-and-circuits.keeping-time",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.register",
+      "target": "logic-and-circuits.keeping-time.counter",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.counter",
       "target": "sim.logic-parts",
       "type": "uses-sim"
     },
