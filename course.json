@@ -893,7 +893,27 @@
         "study-skills.learning-that-sticks.mix-your-practice",
         "study-skills.learning-that-sticks.worked-examples-first",
         "study-skills.learning-that-sticks.getting-unstuck",
-        "study-skills.learning-that-sticks.exam-strategy"
+        "study-skills.learning-that-sticks.exam-strategy",
+        "study-skills.learning-that-sticks.explain-it-to-yourself"
+      ]
+    },
+    {
+      "id": "study-skills.habits-that-carry-it",
+      "title": "Habits that carry it (Study skills)",
+      "lessons": [
+        "study-skills.habits-that-carry-it.notes-you-can-test-yourself-from",
+        "study-skills.habits-that-carry-it.know-what-you-know",
+        "study-skills.habits-that-carry-it.starting-and-staying-with-it",
+        "study-skills.habits-that-carry-it.planning-a-week"
+      ]
+    },
+    {
+      "id": "study-skills.your-study-plan",
+      "title": "Your study plan (Study skills)",
+      "lessons": [
+        "study-skills.your-study-plan.choose-one-hard-thing",
+        "study-skills.your-study-plan.plan-the-two-weeks",
+        "study-skills.your-study-plan.teach-it"
       ]
     }
   ]

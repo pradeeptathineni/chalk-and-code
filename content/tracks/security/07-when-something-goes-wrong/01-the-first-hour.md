@@ -27,7 +27,7 @@ estimatedMinutes: 30
 
 A pan on the stove catches fire. Do you first look up how it happened, or put the lid on?
 
-You already know this one: the lid. Questions come after the fire is out. A taken account is the same.
+The lid goes on first. Questions come after the fire is out. A taken account is the same.
 
 ## The common wrong idea
 

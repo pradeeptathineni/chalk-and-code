@@ -7,7 +7,7 @@ tags: [study-skills, memory, retrieval-practice]
 track: study-skills
 unit: learning-that-sticks
 prerequisites: []
-sims: []
+sims: [card-box]
 sources:
   - { title: "Roediger and Karpicke (2006), Test-enhanced learning, Psychological Science", url: "https://pubmed.ncbi.nlm.nih.gov/16507066/", license: "all rights reserved", use: reference }
   - { title: "Dunlosky and others (2013), Improving students' learning with effective learning techniques", url: "https://pubmed.ncbi.nlm.nih.gov/26173288/", license: "all rights reserved", use: reference }
@@ -57,7 +57,19 @@ Don't skip the check. It stops a wrong answer from settling in. Getting stuck is
 
 ## Play with it
 
-Make two sets of pretend vocabulary.
+[![Card box simulation](../../../sims/card-box/preview.png)](../../../sims/card-box/index.html)
+
+Open the sim: [Card box](../../../sims/card-box/index.html)
+
+Try this:
+1. Read the first question and say your answer out loud. Only then press **Turn the card over**.
+2. Press "I had it" only if you said it before you saw it. A near miss counts as a miss.
+3. Finish today's twelve cards. Read how many moved up to pile 2 and how many stayed in pile 1.
+4. Open **Cards** and write three cards of your own, from something you're learning this week.
+
+The first twelve cards ask about this course, so some will be new to you. A miss on a new card is the point: you've now tried, and the answer will stick better for it.
+
+**On paper.** Make two sets of pretend vocabulary.
 
 | Set A | | Set B | |
 |---|---|---|---|
@@ -70,7 +82,7 @@ Make two sets of pretend vocabulary.
 
 For set A, read all six pairs, four times over. For set B, read them once. Then three times over, cover the English word, say it, and uncover to check. Give each set the same number of minutes.
 
-Try this:
+Then:
 1. Before any test, write down how many of each set you think you'll get tomorrow.
 2. Tomorrow, cover the English words and test both sets. Compare the scores with your guesses.
 3. Next week, test again. Which words survived?

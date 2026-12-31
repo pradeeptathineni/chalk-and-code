@@ -5042,6 +5042,12 @@
       "href": "tracks/study-skills/01-learning-that-sticks/01-test-yourself"
     },
     {
+      "id": "sim.card-box",
+      "type": "sim",
+      "label": "card-box",
+      "href": "sims/card-box/index.html"
+    },
+    {
       "id": "study-skills.learning-that-sticks.space-it-out",
       "type": "lesson",
       "label": "Space it out",
@@ -5053,6 +5059,12 @@
       "href": "tracks/study-skills/01-learning-that-sticks/02-space-it-out"
     },
     {
+      "id": "sim.memory-lab",
+      "type": "sim",
+      "label": "memory-lab",
+      "href": "sims/memory-lab/index.html"
+    },
+    {
       "id": "study-skills.learning-that-sticks.mix-your-practice",
       "type": "lesson",
       "label": "Mix your practice",
@@ -5062,6 +5074,12 @@
       "unit": "learning-that-sticks",
       "summary": "Shuffle kinds of problems so you practice choosing the method as well as using it.",
       "href": "tracks/study-skills/01-learning-that-sticks/03-mix-your-practice"
+    },
+    {
+      "id": "sim.name-the-method",
+      "type": "sim",
+      "label": "name-the-method",
+      "href": "sims/name-the-method/index.html"
     },
     {
       "id": "study-skills.learning-that-sticks.worked-examples-first",
@@ -5095,6 +5113,122 @@
       "unit": "learning-that-sticks",
       "summary": "Read the question closely, budget your time, and check units, signs, and doubtful answers.",
       "href": "tracks/study-skills/01-learning-that-sticks/06-exam-strategy"
+    },
+    {
+      "id": "study-skills.learning-that-sticks.explain-it-to-yourself",
+      "type": "lesson",
+      "label": "Explain it to yourself",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "study-skills",
+      "unit": "learning-that-sticks",
+      "summary": "Ask why each fact is true and say what each step of a solution does, in your own words.",
+      "href": "tracks/study-skills/01-learning-that-sticks/07-explain-it-to-yourself"
+    },
+    {
+      "id": "unit.study-skills.habits-that-carry-it",
+      "type": "unit",
+      "label": "habits-that-carry-it"
+    },
+    {
+      "id": "study-skills.habits-that-carry-it.notes-you-can-test-yourself-from",
+      "type": "lesson",
+      "label": "Notes you can test yourself from",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "study-skills",
+      "unit": "habits-that-carry-it",
+      "summary": "Take notes in your own words, add a question beside each idea, and use the questions to quiz yourself.",
+      "href": "tracks/study-skills/02-habits-that-carry-it/01-notes-you-can-test-yourself-from"
+    },
+    {
+      "id": "study-skills.habits-that-carry-it.know-what-you-know",
+      "type": "lesson",
+      "label": "Know what you know",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "study-skills",
+      "unit": "habits-that-carry-it",
+      "summary": "Measure the gap between feeling sure and being right, and use a test instead of a feeling to decide when to stop.",
+      "href": "tracks/study-skills/02-habits-that-carry-it/02-know-what-you-know"
+    },
+    {
+      "id": "sim.sure-or-not",
+      "type": "sim",
+      "label": "sure-or-not",
+      "href": "sims/sure-or-not/index.html"
+    },
+    {
+      "id": "study-skills.habits-that-carry-it.starting-and-staying-with-it",
+      "type": "lesson",
+      "label": "Starting, and staying with it",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "study-skills",
+      "unit": "habits-that-carry-it",
+      "summary": "Shrink the first step, decide when and where ahead of time, and work in short blocks with the distractions out of reach.",
+      "href": "tracks/study-skills/02-habits-that-carry-it/03-starting-and-staying-with-it"
+    },
+    {
+      "id": "sim.focus-block",
+      "type": "sim",
+      "label": "focus-block",
+      "href": "sims/focus-block/index.html"
+    },
+    {
+      "id": "study-skills.habits-that-carry-it.planning-a-week",
+      "type": "lesson",
+      "label": "Planning a week",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "study-skills",
+      "unit": "habits-that-carry-it",
+      "summary": "Lay out a week of short study blocks that fits your real free time, spreads each subject over separate days, and leaves room to slip.",
+      "href": "tracks/study-skills/02-habits-that-carry-it/04-planning-a-week"
+    },
+    {
+      "id": "sim.week-planner",
+      "type": "sim",
+      "label": "week-planner",
+      "href": "sims/week-planner/index.html"
+    },
+    {
+      "id": "unit.study-skills.your-study-plan",
+      "type": "unit",
+      "label": "your-study-plan"
+    },
+    {
+      "id": "study-skills.your-study-plan.choose-one-hard-thing",
+      "type": "lesson",
+      "label": "Choose one hard thing",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "study-skills",
+      "unit": "your-study-plan",
+      "summary": "Pick one thing worth two weeks, say what you'll be able to do at the end, and split it into pieces small enough for one sitting.",
+      "href": "tracks/study-skills/03-your-study-plan/01-choose-one-hard-thing"
+    },
+    {
+      "id": "study-skills.your-study-plan.plan-the-two-weeks",
+      "type": "lesson",
+      "label": "Plan the two weeks",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "study-skills",
+      "unit": "your-study-plan",
+      "summary": "Give each of 13 days a job so every piece is learned early, comes back at least twice, and survives a bad day.",
+      "href": "tracks/study-skills/03-your-study-plan/02-plan-the-two-weeks"
+    },
+    {
+      "id": "study-skills.your-study-plan.teach-it",
+      "type": "lesson",
+      "label": "Teach it",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "study-skills",
+      "unit": "your-study-plan",
+      "summary": "Prepare a short lesson on your hard thing, teach it from memory, and use what you couldn't explain as your next study list.",
+      "href": "tracks/study-skills/03-your-study-plan/03-teach-it"
     }
   ],
   "edges": [
@@ -10849,6 +10983,11 @@
       "type": "part-of"
     },
     {
+      "source": "study-skills.learning-that-sticks.test-yourself",
+      "target": "sim.card-box",
+      "type": "uses-sim"
+    },
+    {
       "source": "study-skills.learning-that-sticks.space-it-out",
       "target": "unit.study-skills.learning-that-sticks",
       "type": "part-of"
@@ -10859,6 +10998,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "study-skills.learning-that-sticks.space-it-out",
+      "target": "sim.memory-lab",
+      "type": "uses-sim"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.space-it-out",
+      "target": "sim.card-box",
+      "type": "uses-sim"
+    },
+    {
       "source": "study-skills.learning-that-sticks.mix-your-practice",
       "target": "unit.study-skills.learning-that-sticks",
       "type": "part-of"
@@ -10867,6 +11016,11 @@
       "source": "study-skills.learning-that-sticks.space-it-out",
       "target": "study-skills.learning-that-sticks.mix-your-practice",
       "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.mix-your-practice",
+      "target": "sim.name-the-method",
+      "type": "uses-sim"
     },
     {
       "source": "study-skills.learning-that-sticks.worked-examples-first",
@@ -10897,6 +11051,151 @@
       "source": "study-skills.learning-that-sticks.getting-unstuck",
       "target": "study-skills.learning-that-sticks.exam-strategy",
       "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.explain-it-to-yourself",
+      "target": "unit.study-skills.learning-that-sticks",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.worked-examples-first",
+      "target": "study-skills.learning-that-sticks.explain-it-to-yourself",
+      "type": "prerequisite"
+    },
+    {
+      "source": "unit.study-skills.habits-that-carry-it",
+      "target": "track.study-skills",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.habits-that-carry-it.notes-you-can-test-yourself-from",
+      "target": "unit.study-skills.habits-that-carry-it",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.test-yourself",
+      "target": "study-skills.habits-that-carry-it.notes-you-can-test-yourself-from",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.habits-that-carry-it.notes-you-can-test-yourself-from",
+      "target": "sim.card-box",
+      "type": "uses-sim"
+    },
+    {
+      "source": "study-skills.habits-that-carry-it.know-what-you-know",
+      "target": "unit.study-skills.habits-that-carry-it",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.test-yourself",
+      "target": "study-skills.habits-that-carry-it.know-what-you-know",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.habits-that-carry-it.know-what-you-know",
+      "target": "sim.sure-or-not",
+      "type": "uses-sim"
+    },
+    {
+      "source": "study-skills.habits-that-carry-it.starting-and-staying-with-it",
+      "target": "unit.study-skills.habits-that-carry-it",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.space-it-out",
+      "target": "study-skills.habits-that-carry-it.starting-and-staying-with-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.habits-that-carry-it.starting-and-staying-with-it",
+      "target": "sim.focus-block",
+      "type": "uses-sim"
+    },
+    {
+      "source": "study-skills.habits-that-carry-it.planning-a-week",
+      "target": "unit.study-skills.habits-that-carry-it",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.space-it-out",
+      "target": "study-skills.habits-that-carry-it.planning-a-week",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.habits-that-carry-it.starting-and-staying-with-it",
+      "target": "study-skills.habits-that-carry-it.planning-a-week",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.habits-that-carry-it.planning-a-week",
+      "target": "sim.week-planner",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.study-skills.your-study-plan",
+      "target": "track.study-skills",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.your-study-plan.choose-one-hard-thing",
+      "target": "unit.study-skills.your-study-plan",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.habits-that-carry-it.planning-a-week",
+      "target": "study-skills.your-study-plan.choose-one-hard-thing",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.your-study-plan.choose-one-hard-thing",
+      "target": "sim.week-planner",
+      "type": "uses-sim"
+    },
+    {
+      "source": "study-skills.your-study-plan.plan-the-two-weeks",
+      "target": "unit.study-skills.your-study-plan",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.your-study-plan.choose-one-hard-thing",
+      "target": "study-skills.your-study-plan.plan-the-two-weeks",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.space-it-out",
+      "target": "study-skills.your-study-plan.plan-the-two-weeks",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.your-study-plan.plan-the-two-weeks",
+      "target": "sim.week-planner",
+      "type": "uses-sim"
+    },
+    {
+      "source": "study-skills.your-study-plan.plan-the-two-weeks",
+      "target": "sim.memory-lab",
+      "type": "uses-sim"
+    },
+    {
+      "source": "study-skills.your-study-plan.teach-it",
+      "target": "unit.study-skills.your-study-plan",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.your-study-plan.plan-the-two-weeks",
+      "target": "study-skills.your-study-plan.teach-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.explain-it-to-yourself",
+      "target": "study-skills.your-study-plan.teach-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.your-study-plan.teach-it",
+      "target": "sim.week-planner",
+      "type": "uses-sim"
     }
   ]
 }

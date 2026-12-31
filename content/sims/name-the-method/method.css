@@ -1,0 +1,8 @@
+/* name-the-method/method.css - The problem card, the three method buttons, and the table that compares the two rounds. */
+
+.safe .ask { border: 2px solid var(--chalk-yellow); border-radius: 12px; padding: 16px 14px; background: var(--paper); font-size: 1.1rem; min-block-size: 96px; display: grid; align-content: center; }
+.safe .methods { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.safe .methods button { text-align: center; padding: 10px 4px; font-weight: 600; }
+.safe table.compare { inline-size: 100%; border-collapse: collapse; }
+.safe table.compare th, .safe table.compare td { border-top: 1px solid var(--board-line, #2b4237); padding: 8px 6px; text-align: start; }
+.safe table.compare td { font-weight: 600; }

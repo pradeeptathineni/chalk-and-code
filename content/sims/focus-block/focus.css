@@ -1,0 +1,8 @@
+/* focus-block/focus.css - The big clock, the drift button, and the log of blocks. */
+
+.safe .clock { font: 700 3.4rem / 1 var(--mono); text-align: center; padding: 14px 0 6px; letter-spacing: 0.02em; }
+.safe .doing { text-align: center; font-size: 1.1rem; overflow-wrap: anywhere; }
+.safe button.drift { text-align: center; padding: 14px; font-size: 1.05rem; inline-size: 100%; }
+.safe input[type="text"] { inline-size: 100%; box-sizing: border-box; }
+.safe .meter.time > span { background: var(--chalk-yellow); transition: none; }
+.safe ul.log li { border-top: 1px solid var(--board-line, #2b4237); padding-top: 6px; overflow-wrap: anywhere; }

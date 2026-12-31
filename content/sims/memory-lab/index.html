@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Memory lab</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <link rel="stylesheet" href="../safety-plan/kit.css" />
+    <link rel="stylesheet" href="lab.css" />
+  </head>
+  <body>
+    <main class="sim safe">
+      <h1 id="title">Memory lab</h1>
+      <p class="hint">You learn 100 facts on day 0. Choose the days you review them and how. The line shows how many you could still recall on each day. It is a model that follows the pattern experiments find, not a measurement of your memory.</p>
+      <div id="stage" class="stack" data-stage></div>
+      <p class="hint small" id="status" role="status" aria-live="polite"></p>
+    </main>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="../safety-plan/kit.js"></script>
+    <script src="model.js"></script>
+    <script src="lab.js"></script>
+  </body>
+</html>
