@@ -186,7 +186,7 @@ new p5((p) => {
 
   // Fits the canvas to the column, up to the widest size the drawing is made for
   function fit() {
-    if (!p.wordsFloor) SimKit.keepWords(p);
+    if (SimKit.keepWords && !p.wordsFloor) SimKit.keepWords(p); // bright keeps words readable in its own frame
     const w = Math.min(stage.clientWidth || WIDEST, WIDEST);
     p.resizeCanvas(w, Math.round((w * H) / W));
   }
