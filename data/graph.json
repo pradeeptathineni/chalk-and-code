@@ -5270,6 +5270,23 @@
       "href": "tracks/security/06-underneath/04-certificates"
     },
     {
+      "id": "security.underneath.breaking-a-code-by-counting",
+      "type": "lesson",
+      "label": "Break a code by counting letters",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "security",
+      "unit": "underneath",
+      "summary": "Break a shift code and a swapped-letter code without the key by counting letters, and say why a huge number of keys is not enough.",
+      "href": "tracks/security/06-underneath/05-breaking-a-code-by-counting"
+    },
+    {
+      "id": "sim.code-breaker",
+      "type": "sim",
+      "label": "code-breaker",
+      "href": "sims/code-breaker/index.html"
+    },
+    {
       "id": "unit.security.when-something-goes-wrong",
       "type": "unit",
       "label": "when-something-goes-wrong"
@@ -11580,6 +11597,21 @@
       "source": "security.underneath.hashing",
       "target": "security.underneath.certificates",
       "type": "prerequisite"
+    },
+    {
+      "source": "security.underneath.breaking-a-code-by-counting",
+      "target": "unit.security.underneath",
+      "type": "part-of"
+    },
+    {
+      "source": "security.underneath.padlocks-and-codes",
+      "target": "security.underneath.breaking-a-code-by-counting",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.underneath.breaking-a-code-by-counting",
+      "target": "sim.code-breaker",
+      "type": "uses-sim"
     },
     {
       "source": "unit.security.when-something-goes-wrong",

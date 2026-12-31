@@ -120,6 +120,7 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Middle and spread](./spread/index.html) | median, quartiles, box plots, and what one extreme value does | [Spread, quartiles, and box plots](../tracks/math/09-data-and-chance/04-median-spread-and-box-plots.md) |
 | [Scatter and fit](./scatter-fit/index.html) | scatter plots, a line of fit, misses, and prediction | [Scatter plots and lines of fit](../tracks/math/09-data-and-chance/05-scatter-plots-and-lines-of-fit.md) |
 | [Park planner](./park-planner/index.html) | a park to plan to scale, price against a budget, and test a prediction on | [Build a park](../tracks/math/12-build-a-park/index.md) |
+| [Code breaker](./code-breaker/index.html) | breaking a shift code by sliding a chart of everyday English under the coded letters' counts, and a swapped-letter code by counts, small words, and doubles | [Break a code by counting letters](../tracks/security/06-underneath/05-breaking-a-code-by-counting.md) |
 
 ## How a sim is put together
 

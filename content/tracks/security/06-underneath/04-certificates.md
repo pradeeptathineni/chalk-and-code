@@ -140,6 +140,7 @@ For example: "It puts your messages in a locked box on the way to a website. It 
 
 ## Where this goes next
 
+- [Break a code by counting letters](./05-breaking-a-code-by-counting.md)
 - [When something goes wrong](../07-when-something-goes-wrong/index.md)
 - [Phishing](../01-how-attacks-work/01-phishing.md), to read it again knowing what the padlock does and does not promise
 - [Security track](../index.md)

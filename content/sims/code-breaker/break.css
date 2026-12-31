@@ -1,0 +1,24 @@
+/* code-breaker/break.css - The two letter charts, the coded note as letters to press, and the letter pad. The rest of the look is the security kit's. */
+
+.safe .chart { display: grid; grid-template-columns: repeat(26, minmax(0, 1fr)); gap: 1px; align-items: end; }
+.safe .chart .col { display: grid; grid-template-rows: 64px auto; justify-items: center; padding: 0; min-height: 0; border: 0; border-radius: 3px; background: transparent; }
+.safe .chart .bar { align-self: end; inline-size: 100%; background: var(--chalk-blue); border-radius: 2px 2px 0 0; min-block-size: 1px; }
+.safe .chart.usual .bar { background: var(--chalk-yellow); }
+.safe .chart .col.top .bar { outline: 2px solid var(--chalk); }
+.safe .chart .name { font: 700 13px / 1.3 var(--mono); color: var(--chalk); }
+.safe .chart button.col { cursor: pointer; }
+.safe pre.note { margin: 0; font: 15px / 1.6 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+.safe .slide { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; align-items: center; }
+.safe .slide p { text-align: center; font-weight: 600; }
+.safe .words { display: flex; flex-wrap: wrap; gap: 10px 14px; }
+.safe .words .word { display: flex; gap: 2px; }
+.safe .words button.cell { display: grid; justify-items: center; min-inline-size: 22px; min-height: 44px; padding: 2px 3px; border-radius: 4px; text-align: center; font: 15px / 1.2 var(--mono); }
+.safe .words button.cell .coded { font-size: 13px; color: var(--chalk-dim); }
+.safe .words button.cell .plain { font-weight: 700; min-block-size: 1.2em; }
+.safe .words button.cell.picked { border-color: var(--chalk-yellow); box-shadow: inset 0 0 0 1px var(--chalk-yellow); }
+.safe .words .mark { font: 15px / 1.2 var(--mono); align-self: end; padding-bottom: 6px; }
+.safe .pad { flex-basis: 100%; display: grid; grid-template-columns: repeat(auto-fill, minmax(38px, 1fr)); gap: 4px; padding: 8px; border: 1px solid var(--chalk-yellow); border-radius: 8px; }
+.safe .pad .ask { grid-column: 1 / -1; font-weight: 600; }
+.safe .pad button { text-align: center; padding: 4px 0; font: 700 16px var(--mono); }
+.safe .pad button.used { opacity: 0.55; font-weight: 400; }
+.safe .tally { font: 14px / 1.7 var(--mono); overflow-wrap: anywhere; }
