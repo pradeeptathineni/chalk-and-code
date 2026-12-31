@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electromagnetism, radio, diode, signals, crystal-radio]
 track: invisible-world
 unit: signals-through-the-air
-prerequisites: [invisible-world.signals-through-the-air.a-message-on-a-wave, invisible-world.waves.tuning, invisible-world.waves.antennas-and-the-ground, electricity.fields-and-voltage.filling-and-emptying, electricity.parts-with-personality.leds]
+prerequisites: [invisible-world.waves.tuning, invisible-world.waves.antennas-and-the-ground, electricity.fields-and-voltage.filling-and-emptying]
 sims: [detector, radio-bench]
 sources:
   - { title: "OpenStax College Physics 2e, 24.2 Production of Electromagnetic Waves", url: "https://openstax.org/books/college-physics-2e/pages/24-2-production-of-electromagnetic-waves", license: "CC-BY-4.0", use: reference }

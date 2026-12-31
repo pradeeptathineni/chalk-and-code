@@ -4686,11 +4686,6 @@
       "type": "part-of"
     },
     {
-      "source": "invisible-world.signals-through-the-air.a-message-on-a-wave",
-      "target": "invisible-world.signals-through-the-air.getting-the-message-back",
-      "type": "prerequisite"
-    },
-    {
       "source": "invisible-world.waves.tuning",
       "target": "invisible-world.signals-through-the-air.getting-the-message-back",
       "type": "prerequisite"
@@ -4702,11 +4697,6 @@
     },
     {
       "source": "electricity.fields-and-voltage.filling-and-emptying",
-      "target": "invisible-world.signals-through-the-air.getting-the-message-back",
-      "type": "prerequisite"
-    },
-    {
-      "source": "electricity.parts-with-personality.leds",
       "target": "invisible-world.signals-through-the-air.getting-the-message-back",
       "type": "prerequisite"
     },
