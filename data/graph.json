@@ -3193,6 +3193,34 @@
       "href": "tracks/math/01-number-sense/08-subtracting-on-paper"
     },
     {
+      "id": "math.number-sense.telling-time",
+      "type": "lesson",
+      "label": "Telling time: two hands, two scales",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "number-sense",
+      "summary": "Read a clock with hands: the short hand for the hour, the long hand for the minutes in fives and ones, and say the time as past or to, a.m. or p.m.",
+      "href": "tracks/math/01-number-sense/09-telling-time"
+    },
+    {
+      "id": "sim.clock-time",
+      "type": "sim",
+      "label": "clock-time",
+      "href": "sims/clock-time/index.html"
+    },
+    {
+      "id": "math.number-sense.time-between",
+      "type": "lesson",
+      "label": "Time between: hop to the hour",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "number-sense",
+      "summary": "Find how long it is from one time to a later one by hopping to the next whole hour, change between hours and minutes, and read the 24-hour clock.",
+      "href": "tracks/math/01-number-sense/10-time-between"
+    },
+    {
       "id": "unit.math.fractions",
       "type": "unit",
       "label": "fractions"
@@ -9630,6 +9658,41 @@
     {
       "source": "math.number-sense.subtracting-on-paper",
       "target": "sim.paper-sums",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.number-sense.telling-time",
+      "target": "unit.math.number-sense",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.place-value",
+      "target": "math.number-sense.telling-time",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.telling-time",
+      "target": "sim.clock-time",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.number-sense.time-between",
+      "target": "unit.math.number-sense",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.telling-time",
+      "target": "math.number-sense.time-between",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.subtracting-on-paper",
+      "target": "math.number-sense.time-between",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.time-between",
+      "target": "sim.clock-time",
       "type": "uses-sim"
     },
     {

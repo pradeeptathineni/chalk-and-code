@@ -184,6 +184,7 @@ $48{,}215 - 47{,}638 = 577$ km. Check: $577 + 47{,}638 = 48{,}215$.
 
 ## Where this goes next
 
+- [Telling time](./09-telling-time.md) reads a clock, and [Time between](./10-time-between.md) opens an hour into 60 minutes.
 - [Multiplication as area](./04-multiplication-as-area.md) adds the parts of a rectangle.
 - [Adding and subtracting decimals](../03-decimals-and-percents/05-adding-and-subtracting-decimals.md) uses the same columns to the right of the point.
 
