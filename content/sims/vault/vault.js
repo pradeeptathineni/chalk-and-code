@@ -104,7 +104,7 @@
         s.added && !s.accepted ? h("div", { class: "row" },
           h("button", { type: "button", class: "primary", id: "fill-code", onclick: () => { s.given = codeNow(); s.accepted = V.accepts(secrets.mail, s.given, Date.now()); s.refused = !s.accepted; draw(); } }, "Fill this code"),
           h("button", { type: "button", id: "old-code", onclick: () => { s.given = V.code(secrets.mail, V.stepAt(Date.now()) - 2); s.refused = !V.accepts(secrets.mail, s.given, Date.now()); draw(); } }, "Try the code from a minute ago")) : null,
-        s.refused ? h("p", { class: "small" }, "Each code works for about half a minute. One that was seen or stolen a minute ago is already useless.") : null) : null,
+        s.refused ? h("p", { class: "small" }, "Each code works for about half a minute, and many sites also take the one just before it. One that was seen or stolen a minute ago is already useless.") : null) : null,
       s.accepted ? h("div", { class: "card" }, h("h2", {}, "Where do the spare codes go?"), choices("spare", V.CHOICES.spare, () => finish("c"))) : null,
       s.spare?.right ? done("c", "A fresh code can still be typed into a fake page while it lasts. The vault won't fill it there, the same as a password, so let the vault do the filling.") : null,
     ];

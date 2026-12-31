@@ -24,9 +24,9 @@ estimatedMinutes: 40
 
 ## Start here
 
-Count the accounts you have: school, email, games, shops, video. Most people your age have more than twenty. Adults often pass a hundred.
+Count the accounts you have: school, email, games, shops, video. Write the number down.
 
-The last lesson on passwords said each one should be long, random, and used once. Could you remember a hundred of those? Could anyone?
+The lesson on passwords said each one should be long, random, and used once. Could you remember that many? Could anyone?
 
 ## The common wrong idea
 
@@ -47,9 +47,13 @@ It feels right because one break-in would lose everything. But look at what peop
 - `accounts.brickgames.example` matches `brickgames.example`. It fills.
 - `brickgames-rewards.example` doesn't. It won't fill, however real the page looks.
 
-A person can be fooled by a page that looks right. The manager never looks at the page. **So when the manager won't fill, stop. Don't copy the password in by hand.** Close the page and go to the site by the address you saved. Sometimes there's a dull reason, such as a site that moved its sign-in page. You'll find that out safely at the real site.
+A person can be fooled by a page that looks right. The manager never looks at the page. **So when the manager won't fill, stop. Don't copy the password in by hand.** Then:
 
-**Codes too.** Many managers and authenticator apps also show the six-digit codes for two-step sign-in. At setup, the site and the app share a secret once, usually by scanning a square. After that, both work out the same six digits from the secret and the clock, with a new code every half minute. Nothing is sent between them, and an old code is useless.
+1. Check the manager is unlocked. A locked manager offers nothing anywhere.
+2. Close the page and go to the site by the address you saved.
+3. If it fills there, the first page wasn't the real one. If it still won't fill at the saved address, the reason is a dull one, such as a sign-in page that moved or an app the manager can't fill into. Now it is safe to look the login up in the manager and use it.
+
+**Codes too.** Many managers and authenticator apps also show the six-digit codes for two-step sign-in. At setup, the site and the app share a secret once, usually by scanning a square. After that, both work out the same six digits from the secret and the clock, with a new code every half minute. Nothing is sent between them. A site takes the current code, and often the one just before in case the clocks differ, and nothing older.
 
 **The key to the vault.** The manager is locked with one passphrase, and that is the one worth remembering. Make it long, use it nowhere else, and turn on a second step for the manager itself.
 
@@ -90,7 +94,7 @@ Tomas made a mistake in the first second, and it cost nothing. The manager check
 
 ## Your turn (faded example)
 
-Lena's manager has a login saved for `mapleschool.example`. For each page, will it fill?
+Lena's manager has a login saved for `mapleschool.example`. Like most managers, hers goes by the name and its ending. For each page, will it fill?
 
 1. `https://portal.mapleschool.example/sign-in` ___
 2. `https://mapleschool.example.portal-desk.example/sign-in` ___
@@ -118,7 +122,7 @@ It makes passwords, saves each one with its site, and fills it only on that site
 
 <details><summary>Answer</summary>
 
-Stop, close the page, and go to the site by your saved address. Don't copy the password in by hand.
+Stop, and don't copy the password in by hand. Check the manager is unlocked, then close the page and go to the site by your saved address.
 
 </details>
 
@@ -126,7 +130,7 @@ Stop, close the page, and go to the site by your saved address. Don't copy the p
 
 <details><summary>Answer</summary>
 
-Site and app work out a new code from the shared secret and the time every half minute. The site accepts only the current one.
+Site and app work out a new code from the shared secret and the time every half minute. The site accepts the current one, and often the one just before it, and nothing older.
 
 </details>
 

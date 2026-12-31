@@ -48,7 +48,8 @@ const VaultModel = (() => {
       { id: "school", site: SITES.school.site, user: "dana.r", pw: { old: "B", length: 8 }, leaked: false },
       { id: "bank", site: SITES.bank.site, user: "dana", pw: { old: "C", length: 18 }, leaked: false },
     ],
-    codes: {},
+    // Old passwords known to have leaked. One stays leaked after the login it leaked from is changed.
+    leakedOld: ["A"],
   });
   const entryFor = (vault, id) => vault.entries.find((entry) => entry.id === id);
   function save(vault, id, pw) {
@@ -74,8 +75,8 @@ const VaultModel = (() => {
     for (let i = 0; i < 4; i++) { x ^= x << 13; x >>>= 0; x ^= x >>> 17; x ^= x << 5; x >>>= 0; x = (Math.imul(x, 1597334677) + step) >>> 0; }
     return String(x % 1000000).padStart(6, "0");
   }
-  // The site's side of the check: only the code for this half minute is taken
-  const accepts = (secret, given, ms) => given === code(secret, stepAt(ms));
+  // The site's side of the check: the code for this half minute, or the one just before it in case the clocks differ a little
+  const accepts = (secret, given, ms) => given === code(secret, stepAt(ms)) || given === code(secret, stepAt(ms) - 1);
   // Eight spare codes for the day the phone is gone: letters only, in two groups of four
   function recovery(seed) {
     const pick = chance(seed), letters = "abcdefghjkmnpqrstuvwxyz";
@@ -87,7 +88,7 @@ const VaultModel = (() => {
   function health(vault) {
     const shared = {};
     for (const entry of vault.entries) if (entry.pw.old) (shared[entry.pw.old] ??= []).push(entry);
-    const leakedOld = new Set(vault.entries.filter((entry) => entry.leaked && entry.pw.old).map((entry) => entry.pw.old));
+    const leakedOld = new Set(vault.leakedOld);
     const rows = vault.entries.map((entry) => {
       const flags = [];
       const twins = entry.pw.old ? shared[entry.pw.old].filter((other) => other !== entry) : [];

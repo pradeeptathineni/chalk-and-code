@@ -38,7 +38,8 @@ test("site and vault agree on a code for half a minute, and an old code is refus
   assert.match(current, /^\d{6}$/);
   assert.ok(V.accepts(secret, current, now));
   assert.ok(V.accepts(secret, current, now + V.STEP - 1 - (now % V.STEP)));
-  assert.ok(!V.accepts(secret, current, now + V.STEP));
+  assert.ok(V.accepts(secret, current, now + V.STEP));
+  assert.ok(!V.accepts(secret, current, now + 2 * V.STEP));
   assert.ok(!V.accepts(secret, V.code(secret, V.stepAt(now) - 2), now));
   assert.ok(!V.accepts(secret + 1, current, now));
   const run = new Set(Array.from({ length: 200 }, (_, i) => V.code(secret, i)));
@@ -60,6 +61,11 @@ test("the health check puts the email first and reaches 100% when every login ha
   assert.deepEqual(check.rows.find((row) => row.id === "video").flags.map((flag) => flag.id), ["leaked", "reused", "short"]);
   assert.deepEqual(check.rows.find((row) => row.id === "mail").flags.map((flag) => flag.id), ["exposed", "reused", "short"]);
   assert.deepEqual(check.rows.find((row) => row.id === "bank").flags, []);
+  // Changing the login the leak came from doesn't make the same password safe anywhere else
+  const other = V.starter();
+  V.save(other, "video", V.password(9));
+  assert.deepEqual(V.health(other).rows.find((row) => row.id === "mail").flags.map((flag) => flag.id), ["exposed", "reused", "short"]);
+  assert.deepEqual(V.health(other).rows.find((row) => row.id === "shop").flags.map((flag) => flag.id), ["exposed", "reused", "short"]);
   let seed = 1;
   while (check.first) { V.save(vault, check.first, V.password(seed++)); check = V.health(vault); }
   assert.equal(check.percent, 100);
