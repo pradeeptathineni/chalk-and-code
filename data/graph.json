@@ -1299,6 +1299,23 @@
       "href": "sims/coil-current/index.html"
     },
     {
+      "id": "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
+      "type": "lesson",
+      "label": "How strong, and which way? The field of a wire and a coil",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "magnets-and-electricity",
+      "summary": "Find which way a current's magnetic field points with your right hand, work out how strong it is, and use a compass to measure it.",
+      "href": "tracks/invisible-world/02-magnets-and-electricity/08-the-field-of-a-wire-and-a-coil"
+    },
+    {
+      "id": "sim.wire-field",
+      "type": "sim",
+      "label": "wire-field",
+      "href": "sims/wire-field/index.html"
+    },
+    {
       "id": "unit.invisible-world.waves",
       "type": "unit",
       "label": "waves"
@@ -5728,6 +5745,26 @@
     {
       "source": "invisible-world.magnets-and-electricity.inductors",
       "target": "sim.coil-current",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
+      "target": "unit.invisible-world.magnets-and-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.a-wire-makes-a-magnet",
+      "target": "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.electromagnets",
+      "target": "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
+      "target": "sim.wire-field",
       "type": "uses-sim"
     },
     {
