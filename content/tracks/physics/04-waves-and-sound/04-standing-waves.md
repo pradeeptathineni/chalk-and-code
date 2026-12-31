@@ -168,6 +168,7 @@ Write in your notebook the three rates you found for the string held at both end
 
 ## Where this goes next
 
+- [Why a swing keeps time](./05-why-a-swing-keeps-time.md), where a mass on a spring shows what sets a thing's own rate
 - [Tuning](../../invisible-world/03-waves/05-tuning.md), where a circuit picks one radio station the way a string picks its notes
 
 ## Sources and credits

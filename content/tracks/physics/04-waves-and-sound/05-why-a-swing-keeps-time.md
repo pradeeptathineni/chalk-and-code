@@ -1,0 +1,170 @@
+---
+id: physics.waves-and-sound.why-a-swing-keeps-time
+title: "Why a swing keeps time: springs and pendulums"
+summary: "Time a mass bouncing on a spring, find what sets its period, and use the rules for a spring and for a pendulum."
+level: 3
+tags: [physics, vibrations, period, springs, pendulum]
+track: physics
+unit: waves-and-sound
+prerequisites: [physics.waves-and-sound.vibrations, physics.pushes-and-pulls.springs]
+sims: [spring-swing, pendulum]
+sources: []
+audience: ["grades 6–8 and up"]
+defaultView: learn
+estimatedMinutes: 40
+---
+
+> **After this lesson you can:**
+> - say what makes a bouncing mass or a swinging pendulum come back, again and again
+> - predict how the period of a mass on a spring changes with its mass and the spring's stiffness
+> - work out the period of a pendulum from its length
+
+## Start here
+
+In [Vibrations](./01-vibrations.md) you found that a heavy pendulum and a light one of the same length swing in the same time.
+
+Now hang a mass on a spring, pull it down, and let go. It bounces. Swap it for a mass four times as heavy on the same spring. Does it bounce in the same time, a longer time, or a shorter time?
+
+Write down your guess, and one sentence saying why.
+
+## The common wrong idea
+
+"Mass never changes how long a swing takes. The pendulum proved it."
+
+It feels right because the pendulum result is so surprising that it sticks.
+
+But it is a fact about pendulums, not about everything that swings. On a spring, four times the mass takes twice as long for each bounce. The reason the pendulum escapes is worth knowing, and it comes below.
+
+## The idea
+
+**A pull back toward the middle.** A mass hanging still on a spring is at its **rest place**. Move it away, up or down, and the spring pulls it back toward that place. The farther you move it, the harder the pull: that is the [spring rule](../02-pushes-and-pulls/05-springs.md), force = stiffness × stretch.
+
+**It overshoots.** Let go, and the pull speeds the mass up toward the rest place. When it gets there the pull is zero, but the mass is moving fast, so it carries on through. Now the pull points the other way and slows it, stops it, and brings it back. Nothing rubs much, so it repeats.
+
+**Why the size of the bounce doesn't matter.** Pull the mass twice as far and the spring pulls back twice as hard everywhere along the way. It has twice as far to go and moves twice as fast, so the time is the same. That is what makes a spring a timekeeper: big bounces and small ones take the same time.
+
+**What does matter.** Two things set the period $T$:
+
+- More **mass** is harder to speed up, so the bounce is slower.
+- A **stiffer** spring pulls harder, so the bounce is quicker.
+
+$$T = 2\pi\sqrt{\frac{m}{k}}$$
+
+Here $m$ is the mass in kilograms and $k$ is the stiffness in newtons for each meter of stretch. (A spring of 0.2 N/cm is 20 N/m.) The square root means four times the mass doubles the period, and four times the stiffness halves it.
+
+**The pendulum.** A pendulum's pull back comes from gravity, not a spring. Gravity pulls harder on a heavier bob, exactly as much harder as the bob is harder to speed up. The two cancel, and the mass drops out:
+
+$$T = 2\pi\sqrt{\frac{L}{g}}$$
+
+$L$ is the length in meters and $g$ is 9.8 N/kg on Earth. A spring doesn't know how heavy its load is, so nothing cancels, and the mass stays in its rule.
+
+The pendulum rule holds for small swings. In [Timing](../06-measuring/02-timing.md) you saw that wide swings run a little slow.
+
+## Play with it
+
+[![Spring swing simulation](../../../sims/spring-swing/preview.png)](../../../sims/spring-swing/index.html?mode=spring)
+
+Open the sim: [A mass on a spring](../../../sims/spring-swing/index.html?mode=spring)
+
+Try this:
+1. Press **Let go** and watch the readout "Whole bounces finished". When it reaches 10, read "The 10th bounce ended at". What is one period? Then press **Show the period** to check.
+2. Press the same button again to hold the mass. Set **Pulled down by** to 2 cm, then to 20 cm, timing 10 bounces each time. What changed on the chart, and what didn't?
+3. Set **Mass** to 2.0 kg, four times what it was. Predict the period, then time it.
+4. Put the mass back to 0.5 kg and set **Stiffness of the spring** to 80 N/m. Predict, then time it.
+5. Find two different pairs of mass and stiffness that bounce once a second. What do the pairs have in common?
+
+Then open the [Pendulum](../../../sims/pendulum/index.html), set its string length to 1 m and its start angle to 10°, and time ten swings. Does the rule give the same?
+
+At home, hang a bag from a few rubber bands looped together and put coins in it. Time 10 bounces with 5 coins and then with 20. Rubber bands are not perfect springs, so expect roughly double, not exactly.
+
+## Worked example
+
+A 0.5 kg mass hangs on a spring of stiffness 20 N/m. Find its period.
+
+1. $m / k = 0.5 / 20 = 0.025$
+2. $\sqrt{0.025} \approx 0.158$
+3. $T = 2\pi \times 0.158 \approx 0.99$ s. Ten bounces take about 9.9 s.
+
+Now a pendulum 1 m long.
+
+4. $L / g = 1 / 9.8 \approx 0.102$
+5. $\sqrt{0.102} \approx 0.319$
+6. $T = 2\pi \times 0.319 \approx 2.01$ s. That is the 2 s pendulum from Vibrations.
+
+## Your turn (faded example)
+
+The mass is now 2 kg, on the same 20 N/m spring.
+
+1. $m / k = 2 / 20 = \square$
+2. $\sqrt{\square} \approx \square$
+3. $T = 2\pi \times \square \approx \square$ s
+
+<details><summary>Answer</summary>
+
+$2 / 20 = 0.1$, and $\sqrt{0.1} \approx 0.316$, so $T \approx 1.99$ s. Four times the mass, twice the period.
+
+</details>
+
+## Practice
+
+1. A mass on a spring bounces with a period of 0.6 s. You pull it twice as far before letting go. What is the period now?
+
+<details><summary>Answer</summary>
+
+Still 0.6 s. A bigger pull gives a bigger bounce in the same time.
+
+</details>
+
+2. A 0.4 kg mass bounces on a 10 N/m spring. Find the period.
+
+<details><summary>Answer</summary>
+
+$\sqrt{0.4 / 10} = \sqrt{0.04} = 0.2$, so $T = 2\pi \times 0.2 \approx 1.26$ s.
+
+</details>
+
+3. A pendulum is 0.25 m long. Find its period, and say how it compares with a 1 m pendulum.
+
+<details><summary>Answer</summary>
+
+$\sqrt{0.25 / 9.8} \approx 0.160$, so $T \approx 1.00$ s. A quarter of the length gives half the period.
+
+</details>
+
+4. An empty car bounces on its springs about once a second after a bump. With four passengers and luggage, does it bounce faster or slower? Why?
+
+<details><summary>Answer</summary>
+
+Slower. The springs are the same and the mass is greater, so the period is longer.
+
+</details>
+
+5. An astronaut in orbit can't stand on a scale, because nothing presses down. How could a spring and a stopwatch still find the astronaut's mass?
+
+<details><summary>Answer</summary>
+
+Fix the astronaut to a spring of known stiffness and time the bounce. The period depends on mass and stiffness, not on weight, so it works where a scale doesn't. Space stations carry a device that does exactly this.
+
+</details>
+
+## Check yourself
+
+1. What brings a bouncing mass back toward its rest place?
+2. What two things set the period of a mass on a spring?
+3. Why does mass drop out of the pendulum's rule but not the spring's?
+
+<details><summary>Answer</summary>
+
+1. The spring's pull, which always points toward the rest place and grows with distance from it.
+2. The mass and the spring's stiffness.
+3. Gravity pulls harder on a heavier bob by exactly as much as the bob is harder to move, so the two cancel. A spring pulls the same whatever is hung on it.
+
+</details>
+
+## Where this goes next
+
+- [Resonance: pushing in time](./06-resonance.md), where small pushes at the right rate build a big swing
+
+## Sources and credits
+
+The simulation, the numbers and the problems are original. The spring in the simulation has no mass of its own and nothing rubs, so its bounce never dies away. See [Credits](../../../credits.md).

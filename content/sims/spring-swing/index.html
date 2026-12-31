@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Spring swing: a mass bouncing on a spring</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+  </head>
+  <body>
+    <main class="sim">
+      <h1 id="title">Spring swing</h1>
+      <p class="hint" id="hint"></p>
+      <div class="buttons" id="views"></div>
+      <div class="stage" id="stage" role="img" aria-label="A mass hanging on a spring, bouncing up and down, beside a chart. The numbers are repeated below."></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+      <div class="controls" id="controls"></div>
+      <div class="buttons" id="buttons"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

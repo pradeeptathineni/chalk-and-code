@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:95aaeb14b7645b66e005fb5b8498f1e592fb89e85fbc92d9847051872a9f01b1",
+  "version": "sha256:911e502201c24b83f2de5df16aa59de843aa604a1a32518b76689ea324d1be44",
   "units": [
     {
       "id": "math.number-sense",
@@ -585,7 +585,10 @@
         "physics.waves-and-sound.vibrations",
         "physics.waves-and-sound.making-notes",
         "physics.waves-and-sound.echoes",
-        "physics.waves-and-sound.standing-waves"
+        "physics.waves-and-sound.standing-waves",
+        "physics.waves-and-sound.why-a-swing-keeps-time",
+        "physics.waves-and-sound.resonance",
+        "physics.waves-and-sound.doppler"
       ]
     },
     {

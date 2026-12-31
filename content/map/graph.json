@@ -4212,6 +4212,51 @@
       "href": "tracks/physics/04-waves-and-sound/04-standing-waves"
     },
     {
+      "id": "physics.waves-and-sound.why-a-swing-keeps-time",
+      "type": "lesson",
+      "label": "Why a swing keeps time: springs and pendulums",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "waves-and-sound",
+      "summary": "Time a mass bouncing on a spring, find what sets its period, and use the rules for a spring and for a pendulum.",
+      "href": "tracks/physics/04-waves-and-sound/05-why-a-swing-keeps-time"
+    },
+    {
+      "id": "sim.spring-swing",
+      "type": "sim",
+      "label": "spring-swing",
+      "href": "sims/spring-swing/index.html"
+    },
+    {
+      "id": "physics.waves-and-sound.resonance",
+      "type": "lesson",
+      "label": "Resonance: pushing in time",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "waves-and-sound",
+      "summary": "Push a swing at different rates, draw the curve of how big it gets, and see what friction does to the peak.",
+      "href": "tracks/physics/04-waves-and-sound/06-resonance"
+    },
+    {
+      "id": "physics.waves-and-sound.doppler",
+      "type": "lesson",
+      "label": "The Doppler effect: why a siren drops as it passes",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "waves-and-sound",
+      "summary": "Watch a moving source squeeze its waves ahead and stretch them behind, and work out the pitch a listener hears.",
+      "href": "tracks/physics/04-waves-and-sound/07-doppler"
+    },
+    {
+      "id": "sim.doppler",
+      "type": "sim",
+      "label": "doppler",
+      "href": "sims/doppler/index.html"
+    },
+    {
       "id": "unit.physics.space-and-gravity",
       "type": "unit",
       "label": "space-and-gravity"
@@ -10309,6 +10354,71 @@
     {
       "source": "physics.waves-and-sound.standing-waves",
       "target": "sim.string-lab",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.waves-and-sound.why-a-swing-keeps-time",
+      "target": "unit.physics.waves-and-sound",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.waves-and-sound.vibrations",
+      "target": "physics.waves-and-sound.why-a-swing-keeps-time",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.springs",
+      "target": "physics.waves-and-sound.why-a-swing-keeps-time",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.waves-and-sound.why-a-swing-keeps-time",
+      "target": "sim.spring-swing",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.waves-and-sound.why-a-swing-keeps-time",
+      "target": "sim.pendulum",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.waves-and-sound.resonance",
+      "target": "unit.physics.waves-and-sound",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.waves-and-sound.why-a-swing-keeps-time",
+      "target": "physics.waves-and-sound.resonance",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.waves-and-sound.standing-waves",
+      "target": "physics.waves-and-sound.resonance",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.waves-and-sound.resonance",
+      "target": "sim.spring-swing",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.waves-and-sound.doppler",
+      "target": "unit.physics.waves-and-sound",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.waves-and-sound.vibrations",
+      "target": "physics.waves-and-sound.doppler",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.waves-and-sound.echoes",
+      "target": "physics.waves-and-sound.doppler",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.waves-and-sound.doppler",
+      "target": "sim.doppler",
       "type": "uses-sim"
     },
     {
