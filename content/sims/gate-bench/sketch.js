@@ -244,9 +244,9 @@ new p5((p) => {
   const valueOf = (source) => (source[0] === "i" ? inputs[Number(source.slice(1))] : memory.values[Number(source.slice(1))] || 0);
 
   // A wire from a source to a pin: a smooth curve, bright and thick when it carries a 1
-  function drawWire(source, to, picked) {
+  function drawWire(source, to, picked, pinNumber = 0) {
     const on = valueOf(source);
-    const route = wirePath(task, source, to);
+    const route = wirePath(task, source, to, pinNumber);
     p.noFill();
     p.stroke(picked ? Chalk.pink : on ? Chalk.yellow : Chalk.dim);
     p.strokeWeight(on ? 3.5 : 2);
@@ -278,7 +278,7 @@ new p5((p) => {
     made.kinds.forEach((kind, k) => {
       if (!kind) return;
       const count = KINDS[kind].pins.length;
-      made.pins[k].forEach((source, i) => source && drawWire(source, pinAt(k, i, count), !isOut() && place === k && pin === i));
+      made.pins[k].forEach((source, i) => source && drawWire(source, pinAt(k, i, count), !isOut() && place === k && pin === i, i));
     });
     made.outs.forEach((source, j) => source && drawWire(source, [outAt(j)[0] - 20, outAt(j)[1]], isOut() && place - slots() === j));
     // Inputs
@@ -302,7 +302,7 @@ new p5((p) => {
       else {
         const name = KINDS[kind].name.split(" ");
         // A long name is set a little smaller, so it stays clear of the box's edge
-        name.forEach((part, n) => words(part, x + 6, y + 2 + (n - (name.length - 1) / 2) * 18, part.length > 9 ? 14 : 16, Chalk.chalk));
+        name.forEach((part, n) => words(part, part.length > 9 ? x : x + 6, y + 2 + (n - (name.length - 1) / 2) * 18, part.length > 9 ? 13 : 16, Chalk.chalk));
         KINDS[kind].pins.forEach((_, i) => {
           const [px, py] = pinAt(k, i, KINDS[kind].pins.length);
           p.stroke(picked && pin === i ? Chalk.pink : Chalk.chalk);

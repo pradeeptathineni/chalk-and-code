@@ -44,14 +44,14 @@ const TASKS = {
     group: "choosing", title: "A multiplexer", made: "the Multiplexer block",
     goal: "When Select is 0, Out copies A. When Select is 1, Out copies B.",
     inputs: ["Select", "A", "B"], outputs: ["Out"], offer: ["NOT", "AND", "OR", "XOR"],
-    H: 400, ins: [80, 200, 320], outs: [200], at: [[160, 80], [290, 150], [290, 300], [410, 200]],
+    H: 400, ins: [230, 60, 320], outs: [215], at: [[148, 170], [268, 100], [268, 330], [388, 215]],
     want: ({ Select, A, B }) => ({ Out: Select ? B : A }),
   },
   decoder: {
     group: "choosing", title: "A decoder for two bits", made: "a decoder",
     goal: "A1 and A0 read as a number from 0 to 3. Only the line with that number is 1.",
     inputs: ["A1", "A0"], outputs: ["Line 0", "Line 1", "Line 2", "Line 3"], offer: ["NOT", "AND", "OR", "XOR"],
-    H: 520, ins: [150, 370], outs: [80, 200, 320, 440], at: [[160, 150], [160, 370], [340, 80], [340, 200], [340, 320], [340, 440]],
+    H: 520, ins: [150, 350], outs: [70, 190, 310, 430], at: [[148, 60], [148, 455], [330, 70], [330, 190], [330, 310], [330, 430]],
     want: ({ A1, A0 }) => Object.fromEntries([0, 1, 2, 3].map((n) => [`Line ${n}`, n === A1 * 2 + A0 ? 1 : 0])),
   },
   slice: {
@@ -67,7 +67,7 @@ const TASKS = {
     group: "keeping", title: "A D latch", made: "the D latch block",
     goal: "While Store is 1, Q follows D. While Store is 0, Q holds what it had.",
     inputs: ["D", "Store"], outputs: ["Q"], offer: ["NOT", "AND", "OR", "SR"],
-    H: 400, ins: [110, 290], outs: [200], at: [[160, 110], [290, 110], [290, 290], [420, 200]],
+    H: 400, ins: [200, 60], outs: [195], at: [[148, 340], [268, 100], [268, 290], [388, 195]],
     script: [
       { set: { Store: 1, D: 1 }, want: { Q: 1 }, say: "Store is 1 and D is 1, so the latch is open" },
       { set: { D: 0 }, want: { Q: 0 }, say: "still open, and D went to 0" },
@@ -83,7 +83,7 @@ const TASKS = {
     group: "keeping", title: "A flip-flop", made: "the Flip-flop block",
     goal: "Q takes the value of D only at the moment Clock goes from 0 to 1.",
     inputs: ["D", "Clock"], outputs: ["Q"], offer: ["NOT", "AND", "LATCH"],
-    H: 360, ins: [100, 270], outs: [100], at: [[160, 270], [290, 100], [420, 100]],
+    H: 360, ins: [70, 300], outs: [200], at: [[148, 180], [268, 90], [388, 200]],
     script: [
       { set: { D: 1 }, want: { Q: 0 }, say: "D went to 1 with no tick yet, so Q must wait" },
       { set: { Clock: 1 }, want: { Q: 1 }, say: "Clock went from 0 to 1 with D at 1" },
@@ -116,7 +116,7 @@ const TASKS = {
     group: "keeping", title: "A counter for two bits", made: "a counter",
     goal: "Every tick adds one: Twos and Ones read 00, 01, 10, 11, then 00 again.",
     inputs: ["Clock"], outputs: ["Twos", "Ones"], offer: ["NOT", "AND", "XOR", "FLIP"],
-    H: 440, ins: [370], outs: [100, 250], at: [[170, 100], [170, 250], [350, 100], [350, 250]],
+    H: 440, ins: [180], outs: [100, 280], at: [[170, 90], [170, 300], [350, 100], [350, 280]],
     script: [
       ...tickOf("Clock", { Twos: 0, Ones: 1 }, "the first tick: 00 should become 01"),
       ...tickOf("Clock", { Twos: 1, Ones: 0 }, "the second tick: 01 should become 10"),
@@ -129,7 +129,7 @@ const TASKS = {
     group: "memory", title: "A memory with two rows", made: "a memory",
     goal: "Address picks a row. A tick with In at 1 writes Bus into that row. Out always shows the row Address picks.",
     inputs: ["Address", "Bus", "In", "Clock"], outputs: ["Out"], offer: ["NOT", "AND", "OR", "MUX", "BIT"],
-    H: 540, ins: [70, 200, 330, 460], outs: [270], at: [[150, 70], [150, 270], [150, 440], [290, 170], [290, 380], [420, 270]],
+    H: 540, ins: [380, 45, 290, 225], outs: [480], at: [[148, 440], [268, 120], [268, 290], [388, 90], [388, 290], [388, 480]],
     script: [
       { set: { Bus: 1 } }, { set: { In: 1 } },
       ...tickOf("Clock", { Out: 1 }, "a 1 written to row 0, and Address is still 0"),
@@ -270,17 +270,35 @@ const wireStart = (task, source) => (source[0] === "i" ? [LAYOUT.inX, TASKS[task
 // True when the straight piece from a to b (level or upright) passes behind any slot's box
 const blocked = (task, a, b) => TASKS[task].at.some(([x, y]) => Math.max(a[0], b[0]) > x - LAYOUT.w / 2 && Math.min(a[0], b[0]) < x + LAYOUT.w / 2 && Math.max(a[1], b[1]) > y - LAYOUT.h / 2 && Math.min(a[1], b[1]) < y + LAYOUT.h / 2);
 
-// The path of a wire from a source to the point `to`, as { curve: [four points] } or { line: [points] }.
-// A wire that runs forward is one smooth curve that never doubles back. A wire that has to run back, to a slot beside or
-// behind its source, steps out to the right, travels along a level lane that is clear of every box, and comes in from the left.
-function wirePath(task, source, to) {
+// The path of a wire from a source to the point `to`, as { curve: [four points] } or { line: [points] }. `pin` is the
+// number of the pin it ends on, counted from 0: wires into different pins of one box turn at slightly different places,
+// so two of them never run on top of each other.
+// - A wire that runs forward is one smooth curve, as long as the curve passes behind no box.
+// - Otherwise it runs level, turns once in a gap between columns, and runs level again.
+// - A wire that has to run back, to a slot beside or behind its source, steps out to the right, travels along a level
+//   lane that is clear of every box, and comes in from the left.
+function wirePath(task, source, to, pin = 0) {
   const from = wireStart(task, source);
   const across = to[0] - from[0];
-  if (across > 0) return { curve: [from, [from[0] + across / 2, from[1]], [to[0] - across / 2, to[1]], to] };
-  const out = from[0] + 13, back = to[0] - 13, middle = (from[1] + to[1]) / 2;
+  const out = from[0] + 13, back = to[0] - 8 - 5 * pin;
+  if (across > 0) {
+    const curve = [from, [from[0] + across / 2, from[1]], [to[0] - across / 2, to[1]], to];
+    const at = (t, i) => curve[0][i] * (1 - t) ** 3 + 3 * curve[1][i] * (1 - t) ** 2 * t + 3 * curve[2][i] * (1 - t) * t ** 2 + curve[3][i] * t ** 3;
+    // The curve is clear when no point along it, a little in from each end, is inside a box
+    const inside = (x, y) => TASKS[task].at.some(([bx, by]) => Math.abs(x - bx) < LAYOUT.w / 2 + 2 && Math.abs(y - by) < LAYOUT.h / 2 + 2);
+    let clear = true;
+    for (let n = 4; n <= 96 && clear; n++) clear = !inside(at(n / 100, 0), at(n / 100, 1));
+    if (clear) return { curve };
+    // One turn, in the gap just before the pin or, failing that, just after the source
+    const turn = [back, out].find((x) => x > from[0] && x < to[0] && !blocked(task, from, [x, from[1]]) && !blocked(task, [x, from[1]], [x, to[1]]) && !blocked(task, [x, to[1]], to));
+    return turn === undefined ? { curve } : { line: [from, [turn, from[1]], [turn, to[1]], to] };
+  }
+  const middle = (from[1] + to[1]) / 2;
   // Lanes to try: halfway between the two ends, then just above and just below every box, nearest first
   const lanes = [middle, ...TASKS[task].at.flatMap(([, y]) => [y - LAYOUT.h / 2 - 12, y + LAYOUT.h / 2 + 12])].sort((a, b) => Math.abs(a - middle) - Math.abs(b - middle));
-  const clear = (lane) => !blocked(task, [out, from[1]], [out, lane]) && !blocked(task, [out, lane], [back, lane]) && !blocked(task, [back, lane], [back, to[1]]);
+  // A lane has to keep its distance from every box, not only miss it
+  const near = (a, b) => blocked(task, [Math.min(a[0], b[0]), Math.min(a[1], b[1]) - 8], [Math.max(a[0], b[0]), Math.max(a[1], b[1]) + 8]);
+  const clear = (lane) => !blocked(task, [out, from[1]], [out, lane]) && !near([out, lane], [back, lane]) && !blocked(task, [back, lane], [back, to[1]]);
   const lane = lanes.find(clear) ?? middle;
   return { line: [from, [out, from[1]], [out, lane], [back, lane], [back, to[1]], to] };
 }
