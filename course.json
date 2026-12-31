@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:8de9c6a2e66a96a1967f374288546118a32a13e80ba13f1b1ac231b375086481",
+  "version": "sha256:df31b67f3c1c3dc50a6eea4bcafe329dcd20ecbc29af22f7fd5499b44631ba90",
   "units": [
     {
       "id": "math.number-sense",
@@ -442,6 +442,7 @@
       "title": "Space and gravity (Physics)",
       "lessons": [
         "physics.space-and-gravity.why-things-fall",
+        "physics.space-and-gravity.gravity-with-numbers",
         "physics.space-and-gravity.orbits",
         "physics.space-and-gravity.moon-phases",
         "physics.space-and-gravity.seasons"

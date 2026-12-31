@@ -2834,6 +2834,12 @@
       "href": "tracks/physics/02-pushes-and-pulls/04-forces-in-pairs"
     },
     {
+      "id": "sim.two-pulls",
+      "type": "sim",
+      "label": "two-pulls",
+      "href": "sims/two-pulls/index.html"
+    },
+    {
       "id": "unit.physics.energy",
       "type": "unit",
       "label": "energy"
@@ -2998,6 +3004,17 @@
       "unit": "space-and-gravity",
       "summary": "Explain how Earth's tilt changes sunlight through the year and why the two halves of the world have opposite seasons.",
       "href": "tracks/physics/05-space-and-gravity/04-seasons"
+    },
+    {
+      "id": "physics.space-and-gravity.gravity-with-numbers",
+      "type": "lesson",
+      "label": "Gravity with numbers",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "space-and-gravity",
+      "summary": "Work out the pull between any two masses, find where 9.8 comes from, and see why astronauts float in gravity nearly as strong as yours.",
+      "href": "tracks/physics/05-space-and-gravity/05-gravity-with-numbers"
     },
     {
       "id": "unit.physics.measuring",
@@ -6787,6 +6804,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "physics.pushes-and-pulls.forces-in-pairs",
+      "target": "sim.two-pulls",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.physics.energy",
       "target": "track.physics",
       "type": "part-of"
@@ -6955,6 +6977,26 @@
       "source": "physics.space-and-gravity.orbits",
       "target": "physics.space-and-gravity.seasons",
       "type": "prerequisite"
+    },
+    {
+      "source": "physics.space-and-gravity.gravity-with-numbers",
+      "target": "unit.physics.space-and-gravity",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.space-and-gravity.why-things-fall",
+      "target": "physics.space-and-gravity.gravity-with-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-in-pairs",
+      "target": "physics.space-and-gravity.gravity-with-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.space-and-gravity.gravity-with-numbers",
+      "target": "sim.two-pulls",
+      "type": "uses-sim"
     },
     {
       "source": "unit.physics.measuring",
