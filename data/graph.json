@@ -2587,7 +2587,7 @@
       "levelName": "Rolling",
       "track": "math",
       "unit": "division-and-factors",
-      "summary": "Work out a sum with several operations in the agreed order, and know which calculators follow it.",
+      "summary": "Work out an expression with several operations in the agreed order, and know which calculators follow it.",
       "href": "tracks/math/10-division-and-factors/05-order-of-operations"
     },
     {
@@ -6197,11 +6197,6 @@
     },
     {
       "source": "math.graphs-and-functions.slope-and-lines",
-      "target": "math.graphs-and-functions.straight-or-curved",
-      "type": "prerequisite"
-    },
-    {
-      "source": "math.powers-and-roots.exponents",
       "target": "math.graphs-and-functions.straight-or-curved",
       "type": "prerequisite"
     },

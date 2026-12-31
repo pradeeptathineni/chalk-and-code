@@ -55,6 +55,8 @@ Two shapes are **similar** when one can be carried onto the other by an enlargem
 
 **Areas on a scale drawing.** At 1 cm to 2 m, one square centimeter of paper stands for $2 \times 2 = 4$ square meters. Convert the lengths first, then multiply.
 
+Now the bedroom from the start. It is 4 m by 3 m, so 12 m². And 2 m is 200 cm, so the scale factor is 200: every real length is 200 times its drawn length. The real area is $200 \times 200 = 40{,}000$ times the drawing's.
+
 ## Play with it
 
 [![Move a shape simulation](../../../sims/shape-moves/preview.png)](../../../sims/shape-moves/index.html?mode=enlarge)

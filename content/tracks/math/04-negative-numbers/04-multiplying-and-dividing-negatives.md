@@ -43,7 +43,7 @@ The other trouble is that the rule sounds like magic. It isn't. It's the only an
 
 ## The idea
 
-**Positive times negative is negative.** $3 \times (-2)$ means three lots of $-2$:
+**Positive times negative is negative.** $3 \times (-2)$ means three groups of $-2$:
 
 $$(-2) + (-2) + (-2) = -6$$
 

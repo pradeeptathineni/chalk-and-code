@@ -63,7 +63,7 @@ Why it works: C is equally far from A and B. So is D. So is every point on the l
 2. Draw a circle around A through B, and one around B through A. Call the crossing farther from V point C.
 3. Draw the line VC.
 
-Why it works: triangles VAC and VBC have the same three side lengths (VA and VB, AC and BC, and VC shared), so they are the same triangle flipped over. The two angles at V must match.
+Why it works: three sticks make only one triangle. Join three sticks at their ends and the shape is fixed: it can't be pushed into another one, which is why bridges and roof frames are built from triangles. Triangles VAC and VBC have the same three side lengths (VA and VB, AC and BC, and VC shared), so they are the same triangle flipped over. The two angles at V must match.
 
 ## Play with it
 

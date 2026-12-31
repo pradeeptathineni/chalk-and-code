@@ -139,7 +139,7 @@ $2^{10} = 1{,}024$ is larger than $10^2 = 100$. And $3^4 = 81$ is larger than $4
 
 <details><summary>Answer</summary>
 
-4 hours is 12 lots of 20 minutes, so it doubles 12 times: $2^{12} = 4{,}096$.
+4 hours is 12 stretches of 20 minutes, so it doubles 12 times: $2^{12} = 4{,}096$.
 
 </details>
 

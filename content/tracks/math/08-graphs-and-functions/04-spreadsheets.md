@@ -63,7 +63,7 @@ Open the sim: [Spreadsheet](../../../sims/sheet/index.html)
 1. The sheet opens on the rule $y = 3x + 2$. Click B2 and read its formula. Click B5 and read that one. What changed, and what stayed?
 2. Change A2 from 0 to 10. Which cells changed? Why did they all move at once?
 3. Change the formula in B2 to `=3*A2+5` and fill it down. That's the "sorry, wrong rule" job from the start of the lesson.
-4. Choose **Doubling**. One column adds 2 each row and one doubles each row. Guess which is bigger at row 12 before you look.
+4. Choose **Doubling**. One column adds 2 each row and one doubles each row. Guess which is bigger at row 10 before you look.
 5. Choose **A bill**. Click D2, press **Fill down**, and check the total by hand.
 
 ## Worked example
@@ -127,11 +127,11 @@ D7.
 
 </details>
 
-**4.** A2 holds 4 and B2 holds 10. What does `=A2+B2/2` show? What would you type to get the mean of the two instead?
+**4.** A2 holds 4 and B2 holds 10. What does `=A2+B2/2` show? What would you type to get the number halfway between the two instead?
 
 <details><summary>Answer</summary>
 
-It shows 9, because dividing happens first: $10 / 2 = 5$, then $4 + 5$. For the mean, type `=(A2+B2)/2`, which shows 7.
+It shows 9, because dividing happens first: $10 / 2 = 5$, then $4 + 5$. For halfway between, add first and then halve: type `=(A2+B2)/2`, which shows 7.
 
 </details>
 

@@ -66,7 +66,7 @@ Any plan on the right side of that line is allowed. Your job is to find a good o
 
 Open the sim: [Park planner: price](../../../sims/park-planner/index.html?step=price)
 
-1. Build or rebuild your park, then choose **2. Price**. Compare the total with your guess, and the dearest line with your second guess.
+1. Build or rebuild your park, then choose **2. Price**. Compare the total with your guess, and the most expensive line with your second guess.
 2. Pick one line of the bill and check it by hand from the part's real size.
 3. Make the lawn two squares narrower. How much did you save? Now put it back and make the playground one square narrower. Compare.
 4. Turn on the fence. How much does it add? Work it out from the plot's real size first.

@@ -26,7 +26,7 @@ new p5((p) => {
     document.getElementById("hint").textContent = "Tick the rules to compare. Read the steps between rows in the table: equal steps make a straight line.";
     const controls = document.getElementById("controls");
     for (const [key, rule] of Object.entries(RULES)) SimKit.checkbox(controls, { label: `${rule.label} (${rule.name})`, checked: shown[key], onChange: (on) => { shown[key] = on; refresh(); } });
-    upTo = SimKit.slider(controls, { label: "Show x from 0 up to", min: 4, max: 10, step: 1, value: 6, digits: 0, onChange: refresh });
+    upTo = SimKit.slider(controls, { label: "Show x from 0 up to", min: 1, max: 10, step: 1, value: 2, digits: 0, onChange: refresh });
     readouts = SimKit.readouts(document.getElementById("readouts"), { a: "Largest so far", b: "Steps are equal for" });
     refresh();
   };
