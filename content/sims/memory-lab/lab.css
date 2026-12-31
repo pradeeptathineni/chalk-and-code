@@ -1,0 +1,19 @@
+/* memory-lab/lab.css - The memory lab's chart and the row of review days. */
+
+.safe svg.chart { inline-size: 100%; block-size: auto; display: block; border-radius: 8px; background: var(--paper); }
+.safe svg.chart text { fill: var(--chalk-dim); font-size: 11px; font-family: inherit; }
+.safe svg.chart .axis { stroke: var(--chalk-dim); stroke-width: 1; }
+.safe svg.chart .grid { stroke: var(--board-line, #2b4237); stroke-width: 1; }
+.safe svg.chart .curve { fill: none; stroke: var(--chalk-yellow); stroke-width: 2.5; stroke-linejoin: round; }
+.safe svg.chart .other { fill: none; stroke: var(--chalk-blue); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.safe svg.chart .test { stroke: var(--chalk-pink); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.safe svg.chart .dot { fill: var(--chalk-green); }
+.safe .reads { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.safe .reads .card { text-align: center; gap: 0; }
+.safe .reads b { font-size: 1.5rem; }
+.safe .review { display: grid; grid-template-columns: minmax(0, 1fr) 44px minmax(4.5rem, auto) 44px; gap: 6px; align-items: center; }
+.safe .review button { text-align: center; padding: 6px 0; font-weight: 700; }
+.safe .review output { text-align: center; font-weight: 600; }
+.safe .key { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 0.9rem; color: var(--chalk-dim); }
+.safe .key i { display: inline-block; inline-size: 18px; block-size: 0; border-top: 3px solid var(--chalk-yellow); vertical-align: middle; margin-inline-end: 4px; }
+.safe .key i.b { border-top: 2px dashed var(--chalk-blue); }

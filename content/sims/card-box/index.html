@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Card box</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <link rel="stylesheet" href="../safety-plan/kit.css" />
+    <link rel="stylesheet" href="box.css" />
+  </head>
+  <body>
+    <main class="sim safe">
+      <h1 id="title">Card box</h1>
+      <p class="hint">Question cards in three piles. Say your answer before you turn a card over. A card you get right moves up a pile and comes back less often. A card you miss goes back to pile 1.</p>
+      <nav class="steps" aria-label="Parts of the card box" id="tabs"></nav>
+      <div id="stage" class="stack" data-stage></div>
+      <p class="hint small" id="status" role="status" aria-live="polite"></p>
+    </main>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="../safety-plan/kit.js"></script>
+    <script src="model.js"></script>
+    <script src="box.js"></script>
+  </body>
+</html>

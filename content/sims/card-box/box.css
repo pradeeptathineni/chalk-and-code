@@ -1,0 +1,15 @@
+/* card-box/box.css - The card box's own pieces: the card being asked, the three piles, and the row of days. */
+
+.safe .ask { border: 2px solid var(--chalk-yellow); border-radius: 12px; padding: 16px 14px; background: var(--paper); display: grid; gap: 10px; min-block-size: 150px; align-content: center; }
+.safe .ask .front { font-size: 1.15rem; font-weight: 600; overflow-wrap: anywhere; }
+.safe .ask .back { border-top: 1px dashed var(--chalk-dim); padding-top: 10px; overflow-wrap: anywhere; }
+.safe .piles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.safe .pile { border: 1px solid var(--board-line, #2b4237); border-radius: 10px; padding: 8px; text-align: center; background: var(--paper); }
+.safe .pile.due { border-color: var(--chalk-yellow); }
+.safe .pile b { display: block; font-size: 1.5rem; }
+.safe .days { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 4px; }
+.safe .days span { border: 1px solid var(--board-line, #2b4237); border-radius: 6px; padding: 4px 0; text-align: center; font-size: 0.8rem; }
+.safe .days span.now { border-color: var(--chalk-yellow); font-weight: 700; }
+.safe textarea { font: inherit; font-size: 16px; inline-size: 100%; box-sizing: border-box; border-radius: 8px; border: 1px solid var(--chalk-dim); background: transparent; color: var(--chalk); padding: 6px 10px; min-block-size: 44px; resize: vertical; }
+.safe input[type="text"] { inline-size: 100%; box-sizing: border-box; }
+.safe li.cardrow { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center; border-top: 1px solid var(--board-line, #2b4237); padding-top: 6px; overflow-wrap: anywhere; }

@@ -1,0 +1,10 @@
+/* sure-or-not/sure.css - The statement card, the answer buttons, and the bars that set "how sure" beside "how often right". */
+
+.safe .ask { border: 2px solid var(--chalk-yellow); border-radius: 12px; padding: 16px 14px; background: var(--paper); font-size: 1.1rem; min-block-size: 84px; display: grid; align-content: center; }
+.safe .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.safe .three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.safe .two button, .safe .three button { text-align: center; padding: 10px 4px; font-weight: 600; }
+.safe .level { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 8px; align-items: center; }
+.safe .level .meter { grid-column: 1 / -1; }
+.safe .level .meter.felt > span { background: var(--chalk-blue); }
+.safe ul.missed li { border-top: 1px solid var(--board-line, #2b4237); padding-top: 6px; }
