@@ -12,7 +12,9 @@
       .buttons button[aria-pressed="true"] { border-color: var(--chalk-yellow); box-shadow: inset 0 -3px 0 var(--chalk-yellow); }
       #ask { font-size: 1.1rem; margin: 0; }
       #book table, #file table { border-collapse: collapse; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
-      #book th, #book td, #file th, #file td { text-align: left; padding: 2px 14px 2px 0; vertical-align: top; }
+      #book th, #book td, #file th, #file td { text-align: left; padding: 2px 12px 2px 0; vertical-align: top; overflow-wrap: anywhere; }
+      #book table, #file table { width: 100%; table-layout: auto; }
+      @media (max-width: 480px) { #file th:nth-child(2), #file td:nth-child(2) { display: none; } #book th, #book td, #file th, #file td { padding-right: 8px; font-size: 0.9rem; } }
       #book th, #file th { font-weight: 600; color: var(--chalk-dim); }
       .claim { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
       .claim select, .claim input { font: inherit; padding: 5px 8px; border-radius: 6px; border: 1px solid var(--chalk-dim); background: transparent; color: var(--chalk); }

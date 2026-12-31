@@ -67,10 +67,10 @@ Open the sim: [The field kit](../../../sims/field-kit/index.html)
 Your room is not the same as anyone else's, so nobody can tell you the answers.
 
 Try this:
-1. Choose **Thermal camera**. Press **The wall** twice for a control, then each chair twice. Which chair stands clear?
-2. Choose **Spectroscope**. Look at **Filament bulb**, then **The glowing tube**. Read the tube's lines off the scale. Then look at the labelled lamps until one matches line for line.
-3. Choose **Ultrasonic microphone**. The chart shows loudness at each pitch from 20 to 60 kHz. What does it look like **Out in the hallway**? What changes at one socket?
-4. Work through the other three instruments the same way: control first, then every suspect.
+1. Choose **Thermal camera**. Measure the wall twice for a control, then each chair twice. Which chair stands clear?
+2. Choose **Spectroscope**. Look at the filament bulb, then the glowing tube. Read the tube's lines off the scale. Then look at the labelled lamps until one matches line for line.
+3. Choose **Ultrasonic microphone**. The chart shows loudness at each pitch from 20 to 60 kHz. What does it look like out in the hallway? What changes at one socket?
+4. Work through **Geiger counter**, **Microscope**, and **Pressure gauge** the same way: control first, then every suspect.
 
 ## Worked example
 
