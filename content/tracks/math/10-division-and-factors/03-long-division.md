@@ -58,8 +58,8 @@ Three things to notice:
 On paper it looks like this. Each line is one of the chunks above, with its zeros left off:
 
 ```text
-      1 2 4
-    -------
+    1 2 4
+    -----
 7 ) 8 6 8
     7            1 × 7   (100 groups, 700)
     -
