@@ -1,12 +1,12 @@
 ---
 title: "Unit 3: Decimals and percents"
-summary: "Tenths and hundredths, percent as out of 100, discounts and tips."
+summary: "Tenths and hundredths, percent as out of 100, discounts and tips, simple and compound interest."
 tags: [math, decimals, percents]
 ---
 
-One square split into a hundred small ones explains decimals, fractions and percents at once. Then use it on prices.
+One square split into a hundred small ones explains decimals, fractions and percents at once. Then use it on prices, savings and loans.
 
-**Who it's for:** grades 4 to 7. Lesson 1 suits grades 4 and 5; discounts and tips suit grades 6 and 7.
+**Who it's for:** grades 4 to 7. Lesson 1 suits grades 4 and 5; discounts and tips and the two interest lessons suit grades 6 to 8.
 
 | # | Lesson | Level |
 |---|---|---|
@@ -16,6 +16,8 @@ One square split into a hundred small ones explains decimals, fractions and perc
 | 4 | [Discounts and tips](./03-discounts-and-tips.md) | 3 |
 | 5 | [Multiplying and dividing decimals](./04-multiplying-and-dividing-decimals.md) | 2 |
 | 6 | [Fractions as decimals: ending and repeating](./06-fractions-as-decimals.md) | 2 |
+| 7 | [Simple interest: the same every year](./07-simple-interest.md) | 3 |
+| 8 | [Compound interest: interest on interest](./08-compound-interest.md) | 4 |
 
 **Before you start:** know [what a fraction is](../02-fractions/01-what-a-fraction-is.md). Bring squared paper.
 

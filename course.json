@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:81a810f3fbd40c6c64b6df2ab0e98ed03016887d6b2c198a0d3cad52798e0eb3",
+  "version": "sha256:b64d83e7179173518e8f481663b4964c8073b13761f561df6bfa78f6d5f2cc65",
   "units": [
     {
       "id": "math.number-sense",
@@ -62,7 +62,9 @@
         "math.decimals-and-percents.percent",
         "math.decimals-and-percents.discounts-and-tips",
         "math.decimals-and-percents.multiplying-and-dividing-decimals",
-        "math.decimals-and-percents.fractions-as-decimals"
+        "math.decimals-and-percents.fractions-as-decimals",
+        "math.decimals-and-percents.simple-interest",
+        "math.decimals-and-percents.compound-interest"
       ]
     },
     {
