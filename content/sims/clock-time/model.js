@@ -37,7 +37,7 @@ function clockTimeModel() {
   function minuteHand(minute) {
     const m = minuteMark(minute);
     if (minute === 0) return "on the 12: 0 minutes";
-    if (m.extra === 0) return `on the ${m.number}: ${m.number} × 5 = ${minute} minutes`;
+    if (m.extra === 0) return `on the ${m.number}: ${plural(m.number, "five")}, ${minute} minutes`;
     if (m.counts === 0) return `${plural(m.extra, "small mark")} past the 12: ${plural(minute, "minute")}`;
     return `${plural(m.extra, "small mark")} past the ${m.number}: ${m.counts} + ${m.extra} = ${minute} minutes`;
   }

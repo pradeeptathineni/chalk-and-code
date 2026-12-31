@@ -25,9 +25,10 @@ test("the number under the minute hand counts in fives", () => {
     assert.equal(m.counts + m.extra, minute)
     assert.ok(m.extra < 5 && m.number >= 1 && m.number <= 12)
   }
-  assert.equal(M.minuteHand(35), "on the 7: 7 × 5 = 35 minutes")
-  assert.equal(M.minuteHand(50), "on the 10: 10 × 5 = 50 minutes")
+  assert.equal(M.minuteHand(35), "on the 7: 7 fives, 35 minutes")
+  assert.equal(M.minuteHand(50), "on the 10: 10 fives, 50 minutes")
   assert.equal(M.minuteHand(23), "3 small marks past the 4: 20 + 3 = 23 minutes")
+  assert.equal(M.minuteHand(5), "on the 1: 1 five, 5 minutes")
   assert.equal(M.minuteHand(1), "1 small mark past the 12: 1 minute")
   assert.equal(M.minuteHand(0), "on the 12: 0 minutes")
 })
