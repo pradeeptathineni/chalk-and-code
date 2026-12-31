@@ -11,7 +11,7 @@
 const W = 960;
 const H = 560;
 const G = 9.8;
-const M = 100; // kg
+let M = 100; // kg: the car and its riders
 const END = 20; // track length, metres across
 const FLOOR = 0.5; // lowest height of the track, metres
 const X = 40; // pixels of the left end
@@ -71,6 +71,8 @@ new p5((p) => {
     startH = SimKit.slider(c, { label: "Starting height", min: 2, max: 8, step: 0.5, value: 6, unit: "m", onChange: reset });
     hillH = SimKit.slider(c, { label: "Height of the middle hill", min: 1, max: 8, step: 0.5, value: 4, unit: "m", onChange: reset });
     rough = SimKit.slider(c, { label: "Friction (0 is none)", min: 0, max: 0.1, step: 0.01, value: 0, digits: 2, onChange: reset });
+    // A heavier car has more energy of every kind, in the same shares, so its speed and its bars come out the same
+    SimKit.slider(c, { label: "Mass of the car and riders", min: 50, max: 400, step: 50, value: M, unit: "kg", digits: 0, onChange: (kg) => { M = kg; reset(); } });
 
     const b = document.getElementById("buttons");
     SimKit.button(b, { label: "Release", primary: true, onClick: () => { reset(); running = true; } });
@@ -124,7 +126,8 @@ new p5((p) => {
     const h = height(x, h0, h1);
     p.noStroke();
     p.fill(Chalk.pink);
-    p.circle(toX(x), toY(h) - 12, 24);
+    const size = 16 + 4 * Math.cbrt(M / 50); // a heavier car is drawn bigger
+    p.circle(toX(x), toY(h) - size / 2, size);
 
     // Energy bars. A full bar is the energy at the very start.
     const pe = M * G * h;

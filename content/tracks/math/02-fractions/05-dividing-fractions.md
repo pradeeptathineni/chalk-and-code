@@ -24,7 +24,7 @@ You have 3 pizzas. A serving is half a pizza. How many servings is that?
 
 You already know: 6. Nobody needs a rule for it.
 
-Now write down the sum you just did. You split 3 into halves and counted them. That's $3 \div \frac{1}{2}$, and the answer was bigger than 3.
+Now write down the division you just did. You split 3 into halves and counted them. That's $3 \div \frac{1}{2}$, and the answer was bigger than 3.
 
 ## The common wrong idea
 

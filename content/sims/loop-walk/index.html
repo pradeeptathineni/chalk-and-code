@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Two loops, two rules</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      #say { margin: 6px 0 0; min-height: 4.2em; }
+      .buttons { margin: 8px 0 0; align-items: center; }
+      .buttons span { color: var(--chalk-dim, inherit); margin-right: 4px; }
+      details { margin-top: 12px; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Two loops, two rules</h1>
+      <p class="hint">Two batteries and three resistors make two loops. Change any of them, then walk around a loop and watch the voltage climb and fall back to where it began.</p>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <div class="buttons" id="loops" role="group" aria-label="Walk around"><span>Walk around</span></div>
+      <div class="controls" id="controls"></div>
+      <details>
+        <summary>What is exact here, and what is simplified</summary>
+        <p>Exact: the currents come from solving the whole circuit at once, so both rules hold to the last digit. What flows into the top junction equals what flows out, and the rises and drops around each loop add to zero.</p>
+        <p>Simplified: the wires have no resistance and the batteries have none inside, so a battery holds its voltage whatever current flows. A real battery driven backward by a stronger one charges only if it is the rechargeable kind.</p>
+      </details>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="../lib/circuit-parts.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

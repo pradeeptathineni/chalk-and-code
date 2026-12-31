@@ -1,0 +1,33 @@
+/* terminal/term.css - The practice terminal's layout: a screen, a command line, a small editor, the task list, and the folder picture. */
+
+.term { --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; --paper: color-mix(in srgb, var(--chalk) 7%, var(--board)); }
+.term [hidden] { display: none !important; }
+.term h2 { font-size: 0.95rem; margin: 10px 0 4px; color: var(--chalk-dim); font-weight: 600; }
+.term .small { font-size: 0.85rem; }
+.term-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+@media (min-width: 760px) { .term-grid { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: start; } }
+.screen { margin: 0; height: 17em; overflow: auto; padding: 10px; border: 1px solid var(--board-line, #2b4237); border-radius: 8px 8px 0 0; background: var(--paper); color: var(--chalk);
+  font: 0.95rem / 1.45 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+.screen .typed { color: var(--chalk-blue); }
+.screen .bad { color: var(--chalk-pink); }
+.screen .add { color: var(--chalk-green); }
+.screen .dir { color: var(--chalk-yellow); }
+.line { display: flex; gap: 8px; align-items: center; padding: 8px 10px; border: 1px solid var(--board-line, #2b4237); border-top: 0; border-radius: 0 0 8px 8px; background: var(--paper); }
+.line label { font: 0.95rem var(--mono); color: var(--chalk-green); white-space: nowrap; max-width: 45%; overflow: hidden; text-overflow: ellipsis; }
+.line input { flex: 1; min-width: 0; font: 16px var(--mono); background: transparent; color: var(--chalk); border: 0; border-bottom: 1px solid var(--chalk-dim); padding: 6px 2px; }
+.line input:focus { outline: 2px solid var(--chalk-blue); outline-offset: 2px; }
+.term .editor { margin-top: 10px; display: grid; gap: 6px; }
+.term .editor label { font: 0.9rem var(--mono); color: var(--chalk-dim); }
+.term .editor textarea { height: 12em; font: 16px / 1.5 var(--mono); tab-size: 4; background: var(--paper); color: var(--chalk); border: 1px solid var(--board-line, #2b4237); border-radius: 8px; padding: 10px; resize: vertical; }
+.steps { margin: 0; padding-left: 1.4em; display: grid; gap: 6px; }
+.steps li.ok { color: var(--chalk-green); }
+.steps li.ok::marker { content: "✓  "; }
+.steps code, .term .hint code { font-family: var(--mono); }
+.tree { margin: 0; padding: 10px; border: 1px solid var(--board-line, #2b4237); border-radius: 8px; font: 0.9rem / 1.4 var(--mono); max-height: 14em; overflow: auto; }
+.tree .here { color: var(--chalk-yellow); font-weight: 700; }
+.line button { font: inherit; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--chalk-dim); background: transparent; color: var(--chalk); cursor: pointer; }
+.term #done { margin-top: 8px; color: var(--chalk-green); }
+
+/* The two keys a phone keyboard lacks, as buttons under the command line */
+.keys { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-block-start: 0.5rem; }
+.keys button { font: inherit; min-height: 44px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--chalk-dim); background: transparent; color: var(--chalk); cursor: pointer; touch-action: manipulation; }

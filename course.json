@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:9a62251d7d4e02e502ae29fff08aaf2f2f19dcf7f261fec1c028519bc10ae259",
+  "version": "sha256:c275ccaec9387014d87160460740f877eb9491d1a9d3c0d540f07fddee6cc9bd",
   "units": [
     {
       "id": "math.number-sense",
@@ -183,7 +183,8 @@
         "coding.from-blocks-to-python.print",
         "coding.from-blocks-to-python.variables",
         "coding.from-blocks-to-python.if",
-        "coding.from-blocks-to-python.for-and-while"
+        "coding.from-blocks-to-python.for-and-while",
+        "coding.from-blocks-to-python.asking-questions"
       ]
     },
     {
@@ -192,7 +193,8 @@
       "lessons": [
         "coding.functions-and-tools.naming-steps",
         "coding.functions-and-tools.inputs-and-outputs",
-        "coding.functions-and-tools.reusing-code"
+        "coding.functions-and-tools.reusing-code",
+        "coding.functions-and-tools.step-through-it"
       ]
     },
     {
@@ -202,6 +204,74 @@
         "coding.making-things-move.drawing-with-code",
         "coding.making-things-move.animation",
         "coding.making-things-move.bouncing-ball"
+      ]
+    },
+    {
+      "id": "coding.lists-and-text",
+      "title": "Lists and text (Coding)",
+      "lessons": [
+        "coding.lists-and-text.lists",
+        "coding.lists-and-text.walking-through-a-list",
+        "coding.lists-and-text.working-with-text",
+        "coding.lists-and-text.loops-inside-loops"
+      ]
+    },
+    {
+      "id": "coding.keeping-and-finding-data",
+      "title": "Keeping and finding data (Coding)",
+      "lessons": [
+        "coding.keeping-and-finding-data.dictionaries",
+        "coding.keeping-and-finding-data.reading-a-table",
+        "coding.keeping-and-finding-data.searching",
+        "coding.keeping-and-finding-data.sorting"
+      ]
+    },
+    {
+      "id": "coding.when-things-go-wrong",
+      "title": "When things go wrong (Coding)",
+      "lessons": [
+        "coding.when-things-go-wrong.reading-errors",
+        "coding.when-things-go-wrong.tests",
+        "coding.when-things-go-wrong.hunting-bugs"
+      ]
+    },
+    {
+      "id": "coding.drawing-and-games",
+      "title": "Drawing and games in Python (Coding)",
+      "lessons": [
+        "coding.drawing-and-games.draw-with-the-turtle",
+        "coding.drawing-and-games.functions-that-draw",
+        "coding.drawing-and-games.make-it-move",
+        "coding.drawing-and-games.keys-collisions-score"
+      ]
+    },
+    {
+      "id": "coding.a-programmers-tools",
+      "title": "A programmer's tools (Coding)",
+      "lessons": [
+        "coding.a-programmers-tools.the-terminal",
+        "coding.a-programmers-tools.editor-and-tests",
+        "coding.a-programmers-tools.version-control",
+        "coding.a-programmers-tools.the-browser-inspector",
+        "coding.a-programmers-tools.ai-assistants"
+      ]
+    },
+    {
+      "id": "coding.under-the-hood",
+      "title": "Under the hood (Coding)",
+      "lessons": [
+        "coding.under-the-hood.python-to-machine",
+        "coding.under-the-hood.counting-steps"
+      ]
+    },
+    {
+      "id": "coding.your-own-program",
+      "title": "Your own program (Coding)",
+      "lessons": [
+        "coding.your-own-program.plan-it-small",
+        "coding.your-own-program.build-in-steps",
+        "coding.your-own-program.let-someone-use-it",
+        "coding.your-own-program.keep-and-run"
       ]
     },
     {
@@ -378,14 +448,22 @@
       ]
     },
     {
+      "id": "physics.measuring",
+      "title": "Measuring (Physics)",
+      "lessons": [
+        "physics.measuring.how-long",
+        "physics.measuring.timing",
+        "physics.measuring.how-sure"
+      ]
+    },
+    {
       "id": "physics.motion",
       "title": "Motion (Physics)",
       "lessons": [
         "physics.motion.where-is-it",
         "physics.motion.how-fast",
         "physics.motion.speeding-up",
-        "physics.motion.projectile-motion",
-        "physics.motion.relative-velocity"
+        "physics.motion.frame-by-frame"
       ]
     },
     {
@@ -393,9 +471,28 @@
       "title": "Pushes and pulls (Physics)",
       "lessons": [
         "physics.pushes-and-pulls.forces-and-balance",
+        "physics.pushes-and-pulls.springs",
         "physics.pushes-and-pulls.friction",
         "physics.pushes-and-pulls.force-mass-acceleration",
         "physics.pushes-and-pulls.forces-in-pairs"
+      ]
+    },
+    {
+      "id": "physics.two-directions",
+      "title": "Two directions at once (Physics)",
+      "lessons": [
+        "physics.two-directions.splitting-an-arrow",
+        "physics.motion.projectile-motion",
+        "physics.motion.relative-velocity",
+        "physics.two-directions.going-in-circles"
+      ]
+    },
+    {
+      "id": "physics.momentum",
+      "title": "Momentum (Physics)",
+      "lessons": [
+        "physics.momentum.momentum",
+        "physics.momentum.collisions"
       ]
     },
     {
@@ -403,6 +500,7 @@
       "title": "Energy (Physics)",
       "lessons": [
         "physics.energy.kinds-and-changes",
+        "physics.energy.work-and-power",
         "physics.energy.roller-coasters",
         "physics.energy.levers"
       ]
@@ -413,7 +511,8 @@
       "lessons": [
         "physics.waves-and-sound.vibrations",
         "physics.waves-and-sound.making-notes",
-        "physics.waves-and-sound.echoes"
+        "physics.waves-and-sound.echoes",
+        "physics.waves-and-sound.standing-waves"
       ]
     },
     {
@@ -421,9 +520,19 @@
       "title": "Space and gravity (Physics)",
       "lessons": [
         "physics.space-and-gravity.why-things-fall",
+        "physics.space-and-gravity.gravity-with-numbers",
         "physics.space-and-gravity.orbits",
         "physics.space-and-gravity.moon-phases",
         "physics.space-and-gravity.seasons"
+      ]
+    },
+    {
+      "id": "physics.land-it",
+      "title": "Land it (Physics)",
+      "lessons": [
+        "physics.land-it.measure-the-launch",
+        "physics.land-it.predict-the-landing",
+        "physics.land-it.test-it"
       ]
     },
     {

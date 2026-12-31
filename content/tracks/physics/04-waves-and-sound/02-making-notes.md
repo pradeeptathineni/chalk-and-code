@@ -7,7 +7,7 @@ tags: [physics, sound, music]
 track: physics
 unit: waves-and-sound
 prerequisites: [physics.waves-and-sound.vibrations, invisible-world.sound-you-cant-hear.sound-is-a-wave]
-sims: []
+sims: [string-lab]
 sources:
   - { title: "OpenStax College Physics 2e, 17.2 Speed of Sound, Frequency, and Wavelength", url: "https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "OpenStax College Physics 2e, 17.5 Sound Interference and Resonance: Standing Waves in Air Columns", url: "https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -55,6 +55,16 @@ You need rubber bands, an empty tissue box, two pencils, a ruler, and bottles.
 1. Stretch a band around the box over the hole and pluck it. Slide a pencil under it at each end, then pinch it to shorten the part that vibrates.
 2. Hold a ruler firmly on a table with part hanging off. Flick it. Pull it in a little and flick again.
 3. Fill bottles to different levels and tune them by blowing.
+
+Then stretch a string on screen, where you can see what a plucked string is too quick to show.
+
+[![String lab simulation](../../../sims/string-lab/preview.png)](../../../sims/string-lab/index.html)
+
+Open the sim: [String lab](../../../sims/string-lab/index.html)
+
+4. Press **Flick the end once** and watch the pulse cross. Raise **Tension** and flick again. Does the pulse cross faster or slower?
+5. Press **Shake steadily** and move **Shakes each second** slowly upward from 0.5. At most rates the string only shivers. Find a rate where it swings wide in one loop, then one for two loops.
+6. Raise **Tension** and find the one-loop rate again. Is it higher or lower? That is a guitar's tuning peg.
 
 Pluck gently and away from your eyes. Use a plastic ruler that won't splinter, and don't share a bottle you have blown across without washing it.
 

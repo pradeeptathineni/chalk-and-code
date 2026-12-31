@@ -7,7 +7,7 @@ tags: [physics, waves, vibrations]
 track: physics
 unit: waves-and-sound
 prerequisites: []
-sims: [wave-machine]
+sims: [wave-machine, pendulum]
 sources:
   - { title: "OpenStax College Physics 2e, 16.2 Period and Frequency in Oscillations", url: "https://openstax.org/books/college-physics-2e/pages/16-2-period-and-frequency-in-oscillations", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["grades 4–8"]
@@ -56,7 +56,18 @@ Try this:
 2. Set the frequency to 0.5 Hz. Time ten cycles of the red coil. What is one period?
 3. Change only the amplitude. Does the period change?
 
-Then build a pendulum: tie a washer or key ring to a string and hang it from a door frame or table edge. Time ten small swings and divide by ten. Change the length, then the weight, one at a time. Keep it away from faces.
+Now a pendulum, where you can change one thing at a time.
+
+[![Pendulum simulation](../../../sims/pendulum/preview.png)](../../../sims/pendulum/index.html)
+
+Open the sim: [Pendulum](../../../sims/pendulum/index.html)
+
+4. Tick **Light gate at the bottom** and press **Let go**. Write down the time of one swing.
+5. Change only **Mass of the bob**, from 1 kg to 3 kg. Predict, then look. Did the time change?
+6. Put the mass back. Change only **String length**, from 1 m to 0.25 m. What happened to the time?
+7. Put the length back. Choose **Moon**. Why would a pendulum clock run slow there?
+
+Then build a real one: tie a washer or key ring to a string and hang it from a door frame or table edge. Time ten small swings and divide by ten. Change the length, then the weight, one at a time. Keep it away from faces.
 
 With a real slinky on a smooth floor, one person holds each end. Push and pull one end steadily and watch the squeezes travel. Don't overstretch it.
 

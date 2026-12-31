@@ -185,6 +185,12 @@
       "href": "tracks/coding/05-from-blocks-to-python/01-print"
     },
     {
+      "id": "sim.code-pad",
+      "type": "sim",
+      "label": "code-pad",
+      "href": "sims/code-pad/index.html"
+    },
+    {
       "id": "coding.from-blocks-to-python.variables",
       "type": "lesson",
       "label": "Variables and input",
@@ -216,6 +222,17 @@
       "unit": "from-blocks-to-python",
       "summary": "Repeat a counted number of times with for, and repeat while a condition holds with while.",
       "href": "tracks/coding/05-from-blocks-to-python/04-for-and-while"
+    },
+    {
+      "id": "coding.from-blocks-to-python.asking-questions",
+      "type": "lesson",
+      "label": "Asking questions with input",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "from-blocks-to-python",
+      "summary": "Make a program that talks with a person: ask, turn the typed text into a number, work something out, and answer.",
+      "href": "tracks/coding/05-from-blocks-to-python/05-asking-questions"
     },
     {
       "id": "unit.coding.functions-and-tools",
@@ -254,6 +271,22 @@
       "unit": "functions-and-tools",
       "summary": "Test small functions, save them in a file, and import them into other programs.",
       "href": "tracks/coding/06-functions-and-your-own-tools/03-reusing-code"
+    },
+    {
+      "id": "unit.coding.functions-and-your-own-tools",
+      "type": "unit",
+      "label": "functions-and-your-own-tools"
+    },
+    {
+      "id": "coding.functions-and-tools.step-through-it",
+      "type": "lesson",
+      "label": "Step through it: watch a program run",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "functions-and-your-own-tools",
+      "summary": "Run a program one line at a time, watch every name change, follow a call into a function and back, and use that to find a wrong answer.",
+      "href": "tracks/coding/06-functions-and-your-own-tools/04-step-through-it"
     },
     {
       "id": "unit.coding.making-things-move",
@@ -298,6 +331,345 @@
       "type": "sim",
       "label": "bouncing-ball",
       "href": "sims/bouncing-ball/index.html"
+    },
+    {
+      "id": "unit.coding.lists-and-text",
+      "type": "unit",
+      "label": "lists-and-text"
+    },
+    {
+      "id": "coding.lists-and-text.lists",
+      "type": "lesson",
+      "label": "Lists: many values, one name",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "lists-and-text",
+      "summary": "Make a list, read and change its items by position, and add and remove items.",
+      "href": "tracks/coding/08-lists-and-text/01-lists"
+    },
+    {
+      "id": "coding.lists-and-text.walking-through-a-list",
+      "type": "lesson",
+      "label": "Walking through a list",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "lists-and-text",
+      "summary": "Use a for loop to total, count, find the largest in, and build a new list from a list of any length.",
+      "href": "tracks/coding/08-lists-and-text/02-walking-through-a-list"
+    },
+    {
+      "id": "coding.lists-and-text.working-with-text",
+      "type": "lesson",
+      "label": "Working with text",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "lists-and-text",
+      "summary": "Read letters by position, slice out a part, and use string methods to clean, split, and join text.",
+      "href": "tracks/coding/08-lists-and-text/03-working-with-text"
+    },
+    {
+      "id": "coding.lists-and-text.loops-inside-loops",
+      "type": "lesson",
+      "label": "Loops inside loops",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "lists-and-text",
+      "summary": "Put one loop inside another to work through rows and columns, and keep a grid as a list of lists.",
+      "href": "tracks/coding/08-lists-and-text/04-loops-inside-loops"
+    },
+    {
+      "id": "unit.coding.keeping-and-finding-data",
+      "type": "unit",
+      "label": "keeping-and-finding-data"
+    },
+    {
+      "id": "coding.keeping-and-finding-data.dictionaries",
+      "type": "lesson",
+      "label": "Dictionaries: look it up by name",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "keeping-and-finding-data",
+      "summary": "Store values under keys, look them up, change them, and count things with a dictionary.",
+      "href": "tracks/coding/09-keeping-and-finding-data/01-dictionaries"
+    },
+    {
+      "id": "coding.keeping-and-finding-data.reading-a-table",
+      "type": "lesson",
+      "label": "Reading a table of data",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "keeping-and-finding-data",
+      "summary": "Turn rows of comma-separated text into a list of dictionaries, then answer questions about it.",
+      "href": "tracks/coding/09-keeping-and-finding-data/02-reading-a-table"
+    },
+    {
+      "id": "coding.keeping-and-finding-data.searching",
+      "type": "lesson",
+      "label": "Searching: one by one, or by halves",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "keeping-and-finding-data",
+      "summary": "Find an item by checking every one, then find it far faster in a sorted list by halving, and count the looks each way takes.",
+      "href": "tracks/coding/09-keeping-and-finding-data/03-searching"
+    },
+    {
+      "id": "coding.keeping-and-finding-data.sorting",
+      "type": "lesson",
+      "label": "Sorting: putting things in order",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "keeping-and-finding-data",
+      "summary": "Sort by hand to see what it costs, then use Python's sorted with a key to order anything by any rule.",
+      "href": "tracks/coding/09-keeping-and-finding-data/04-sorting"
+    },
+    {
+      "id": "unit.coding.when-things-go-wrong",
+      "type": "unit",
+      "label": "when-things-go-wrong"
+    },
+    {
+      "id": "coding.when-things-go-wrong.reading-errors",
+      "type": "lesson",
+      "label": "Errors are messages, not verdicts",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "when-things-go-wrong",
+      "summary": "Read an error from the bottom up, know the six errors beginners meet most, and catch the ones you can expect with try and except.",
+      "href": "tracks/coding/10-when-things-go-wrong/01-reading-errors"
+    },
+    {
+      "id": "coding.when-things-go-wrong.tests",
+      "type": "lesson",
+      "label": "Tests: prove it works",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "when-things-go-wrong",
+      "summary": "Write small test functions that check your code for you, choose the cases that find bugs, and run them every time you change something.",
+      "href": "tracks/coding/10-when-things-go-wrong/02-tests"
+    },
+    {
+      "id": "coding.when-things-go-wrong.hunting-bugs",
+      "type": "lesson",
+      "label": "Hunting bugs",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "when-things-go-wrong",
+      "summary": "Find a bug by method: make it happen again, predict, watch the values with Step or print, halve the search, and fix one thing at a time.",
+      "href": "tracks/coding/10-when-things-go-wrong/03-hunting-bugs"
+    },
+    {
+      "id": "unit.coding.drawing-and-games",
+      "type": "unit",
+      "label": "drawing-and-games"
+    },
+    {
+      "id": "coding.drawing-and-games.draw-with-the-turtle",
+      "type": "lesson",
+      "label": "Draw with the turtle",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "drawing-and-games",
+      "summary": "Steer a pen with forward and left, repeat with a loop to make shapes, and add color and fill.",
+      "href": "tracks/coding/11-drawing-and-games/01-draw-with-the-turtle"
+    },
+    {
+      "id": "coding.drawing-and-games.functions-that-draw",
+      "type": "lesson",
+      "label": "Functions that draw",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "drawing-and-games",
+      "summary": "Wrap a shape in a function with inputs, place shapes anywhere with goto, and build pictures and patterns out of your own commands.",
+      "href": "tracks/coding/11-drawing-and-games/02-functions-that-draw"
+    },
+    {
+      "id": "coding.drawing-and-games.make-it-move",
+      "type": "lesson",
+      "label": "Make it move",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "drawing-and-games",
+      "summary": "Animate by moving a little, drawing, and waiting, many times a second, with a frame function, a timer, and a step for each direction.",
+      "href": "tracks/coding/11-drawing-and-games/03-make-it-move"
+    },
+    {
+      "id": "coding.drawing-and-games.keys-collisions-score",
+      "type": "lesson",
+      "label": "Keys, collisions, and a score",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "drawing-and-games",
+      "summary": "Steer with the keyboard, detect when two things touch by measuring the distance between them, keep score, and read a whole small game.",
+      "href": "tracks/coding/11-drawing-and-games/04-keys-collisions-score"
+    },
+    {
+      "id": "unit.coding.a-programmers-tools",
+      "type": "unit",
+      "label": "a-programmers-tools"
+    },
+    {
+      "id": "coding.a-programmers-tools.the-terminal",
+      "type": "lesson",
+      "label": "The terminal: talk to the computer in words",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "a-programmers-tools",
+      "summary": "Find your way around folders and files by typing commands: where am I, what is here, go there, make, move, and delete.",
+      "href": "tracks/coding/12-a-programmers-tools/01-the-terminal"
+    },
+    {
+      "id": "sim.terminal",
+      "type": "sim",
+      "label": "terminal",
+      "href": "sims/terminal/index.html"
+    },
+    {
+      "id": "coding.a-programmers-tools.editor-and-tests",
+      "type": "lesson",
+      "label": "An editor, and running your tests",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "a-programmers-tools",
+      "summary": "Write code in an editor made for it, run a program and its tests from the terminal, and work in the loop every programmer uses: edit, run, read, fix.",
+      "href": "tracks/coding/12-a-programmers-tools/02-editor-and-tests"
+    },
+    {
+      "id": "coding.a-programmers-tools.version-control",
+      "type": "lesson",
+      "label": "Version control: never lose working code",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "a-programmers-tools",
+      "summary": "Record snapshots of a project with git: see what changed, save it with a message, read the history, and go back when a change goes wrong.",
+      "href": "tracks/coding/12-a-programmers-tools/03-version-control"
+    },
+    {
+      "id": "coding.a-programmers-tools.the-browser-inspector",
+      "type": "lesson",
+      "label": "The browser's inspector",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "a-programmers-tools",
+      "summary": "Open the tools built into every desktop browser to see what a web page is made of, change it on your own screen, and run a line of JavaScript.",
+      "href": "tracks/coding/12-a-programmers-tools/04-the-browser-inspector"
+    },
+    {
+      "id": "sim.inspector",
+      "type": "sim",
+      "label": "inspector",
+      "href": "sims/inspector/index.html"
+    },
+    {
+      "id": "coding.a-programmers-tools.ai-assistants",
+      "type": "lesson",
+      "label": "AI assistants: a tool to check, not to trust",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "a-programmers-tools",
+      "summary": "What an AI coding assistant is, what it is good and bad at, and the rule for using one: never keep code you haven't read, run, and tested.",
+      "href": "tracks/coding/12-a-programmers-tools/05-ai-assistants"
+    },
+    {
+      "id": "unit.coding.under-the-hood",
+      "type": "unit",
+      "label": "under-the-hood"
+    },
+    {
+      "id": "coding.under-the-hood.python-to-machine",
+      "type": "lesson",
+      "label": "From a line of Python to the machine",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "under-the-hood",
+      "summary": "See what a processor really does: a handful of tiny instructions held as numbers. Translate two small Python programs into them and run them on a 16-byte computer.",
+      "href": "tracks/coding/13-under-the-hood/01-python-to-machine"
+    },
+    {
+      "id": "sim.the-machine",
+      "type": "sim",
+      "label": "the-machine",
+      "href": "sims/the-machine/index.html"
+    },
+    {
+      "id": "coding.under-the-hood.counting-steps",
+      "type": "lesson",
+      "label": "Counting steps",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "under-the-hood",
+      "summary": "Judge a program by how its work grows as the data grows: the same, a little, in step, or with the square. Then make a slow function fast by changing the method.",
+      "href": "tracks/coding/13-under-the-hood/02-counting-steps"
+    },
+    {
+      "id": "unit.coding.your-own-program",
+      "type": "unit",
+      "label": "your-own-program"
+    },
+    {
+      "id": "coding.your-own-program.plan-it-small",
+      "type": "lesson",
+      "label": "Plan it small",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "your-own-program",
+      "summary": "Choose a program you can finish, say what it does in one line, and break it into a main function and a few small functions before writing any code.",
+      "href": "tracks/coding/14-your-own-program/01-plan-it-small"
+    },
+    {
+      "id": "coding.your-own-program.build-in-steps",
+      "type": "lesson",
+      "label": "Build it one tested step at a time",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "your-own-program",
+      "summary": "Turn the plan into a program by adding one small function at a time, each with a test, so the program works at the end of every step.",
+      "href": "tracks/coding/14-your-own-program/02-build-in-steps"
+    },
+    {
+      "id": "coding.your-own-program.let-someone-use-it",
+      "type": "lesson",
+      "label": "Let someone use it",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "your-own-program",
+      "summary": "Watch another person run your program without helping, write down where they get stuck, and fix the program instead of explaining it.",
+      "href": "tracks/coding/14-your-own-program/03-let-someone-use-it"
+    },
+    {
+      "id": "coding.your-own-program.keep-and-run",
+      "type": "lesson",
+      "label": "Keep it and run it on your own computer",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "your-own-program",
+      "summary": "Save your program as a file, run it with real Python from a terminal, run its tests with pytest, and see what Python on a computer can do that the code pad can't.",
+      "href": "tracks/coding/14-your-own-program/04-keep-and-run"
     },
     {
       "id": "track.electricity",
@@ -1844,12 +2216,6 @@
       "href": "tracks/logic-and-circuits/12-the-machine/01-fetch"
     },
     {
-      "id": "sim.the-machine",
-      "type": "sim",
-      "label": "the-machine",
-      "href": "sims/the-machine/index.html"
-    },
-    {
       "id": "logic-and-circuits.the-machine.instructions-are-numbers",
       "type": "lesson",
       "label": "Instructions are numbers",
@@ -2916,6 +3282,23 @@
       "href": "sims/river-crossing/index.html"
     },
     {
+      "id": "physics.motion.frame-by-frame",
+      "type": "lesson",
+      "label": "Frame by frame: measuring motion from a picture",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "motion",
+      "summary": "Mark a strobe photograph, build a table of time and position, and read speed and acceleration off the slopes, the way video analysis and a motion sensor do.",
+      "href": "tracks/physics/01-motion/06-frame-by-frame"
+    },
+    {
+      "id": "sim.frame-by-frame",
+      "type": "sim",
+      "label": "frame-by-frame",
+      "href": "sims/frame-by-frame/index.html"
+    },
+    {
       "id": "unit.physics.pushes-and-pulls",
       "type": "unit",
       "label": "pushes-and-pulls"
@@ -2977,6 +3360,29 @@
       "href": "tracks/physics/02-pushes-and-pulls/04-forces-in-pairs"
     },
     {
+      "id": "sim.two-pulls",
+      "type": "sim",
+      "label": "two-pulls",
+      "href": "sims/two-pulls/index.html"
+    },
+    {
+      "id": "physics.pushes-and-pulls.springs",
+      "type": "lesson",
+      "label": "Springs and the spring scale",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "pushes-and-pulls",
+      "summary": "Hang known weights on a spring, find the rule it follows, and use the spring to weigh things nobody has weighed for you.",
+      "href": "tracks/physics/02-pushes-and-pulls/05-springs"
+    },
+    {
+      "id": "sim.spring-scale",
+      "type": "sim",
+      "label": "spring-scale",
+      "href": "sims/spring-scale/index.html"
+    },
+    {
       "id": "unit.physics.energy",
       "type": "unit",
       "label": "energy"
@@ -2991,6 +3397,12 @@
       "unit": "energy",
       "summary": "Name the common kinds of energy and trace how energy passes from one form to another.",
       "href": "tracks/physics/03-energy/01-kinds-and-changes"
+    },
+    {
+      "id": "sim.energy-chain",
+      "type": "sim",
+      "label": "energy-chain",
+      "href": "sims/energy-chain/index.html"
     },
     {
       "id": "physics.energy.roller-coasters",
@@ -3027,6 +3439,23 @@
       "href": "sims/levers/index.html"
     },
     {
+      "id": "physics.energy.work-and-power",
+      "type": "lesson",
+      "label": "Work and power",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "energy",
+      "summary": "Measure energy handed over as force times distance, see what a ramp really saves, and find how fast the work gets done.",
+      "href": "tracks/physics/03-energy/04-work-and-power"
+    },
+    {
+      "id": "sim.work-meter",
+      "type": "sim",
+      "label": "work-meter",
+      "href": "sims/work-meter/index.html"
+    },
+    {
       "id": "unit.physics.waves-and-sound",
       "type": "unit",
       "label": "waves-and-sound"
@@ -3043,6 +3472,12 @@
       "href": "tracks/physics/04-waves-and-sound/01-vibrations"
     },
     {
+      "id": "sim.pendulum",
+      "type": "sim",
+      "label": "pendulum",
+      "href": "sims/pendulum/index.html"
+    },
+    {
       "id": "physics.waves-and-sound.making-notes",
       "type": "lesson",
       "label": "Making notes: strings, rulers, and bottles",
@@ -3054,6 +3489,12 @@
       "href": "tracks/physics/04-waves-and-sound/02-making-notes"
     },
     {
+      "id": "sim.string-lab",
+      "type": "sim",
+      "label": "string-lab",
+      "href": "sims/string-lab/index.html"
+    },
+    {
       "id": "physics.waves-and-sound.echoes",
       "type": "lesson",
       "label": "Echoes: timing sound",
@@ -3063,6 +3504,17 @@
       "unit": "waves-and-sound",
       "summary": "Use an echo to measure the speed of sound, and explain why some rooms ring and others don't.",
       "href": "tracks/physics/04-waves-and-sound/03-echoes"
+    },
+    {
+      "id": "physics.waves-and-sound.standing-waves",
+      "type": "lesson",
+      "label": "Standing waves: when a string picks its notes",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "waves-and-sound",
+      "summary": "Shake a string and find the few rates at which it swings wide, then work out those rates from its length and wave speed.",
+      "href": "tracks/physics/04-waves-and-sound/04-standing-waves"
     },
     {
       "id": "unit.physics.space-and-gravity",
@@ -3118,6 +3570,177 @@
       "unit": "space-and-gravity",
       "summary": "Explain how Earth's tilt changes sunlight through the year and why the two halves of the world have opposite seasons.",
       "href": "tracks/physics/05-space-and-gravity/04-seasons"
+    },
+    {
+      "id": "physics.space-and-gravity.gravity-with-numbers",
+      "type": "lesson",
+      "label": "Gravity with numbers",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "space-and-gravity",
+      "summary": "Work out the pull between any two masses, find where 9.8 comes from, and see why astronauts float in gravity nearly as strong as yours.",
+      "href": "tracks/physics/05-space-and-gravity/05-gravity-with-numbers"
+    },
+    {
+      "id": "unit.physics.measuring",
+      "type": "unit",
+      "label": "measuring"
+    },
+    {
+      "id": "physics.measuring.how-long",
+      "type": "lesson",
+      "label": "How long is it, really?",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "measuring",
+      "summary": "Read a ruler between its marks, see where that stops working, and read a vernier caliper to a tenth of a millimeter.",
+      "href": "tracks/physics/06-measuring/01-how-long"
+    },
+    {
+      "id": "sim.vernier",
+      "type": "sim",
+      "label": "vernier",
+      "href": "sims/vernier/index.html"
+    },
+    {
+      "id": "physics.measuring.timing",
+      "type": "lesson",
+      "label": "Timing: you are part of the stopwatch",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "measuring",
+      "summary": "Find your own reaction time with a falling ruler, then time a pendulum so that your thumb's error hardly matters.",
+      "href": "tracks/physics/06-measuring/02-timing"
+    },
+    {
+      "id": "physics.measuring.how-sure",
+      "type": "lesson",
+      "label": "How sure are you?",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "measuring",
+      "summary": "Turn repeated readings into one number with a doubt on it, and use the doubt to decide whether two results agree.",
+      "href": "tracks/physics/06-measuring/03-how-sure"
+    },
+    {
+      "id": "unit.physics.two-directions",
+      "type": "unit",
+      "label": "two-directions"
+    },
+    {
+      "id": "physics.two-directions.splitting-an-arrow",
+      "type": "lesson",
+      "label": "Splitting an arrow: across and up",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "two-directions",
+      "summary": "Break any arrow into an across part and an up part with cosine and sine, build it back with Pythagoras, and add arrows part by part.",
+      "href": "tracks/physics/07-two-directions/01-splitting-an-arrow"
+    },
+    {
+      "id": "sim.arrow-parts",
+      "type": "sim",
+      "label": "arrow-parts",
+      "href": "sims/arrow-parts/index.html"
+    },
+    {
+      "id": "physics.two-directions.going-in-circles",
+      "type": "lesson",
+      "label": "Going in circles",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "two-directions",
+      "summary": "Cut the string on a whirling ball, see where it goes, and work out the inward pull that any circle needs.",
+      "href": "tracks/physics/07-two-directions/02-going-in-circles"
+    },
+    {
+      "id": "sim.whirl",
+      "type": "sim",
+      "label": "whirl",
+      "href": "sims/whirl/index.html"
+    },
+    {
+      "id": "unit.physics.momentum",
+      "type": "unit",
+      "label": "momentum"
+    },
+    {
+      "id": "physics.momentum.momentum",
+      "type": "lesson",
+      "label": "Momentum: hard to stop",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "momentum",
+      "summary": "Give 'hard to stop' a number, see why its direction matters, and find out why a longer stop is a gentler one.",
+      "href": "tracks/physics/08-momentum/01-momentum"
+    },
+    {
+      "id": "sim.collision-track",
+      "type": "sim",
+      "label": "collision-track",
+      "href": "sims/collision-track/index.html"
+    },
+    {
+      "id": "physics.momentum.collisions",
+      "type": "lesson",
+      "label": "Collisions: what is kept",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "momentum",
+      "summary": "Run a dozen collisions, find the one number none of them changes, and use it to predict the next.",
+      "href": "tracks/physics/08-momentum/02-collisions"
+    },
+    {
+      "id": "unit.physics.land-it",
+      "type": "unit",
+      "label": "land-it"
+    },
+    {
+      "id": "physics.land-it.measure-the-launch",
+      "type": "lesson",
+      "label": "Measure the launch",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "land-it",
+      "summary": "Find how fast a ball leaves a table by timing it over a marked stretch, first by hand and then with light gates.",
+      "href": "tracks/physics/09-land-it/01-measure-the-launch"
+    },
+    {
+      "id": "sim.table-launch",
+      "type": "sim",
+      "label": "table-launch",
+      "href": "sims/table-launch/index.html"
+    },
+    {
+      "id": "physics.land-it.predict-the-landing",
+      "type": "lesson",
+      "label": "Predict the landing",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "land-it",
+      "summary": "Turn a measured speed and a table height into the spot where the ball will land, with a doubt on it, and set the cup.",
+      "href": "tracks/physics/09-land-it/02-predict-the-landing"
+    },
+    {
+      "id": "physics.land-it.test-it",
+      "type": "lesson",
+      "label": "Test it, and say how sure",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "land-it",
+      "summary": "Let the ball fall twenty times, judge your prediction against the scatter, and find out why a shortcut through energy lands long.",
+      "href": "tracks/physics/09-land-it/03-test-it"
     },
     {
       "id": "track.robots",
@@ -3841,6 +4464,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.from-blocks-to-python.print",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
       "source": "coding.from-blocks-to-python.variables",
       "target": "unit.coding.from-blocks-to-python",
       "type": "part-of"
@@ -3849,6 +4477,11 @@
       "source": "coding.from-blocks-to-python.print",
       "target": "coding.from-blocks-to-python.variables",
       "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.variables",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
     },
     {
       "source": "coding.from-blocks-to-python.if",
@@ -3861,6 +4494,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.from-blocks-to-python.if",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
       "source": "coding.from-blocks-to-python.for-and-while",
       "target": "unit.coding.from-blocks-to-python",
       "type": "part-of"
@@ -3869,6 +4507,26 @@
       "source": "coding.from-blocks-to-python.if",
       "target": "coding.from-blocks-to-python.for-and-while",
       "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.for-and-while",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.from-blocks-to-python.asking-questions",
+      "target": "unit.coding.from-blocks-to-python",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.from-blocks-to-python.for-and-while",
+      "target": "coding.from-blocks-to-python.asking-questions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.asking-questions",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
     },
     {
       "source": "unit.coding.functions-and-tools",
@@ -3886,6 +4544,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.functions-and-tools.naming-steps",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
       "source": "coding.functions-and-tools.inputs-and-outputs",
       "target": "unit.coding.functions-and-tools",
       "type": "part-of"
@@ -3896,6 +4559,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
       "source": "coding.functions-and-tools.reusing-code",
       "target": "unit.coding.functions-and-tools",
       "type": "part-of"
@@ -3904,6 +4572,26 @@
       "source": "coding.functions-and-tools.inputs-and-outputs",
       "target": "coding.functions-and-tools.reusing-code",
       "type": "prerequisite"
+    },
+    {
+      "source": "unit.coding.functions-and-your-own-tools",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.functions-and-tools.step-through-it",
+      "target": "unit.coding.functions-and-your-own-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.functions-and-tools.step-through-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.functions-and-tools.step-through-it",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
     },
     {
       "source": "unit.coding.making-things-move",
@@ -3943,6 +4631,436 @@
     {
       "source": "coding.making-things-move.bouncing-ball",
       "target": "sim.bouncing-ball",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.coding.lists-and-text",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.lists-and-text.lists",
+      "target": "unit.coding.lists-and-text",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.lists-and-text.lists",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.lists",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.lists-and-text.walking-through-a-list",
+      "target": "unit.coding.lists-and-text",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.lists-and-text.lists",
+      "target": "coding.lists-and-text.walking-through-a-list",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.for-and-while",
+      "target": "coding.lists-and-text.walking-through-a-list",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.walking-through-a-list",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.lists-and-text.working-with-text",
+      "target": "unit.coding.lists-and-text",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.lists-and-text.walking-through-a-list",
+      "target": "coding.lists-and-text.working-with-text",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.working-with-text",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.lists-and-text.loops-inside-loops",
+      "target": "unit.coding.lists-and-text",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.lists-and-text.working-with-text",
+      "target": "coding.lists-and-text.loops-inside-loops",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.loops-inside-loops",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.coding.keeping-and-finding-data",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.dictionaries",
+      "target": "unit.coding.keeping-and-finding-data",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.lists-and-text.loops-inside-loops",
+      "target": "coding.keeping-and-finding-data.dictionaries",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.dictionaries",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.reading-a-table",
+      "target": "unit.coding.keeping-and-finding-data",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.dictionaries",
+      "target": "coding.keeping-and-finding-data.reading-a-table",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.reading-a-table",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.searching",
+      "target": "unit.coding.keeping-and-finding-data",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.reading-a-table",
+      "target": "coding.keeping-and-finding-data.searching",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.searching",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.sorting",
+      "target": "unit.coding.keeping-and-finding-data",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.searching",
+      "target": "coding.keeping-and-finding-data.sorting",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.sorting",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.coding.when-things-go-wrong",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.when-things-go-wrong.reading-errors",
+      "target": "unit.coding.when-things-go-wrong",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.sorting",
+      "target": "coding.when-things-go-wrong.reading-errors",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.when-things-go-wrong.reading-errors",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.when-things-go-wrong.tests",
+      "target": "unit.coding.when-things-go-wrong",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.when-things-go-wrong.reading-errors",
+      "target": "coding.when-things-go-wrong.tests",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.when-things-go-wrong.tests",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.when-things-go-wrong.hunting-bugs",
+      "target": "unit.coding.when-things-go-wrong",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.when-things-go-wrong.tests",
+      "target": "coding.when-things-go-wrong.hunting-bugs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.when-things-go-wrong.hunting-bugs",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.coding.drawing-and-games",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.drawing-and-games.draw-with-the-turtle",
+      "target": "unit.coding.drawing-and-games",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.when-things-go-wrong.hunting-bugs",
+      "target": "coding.drawing-and-games.draw-with-the-turtle",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.drawing-and-games.draw-with-the-turtle",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.drawing-and-games.functions-that-draw",
+      "target": "unit.coding.drawing-and-games",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.drawing-and-games.draw-with-the-turtle",
+      "target": "coding.drawing-and-games.functions-that-draw",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.drawing-and-games.functions-that-draw",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.drawing-and-games.make-it-move",
+      "target": "unit.coding.drawing-and-games",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.drawing-and-games.functions-that-draw",
+      "target": "coding.drawing-and-games.make-it-move",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.drawing-and-games.make-it-move",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.drawing-and-games.keys-collisions-score",
+      "target": "unit.coding.drawing-and-games",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.drawing-and-games.make-it-move",
+      "target": "coding.drawing-and-games.keys-collisions-score",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.drawing-and-games.keys-collisions-score",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.coding.a-programmers-tools",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-programmers-tools.the-terminal",
+      "target": "unit.coding.a-programmers-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.when-things-go-wrong.hunting-bugs",
+      "target": "coding.a-programmers-tools.the-terminal",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-programmers-tools.the-terminal",
+      "target": "sim.terminal",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.a-programmers-tools.editor-and-tests",
+      "target": "unit.coding.a-programmers-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-programmers-tools.the-terminal",
+      "target": "coding.a-programmers-tools.editor-and-tests",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-programmers-tools.editor-and-tests",
+      "target": "sim.terminal",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.a-programmers-tools.version-control",
+      "target": "unit.coding.a-programmers-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-programmers-tools.editor-and-tests",
+      "target": "coding.a-programmers-tools.version-control",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-programmers-tools.version-control",
+      "target": "sim.terminal",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.a-programmers-tools.the-browser-inspector",
+      "target": "unit.coding.a-programmers-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-programmers-tools.version-control",
+      "target": "coding.a-programmers-tools.the-browser-inspector",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-programmers-tools.the-browser-inspector",
+      "target": "sim.inspector",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.a-programmers-tools.ai-assistants",
+      "target": "unit.coding.a-programmers-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-programmers-tools.the-browser-inspector",
+      "target": "coding.a-programmers-tools.ai-assistants",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-programmers-tools.ai-assistants",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.coding.under-the-hood",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.under-the-hood.python-to-machine",
+      "target": "unit.coding.under-the-hood",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.sorting",
+      "target": "coding.under-the-hood.python-to-machine",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.under-the-hood.python-to-machine",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.under-the-hood.counting-steps",
+      "target": "unit.coding.under-the-hood",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.under-the-hood.python-to-machine",
+      "target": "coding.under-the-hood.counting-steps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.under-the-hood.counting-steps",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.coding.your-own-program",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.your-own-program.plan-it-small",
+      "target": "unit.coding.your-own-program",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.when-things-go-wrong.hunting-bugs",
+      "target": "coding.your-own-program.plan-it-small",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.your-own-program.plan-it-small",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.your-own-program.build-in-steps",
+      "target": "unit.coding.your-own-program",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.your-own-program.plan-it-small",
+      "target": "coding.your-own-program.build-in-steps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.your-own-program.build-in-steps",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.your-own-program.let-someone-use-it",
+      "target": "unit.coding.your-own-program",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.your-own-program.build-in-steps",
+      "target": "coding.your-own-program.let-someone-use-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.your-own-program.let-someone-use-it",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.your-own-program.keep-and-run",
+      "target": "unit.coding.your-own-program",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.your-own-program.let-someone-use-it",
+      "target": "coding.your-own-program.keep-and-run",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.your-own-program.keep-and-run",
+      "target": "sim.code-pad",
       "type": "uses-sim"
     },
     {
@@ -6846,6 +7964,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "physics.two-directions.splitting-an-arrow",
+      "target": "physics.motion.projectile-motion",
+      "type": "prerequisite"
+    },
+    {
       "source": "physics.motion.projectile-motion",
       "target": "sim.projectile-motion",
       "type": "uses-sim"
@@ -6863,6 +7986,31 @@
     {
       "source": "physics.motion.relative-velocity",
       "target": "sim.river-crossing",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.motion.frame-by-frame",
+      "target": "unit.physics.motion",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.motion.speeding-up",
+      "target": "physics.motion.frame-by-frame",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.measuring.how-sure",
+      "target": "physics.motion.frame-by-frame",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.motion.frame-by-frame",
+      "target": "sim.frame-by-frame",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.motion.frame-by-frame",
+      "target": "sim.sheet",
       "type": "uses-sim"
     },
     {
@@ -6901,6 +8049,11 @@
       "type": "uses-sim"
     },
     {
+      "source": "physics.pushes-and-pulls.friction",
+      "target": "sim.free-body",
+      "type": "uses-sim"
+    },
+    {
       "source": "physics.pushes-and-pulls.force-mass-acceleration",
       "target": "unit.physics.pushes-and-pulls",
       "type": "part-of"
@@ -6931,6 +8084,26 @@
       "type": "prerequisite"
     },
     {
+      "source": "physics.pushes-and-pulls.forces-in-pairs",
+      "target": "sim.two-pulls",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.pushes-and-pulls.springs",
+      "target": "unit.physics.pushes-and-pulls",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-and-balance",
+      "target": "physics.pushes-and-pulls.springs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.springs",
+      "target": "sim.spring-scale",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.physics.energy",
       "target": "track.physics",
       "type": "part-of"
@@ -6939,6 +8112,11 @@
       "source": "physics.energy.kinds-and-changes",
       "target": "unit.physics.energy",
       "type": "part-of"
+    },
+    {
+      "source": "physics.energy.kinds-and-changes",
+      "target": "sim.energy-chain",
+      "type": "uses-sim"
     },
     {
       "source": "physics.energy.roller-coasters",
@@ -6976,6 +8154,36 @@
       "type": "uses-sim"
     },
     {
+      "source": "physics.energy.work-and-power",
+      "target": "unit.physics.energy",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.energy.kinds-and-changes",
+      "target": "physics.energy.work-and-power",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "physics.energy.work-and-power",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.springs",
+      "target": "physics.energy.work-and-power",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.work-and-power",
+      "target": "sim.work-meter",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.energy.work-and-power",
+      "target": "sim.spring-scale",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.physics.waves-and-sound",
       "target": "track.physics",
       "type": "part-of"
@@ -6988,6 +8196,11 @@
     {
       "source": "physics.waves-and-sound.vibrations",
       "target": "sim.wave-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.waves-and-sound.vibrations",
+      "target": "sim.pendulum",
       "type": "uses-sim"
     },
     {
@@ -7006,6 +8219,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "physics.waves-and-sound.making-notes",
+      "target": "sim.string-lab",
+      "type": "uses-sim"
+    },
+    {
       "source": "physics.waves-and-sound.echoes",
       "target": "unit.physics.waves-and-sound",
       "type": "part-of"
@@ -7019,6 +8237,31 @@
       "source": "invisible-world.waves.waves-meet-and-bounce",
       "target": "physics.waves-and-sound.echoes",
       "type": "prerequisite"
+    },
+    {
+      "source": "physics.waves-and-sound.echoes",
+      "target": "sim.string-lab",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.waves-and-sound.standing-waves",
+      "target": "unit.physics.waves-and-sound",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.waves-and-sound.making-notes",
+      "target": "physics.waves-and-sound.standing-waves",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.waves-and-sound.echoes",
+      "target": "physics.waves-and-sound.standing-waves",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.waves-and-sound.standing-waves",
+      "target": "sim.string-lab",
+      "type": "uses-sim"
     },
     {
       "source": "unit.physics.space-and-gravity",
@@ -7064,6 +8307,226 @@
       "source": "physics.space-and-gravity.orbits",
       "target": "physics.space-and-gravity.seasons",
       "type": "prerequisite"
+    },
+    {
+      "source": "physics.space-and-gravity.gravity-with-numbers",
+      "target": "unit.physics.space-and-gravity",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.space-and-gravity.why-things-fall",
+      "target": "physics.space-and-gravity.gravity-with-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-in-pairs",
+      "target": "physics.space-and-gravity.gravity-with-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.space-and-gravity.gravity-with-numbers",
+      "target": "sim.two-pulls",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.physics.measuring",
+      "target": "track.physics",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.measuring.how-long",
+      "target": "unit.physics.measuring",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.measuring.how-long",
+      "target": "sim.vernier",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.measuring.timing",
+      "target": "unit.physics.measuring",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.measuring.timing",
+      "target": "sim.pendulum",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.measuring.how-sure",
+      "target": "unit.physics.measuring",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.measuring.timing",
+      "target": "physics.measuring.how-sure",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.measuring.how-sure",
+      "target": "sim.pendulum",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.measuring.how-sure",
+      "target": "sim.sheet",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.physics.two-directions",
+      "target": "track.physics",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.two-directions.splitting-an-arrow",
+      "target": "unit.physics.two-directions",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-and-balance",
+      "target": "physics.two-directions.splitting-an-arrow",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.motion.how-fast",
+      "target": "physics.two-directions.splitting-an-arrow",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.two-directions.splitting-an-arrow",
+      "target": "sim.arrow-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.two-directions.going-in-circles",
+      "target": "unit.physics.two-directions",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.two-directions.splitting-an-arrow",
+      "target": "physics.two-directions.going-in-circles",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "physics.two-directions.going-in-circles",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.two-directions.going-in-circles",
+      "target": "sim.whirl",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.two-directions.going-in-circles",
+      "target": "sim.orbit-sandbox",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.physics.momentum",
+      "target": "track.physics",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.momentum.momentum",
+      "target": "unit.physics.momentum",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "physics.momentum.momentum",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.momentum.momentum",
+      "target": "sim.collision-track",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.momentum.collisions",
+      "target": "unit.physics.momentum",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.momentum.momentum",
+      "target": "physics.momentum.collisions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-in-pairs",
+      "target": "physics.momentum.collisions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.momentum.collisions",
+      "target": "sim.collision-track",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.physics.land-it",
+      "target": "track.physics",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.land-it.measure-the-launch",
+      "target": "unit.physics.land-it",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.measuring.how-sure",
+      "target": "physics.land-it.measure-the-launch",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.motion.how-fast",
+      "target": "physics.land-it.measure-the-launch",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.land-it.measure-the-launch",
+      "target": "sim.table-launch",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.land-it.predict-the-landing",
+      "target": "unit.physics.land-it",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.land-it.measure-the-launch",
+      "target": "physics.land-it.predict-the-landing",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.motion.projectile-motion",
+      "target": "physics.land-it.predict-the-landing",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.land-it.predict-the-landing",
+      "target": "sim.table-launch",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.land-it.test-it",
+      "target": "unit.physics.land-it",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.land-it.predict-the-landing",
+      "target": "physics.land-it.test-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.roller-coasters",
+      "target": "physics.land-it.test-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.land-it.test-it",
+      "target": "sim.table-launch",
+      "type": "uses-sim"
     },
     {
       "source": "unit.robots.hello-robot",
