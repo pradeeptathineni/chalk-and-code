@@ -6,11 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-<<<<<<< HEAD
-  "version": "sha256:94cc92fc3be203231acfb0d5bd59a87229a5eddd39739ddadfb93896db26cf7d",
-=======
-  "version": "sha256:2b8654a7f5a6d6968bdcbc76a72cf18e0efbb26d58a3ab121f5b4711156ca6f7",
->>>>>>> origin/feat/courses
+  "version": "sha256:007567fdd843da61634eb35ab497080c4a62fac9efe7122792a562096a12a188",
   "units": [
     {
       "id": "math.number-sense",
