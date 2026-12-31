@@ -583,11 +583,15 @@
     if (isInt(x)) return n >= 0 ? x : whole("*", Math.round(Number(x) / 10 ** -n), 10 ** -n);
     return new PyFloat(n >= 0 ? Number((x.v < 0 ? "-" : "") + fixed(Math.abs(x.v), Math.min(n, 60))) : Math.round(x.v / 10 ** -n) * 10 ** -n);
   }
-  function best(name, args, kw, pick) {
-    if ("key" in kw) throw limit(`${name}(key=...)`);
+  // min and max, with an optional key function. Of equal items the first wins, as in Python
+  function* best(m, name, args, kw, pick) {
     const list = args.length === 1 ? items(args[0]) : args;
     if (!list.length) { if ("default" in kw) return kw.default; throw err("ValueError", `${name}() iterable argument is empty`); }
-    return list.reduce((a, b) => (pick(b, a) ? b : a));
+    const key = kw.key ?? null, keys = [];
+    for (const v of list) keys.push(key === null ? v : yield* m.call(key, [v], {}));
+    let at = 0;
+    for (let i = 1; i < list.length; i++) if (pick(keys[i], keys[at])) at = i;
+    return list[at];
   }
 
   const BUILTINS = {
@@ -624,8 +628,8 @@
       return args.length === 1 ? new PyRange(0, a, 1) : new PyRange(a, b, c ?? 1);
     },
     abs(args) { want("abs", args, 1); const v = args[0]; if (!isNum(v)) throw err("TypeError", `bad operand type for abs(): '${typeName(v)}'`); return v instanceof PyFloat ? new PyFloat(Math.abs(v.v)) : typeof v === "bigint" ? (v < 0n ? -v : v) : Math.abs(Number(v)); },
-    min: (args, kw) => best("min", args, kw, (a, b) => less(a, b)),
-    max: (args, kw) => best("max", args, kw, (a, b) => less(b, a, ">")),
+    min: Object.assign(function* (args, kw, m) { return yield* best(m, "min", args, kw, (a, b) => less(a, b)); }, { gen: true }),
+    max: Object.assign(function* (args, kw, m) { return yield* best(m, "max", args, kw, (a, b) => less(b, a, ">")); }, { gen: true }),
     sum(args) {
       want("sum", args, 1, 2);
       let total = args[1] ?? 0;

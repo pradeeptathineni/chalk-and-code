@@ -26,7 +26,7 @@ test("programs print what Python prints, and stop with the error Python stops wi
 test("what the pad leaves out stops plainly, and no except can swallow it", () => {
   for (const source of ["s = set([1, 2])", "class A(list):\n    pass", "@property\ndef f():\n    pass", "import sys", "print('%d' % 3)", "'a b'.partition(' ')", "f = open('x.txt', 'rb')", "open('folder/x.txt', 'w')", "def f(*args):\n    pass",
     "class E(Exception):\n    def __init__(self):\n        pass", "f = open('x.txt', 'w')\nf.seek(0)", "class A:\n    def __enter__(self):\n        pass\nwith A() as a:\n    pass",
-    "x = {1, 2}", "print(max([1, 2], key=abs))", "try:\n    s = set()\nexcept Exception:\n    print('hidden')", "x = [a for a in [1] for b in [2]]", "def g():\n    yield 1"]) {
+    "x = {1, 2}", "try:\n    s = set()\nexcept Exception:\n    print('hidden')", "x = [a for a in [1] for b in [2]]", "def g():\n    yield 1"]) {
     const r = Py.run(source);
     assert.ok(r.error && (r.error.type === "NotInCodePad" || r.error.type === "SyntaxError") && /code pad/.test(r.error.message), `${source}: ${r.error?.type}: ${r.error?.message}`);
     assert.equal(r.out, "");

@@ -568,5 +568,10 @@
   "src": "z = zip([1], [2])\nprint(list(z), list(z))\nprint(len(z))\n",
   "out": "[(1, 2)] []\n",
   "err": "TypeError: object of type 'zip' has no len()"
+ },
+ {
+  "src": "class P:\n    def __init__(self, n, a):\n        self.n = n\n        self.a = a\ndef a_of(p):\n    return p.a\nps = [P(\"x\", 3), P(\"y\", 7), P(\"z\", 7), P(\"w\", 1)]\nprint(max(ps, key=a_of).n, min(ps, key=a_of).n, max([-5, 2, 4], key=abs), min(\"pear\", \"fig\", \"kiwi\", key=len), max([], key=abs, default=0))\nprint(max({\"a\": 2, \"b\": 9}, key={\"a\": 2, \"b\": 9}.get))\nprint(max([], key=abs))\n",
+  "out": "y w -5 fig 0\nb\n",
+  "err": "ValueError: max() iterable argument is empty"
  }
 ]

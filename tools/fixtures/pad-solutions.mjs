@@ -515,5 +515,93 @@ print(jar.take(2))
 print(jar.take(50))
 print(jar)
 `,
+  "class-many": `class Runner:
+    def __init__(self, name, seconds):
+        self.name = name
+        self.seconds = seconds
+
+    def __str__(self):
+        return f"{self.name}: {self.seconds} s"
+
+
+def make_runners(rows):
+    runners = []
+    for row in rows:
+        runners.append(Runner(row[0], row[1]))
+    return runners
+
+
+def seconds_of(runner):
+    return runner.seconds
+
+
+def fastest(runners):
+    best = runners[0]
+    for runner in runners:
+        if runner.seconds < best.seconds:
+            best = runner
+    return best
+
+
+def names_in_order(runners):
+    names = []
+    for runner in sorted(runners, key=seconds_of):
+        names.append(runner.name)
+    return names
+
+
+def check(rows):
+    runners = make_runners(rows)
+    return [len(runners), fastest(runners).name, names_in_order(runners)]
+
+
+race = [["Ana", 62], ["Bo", 58], ["Cy", 71], ["Di", 60]]
+runners = make_runners(race)
+print(len(runners))
+print(fastest(runners))
+print(names_in_order(runners))
+`,
+  "class-kinds": `class Ticket:
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
+
+    def cost(self):
+        return self.price
+
+    def __str__(self):
+        return f"{self.name}: {self.cost()}"
+
+
+class ChildTicket(Ticket):
+    def cost(self):
+        return self.price / 2
+
+
+class GroupTicket(Ticket):
+    def __init__(self, name, price, people):
+        super().__init__(name, price)
+        self.people = people
+
+    def cost(self):
+        return self.price * self.people
+
+
+def bill(price, people):
+    tickets = [Ticket("Adult", price), ChildTicket("Child", price)]
+    if people > 0:
+        tickets.append(GroupTicket("Group", price, people))
+    total = 0
+    for ticket in tickets:
+        total = total + ticket.cost()
+    return total
+
+
+for ticket in [Ticket("Adult", 12), ChildTicket("Child", 12)]:
+    print(ticket)
+print(bill(12, 0))
+print(isinstance(ChildTicket("Child", 12), Ticket))
+print(GroupTicket("Class 6B", 12, 20))
+`,
 //SOL-END
 };

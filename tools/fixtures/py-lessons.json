@@ -1788,6 +1788,186 @@
   "random": false
  },
  {
+  "file": "content/tracks/coding/14-objects-and-files/03-many-objects.md",
+  "n": 0,
+  "src": "class Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\npets = [Pet(\"Rex\", 3), Pet(\"Tom\", 5), Pet(\"Luna\", 1)]\nprint(len(pets))\nprint(pets[1].name)\n",
+  "typed": [],
+  "out": "3\nTom\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/03-many-objects.md",
+  "n": 1,
+  "src": "class Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\na = Pet(\"Rex\", 3)\nb = a\nb.age = 9\nprint(a.age)\nprint(a is b)\n\nc = Pet(\"Rex\", 3)\nprint(a is c)\n",
+  "typed": [],
+  "out": "9\nTrue\nFalse\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/03-many-objects.md",
+  "n": 2,
+  "src": "class Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\n    def __str__(self):\n        return f\"{self.name} ({self.age})\"\n\nrows = [[\"Rex\", 3], [\"Tom\", 5], [\"Luna\", 1]]\npets = []\nfor row in rows:\n    pets.append(Pet(row[0], row[1]))\n\nfor pet in pets:\n    print(pet)\n",
+  "typed": [],
+  "out": "Rex (3)\nTom (5)\nLuna (1)\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/03-many-objects.md",
+  "n": 3,
+  "src": "class Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\npets = [Pet(\"Rex\", 3), Pet(\"Tom\", 5), Pet(\"Luna\", 1)]\n\ntotal = 0\nfor pet in pets:\n    total = total + pet.age\nprint(total)\n\noldest = pets[0]\nfor pet in pets:\n    if pet.age > oldest.age:\n        oldest = pet\nprint(oldest.name)\n\nyoung = []\nfor pet in pets:\n    if pet.age < 4:\n        young.append(pet.name)\nprint(young)\n",
+  "typed": [],
+  "out": "9\nTom\n['Rex', 'Luna']\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/03-many-objects.md",
+  "n": 4,
+  "src": "class Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\n    def birthday(self):\n        self.age = self.age + 1\n\npets = [Pet(\"Rex\", 3), Pet(\"Tom\", 5)]\nfor pet in pets:\n    pet.birthday()\nprint(pets[0].age, pets[1].age)\n",
+  "typed": [],
+  "out": "4 6\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/03-many-objects.md",
+  "n": 5,
+  "src": "class Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\ndef age_of(pet):\n    return pet.age\n\ndef name_of(pet):\n    return pet.name\n\npets = [Pet(\"Rex\", 3), Pet(\"Tom\", 5), Pet(\"Luna\", 1)]\nfor pet in sorted(pets, key=age_of):\n    print(pet.name, pet.age)\nprint(sorted(pets, key=name_of)[0].name)\nprint(max(pets, key=age_of).name)\n",
+  "typed": [],
+  "out": "Luna 1\nRex 3\nTom 5\nLuna\nTom\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/03-many-objects.md",
+  "n": 6,
+  "src": "class Item:\n    def __init__(self, name, price, count):\n        self.name = name\n        self.price = price\n        self.count = count\n\n    def worth(self):\n        return self.price * self.count\n\ndef worth_of(item):\n    return item.worth()\n\nrows = [[\"pen\", 2, 40], [\"pad\", 5, 6], [\"bag\", 12, 3], [\"cap\", 8, 0]]\nstock = []\nfor row in rows:\n    stock.append(Item(row[0], row[1], row[2]))\n\ntotal = 0\nfor item in stock:\n    total = total + item.worth()\nprint(\"Worth:\", total)\n\nlow = []\nfor item in stock:\n    if item.count < 5:\n        low.append(item.name)\nprint(\"Order:\", low)\n\nbest = max(stock, key=worth_of)\nprint(\"Most money in:\", best.name)\n",
+  "typed": [],
+  "out": "Worth: 146\nOrder: ['bag', 'cap']\nMost money in: pen\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/03-many-objects.md",
+  "n": 7,
+  "src": "class Player:\n    def __init__(self, name, score):\n        self.name = name\n        self.score = score\n\ndef score_of(player):\n    return player.score\n\nplayers = [Player(\"Ana\", 12), Player(\"Bo\", 7), Player(\"Cy\", 15)]\nfor player in sorted(players, key=score_of, reverse=True):\n    print(player.name)\n",
+  "typed": [],
+  "out": "Cy\nAna\nBo\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/03-many-objects.md",
+  "n": 8,
+  "src": "class Cup:\n    def __init__(self, size):\n        self.size = size\n\ncups = [Cup(2), Cup(6), Cup(4)]\nbig = cups[1]\nbig.size = 1\ntotal = 0\nfor cup in cups:\n    total = total + cup.size\nprint(total)\n",
+  "typed": [],
+  "out": "7\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/03-many-objects.md",
+  "n": 9,
+  "src": "class Cup:\n    def __init__(self, size):\n        self.size = size\n\ndef average_size(cups):\n    total = 0\n    for cup in cups:\n        total = total + cup.size\n    return total / len(cups)\n\nprint(average_size([Cup(2), Cup(6), Cup(4)]))\n",
+  "typed": [],
+  "out": "4.0\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/03-many-objects.md",
+  "n": 10,
+  "src": "class Day:\n    def __init__(self, name, high):\n        self.name = name\n        self.high = high\n\ndef high_of(day):\n    return day.high\n\ndays = []\nfor row in [[\"Mon\", 21], [\"Tue\", 19], [\"Wed\", 24]]:\n    days.append(Day(row[0], row[1]))\nprint(max(days, key=high_of).name)\nprint(min(days, key=high_of).name)\n",
+  "typed": [],
+  "out": "Wed\nTue\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/04-a-kind-of-a-kind.md",
+  "n": 0,
+  "src": "class Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\nclass Dog(Pet):\n    def __init__(self, name, age, trick):\n        self.trick = trick\n\nrex = Dog(\"Rex\", 3, \"roll over\")\nprint(rex.trick)\nprint(rex.name)\n",
+  "typed": [],
+  "out": "roll over\n",
+  "err": "AttributeError: 'Dog' object has no attribute 'name'",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/04-a-kind-of-a-kind.md",
+  "n": 1,
+  "src": "class Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\n    def birthday(self):\n        self.age = self.age + 1\n\n    def speak(self):\n        return \"...\"\n\nclass Dog(Pet):\n    def speak(self):\n        return \"Woof\"\n\n    def fetch(self):\n        return f\"{self.name} brings the ball back\"\n\nrex = Dog(\"Rex\", 3)\nrex.birthday()\nprint(rex.age)\nprint(rex.speak())\nprint(rex.fetch())\n",
+  "typed": [],
+  "out": "4\nWoof\nRex brings the ball back\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/04-a-kind-of-a-kind.md",
+  "n": 2,
+  "src": "class Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\n    def describe(self):\n        return f\"{self.name}, age {self.age}\"\n\nclass Dog(Pet):\n    def __init__(self, name, age, trick):\n        super().__init__(name, age)\n        self.trick = trick\n\n    def describe(self):\n        return super().describe() + f\", can {self.trick}\"\n\nrex = Dog(\"Rex\", 3, \"roll over\")\nprint(rex.describe())\n",
+  "typed": [],
+  "out": "Rex, age 3, can roll over\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/04-a-kind-of-a-kind.md",
+  "n": 3,
+  "src": "class Pet:\n    def __init__(self, name):\n        self.name = name\n\n    def speak(self):\n        return \"...\"\n\nclass Dog(Pet):\n    def speak(self):\n        return \"Woof\"\n\nclass Cat(Pet):\n    def speak(self):\n        return \"Meow\"\n\nrex = Dog(\"Rex\")\nfin = Pet(\"Fin\")\nprint(isinstance(rex, Dog), isinstance(rex, Pet))\nprint(isinstance(fin, Dog), isinstance(fin, Pet))\n\nfor pet in [rex, Cat(\"Tom\"), fin]:\n    print(pet.name, \"says\", pet.speak())\n",
+  "typed": [],
+  "out": "True True\nFalse True\nRex says Woof\nTom says Meow\nFin says ...\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/04-a-kind-of-a-kind.md",
+  "n": 4,
+  "src": "class Shape:\n    def __init__(self, name):\n        self.name = name\n\n    def area(self):\n        return 0\n\n    def __str__(self):\n        return f\"{self.name} with area {self.area()}\"\n\nclass Rectangle(Shape):\n    def __init__(self, wide, tall):\n        super().__init__(\"Rectangle\")\n        self.wide = wide\n        self.tall = tall\n\n    def area(self):\n        return self.wide * self.tall\n\nclass Square(Rectangle):\n    def __init__(self, side):\n        super().__init__(side, side)\n        self.name = \"Square\"\n\nshapes = [Rectangle(4, 3), Square(5), Shape(\"Dot\")]\nfor shape in shapes:\n    print(shape)\n\ntotal = 0\nfor shape in shapes:\n    total = total + shape.area()\nprint(total)\nprint(isinstance(shapes[1], Shape))\n",
+  "typed": [],
+  "out": "Rectangle with area 12\nSquare with area 25\nDot with area 0\n37\nTrue\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/04-a-kind-of-a-kind.md",
+  "n": 5,
+  "src": "class Vehicle:\n    def __init__(self, name):\n        self.name = name\n\n    def describe(self):\n        return self.name\n\nclass Bus(Vehicle):\n    def __init__(self, name, seats):\n        super().__init__(name)\n        self.seats = seats\n\n    def describe(self):\n        return super().describe() + f\" with {self.seats} seats\"\n\nprint(Bus(\"Bus 12\", 40).describe())\n",
+  "typed": [],
+  "out": "Bus 12 with 40 seats\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/04-a-kind-of-a-kind.md",
+  "n": 6,
+  "src": "class Animal:\n    def legs(self):\n        return 4\n\n    def sound(self):\n        return \"...\"\n\nclass Bird(Animal):\n    def legs(self):\n        return 2\n\nclass Duck(Bird):\n    def sound(self):\n        return \"Quack\"\n\nd = Duck()\nprint(d.legs(), d.sound(), Animal().legs())\n",
+  "typed": [],
+  "out": "2 Quack 4\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/04-a-kind-of-a-kind.md",
+  "n": 7,
+  "src": "class Cat:\n    def __init__(self, name):\n        self.name = name\n\n    def describe(self):\n        return f\"{self.name} the cat\"\n\nclass Kitten(Cat):\n    def __init__(self, name, weeks):\n        super().__init__(name)\n        self.weeks = weeks\n\n    def describe(self):\n        return super().describe() + f\", {self.weeks} weeks old\"\n\nprint(Kitten(\"Pip\", 9).describe())\n",
+  "typed": [],
+  "out": "Pip the cat, 9 weeks old\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/04-a-kind-of-a-kind.md",
+  "n": 8,
+  "src": "class Player:\n    def __init__(self, name):\n        self.name = name\n\n    def greeting(self):\n        return \"Hi, \" + self.name\n\nclass Captain(Player):\n    def greeting(self):\n        return super().greeting() + \" (captain)\"\n\nprint(Captain(\"Ana\").greeting())\n",
+  "typed": [],
+  "out": "Hi, Ana (captain)\n",
+  "err": "",
+  "random": false
+ },
+ {
   "file": "content/tracks/coding/15-your-own-program/01-plan-it-small.md",
   "n": 0,
   "src": "# Guess my number: the program picks a number from 1 to 20 and tells you higher or lower.\n#\n# Plan:\n#   1. Pick a secret number.\n#   2. Ask for a guess until it is right.\n#   3. After each guess say \"higher\", \"lower\", or \"got it\".\n#   4. At the end say how many guesses it took.\n#\n# Functions:\n#   hint(guess, secret)   two numbers in; \"higher\", \"lower\", or \"got it\" out\n#   to_number(text)       text in; a whole number out, or None\n#   rating(count)         a number of guesses in; a short remark out\n#   main()                runs the game\n#\n# Later: choose the range, keep a best score.\n\ndef main():\n    print(\"Guess my number. The game is not built yet.\")\n\nmain()\n",

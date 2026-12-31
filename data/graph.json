@@ -678,6 +678,28 @@
       "href": "tracks/coding/14-objects-and-files/02-methods"
     },
     {
+      "id": "coding.objects-and-files.many-objects",
+      "type": "lesson",
+      "label": "Many objects",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "objects-and-files",
+      "summary": "Keep objects in a list, loop over them, find and sort them, and see why two names can mean one object.",
+      "href": "tracks/coding/14-objects-and-files/03-many-objects"
+    },
+    {
+      "id": "coding.objects-and-files.a-kind-of-a-kind",
+      "type": "lesson",
+      "label": "A kind of a kind",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "objects-and-files",
+      "summary": "Build a new class on top of one you have, keep what fits, replace what doesn't, and add what is new.",
+      "href": "tracks/coding/14-objects-and-files/04-a-kind-of-a-kind"
+    },
+    {
       "id": "unit.coding.your-own-program",
       "type": "unit",
       "label": "your-own-program"
@@ -6544,6 +6566,41 @@
     },
     {
       "source": "coding.objects-and-files.methods",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.objects-and-files.many-objects",
+      "target": "unit.coding.objects-and-files",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.objects-and-files.methods",
+      "target": "coding.objects-and-files.many-objects",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.sorting",
+      "target": "coding.objects-and-files.many-objects",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.objects-and-files.many-objects",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.objects-and-files.a-kind-of-a-kind",
+      "target": "unit.coding.objects-and-files",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.objects-and-files.many-objects",
+      "target": "coding.objects-and-files.a-kind-of-a-kind",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.objects-and-files.a-kind-of-a-kind",
       "target": "sim.code-pad",
       "type": "uses-sim"
     },

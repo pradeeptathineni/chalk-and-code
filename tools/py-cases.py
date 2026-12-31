@@ -766,6 +766,17 @@ print(d.keys()[0])
 z = zip([1], [2])
 print(list(z), list(z))
 print(len(z))
+----
+class P:
+    def __init__(self, n, a):
+        self.n = n
+        self.a = a
+def a_of(p):
+    return p.a
+ps = [P("x", 3), P("y", 7), P("z", 7), P("w", 1)]
+print(max(ps, key=a_of).n, min(ps, key=a_of).n, max([-5, 2, 4], key=abs), min("pear", "fig", "kiwi", key=len), max([], key=abs, default=0))
+print(max({"a": 2, "b": 9}, key={"a": 2, "b": 9}.get))
+print(max([], key=abs))
 """
 import subprocess, json, sys, tempfile
 cases = [c.strip("\n") + "\n" for c in CASES.split("====")]

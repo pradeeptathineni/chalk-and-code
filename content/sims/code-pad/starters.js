@@ -770,6 +770,109 @@ print(jar)
     ],
     done: "The jar looks after its own coins. Nothing outside it can take more than it holds.",
   },
+  "class-many": {
+    title: "Code pad: many objects",
+    task: "Finish make_runners, fastest, and names_in_order. A lower time is a better time.",
+    code: `class Runner:
+    def __init__(self, name, seconds):
+        self.name = name
+        self.seconds = seconds
+
+    def __str__(self):
+        return f"{self.name}: {self.seconds} s"
+
+
+def make_runners(rows):
+    # Give back a list with one Runner for each row. A row looks like ["Ana", 62].
+    runners = []
+    return runners
+
+
+def fastest(runners):
+    # Give back the Runner with the lowest time.
+    return runners[0]
+
+
+def names_in_order(runners):
+    # Give back the names, from the fastest runner to the slowest.
+    names = []
+    return names
+
+
+def check(rows):
+    # The checks use this. Leave it as it is.
+    runners = make_runners(rows)
+    return [len(runners), fastest(runners).name, names_in_order(runners)]
+
+
+race = [["Ana", 62], ["Bo", 58], ["Cy", 71], ["Di", 60]]
+runners = make_runners(race)
+print(len(runners))
+print(fastest(runners))
+print(names_in_order(runners))
+`,
+    stops: "IndexError",
+    checks: [
+      { say: "The race prints 4, then Bo: 58 s, then the names from fastest to slowest.", out: "4\nBo: 58 s\n['Bo', 'Di', 'Ana', 'Cy']" },
+      { say: "Another race: Lu 45, Mo 44, Ny 50 gives Mo first.", call: "check", args: [[["Lu", 45], ["Mo", 44], ["Ny", 50]]], want: [3, "Mo", ["Mo", "Lu", "Ny"]] },
+      { say: "A race of one runner works.", call: "check", args: [[["Zed", 90]]], want: [1, "Zed", ["Zed"]] },
+      { say: "make_runners makes Runner objects.", has: "Runner\\(row\\[0\\], ?row\\[1\\]\\)|Runner\\(\\*row\\)|Runner\\(\\w+, ?\\w+\\)" },
+    ],
+    done: "Rows went in, objects came out, and every question after that was asked of the objects.",
+  },
+  "class-kinds": {
+    title: "Code pad: a kind of a kind",
+    task: "A child's ticket costs half. A group ticket costs the price for each person. Finish the two child classes.",
+    code: `class Ticket:
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
+
+    def cost(self):
+        return self.price
+
+    def __str__(self):
+        return f"{self.name}: {self.cost()}"
+
+
+class ChildTicket(Ticket):
+    # Replace cost here, so a child's ticket costs half the price.
+    pass
+
+
+class GroupTicket(Ticket):
+    # Write __init__(self, name, price, people) here. Call super().__init__ and keep people.
+    # Then replace cost, so the group pays the price for each person.
+    pass
+
+
+def bill(price, people):
+    # The checks use this. Leave it as it is.
+    tickets = [Ticket("Adult", price), ChildTicket("Child", price)]
+    if people > 0:
+        tickets.append(GroupTicket("Group", price, people))
+    total = 0
+    for ticket in tickets:
+        total = total + ticket.cost()
+    return total
+
+
+for ticket in [Ticket("Adult", 12), ChildTicket("Child", 12)]:
+    print(ticket)
+print(bill(12, 0))
+print(isinstance(ChildTicket("Child", 12), Ticket))
+print(GroupTicket("Class 6B", 12, 20))
+`,
+    stops: "TypeError",
+    checks: [
+      { say: "It prints Adult: 12, Child: 6.0, 18.0, True, then Class 6B: 240.", out: "Adult: 12\nChild: 6.0\n18.0\nTrue\nClass 6B: 240" },
+      { say: "At a price of 10 with a group of 4, the bill is 55.", call: "bill", args: [10, 4], want: 55 },
+      { say: "At a price of 8 with a group of 1, the bill is 20.", call: "bill", args: [8, 1], want: 20 },
+      { say: "GroupTicket lets Ticket store the name and price, with super().", has: "super\\(\\)\\.__init__\\(name, ?price\\)" },
+      { say: "Neither child class writes __str__ again.", lacks: "def __str__[\\s\\S]*def __str__" },
+    ],
+    done: "Both kinds of ticket print themselves with a method they never wrote. They got it from Ticket.",
+  },
 //UNIT14-END
   // ---- Unit 13: functions that call themselves
   recurse: {
