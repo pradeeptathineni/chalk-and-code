@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:6e997c9fd41a3bad44e50fc11aedbfc4481049be612b96281e567007b38ff0c4",
+  "version": "sha256:b8051b4543eb3f13459cd2b7217bf284a425147f5e7763b88467ef04902f9491",
   "units": [
     {
       "id": "math.number-sense",
@@ -405,7 +405,8 @@
       "lessons": [
         "logic-and-circuits.choosing.multiplexer",
         "logic-and-circuits.choosing.decoder",
-        "logic-and-circuits.choosing.alu"
+        "logic-and-circuits.choosing.alu",
+        "logic-and-circuits.choosing.build-the-choosing-parts"
       ]
     },
     {
@@ -415,14 +416,16 @@
         "logic-and-circuits.keeping-time.d-latch",
         "logic-and-circuits.keeping-time.clock-and-flip-flop",
         "logic-and-circuits.keeping-time.register",
-        "logic-and-circuits.keeping-time.counter"
+        "logic-and-circuits.keeping-time.counter",
+        "logic-and-circuits.keeping-time.build-the-keeping-parts"
       ]
     },
     {
       "id": "logic-and-circuits.memory",
       "title": "Memory (Logic and circuits)",
       "lessons": [
-        "logic-and-circuits.memory.sixteen-bytes"
+        "logic-and-circuits.memory.sixteen-bytes",
+        "logic-and-circuits.memory.build-a-memory"
       ]
     },
     {
@@ -441,6 +444,7 @@
         "logic-and-circuits.the-machine.instructions-are-numbers",
         "logic-and-circuits.the-machine.steps-and-control-signals",
         "logic-and-circuits.the-machine.jumps-and-flags",
+        "logic-and-circuits.the-machine.build-the-control-unit",
         "logic-and-circuits.the-machine.put-the-machine-together",
         "logic-and-circuits.the-machine.your-first-program-in-binary",
         "logic-and-circuits.the-machine.write-your-own-program",

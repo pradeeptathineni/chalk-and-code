@@ -4,18 +4,18 @@
 //                 them into one live row, and that row's byte is what memory hands over. A tick with the in
 //                 signal on stores the waiting byte in that row and in no other.
 // The rules are in rules.js. The rows start with the small adding program used later in the course,
-// so the numbers 28 and 14 at addresses 14 and 15 are already familiar when the machine arrives.
+// so the numbers 38 and 27 at addresses 12 and 13 are already familiar when the machine arrives.
 
 (() => {
   const R = Rules;
   const onOff = (bit) => (bit ? "on" : "off");
   const byteOf = (n) => `${R.bitsOf(n >> 4)} ${R.bitsOf(n)}`;
-  const START = [0x1e, 0x2f, 0xe0, 0xf0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28, 14];
+  const START = [0x1c, 0x2d, 0xe0, 0xf0, 0, 0, 0, 0, 0, 0, 0, 0, 38, 27, 0, 0];
 
   let rows, address, incoming, takeIn, ticks, last;
   const start = () => {
     rows = [...START];
-    [address, incoming, takeIn, ticks, last] = [14, 0b00000101, false, 0, null];
+    [address, incoming, takeIn, ticks, last] = [12, 0b00000101, false, 0, null];
   };
   const tick = () => {
     ticks += 1;

@@ -232,7 +232,7 @@
         const w = R.alu(a, b, subtract);
         const real = subtract ? a - b : a + b;
         const how = subtract
-          ? `The switch is on, so the ALU subtracts: ${a} − ${b}. ${w.carry ? "Nothing had to be borrowed, so C is 1." : `A borrow was needed, so C is 0, and the answer went round past 0 to ${w.answer}.`}`
+          ? `The switch is on, so the ALU subtracts: ${a} − ${b}. ${w.carry ? "Nothing had to be borrowed, so C is 1." : `A borrow was needed, so C is 0, and the answer went around past 0 to ${w.answer}.`}`
           : `The switch is off, so the ALU adds: ${a} + ${b}${real > 15 ? ` is ${real}, too big for four bits, so ${w.answer} is left and C is 1.` : ` is ${real}.`}`;
         return {
           a: `${R.bitsOf(a)} (${a})`,
