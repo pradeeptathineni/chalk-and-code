@@ -35,6 +35,7 @@
     "datasheet": 1620,
     "decimal-columns": 800,
     "paper-sums": 800,
+    "paper-times": 800,
     "clock-time": 830,
     "unit-convert": 860,
     "detector": 1280,

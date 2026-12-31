@@ -3221,6 +3221,34 @@
       "href": "tracks/math/01-number-sense/10-time-between"
     },
     {
+      "id": "math.number-sense.multiplying-one-row",
+      "type": "lesson",
+      "label": "Multiplying on paper: one digit",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "number-sense",
+      "summary": "Multiply a number of any size by one digit, column by column, adding each carry after you multiply.",
+      "href": "tracks/math/01-number-sense/11-multiplying-by-one-digit"
+    },
+    {
+      "id": "sim.paper-times",
+      "type": "sim",
+      "label": "paper-times",
+      "href": "sims/paper-times/index.html"
+    },
+    {
+      "id": "math.number-sense.multiplying-two-rows",
+      "type": "lesson",
+      "label": "Multiplying on paper: two digits",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "number-sense",
+      "summary": "Multiply by a two-digit number with one row for its ones and one for its tens, then add the rows.",
+      "href": "tracks/math/01-number-sense/12-multiplying-by-two-digits"
+    },
+    {
       "id": "unit.math.fractions",
       "type": "unit",
       "label": "fractions"
@@ -9710,6 +9738,41 @@
     {
       "source": "math.number-sense.time-between",
       "target": "sim.clock-time",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.number-sense.multiplying-one-row",
+      "target": "unit.math.number-sense",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.multiplication-as-area",
+      "target": "math.number-sense.multiplying-one-row",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.adding-on-paper",
+      "target": "math.number-sense.multiplying-one-row",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.multiplying-one-row",
+      "target": "sim.paper-times",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.number-sense.multiplying-two-rows",
+      "target": "unit.math.number-sense",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.multiplying-one-row",
+      "target": "math.number-sense.multiplying-two-rows",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.multiplying-two-rows",
+      "target": "sim.paper-times",
       "type": "uses-sim"
     },
     {

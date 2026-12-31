@@ -52,3 +52,10 @@ test("the numbers the lessons and the questions quote", () => {
   assert.equal(M.leading(999), 1000)
   assert.deepEqual([7, 2082, 98901].map(M.name), ["7", "2,082", "98,901"])
 })
+
+test("the numbers in the simulation's steps and the lessons' practice", () => {
+  assert.deepEqual([[586, 4], [586, 2], [213, 3], [406, 8], [999, 9], [475, 3], [29, 3], [164, 5], [307, 6], [758, 8], [144, 9]].map(([n, d]) => M.byDigit(n, d).total), [2344, 1172, 639, 3248, 8991, 1425, 87, 820, 1842, 6064, 1296])
+  assert.ok(!M.byDigit(213, 3).carried.some(Boolean))
+  assert.deepEqual([[324, 2, 6], [324, 1, 1], [67, 8, 9], [999, 9, 9], [62, 3, 5], [34, 1, 2], [75, 3, 6], [208, 4, 5], [506, 7, 0], [135, 2, 8], [46, 2, 3]].map(([n, t, o]) => M.byTwo(n, t, o).total), [8424, 3564, 5963, 98901, 2170, 408, 2700, 9360, 35420, 3780, 1058])
+  assert.equal(M.byTwo(324, 2, 6).slipTotal, 2592)
+})

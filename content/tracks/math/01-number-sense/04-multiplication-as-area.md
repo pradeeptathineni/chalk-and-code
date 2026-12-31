@@ -143,6 +143,7 @@ The garden is $9 \times 19 = 9 \times 20 - 9 = 180 - 9 = 171$ square meters. The
 
 ## Where this goes next
 
+- [Multiplying on paper](./11-multiplying-by-one-digit.md) turns the parts of the rectangle into columns.
 - [What a fraction is](../02-fractions/01-what-a-fraction-is.md): cutting a whole into equal parts.
 
 ## Sources and credits

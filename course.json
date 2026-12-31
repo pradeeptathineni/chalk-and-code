@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:54377f840c07f1d4c28a8c4751dc44817919895a5fb1d1f2f9f2057fbffdb128",
+  "version": "sha256:ccc419741246b487e3a326e9006f0015d43e85adbb8d4f1cbce6d194166b5d33",
   "units": [
     {
       "id": "math.number-sense",
@@ -21,6 +21,8 @@
         "math.number-sense.telling-time",
         "math.number-sense.time-between",
         "math.number-sense.multiplication-as-area",
+        "math.number-sense.multiplying-one-row",
+        "math.number-sense.multiplying-two-rows",
         "math.number-sense.the-abacus"
       ]
     },
