@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:9d0f3f90696257ebe890190114930b8044db2fcf9e092ea2b247dcec56a943f9",
+  "version": "sha256:9148b74a18cd6fe92a562691304d5c03733409b14f7587cfa57a7b89fc9b451b",
   "units": [
     {
       "id": "math.number-sense",
@@ -467,7 +467,9 @@
         "logic-and-circuits.keeping-time.clock-and-flip-flop",
         "logic-and-circuits.keeping-time.register",
         "logic-and-circuits.keeping-time.counter",
-        "logic-and-circuits.keeping-time.build-the-keeping-parts"
+        "logic-and-circuits.keeping-time.build-the-keeping-parts",
+        "logic-and-circuits.keeping-time.machines-with-states",
+        "logic-and-circuits.keeping-time.design-a-state-machine"
       ]
     },
     {

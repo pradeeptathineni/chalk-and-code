@@ -173,7 +173,7 @@ One thing to do today: build the flip-flop again from an empty bench, and say ou
 
 One sentence to keep: build it once, test it, then use it as a block.
 
-The register in this course's machine is eight of your register bits side by side, sharing one In wire and one Clock. The next unit, Memory, lines up sixteen registers and uses a decoder to pick one of them. Then you build a small one from two register bits.
+The register in this course's machine is eight of your register bits side by side, sharing one In wire and one Clock. The next lesson, [Machines with states](./06-machines-with-states.md), puts gates around two flip-flops and gets a traffic light. After that the unit Memory lines up sixteen registers and uses a decoder to pick one of them.
 
 ## Sources and credits
 

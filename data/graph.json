@@ -2657,6 +2657,34 @@
       "href": "tracks/logic-and-circuits/10-keeping-time/05-build-the-keeping-parts"
     },
     {
+      "id": "logic-and-circuits.keeping-time.machines-with-states",
+      "type": "lesson",
+      "label": "Machines with states: a traffic light",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "keeping-time",
+      "summary": "Run a traffic light from two flip-flops and a few gates, and read the table that says where it goes at each tick.",
+      "href": "tracks/logic-and-circuits/10-keeping-time/06-machines-with-states"
+    },
+    {
+      "id": "sim.state-machine",
+      "type": "sim",
+      "label": "state-machine",
+      "href": "sims/state-machine/index.html"
+    },
+    {
+      "id": "logic-and-circuits.keeping-time.design-a-state-machine",
+      "type": "lesson",
+      "label": "Design a state machine: a lock",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "keeping-time",
+      "summary": "Write the state table for a lock that opens on three presses in the right order, test it against every list of presses, and turn it into gates.",
+      "href": "tracks/logic-and-circuits/10-keeping-time/07-design-a-state-machine"
+    },
+    {
       "id": "unit.logic-and-circuits.memory",
       "type": "unit",
       "label": "memory"
@@ -8365,6 +8393,36 @@
     {
       "source": "logic-and-circuits.keeping-time.build-the-keeping-parts",
       "target": "sim.gate-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.machines-with-states",
+      "target": "unit.logic-and-circuits.keeping-time",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.build-the-keeping-parts",
+      "target": "logic-and-circuits.keeping-time.machines-with-states",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.machines-with-states",
+      "target": "sim.state-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.design-a-state-machine",
+      "target": "unit.logic-and-circuits.keeping-time",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.machines-with-states",
+      "target": "logic-and-circuits.keeping-time.design-a-state-machine",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.design-a-state-machine",
+      "target": "sim.state-machine",
       "type": "uses-sim"
     },
     {
