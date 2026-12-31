@@ -1,7 +1,7 @@
 // content/sims/sheet/model.js - A small spreadsheet: cells that hold numbers, words, or formulas that read other cells.
 //
 // A cell's text is a formula when it starts with "=". A formula may use numbers, cell names (B2), + − × ÷ as + - * /,
-// powers as ^, brackets, and SUM, AVERAGE, MIN, MAX, COUNT over a block of cells (A1:A5).
+// powers as ^, parentheses, and SUM, AVERAGE, MIN, MAX, COUNT over a block of cells (A1:A5).
 // Copying a formula down or across moves its cell names with it, which is what makes one formula do a whole column.
 // No drawing here, so it can be tested without a browser (tools/tests/sheet.test.mjs).
 
