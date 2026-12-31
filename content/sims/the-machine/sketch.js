@@ -637,9 +637,15 @@ new p5((p) => {
     let y = s.y + 54;
     p.textSize(13);
     const list = picking ? chosen : last ? last.signals : [];
-    for (const name of list) {
+    for (const [i, name] of list.entries()) {
       const w = p.textWidth(CHIP[name]) + 18;
       if (x + w > s.x + s.w - 10) [x, y] = [s.x + 12, y + 24];
+      // Out of room: say how many are left over instead of drawing past the edge
+      const lastLine = y + 24 + 21 > s.y + s.h - 4;
+      if (y + 21 > s.y + s.h - 4 || (lastLine && i < list.length - 1 && x + w + 70 > s.x + s.w - 10)) {
+        label(`and ${list.length - i} more`, x, y + 11, p.LEFT, 13, Chalk.chalk);
+        break;
+      }
       const kind = SIGNALS[name].kind;
       p.stroke(kind === "out" ? Chalk.yellow : kind === "in" ? Chalk.green : Chalk.blue);
       p.strokeWeight(1.5);

@@ -274,6 +274,13 @@
       ]
     },
     {
+      "id": "logic-and-circuits.the-machine",
+      "title": "The machine (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.the-machine.fetch"
+      ]
+    },
+    {
       "id": "physics.motion",
       "title": "Motion (Physics)",
       "lessons": [
