@@ -795,6 +795,22 @@
       ]
     },
     {
+      "id": "security.when-something-goes-wrong",
+      "title": "When something goes wrong (Security)",
+      "lessons": [
+        "security.when-something-goes-wrong.the-first-hour"
+      ]
+    },
+    {
+      "id": "security.your-safety-plan",
+      "title": "Your safety plan (Security)",
+      "lessons": [
+        "security.your-safety-plan.what-to-protect",
+        "security.your-safety-plan.write-your-plan",
+        "security.your-safety-plan.run-the-drill"
+      ]
+    },
+    {
       "id": "study-skills.learning-that-sticks",
       "title": "Learning that sticks (Study skills)",
       "lessons": [
