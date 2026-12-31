@@ -179,6 +179,8 @@ LOAD 14, ADD 15, STORE 13, OUT, HALT, which is 0001 1110, 0010 1111, 0100 1101, 
 
 One thing to do today: enter the adding program from memory, without looking at the table, and get it to pass.
 
+Keep it: Keep this program, under the simulation, puts your sixteen bytes in your bright notebook, and they are back in memory the next time you open this lesson.
+
 One sentence to keep: a program is a list of instructions, written as bytes, placed in memory from address 0.
 
 Every program so far has run straight down and stopped. In the last lesson of this unit, [Write your own program](./07-write-your-own-program.md), yours will loop and decide.

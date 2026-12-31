@@ -50,17 +50,62 @@ let saved = mode === "challenge" ? startBytes(goalKey) : PROGRAMS[programKey].by
 const kept = asked.get("bytes") || "";
 if (/^[0-9a-f]{32}$/i.test(kept)) saved = kept.match(/../g).map((pair) => parseInt(pair, 16));
 
-// Hands the program in memory to the page that holds this simulation, which may keep it in the learner's notebook.
-// Only words and the address that opens it again are sent. A page that does not keep things ignores the message.
+// Keeping work. Inside a lesson this simulation runs in a frame that can save nothing, so it asks the page with
+// bright's "keep this" messages: { sim: "keep", name, text, state } goes up, and the page answers { sim: "kept" }
+// and, when the lesson opens again, sends { sim: "restore", state } with what was kept. A page that does not keep
+// things ignores the message. Only words and a few short values are sent.
+const inFrame = window.parent !== window;
+function keep(name, text, state) {
+  // nosemgrep: wildcard-postmessage-configuration (a sandboxed frame has no origin to name; nothing private is sent)
+  window.parent.postMessage({ sim: "keep", name, text, state }, "*");
+}
+// The program in memory: its sixteen bytes as words, and as 32 hex digits that put it back exactly
 function keepProgram() {
   const hex = saved.map((byte) => byte.toString(16).padStart(2, "0")).join("");
   const lines = saved.map((byte, row) => `${String(row).padStart(2, " ")}  ${bits(byte >> 4, 4)} ${bits(byte & 15, 4)}  ${readAs(byte)} or ${byte}`);
-  // nosemgrep: wildcard-postmessage-configuration (a sandboxed frame has no origin to name; nothing private is sent)
-  window.parent.postMessage({ sim: "keep", name: "My program for the machine", text: lines.join("\n"), open: `the-machine/index.html?mode=challenge&goal=own&bytes=${hex}` }, "*");
-  said = "Your program was handed to the page to keep. Its sixteen bytes open again exactly as they are now.";
+  keep("My program for the machine", lines.join("\n"), { goal: goalKey, bytes: hex });
+  said = "Handing your program to the page to keep.";
+}
+// The machine as built: which part is in each place, and whether it is connected
+function keepBuild() {
+  const lines = Object.entries(PLACES).map(([key, { name }]) => `${name}: ${build[key] ? `${KINDS[build[key].kind].name}${build[key].wired ? ", connected" : ", not connected"}` : "empty"}`);
+  const code = Object.keys(PLACES).map((key) => (build[key] ? `${key}.${build[key].kind}.${build[key].wired ? 1 : 0}` : `${key}..0`)).join(",");
+  const passed = testBuild(build).filter((r) => r.pass).length;
+  keep("My machine", `${lines.join("\n")}\n\nPrograms it runs: ${passed} of 3`, { build: code });
+  said = "Handing your machine to the page to keep.";
 }
 let build = mode === "build" ? emptyBuild() : null; // which parts are in place (build view only)
 let place = "pc"; // the place chosen in the build view
+
+// What the page says back. It is the only sender listened to, and what it sends is checked before use.
+window.addEventListener("message", (event) => {
+  if (event.source !== window.parent || !event.data || typeof event.data !== "object") return;
+  const { sim, ok, saved: stored, state } = event.data;
+  if (sim === "kept") {
+    said = stored
+      ? "Kept in your notebook. It opens again here just as it is now, and you can add it to your portfolio from the notebook."
+      : ok
+        ? "Nobody is signed in, so it was not saved. Sign in to keep it in your notebook."
+        : "It could not be kept just now. Try again in a moment.";
+    return;
+  }
+  if (sim !== "restore" || !state || typeof state !== "object") return;
+  // A kept program comes back only into the goal it was written for, and only while memory is as the goal left it
+  if (mode === "challenge" && state.goal === goalKey && /^[0-9a-f]{32}$/i.test(String(state.bytes)) && !asked.get("bytes") && saved.join() === startBytes(goalKey).join()) {
+    saved = String(state.bytes).match(/../g).map((pair) => parseInt(pair, 16));
+    startOver();
+    said = "The program you kept is back in memory. Clear memory starts again from nothing.";
+  }
+  // A kept machine comes back only while every place is still empty, and only with parts that fit their places
+  if (mode === "build" && typeof state.build === "string" && state.build.length <= 200 && Object.values(build).every((part) => !part)) {
+    for (const entry of state.build.split(",")) {
+      const [key, kind, wired] = entry.split(".");
+      if (PLACES[key] && KINDS[kind] && fits(kind, key).ok) build[key] = { kind, wired: wired === "1" };
+    }
+    startOver();
+    said = "The machine you kept is back. Test the machine to see what it runs.";
+  }
+});
 let chosen = []; // the signals turned on by the learner in the control view
 let m = fresh();
 let last = null; // what the latest tick did, kept so the picture can go on showing it
@@ -338,6 +383,7 @@ new p5((p) => {
       kindBtns = {};
       for (const [kind, { name }] of Object.entries(KINDS)) kindBtns[kind] = SimKit.button(b, { label: `Put in: ${name}`, onClick: () => putIn(kind) });
       btns = { connect: SimKit.button(b, { label: "Connect to the bus", onClick: connect }), out: SimKit.button(b, { label: "Take it out", onClick: takeOut }), test: SimKit.button(b, { label: "Test the machine", primary: true, onClick: testMachine }) };
+      if (inFrame) SimKit.button(b, { label: "Keep this machine", onClick: keepBuild });
     }
 
     // The byte editor: an address to choose and eight bits to press, big enough for a thumb
@@ -370,7 +416,7 @@ new p5((p) => {
       g.append(label);
       SimKit.button(g, { label: "Check my program", primary: true, onClick: checkProgram });
       SimKit.button(g, { label: "Clear memory", onClick: () => pickGoal(goalKey) });
-      if (window.parent !== window) SimKit.button(g, { label: "Keep this program", onClick: keepProgram });
+      if (inFrame) SimKit.button(g, { label: "Keep this program", onClick: keepProgram });
     }
 
     // Buttons that drive the clock

@@ -222,6 +222,8 @@ Two, and both are numbers. Put 3 at address 14 (0000 0011) so the loop adds 3 ea
 
 One thing to do today: write a program nobody asked for. Decide what it should show, and get it to pass under My own idea.
 
+Keep it: when your program passes, press Keep this program. It goes into your bright notebook as sixteen bytes that open and run again here, and from the notebook one press puts it in your portfolio. Write the line that goes with it yourself: "I can write a program in binary that ..."
+
 One sentence to keep: plan it, turn it into bytes, test it, and fix the first thing that goes wrong.
 
 You started this course with true and false. You have now built gates from switches, an adder from gates, memory from latches, a computer from all of them, and a program for that computer in its own language. Every computer you will ever use works on this plan, with more bits, more memory, and a faster clock.
