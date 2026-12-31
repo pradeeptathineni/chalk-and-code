@@ -64,9 +64,7 @@ $$3\frac{2}{5} = \frac{15 + 2}{5} = \frac{17}{5}$$
 
 **Which one to use.** A mixed number tells you the size at a glance, so people measure with it. One fraction is easier to calculate with, as you'll see when you multiply.
 
-## A real tool: the inch ruler
-
-A ruler marked in inches is a number line you can hold. Each inch is cut in half by the longest mark between the numbers. Shorter marks cut it into quarters, and shorter ones still into eighths. Many rulers go on to sixteenths.
+**A real tool: the inch ruler.** A ruler marked in inches is a number line you can hold. Each inch is cut in half by the longest mark between the numbers. Shorter marks cut it into quarters, and shorter ones still into eighths. Many rulers go on to sixteenths.
 
 To read a length, count the whole inches, then count eighths past the last whole inch. A pencil that ends on the fifth eighth mark after 6 is $6\frac{5}{8}$ inches long. If the end lands on a quarter mark, use the simpler name: 2 eighths past 6 is $6\frac{1}{4}$.
 
