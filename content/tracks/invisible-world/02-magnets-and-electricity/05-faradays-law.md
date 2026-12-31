@@ -152,7 +152,7 @@ About 216 mV. The flux changes four times as fast, so the voltage is four times 
 
 ## Where this is used
 
-Every power station spins magnets past coils, or coils past magnets, to make the flux change again and again. So does the generator on a bicycle and the one in a wind turbine. A guitar pickup is a coil around a magnet: the steel string shakes the field and a small voltage copies the string's motion. A wireless phone charger changes the field through a coil in the phone thousands of times a second. And a radio antenna works because a radio wave is a changing field arriving from far away.
+Most power stations spin magnets past coils, or coils past magnets, to make the flux change again and again. Solar panels are the exception. So does the generator on a bicycle and the one in a wind turbine. A guitar pickup is a coil around a magnet: the steel string shakes the field and a small voltage copies the string's motion. A wireless phone charger changes the field through a coil in the phone thousands of times a second. And a radio antenna works because a radio wave is a changing field arriving from far away.
 
 **Stay safe:** this experiment is safe with a small magnet and a coil of thin wire. Strong magnets snap together hard enough to pinch skin and chip. Keep them away from phones, cards, and anyone with a pacemaker.
 
