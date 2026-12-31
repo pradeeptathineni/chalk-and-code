@@ -11,6 +11,7 @@ sims: [safety-plan]
 sources:
   - { title: "FBI IC3, Criminals Use Generative Artificial Intelligence to Facilitate Financial Fraud (PSA, December 3, 2024)", url: "https://www.ic3.gov/PSA/2024/PSA241203", license: "public domain (US government work)", use: reference }
   - { title: "FBI IC3, Senior US Officials Impersonated in Malicious Messaging Campaign (PSA, May 15, 2025)", url: "https://www.ic3.gov/PSA/2025/PSA250515", license: "public domain (US government work)", use: reference }
+  - { title: "National Center for Missing & Exploited Children, CyberTipline", url: "https://www.cybertipline.org/", license: "reference only", use: reference }
   - { title: "FTC, ReportFraud.ftc.gov", url: "https://reportfraud.ftc.gov/", license: "public domain (US government work)", use: reference }
 audience: ["grades 6\u201312", "adults", "small teams"]
 defaultView: learn
@@ -65,8 +66,11 @@ A real brother with a real emergency will still be there after a thirty-second c
 
 - It is not your fault, and you are not in trouble.
 - Don't pay and don't send anything more. Paying brings more demands.
-- Keep the messages. Don't delete them.
-- Tell an adult you trust today. Report it in the app, and in the US to the FBI at ic3.gov.
+- Stop replying and block the sender. Don't delete the messages or your own profile: they are the evidence.
+- Tell an adult you trust today.
+- If you're under 18 in the US, report it to the National Center for Missing & Exploited Children at CyberTipline.org, or call 1-800-843-5678. You can do this yourself, without an adult. Adults report to the FBI at ic3.gov.
+- Report the picture in the app it is on. US platforms must take down a reported intimate picture, fakes included, within 48 hours.
+- If it ever feels hopeless, in the US call or text 988, at any hour. This can be fixed, and people get through it.
 
 And never make one of someone else. Making or sharing a fake sexual image of a real person is a crime in many places, also when the person who makes it is a child.
 
@@ -137,11 +141,11 @@ One agreed face to face, that nobody could find online, and that is never typed 
 
 </details>
 
-4. Someone threatens to share a fake picture of you unless you pay. What are the first two things you do?
+4. Someone threatens to share a fake picture of you unless you pay. What do you do?
 
 <details><summary>Answer</summary>
 
-Don't pay, and tell an adult you trust today. Keep the messages and report it.
+Don't pay. Stop replying and block the sender without deleting anything. Tell an adult you trust today, and report it: under 18 in the US, to CyberTipline.org or 1-800-843-5678.
 
 </details>
 
@@ -177,4 +181,4 @@ No payment on one person's say-so. The manager checks with a second person by a 
 
 ## Sources and credits
 
-The code word, the call back, and the signs of a fake follow the FBI's public service announcements of December 3, 2024 and May 15, 2025 (checked December 31, 2026). The calls and people are made up. See [Credits](../../../credits.md).
+The code word, the call back, and the signs of a fake follow the FBI's public service announcements of December 3, 2024 and May 15, 2025 (checked December 31, 2026). The steps for a fake picture used as a threat follow the National Center for Missing & Exploited Children. The calls and people are made up. See [Credits](../../../credits.md).

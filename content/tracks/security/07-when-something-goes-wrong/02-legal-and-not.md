@@ -33,13 +33,13 @@ Was anything broken? Was anything stolen? Was it allowed?
 
 "It only counts if I break something, steal something, or mean harm. Just looking is fine, and so is a prank."
 
-It feels right because nothing is missing afterwards. But think of a house. Walking in through an unlocked door and looking around is still walking into someone else's house. With computers and accounts the law works the same way: it asks whether you were allowed in. It doesn't ask what you did there, and it doesn't ask how easy it was.
+It feels right because nothing is missing afterward. But think of a house. Walking in through an unlocked door and looking around is still walking into someone else's house. With computers and accounts the law works the same way: it asks whether you were allowed in. You don't have to break or steal anything for it to count, and it doesn't matter how easy it was. What you do inside can make it worse.
 
 ## The idea
 
 **The question is always: is it mine, or do I have the owner's clear permission? If not, don't, however easy it is and whatever the reason.**
 
-In the US the main law is the Computer Fraud and Abuse Act. It forbids getting into a computer or an account **without authorization**, or going further than you were allowed. Most countries have a law much like it. Schools and workplaces add their own rules on top, and those can be stricter.
+In the US the main law is the Computer Fraud and Abuse Act. It forbids getting into a computer or an account **without authorization**, or getting into parts you weren't allowed into. Most countries have a law much like it. Schools and workplaces add their own rules on top, and those can be stricter.
 
 Three things people get wrong:
 
@@ -48,6 +48,8 @@ Three things people get wrong:
 - **Knowing a password isn't permission.** If a friend once told you theirs, that covered that one time.
 
 **Sorted:**
+
+Not everything on the right is a federal crime. Some break state law, and some break a school's or a site's rules. None of them is allowed.
 
 | Allowed | Not allowed |
 |---|---|
@@ -88,15 +90,15 @@ Numbers 1, 3, and 5 are yours or have permission. Numbers 2, 4, and 6 are neithe
 
 ## Worked example
 
-Noor (made up) is looking at her grades on the school portal. The address ends in `student=2041`. She changes the last digit out of curiosity, and another student's grades appear.
+Noor (made up) is looking at her grades on the school portal. She opens an old link from her saved pages, and it shows another student's grades. The address ends in `student=2014`. Hers ends in `2041`: the saved link had two digits swapped.
 
-1. She stops. She doesn't try other numbers to see how many it works for.
+1. She stops. She doesn't try other numbers to see whether it works for them too.
 2. She doesn't take a screenshot of the other student's grades.
-3. She tells her homeroom teacher that afternoon: "If you change the number at the end of the address, you see someone else's grades. I saw one by accident and stopped."
+3. She tells her homeroom teacher that afternoon: "A wrong number at the end of the address shows someone else's grades. I saw one by accident and stopped."
 4. The teacher passes it to the school's IT staff, who fix it that week.
 5. Noor tells no one else until it is fixed.
 
-Changing one digit by accident and reporting it is what a careful person does. Going through every number, saving what she found, or posting about it would have crossed the line, and would have hurt her classmates.
+Landing on the wrong page by accident and reporting it is what a careful person does. Trying even one more number on purpose, saving what she found, or posting about it would have crossed the line, and would have hurt her classmates.
 
 ## Your turn (faded example)
 
@@ -128,7 +130,7 @@ Is it mine, or do I have the owner's clear permission?
 
 <details><summary>Answer</summary>
 
-Yes. Getting in without permission is the offense. What was done afterwards doesn't change that.
+Yes. Getting in without permission is the offense. What was done afterward can only make it worse.
 
 </details>
 
