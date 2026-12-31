@@ -76,7 +76,7 @@ A wire can break inside its plastic cover, where nothing shows. The motor stops,
 
 **With the power off, use continuity.** The meter sends a tiny current of its own between the probes and beeps if it comes back. If it shows OL, for "open loop", there is no path. Check the middle of the stretch first. One reading tells you which half the break is in, the next reading halves that half, and so on. Six pieces of the loop lie past the switch, and three readings are enough for any of them.
 
-## Before you use a real meter
+### Before you use a real meter
 
 - The bench runs from a 9 V battery, which is safe to touch and to probe. **Never put meter probes into a wall socket** or into anything plugged into one.
 - Use continuity only with the power off and the battery disconnected.
