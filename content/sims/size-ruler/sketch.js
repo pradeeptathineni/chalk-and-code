@@ -79,7 +79,9 @@ new p5((p) => {
     const label = (i, color, up) => {
       const [name, size] = THINGS[i], x = X(size);
       p.noStroke(); p.fill(color); p.textSize(14); p.textAlign(x > p.width / 2 ? p.RIGHT : p.LEFT, p.BOTTOM);
-      p.text(`${name}: ${sci(size)} m`, x + (x > p.width / 2 ? 4 : -4), y - 30 - up * p.lineOf(20));
+      // On a phone the name and the size take a line each, so a long name never wraps into the label beside it
+      const lines = p.width < 520 ? [name, `${sci(size)} m`] : [`${name}: ${sci(size)} m`], step = p.lineOf(18);
+      lines.forEach((line, k) => p.text(line, x + (x > p.width / 2 ? 4 : -4), y - 30 - (up * lines.length + lines.length - 1 - k) * step));
     };
     if (pick.value() !== other.value()) label(other.value(), Chalk.pink, 1);
     label(pick.value(), Chalk.yellow, 0);

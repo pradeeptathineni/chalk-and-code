@@ -116,17 +116,17 @@ new p5((p) => {
     // Lay the rectangles side by side, all drawn with the same size of counter
     const gap = 1.5, widths = list.map(([a]) => a), total = widths.reduce((s, a) => s + a + gap, -gap);
     const tall = list[0][1];
-    const size = Math.min((p.width - 2 * m) / total, (p.height - 2 * m - 40) / tall, 26);
-    // Names sit on one line under all the rectangles, and on two lines in turn when the rectangles are too narrow for them
+    const size = Math.min((p.width - 2 * m) / total, (p.height - 2 * m - 56) / tall, 26);
+    // Names sit on one line under all the rectangles, and on three lines in turn when the rectangles are too narrow for them
     const narrow = list.length > 1 && list.some(([a], i) => i + 1 < list.length && ((a + list[i + 1][0]) / 2 + gap) * size < 58);
-    const base = (p.height - 40 + tall * size) / 2 + 6;
+    const base = (p.height - 56 + tall * size) / 2 + 6;
     let x = (p.width - total * size) / 2;
     list.forEach(([a, b], i) => {
-      const y = (p.height - 40 + tall * size) / 2 - b * size;
+      const y = (p.height - 56 + tall * size) / 2 - b * size;
       p.noStroke(); p.fill(list.length === 1 ? Chalk.yellow : [Chalk.blue, Chalk.green, Chalk.pink, Chalk.yellow][i % 4]);
       for (let c = 0; c < a; c++) for (let r = 0; r < b; r++) p.circle(x + (c + 0.5) * size, y + (r + 0.5) * size, Math.max(2, size * 0.76));
       p.fill(Chalk.chalk); p.textSize(13); p.textAlign(p.CENTER, p.TOP);
-      p.text(`${a} × ${b}`, x + (a * size) / 2, base + (narrow && i % 2 ? 16 : 0));
+      p.text(`${a} × ${b}`, x + (a * size) / 2, base + (narrow ? (i % 3) * 16 : 0));
       x += (a + gap) * size;
     });
   }

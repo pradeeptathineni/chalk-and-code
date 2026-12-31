@@ -56,8 +56,15 @@ new p5((p) => {
     for (let i = -wide; i <= wide; i++) { p.stroke(i === 0 ? Chalk.chalk : Chalk.grid); p.line(X(i), 0, X(i), p.height); }
     for (let j = -span; j <= span; j++) { p.stroke(j === 0 ? Chalk.chalk : Chalk.grid); p.line(0, Y(j), p.width, Y(j)); }
     p.noStroke(); p.fill(Chalk.dim); p.textSize(11);
-    p.textAlign(p.CENTER, p.TOP); for (let i = -wide + 1; i < wide; i++) if (i % 2 === 0 && i) p.text(num(i), X(i), Y(0) + 3);
-    p.textAlign(p.RIGHT, p.CENTER); for (let j = -span + 1; j < span; j++) if (j % 2 === 0 && j) p.text(num(j), X(0) - 4, Y(j));
+    // A number on an axis gives way where the crossing's label will sit (or where it is moved in to at an edge)
+    const meet = crossing(), shown = meet && Math.abs(meet.x) <= wide && Math.abs(meet.y) <= span;
+    p.textSize(14);
+    const labelWide = shown ? p.textWidth(`(${num(meet.x)}, ${num(meet.y)})`) : 0;
+    const labelLeft = shown ? Math.min(X(meet.x) + 9, p.width - 4 - labelWide) : 0;
+    const taken = (x, y) => shown && x > labelLeft - 14 && x < labelLeft + labelWide + 14 && y > Y(meet.y) - 32 && y < Y(meet.y) + 4;
+    p.textSize(11);
+    p.textAlign(p.CENTER, p.TOP); for (let i = -wide + 1; i < wide; i++) if (i % 2 === 0 && i && !taken(X(i), Y(0) + 9)) p.text(num(i), X(i), Y(0) + 3);
+    p.textAlign(p.RIGHT, p.CENTER); for (let j = -span + 1; j < span; j++) if (j % 2 === 0 && j && !taken(X(0) - 9, Y(j))) p.text(num(j), X(0) - 4, Y(j));
     const line = (m, b, color, dashed) => {
       p.stroke(color); p.strokeWeight(3);
       if (dashed) p.drawingContext.setLineDash([10, 10]);

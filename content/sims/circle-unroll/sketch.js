@@ -141,7 +141,8 @@ new p5((p) => {
     } else if (s === 0) {
       p.stroke(Chalk.yellow); p.strokeWeight(2);
       p.line(cx, cy, cx + r, cy);
-      p.noStroke(); p.fill(Chalk.yellow); p.textAlign(p.CENTER, p.BOTTOM);
+      // The board's own color reads on the blue and green slices in either theme
+      p.noStroke(); p.fill(Chalk.board); p.textAlign(p.CENTER, p.BOTTOM);
       p.text("r", cx + r / 2, cy - 4);
     }
   }
