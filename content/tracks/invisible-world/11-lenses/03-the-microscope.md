@@ -119,7 +119,8 @@ The first lens's. It is a real image, where light comes together. The eyepiece's
 
 ## Where this goes next
 
-- The first thing a microscope settled about atoms is a speck that won't keep still: see [Everything is jiggling](../08-heat-and-atoms/01-jiggling-particles.md)
+- The same two lenses, pointed at the sky: [The telescope](./04-the-telescope.md)
+- A microscope can't show an atom, but it showed the thing that settled them: [How do we know atoms are there?](../08-heat-and-atoms/04-how-we-know-atoms.md)
 - You will use a microscope in the final project, [The evidence file](../13-the-evidence-file/index.md)
 
 ## Sources and credits

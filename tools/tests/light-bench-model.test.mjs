@@ -49,6 +49,24 @@ test("two lenses multiply", () => {
   near(m.times, -20);
 });
 
+test("a telescope magnifies by the front lens's focal length over the eyepiece's, and gathers light by area", () => {
+  const scope = L.telescope(60, 5);
+  near(scope.times, 12);
+  near(scope.length, 65);
+  near(L.bucket(7), 100);
+  near(L.bucket(14), 400);
+  near(L.bucket(0.7), 1);
+});
+
+test("rays that arrive side by side leave the eyepiece side by side, slanting more by the magnification", () => {
+  for (const [front, eye] of [[60, 5], [100, 2], [20, 10]]) {
+    const leaving = [3, 0, -3].map((y) => L.turn(L.carry(L.turn({ y, slope: -0.02 }, front), front + eye), eye).slope);
+    for (const slope of leaving) near(slope, 0.02 * (front / eye), 1e-9);
+    // and all three cross the same point one focal length behind the front lens
+    for (const y of [3, 0, -3]) near(L.carry(L.turn({ y, slope: -0.02 }, front), front).y, -0.02 * front, 1e-9);
+  }
+});
+
 test("how much bigger a thing looks through a magnifier follows the rule of thumb, not the image's height", () => {
   near(L.looks(9.5), 2.63);
   near(L.magnifier(10), 2.5);

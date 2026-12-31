@@ -42,7 +42,7 @@ Each instrument in the kit changes one thing your senses miss into one your sens
 | Unseen thing | Instrument | What it turns it into | Where it came up |
 |---|---|---|---|
 | Radiation | Geiger counter | clicks you can count | [Living with radiation](../10-radioactivity/03-living-with-radiation.md) |
-| Which gas is glowing | Spectroscope | bright lines at fixed places | [Why things have color](../09-colour-and-seeing/03-why-things-have-colour.md) |
+| Which gas is glowing | Spectroscope | bright lines at fixed places | [The spectroscope](../11-lenses/05-the-spectroscope.md) |
 | Sound above 20 kHz | Ultrasonic microphone | a peak on a chart | [Ultrasound](../06-sound-you-cant-hear/02-ultrasound.md) |
 | Warmth left behind | Thermal camera | a temperature and a color | [Hot and cold](../08-heat-and-atoms/02-temperature-and-heat.md) |
 | Living things too small to see | Microscope | shapes that swim | [Everything is jiggling](../08-heat-and-atoms/01-jiggling-particles.md) |

@@ -7,7 +7,7 @@ tags: [states-of-matter, melting, boiling, evaporation]
 track: invisible-world
 unit: heat-and-atoms
 prerequisites: [invisible-world.heat-and-atoms.temperature-and-heat]
-sims: [states-of-matter]
+sims: [melt-and-boil, states-of-matter]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 13 (Temperature, Kinetic Theory, and the Gas Laws) and 14 (Heat and Heat Transfer Methods)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["grades 4–8"]
@@ -48,18 +48,24 @@ Particles **jiggle** (more when hotter) and **stick** to their neighbors (a litt
 
 **Why ice floats.** Water is unusual. As it freezes, its molecules lock into an open, six-sided pattern with lots of empty space (the same six sides you see in every snowflake), so ice takes up about **9% more room** than the water it came from. Bigger but the same weight means lighter for its size, so it floats. That's why lakes freeze from the top down, keeping fish alive underneath, and why a full water bottle left in the freezer can burst.
 
-While a solid is melting, its temperature stays the same, because the heat goes into breaking the particles out of their pattern.
+**The thermometer stops.** While a solid is melting, its temperature stays the same, because the heat goes into breaking the particles out of their pattern and none into making them faster. The same happens while a liquid boils. Ice and water together are at 0 °C until the last of the ice is gone, and boiling water stays at 100 °C however hard you heat it. Boiling takes much more heat than melting: about 334 joules to melt a gram of ice, and about 2,260 to boil a gram of water away, because the particles have to be pulled right apart.
 
 ## Play with it
 
-[![Solid, liquid, gas simulation](../../../sims/states-of-matter/preview.png)](../../../sims/states-of-matter/index.html)
+[![Melt and boil simulation](../../../sims/melt-and-boil/preview.png)](../../../sims/melt-and-boil/index.html)
 
-Open the sim: [Solid, liquid, gas](../../../sims/states-of-matter/index.html)
+Open the sim: [Melt and boil](../../../sims/melt-and-boil/index.html)
+
+The pot holds ice at −20 °C on a heater that gives out heat at a steady rate. Heat is counted in joules. A joule is a small amount of energy: lifting an apple one meter takes about one.
 
 Try this:
-1. Press **Melt it** and watch the neat pattern fall apart. Is there a moment when part is solid and part is liquid?
-2. Press **Boil it**. Watch the "Particles flying free" number climb.
-3. Now set the heat just below boiling and watch the surface. Do any particles escape anyway? Which ones: slow or fast?
+1. Watch the thermometer as the ice warms. What does it do when it reaches 0 °C? Is the heater still on?
+2. While the thermometer holds still, look at the close-up. What is changing, if the temperature is not?
+3. Let it run until the water is boiling. Tick **Run 4 times faster** if you like. On the graph, compare the flat stretch at 0 °C with the flat stretch at 100 °C. Which takes more heat, melting the ice or boiling the water away?
+4. When it is all steam, slide **Heater** below zero to take heat out. Does the steam turn back to water at the same temperature the water boiled at?
+5. Press **Start again** and set **Amount in the pot** to 200 g. Do the flat stretches come at the same temperatures? Do they take the same amount of heat?
+
+One thing this pot can't show is a liquid losing particles below its boiling point. For that, open [Solid, liquid, gas](../../../sims/states-of-matter/index.html), set the heat just below boiling, and watch the surface. Which particles escape: slow ones or fast ones?
 
 ## Worked example
 
@@ -118,6 +124,7 @@ When the water inside freezes, it expands by about 9%. The pipe can't stretch th
 
 ## Where this goes next
 
+- Nobody has seen these particles through a microscope. So how does anyone know? [How do we know atoms are there?](./04-how-we-know-atoms.md)
 - [Air and pressure](../07-air-and-pressure/index.md), for what gas particles do to the walls around them
 
 ## Sources and credits
