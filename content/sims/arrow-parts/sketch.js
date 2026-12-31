@@ -14,7 +14,7 @@ function describe() {
   readouts.set("y", `${set.length.toFixed(1)} × ${signed(A.sine(set.degrees), 3)} = ${signed(one.up)}`);
   if (set.second) {
     const sum = A.add([{ length: set.length, degrees: set.degrees }, { length: set.length2, degrees: set.degrees2 }]);
-    readouts.set("t", `${signed(sum.across)} across, ${signed(sum.up)} up: length ${sum.length.toFixed(2)} at ${sum.degrees.toFixed(0)}°`);
+    readouts.set("t", `${signed(sum.across)} across, ${signed(sum.up)} up: length ${sum.length.toFixed(2)}${sum.length < 0.005 ? ": the arrows cancel" : ` at ${sum.degrees.toFixed(0)}°`}`);
   } else readouts.set("t", "–");
 }
 

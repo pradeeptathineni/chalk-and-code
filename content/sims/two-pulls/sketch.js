@@ -57,9 +57,11 @@ new p5((p) => {
     } });
     const controls = document.getElementById("controls");
     const sliders = {};
-    sliders.a = SimKit.slider(controls, { label: "Mass of A, in Earths", min: 0.5, max: 5, step: 0.5, value: set.a, digits: 1, onChange: (n) => { set.a = n; changed(); } });
-    sliders.b = SimKit.slider(controls, { label: "Mass of B, in Moons", min: 0.5, max: 10, step: 0.5, value: set.b, digits: 1, onChange: (n) => { set.b = n; changed(); } });
-    sliders.far = SimKit.slider(controls, { label: "Centers apart, in thousand km", min: 96, max: 768, step: 96, value: set.far, digits: 0, onChange: (n) => { set.far = n; changed(); } });
+    // What the picture holds now, so the words never describe a setting that has gone
+    const told = () => (set.a === 1 && set.b === 1 && set.far === 384 ? "A is the Earth and B is the Moon, 384 thousand kilometers apart, as they really are." : `A has ${set.a} times the Earth's mass and B has ${set.b} times the Moon's, ${set.far} thousand kilometers apart.`);
+    sliders.a = SimKit.slider(controls, { label: "Mass of A, in Earths", min: 0.5, max: 5, step: 0.5, value: set.a, digits: 1, onChange: (n) => { set.a = n; changed(told()); } });
+    sliders.b = SimKit.slider(controls, { label: "Mass of B, in Moons", min: 0.5, max: 10, step: 0.5, value: set.b, digits: 1, onChange: (n) => { set.b = n; changed(told()); } });
+    sliders.far = SimKit.slider(controls, { label: "Centers apart, in thousand km", min: 96, max: 768, step: 96, value: set.far, digits: 0, onChange: (n) => { set.far = n; changed(told()); } });
     SimKit.checkbox(controls, { label: "Show what the pull does to each", checked: false, onChange: (on) => {
       set.effect = on;
       changed(on ? "The short green arrows show how quickly each body's motion changes. The pulls are equal. The effects are not." : "");

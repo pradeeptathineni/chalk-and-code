@@ -31,11 +31,11 @@ Here is a second puzzle to keep in mind. Astronauts in the space station float. 
 
 ## The common wrong idea
 
-"There is no gravity in space."
+"Twice as far away, so half the pull."
 
-It feels right because astronauts float.
+It feels right because that is how sharing usually goes: double one thing and the other halves.
 
-But at the height of the space station, gravity is nearly nine tenths as strong as on the ground. If it weren't, the station would fly off in a straight line, as you saw in [Orbits](./02-orbits.md) with gravity switched off. Astronauts float because they and the station are falling together, all the time, around the Earth. Standing on a scale in a falling lift, you'd read zero too.
+But gravity reaches out in every direction at once. Picture it spread over a sphere around the mass. A sphere twice as wide has four times the surface, so the same reach is spread four times as thin. Twice as far, the pull is a quarter. Three times as far, a ninth. That is why the pull fades fast at first and then lingers: it never quite runs out, and the 400 km to the space station turns out to be hardly any distance at all.
 
 ## The idea
 
@@ -94,7 +94,7 @@ That is about a sixth of Earth's, as the astronauts found. The mass alone would 
 
 $$\left(\frac{6{,}371}{6{,}771}\right)^2 \approx 0.885$$
 
-Gravity there is about 89 percent of its strength on the ground.
+Gravity there is about 89 percent of its strength on the ground. Without it the station would leave in a straight line, as the ball did in [Going in circles](../07-two-directions/02-going-in-circles.md) when the string was cut. Astronauts float because they and the station are falling together, all the time, around the Earth. Standing on a scale in a falling elevator, you'd read zero too.
 
 ## Your turn (faded example)
 
@@ -140,7 +140,7 @@ Exactly as hard: $1.98 \times 10^{20}$ N. Forces come in equal pairs. The Earth 
 
 <details><summary>Answer</summary>
 
-$G$ is tiny. Even a 10,000 kg truck a meter away pulls a 50 kg person with about 0.00003 N, far less than the weight of an eyelash.
+$G$ is tiny. Even a 10,000 kg truck a meter away pulls a 50 kg person with about 0.00003 N. That is the weight of a few milligrams, far too little to feel.
 
 </details>
 

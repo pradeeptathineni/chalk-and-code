@@ -84,7 +84,7 @@ new p5((p) => {
     SimKit.button(go, { label: "Clear the table", onClick: () => { book = []; describe(); say("Table cleared."); } });
     const controls = document.getElementById("controls");
     SimKit.slider(controls, { label: "Ramp length", min: 1, max: 5, step: 0.5, value: set.length, unit: "m", digits: 1, onChange: (n) => { set.length = n; changed(n === 1 ? "No ramp: a straight lift of 1 m." : `A ramp ${n.toFixed(1)} m long.`); } });
-    SimKit.slider(controls, { label: "Mass of the crate", min: 5, max: 50, step: 5, value: set.mass, unit: "kg", digits: 0, onChange: (n) => { set.mass = n; changed(`A crate of ${n} kg weighs ${Wk.weight(n).toFixed(0)} N.`); } });
+    SimKit.slider(controls, { label: "Mass of the crate", min: 5, max: 60, step: 5, value: set.mass, unit: "kg", digits: 0, onChange: (n) => { set.mass = n; changed(`A crate of ${n} kg weighs ${Wk.weight(n).toFixed(0)} N.`); } });
     SimKit.slider(controls, { label: "Time taken", min: 1, max: 20, step: 1, value: set.seconds, unit: "s", digits: 0, onChange: (n) => { set.seconds = n; changed(`The pull will take ${n} s.`); } });
     SimKit.checkbox(controls, { label: "Rough ramp", onChange: (on) => { set.rough = on; changed(on ? "The ramp is rough now: friction pulls back along it." : "The ramp is smooth again, on rollers."); } });
     window.addEventListener("chalk-theme-change", () => p.redraw());

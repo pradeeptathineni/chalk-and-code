@@ -27,7 +27,7 @@ Same coin, same ruler. The edge of the coin falls *between* two marks, and every
 
 Now suppose you need that last digit. A machinist making a part that must slide into a hole needs it. So does a doctor measuring a growth on a scan, and so will you in the last unit of this course. How would you get it?
 
-The obvious answer is a ruler with ten times as many marks. Try drawing ten lines inside one millimeter and you'll see the trouble: they blur into a gray band. For about two hundred years after good rulers existed, nobody had a better idea.
+The obvious answer is a ruler with ten times as many marks. Try drawing ten lines inside one millimeter and you'll see the trouble: they blur into a gray band.
 
 ## The common wrong idea
 
@@ -75,7 +75,7 @@ Then measure a real coin with a real ruler three times: once looking from the le
 A coin sits in the jaws. On the main scale, the sliding scale's zero has passed 23 but not reached 24.
 
 1. Whole millimeters: **23**.
-2. Look along the sliding scale. Line 7 is a hair to the left of the main line above it. Line 9 is a hair to the right of its main line. Line 8 sits exactly under one.
+2. Look along the sliding scale. Line 7 is a hair to the right of the main line above it. Line 9 is a hair to the left of its main line. Line 8 sits exactly under one.
 3. Tenths: **8**.
 
 The coin is 23.8 mm wide.

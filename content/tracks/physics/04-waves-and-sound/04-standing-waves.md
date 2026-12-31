@@ -41,7 +41,7 @@ Write down a guess before you go on. Then find one more rate that does it.
 
 It feels right because effort usually buys results.
 
-But the hand never moved more than 3 cm, and the string swung ten times that. The size came from *when* the pushes arrived, not how big they were. Push a child on a swing at the wrong moments and you get nowhere, however hard you push. Small pushes in step with the swing build it up and up.
+But the hand never moved more than 3 cm, and the string swung several times that far. The size came from *when* the pushes arrived, not how big they were. Push a child on a swing at the wrong moments and you get nowhere, however hard you push. Small pushes in step with the swing build it up and up.
 
 ## The idea
 
@@ -156,7 +156,7 @@ The microwaves reflect off the metal walls and form standing waves, with antinod
 
 <details><summary>Answer</summary>
 
-1. A wave travelling one way and its own reflection travelling back.
+1. A wave traveling one way and its own reflection traveling back.
 2. A place on a standing wave that never moves.
 3. Only at those rates does the returning wave arrive in step with the next push, so only then does the motion build.
 
@@ -168,7 +168,6 @@ Write in your notebook the three rates you found for the string held at both end
 
 ## Where this goes next
 
-- [Echoes: timing sound](./03-echoes.md), for one reflection at a time
 - [Tuning](../../invisible-world/03-waves/05-tuning.md), where a circuit picks one radio station the way a string picks its notes
 
 ## Sources and credits
