@@ -10,14 +10,19 @@
   // "echo 'a b' > f" becomes ["echo", "a b", ">", "f"]
   function words(text) {
     const out = [];
-    let word = "", quote = "", open = false;
+    let word = "", quote = "", open = false, arrow = false;
+    const end = () => { if (word || open) out.push(word); word = ""; open = false; };
     for (const ch of text) {
+      const after = arrow;
+      arrow = false;
       if (quote) { if (ch === quote) quote = ""; else word += ch; }
       else if (ch === '"' || ch === "'") { quote = ch; open = true; }
-      else if (ch === " " || ch === "\t") { if (word || open) out.push(word); word = ""; open = false; }
+      else if (ch === " " || ch === "\t") end();
+      // > and >> send output to a file, with or without spaces around them
+      else if (ch === ">") { end(); if (after) out[out.length - 1] = ">>"; else out.push(">"); arrow = true; }
       else word += ch;
     }
-    if (word || open) out.push(word);
+    end();
     return out;
   }
 
@@ -89,7 +94,7 @@
     help() {
       return ["pwd                 where am I?", "ls                  what is here? (ls -a also shows names that start with a dot)", "cd folder           go into a folder (cd .. goes up one, cd ~ goes home)", "mkdir name          make a folder",
         "cat file            show what is in a file", "echo words > file   put words in a file (>> adds to the end)", "touch file          make an empty file", "cp from to          copy a file", "mv from to          move or rename",
-        "rm file             delete a file. There is no bin to get it back from", "edit file           open a file in a small editor", "python3 file.py     run a Python program", "python3 -m pytest file.py   run its tests",
+        "rm file             delete a file. There is no trash to get it back from", "edit file           open a file in a small editor", "python3 file.py     run a Python program", "python3 -m pytest file.py   run its tests",
         "git init | status | add | commit -m \"...\" | log | diff | restore", "history             the commands so far", "clear               wipe the screen"].map((t) => line(t));
     }
     pwd() { return [line(this.where())]; }

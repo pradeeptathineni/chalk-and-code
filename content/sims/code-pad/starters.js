@@ -320,7 +320,7 @@ print(average(rows, "high"))
 
 def find(items, target):
     # Gives the position of target in a sorted list, or -1.
-    global looks
+    global looks  # lets this function change the counter made outside it
     looks = 0
     for i in range(len(items)):
         looks += 1
@@ -385,9 +385,9 @@ print(scores)
     return int(text)
 
 
-def share(sweets, children):
-    # How many sweets each child gets, or 0 when there are no children.
-    return sweets // children
+def share(candies, children):
+    # How many candies each child gets, or 0 when there are no children.
+    return candies // children
 
 
 print(to_number("12"))
@@ -423,16 +423,17 @@ def test_ordinary_leap_year():
 print(is_leap(2024))
 `,
     checks: [
-      { say: "There are at least four tests.", has: "(^def test_\\w+\\s*\\([\\s\\S]*){4}" },
+      { say: "There are at least four tests, and each one starts with an assert.", has: "(^def test_\\w+\\s*\\([^\\n]*\\n(\\s*#[^\\n]*\\n)*\\s+assert\\b[\\s\\S]*){4}" },
       { say: "is_leap(1900) gives False.", call: "is_leap", args: [1900], want: false },
       { say: "is_leap(2000) gives True.", call: "is_leap", args: [2000], want: true },
-      { say: "is_leap(2023) gives False, and is_leap(2024) gives True.", call: "is_leap", args: [2023], want: false },
+      { say: "is_leap(2023) gives False.", call: "is_leap", args: [2023], want: false },
+      { say: "is_leap(2024) gives True.", call: "is_leap", args: [2024], want: true },
       { say: "Every test passes.", tests: true },
     ],
     done: "A test caught a bug that one passing test hid. From now on the tests stand guard every time you change the function.",
   },
   debug: {
-    title: "Code pad: hunt two bugs",
+    title: "Code pad: hunt three bugs",
     task: "No error, but two wrong answers and three bugs. Step through with a short sentence, find each one, and fix it.",
     code: `def longest_word(sentence):
     longest = ""
@@ -475,11 +476,14 @@ pen.forward(120)
 pen.left(90)
 pen.forward(120)
 pen.left(90)
+
+# Your lines go above this one. On a computer it keeps the window open.
+turtle.done()
 `,
     checks: [
       { say: "The square has four sides.", drawn: { lines: 4, most: 4 } },
       { say: "The pen ends where it began.", drawn: { closed: true } },
-      { say: "It uses a loop.", has: "^for \\w+ in range\\(" },
+      { say: "It uses a loop.", has: "^(for \\w+ in |while )" },
       { say: "The square is filled in.", drawn: { fills: 1 } },
     ],
     done: "Forward, turn, repeat. Every shape with straight sides is that one idea with different numbers.",
@@ -506,10 +510,14 @@ def polygon(sides, size):
 
 pen.color("crimson")
 polygon(3, 80)
+
+# Your lines go above this one. On a computer it keeps the window open.
+turtle.done()
 `,
     checks: [
       { say: "turn_for(3) gives 120.", call: "turn_for", args: [3], want: 120 },
-      { say: "turn_for(4) gives 90, and turn_for(6) gives 60.", call: "turn_for", args: [6], want: 60 },
+      { say: "turn_for(4) gives 90.", call: "turn_for", args: [4], want: 90 },
+      { say: "turn_for(6) gives 60.", call: "turn_for", args: [6], want: 60 },
       { say: "A triangle, a square, and a hexagon make 13 lines.", drawn: { lines: 13, most: 13 } },
       { say: "Each shape closes: the pen ends where it began.", drawn: { closed: true } },
       { say: "Three pen colors are used.", drawn: { colors: 3 } },
@@ -665,7 +673,7 @@ print(scores)
 
 def has_repeat(items):
     # True when any value appears more than once.
-    global looks
+    global looks  # lets this function change the counter made outside it
     looks = 0
     for i in range(len(items)):
         for j in range(len(items)):
@@ -682,11 +690,12 @@ print(has_repeat([4, 7, 4]), looks)
     checks: [
       { say: "has_repeat([4, 7, 4]) gives True.", call: "has_repeat", args: [[4, 7, 4]], want: true },
       { say: "has_repeat([1, 2, 3]) gives False.", call: "has_repeat", args: [[1, 2, 3]], want: false },
-      { say: 'has_repeat(["a", "b", "a"]) gives True, and has_repeat([]) gives False.', call: "has_repeat", args: [[]], want: false },
+      { say: 'has_repeat(["a", "b", "a"]) gives True.', call: "has_repeat", args: [["a", "b", "a"]], want: true },
+      { say: "has_repeat([]) gives False.", call: "has_repeat", args: [[]], want: false },
       { say: "150 different numbers take 150 looks or fewer.", prints: "^False (\\d{1,2}|1[0-4]\\d|150)\\n" },
       { say: "It still counts its looks.", has: "looks \\+= 1" },
     ],
-    done: "From 22,500 looks to 150. For a million items that is the difference between a lifetime and a blink.",
+    done: "From 22,500 looks to 150. For a million items that is the difference between hours and a blink.",
   },
 
   project: {
@@ -720,9 +729,11 @@ if __name__ == "__main__":
       { say: "The program runs to its end without an error." },
       { say: "It has a main function.", has: "^def main\\s*\\(" },
       { say: "It has at least three functions besides main and the tests.", has: "(^def (?!main\\b|test_)\\w+\\s*\\([\\s\\S]*){3}" },
-      { say: "It has at least three tests.", has: "(^def test_\\w+\\s*\\([\\s\\S]*){3}" },
+      { say: "It has at least three tests, and each one starts with an assert.", has: "(^def test_\\w+\\s*\\([^\\n]*\\n(\\s*#[^\\n]*\\n)*\\s+assert\\b[\\s\\S]*){3}" },
+      { say: "No function is left empty.", lacks: "^def \\w+\\s*\\([^\\n]*\\n(\\s*#[^\\n]*\\n)*\\s+pass\\s*$" },
       { say: "Every test passes.", tests: true },
       { say: "The first line says what the program does.", lacks: "\\(say in one line what it does\\)" },
+      { say: "That line is a name, a colon, and a few words on what it does.", has: "^# [^\\n:]{2,40}: [^\\n]{12,}" },
     ],
     done: "This is a finished program. Keep a copy, run it in Python on your own computer, and hand it to someone to try.",
   },

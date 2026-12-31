@@ -30,7 +30,7 @@ That is four parts: movement, control, collision, and score. You built movement 
 
 "The program has to keep asking 'is a key pressed?'"
 
-It feels right because that is how you would do it by hand: keep looking. Games work the other way round. You tell the screen once, "when the Left key is pressed, call this function", and get on with other things. The screen calls your function when it happens. You met this in Scratch as the `when key pressed` block. It is called an **event**, and the function is its **handler**.
+It feels right because that is how you would do it by hand: keep looking. Games work the other way around. You tell the screen once, "when the Left key is pressed, call this function", and get on with other things. The screen calls your function when it happens. You met this in Scratch as the `when key pressed` block. It is called an **event**, and the function is its **handler**.
 
 ## The idea
 

@@ -108,7 +108,10 @@ def main():
             continue
         if guess == secret:
             break
-        print("higher" if guess < secret else "lower")
+        if guess < secret:
+            print("higher")
+        else:
+            print("lower")
     print("Got it! Thanks for playing.")
 
 test_in_range()

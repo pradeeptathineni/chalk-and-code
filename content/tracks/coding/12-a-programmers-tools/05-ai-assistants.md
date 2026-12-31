@@ -22,7 +22,7 @@ defaultView: learn
 
 ## Start here
 
-An AI assistant wrote this function when asked for "the middle value of a list of numbers". It added a note: "This returns the median of the list."
+An AI assistant wrote this function when asked for "the middle value of a list of numbers". It added a note: "This returns the median of the list." The median is the middle value when the numbers are put in order. When there is an even count of numbers there are two in the middle, and the median is halfway between them.
 
 ```python
 def median(numbers):
@@ -50,7 +50,7 @@ It feels right because the answers arrive instantly, in tidy code, in a confiden
 
 ## The idea
 
-**What it is.** An AI assistant is a program trained on an enormous amount of text and code. Given the words so far, it works out which words are likely to come next, again and again, and that produces answers. It has seen so much code that the likely next words are often good code. It is not looking anything up, and it is not running your program in its head.
+**What it is.** An AI assistant is a program trained on an enormous amount of text and code. Given the words so far, it works out which words are likely to come next, again and again, and that produces answers. It has seen so much code that the likely next words are often good code. Unless it has been given tools for it, it is not looking anything up, and it is not running your program.
 
 **What it is good at:**
 
@@ -98,32 +98,32 @@ Try this:
 
 ## Worked example
 
-Using an assistant well, on a real task. You need a function that says whether a password is at least 8 characters long and has a digit in it.
+Using an assistant well, on a real task. You need a function that says whether a game nickname fits a site's rule: at least 8 characters long, with a digit in it.
 
 1. **Write the tests first, yourself.** They are your statement of what you want, and the assistant can't get those wrong for you.
 
 ```python
-def is_strong(password):
+def fits_rule(name):
     has_digit = False
-    for letter in password:
+    for letter in name:
         if letter.isdigit():
             has_digit = True
-    return len(password) >= 8 and has_digit
+    return len(name) >= 8 and has_digit
 
 def test_long_with_digit():
-    assert is_strong("chalkboard7")
+    assert fits_rule("chalkboard7")
 
 def test_too_short():
-    assert not is_strong("abc1")
+    assert not fits_rule("abc1")
 
 def test_no_digit():
-    assert not is_strong("chalkboard")
+    assert not fits_rule("chalkboard")
 
 def test_exactly_eight():
-    assert is_strong("abcdefg1")
+    assert fits_rule("abcdefg1")
 
 def test_empty():
-    assert not is_strong("")
+    assert not fits_rule("")
 
 test_long_with_digit()
 test_too_short()
@@ -139,12 +139,12 @@ It prints:
 all passed
 ```
 
-2. **Ask for the function**, giving the rules exactly. Suppose what comes back is the `is_strong` above.
+2. **Ask for the function**, giving the rules exactly. Suppose what comes back is the `fits_rule` above.
 3. **Read it.** A flag that starts `False` and turns `True` when a digit is seen: the pattern you know. `>= 8` includes exactly eight. You can explain every line.
 4. **Run your tests.** Five pass, including the boundary and the empty case.
 5. **Now it is yours.** If the assistant had written `> 8`, `test_exactly_eight` would have caught it, and the confident note beside the code would not have mattered.
 
-The order is the point: your tests, then its code. The other way round, you end up writing tests that agree with whatever the code does.
+The order is the point: your tests, then its code. The other way around, you end up writing tests that agree with whatever the code does.
 
 ## Your turn (faded example)
 

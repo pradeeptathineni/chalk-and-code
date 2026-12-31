@@ -21,15 +21,15 @@ defaultView: learn
 
 ## Start here
 
-Every program so far did the same thing each time you ran it. A program gets interesting when it asks you something and what happens next depends on your answer. A calculator asks for numbers. A game asks for a move. A quiz asks for an answer.
+In Variables you asked one question with `input`. Most useful programs ask several, work something out from all the answers, and reply. A tip sharer asks for the bill and how many people are paying. A quiz asks ten questions and keeps count. A game asks for a move, again and again.
 
-Python has one tool for asking: `input`. It prints a question, waits for a person to type and press Enter, and hands back what they typed.
+This lesson is about holding that conversation: asking clearly, turning each answer into the right kind of number, and answering in one tidy line.
 
 ## The common wrong idea
 
-"If I type 12, the program has the number 12."
+"`int` turns anything a person types into a number."
 
-It feels right because you typed digits. `input` always hands back **text**: the characters `1` and `2`, in quotes, `"12"`. Text can't be added or multiplied like a number. `"12" + 1` is an error, and `"12" * 2` is `"1212"`. To do sums, turn the text into a number first with `int("12")`.
+It feels right because `int("12")` works. It works only for whole numbers written in digits. `int("2.50")` stops with an error, and so does `int("twelve")`. A number with a decimal point needs `float`. And until one of the two has done its job, what was typed is still text: `"12" * 2` is `"1212"`.
 
 ## The idea
 
@@ -51,23 +51,27 @@ The words inside `input(...)` are the question, called the **prompt**. End it wi
 
 For a number, wrap the `input` in `int` for whole numbers, or `float` for numbers with a decimal point:
 
-<!-- typed: 11 -->
+<!-- typed: 4 | 2.50 -->
 
 ```python
-age = int(input("How old are you? "))
-print("In ten years you will be", age + 10)
+tickets = int(input("How many tickets? "))
+price = float(input("Price of one ticket? "))
+print("That comes to", tickets * price)
 ```
 
-With `11` typed, it shows:
+With `4` and `2.50` typed, it shows:
 
 ```text
-How old are you? 11
-In ten years you will be 21
+How many tickets? 4
+Price of one ticket? 2.50
+That comes to 10.0
 ```
 
 Read `int(input(...))` from the inside out: ask, then turn the answer into a whole number.
 
-If the person types `eleven`, `int` can't make a number of it and the program stops with a `ValueError`. For now, type sensible answers. Unit 10 shows how to catch the error and ask again.
+If the person types `four`, `int` can't make a number of it and the program stops with a `ValueError`. For now, type sensible answers. Unit 10 shows how to catch the error and ask again.
+
+**A good prompt** says what is wanted and in what form: `"Price of one ticket? "` beats `"Number: "`. If there are limits, say them: `"How many players (2 to 4)? "`.
 
 **Putting words and numbers on one line.** `print` takes several things separated by commas and puts a space between them, whatever kind they are:
 

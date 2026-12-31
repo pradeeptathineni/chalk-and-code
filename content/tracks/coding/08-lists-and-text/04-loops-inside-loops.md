@@ -22,7 +22,7 @@ defaultView: learn
 
 ## Start here
 
-A clock's minute hand goes around 60 times for every one turn of the hour hand. In a day, how many minutes does the clock count? Which hand is the "inside" loop?
+A clock's second hand goes around 60 times for every one turn of the minute hand. How many seconds does the clock count in an hour? Which hand is the "inside" loop?
 
 ## The common wrong idea
 
@@ -52,7 +52,7 @@ It prints:
 2 2
 ```
 
-Read the output like the clock. `row` is the hour hand: it moves slowly. `col` is the minute hand: it goes all the way around before `row` moves once.
+Read the output like the clock. `row` is the minute hand: it moves slowly. `col` is the second hand: it goes all the way around before `row` moves once.
 
 `print` normally ends with a new line. `end=""` tells it not to, so a row can be built piece by piece. An empty `print()` then ends the row.
 

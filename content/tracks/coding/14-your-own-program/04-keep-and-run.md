@@ -24,7 +24,7 @@ defaultView: learn
 
 ## Start here
 
-Everything you have written so far ran in the code pad on this page. The pad runs a small Python that was made for these lessons. It is honest Python: every example in this course was checked against the real thing. But it lives in a web page.
+Your Python so far ran in the code pad on these pages. The pad runs a small Python that was made for these lessons. It is honest Python: every example in this course was checked against the real thing. But it lives in a web page.
 
 Your program doesn't have to. A Python program is a plain text file whose name ends in `.py`. Any computer with Python installed can run it: yours, a friend's, a school's, a server on the other side of the world. In this lesson your program leaves the page.
 
@@ -63,14 +63,16 @@ python3 my_program.py
 
 On Windows: `py my_program.py`. Your program runs in the terminal. Prompts appear there and you type your answers there.
 
-**5. Run the tests.** Install pytest once, then point it at your file:
+**5. Run the tests.** pytest has to be installed once, in a virtual environment, as in [An editor, and running your tests](../12-a-programmers-tools/02-editor-and-tests.md):
 
 ```text
-python3 -m pip install pytest
-python3 -m pytest my_program.py
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install pytest
+python -m pytest my_program.py
 ```
 
-On Windows put `py` where `python3` is. pytest finds every function whose name starts with `test_`, runs each one, and prints a dot for each pass and a summary such as `4 passed`.
+On Windows the first line starts with `py` and the second is `.venv\Scripts\Activate.ps1`. pytest finds every function whose name starts with `test_`, runs each one, and prints a dot for each pass and a summary such as `4 passed`.
 
 For this to work the last lines of your program must be:
 
@@ -101,7 +103,7 @@ The program runs here.
 | What is included | the parts these lessons use | everything: hundreds of modules, and many thousands more to install |
 | A feature that is missing | stops and says "not in the code pad" | it is there |
 
-Anything you wrote in the pad runs on a computer unchanged. The other way round is not always true, because full Python is much bigger. That is the direction you want: nothing you learned here has to be unlearned.
+Anything you wrote in the pad runs on a computer unchanged, with one addition: a drawing needs `turtle.done()` as its last line, or its window closes the moment the drawing ends. The other way round is not always true, because full Python is much bigger. That is the direction you want: nothing you learned here has to be unlearned.
 
 ## Play with it
 
@@ -176,7 +178,7 @@ These are yours. If something goes wrong:
 - **"python3 is not recognized" or "command not found":** on Windows use `py`. Otherwise Python isn't installed yet, or the terminal was open before it was. Close the terminal and open a new one.
 - **"No such file or directory":** the terminal is in a different folder from the file. Type `ls` (or `dir` on Windows) to see what is in the folder you are in, and `cd` to the right one.
 - **The tests start the program instead of testing it:** the guard around `main()` is missing.
-- **`No module named pytest`:** run the install command again and read what it says.
+- **`No module named pytest`:** the virtual environment isn't turned on in this terminal, or pytest isn't installed in it yet. Turn it on, then run the install line again.
 
 Each of those is an error message. You know what to do with one: read the last line first.
 

@@ -52,8 +52,8 @@ if __name__ == "__main__":
       steps: [],
     },
     first: {
-      title: "Practice terminal: find your way round",
-      task: "Type each command and press Enter. The picture of the folders on the right shows where you are standing.",
+      title: "Practice terminal: find your way around",
+      task: "Type each command and press Enter. The picture of the folders, beside the terminal or under it, shows where you are standing.",
       files: { "~/notes.txt": "Buy string.\nFinish the quiz.\n", "~/projects/quiz/quiz.py": 'print("What is the capital of France?")\n', "~/projects/quiz/README.txt": "A quiz about capital cities.\nRun it with: python3 quiz.py\n", "~/pictures/": null },
       steps: [
         { say: "Ask where you are: <code>pwd</code>", ok: (s) => typed(s, /^pwd$/) },
@@ -68,7 +68,7 @@ if __name__ == "__main__":
     files: {
       title: "Practice terminal: make, move, and delete",
       task: "A program is sitting in downloads. Give it a proper home.",
-      files: { "~/downloads/my_program.py": 'print("Guess my number")\n', "~/downloads/holiday.txt": "Pack sun cream.\n" },
+      files: { "~/downloads/my_program.py": 'print("Guess my number")\n', "~/downloads/holiday.txt": "Pack sunscreen.\n" },
       steps: [
         { say: "Make a folder called <code>projects</code>, and inside it one called <code>guess</code>", ok: (s) => s.isDir(G) },
         { say: "Move <code>my_program.py</code> from <code>downloads</code> into <code>projects/guess</code>", ok: (s) => s.read("~/downloads/my_program.py") === undefined && s.names(G).some((n) => n.endsWith(".py")) },
@@ -76,7 +76,7 @@ if __name__ == "__main__":
         { say: "In the same folder, make <code>notes.txt</code> holding a line of your own, with <code>echo</code> and <code>&gt;</code>", ok: (s) => (s.read(G + "/notes.txt") ?? "").trim().length > 0 },
         { say: "Delete <code>holiday.txt</code> from <code>downloads</code>", ok: (s) => s.isDir("~/downloads") && s.read("~/downloads/holiday.txt") === undefined },
       ],
-      done: "The program has a folder of its own with a name that says what it is. On a real computer, rm is for good: there is no bin to fish a file out of.",
+      done: "The program has a folder of its own with a name that says what it is. On a real computer, rm is for good: there is no trash to fish a file out of.",
     },
     run: {
       title: "Practice terminal: run it and test it",

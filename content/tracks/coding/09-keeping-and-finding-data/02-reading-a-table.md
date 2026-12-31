@@ -243,10 +243,9 @@ rows = [{"day": "Wed", "high": "24"}, {"day": "Thu", "high": ""}]
 total = 0
 count = 0
 for row in rows:
-    if row["high"] == "":
-        continue
-    total += int(row["high"])
-    count += 1
+    if row["high"] != "":
+        total += int(row["high"])
+        count += 1
 print(total / count)
 ```
 

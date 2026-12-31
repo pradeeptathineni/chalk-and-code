@@ -160,8 +160,14 @@
       for (const k of want ? want.split(" ").sort((a, b) => "Left Up Down Right".indexOf(a) - "Left Up Down Right".indexOf(b)) : []) {
         const b = document.createElement("button");
         b.type = "button"; b.textContent = ARROWS[k] ?? k; b.setAttribute("aria-label", `${k} key`);
-        b.addEventListener("pointerdown", (e) => { e.preventDefault(); Py.turtle.key(scene, k); });
-        b.addEventListener("pointerup", () => Py.turtle.key(scene, k, true));
+        // A held button repeats, as a held key does
+        let held = 0;
+        const let_go = () => { if (held) { clearTimeout(held); clearInterval(held); held = 0; Py.turtle.key(scene, k, true); } };
+        b.addEventListener("pointerdown", (e) => {
+          e.preventDefault(); let_go(); Py.turtle.key(scene, k);
+          held = setTimeout(() => { held = setInterval(() => Py.turtle.key(scene, k), 70); }, 350);
+        });
+        for (const how of ["pointerup", "pointercancel", "pointerleave"]) b.addEventListener(how, let_go);
         b.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); if (!e.repeat) { Py.turtle.key(scene, k); Py.turtle.key(scene, k, true); } } });
         keypad.append(b);
       }

@@ -1,7 +1,7 @@
 ---
 id: coding.a-programmers-tools.the-terminal
 title: "The terminal: talk to the computer in words"
-summary: "Find your way round folders and files by typing commands: where am I, what is here, go there, make, move, and delete."
+summary: "Find your way around folders and files by typing commands: where am I, what is here, go there, make, move, and delete."
 level: 2
 tags: [coding, tools, terminal, files]
 track: coding
@@ -71,23 +71,23 @@ Commands that make and change things:
 | `echo hello > note.txt` | put the word in a file, replacing what was there. `>>` adds to the end instead |
 | `cp a.txt b.txt` | copy |
 | `mv a.txt b.txt` | move, or rename: to the computer they are the same thing |
-| `rm a.txt` | delete. **There is no bin.** The file is gone |
+| `rm a.txt` | delete. **There is no trash.** The file is gone |
 
 A command is a word, then a space, then what it should act on. `cd projects` works. `cdprojects` is an unknown word. Capital letters matter: `Notes.txt` and `notes.txt` are different names.
 
 Two keys make typing far quicker. **Tab** finishes a name for you: type `cd pro`, press Tab, and it becomes `cd projects/`. The **up arrow** brings back the last command so you can run it again or fix a slip.
 
-**On Windows**, the terminal is called PowerShell or Terminal. `pwd`, `ls`, `cd`, `mkdir`, `cat`, `cp`, `mv`, `rm`, and `echo` all work there, and paths can be written with `/`. On a Mac it is the Terminal app. On Linux it is usually called Terminal too.
+**On Windows**, the terminal is called PowerShell or Terminal. `pwd`, `ls`, `cd`, `mkdir`, `cat`, `cp`, `mv`, `rm`, and `echo` all work there, with one difference: to make several folders at once, PowerShell wants commas between the names (`mkdir a, b`). Paths can be written with `/` there. On a Mac it is the Terminal app. On Linux it is usually called Terminal too.
 
 ## Play with it
 
-[![Practice terminal simulation, find your way round](../../../sims/terminal/preview.png)](../../../sims/terminal/index.html?mode=first)
+[![Practice terminal simulation, find your way around](../../../sims/terminal/preview.png)](../../../sims/terminal/index.html?mode=first)
 
 Open the sim: [Practice terminal](../../../sims/terminal/index.html?mode=first)
 
 Try this:
 1. Do the steps in the list. Watch the picture of the folders: it shows where you are standing after every `cd`.
-2. Type `cd pic` and press Tab. Press the up arrow a few times.
+2. Type `cd pic` and press Tab, or the button that finishes the name. Press the up arrow, or the button for the last command, a few times.
 3. Make a mistake on purpose: `cd nowhere`, then `sl`. Read what the terminal says each time. They are error messages, and you know how to read those.
 
 ## Worked example
@@ -120,14 +120,14 @@ Open the sim: [Practice terminal](../../../sims/terminal/index.html?mode=files)
 
 ## Your turn (faded example)
 
-You are in your home folder. Fill in the commands to make a folder `school`, go into it, make a file `todo.txt` holding the word `maths`, and show the file.
+You are in your home folder. Fill in the commands to make a folder `school`, go into it, make a file `todo.txt` holding the word `math`, and show the file.
 
 ```text
 ~ $ ______ school
 ~ $ ______ school
-~/school $ echo maths ______ todo.txt
+~/school $ echo math ______ todo.txt
 ~/school $ ______ todo.txt
-maths
+math
 ```
 
 <details><summary>Answer</summary>
@@ -135,9 +135,9 @@ maths
 ```text
 ~ $ mkdir school
 ~ $ cd school
-~/school $ echo maths > todo.txt
+~/school $ echo math > todo.txt
 ~/school $ cat todo.txt
-maths
+math
 ```
 
 </details>
@@ -170,7 +170,7 @@ maths
 
 1. `pwd`
 2. The folder above the one you are in.
-3. `rm`. There is no bin: the file is gone for good.
+3. `rm`. There is no trash: the file is gone for good.
 
 </details>
 

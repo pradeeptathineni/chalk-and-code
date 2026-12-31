@@ -74,8 +74,8 @@ def find(items, target):
             high = middle - 1
     return -1
 
-numbers = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91]
-print(find(numbers, 23))
+numbers = [3, 7, 11, 14, 19, 26, 34, 47, 58, 65]
+print(find(numbers, 26))
 print(find(numbers, 50))
 ```
 
@@ -86,7 +86,7 @@ It prints:
 -1
 ```
 
-Follow the search for 23: `low` 0 and `high` 9 give middle 4, which holds 16, too small. `low` becomes 5 and the middle is 7, which holds 56, too big. `high` becomes 6 and the middle is 5, which holds 23. Three looks, where one by one would take six.
+Follow the search for 26: `low` 0 and `high` 9 give middle 4, which holds 19, too small. `low` becomes 5 and the middle is 7, which holds 47, too big. `high` becomes 6 and the middle is 5, which holds 26. Three looks, where one by one would take six.
 
 Each look halves what is left, so the number of looks is how many times you can halve the list before one item remains:
 
@@ -134,7 +134,9 @@ def guesses_for(secret, low, high):
 
 worst = 0
 for secret in range(1, 101):
-    worst = max(worst, guesses_for(secret, 1, 100))
+    tries = guesses_for(secret, 1, 100)
+    if tries > worst:
+        worst = tries
 print(guesses_for(50, 1, 100), guesses_for(1, 1, 100), worst)
 ```
 
@@ -201,7 +203,7 @@ True False
 ## Practice
 
 1. A list has 16 items. At worst, how many looks does linear search need? Binary search?
-2. Trace binary search for 72 in `[2, 5, 8, 12, 16, 23, 38, 56, 72, 91]`. Write `low`, `high`, and `middle` for each look.
+2. Trace binary search for 58 in `[3, 7, 11, 14, 19, 26, 34, 47, 58, 65]`. Write `low`, `high`, and `middle` for each look.
 3. Binary search for 5 in `[5, 2, 9, 1]` answers -1. Trace it to see why.
 4. A phone book has 1,000,000 names in order. You open it in the middle each time. About how many openings find any name? What if the book doubles in size?
 5. Change the linear `find` so it returns a list of every position where the target appears. Try it on `[3, 7, 3, 1, 3]` and 3.
@@ -209,7 +211,7 @@ True False
 <details><summary>Answer</summary>
 
 1. 16 and 5. Halving 16 gives 8, 4, 2, 1, and one last look checks the final item.
-2. `low` 0, `high` 9, `middle` 4 (16, too small). `low` 5, `high` 9, `middle` 7 (56, too small). `low` 8, `high` 9, `middle` 8 (72, found). Three looks.
+2. `low` 0, `high` 9, `middle` 4 (19, too small). `low` 5, `high` 9, `middle` 7 (47, too small). `low` 8, `high` 9, `middle` 8 (58, found). Three looks.
 3. `low` 0, `high` 3, `middle` 1, which holds 2: too small, so `low` becomes 2 and the search goes right. It never looks at position 0 again, and it answers -1 for a value that is there. On an unsorted list the answer is sometimes right and sometimes wrong, which is worse than always wrong.
 4. About 20. Doubling the book adds one opening.
 5. Use the build pattern:

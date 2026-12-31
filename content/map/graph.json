@@ -530,7 +530,7 @@
       "levelName": "Rolling",
       "track": "coding",
       "unit": "a-programmers-tools",
-      "summary": "Find your way round folders and files by typing commands: where am I, what is here, go there, make, move, and delete.",
+      "summary": "Find your way around folders and files by typing commands: where am I, what is here, go there, make, move, and delete.",
       "href": "tracks/coding/12-a-programmers-tools/01-the-terminal"
     },
     {

@@ -44,6 +44,8 @@ Call the number of items **n**. Count how many times the busiest line runs, as n
 | **In step** with n | one loop: total, count, linear search | 10 | 1,000 | 1,000,000 |
 | **With the square** of n | a loop inside a loop: selection sort, every pair | 100 | 1,000,000 | 1,000,000,000,000 |
 
+The Sorting lesson counted selection sort as about n × n ÷ 2 looks. Half of a square grows in the same way as the square, so this table drops the half.
+
 A computer does very roughly a hundred million simple steps a second in Python's fastest built-in parts, and far fewer in plain Python loops. At a hundred million a second, a million steps is a blink and a million million is about three hours.
 
 **How to count.** Look at the loops.
@@ -185,7 +187,7 @@ That is the handshake count for 5 people: 5 × 4 ÷ 2.
 
 3. In step with n. The same however big. With the square of n. Halving.
 4. Up to 50,000 × 50,000, which is 2,500 million. Put the names in a dictionary once, before the loop, and test `if name in that_dictionary`.
-5. For about the size they tested. Twice as fast buys back one doubling of the data, at most. Double the data again and it is slower than when they started, because the shape is still a square.
+5. For about the size they tested. Doubling the data makes a square four times the work, so twice as fast pays for only about 1.4 times the data. Double the data once and the program is already twice as slow as when they started, because the shape is still a square.
 
 </details>
 

@@ -70,6 +70,15 @@ A dot is a test that passed. `F` is one that failed. The report names the test a
 
 Saving matters. The terminal runs the file as it is **on disk**. If you change the code and forget to save, you run the old program and wonder why nothing changed. Everyone does this. When a fix seems to do nothing, check that you saved.
 
+**On your own computer.** The practice terminal has Python and pytest ready. A real computer needs them installed once. Ask whoever looks after the computer first.
+
+1. Install Python from [python.org/downloads](https://www.python.org/downloads/). Many Linux computers already have it.
+2. In a terminal, go to your project folder and make a private place for this project's tools, called a **virtual environment**: `python3 -m venv .venv`
+3. Turn it on. On a Mac or Linux: `source .venv/bin/activate`. In Windows PowerShell: `.venv\Scripts\Activate.ps1`. The prompt now starts with `(.venv)`.
+4. Install pytest into it: `python -m pip install pytest`
+
+Turn the environment on each time you open a new terminal for the project. Installing into a virtual environment works on every kind of computer. Installing straight into the computer's own Python is refused on many Linux computers, with a message about an "externally managed environment".
+
 ## Play with it
 
 [![Practice terminal simulation, run it and test it](../../../sims/terminal/preview.png)](../../../sims/terminal/index.html?mode=run)

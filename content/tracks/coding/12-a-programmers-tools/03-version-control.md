@@ -81,6 +81,22 @@ Git keeps its records in a hidden folder called `.git` inside the project. `ls -
 
 **Sharing.** A repository can be copied to a website such as GitHub or GitLab and kept in step with `git push` and `git pull`. That is how projects are backed up and how people work on one together. It needs an account, and for younger learners a parent's say-so. Everything in this lesson works without it, on your own computer.
 
+**On your own computer.** The practice terminal has git ready. A real computer needs two things done once.
+
+1. Install git from [git-scm.com](https://git-scm.com/). Macs and most Linux computers already have it, or offer to install it the first time you type `git`.
+2. Tell git who is making the commits, or the first commit stops with "Please tell me who you are":
+
+```text
+git config --global user.name "Sky"
+git config --global user.email "sky@example.com"
+```
+
+Both are written into every commit and travel with the project if it is ever shared. Use a nickname, not your full name, and ask a parent which email address to use.
+
+An older git may say `master` where this lesson's output says `main`. It is only the name of the first line of history, and everything works the same.
+
+The output shown in this lesson is shortened. Real git also prints counts of lines added and removed, and `git diff` prints lines starting with `@@` that say where in the file each change is.
+
 ## Play with it
 
 [![Practice terminal simulation, keep a history with git](../../../sims/terminal/preview.png)](../../../sims/terminal/index.html?mode=git)

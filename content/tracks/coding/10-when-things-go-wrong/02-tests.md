@@ -127,7 +127,7 @@ a
 
 ## Your turn (faded example)
 
-Finish the two tests for `initials`.
+Finish the two tests for `initials`, the function you wrote in Working with text. Code you already have is the first thing worth testing.
 
 ```text
 def initials(name):
@@ -181,21 +181,21 @@ The empty name works because `"".split()` is an empty list, so the loop never ru
 
 1. What happens when Python runs `assert 2 + 2 == 5`? And `assert 2 + 2 == 4`?
 2. List five test cases for `biggest(numbers)`, which gives the largest number in a list. Say what each is for.
-3. This function has a bug that one of the edge cases finds. Which, and what is the fix?
+3. This function is wrong at both of its edges. Which two ages find the bugs, and what is the fix?
 
 ```text
 def is_teen(age):
     return age > 13 and age < 19
 ```
 
-4. Write `count_vowels(text)` and three tests for it, including one for text with capital letters. Run them.
+4. Take `count_vowels(text)` from Working with text, or write it again, and write three tests for it, including one for text with capital letters. Run them.
 5. A friend says, "My tests all pass, so my program has no bugs." What is wrong with that?
 
 <details><summary>Answer</summary>
 
 1. The first stops with `AssertionError`. The second does nothing.
 2. For example: `[3, 9, 2]` (ordinary), `[5]` (single item), `[-5, -2, -9]` (all negative, which catches starting from 0), `[4, 4]` (repeats), and `[]` (empty: decide what should happen).
-3. The boundary: a 13-year-old is a teen, and `is_teen(13)` gives `False`. Use `age >= 13`.
+3. Thirteen and nineteen. Both are teens, and `is_teen(13)` and `is_teen(19)` both give `False`. Use `age >= 13 and age <= 19`. One test at each edge would have caught both.
 4. One way:
 
 ```python

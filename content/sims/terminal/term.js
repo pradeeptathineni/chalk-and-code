@@ -39,20 +39,27 @@
     show();
   }
 
+  // Earlier commands, newest first, and the one being typed after the last of them
+  const back = (step) => { at = Math.max(0, Math.min(shell.history.length, at + step)); command.value = shell.history[at] ?? ""; };
+  // Finish the name being typed when exactly one file or folder here starts with it
+  const finish = () => {
+    const parts = command.value.split(" "), last = parts.at(-1), cut = last.lastIndexOf("/") + 1, dir = last.slice(0, cut) || ".", stem = last.slice(cut);
+    const fits = shell.names(dir).filter((n) => n.startsWith(stem) && (stem || !n.startsWith(".")));
+    if (!stem || fits.length !== 1) return false;
+    parts[parts.length - 1] = last.slice(0, cut) + fits[0] + (shell.isDir(last.slice(0, cut) + fits[0]) ? "/" : "");
+    command.value = parts.join(" ");
+    return true;
+  };
   $("enter").addEventListener("click", () => { enter(); command.focus(); });
+  // The same two keys as buttons, for keyboards that have no Tab or arrows
+  $("last").addEventListener("click", () => { back(-1); command.focus(); });
+  $("tab").addEventListener("click", () => { finish(); command.focus(); });
   command.addEventListener("keydown", (e) => {
     if (e.key === "Enter") { e.preventDefault(); enter(); }
-    else if (e.key === "ArrowUp" || e.key === "ArrowDown") {
-      e.preventDefault();
-      at = Math.max(0, Math.min(shell.history.length, at + (e.key === "ArrowUp" ? -1 : 1)));
-      command.value = shell.history[at] ?? "";
-    } else if (e.key === "Tab" && command.value.trim()) {
-      // Finish the name being typed when exactly one file or folder here starts with it
-      const parts = command.value.split(" "), last = parts.at(-1), cut = last.lastIndexOf("/") + 1, dir = last.slice(0, cut) || ".", stem = last.slice(cut);
-      const fits = shell.names(dir).filter((n) => n.startsWith(stem) && (stem || !n.startsWith(".")));
-      if (stem && fits.length === 1) { e.preventDefault(); parts[parts.length - 1] = last.slice(0, cut) + fits[0] + (shell.isDir(last.slice(0, cut) + fits[0]) ? "/" : ""); command.value = parts.join(" "); }
-    }
+    else if (e.key === "ArrowUp" || e.key === "ArrowDown") { e.preventDefault(); back(e.key === "ArrowUp" ? -1 : 1); }
+    else if (e.key === "Tab" && command.value.trim() && finish()) e.preventDefault();
   });
+
   // Tab in the editor types four spaces, as Python wants; Esc then Tab leaves it by keyboard
   let leaving = false;
   text.addEventListener("keydown", (e) => {

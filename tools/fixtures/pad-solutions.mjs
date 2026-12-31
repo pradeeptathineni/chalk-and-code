@@ -177,10 +177,10 @@ print(scores)
         return None
 
 
-def share(sweets, children):
+def share(candies, children):
     if children == 0:
         return 0
-    return sweets // children
+    return candies // children
 
 
 print(to_number("12"))

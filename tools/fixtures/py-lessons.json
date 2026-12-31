@@ -220,11 +220,12 @@
  {
   "file": "content/tracks/coding/05-from-blocks-to-python/05-asking-questions.md",
   "n": 1,
-  "src": "age = int(input(\"How old are you? \"))\nprint(\"In ten years you will be\", age + 10)\n",
+  "src": "tickets = int(input(\"How many tickets? \"))\nprice = float(input(\"Price of one ticket? \"))\nprint(\"That comes to\", tickets * price)\n",
   "typed": [
-   "11"
+   "4",
+   "2.50"
   ],
-  "out": "How old are you? In ten years you will be 21\n",
+  "out": "How many tickets? Price of one ticket? That comes to 10.0\n",
   "err": "",
   "random": false
  },
@@ -425,7 +426,7 @@
   "n": 1,
   "src": "import random\n\nprint(random.randint(1, 6))\n",
   "typed": [],
-  "out": "6\n",
+  "out": "3\n",
   "err": "",
   "random": true
  },
@@ -1026,7 +1027,7 @@
  {
   "file": "content/tracks/coding/09-keeping-and-finding-data/02-reading-a-table.md",
   "n": 7,
-  "src": "rows = [{\"day\": \"Wed\", \"high\": \"24\"}, {\"day\": \"Thu\", \"high\": \"\"}]\ntotal = 0\ncount = 0\nfor row in rows:\n    if row[\"high\"] == \"\":\n        continue\n    total += int(row[\"high\"])\n    count += 1\nprint(total / count)\n",
+  "src": "rows = [{\"day\": \"Wed\", \"high\": \"24\"}, {\"day\": \"Thu\", \"high\": \"\"}]\ntotal = 0\ncount = 0\nfor row in rows:\n    if row[\"high\"] != \"\":\n        total += int(row[\"high\"])\n        count += 1\nprint(total / count)\n",
   "typed": [],
   "out": "24.0\n",
   "err": "",
@@ -1044,7 +1045,7 @@
  {
   "file": "content/tracks/coding/09-keeping-and-finding-data/03-searching.md",
   "n": 1,
-  "src": "def find(items, target):\n    low = 0\n    high = len(items) - 1\n    while low <= high:\n        middle = (low + high) // 2\n        if items[middle] == target:\n            return middle\n        if items[middle] < target:\n            low = middle + 1\n        else:\n            high = middle - 1\n    return -1\n\nnumbers = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91]\nprint(find(numbers, 23))\nprint(find(numbers, 50))\n",
+  "src": "def find(items, target):\n    low = 0\n    high = len(items) - 1\n    while low <= high:\n        middle = (low + high) // 2\n        if items[middle] == target:\n            return middle\n        if items[middle] < target:\n            low = middle + 1\n        else:\n            high = middle - 1\n    return -1\n\nnumbers = [3, 7, 11, 14, 19, 26, 34, 47, 58, 65]\nprint(find(numbers, 26))\nprint(find(numbers, 50))\n",
   "typed": [],
   "out": "5\n-1\n",
   "err": "",
@@ -1053,7 +1054,7 @@
  {
   "file": "content/tracks/coding/09-keeping-and-finding-data/03-searching.md",
   "n": 2,
-  "src": "def guesses_for(secret, low, high):\n    count = 0\n    while low <= high:\n        guess = (low + high) // 2\n        count += 1\n        if guess == secret:\n            return count\n        if guess < secret:\n            low = guess + 1\n        else:\n            high = guess - 1\n    return count\n\nworst = 0\nfor secret in range(1, 101):\n    worst = max(worst, guesses_for(secret, 1, 100))\nprint(guesses_for(50, 1, 100), guesses_for(1, 1, 100), worst)\n",
+  "src": "def guesses_for(secret, low, high):\n    count = 0\n    while low <= high:\n        guess = (low + high) // 2\n        count += 1\n        if guess == secret:\n            return count\n        if guess < secret:\n            low = guess + 1\n        else:\n            high = guess - 1\n    return count\n\nworst = 0\nfor secret in range(1, 101):\n    tries = guesses_for(secret, 1, 100)\n    if tries > worst:\n        worst = tries\nprint(guesses_for(50, 1, 100), guesses_for(1, 1, 100), worst)\n",
   "typed": [],
   "out": "1 6 7\n",
   "err": "",
@@ -1460,7 +1461,7 @@
  {
   "file": "content/tracks/coding/12-a-programmers-tools/05-ai-assistants.md",
   "n": 1,
-  "src": "def is_strong(password):\n    has_digit = False\n    for letter in password:\n        if letter.isdigit():\n            has_digit = True\n    return len(password) >= 8 and has_digit\n\ndef test_long_with_digit():\n    assert is_strong(\"chalkboard7\")\n\ndef test_too_short():\n    assert not is_strong(\"abc1\")\n\ndef test_no_digit():\n    assert not is_strong(\"chalkboard\")\n\ndef test_exactly_eight():\n    assert is_strong(\"abcdefg1\")\n\ndef test_empty():\n    assert not is_strong(\"\")\n\ntest_long_with_digit()\ntest_too_short()\ntest_no_digit()\ntest_exactly_eight()\ntest_empty()\nprint(\"all passed\")\n",
+  "src": "def fits_rule(name):\n    has_digit = False\n    for letter in name:\n        if letter.isdigit():\n            has_digit = True\n    return len(name) >= 8 and has_digit\n\ndef test_long_with_digit():\n    assert fits_rule(\"chalkboard7\")\n\ndef test_too_short():\n    assert not fits_rule(\"abc1\")\n\ndef test_no_digit():\n    assert not fits_rule(\"chalkboard\")\n\ndef test_exactly_eight():\n    assert fits_rule(\"abcdefg1\")\n\ndef test_empty():\n    assert not fits_rule(\"\")\n\ntest_long_with_digit()\ntest_too_short()\ntest_no_digit()\ntest_exactly_eight()\ntest_empty()\nprint(\"all passed\")\n",
   "typed": [],
   "out": "all passed\n",
   "err": "",
@@ -1563,7 +1564,7 @@
  {
   "file": "content/tracks/coding/14-your-own-program/03-let-someone-use-it.md",
   "n": 0,
-  "src": "LOW = 1\nHIGH = 20\n\ndef to_number(text):\n    try:\n        return int(text)\n    except ValueError:\n        return None\n\ndef in_range(number):\n    return LOW <= number <= HIGH\n\ndef test_in_range():\n    assert in_range(1) and in_range(20)\n    assert not in_range(0) and not in_range(21)\n\ndef main():\n    secret = 12\n    print(\"I am thinking of a number from\", LOW, \"to\", HIGH)\n    while True:\n        guess = to_number(input(\"Your guess (\" + str(LOW) + \" to \" + str(HIGH) + \"): \"))\n        if guess is None or not in_range(guess):\n            print(\"Type a whole number from\", LOW, \"to\", HIGH)\n            continue\n        if guess == secret:\n            break\n        print(\"higher\" if guess < secret else \"lower\")\n    print(\"Got it! Thanks for playing.\")\n\ntest_in_range()\nmain()\n",
+  "src": "LOW = 1\nHIGH = 20\n\ndef to_number(text):\n    try:\n        return int(text)\n    except ValueError:\n        return None\n\ndef in_range(number):\n    return LOW <= number <= HIGH\n\ndef test_in_range():\n    assert in_range(1) and in_range(20)\n    assert not in_range(0) and not in_range(21)\n\ndef main():\n    secret = 12\n    print(\"I am thinking of a number from\", LOW, \"to\", HIGH)\n    while True:\n        guess = to_number(input(\"Your guess (\" + str(LOW) + \" to \" + str(HIGH) + \"): \"))\n        if guess is None or not in_range(guess):\n            print(\"Type a whole number from\", LOW, \"to\", HIGH)\n            continue\n        if guess == secret:\n            break\n        if guess < secret:\n            print(\"higher\")\n        else:\n            print(\"lower\")\n    print(\"Got it! Thanks for playing.\")\n\ntest_in_range()\nmain()\n",
   "typed": [
    "50",
    "12"

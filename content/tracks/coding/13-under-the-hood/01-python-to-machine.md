@@ -98,13 +98,15 @@ Open the sim: [The machine](../../../sims/the-machine/index.html?mode=run&progra
 
 Try this:
 1. Find the 16 bytes of memory. Addresses 0 to 3 hold the program and 14 and 15 hold the numbers, as in the table above.
-2. Step the clock. Each instruction is **fetched** from memory, then **carried out**. Watch register A after `LOAD`, and again after `ADD`.
+2. Step the clock. Each instruction is fetched from memory, then carried out. Watch register A after `LOAD`, and again after `ADD`.
 3. When it halts, read the display. Is it 42?
 4. Change the byte at address 15 and run it again.
 
 ## Worked example
 
 A loop. This Python counts down from 5:
+
+`while True` goes round forever, and `break` jumps out of the loop to the line after it.
 
 ```python
 n = 5
@@ -141,7 +143,7 @@ The machine has no `while`. A loop is a **jump backward**, and leaving it is a *
 
 1. `JUMP 1` is the whole of `while True`: go back and do it again.
 2. `JUMPZ 5` is the `if` and the `break` together. After a subtraction that leaves zero, it jumps out, past the backward jump.
-3. The running value stays in register A all the way round, so it never has to be stored back to address 15. Compilers look for savings like that.
+3. The running value stays in register A all the way around, so it never has to be stored back to address 15. Compilers look for savings like that.
 
 Every `for`, `while`, and `if` you have written comes down to this: a test and a jump.
 
@@ -200,7 +202,7 @@ dis.dis(add)
 2. 28, then 42.
 3. `2f` adds the byte at address 15 to A. `3e` subtracts the byte at address 14 from A.
 4. `LOAD 15`, `ADD 15`, `ADD 15`, `OUT`, `HALT`.
-5. A short list of steps with names such as `LOAD_FAST a`, `LOAD_FAST b`, a `BINARY_OP` for the `+`, and `RETURN_VALUE`: load, load, add, give back. The names vary a little between Python versions. It is the same shape as the machine's program. The code pad has no `dis`, because it carries your program out in a different way.
+5. A short list of steps with names such as `LOAD_FAST a`, `LOAD_FAST b`, a `BINARY_OP` for the `+`, and `RETURN_VALUE`: load, load, add, give back. The names vary between Python versions. Python 3.13 and later do both loads in one step, shown as `LOAD_FAST_LOAD_FAST` or `LOAD_FAST_BORROW_LOAD_FAST_BORROW`. It is the same shape as the machine's program. The code pad has no `dis`, because it carries your program out in a different way.
 
 </details>
 

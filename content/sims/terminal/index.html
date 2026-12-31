@@ -20,7 +20,11 @@
             <input id="command" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-describedby="keys" />
             <button type="button" class="primary" id="enter">Enter</button>
           </div>
-          <p class="hint small" id="keys">Up and down arrows bring back earlier commands. Tab finishes a file name. Type help for the list of commands.</p>
+          <div class="keys">
+            <button type="button" id="last" aria-label="Bring back the last command, like the up arrow">↑ Last command</button>
+            <button type="button" id="tab" aria-label="Finish the file name, like the Tab key">Tab: finish the name</button>
+          </div>
+          <p class="hint small" id="keys">Up and down arrows bring back earlier commands, and Tab finishes a file name. The two buttons do the same. Type help for the list of commands.</p>
           <div class="editor" id="editor" hidden>
             <label for="text" id="editing">Editing</label>
             <textarea id="text" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" wrap="off"></textarea>
