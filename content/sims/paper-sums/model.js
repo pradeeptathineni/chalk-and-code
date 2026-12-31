@@ -78,9 +78,8 @@ function paperSumsModel() {
   function lookAt(count, place) {
     const r = round(count, place);
     const d = decider(count, place);
-    const kind = PLACE_NAMES[place];
-    if (r.exact) return `${name(count)} is already a whole number of ${kind}s`;
-    return `the ${d.name} digit, ${d.digit}: ${d.digit >= 5 ? `5 or more, so go up to the next ${kind}` : `less than 5, so stay at this ${kind}`}`;
+    if (r.exact) return `${name(count)} is already a whole number of ${PLACE_NAMES[place]}s`;
+    return `the ${d.name} digit, ${d.digit}: ${d.digit >= 5 ? `5 or more, so round up to ${name(r.high)}` : `less than 5, so round down to ${name(r.low)}`}`;
   }
 
   // The place to round to before a sum: hundreds for numbers in the thousands, tens for smaller ones
@@ -90,11 +89,11 @@ function paperSumsModel() {
     const place = checkPlace(first, second);
     const [a, b] = [round(first, place).to, round(second, place).to];
     // Negatives come later in the course, so a take-away that would go below zero shows no rounded sum
-    if (set.takeAway && b > a) return "–";
+    if (set.takeAway && (b > a || second > first)) return "–";
     return `to the nearest ${PLACE_NAMES[place]}: ${name(a)} ${sign} ${name(b)} = ${name(set.takeAway ? a - b : a + b)}`;
   }
 
-  // The opposite sum undoes the first one, so it checks the answer
+  // Adding undoes taking away, and taking away undoes adding, so it checks the answer
   function check(set) {
     const { first, second, done } = work(set);
     if (!done) return "–";

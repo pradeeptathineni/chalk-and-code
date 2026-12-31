@@ -41,12 +41,12 @@ function refresh() {
   for (const key of ["number", "between", "look", "rounds"]) readouts.row(key).style.display = adding ? "none" : "";
   document.getElementById("hint").textContent = adding
     ? "Two numbers, written one under the other with ones under ones, tens under tens, and so on. Work from the right. Each column holds one size of piece."
-    : "A number sits between two round numbers. Rounding picks the nearer one. A number exactly halfway goes up.";
+    : "A number sits between two round numbers, unless it is round already. Rounding picks the nearer one. A number exactly halfway goes up.";
   if (adding) {
     const w = M.work(sum);
     readouts.set("sum", `${M.name(w.first)} ${w.sign} ${M.name(w.second)}`);
     readouts.set("estimate", M.estimate(sum));
-    readouts.set("answer", !w.done ? "the second number is bigger, so there is nothing to take it from" : hidden ? "hidden" : M.name(w.done.total));
+    readouts.set("answer", !w.done ? "the second number is bigger, so there is not enough to take it from" : hidden ? "hidden" : M.name(w.done.total));
     readouts.set("check", hidden && w.done ? "hidden" : M.check(sum));
   } else {
     const n = M.amount(rounding.hundreds, rounding.rest);
@@ -81,7 +81,7 @@ new p5((p) => {
     const views = document.getElementById("views");
     viewBtns = [SimKit.button(views, { label: "Add and take away", onClick: () => setView("sum") }), SimKit.button(views, { label: "Round to a place", onClick: () => setView("round") })];
     const box = document.getElementById("readouts");
-    const labels = { sum: "The sum", estimate: "Rounded first", answer: "Answer", check: "Check with the opposite sum", number: "The number", between: "It sits between", look: "Look at", rounds: "Rounds to" };
+    const labels = { sum: "On the board", estimate: "Rounded first", answer: "Answer", check: "Check by undoing it", number: "The number", between: "It sits between", look: "Look at", rounds: "Rounds to" };
     readouts = SimKit.readouts(box, labels);
     const rows = [...box.children];
     readouts.row = (key) => rows[Object.keys(labels).indexOf(key)];

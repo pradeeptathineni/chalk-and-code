@@ -68,7 +68,7 @@ The top row is now 3 thousands, 9 hundreds, 9 tens and 13 ones. Count it up: $3{
 
 **Check by adding back.** Taking away and adding undo each other. Add your answer to the number you took away. You should get the number you started with: $2{,}736 + 1{,}267 = 4{,}003$.
 
-**Check with a rounded sum too.** 4,003 is about 4,000 and 1,267 is about 1,300, and $4{,}000 - 1{,}300 = 2{,}700$. The answer 2,736 is close.
+**Check with round numbers too.** 4,003 is about 4,000 and 1,267 is about 1,300, and $4{,}000 - 1{,}300 = 2{,}700$. The answer 2,736 is close.
 
 **Paper or head?** For $3{,}002 - 1{,}999$, paper means opening three pieces. [Mental math](./02-mental-math.md) is quicker: 1,999 is 1 short of 2,000, and 2,000 is 1,002 short of 3,002, so the gap is 1,003. Look at the numbers before you choose.
 
@@ -76,21 +76,21 @@ The top row is now 3 thousands, 9 hundreds, 9 tens and 13 ones. Count it up: $3{
 
 ## Play with it
 
-[![Sums on paper simulation, taking away in columns](../../../sims/paper-sums/preview.png)](../../../sims/paper-sums/index.html?mode=sum&a=3524&b=1276&take=1&hide=1)
+[![Sums on paper simulation, taking away in columns](../../../sims/paper-sums/preview.png)](../../../sims/paper-sums/index.html?mode=sum&a=5342&b=2867&take=1&hide=1)
 
-Open the sim: [Sums on paper, taking away](../../../sims/paper-sums/index.html?mode=sum&a=3524&b=1276&take=1&hide=1)
+Open the sim: [Sums on paper, taking away](../../../sims/paper-sums/index.html?mode=sum&a=5342&b=2867&take=1&hide=1)
 
 Try this:
-1. The board opens with 3,524 − 1,276 and the answer hidden. Copy it onto paper and work it out, starting from the right. Then untick **Hide the answer**. Three digits of the top number are crossed out. What does each column hold now?
-2. The tens column holds 11. It began with 2. Say the two things that happened to it.
-3. Tick **Hide the answer**. Set the first number to 4,003 (**First number: how many hundreds** to 40 and **First number: tens and ones** to 3) and the second number to 1,267 in the same way. Where can the ones get a ten from? Work it out on paper, then untick to check.
-4. Add up the new top row: thousands, hundreds, tens and ones. Is it still 4,003?
-5. Read the line **Check with the opposite sum**. What does it add, and what should that make?
+1. The board opens with 5,342 − 2,867 and the answer hidden. Copy it onto paper and work it out, starting from the right. Then untick **Hide the answer**. Every digit of the top number is crossed out. What does each column hold now?
+2. The tens column holds 13. It began with 4. Say the two things that happened to it.
+3. Tick **Hide the answer**. Set the first number to 5,004 (**First number: how many hundreds** to 50 and **First number: tens and ones** to 4) and the second number to 2,378 in the same way. Where can the ones get a ten from? Work it out on paper, then untick to check.
+4. Add up the new top row: thousands, hundreds, tens and ones. Is it still 5,004?
+5. Read the line **Check by undoing it**. What does it add, and what should that make?
 6. Set the first number to 8,674 and the second to 3,251. Why is nothing crossed out?
 7. Set the first number to 5,000 and the second to 1. How many pieces were opened to take away 1? What would be a quicker way?
 8. Set the first number to 1,000 and the second to 2,000. What does the board say, and why?
 
-Then on paper: write down the year a building, a bridge or a person you know of began. Take it from this year, in columns, to find its age. Check by adding back.
+Then on paper: find the year a building or a bridge near you was finished. Take it from this year, in columns, to find how many years ago that was. Check by adding back.
 
 ## Worked example
 

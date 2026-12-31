@@ -15,7 +15,7 @@ estimatedMinutes: 30
 ---
 
 > **After this lesson you can:**
-> - read and write numbers in the thousands and millions
+> - read numbers in the thousands, and say what a million is
 > - round a number to the nearest ten, hundred or thousand
 > - say which digit decides, and why
 
@@ -41,7 +41,7 @@ But 3,449 is 49 above 3,400 and 51 below 3,500, so 3,400 is nearer. Rounding twi
 
 So $3{,}437 = 3{,}000 + 400 + 30 + 7$.
 
-A comma goes before every group of three digits, counted from the right, to make long numbers easier to read. 27,649 is "twenty-seven thousand, six hundred forty-nine". A thousand thousands is a **million**: 1,000,000. So 2,405,000 is "two million, four hundred five thousand".
+Commas go between groups of three digits, counted from the right, to make long numbers easier to read. 27,649 is "twenty-seven thousand, six hundred forty-nine". A thousand thousands is a **million**: 1,000,000. So 2,405,000 is "two million, four hundred five thousand".
 
 **Rounding picks the nearer round number.** [Estimating](./03-estimating.md) rounded small numbers to the nearest ten or hundred. The same idea works for any number and any place.
 
@@ -50,6 +50,8 @@ To round 3,437 to the nearest hundred:
 1. Find the two hundreds it sits between: 3,400 and 3,500.
 2. Find halfway: 3,450.
 3. 3,437 is below halfway, so it is nearer 3,400.
+
+A number that is already a whole number of hundreds, such as 3,400, stays as it is.
 
 ```text
 3,400 ------ 3,437 -- 3,450 ---------------- 3,500
@@ -65,23 +67,23 @@ Then every digit to the right of the hundreds becomes 0. In 3,437 the tens digit
 
 **Exactly halfway.** 3,450 is as far from 3,400 as from 3,500. Neither is nearer, so people agreed on a rule: halfway goes up. 3,450 rounds to 3,500.
 
-**The same number, three places.** 3,437 to the nearest ten is 3,440. To the nearest hundred it is 3,400. To the nearest thousand it is 3,000. A bigger place gives a shorter, rougher number. All three are right. Which one to use depends on how close you need to be.
+**The same number, three places.** 3,437 to the nearest ten is 3,440. To the nearest hundred it is 3,400. To the nearest thousand it is 3,000. A bigger place gives more zeros and a rougher number. Bigger places work the same way: to the nearest ten thousand, the thousands digit decides. All three are right. Which one to use depends on how close you need to be.
 
-**A real use: signs and headlines.** A sign that says "Population 3,400" has been rounded, because a town's count changes every week. A headline that says "about 49,000 fans" has been rounded to the nearest thousand. When a number ends in zeros, ask what place it was rounded to.
+**A real use: signs and headlines.** A sign that says "Population 3,400" has been rounded, because a town's count changes every week. A headline that says "about 52,000 fans" has been rounded to the nearest thousand. When a number ends in zeros, ask what place it was rounded to.
 
 ## Play with it
 
-[![Sums on paper simulation, rounding to a place](../../../sims/paper-sums/preview.png)](../../../sims/paper-sums/index.html?mode=round&hide=1)
+[![Sums on paper simulation, rounding to a place](../../../sims/paper-sums/preview.png)](../../../sims/paper-sums/index.html?mode=round&n=7264&hide=1)
 
-Open the sim: [Sums on paper, rounding to a place](../../../sims/paper-sums/index.html?mode=round&hide=1)
+Open the sim: [Sums on paper, rounding to a place](../../../sims/paper-sums/index.html?mode=round&n=7264&hide=1)
 
 Try this:
-1. The board opens with 3,437 between 3,400 and 3,500, and the answer hidden. Decide which end is nearer. Then untick **Hide the answer**. How far is the dot from each end?
-2. Tick **Hide the answer** again and press **Nearest ten**. Which two tens is 3,437 between now? Decide, then untick to check.
+1. The board opens with 7,264 between 7,200 and 7,300, and the answer hidden. Decide which end is nearer. Then untick **Hide the answer**. How far is the dot from each end?
+2. Tick **Hide the answer** again and press **Nearest ten**. Which two tens is 7,264 between now? Decide, then untick to check.
 3. Tick **Hide the answer** and press **Nearest thousand**. Which digit decides this time? Untick to check.
-4. Press **Nearest hundred**. Slide **The number: tens and ones** to 50. Where is the dot, and which way does the rule send it?
+4. Tick **Hide the answer** and press **Nearest hundred**. Slide **The number: tens and ones** to 50. Where is the dot, and which way does the rule send it? Untick to check.
 5. Slide **The number: tens and ones** to 49, then to 51. What changes between them?
-6. Set **The number: how many hundreds** to 39 and **The number: tens and ones** to 97. Before you press anything, round 3,997 to the nearest ten, hundred and thousand on paper. Then press each of the three buttons. Why are the three answers the same?
+6. Tick **Hide the answer**. Set **The number: how many hundreds** to 39 and **The number: tens and ones** to 97. Round 3,997 to the nearest ten, hundred and thousand on paper. Then untick **Hide the answer** and press each of the three buttons. Why are the three answers the same?
 7. Set **The number: how many hundreds** to 0 and **The number: tens and ones** to 45, and press **Nearest thousand**. What does 45 round to? Is that a useful answer?
 
 Then away from the screen: find three numbers bigger than 1,000 on packets, in a newspaper or on a map. Round each to the nearest hundred and to the nearest thousand.
@@ -103,7 +105,7 @@ Round 8,352 to the nearest hundred.
 
 1. It sits between $\square$ and $\square$.
 2. The digit to the right of the hundreds is the tens digit, $\square$.
-3. That is 5 or more, so go $\square$.
+3. Is that 5 or more? So go $\square$.
 4. 8,352 rounds to $\square$.
 
 <details><summary>Answer</summary>
@@ -164,7 +166,7 @@ The nearest thousand: the hundreds digit, 7, sent 48,000 up to 49,000. To the ne
 
 1. The hundreds digit, just to the right of the thousands.
 2. It goes up to the higher round number.
-3. Rounding twice can push a number across halfway. Round once, from the number you were given. For 2,348, both ways happen to give 2,300, but for 2,349 the first rounding gives 2,350, which would then go up to 2,400, and 2,349 is nearer 2,300.
+3. Rounding twice can push a number across halfway. 2,348 is nearer 2,300 than 2,400. But rounding to the nearest ten first gives 2,350, and rounding that gives 2,400. Round once, from the number you were given.
 
 </details>
 

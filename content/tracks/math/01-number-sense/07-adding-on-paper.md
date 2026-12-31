@@ -60,9 +60,9 @@ So $2{,}348 + 1{,}576 = 3{,}924$.
 
 **When the last column carries.** If the left-hand column makes ten or more, the carried 1 starts a new column. $800 + 700$ makes 15 hundreds, which is 1 thousand and 5 hundreds: 1,500.
 
-**Numbers of different lengths.** Line up the right-hand ends. $3{,}208 + 94$ puts the 9 under the 0 and the 4 under the 8. An empty place counts as 0.
+**Numbers of different lengths.** Line up the right-hand ends. $3{,}208 + 94$ puts the 9 under the 0 and the 4 under the 8. An empty place counts as 0. With three or more numbers, a column can make 20 or more. Then carry the 2.
 
-**Check with a rounded sum.** Round each number first, as in [Thousands and beyond](./06-rounding-to-a-place.md), and add the round numbers in your head. 2,348 is about 2,300 and 1,576 is about 1,600, and $2{,}300 + 1{,}600 = 3{,}900$. The written answer, 3,924, is close to that. If it had come out as 39,114 or 2,924, the rounded sum would have caught it.
+**Check with a rounded sum.** Round each number to the nearest hundred first, as in [Thousands and beyond](./06-rounding-to-a-place.md), and add the round numbers in your head. 2,348 is about 2,300 and 1,576 is about 1,600, and $2{,}300 + 1{,}600 = 3{,}900$. The written answer, 3,924, is close to that. If it had come out as 381,114 or 2,924, the rounded sum would have caught it.
 
 **Paper or head?** [Mental math](./02-mental-math.md) is quicker for sums like $298 + 45$. Paper is for sums with too many carries to hold in your head.
 
@@ -70,18 +70,18 @@ So $2{,}348 + 1{,}576 = 3{,}924$.
 
 ## Play with it
 
-[![Sums on paper simulation, adding in columns](../../../sims/paper-sums/preview.png)](../../../sims/paper-sums/index.html?mode=sum&hide=1)
+[![Sums on paper simulation, adding in columns](../../../sims/paper-sums/preview.png)](../../../sims/paper-sums/index.html?mode=sum&a=3657&b=2178&hide=1)
 
-Open the sim: [Sums on paper](../../../sims/paper-sums/index.html?mode=sum&hide=1)
+Open the sim: [Sums on paper](../../../sims/paper-sums/index.html?mode=sum&a=3657&b=2178&hide=1)
 
 Try this:
-1. The board opens with 2,348 + 1,576 and the answer hidden. Copy it onto paper and add it, starting from the right. Then untick **Hide the answer**. Which columns have a +1 over them, and where did each come from?
+1. The board opens with 3,657 + 2,178 and the answer hidden. Copy it onto paper and add it, starting from the right. Then untick **Hide the answer**. Which columns have a +1 over them, and where did each come from?
 2. Read the line **Rounded first** under the board. How far is it from the answer?
-3. Slide **First number: tens and ones** to 0 and **Second number: tens and ones** to 0. The sum is now 2,300 + 1,500. Why is nothing carried?
-4. Keep the second number at 1,500. Slide **First number: how many hundreds** up one step at a time from 23. At which number does a +1 first appear, and over which column?
+3. Slide **First number: tens and ones** to 0 and **Second number: tens and ones** to 0. The sum is now 3,600 + 2,100. Why is nothing carried?
+4. Keep the second number at 2,100. Slide **First number: how many hundreds** up one step at a time from 36. At which number does a +1 first appear, and over which column?
 5. Tick **Hide the answer**. Set the first number to 4,658 (**First number: how many hundreds** to 46 and **First number: tens and ones** to 58) and the second number to 2,764 in the same way. Add them on paper, then untick to check. How many columns were carried into?
 6. Set both numbers as high as they go: 99 on all four sliders. How many digits does the answer have? Where did the new column come from?
-7. Read the line **Check with the opposite sum**. What does taking the second number away from the answer give?
+7. Read the line **Check by undoing it**. What does taking the second number away from the answer give?
 
 Then on paper: find two page counts, prices in cents or distances that are each more than 1,000. Round them and add in your head, then add them in columns and compare.
 
@@ -90,7 +90,7 @@ Then on paper: find two page counts, prices in cents or distances that are each 
 Add $3{,}587 + 2{,}645$.
 
 ```text
-    1 1 1
+  1   1 1
   3 , 5 8 7
 + 2 , 6 4 5
 -----------

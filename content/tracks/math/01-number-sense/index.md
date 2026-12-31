@@ -6,7 +6,7 @@ tags: [math, number-sense]
 
 See what digits are worth, move numbers around in your head, judge whether an answer is reasonable, add and subtract big numbers on paper and picture multiplication as a rectangle.
 
-**Who it's for:** lesson 1 works from kindergarten with an adult reading along. Lessons 2 to 8 suit grades 1 to 5.
+**Who it's for:** lesson 1 works from kindergarten with an adult reading along. Lessons 2 and 3 suit grades 1 to 4, and lessons 4 to 8 suit grades 2 to 5.
 
 | # | Lesson | Level |
 |---|---|---|
