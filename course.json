@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:e17da796bab0471d66e123f6a8d3e551eecc6ffaa1eda2766bf28098d8b2f815",
+  "version": "sha256:910a0e09552a985bee0f092972a605327a9ba2352426f00612b5bf8a1bd4fc55",
   "units": [
     {
       "id": "math.number-sense",
@@ -637,12 +637,30 @@
       ]
     },
     {
+      "id": "invisible-world.lenses",
+      "title": "Lenses: small things and far things (The invisible world)",
+      "lessons": [
+        "invisible-world.lenses.bending-light",
+        "invisible-world.lenses.lenses-and-the-magnifier",
+        "invisible-world.lenses.the-microscope"
+      ]
+    },
+    {
       "id": "invisible-world.radioactivity",
       "title": "Radioactivity (The invisible world)",
       "lessons": [
         "invisible-world.radioactivity.unstable-atoms",
         "invisible-world.radioactivity.half-life",
         "invisible-world.radioactivity.living-with-radiation"
+      ]
+    },
+    {
+      "id": "invisible-world.the-evidence-file",
+      "title": "The evidence file (The invisible world)",
+      "lessons": [
+        "invisible-world.the-evidence-file.what-counts-as-evidence",
+        "invisible-world.the-evidence-file.work-the-room",
+        "invisible-world.the-evidence-file.write-the-file"
       ]
     },
     {
@@ -774,6 +792,22 @@
         "security.underneath.public-keys",
         "security.underneath.hashing",
         "security.underneath.certificates"
+      ]
+    },
+    {
+      "id": "security.when-something-goes-wrong",
+      "title": "When something goes wrong (Security)",
+      "lessons": [
+        "security.when-something-goes-wrong.the-first-hour"
+      ]
+    },
+    {
+      "id": "security.your-safety-plan",
+      "title": "Your safety plan (Security)",
+      "lessons": [
+        "security.your-safety-plan.what-to-protect",
+        "security.your-safety-plan.write-your-plan",
+        "security.your-safety-plan.run-the-drill"
       ]
     },
     {

@@ -350,11 +350,12 @@ new p5((p) => {
     if (!$("sources").hidden) {
       sourceBtns.forEach((b, i) => {
         const source = i < 4 ? `i${i}` : `s${i - 4}`;
-        // A wire can come from any input, or from any slot that has a part in it, except the slot itself
-        const can = i < 4 ? i < spec().inputs.length : i - 4 < slots() && made.kinds[i - 4] && (isOut() || i - 4 !== place);
+        // A wire can come from any input, or from any other slot. An empty slot can be named too, so a loop can be wired
+        // in either order: it reads 0 until a part goes in
+        const can = i < 4 ? i < spec().inputs.length : i - 4 < slots() && (isOut() || i - 4 !== place);
         b.hidden = !can;
         if (!can) return;
-        b.textContent = i < 4 ? `From ${spec().inputs[i]}` : `From slot ${i - 3}: ${KINDS[made.kinds[i - 4]].name}`;
+        b.textContent = i < 4 ? `From ${spec().inputs[i]}` : `From slot ${i - 3}: ${made.kinds[i - 4] ? KINDS[made.kinds[i - 4]].name : "empty"}`;
         b.setAttribute("aria-pressed", String(sourceHere(pin) === source));
       });
     }

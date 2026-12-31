@@ -1844,6 +1844,94 @@
       "href": "tracks/invisible-world/10-radioactivity/03-living-with-radiation"
     },
     {
+      "id": "unit.invisible-world.lenses",
+      "type": "unit",
+      "label": "lenses"
+    },
+    {
+      "id": "invisible-world.lenses.bending-light",
+      "type": "lesson",
+      "label": "Bending light: why a straw looks broken",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "invisible-world",
+      "unit": "lenses",
+      "summary": "Predict which way light turns when it crosses from one clear material into another, and explain why it sometimes can't get out at all.",
+      "href": "tracks/invisible-world/11-lenses/01-bending-light"
+    },
+    {
+      "id": "sim.light-bench",
+      "type": "sim",
+      "label": "light-bench",
+      "href": "sims/light-bench/index.html"
+    },
+    {
+      "id": "invisible-world.lenses.lenses-and-the-magnifier",
+      "type": "lesson",
+      "label": "Lenses and the magnifier",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "invisible-world",
+      "unit": "lenses",
+      "summary": "Explain how a curved piece of glass gathers light to a point, and predict when a lens makes a small upside-down image and when it magnifies.",
+      "href": "tracks/invisible-world/11-lenses/02-lenses-and-the-magnifier"
+    },
+    {
+      "id": "invisible-world.lenses.the-microscope",
+      "type": "lesson",
+      "label": "The microscope: two lenses and a new world",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "lenses",
+      "summary": "Explain how two lenses in a tube multiply their magnifications, work out a microscope's total, and say why light itself sets a limit.",
+      "href": "tracks/invisible-world/11-lenses/03-the-microscope"
+    },
+    {
+      "id": "unit.invisible-world.the-evidence-file",
+      "type": "unit",
+      "label": "the-evidence-file"
+    },
+    {
+      "id": "invisible-world.the-evidence-file.what-counts-as-evidence",
+      "type": "lesson",
+      "label": "What counts as evidence: controls, scatter, and repeats",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "invisible-world",
+      "unit": "the-evidence-file",
+      "summary": "Tell a real signal from ordinary scatter by measuring a control first, repeating, and ruling out the other suspects.",
+      "href": "tracks/invisible-world/13-the-evidence-file/01-what-counts-as-evidence"
+    },
+    {
+      "id": "sim.field-kit",
+      "type": "sim",
+      "label": "field-kit",
+      "href": "sims/field-kit/index.html"
+    },
+    {
+      "id": "invisible-world.the-evidence-file.work-the-room",
+      "type": "lesson",
+      "label": "Work the room: six instruments, six unseen things",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "the-evidence-file",
+      "summary": "Choose the right instrument for each unseen thing, plan the control before measuring, and collect readings for five findings.",
+      "href": "tracks/invisible-world/13-the-evidence-file/02-work-the-room"
+    },
+    {
+      "id": "invisible-world.the-evidence-file.write-the-file",
+      "type": "lesson",
+      "label": "Write the file, and defend it",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "the-evidence-file",
+      "summary": "Turn a logbook into five findings that hold, say in your own words why each counts, and keep the file as a finished piece of work.",
+      "href": "tracks/invisible-world/13-the-evidence-file/03-write-the-file"
+    },
+    {
       "id": "track.logic-and-circuits",
       "type": "track",
       "label": "logic-and-circuits"
@@ -4378,6 +4466,66 @@
       "href": "tracks/security/06-underneath/04-certificates"
     },
     {
+      "id": "unit.security.when-something-goes-wrong",
+      "type": "unit",
+      "label": "when-something-goes-wrong"
+    },
+    {
+      "id": "security.when-something-goes-wrong.the-first-hour",
+      "type": "lesson",
+      "label": "The first hour",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "when-something-goes-wrong",
+      "summary": "When an account is taken or a scam has worked, do the few things that matter in the right order, starting with the door you choose yourself.",
+      "href": "tracks/security/07-when-something-goes-wrong/01-the-first-hour"
+    },
+    {
+      "id": "sim.safety-plan",
+      "type": "sim",
+      "label": "safety-plan",
+      "href": "sims/safety-plan/index.html"
+    },
+    {
+      "id": "unit.security.your-safety-plan",
+      "type": "unit",
+      "label": "your-safety-plan"
+    },
+    {
+      "id": "security.your-safety-plan.what-to-protect",
+      "type": "lesson",
+      "label": "What to protect, and from whom",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "your-safety-plan",
+      "summary": "List what your home or team has, say what losing each thing would cost, and see which accounts fall when one is taken.",
+      "href": "tracks/security/08-your-safety-plan/01-what-to-protect"
+    },
+    {
+      "id": "security.your-safety-plan.write-your-plan",
+      "type": "lesson",
+      "label": "Write your plan",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "security",
+      "unit": "your-safety-plan",
+      "summary": "Choose a protection for each thing, name who looks after it, set house rules, and close the weakest gap first.",
+      "href": "tracks/security/08-your-safety-plan/02-write-your-plan"
+    },
+    {
+      "id": "security.your-safety-plan.run-the-drill",
+      "type": "lesson",
+      "label": "Run the drill",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "security",
+      "unit": "your-safety-plan",
+      "summary": "Test your plan against six bad days, read what held and what didn't, fix the plan, and run it again.",
+      "href": "tracks/security/08-your-safety-plan/03-run-the-drill"
+    },
+    {
       "id": "track.study-skills",
       "type": "track",
       "label": "study-skills"
@@ -6488,6 +6636,106 @@
     {
       "source": "invisible-world.radioactivity.living-with-radiation",
       "target": "sim.half-life",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.invisible-world.lenses",
+      "target": "track.invisible-world",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.lenses.bending-light",
+      "target": "unit.invisible-world.lenses",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.colour-and-seeing.how-we-see",
+      "target": "invisible-world.lenses.bending-light",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.lenses.bending-light",
+      "target": "sim.light-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.lenses.lenses-and-the-magnifier",
+      "target": "unit.invisible-world.lenses",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.lenses.bending-light",
+      "target": "invisible-world.lenses.lenses-and-the-magnifier",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.lenses.lenses-and-the-magnifier",
+      "target": "sim.light-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.lenses.the-microscope",
+      "target": "unit.invisible-world.lenses",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.lenses.lenses-and-the-magnifier",
+      "target": "invisible-world.lenses.the-microscope",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.lenses.the-microscope",
+      "target": "sim.light-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.invisible-world.the-evidence-file",
+      "target": "track.invisible-world",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.the-evidence-file.what-counts-as-evidence",
+      "target": "unit.invisible-world.the-evidence-file",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.radioactivity.half-life",
+      "target": "invisible-world.the-evidence-file.what-counts-as-evidence",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.the-evidence-file.what-counts-as-evidence",
+      "target": "sim.field-kit",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.the-evidence-file.work-the-room",
+      "target": "unit.invisible-world.the-evidence-file",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.the-evidence-file.what-counts-as-evidence",
+      "target": "invisible-world.the-evidence-file.work-the-room",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.the-evidence-file.work-the-room",
+      "target": "sim.field-kit",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.the-evidence-file.write-the-file",
+      "target": "unit.invisible-world.the-evidence-file",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.the-evidence-file.work-the-room",
+      "target": "invisible-world.the-evidence-file.write-the-file",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.the-evidence-file.write-the-file",
+      "target": "sim.field-kit",
       "type": "uses-sim"
     },
     {
@@ -9374,6 +9622,96 @@
       "source": "security.underneath.hashing",
       "target": "security.underneath.certificates",
       "type": "prerequisite"
+    },
+    {
+      "source": "unit.security.when-something-goes-wrong",
+      "target": "track.security",
+      "type": "part-of"
+    },
+    {
+      "source": "security.when-something-goes-wrong.the-first-hour",
+      "target": "unit.security.when-something-goes-wrong",
+      "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.phishing",
+      "target": "security.when-something-goes-wrong.the-first-hour",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.accounts-and-passwords.two-factor",
+      "target": "security.when-something-goes-wrong.the-first-hour",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.when-something-goes-wrong.the-first-hour",
+      "target": "sim.safety-plan",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.security.your-safety-plan",
+      "target": "track.security",
+      "type": "part-of"
+    },
+    {
+      "source": "security.your-safety-plan.what-to-protect",
+      "target": "unit.security.your-safety-plan",
+      "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.guessing-and-reuse",
+      "target": "security.your-safety-plan.what-to-protect",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.accounts-and-passwords.two-factor",
+      "target": "security.your-safety-plan.what-to-protect",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.your-safety-plan.what-to-protect",
+      "target": "sim.safety-plan",
+      "type": "uses-sim"
+    },
+    {
+      "source": "security.your-safety-plan.write-your-plan",
+      "target": "unit.security.your-safety-plan",
+      "type": "part-of"
+    },
+    {
+      "source": "security.your-safety-plan.what-to-protect",
+      "target": "security.your-safety-plan.write-your-plan",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.families-and-classrooms.household-plan",
+      "target": "security.your-safety-plan.write-your-plan",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.your-safety-plan.write-your-plan",
+      "target": "sim.safety-plan",
+      "type": "uses-sim"
+    },
+    {
+      "source": "security.your-safety-plan.run-the-drill",
+      "target": "unit.security.your-safety-plan",
+      "type": "part-of"
+    },
+    {
+      "source": "security.your-safety-plan.write-your-plan",
+      "target": "security.your-safety-plan.run-the-drill",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.when-something-goes-wrong.the-first-hour",
+      "target": "security.your-safety-plan.run-the-drill",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.your-safety-plan.run-the-drill",
+      "target": "sim.safety-plan",
+      "type": "uses-sim"
     },
     {
       "source": "unit.study-skills.learning-that-sticks",

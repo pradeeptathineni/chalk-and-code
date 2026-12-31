@@ -346,7 +346,7 @@ function testMachine() {
   const lines = results.map((r) => (r.pass ? `${r.title}: works.` : `${r.title}: ${r.shown.length ? `showed ${r.shown.join(", ")}${r.halted ? "" : " and never stopped"}` : r.halted ? "stopped without showing anything" : "showed nothing and never stopped"}, where ${r.wanted.join(", ")} was wanted.`));
   const first = results.find((r) => !r.pass);
   const table = tableNow() && !checkTable(tableNow()).pass ? " The control table has rows that do not work yet: choose the control unit and check the whole table." : "";
-  said = passed === 3 ? `All three programs run. This is a complete computer. You put in every part, ran every wire, and filled in the table that runs it.${table}` : `${lines.join(" ")} The first thing to go wrong, at tick ${first.trouble ? first.trouble.tick : 1}: ${first.trouble ? first.trouble.words : "the machine never reached the end of the program."}${table}`;
+  said = passed === 3 ? `All three programs run. ${phase === "table" ? "The table you filled in runs the whole machine." : "This is a complete computer. You put in every part, ran every wire, and filled in the table that runs it."}${table}` : `${lines.join(" ")} The first thing to go wrong, at tick ${first.trouble ? first.trouble.tick : 1}: ${first.trouble ? first.trouble.words : "the machine never reached the end of the program."}${table}`;
 }
 
 // Challenge view: runs the learner's program against the goal on a copy, so the machine on screen is left alone
@@ -952,7 +952,9 @@ new p5((p) => {
       // The control table shows whenever there is a control unit to hold it and that place is the chosen one
       const table = tableNow();
       const open = Boolean(table) && (phase === "table" || place === "control");
-      for (const id of ["table", "signals", "tablebtns"]) document.getElementById(id).hidden = !open;
+      for (const id of ["table", "stepsay", "signals", "tablebtns"]) document.getElementById(id).hidden = !open;
+      // The same sentence again just above the line buttons, so a phone needs no scroll back up for each step
+      document.getElementById("stepsay").textContent = stepSays;
       if (open) {
         for (const row of ROWS) {
           table[row].steps.forEach((step, i) => {
