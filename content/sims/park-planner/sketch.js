@@ -169,7 +169,7 @@ new p5((p) => {
     stage = el("stage");
     const canvas = p.createCanvas(600, 400).parent(stage).elt;
     canvas.setAttribute("role", "img");
-    SimKit.keepWords(p);
+    if (SimKit.keepWords) SimKit.keepWords(p);
     p.textFont("Helvetica");
     p.noLoop();
 
