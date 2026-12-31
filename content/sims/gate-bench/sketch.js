@@ -131,8 +131,7 @@ const inFrame = window.parent !== window;
 function keepAll() {
   const lines = keys.flatMap((key) => [`${TASKS[key].title}${check(key, circuits[key]).pass ? " (works)" : ""}`, ...wiring(key, circuits[key]), ""]);
   const state = { task, ...Object.fromEntries(keys.map((key) => [key, pack(circuits[key])])) };
-  // nosemgrep: wildcard-postmessage-configuration (a sandboxed frame has no origin to name; nothing private is sent)
-  window.parent.postMessage({ sim: "keep", name: group === "memory" ? "My memory from gates" : "My parts built from gates", text: lines.join("\n").trim(), state }, "*");
+  window.parent.postMessage({ sim: "keep", name: group === "memory" ? "My memory from gates" : "My parts built from gates", text: lines.join("\n").trim(), state }, location.origin);
   said = "Handing your circuits to the page to keep.";
 }
 window.addEventListener("message", (event) => {

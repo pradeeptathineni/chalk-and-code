@@ -334,7 +334,7 @@ new p5((p) => {
         words(`Red is ${c.r}. Green is ${c.g}. Blue is ${c.b}.`, W / 2, 432, 19, Chalk.yellow, p.CENTER);
         if (shown) words(`Its code is ${mystery}.`, W / 2, 462, 19, Chalk.chalk, p.CENTER);
       }
-    } else words("Each pair runs from 00, off, to FF, as bright as it goes.", W / 2, 440, 19, Chalk.dim, p.CENTER);
+    } else words("Each pair runs from 00 (off) to FF (full).", W / 2, 440, 19, Chalk.dim, p.CENTER);
   }
 
   p.draw = () => {

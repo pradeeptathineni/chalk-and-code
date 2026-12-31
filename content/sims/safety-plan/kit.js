@@ -43,7 +43,7 @@ const SafeKit = {
         const sum = JSON.stringify(state) + text;
         if (!framed || !ready || (sum === last && !download) || text.length > 8000) return;
         last = sum;
-        window.parent.postMessage({ sim: "keep", name, state, text, ...(download ? { download: true } : {}) }, "*");
+        window.parent.postMessage({ sim: "keep", name, state, text, ...(download ? { download: true } : {}) }, location.origin);
       },
     };
   },

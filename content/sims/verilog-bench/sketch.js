@@ -91,8 +91,7 @@ box.addEventListener("keydown", (event) => {
 const header = (key) => `// ${V.TASKS[key].title}${passed[key] ? " (works)" : ""}`;
 function keepAll() {
   const text = keys.map((key) => `${header(key)}\n${texts[key].trim()}`).join("\n\n").slice(0, 8000);
-  // nosemgrep: wildcard-postmessage-configuration (a sandboxed frame has no origin to name; nothing private is sent)
-  window.parent.postMessage({ sim: "keep", name: group === "clock" ? "My clocked parts in Verilog" : "My parts in Verilog", text, state: { task } }, "*");
+  window.parent.postMessage({ sim: "keep", name: group === "clock" ? "My clocked parts in Verilog" : "My parts in Verilog", text, state: { task } }, location.origin);
   note = "Handing your Verilog to the page to keep.";
   refresh();
 }

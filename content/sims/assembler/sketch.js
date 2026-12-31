@@ -44,8 +44,7 @@ function refresh() {
 }
 // Hands the program to the page that holds this simulation, which may keep it in the learner's notebook (bright's "keep this")
 function keepIt() {
-  // nosemgrep: wildcard-postmessage-configuration (a sandboxed frame has no origin to name; nothing private is sent)
-  window.parent.postMessage({ sim: "keep", name: "My assembly program", text: box.value.slice(0, 8000), state: { bytes: made.bytes.map((byte) => byte.toString(16).padStart(2, "0")).join("") } }, "*");
+  window.parent.postMessage({ sim: "keep", name: "My assembly program", text: box.value.slice(0, 8000), state: { bytes: made.bytes.map((byte) => byte.toString(16).padStart(2, "0")).join("") } }, location.origin);
   note = "Handing your program to the page to keep.";
   refresh();
 }

@@ -1668,13 +1668,13 @@ if (typeof window !== "undefined") {
         if (!text.trim() || text.length > 8000) return (status.textContent = "This program is too long to keep.");
         const state = { gear: gear.value, side: Number(side.value) };
         if (results) Object.assign(state, results);
-        if (framed) window.parent.postMessage({ sim: "keep", name: "rescue-robot.py", text, state, download: true }, "*");
+        if (framed) window.parent.postMessage({ sim: "keep", name: "rescue-robot.py", text, state, download: true }, location.origin);
         else give(text.endsWith("\n") ? text : text + "\n", "rescue-robot.py");
         status.textContent = framed ? "Keeping your robot: its program, its design and your last test." : "Look for rescue-robot.py in your downloads.";
       } else {
         const text = logText({ log: shown });
         if (text.length > 8000) return (status.textContent = "This log is too long to keep. Log less often and run again.");
-        if (framed) window.parent.postMessage({ sim: "keep", name: "robot-log.csv", text, download: true }, "*");
+        if (framed) window.parent.postMessage({ sim: "keep", name: "robot-log.csv", text, download: true }, location.origin);
         else give(text, "robot-log.csv");
         status.textContent = framed ? "Keeping this log." : "Look for robot-log.csv in your downloads. A spreadsheet opens it.";
       }
