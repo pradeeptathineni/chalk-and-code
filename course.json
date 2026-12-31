@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:b3a5cc21e55d1cb476d9975c091503ebbd1fb08b4cd9e9c38d6dfa586be85838",
+  "version": "sha256:2f3105494b146f04890b5e82e5c735e4deeda97243d116314bce4e4cbab1a51b",
   "units": [
     {
       "id": "math.number-sense",
@@ -324,6 +324,14 @@
         "robots.decide.if-and-else",
         "robots.decide.tic-tac-toe",
         "robots.decide.maze-runner"
+      ]
+    },
+    {
+      "id": "robots.smooth-control",
+      "title": "Smooth control (Robots)",
+      "lessons": [
+        "robots.smooth-control.bigger-error-bigger-move",
+        "robots.smooth-control.follow-a-wall"
       ]
     },
     {

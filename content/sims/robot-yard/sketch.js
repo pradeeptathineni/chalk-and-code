@@ -417,7 +417,7 @@ const SIDE_ANGLES = [20, 40, 70];
 const RED = [220, 40, 40];
 const GREEN = [40, 170, 70];
 const BLUE = [40, 80, 220];
-// Three coloured plates on the far wall of the rescue yard: the corner of each, 6 cm deep and 14 cm wide
+// Three colored plates on the far wall of the rescue yard: the corner of each, 6 cm deep and 14 cm wide
 const CARD_SPOTS = [[207, 124], [207, 68], [207, 10]];
 const plate = (x, y, color) => ({ x, y, w: 6, h: 14, color });
 const HEAVY_TIME = 0.6; // seconds a heavy robot's wheels take to close most of the gap to a new speed
@@ -576,7 +576,7 @@ function setMotors(world, left, right) {
   world.bias = [jitter(), jitter()];
 }
 
-// Distance from (x, y) along a direction to the first thing hit, and what colour it is
+// Distance from (x, y) along a direction to the first thing hit, and what color it is
 function ray(world, x, y, angle) {
   const dx = Math.cos(angle);
   const dy = Math.sin(angle);
@@ -1866,8 +1866,11 @@ if (typeof window !== "undefined") {
       const sx = (x) => x * S;
       const sy = (y) => H - y * S;
 
+      // On a phone the drawing shrinks, so its words are drawn larger to stay readable
+      const big = (size) => (SimKit.small && SimKit.small(p) ? size * 1.5 : size);
+
       // Gravel, and the ring that counts as home
-      p.textSize(12);
+      p.textSize(big(12));
       p.textAlign(p.LEFT, p.TOP);
       for (const z of world.rough) {
         p.noStroke();
@@ -1940,7 +1943,7 @@ if (typeof window !== "undefined") {
       p.pop();
 
       if (bubble && world.time < bubble.until) {
-        p.textSize(16);
+        p.textSize(big(16));
         const w = Math.min(W - 12, p.textWidth(bubble.text) + 16);
         const x = Math.max(6, Math.min(W - w - 6, sx(world.x) - w / 2));
         const y = Math.max(6, sy(world.y) - 62);
