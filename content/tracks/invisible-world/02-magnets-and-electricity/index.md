@@ -16,6 +16,7 @@ Electricity and magnetism look like separate subjects until you put a compass ne
 | 4 | [Motors, speakers and generators](./03-motors-and-generators.md) | 2 | electromagnet |
 | 5 | [Faraday's law: a changing field makes a voltage](./05-faradays-law.md) | 3 | magnet and coil |
 | 6 | [Alternating current: back and forth](./06-alternating-current.md) | 3 | turning coil |
+| 7 | [Inductors: coils that resist a change](./07-inductors.md) | 3 | coil and current |
 
 **Before you start:** [Magnets and their fields](../01-pushes-without-touching/02-magnets.md).
 

@@ -842,6 +842,23 @@
       "href": "sims/alternating-current/index.html"
     },
     {
+      "id": "invisible-world.magnets-and-electricity.inductors",
+      "type": "lesson",
+      "label": "Inductors: coils that resist a change",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "magnets-and-electricity",
+      "summary": "See why the current in a coil can't jump, and use henries over ohms to say how long it takes to build and to die away.",
+      "href": "tracks/invisible-world/02-magnets-and-electricity/07-inductors"
+    },
+    {
+      "id": "sim.coil-current",
+      "type": "sim",
+      "label": "coil-current",
+      "href": "sims/coil-current/index.html"
+    },
+    {
       "id": "unit.invisible-world.waves",
       "type": "unit",
       "label": "waves"
@@ -4007,6 +4024,21 @@
     {
       "source": "invisible-world.magnets-and-electricity.alternating-current",
       "target": "sim.alternating-current",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.inductors",
+      "target": "unit.invisible-world.magnets-and-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.faradays-law",
+      "target": "invisible-world.magnets-and-electricity.inductors",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.inductors",
+      "target": "sim.coil-current",
       "type": "uses-sim"
     },
     {
