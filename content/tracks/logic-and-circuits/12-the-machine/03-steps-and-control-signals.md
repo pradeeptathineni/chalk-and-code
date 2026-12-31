@@ -46,7 +46,7 @@ Those wires are **control signals**. Each one does one small thing to one part. 
 
 - An **out** signal lets a part put its value on the bus. "PC out" makes the program counter send.
 - An **in** signal makes a part take the value that is on the bus. "A in" makes register A take it.
-- A few signals act inside one part: "PC count" moves the program counter on by one, "subtract" switches the ALU from adding to subtracting, "flags in" makes the flags remember how the sum went, and "halt" stops the clock.
+- A few signals act inside one part: "PC count" moves the program counter on by one, "subtract" switches the ALU, the part that adds and subtracts, from adding to subtracting, "flags in" makes the flags remember how the sum went, and "halt" stops the clock.
 
 The rule from the walkie-talkies holds for every step: **one out signal at most, and any number of in signals.** Two parts sending at once would push different bits onto the same wires, and no part could trust what it read.
 

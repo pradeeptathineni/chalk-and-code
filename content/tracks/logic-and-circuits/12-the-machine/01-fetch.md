@@ -28,7 +28,7 @@ You are cooking from a recipe with ten steps. The phone rings in the middle of s
 
 Most people keep a finger on the page, or remember "I'm on step 3". You already know this one: to follow steps in order, you have to keep your place.
 
-A computer follows steps too. Its recipe is a list of bytes in memory. Where does it keep its finger?
+A computer follows steps too. Its recipe is a list of bytes in memory. A byte is eight bits, such as 0001 1110. Where does it keep its finger?
 
 ## The common wrong idea
 
@@ -46,7 +46,7 @@ That counter is the **program counter**, PC for short. It holds the address of t
 
 Getting the next instruction out of memory is called a **fetch**. It takes two ticks of the clock.
 
-**Tick 1: say where.** The program counter puts its address on the bus. The memory address register takes it. From this moment memory is looking at that row.
+**Tick 1: say where.** The program counter puts its address on the bus. The memory address register, MAR for short, takes it. Memory always looks at the row whose address is in that register, so from this moment it is looking at that row.
 
 **Tick 2: get it, and move the finger.** Memory puts the byte from that row on the bus. The **instruction register**, IR for short, takes it. It is an ordinary register whose job is to hold the instruction while the machine works on it. On the same tick, the program counter counts up by one, so it already points at the instruction after this one.
 

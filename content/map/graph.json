@@ -1404,6 +1404,50 @@
       "href": "tracks/logic-and-circuits/07-gates-from-transistors/03-making-and"
     },
     {
+      "id": "unit.logic-and-circuits.taking-away",
+      "type": "unit",
+      "label": "taking-away"
+    },
+    {
+      "id": "logic-and-circuits.taking-away.numbers-below-zero",
+      "type": "lesson",
+      "label": "Numbers below zero",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "taking-away",
+      "summary": "Read four bits as a number that can be negative, and make the opposite of any number by flipping its bits and adding one.",
+      "href": "tracks/logic-and-circuits/07-taking-away/01-numbers-below-zero"
+    },
+    {
+      "id": "sim.take-away",
+      "type": "sim",
+      "label": "take-away",
+      "href": "sims/take-away/index.html"
+    },
+    {
+      "id": "logic-and-circuits.taking-away.subtracting-with-an-adder",
+      "type": "lesson",
+      "label": "Subtracting with an adder",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "taking-away",
+      "summary": "Turn A − B into an addition by flipping every bit of B and setting the carry in to 1, with one switch and four XOR gates.",
+      "href": "tracks/logic-and-circuits/07-taking-away/02-subtracting-with-an-adder"
+    },
+    {
+      "id": "logic-and-circuits.taking-away.two-flags-zero-and-carry",
+      "type": "lesson",
+      "label": "Two flags: zero and carry",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "taking-away",
+      "summary": "Read the zero and carry wires of the adder to tell, without looking at the answer, whether two numbers are equal and which is larger.",
+      "href": "tracks/logic-and-circuits/07-taking-away/03-two-flags-zero-and-carry"
+    },
+    {
       "id": "unit.logic-and-circuits.the-machine",
       "type": "unit",
       "label": "the-machine"
@@ -4226,6 +4270,56 @@
     {
       "source": "logic-and-circuits.gates-from-transistors.making-and",
       "target": "sim.transistor-switch",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.logic-and-circuits.taking-away",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.numbers-below-zero",
+      "target": "unit.logic-and-circuits.taking-away",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.a-machine-that-adds.four-bit-adder",
+      "target": "logic-and-circuits.taking-away.numbers-below-zero",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.numbers-below-zero",
+      "target": "sim.take-away",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.subtracting-with-an-adder",
+      "target": "unit.logic-and-circuits.taking-away",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.numbers-below-zero",
+      "target": "logic-and-circuits.taking-away.subtracting-with-an-adder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.subtracting-with-an-adder",
+      "target": "sim.take-away",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.two-flags-zero-and-carry",
+      "target": "unit.logic-and-circuits.taking-away",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.subtracting-with-an-adder",
+      "target": "logic-and-circuits.taking-away.two-flags-zero-and-carry",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.two-flags-zero-and-carry",
+      "target": "sim.take-away",
       "type": "uses-sim"
     },
     {

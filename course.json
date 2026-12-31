@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:b4109764be75a0ad8fe56235268b1e27fbcd0f6d80b812fbc1266ef206aba720",
+  "version": "sha256:a31a258de26545eff2f3f3a955bae308d306be3638a6206a3cd70c85909ecce6",
   "units": [
     {
       "id": "math.number-sense",
@@ -271,6 +271,15 @@
         "logic-and-circuits.gates-from-transistors.transistor-as-a-switch",
         "logic-and-circuits.gates-from-transistors.making-not",
         "logic-and-circuits.gates-from-transistors.making-and"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.taking-away",
+      "title": "Taking away (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.taking-away.numbers-below-zero",
+        "logic-and-circuits.taking-away.subtracting-with-an-adder",
+        "logic-and-circuits.taking-away.two-flags-zero-and-carry"
       ]
     },
     {

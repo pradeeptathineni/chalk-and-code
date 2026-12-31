@@ -18,6 +18,6 @@ Every part is on the bench: a counter, registers, memory, an ALU, and a bus to j
 | 6 | [Your first program in binary](./06-your-first-program-in-binary.md) | 4 | the machine |
 | 7 | [Write your own program](./07-write-your-own-program.md) | 4 | the machine |
 
-**Before you start:** know binary, the four-bit adder, and how a latch holds a bit.
+**Before you start:** finish units 7 to 11. You need subtracting with an adder and what the carry and zero flags mean, the decoder and the ALU, the clock, the register and the counter, memory with its address, and the bus.
 
 **Unit check:** if you can write a short program in binary, enter it, and say what crosses the bus on every tick as it runs, you have this unit at level 4.
