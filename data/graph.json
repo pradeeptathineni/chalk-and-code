@@ -1076,6 +1076,29 @@
       "href": "sims/gps/index.html"
     },
     {
+      "id": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "type": "lesson",
+      "label": "Getting the message back: the diode and the earpiece",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "signals-through-the-air",
+      "summary": "See why a tuned-in station is still silent, how a diode and a capacitor turn it into sound, and put the whole radio together.",
+      "href": "tracks/invisible-world/05-signals-through-the-air/04-getting-the-message-back"
+    },
+    {
+      "id": "sim.detector",
+      "type": "sim",
+      "label": "detector",
+      "href": "sims/detector/index.html"
+    },
+    {
+      "id": "sim.radio-bench",
+      "type": "sim",
+      "label": "radio-bench",
+      "href": "sims/radio-bench/index.html"
+    },
+    {
       "id": "unit.invisible-world.sound-you-cant-hear",
       "type": "unit",
       "label": "sound-you-cant-hear"
@@ -4352,6 +4375,46 @@
     {
       "source": "invisible-world.signals-through-the-air.gps",
       "target": "sim.gps",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "target": "unit.invisible-world.signals-through-the-air",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.a-message-on-a-wave",
+      "target": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.tuning",
+      "target": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.antennas-and-the-ground",
+      "target": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.filling-and-emptying",
+      "target": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.parts-with-personality.leds",
+      "target": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "target": "sim.detector",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "target": "sim.radio-bench",
       "type": "uses-sim"
     },
     {

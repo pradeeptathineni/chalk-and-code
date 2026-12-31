@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:100fe108c433f1ff46e12e5c2396c364b93e231ef5a430d21d5d4c2ddfe23c0b",
+  "version": "sha256:600af69791febeda5827c8579b39eb88f95dba49f896175f22d892a09355f0c1",
   "units": [
     {
       "id": "math.number-sense",
@@ -418,7 +418,8 @@
       "lessons": [
         "invisible-world.signals-through-the-air.a-message-on-a-wave",
         "invisible-world.signals-through-the-air.wifi-and-bluetooth",
-        "invisible-world.signals-through-the-air.gps"
+        "invisible-world.signals-through-the-air.gps",
+        "invisible-world.signals-through-the-air.getting-the-message-back"
       ]
     },
     {
