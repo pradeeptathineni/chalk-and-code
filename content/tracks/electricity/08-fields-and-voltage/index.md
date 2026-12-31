@@ -11,9 +11,10 @@ A battery's label says 1.5 volts. Volts of what? This unit answers that by mappi
 | # | Lesson | Level | Sim |
 |---|---|---|---|
 | 1 | [Drawing the push: field arrows](./01-field-arrows.md) | 3 | field map |
+| 2 | [Voltage as height](./03-voltage-as-height.md) | 3 | field map |
 
-More lessons are on the way: field lines and shielding, voltage as height, and capacitors.
+More lessons are on the way: field lines and shielding, and capacitors.
 
 **Hands on:** a balloon and a thin stream of tap water.
 
-**Unit check:** if you can find, without the simulation, the spot between two equal charges where a test charge feels no push, and say why, you have lesson 1.
+**Unit check:** if you can find, without the simulation, the spot between two equal charges where a test charge feels no push, and say why, you have lesson 1. If you can say why a bird is safe on one power line, you have lesson 2.
