@@ -6,7 +6,7 @@ level: 3
 tags: [math, exponents, scientific-notation, place-value]
 track: math
 unit: powers-and-roots
-prerequisites: [math.powers-and-roots.exponents, math.decimals-and-percents.tenths-and-hundredths]
+prerequisites: [math.powers-and-roots.zero-and-negative-exponents, math.decimals-and-percents.tenths-and-hundredths]
 sims: [size-ruler]
 sources: []
 audience: ["grade 8"]

@@ -1,7 +1,7 @@
 ---
 id: math.division-and-factors.factors-and-primes
 title: "Factors, multiples, and primes"
-summary: "List a number's factors, find primes with a sieve, and break any number into primes."
+summary: "List a number's factors in pairs, tell primes from composite numbers, and find every prime up to 100 with a sieve."
 level: 2
 tags: [math, factors, multiples, primes]
 track: math
@@ -16,7 +16,7 @@ defaultView: learn
 > **After this lesson you can:**
 > - list every factor of a number in pairs, and know when to stop looking
 > - tell a prime from a composite number and find the primes up to 100
-> - write a number as a product of primes and use it to find a common factor or multiple
+> - say what a multiple is, and how factors and multiples are the same fact seen from two ends
 
 ## Start here
 
@@ -30,7 +30,7 @@ Now try with 13 coins. What goes wrong?
 
 But 9 is odd and is $3 \times 3$, so it isn't prime. And 2 is even and **is** prime. Being prime has nothing to do with odd or even. It is about rectangles.
 
-A second slip: calling 1 a prime. It isn't. The reason comes below.
+A second slip: calling 1 a prime. It isn't: a prime has exactly two factors, and 1 has only one. The next lesson shows why that rule is worth keeping.
 
 ## The idea
 
@@ -43,17 +43,6 @@ To find them all, test 1, 2, 3, ... in order and write each partner. **Stop when
 **Primes.** Thirteen coins make only one rectangle: a single row. A number with exactly two factors, 1 and itself, is **prime**. A number with more is **composite**. The number 1 has only one factor, so it is neither.
 
 **The sieve.** To find every prime up to 100, write the numbers out. Circle 2 and cross out its other multiples. Circle the next number still standing, 3, and cross out its multiples. Carry on. Whatever is never crossed out is prime. You can stop after 7: the next prime is 11, and $11 \times 11 = 121$ is already past 100. This method is more than two thousand years old and is named for Eratosthenes, a librarian at Alexandria.
-
-**Breaking a number into primes.** Split a composite number into two factors, then split those, until only primes are left:
-
-$$60 = 6 \times 10 = 2 \times 3 \times 2 \times 5 = 2 \times 2 \times 3 \times 5$$
-
-Start with $60 = 4 \times 15$ instead and you end with the same primes. Every whole number above 1 has **exactly one** set of prime factors. That is why 1 is left out of the primes: if 1 counted, you could tack on as many $\times 1$s as you liked and the set would no longer be the only one.
-
-**Two uses.**
-
-- The **greatest common factor** of two numbers is the largest number that divides both. $12 = 2 \times 2 \times 3$ and $18 = 2 \times 3 \times 3$ share one 2 and one 3, so it is $2 \times 3 = 6$. You'll use it in the fractions unit to write a fraction in its simplest form.
-- The **least common multiple** is the smallest number both divide. For 4 and 6, the multiples of 6 are 6, 12, ... and 12 is the first that 4 also divides. You'll use it in the fractions unit to add fractions with different bottoms.
 
 ## Play with it
 
@@ -68,24 +57,24 @@ Try this:
 
 ## Worked example
 
-Find the greatest common factor and the least common multiple of 24 and 36.
+Find every factor of 36, then decide whether 37 is prime.
 
-1. Break each into primes. $24 = 2 \times 12 = 2 \times 2 \times 6 = 2 \times 2 \times 2 \times 3$. And $36 = 6 \times 6 = 2 \times 3 \times 2 \times 3 = 2 \times 2 \times 3 \times 3$.
-2. Greatest common factor: take what both lists share. Both have two 2s and one 3: $2 \times 2 \times 3 = 12$.
-3. Least common multiple: take enough primes to cover each list. Three 2s (for 24) and two 3s (for 36): $2 \times 2 \times 2 \times 3 \times 3 = 72$.
-4. Check: $24 \div 12 = 2$ and $36 \div 12 = 3$, with nothing left over. And $72 = 24 \times 3 = 36 \times 2$.
+1. Test in order and write each partner: $1 \times 36$, $2 \times 18$, $3 \times 12$, $4 \times 9$. 5 doesn't divide 36. $6 \times 6$.
+2. The next test would be 7, and $7 \times 7 = 49$ is past 36, so every later pair would repeat one you have. Stop.
+3. Factors of 36: 1, 2, 3, 4, 6, 9, 12, 18, 36. That's nine, an odd count, because $6 \times 6$ pairs 6 with itself.
+4. Now 37. Test 2, 3, and 5: none divides it. The next prime is 7, and $7 \times 7 = 49$ is past 37, so there is nothing left to test. 37 is prime.
 
 ## Your turn (faded example)
 
-List all the factors of 40, then write 40 as a product of primes.
+List all the factors of 40, then say whether 41 is prime.
 
 1. $1 \times \square$, $2 \times \square$, 3 doesn't divide 40, $4 \times \square$, $5 \times \square$. The next test, 6, doesn't work, and after that the pairs would turn around.
 2. Factors in order: $\square$
-3. $40 = 4 \times 10 = \square \times \square \times \square \times \square$
+3. For 41, test 2, 3, and 5. The next prime is $\square$, and its square is $\square$, which is past 41. So 41 is $\square$.
 
 <details><summary>Answer</summary>
 
-$1 \times 40$, $2 \times 20$, $4 \times 10$, $5 \times 8$. Factors: 1, 2, 4, 5, 8, 10, 20, 40. Primes: $40 = 2 \times 2 \times 2 \times 5$.
+$1 \times 40$, $2 \times 20$, $4 \times 10$, $5 \times 8$. Factors: 1, 2, 4, 5, 8, 10, 20, 40. For 41: none of 2, 3, or 5 divides it, the next prime is 7, and $7 \times 7 = 49$ is past 41, so 41 is prime.
 
 </details>
 
@@ -107,27 +96,27 @@ $1 \times 28$, $2 \times 14$, $4 \times 7$. Factors: 1, 2, 4, 7, 14, 28.
 
 </details>
 
-3. Write 84 as a product of primes.
+3. List the first five multiples of 7. Is 91 a multiple of 7?
 
 <details><summary>Answer</summary>
 
-$84 = 2 \times 42 = 2 \times 2 \times 21 = 2 \times 2 \times 3 \times 7$.
+7, 14, 21, 28, 35. Yes: $7 \times 13 = 91$.
 
 </details>
 
-4. You have 18 red beads and 30 blue beads. You want to make identical bracelets and use every bead. What is the largest number of bracelets, and what goes on each?
+4. Which of 21, 23, 27, and 29 are prime?
 
 <details><summary>Answer</summary>
 
-$18 = 2 \times 3 \times 3$ and $30 = 2 \times 3 \times 5$ share $2 \times 3 = 6$, the greatest common factor. So 6 bracelets, each with 3 red beads and 5 blue.
+23 and 29. $21 = 3 \times 7$ and $27 = 3 \times 9$.
 
 </details>
 
-5. One bus leaves every 6 minutes and another every 8 minutes. Both leave at noon. When do they next leave together?
+5. A class of 30 lines up in equal rows with nobody left over. Which row sizes are possible?
 
 <details><summary>Answer</summary>
 
-At the least common multiple of 6 and 8. Multiples of 8: 8, 16, 24. 24 is the first that 6 divides. They leave together at 12:24.
+Any factor of 30: 1, 2, 3, 5, 6, 10, 15, or 30.
 
 </details>
 
@@ -155,7 +144,7 @@ Factors pair up, so an odd count means one factor is paired with itself: the num
 
 ## Where this goes next
 
-- [Order of operations and the calculator](./05-order-of-operations.md)
+- [Prime factors, common factors, and common multiples](./06-prime-factors.md): break any number into primes and put the pieces to work.
 - [Equivalent fractions](../02-fractions/02-equivalent-fractions.md) and [Adding fractions](../02-fractions/03-adding-fractions.md) use common factors and multiples.
 
 ## Sources and credits

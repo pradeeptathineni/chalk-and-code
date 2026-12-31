@@ -77,6 +77,8 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Expression pieces](./expression-tiles/index.html) | letters as lengths, like terms, and putting numbers in | [Letters for numbers](../tracks/math/06-expressions-and-equations/01-letters-for-numbers.md) |
 | [Level the cups](./level-the-cups/index.html) | the mean as the level after sharing out, beside the median | [Averages: mean, median and mode](../tracks/math/09-data-and-chance/01-averages.md) |
 | [Two thermometers](./thermometers/index.html) | comparing negative numbers and distance from zero | [Below zero: temperature, debt and the number line](../tracks/math/04-negative-numbers/01-below-zero.md) |
+| [Flip the sign](./flip-the-sign/index.html) | an inequality on a number line, and why multiplying by −1 flips it | [Inequalities](../tracks/math/06-expressions-and-equations/04-inequalities.md) |
+| [Strips that fit](./strips-that-fit/index.html) | dividing by a fraction as counting pieces | [Dividing fractions](../tracks/math/02-fractions/05-dividing-fractions.md) |
 | [Middle and spread](./spread/index.html) | median, quartiles, box plots, and what one extreme value does | [Spread, quartiles, and box plots](../tracks/math/09-data-and-chance/04-median-spread-and-box-plots.md) |
 | [Scatter and fit](./scatter-fit/index.html) | scatter plots, a line of fit, misses, and prediction | [Scatter plots and lines of fit](../tracks/math/09-data-and-chance/05-scatter-plots-and-lines-of-fit.md) |
 | [Park planner](./park-planner/index.html) | a park to plan to scale, price against a budget, and test a prediction on | [Build a park](../tracks/math/12-build-a-park/index.md) |

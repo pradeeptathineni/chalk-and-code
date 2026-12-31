@@ -7,7 +7,7 @@ tags: [math, algebra, inequalities, number-line]
 track: math
 unit: expressions-and-equations
 prerequisites: [math.expressions-and-equations.solving-for-x, math.negative-numbers.multiplying-and-dividing-negatives]
-sims: []
+sims: [flip-the-sign]
 sources: []
 audience: ["grades 6-7"]
 defaultView: learn
@@ -70,9 +70,18 @@ $$x > -4 \quad \text{(divided by } -3\text{, so the sign turned)}$$
 
 ## Play with it
 
-No screen for this one. Use paper.
+[![Flip the sign simulation](../../../sims/flip-the-sign/preview.png)](../../../sims/flip-the-sign/index.html)
+
+Open the sim: [Flip the sign](../../../sims/flip-the-sign/index.html)
 
 Try this:
+1. It opens on $x > 3$. Slide **Try x =** along the line. Which values turn the marker yellow?
+2. Press **Multiply both sides by −1**. Every number goes to its opposite. Which side is shaded on the lower line, and what happened to the sign?
+3. Press **Undo**, choose **x ≤**, and set **Boundary** to −2. Predict the lower line before you multiply again.
+4. Find a value of x that fits the top statement, and check that its opposite fits the bottom one. Does that ever fail?
+
+Then on paper:
+
 1. Draw a number line from −10 to 10. Draw $x \ge 3$ on it. Then, in another color, $x < 6$. Which whole numbers are in both?
 2. Write five true statements such as $2 < 7$. Add 4 to both sides of each. Still true? Subtract 10 from both sides. Still true?
 3. Multiply both sides of each by 3. Still true? Now multiply both sides by $-1$. What do you have to do to keep them true?

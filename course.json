@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:3785965608c73b5492a3938c0e00d2066a478f911a59dabb5ed963cd8663dab3",
+  "version": "sha256:2b8654a7f5a6d6968bdcbc76a72cf18e0efbb26d58a3ab121f5b4711156ca6f7",
   "units": [
     {
       "id": "math.number-sense",
@@ -27,6 +27,7 @@
         "math.division-and-factors.remainders",
         "math.division-and-factors.long-division",
         "math.division-and-factors.factors-and-primes",
+        "math.division-and-factors.prime-factors",
         "math.division-and-factors.order-of-operations"
       ]
     },
@@ -112,6 +113,7 @@
       "title": "Powers and roots (Math)",
       "lessons": [
         "math.powers-and-roots.exponents",
+        "math.powers-and-roots.zero-and-negative-exponents",
         "math.powers-and-roots.scientific-notation",
         "math.powers-and-roots.square-roots",
         "math.powers-and-roots.the-slide-rule"
