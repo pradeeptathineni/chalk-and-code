@@ -185,6 +185,12 @@
       "href": "tracks/coding/05-from-blocks-to-python/01-print"
     },
     {
+      "id": "sim.code-pad",
+      "type": "sim",
+      "label": "code-pad",
+      "href": "sims/code-pad/index.html"
+    },
+    {
       "id": "coding.from-blocks-to-python.variables",
       "type": "lesson",
       "label": "Variables and input",
@@ -216,6 +222,17 @@
       "unit": "from-blocks-to-python",
       "summary": "Repeat a counted number of times with for, and repeat while a condition holds with while.",
       "href": "tracks/coding/05-from-blocks-to-python/04-for-and-while"
+    },
+    {
+      "id": "coding.from-blocks-to-python.asking-questions",
+      "type": "lesson",
+      "label": "Asking questions with input",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "from-blocks-to-python",
+      "summary": "Make a program that talks with a person: ask, turn the typed text into a number, work something out, and answer.",
+      "href": "tracks/coding/05-from-blocks-to-python/05-asking-questions"
     },
     {
       "id": "unit.coding.functions-and-tools",
@@ -254,6 +271,22 @@
       "unit": "functions-and-tools",
       "summary": "Test small functions, save them in a file, and import them into other programs.",
       "href": "tracks/coding/06-functions-and-your-own-tools/03-reusing-code"
+    },
+    {
+      "id": "unit.coding.functions-and-your-own-tools",
+      "type": "unit",
+      "label": "functions-and-your-own-tools"
+    },
+    {
+      "id": "coding.functions-and-tools.step-through-it",
+      "type": "lesson",
+      "label": "Step through it: watch a program run",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "functions-and-your-own-tools",
+      "summary": "Run a program one line at a time, watch every name change, follow a call into a function and back, and use that to find a wrong answer.",
+      "href": "tracks/coding/06-functions-and-your-own-tools/04-step-through-it"
     },
     {
       "id": "unit.coding.making-things-move",
@@ -300,6 +333,345 @@
       "href": "sims/bouncing-ball/index.html"
     },
     {
+      "id": "unit.coding.lists-and-text",
+      "type": "unit",
+      "label": "lists-and-text"
+    },
+    {
+      "id": "coding.lists-and-text.lists",
+      "type": "lesson",
+      "label": "Lists: many values, one name",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "lists-and-text",
+      "summary": "Make a list, read and change its items by position, and add and remove items.",
+      "href": "tracks/coding/08-lists-and-text/01-lists"
+    },
+    {
+      "id": "coding.lists-and-text.walking-through-a-list",
+      "type": "lesson",
+      "label": "Walking through a list",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "lists-and-text",
+      "summary": "Use a for loop to total, count, find the largest in, and build a new list from a list of any length.",
+      "href": "tracks/coding/08-lists-and-text/02-walking-through-a-list"
+    },
+    {
+      "id": "coding.lists-and-text.working-with-text",
+      "type": "lesson",
+      "label": "Working with text",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "lists-and-text",
+      "summary": "Read letters by position, slice out a part, and use string methods to clean, split, and join text.",
+      "href": "tracks/coding/08-lists-and-text/03-working-with-text"
+    },
+    {
+      "id": "coding.lists-and-text.loops-inside-loops",
+      "type": "lesson",
+      "label": "Loops inside loops",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "lists-and-text",
+      "summary": "Put one loop inside another to work through rows and columns, and keep a grid as a list of lists.",
+      "href": "tracks/coding/08-lists-and-text/04-loops-inside-loops"
+    },
+    {
+      "id": "unit.coding.keeping-and-finding-data",
+      "type": "unit",
+      "label": "keeping-and-finding-data"
+    },
+    {
+      "id": "coding.keeping-and-finding-data.dictionaries",
+      "type": "lesson",
+      "label": "Dictionaries: look it up by name",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "keeping-and-finding-data",
+      "summary": "Store values under keys, look them up, change them, and count things with a dictionary.",
+      "href": "tracks/coding/09-keeping-and-finding-data/01-dictionaries"
+    },
+    {
+      "id": "coding.keeping-and-finding-data.reading-a-table",
+      "type": "lesson",
+      "label": "Reading a table of data",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "keeping-and-finding-data",
+      "summary": "Turn rows of comma-separated text into a list of dictionaries, then answer questions about it.",
+      "href": "tracks/coding/09-keeping-and-finding-data/02-reading-a-table"
+    },
+    {
+      "id": "coding.keeping-and-finding-data.searching",
+      "type": "lesson",
+      "label": "Searching: one by one, or by halves",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "keeping-and-finding-data",
+      "summary": "Find an item by checking every one, then find it far faster in a sorted list by halving, and count the looks each way takes.",
+      "href": "tracks/coding/09-keeping-and-finding-data/03-searching"
+    },
+    {
+      "id": "coding.keeping-and-finding-data.sorting",
+      "type": "lesson",
+      "label": "Sorting: putting things in order",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "keeping-and-finding-data",
+      "summary": "Sort by hand to see what it costs, then use Python's sorted with a key to order anything by any rule.",
+      "href": "tracks/coding/09-keeping-and-finding-data/04-sorting"
+    },
+    {
+      "id": "unit.coding.when-things-go-wrong",
+      "type": "unit",
+      "label": "when-things-go-wrong"
+    },
+    {
+      "id": "coding.when-things-go-wrong.reading-errors",
+      "type": "lesson",
+      "label": "Errors are messages, not verdicts",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "when-things-go-wrong",
+      "summary": "Read an error from the bottom up, know the six errors beginners meet most, and catch the ones you can expect with try and except.",
+      "href": "tracks/coding/10-when-things-go-wrong/01-reading-errors"
+    },
+    {
+      "id": "coding.when-things-go-wrong.tests",
+      "type": "lesson",
+      "label": "Tests: prove it works",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "when-things-go-wrong",
+      "summary": "Write small test functions that check your code for you, choose the cases that find bugs, and run them every time you change something.",
+      "href": "tracks/coding/10-when-things-go-wrong/02-tests"
+    },
+    {
+      "id": "coding.when-things-go-wrong.hunting-bugs",
+      "type": "lesson",
+      "label": "Hunting bugs",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "when-things-go-wrong",
+      "summary": "Find a bug by method: make it happen again, predict, watch the values with Step or print, halve the search, and fix one thing at a time.",
+      "href": "tracks/coding/10-when-things-go-wrong/03-hunting-bugs"
+    },
+    {
+      "id": "unit.coding.drawing-and-games",
+      "type": "unit",
+      "label": "drawing-and-games"
+    },
+    {
+      "id": "coding.drawing-and-games.draw-with-the-turtle",
+      "type": "lesson",
+      "label": "Draw with the turtle",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "drawing-and-games",
+      "summary": "Steer a pen with forward and left, repeat with a loop to make shapes, and add color and fill.",
+      "href": "tracks/coding/11-drawing-and-games/01-draw-with-the-turtle"
+    },
+    {
+      "id": "coding.drawing-and-games.functions-that-draw",
+      "type": "lesson",
+      "label": "Functions that draw",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "drawing-and-games",
+      "summary": "Wrap a shape in a function with inputs, place shapes anywhere with goto, and build pictures and patterns out of your own commands.",
+      "href": "tracks/coding/11-drawing-and-games/02-functions-that-draw"
+    },
+    {
+      "id": "coding.drawing-and-games.make-it-move",
+      "type": "lesson",
+      "label": "Make it move",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "drawing-and-games",
+      "summary": "Animate by moving a little, drawing, and waiting, many times a second, with a frame function, a timer, and a step for each direction.",
+      "href": "tracks/coding/11-drawing-and-games/03-make-it-move"
+    },
+    {
+      "id": "coding.drawing-and-games.keys-collisions-score",
+      "type": "lesson",
+      "label": "Keys, collisions, and a score",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "drawing-and-games",
+      "summary": "Steer with the keyboard, detect when two things touch by measuring the distance between them, keep score, and read a whole small game.",
+      "href": "tracks/coding/11-drawing-and-games/04-keys-collisions-score"
+    },
+    {
+      "id": "unit.coding.a-programmers-tools",
+      "type": "unit",
+      "label": "a-programmers-tools"
+    },
+    {
+      "id": "coding.a-programmers-tools.the-terminal",
+      "type": "lesson",
+      "label": "The terminal: talk to the computer in words",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "a-programmers-tools",
+      "summary": "Find your way around folders and files by typing commands: where am I, what is here, go there, make, move, and delete.",
+      "href": "tracks/coding/12-a-programmers-tools/01-the-terminal"
+    },
+    {
+      "id": "sim.terminal",
+      "type": "sim",
+      "label": "terminal",
+      "href": "sims/terminal/index.html"
+    },
+    {
+      "id": "coding.a-programmers-tools.editor-and-tests",
+      "type": "lesson",
+      "label": "An editor, and running your tests",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "a-programmers-tools",
+      "summary": "Write code in an editor made for it, run a program and its tests from the terminal, and work in the loop every programmer uses: edit, run, read, fix.",
+      "href": "tracks/coding/12-a-programmers-tools/02-editor-and-tests"
+    },
+    {
+      "id": "coding.a-programmers-tools.version-control",
+      "type": "lesson",
+      "label": "Version control: never lose working code",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "a-programmers-tools",
+      "summary": "Record snapshots of a project with git: see what changed, save it with a message, read the history, and go back when a change goes wrong.",
+      "href": "tracks/coding/12-a-programmers-tools/03-version-control"
+    },
+    {
+      "id": "coding.a-programmers-tools.the-browser-inspector",
+      "type": "lesson",
+      "label": "The browser's inspector",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "a-programmers-tools",
+      "summary": "Open the tools built into every desktop browser to see what a web page is made of, change it on your own screen, and run a line of JavaScript.",
+      "href": "tracks/coding/12-a-programmers-tools/04-the-browser-inspector"
+    },
+    {
+      "id": "sim.inspector",
+      "type": "sim",
+      "label": "inspector",
+      "href": "sims/inspector/index.html"
+    },
+    {
+      "id": "coding.a-programmers-tools.ai-assistants",
+      "type": "lesson",
+      "label": "AI assistants: a tool to check, not to trust",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "a-programmers-tools",
+      "summary": "What an AI coding assistant is, what it is good and bad at, and the rule for using one: never keep code you haven't read, run, and tested.",
+      "href": "tracks/coding/12-a-programmers-tools/05-ai-assistants"
+    },
+    {
+      "id": "unit.coding.under-the-hood",
+      "type": "unit",
+      "label": "under-the-hood"
+    },
+    {
+      "id": "coding.under-the-hood.python-to-machine",
+      "type": "lesson",
+      "label": "From a line of Python to the machine",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "under-the-hood",
+      "summary": "See what a processor really does: a handful of tiny instructions held as numbers. Translate two small Python programs into them and run them on a 16-byte computer.",
+      "href": "tracks/coding/13-under-the-hood/01-python-to-machine"
+    },
+    {
+      "id": "sim.the-machine",
+      "type": "sim",
+      "label": "the-machine",
+      "href": "sims/the-machine/index.html"
+    },
+    {
+      "id": "coding.under-the-hood.counting-steps",
+      "type": "lesson",
+      "label": "Counting steps",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "under-the-hood",
+      "summary": "Judge a program by how its work grows as the data grows: the same, a little, in step, or with the square. Then make a slow function fast by changing the method.",
+      "href": "tracks/coding/13-under-the-hood/02-counting-steps"
+    },
+    {
+      "id": "unit.coding.your-own-program",
+      "type": "unit",
+      "label": "your-own-program"
+    },
+    {
+      "id": "coding.your-own-program.plan-it-small",
+      "type": "lesson",
+      "label": "Plan it small",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "your-own-program",
+      "summary": "Choose a program you can finish, say what it does in one line, and break it into a main function and a few small functions before writing any code.",
+      "href": "tracks/coding/14-your-own-program/01-plan-it-small"
+    },
+    {
+      "id": "coding.your-own-program.build-in-steps",
+      "type": "lesson",
+      "label": "Build it one tested step at a time",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "your-own-program",
+      "summary": "Turn the plan into a program by adding one small function at a time, each with a test, so the program works at the end of every step.",
+      "href": "tracks/coding/14-your-own-program/02-build-in-steps"
+    },
+    {
+      "id": "coding.your-own-program.let-someone-use-it",
+      "type": "lesson",
+      "label": "Let someone use it",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "your-own-program",
+      "summary": "Watch another person run your program without helping, write down where they get stuck, and fix the program instead of explaining it.",
+      "href": "tracks/coding/14-your-own-program/03-let-someone-use-it"
+    },
+    {
+      "id": "coding.your-own-program.keep-and-run",
+      "type": "lesson",
+      "label": "Keep it and run it on your own computer",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "your-own-program",
+      "summary": "Save your program as a file, run it with real Python from a terminal, run its tests with pytest, and see what Python on a computer can do that the code pad can't.",
+      "href": "tracks/coding/14-your-own-program/04-keep-and-run"
+    },
+    {
       "id": "track.electricity",
       "type": "track",
       "label": "electricity"
@@ -325,6 +697,12 @@
       "type": "sim",
       "label": "charge-flow",
       "href": "sims/charge-flow/index.html"
+    },
+    {
+      "id": "sim.rub-and-spark",
+      "type": "sim",
+      "label": "rub-and-spark",
+      "href": "sims/rub-and-spark/index.html"
     },
     {
       "id": "electricity.what-is-electricity.current",
@@ -369,6 +747,12 @@
       "type": "sim",
       "label": "circuit-loop",
       "href": "sims/circuit-loop/index.html"
+    },
+    {
+      "id": "sim.circuit-kit",
+      "type": "sim",
+      "label": "circuit-kit",
+      "href": "sims/circuit-kit/index.html"
     },
     {
       "id": "electricity.making-a-circuit.batteries-and-bulbs",
@@ -513,6 +897,23 @@
       "type": "sim",
       "label": "meter-bench",
       "href": "sims/meter-bench/index.html"
+    },
+    {
+      "id": "electricity.voltage-current-resistance.any-circuit",
+      "type": "lesson",
+      "label": "Any circuit: what goes in comes out, and every loop adds to zero",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "electricity",
+      "unit": "voltage-current-resistance",
+      "summary": "Two rules that hold in every circuit ever built: current into a junction equals current out, and the voltage rises and drops around any loop add to zero.",
+      "href": "tracks/electricity/04-voltage-current-resistance/06-any-circuit"
+    },
+    {
+      "id": "sim.loop-walk",
+      "type": "sim",
+      "label": "loop-walk",
+      "href": "sims/loop-walk/index.html"
     },
     {
       "id": "unit.electricity.parts-with-personality",
@@ -759,6 +1160,12 @@
       "href": "sims/field-lines/index.html"
     },
     {
+      "id": "sim.two-pulls",
+      "type": "sim",
+      "label": "two-pulls",
+      "href": "sims/two-pulls/index.html"
+    },
+    {
       "id": "invisible-world.pushes-without-touching.magnets",
       "type": "lesson",
       "label": "Magnets and their fields: poles, compasses and the Earth",
@@ -908,6 +1315,74 @@
       "type": "sim",
       "label": "coil-current",
       "href": "sims/coil-current/index.html"
+    },
+    {
+      "id": "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
+      "type": "lesson",
+      "label": "How strong, and which way? The field of a wire and a coil",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "magnets-and-electricity",
+      "summary": "Find which way a current's magnetic field points with your right hand, work out how strong it is, and use a compass to measure it.",
+      "href": "tracks/invisible-world/02-magnets-and-electricity/08-the-field-of-a-wire-and-a-coil"
+    },
+    {
+      "id": "sim.wire-field",
+      "type": "sim",
+      "label": "wire-field",
+      "href": "sims/wire-field/index.html"
+    },
+    {
+      "id": "invisible-world.magnets-and-electricity.moving-charges-curve",
+      "type": "lesson",
+      "label": "Moving charges curve: auroras and old televisions",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "magnets-and-electricity",
+      "summary": "A magnetic field pushes a moving charge sideways, so it travels in a circle. See why, how big the circle is, and what that has to do with the northern lights.",
+      "href": "tracks/invisible-world/02-magnets-and-electricity/09-moving-charges-curve"
+    },
+    {
+      "id": "sim.charge-curve",
+      "type": "sim",
+      "label": "charge-curve",
+      "href": "sims/charge-curve/index.html"
+    },
+    {
+      "id": "invisible-world.magnets-and-electricity.the-field-pushes-back",
+      "type": "lesson",
+      "label": "The field pushes back: a magnet falling slowly through a copper pipe",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "magnets-and-electricity",
+      "summary": "An induced current always opposes the change that made it. See why a magnet sinks slowly through a copper pipe, and where the energy goes.",
+      "href": "tracks/invisible-world/02-magnets-and-electricity/10-the-field-pushes-back"
+    },
+    {
+      "id": "sim.pipe-drop",
+      "type": "sim",
+      "label": "pipe-drop",
+      "href": "sims/pipe-drop/index.html"
+    },
+    {
+      "id": "invisible-world.magnets-and-electricity.transformers",
+      "type": "lesson",
+      "label": "Transformers: how power crosses a country",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "magnets-and-electricity",
+      "summary": "Two coils on an iron core trade voltage for current. See why that needs alternating current, and why power lines run at hundreds of thousands of volts.",
+      "href": "tracks/invisible-world/02-magnets-and-electricity/11-transformers"
+    },
+    {
+      "id": "sim.power-line",
+      "type": "sim",
+      "label": "power-line",
+      "href": "sims/power-line/index.html"
     },
     {
       "id": "unit.invisible-world.waves",
@@ -1148,6 +1623,23 @@
       "type": "sim",
       "label": "radio-bench",
       "href": "sims/radio-bench/index.html"
+    },
+    {
+      "id": "invisible-world.signals-through-the-air.louder",
+      "type": "lesson",
+      "label": "Louder: one transistor after the diode",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "signals-through-the-air",
+      "summary": "A crystal set is quiet because its only energy is what the antenna catches. Add one transistor and a battery, and see what an amplifier really does.",
+      "href": "tracks/invisible-world/05-signals-through-the-air/05-louder"
+    },
+    {
+      "id": "sim.louder",
+      "type": "sim",
+      "label": "louder",
+      "href": "sims/louder/index.html"
     },
     {
       "id": "unit.invisible-world.sound-you-cant-hear",
@@ -1918,7 +2410,7 @@
       "track": "logic-and-circuits",
       "unit": "taking-away",
       "summary": "Read four bits as a number that can be negative, and make the opposite of any number by flipping its bits and adding one.",
-      "href": "tracks/logic-and-circuits/07-taking-away/01-numbers-below-zero"
+      "href": "tracks/logic-and-circuits/08-taking-away/01-numbers-below-zero"
     },
     {
       "id": "sim.take-away",
@@ -1935,7 +2427,7 @@
       "track": "logic-and-circuits",
       "unit": "taking-away",
       "summary": "Turn A − B into an addition by flipping every bit of B and setting the carry in to 1, with one switch and four XOR gates.",
-      "href": "tracks/logic-and-circuits/07-taking-away/02-subtracting-with-an-adder"
+      "href": "tracks/logic-and-circuits/08-taking-away/02-subtracting-with-an-adder"
     },
     {
       "id": "logic-and-circuits.taking-away.two-flags-zero-and-carry",
@@ -1946,7 +2438,7 @@
       "track": "logic-and-circuits",
       "unit": "taking-away",
       "summary": "Read the zero and carry wires of the adder to tell, without looking at the answer, whether two numbers are equal and which is larger.",
-      "href": "tracks/logic-and-circuits/07-taking-away/03-two-flags-zero-and-carry"
+      "href": "tracks/logic-and-circuits/08-taking-away/03-two-flags-zero-and-carry"
     },
     {
       "id": "unit.logic-and-circuits.choosing",
@@ -1962,7 +2454,7 @@
       "track": "logic-and-circuits",
       "unit": "choosing",
       "summary": "Build a circuit from AND, OR and NOT that lets one of its inputs through, chosen by a select bit, and widen it to four inputs.",
-      "href": "tracks/logic-and-circuits/08-choosing/01-the-multiplexer"
+      "href": "tracks/logic-and-circuits/09-choosing/01-the-multiplexer"
     },
     {
       "id": "sim.logic-parts",
@@ -1979,7 +2471,7 @@
       "track": "logic-and-circuits",
       "unit": "choosing",
       "summary": "Turn a binary number into exactly one live wire, and build each output line from one AND gate and some NOT gates.",
-      "href": "tracks/logic-and-circuits/08-choosing/02-the-decoder"
+      "href": "tracks/logic-and-circuits/09-choosing/02-the-decoder"
     },
     {
       "id": "logic-and-circuits.choosing.alu",
@@ -1990,7 +2482,24 @@
       "track": "logic-and-circuits",
       "unit": "choosing",
       "summary": "Treat the adder, its subtract switch and its two flags as one part with two number inputs, one control wire, an answer and two flags.",
-      "href": "tracks/logic-and-circuits/08-choosing/03-the-alu"
+      "href": "tracks/logic-and-circuits/09-choosing/03-the-alu"
+    },
+    {
+      "id": "logic-and-circuits.choosing.build-the-choosing-parts",
+      "type": "lesson",
+      "label": "Build it: a multiplexer, a decoder and one bit of the ALU",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "choosing",
+      "summary": "Put gates on a bench and wire them into a multiplexer, a two-bit decoder and one slice of the ALU, and let the bench test every input.",
+      "href": "tracks/logic-and-circuits/09-choosing/04-build-the-choosing-parts"
+    },
+    {
+      "id": "sim.gate-bench",
+      "type": "sim",
+      "label": "gate-bench",
+      "href": "sims/gate-bench/index.html"
     },
     {
       "id": "unit.logic-and-circuits.keeping-time",
@@ -2006,7 +2515,7 @@
       "track": "logic-and-circuits",
       "unit": "keeping-time",
       "summary": "Put two AND gates and a NOT gate in front of the SR latch, so one wire carries the bit to remember and another says when to take it.",
-      "href": "tracks/logic-and-circuits/09-keeping-time/01-the-d-latch"
+      "href": "tracks/logic-and-circuits/10-keeping-time/01-the-d-latch"
     },
     {
       "id": "logic-and-circuits.keeping-time.clock-and-flip-flop",
@@ -2017,7 +2526,7 @@
       "track": "logic-and-circuits",
       "unit": "keeping-time",
       "summary": "Use a clock wire to give a whole circuit one shared moment, and a flip-flop to take a bit at that moment and at no other time.",
-      "href": "tracks/logic-and-circuits/09-keeping-time/02-the-clock-and-the-flip-flop"
+      "href": "tracks/logic-and-circuits/10-keeping-time/02-the-clock-and-the-flip-flop"
     },
     {
       "id": "logic-and-circuits.keeping-time.register",
@@ -2028,7 +2537,7 @@
       "track": "logic-and-circuits",
       "unit": "keeping-time",
       "summary": "Line up eight flip-flops on one clock, add an in signal, and hold one byte until the register is told to take a new one.",
-      "href": "tracks/logic-and-circuits/09-keeping-time/03-the-register"
+      "href": "tracks/logic-and-circuits/10-keeping-time/03-the-register"
     },
     {
       "id": "logic-and-circuits.keeping-time.counter",
@@ -2039,7 +2548,18 @@
       "track": "logic-and-circuits",
       "unit": "keeping-time",
       "summary": "Feed a register its own value plus one, so it counts ticks, and keep its in signal so it can still be given a new number.",
-      "href": "tracks/logic-and-circuits/09-keeping-time/04-the-counter"
+      "href": "tracks/logic-and-circuits/10-keeping-time/04-the-counter"
+    },
+    {
+      "id": "logic-and-circuits.keeping-time.build-the-keeping-parts",
+      "type": "lesson",
+      "label": "Build it: a latch, a flip-flop, a register bit and a counter",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "keeping-time",
+      "summary": "Build a D latch from gates, then use each finished part as a block in the next: two latches make a flip-flop, a flip-flop makes a register bit, two make a counter.",
+      "href": "tracks/logic-and-circuits/10-keeping-time/05-build-the-keeping-parts"
     },
     {
       "id": "unit.logic-and-circuits.memory",
@@ -2055,7 +2575,18 @@
       "track": "logic-and-circuits",
       "unit": "memory",
       "summary": "Line up sixteen registers, pick one with a four-bit address and a decoder, and read or store one byte at a time.",
-      "href": "tracks/logic-and-circuits/10-memory/01-sixteen-bytes-and-an-address"
+      "href": "tracks/logic-and-circuits/11-memory/01-sixteen-bytes-and-an-address"
+    },
+    {
+      "id": "logic-and-circuits.memory.build-a-memory",
+      "type": "lesson",
+      "label": "Build it: a memory with two rows",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "memory",
+      "summary": "Use two register bits, a multiplexer and three gates to build a memory with an address, and test that writing one row leaves the other alone.",
+      "href": "tracks/logic-and-circuits/11-memory/02-build-a-memory"
     },
     {
       "id": "unit.logic-and-circuits.the-bus",
@@ -2071,7 +2602,7 @@
       "track": "logic-and-circuits",
       "unit": "the-bus",
       "summary": "Join every part of the computer to one shared set of eight wires, and use out signals so that only one part puts its byte there at a time.",
-      "href": "tracks/logic-and-circuits/11-the-bus/01-one-sender-at-a-time"
+      "href": "tracks/logic-and-circuits/12-the-bus/01-one-sender-at-a-time"
     },
     {
       "id": "logic-and-circuits.the-bus.moving-a-byte",
@@ -2082,7 +2613,7 @@
       "track": "logic-and-circuits",
       "unit": "the-bus",
       "summary": "Copy a byte from one register to another by hand: one out signal, one in signal, one tick.",
-      "href": "tracks/logic-and-circuits/11-the-bus/02-moving-a-byte"
+      "href": "tracks/logic-and-circuits/12-the-bus/02-moving-a-byte"
     },
     {
       "id": "unit.logic-and-circuits.the-machine",
@@ -2098,13 +2629,7 @@
       "track": "logic-and-circuits",
       "unit": "the-machine",
       "summary": "Follow the program counter as it sends an address to memory and an instruction comes back, two clock ticks at a time.",
-      "href": "tracks/logic-and-circuits/12-the-machine/01-fetch"
-    },
-    {
-      "id": "sim.the-machine",
-      "type": "sim",
-      "label": "the-machine",
-      "href": "sims/the-machine/index.html"
+      "href": "tracks/logic-and-circuits/13-the-machine/01-fetch"
     },
     {
       "id": "logic-and-circuits.the-machine.instructions-are-numbers",
@@ -2115,7 +2640,7 @@
       "track": "logic-and-circuits",
       "unit": "the-machine",
       "summary": "Split a byte into what to do and where, and read it as an instruction the way the machine does.",
-      "href": "tracks/logic-and-circuits/12-the-machine/02-instructions-are-numbers"
+      "href": "tracks/logic-and-circuits/13-the-machine/02-instructions-are-numbers"
     },
     {
       "id": "logic-and-circuits.the-machine.steps-and-control-signals",
@@ -2126,7 +2651,7 @@
       "track": "logic-and-circuits",
       "unit": "the-machine",
       "summary": "Carry out an instruction by hand, one clock tick at a time, by choosing which parts send and which parts take.",
-      "href": "tracks/logic-and-circuits/12-the-machine/03-steps-and-control-signals"
+      "href": "tracks/logic-and-circuits/13-the-machine/03-steps-and-control-signals"
     },
     {
       "id": "logic-and-circuits.the-machine.jumps-and-flags",
@@ -2137,7 +2662,18 @@
       "track": "logic-and-circuits",
       "unit": "the-machine",
       "summary": "Trace a program that goes back, repeats, and stops by itself, and say what the program counter and the zero flag do at each jump.",
-      "href": "tracks/logic-and-circuits/12-the-machine/04-jumps-and-flags"
+      "href": "tracks/logic-and-circuits/13-the-machine/04-jumps-and-flags"
+    },
+    {
+      "id": "logic-and-circuits.the-machine.build-the-control-unit",
+      "type": "lesson",
+      "label": "Build the control unit",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Build the part that runs the machine: a step counter, a decoder, and a control table you fill in yourself for every instruction.",
+      "href": "tracks/logic-and-circuits/13-the-machine/05-build-the-control-unit"
     },
     {
       "id": "logic-and-circuits.the-machine.put-the-machine-together",
@@ -2147,8 +2683,8 @@
       "levelName": "Orbit",
       "track": "logic-and-circuits",
       "unit": "the-machine",
-      "summary": "Build the whole computer from a counter, registers, memory, an ALU and two flip-flops, and find a missing part from what the machine fails to do.",
-      "href": "tracks/logic-and-circuits/12-the-machine/05-put-the-machine-together"
+      "summary": "Build the whole computer: put in ten parts, connect each to the bus, run all sixteen control lines to their pins, and find a fault from what the machine fails to do.",
+      "href": "tracks/logic-and-circuits/13-the-machine/06-put-the-machine-together"
     },
     {
       "id": "logic-and-circuits.the-machine.your-first-program-in-binary",
@@ -2159,7 +2695,7 @@
       "track": "logic-and-circuits",
       "unit": "the-machine",
       "summary": "Plan a short program, turn each instruction into a byte, enter the bytes in memory, and watch the machine run what you wrote.",
-      "href": "tracks/logic-and-circuits/12-the-machine/06-your-first-program-in-binary"
+      "href": "tracks/logic-and-circuits/13-the-machine/07-your-first-program-in-binary"
     },
     {
       "id": "logic-and-circuits.the-machine.write-your-own-program",
@@ -2170,7 +2706,7 @@
       "track": "logic-and-circuits",
       "unit": "the-machine",
       "summary": "Write programs that loop and decide, test them, and fix them by finding the first thing that went wrong.",
-      "href": "tracks/logic-and-circuits/12-the-machine/07-write-your-own-program"
+      "href": "tracks/logic-and-circuits/13-the-machine/08-write-your-own-program"
     },
     {
       "id": "logic-and-circuits.the-machine.assembler",
@@ -2181,7 +2717,7 @@
       "track": "logic-and-circuits",
       "unit": "the-machine",
       "summary": "Write the machine's programs as words and names, and let an assembler do the lookups and the address counting you have been doing by hand.",
-      "href": "tracks/logic-and-circuits/12-the-machine/08-an-assembler"
+      "href": "tracks/logic-and-circuits/13-the-machine/09-an-assembler"
     },
     {
       "id": "sim.assembler",
@@ -3251,12 +3787,6 @@
       "href": "tracks/physics/02-pushes-and-pulls/04-forces-in-pairs"
     },
     {
-      "id": "sim.two-pulls",
-      "type": "sim",
-      "label": "two-pulls",
-      "href": "sims/two-pulls/index.html"
-    },
-    {
       "id": "physics.pushes-and-pulls.springs",
       "type": "lesson",
       "label": "Springs and the spring scale",
@@ -4117,6 +4647,66 @@
       "href": "tracks/security/06-underneath/04-certificates"
     },
     {
+      "id": "unit.security.when-something-goes-wrong",
+      "type": "unit",
+      "label": "when-something-goes-wrong"
+    },
+    {
+      "id": "security.when-something-goes-wrong.the-first-hour",
+      "type": "lesson",
+      "label": "The first hour",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "when-something-goes-wrong",
+      "summary": "When an account is taken or a scam has worked, do the few things that matter in the right order, starting with the door you choose yourself.",
+      "href": "tracks/security/07-when-something-goes-wrong/01-the-first-hour"
+    },
+    {
+      "id": "sim.safety-plan",
+      "type": "sim",
+      "label": "safety-plan",
+      "href": "sims/safety-plan/index.html"
+    },
+    {
+      "id": "unit.security.your-safety-plan",
+      "type": "unit",
+      "label": "your-safety-plan"
+    },
+    {
+      "id": "security.your-safety-plan.what-to-protect",
+      "type": "lesson",
+      "label": "What to protect, and from whom",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "your-safety-plan",
+      "summary": "List what your home or team has, say what losing each thing would cost, and see which accounts fall when one is taken.",
+      "href": "tracks/security/08-your-safety-plan/01-what-to-protect"
+    },
+    {
+      "id": "security.your-safety-plan.write-your-plan",
+      "type": "lesson",
+      "label": "Write your plan",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "security",
+      "unit": "your-safety-plan",
+      "summary": "Choose a protection for each thing, name who looks after it, set house rules, and close the weakest gap first.",
+      "href": "tracks/security/08-your-safety-plan/02-write-your-plan"
+    },
+    {
+      "id": "security.your-safety-plan.run-the-drill",
+      "type": "lesson",
+      "label": "Run the drill",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "security",
+      "unit": "your-safety-plan",
+      "summary": "Test your plan against six bad days, read what held and what didn't, fix the plan, and run it again.",
+      "href": "tracks/security/08-your-safety-plan/03-run-the-drill"
+    },
+    {
       "id": "track.study-skills",
       "type": "track",
       "label": "study-skills"
@@ -4355,6 +4945,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.from-blocks-to-python.print",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
       "source": "coding.from-blocks-to-python.variables",
       "target": "unit.coding.from-blocks-to-python",
       "type": "part-of"
@@ -4363,6 +4958,11 @@
       "source": "coding.from-blocks-to-python.print",
       "target": "coding.from-blocks-to-python.variables",
       "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.variables",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
     },
     {
       "source": "coding.from-blocks-to-python.if",
@@ -4375,6 +4975,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.from-blocks-to-python.if",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
       "source": "coding.from-blocks-to-python.for-and-while",
       "target": "unit.coding.from-blocks-to-python",
       "type": "part-of"
@@ -4383,6 +4988,26 @@
       "source": "coding.from-blocks-to-python.if",
       "target": "coding.from-blocks-to-python.for-and-while",
       "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.for-and-while",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.from-blocks-to-python.asking-questions",
+      "target": "unit.coding.from-blocks-to-python",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.from-blocks-to-python.for-and-while",
+      "target": "coding.from-blocks-to-python.asking-questions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.asking-questions",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
     },
     {
       "source": "unit.coding.functions-and-tools",
@@ -4400,6 +5025,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.functions-and-tools.naming-steps",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
       "source": "coding.functions-and-tools.inputs-and-outputs",
       "target": "unit.coding.functions-and-tools",
       "type": "part-of"
@@ -4410,6 +5040,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
       "source": "coding.functions-and-tools.reusing-code",
       "target": "unit.coding.functions-and-tools",
       "type": "part-of"
@@ -4418,6 +5053,26 @@
       "source": "coding.functions-and-tools.inputs-and-outputs",
       "target": "coding.functions-and-tools.reusing-code",
       "type": "prerequisite"
+    },
+    {
+      "source": "unit.coding.functions-and-your-own-tools",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.functions-and-tools.step-through-it",
+      "target": "unit.coding.functions-and-your-own-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.functions-and-tools.step-through-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.functions-and-tools.step-through-it",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
     },
     {
       "source": "unit.coding.making-things-move",
@@ -4460,6 +5115,436 @@
       "type": "uses-sim"
     },
     {
+      "source": "unit.coding.lists-and-text",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.lists-and-text.lists",
+      "target": "unit.coding.lists-and-text",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.lists-and-text.lists",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.lists",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.lists-and-text.walking-through-a-list",
+      "target": "unit.coding.lists-and-text",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.lists-and-text.lists",
+      "target": "coding.lists-and-text.walking-through-a-list",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.for-and-while",
+      "target": "coding.lists-and-text.walking-through-a-list",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.walking-through-a-list",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.lists-and-text.working-with-text",
+      "target": "unit.coding.lists-and-text",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.lists-and-text.walking-through-a-list",
+      "target": "coding.lists-and-text.working-with-text",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.working-with-text",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.lists-and-text.loops-inside-loops",
+      "target": "unit.coding.lists-and-text",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.lists-and-text.working-with-text",
+      "target": "coding.lists-and-text.loops-inside-loops",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.loops-inside-loops",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.coding.keeping-and-finding-data",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.dictionaries",
+      "target": "unit.coding.keeping-and-finding-data",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.lists-and-text.loops-inside-loops",
+      "target": "coding.keeping-and-finding-data.dictionaries",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.dictionaries",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.reading-a-table",
+      "target": "unit.coding.keeping-and-finding-data",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.dictionaries",
+      "target": "coding.keeping-and-finding-data.reading-a-table",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.reading-a-table",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.searching",
+      "target": "unit.coding.keeping-and-finding-data",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.reading-a-table",
+      "target": "coding.keeping-and-finding-data.searching",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.searching",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.sorting",
+      "target": "unit.coding.keeping-and-finding-data",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.searching",
+      "target": "coding.keeping-and-finding-data.sorting",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.sorting",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.coding.when-things-go-wrong",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.when-things-go-wrong.reading-errors",
+      "target": "unit.coding.when-things-go-wrong",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.sorting",
+      "target": "coding.when-things-go-wrong.reading-errors",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.when-things-go-wrong.reading-errors",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.when-things-go-wrong.tests",
+      "target": "unit.coding.when-things-go-wrong",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.when-things-go-wrong.reading-errors",
+      "target": "coding.when-things-go-wrong.tests",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.when-things-go-wrong.tests",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.when-things-go-wrong.hunting-bugs",
+      "target": "unit.coding.when-things-go-wrong",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.when-things-go-wrong.tests",
+      "target": "coding.when-things-go-wrong.hunting-bugs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.when-things-go-wrong.hunting-bugs",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.coding.drawing-and-games",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.drawing-and-games.draw-with-the-turtle",
+      "target": "unit.coding.drawing-and-games",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.when-things-go-wrong.hunting-bugs",
+      "target": "coding.drawing-and-games.draw-with-the-turtle",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.drawing-and-games.draw-with-the-turtle",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.drawing-and-games.functions-that-draw",
+      "target": "unit.coding.drawing-and-games",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.drawing-and-games.draw-with-the-turtle",
+      "target": "coding.drawing-and-games.functions-that-draw",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.drawing-and-games.functions-that-draw",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.drawing-and-games.make-it-move",
+      "target": "unit.coding.drawing-and-games",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.drawing-and-games.functions-that-draw",
+      "target": "coding.drawing-and-games.make-it-move",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.drawing-and-games.make-it-move",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.drawing-and-games.keys-collisions-score",
+      "target": "unit.coding.drawing-and-games",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.drawing-and-games.make-it-move",
+      "target": "coding.drawing-and-games.keys-collisions-score",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.drawing-and-games.keys-collisions-score",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.coding.a-programmers-tools",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-programmers-tools.the-terminal",
+      "target": "unit.coding.a-programmers-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.when-things-go-wrong.hunting-bugs",
+      "target": "coding.a-programmers-tools.the-terminal",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-programmers-tools.the-terminal",
+      "target": "sim.terminal",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.a-programmers-tools.editor-and-tests",
+      "target": "unit.coding.a-programmers-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-programmers-tools.the-terminal",
+      "target": "coding.a-programmers-tools.editor-and-tests",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-programmers-tools.editor-and-tests",
+      "target": "sim.terminal",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.a-programmers-tools.version-control",
+      "target": "unit.coding.a-programmers-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-programmers-tools.editor-and-tests",
+      "target": "coding.a-programmers-tools.version-control",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-programmers-tools.version-control",
+      "target": "sim.terminal",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.a-programmers-tools.the-browser-inspector",
+      "target": "unit.coding.a-programmers-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-programmers-tools.version-control",
+      "target": "coding.a-programmers-tools.the-browser-inspector",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-programmers-tools.the-browser-inspector",
+      "target": "sim.inspector",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.a-programmers-tools.ai-assistants",
+      "target": "unit.coding.a-programmers-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-programmers-tools.the-browser-inspector",
+      "target": "coding.a-programmers-tools.ai-assistants",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-programmers-tools.ai-assistants",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.coding.under-the-hood",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.under-the-hood.python-to-machine",
+      "target": "unit.coding.under-the-hood",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.sorting",
+      "target": "coding.under-the-hood.python-to-machine",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.under-the-hood.python-to-machine",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.under-the-hood.counting-steps",
+      "target": "unit.coding.under-the-hood",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.under-the-hood.python-to-machine",
+      "target": "coding.under-the-hood.counting-steps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.under-the-hood.counting-steps",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.coding.your-own-program",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.your-own-program.plan-it-small",
+      "target": "unit.coding.your-own-program",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.when-things-go-wrong.hunting-bugs",
+      "target": "coding.your-own-program.plan-it-small",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.your-own-program.plan-it-small",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.your-own-program.build-in-steps",
+      "target": "unit.coding.your-own-program",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.your-own-program.plan-it-small",
+      "target": "coding.your-own-program.build-in-steps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.your-own-program.build-in-steps",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.your-own-program.let-someone-use-it",
+      "target": "unit.coding.your-own-program",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.your-own-program.build-in-steps",
+      "target": "coding.your-own-program.let-someone-use-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.your-own-program.let-someone-use-it",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.your-own-program.keep-and-run",
+      "target": "unit.coding.your-own-program",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.your-own-program.let-someone-use-it",
+      "target": "coding.your-own-program.keep-and-run",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.your-own-program.keep-and-run",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.electricity.what-is-electricity",
       "target": "track.electricity",
       "type": "part-of"
@@ -4472,6 +5557,11 @@
     {
       "source": "electricity.what-is-electricity.charge",
       "target": "sim.charge-flow",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.what-is-electricity.charge",
+      "target": "sim.rub-and-spark",
       "type": "uses-sim"
     },
     {
@@ -4520,6 +5610,11 @@
       "type": "uses-sim"
     },
     {
+      "source": "electricity.making-a-circuit.a-complete-loop",
+      "target": "sim.circuit-kit",
+      "type": "uses-sim"
+    },
+    {
       "source": "electricity.making-a-circuit.batteries-and-bulbs",
       "target": "unit.electricity.making-a-circuit",
       "type": "part-of"
@@ -4535,6 +5630,11 @@
       "type": "uses-sim"
     },
     {
+      "source": "electricity.making-a-circuit.batteries-and-bulbs",
+      "target": "sim.circuit-kit",
+      "type": "uses-sim"
+    },
+    {
       "source": "electricity.making-a-circuit.switches-and-broken-loops",
       "target": "unit.electricity.making-a-circuit",
       "type": "part-of"
@@ -4547,6 +5647,11 @@
     {
       "source": "electricity.making-a-circuit.switches-and-broken-loops",
       "target": "sim.circuit-loop",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.making-a-circuit.switches-and-broken-loops",
+      "target": "sim.circuit-kit",
       "type": "uses-sim"
     },
     {
@@ -4682,6 +5787,31 @@
     {
       "source": "electricity.voltage-current-resistance.measuring-with-a-meter",
       "target": "sim.meter-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.any-circuit",
+      "target": "unit.electricity.voltage-current-resistance",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.voltage-current-resistance.any-circuit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.series-and-parallel.series",
+      "target": "electricity.voltage-current-resistance.any-circuit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.series-and-parallel.parallel",
+      "target": "electricity.voltage-current-resistance.any-circuit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.any-circuit",
+      "target": "sim.loop-walk",
       "type": "uses-sim"
     },
     {
@@ -4930,6 +6060,11 @@
       "type": "uses-sim"
     },
     {
+      "source": "invisible-world.pushes-without-touching.forces-at-a-distance",
+      "target": "sim.two-pulls",
+      "type": "uses-sim"
+    },
+    {
       "source": "invisible-world.pushes-without-touching.magnets",
       "target": "unit.invisible-world.pushes-without-touching",
       "type": "part-of"
@@ -4953,6 +6088,11 @@
       "source": "invisible-world.pushes-without-touching.forces-at-a-distance",
       "target": "invisible-world.pushes-without-touching.static-electricity",
       "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.pushes-without-touching.static-electricity",
+      "target": "sim.rub-and-spark",
+      "type": "uses-sim"
     },
     {
       "source": "invisible-world.pushes-without-touching.static-electricity",
@@ -5082,6 +6222,91 @@
     {
       "source": "invisible-world.magnets-and-electricity.inductors",
       "target": "sim.coil-current",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
+      "target": "unit.invisible-world.magnets-and-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.a-wire-makes-a-magnet",
+      "target": "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.electromagnets",
+      "target": "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
+      "target": "sim.wire-field",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.moving-charges-curve",
+      "target": "unit.invisible-world.magnets-and-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-push-on-a-wire",
+      "target": "invisible-world.magnets-and-electricity.moving-charges-curve",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
+      "target": "invisible-world.magnets-and-electricity.moving-charges-curve",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.moving-charges-curve",
+      "target": "sim.charge-curve",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-field-pushes-back",
+      "target": "unit.invisible-world.magnets-and-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.faradays-law",
+      "target": "invisible-world.magnets-and-electricity.the-field-pushes-back",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
+      "target": "invisible-world.magnets-and-electricity.the-field-pushes-back",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-field-pushes-back",
+      "target": "sim.pipe-drop",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.transformers",
+      "target": "unit.invisible-world.magnets-and-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.alternating-current",
+      "target": "invisible-world.magnets-and-electricity.transformers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.faradays-law",
+      "target": "invisible-world.magnets-and-electricity.transformers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.power-and-energy",
+      "target": "invisible-world.magnets-and-electricity.transformers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.transformers",
+      "target": "sim.power-line",
       "type": "uses-sim"
     },
     {
@@ -5356,6 +6581,31 @@
     },
     {
       "source": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "target": "sim.radio-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.louder",
+      "target": "unit.invisible-world.signals-through-the-air",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "target": "invisible-world.signals-through-the-air.louder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.the-transistor.small-controls-big",
+      "target": "invisible-world.signals-through-the-air.louder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.louder",
+      "target": "sim.louder",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.louder",
       "target": "sim.radio-bench",
       "type": "uses-sim"
     },
@@ -6275,6 +7525,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "logic-and-circuits.choosing.build-the-choosing-parts",
+      "target": "unit.logic-and-circuits.choosing",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.choosing.alu",
+      "target": "logic-and-circuits.choosing.build-the-choosing-parts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.build-the-choosing-parts",
+      "target": "sim.gate-bench",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.logic-and-circuits.keeping-time",
       "target": "track.logic-and-circuits",
       "type": "part-of"
@@ -6345,6 +7610,26 @@
       "type": "uses-sim"
     },
     {
+      "source": "logic-and-circuits.keeping-time.build-the-keeping-parts",
+      "target": "unit.logic-and-circuits.keeping-time",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.counter",
+      "target": "logic-and-circuits.keeping-time.build-the-keeping-parts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.build-the-choosing-parts",
+      "target": "logic-and-circuits.keeping-time.build-the-keeping-parts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.build-the-keeping-parts",
+      "target": "sim.gate-bench",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.logic-and-circuits.memory",
       "target": "track.logic-and-circuits",
       "type": "part-of"
@@ -6367,6 +7652,26 @@
     {
       "source": "logic-and-circuits.memory.sixteen-bytes",
       "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.memory.build-a-memory",
+      "target": "unit.logic-and-circuits.memory",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.memory.sixteen-bytes",
+      "target": "logic-and-circuits.memory.build-a-memory",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.build-the-keeping-parts",
+      "target": "logic-and-circuits.memory.build-a-memory",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.memory.build-a-memory",
+      "target": "sim.gate-bench",
       "type": "uses-sim"
     },
     {
@@ -6470,12 +7775,27 @@
       "type": "uses-sim"
     },
     {
-      "source": "logic-and-circuits.the-machine.put-the-machine-together",
+      "source": "logic-and-circuits.the-machine.build-the-control-unit",
       "target": "unit.logic-and-circuits.the-machine",
       "type": "part-of"
     },
     {
       "source": "logic-and-circuits.the-machine.jumps-and-flags",
+      "target": "logic-and-circuits.the-machine.build-the-control-unit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.build-the-control-unit",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.put-the-machine-together",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.build-the-control-unit",
       "target": "logic-and-circuits.the-machine.put-the-machine-together",
       "type": "prerequisite"
     },
@@ -8683,6 +10003,96 @@
       "source": "security.underneath.hashing",
       "target": "security.underneath.certificates",
       "type": "prerequisite"
+    },
+    {
+      "source": "unit.security.when-something-goes-wrong",
+      "target": "track.security",
+      "type": "part-of"
+    },
+    {
+      "source": "security.when-something-goes-wrong.the-first-hour",
+      "target": "unit.security.when-something-goes-wrong",
+      "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.phishing",
+      "target": "security.when-something-goes-wrong.the-first-hour",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.accounts-and-passwords.two-factor",
+      "target": "security.when-something-goes-wrong.the-first-hour",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.when-something-goes-wrong.the-first-hour",
+      "target": "sim.safety-plan",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.security.your-safety-plan",
+      "target": "track.security",
+      "type": "part-of"
+    },
+    {
+      "source": "security.your-safety-plan.what-to-protect",
+      "target": "unit.security.your-safety-plan",
+      "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.guessing-and-reuse",
+      "target": "security.your-safety-plan.what-to-protect",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.accounts-and-passwords.two-factor",
+      "target": "security.your-safety-plan.what-to-protect",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.your-safety-plan.what-to-protect",
+      "target": "sim.safety-plan",
+      "type": "uses-sim"
+    },
+    {
+      "source": "security.your-safety-plan.write-your-plan",
+      "target": "unit.security.your-safety-plan",
+      "type": "part-of"
+    },
+    {
+      "source": "security.your-safety-plan.what-to-protect",
+      "target": "security.your-safety-plan.write-your-plan",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.families-and-classrooms.household-plan",
+      "target": "security.your-safety-plan.write-your-plan",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.your-safety-plan.write-your-plan",
+      "target": "sim.safety-plan",
+      "type": "uses-sim"
+    },
+    {
+      "source": "security.your-safety-plan.run-the-drill",
+      "target": "unit.security.your-safety-plan",
+      "type": "part-of"
+    },
+    {
+      "source": "security.your-safety-plan.write-your-plan",
+      "target": "security.your-safety-plan.run-the-drill",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.when-something-goes-wrong.the-first-hour",
+      "target": "security.your-safety-plan.run-the-drill",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.your-safety-plan.run-the-drill",
+      "target": "sim.safety-plan",
+      "type": "uses-sim"
     },
     {
       "source": "unit.study-skills.learning-that-sticks",

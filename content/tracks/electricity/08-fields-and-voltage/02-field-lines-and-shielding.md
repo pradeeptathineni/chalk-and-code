@@ -22,7 +22,7 @@ estimatedMinutes: 30
 
 ## Start here
 
-Lightning strikes a car. The people inside are unhurt, and often don't know why. It isn't the rubber tires: lightning has just crossed a kilometer of air, and a few centimeters of rubber won't stop it. So what protects them?
+Lightning strikes a car. The people inside are usually unhurt, and often don't know why. It isn't the rubber tires: lightning has just crossed a kilometer of air, and a few centimeters of rubber won't stop it. So what protects them?
 
 ## The common wrong idea
 
@@ -40,7 +40,8 @@ Start at a positive charge and follow the arrows, each one leading to the next. 
 
 - A line leaves a positive charge and ends on a negative one, or runs off to far away.
 - At any spot, the push points along the line through that spot.
-- Where lines crowd together, the push is strong. Where they spread, it is weak.
+- Where lines crowd together, the push is strong. Where they spread, it is weak. Twice as crowded means twice the push.
+- The number of lines is in step with the charge. If a drawing gives 4 lines to each unit of charge, a charge twice as big gets twice as many.
 - Two lines never cross. If they did, the push at the crossing would point two ways at once.
 
 ### What metal does
@@ -71,10 +72,12 @@ Try this:
 1. Look at the arrows inside the ball. Untick **Metal ball in place**. What is the push at the middle now? Put the ball back.
 2. Look at the marks on the metal. Which kind of charge has gathered on the side facing the charge? Which on the far side?
 3. Make the charge negative. What happens to the marks?
-4. Tick **Draw field lines**. Where are the lines most crowded? Check the numbers: is the push strongest there?
-5. Look closely where lines meet the ball. At what angle do they arrive?
-6. With the ball in place, read the push just outside the near side. Take the ball away and read it again. Did the metal make the push outside weaker or stronger?
-7. Move the charge closer. Does anything get inside?
+4. Tick **Draw field lines**. Count the lines leaving the charge, then change the charge and count again. How many lines for each nC?
+5. Compare the lines at the ball's near side and its far side. Where are they more crowded? Check the two numbers just outside the ball: is the push stronger there?
+6. Count the lines that arrive at the ball and the lines that leave it. Why must the two counts match?
+7. Look closely where lines meet the ball. At what angle do they arrive?
+8. With the ball in place, read the push just outside the near side. Take the ball away and read it again. Did the metal make the push outside weaker or stronger?
+9. Move the charge closer. Does anything get inside?
 
 **On the whiteboard:** draw a positive charge and a negative charge a hand's width apart. Sketch eight field lines between them without letting any two cross. Mark with a star where the push is strongest.
 
@@ -98,7 +101,7 @@ A phone is wrapped completely in aluminum foil, and someone calls it.
 
 1. Metal.
 2. Charges.
-3. Does not. Try it. Leave a gap in the foil and it may ring again.
+3. Probably does not. Try it. Near a strong signal it may still ring, and any gap in the foil lets some of the wave in. Finding the gap is part of the experiment.
 
 </details>
 
@@ -128,11 +131,11 @@ Negative. The positive charge pulls the ball's free negative charge toward it, a
 
 </details>
 
-4. Why are people inside a car safe when lightning strikes it?
+4. Lightning strikes airliners often, about once a year for each one. Why are the people inside unhurt?
 
 <details><summary>Answer</summary>
 
-The car's metal body is a shell. The charge runs around the outside of the metal, and the push inside stays close to zero. The tires have nothing to do with it.
+The airliner's metal skin is a shell. The charge runs along the outside of the metal and leaves from the far end, and the push inside stays close to zero.
 
 </details>
 
@@ -152,11 +155,11 @@ The car's metal body is a shell. The charge runs around the outside of the metal
 
 ## Where this is used
 
-Cars and aircraft carry people through lightning. The cable that brings a signal to a television has a woven metal tube around its inner wire, to keep outside signals from leaking in. Sensitive chips are shipped in metal-coated bags. A hospital's scanner sits in a room lined with copper. And an elevator or a steel-framed building cuts off your phone for the same reason.
+Cars and aircraft carry people through lightning. The cable that brings a signal to a television has a woven metal tube around its inner wire, to keep outside signals from leaking in. Sensitive chips are shipped in metal-coated bags. A hospital's scanner sits in a room lined with copper. And an elevator or a steel-framed building often weakens your phone's signal for the same reason.
 
-**Stay safe:** in a thunderstorm a closed, metal-bodied car is a good place to be. Keep the windows shut and don't touch the metal frame. A convertible, a tent, or a spot under a tree is no protection.
+**Stay safe:** in a thunderstorm a closed, metal-bodied car is a good place to be. Keep the windows shut and don't touch the metal frame. A convertible, a car with a plastic or fiberglass body, a tent, or a spot under a tree is no protection.
 
-**One thing to do today:** put a small radio, playing, inside a metal cooking pot and put the lid on. Then try a plastic box. Which one silences it?
+**One thing to do today:** put a small radio, playing, inside a metal cooking pot and put the lid on. Then try a plastic box. Which one quiets it? If the pot doesn't silence it completely, look for the gap: a loose lid leaves one. Press the lid down, or seal it with foil, and listen again.
 
 **Worth keeping:** crowded lines, strong push. Inside hollow metal, no push at all, because the metal's own charges cancel it.
 

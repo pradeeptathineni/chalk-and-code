@@ -69,13 +69,15 @@
   function say(setup) {
     const result = read(setup);
     const miss = off(result);
-    if (result.kind === "voltmeter in the loop") return "A meter set to volts is in the loop. Its huge resistance all but stops the current, and it reads nearly the whole battery. That tells you nothing about the circuit. Volts are measured across a part.";
+    if (result.kind === "voltmeter in the loop") return result.reading > 0.9 * VOLTS
+      ? "A meter set to volts is in the loop. Its huge resistance all but stops the current, and it reads nearly the whole battery. That tells you nothing about the circuit. Volts are measured across a part."
+      : "A meter set to volts is in the loop. There it is one more resistance in line with the two resistors, and it reads only its own share of the battery's voltage. That is not the voltage across any part of the circuit. Volts are measured across a part.";
     if (result.kind === "ammeter across a part") return result.fuse
       ? "A meter set to amps is nearly a plain wire, and it is across a part. A big current rushes through the meter and its fuse blows. Amps are measured in the loop."
       : "A meter set to amps is nearly a plain wire, and it is across the resistor. The current takes the easy path through the meter, so the reading is not the current that was flowing. Amps are measured in the loop.";
     if (result.kind === "across") return miss < 0.01
       ? "The meter is across the part, and its own resistance is far bigger than the part's. It barely disturbs the circuit, so you can trust the reading."
-      : "The meter's own resistance is not much bigger than the resistor's. It gives the current a second path, so the voltage it reads is lower than the voltage that was there before.";
+      : "The meter's own resistance is not a hundred times bigger than the resistor's. It gives the current a second path, so the voltage it reads is lower than the voltage that was there before.";
     return miss < 0.01
       ? "The meter is in the loop, so all the current passes through it. Its own 1 Ω hardly matters here, so you can trust the reading."
       : "The meter's own 1 Ω adds to the loop, so the current it reads is less than the current that was there before.";

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Around a wire, inside a coil</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      #say { margin: 6px 0 0; min-height: 4.2em; }
+      .buttons { margin: 8px 0 0; align-items: center; }
+      .buttons span { color: var(--chalk-dim, inherit); margin-right: 4px; }
+      details { margin-top: 12px; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Around a wire, inside a coil</h1>
+      <p class="hint">You are looking down on a table. A wire comes straight up through it, and compasses sit around it. Change the current and watch every needle settle between the wire's field and Earth's. Then look inside a coil.</p>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <div class="buttons" id="modes" role="group" aria-label="Look at"><span>Look at</span></div>
+      <div class="controls" id="controls"></div>
+      <details>
+        <summary>What is exact here, and what is simplified</summary>
+        <p>Exact: the strength of the field around a long straight wire and inside a long coil, the way it circles the wire, and the angle a compass settles at between the wire's field and Earth's.</p>
+        <p>Simplified: Earth's field along the ground is taken as 20 microteslas, which is about right for the middle of North America or Europe and differs elsewhere. The wire is taken as very long and the coil as much longer than it is wide. Inside the coil Earth's field is left out, so the needle lies straight along the coil. With a weak coil a real needle would sit a little off that line. A real compass needle swings for a while before it settles, and a real coil's field weakens near its ends. A wire carrying 10 amps gets warm.</p>
+      </details>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

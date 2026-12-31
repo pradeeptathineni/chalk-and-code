@@ -58,8 +58,7 @@ Try this:
 1. Run the sieve to the end. The numbers left standing are the only pieces you may use below.
 2. Pick 84 on the board. Split it by hand into two factors, then split those, until every piece is one of the primes left standing. Try a different first split. Same pieces?
 3. Do the same for 90. Circle the primes 84 and 90 share. Multiply them: that's the greatest common factor.
-
-Then with paper: cut strips 4 squares and 6 squares long. Lay each kind end to end in its own row. Where do the ends first line up?
+4. Now with paper: cut strips 4 squares and 6 squares long. Lay each kind end to end in its own row. Where do the ends first line up?
 
 ## Worked example
 

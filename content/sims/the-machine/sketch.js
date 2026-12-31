@@ -8,7 +8,10 @@
 //   fetch      only the program counter, memory address register, memory and instruction register; nothing is carried out
 //   decode     only memory, with one byte read as an instruction
 //   control    you are the control unit: choose the signals for each step, then tick
-//   build      the places are empty: put in the parts from earlier lessons, connect them, and test the machine
+//   build      the places are empty: put in the parts from earlier lessons, connect each to the bus, wire every
+//              control line to its pin, fill in the control table, and test the machine.
+//              &stage=table opens a finished machine with an empty control table, to build the control unit alone;
+//              &stage=parts is the build lesson, where a kept table waits to go in with the control unit
 //   challenge  write a program of your own and have it checked (add &goal=sum to open one of the goals)
 //
 // Reading the picture:
@@ -21,11 +24,7 @@
 // machine.js is loaded first, so its names (PROGRAMS, tick, bits and the rest) are already here to use.
 
 // Short names for the control signals, shown as chips under the picture and on the control unit's buttons
-const CHIP = {
-  pcOut: "PC out", ramOut: "memory out", irOut: "IR out", aOut: "A out", aluOut: "ALU out",
-  marIn: "MAR in", ramIn: "memory in", irIn: "IR in", aIn: "A in", bIn: "B in", outIn: "display in",
-  pcIn: "PC in", pcCount: "PC count", subtract: "subtract", flagsIn: "flags in", halt: "halt",
-};
+const CHIP = Object.fromEntries(Object.entries(SIGNALS).map(([key, signal]) => [key, signal.name]));
 
 // What each view shows and says
 const VIEWS = {
@@ -33,14 +32,16 @@ const VIEWS = {
   fetch: { title: "Fetch: getting the next instruction out of memory", parts: ["pc", "mar", "ram", "ir"], hint: "Press <b>Tick the clock</b> (<b>T</b>). It takes two ticks to fetch one byte. In this view the byte is only fetched, never carried out, so you can watch the program counter walk through memory." },
   decode: { title: "Reading a byte as an instruction", parts: ["ram"], hint: "Choose an address, then press its bits to change them. The left four bits say what to do. The right four bits say where." },
   control: { title: "You are the control unit", parts: null, hint: "Read what this step is for. Turn on the signals that do it, then press <b>Tick the clock</b> (<b>T</b>). A wrong choice shows what it would do and is taken back, so try anything." },
-  build: { title: "Put the machine together", parts: null, hint: "Every place is empty. Choose a place, put in a part you built in an earlier lesson, and connect it. Tick or test at any time: a machine with a part missing still runs, and shows you what that part was for." },
+  build: { title: "Put the machine together", parts: null, hint: "Every place is empty. Choose a place, put in its part, connect it, and wire each of its pins to a control line. Tick or test at any time: a machine with a part or a wire missing still runs, and shows you what that piece was for." },
   challenge: { title: "Write your own program", parts: null, hint: "Pick a goal, enter your program in binary, and press <b>Check my program</b>. Watch it run with <b>Tick the clock</b> (<b>T</b>) or <b>Run</b> (<b>R</b>) whenever you like." },
 };
 
 // The view and what it starts with, from the page address
 const asked = new URLSearchParams(location.search);
 const mode = VIEWS[asked.get("mode")] ? asked.get("mode") : "run";
-const view = VIEWS[mode];
+// The build view has two lessons: "table" builds the control unit alone, "parts" builds the machine around it
+const phase = mode === "build" && ["table", "parts"].includes(asked.get("stage")) ? asked.get("stage") : null;
+const view = phase === "table" ? { title: "Build the control unit", parts: null, hint: "Every part is in place and wired, but the control table is empty, so no control line ever switches on. Choose a step in the table, switch on the lines that step needs, and press <b>Check this row</b>. Then tick the clock and watch your table run the machine." } : VIEWS[mode];
 
 // State shared by the logic, the buttons and the drawing
 let programKey = PROGRAMS[asked.get("program")] ? asked.get("program") : "add";
@@ -66,16 +67,43 @@ function keepProgram() {
   keep("My program for the machine", lines.join("\n"), { goal: goalKey, bytes: hex });
   said = "Handing your program to the page to keep.";
 }
-// The machine as built: which part is in each place, and whether it is connected
+// A step of the control table in words
+const stepWords = (step) => (step.length ? step.map((signal) => CHIP[signal]).join(", ") : "empty");
+// The machine as built: the part in each place, its connections, the line on each pin, and the control table.
+// The words are for reading; the short strings in "state" put the same machine back exactly.
 function keepBuild() {
-  const lines = Object.entries(PLACES).map(([key, { name }]) => `${name}: ${build[key] ? `${KINDS[build[key].kind].name}${build[key].wired ? ", connected" : ", not connected"}` : "empty"}`);
-  const code = Object.keys(PLACES).map((key) => (build[key] ? `${key}.${build[key].kind}.${build[key].wired ? 1 : 0}` : `${key}..0`)).join(",");
+  const lines = Object.entries(PLACES).map(([key, { name }]) => {
+    const part = build[key];
+    if (!part) return `${name}: empty`;
+    const pins = pinsOf(key).map((pin) => `${SIGNALS[pin].pin} pin on ${part.pins[pin] ? `"${CHIP[part.pins[pin]]}"` : "no line"}`).join(", ");
+    return `${name}: ${KINDS[part.kind].name}, ${part.wired ? "connected" : "not connected"}${pins ? `; ${pins}` : ""}`;
+  });
+  if (build.control) {
+    lines.push("", "Control table");
+    for (const row of ROWS) {
+      const { needs, steps } = build.control.table[row];
+      lines.push(`${row}${needs ? ` (only when ${needs === "c" ? "carry" : "zero"} is 1)` : ""}: ${steps.map(stepWords).join(" | ")}`);
+    }
+  }
   const passed = testBuild(build).filter((r) => r.pass).length;
-  keep("My machine", `${lines.join("\n")}\n\nPrograms it runs: ${passed} of 3`, { build: code });
-  said = "Handing your machine to the page to keep.";
+  keep(phase === "table" ? "My control unit" : "My machine", `${lines.join("\n")}\n\nPrograms it runs: ${passed} of 3`, { ...packBuild(build), ...(phase === "table" ? { stage: "table" } : {}) });
+  said = phase === "table" ? "Handing your control unit to the page to keep." : "Handing your machine to the page to keep.";
 }
-let build = mode === "build" ? emptyBuild() : null; // which parts are in place (build view only)
-let place = "pc"; // the place chosen in the build view
+// A complete machine whose control table has nothing in it yet
+function tableStart() {
+  const made = fullBuild();
+  made.control.table = emptyTable();
+  return made;
+}
+let build = mode !== "build" ? null : phase === "table" ? tableStart() : emptyBuild(); // which parts are in place (build view only)
+let place = "control"; // the place chosen in the build view
+let pin = null; // the pin of that place being wired, named by the control line that belongs on it
+let cell = { row: "FETCH", step: 0 }; // the step of the control table being filled in
+let marks = {}; // what the last check said about each row of the table
+let tableSaid = ""; // what the last check of the table said, in words
+let lastLine = null; // the control line switched most recently in the table, whose gates are written out
+let keptTable = null; // a table kept in the control unit lesson, waiting to go in with the control unit
+const tableBlank = (table) => ROWS.every((row) => table[row].steps.every((step) => !step.length));
 
 // What the page says back. It is the only sender listened to, and what it sends is checked before use.
 window.addEventListener("message", (event) => {
@@ -96,12 +124,24 @@ window.addEventListener("message", (event) => {
     startOver();
     said = "The program you kept is back in memory. Clear memory starts again from nothing.";
   }
-  // A kept machine comes back only while every place is still empty, and only with parts that fit their places
-  if (mode === "build" && typeof state.build === "string" && state.build.length <= 200 && Object.values(build).every((part) => !part)) {
-    for (const entry of state.build.split(",")) {
-      const [key, kind, wired] = entry.split(".");
-      if (PLACES[key] && KINDS[kind] && fits(kind, key).ok) build[key] = { kind, wired: wired === "1" };
+  if (mode !== "build") return;
+  const table = unpackTable(state);
+  if (phase === "table") {
+    // The control unit lesson: a kept table comes back only while the table on screen is still empty
+    if (table && tableBlank(build.control.table)) {
+      build.control.table = table;
+      startOver();
+      said = "The control table you kept is back. Check the whole table to see which rows work.";
     }
+  } else if (phase === "parts" && state.stage === "table") {
+    // The build lesson: a table from the control unit lesson waits, and goes in with the control unit
+    if (table) {
+      keptTable = table;
+      said = "The control table you filled in is waiting. It goes in with the control unit.";
+    }
+  } else if (typeof state.build === "string" && Object.values(build).every((part) => !part)) {
+    // A kept machine comes back only while every place is still empty, and only with parts that fit their places
+    build = unpackBuild(state);
     startOver();
     said = "The machine you kept is back. Test the machine to see what it runs.";
   }
@@ -113,10 +153,10 @@ let lastAt = 0; // when that tick happened, in milliseconds, for the moving bits
 let running = false;
 let runTimer = null;
 let cursor = { row: 0, bit: 0 }; // the memory bit being edited; bit 0 is the leftmost
-let said = mode === "build" ? "Nothing is in the machine yet. Start with the program counter." : "Press Tick the clock to take the first step.";
+let said = phase === "table" ? "The control table is empty, so a tick does nothing yet. Start with the Fetch row: step 1." : mode === "build" ? "Nothing is in the machine yet. Start with the control unit: without it, no part is ever told to do anything." : "Press Tick the clock to take the first step.";
 let verdict = ""; // what the check of a learner's program said
 // Page widgets, filled in during setup
-let readouts, btns, bitBtns, signalBtns, kindBtns, wantedBox, lead;
+let readouts, btns, bitBtns, signalBtns, kindBtns, wantedBox, lead, pinBtns, lineBtns, cellBtns, markCells, needsBtn;
 const pickBtns = {}; // the buttons that choose a program or a goal
 
 // People who ask their device for less motion get no moving bits, only the lit paths
@@ -142,6 +182,7 @@ function pickGoal(key) {
   goalKey = key;
   saved = startBytes(key);
   verdict = "";
+  cursor = { row: 0, bit: 0 }; // a new goal starts at the top of memory, not where the last program ended
   startOver();
   said = `${GOALS[key].title}. ${GOALS[key].task}`;
 }
@@ -214,16 +255,74 @@ function byteWords() {
 }
 
 // Build view: put a kind of part into the chosen place, take it out, or connect it
+// What joining a place's data wires is called
+const joinWords = (key) => (key === "flags" ? "wire it to the ALU" : key === "control" ? "wire it to the instruction register and the flags" : "connect it to the bus");
 function putIn(kind) {
   const fit = fits(kind, place);
-  if (fit.ok) build[place] = { kind, wired: false };
+  if (fit.ok) build[place] = partFor(place, kind, place === "control" && keptTable ? JSON.parse(JSON.stringify(keptTable)) : null);
+  pin = null;
   startOver();
-  const join = place === "flags" ? "wire it to the ALU" : "connect it to the bus";
-  said = fit.ok ? `${KINDS[kind].name} is in place: it ${KINDS[kind].does}. You built it in "${KINDS[kind].from}". ${fit.note || ""} Now ${join}.` : fit.note;
+  const table = place === "control" && fit.ok ? (keptTable ? " It holds the control table you filled in." : " Its control table is empty: fill it in below.") : "";
+  said = fit.ok ? `${KINDS[kind].name} is in place: it ${KINDS[kind].does}. It comes from ${KINDS[kind].from}.${table} ${fit.note || ""} Now ${joinWords(place)}, then wire each of its pins to a control line.` : fit.note;
+}
+// Chooses one pin of the part in the chosen place, ready to be given a control line
+function choosePin(index) {
+  const pins = pinsOf(place);
+  if (!build[place] || !pins[index]) return;
+  pin = pin === pins[index] ? null : pins[index];
+  if (pin) said = `Choose the control line that should end on the "${SIGNALS[pin].pin}" pin of ${PARTS[place]}.`;
+}
+// Runs a control line to the chosen pin, or takes the line off it, then moves to the next pin with no line
+function setLine(signal) {
+  const part = build[place];
+  if (!part || !pin) return;
+  part.pins[pin] = signal;
+  const name = SIGNALS[pin].pin;
+  const next = pinsOf(place).find((other) => !part.pins[other]);
+  pin = next || null;
+  startOver();
+  said = signal ? `The "${CHIP[signal]}" line now ends on the "${name}" pin of ${PARTS[place]}.${next ? ` Next: its "${SIGNALS[next].pin}" pin.` : " Every pin of this part has a line."}` : `The "${name}" pin of ${PARTS[place]} has no line.`;
+}
+// The control table. Each change is tried at once: the machine starts over with the table as it now stands.
+const tableNow = () => (build && build.control ? build.control.table : null);
+function toggleLine(signal) {
+  const step = tableNow()[cell.row].steps[cell.step];
+  const at = step.indexOf(signal);
+  if (at < 0) step.push(signal);
+  else step.splice(at, 1);
+  lastLine = signal;
+  marks[cell.row] = null;
+  startOver();
+}
+function changeNeeds() {
+  const row = tableNow()[cell.row];
+  row.needs = row.needs === null ? "c" : row.needs === "c" ? "z" : null;
+  marks[cell.row] = null;
+  startOver();
+}
+function clearRow() {
+  tableNow()[cell.row] = { needs: null, steps: tableNow()[cell.row].steps.map(() => []) };
+  marks[cell.row] = null;
+  startOver();
+}
+function checkOneRow() {
+  stopRun();
+  marks[cell.row] = checkRow(tableNow(), cell.row);
+  const left = ROWS.filter((row) => !checkRow(tableNow(), row).pass);
+  tableSaid = marks[cell.row].words + (marks[cell.row].pass ? (left.length ? ` Still to do: ${left.join(", ")}.` : " Every row works now: the control unit is finished. Run a program and watch your table do the work.") : "");
+  if (!left.length) for (const row of ROWS) marks[row] = { pass: true };
+}
+function checkWholeTable() {
+  stopRun();
+  const result = checkTable(tableNow());
+  marks = result.rows;
+  const first = ROWS.find((row) => !result.rows[row].pass);
+  tableSaid = result.pass ? "All 12 rows work. The control unit is finished: a step counter, a decoder, and this table. Run a program and watch your table do the work." : `${result.right} of 12 rows work. First to fix: ${result.rows[first].words}`;
 }
 function takeOut() {
   const had = build[place];
   build[place] = null;
+  pin = null;
   startOver();
   said = had ? `The place for ${PLACES[place].name.toLowerCase()} is empty again. Tick the clock or test the machine to see what goes missing.` : "This place is already empty.";
 }
@@ -232,11 +331,12 @@ function connect() {
   build[place].wired = !build[place].wired;
   const wired = build[place].wired;
   startOver();
-  said = place === "flags" ? (wired ? "The flags are wired to the ALU's carry and zero. They are not on the bus: only jumps look at them." : "The flags are loose again.") : wired ? `${PLACES[place].name} is connected to the bus.` : `${PLACES[place].name} is disconnected from the bus.`;
+  said = place === "control" ? (wired ? "The control unit can now see the left four bits of the instruction register, and both flags. It is not on the bus: it sends control lines, never a byte." : "The control unit can no longer see the instruction register or the flags.") : place === "flags" ? (wired ? "The flags are wired to the ALU's carry and zero. They are not on the bus: only jumps look at them." : "The flags are loose again.") : wired ? `${PLACES[place].name} is connected to the bus.` : `${PLACES[place].name} is disconnected from the bus.`;
 }
 function movePlace(by) {
   const keys = Object.keys(PLACES);
   place = keys[(keys.indexOf(place) + by + keys.length) % keys.length];
+  pin = null;
 }
 // Runs all three programs on the machine as built and says how each went
 function testMachine() {
@@ -245,7 +345,8 @@ function testMachine() {
   const passed = results.filter((r) => r.pass).length;
   const lines = results.map((r) => (r.pass ? `${r.title}: works.` : `${r.title}: ${r.shown.length ? `showed ${r.shown.join(", ")}${r.halted ? "" : " and never stopped"}` : r.halted ? "stopped without showing anything" : "showed nothing and never stopped"}, where ${r.wanted.join(", ")} was wanted.`));
   const first = results.find((r) => !r.pass);
-  said = passed === 3 ? "All three programs run. This is a complete computer, and every part of it is one you built." : `${lines.join(" ")} The first thing to go wrong, at tick ${first.trouble ? first.trouble.tick : 1}: ${first.trouble ? first.trouble.words : "the machine never reached the end of the program."}`;
+  const table = tableNow() && !checkTable(tableNow()).pass ? " The control table has rows that do not work yet: choose the control unit and check the whole table." : "";
+  said = passed === 3 ? `All three programs run. ${phase === "table" ? "The table you filled in runs the whole machine." : "This is a complete computer. You put in every part, ran every wire, and filled in the table that runs it."}${table}` : `${lines.join(" ")} The first thing to go wrong, at tick ${first.trouble ? first.trouble.tick : 1}: ${first.trouble ? first.trouble.words : "the machine never reached the end of the program."}${table}`;
 }
 
 // Challenge view: runs the learner's program against the goal on a copy, so the machine on screen is left alone
@@ -273,7 +374,7 @@ new p5((p) => {
   // Two layouts. A wide page puts the bus across the middle; a narrow one puts it down the right side
   // and stacks the parts that this view shows, so words stay big enough to read on a phone.
   function layout(wide) {
-    const names = { pc: "PC", mar: "MAR", ir: "IR", a: "A", alu: "ALU", flags: "Flags", b: "B", out: "Display" };
+    const names = { pc: "PC", mar: "MAR", ir: "IR", a: "A", alu: "ALU", flags: "Flags", b: "B", out: "Display", control: "Control unit" };
     const widths = { pc: 4, mar: 4, ir: 8, a: 8, alu: 8, flags: 2, b: 8, out: 8 };
     if (wide) {
       const box = (key, x, w) => ({ x, y: 352, w, h: 76, side: "below", name: names[key], width: widths[key] });
@@ -287,16 +388,17 @@ new p5((p) => {
           pc: box("pc", 20, 100), ir: box("ir", 128, 150), a: box("a", 286, 150), alu: box("alu", 444, 150),
           flags: { x: 444, y: 436, w: 150, h: 76, side: "none", name: "Flags", width: 2 },
           b: box("b", 602, 150), out: box("out", 760, 150),
+          control: { x: 20, y: 436, w: 416, h: 76, side: "none", name: "Control unit", width: 3 },
         },
         strip: short ? { x: 135, y: 276, w: 690, h: 108 } : { x: 20, y: 524, w: 920, h: 124 },
       };
     }
     const parts = {};
     let y = 16;
-    for (const key of ["pc", "mar", "ram", "ir", "a", "alu", "flags", "b", "out"]) {
+    for (const key of ["pc", "mar", "ram", "ir", "a", "alu", "flags", "b", "out", "control"]) {
       if (!shows(key)) continue;
       const h = key === "ram" ? 34 + 16 * 25 : 50;
-      parts[key] = { x: 10, y, w: 342, h, side: key === "flags" ? "none" : "left", name: key === "ram" ? "Memory" : names[key], width: widths[key] };
+      parts[key] = { x: 10, y, w: 342, h, side: key === "flags" || key === "control" ? "none" : "left", name: key === "ram" ? "Memory" : names[key], width: key === "control" ? 3 : widths[key] };
       y += h + (key === "mar" || key === "alu" ? 18 : 6);
     }
     return { wide, W: 400, H: y + 136, cell: 20, ramCell: 20, rowH: 25, trunk: { x: 376, y1: 16, y2: y - 6 }, parts, strip: { x: 10, y: y + 4, w: 380, h: 122 } };
@@ -378,19 +480,75 @@ new p5((p) => {
     // Places and parts, in the build view
     if (mode === "build") {
       const b = group("parts", "Build the machine");
-      SimKit.button(b, { label: "Previous place", onClick: () => movePlace(-1) });
-      SimKit.button(b, { label: "Next place", onClick: () => movePlace(1) });
-      kindBtns = {};
-      for (const [kind, { name }] of Object.entries(KINDS)) kindBtns[kind] = SimKit.button(b, { label: `Put in: ${name}`, onClick: () => putIn(kind) });
-      btns = { connect: SimKit.button(b, { label: "Connect to the bus", onClick: connect }), out: SimKit.button(b, { label: "Take it out", onClick: takeOut }), test: SimKit.button(b, { label: "Test the machine", primary: true, onClick: testMachine }) };
-      if (inFrame) SimKit.button(b, { label: "Keep this machine", onClick: keepBuild });
+      btns = {};
+      if (phase !== "table") {
+        SimKit.button(b, { label: "Previous place", onClick: () => movePlace(-1) });
+        SimKit.button(b, { label: "Next place", onClick: () => movePlace(1) });
+        kindBtns = {};
+        for (const [kind, { name }] of Object.entries(KINDS)) kindBtns[kind] = SimKit.button(b, { label: `Put in: ${name}`, onClick: () => putIn(kind) });
+        btns.connect = SimKit.button(b, { label: "Connect to the bus", onClick: connect });
+        btns.out = SimKit.button(b, { label: "Take it out", onClick: takeOut });
+        // The pins of the chosen part. No place has more than three. Pressing one opens the list of control lines.
+        pinBtns = [0, 1, 2].map((i) => toggle(b, "", () => choosePin(i)));
+        const l = group("lines", "Control lines from the control unit");
+        lineBtns = {};
+        for (const name of Object.keys(SIGNALS)) lineBtns[name] = toggle(l, CHIP[name], () => setLine(name));
+        SimKit.button(l, { label: "No line", onClick: () => setLine(null) });
+      }
+      btns.test = SimKit.button(b, { label: "Test the machine", primary: true, onClick: testMachine });
+      if (inFrame) SimKit.button(b, { label: phase === "table" ? "Keep this control unit" : "Keep this machine", onClick: keepBuild });
+
+      // The control table: one row for fetch and one for each instruction, a button for every step.
+      // It is a real table on the page, so its words wrap on a phone and a screen reader can walk it.
+      const holder = document.getElementById("table");
+      const table = document.createElement("table");
+      table.className = "ctable";
+      const caption = document.createElement("caption");
+      caption.textContent = "The control table: which control lines are on at each step";
+      table.append(caption);
+      const head = table.createTHead().insertRow();
+      for (const words of ["Row", "First step", "Second", "Third", "Check"]) {
+        const th = document.createElement("th");
+        th.scope = "col";
+        th.textContent = words;
+        head.append(th);
+      }
+      const body = table.createTBody();
+      cellBtns = {};
+      markCells = {};
+      for (const row of ROWS) {
+        const tr = body.insertRow();
+        const th = document.createElement("th");
+        th.scope = "row";
+        th.textContent = row === "FETCH" ? "Fetch" : row;
+        tr.append(th);
+        for (let step = 0; step < 3; step++) {
+          const td = tr.insertCell();
+          if (step >= STANDARD[row].steps.length) continue;
+          const button = document.createElement("button");
+          button.type = "button";
+          button.addEventListener("click", () => { cell = { row, step }; });
+          td.append(button);
+          cellBtns[`${row}.${step}`] = button;
+        }
+        markCells[row] = tr.insertCell();
+      }
+      holder.append(table);
+      const s = group("signals", "Control lines for the chosen step");
+      signalBtns = {};
+      for (const name of Object.keys(SIGNALS)) signalBtns[name] = toggle(s, CHIP[name], () => toggleLine(name));
+      const t = group("tablebtns", "Check the control table");
+      needsBtn = SimKit.button(t, { label: "Runs: always", onClick: changeNeeds });
+      SimKit.button(t, { label: "Check this row", primary: phase === "table", onClick: checkOneRow });
+      SimKit.button(t, { label: "Check the whole table", onClick: checkWholeTable });
+      SimKit.button(t, { label: "Clear this row", onClick: clearRow });
     }
 
     // The byte editor: an address to choose and eight bits to press, big enough for a thumb
     const edits = ["run", "decode", "challenge"].includes(mode);
     if (edits) {
       const e = group("editor", "Change one byte of memory");
-      // These two go round: one press of Previous from address 0 reaches the numbers at the end of memory
+      // These two go around: one press of Previous from address 0 reaches the numbers at the end of memory
       SimKit.button(e, { label: "Previous address", onClick: () => moveCursor(cursor.row === 0 ? 15 : -1, 0) });
       SimKit.button(e, { label: "Next address", onClick: () => moveCursor(cursor.row === 15 ? -15 : 1, 0) });
       const byte = document.createElement("div");
@@ -432,6 +590,7 @@ new p5((p) => {
     const labels = { d: "Display", w: "What just happened" };
     if (mode === "fetch") delete labels.d;
     if (edits) labels.byte = "Chosen byte";
+    if (mode === "build") Object.assign(labels, { table: "Control table", gates: "The gates this makes" });
     if (mode === "challenge") labels.check = "Check";
     if (mode === "decode") delete labels.d, delete labels.w;
     readouts = SimKit.readouts(document.getElementById("readouts"), labels);
@@ -442,7 +601,8 @@ new p5((p) => {
       const x = ((e.clientX - r.left) / r.width) * L.W;
       const y = ((e.clientY - r.top) / r.height) * L.H;
       if (mode === "build") {
-        for (const [key, part] of Object.entries(L.parts)) if (x >= part.x && x <= part.x + part.w && y >= part.y && y <= part.y + part.h) place = key;
+        if (phase === "table") return;
+        for (const [key, part] of Object.entries(L.parts)) if (x >= part.x && x <= part.x + part.w && y >= part.y && y <= part.y + part.h && key !== place) [place, pin] = [key, null];
         return;
       }
       if (!edits) return;
@@ -466,7 +626,7 @@ new p5((p) => {
       else if ((k === "0" || k === "1") && edits) typeBit(Number(k));
       else if (document.activeElement === c.elt && k.startsWith("arrow")) {
         e.preventDefault();
-        if (mode === "build") movePlace(k === "arrowup" || k === "arrowleft" ? -1 : 1);
+        if (mode === "build" && phase !== "table") movePlace(k === "arrowup" || k === "arrowleft" ? -1 : 1);
         else if (edits) moveCursor(k === "arrowup" ? -1 : k === "arrowdown" ? 1 : 0, k === "arrowleft" ? -1 : k === "arrowright" ? 1 : 0);
       }
     });
@@ -528,6 +688,43 @@ new p5((p) => {
     return part;
   }
 
+  // One dot for each pin of a part, while the machine is being built: hollow with no line on it,
+  // solid with a line, and yellow on a tick when that line was on
+  function pinDots(key, x, y) {
+    if (!build || !build[key]) return;
+    pinsOf(key).forEach((name, i) => {
+      const wired = Boolean(build[key].pins[name]);
+      const lit = last && last.live && last.live.includes(name);
+      p.stroke(mode === "build" && place === key && pin === name ? Chalk.pink : lit ? Chalk.yellow : wired ? Chalk.chalk : Chalk.dim);
+      p.strokeWeight(2);
+      p.fill(lit ? Chalk.yellow : wired ? Chalk.chalk : Chalk.board);
+      p.circle(x + i * 15, y, 9);
+    });
+  }
+  // How far along a name ends, so the pin dots can follow it
+  const after = (words, size) => { p.textSize(size); return p.textWidth(words); };
+
+  // The control unit: a step counter, shown as three bits, and what its decoder reads the instruction as.
+  // It is not on the bus. Its outputs are the control lines listed in the strip under the picture.
+  function controlUnit() {
+    if (!shows("control")) return;
+    const part = frame("control");
+    const empty = !present("control");
+    const reading = !joined("control") ? "cannot see the instruction" : m.halted ? "clock stopped" : m.step < 2 ? `step ${m.step + 1}: fetch` : `step ${m.step + 1}: ${readAs(m.ir).split(" ")[0]}`;
+    const note = empty ? "empty" : mode === "control" ? "you, in this view" : reading;
+    if (L.wide) {
+      label(part.name, part.x + 12, part.y + 16, p.LEFT, 15, empty ? Chalk.dim : Chalk.chalk);
+      pinDots("control", part.x + 24 + after(part.name, 15), part.y + 16);
+      label(empty ? "empty" : `Step counter, decoder and control table. ${note}`, part.x + 12, part.y + 48, p.LEFT, 13, Chalk.dim);
+      if (!empty) cells(m.step + 1, 3, part.x + part.w - 12 - 3 * L.cell, part.y + 8, L.cell);
+    } else {
+      label(part.name, part.x + 8, part.y + 15, p.LEFT, 15, empty ? Chalk.dim : Chalk.chalk);
+      pinDots("control", part.x + 20 + after(part.name, 15), part.y + 15);
+      label(note, part.x + 8, part.y + 35, p.LEFT, 13, Chalk.dim);
+      if (!empty) cells(m.step + 1, 3, part.x + part.w - 8 - 3 * L.cell, part.y + 15, L.cell);
+    }
+  }
+
   // A register: its name, its bits and the same value as an ordinary number
   function register(key, value, note) {
     if (!shows(key)) return;
@@ -541,6 +738,7 @@ new p5((p) => {
       label(note, part.x + part.w / 2, part.y + (empty ? 44 : 60), p.CENTER, 13, Chalk.dim);
     } else {
       label(part.name, part.x + 8, part.y + 15, p.LEFT, 15, empty ? Chalk.dim : Chalk.chalk);
+      pinDots(key, part.x + 20 + after(part.name, 15), part.y + 15);
       label(note, part.x + 8, part.y + 35, p.LEFT, 13, Chalk.dim);
       if (!empty) cells(value, part.width, part.x + part.w - 8 - part.width * L.cell, part.y + 15, L.cell);
     }
@@ -554,7 +752,9 @@ new p5((p) => {
       label("empty", part.x + part.w / 2, part.y + part.h / 2 + 10, p.CENTER, 13, Chalk.dim);
       return;
     }
-    label(L.wide ? "Memory: 16 bytes. Program and numbers share it." : "Memory: 16 bytes", part.x + 12, part.y + 15, p.LEFT, 14, Chalk.chalk);
+    const heading = L.wide ? "Memory: 16 bytes. Program and numbers share it." : "Memory: 16 bytes";
+    label(heading, part.x + 12, part.y + 15, p.LEFT, 14, Chalk.chalk);
+    pinDots("ram", part.x + 24 + after(heading, 14), part.y + 15);
     const data = mode === "challenge" || mode === "decode" ? null : PROGRAMS[programKey].data;
     const editing = Boolean(bitBtns);
     for (let row = 0; row < 16; row++) {
@@ -600,7 +800,7 @@ new p5((p) => {
   // A part that is not connected has a gap in its wire.
   function stubs() {
     for (const [key, part] of Object.entries(L.parts)) {
-      if (part.side === "none" || !present(key)) continue; // the flags hang off the ALU, not the bus
+      if (part.side === "none" || !present(key) || !shows(key)) continue; // the flags and the control unit are not on the bus
       const s = stub(part);
       const drives = last && (last.driver === key || (last.fight && last.fight.includes(key)));
       const loads = last && last.loaders.includes(key);
@@ -728,9 +928,53 @@ new p5((p) => {
     if (mode === "control") lead.textContent = `This step: ${aimFor(m)}`;
     if (mode === "build") {
       const has = build[place];
-      const state = !has ? "Empty." : `${KINDS[has.kind].name} in place, ${has.wired ? (place === "flags" ? "wired to the ALU" : "connected to the bus") : "not connected yet"}.`;
-      lead.textContent = `Chosen place: ${PLACES[place].name}, for ${PLACES[place].job}. ${state}`;
-      btns.connect.textContent = place === "flags" ? (has && has.wired ? "Unwire from the ALU" : "Wire to the ALU") : has && has.wired ? "Disconnect from the bus" : "Connect to the bus";
+      const pins = pinsOf(place);
+      if (phase !== "table") {
+        const joinedTo = place === "flags" ? "wired to the ALU" : place === "control" ? "wired to the instruction register and the flags" : "connected to the bus";
+        const lines = has ? pins.filter((name) => has.pins[name]).length : 0;
+        const state = !has ? "Empty." : `${KINDS[has.kind].name} in place, ${has.wired ? joinedTo : "not connected yet"}, ${lines} of ${pins.length} control line${pins.length === 1 ? "" : "s"} wired.`;
+        lead.textContent = `Chosen place: ${PLACES[place].name}, for ${PLACES[place].job}. ${state}`;
+        btns.connect.textContent = place === "control" ? (has && has.wired ? "Unwire from the instruction register" : "Wire to the instruction register and flags") : place === "flags" ? (has && has.wired ? "Unwire from the ALU" : "Wire to the ALU") : has && has.wired ? "Disconnect from the bus" : "Connect to the bus";
+        pinBtns.forEach((b, i) => {
+          b.hidden = !has || !pins[i];
+          if (b.hidden) return;
+          b.textContent = `Pin "${SIGNALS[pins[i]].pin}": ${has.pins[pins[i]] ? `on ${CHIP[has.pins[pins[i]]]}` : "no line"}`;
+          b.setAttribute("aria-pressed", String(pin === pins[i]));
+        });
+        document.getElementById("lines").hidden = !pin;
+        if (pin) for (const [name, b] of Object.entries(lineBtns)) b.setAttribute("aria-pressed", String(has.pins[pin] === name));
+      }
+      // What the chosen step of the table is for. A step past the end of an instruction has no aim: it stays empty.
+      const aim = cell.row === "FETCH" ? FETCH_AIMS[cell.step] : AIMS[cell.row][cell.step] || (cell.row === "NOP" ? "NOP does nothing, so its steps stay empty." : "If the instruction is finished by now, leave this step empty: an empty step sends the step counter back to fetch.");
+      const stepSays = `Chosen step: ${cell.row === "FETCH" ? `fetch, step ${cell.step + 1}` : `${cell.row}, step ${cell.step + 3}`}. ${aim}`;
+      if (phase === "table") lead.textContent = stepSays;
+      else if (place === "control" && has) lead.textContent += ` ${stepSays}`;
+      // The control table shows whenever there is a control unit to hold it and that place is the chosen one
+      const table = tableNow();
+      const open = Boolean(table) && (phase === "table" || place === "control");
+      for (const id of ["table", "stepsay", "signals", "tablebtns"]) document.getElementById(id).hidden = !open;
+      // The same sentence again just above the line buttons, so a phone needs no scroll back up for each step
+      document.getElementById("stepsay").textContent = stepSays;
+      if (open) {
+        for (const row of ROWS) {
+          table[row].steps.forEach((step, i) => {
+            const b = cellBtns[`${row}.${i}`];
+            if (!b) return;
+            b.textContent = stepWords(step);
+            b.setAttribute("aria-pressed", String(cell.row === row && cell.step === i));
+          });
+          const needs = table[row].needs;
+          markCells[row].textContent = `${needs ? `only if ${needs === "c" ? "carry" : "zero"} is 1. ` : ""}${marks[row] ? (marks[row].pass ? "works" : "not yet") : ""}`;
+        }
+        const needs = table[cell.row].needs;
+        needsBtn.hidden = cell.row === "FETCH";
+        needsBtn.textContent = `${cell.row} runs: ${needs === "c" ? "only when carry is 1" : needs === "z" ? "only when zero is 1" : "always"}`;
+        readouts.set("table", tableSaid || "Not checked yet. Choose a step, switch on its control lines, and check the row.");
+        readouts.set("gates", lastLine ? gatesFor(table, lastLine) : "Switch a control line on in the table, and the gates that line needs are written here.");
+      } else {
+        readouts.set("table", table ? "Choose the control unit to see its table." : "No control unit yet.");
+        readouts.set("gates", "");
+      }
     }
     if (bitBtns) {
       readouts.set("byte", byteWords());
@@ -741,7 +985,8 @@ new p5((p) => {
         b.setAttribute("aria-label", `bit worth ${b.dataset.worth}: ${on}`);
       });
     }
-    if (signalBtns) for (const [name, b] of Object.entries(signalBtns)) b.setAttribute("aria-pressed", String(chosen.includes(name)));
+    const lit = mode === "build" ? (tableNow() ? tableNow()[cell.row].steps[cell.step] : []) : chosen;
+    if (signalBtns) for (const [name, b] of Object.entries(signalBtns)) b.setAttribute("aria-pressed", String(lit.includes(name)));
     if (mode === "challenge") {
       lead.textContent = `Goal: ${GOALS[goalKey].task}`;
       readouts.set("check", verdict || "not checked yet");
@@ -771,6 +1016,7 @@ new p5((p) => {
     if (mode !== "decode") wires();
     register("b", m.b, `${m.b}`);
     register("out", m.out, `shows ${m.out}`);
+    controlUnit();
     strip();
     if (mode !== "decode") travel();
     page();

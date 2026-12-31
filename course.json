@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:b4350bd6d3a8621d9ecee85890b82c7e289d2c7ddfe246d61a50aa67d69addb9",
+  "version": "sha256:d8636dea3a0d57b941818a455f48021aba5bc449ca482f0df3e0e0c0063f4741",
   "units": [
     {
       "id": "math.number-sense",
@@ -183,7 +183,8 @@
         "coding.from-blocks-to-python.print",
         "coding.from-blocks-to-python.variables",
         "coding.from-blocks-to-python.if",
-        "coding.from-blocks-to-python.for-and-while"
+        "coding.from-blocks-to-python.for-and-while",
+        "coding.from-blocks-to-python.asking-questions"
       ]
     },
     {
@@ -192,7 +193,8 @@
       "lessons": [
         "coding.functions-and-tools.naming-steps",
         "coding.functions-and-tools.inputs-and-outputs",
-        "coding.functions-and-tools.reusing-code"
+        "coding.functions-and-tools.reusing-code",
+        "coding.functions-and-tools.step-through-it"
       ]
     },
     {
@@ -202,6 +204,74 @@
         "coding.making-things-move.drawing-with-code",
         "coding.making-things-move.animation",
         "coding.making-things-move.bouncing-ball"
+      ]
+    },
+    {
+      "id": "coding.lists-and-text",
+      "title": "Lists and text (Coding)",
+      "lessons": [
+        "coding.lists-and-text.lists",
+        "coding.lists-and-text.walking-through-a-list",
+        "coding.lists-and-text.working-with-text",
+        "coding.lists-and-text.loops-inside-loops"
+      ]
+    },
+    {
+      "id": "coding.keeping-and-finding-data",
+      "title": "Keeping and finding data (Coding)",
+      "lessons": [
+        "coding.keeping-and-finding-data.dictionaries",
+        "coding.keeping-and-finding-data.reading-a-table",
+        "coding.keeping-and-finding-data.searching",
+        "coding.keeping-and-finding-data.sorting"
+      ]
+    },
+    {
+      "id": "coding.when-things-go-wrong",
+      "title": "When things go wrong (Coding)",
+      "lessons": [
+        "coding.when-things-go-wrong.reading-errors",
+        "coding.when-things-go-wrong.tests",
+        "coding.when-things-go-wrong.hunting-bugs"
+      ]
+    },
+    {
+      "id": "coding.drawing-and-games",
+      "title": "Drawing and games in Python (Coding)",
+      "lessons": [
+        "coding.drawing-and-games.draw-with-the-turtle",
+        "coding.drawing-and-games.functions-that-draw",
+        "coding.drawing-and-games.make-it-move",
+        "coding.drawing-and-games.keys-collisions-score"
+      ]
+    },
+    {
+      "id": "coding.a-programmers-tools",
+      "title": "A programmer's tools (Coding)",
+      "lessons": [
+        "coding.a-programmers-tools.the-terminal",
+        "coding.a-programmers-tools.editor-and-tests",
+        "coding.a-programmers-tools.version-control",
+        "coding.a-programmers-tools.the-browser-inspector",
+        "coding.a-programmers-tools.ai-assistants"
+      ]
+    },
+    {
+      "id": "coding.under-the-hood",
+      "title": "Under the hood (Coding)",
+      "lessons": [
+        "coding.under-the-hood.python-to-machine",
+        "coding.under-the-hood.counting-steps"
+      ]
+    },
+    {
+      "id": "coding.your-own-program",
+      "title": "Your own program (Coding)",
+      "lessons": [
+        "coding.your-own-program.plan-it-small",
+        "coding.your-own-program.build-in-steps",
+        "coding.your-own-program.let-someone-use-it",
+        "coding.your-own-program.keep-and-run"
       ]
     },
     {
@@ -335,7 +405,8 @@
       "lessons": [
         "logic-and-circuits.choosing.multiplexer",
         "logic-and-circuits.choosing.decoder",
-        "logic-and-circuits.choosing.alu"
+        "logic-and-circuits.choosing.alu",
+        "logic-and-circuits.choosing.build-the-choosing-parts"
       ]
     },
     {
@@ -345,14 +416,16 @@
         "logic-and-circuits.keeping-time.d-latch",
         "logic-and-circuits.keeping-time.clock-and-flip-flop",
         "logic-and-circuits.keeping-time.register",
-        "logic-and-circuits.keeping-time.counter"
+        "logic-and-circuits.keeping-time.counter",
+        "logic-and-circuits.keeping-time.build-the-keeping-parts"
       ]
     },
     {
       "id": "logic-and-circuits.memory",
       "title": "Memory (Logic and circuits)",
       "lessons": [
-        "logic-and-circuits.memory.sixteen-bytes"
+        "logic-and-circuits.memory.sixteen-bytes",
+        "logic-and-circuits.memory.build-a-memory"
       ]
     },
     {
@@ -371,6 +444,7 @@
         "logic-and-circuits.the-machine.instructions-are-numbers",
         "logic-and-circuits.the-machine.steps-and-control-signals",
         "logic-and-circuits.the-machine.jumps-and-flags",
+        "logic-and-circuits.the-machine.build-the-control-unit",
         "logic-and-circuits.the-machine.put-the-machine-together",
         "logic-and-circuits.the-machine.your-first-program-in-binary",
         "logic-and-circuits.the-machine.write-your-own-program",
@@ -481,10 +555,14 @@
       "lessons": [
         "invisible-world.magnets-and-electricity.a-wire-makes-a-magnet",
         "invisible-world.magnets-and-electricity.electromagnets",
+        "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
         "invisible-world.magnets-and-electricity.the-push-on-a-wire",
+        "invisible-world.magnets-and-electricity.moving-charges-curve",
         "invisible-world.magnets-and-electricity.motors-and-generators",
         "invisible-world.magnets-and-electricity.faradays-law",
+        "invisible-world.magnets-and-electricity.the-field-pushes-back",
         "invisible-world.magnets-and-electricity.alternating-current",
+        "invisible-world.magnets-and-electricity.transformers",
         "invisible-world.magnets-and-electricity.inductors"
       ]
     },
@@ -518,7 +596,8 @@
         "invisible-world.signals-through-the-air.a-message-on-a-wave",
         "invisible-world.signals-through-the-air.wifi-and-bluetooth",
         "invisible-world.signals-through-the-air.gps",
-        "invisible-world.signals-through-the-air.getting-the-message-back"
+        "invisible-world.signals-through-the-air.getting-the-message-back",
+        "invisible-world.signals-through-the-air.louder"
       ]
     },
     {
@@ -635,7 +714,8 @@
         "electricity.voltage-current-resistance.ohms-law",
         "electricity.voltage-current-resistance.led-resistor",
         "electricity.voltage-current-resistance.power-and-energy",
-        "electricity.voltage-current-resistance.measuring-with-a-meter"
+        "electricity.voltage-current-resistance.measuring-with-a-meter",
+        "electricity.voltage-current-resistance.any-circuit"
       ]
     },
     {
@@ -728,6 +808,22 @@
         "security.underneath.public-keys",
         "security.underneath.hashing",
         "security.underneath.certificates"
+      ]
+    },
+    {
+      "id": "security.when-something-goes-wrong",
+      "title": "When something goes wrong (Security)",
+      "lessons": [
+        "security.when-something-goes-wrong.the-first-hour"
+      ]
+    },
+    {
+      "id": "security.your-safety-plan",
+      "title": "Your safety plan (Security)",
+      "lessons": [
+        "security.your-safety-plan.what-to-protect",
+        "security.your-safety-plan.write-your-plan",
+        "security.your-safety-plan.run-the-drill"
       ]
     },
     {

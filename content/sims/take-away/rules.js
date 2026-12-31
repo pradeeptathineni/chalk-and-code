@@ -67,7 +67,7 @@ function tellFlags(w) {
   }
   const c = w.carry
     ? `C is 1: nothing had to be borrowed, so A is at least as big as B.`
-    : `C is 0: a borrow was needed, so A is smaller than B. The count went round past 0 and shows ${w.sum}.`;
+    : `C is 0: a borrow was needed, so A is smaller than B. The count went around past 0 and shows ${w.sum}.`;
   return `${z} ${c}`;
 }
 
@@ -77,8 +77,8 @@ function tellWheel(n, last) {
   const base = `${bitsOf(n)} is ${n & MASK} as a plain count${s < 0 ? ` and ${show(s)} as a signed number, because its top bit counts as −8.` : ", and the same as a signed number, because its top bit is 0."}`;
   if (last === "flip") return `Every bit flipped. ${base} Add 1 to finish making the opposite.`;
   if (last === "opposite") return `Flipped, then one added. ${base}`;
-  if (last === "up" && (n & MASK) === 0) return `Up one from 1111 goes round to 0000: the carry out of the top bit has nowhere to go. ${base}`;
-  if (last === "down" && (n & MASK) === MASK) return `Down one from 0000 goes round to 1111. ${base}`;
+  if (last === "up" && (n & MASK) === 0) return `Up one from 1111 goes around to 0000: the carry out of the top bit has nowhere to go. ${base}`;
+  if (last === "down" && (n & MASK) === MASK) return `Down one from 0000 goes around to 1111. ${base}`;
   return base;
 }
 

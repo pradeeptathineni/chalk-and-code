@@ -7,7 +7,7 @@ tags: [forces, fields, gravity, magnetism, static-electricity]
 track: invisible-world
 unit: pushes-without-touching
 prerequisites: []
-sims: [field-lines]
+sims: [field-lines, two-pulls]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 18 (Electric Charge and Electric Field) and 22 (Magnetism)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["grades 3–8"]
@@ -54,6 +54,18 @@ Try this:
 1. With **Two magnets**, drag the right magnet slowly away from the left one. Watch the "How strongly" readout. How quickly does the pull fade?
 2. Turn off the field lines and look only at the compass needles. Can you still see the shape of the field?
 3. Press **Two charges**. Do charges and magnets make fields with similar shapes?
+
+### Gravity across empty space
+
+[![Two pulls simulation](../../../sims/two-pulls/preview.png)](../../../sims/two-pulls/index.html)
+
+Open the sim: [Two pulls](../../../sims/two-pulls/index.html)
+
+Nothing joins these two bodies, and each still pulls on the other. Watch the arrows, not the numbers.
+
+1. Slide **Centers apart** from 384 out to 768. You made the distance 2 times bigger. Did the arrows shrink to about half, or to much less? Do the pulls ever drop to nothing?
+2. Put them back at 384, then bring them in to 96. You made the distance 4 times smaller. Did the arrows get about 4 times longer, or much more?
+3. Put them back at 384. Raise the **Mass of B**. Do the pulls grow? Does gravity ever push the two apart, at any setting?
 
 ## Worked example
 

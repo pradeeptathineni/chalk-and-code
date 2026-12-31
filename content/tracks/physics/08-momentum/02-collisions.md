@@ -29,6 +29,8 @@ Open the sim: [Collision track](../../../sims/collision-track/index.html)
 
 Draw a table in your notebook with these columns: bumpers, mass of A, mass of B, total momentum before, total momentum after, motion energy before, motion energy after.
 
+Motion energy is what a thing has from moving: ½ × mass × speed², in joules. The next unit explains it. Here you only need to work it out.
+
 Run at least eight collisions and fill in a row for each. Make them as different as you can: heavy into light, light into heavy, head-on, one cart chasing the other, **Springy**, **Half springy**, **Sticky**.
 
 Then look down your columns. Is anything the same in every row? Is anything the same in some rows and not in others?

@@ -84,7 +84,7 @@ new p5((p) => {
     // The loop: battery on the left, resistor 1 along the top, resistor 2 down the right
     p.stroke(Chalk.chalk);
     p.strokeWeight(2.5);
-    CircuitParts.battery(p, left, bottom, left, top);
+    CircuitParts.battery(p, left, top, left, bottom); // the long line, the positive end, is at the top
     CircuitParts.resistor(p, left, top, right, top, narrow ? 70 : 90);
     CircuitParts.resistor(p, right, top, right, bottom, narrow ? 70 : 90);
     if (cut) {
@@ -92,6 +92,7 @@ new p5((p) => {
       CircuitParts.wire(p, [[midX - cut, bottom], [left, bottom]]);
     } else CircuitParts.wire(p, [[right, bottom], [left, bottom]]);
     words("9 V", left - (narrow ? 34 : 30), midY, Chalk.chalk, 13);
+    words("+", left - (narrow ? 22 : 18), midY - (narrow ? 34 : 30), Chalk.chalk, 13);
     words(`resistor 1: ${M.tidy(set.ohms, "Ω")}`, midX, top - (narrow ? 28 : 22), Chalk.chalk, 13);
     words("resistor 2", right, bottom + (narrow ? 30 : 24), Chalk.chalk, 13);
     words(`current in the loop now: ${M.tidy(result.loop, "A")}`, midX, H - (narrow ? 22 : 18), Chalk.dim, 13);

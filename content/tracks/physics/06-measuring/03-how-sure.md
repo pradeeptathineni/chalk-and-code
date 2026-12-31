@@ -21,7 +21,7 @@ estimatedMinutes: 45
 
 ## Start here
 
-Three students each measure how hard gravity pulls, using a pendulum. The accepted value where they live is 9.81.
+Three students each measure how hard gravity pulls, using a pendulum. The accepted value where they live is 9.81 meters per second, each second.
 
 - Ana reports **9.6**.
 - Ben reports **9.79**.

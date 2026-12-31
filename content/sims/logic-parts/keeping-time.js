@@ -273,7 +273,7 @@
       tell() {
         const what =
           last === "took" ? `Tick ${ticks}: the in signal was on, so the counter took ${incoming} from its input${count ? ". Taking a value wins over counting" : ""}.`
-          : last === "round" ? `Tick ${ticks}: the counter was at 15, its largest value, so it went round to 0.`
+          : last === "round" ? `Tick ${ticks}: the counter was at 15, its largest value, so it went around to 0.`
           : last === "up" ? `Tick ${ticks}: the count signal was on, so the counter went up by one to ${value}.`
           : last === "kept" ? `Tick ${ticks}: both signals were off, so the counter kept ${value}.`
           : `Nothing has ticked yet. The counter holds ${value}. Tick the clock to count.`;

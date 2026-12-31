@@ -61,7 +61,7 @@ test("a register keeps its byte unless told to take a new one", () => {
   assert.equal(r.registerTick(0x5a, 0xff, true), 0xff)
 })
 
-test("a counter counts up, goes round, and taking a value wins over counting", () => {
+test("a counter counts up, goes around, and taking a value wins over counting", () => {
   assert.equal(r.counterTick(3, { count: true }), 4)
   assert.equal(r.counterTick(15, { count: true }), 0)
   assert.equal(r.counterTick(3, { count: false }), 3)

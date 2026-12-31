@@ -19,23 +19,26 @@
 // The instruction set, the code and the wording here are our own.
 
 // Control signals. "out" signals drive the bus, "in" signals load from it, the rest act inside one part.
+// Each signal is one wire, a control line, that leaves the control unit and ends on one pin of one part:
+// "name" is what the line is called, "part" and "pin" say where it belongs. The halt line goes back to the clock,
+// which sits with the control unit.
 const SIGNALS = {
-  pcOut: { kind: "out", part: "pc", words: "the program counter puts its address on the bus" },
-  ramOut: { kind: "out", part: "ram", words: "memory puts the byte at that address on the bus" },
-  irOut: { kind: "out", part: "ir", words: "the instruction register puts its low four bits on the bus" },
-  aOut: { kind: "out", part: "a", words: "register A puts its value on the bus" },
-  aluOut: { kind: "out", part: "alu", words: "the ALU puts its answer on the bus" },
-  marIn: { kind: "in", part: "mar", words: "the memory address register takes it" },
-  ramIn: { kind: "in", part: "ram", words: "memory stores it at that address" },
-  irIn: { kind: "in", part: "ir", words: "the instruction register takes it" },
-  aIn: { kind: "in", part: "a", words: "register A takes it" },
-  bIn: { kind: "in", part: "b", words: "register B takes it" },
-  outIn: { kind: "in", part: "out", words: "the display takes it" },
-  pcIn: { kind: "in", part: "pc", words: "the program counter takes it, so the next instruction comes from there" },
-  pcCount: { kind: "act", part: "pc", words: "the program counter counts up by one" },
-  subtract: { kind: "act", part: "alu", words: "the ALU is switched to subtract" },
-  flagsIn: { kind: "act", part: "flags", words: "the flags remember the carry and whether the answer is zero" },
-  halt: { kind: "act", part: "clock", words: "the clock stops" },
+  pcOut: { name: "PC out", pin: "out", kind: "out", part: "pc", words: "the program counter puts its address on the bus" },
+  ramOut: { name: "memory out", pin: "out", kind: "out", part: "ram", words: "memory puts the byte at that address on the bus" },
+  irOut: { name: "IR out", pin: "out", kind: "out", part: "ir", words: "the instruction register puts its low four bits on the bus" },
+  aOut: { name: "A out", pin: "out", kind: "out", part: "a", words: "register A puts its value on the bus" },
+  aluOut: { name: "ALU out", pin: "out", kind: "out", part: "alu", words: "the ALU puts its answer on the bus" },
+  marIn: { name: "MAR in", pin: "in", kind: "in", part: "mar", words: "the memory address register takes it" },
+  ramIn: { name: "memory in", pin: "in", kind: "in", part: "ram", words: "memory stores it at that address" },
+  irIn: { name: "IR in", pin: "in", kind: "in", part: "ir", words: "the instruction register takes it" },
+  aIn: { name: "A in", pin: "in", kind: "in", part: "a", words: "register A takes it" },
+  bIn: { name: "B in", pin: "in", kind: "in", part: "b", words: "register B takes it" },
+  outIn: { name: "display in", pin: "in", kind: "in", part: "out", words: "the display takes it" },
+  pcIn: { name: "PC in", pin: "in", kind: "in", part: "pc", words: "the program counter takes it, so the next instruction comes from there" },
+  pcCount: { name: "PC count", pin: "count", kind: "act", part: "pc", words: "the program counter counts up by one" },
+  subtract: { name: "subtract", pin: "subtract", kind: "act", part: "alu", words: "the ALU is switched to subtract" },
+  flagsIn: { name: "flags in", pin: "in", kind: "act", part: "flags", words: "the flags remember the carry and whether the answer is zero" },
+  halt: { name: "halt", pin: "stop the clock", kind: "act", part: "control", words: "the clock stops" },
 };
 
 // The instruction set: what each 4-bit code means, and its steps after the two fetch steps.
@@ -80,11 +83,12 @@ const AIMS = {
 
 // The kinds of part the learner has built by the time they reach this machine, and the lesson each comes from
 const KINDS = {
-  counter: { name: "Counter", from: "Remembering and keeping time: the counter", does: "holds a number, takes a new one, and can count up by one" },
-  register: { name: "Register", from: "Remembering and keeping time: the register", does: "holds one number until it is told to take a new one" },
-  memory: { name: "Memory", from: "Memory: sixteen registers and a decoder", does: "holds 16 bytes and hands over the one at the address it is given" },
-  alu: { name: "ALU", from: "Choosing: the ALU", does: "adds A and B, or subtracts when its switch is on, and reports carry and zero" },
-  flags: { name: "Flag flip-flops", from: "Remembering and keeping time: the flip-flop", does: "two flip-flops that remember the ALU's carry and zero" },
+  counter: { name: "Counter", from: "Remembering and keeping time, where you built a two-bit one from flip-flops", does: "holds a number, takes a new one, and can count up by one" },
+  register: { name: "Register", from: "Remembering and keeping time, where you built one bit of it from a multiplexer and a flip-flop", does: "holds one number until it is told to take a new one" },
+  memory: { name: "Memory", from: "Memory, where you built a two-row one from register bits", does: "holds 16 bytes and hands over the one at the address it is given" },
+  alu: { name: "ALU", from: "Choosing, where you built one bit of it from six gates", does: "adds A and B, or subtracts when its switch is on, and reports carry and zero" },
+  flags: { name: "Flag flip-flops", from: "Remembering and keeping time, where you built a flip-flop from two latches", does: "two flip-flops that remember the ALU's carry and zero" },
+  control: { name: "Control unit", from: "The machine, where you filled in its table", does: "a step counter, a decoder and the control table: it switches the control lines on for each step" },
 };
 
 // The places in the machine, the kind of part each needs, and what it is for
@@ -98,13 +102,19 @@ const PLACES = {
   flags: { name: "Flags", needs: "flags", job: "remembering carry and zero for the jumps" },
   b: { name: "Register B", needs: "register", job: "the second number for the ALU" },
   out: { name: "Display", needs: "register", job: "the value shown to the world" },
+  control: { name: "Control unit", needs: "control", job: "switching the right control lines on at every step" },
 };
+
+// The pins of a place: one for each control line that belongs on it, named by that line
+const pinsOf = (place) => Object.keys(SIGNALS).filter((signal) => SIGNALS[signal].part === place);
 
 // Whether a kind of part can go in a place. A counter can stand in for a register, because it holds a value too.
 // A register in the program counter's place is allowed as well: it fits, and the machine then shows what is missing.
 function fits(kind, place) {
   const needs = PLACES[place].needs;
   if (kind === needs) return { ok: true };
+  if (needs === "control") return { ok: false, note: "This place takes the control unit: a step counter, a decoder and the control table. No other part switches signals on." };
+  if (kind === "control") return { ok: false, note: `The control unit holds no number for the bus. This place holds ${PLACES[place].job}.` };
   const holder = kind === "register" || kind === "counter";
   if (holder && needs === "register") return { ok: true, note: "A counter holds a value as well as a register does. Its count wire is left unused here." };
   if (holder && needs === "counter") return { ok: true, note: "A register fits here and will hold an address. Tick the clock and watch what it cannot do." };
@@ -114,17 +124,69 @@ function fits(kind, place) {
   return { ok: false, note: `${KINDS[kind].name} does not fit here. This place holds ${PLACES[place].job}.` };
 }
 
+// The control table: for every instruction, the control lines that are on at each step. The control unit is
+// nothing more than this table made of gates. A step counter says which step it is, a decoder turns the opcode
+// into one line per instruction, and each control line is an OR of ANDs: "A in" is on when (LOAD and step 4)
+// or (ADD and step 5) and so on. FETCH has two steps and comes before every instruction. Each instruction has
+// room for three steps of its own, and the first empty step sends the step counter back to the start.
+// "needs" names a flag that must be 1 for the row to run at all.
+const ROWS = ["FETCH", ...Object.values(INSTRUCTIONS).map((ins) => ins.name)];
+const roomIn = (row) => (row === "FETCH" ? 2 : 3);
+const blankRow = (row) => ({ needs: null, steps: Array.from({ length: roomIn(row) }, () => []) });
+const emptyTable = () => Object.fromEntries(ROWS.map((row) => [row, blankRow(row)]));
+function standardTable() {
+  const table = emptyTable();
+  FETCH.forEach((step, i) => (table.FETCH.steps[i] = step.slice()));
+  for (const ins of Object.values(INSTRUCTIONS)) {
+    table[ins.name].needs = ins.needs || null;
+    ins.steps.forEach((step, i) => (table[ins.name].steps[i] = step.slice()));
+  }
+  return table;
+}
+const STANDARD = standardTable();
+
+// The gates a table asks for, for one control line, in words: the ANDs that feed its OR
+function gatesFor(table, signal) {
+  const terms = [];
+  for (const row of ROWS) {
+    table[row].steps.forEach((step, i) => {
+      if (!step.includes(signal)) return;
+      const flag = table[row].needs ? ` and ${table[row].needs === "c" ? "carry" : "zero"} is 1` : "";
+      terms.push(row === "FETCH" ? `step ${i + 1}` : `(${row} and step ${i + 3}${flag})`);
+    });
+  }
+  if (!terms.length) return `"${SIGNALS[signal].name}" is never on: no step in the table uses it yet.`;
+  // A fetch step happens whatever the instruction is, so it needs no AND gate: the step line alone will do
+  const fetch = terms.filter((term) => term.startsWith("step"));
+  const ands = terms.filter((term) => !term.startsWith("step"));
+  const when = [fetch.length ? `at ${fetch.join(" and ")} of every instruction` : "", ands.length ? `when ${ands.join(" or ")}` : ""].filter(Boolean).join(", and ");
+  const gates = !ands.length ? "No AND gate is needed: the step line is the control line" : `That is ${ands.length} AND gate${ands.length === 1 ? "" : "s"}${terms.length > 1 ? `${fetch.length ? " and a step line" : ""} feeding one OR gate` : ""}`;
+  return `"${SIGNALS[signal].name}" is on ${when}. ${gates}.`;
+}
+
+// The pins of a place wired the way they belong: each to the control line of the same name
+const standardPins = (place) => Object.fromEntries(pinsOf(place).map((pin) => [pin, pin]));
+const loosePins = (place) => Object.fromEntries(pinsOf(place).map((pin) => [pin, null]));
+
+// A part for a place: "wired" is its data connection (the bus for most parts, the ALU for the flags, the
+// instruction register and the flags for the control unit), and "pins" says which control line ends on each pin.
+function partFor(place, kind, table = null) {
+  const part = { kind, wired: false, pins: loosePins(place) };
+  if (place === "control") part.table = table || emptyTable();
+  return part;
+}
+
 // A build with every part in place and wired, and one with nothing in it
-const fullBuild = () => Object.fromEntries(Object.entries(PLACES).map(([place, { needs }]) => [place, { kind: needs, wired: true }]));
+const fullBuild = () => Object.fromEntries(Object.entries(PLACES).map(([place, { needs }]) => [place, { ...partFor(place, needs, standardTable()), wired: true, pins: standardPins(place) }]));
 const emptyBuild = () => Object.fromEntries(Object.keys(PLACES).map((place) => [place, null]));
 
 // Programs to load. Each is 16 bytes. "data" lists the addresses that hold numbers, not instructions.
 const PROGRAMS = {
   add: {
     title: "Add two numbers",
-    about: "Adds the numbers at addresses 14 and 15 and shows the answer.",
-    data: [14, 15],
-    bytes: [0x1e, 0x2f, 0xe0, 0xf0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28, 14],
+    about: "Adds the numbers at addresses 12 and 13 and shows the answer.",
+    data: [12, 13],
+    bytes: [0x1c, 0x2d, 0xe0, 0xf0, 0, 0, 0, 0, 0, 0, 0, 0, 38, 27, 0, 0],
   },
   count: {
     title: "Count down to zero",
@@ -161,14 +223,27 @@ function newMachine(bytes, build = null) {
   };
 }
 
+// The control table in charge: the standard one in a complete machine, or the one in the control unit as built.
+// With no control unit in place there is no table at all.
+const tableOf = (m) => (!m.build ? STANDARD : m.build.control ? m.build.control.table : null);
+// What the control unit can see of the instruction and the flags. Unwired, it sees only zeros.
+const sees = (m) => (!m.build || (m.build.control && m.build.control.wired) ? { opcode: m.ir >> 4, c: m.c, z: m.z } : { opcode: 0, c: 0, z: 0 });
+// The row of the table for the instruction the control unit sees, or null when the code is no instruction
+function rowFor(m) {
+  const table = tableOf(m);
+  const ins = INSTRUCTIONS[sees(m).opcode];
+  return table && ins ? table[ins.name] : null;
+}
+
 // The signals the control unit turns on for the step that comes next
 function signalsFor(m) {
-  if (m.halted) return [];
-  if (m.step < FETCH.length) return FETCH[m.step];
+  const table = tableOf(m);
+  if (m.halted || !table) return [];
+  if (m.step < FETCH.length) return table.FETCH.steps[m.step];
   if (m.fetchOnly) return []; // a lesson that shows fetching alone: every byte is fetched and none is carried out
-  const ins = INSTRUCTIONS[m.ir >> 4];
-  if (!ins || (ins.needs && !m[ins.needs])) return [];
-  return ins.steps[m.step - FETCH.length] || [];
+  const row = rowFor(m);
+  if (!row || (row.needs && !sees(m)[row.needs])) return [];
+  return row.steps[m.step - FETCH.length] || [];
 }
 
 // What the ALU shows right now. To subtract it flips every bit of B and adds 1: the two's complement.
@@ -184,6 +259,7 @@ const working = (m, place) => !m.build || Boolean(m.build[place] && m.build[plac
 // Why a place is not working, as the end of a sentence
 function whyNot(m, place) {
   if (!m.build[place]) return `nothing is in the place for ${PARTS[place]}`;
+  if (place === "control") return "the control unit is not wired to the instruction register and the flags";
   return place === "flags" ? "the flags are not wired to the ALU" : `${PARTS[place]} is not connected to the bus`;
 }
 
@@ -195,13 +271,33 @@ function whyNot(m, place) {
 //   fight    the parts that tried to drive the bus at once (nothing is loaded when that happens)
 //   gaps     sentences for parts the step needed that are missing or unwired
 function apply(m, signals) {
-  const on = (s) => signals.includes(s);
   const gaps = [];
+  // In a machine being built, a control line does something only where it has been wired to a pin. A pin is on
+  // when the line that ends on it is on, whatever that line is called, so a line on the wrong pin works the wrong part.
+  let live = signals;
+  if (m.build) {
+    live = [];
+    for (const place of Object.keys(PLACES)) {
+      if (!m.build[place]) continue;
+      for (const pin of pinsOf(place)) if (signals.includes(m.build[place].pins[pin])) live.push(pin);
+    }
+    for (const signal of signals) {
+      const ends = Object.keys(PLACES).some((place) => m.build[place] && Object.values(m.build[place].pins).includes(signal));
+      if (ends) continue;
+      const home = SIGNALS[signal].part;
+      gaps.push(m.build[home] ? `The control unit switched on "${SIGNALS[signal].name}", but that line is not wired to any pin.` : `The control unit switched on "${SIGNALS[signal].name}", but nothing is in the place for ${PARTS[home]}.`);
+    }
+  }
+  const on = (s) => live.includes(s);
   const adder = alu(m, on("subtract"));
 
   // More than one part driving the bus is a fight: the bits clash and no value can be trusted
-  const outs = signals.filter((s) => SIGNALS[s].kind === "out");
-  if (outs.length > 1) return { signals, bus: null, driver: null, loaders: [], fight: outs.map((s) => SIGNALS[s].part), gaps };
+  const outs = live.filter((s) => SIGNALS[s].kind === "out");
+  if (outs.length > 1) {
+    m.ticks += 1;
+    if (m.build && !m.trouble) m.trouble = { tick: m.ticks, words: `Two parts tried to put their values on the bus at once: ${outs.map((s) => PARTS[SIGNALS[s].part]).join(" and ")}.` };
+    return { signals, live, bus: null, driver: null, loaders: [], fight: outs.map((s) => SIGNALS[s].part), gaps };
+  }
 
   // First, the one part allowed to drive the bus puts its value there
   let bus = null;
@@ -217,7 +313,7 @@ function apply(m, signals) {
 
   // Then every part told to load takes the value off the bus. An empty bus reads as all zeros.
   const loaders = [];
-  const ins = signals.filter((s) => SIGNALS[s].kind === "in");
+  const ins = live.filter((s) => SIGNALS[s].kind === "in");
   const seen = bus === null ? 0 : bus;
   if (ins.length && !outs.length) gaps.push("No part was told to put a value on the bus, so it is empty and reads as zeros.");
   const take = (signal, part, store) => {
@@ -239,13 +335,13 @@ function apply(m, signals) {
   take("pcIn", "pc", () => (m.pc = seen & 15));
   if (on("pcCount")) {
     if (!working(m, "pc")) gaps.push(`Nothing counted up, because ${whyNot(m, "pc")}.`);
-    else if (m.build && m.build.pc.kind !== "counter") gaps.push("The part in the program counter's place is a register. It was told to count up and cannot, so the same instruction will come round again.");
+    else if (m.build && m.build.pc.kind !== "counter") gaps.push("The part in the program counter's place is a register. It was told to count up and cannot, so the same instruction will come around again.");
     else m.pc = (m.pc + 1) & 15;
   }
   if (on("halt")) m.halted = true;
   m.ticks += 1;
   if (gaps.length && !m.trouble) m.trouble = { tick: m.ticks, words: gaps[0] };
-  return { signals, bus, driver, loaders, fight: null, gaps };
+  return { signals, live, bus, driver, loaders, fight: null, gaps };
 }
 
 // One clock tick with the control unit choosing the signals. Returns what apply returns, plus:
@@ -254,6 +350,12 @@ function apply(m, signals) {
 function tick(m) {
   if (m.halted) return { signals: [], bus: null, driver: null, loaders: [], fight: null, gaps: [], done: false, halted: true };
   const result = apply(m, signalsFor(m));
+  if (!tableOf(m) && !m.trouble) m.trouble = { tick: m.ticks, words: "No control line was ever switched on, because nothing is in the place for the control unit." };
+  // A control unit that is in place but cannot see the instruction register reads every instruction as 0000
+  if (m.build && m.build.control && !m.build.control.wired && m.step === 1 && result.loaders.includes("ir") && m.ir >> 4 && !m.fetchOnly) {
+    result.gaps.push(`The instruction register holds ${readAs(m.ir)}, but the control unit cannot see it, because ${whyNot(m, "control")}. It reads the code as 0000 and does nothing.`);
+    if (!m.trouble) m.trouble = { tick: m.ticks, words: result.gaps[result.gaps.length - 1] };
+  }
   // The instruction register may now hold a byte that is no instruction at all
   if (result.loaders.includes("ir") && !m.fetchOnly && !INSTRUCTIONS[m.ir >> 4] && !m.trouble) {
     m.trouble = { tick: m.ticks, words: `At address ${m.mar} the machine met ${bits(m.ir)}, which is not an instruction. A program that runs on into its numbers does this.` };
@@ -305,22 +407,24 @@ function readAs(byte) {
 function sayTick(result, m) {
   if (result.halted && !result.signals.length) return "The clock has stopped. Press Start over to run the program again.";
   if (result.fight) return `Two parts tried to put their values on the bus at once: ${result.fight.map((part) => PARTS[part]).join(" and ")}. The bits clash and nothing can be trusted, so no part took a value. Only one part may send at a time.`;
-  const said = result.signals.filter((s) => s !== "subtract").map((s) => SIGNALS[s].words);
+  // What the wired pins did, which in a machine being built may not be what the lines are called
+  const live = result.live || result.signals;
+  const row = rowFor(m);
+  const said = live.filter((s) => s !== "subtract").map((s) => SIGNALS[s].words);
   let line = said.join(", and ");
-  if (result.signals.includes("subtract")) line = `The ALU is switched to subtract. Then ${line}`;
+  if (live.includes("subtract")) line = `The ALU is switched to subtract. Then ${line}`;
   line = line.charAt(0).toUpperCase() + line.slice(1) + ".";
-  if (!result.signals.length) line = m.fetchOnly ? "Fetched. In this view the instruction is not carried out." : INSTRUCTIONS[m.ir >> 4] && INSTRUCTIONS[m.ir >> 4].needs ? "The flag is 0, so this jump does nothing." : "No signals were on, so nothing moved.";
+  if (!result.signals.length) line = m.fetchOnly ? "Fetched. In this view the instruction is not carried out." : !tableOf(m) ? "No control line was switched on, because nothing is in the place for the control unit. Without it no part is ever told to send or take." : row && row.needs ? "The flag is 0, so this jump does nothing." : "No signals were on, so nothing moved.";
   if (result.gaps.length) line = result.gaps.join(" ");
   else if (result.bus !== null) line += ` On the bus: ${bits(result.bus)}.`;
   // A jump whose flag is 0 ends with its fetch, so say why nothing more happens
-  const fetched = INSTRUCTIONS[m.ir >> 4];
-  if (result.done && result.step === 1 && !m.fetchOnly && fetched && fetched.needs && !result.gaps.length) line += ` This is ${readAs(m.ir)}, and the ${fetched.needs === "z" ? "zero" : "carry"} flag is 0, so the jump does nothing.`;
+  if (result.done && result.step === 1 && !m.fetchOnly && row && row.needs && !result.gaps.length) line += ` This is ${readAs(m.ir)}, and the ${row.needs === "z" ? "zero" : "carry"} flag is 0, so the jump does nothing.`;
   if (result.done && !result.halted && !result.gaps.length) line += ` That finishes the instruction. Next comes the one at address ${m.pc}.`;
   return line;
 }
 
 // Names for the parts inside a sentence
-const PARTS = { pc: "the program counter", ram: "memory", ir: "the instruction register", a: "register A", alu: "the ALU", mar: "the memory address register", b: "register B", out: "the display", flags: "the flags" };
+const PARTS = { pc: "the program counter", ram: "memory", ir: "the instruction register", a: "register A", alu: "the ALU", mar: "the memory address register", b: "register B", out: "the display", flags: "the flags", control: "the control unit" };
 
 // Runs each ready-made program on a build and says how it went. Used by "Test the machine".
 function testBuild(build) {
@@ -333,20 +437,160 @@ function testBuild(build) {
   });
 }
 
+// ---- Checking a control table the learner filled in ----
+
+// Sixteen bytes: a short program at the front, and numbers at the addresses named
+const memoryWith = (program, numbers = {}) => {
+  const bytes = new Array(16).fill(0);
+  program.forEach((byte, i) => (bytes[i] = byte));
+  for (const [address, value] of Object.entries(numbers)) bytes[address] = value;
+  return bytes;
+};
+// One or more small programs for each row of the table. A row is right when a machine using it ends up exactly
+// where the standard machine does, on every one of its programs. The other rows are the standard ones while a
+// row is tried, so a slip in one row never hides in another.
+const adds = [0x1c, 0x2d, 0xe0, 0xf0];
+const takes = [0x1c, 0x3d, 0xe0, 0xf0];
+const carryJump = [0x1c, 0x2d, 0x76, 0x51, 0xe0, 0xf0, 0x52, 0xe0, 0xf0];
+const zeroJump = [0x1c, 0x3d, 0x86, 0x51, 0xe0, 0xf0, 0x52, 0xe0, 0xf0];
+const ROW_TESTS = {
+  FETCH: [{ about: "fetching the first two bytes of a program", bytes: memoryWith([0x1c, 0x2d]), fetchOnly: true, ticks: 4 }],
+  NOP: [{ about: "NOP, LOADI 5, OUT, HALT", bytes: memoryWith([0x00, 0x55, 0xe0, 0xf0]) }],
+  LOAD: [{ about: "LOAD 12, OUT, HALT with 38 at address 12", bytes: memoryWith([0x1c, 0xe0, 0xf0], { 12: 38 }) }],
+  ADD: [
+    { about: "LOAD 12, ADD 13, OUT, HALT with 38 and 27", bytes: memoryWith(adds, { 12: 38, 13: 27 }) },
+    { about: "the same program with 200 and 100, which carries out of eight bits", bytes: memoryWith(adds, { 12: 200, 13: 100 }) },
+    { about: "the same program with 0 and 0", bytes: memoryWith(adds) },
+  ],
+  SUB: [
+    { about: "LOAD 12, SUB 13, OUT, HALT with 38 and 27", bytes: memoryWith(takes, { 12: 38, 13: 27 }) },
+    { about: "the same program with 5 and 5", bytes: memoryWith(takes, { 12: 5, 13: 5 }) },
+    { about: "the same program with 3 and 5, which goes below zero", bytes: memoryWith(takes, { 12: 3, 13: 5 }) },
+  ],
+  STORE: [{ about: "LOAD 12, STORE 14, LOAD 13, HALT with 38 and 27", bytes: memoryWith([0x1c, 0x4e, 0x1d, 0xf0], { 12: 38, 13: 27 }) }],
+  LOADI: [{ about: "LOADI 9, OUT, HALT", bytes: memoryWith([0x59, 0xe0, 0xf0]) }],
+  JUMP: [{ about: "JUMP 3, which should skip the two instructions after it", bytes: memoryWith([0x63, 0x51, 0xf0, 0x52, 0xe0, 0xf0]) }],
+  JUMPC: [
+    { about: "an ADD that carries, then JUMPC 6, which should jump", bytes: memoryWith(carryJump, { 12: 200, 13: 100 }) },
+    { about: "an ADD that does not carry, then JUMPC 6, which should do nothing", bytes: memoryWith(carryJump, { 12: 1, 13: 1 }) },
+  ],
+  JUMPZ: [
+    { about: "a SUB that leaves zero, then JUMPZ 6, which should jump", bytes: memoryWith(zeroJump, { 12: 5, 13: 5 }) },
+    { about: "a SUB that leaves 2, then JUMPZ 6, which should do nothing", bytes: memoryWith(zeroJump, { 12: 5, 13: 3 }) },
+  ],
+  OUT: [{ about: "LOADI 7, OUT, HALT", bytes: memoryWith([0x57, 0xe0, 0xf0]) }],
+  HALT: [{ about: "LOADI 7, OUT, HALT, with more instructions after the HALT", bytes: memoryWith([0x57, 0xe0, 0xf0, 0x59, 0xe0]) }],
+};
+
+// Runs one of those programs on a complete machine that uses the given table
+function runWith(table, test) {
+  const build = fullBuild();
+  build.control.table = table;
+  const m = newMachine(test.bytes, build);
+  if (test.fetchOnly) m.fetchOnly = true;
+  const limit = test.ticks || 120;
+  while (!m.halted && m.ticks < limit) tick(m);
+  return m;
+}
+
+// The first way two finished machines differ, as a sentence, or "" when they ended the same
+function differs(want, got) {
+  if (got.trouble) return `At tick ${got.trouble.tick}: ${got.trouble.words}`;
+  const list = (values) => (values.length ? values.slice(0, 8).join(", ") : "nothing");
+  if (want.shown.join() !== got.shown.join()) return `The display showed ${list(got.shown)}, and ${list(want.shown)} was wanted.`;
+  if (want.halted !== got.halted) return got.halted ? "The clock stopped when it should have kept going." : "The clock never stopped.";
+  const held = [["a", "Register A"], ["b", "Register B"], ["pc", "The program counter"], ["ir", "The instruction register"], ["mar", "The memory address register"], ["c", "The carry flag"], ["z", "The zero flag"]];
+  for (const [key, name] of held) if (want[key] !== got[key]) return `${name} ended holding ${got[key]}, and ${want[key]} was wanted.`;
+  const row = want.ram.findIndex((byte, i) => byte !== got.ram[i]);
+  if (row >= 0) return `Memory at address ${row} ended holding ${got.ram[row]}, and ${want.ram[row]} was wanted.`;
+  return "";
+}
+
+// Tries one row of a table. Returns { pass, words }.
+function checkRow(table, row) {
+  const filled = table[row].steps.some((step) => step.length);
+  if (!filled && row !== "NOP") return { pass: false, words: `${row} has no steps yet.` };
+  const mixed = standardTable();
+  mixed[row] = table[row];
+  for (const test of ROW_TESTS[row]) {
+    const slip = differs(runWith(standardTable(), test), runWith(mixed, test));
+    if (slip) return { pass: false, words: `${row} was tried with ${test.about}. ${slip}` };
+  }
+  return { pass: true, words: `${row} works.` };
+}
+// Tries every row. Returns { pass, rows: { name: { pass, words } }, right }
+function checkTable(table) {
+  const rows = Object.fromEntries(ROWS.map((row) => [row, checkRow(table, row)]));
+  const right = ROWS.filter((row) => rows[row].pass).length;
+  return { pass: right === ROWS.length, rows, right };
+}
+
+// ---- Keeping a build: short strings that put it back exactly ----
+
+const LINES = Object.keys(SIGNALS);
+const LETTERS = { counter: "c", register: "r", memory: "m", alu: "a", flags: "f", control: "u" };
+// The table as 140 hex digits (four for each step: one bit per control line), and the flag each row needs
+function packTable(table) {
+  const mask = (step) => step.reduce((sum, signal) => sum | (1 << LINES.indexOf(signal)), 0).toString(16).padStart(4, "0");
+  return { table: ROWS.map((row) => table[row].steps.map(mask).join("")).join(""), needs: ROWS.slice(1).map((row) => table[row].needs || "-").join("") };
+}
+function unpackTable(state) {
+  const text = String(state.table || "");
+  const needs = String(state.needs || "");
+  if (!/^[0-9a-f]{140}$/.test(text)) return null;
+  const table = emptyTable();
+  let at = 0;
+  for (const row of ROWS) {
+    for (let i = 0; i < roomIn(row); i++) {
+      const mask = parseInt(text.slice(at, at + 4), 16);
+      at += 4;
+      table[row].steps[i] = LINES.filter((_, k) => mask & (1 << k));
+    }
+  }
+  ROWS.slice(1).forEach((row, i) => { if (needs[i] === "c" || needs[i] === "z") table[row].needs = needs[i]; });
+  return table;
+}
+// The parts as "place.kind.wired.pins" entries: one letter for the kind, one hex digit for the line on each pin
+function packBuild(build) {
+  const entries = Object.keys(PLACES).filter((place) => build[place]).map((place) => {
+    const part = build[place];
+    const pins = pinsOf(place).map((pin) => (part.pins[pin] ? LINES.indexOf(part.pins[pin]).toString(16) : "-")).join("");
+    return `${place}.${LETTERS[part.kind]}.${part.wired ? 1 : 0}.${pins}`;
+  });
+  return { build: entries.join(","), ...(build.control ? packTable(build.control.table) : {}) };
+}
+// Reads those strings back. Anything that does not fit is left out, so what comes back is always a build that can run.
+function unpackBuild(state) {
+  const build = emptyBuild();
+  const text = String(state.build || "");
+  if (text.length > 200) return build;
+  const kinds = Object.fromEntries(Object.entries(LETTERS).map(([kind, letter]) => [letter, kind]));
+  for (const entry of text.split(",")) {
+    const [place, letter, wired, pins = ""] = entry.split(".");
+    const kind = kinds[letter];
+    if (!PLACES[place] || !kind || !fits(kind, place).ok) continue;
+    const part = partFor(place, kind, place === "control" ? unpackTable(state) : null);
+    part.wired = wired === "1";
+    pinsOf(place).forEach((pin, i) => { if (/^[0-9a-f]$/.test(pins[i] || "")) part.pins[pin] = LINES[parseInt(pins[i], 16)]; });
+    build[place] = part;
+  }
+  return build;
+}
+
 // Goals for a program the learner writes. "cases" are extra runs with other numbers put into memory first,
 // so a program that only works for the numbers on screen does not pass. "start" fills memory before the learner begins.
 const GOALS = {
   sum: {
     title: "Add two numbers",
-    task: "Show the sum of the numbers at addresses 14 and 15.",
-    start: { 14: 28, 15: 14 },
-    cases: [{ set: { 14: 28, 15: 14 }, shows: [42] }, { set: { 14: 100, 15: 23 }, shows: [123] }, { set: { 14: 7, 15: 0 }, shows: [7] }],
+    task: "Show the sum of the numbers at addresses 12 and 13.",
+    start: { 12: 38, 13: 27 },
+    cases: [{ set: { 12: 38, 13: 27 }, shows: [65] }, { set: { 12: 100, 13: 23 }, shows: [123] }, { set: { 12: 7, 13: 0 }, shows: [7] }],
   },
   difference: {
     title: "Take one number from another",
-    task: "Show the number at address 14 minus the number at address 15.",
-    start: { 14: 50, 15: 8 },
-    cases: [{ set: { 14: 50, 15: 8 }, shows: [42] }, { set: { 14: 9, 15: 9 }, shows: [0] }, { set: { 14: 200, 15: 1 }, shows: [199] }],
+    task: "Show the number at address 12 minus the number at address 13.",
+    start: { 12: 53, 13: 18 },
+    cases: [{ set: { 12: 53, 13: 18 }, shows: [35] }, { set: { 12: 9, 13: 9 }, shows: [0] }, { set: { 12: 200, 13: 1 }, shows: [199] }],
   },
   triple: {
     title: "Three times a number",
@@ -490,7 +734,7 @@ function assemble(source) {
   return { bytes, filled: lines.map((line) => line.at), errors };
 }
 
-const Machine = { assemble, SIGNALS, INSTRUCTIONS, FETCH, FETCH_AIMS, AIMS, KINDS, PLACES, PROGRAMS, GOALS, fits, fullBuild, emptyBuild, newMachine, signalsFor, alu, apply, tick, tickWith, aimFor, run, bits, readAs, sayTick, testBuild, startBytes, judge };
+const Machine = { ROWS, STANDARD, emptyTable, standardTable, gatesFor, pinsOf, standardPins, partFor, tableOf, rowFor, checkRow, checkTable, packTable, unpackTable, packBuild, unpackBuild, assemble, SIGNALS, INSTRUCTIONS, FETCH, FETCH_AIMS, AIMS, KINDS, PLACES, PROGRAMS, GOALS, fits, fullBuild, emptyBuild, newMachine, signalsFor, alu, apply, tick, tickWith, aimFor, run, bits, readAs, sayTick, testBuild, startBytes, judge };
 
 // Lets a test load this file with Node; in a page it is a plain script and `Machine` is a global
 if (typeof module !== "undefined") module.exports = Machine;

@@ -108,6 +108,7 @@ new p5((p) => {
       set.hertz = n;
       shakeFrom = string.t - phase / n;
       changed();
+      if (set.shaking) say(`Shaking ${n.toFixed(2)} times a second. Change the rate slowly and watch the size of the swing.`);
     } });
     SimKit.slider(controls, { label: "Damping", min: 0, max: 2, step: 0.1, value: set.damping, unit: "", digits: 1, onChange: (n) => { set.damping = n; changed(); } });
     SimKit.checkbox(controls, { label: "Slow motion", checked: false, onChange: (on) => { set.slow = on; } });

@@ -7,7 +7,7 @@ tags: [coding, python, loops]
 track: coding
 unit: from-blocks-to-python
 prerequisites: [coding.from-blocks-to-python.if]
-sims: []
+sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, More Control Flow Tools", url: "https://docs.python.org/3/tutorial/controlflow.html", license: "PSF-2.0", use: reference }
   - { title: "OpenStax Introduction to Python Programming, 5.1 While loop", url: "https://openstax.org/books/introduction-python-programming/pages/5-1-while-loop", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -81,11 +81,15 @@ A third number in `range` is the **step**, the amount added each time. `range(1,
 
 ## Play with it
 
-Run both programs.
+[![Code pad simulation, for and while](../../../sims/code-pad/preview.png)](../../../sims/code-pad/index.html?mode=loops)
+
+Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=loops)
+
+The program is already in the code pad. Press **Run**.
 
 Try this:
 1. Predict the numbers from `range(2, 11, 2)`, then print them with a loop. What does the 2 at the end do?
-2. Delete `time_left -= 1`. Say what you expect, run it, and stop it with Ctrl and C.
+2. Delete `time_left -= 1`. Say what you expect, run it, and stop it with the **Stop** button (in a terminal, with Ctrl and C).
 3. Start `time_left` at 0. How many numbers print?
 
 ## Worked example

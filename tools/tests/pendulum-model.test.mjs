@@ -12,11 +12,9 @@ function timedPeriod(length, g, start, drag = 0) {
   let s = { angle: start, speed: 0 };
   const dt = 0.0005;
   let t = 0;
-  let turns = 0;
   for (;;) {
     const next = P.step(s, dt, length, g, drag);
     t += dt;
-    if (s.speed < 0 && next.speed >= 0) turns += 1; // far side
     if (s.speed > 0 && next.speed <= 0) {
       // back where it started: fine-tune inside the step
       return t - dt + (dt * s.speed) / (s.speed - next.speed);

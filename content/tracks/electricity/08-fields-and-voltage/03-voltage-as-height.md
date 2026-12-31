@@ -74,6 +74,8 @@ Try this:
 4. Put charge B on the board at –2. Find the line of spots where the voltage is 0. Is the push zero there too?
 5. In the side view, find the steepest part of the slope. Is the arrow longest there?
 
+**In your notebook:** draw a hill for a positive charge and a pit for a negative one, side by side. Mark where a small positive charge would roll fastest, and write one line saying how the slope and the push are tied.
+
 ## Worked example
 
 Charge A is +2 nC. A spot 10 cm from it (2 squares) reads +180 V. A spot 20 cm away (4 squares) reads +90 V. A dust speck carrying 2 nC of positive charge (0.000000002 C) drifts from the first spot to the second. How much energy does the field give it?

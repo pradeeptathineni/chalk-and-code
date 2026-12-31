@@ -4,6 +4,13 @@ import assert from "node:assert/strict";
 import "../../content/sims/meter-bench/model.js";
 
 const M = globalThis.MeterModel;
+
+test("the words about volts in the loop match the reading", () => {
+  assert.match(M.say({ ohms: 100, mode: "volts", place: "loop", meter: "digital" }), /nearly the whole battery/);
+  assert.match(M.say({ ohms: 10e6, mode: "volts", place: "loop", meter: "digital" }), /only its own share/);
+  assert.match(M.say({ ohms: 10e6, mode: "volts", place: "loop", meter: "needle" }), /only its own share/);
+  assert.match(M.say({ ohms: 10e3, mode: "volts", place: "resistor", meter: "needle" }), /not a hundred times/);
+});
 const near = (a, b, part = 1e-3) => assert.ok(Math.abs(a - b) <= Math.abs(b) * part + 1e-15, `${a} is not ${b}`);
 const base = { ohms: 10e3, mode: "volts", place: "resistor", meter: "digital" };
 
