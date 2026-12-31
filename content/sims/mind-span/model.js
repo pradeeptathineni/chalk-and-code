@@ -48,7 +48,7 @@
   }
   function twelveSays(plain, grouped) {
     if (plain === null || grouped === null) return "Do both twelve-digit tests to compare them.";
-    if (grouped > plain) return `No pattern: ${plain} of 12. Numbers you know: ${grouped} of 12. ${grouped >= 9 ? "The digits were no fewer the second time. You held three things in place of twelve." : "More the second time, with the same count of digits. Each number you knew was one thing to hold, not four."}`;
+    if (grouped > plain) return `No pattern: ${plain} of 12. Numbers you know: ${grouped} of 12. ${grouped >= 9 ? "Both tests had twelve digits. The second time you held three things in place of twelve." : "More the second time, with the same count of digits. Each number you knew was one thing to hold, not four."}`;
     if (grouped === plain) return `Both came to ${plain} of 12. ${plain === TWELVE ? "Say how you held the first twelve: most people who manage it have grouped them." : "Try each once more: one round is a small sample."}`;
     return `No pattern: ${plain} of 12. Numbers you know: ${grouped} of 12. That is the unusual way round. Try each once more: one round is a small sample.`;
   }

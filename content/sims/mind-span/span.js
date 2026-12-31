@@ -34,8 +34,12 @@
     else record(test, S.score(shown, pressed));
     stage = "result"; draw(); $("next")?.focus();
   }
-  const slots = (id, digitsShown, marks) => h("div", { class: "slots", id, role: "img", "aria-label": digitsShown ? `${[...digitsShown].join(" ")}` : "nothing yet" },
-    [...digitsShown].map((d, i) => h("span", { class: marks ? (marks[i] ? "right" : "miss") : "" }, d)));
+  // The twelve-digit tests show fours, so their rows are drawn in fours too: what was shown and what was pressed then line up, and a four never splits across lines
+  const slots = (id, digitsShown, marks, fours) => {
+    const cells = [...digitsShown].map((d, i) => h("span", { class: marks ? (marks[i] ? "right" : "miss") : "" }, d));
+    const kids = fours ? [0, 4, 8].map((at) => cells.slice(at, at + 4)).filter((g) => g.length).map((g) => h("div", { class: "four" }, g)) : cells;
+    return h("div", { class: "slots", id, role: "img", "aria-label": digitsShown ? `${[...digitsShown].join(" ")}` : "nothing yet" }, kids);
+  };
 
   function draw() {
     const put = (...kids) => $("stage").replaceChildren(...kids.flat().filter(Boolean)); // a missing part is left out, never printed as "null"
@@ -56,7 +60,7 @@
       return;
     }
     if (stage === "enter") {
-      put(h("p", { id: "ask" }, `Press the ${shown.length} digits in order.`), slots("pressed", pressed),
+      put(h("p", { id: "ask" }, `Press the ${shown.length} digits in order.`), slots("pressed", pressed, null, test !== "span"),
         h("div", { class: "pad", role: "group", "aria-label": "Digits" }, [1, 2, 3, 4, 5, 6, 7, 8, 9, 0].map((d) => h("button", { type: "button", id: `key-${d}`, disabled: pressed.length >= shown.length, onclick: () => press(String(d)) }, String(d)))),
         h("div", { class: "two" }, h("button", { type: "button", id: "undo", disabled: !pressed.length, onclick: () => { pressed = pressed.slice(0, -1); draw(); $("undo")?.focus(); } }, "Undo"),
           h("button", { type: "button", class: "primary", id: "check", disabled: pressed.length < shown.length, onclick: check }, "Check")),
@@ -65,8 +69,8 @@
     }
     const n = S.score(last.shown, last.pressed), spanTest = last.test === "span";
     put(h("h2", { id: "verdict" }, last.right ? "All in order." : spanTest ? "Not quite." : `${n} of 12 in place.`),
-      h("p", { class: "small" }, "It was"), slots("was", last.test === "span" ? last.shown : groups.join(" ").replace(/ /g, "\u00a0")),
-      h("p", { class: "small" }, "You pressed"), slots("you", last.pressed, S.marks(last.shown, last.pressed)),
+      h("p", { class: "small" }, "It was"), slots("was", last.shown, null, !spanTest),
+      h("p", { class: "small" }, "You pressed"), slots("you", last.pressed, S.marks(last.shown, last.pressed), !spanTest),
       spanTest ? h("p", { id: "span-next" }, span.done ? S.spanSays(span.best) : last.right ? `Next: ${span.len} digits.` : `One more try at ${span.len} digits. A second miss ends the test.`) : null,
       !spanTest ? h("p", { id: "twelve-says" }, S.twelveSays(got.plain, got.known)) : null,
       h("div", { class: "two" },

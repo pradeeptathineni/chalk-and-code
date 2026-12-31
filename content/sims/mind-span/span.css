@@ -4,6 +4,7 @@
 .safe .show.all { font-size: 1.7rem; line-height: 1.5; }
 .safe .slots { display: flex; flex-wrap: wrap; gap: 4px; font: 600 1.25rem var(--mono); min-block-size: 40px; }
 .safe .slots span { inline-size: 1.5em; block-size: 1.9em; display: grid; place-items: center; border-bottom: 2px solid var(--chalk-dim); }
+.safe .slots .four { display: flex; gap: 4px; margin-inline-end: 12px; }
 .safe .slots span.right { color: var(--chalk-green); border-color: var(--chalk-green); }
 .safe .slots span.miss { color: var(--chalk-pink); border-color: var(--chalk-pink); text-decoration: underline; }
 .safe .pad { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
