@@ -481,6 +481,23 @@
       "href": "tracks/electricity/04-voltage-current-resistance/03-led-resistor"
     },
     {
+      "id": "electricity.voltage-current-resistance.power-and-energy",
+      "type": "lesson",
+      "label": "Power and energy: watts and kilowatt-hours",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "voltage-current-resistance",
+      "summary": "Work out how fast a circuit uses energy, how much it uses over time, and what that costs on a bill.",
+      "href": "tracks/electricity/04-voltage-current-resistance/04-power-and-energy"
+    },
+    {
+      "id": "sim.power-meter",
+      "type": "sim",
+      "label": "power-meter",
+      "href": "sims/power-meter/index.html"
+    },
+    {
       "id": "unit.electricity.parts-with-personality",
       "type": "unit",
       "label": "parts-with-personality"
@@ -612,6 +629,56 @@
       "type": "sim",
       "label": "latch-lab",
       "href": "sims/latch-lab/index.html"
+    },
+    {
+      "id": "unit.electricity.fields-and-voltage",
+      "type": "unit",
+      "label": "fields-and-voltage"
+    },
+    {
+      "id": "electricity.fields-and-voltage.field-arrows",
+      "type": "lesson",
+      "label": "Drawing the push: field arrows",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "fields-and-voltage",
+      "summary": "Draw the push on a test charge as an arrow, and add two arrows to find the push from two charges at once.",
+      "href": "tracks/electricity/08-fields-and-voltage/01-field-arrows"
+    },
+    {
+      "id": "sim.field-map",
+      "type": "sim",
+      "label": "field-map",
+      "href": "sims/field-map/index.html"
+    },
+    {
+      "id": "electricity.fields-and-voltage.voltage-as-height",
+      "type": "lesson",
+      "label": "Voltage as height",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "fields-and-voltage",
+      "summary": "Read voltage as how high a spot is for charge: the energy each unit of charge has there, and why only the difference between two spots matters.",
+      "href": "tracks/electricity/08-fields-and-voltage/03-voltage-as-height"
+    },
+    {
+      "id": "electricity.fields-and-voltage.capacitors",
+      "type": "lesson",
+      "label": "Capacitors: holding charge apart",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "fields-and-voltage",
+      "summary": "See how two plates with a gap store charge and energy, and what makes a capacitor hold more for each volt.",
+      "href": "tracks/electricity/08-fields-and-voltage/04-capacitors"
+    },
+    {
+      "id": "sim.capacitor",
+      "type": "sim",
+      "label": "capacitor",
+      "href": "sims/capacitor/index.html"
     },
     {
       "id": "track.invisible-world",
@@ -1700,6 +1767,85 @@
       "href": "tracks/math/07-geometry/04-pythagorean-theorem"
     },
     {
+      "id": "math.geometry.circles-and-pi",
+      "type": "lesson",
+      "label": "Circles and pi",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Find the distance around a circle and the area inside it, and say where pi comes from.",
+      "href": "tracks/math/07-geometry/05-circles-and-pi"
+    },
+    {
+      "id": "sim.circle-unroll",
+      "type": "sim",
+      "label": "circle-unroll",
+      "href": "sims/circle-unroll/index.html"
+    },
+    {
+      "id": "math.geometry.compass-and-straightedge",
+      "type": "lesson",
+      "label": "Compass and straightedge",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Build exact triangles, midpoints, and half angles with only a compass and an unmarked ruler.",
+      "href": "tracks/math/07-geometry/06-compass-and-straightedge"
+    },
+    {
+      "id": "sim.compass-and-straightedge",
+      "type": "sim",
+      "label": "compass-and-straightedge",
+      "href": "sims/compass-and-straightedge/index.html"
+    },
+    {
+      "id": "math.geometry.moving-and-turning-shapes",
+      "type": "lesson",
+      "label": "Moving and turning shapes",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Slide, flip, and turn a shape on a grid, and use those moves to say when two shapes are the same.",
+      "href": "tracks/math/07-geometry/07-moving-and-turning-shapes"
+    },
+    {
+      "id": "sim.shape-moves",
+      "type": "sim",
+      "label": "shape-moves",
+      "href": "sims/shape-moves/index.html"
+    },
+    {
+      "id": "math.geometry.similar-shapes-and-scale",
+      "type": "lesson",
+      "label": "Similar shapes and scale drawings",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Enlarge a shape by a scale factor, read a scale drawing, and know what happens to lengths and to areas.",
+      "href": "tracks/math/07-geometry/08-similar-shapes-and-scale"
+    },
+    {
+      "id": "math.geometry.cylinders-cones-spheres",
+      "type": "lesson",
+      "label": "Cylinders, cones, and spheres",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Find the volume of a cylinder, a cone, and a ball, and see how the three are related.",
+      "href": "tracks/math/07-geometry/09-cylinders-cones-spheres"
+    },
+    {
+      "id": "sim.round-solids",
+      "type": "sim",
+      "label": "round-solids",
+      "href": "sims/round-solids/index.html"
+    },
+    {
       "id": "unit.math.graphs-and-functions",
       "type": "unit",
       "label": "graphs-and-functions"
@@ -1786,6 +1932,151 @@
       "type": "sim",
       "label": "dice-roller",
       "href": "sims/dice-roller/index.html"
+    },
+    {
+      "id": "unit.math.division-and-factors",
+      "type": "unit",
+      "label": "division-and-factors"
+    },
+    {
+      "id": "math.division-and-factors.what-division-means",
+      "type": "lesson",
+      "label": "What division means",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "division-and-factors",
+      "summary": "Read a division as sharing or as grouping, and tie it to the multiplication it undoes.",
+      "href": "tracks/math/10-division-and-factors/01-what-division-means"
+    },
+    {
+      "id": "sim.sharing-and-grouping",
+      "type": "sim",
+      "label": "sharing-and-grouping",
+      "href": "sims/sharing-and-grouping/index.html"
+    },
+    {
+      "id": "math.division-and-factors.remainders",
+      "type": "lesson",
+      "label": "Remainders: when it doesn't come out even",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "division-and-factors",
+      "summary": "Divide with a remainder, check it, and decide what the remainder means in a story.",
+      "href": "tracks/math/10-division-and-factors/02-remainders"
+    },
+    {
+      "id": "math.division-and-factors.long-division",
+      "type": "lesson",
+      "label": "Long division by chunks",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "division-and-factors",
+      "summary": "Divide a three-digit number by taking away easy chunks of groups, then shorten it to the standard method.",
+      "href": "tracks/math/10-division-and-factors/03-long-division"
+    },
+    {
+      "id": "math.division-and-factors.factors-and-primes",
+      "type": "lesson",
+      "label": "Factors, multiples, and primes",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "division-and-factors",
+      "summary": "List a number's factors, find primes with a sieve, and break any number into primes.",
+      "href": "tracks/math/10-division-and-factors/04-factors-and-primes"
+    },
+    {
+      "id": "sim.prime-sieve",
+      "type": "sim",
+      "label": "prime-sieve",
+      "href": "sims/prime-sieve/index.html"
+    },
+    {
+      "id": "math.division-and-factors.order-of-operations",
+      "type": "lesson",
+      "label": "Order of operations and the calculator",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "division-and-factors",
+      "summary": "Work out a sum with several operations in the agreed order, and know which calculators follow it.",
+      "href": "tracks/math/10-division-and-factors/05-order-of-operations"
+    },
+    {
+      "id": "sim.two-calculators",
+      "type": "sim",
+      "label": "two-calculators",
+      "href": "sims/two-calculators/index.html"
+    },
+    {
+      "id": "unit.math.powers-and-roots",
+      "type": "unit",
+      "label": "powers-and-roots"
+    },
+    {
+      "id": "math.powers-and-roots.exponents",
+      "type": "lesson",
+      "label": "Exponents: multiplying again and again",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "powers-and-roots",
+      "summary": "Read and work out powers, and use the rules for multiplying and dividing powers of the same number.",
+      "href": "tracks/math/11-powers-and-roots/01-exponents"
+    },
+    {
+      "id": "math.powers-and-roots.scientific-notation",
+      "type": "lesson",
+      "label": "Scientific notation",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "powers-and-roots",
+      "summary": "Write very large and very small numbers with powers of ten, compare them, and multiply them.",
+      "href": "tracks/math/11-powers-and-roots/02-scientific-notation"
+    },
+    {
+      "id": "sim.size-ruler",
+      "type": "sim",
+      "label": "size-ruler",
+      "href": "sims/size-ruler/index.html"
+    },
+    {
+      "id": "math.powers-and-roots.square-roots",
+      "type": "lesson",
+      "label": "Square roots and irrational numbers",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "powers-and-roots",
+      "summary": "Find and estimate square roots, and say what makes a number like the square root of 2 irrational.",
+      "href": "tracks/math/11-powers-and-roots/03-square-roots"
+    },
+    {
+      "id": "sim.root-zoom",
+      "type": "sim",
+      "label": "root-zoom",
+      "href": "sims/root-zoom/index.html"
+    },
+    {
+      "id": "math.powers-and-roots.the-slide-rule",
+      "type": "lesson",
+      "label": "The slide rule: multiplying by adding",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "powers-and-roots",
+      "summary": "Use two sliding scales to add, then to multiply, and explain why spacing numbers by powers turns one into the other.",
+      "href": "tracks/math/11-powers-and-roots/04-the-slide-rule"
+    },
+    {
+      "id": "sim.slide-rule",
+      "type": "sim",
+      "label": "slide-rule",
+      "href": "sims/slide-rule/index.html"
     },
     {
       "id": "track.physics",
@@ -3091,6 +3382,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "electricity.voltage-current-resistance.power-and-energy",
+      "target": "unit.electricity.voltage-current-resistance",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.voltage-current-resistance.power-and-energy",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.power-and-energy",
+      "target": "sim.power-meter",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.electricity.parts-with-personality",
       "target": "track.electricity",
       "type": "part-of"
@@ -3228,6 +3534,61 @@
     {
       "source": "electricity.from-switches-to-computers.gates-to-a-computer",
       "target": "sim.latch-lab",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.electricity.fields-and-voltage",
+      "target": "track.electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.fields-and-voltage.field-arrows",
+      "target": "unit.electricity.fields-and-voltage",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.pushes-without-touching.static-electricity",
+      "target": "electricity.fields-and-voltage.field-arrows",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.what-is-electricity.charge",
+      "target": "electricity.fields-and-voltage.field-arrows",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.field-arrows",
+      "target": "sim.field-map",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.fields-and-voltage.voltage-as-height",
+      "target": "unit.electricity.fields-and-voltage",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.fields-and-voltage.field-arrows",
+      "target": "electricity.fields-and-voltage.voltage-as-height",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.voltage-as-height",
+      "target": "sim.field-map",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.fields-and-voltage.capacitors",
+      "target": "unit.electricity.fields-and-voltage",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.fields-and-voltage.voltage-as-height",
+      "target": "electricity.fields-and-voltage.capacitors",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.capacitors",
+      "target": "sim.capacitor",
       "type": "uses-sim"
     },
     {
@@ -4421,6 +4782,106 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.geometry.circles-and-pi",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.area-and-perimeter",
+      "target": "math.geometry.circles-and-pi",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.what-division-means",
+      "target": "math.geometry.circles-and-pi",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.circles-and-pi",
+      "target": "sim.circle-unroll",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.compass-and-straightedge",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.angles",
+      "target": "math.geometry.compass-and-straightedge",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.circles-and-pi",
+      "target": "math.geometry.compass-and-straightedge",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.compass-and-straightedge",
+      "target": "sim.compass-and-straightedge",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.moving-and-turning-shapes",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.graphs-and-functions.the-coordinate-plane",
+      "target": "math.geometry.moving-and-turning-shapes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.angles",
+      "target": "math.geometry.moving-and-turning-shapes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.moving-and-turning-shapes",
+      "target": "sim.shape-moves",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.similar-shapes-and-scale",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.moving-and-turning-shapes",
+      "target": "math.geometry.similar-shapes-and-scale",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.ratios-and-rates.recipes-and-maps",
+      "target": "math.geometry.similar-shapes-and-scale",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.similar-shapes-and-scale",
+      "target": "sim.shape-moves",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.cylinders-cones-spheres",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.volume",
+      "target": "math.geometry.cylinders-cones-spheres",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.circles-and-pi",
+      "target": "math.geometry.cylinders-cones-spheres",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.cylinders-cones-spheres",
+      "target": "sim.round-solids",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.math.graphs-and-functions",
       "target": "track.math",
       "type": "part-of"
@@ -4503,6 +4964,166 @@
     {
       "source": "math.data-and-chance.chance",
       "target": "sim.dice-roller",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.math.division-and-factors",
+      "target": "track.math",
+      "type": "part-of"
+    },
+    {
+      "source": "math.division-and-factors.what-division-means",
+      "target": "unit.math.division-and-factors",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.multiplication-as-area",
+      "target": "math.division-and-factors.what-division-means",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.what-division-means",
+      "target": "sim.sharing-and-grouping",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.division-and-factors.remainders",
+      "target": "unit.math.division-and-factors",
+      "type": "part-of"
+    },
+    {
+      "source": "math.division-and-factors.what-division-means",
+      "target": "math.division-and-factors.remainders",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.remainders",
+      "target": "sim.sharing-and-grouping",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.division-and-factors.long-division",
+      "target": "unit.math.division-and-factors",
+      "type": "part-of"
+    },
+    {
+      "source": "math.division-and-factors.remainders",
+      "target": "math.division-and-factors.long-division",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.estimating",
+      "target": "math.division-and-factors.long-division",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.long-division",
+      "target": "sim.sharing-and-grouping",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.division-and-factors.factors-and-primes",
+      "target": "unit.math.division-and-factors",
+      "type": "part-of"
+    },
+    {
+      "source": "math.division-and-factors.remainders",
+      "target": "math.division-and-factors.factors-and-primes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.factors-and-primes",
+      "target": "sim.prime-sieve",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.division-and-factors.order-of-operations",
+      "target": "unit.math.division-and-factors",
+      "type": "part-of"
+    },
+    {
+      "source": "math.division-and-factors.what-division-means",
+      "target": "math.division-and-factors.order-of-operations",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.order-of-operations",
+      "target": "sim.two-calculators",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.math.powers-and-roots",
+      "target": "track.math",
+      "type": "part-of"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "unit.math.powers-and-roots",
+      "type": "part-of"
+    },
+    {
+      "source": "math.division-and-factors.order-of-operations",
+      "target": "math.powers-and-roots.exponents",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.scientific-notation",
+      "target": "unit.math.powers-and-roots",
+      "type": "part-of"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "math.powers-and-roots.scientific-notation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.decimals-and-percents.tenths-and-hundredths",
+      "target": "math.powers-and-roots.scientific-notation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.scientific-notation",
+      "target": "sim.size-ruler",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.powers-and-roots.square-roots",
+      "target": "unit.math.powers-and-roots",
+      "type": "part-of"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "math.powers-and-roots.square-roots",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.pythagorean-theorem",
+      "target": "math.powers-and-roots.square-roots",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.square-roots",
+      "target": "sim.root-zoom",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.powers-and-roots.the-slide-rule",
+      "target": "unit.math.powers-and-roots",
+      "type": "part-of"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "math.powers-and-roots.the-slide-rule",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.scientific-notation",
+      "target": "math.powers-and-roots.the-slide-rule",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.the-slide-rule",
+      "target": "sim.slide-rule",
       "type": "uses-sim"
     },
     {

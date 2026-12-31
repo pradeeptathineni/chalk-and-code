@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:fc8ef1b57a30273828fa530026b9d6ba954d5c00dbe3ea016ef070f8597a2087",
+  "version": "sha256:2c3fdc79d7667cef171e4b78732153451e691b8065c0b236594fe225a6757835",
   "units": [
     {
       "id": "math.number-sense",
@@ -446,7 +446,8 @@
       "lessons": [
         "electricity.voltage-current-resistance.water-pipe-picture",
         "electricity.voltage-current-resistance.ohms-law",
-        "electricity.voltage-current-resistance.led-resistor"
+        "electricity.voltage-current-resistance.led-resistor",
+        "electricity.voltage-current-resistance.power-and-energy"
       ]
     },
     {
@@ -473,6 +474,15 @@
       "lessons": [
         "electricity.from-switches-to-computers.signals-and-chips",
         "electricity.from-switches-to-computers.gates-to-a-computer"
+      ]
+    },
+    {
+      "id": "electricity.fields-and-voltage",
+      "title": "Fields and voltage (Electricity and electronics)",
+      "lessons": [
+        "electricity.fields-and-voltage.field-arrows",
+        "electricity.fields-and-voltage.voltage-as-height",
+        "electricity.fields-and-voltage.capacitors"
       ]
     },
     {
