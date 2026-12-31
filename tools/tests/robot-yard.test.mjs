@@ -163,3 +163,10 @@ test("only the rescue run takes its design from the menus: the hall keeps its ow
   assert.equal(hall.side, 70);
   assert.equal(yard.obstacleSensors(hall)[2], 5319, "the reading Follow a wall starts from");
 });
+
+test("the bench's three gearings give the yard's three top speeds", async () => {
+  await import("../../content/sims/robot-bench/model.js");
+  const B = globalThis.BenchModel;
+  const yard = loadYard();
+  for (const [name, [driving, driven]] of Object.entries(B.GEARINGS)) assert.ok(Math.abs(B.freeSpeed(B.ratio(driving, driven)) - 20 * yard.GEARS[name].speed) < 1e-9, name);
+});

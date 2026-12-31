@@ -2,15 +2,14 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import "../../content/sims/robot-bench/model.js";
-import { loadYard } from "./yard-load.mjs";
 
 const B = globalThis.BenchModel;
 const near = (a, b, d = 1e-9) => assert.ok(Math.abs(a - b) <= d, `${a} is not ${b}`);
 const fine = { on: true, broken: null, battery: "fresh", load: 0 };
 
-test("the bench's three gearings give the yard's three top speeds", () => {
-  const yard = loadYard();
-  for (const [name, [driving, driven]] of Object.entries(B.GEARINGS)) near(B.freeSpeed(B.ratio(driving, driven)), 20 * yard.GEARS[name].speed);
+test("the bench's three gearings are the rescue robot's: 30, 20 and 12 cm/s", () => {
+  const speeds = { fast: 30, balanced: 20, strong: 12 };
+  for (const [name, [driving, driven]] of Object.entries(B.GEARINGS)) near(B.freeSpeed(B.ratio(driving, driven)), speeds[name]);
   assert.deepEqual(Object.values(B.GEARINGS).map(([a, b]) => B.ratio(a, b)), [2, 3, 5]);
 });
 
