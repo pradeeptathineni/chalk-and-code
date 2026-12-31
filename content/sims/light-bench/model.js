@@ -46,7 +46,8 @@ function lightBenchModel() {
   // the nearest most eyes focus comfortably
   const magnifier = (f) => 25 / f;
   // A thing held `object` cm from a lens, inside its focal length, seen by an eye close to the lens: how many
-  // times bigger it looks than it would at 25 cm with no lens
+  // times bigger it looks than it would at 25 cm with no lens. Only true when the image is 25 cm away or more:
+  // nearer than that, most eyes can't focus on it
   const looks = (object) => 25 / object;
 
   return { materials, bend, critical, lens, pair, magnifier, looks };

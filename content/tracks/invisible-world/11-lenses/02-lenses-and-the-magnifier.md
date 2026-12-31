@@ -57,8 +57,8 @@ Try this:
 1. Start with the thing 30 cm away and the focal length at 10 cm. Is the image bigger or smaller than the thing? Which way up?
 2. Slide **Thing's distance from the lens** down to 20 cm. How big is the image now?
 3. Keep sliding toward 10 cm. What happens to the image as the thing nears the focal point?
-4. Go inside the focal length, to 5 cm. Where is the image now, and which way up? Read how many times bigger it looks.
-5. With the thing at 5 cm, shorten **Focal length of the lens** toward 6 cm. Does the image get taller or shorter?
+4. Go inside the focal length, to 9 cm. Where is the image now, and which way up? Read how many times bigger it looks.
+5. Move the thing to 5 cm, then shorten **Focal length of the lens** to 6 cm. How many times bigger does it look now? A shorter focal length lets you bring the thing closer.
 
 **Try it at home.** Never look at the Sun through any lens, and never leave a magnifying glass where sunlight can pass through it: a lens gathers sunlight to a point hot enough to burn skin and start a fire. With that in mind: stretch clear plastic wrap over a page of small print and put one drop of water on it. The drop is a lens. Look straight down through it.
 

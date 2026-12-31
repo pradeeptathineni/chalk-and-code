@@ -26,7 +26,7 @@ function describe() {
     const img = L.lens(set.f, set.object);
     readouts.set("where", img.none ? "no image" : `${one(Math.abs(img.distance))} cm ${img.real ? "behind the lens" : "on the thing's side"}`);
     readouts.set("times", img.none ? "–" : `${one(Math.abs(img.times))} times the thing's`);
-    readouts.set("looks", img.none || img.real ? "–" : `about ${one(L.looks(set.object))} times bigger, to an eye at the lens`);
+    readouts.set("looks", img.none || img.real ? "–" : Math.abs(img.distance) < 25 ? "image too close for most eyes to focus" : `about ${one(L.looks(set.object))} times bigger, to an eye at the lens`);
     readouts.set("way", img.none ? "–" : img.upright ? "upright" : "upside down");
     readouts.set("screen", img.none ? "–" : img.real ? "yes" : "no, only by looking through the lens");
     say(img.none ? "The thing is exactly one focal length away. The rays leave side by side and never meet: no image." : img.real ? "Farther than the focal length: the rays cross behind the lens and make an upside-down image you could catch on paper." : "Closer than the focal length: the rays spread apart. Your eye follows them back to a bigger, upright image. This is a magnifier.");
