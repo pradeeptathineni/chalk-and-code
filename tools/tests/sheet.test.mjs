@@ -70,3 +70,11 @@ test("values are shown tidily", () => {
   assert.equal(S.show({ text: "Lawn" }), "Lawn");
   assert.equal(S.show({ error: "x" }), "?");
 });
+
+test("STDEV gives the spread of a column of readings", () => {
+  const cells = { A1: "2", A2: "4", A3: "4", A4: "4", A5: "5", A6: "5", A7: "7", A8: "9", B1: "=STDEV(A1:A8)", B2: "=STDEV(A1:A1)", B3: "=STDEV(A1:A8)/COUNT(A1:A8)^0.5" };
+  const out = S.evaluate(cells);
+  assert.ok(Math.abs(out.B1.value - Math.sqrt(32 / 7)) < 1e-12);
+  assert.match(out.B2.error, /two numbers/);
+  assert.ok(Math.abs(out.B3.value - Math.sqrt(32 / 7) / Math.sqrt(8)) < 1e-12);
+});

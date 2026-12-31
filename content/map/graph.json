@@ -2977,6 +2977,100 @@
       "href": "tracks/physics/05-space-and-gravity/04-seasons"
     },
     {
+      "id": "unit.physics.measuring",
+      "type": "unit",
+      "label": "measuring"
+    },
+    {
+      "id": "physics.measuring.how-long",
+      "type": "lesson",
+      "label": "How long is it, really?",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "measuring",
+      "summary": "Read a ruler between its marks, see where that stops working, and read a vernier caliper to a tenth of a millimeter.",
+      "href": "tracks/physics/06-measuring/01-how-long"
+    },
+    {
+      "id": "sim.vernier",
+      "type": "sim",
+      "label": "vernier",
+      "href": "sims/vernier/index.html"
+    },
+    {
+      "id": "physics.measuring.timing",
+      "type": "lesson",
+      "label": "Timing: you are part of the stopwatch",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "measuring",
+      "summary": "Find your own reaction time with a falling ruler, then time a pendulum so that your thumb's error hardly matters.",
+      "href": "tracks/physics/06-measuring/02-timing"
+    },
+    {
+      "id": "sim.pendulum",
+      "type": "sim",
+      "label": "pendulum",
+      "href": "sims/pendulum/index.html"
+    },
+    {
+      "id": "physics.measuring.how-sure",
+      "type": "lesson",
+      "label": "How sure are you?",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "measuring",
+      "summary": "Turn repeated readings into one number with a doubt on it, and use the doubt to decide whether two results agree.",
+      "href": "tracks/physics/06-measuring/03-how-sure"
+    },
+    {
+      "id": "unit.physics.land-it",
+      "type": "unit",
+      "label": "land-it"
+    },
+    {
+      "id": "physics.land-it.measure-the-launch",
+      "type": "lesson",
+      "label": "Measure the launch",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "land-it",
+      "summary": "Find how fast a ball leaves a table by timing it over a marked stretch, first by hand and then with light gates.",
+      "href": "tracks/physics/09-land-it/01-measure-the-launch"
+    },
+    {
+      "id": "sim.table-launch",
+      "type": "sim",
+      "label": "table-launch",
+      "href": "sims/table-launch/index.html"
+    },
+    {
+      "id": "physics.land-it.predict-the-landing",
+      "type": "lesson",
+      "label": "Predict the landing",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "land-it",
+      "summary": "Turn a measured speed and a table height into the spot where the ball will land, with a doubt on it, and set the cup.",
+      "href": "tracks/physics/09-land-it/02-predict-the-landing"
+    },
+    {
+      "id": "physics.land-it.test-it",
+      "type": "lesson",
+      "label": "Test it, and say how sure",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "land-it",
+      "summary": "Let the ball fall twenty times, judge your prediction against the scatter, and find out why a shortcut through energy lands long.",
+      "href": "tracks/physics/09-land-it/03-test-it"
+    },
+    {
       "id": "track.robots",
       "type": "track",
       "label": "robots"
@@ -6776,6 +6870,116 @@
       "source": "physics.space-and-gravity.orbits",
       "target": "physics.space-and-gravity.seasons",
       "type": "prerequisite"
+    },
+    {
+      "source": "unit.physics.measuring",
+      "target": "track.physics",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.measuring.how-long",
+      "target": "unit.physics.measuring",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.measuring.how-long",
+      "target": "sim.vernier",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.measuring.timing",
+      "target": "unit.physics.measuring",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.measuring.timing",
+      "target": "sim.pendulum",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.measuring.how-sure",
+      "target": "unit.physics.measuring",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.measuring.timing",
+      "target": "physics.measuring.how-sure",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.measuring.how-sure",
+      "target": "sim.pendulum",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.measuring.how-sure",
+      "target": "sim.sheet",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.physics.land-it",
+      "target": "track.physics",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.land-it.measure-the-launch",
+      "target": "unit.physics.land-it",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.measuring.how-sure",
+      "target": "physics.land-it.measure-the-launch",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.motion.how-fast",
+      "target": "physics.land-it.measure-the-launch",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.land-it.measure-the-launch",
+      "target": "sim.table-launch",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.land-it.predict-the-landing",
+      "target": "unit.physics.land-it",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.land-it.measure-the-launch",
+      "target": "physics.land-it.predict-the-landing",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.motion.projectile-motion",
+      "target": "physics.land-it.predict-the-landing",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.land-it.predict-the-landing",
+      "target": "sim.table-launch",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.land-it.test-it",
+      "target": "unit.physics.land-it",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.land-it.predict-the-landing",
+      "target": "physics.land-it.test-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.roller-coasters",
+      "target": "physics.land-it.test-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.land-it.test-it",
+      "target": "sim.table-launch",
+      "type": "uses-sim"
     },
     {
       "source": "unit.robots.hello-robot",

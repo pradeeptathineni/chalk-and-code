@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:996c3a1c862f641eca89e11b124f3e2ff6ee6ed6cc3b7287005acf456ef6b0e7",
+  "version": "sha256:b304437ebd5b0823be016ba78a43ce8bf5008eb85fc32107b7b34e80ffae4802",
   "units": [
     {
       "id": "math.number-sense",
@@ -375,14 +375,21 @@
       ]
     },
     {
+      "id": "physics.measuring",
+      "title": "Measuring (Physics)",
+      "lessons": [
+        "physics.measuring.how-long",
+        "physics.measuring.timing",
+        "physics.measuring.how-sure"
+      ]
+    },
+    {
       "id": "physics.motion",
       "title": "Motion (Physics)",
       "lessons": [
         "physics.motion.where-is-it",
         "physics.motion.how-fast",
-        "physics.motion.speeding-up",
-        "physics.motion.projectile-motion",
-        "physics.motion.relative-velocity"
+        "physics.motion.speeding-up"
       ]
     },
     {
@@ -393,6 +400,14 @@
         "physics.pushes-and-pulls.friction",
         "physics.pushes-and-pulls.force-mass-acceleration",
         "physics.pushes-and-pulls.forces-in-pairs"
+      ]
+    },
+    {
+      "id": "physics.two-directions",
+      "title": "Two directions at once (Physics)",
+      "lessons": [
+        "physics.motion.projectile-motion",
+        "physics.motion.relative-velocity"
       ]
     },
     {
@@ -421,6 +436,15 @@
         "physics.space-and-gravity.orbits",
         "physics.space-and-gravity.moon-phases",
         "physics.space-and-gravity.seasons"
+      ]
+    },
+    {
+      "id": "physics.land-it",
+      "title": "Land it (Physics)",
+      "lessons": [
+        "physics.land-it.measure-the-launch",
+        "physics.land-it.predict-the-landing",
+        "physics.land-it.test-it"
       ]
     },
     {

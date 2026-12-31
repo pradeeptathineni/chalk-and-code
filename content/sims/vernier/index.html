@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ruler and vernier</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      #say { margin: 6px 0 0; min-height: 2.8em; }
+      .pick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 8px 0 0; }
+      .pick > span { font-size: 0.95rem; min-width: 5.5em; }
+      .buttons button[aria-pressed="true"] { border-color: var(--chalk-yellow); box-shadow: inset 0 -3px 0 var(--chalk-yellow); }
+      #guess { font: inherit; padding: 6px 8px; width: 8em; background: transparent; color: inherit; border: 1.5px solid var(--chalk-dim); border-radius: 8px; }
+      .buttons button:disabled { opacity: 0.5; }
+      #book { margin: 8px 0 0; font-variant-numeric: tabular-nums; }
+      #book table { border-collapse: collapse; font-size: 0.95rem; }
+      #book th, #book td { text-align: left; padding: 2px 14px 2px 0; vertical-align: top; }
+      #book th { font-weight: 600; color: var(--chalk-dim); }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Ruler and vernier</h1>
+      <p class="hint">Measure the same thing twice: first against a ruler marked in millimeters, then between the jaws of a vernier caliper. Type what you read, and see how close each tool lets you get.</p>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <div class="buttons" id="go"></div>
+      <div class="pick buttons" id="tool" role="group" aria-label="Measuring tool"><span>Measure with</span></div>
+      <div class="controls" id="controls">
+        <label class="control" for="guess"><span class="row"><span>Your reading, in millimeters</span></span><input id="guess" type="number" inputmode="decimal" step="0.1" min="0" max="60" /></label>
+      </div>
+      <div id="book" aria-live="off"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

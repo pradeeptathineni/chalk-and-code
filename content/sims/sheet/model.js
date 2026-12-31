@@ -1,7 +1,7 @@
 // content/sims/sheet/model.js - A small spreadsheet: cells that hold numbers, words, or formulas that read other cells.
 //
 // A cell's text is a formula when it starts with "=". A formula may use numbers, cell names (B2), + − × ÷ as + - * /,
-// powers as ^, brackets, and SUM, AVERAGE, MIN, MAX, COUNT over a block of cells (A1:A5).
+// powers as ^, brackets, and SUM, AVERAGE, STDEV, MIN, MAX, COUNT over a block of cells (A1:A5).
 // Copying a formula down or across moves its cell names with it, which is what makes one formula do a whole column.
 // No drawing here, so it can be tested without a browser (tools/tests/sheet.test.mjs).
 
@@ -14,6 +14,12 @@ const SheetModel = (() => {
     MIN: (v) => (v.length ? Math.min(...v) : fail("no numbers")),
     MAX: (v) => (v.length ? Math.max(...v) : fail("no numbers")),
     COUNT: (v) => v.length,
+    // The spread of a set of readings: the typical distance of one reading from their average (physics uses it)
+    STDEV: (v) => {
+      if (v.length < 2) fail("a spread needs two numbers");
+      const mean = v.reduce((a, b) => a + b, 0) / v.length;
+      return Math.sqrt(v.reduce((a, b) => a + (b - mean) ** 2, 0) / (v.length - 1));
+    },
   };
   function fail(why) { throw new Error(why); }
 
