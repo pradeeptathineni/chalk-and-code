@@ -62,9 +62,9 @@ Any plan on the right side of that line is allowed. Your job is to find a good o
 
 ## Play with it
 
-[![Park planner, pricing](../../../sims/park-planner/preview.png)](../../../sims/park-planner/index.html?mode=price)
+[![Park planner, pricing](../../../sims/park-planner/preview.png)](../../../sims/park-planner/index.html?step=price)
 
-Open the sim: [Park planner: price](../../../sims/park-planner/index.html?mode=price)
+Open the sim: [Park planner: price](../../../sims/park-planner/index.html?step=price)
 
 1. Build or rebuild your park, then choose **2. Price**. Compare the total with your guess, and the dearest line with your second guess.
 2. Pick one line of the bill and check it by hand from the part's real size.
