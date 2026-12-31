@@ -2042,6 +2042,12 @@
       "href": "tracks/math/02-fractions/05-dividing-fractions"
     },
     {
+      "id": "sim.strips-that-fit",
+      "type": "sim",
+      "label": "strips-that-fit",
+      "href": "sims/strips-that-fit/index.html"
+    },
+    {
       "id": "unit.math.decimals-and-percents",
       "type": "unit",
       "label": "decimals-and-percents"
@@ -2261,6 +2267,12 @@
       "unit": "expressions-and-equations",
       "summary": "Write, solve, and draw statements like 'at most' and 'more than', where the answer is a whole range.",
       "href": "tracks/math/06-expressions-and-equations/04-inequalities"
+    },
+    {
+      "id": "sim.flip-the-sign",
+      "type": "sim",
+      "label": "flip-the-sign",
+      "href": "sims/flip-the-sign/index.html"
     },
     {
       "id": "unit.math.geometry",
@@ -2627,7 +2639,7 @@
       "levelName": "Rolling",
       "track": "math",
       "unit": "division-and-factors",
-      "summary": "List a number's factors, find primes with a sieve, and break any number into primes.",
+      "summary": "List a number's factors in pairs, tell primes from composite numbers, and find every prime up to 100 with a sieve.",
       "href": "tracks/math/10-division-and-factors/04-factors-and-primes"
     },
     {
@@ -2652,6 +2664,17 @@
       "type": "sim",
       "label": "two-calculators",
       "href": "sims/two-calculators/index.html"
+    },
+    {
+      "id": "math.division-and-factors.prime-factors",
+      "type": "lesson",
+      "label": "Prime factors, common factors, and common multiples",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "division-and-factors",
+      "summary": "Break any number into primes, and use the pieces to find the greatest common factor and the least common multiple.",
+      "href": "tracks/math/10-division-and-factors/06-prime-factors"
     },
     {
       "id": "unit.math.powers-and-roots",
@@ -2719,6 +2742,17 @@
       "type": "sim",
       "label": "slide-rule",
       "href": "sims/slide-rule/index.html"
+    },
+    {
+      "id": "math.powers-and-roots.zero-and-negative-exponents",
+      "type": "lesson",
+      "label": "Zero and negative exponents",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "powers-and-roots",
+      "summary": "Follow the pattern of powers downward to see why a zero exponent gives 1 and a negative exponent divides.",
+      "href": "tracks/math/11-powers-and-roots/05-zero-and-negative-exponents"
     },
     {
       "id": "unit.math.build-a-park",
@@ -5803,6 +5837,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.fractions.dividing-fractions",
+      "target": "sim.strips-that-fit",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.math.decimals-and-percents",
       "target": "track.math",
       "type": "part-of"
@@ -6056,6 +6095,11 @@
       "source": "math.negative-numbers.multiplying-and-dividing-negatives",
       "target": "math.expressions-and-equations.inequalities",
       "type": "prerequisite"
+    },
+    {
+      "source": "math.expressions-and-equations.inequalities",
+      "target": "sim.flip-the-sign",
+      "type": "uses-sim"
     },
     {
       "source": "unit.math.geometry",
@@ -6493,6 +6537,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.division-and-factors.prime-factors",
+      "target": "unit.math.division-and-factors",
+      "type": "part-of"
+    },
+    {
+      "source": "math.division-and-factors.factors-and-primes",
+      "target": "math.division-and-factors.prime-factors",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.prime-factors",
+      "target": "sim.prime-sieve",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.math.powers-and-roots",
       "target": "track.math",
       "type": "part-of"
@@ -6513,7 +6572,7 @@
       "type": "part-of"
     },
     {
-      "source": "math.powers-and-roots.exponents",
+      "source": "math.powers-and-roots.zero-and-negative-exponents",
       "target": "math.powers-and-roots.scientific-notation",
       "type": "prerequisite"
     },
@@ -6566,6 +6625,21 @@
       "source": "math.powers-and-roots.the-slide-rule",
       "target": "sim.slide-rule",
       "type": "uses-sim"
+    },
+    {
+      "source": "math.powers-and-roots.zero-and-negative-exponents",
+      "target": "unit.math.powers-and-roots",
+      "type": "part-of"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "math.powers-and-roots.zero-and-negative-exponents",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.what-a-fraction-is",
+      "target": "math.powers-and-roots.zero-and-negative-exponents",
+      "type": "prerequisite"
     },
     {
       "source": "unit.math.build-a-park",
