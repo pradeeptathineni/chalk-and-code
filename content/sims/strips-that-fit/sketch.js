@@ -57,8 +57,9 @@ new p5((p) => {
       p.drawingContext.globalAlpha = whole ? 1 : 0.45;
       p.stroke(Chalk.board); p.strokeWeight(2); p.fill(colors[count % 2]); p.rect(m + x, y2, w, h);
       p.drawingContext.globalAlpha = 1;
-      if (whole && w >= 16) { p.noStroke(); p.fill(Chalk.board); p.textAlign(p.CENTER, p.CENTER); p.text(`${count + 1}`, m + x + w / 2, y2 + h / 2); }
+      if (cut && whole && w >= 16) { p.noStroke(); p.fill(Chalk.board); p.textAlign(p.CENTER, p.CENTER); p.text(`${count + 1}`, m + x + w / 2, y2 + h / 2); }
       x += w; count++;
+      if (!cut) break; // one piece only until the wholes are cut, so the guess stays a guess
     }
     // Where the strip ends, so a piece that would overhang is seen to stop there
     p.stroke(Chalk.chalk); p.strokeWeight(1.5); p.drawingContext.setLineDash([5, 5]); p.line(m + total, y1 - 4, m + total, y2 + h + 6); p.drawingContext.setLineDash([]);
