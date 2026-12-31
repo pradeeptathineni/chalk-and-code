@@ -1842,6 +1842,23 @@
       "href": "tracks/logic-and-circuits/12-the-machine/07-write-your-own-program"
     },
     {
+      "id": "logic-and-circuits.the-machine.assembler",
+      "type": "lesson",
+      "label": "An assembler: words in, bytes out",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Write the machine's programs as words and names, and let an assembler do the lookups and the address counting you have been doing by hand.",
+      "href": "tracks/logic-and-circuits/12-the-machine/08-an-assembler"
+    },
+    {
+      "id": "sim.assembler",
+      "type": "sim",
+      "label": "assembler",
+      "href": "sims/assembler/index.html"
+    },
+    {
       "id": "track.math",
       "type": "track",
       "label": "math"
@@ -5505,6 +5522,21 @@
     {
       "source": "logic-and-circuits.the-machine.write-your-own-program",
       "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.assembler",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.write-your-own-program",
+      "target": "logic-and-circuits.the-machine.assembler",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.assembler",
+      "target": "sim.assembler",
       "type": "uses-sim"
     },
     {

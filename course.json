@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:5baec0e1c5c2bf5c39760a6460552a70f274c667913e09cdee1bdf9fb15253b7",
+  "version": "sha256:4c2505e7a34dcd21c68b6bb872ac56c3eee892a357bfef9b21e9f6ad9463409f",
   "units": [
     {
       "id": "math.number-sense",
@@ -371,7 +371,8 @@
         "logic-and-circuits.the-machine.jumps-and-flags",
         "logic-and-circuits.the-machine.put-the-machine-together",
         "logic-and-circuits.the-machine.your-first-program-in-binary",
-        "logic-and-circuits.the-machine.write-your-own-program"
+        "logic-and-circuits.the-machine.write-your-own-program",
+        "logic-and-circuits.the-machine.assembler"
       ]
     },
     {
