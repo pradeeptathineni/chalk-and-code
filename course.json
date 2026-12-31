@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:a77d7c17679bf7d9441ee78d106c541d8723d8f62b8d7ed4b5b0b8662ebe4a15",
+  "version": "sha256:0e3dd390840c5e691f2a05af7bfddf0504173ae206331cbac01d4bb3a85e246b",
   "units": [
     {
       "id": "math.number-sense",
@@ -837,7 +837,8 @@
         "security.how-attacks-work.reading-a-link-and-a-sender",
         "security.how-attacks-work.guessing-and-reuse",
         "security.how-attacks-work.scams-and-social-engineering",
-        "security.how-attacks-work.faked-voices-and-faces"
+        "security.how-attacks-work.faked-voices-and-faces",
+        "security.how-attacks-work.is-it-true"
       ]
     },
     {

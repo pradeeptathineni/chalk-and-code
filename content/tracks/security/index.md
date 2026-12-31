@@ -8,7 +8,7 @@ These are the security lessons and workshops I teach, written for learners rathe
 
 | # | Unit | What it covers | Status |
 |---|---|---|---|
-| 1 | [How attacks actually work](./01-how-attacks-work/index.md) | phishing, password guessing and reuse, scams, social engineering | Ready |
+| 1 | [How attacks actually work](./01-how-attacks-work/index.md) | phishing, password guessing and reuse, scams, social engineering, checking a picture or a claim | Ready |
 | 2 | [Accounts and passwords](./02-accounts-and-passwords/index.md) | password managers, passkeys, two-factor sign-in | Ready |
 | 3 | [Devices and updates](./03-devices-and-updates/index.md) | why updates matter, backups, screen locks, lost devices | Ready |
 | 4 | [Privacy](./04-privacy/index.md) | what apps collect, settings that matter, sharing with care | Ready |

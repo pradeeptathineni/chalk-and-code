@@ -122,6 +122,7 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Park planner](./park-planner/index.html) | a park to plan to scale, price against a budget, and test a prediction on | [Build a park](../tracks/math/12-build-a-park/index.md) |
 | [Code breaker](./code-breaker/index.html) | breaking a shift code by sliding a chart of everyday English under the coded letters' counts, and a swapped-letter code by counts, small words, and doubles | [Break a code by counting letters](../tracks/security/06-underneath/05-breaking-a-code-by-counting.md) |
 | [Page trip](./page-trip/index.html) | the steps one page request takes, who along the way knows the site and who can read what is sent with https and a VPN on or off, and a router map that finds another way | [How a page reaches you](../tracks/security/06-underneath/06-how-a-page-reaches-you.md) |
+| [Claim check](./claim-check/index.html) | checking a post four ways before judging it: who is behind it, where it started, where the picture has been, and what others say | [Is it true?](../tracks/security/01-how-attacks-work/06-is-it-true.md) |
 
 ## How a sim is put together
 

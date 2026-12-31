@@ -1,0 +1,19 @@
+/* claim-check/claim.css - The feed, a post on its made-up screen, the four checks, and the chart with its two scales. The rest of the look is the security kit's. */
+
+.safe .feed button { inline-size: 100%; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; align-items: center; }
+.safe .feed button .small { grid-column: 1; }
+.safe .feed button .mark { grid-column: 2; grid-row: 1 / span 2; }
+.safe .screen .from { font-weight: 700; }
+.safe .screen .pic { border: 1px dashed #5b6a62; border-radius: 8px; padding: 10px; background: #efece2; color: #3a4841; font-style: italic; }
+.safe .checks { display: grid; gap: 8px; }
+.safe .checks button { inline-size: 100%; display: grid; gap: 2px; }
+.safe .found { border-inline-start: 3px solid var(--chalk-blue); padding-inline-start: 10px; }
+.safe .verdicts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.safe .verdicts button { text-align: center; }
+.safe svg.bars { inline-size: 100%; max-inline-size: 320px; block-size: auto; }
+.safe svg.bars text { font: 600 16px "Source Sans 3", system-ui, sans-serif; fill: #22302a; }
+.safe svg.bars rect { fill: #a3243b; }
+.safe svg.bars line { stroke: #22302a; stroke-width: 1.5; }
+.safe .found svg.bars text { fill: var(--chalk); }
+.safe .found svg.bars rect { fill: var(--chalk-blue); }
+.safe .found svg.bars line { stroke: var(--chalk); }

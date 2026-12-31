@@ -173,6 +173,7 @@ No payment on one person's say-so. The manager checks with a second person by a 
 
 ## Where this goes next
 
+- [Is it true? Checking a picture or a claim](./06-is-it-true.md)
 - [Accounts and passwords](../02-accounts-and-passwords/index.md)
 
 **Do today:** agree a code word with one person in your family, out loud.

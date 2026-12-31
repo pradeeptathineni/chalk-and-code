@@ -5018,6 +5018,23 @@
       "href": "sims/safety-plan/index.html"
     },
     {
+      "id": "security.how-attacks-work.is-it-true",
+      "type": "lesson",
+      "label": "Is it true? Checking a picture or a claim",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "how-attacks-work",
+      "summary": "Before passing a post on, run a check away from the post: who is behind it, where it started, where the picture has been, and what others say.",
+      "href": "tracks/security/01-how-attacks-work/06-is-it-true"
+    },
+    {
+      "id": "sim.claim-check",
+      "type": "sim",
+      "label": "claim-check",
+      "href": "sims/claim-check/index.html"
+    },
+    {
       "id": "unit.security.accounts-and-passwords",
       "type": "unit",
       "label": "accounts-and-passwords"
@@ -11388,6 +11405,21 @@
     {
       "source": "security.how-attacks-work.faked-voices-and-faces",
       "target": "sim.safety-plan",
+      "type": "uses-sim"
+    },
+    {
+      "source": "security.how-attacks-work.is-it-true",
+      "target": "unit.security.how-attacks-work",
+      "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.faked-voices-and-faces",
+      "target": "security.how-attacks-work.is-it-true",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.how-attacks-work.is-it-true",
+      "target": "sim.claim-check",
       "type": "uses-sim"
     },
     {

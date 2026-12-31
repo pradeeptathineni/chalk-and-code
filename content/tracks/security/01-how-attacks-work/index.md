@@ -15,6 +15,7 @@ Most break-ins start with a person being hurried or a password being reused. Thi
 | 3 | [Guessing and reuse: how passwords fall](./03-guessing-and-reuse.md) | 1 |
 | 4 | [Scams and social engineering](./04-scams-and-social-engineering.md) | 2 |
 | 5 | [Voices and faces that are faked](./05-faked-voices-and-faces.md) | 2 |
+| 6 | [Is it true? Checking a picture or a claim](./06-is-it-true.md) | 2 |
 
 **Before you start:** paper, a pencil and someone to read messages aloud with. No account is needed, and you never click a real suspicious message.
 
