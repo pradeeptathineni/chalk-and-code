@@ -72,9 +72,7 @@ Try this:
 
 **Use the whiteboard:** draw a number line from 400 to 700, mark the mystery lamp's lines on it, and then mark each suspect gas's lines underneath in another color.
 
-## Make one
-
-**Before you build: never point a spectroscope at the Sun, and never look at the Sun through anything.** Use a lamp, a screen, or a patch of bright sky or white cloud well away from the Sun. Don't cut or snap the disc: a broken disc has sharp edges. Ask before you use a disc or a box that belongs to someone else, and ask an adult to help if the cardboard is too stiff for ordinary scissors.
+**Make one at home.** Before you build: **never point a spectroscope at the Sun, and never look at the Sun through anything.** Use a lamp, a screen, or a patch of bright sky or white cloud well away from the Sun. Don't cut or snap the disc: a broken disc has sharp edges. Ask before you use a disc or a box that belongs to someone else, and ask an adult to help if the cardboard is too stiff for ordinary scissors.
 
 You need an empty cereal box, an old music or data disc, scissors, tape, and two strips of thin card.
 
