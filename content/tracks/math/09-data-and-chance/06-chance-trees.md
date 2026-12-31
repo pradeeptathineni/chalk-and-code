@@ -80,7 +80,7 @@ Try this:
 1. The bag starts with 3 red and 2 blue, and red then red is picked. Read the chance. Then press **Draw two, 100 times** three times. Is the share of goes that matched close to it?
 2. Tap red then red to unpick it. Tap red then blue, and blue then red. What is the chance of one of each color?
 3. Press **Put the first counter back**. Which fractions on the tree changed, and which stayed?
-4. Press **Keep the first counter out**. Set **Red counters** to 1. What does the tree say about two reds? Press **Draw two, 100 times** to check.
+4. Press the same button again, so the first counter stays out. Set **Red counters** to 1. What does the tree say about two reds? Press **Draw two, 100 times** to check.
 5. Set **Red counters** to 2 and **Blue counters** to 4. Pick every result with at least one red. Is the chance 1 take away the chance of blue then blue?
 6. Find a bag where two of the same color is more likely than one of each. Which settings did it?
 
