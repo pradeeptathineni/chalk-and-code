@@ -329,6 +329,41 @@
       ]
     },
     {
+      "id": "robots.measure",
+      "title": "Measure before you trust (Robots)",
+      "lessons": [
+        "robots.measure.noisy-numbers",
+        "robots.measure.keep-a-log",
+        "robots.measure.where-am-i"
+      ]
+    },
+    {
+      "id": "robots.smooth-control",
+      "title": "Smooth control (Robots)",
+      "lessons": [
+        "robots.smooth-control.bigger-error-bigger-move",
+        "robots.smooth-control.follow-a-wall"
+      ]
+    },
+    {
+      "id": "robots.behaviors",
+      "title": "Behaviors (Robots)",
+      "lessons": [
+        "robots.behaviors.states",
+        "robots.behaviors.which-behavior-wins",
+        "robots.behaviors.safe-stops"
+      ]
+    },
+    {
+      "id": "robots.rescue-run",
+      "title": "The rescue run (Robots)",
+      "lessons": [
+        "robots.rescue-run.design-it",
+        "robots.rescue-run.build-it-in-stages",
+        "robots.rescue-run.test-it-like-an-engineer"
+      ]
+    },
+    {
       "id": "logic-and-circuits.true-or-false",
       "title": "True or false (Logic and circuits)",
       "lessons": [
