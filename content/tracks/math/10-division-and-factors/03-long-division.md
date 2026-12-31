@@ -26,7 +26,7 @@ Nobody has shown you a method yet. Find the pages a day anyway. (Hint: would 100
 
 ## The common wrong idea
 
-"Long division is a recipe: divide, multiply, subtract, bring down. If you forget a step you're stuck." It feels right because it is usually taught as a chant.
+"Long division is a recipe: divide, multiply, subtract, bring down. If you forget a step you're stuck." That seems sensible, because it is usually taught as a chant.
 
 The recipe is only a tidy way of writing down something simpler: **keep taking away groups of 7 until you can't, and count how many groups you took.** If you know that, you can rebuild the recipe whenever you forget it.
 
@@ -54,6 +54,25 @@ Three things to notice:
 1. Hundreds: how many 7s in 8? **1** (that is 100 groups, 700). Left: 1 hundred.
 2. Bring down the 6: 16 tens. How many 7s in 16? **2** (20 groups, 140). Left: 2 tens.
 3. Bring down the 8: 28. How many 7s in 28? **4**. Left: 0.
+
+On paper it looks like this. Each line is one of the chunks above, with its zeros left off:
+
+```text
+      1 2 4
+    -------
+7 ) 8 6 8
+    7            1 × 7   (100 groups, 700)
+    -
+    1 6          bring down the 6
+    1 4          2 × 7   (20 groups, 140)
+    ---
+      2 8        bring down the 8
+      2 8        4 × 7   (4 groups, 28)
+      ---
+        0        nothing left
+```
+
+**When the first digit is too small.** In $456 \div 6$, there are no 6s in 4, so nothing goes above the 4. Take the first two digits together: 45 tens. Seven 6s are 42, so write 7 above the 5, with 3 tens left. Bring down the 6 to make 36, and six 6s are 36. The answer is 76, a two-digit number, which the estimate agrees with: $6 \times 70 = 420$.
 
 The digits 1, 2, 4 land above the hundreds, tens, and ones: 124.
 

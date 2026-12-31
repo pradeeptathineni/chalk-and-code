@@ -29,7 +29,7 @@ Work out both with beans or coins before reading on. Are the two answers the sam
 
 ## The common wrong idea
 
-"Division makes things smaller, and you always divide the big number by the small one." It feels right because the first hundred division facts you meet all work that way.
+"Division makes things smaller, and you always divide the big number by the small one." It's tempting because the first hundred division facts you meet all work that way.
 
 It stops being true later: $3 \div 4$ is a perfectly good question (three pizzas shared by four people), and dividing by a half makes a number *bigger*. Division isn't "making smaller". It is a question about equal groups.
 

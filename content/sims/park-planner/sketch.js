@@ -22,7 +22,7 @@ const state = {
   mode: MODES[query.get("step") ?? query.get("mode")] ? (query.get("step") ?? query.get("mode")) : "plan",
   scale: 2,
   fenced: false,
-  budget: 40000,
+  budget: 20000,
   items: [
     { kind: "lawn", x: 2, y: 2, w: 8, h: 6 },
     { kind: "path", x: 2, y: 9, w: 12, h: 1 },
@@ -87,9 +87,12 @@ new p5((p) => {
     readouts.set("plot", `${M.COLS * s} m by ${M.ROWS * s} m`);
     if (state.mode === "test") {
       readouts.set("a", state.route.length > 1 ? `${tidy(routeMeters())} m` : "not drawn yet");
-      readouts.set("b", state.route.length > 1 ? `${tidy(prediction())} s` : "–");
+      const timed = state.walks.length > 0, drawn = state.route.length > 1, margin = M.giveOrTake(state.walks, state.slope, prediction());
+      readouts.set("plot", timed ? `${tidy(100 * M.missShare(state.walks, state.slope))} s in every 100 s` : "time some walkers first");
+      readouts.set("b", drawn ? `${tidy(prediction())} s${timed ? `, give or take ${tidy(margin)} s` : ""}` : "–");
       readouts.set("c", state.measured === null ? "–" : `${tidy(state.measured)} s`);
-      readouts.set("d", state.measured === null ? "–" : `${tidy(Math.abs(state.measured - prediction()))} s`);
+      const off = state.measured === null ? 0 : Math.abs(state.measured - prediction());
+      readouts.set("d", state.measured === null ? "–" : `${tidy(off)} s${timed ? (off <= margin ? ", inside your give or take" : ", outside your give or take") : ""}`);
     } else {
       readouts.set("a", item ? describe(item) : "nothing");
       readouts.set("b", item && !spot ? `${tidy(M.area(item, s))} m²` : "–");
@@ -100,6 +103,8 @@ new p5((p) => {
       ? ["Route length", "Your prediction", "Measured", "Off by"]
       : ["Chosen", "Area", "Distance around", "Cost"];
     ["a", "b", "c", "d"].forEach((key, i) => readouts.name(key, names[i]));
+    readouts.name("plot", state.mode === "test" ? "Typical miss" : "Plot");
+    if (state.mode !== "test") readouts.set("plot", `${M.COLS * s} m by ${M.ROWS * s} m`);
 
     const body = el("bill");
     body.replaceChildren();
@@ -279,7 +284,7 @@ new p5((p) => {
     for (const row of rows) lines.push(`${row.label}: ${row.unit === "each" ? row.amount : `${tidy(row.amount)} ${row.unit}`}, ${money(row.cost)}`);
     lines.push(`Total: ${money(total)}. Budget: ${money(state.budget)}. ${total <= state.budget ? `${money(state.budget - total)} left` : `${money(total - state.budget)} over`}.`);
     if (state.route.length > 1) {
-      lines.push("", `Walk: ${tidy(routeMeters())} m. My line: ${state.slope.toFixed(2)} seconds for each meter. Prediction: ${tidy(prediction())} s.`);
+      lines.push("", `Walk: ${tidy(routeMeters())} m. My line: ${state.slope.toFixed(2)} seconds for each meter. Prediction: ${tidy(prediction())} s${state.walks.length ? `, give or take ${tidy(M.giveOrTake(state.walks, state.slope, prediction()))} s` : ""}.`);
       if (state.measured !== null) lines.push(`Measured: ${tidy(state.measured)} s. Off by ${tidy(Math.abs(state.measured - prediction()))} s.`);
     }
     return lines.join("\n");
@@ -506,8 +511,11 @@ new p5((p) => {
     p.noStroke(); p.fill(Chalk.yellow);
     for (const q of route) p.circle(X(q.x), Y(q.y), 8);
     if (route.length < 2) {
-      p.fill(Chalk.chalk); p.textSize(14); p.textAlign(p.CENTER, p.CENTER);
-      p.text(route.length ? "Tap another corner to make a route" : "Tap corners of squares to draw a walking route", p.width / 2, Y(M.ROWS / 2));
+      // The prompt sits on a strip of board color along the top edge of the plot, clear of the parts drawn under it
+      const words = route.length ? "Tap another corner to make a route" : "Tap corners of squares to draw a route";
+      p.textSize(13); p.textAlign(p.CENTER, p.CENTER);
+      p.fill(Chalk.board); p.rect(p.width / 2 - p.textWidth(words) / 2 - 8, Y(0) + 4, p.textWidth(words) + 16, 22, 4);
+      p.fill(Chalk.chalk); p.text(words, p.width / 2, Y(0) + 15);
       return;
     }
     // The walker, partway along
@@ -578,7 +586,7 @@ new p5((p) => {
     }
     if (!state.walks.length) {
       p.noStroke(); p.fill(Chalk.dim); p.textSize(13); p.textAlign(p.CENTER, p.CENTER);
-      p.text("No data yet. Press Time 5 walkers.", x + w / 2, y + h / 2);
+      p.textAlign(p.CENTER, p.TOP); p.text("No data yet. Press Time 5 walkers.", x + w / 2, y + 6);
     }
     // Key
     p.textSize(11); p.textAlign(p.LEFT, p.CENTER); p.noStroke();
