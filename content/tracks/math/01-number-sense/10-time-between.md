@@ -75,8 +75,8 @@ Open the sim: [Clock and time, time between](../../../sims/clock-time/index.html
 
 Try this:
 1. The board opens with a line from 2:50 p.m. to 4:15 p.m., crossed by three arches, and the answer hidden. Work out the length of each hop on paper and add them. Then untick **Hide the answer**.
-2. Slide **End: minutes** to 50. The two short hops changed. Add them. What do they make, and how could you have seen the whole answer without hopping?
-3. Tick **Hide the answer**. Set **Start: hour (0 to 23)** to 9, **Start: minutes** to 40, **End: hour (0 to 23)** to 13 and **End: minutes** to 15. Read the "To" row under the board. What is hour 13 on a 12-hour clock? Work out the time between, then untick **Hide the answer** to check.
+2. Slide **End: minutes** to 50. The last hop is longer now. Add the two short hops. What do they make, and how could you have seen the whole answer without hopping?
+3. Tick **Hide the answer**. Set **Start: hour (0 to 23)** to 9, **Start: minutes** to 40, **End: hour (0 to 23)** to 13 and **End: minutes** to 15. The "To" row under the board gives the end time both ways. How do you get from 13 to the hour a 12-hour clock shows? Work out the time between, then untick **Hide the answer** to check.
 4. Slide **End: hour (0 to 23)** to 9. What does the board say now, and why?
 5. Tick **Hide the answer**. Set **End: hour (0 to 23)** to 10 and **End: minutes** to 5. How many hops are there this time? Add them, then untick **Hide the answer**.
 6. Set **Start: hour (0 to 23)** to 0 and **Start: minutes** to 0. Set **End: hour (0 to 23)** to 23 and **End: minutes** to 55. How much of a whole day is missing?
