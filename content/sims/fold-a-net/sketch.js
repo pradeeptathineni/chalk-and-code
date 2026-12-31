@@ -161,6 +161,9 @@ new p5((p) => {
     // Names go on last so no face covers them: every face when flat, and the top all the way up
     for (const [name, text] of Object.entries(names)) {
       if (fold > 0 && name !== "top") continue;
+      // A name that is wider than its face is left off, so it can't land on the next face's name
+      const wide = (grids[name] ? grids[name][0] : 0) * unit;
+      if (fold === 0 && wide < text.length * 12.5) continue;
       words(text, ...at(middleOf(faces[name])), 20, Chalk.chalk);
     }
     return { at, unit };
