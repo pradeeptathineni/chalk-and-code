@@ -132,6 +132,7 @@ Put the thermistor on top, so that less resistance when warm leaves more voltage
 
 ## Where this goes next
 
+- [Inside a diode: what a semiconductor is](./04-inside-a-diode.md)
 - [Unit 6: The transistor](../06-the-transistor/index.md), which lets that signal switch a lamp
 - [Sensors on a robot](../../robots/index.md)
 

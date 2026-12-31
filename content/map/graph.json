@@ -988,6 +988,23 @@
       "href": "tracks/electricity/05-parts-with-personality/03-sensors"
     },
     {
+      "id": "electricity.parts-with-personality.inside-a-diode",
+      "type": "lesson",
+      "label": "Inside a diode: what a semiconductor is",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "parts-with-personality",
+      "summary": "See why a diode lets current through one way only, read its curve, and say why a blue LED needs more voltage than a red one.",
+      "href": "tracks/electricity/05-parts-with-personality/04-inside-a-diode"
+    },
+    {
+      "id": "sim.diode-lab",
+      "type": "sim",
+      "label": "diode-lab",
+      "href": "sims/diode-lab/index.html"
+    },
+    {
       "id": "unit.electricity.the-transistor",
       "type": "unit",
       "label": "the-transistor"
@@ -6750,6 +6767,21 @@
     {
       "source": "electricity.parts-with-personality.sensors",
       "target": "sim.parts-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.parts-with-personality.inside-a-diode",
+      "target": "unit.electricity.parts-with-personality",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.parts-with-personality.leds",
+      "target": "electricity.parts-with-personality.inside-a-diode",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.parts-with-personality.inside-a-diode",
+      "target": "sim.diode-lab",
       "type": "uses-sim"
     },
     {

@@ -13,8 +13,9 @@ A resistor does not care which way round it goes. Many other parts do. In this u
 | 1 | [LEDs: one way, and not too much](./01-leds.md) | 2 | parts bench |
 | 2 | [Motors and buzzers](./02-motors-and-buzzers.md) | 2 | parts bench |
 | 3 | [Sensors](./03-sensors.md) | 3 | parts bench |
+| 4 | [Inside a diode: what a semiconductor is](./04-inside-a-diode.md) | 3 | diode lab |
 
-**Kit:** two AA cells in a holder, a red LED, a 330 Ω resistor, a 3 V hobby motor, a 3 V active buzzer, a light sensor (photoresistor), a 10 kΩ resistor, clip wires or a small breadboard.
+**Kit:** two AA cells in a holder, a red LED, a white or blue LED, a 330 Ω resistor, a 3 V hobby motor, a 3 V active buzzer, a light sensor (photoresistor), a 10 kΩ resistor, clip wires or a small breadboard.
 
 **Safety:** batteries only. Keep hair, fingers and loose clothes away from a spinning motor. A part that gets hot or smells is wrong: disconnect it. Small parts are a choking hazard near young children.
 
