@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:d923ca16ba748a85b45af479e8dc54d674034046ca4eb07ba7eec272a2d0fac7",
+  "version": "sha256:9a45b3354eaf1697e2e3bbb04c9912572e3e0db22cc62ae1bc28fb73d3061a83",
   "units": [
     {
       "id": "math.number-sense",
@@ -575,7 +575,10 @@
       "lessons": [
         "invisible-world.radioactivity.unstable-atoms",
         "invisible-world.radioactivity.half-life",
-        "invisible-world.radioactivity.living-with-radiation"
+        "invisible-world.radioactivity.living-with-radiation",
+        "invisible-world.radioactivity.the-cloud-chamber",
+        "invisible-world.radioactivity.the-geiger-counter",
+        "invisible-world.radioactivity.splitting-and-joining-atoms"
       ]
     },
     {

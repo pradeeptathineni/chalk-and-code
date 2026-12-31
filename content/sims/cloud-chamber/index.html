@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The cloud chamber</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      /* Nothing below the picture may change height while it runs: the page around it must not jump */
+      #say { margin: 6px 0 0; min-height: 2.9em; }
+      .pick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 6px 0; }
+      .pick label { display: inline-flex; align-items: center; gap: 6px; font-size: 0.95rem; }
+      .pick select { font: inherit; padding: 4px 8px; border-radius: 8px; background: var(--board); color: var(--chalk); border: 1px solid var(--chalk-dim); max-width: 100%; }
+      @media (max-width: 560px) { #say { min-height: 10em; } .readouts { display: grid; grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>The cloud chamber</h1>
+      <p class="hint">You are looking down into a cold, misty box. Anything fast and electrically charged that crosses it leaves a thin line of droplets for a moment. Watch the empty chamber first, then put a source in.</p>
+      <div class="pick" id="pick"></div>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <div class="controls" id="controls"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

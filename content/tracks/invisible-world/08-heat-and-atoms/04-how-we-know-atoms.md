@@ -36,7 +36,7 @@ Light is a wave, and it can't show the shape of anything much smaller than its o
 
 ## The idea
 
-**What you see.** Put smoke in a small glass box, light it from the side, and look through a microscope. Each speck of smoke shows as a bright point, and every one of them is trembling and wandering, with no pattern, without ever stopping. Tiny specks in water do the same. Robert Brown described it carefully in 1827, and it still carries his name.
+**What you see.** Put smoke in a small glass box, light it from the side, and look through a microscope. Each speck of smoke shows as a bright point, and every one of them is trembling and wandering, with no pattern, without ever stopping. Tiny specks in water do the same. Robert Brown described it carefully in 1827, using specks from inside grains of pollen, and it still carries his name.
 
 Specks like these are about 1 to 5 micrometers wide. A micrometer (µm) is a thousandth of a millimeter. A hair is about 70 µm thick.
 
@@ -46,7 +46,7 @@ Specks like these are about 1 to 5 micrometers wide. A micrometer (µm) is a tho
 |---|---|---|
 | the specks are alive | use things that never lived: powdered glass, soot, ground-up rock | they jiggle just the same |
 | currents in the air or water carry them | watch two specks side by side: a current would carry neighbors the same way | each goes its own way |
-| the lamp, or a shaking table, stirs them up | keep a sealed sample in the dark on a stone slab, and look again after days, months, a year | it never dies away |
+| the lamp, or a shaking table, stirs them up | seal specks in a drop of liquid, keep it in the dark on a stone slab, and look again after days, months, a year | it never dies away |
 
 Each test is a control, the kind you will use in [The evidence file](../13-the-evidence-file/index.md): change one thing, and see whether the jiggle changes with it.
 

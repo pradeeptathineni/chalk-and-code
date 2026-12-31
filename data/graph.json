@@ -1399,6 +1399,57 @@
       "href": "tracks/invisible-world/10-radioactivity/03-living-with-radiation"
     },
     {
+      "id": "invisible-world.radioactivity.the-cloud-chamber",
+      "type": "lesson",
+      "label": "The cloud chamber: the trail a single particle leaves",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "radioactivity",
+      "summary": "Explain how a cloud chamber makes the path of one charged particle visible, and tell alpha, beta, and particles from space apart by their tracks.",
+      "href": "tracks/invisible-world/10-radioactivity/04-the-cloud-chamber"
+    },
+    {
+      "id": "sim.cloud-chamber",
+      "type": "sim",
+      "label": "cloud-chamber",
+      "href": "sims/cloud-chamber/index.html"
+    },
+    {
+      "id": "invisible-world.radioactivity.the-geiger-counter",
+      "type": "lesson",
+      "label": "The Geiger counter: counting what you can't see",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "radioactivity",
+      "summary": "Use a count, a background count, distance, and shields to say how much radiation a source gives and of which kind, and say how far to trust a count.",
+      "href": "tracks/invisible-world/10-radioactivity/05-the-geiger-counter"
+    },
+    {
+      "id": "sim.geiger-counter",
+      "type": "sim",
+      "label": "geiger-counter",
+      "href": "sims/geiger-counter/index.html"
+    },
+    {
+      "id": "invisible-world.radioactivity.splitting-and-joining-atoms",
+      "type": "lesson",
+      "label": "Splitting and joining atoms: chain reactions and the Sun",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "radioactivity",
+      "summary": "Explain how splitting a heavy nucleus can set off a chain reaction, what decides whether it dies, holds, or runs away, and how joining light nuclei powers the Sun.",
+      "href": "tracks/invisible-world/10-radioactivity/06-splitting-and-joining-atoms"
+    },
+    {
+      "id": "sim.chain-reaction",
+      "type": "sim",
+      "label": "chain-reaction",
+      "href": "sims/chain-reaction/index.html"
+    },
+    {
       "id": "unit.invisible-world.lenses",
       "type": "unit",
       "label": "lenses"
@@ -5510,6 +5561,51 @@
     {
       "source": "invisible-world.radioactivity.living-with-radiation",
       "target": "sim.half-life",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.radioactivity.the-cloud-chamber",
+      "target": "unit.invisible-world.radioactivity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.radioactivity.unstable-atoms",
+      "target": "invisible-world.radioactivity.the-cloud-chamber",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.radioactivity.the-cloud-chamber",
+      "target": "sim.cloud-chamber",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.radioactivity.the-geiger-counter",
+      "target": "unit.invisible-world.radioactivity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.radioactivity.living-with-radiation",
+      "target": "invisible-world.radioactivity.the-geiger-counter",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.radioactivity.the-geiger-counter",
+      "target": "sim.geiger-counter",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.radioactivity.splitting-and-joining-atoms",
+      "target": "unit.invisible-world.radioactivity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.radioactivity.half-life",
+      "target": "invisible-world.radioactivity.splitting-and-joining-atoms",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.radioactivity.splitting-and-joining-atoms",
+      "target": "sim.chain-reaction",
       "type": "uses-sim"
     },
     {
