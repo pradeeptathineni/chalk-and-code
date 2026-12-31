@@ -89,7 +89,7 @@ Try this:
 2. Press **Next note** twice to reach note 3. Press its tallest bar. It's nonsense, so press **Slide right** or **Slide left** until the tall bars of the two charts line up and the note reads. Which letter was the most common one really?
 3. Go on to the long-key note, after note 6. It's note 6 again, locked so that every letter gets its own shift. Look at the top chart. Slide all the way round. What do you find?
 4. Press **Swapped letters**. In note 1, find the three-letter word that appears 4 times. Press each of its letters and place T, H, and E.
-5. Finish the note. Use the one-letter words and the doubles. Press **Check my letters** when you're unsure, and **Give me a letter** only when you're stuck.
+5. Finish the note. Use the one-letter words and the doubles. Press "Check my letters" when you're unsure, and "Give me a letter" only when you're stuck.
 
 ## Worked example
 

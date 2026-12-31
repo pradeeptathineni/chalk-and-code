@@ -86,9 +86,9 @@ Open the sim: [Page trip](../../../sims/page-trip/index.html)
 Try this:
 1. Press **Next step** until you reach step 3 and read the three packets. Then press **Switch https on**. What changed on the packets, and what didn't?
 2. Go on to step 6. Which step would notice if someone changed a packet on the way?
-3. Press **Who can see what** and do the three jobs. Use **Check** after each, then **Next job**. After the second job, find who learned the site's name when the cafe stopped knowing it.
+3. Press **Who can see what** and do the three jobs. Use "Check" after each, then "Next job". After the second job, find who learned the site's name when the cafe stopped knowing it.
 4. Press **Spare routes**. The packets take 5 hops. Switch off the routers on that path one at a time and watch the packets find another way. Which is the longest route you can force, in hops?
-5. Find two routers that stop the page when both are off. Then press **All back on** and switch off only the Wi-Fi box. Why is one box enough here?
+5. Find two routers that stop the page when both are off. Then press "All back on" and switch off only the Wi-Fi box. Why is one box enough here?
 
 ## Worked example
 
