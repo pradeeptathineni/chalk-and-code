@@ -6,7 +6,7 @@
 //        and use it to predict how long the route takes. Then walk it and see how close the prediction was.
 //
 // All the arithmetic is in model.js; this file draws the plot and listens to the controls.
-// Open with ?mode=price or ?mode=test to start on another step, and ?seed=7 to repeat the same walkers.
+// Open with ?step=price or ?step=test to start on another step (one park is kept for all three, so the step is not a mode), and ?seed=7 to repeat the same walkers.
 
 const M = ParkModel;
 const query = new URLSearchParams(location.search);
@@ -19,7 +19,7 @@ const HINTS = {
 const SCALES = [1, 2, 5];
 
 const state = {
-  mode: MODES[query.get("mode")] ? query.get("mode") : "plan",
+  mode: MODES[query.get("step") ?? query.get("mode")] ? (query.get("step") ?? query.get("mode")) : "plan",
   scale: 2,
   fenced: false,
   budget: 40000,

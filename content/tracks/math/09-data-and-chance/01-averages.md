@@ -7,7 +7,7 @@ tags: [math, data, statistics]
 track: math
 unit: data-and-chance
 prerequisites: []
-sims: []
+sims: [level-the-cups]
 sources:
   - { title: "Illustrative Mathematics, Grade 6 Unit 8: Data Sets and Distributions", url: "https://im.kendallhunt.com/MS/teachers/1/8/index.html", license: "CC-BY-4.0", use: reference }
   - { title: "OpenStax Prealgebra 2e, 5.5 Averages and Probability", url: "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -44,9 +44,21 @@ For the stickers (2, 3, 3, 4, 18): mean 6, median 3, mode 3, range 16. The media
 
 ## Play with it
 
-Make five towers of cubes or coins with 2, 3, 3, 4 and 8. Move pieces from tall towers to short ones until all are level. The level height is the **mean**.
+[![Level the cups simulation](../../../sims/level-the-cups/preview.png)](../../../sims/level-the-cups/index.html)
 
-Now rebuild the five towers, line them up from shortest to tallest and point at the middle one. That height is the **median**. Add more pieces to the tallest tower and watch which of the two changes.
+Open the sim: [Level the cups](../../../sims/level-the-cups/index.html)
+
+Try this:
+1. The cups hold 2, 3, 3, 4 and 8. Set **My guess for the level**, then press **Open the pipes**.
+2. Press **Close the pipes** and tick **Line up by size**. Which cup is in the middle, and is it the same as the level?
+3. Choose cup 5 with **Cup** and raise **Water in it** to 12. Which moved, the mean or the median?
+4. Press **Add a cup**, give it no water, and predict the new level before you open the pipes.
+
+Then do it by hand.
+
+Make five towers of cubes or coins with 2, 3, 3, 4 and 8. Move pieces from tall towers to short ones until all are level. The level height is the mean.
+
+Now rebuild the five towers, line them up from shortest to tallest and point at the middle one. That height is the median. Add more pieces to the tallest tower and watch which of the two changes.
 
 At home: count the letters in the names of people you know, then find all four numbers.
 

@@ -2079,6 +2079,12 @@
       "href": "sims/number-line-walk/index.html"
     },
     {
+      "id": "sim.thermometers",
+      "type": "sim",
+      "label": "thermometers",
+      "href": "sims/thermometers/index.html"
+    },
+    {
       "id": "math.negative-numbers.adding-negatives",
       "type": "lesson",
       "label": "Adding negative numbers",
@@ -2170,6 +2176,12 @@
       "unit": "expressions-and-equations",
       "summary": "Write an expression with a variable, find its value and collect like terms.",
       "href": "tracks/math/06-expressions-and-equations/01-letters-for-numbers"
+    },
+    {
+      "id": "sim.expression-tiles",
+      "type": "sim",
+      "label": "expression-tiles",
+      "href": "sims/expression-tiles/index.html"
     },
     {
       "id": "math.expressions-and-equations.keeping-the-balance",
@@ -2456,6 +2468,12 @@
       "href": "tracks/math/09-data-and-chance/01-averages"
     },
     {
+      "id": "sim.level-the-cups",
+      "type": "sim",
+      "label": "level-the-cups",
+      "href": "sims/level-the-cups/index.html"
+    },
+    {
       "id": "math.data-and-chance.charts",
       "type": "lesson",
       "label": "Charts that tell the truth",
@@ -2465,6 +2483,12 @@
       "unit": "data-and-chance",
       "summary": "Choose, read and question bar charts, dot plots and line graphs.",
       "href": "tracks/math/09-data-and-chance/02-charts"
+    },
+    {
+      "id": "sim.spread",
+      "type": "sim",
+      "label": "spread",
+      "href": "sims/spread/index.html"
     },
     {
       "id": "math.data-and-chance.chance",
@@ -2493,12 +2517,6 @@
       "unit": "data-and-chance",
       "summary": "Describe how spread out a set of numbers is, draw it as a box plot, and spot a value that doesn't belong.",
       "href": "tracks/math/09-data-and-chance/04-median-spread-and-box-plots"
-    },
-    {
-      "id": "sim.spread",
-      "type": "sim",
-      "label": "spread",
-      "href": "sims/spread/index.html"
     },
     {
       "id": "math.data-and-chance.scatter-plots-and-lines-of-fit",
@@ -5800,6 +5818,11 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.negative-numbers.below-zero",
+      "target": "sim.thermometers",
+      "type": "uses-sim"
+    },
+    {
       "source": "math.negative-numbers.adding-negatives",
       "target": "unit.math.negative-numbers",
       "type": "part-of"
@@ -5898,6 +5921,11 @@
       "source": "math.expressions-and-equations.letters-for-numbers",
       "target": "unit.math.expressions-and-equations",
       "type": "part-of"
+    },
+    {
+      "source": "math.expressions-and-equations.letters-for-numbers",
+      "target": "sim.expression-tiles",
+      "type": "uses-sim"
     },
     {
       "source": "math.expressions-and-equations.keeping-the-balance",
@@ -6225,6 +6253,11 @@
       "type": "part-of"
     },
     {
+      "source": "math.data-and-chance.averages",
+      "target": "sim.level-the-cups",
+      "type": "uses-sim"
+    },
+    {
       "source": "math.data-and-chance.charts",
       "target": "unit.math.data-and-chance",
       "type": "part-of"
@@ -6233,6 +6266,11 @@
       "source": "math.data-and-chance.averages",
       "target": "math.data-and-chance.charts",
       "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.charts",
+      "target": "sim.spread",
+      "type": "uses-sim"
     },
     {
       "source": "math.data-and-chance.chance",
