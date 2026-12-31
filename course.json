@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:24dac6c1f08eefb304e1b0ea63b78474f1a2acb60b1a7408a5ead86749345506",
+  "version": "sha256:65c329bef658b2c435c53f634f2be7e2e3ec58664071d3af75a1a089d75fdc8c",
   "units": [
     {
       "id": "math.number-sense",
@@ -430,7 +430,8 @@
       "lessons": [
         "invisible-world.pushes-without-touching.forces-at-a-distance",
         "invisible-world.pushes-without-touching.magnets",
-        "invisible-world.pushes-without-touching.static-electricity"
+        "invisible-world.pushes-without-touching.static-electricity",
+        "invisible-world.pushes-without-touching.how-hard-do-charges-push"
       ]
     },
     {

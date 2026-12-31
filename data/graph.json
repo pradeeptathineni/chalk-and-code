@@ -747,6 +747,23 @@
       "href": "tracks/invisible-world/01-pushes-without-touching/03-static-electricity"
     },
     {
+      "id": "invisible-world.pushes-without-touching.how-hard-do-charges-push",
+      "type": "lesson",
+      "label": "How hard do charges push?",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "pushes-without-touching",
+      "summary": "Find the rule for the push between two charges: it grows with each charge and falls fast with distance. Then meet the same rule again in gravity.",
+      "href": "tracks/invisible-world/01-pushes-without-touching/04-how-hard-do-charges-push"
+    },
+    {
+      "id": "sim.inverse-square",
+      "type": "sim",
+      "label": "inverse-square",
+      "href": "sims/inverse-square/index.html"
+    },
+    {
       "id": "unit.invisible-world.magnets-and-electricity",
       "type": "unit",
       "label": "magnets-and-electricity"
@@ -4323,6 +4340,21 @@
     {
       "source": "invisible-world.pushes-without-touching.static-electricity",
       "target": "sim.field-lines",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.pushes-without-touching.how-hard-do-charges-push",
+      "target": "unit.invisible-world.pushes-without-touching",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.pushes-without-touching.static-electricity",
+      "target": "invisible-world.pushes-without-touching.how-hard-do-charges-push",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.pushes-without-touching.how-hard-do-charges-push",
+      "target": "sim.inverse-square",
       "type": "uses-sim"
     },
     {

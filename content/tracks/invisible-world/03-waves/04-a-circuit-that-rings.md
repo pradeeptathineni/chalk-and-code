@@ -59,7 +59,7 @@ With henries and farads, the answer is in hertz. You don't need to memorize it. 
 
 | Capacitor (or coil) made | Frequency becomes |
 |---|---|
-| 1 time as big | 1 times: no change |
+| the same size | the same |
 | 4 times as big | 1/2 |
 | 9 times as big | 1/3 |
 

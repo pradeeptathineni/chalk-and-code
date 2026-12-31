@@ -100,8 +100,9 @@
 
   function say(setup) {
     if (!setup.diode) return "No diode. The swings go up as much as they go down, so they average to nothing, and the earpiece is silent.";
-    if (size(setup.volts, 1.5) <= KNEES[setup.diode]) return setup.volts * (1 + DEPTH) <= KNEES[setup.diode]
-      ? "The signal never clears this diode's step, so nothing gets through at all."
+    // Only when the quiet parts fall clearly below the step: at the step itself the cut is too small to matter
+    if (size(setup.volts, 1.5) < 0.75 * KNEES[setup.diode]) return setup.volts * (1 + DEPTH) <= KNEES[setup.diode]
+      ? "The signal never clears this diode's step, so almost nothing gets through."
       : "The quiet parts of the signal don't clear this diode's step, so the bottom of the message is cut off.";
     if (setup.smooth < 0.06) return "The capacitor empties between one swing and the next, so the line is all bumps. Smooth it more.";
     if (setup.smooth > 1) return "The capacitor empties too slowly to follow the message down. Smooth it less.";
