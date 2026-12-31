@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:5c0638edf02442de3bd7b0600778ea00374d7619ce8ddd9ef9df2658673a48e2",
+  "version": "sha256:7ebf6a9b4bfd33bae527a49d7cb8d1bf8b60aee81e0d5adc1d24ca3b64dd0fb1",
   "units": [
     {
       "id": "math.number-sense",
@@ -386,7 +386,10 @@
       "lessons": [
         "logic-and-circuits.logic-gates.and-or-not",
         "logic-and-circuits.logic-gates.more-inputs",
-        "logic-and-circuits.logic-gates.nand-nor-xor"
+        "logic-and-circuits.logic-gates.nand-nor-xor",
+        "logic-and-circuits.logic-gates.a-circuit-from-any-table",
+        "logic-and-circuits.logic-gates.the-rules-of-logic",
+        "logic-and-circuits.logic-gates.the-map-that-shrinks-circuits"
       ]
     },
     {

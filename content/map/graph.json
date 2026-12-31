@@ -2212,6 +2212,45 @@
       "href": "tracks/logic-and-circuits/02-logic-gates/03-nand-nor-xor"
     },
     {
+      "id": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
+      "type": "lesson",
+      "label": "A circuit from any table",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "logic-and-circuits",
+      "unit": "logic-gates",
+      "summary": "Take any truth table at all and build a circuit that matches it, with one AND gate for each row that is 1 and one OR gate to join them.",
+      "href": "tracks/logic-and-circuits/02-logic-gates/04-a-circuit-from-any-table"
+    },
+    {
+      "id": "sim.logic-map",
+      "type": "sim",
+      "label": "logic-map",
+      "href": "sims/logic-map/index.html"
+    },
+    {
+      "id": "logic-and-circuits.logic-gates.the-rules-of-logic",
+      "type": "lesson",
+      "label": "The rules of logic",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "logic-and-circuits",
+      "unit": "logic-gates",
+      "summary": "Prove that two circuits are the same by testing every row, use De Morgan's rules to move a NOT, and trade one circuit for a smaller one.",
+      "href": "tracks/logic-and-circuits/02-logic-gates/05-the-rules-of-logic"
+    },
+    {
+      "id": "logic-and-circuits.logic-gates.the-map-that-shrinks-circuits",
+      "type": "lesson",
+      "label": "The map that shrinks circuits",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "logic-gates",
+      "summary": "Lay a truth table out as a map, circle blocks of 1s, and read off a circuit with far fewer gates.",
+      "href": "tracks/logic-and-circuits/02-logic-gates/06-the-map-that-shrinks-circuits"
+    },
+    {
       "id": "unit.logic-and-circuits.building-in-logisim",
       "type": "unit",
       "label": "building-in-logisim"
@@ -7662,6 +7701,51 @@
     {
       "source": "logic-and-circuits.logic-gates.nand-nor-xor",
       "target": "sim.truth-table-explorer",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
+      "target": "unit.logic-and-circuits.logic-gates",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.nand-nor-xor",
+      "target": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
+      "target": "sim.logic-map",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.the-rules-of-logic",
+      "target": "unit.logic-and-circuits.logic-gates",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
+      "target": "logic-and-circuits.logic-gates.the-rules-of-logic",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.the-rules-of-logic",
+      "target": "sim.logic-map",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.the-map-that-shrinks-circuits",
+      "target": "unit.logic-and-circuits.logic-gates",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.the-rules-of-logic",
+      "target": "logic-and-circuits.logic-gates.the-map-that-shrinks-circuits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.the-map-that-shrinks-circuits",
+      "target": "sim.logic-map",
       "type": "uses-sim"
     },
     {

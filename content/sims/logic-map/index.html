@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Logic map: from a truth table to a circuit, and a smaller one</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+  </head>
+  <body>
+    <main class="sim">
+      <h1 id="title">Logic map</h1>
+      <p class="hint" id="hint"></p>
+      <div class="buttons" id="views"></div>
+      <div class="buttons" id="starts" role="group" aria-label="Tables to start from"></div>
+      <div class="stage" id="stage" tabindex="0" role="application" aria-label="The drawing. Arrow keys move, Space picks."></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+      <div class="buttons" id="inputs" role="group" aria-label="Inputs"></div>
+      <div class="buttons" id="buttons"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="rules.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

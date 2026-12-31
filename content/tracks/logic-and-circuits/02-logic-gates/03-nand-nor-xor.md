@@ -163,7 +163,9 @@ XOR gives 1 when an odd number of inputs are 1. In order, Q is 0, 1, 1, 0, 1, 0,
 
 ## Where this goes next
 
-Start with [Your first circuit](../03-building-in-logisim/01-your-first-circuit.md), where you place a gate in Logisim-evolution and test it.
+Next is [A circuit from any table](./04-a-circuit-from-any-table.md): so far you have read circuits, and there you start designing them.
+
+To build on screen, go to [Your first circuit](../03-building-in-logisim/01-your-first-circuit.md), where you place a gate in Logisim-evolution and test it.
 
 To try the NAND trick now, open [CircuitVerse](https://circuitverse.org). Place one NAND gate, join its two inputs to one input switch, and connect an output light. Flip the switch and check that it acts as NOT.
 
