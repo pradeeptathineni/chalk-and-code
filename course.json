@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:86e11aee1b173a18e0a59fc2d67b61c5292219e7bdb9f2f9911dad24baa99b70",
+  "version": "sha256:090a0e3945fcc175e97587001a2525292694d95ac6dd84b4e867a76ea24aa3f0",
   "units": [
     {
       "id": "math.number-sense",
@@ -765,6 +765,22 @@
         "security.underneath.public-keys",
         "security.underneath.hashing",
         "security.underneath.certificates"
+      ]
+    },
+    {
+      "id": "security.when-something-goes-wrong",
+      "title": "When something goes wrong (Security)",
+      "lessons": [
+        "security.when-something-goes-wrong.the-first-hour"
+      ]
+    },
+    {
+      "id": "security.your-safety-plan",
+      "title": "Your safety plan (Security)",
+      "lessons": [
+        "security.your-safety-plan.what-to-protect",
+        "security.your-safety-plan.write-your-plan",
+        "security.your-safety-plan.run-the-drill"
       ]
     },
     {

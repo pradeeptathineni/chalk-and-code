@@ -4243,6 +4243,66 @@
       "href": "tracks/security/06-underneath/04-certificates"
     },
     {
+      "id": "unit.security.when-something-goes-wrong",
+      "type": "unit",
+      "label": "when-something-goes-wrong"
+    },
+    {
+      "id": "security.when-something-goes-wrong.the-first-hour",
+      "type": "lesson",
+      "label": "The first hour",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "when-something-goes-wrong",
+      "summary": "When an account is taken or a scam has worked, do the few things that matter in the right order, starting with the door you choose yourself.",
+      "href": "tracks/security/07-when-something-goes-wrong/01-the-first-hour"
+    },
+    {
+      "id": "sim.safety-plan",
+      "type": "sim",
+      "label": "safety-plan",
+      "href": "sims/safety-plan/index.html"
+    },
+    {
+      "id": "unit.security.your-safety-plan",
+      "type": "unit",
+      "label": "your-safety-plan"
+    },
+    {
+      "id": "security.your-safety-plan.what-to-protect",
+      "type": "lesson",
+      "label": "What to protect, and from whom",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "your-safety-plan",
+      "summary": "List what your home or team has, say what losing each thing would cost, and see which accounts fall when one is taken.",
+      "href": "tracks/security/08-your-safety-plan/01-what-to-protect"
+    },
+    {
+      "id": "security.your-safety-plan.write-your-plan",
+      "type": "lesson",
+      "label": "Write your plan",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "security",
+      "unit": "your-safety-plan",
+      "summary": "Choose a protection for each thing, name who looks after it, set house rules, and close the weakest gap first.",
+      "href": "tracks/security/08-your-safety-plan/02-write-your-plan"
+    },
+    {
+      "id": "security.your-safety-plan.run-the-drill",
+      "type": "lesson",
+      "label": "Run the drill",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "security",
+      "unit": "your-safety-plan",
+      "summary": "Test your plan against six bad days, read what held and what didn't, fix the plan, and run it again.",
+      "href": "tracks/security/08-your-safety-plan/03-run-the-drill"
+    },
+    {
       "id": "track.study-skills",
       "type": "track",
       "label": "study-skills"
@@ -9059,6 +9119,96 @@
       "source": "security.underneath.hashing",
       "target": "security.underneath.certificates",
       "type": "prerequisite"
+    },
+    {
+      "source": "unit.security.when-something-goes-wrong",
+      "target": "track.security",
+      "type": "part-of"
+    },
+    {
+      "source": "security.when-something-goes-wrong.the-first-hour",
+      "target": "unit.security.when-something-goes-wrong",
+      "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.phishing",
+      "target": "security.when-something-goes-wrong.the-first-hour",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.accounts-and-passwords.two-factor",
+      "target": "security.when-something-goes-wrong.the-first-hour",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.when-something-goes-wrong.the-first-hour",
+      "target": "sim.safety-plan",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.security.your-safety-plan",
+      "target": "track.security",
+      "type": "part-of"
+    },
+    {
+      "source": "security.your-safety-plan.what-to-protect",
+      "target": "unit.security.your-safety-plan",
+      "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.guessing-and-reuse",
+      "target": "security.your-safety-plan.what-to-protect",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.accounts-and-passwords.two-factor",
+      "target": "security.your-safety-plan.what-to-protect",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.your-safety-plan.what-to-protect",
+      "target": "sim.safety-plan",
+      "type": "uses-sim"
+    },
+    {
+      "source": "security.your-safety-plan.write-your-plan",
+      "target": "unit.security.your-safety-plan",
+      "type": "part-of"
+    },
+    {
+      "source": "security.your-safety-plan.what-to-protect",
+      "target": "security.your-safety-plan.write-your-plan",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.families-and-classrooms.household-plan",
+      "target": "security.your-safety-plan.write-your-plan",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.your-safety-plan.write-your-plan",
+      "target": "sim.safety-plan",
+      "type": "uses-sim"
+    },
+    {
+      "source": "security.your-safety-plan.run-the-drill",
+      "target": "unit.security.your-safety-plan",
+      "type": "part-of"
+    },
+    {
+      "source": "security.your-safety-plan.write-your-plan",
+      "target": "security.your-safety-plan.run-the-drill",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.when-something-goes-wrong.the-first-hour",
+      "target": "security.your-safety-plan.run-the-drill",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.your-safety-plan.run-the-drill",
+      "target": "sim.safety-plan",
+      "type": "uses-sim"
     },
     {
       "source": "unit.study-skills.learning-that-sticks",
