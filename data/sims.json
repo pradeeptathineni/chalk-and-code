@@ -1,6 +1,7 @@
 {
   "_note": "Frame height in pixels for each embedded sim, by folder name. 'map' is the topic map. Read by the SimEmbed transformer and tools/build-indexes.mjs.",
   "heights": {
+    "abacus": 820,
     "adder-lab": 760,
     "air-pressure": 860,
     "balance-scale": 680,

@@ -1481,6 +1481,23 @@
       "href": "tracks/math/01-number-sense/04-multiplication-as-area"
     },
     {
+      "id": "math.number-sense.the-abacus",
+      "type": "lesson",
+      "label": "The abacus",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "number-sense",
+      "summary": "Show numbers on an abacus and add with it, trading beads the way written sums carry.",
+      "href": "tracks/math/01-number-sense/05-the-abacus"
+    },
+    {
+      "id": "sim.abacus",
+      "type": "sim",
+      "label": "abacus",
+      "href": "sims/abacus/index.html"
+    },
+    {
       "id": "unit.math.fractions",
       "type": "unit",
       "label": "fractions"
@@ -1536,6 +1553,17 @@
       "href": "tracks/math/02-fractions/04-multiplying-fractions"
     },
     {
+      "id": "math.fractions.dividing-fractions",
+      "type": "lesson",
+      "label": "Dividing fractions",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "fractions",
+      "summary": "Divide by a fraction by asking how many fit, and see why flipping and multiplying works.",
+      "href": "tracks/math/02-fractions/05-dividing-fractions"
+    },
+    {
       "id": "unit.math.decimals-and-percents",
       "type": "unit",
       "label": "decimals-and-percents"
@@ -1580,6 +1608,17 @@
       "href": "tracks/math/03-decimals-and-percents/03-discounts-and-tips"
     },
     {
+      "id": "math.decimals-and-percents.multiplying-and-dividing-decimals",
+      "type": "lesson",
+      "label": "Multiplying and dividing decimals",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "decimals-and-percents",
+      "summary": "Multiply and divide decimals by working in whole numbers and placing the point with an estimate.",
+      "href": "tracks/math/03-decimals-and-percents/04-multiplying-and-dividing-decimals"
+    },
+    {
       "id": "unit.math.negative-numbers",
       "type": "unit",
       "label": "negative-numbers"
@@ -1622,6 +1661,17 @@
       "unit": "negative-numbers",
       "summary": "Subtract integers by adding the opposite, and explain why it works.",
       "href": "tracks/math/04-negative-numbers/03-subtracting-negatives"
+    },
+    {
+      "id": "math.negative-numbers.multiplying-and-dividing-negatives",
+      "type": "lesson",
+      "label": "Multiplying and dividing negatives",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "negative-numbers",
+      "summary": "Work out the sign of a product or quotient, and see why two negatives make a positive.",
+      "href": "tracks/math/04-negative-numbers/04-multiplying-and-dividing-negatives"
     },
     {
       "id": "unit.math.ratios-and-rates",
@@ -1710,6 +1760,17 @@
       "unit": "expressions-and-equations",
       "summary": "Solve two-step equations and equations with x on both sides.",
       "href": "tracks/math/06-expressions-and-equations/03-solving-for-x"
+    },
+    {
+      "id": "math.expressions-and-equations.inequalities",
+      "type": "lesson",
+      "label": "Inequalities",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "expressions-and-equations",
+      "summary": "Write, solve, and draw statements like 'at most' and 'more than', where the answer is a whole range.",
+      "href": "tracks/math/06-expressions-and-equations/04-inequalities"
     },
     {
       "id": "unit.math.geometry",
@@ -4542,6 +4603,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.number-sense.the-abacus",
+      "target": "unit.math.number-sense",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.place-value",
+      "target": "math.number-sense.the-abacus",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.the-abacus",
+      "target": "sim.abacus",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.math.fractions",
       "target": "track.math",
       "type": "part-of"
@@ -4612,6 +4688,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.fractions.dividing-fractions",
+      "target": "unit.math.fractions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.fractions.multiplying-fractions",
+      "target": "math.fractions.dividing-fractions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.what-division-means",
+      "target": "math.fractions.dividing-fractions",
+      "type": "prerequisite"
+    },
+    {
       "source": "unit.math.decimals-and-percents",
       "target": "track.math",
       "type": "part-of"
@@ -4672,6 +4763,26 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.decimals-and-percents.multiplying-and-dividing-decimals",
+      "target": "unit.math.decimals-and-percents",
+      "type": "part-of"
+    },
+    {
+      "source": "math.decimals-and-percents.tenths-and-hundredths",
+      "target": "math.decimals-and-percents.multiplying-and-dividing-decimals",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.estimating",
+      "target": "math.decimals-and-percents.multiplying-and-dividing-decimals",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.long-division",
+      "target": "math.decimals-and-percents.multiplying-and-dividing-decimals",
+      "type": "prerequisite"
+    },
+    {
       "source": "unit.math.negative-numbers",
       "target": "track.math",
       "type": "part-of"
@@ -4720,6 +4831,21 @@
       "source": "math.negative-numbers.subtracting-negatives",
       "target": "sim.number-line-walk",
       "type": "uses-sim"
+    },
+    {
+      "source": "math.negative-numbers.multiplying-and-dividing-negatives",
+      "target": "unit.math.negative-numbers",
+      "type": "part-of"
+    },
+    {
+      "source": "math.negative-numbers.subtracting-negatives",
+      "target": "math.negative-numbers.multiplying-and-dividing-negatives",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.what-division-means",
+      "target": "math.negative-numbers.multiplying-and-dividing-negatives",
+      "type": "prerequisite"
     },
     {
       "source": "unit.math.ratios-and-rates",
@@ -4805,6 +4931,21 @@
       "source": "math.expressions-and-equations.solving-for-x",
       "target": "sim.balance-scale",
       "type": "uses-sim"
+    },
+    {
+      "source": "math.expressions-and-equations.inequalities",
+      "target": "unit.math.expressions-and-equations",
+      "type": "part-of"
+    },
+    {
+      "source": "math.expressions-and-equations.solving-for-x",
+      "target": "math.expressions-and-equations.inequalities",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.negative-numbers.multiplying-and-dividing-negatives",
+      "target": "math.expressions-and-equations.inequalities",
+      "type": "prerequisite"
     },
     {
       "source": "unit.math.geometry",
