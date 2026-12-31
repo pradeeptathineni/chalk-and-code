@@ -182,7 +182,7 @@ Every dog is a pet. Not every pet is a dog. The loop is the payoff: it calls `sp
 Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=class-kinds)
 
 Try this:
-1. Press **Run**. The class `Ticket` works. A child's ticket and a group ticket are charged the full price for one person, which is wrong.
+1. Press **Run**. The class `Ticket` works. A child's ticket is charged the full price, which is wrong, and a group ticket can't be made at all: the last line stops with a `TypeError`.
 2. In `ChildTicket`, replace `cost` so it gives back half the price.
 3. In `GroupTicket`, write `__init__` with `super()` so the ticket also keeps how many `people`, and replace `cost`. Then press **Check my work**.
 

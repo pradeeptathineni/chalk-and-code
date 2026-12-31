@@ -209,7 +209,7 @@ Tom
 Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=class-many)
 
 Try this:
-1. Read the class `Runner` and the rows of race times under it. A lower time is better.
+1. Read the class `Runner` and the rows of race times at the bottom. A lower time is better. Press **Run**: the list of runners is empty, so asking for the fastest stops with an `IndexError`.
 2. Finish `make_runners` so it gives back one `Runner` for each row.
 3. Finish `fastest` and `names_in_order`. Press **Step** to watch the list fill, then press **Check my work**.
 
