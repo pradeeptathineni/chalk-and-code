@@ -75,7 +75,8 @@ new p5((p) => {
   const words = (text, x, y, color, size = 14, align = p.CENTER) => {
     p.noStroke();
     p.fill(color);
-    p.textSize(narrow ? size * 1.4 : size);
+    // Never smaller than 12 pixels on the screen, however far the drawing is scaled down
+    p.textSize(Math.max(narrow ? size * 1.4 : size, (12 * W) / p.width));
     p.textAlign(align, p.CENTER);
     p.text(text, x, y);
   };
@@ -164,7 +165,7 @@ new p5((p) => {
     bar(1, "Speed now", B.speedUnder(r, gear.drag), 120, `${tidy(B.speedUnder(r, gear.drag), 1)} cm/s`, Chalk.green);
     bar(2, "Most push at the rim", B.stallPush(r), 1.5, `${B.stallPush(r).toFixed(2)} N`, Chalk.blue, gear.drag);
     words(gear.drag > 0 ? `pink line: the drag, ${gear.drag.toFixed(2)} N` : "no drag", left, top + 3 * row + 4, Chalk.pink, 13, p.LEFT);
-    words(`top speed × most push = ${tidy(B.freeSpeed(r) * B.stallPush(r), 1)}, whatever the gears`, left, top + 3 * row + (narrow ? 44 : 34), Chalk.dim, 13, p.LEFT);
+    words(`top speed × most push = ${tidy(B.freeSpeed(r) * B.stallPush(r), 1)}, always`, left, top + 3 * row + (narrow ? 44 : 34), Chalk.dim, 13, p.LEFT);
   }
 
   function stepGears(dt) {
@@ -234,8 +235,8 @@ new p5((p) => {
     p.line(bx - 22, by1 + (by2 - by1) * 0.42, bx + 22, by1 + (by2 - by1) * 0.42);
     p.strokeWeight(6);
     p.line(bx - 12, by2 - (by2 - by1) * 0.42, bx + 12, by2 - (by2 - by1) * 0.42);
-    words(`9 V battery, ${bench.battery}`, bx + 30, (by1 + by2) / 2 - (narrow ? 12 : 9), Chalk.dim, 13, p.LEFT);
-    words(`${B.BATTERIES[bench.battery].volts.toFixed(1)} V at rest`, bx + 30, (by1 + by2) / 2 + (narrow ? 12 : 9), Chalk.dim, 13, p.LEFT);
+    words(`9 V battery, ${bench.battery}`, bx + 30, (by1 + by2) / 2 - (narrow ? 12 : 11), Chalk.dim, 13, p.LEFT);
+    words(`${B.BATTERIES[bench.battery].volts.toFixed(1)} V at rest`, bx + 30, (by1 + by2) / 2 + (narrow ? 12 : 11), Chalk.dim, 13, p.LEFT);
     // switch
     const [sx1, sy] = at(SPOT["1"]);
     const [sx2] = at(SPOT["2"]);
