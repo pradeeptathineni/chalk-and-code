@@ -98,11 +98,11 @@ The lamps are at the top left. Beside them are the two flip-flops and, above the
 
 Try this:
 1. No car is waiting. Press **Tick** three times. Which state is the light in, and which row of the table is marked?
-2. Tick the box **A car waits on the side road**, and do not press Tick yet. What changed beside the flip-flops? Did the lamps change?
+2. Check the box **A car waits on the side road**, and do not press Tick yet. What changed above the flip-flops? Did the lamps change?
 3. Press **Tick** once. What do the flip-flops hold now, and where did that number come from?
-4. Untick the box so the car is gone, and press **Tick** three more times. Does the light finish its round?
+4. Uncheck the box so the car is gone, and press **Tick** three more times. Does the light finish its round?
 5. Press **Back to the start**, then **Run the clock**. Put the car on and take it off at different moments. In which state does the car make a difference?
-6. While the clock runs, watch both sets of lamps. Is one road always red? Which column of the first table told you so?
+6. While the clock runs, watch both sets of lamps. Is one road always red? Go down the rows of the first table and check.
 
 ## Worked example
 

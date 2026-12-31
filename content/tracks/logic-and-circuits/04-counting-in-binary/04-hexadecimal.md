@@ -23,7 +23,7 @@ estimatedMinutes: 30
 
 ## Start here
 
-Here are two bytes. Are they the same?
+A **byte** is eight bits in a row. Here are two bytes. Are they the same?
 
 10110100 and 10110100
 

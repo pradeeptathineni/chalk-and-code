@@ -37,6 +37,7 @@ let at = 0; // the lock's state while the learner tries it
 let presses = ""; // the presses tried since the start
 let stuck = false; // a press met an empty box
 let verdict = ""; // what the last check said
+let failed = null; // the list of presses the last check found wrong, or null
 let good = false; // whether the last check passed
 let showBits = false;
 let focus = [0, 0]; // the keyboard's box: row, column
@@ -80,12 +81,14 @@ function cycle(row, col) {
 }
 function checkTable() {
   const gaps = M.empty(table);
+  failed = null;
   if (gaps) {
     verdict = `Fill in every box first: ${gaps} ${gaps === 1 ? "is" : "are"} empty.`;
     good = false;
   } else {
     const result = M.check(table, key);
     good = result.ok;
+    if (!result.ok) failed = result;
     verdict = result.ok
       ? `Right. All ${result.tried} lists of up to 8 presses come out as they should.`
       : `Press ${M.say(result.presses)}. The lock should be ${result.should ? "open" : "shut"}, and yours is ${result.open ? "open" : "shut"}.`;
@@ -412,6 +415,9 @@ new p5((p) => {
 
   function drawLock() {
     const open = at === 3 && !stuck;
+    // The table is the learner's, so the lock can be open when it should be shut, and shut when it should be open
+    const should = M.shouldBeOpen(presses, key);
+    const wrong = !stuck && open !== should;
     // The lock: a body and a shackle that lifts when it opens
     const [lx, ly] = [62, 78];
     p.noFill();
@@ -425,15 +431,19 @@ new p5((p) => {
     p.rect(lx - 38, ly, 76, 62, 10);
     words(open ? "OPEN" : "SHUT", lx, ly + 32, 19, Chalk.board, p.CENTER);
     words(`The code: ${codeWords(key)}`, 128, 30, 20, Chalk.chalk);
-    words(presses ? `Pressed: ${[...presses].map((c) => (c === "L" ? "L" : "R")).join(" ")}` : "Pressed: nothing yet", 128, 62, 20, Chalk.chalk);
+    words(presses ? `Pressed: ${presses.length > 12 ? "... " : ""}${[...presses.slice(-12)].join(" ")}` : "Pressed: nothing yet", 128, 62, 20, Chalk.chalk);
     words(
-      stuck ? "That press met an empty box. Fill it in." : open ? "The last three presses were the code." : `Now in state ${at}: ${M.lockStates[at]}`,
+      stuck ? "That press met an empty box. Fill it in." : wrong ? (open ? "Open, but that was not the code." : "Shut, but that was the code.") : open ? "The last three presses were the code." : `Now in state ${at}: ${M.lockStates[at]}`,
       128,
       94,
       19,
-      stuck ? Chalk.pink : open ? Chalk.green : Chalk.yellow,
+      stuck || wrong ? Chalk.pink : open ? Chalk.green : Chalk.yellow,
     );
-    if (verdict) words(verdict, 128, 126, 18, good ? Chalk.green : Chalk.pink);
+    // A failed list goes on two short lines, so the words stay clear of the lock on a narrow phone
+    if (verdict && failed) {
+      words(`Check: press ${[...failed.presses].join(" ")}.`, 128, 124, 18, Chalk.pink);
+      words(`It should be ${failed.should ? "open" : "shut"}. Yours is ${failed.open ? "open" : "shut"}.`, 128, 150, 18, Chalk.pink);
+    } else if (verdict) words(verdict, 128, 111, 18, good ? Chalk.green : Chalk.pink, p.LEFT, p.TOP);
 
     // The table: one row for each state, one box for each press
     words("The lock is in", KT.cols[0], KT.top + 14, 18, Chalk.dim);

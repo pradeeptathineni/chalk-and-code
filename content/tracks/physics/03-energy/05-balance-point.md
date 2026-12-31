@@ -56,7 +56,7 @@ Try this:
 1. The plank is 200 cm long and has a mass of 2 kg. Set **Block A mass** and **Block B mass** to 0. The bare plank balances at 100 cm. Move **Pivot stands at** to 60 cm. Which end drops? The readout says 7.8 N m, which is the plank's whole weight, 19.6 N, acting 0.4 m from the pivot.
 2. Put the pivot back at 100 cm. Set block A to 4 kg at 20 cm and block B to 2 kg at 160 cm. The left end drops. Move only the pivot until the plank balances. Where is it?
 3. Press **Show the balance point**. Does the mark sit where your pivot is? Read the two turning effects.
-4. Take block B off (0 kg) and set block A to 6 kg at 60 cm. Work out the balance point on paper first, then check.
+4. Press the button again to hide the balance point. Take block B off (0 kg) and set block A to 6 kg at 60 cm. Work out the balance point on paper first, then check.
 5. Set block A to 2 kg at 0 cm and block B to 6 kg at 200 cm. Predict, then check.
 
 At home, cut an odd shape from stiff card. Pin it loosely near one edge so it swings freely, and hang a string with a washer on it from the same pin. Draw along the string. Do it again from another spot on the edge. The center of mass is where the lines cross: try balancing the shape there on a pencil's flat end. It works because a hanging object always settles with its center of mass straight under the pin.

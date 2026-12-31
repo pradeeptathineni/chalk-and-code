@@ -30,7 +30,7 @@ Those three habits are the three terms of the most widely used control rule in e
 
 ## The common wrong idea
 
-"If the robot is not on target, the gain is too small. Turn it up." It feels right because raising the gain did shrink the error in the last two lessons. But some errors never reach zero at any gain, and on a heavy robot a big gain brings swinging. A bigger number on the one term you have is not the cure for either. Each problem has its own term.
+"If the robot is not on target, the gain is too small. Turn it up." It feels right because raising the gain did shrink the error in the last two lessons. But some errors never reach zero at any gain, and a heavy robot goes on swinging however big the gain is. A bigger number on the one term you have is not the cure for either. Each problem has its own term.
 
 ## The idea
 
@@ -59,7 +59,7 @@ turn = P * error + I * total + D * change
 last = error
 ```
 
-When the error is shrinking fast, `change` is negative, and the D term takes some turn away early. It works as a brake. D stands for derivative, the word for a rate of change. D does nothing about a steady error, because a steady error is not changing. And too much D makes the robot sluggish, and on a real robot it magnifies sensor noise.
+When the error is shrinking fast, `change` is negative, and the D term takes some turn away early. It works as a brake. D stands for derivative, the word for a rate of change. D does nothing about a steady error, because a steady error is not changing. Too much D makes the robot sluggish. On a real robot it also magnifies sensor noise. You will not see that here, because the simulation's sensor has no noise.
 
 All three together are called a **PID controller**.
 
@@ -76,7 +76,7 @@ Try this:
 2. Set **Gain P** to 40 and run. The gap shrinks. Does it close? Set it back to 20.
 3. Set **Gain I** to 10 and run. What happened to the off-center distance? What happened to the swings?
 4. Set **Gain D** to 4 and run. Look at the swings and the biggest error now.
-5. Set **Gain I** to 30 and run. That is too much of a good thing.
+5. Set **Gain D** back to 0 and **Gain I** to 30, and run. That is too much of a good thing. Now set **Gain D** to 4 again. Does it save the robot? Count the swings.
 
 ## Worked example
 
@@ -91,7 +91,7 @@ One pass of the loop, by hand. The gains are P 20, I 10 and D 4. Right now the e
 
 The D term is negative because the error is already shrinking. It holds the turn back, so the robot does not overshoot.
 
-Now the whole track, with the heavy robot and the weak motor. Each row changes one thing.
+Now the whole track, with the heavy robot and the weak motor. Each row differs from an earlier one in one gain.
 
 | P | I | D | Result | Off-center before the first bend | Swings | Biggest error |
 |---|---|---|---|---|---|---|
@@ -106,14 +106,14 @@ Read it row by row.
 
 1. P alone leaves the robot riding to one side. The first row reads 1.08 cm and not 1.25 because the robot is still swinging gently when the straight ends.
 2. Doubling P roughly halves the gap. It would take an endless gain to close it.
-3. I closes most of the gap in the time the straight allows, and it would close the rest on a longer one. It also doubles the swings, from 6 to 12: the memory makes the robot overshoot.
+3. I shrinks the gap to 0.26 cm, and now it is on the other side of the line: the robot is still swinging across. On a longer straight the swings would die out and the gap would close. But I doubles the swings, from 6 to 12, because the memory makes the robot overshoot.
 4. D calms the swings to 4 and brings the biggest error down from 4.7 to 3.8 cm. This row is the tuned robot.
 5. Take I away and keep D, and the robot is calm and 1.25 cm off the line. D cannot see a steady error.
-6. Three times the I, and the total builds so fast that the robot swings off the track on the first bend.
+6. Three times the I, and the total builds so fast that the robot swings wider each time and leaves the track on the first bend. A D of 4 would keep it on, but with 10 swings.
 
 More D is not better either. With P 20 and I 10, the biggest error is 3.7 cm at a D of 6 and climbs back to 4.3 cm at a D of 8.
 
-**A tuning order that works.** Set I and D to zero. Raise P until the robot follows the line with a little swinging. Raise D until the swinging calms. Add I last, and only if the robot rides to one side, starting small. Change one gain at a time and keep the chart from each run.
+**A tuning order that works.** Set I and D to zero. Raise P until the robot follows the line with a little swinging. Raise D until the swinging calms. Add I last, and only if the robot rides to one side, starting small. Change one gain at a time and note the readouts from each run. In the table that is the first row, then the fifth, then the fourth.
 
 With P 40, I 20 and D 4, this heavy robot with its weak motor holds the line at 30 cm a second and finishes in 12.5 seconds. With P 20 alone at that speed it is lost in the hairpin.
 

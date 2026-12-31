@@ -8,7 +8,7 @@
 const W = 540;
 const HEIGHTS = { tank: 500, light: 468 };
 // Tank view: the wall with its openings, the water, and the far side where brightness is drawn. 8 pixels to a centimeter.
-const TK = { wall: 44, right: 452, mid: 250, scale: 8, cell: 6, strip: 458, graph: 484 };
+const TK = { wall: 44, right: 452, mid: 250, scale: 8, cell: 2, strip: 458, graph: 484 };
 // Light view: the screen seen face on, 20 pixels to a millimeter, with 0 in the middle
 const LV = { left: 30, right: 510, mid: 270, top: 234, tall: 96, scale: 20 };
 
@@ -201,20 +201,32 @@ new p5((p) => {
     new ResizeObserver(fit).observe(stage);
   };
 
+  // The water is painted into a small picture of its own, one dot for each 2 by 2 square, then drawn in one go.
+  // The dots have to be much smaller than the shortest wave (8 pixels), or the picture shows waves that aren't there.
+  const pond = document.createElement("canvas");
+  pond.width = (TK.right - TK.wall - 2) / TK.cell;
+  pond.height = (HEIGHTS.tank - 20) / TK.cell;
+  const pondPen = pond.getContext("2d");
+  const pondDots = pondPen.createImageData(pond.width, pond.height);
+
   function drawTank() {
     const [gap, wave] = [sliders.gap.value(), sliders.wave.value()];
+    // Crests in blue, troughs left as the board
     const blue = p.color(Chalk.blue);
-    // The water, one small square at a time: crests in blue, troughs left as the board
-    p.noStroke();
-    for (let px = TK.wall + 2; px < TK.right; px += TK.cell) {
-      for (let py = 10; py < HEIGHTS.tank - 10; py += TK.cell) {
-        const [x, y] = [(px + TK.cell / 2 - TK.wall) / TK.scale, (py + TK.cell / 2 - TK.mid) / TK.scale];
-        const h = S.height(gap, wave, x, both ? y : y, time, both);
-        blue.setAlpha(Math.max(0, Math.min(255, ((h + 2) / 4) * 255)));
-        p.fill(blue);
-        p.rect(px, py, TK.cell, TK.cell);
+    const [red, green, sky] = [p.red(blue), p.green(blue), p.blue(blue)];
+    for (let row = 0, at = 0; row < pond.height; row++) {
+      const y = (10 + (row + 0.5) * TK.cell - TK.mid) / TK.scale;
+      for (let col = 0; col < pond.width; col++, at += 4) {
+        const x = (2 + (col + 0.5) * TK.cell) / TK.scale;
+        const h = S.height(gap, wave, x, y, time, both);
+        pondDots.data[at] = red;
+        pondDots.data[at + 1] = green;
+        pondDots.data[at + 2] = sky;
+        pondDots.data[at + 3] = ((h + 2) / 4) * 255;
       }
     }
+    pondPen.putImageData(pondDots, 0, 0);
+    p.drawingContext.drawImage(pond, TK.wall + 2, 10, pond.width * TK.cell, pond.height * TK.cell);
     // The wall, with its openings
     const [top, bottom] = [TK.mid - (gap / 2) * TK.scale, TK.mid + (gap / 2) * TK.scale];
     p.stroke(Chalk.chalk);

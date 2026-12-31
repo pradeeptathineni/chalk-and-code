@@ -55,7 +55,7 @@ In words: "not both" means "at least one is off". "Not either" means "both are o
 
 Engineers remember it as **break the bar, change the gate**. The bar is the NOT drawn over a group. Break it into a bar on each letter, and swap AND for OR or OR for AND. The rules are named for Augustus De Morgan, who published them in 1847.
 
-**Four more rules.** Each can be proved with a table of four or eight rows.
+**Four more rules.** Each can be proved with a table of two, four, or eight rows.
 
 | Name used here | This | is the same as |
 |---|---|---|
@@ -64,7 +64,7 @@ Engineers remember it as **break the bar, change the gate**. The bar is the NOT 
 | Share the AND | A AND (B OR C) | (A AND B) OR (A AND C) |
 | Either way | (A AND B) OR (A AND NOT B) | A |
 
-"Either way" is the one that shrinks circuits. Read it aloud: A with B, or A without B. That is A, whatever B does. Two ANDs and an OR turn into a plain wire.
+"Either way" is the one that shrinks circuits. Read it aloud: A with B, or A without B. That is A, whatever B does. A NOT, two ANDs, and an OR turn into a plain wire.
 
 One more, too plain for a table: X OR X is X. Saying a thing twice adds nothing, so you may use a row twice.
 
@@ -74,7 +74,7 @@ One more, too plain for a table: X OR X is X. Saying a thing twice adds nothing,
 
 (A AND B) OR (C AND D) = NOT (NOT (A AND B) AND NOT (C AND D))
 
-Read the right side from the inside out. NOT (A AND B) is a NAND. So is NOT (C AND D). The outside is a NAND of those two. Three AND and OR gates become three NAND gates, wired the same way. That is how any table can be built from NAND alone.
+Read the right side from the inside out. NOT (A AND B) is a NAND. So is NOT (C AND D). The outside is a NAND of those two. Three AND and OR gates become three NAND gates, wired the same way. A NOT is a NAND with its inputs tied together, as you saw in the lesson on NAND. Every circuit made from a table is NOTs, ANDs, and an OR, so any table can be built from NAND alone.
 
 ## Play with it
 

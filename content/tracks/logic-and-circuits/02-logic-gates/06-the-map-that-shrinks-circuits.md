@@ -52,7 +52,7 @@ Here is the judges' light from "A circuit from any table":
 | **A 0** | 0 | 0 | 1 | 0 |
 | **A 1** | 0 | 1 | 1 | 1 |
 
-**The order is 00, 01, 11, 10.** That is not counting order, and the reason matters. Going from 01 to 11 changes only B. Going from 11 to 10 changes only C. In counting order, 01 to 10 would change both. On the map, any two cells that touch differ in **exactly one** input.
+**The order is 00, 01, 11, 10.** That is not counting order, and the reason matters. Going from 01 to 11 changes only B. Going from 11 to 10 changes only C. In counting order, 01 to 10 would change both. On the map, any two cells that touch differ in **exactly one** input. Touching means sharing a side. Cells that meet only at a corner don't count.
 
 **Two 1s that touch make a smaller AND.** Cells 011 and 111 are both 1. They are B AND C without A, and B AND C with A. By Either way, together they are B AND C. The input that changes inside the circle drops out.
 
@@ -65,14 +65,15 @@ Here is the judges' light from "A circuit from any table":
 3. Make each circle as big as you can.
 4. Every 1 must be inside at least one circle. Circles may overlap.
 5. The edges wrap. The left column touches the right column, because 00 and 10 differ in one input. The top row touches the bottom row.
+6. Use as few circles as you can. If every 1 in a circle is also inside other circles, leave that circle out.
 
-**Reading a circle.** Keep the inputs that stay the same across the whole circle. An input that stays 1 goes in straight. An input that stays 0 goes through a NOT. Each circle is one AND gate. One OR joins them.
+**Reading a circle.** Keep the inputs that stay the same across the whole circle. An input that stays 1 goes in straight. An input that stays 0 goes through a NOT. Each circle is one AND gate. One OR joins them. A circle that keeps just one input needs no AND: it is a wire, or a NOT if the input stays 0.
 
 **The judges' light.** Three pairs cover the four 1s, and all three share cell 111: B AND C, A AND C, and A AND B. So Q = (A AND B) OR (A AND C) OR (B AND C). That is 3 AND gates and 1 OR gate: 4 gates where the first method used 8.
 
 **What "smallest" means here.** The map finds the smallest circuit made of ANDs feeding one OR. Another shape can sometimes beat it, as sharing the AND did for the car chime.
 
-**When nothing touches.** If no two 1s are neighbors, every circle is a single cell and nothing shrinks. That is the table of XOR, which is why XOR is sold as a gate of its own.
+**When nothing touches.** If no two 1s are neighbors, every circle is a single cell and nothing shrinks. That is what happens with XOR. Its table can't be shrunk on a map, and having XOR as a gate of its own saves you from building it out of ANDs.
 
 **Where it came from.** Maurice Karnaugh, an engineer at Bell Labs, published the map in 1953. Engineers call it a **Karnaugh map**, or K-map. Past four inputs it gets hard to draw, and design programs do the same job by a method a computer can follow.
 
@@ -126,11 +127,11 @@ Row A 0 reads 1, 1, 0, 0, and so does row A 1. The 1s make one block of 4 cells,
 
 ## Practice
 
-1. On a four-input map, how many inputs does the AND for a circle of 4 cells have? For a circle of 8? For a single cell?
+1. On a four-input map, how many inputs does a circle of 4 cells keep? A circle of 8? A single cell?
 
 <details><summary>Answer</summary>
 
-Two, one, and four. Each doubling of the circle drops one more input.
+Two, one, and four. Each doubling of the circle drops one more input. The circle of 8 keeps one input, so it needs no AND.
 
 </details>
 
@@ -162,7 +163,7 @@ Q = C OR (A AND B). Rows 001, 011, 101, and 111 fill columns 01 and 11: a block 
 
 <details><summary>Answer</summary>
 
-Six isn't 1, 2, 4, 8, or 16, so no single AND fits it. Cover the six with a block of 4 and a block of 2, or with two blocks of 4 that overlap.
+Six isn't 1, 2, 4, 8, or 16, so no single AND fits it. Cover the six with two blocks of 4 that overlap. A block of 4 and a block of 2 would also be right, but the block of 2 can grow.
 
 </details>
 
@@ -184,7 +185,7 @@ Yes. They are in the top and bottom rows of the same column, and the top wraps t
 
 1. Only 1s, in a rectangle of 1, 2, 4, 8, or 16 cells, which may wrap around an edge.
 2. The ones that stay the same across the whole circle.
-3. One where no two 1s touch, such as XOR.
+3. One where no two 1s share a side, such as XOR.
 
 </details>
 

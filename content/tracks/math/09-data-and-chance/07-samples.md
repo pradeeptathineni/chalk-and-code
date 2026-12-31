@@ -32,7 +32,7 @@ Could she ask 40 and trust the answer? Would it matter which 40? Decide what you
 
 People say this about polls: "They only asked a thousand people, and there are millions of us." It sounds careful. It's also not how samples work.
 
-Stir a pot of soup well and one spoonful tells you whether it needs salt, however big the pot is. What matters is how many you ask and how you pick them. The size of the whole group hardly matters at all.
+Stir a pot of soup well and one spoonful tells you whether it needs salt, however big the pot is. What matters is how many you ask and how you pick them. As long as the sample is a small part of the group, the size of the whole group hardly matters.
 
 ## The idea
 
@@ -48,7 +48,9 @@ Stir a pot of soup well and one spoonful tells you whether it needs salt, howeve
 | 20 | about 40 points apart | 20 points either way |
 | 80 | about 15 to 20 points apart | 10 points either way |
 
-A point is one percent of the whole: from 25% to 45% is 20 points.
+A point is one percent of the whole: from 25% to 45% is 20 points. The last column holds for nearly every handful. Now and then one lands farther out.
+
+This bag holds 200 counters, so a handful of 80 is a big part of it. From a much bigger bag, handfuls of 80 spread a little wider, a bit over 20 points, and one is still good to about 10 points either way.
 
 **Four times the sample, about half the wobble.** Going from 5 to 20, or from 20 to 80, makes the handful four times as big. Each time the spread roughly halves. Doubling the sample helps less than you'd hope.
 
@@ -67,7 +69,7 @@ Try this:
 2. Press **Clear the handfuls**, then **Take 30 handfuls**. Read "Lowest to highest". How many points apart are they?
 3. Set **Handful size** to 80 and press **Take 30 handfuls**. How many points apart now? Is it about half of what you had with 20?
 4. Look at where the marks pile up and write down your estimate for the bag. Then press **Open the bag**. How close were you?
-5. Choose **Mystery bag 2**. Set **Handful size** to 5 and take 30 handfuls. Can you tell whether more than half the bag is red? Try again with 40.
+5. Choose **Mystery bag 2**. Set **Handful size** to 5 and take 30 handfuls. About how many of the 30 marks sit under 50%? Try again with 40. If you could take only one handful, which size would you trust to say whether more than half the bag is red?
 6. Choose **Mystery bag 3**. Pick a handful size, take one handful only, and write your estimate with its give or take. Open the bag. Was the true share inside your range?
 
 At home: fill a jar with two kinds of dried beans, or two colors of beads, and shake it. Have someone else do the filling so you don't know the mix. Scoop out 20, count, and put them back. Do it five times, then estimate the share and tip the jar out to check.

@@ -35,7 +35,7 @@ A robot with a map can do the same thing with numbers.
 
 Draw the floor as a map of squares. Some squares are walls. The robot moves one square at a time: up, down, left, or right.
 
-Start at the **goal**, not at the robot.
+Start at the **goal**, not at the robot. Two squares touch when they share a side. Meeting at a corner does not count.
 
 ```text
 write 0 on the goal
@@ -65,8 +65,8 @@ The map is 8 squares wide and 6 tall. The filled squares are walls. The goal sit
 Try this:
 1. Press **Spread one step** three times. Count the numbered squares after each press. You should see 3, then 6, then 10.
 2. Press **Spread all the way**. Read the robot's number. Before you press anything else, trace a way downhill with your finger.
-3. Press **Walk downhill**. Does the yellow way match yours? If it differs, count the steps in both.
-4. Press **Wall rule**. The pink way is a robot that keeps its right hand on the wall, as a maze runner might. How many steps does it take?
+3. Press **Walk downhill**. Does the solid line match yours? If it differs, count the steps in both.
+4. Press **Wall rule**. The dashed line is a robot that keeps its right hand on the wall, as a maze runner might. How many steps does it take?
 5. Press **Yard 2**, then **Walk downhill** and **Wall rule**. Compare the two counts.
 6. Press **Yard 3** and **Spread all the way**. What does the robot's number say? Now tap one filled square to open a gap in the wall, and spread again.
 
@@ -97,7 +97,7 @@ In the simulation's first yard the robot stands on 11, and walking downhill take
 
 The third yard has a wall from top to bottom. The wave writes numbers on 12 squares in 4 rounds and then stops, because every square it could reach has a number. The robot's square is not one of them, so there is no way through. The wall-rule robot would circle its side of the wall until the battery ran out, and it would never know why.
 
-Open the middle square of that wall and the answer becomes 6 steps. Open the bottom square instead and it becomes 12. The wave finds each answer without being told where the gap is.
+Open the wall square right beside the goal and the answer becomes 6 steps. Open the bottom square of the wall instead and it becomes 12. The wave finds each answer without being told where the gap is.
 
 **With a real robot:** tape a grid on the floor with squares a little bigger than the robot. Draw the same grid on paper, mark the boxes you put down as walls, and number the paper from the goal. Then drive the robot one square at a time along the falling numbers. Your `forward` and `turnLeft` times from [Driving](../02-driving/index.md) set the size of one step.
 

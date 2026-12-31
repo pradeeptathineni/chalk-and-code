@@ -52,7 +52,7 @@ A whole extra wavelength changes nothing, because one full wave later a crest is
 
 **The pattern.** Straight out from the middle, the two paths are equal, so the waves add. Move sideways and one path grows longer than the other. When the difference reaches half a wavelength, calm. At one whole wavelength, they add again. Across a far wall you get strong, calm, strong, calm.
 
-**The experiment.** In 1803 Thomas Young reported doing this with light. On the screen he saw bright bands with dark bands between them. Dark, where two lights meet: only a wave does that. The bands are called **interference fringes**, and the adding and canceling is called **interference**.
+**The experiment.** In 1803 Thomas Young reported doing this with light. He split one thin beam of sunlight in two with the edge of a card, and he later described the same test with two slits. On the screen are bright bands with dark bands between them. Dark, where two lights meet: only a wave does that. The bands are called **interference fringes**, and the adding and canceling is called **interference**.
 
 **Why you don't see it every day.** The wavelength of light is less than a thousandth of a millimeter. For bands wide enough to see, the slits have to be a fraction of a millimeter apart and the light has to come from one small source. Two lamps in a room don't keep step with each other, so their bands shift too fast to see and blur into even light.
 
@@ -72,7 +72,7 @@ Try this:
 5. Make the wavelength longer. Do the calm lines spread apart or close up?
 6. Move the openings farther apart. What happens to the lines now?
 
-The yellow bar on the right shows how strongly the water moves along the far side. Its dips are the calm lines arriving.
+The bar and the curve down the right side show how strongly the water moves along the far side. The dips are the calm lines arriving.
 
 **On the whiteboard:** draw the two openings and one point. Mark the two paths and write the length of each in wavelengths.
 
@@ -138,7 +138,7 @@ Particles only add. Opening a second slit can send more particles to a place, ne
 
 <details><summary>Answer</summary>
 
-The two lamps don't keep step with each other. The places where they add and cancel jump around far too fast to see, so the wall looks evenly lit. Young used light from one source, split by two slits, so the two waves stayed in step.
+The two lamps don't keep step with each other. The places where they add and cancel jump around far too fast to see, so the wall looks evenly lit. Young split light from one source in two, so the two waves stayed in step.
 
 </details>
 
