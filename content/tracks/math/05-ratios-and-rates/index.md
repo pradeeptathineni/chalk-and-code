@@ -1,6 +1,6 @@
 ---
 title: "Unit 5: Ratios and rates"
-summary: "Compare amounts by multiplying: ratio tables, unit rates and speed, scaled recipes and maps, and proportional relationships."
+summary: "Compare amounts by multiplying: ratio tables, unit rates and speed, scaled recipes and maps, converting units, and proportional relationships."
 tags: [math, ratios, rates]
 ---
 
@@ -11,7 +11,8 @@ Which drink is stronger, which pack is the better buy, how far is that on the ma
 | 1 | [Ratios and ratio tables](./01-ratio-tables.md) | 1 | double number line |
 | 2 | [Unit rates and speed](./02-unit-rates-and-speed.md) | 2 | double number line |
 | 3 | [Scaling recipes and maps](./03-recipes-and-maps.md) | 2 | double number line |
-| 4 | [Proportional relationships: in step](./04-proportional-relationships.md) | 2 | proportional or not |
+| 4 | [Converting units: smaller unit, bigger count](./05-converting-units.md) | 2 | converting units |
+| 5 | [Proportional relationships: in step](./04-proportional-relationships.md) | 2 | proportional or not |
 
 **Before you start:** be comfortable multiplying and dividing, and with simple fractions and decimals. You'll want paper, a ruler, two cups, a spoon, and a measuring jug.
 

@@ -3554,6 +3554,23 @@
       "href": "sims/proportional/index.html"
     },
     {
+      "id": "math.ratios-and-rates.converting-units",
+      "type": "lesson",
+      "label": "Converting units: smaller unit, bigger count",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "ratios-and-rates",
+      "summary": "Change a measurement from one unit to another: decide whether the count should grow or shrink, then multiply or divide by the fact that links the two units.",
+      "href": "tracks/math/05-ratios-and-rates/05-converting-units"
+    },
+    {
+      "id": "sim.unit-convert",
+      "type": "sim",
+      "label": "unit-convert",
+      "href": "sims/unit-convert/index.html"
+    },
+    {
       "id": "unit.math.expressions-and-equations",
       "type": "unit",
       "label": "expressions-and-equations"
@@ -10108,6 +10125,26 @@
     {
       "source": "math.ratios-and-rates.proportional-relationships",
       "target": "sim.proportional",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.ratios-and-rates.converting-units",
+      "target": "unit.math.ratios-and-rates",
+      "type": "part-of"
+    },
+    {
+      "source": "math.ratios-and-rates.unit-rates-and-speed",
+      "target": "math.ratios-and-rates.converting-units",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.decimals-and-percents.multiplying-and-dividing-decimals",
+      "target": "math.ratios-and-rates.converting-units",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.ratios-and-rates.converting-units",
+      "target": "sim.unit-convert",
       "type": "uses-sim"
     },
     {

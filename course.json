@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:00129a1a38e51d33a4f2dceca004b35fa7a2fd23744072e862fc812dd1ad7416",
+  "version": "sha256:2a77acc0ae7b06093e7abb7f7c7d14212776daa07bd4077023711f3845743db6",
   "units": [
     {
       "id": "math.number-sense",
@@ -80,6 +80,7 @@
         "math.ratios-and-rates.ratio-tables",
         "math.ratios-and-rates.unit-rates-and-speed",
         "math.ratios-and-rates.recipes-and-maps",
+        "math.ratios-and-rates.converting-units",
         "math.ratios-and-rates.proportional-relationships"
       ]
     },
