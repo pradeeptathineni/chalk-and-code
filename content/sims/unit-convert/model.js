@@ -35,8 +35,8 @@ function unitConvertModel() {
     const p = pair(set.pair);
     const small = inSmall(set);
     return set.fromSmall
-      ? { start: withUnit(small, p.small), end: withUnit(set.amount, p.big), sum: `${name(small)} ÷ ${name(p.per)} = ${name(set.amount)}`, why: `Bigger unit, so fewer of them: ÷ ${name(p.per)}`, endCount: name(set.amount) }
-      : { start: withUnit(set.amount, p.big), end: withUnit(small, p.small), sum: `${name(set.amount)} × ${name(p.per)} = ${name(small)}`, why: `Smaller unit, so more of them: × ${name(p.per)}`, endCount: name(small) };
+      ? { start: withUnit(small, p.small), end: withUnit(set.amount, p.big), sum: `${name(small)} ÷ ${name(p.per)} = ${name(set.amount)}`, why: `Bigger unit, so fewer of them: ÷ ${name(p.per)}`, endUnit: p.big[1] }
+      : { start: withUnit(set.amount, p.big), end: withUnit(small, p.small), sum: `${name(set.amount)} × ${name(p.per)} = ${name(small)}`, why: `Smaller unit, so more of them: × ${name(p.per)}`, endUnit: p.small[1] };
   }
 
   return { PAIRS, START, MAX, STEP, pair, name, withUnit, inSmall, fact, work };
