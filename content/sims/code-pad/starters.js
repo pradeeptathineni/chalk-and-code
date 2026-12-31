@@ -548,6 +548,38 @@ print(scores)
     done: "The code looked right, came with a confident note, and was wrong in two ways. Your tests found both. That is how to use an assistant.",
   },
 
+  steps: {
+    title: "Code pad: fewer looks",
+    task: "has_repeat compares every item with every other. Rewrite it to walk the list once, remembering what it has seen in a dictionary.",
+    code: `looks = 0
+
+
+def has_repeat(items):
+    # True when any value appears more than once.
+    global looks
+    looks = 0
+    for i in range(len(items)):
+        for j in range(len(items)):
+            looks += 1
+            if i != j and items[i] == items[j]:
+                return True
+    return False
+
+
+numbers = list(range(150))
+print(has_repeat(numbers), looks)
+print(has_repeat([4, 7, 4]), looks)
+`,
+    checks: [
+      { say: "has_repeat([4, 7, 4]) gives True.", call: "has_repeat", args: [[4, 7, 4]], want: true },
+      { say: "has_repeat([1, 2, 3]) gives False.", call: "has_repeat", args: [[1, 2, 3]], want: false },
+      { say: 'has_repeat(["a", "b", "a"]) gives True, and has_repeat([]) gives False.', call: "has_repeat", args: [[]], want: false },
+      { say: "150 different numbers take 150 looks or fewer.", prints: "^False (\\d{1,2}|1[0-4]\\d|150)\\n" },
+      { say: "It still counts its looks.", has: "looks \\+= 1" },
+    ],
+    done: "From 22,500 looks to 150. For a million items that is the difference between a lifetime and a blink.",
+  },
+
   project: {
     title: "Your own program",
     task: "Build your program here. It needs a main function, at least three other functions, and tests that pass. Keep a copy when it works.",

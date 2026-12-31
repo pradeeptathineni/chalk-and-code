@@ -1361,6 +1361,51 @@
   "random": false
  },
  {
+  "file": "content/tracks/coding/13-under-the-hood/01-python-to-machine.md",
+  "n": 0,
+  "src": "a = 28\nb = 14\ntotal = a + b\nprint(total)\n",
+  "typed": [],
+  "out": "42\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/13-under-the-hood/01-python-to-machine.md",
+  "n": 1,
+  "src": "n = 5\nwhile True:\n    print(n)\n    n = n - 1\n    if n == 0:\n        break\nprint(n)\n",
+  "typed": [],
+  "out": "5\n4\n3\n2\n1\n0\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/13-under-the-hood/02-counting-steps.md",
+  "n": 0,
+  "src": "def count_pairs(n):\n    looks = 0\n    for i in range(n):\n        for j in range(n):\n            looks += 1\n    return looks\n\nprint(count_pairs(10), count_pairs(20), count_pairs(40))\n",
+  "typed": [],
+  "out": "100 400 1600\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/13-under-the-hood/02-counting-steps.md",
+  "n": 1,
+  "src": "def shared_slow(first, second):\n    found = []\n    for x in first:\n        if x in second:\n            found.append(x)\n    return found\n\ndef shared_fast(first, second):\n    in_second = {}\n    for y in second:\n        in_second[y] = True\n    found = []\n    for x in first:\n        if x in in_second:\n            found.append(x)\n    return found\n\na = [3, 8, 15, 4]\nb = [4, 99, 3, 7]\nprint(shared_slow(a, b), shared_fast(a, b))\n",
+  "typed": [],
+  "out": "[3, 4] [3, 4]\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/13-under-the-hood/02-counting-steps.md",
+  "n": 2,
+  "src": "looks = 0\nfor i in range(5):\n    for j in range(i):\n        looks += 1\nprint(looks)\n",
+  "typed": [],
+  "out": "10\n",
+  "err": "",
+  "random": false
+ },
+ {
   "file": "content/tracks/coding/14-your-own-program/01-plan-it-small.md",
   "n": 0,
   "src": "# Guess my number: the program picks a number from 1 to 20 and tells you higher or lower.\n#\n# Plan:\n#   1. Pick a secret number.\n#   2. Ask for a guess until it is right.\n#   3. After each guess say \"higher\", \"lower\", or \"got it\".\n#   4. At the end say how many guesses it took.\n#\n# Functions:\n#   hint(guess, secret)   two numbers in; \"higher\", \"lower\", or \"got it\" out\n#   to_number(text)       text in; a whole number out, or None\n#   rating(count)         a number of guesses in; a short remark out\n#   main()                runs the game\n#\n# Later: choose the range, keep a best score.\n\ndef main():\n    print(\"Guess my number. The game is not built yet.\")\n\nmain()\n",

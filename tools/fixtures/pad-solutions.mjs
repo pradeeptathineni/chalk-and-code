@@ -389,4 +389,23 @@ scores = [3, 1, 2]
 print(median(scores))
 print(scores)
 `,
+  steps: `looks = 0
+
+
+def has_repeat(items):
+    global looks
+    looks = 0
+    seen = {}
+    for item in items:
+        looks += 1
+        if item in seen:
+            return True
+        seen[item] = True
+    return False
+
+
+numbers = list(range(150))
+print(has_repeat(numbers), looks)
+print(has_repeat([4, 7, 4]), looks)
+`,
 };
