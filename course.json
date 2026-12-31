@@ -624,7 +624,8 @@
       "lessons": [
         "invisible-world.heat-and-atoms.jiggling-particles",
         "invisible-world.heat-and-atoms.temperature-and-heat",
-        "invisible-world.heat-and-atoms.changing-state"
+        "invisible-world.heat-and-atoms.changing-state",
+        "invisible-world.heat-and-atoms.how-we-know-atoms"
       ]
     },
     {
@@ -642,7 +643,9 @@
       "lessons": [
         "invisible-world.lenses.bending-light",
         "invisible-world.lenses.lenses-and-the-magnifier",
-        "invisible-world.lenses.the-microscope"
+        "invisible-world.lenses.the-microscope",
+        "invisible-world.lenses.the-telescope",
+        "invisible-world.lenses.the-spectroscope"
       ]
     },
     {

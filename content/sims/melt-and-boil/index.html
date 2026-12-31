@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Melt and boil</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      /* Nothing below the picture may change height while it runs: the page around it must not jump */
+      #say { margin: 6px 0 0; min-height: 2.9em; }
+      @media (max-width: 560px) { #say { min-height: 8.6em; } .readouts { display: grid; grid-template-columns: 1fr; } .readouts span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Melt and boil</h1>
+      <p class="hint">A lidded pot of ice at −20 °C on a steady heater, with a thermometer in it. The graph draws the temperature against the heat put in. Watch what the thermometer does while the ice melts and while the water boils.</p>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <div class="controls" id="controls"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>
