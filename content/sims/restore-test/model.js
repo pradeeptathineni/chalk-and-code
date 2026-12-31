@@ -9,11 +9,11 @@ const RestoreModel = (() => {
   ];
   // Where a copy can live. away: not in the home. attached: reachable from the laptop all the time. versions: keeps older copies, not only the newest.
   const PLACES = [
-    { id: "sync", name: "Synced cloud folder", kind: "cloud", away: true, attached: true, mirror: true, versions: false, note: "The same files on every device, kept the same. A change or a deletion copies everywhere within seconds." },
-    { id: "plugged", name: "USB drive, left plugged in", kind: "drive", away: false, attached: true, versions: false, note: "Easy, because it runs by itself. It sits beside the laptop and is always connected to it." },
-    { id: "drawer", name: "USB drive, unplugged and put in a drawer", kind: "drive", away: false, attached: false, versions: false, note: "Somebody has to plug it in, run the backup, and put it away again." },
-    { id: "cloud", name: "Cloud backup that keeps old versions", kind: "cloud", away: true, attached: false, versions: true, note: "Runs by itself and keeps earlier copies of each file for three months." },
-    { id: "away", name: "Drive kept at a relative's house", kind: "drive", away: true, attached: false, versions: false, note: "Swapped on visits, so it is never very fresh." },
+    { id: "sync", name: "Synced cloud folder", kind: "cloud", away: true, attached: true, mirror: true, versions: false, note: "Keeps files the same on every device. A change or a deletion copies everywhere." },
+    { id: "plugged", name: "USB drive, left plugged in", kind: "drive", away: false, attached: true, versions: false, note: "Runs by itself. Always connected to the laptop." },
+    { id: "drawer", name: "USB drive, unplugged and put in a drawer", kind: "drive", away: false, attached: false, versions: false, note: "Someone has to plug it in, run it, and put it away." },
+    { id: "cloud", name: "Cloud backup that keeps old versions", kind: "cloud", away: true, attached: false, versions: true, note: "Runs by itself. Keeps earlier copies for three months." },
+    { id: "away", name: "Drive kept at a relative's house", kind: "drive", away: true, attached: false, versions: false, note: "Swapped on visits, so never very fresh." },
   ];
   const placeById = Object.fromEntries(PLACES.map((place) => [place.id, place]));
   // How often a backup runs, and how old its newest copy is on a typical day

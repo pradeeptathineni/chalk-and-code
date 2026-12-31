@@ -19,7 +19,7 @@
   function copiesStep() {
     const check = R.rule(plan);
     return [
-      h("div", { class: "card" }, h("h2", {}, "The files"), h("ul", { class: "plain" }, R.FILES.map((file) => h("li", {}, h("b", {}, file.name), `: ${file.note}`))), h("p", { class: "small" }, "The copy in use is on the family laptop.")),
+      h("p", {}, h("b", {}, "On the family laptop: "), R.FILES.map((file) => file.name.toLowerCase()).join(", "), ". Where else do copies live?"),
       R.PLACES.map((place) => {
         const every = plan.places[place.id] ?? 0, options = R.allowed(place.id);
         return h("div", { class: "card", id: `place-${place.id}` }, h("h3", {}, place.name), h("p", { class: "small" }, place.note),
