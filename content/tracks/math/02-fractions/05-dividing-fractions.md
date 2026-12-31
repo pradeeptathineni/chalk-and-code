@@ -7,7 +7,7 @@ tags: [math, fractions, division]
 track: math
 unit: fractions
 prerequisites: [math.fractions.multiplying-fractions, math.division-and-factors.what-division-means]
-sims: []
+sims: [strips-that-fit]
 sources: []
 audience: ["grades 5-6"]
 defaultView: learn
@@ -58,9 +58,18 @@ $$\frac{a}{b} \div \frac{c}{d} = \frac{a}{b} \times \frac{d}{c}$$
 
 ## Play with it
 
-No screen for this one. Use paper strips.
+[![Strips that fit simulation](../../../sims/strips-that-fit/preview.png)](../../../sims/strips-that-fit/index.html)
+
+Open the sim: [Strips that fit](../../../sims/strips-that-fit/index.html)
 
 Try this:
+1. It opens on 3 wholes and pieces three quarters long. Guess how many pieces fit, then tick **Cut every whole into parts**.
+2. Set **Piece: top number** to 1. How many quarters fit in 3? Now raise **Wholes to divide** one at a time. What is the pattern?
+3. Make the piece $\frac{2}{3}$ and divide 3 wholes. The last piece doesn't fit whole. What does the readout call it?
+4. Make a piece longer than one whole, such as $\frac{5}{4}$. Are there more pieces than wholes now, or fewer?
+
+Then with paper strips:
+
 1. Cut three strips of paper the same length. Each is one whole. Fold each in half and count the halves. Write the division.
 2. Fold them again into quarters. How many quarters in 3 wholes? How many groups of three quarters can you make? Write both as divisions.
 3. Take one strip that's folded into quarters and tear off one quarter, leaving $\frac{3}{4}$. How many eighths fit into it? Fold to find out, then check with the rule.

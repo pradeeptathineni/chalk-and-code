@@ -36,7 +36,7 @@ new p5((p) => {
   function resize() {
     const input = pick.input || document.querySelector("#controls input[type=range]");
     if (input) input.max = cups.length;
-    if (pick.value() > cups.length) pick.set(cups.length);
+    pick.set(Math.min(pick.value(), cups.length));
     amount.set(cups[pick.value() - 1]);
     refresh();
   }

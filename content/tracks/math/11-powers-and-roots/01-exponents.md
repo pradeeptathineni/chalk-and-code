@@ -16,7 +16,7 @@ defaultView: learn
 > **After this lesson you can:**
 > - read $3^4$ and work it out
 > - multiply and divide powers of the same number by adding or subtracting exponents
-> - explain why anything to the power 0 is 1, and what a negative exponent means
+> - find a power of a power, and say when none of these rules apply
 
 ## Start here
 
@@ -47,16 +47,6 @@ $$2^3 \times 2^4 = (2 \times 2 \times 2) \times (2 \times 2 \times 2 \times 2) =
 $$\frac{2^5}{2^2} = \frac{2 \times 2 \times 2 \times 2 \times 2}{2 \times 2} = 2^3$$
 
 **A power of a power: multiply the exponents.** $(2^3)^2 = 2^3 \times 2^3 = 2^6$.
-
-**The exponent 0.** Follow the pattern down, dividing by 2 each time:
-
-| $2^4$ | $2^3$ | $2^2$ | $2^1$ | $2^0$ | $2^{-1}$ | $2^{-2}$ |
-|---|---|---|---|---|---|---|
-| 16 | 8 | 4 | 2 | **1** | $\tfrac{1}{2}$ | $\tfrac{1}{4}$ |
-
-Each step left to right divides by 2. After 2 comes 1, so $2^0 = 1$. The division rule agrees: $2^3 \div 2^3$ is 1, and it is also $2^{3-3} = 2^0$. Any number except 0, to the power 0, is 1.
-
-**Negative exponents.** Keep dividing and the pattern runs on below 1. A negative exponent means "divide by that many": $2^{-3} = \tfrac{1}{2^3} = \tfrac{1}{8}$. It does **not** make the answer negative.
 
 **Careful.** These rules need the **same base**. $2^3 \times 5^2$ can't be squeezed into one power. And there is no rule for adding: $2^3 + 2^4$ is $8 + 16 = 24$, not $2^7$.
 
@@ -119,11 +109,11 @@ $4^8$, and $9^2 = 81$.
 
 </details>
 
-4. Work out $6^0$, $3^{-2}$, and $10^{-3}$.
+4. Work out $(2^2)^3$ and $2^2 \times 2^3$. Why are they different?
 
 <details><summary>Answer</summary>
 
-$1$, $\tfrac{1}{9}$, and $\tfrac{1}{1000}$ (which is 0.001).
+$(2^2)^3 = 2^6 = 64$: three groups of two 2s, so the exponents multiply. $2^2 \times 2^3 = 2^5 = 32$: two 2s and three more, so the exponents add.
 
 </details>
 
@@ -147,18 +137,19 @@ $2^{10} = 1{,}024$ is larger than $10^2 = 100$. And $3^4 = 81$ is larger than $4
 
 1. In $5^3$, which number is the base and what does the exponent count?
 2. When can you add exponents?
-3. Is $4^{-2}$ a negative number?
+3. Can $2^3 \times 5^2$ be written as a single power?
 
 <details><summary>Answer</summary>
 
 1. 5 is the base. The exponent counts how many 5s are multiplied together: three.
 2. When multiplying powers that have the same base.
-3. No. It is $\tfrac{1}{16}$: small, but positive.
+3. No. The bases differ, so there is nothing to count together. It is just $8 \times 25 = 200$.
 
 </details>
 
 ## Where this goes next
 
+- [Zero and negative exponents](./05-zero-and-negative-exponents.md): what happens when the pattern keeps going down.
 - [Scientific notation](./02-scientific-notation.md): powers of ten for very large and very small numbers.
 - [Square roots and irrational numbers](./03-square-roots.md): undoing a square.
 
