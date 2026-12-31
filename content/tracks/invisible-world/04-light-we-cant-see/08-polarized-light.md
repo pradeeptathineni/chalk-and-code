@@ -105,7 +105,7 @@ You need a pair of polarized sunglasses and a screen: a laptop, a calculator, or
 
 1. Look at the screen through one lens and slowly turn the glasses a quarter turn. Many screens go dark at one angle. (Some phone screens don't. Their top layer is built differently.)
 2. With two pairs, hold one lens behind another and turn one. Find the crossed position.
-3. Outdoors, look at the glare on a car or a puddle through the glasses, then tilt your head sideways. What happens to the glare?
+3. Outdoors, look at the glare on a car or a puddle through the glasses, then tilt your head sideways. What happens to the glare? Never look at the Sun, with or without the glasses.
 
 ## Worked example
 
