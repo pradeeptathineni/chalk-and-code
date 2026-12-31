@@ -145,7 +145,6 @@ The rods are drawn out slightly, so each split leads to a little more than one m
 ## Where this goes next
 
 - The energy leaves the Sun as light. What that light can tell you: [The spectroscope](../11-lenses/05-the-spectroscope.md)
-- X-rays halve with thickness the way gamma rays do, and that makes pictures: [X-ray shadows](../12-seeing-inside/01-x-ray-shadows.md)
 - Counting, controls, and scatter come together in the final project, [The evidence file](../13-the-evidence-file/index.md)
 
 ## Sources and credits
