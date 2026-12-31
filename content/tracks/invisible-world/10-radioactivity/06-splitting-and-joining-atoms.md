@@ -34,7 +34,7 @@ Both are just atoms. Where is all that extra energy kept?
 
 It feels right because both give out heat from a fuel.
 
-Burning rearranges the electrons on the outside of atoms. The atoms themselves come through unchanged: the carbon in coal is still carbon in the smoke. Splitting an atom changes the nucleus at its center, and the forces holding a nucleus together are millions of times stronger than the ones burning deals with. Uranium that has split is no longer uranium.
+Burning rearranges the electrons on the outside of atoms. The atoms themselves come through unchanged: the carbon in coal is still carbon in the smoke. Splitting an atom changes the nucleus at its center, and the energy held in a nucleus is millions of times more than the energy burning deals with. Uranium that has split is no longer uranium.
 
 ## The idea
 
@@ -54,7 +54,7 @@ Burning rearranges the electrons on the outside of atoms. The atoms themselves c
 | exactly 1 more | every generation is the same size: steady heat | a working reactor |
 | more than 1 more | every generation is bigger: it runs away | a bomb |
 
-**Size matters.** In a small lump most neutrons reach the surface and escape before they meet a nucleus. In a bigger lump a neutron has farther to go, so more of them split something. There is a size at which each split leads to exactly one more. For a bare ball of the right kind of uranium it is about 17 cm across. Below it, nothing can make the lump run away.
+**Size matters.** In a small lump most neutrons reach the surface and escape before they meet a nucleus. In a bigger lump a neutron has farther to go, so more of them split something. There is a size at which each split leads to exactly one more. For a bare ball of the right kind of uranium it is about 17 cm across. A bare lump below that size dies out.
 
 **A reactor is held at exactly one.** Control rods made of a material that soaks up neutrons slide in and out among the fuel. Push them in and each split leads to fewer than one more, and the reaction fades. Draw them out a little and it rises. The heat boils water, and from there on a nuclear power station works like any other. Enrico Fermi's team ran the first reactor in 1942.
 
@@ -78,7 +78,7 @@ Try this:
 1. Leave the lump at 12 cm and press **Fire 20 neutrons** a few times. Does it ever keep going?
 2. Slide **Width of the lump** up one centimeter at a time, firing each time. At what width does it first keep going? Read how many more splits each split leads to there.
 3. Set the width to 24 cm and fire. How many generations does it take to pass 100,000?
-4. Keep the width at 24 cm. Slide **Neutrons soaked up by control rods** up until each split leads to as near to 1.00 more as you can get. Fire several times. Is every run the same?
+4. Keep the width at 24 cm. Slide **Neutrons soaked up by control rods** up until each split leads to as near to 1.00 more as you can get. Fire several times. Is every run the same? With only 20 splits to start, luck can end a run. A real reactor has so many splits at once that the luck evens out.
 5. Push the rods in a little further. How long does the reaction last now?
 
 **Use the whiteboard:** draw one nucleus splitting, with its two pieces and three neutrons, and show one neutron escaping, one being soaked up, and one splitting another nucleus.
@@ -110,7 +110,7 @@ Now suppose control rods hold each split to exactly half a split more, on averag
 
 ## Practice
 
-1. Why can't a lump of uranium much smaller than the just-enough size ever run away, however it is set off?
+1. Why does a chain reaction die out in a bare lump of uranium much smaller than the just-enough size?
 
 <details><summary>Answer</summary>
 
@@ -145,6 +145,7 @@ The rods are drawn out slightly, so each split leads to a little more than one m
 ## Where this goes next
 
 - The energy leaves the Sun as light. What that light can tell you: [The spectroscope](../11-lenses/05-the-spectroscope.md)
+- X-rays halve with thickness the way gamma rays do, and that makes pictures: [X-ray shadows](../12-seeing-inside/01-x-ray-shadows.md)
 - Counting, controls, and scatter come together in the final project, [The evidence file](../13-the-evidence-file/index.md)
 
 ## Sources and credits

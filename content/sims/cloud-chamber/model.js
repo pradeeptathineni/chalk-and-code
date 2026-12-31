@@ -25,7 +25,7 @@ function cloudChamberModel() {
   function track(kind, r, { from = "air", magnet = false } = {}) {
     let x = from === "source" ? holder.x : r() * box.wide, y = from === "source" ? holder.y : r() * box.tall, way = 2 * Math.PI * r();
     let steps, wobble, curl;
-    if (kind === "alpha") { steps = Math.round((3 + 2 * r()) / pace); wobble = 0; curl = magnet ? -0.004 : 0; }
+    if (kind === "alpha") { steps = Math.round((3.7 + 0.6 * r()) / pace); wobble = 0; curl = magnet ? -0.004 : 0; }
     else if (kind === "beta") { steps = Math.round((from === "knocked" ? 2 + 3 * r() : 7 + 13 * r()) / pace); wobble = 0.6; curl = magnet ? 0.2 : 0; }
     else {
       // From the sky: start on the left or top edge and head across

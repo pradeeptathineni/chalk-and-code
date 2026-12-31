@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Seeing inside</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      /* Nothing below the picture may change height while it runs: the page around it must not jump */
+      #say { margin: 6px 0 0; min-height: 4.4em; }
+      .pick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 4px 0; }
+      .pick > span { font-size: 0.95rem; min-width: 8em; }
+      .pick select { font: inherit; padding: 6px 8px; min-height: 44px; max-width: 100%; }
+      @media (max-width: 560px) { #say { min-height: 9.5em; } .readouts { display: grid; grid-template-columns: 1fr; } .readouts > * { white-space: nowrap; } }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1 id="title">Seeing inside</h1>
+      <p class="hint" id="hint"></p>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <div class="controls" id="controls"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

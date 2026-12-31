@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:9a45b3354eaf1697e2e3bbb04c9912572e3e0db22cc62ae1bc28fb73d3061a83",
+  "version": "sha256:d6e99df34c22ffc72ab2fdeafbd2cf645c0ea86dd78c0789a3d42b0c900fa30a",
   "units": [
     {
       "id": "math.number-sense",
@@ -579,6 +579,15 @@
         "invisible-world.radioactivity.the-cloud-chamber",
         "invisible-world.radioactivity.the-geiger-counter",
         "invisible-world.radioactivity.splitting-and-joining-atoms"
+      ]
+    },
+    {
+      "id": "invisible-world.seeing-inside",
+      "title": "Seeing inside (The invisible world)",
+      "lessons": [
+        "invisible-world.seeing-inside.x-ray-shadows",
+        "invisible-world.seeing-inside.a-picture-from-echoes",
+        "invisible-world.seeing-inside.listening-to-water"
       ]
     },
     {

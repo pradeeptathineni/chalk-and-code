@@ -50,7 +50,7 @@ A counter clicks everywhere on Earth, about 20 to 30 times a minute, because a l
 | 400 | about 20 either way | 5% |
 | 10,000 | about 100 either way | 1% |
 
-So to know a rate better, count for longer. And a difference smaller than the scatter is no difference at all.
+So to know a rate better, count for longer. And a difference smaller than the scatter can't be told from luck.
 
 **Distance.** From [Living with radiation](./03-living-with-radiation.md), radiation from a small source spreads out: twice as far away, a quarter as much. This is true only of what the source adds. The background is the same wherever the tube is.
 

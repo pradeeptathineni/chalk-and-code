@@ -3,7 +3,7 @@
 const R = ChainReactionModel;
 const $ = (id) => document.getElementById(id);
 const set = { width: 12, rods: 0 };
-const limit = 100000, beat = 22; // frames between generations
+const limit = 100000, most = 120, beat = 8; // generations before the run stops, and frames between them
 let list = [], going = false, clock = 0, sparks = [], readouts;
 
 function tell() {
@@ -15,9 +15,11 @@ function tell() {
   $("say").textContent = !list.length
     ? `With these settings each split leads to ${k.toFixed(2)} more, on average. Predict what 20 splits will turn into, then fire.`
     : last >= limit ? "Past 100,000 splits in one generation and still multiplying, so the counter stopped. In a real lump each generation takes less than a millionth of a second. This is a bomb, not a power station."
-    : last === 0 ? `It died out after ${list.length - 1} generations. Too many neutrons escaped or were soaked up before they could split another atom.`
+    : last === 0 ? (k > 0.97 ? `It died out after ${list.length - 1} generations, though each split leads to about one more. With only 20 to start, luck can end it. A real reactor has so many splits at once that the luck evens out.` : `It died out after ${list.length - 1} generations. Too many neutrons escaped or were soaked up before they could split another atom.`)
     : going ? (k > 1.03 ? "Each generation is bigger than the last. Growth like this starts gently and then runs away." : k < 0.97 ? "Each generation is smaller than the last. It is fading." : "Each generation is about the size of the last. Held here, the lump gives out heat at a steady rate: this is how a reactor runs.")
-    : "Sixty generations and still going at about the same rate. Held here, the lump gives out heat steadily: this is how a reactor runs.";
+    : k > 1.03 ? `After ${most} generations it is still growing: ${last.toLocaleString("en-US")} splits in the last one, from 20 at the start. Growth this slow still runs away if nothing pushes the rods back in.`
+    : k < 0.97 ? `After ${most} generations it is still fading. It will die out.`
+    : `${most} generations and still going at about the same rate. Held here, the lump gives out heat steadily: this is how a reactor runs.`;
 }
 
 function fire() { list = [20]; going = true; clock = 0; sparks = []; burst(20); tell(); }
@@ -63,7 +65,7 @@ new p5((p) => {
       clock += 1;
       if (clock % beat === 0) {
         const last = list[list.length - 1];
-        if (last === 0 || last >= limit || list.length >= 61) going = false;
+        if (last === 0 || last >= limit || list.length > most) going = false;
         else { const made = R.next(last, set.width, set.rods); list.push(made); burst(made); }
         tell();
       }
@@ -86,10 +88,10 @@ new p5((p) => {
     // The chart: one bar for each generation
     const gx = narrow ? 56 : 470, gy = narrow ? 320 : 40, gw = W - gx - 24, gh = narrow ? H - 320 - 44 : H - 100;
     p.stroke(Chalk.dim); p.strokeWeight(1.5); p.line(gx, gy, gx, gy + gh); p.line(gx, gy + gh, gx + gw, gy + gh);
-    const top = Math.max(40, ...list), bar = gw / 61;
-    list.forEach((n, i) => { p.noStroke(); p.fill(i === list.length - 1 ? Chalk.yellow : Chalk.blue); const tall = (Math.min(n, top) / top) * gh; p.rect(gx + i * bar + 1, gy + gh - tall, Math.max(2, bar - 2), tall); });
+    const top = Math.max(40, ...list), bar = gw / (most + 1);
+    list.forEach((n, i) => { p.noStroke(); p.fill(i === list.length - 1 ? Chalk.yellow : Chalk.blue); const tall = (Math.min(n, top) / top) * gh; p.rect(gx + i * bar + 1, gy + gh - tall, Math.max(1.5, bar - 1), tall); });
     words("splits in each generation", gx + 8, gy + size, size, Chalk.dim);
     words(top.toLocaleString("en-US"), gx - 6, gy + size * 0.8, size, Chalk.dim, p.RIGHT); words("0", gx - 6, gy + gh, size, Chalk.dim, p.RIGHT);
-    words("first", gx, gy + gh + size + 6, size, Chalk.dim); words("60th", gx + gw, gy + gh + size + 6, size, Chalk.dim, p.RIGHT);
+    words("first", gx, gy + gh + size + 6, size, Chalk.dim); words(`${most}th`, gx + gw, gy + gh + size + 6, size, Chalk.dim, p.RIGHT);
   };
 });

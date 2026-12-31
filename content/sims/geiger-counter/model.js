@@ -22,8 +22,8 @@ function geigerModel(poisson) {
   // The share of each kind that gets through each shield. A centimeter of lead halves gamma rays.
   const shields = {
     none: { name: "Nothing", alpha: 1, beta: 1, gamma: 1 },
-    paper: { name: "A sheet of paper", alpha: 0, beta: 0.9, gamma: 1 },
-    aluminum: { name: "Aluminum, 3 mm", alpha: 0, beta: 0, gamma: 0.95 },
+    paper: { name: "A sheet of paper", alpha: 0, beta: 1, gamma: 1 },
+    aluminum: { name: "Aluminum, 3 mm", alpha: 0, beta: 0, gamma: 1 },
     lead1: { name: "Lead, 1 cm", alpha: 0, beta: 0, gamma: 0.5 },
     lead2: { name: "Lead, 2 cm", alpha: 0, beta: 0, gamma: 0.25 },
     lead4: { name: "Lead, 4 cm", alpha: 0, beta: 0, gamma: 0.0625 },
@@ -55,8 +55,8 @@ function geigerModel(poisson) {
     const kinds = ["alpha", "beta", "gamma"], has = (kind) => source[kind] > 0;
     if (picked.length === 0) return { right: false, why: "Tick at least one kind first." };
     const extra = picked.find((kind) => !has(kind)), missed = kinds.find((kind) => has(kind) && !picked.includes(kind));
-    if (extra) return { right: false, why: { alpha: "Not alpha. Compare 2 cm with nothing in the way against 2 cm behind paper: paper stops all alpha, and almost nothing else.", beta: "Not beta. Compare paper with aluminum at the same distance: aluminum stops beta and lets nearly all gamma through.", gamma: "Not gamma. Behind aluminum this source counts no more than the empty room." }[extra] };
-    if (missed) return { right: false, why: { alpha: "There is more. At 2 cm, a sheet of paper cuts the count more than it should for beta or gamma alone.", beta: "There is more. Going from paper to aluminum cuts the count, and only beta is stopped by that step.", gamma: "There is more. Behind aluminum the count is still well above the empty room, and each centimeter of lead halves what is left." }[missed] };
+    if (extra) return { right: false, why: { alpha: "Not alpha. Compare 2 cm with nothing in the way against 2 cm behind paper: paper stops all alpha, and nothing else.", beta: "Not beta. Compare paper with aluminum at the same distance: aluminum stops beta and lets gamma through.", gamma: "Not gamma. Behind aluminum this source counts no more than the empty room." }[extra] };
+    if (missed) return { right: false, why: { alpha: "There is more. At 2 cm, a sheet of paper cuts the count, and only alpha is stopped by paper.", beta: "There is more. Going from paper to aluminum cuts the count, and only beta is stopped by that step.", gamma: "There is more. Behind aluminum the count is still well above the empty room, and each centimeter of lead halves what is left." }[missed] };
     return { right: true, why: "Right. Each kind gave itself away by what stopped it." };
   }
 

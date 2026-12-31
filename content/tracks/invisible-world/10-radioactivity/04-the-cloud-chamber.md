@@ -22,7 +22,7 @@ estimatedMinutes: 35
 
 ## Start here
 
-A single alpha particle is far smaller than an atom. It crosses a room in a few billionths of a second and is gone.
+A single alpha particle is far smaller than an atom. It flies a few centimeters through the air in a few billionths of a second and is gone.
 
 How could you show somebody exactly where one went?
 
@@ -54,11 +54,11 @@ Alpha tracks from one source are all about the same length, because each alpha p
 
 **Gamma rays leave no track.** A gamma ray has no charge, so it doesn't leave a trail of charged atoms. Once in a while one knocks an electron out of an atom, and that electron leaves a short thin track, somewhere in the chamber, pointing in any direction.
 
-**An empty chamber is not empty.** With no source at all, tracks still appear, a few every second. Most come from space. That is the control: to say what a source adds, you count what was there without it.
+**An empty chamber is not empty.** With no source at all, tracks still appear, one every second or two. Most come from space. That is the control: to say what a source adds, you count what was there without it.
 
 **A magnet sorts them further.** A magnet under the chamber makes a moving charged particle curve. Positive and negative charges curve opposite ways, and a light slow particle curls tightly while a heavy fast one hardly bends. In 1932 Carl Anderson photographed a track that curled like an electron's but the wrong way round. It was an electron with a positive charge. Nobody had seen one before.
 
-**This one is not for home.** A working cloud chamber needs dry ice, which is cold enough to injure skin in seconds, and pure alcohol, which catches fire easily. Schools run one as a demonstration with a teacher handling both, and many science museums keep one going all day.
+**This one is not for home.** The usual kind you can build needs dry ice, which is cold enough to injure skin in seconds, and pure alcohol, which catches fire easily. Schools run one as a demonstration with a teacher handling both, and many science museums keep one going all day.
 
 ## Play with it
 

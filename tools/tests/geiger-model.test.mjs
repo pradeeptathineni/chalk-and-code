@@ -29,13 +29,13 @@ test("alpha is stopped by paper and by a few centimeters of air", () => {
 });
 
 test("beta passes paper and is stopped by aluminum", () => {
-  near(G.fromSource(S.beta, 5, "paper"), 36);
+  near(G.fromSource(S.beta, 5, "paper"), 40);
   near(G.fromSource(S.beta, 5, "aluminum"), 0);
 });
 
 test("gamma passes paper and aluminum, and each centimeter of lead halves it", () => {
   near(G.fromSource(S.gamma, 5, "paper"), 20);
-  near(G.fromSource(S.gamma, 5, "aluminum"), 19);
+  near(G.fromSource(S.gamma, 5, "aluminum"), 20);
   near(G.fromSource(S.gamma, 5, "lead1"), 10);
   near(G.fromSource(S.gamma, 5, "lead2"), 5);
   near(G.fromSource(S.gamma, 5, "lead4"), 1.25);

@@ -37,17 +37,18 @@ function tell(text) {
 function start() {
   if (run) return;
   const total = G.count(source(), set.cm, set.shield, set.seconds);
-  run = { total, shown: 0, began: performance.now(), lasts: Math.min(4000, 1200 + set.seconds * 40), moments: Array.from({ length: total }, Math.random).sort((x, y) => x - y) };
-  tell(`Counting for ${set.seconds} seconds, played fast.`);
+  run = { total, row: { key: set.source, source: G.sources[set.source].name, cm: set.cm, shield: G.shields[set.shield].name, seconds: set.seconds }, shown: 0, began: performance.now(), lasts: Math.min(4000, 1200 + set.seconds * 40), moments: Array.from({ length: total }, Math.random).sort((x, y) => x - y) };
+  tell(`Counting for ${set.seconds} seconds, played fast. The count belongs to the settings as they were when you pressed Count.`);
 }
 
 function finish() {
-  rows.push({ source: G.sources[set.source].name, cm: set.cm, shield: G.shields[set.shield].name, seconds: set.seconds, counts: run.total });
+  const { key, ...row0 } = run.row;
+  rows.push({ ...row0, counts: run.total });
   run = null;
   table();
-  const same = rows.filter((row) => row.source === "Nothing" && row.seconds === set.seconds);
-  tell(set.source === "none"
-    ? `That is the room alone. Count it again: it will not come out the same. ${same.length >= 2 ? `Your ${same.length} counts of the empty room for ${set.seconds} s run from ${Math.min(...same.map((r) => r.counts))} to ${Math.max(...same.map((r) => r.counts))}.` : ""}`
+  const same = rows.filter((row) => row.source === "Nothing" && row.seconds === row0.seconds);
+  tell(key === "none"
+    ? `That is the room alone. Count it again: it will not come out the same. ${same.length >= 2 ? `Your ${same.length} counts of the empty room for ${row0.seconds} s run from ${Math.min(...same.map((r) => r.counts))} to ${Math.max(...same.map((r) => r.counts))}.` : ""}`
     : same.length ? `The empty room gave about ${Math.round(same.reduce((sum, r) => sum + r.counts, 0) / same.length)} in the same time. Only what stands clear of that came from the source.` : "You have no count of the empty room for this length of time yet, so you can't say how much of this came from the source.");
 }
 
@@ -118,7 +119,9 @@ new p5((p) => {
     if (run && any) {
       const sh = G.shields[set.shield], at = X(set.cm / 2);
       p.drawingContext.setLineDash([3, 9]); p.drawingContext.lineDashOffset = -p.frameCount * 2;
-      for (const [kind, color, y] of [["alpha", Chalk.pink, base - 32], ["beta", Chalk.blue, base - 22], ["gamma", Chalk.yellow, base - 12]]) {
+      // The mystery source gets one plain dash as far as the shield, so the drawing doesn't give its answer away
+      if (set.source === "mystery") { p.stroke(Chalk.dim); p.strokeWeight(2); p.line(X(0), base - 22, set.shield === "none" ? X(set.cm) : at, base - 22); }
+      else for (const [kind, color, y] of [["alpha", Chalk.pink, base - 32], ["beta", Chalk.blue, base - 22], ["gamma", Chalk.yellow, base - 12]]) {
         if (!s[kind]) continue;
         const end = sh[kind] === 0 ? at : kind === "alpha" && set.cm > G.alphaReach ? X(G.alphaReach) : X(set.cm);
         p.stroke(color); p.strokeWeight(2); p.line(X(0), y, Math.min(end, X(set.cm)), y);
@@ -129,7 +132,7 @@ new p5((p) => {
     if (set.shield !== "none") { const thick = { paper: 2, aluminum: 5, lead1: 9, lead2: 15, lead4: 26 }[set.shield]; p.noStroke(); p.fill(set.shield === "paper" ? Chalk.chalk : Chalk.dim); p.rect(X(set.cm / 2) - thick / 2, base - 70, thick, 70); words(G.shields[set.shield].name, X(set.cm / 2), base - 78, size, Chalk.chalk, p.CENTER); }
     // The tube
     p.stroke(Chalk.chalk); p.strokeWeight(2); p.fill(SimKit.fade(p, Chalk.blue, 60)); p.rect(X(set.cm), base - 44, narrow ? 84 : 120, 40, 8);
-    words("tube", X(set.cm) + (narrow ? 42 : 60), base - 52, size, Chalk.chalk, p.CENTER);
+    words("tube", X(set.cm) + (narrow ? 42 : 60), base - 18, size, Chalk.chalk, p.CENTER);
     for (const f of flashes) { const age = p.frameCount - f.born; if (age < 14) { p.noStroke(); p.fill(SimKit.fade(p, Chalk.yellow, 255 - age * 18)); p.circle(X(set.cm) + 14 + f.y * (narrow ? 56 : 92), base - 24, 12); } }
     words(run ? `${run.shown}` : rows.length ? `${rows[rows.length - 1].counts}` : "0", W - 16, 40, narrow ? 34 : 38, Chalk.yellow, p.RIGHT);
     words(run ? "counting" : "last count", W - 16, 40 + size + 6, size, Chalk.dim, p.RIGHT);
