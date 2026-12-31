@@ -41,7 +41,7 @@ Nobody can. The space you think with is small in every person, including people 
 
 **It is small.** Read people a row of digits and ask for them back in order, and most adults manage between five and nine. That test lets you repeat the digits under your breath and group them. When experiments stop people from doing either, the count drops to about four things, for nearly everyone.
 
-**It is short.** In one experiment people saw three letters and then counted backward by threes, so they couldn't repeat the letters to themselves. After 18 seconds they got the letters right only about one time in ten.
+**It is short.** In one experiment people saw three letters and then counted backward by threes or fours, so they couldn't repeat the letters to themselves. After 18 seconds they got the letters right only about one time in ten.
 
 Long-term memory has no limit that anyone has found. So learning is mostly the job of moving things from the small, short store into the big one, and the limit on the small store is why that takes more than one sitting.
 
@@ -49,7 +49,7 @@ Long-term memory has no limit that anyone has found. So learning is mostly the j
 
 Two experiments show how far this goes:
 
-- A college student practiced the digit test for about 230 hours over 20 months. His count rose from 7 digits to 79. He was a runner, and he had learned to read groups of digits as race times. When he was tested with letters, he was back to about six.
+- A college student practiced the digit test for more than 230 hours over 20 months. His count rose from 7 digits to 79. He was a runner, and he had learned to read groups of digits as race times. When he was tested with letters in place of digits, he did no better than anyone else.
 - Chess players looked at a board from a real game for five seconds and then set it up from memory. A master placed about four times as many pieces as a beginner. When the pieces were scattered at random, the master did no better than the beginner. The master's memory was ordinary. What the master had was thousands of familiar patterns, and each pattern was one chunk.
 
 So practice doesn't stretch working memory. It builds chunks, and chunks are in long-term memory.
@@ -131,7 +131,7 @@ You're reading a science page about how a volcano erupts, and by the end of each
 2. `C A T D O G`. It is two words you know, so two chunks. The other row is six separate letters.
 3. Each hand alone is still many separate notes that take attention. Together they are more than fits. Practicing each hand, and then short stretches of both hands slowly, turns runs of notes into single chunks, and then both hands fit.
 4. Write the speed down as soon as you find it, with its unit. And know the method for the time well enough that it doesn't need all your attention.
-5. Probably not. The runner who reached 79 digits was back to about six with letters. Practice builds chunks for the thing you practiced. It doesn't make the space bigger.
+5. Probably not. The runner who reached 79 digits did no better than anyone else with letters. Practice builds chunks for the thing you practiced. It doesn't make the space bigger.
 
 </details>
 

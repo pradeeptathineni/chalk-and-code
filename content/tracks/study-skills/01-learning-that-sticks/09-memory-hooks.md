@@ -42,7 +42,7 @@ Four kinds are worth having.
 
 **1. A picture for a word.** To learn that a foreign word means something, find a word in your own language that sounds like part of it. Then picture that thing and the meaning doing something together. In one experiment, students learned Russian words this way or in any way they liked. On the main test, the picture group got 72% right and the other group 46%.
 
-**2. A walk for a list in order.** Pick a route you know without thinking: through your home, or the way to school. Put a picture of each thing at one stop along the way, in order. To get the list back, take the walk in your head and look. This is called a **memory palace**. It is more than two thousand years old, and people who win memory contests still use it. In one study, adults who practiced it for half an hour a day for six weeks more than doubled the number of words they could recall from a long list.
+**2. A walk for a list in order.** Pick a route you know without thinking: through your home, or the way to school. Put a picture of each thing at one stop along the way, in order. To get the list back, take the walk in your head and look. This is called a **memory palace**. It is more than two thousand years old, and people who win memory contests still use it. In one study, young men who practiced it for half an hour a day for six weeks more than doubled the number of words they could recall from a long list.
 
 **3. A story for a list.** Make the things on the list take part in one short story, in order. Students in one experiment learned twelve lists of ten words. Those who made a story for each list later recalled 93% of the words. Those who just studied the lists recalled 13%.
 
@@ -51,7 +51,7 @@ Four kinds are worth having.
 **What makes a hook hold:**
 
 - The two things **do something together**. A cart piled with letters works. A cart next to a letter doesn't.
-- **You made it.** Your own picture holds better than one you were given, because making it is work, and the work is what stays.
+- **You made it.** Your own picture usually holds better than one you were given, because making it is work, and the work is what stays.
 - **It is easy to see** in your mind: big, moving, a little odd.
 
 **What a hook can't do.** A hook gets back a name, an order, or a word. It doesn't tell you why anything is true, and it won't help you use an idea in a new problem. A large review of study methods found that picture hooks help with some kinds of material, mostly words that are easy to picture, and that the gain can fade. So:
@@ -113,7 +113,7 @@ A list with "and" between the things, such as "candles and rice and soap and a k
 ## Practice
 
 1. Make a picture hook for the Spanish word **ropa**, which means "clothes".
-2. Would you use a hook or an explanation for each of these? (a) The names of the notes on the lines of the music staff. (b) Why the Moon has phases. (c) Your new locker number. (d) Why you flip the fraction when you divide by one.
+2. Would you use a hook or an explanation for each of these? (a) The names of the notes on the lines of the music staff. (b) Why the Moon has phases. (c) Your new locker number. (d) Why you flip the second fraction when you divide by a fraction.
 3. A friend learns the word list for a test by making a first-letter word. On the test she remembers the letters but not two of the words. What went wrong, and what should she add?
 4. You have a memory palace with eight stops and a list of sixteen things. Give one way to make it fit.
 5. Someone says, "I made a great hook on Monday, so I'm done with that word." What does the lesson say?

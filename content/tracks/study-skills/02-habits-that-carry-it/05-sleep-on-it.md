@@ -42,9 +42,9 @@ Sleep helps memory twice: once **after** you learn, and once **before**.
 
 **After: sleep keeps what you learned.** High school students learned 24 pairs of English and German words. Some learned them at 8 in the evening and slept within a few hours. Others learned them at 8 in the morning and were awake all day before they slept. A day or more later, the evening learners had forgotten much less. It made no difference what time of day the test was. What mattered was how soon sleep came after the learning.
 
-In a second part, students learned in the evening and then either slept or were kept up all night. Two days later, after everyone had caught up on sleep, the ones who had slept that first night still remembered more. The night that was missed could not be made up later.
+In a second part, students learned in the evening and then either slept or were kept up all night. Two days later, after everyone had caught up on sleep, the ones who had slept that first night still remembered more. Sleeping later did not make up for the night that was missed.
 
-**Before: sleep gets you ready to learn.** In another experiment, people who had been awake for about 35 hours were shown a set of pictures. Two days later, after they had slept normally again, they remembered about a fifth fewer of the pictures than people who had slept before seeing them. A tired brain takes in less in the first place.
+**Before: sleep gets you ready to learn.** In another experiment, people who had been awake for about 35 hours were shown a set of pictures. Two days later, after they had slept normally again, they picked out about 74 in every 100 of the pictures they had seen. People who had slept before seeing them picked out about 86. A tired brain takes in less in the first place.
 
 So an all-nighter costs you twice. You take in less of what you study while tired, and you skip the sleep that would have kept it.
 
@@ -60,8 +60,8 @@ People differ within those ranges. If you wake without an alarm and stay alert t
 
 **What gets in the way.**
 
-- **Caffeine, later than you'd think.** Adults in one experiment took 400 milligrams of caffeine, roughly what is in four small cups of coffee, six hours before bed. They slept more than an hour less, as measured by a monitor. In their own sleep diaries they didn't notice the loss. Coffee, tea, cola, energy drinks, and chocolate all have caffeine.
-- **Bright screens in the last hour.** Adults who read on a lit screen before bed took longer to fall asleep, and were sleepier the next morning, than on nights when they read a printed book.
+- **Caffeine, later than you'd think.** Adults in one experiment took 400 milligrams of caffeine, roughly what is in four small cups of coffee, six hours before bed. They slept more than an hour less, as measured by a monitor. In their own sleep diaries they didn't notice the loss. That is a large dose, and a smaller one may cost less, but it shows that you can't judge the loss by how you feel. Coffee, tea, cola, energy drinks, and chocolate all have caffeine.
+- **Bright screens in the last hour.** Young adults who read on a bright screen in the hours before bed took about ten minutes longer to fall asleep, and were sleepier the next morning, than on nights when they read a printed book.
 - **A bedtime that moves.** Public health advice is to go to bed and get up at about the same time every day, weekends too. A steady time is easier to fall asleep at.
 
 **What to do with this:**
