@@ -50,9 +50,9 @@ So $\frac{7}{4}$ sits three quarters past 1. The 7 scoops of flour are 1 full cu
 
 **From one fraction to a mixed number: divide.** To change $\frac{11}{4}$, ask how many full groups of 4 quarters are in 11 quarters.
 
-$$11 \div 4 = 2 \text{ remainder } 3$$
+$11 \div 4$ is 2 remainder 3. That is 2 wholes with 3 quarters left:
 
-That is 2 wholes with 3 quarters left: $\frac{11}{4} = 2\frac{3}{4}$.
+$$\frac{11}{4} = 2\frac{3}{4}$$
 
 **From a mixed number to one fraction: multiply, then add.** To change $3\frac{2}{5}$, turn the wholes into fifths. Each whole is 5 fifths, so 3 wholes are $3 \times 5 = 15$ fifths. Add the 2 you already had.
 
@@ -88,7 +88,7 @@ With a ruler, measure a pencil and a spoon to the nearest eighth of an inch. Wri
 
 Write $\frac{19}{8}$ as a mixed number. Which two whole numbers is it between, and which is it closer to?
 
-1. Divide the top by the bottom: $19 \div 8 = 2$ remainder 3.
+1. Divide the top by the bottom: $19 \div 8$ is 2 remainder 3.
 2. The 2 is the wholes, and the remainder is the eighths left over: $2\frac{3}{8}$.
 3. So it sits between 2 and 3.
 4. Half of a whole is 4 eighths. 3 eighths is less than that, so $2\frac{3}{8}$ is closer to 2.
@@ -118,7 +118,7 @@ Write $4\frac{2}{3}$ as one fraction.
 
 <details><summary>Answer</summary>
 
-$9 \div 2 = 4$ remainder 1, so $4\frac{1}{2}$.
+$9 \div 2$ is 4 remainder 1, so $4\frac{1}{2}$.
 
 </details>
 
@@ -134,7 +134,7 @@ $2 \times 6 + 5 = 17$, so $\frac{17}{6}$.
 
 <details><summary>Answer</summary>
 
-Neither. $16 \div 5 = 3$ remainder 1, so $\frac{16}{5}$ is $3\frac{1}{5}$. They are two names for one amount.
+Neither. $16 \div 5$ is 3 remainder 1, so $\frac{16}{5}$ is $3\frac{1}{5}$. They are two names for one amount.
 
 </details>
 
