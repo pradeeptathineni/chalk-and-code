@@ -22,7 +22,7 @@ let set = { ...M.START };
 let readouts, viewBtns, kindBtns;
 const sliders = {};
 const two = (n) => (Math.abs(n) < 0.005 ? "0.00" : n.toFixed(2));
-const amps = (mA) => (Math.abs(mA) >= 0.01 ? `${mA.toFixed(mA >= 10 ? 1 : 2)} mA` : `${(mA * 1000).toFixed(Math.abs(mA) * 1000 >= 0.1 ? 1 : 3)} µA`);
+const amps = (mA) => (Math.abs(mA) < 1e-7 ? "0 mA" : Math.abs(mA) >= 0.01 ? `${mA.toFixed(mA >= 10 ? 1 : 2)} mA` : `${(mA * 1000).toFixed(Math.abs(mA) * 1000 >= 0.1 ? 1 : 3)} µA`);
 
 function refresh() {
   if (!kindBtns) return;
