@@ -7,7 +7,7 @@ tags: [coding, python, print]
 track: coding
 unit: from-blocks-to-python
 prerequisites: [coding.decisions-and-variables.random-numbers]
-sims: []
+sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, An Informal Introduction to Python", url: "https://docs.python.org/3/tutorial/introduction.html", license: "PSF-2.0", use: reference }
   - { title: "OpenStax Introduction to Python Programming, 1.2 Input/output", url: "https://openstax.org/books/introduction-python-programming/pages/1-2-input-output", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -67,7 +67,11 @@ With text, `+` joins two strings with no space, so `"sun" + "set"` gives `sunset
 
 ## Play with it
 
-Type the program above and run it.
+[![Code pad simulation, first program](../../../sims/code-pad/preview.png)](../../../sims/code-pad/index.html?mode=print)
+
+Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=print)
+
+The program is already in the code pad. Press **Run**.
 
 Try this:
 1. Change `*` to `+`. Predict the last line first.

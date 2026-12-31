@@ -1,0 +1,442 @@
+[
+ {
+  "src": "def main():\n    print(\"ran as\", __name__)\n\nif __name__ == \"__main__\":\n    main()\n",
+  "out": "ran as __main__\n",
+  "err": ""
+ },
+ {
+  "src": "print(7 / 2, 7 // 2, 7 % 2, -7 // 2, -7 % 2, 2 ** 10, 2 ** -1, 4 / 2, 2 ** 100)\nprint(0.1 + 0.2, 1e16, 1.5e-7, 3.0, 10 / 3, round(2.5), round(3.5), round(2.675, 2), 1_000)\nprint(\"a\" + \"b\", \"ab\" * 3, [1, 2] + [3], [0] * 3, (1,), (1, 2), {\"a\": 1, 2: [3]}, None, True)\n",
+  "out": "3.5 3 1 -4 1 1024 0.5 2.0 1267650600228229401496703205376\n0.30000000000000004 1e+16 1.5e-07 3.0 3.3333333333333335 2 4 2.67 1000\nab ababab [1, 2, 3] [0, 0, 0] (1,) (1, 2) {'a': 1, 2: [3]} None True\n",
+  "err": ""
+ },
+ {
+  "src": "x = [3, 1, 2]\nx.append(5); x.sort(); print(x, len(x), x[-1], x[1:3], x[::-1], x[::2])\nx[0] = 9; x[1:2] = [7, 7]; print(x, sum(x), min(x), max(x), sorted(x, reverse=True))\ndel x[0]; print(x, x.pop(), x.index(7), 7 in x, 4 not in x)\n",
+  "out": "[1, 2, 3, 5] 4 5 [2, 3] [5, 3, 2, 1] [1, 3]\n[9, 7, 7, 3, 5] 31 3 9 [9, 7, 7, 5, 3]\n[7, 7, 3] 5 0 True True\n",
+  "err": ""
+ },
+ {
+  "src": "s = \"Hello, World\"\nprint(s.upper(), s.lower(), s.split(\", \"), s[0], s[-1], s[2:5], len(s), s.replace(\"l\", \"L\"), s.find(\"W\"), s.count(\"o\"))\nprint(\"  hi \".strip() + \"!\", \",\".join([\"a\", \"b\"]), \"a b  c\".split(), \"abc\".isalpha(), \"12\".isdigit(), s.startswith(\"He\"), \"x\".center(5, \"*\"), \"7\".zfill(3))\nfor ch in \"abc\":\n    print(ch, end=\"-\")\nprint()\nprint(repr(\"it's\"), repr('say \"hi\"'), repr(\"a\\nb\"), str(3.0), repr(1.0), \"Title case here\".title())\n",
+  "out": "HELLO, WORLD hello, world ['Hello', 'World'] H d llo 12 HeLLo, WorLd 7 2\nhi! a,b ['a', 'b', 'c'] True True True **x** 007\na-b-c-\n\"it's\" 'say \"hi\"' 'a\\nb' 3.0 1.0 Title Case Here\n",
+  "err": ""
+ },
+ {
+  "src": "d = {\"apple\": 3, \"pear\": 5}\nd[\"fig\"] = 1\nfor k in d:\n    print(k, d[k])\nfor k, v in d.items():\n    print(f\"{k:>6}|{v:03d}|{v / 3:.2f}|{v:<4}|{k!r}|{1234567:,}|{0.256:.1%}\")\nprint(d.get(\"kiwi\"), d.get(\"kiwi\", 0), \"apple\" in d, len(d), list(d.keys()), sorted(d.values()), d.pop(\"fig\"), d)\n",
+  "out": "apple 3\npear 5\nfig 1\n apple|003|1.00|3   |'apple'|1,234,567|25.6%\n  pear|005|1.67|5   |'pear'|1,234,567|25.6%\n   fig|001|0.33|1   |'fig'|1,234,567|25.6%\nNone 0 True 3 ['apple', 'pear', 'fig'] [1, 3, 5] 1 {'apple': 3, 'pear': 5}\n",
+  "err": ""
+ },
+ {
+  "src": "def fib(n):\n    if n < 2:\n        return n\n    return fib(n - 1) + fib(n - 2)\nprint([fib(i) for i in range(12)], [x * x for x in range(6) if x % 2 == 0])\ndef greet(name, greeting=\"Hello\", punct=\"!\"):\n    return f\"{greeting}, {name}{punct}\"\nprint(greet(\"Ana\"), greet(\"Bo\", \"Hi\"), greet(\"Cy\", punct=\"?\"), greet(name=\"Di\"))\n",
+  "out": "[0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89] [0, 4, 16]\nHello, Ana! Hi, Bo! Hello, Cy? Hello, Di!\n",
+  "err": ""
+ },
+ {
+  "src": "total = 0\nfor i in range(1, 11):\n    if i % 2 == 0:\n        continue\n    if i > 7:\n        break\n    total += i\nelse:\n    print(\"no break\")\nprint(total)\nn = 3\nwhile n > 0:\n    print(n, end=\" \")\n    n -= 1\nprint(\"go\")\nfor i in range(10, 0, -3):\n    print(i)\nprint(list(range(5)), list(range(2, 8, 2)), range(3), len(range(0, 10, 3)))\n",
+  "out": "16\n3 2 1 go\n10\n7\n4\n1\n[0, 1, 2, 3, 4] [2, 4, 6] range(0, 3) 4\n",
+  "err": ""
+ },
+ {
+  "src": "count = 0\ndef bump():\n    global count\n    count += 1\nbump(); bump()\nprint(count)\ndef outer():\n    x = 1\n    def inner():\n        return x + 1\n    return inner()\nprint(outer())\na, b = 1, 2\na, b = b, a\nprint(a, b)\nfor i, (p, q) in enumerate([(1, 2), (3, 4)]):\n    print(i, p, q)\nprint(list(zip(\"ab\", [1, 2])), list(enumerate(\"xy\", 1)))\n",
+  "out": "2\n2\n2 1\n0 1 2\n1 3 4\n[('a', 1), ('b', 2)] [(1, 'x'), (2, 'y')]\n",
+  "err": ""
+ },
+ {
+  "src": "try:\n    print(int(\"12\") + 1)\n    print(int(\"x\"))\nexcept ValueError as e:\n    print(\"bad:\", e)\ntry:\n    print(1 / 0)\nexcept ZeroDivisionError as e:\n    print(e)\ntry:\n    [1][5]\nexcept IndexError as e:\n    print(e)\ntry:\n    {}[\"k\"]\nexcept KeyError as e:\n    print(e)\ntry:\n    \"a\" + 1\nexcept TypeError as e:\n    print(e)\ntry:\n    1 + \"a\"\nexcept TypeError as e:\n    print(e)\ntry:\n    raise ValueError(\"my message\")\nexcept Exception as e:\n    print(type(e).__name__ if False else \"caught\", e)\nfinally:\n    print(\"done\")\ndef f():\n    try:\n        return 1\n    finally:\n        print(\"cleanup\")\nprint(f())\n",
+  "out": "13\nbad: invalid literal for int() with base 10: 'x'\ndivision by zero\nlist index out of range\n'k'\ncan only concatenate str (not \"int\") to str\nunsupported operand type(s) for +: 'int' and 'str'\ncaught my message\ndone\ncleanup\n1\n",
+  "err": ""
+ },
+ {
+  "src": "print(1 < 2 < 3, 1 < 3 < 2, \"a\" < \"b\", [1, 2] < [1, 3], 1 == 1.0, True + 1, not 0, 0 or \"x\", 1 and 2, None is None, \"\" or [] or 0)\nprint(int(3.9), int(-3.9), float(\"2.5\"), str(12) + \"3\", bool(\"\"), bool(\"0\"), abs(-3), abs(-2.5), divmod(17, 5), max(\"apple\", \"pear\"), min([3, 1]))\nprint(type(1), type(\"a\"), type(1.0), type([]), type(None), isinstance(3, int), isinstance(\"a\", (int, str)))\nprint(10 if 3 > 2 else 20, chr(65), ord(\"a\"), any([0, 1]), all([1, 0]), list(map(str, [1, 2])), list(reversed([1, 2, 3])))\n",
+  "out": "True False True True True 2 True x 2 True 0\n3 -3 2.5 123 False True 3 2.5 (3, 2) pear 1\n<class 'int'> <class 'str'> <class 'float'> <class 'list'> <class 'NoneType'> True True\n10 A 97 True False ['1', '2'] [3, 2, 1]\n",
+  "err": ""
+ },
+ {
+  "src": "import math\nprint(math.sqrt(16), math.floor(2.7), math.ceil(2.1), round(math.pi, 4), math.hypot(3, 4), math.gcd(12, 18), math.factorial(20), math.factorial(25))\nwords = [\"pear\", \"Apple\", \"fig\"]\nprint(sorted(words), sorted(words, key=len), sorted(words, key=lambda w: w.lower()), sorted([3, 1, 2], reverse=True))\nwords.sort(key=len, reverse=True)\nprint(words)\ngrid = [[0] * 3 for _ in range(2)]\ngrid[1][2] = 5\nfor row in grid:\n    print(\" \".join(str(c) for c in row))\nprint(\"{} and {}\".format(1, \"two\"), \"{0}{1}{0}\".format(\"a\", \"b\"), \"{n:.1f}\".format(n=2.25), \"%\" , f\"{{x}} {3 + 4} {'q'}\")\n",
+  "out": "4.0 2 3 3.1416 5.0 6 2432902008176640000 15511210043330985984000000\n['Apple', 'fig', 'pear'] ['fig', 'pear', 'Apple'] ['Apple', 'fig', 'pear'] [3, 2, 1]\n['Apple', 'pear', 'fig']\n0 0 0\n0 0 5\n1 and two aba 2.2 % {x} 7 q\n",
+  "err": ""
+ },
+ {
+  "src": "def test_add():\n    assert 1 + 1 == 2\n    assert 2 * 2 == 5, \"math is broken\"\ntry:\n    test_add()\nexcept AssertionError as e:\n    print(\"failed:\", e)\nx = 5\nx += 2; x *= 3; x //= 2; x **= 2; x %= 7; x -= 1\nprint(x, -x, +x, - -x, -2 ** 2, (-2) ** 2, 2 ** 3 ** 2, 7 - 2 - 1, 2 * 3 + 4 * 5, 10 / 4 * 2)\ntext = \"\"\"line one\nline two\"\"\"\nprint(text.splitlines(), len(text), 'a' 'b', \"tab\\there\", r\"raw\\n\")\nnums = [5, 3, 8]\nnums += [1]\nbig = nums\nbig.append(0)\nprint(nums, nums == big, nums is big, nums[:] is nums, tuple(nums), list(\"hey\"), dict(a=1), [1, [2, 3]][1][0])\n",
+  "out": "failed: math is broken\n1 -1 1 1 -4 4 512 4 26 5.0\n['line one', 'line two'] 17 ab tab\there raw\\n\n[5, 3, 8, 1, 0] True True False (5, 3, 8, 1, 0) ['h', 'e', 'y'] {'a': 1} 2\n",
+  "err": ""
+ },
+ {
+  "src": "CARDS = {\n    \"a\": 1,\n    \"b\": [\n        2,\n        3,\n    ],\n}\ndef total(\n    cards,\n    extra=0,\n):\n    return sum(v if isinstance(v, int) else sum(v) for v in cards.values()) + extra\nprint(total(CARDS), total(\n    CARDS,\n    extra=4,\n))\n",
+  "out": "6 10\n",
+  "err": ""
+ },
+ {
+  "src": "# division, whole numbers, and big numbers\nprint(7 / 7, 1 / 3, 9 // 2, -9 // 2, 9 // -2, 9 % 4, -9 % 4, 9 % -4, 7.5 // 2, 7.5 % 2, -7.5 // 2, 2 ** 0.5, 10 ** 20, 10 ** 15 + 1, 3 * 10 ** 15)\nprint(2 ** 64, 2 ** 64 - 1, (2 ** 64) // 3, (2 ** 64) % 7, -(2 ** 70), 12345678901234567890 * 98765432109876543210, 99999999999 * 99999999999, 2 ** 200 // 2 ** 190)\nprint(1e3, 1e15, 1e16, 1e17, 123456789.123456789, 1.0e-4, 1.0e-5, 0.00001234, 5e-324, 1.7976931348623157e308, float(\"inf\"), -float(\"inf\"), 3.14e2, 2.0 * 3, 6 / 3, 1 / 4 + 1 / 4)\nprint(int(\"  42 \"), int(\"-7\"), int(7.99), int(-7.99), int(True), float(\"1e3\"), float(\" 2.5 \"), float(3), str(1e3), int(\"1_000\"), int(\"ff\", 16), int(\"101\", 2))\n",
+  "out": "1.0 0.3333333333333333 4 -5 -5 1 3 -3 3.0 1.5 -4.0 1.4142135623730951 100000000000000000000 1000000000000001 3000000000000000\n18446744073709551616 18446744073709551615 6148914691236517205 2 -1180591620717411303424 1219326311370217952237463801111263526900 9999999999800000000001 1024\n1000.0 1000000000000000.0 1e+16 1e+17 123456789.12345679 0.0001 1e-05 1.234e-05 5e-324 1.7976931348623157e+308 inf -inf 314.0 6.0 2.0 0.5\n42 -7 7 -7 1 1000.0 2.5 3.0 1000.0 1000 255 5\n",
+  "err": ""
+ },
+ {
+  "src": "# rounding\nprint(round(0.5), round(1.5), round(2.5), round(-0.5), round(-1.5), round(2.4), round(2.6), round(-2.6), round(1234.5678, 2), round(1234.5678, -2), round(1255, -1), round(0.125, 2), round(0.375, 2), round(2.675, 2), round(1.005, 2), round(7), round(7.0), round(3.14159, 3))\nprint(f\"{0.5:.0f} {1.5:.0f} {2.5:.0f} {0.125:.2f} {2.675:.2f} {1.005:.2f} {3:.2f} {1234.5:,.1f} {-3.14159:+.3f} {42:5d}| {42:<5d}| {42:^6d}| {42:05d} {255:x} {5:b} {0.5:%} {1/3:.3%} {1e6:,} {12:>6.1f} {'ab':>5}| {'ab':^6}| {'abcdef':.3} {True} {None} {3.0} {1e20} {2**70:,}\")\nprint(f\"{'x'!r} {3!r} {'it''s'!s} {1+1=} {[1, 'a']} {(1, 2)} {{}} {{'k': 1}} {'nested ' + f'{2 * 3}'}\")\n",
+  "out": "0 2 2 0 -2 2 3 -3 1234.57 1200.0 1260 0.12 0.38 2.67 1.0 7 7 3.142\n0 2 2 0.12 2.67 1.00 3.00 1,234.5 -3.142    42| 42   |   42  | 00042 ff 101 50.000000% 33.333% 1,000,000.0   12.0    ab|   ab  | abc True None 3.0 1e+20 1,180,591,620,717,411,303,424\n'x' 3 its 1+1=2 [1, 'a'] (1, 2) {} {'k': 1} nested 6\n",
+  "err": ""
+ },
+ {
+  "src": "# slicing\ns = \"abcdefgh\"\nprint(s[2:5], s[:3], s[5:], s[-3:], s[:-3], s[::2], s[1::2], s[::-1], s[5:2:-1], s[10:], s[2:100], s[-100:2], s[3:3], s[4:2], s[::3], s[-1], s[-8], s[7:0:-2], s[:], s[::-2])\nx = list(range(10))\nprint(x[2:5], x[:3], x[-3:], x[::3], x[::-1], x[8:2:-2], x[20:], x[-20:3], x[5:5], x[3:-3])\nx[2:5] = [\"a\", \"b\"]; print(x)\nx[1:1] = [7, 8]; print(x)\nx[:2] = []; print(x)\nx[::2] = [0, 0, 0, 0, 0]; print(x)\ndel x[1:3]; print(x)\ndel x[-1]; print(x)\nt = (1, 2, 3, 4)\nprint(t[1:3], t[::-1], t[0], t[-1], len(t), t + (5,), t * 2, 3 in t, t.index(3), t.count(1))\n",
+  "out": "cde abc fgh fgh abcde aceg bdfh hgfedcba fed  cdefgh ab   adg h a hfdb abcdefgh hfdb\n[2, 3, 4] [0, 1, 2] [7, 8, 9] [0, 3, 6, 9] [9, 8, 7, 6, 5, 4, 3, 2, 1, 0] [8, 6, 4] [] [0, 1, 2] [] [3, 4, 5, 6]\n[0, 1, 'a', 'b', 5, 6, 7, 8, 9]\n[0, 7, 8, 1, 'a', 'b', 5, 6, 7, 8, 9]\n[8, 1, 'a', 'b', 5, 6, 7, 8, 9]\n[0, 1, 0, 'b', 0, 6, 0, 8, 0]\n[0, 'b', 0, 6, 0, 8, 0]\n[0, 'b', 0, 6, 0, 8]\n(2, 3) (4, 3, 2, 1) 1 4 4 (1, 2, 3, 4, 5) (1, 2, 3, 4, 1, 2, 3, 4) True 2 1\n",
+  "err": ""
+ },
+ {
+  "src": "# string methods\ns = \"  Hello, World!  \"\nprint([s.strip(), s.lstrip(), s.rstrip(), s.upper(), s.lower(), s.title(), s.strip().capitalize(), s.replace(\"l\", \"L\"), s.strip(\"! \").split(\", \"), s.find(\"o\"), s.find(\"z\"), s.count(\"l\"), s.strip().startswith(\"Hell\"), s.endswith(\"  \"), s.index(\"W\")])\nprint([\"a,b,,c\".split(\",\"), \"a b  c \".split(), \"a b  c\".split(\" \"), \"one two three\".split(\" \", 1), \"\".split(), \"\".split(\",\"), \"line1\\nline2\\n\".splitlines(), \"-\".join(\"abc\"), \"\".join([]), \", \".join([\"x\"])])\nprint([\"abc\".isalpha(), \"ab1\".isalpha(), \"123\".isdigit(), \"12.3\".isdigit(), \"\".isdigit(), \"ab1\".isalnum(), \" \".isspace(), \"ABC\".isupper(), \"Abc\".isupper(), \"abc\".islower(), \"a1\".islower(), \"1\".islower()])\nprint([\"42\".zfill(5), \"-42\".zfill(5), \"ab\".ljust(5, \".\"), \"ab\".rjust(5), \"ab\".center(6, \"*\"), \"ab\".center(5, \"*\"), \"abc\".center(6, \"*\"), \"hello world\".title(), \"they're here\".title(), \"HELLO\".capitalize(), \"x\" * 0, \"ab\" * -1, \"a\" in \"cat\", \"\" in \"cat\", \"ca\" not in \"cat\"])\nprint(len(\"h\u00e9llo\"), \"h\u00e9llo\".upper(), \"\u00df\".upper(), \"a\" < \"b\", \"B\" < \"a\", \"apple\" < \"apples\", \"10\" < \"9\", \"abc\" == \"abc\", \"abc\" != \"ABC\", min(\"b\", \"a\", \"c\"), max(\"hello\"), sorted(\"hello\"), list(\"hi\"), str(12) * 2, \"a\" + str(1) + \"b\")\nprint(\"tab\\tsep\", \"new\\\\nline\", 'q\"q', \"q'q\", \"back\\\\slash\", \"\"\"triple \"quoted\" 'text'\"\"\", len(\"\\n\"), \"a\\nb\".split(\"\\n\"), repr(\"tab\\t\"), repr(\"\"), repr(\"\\\\\"), \"end\")\n",
+  "out": "['Hello, World!', 'Hello, World!  ', '  Hello, World!', '  HELLO, WORLD!  ', '  hello, world!  ', '  Hello, World!  ', 'Hello, world!', '  HeLLo, WorLd!  ', ['Hello', 'World'], 6, -1, 3, True, True, 9]\n[['a', 'b', '', 'c'], ['a', 'b', 'c'], ['a', 'b', '', 'c'], ['one', 'two three'], [], [''], ['line1', 'line2'], 'a-b-c', '', 'x']\n[True, False, True, False, False, True, True, True, False, True, True, False]\n['00042', '-0042', 'ab...', '   ab', '**ab**', '**ab*', '*abc**', 'Hello World', \"They'Re Here\", 'Hello', '', '', True, True, False]\n5 H\u00c9LLO SS True True True True True True a o ['e', 'h', 'l', 'l', 'o'] ['h', 'i'] 1212 a1b\ntab\tsep new\\nline q\"q q'q back\\slash triple \"quoted\" 'text' 1 ['a', 'b'] 'tab\\t' '' '\\\\' end\n",
+  "err": ""
+ },
+ {
+  "src": "# lists\na = [3, 1, 4, 1, 5, 9, 2, 6]\nb = a\nc = a[:]\nd = a.copy()\na.append(7); a.insert(0, 0); a.insert(100, 100); a.insert(-1, -1); a.extend([8, 8]); a.remove(1)\nprint(a, b is a, c, d, c == d, c is d, a.count(8), a.index(8), a.pop(), a.pop(0), a.pop(-2), len(a))\na.sort(); print(a); a.sort(reverse=True); print(a); a.reverse(); print(a); a.clear(); print(a, len(a), not a, bool(a))\nn = [[1, 2], [3, 4]]\nm = n[:]\nm[0].append(99); m.append([5])\nprint(n, m, n[0] is m[0], [1, 2] == [1, 2], [1, 2] is [1, 2], [1, [2, 3]] == [1, [2, 3]], [] == [], [1] < [1, 0], [2] > [1, 9], [1, 2] + [3] * 2, [0] * 3 == [0, 0, 0])\nrow = [0] * 3\ngrid = [row] * 2\ngrid[0][0] = 1\nprint(grid)\ngrid = [[0] * 3 for _ in range(2)]\ngrid[0][0] = 1\nprint(grid, sum([1, 2, 3]), sum([0.1] * 3), sum([]), min([4, 2, 8]), max(4, 2, 8), sorted([3, 1, 2]), sorted([\"b\", \"A\", \"c\"]), sorted([(2, \"b\"), (1, \"z\"), (2, \"a\")]), list(reversed([1, 2, 3])), any([]), all([]))\nwords = [\"banana\", \"Apple\", \"cherry\", \"fig\"]\nprint(sorted(words, key=len), sorted(words, key=str.lower) if False else sorted(words, key=lambda w: w.lower()), sorted(words, key=len, reverse=True), sorted(words, reverse=True), [w[0] for w in words], [len(w) for w in words if \"a\" in w], [(i, w) for i, w in enumerate(words) if i % 2])\n",
+  "out": "[3, 4, 1, 5, 9, 2, 6, 7, -1, 8] True [3, 1, 4, 1, 5, 9, 2, 6] [3, 1, 4, 1, 5, 9, 2, 6] True False 2 11 8 0 100 10\n[-1, 1, 2, 3, 4, 5, 6, 7, 8, 9]\n[9, 8, 7, 6, 5, 4, 3, 2, 1, -1]\n[-1, 1, 2, 3, 4, 5, 6, 7, 8, 9]\n[] 0 True False\n[[1, 2, 99], [3, 4]] [[1, 2, 99], [3, 4], [5]] True True False True True True True [1, 2, 3, 3] True\n[[1, 0, 0], [1, 0, 0]]\n[[1, 0, 0], [0, 0, 0]] 6 0.30000000000000004 0 2 8 [1, 2, 3] ['A', 'b', 'c'] [(1, 'z'), (2, 'a'), (2, 'b')] [3, 2, 1] False True\n['fig', 'Apple', 'banana', 'cherry'] ['Apple', 'banana', 'cherry', 'fig'] ['banana', 'cherry', 'Apple', 'fig'] ['fig', 'cherry', 'banana', 'Apple'] ['b', 'A', 'c', 'f'] [6] [(1, 'Apple'), (3, 'fig')]\n",
+  "err": ""
+ },
+ {
+  "src": "# dictionaries\nd = {\"b\": 2, \"a\": 1}\nd[\"c\"] = 3; d[\"b\"] = 20; del d[\"a\"]; d[\"a\"] = 100\nprint(d, len(d), list(d), list(d.values()), list(d.items()), d.keys(), d.values(), d.items(), \"a\" in d, 100 in d, d.get(\"z\"), d.get(\"z\", 0), d.pop(\"c\"), d.pop(\"zz\", \"none\"), d.setdefault(\"k\", []), d)\nd.update({\"a\": 1, \"z\": 26}); print(d, sorted(d), sorted(d.items()), len(d.values()), {} == {}, {\"a\": 1, \"b\": 2} == {\"b\": 2, \"a\": 1}, {1: \"int\", 1.0: \"float\", True: \"bool\"}, {(1, 2): \"pair\"}[(1, 2)])\ncounts = {}\nfor ch in \"mississippi\":\n    counts[ch] = counts.get(ch, 0) + 1\nprint(counts, sorted(counts.items(), key=lambda kv: (-kv[1], kv[0])), max(counts, key=counts.get) if False else \"m\")\nfor k, v in {\"x\": 1, \"y\": 2}.items():\n    print(k, v, end=\"; \")\nprint()\nnested = {\"ana\": {\"age\": 11, \"pets\": [\"cat\"]}, \"bo\": {\"age\": 12, \"pets\": []}}\nnested[\"ana\"][\"pets\"].append(\"dog\")\nprint(nested, nested[\"ana\"][\"pets\"][-1], [name for name in nested if nested[name][\"pets\"]], dict([(\"a\", 1), (\"b\", 2)]), dict(x=1), dict({\"q\": 1}), bool({}), bool({\"a\": 0}))\n",
+  "out": "{'b': 20, 'a': 100, 'k': []} 3 ['b', 'c', 'a'] [20, 3, 100] [('b', 20), ('c', 3), ('a', 100)] dict_keys(['b', 'a', 'k']) dict_values([20, 100, []]) dict_items([('b', 20), ('a', 100), ('k', [])]) True False None 0 3 none [] {'b': 20, 'a': 100, 'k': []}\n{'b': 20, 'a': 1, 'k': [], 'z': 26} ['a', 'b', 'k', 'z'] [('a', 1), ('b', 20), ('k', []), ('z', 26)] 4 True True {1: 'bool'} pair\n{'m': 1, 'i': 4, 's': 4, 'p': 2} [('i', 4), ('s', 4), ('p', 2), ('m', 1)] m\nx 1; y 2; \n{'ana': {'age': 11, 'pets': ['cat', 'dog']}, 'bo': {'age': 12, 'pets': []}} dog ['ana'] {'a': 1, 'b': 2} {'x': 1} {'q': 1} False True\n",
+  "err": ""
+ },
+ {
+  "src": "# functions: defaults, scope, and what gets shared\ndef add_item(item, bag=[]):\n    bag.append(item)\n    return bag\nprint(add_item(1), add_item(2), add_item(3, []), add_item(4))\ndef grow(items):\n    items.append(\"x\")\n    items = [\"new\"]\n    return items\nmine = [\"a\"]\nprint(grow(mine), mine)\ndef change(n):\n    n = n + 1\n    return n\nv = 5\nprint(change(v), v)\ntotal = 10\ndef read_it():\n    return total + 1\ndef shadow():\n    total = 99\n    return total\ndef use_global():\n    global total\n    total += 5\n    return total\nprint(read_it(), shadow(), total, use_global(), total)\ndef counter():\n    count = 0\n    def step():\n        nonlocal count\n        count += 1\n        return count\n    return step\nc1 = counter(); c2 = counter()\nprint(c1(), c1(), c2(), c1())\ndef no_return():\n    x = 1\ndef early(n):\n    if n > 0:\n        return \"positive\"\n    print(\"checked\")\nprint(no_return(), early(1), early(-1), no_return() is None)\ndef kw(a, b=2, c=3):\n    return (a, b, c)\nprint(kw(1), kw(1, 5), kw(1, c=9), kw(c=1, a=2), kw(*[7, 8]), kw(*\"ab\", c=0), (lambda x, y=2: x * y)(4), (lambda: 7)())\ndef fact(n):\n    return 1 if n <= 1 else n * fact(n - 1)\nprint(fact(5), fact(25), [fact(i) for i in range(6)])\nfs = [lambda x, i=i: x + i for i in range(3)]\nprint([f(10) for f in fs], callable(fact), callable(3))\n",
+  "out": "[1, 2, 4] [1, 2, 4] [3] [1, 2, 4]\n['new'] ['a', 'x']\n6 5\n11 99 10 15 15\n1 2 1 3\nchecked\nNone positive None True\n(1, 2, 3) (1, 5, 3) (1, 2, 9) (2, 2, 1) (7, 8, 3) ('a', 'b', 0) 8 7\n120 15511210043330985984000000 [1, 1, 2, 6, 24, 120]\n[10, 11, 12] True False\n",
+  "err": ""
+ },
+ {
+  "src": "# truth, comparison, and the order things happen in\nprint(bool(0), bool(0.0), bool(\"\"), bool(\" \"), bool([]), bool([0]), bool(None), bool(\"False\"), not None, not [], 1 == True, 0 == False, \"\" == False, None == False, None == None, 1 < 2 == True, 3 > 2 > 1, 1 < 2 > 0, 5 == 5.0, \"5\" == 5)\nprint(0 or 5, 3 or 5, \"\" or \"default\", [] or [1], 0 and 5, 3 and 5, None and 1, 1 and None, not 1 == 2, not (1 == 2), 1 if [] else 2, True + True, True * 3, sum([True, False, True]), 1 or 1 / 0, 0 and 1 / 0)\nprint(2 + 3 * 4, (2 + 3) * 4, 2 ** 3 ** 2, -3 ** 2, (-3) ** 2, 10 - 4 - 3, 100 / 10 / 2, 7 // 2 * 2, 7 % 3 * 2, 1 + 2 == 3, not True or True, not (True or True), 1 < 2 and 2 < 3 or False, 3 * \"ab\", \"ab\" * 2 + \"c\", 5 - -3, - - 2, +-+3, 2 * -3)\nx = y = 5\nx += 1\na, b, c = \"xyz\"\np, (q, r) = 1, (2, 3)\nprint(x, y, a, b, c, p, q, r, type(1) == int, type(1.0) == float, type(\"\") == str, type(True) == bool, type([]) == list, type({}) == dict, type(()) == tuple, type(None), isinstance(True, int), isinstance(1, float), isinstance(1.0, (int, float)))\n",
+  "out": "False False False True False True False True True True True True False False True False True True True False\n5 3 default [1] 0 5 None None True True 2 2 3 2 1 0\n14 20 512 -9 9 3 5.0 6 2 True True False True ababab ababc 8 2 -3 -6\n6 5 x y z 1 2 3 True True True True True True True <class 'NoneType'> True False True\n",
+  "err": ""
+ },
+ {
+  "src": "# loops\nout = []\nfor i in range(3):\n    for j in range(3):\n        if j == i:\n            continue\n        if j > i + 1:\n            break\n        out.append((i, j))\nprint(out)\nn = 0\nwhile True:\n    n += 1\n    if n % 7 == 0 and n % 5 == 0:\n        break\nprint(n, list(range(0)), list(range(5, 0)), list(range(5, 0, -1)), list(range(-3, 3)), list(range(0, 10, 4)), len(range(100)), range(5)[2], range(10)[-1], 3 in range(5), 5 in range(5), list(range(10))[::-3])\nfor i in range(3):\n    pass\nprint(i)\nitems = [1, 2, 3, 4]\nfor item in items:\n    if item == 2:\n        items.remove(item)\nprint(items)\nfor n in range(2, 8):\n    for d in range(2, n):\n        if n % d == 0:\n            break\n    else:\n        print(n, \"is prime\", end=\"; \")\nprint()\nfor a, b in zip([1, 2, 3], \"ab\"):\n    print(a, b, end=\" \")\nfor i, ch in enumerate(\"ab\", start=1):\n    print(i, ch, end=\" \")\nprint(list(zip([1, 2], [3, 4], [5, 6])), list(map(len, [\"a\", \"bb\"])), list(filter(lambda n: n % 2, range(6))), sum(n * n for n in range(4)), max(len(w) for w in [\"a\", \"bbb\"]), \",\".join(str(n) for n in range(3)), list(enumerate(\"ab\")))\n",
+  "out": "[(0, 1), (1, 0), (1, 2), (2, 0), (2, 1)]\n35 [] [] [5, 4, 3, 2, 1] [-3, -2, -1, 0, 1, 2] [0, 4, 8] 100 2 9 True False [9, 6, 3, 0]\n2\n[1, 3, 4]\n2 is prime; 3 is prime; 5 is prime; 7 is prime; \n1 a 2 b 1 a 2 b [(1, 3, 5), (2, 4, 6)] [1, 2] [1, 3, 5] 14 3 0,1,2 [(0, 'a'), (1, 'b')]\n",
+  "err": ""
+ },
+ {
+  "src": "print(scor)\n",
+  "out": "",
+  "err": "NameError: name 'scor' is not defined"
+ },
+ {
+  "src": "print(\"Total: \" + 5)\n",
+  "out": "",
+  "err": "TypeError: can only concatenate str (not \"int\") to str"
+ },
+ {
+  "src": "print(5 + \"5\")\n",
+  "out": "",
+  "err": "TypeError: unsupported operand type(s) for +: 'int' and 'str'"
+ },
+ {
+  "src": "age = \"12\"\nprint(age + 1)\n",
+  "out": "",
+  "err": "TypeError: can only concatenate str (not \"int\") to str"
+ },
+ {
+  "src": "print(int(\"twelve\"))\n",
+  "out": "",
+  "err": "ValueError: invalid literal for int() with base 10: 'twelve'"
+ },
+ {
+  "src": "print(int(\"3.5\"))\n",
+  "out": "",
+  "err": "ValueError: invalid literal for int() with base 10: '3.5'"
+ },
+ {
+  "src": "print(float(\"abc\"))\n",
+  "out": "",
+  "err": "ValueError: could not convert string to float: 'abc'"
+ },
+ {
+  "src": "xs = [1, 2, 3]\nprint(xs[3])\n",
+  "out": "",
+  "err": "IndexError: list index out of range"
+ },
+ {
+  "src": "print(\"abc\"[5])\n",
+  "out": "",
+  "err": "IndexError: string index out of range"
+ },
+ {
+  "src": "d = {\"a\": 1}\nprint(d[\"b\"])\n",
+  "out": "",
+  "err": "KeyError: 'b'"
+ },
+ {
+  "src": "print(10 / 0)\n",
+  "out": "",
+  "err": "ZeroDivisionError: division by zero"
+ },
+ {
+  "src": "print(10 // 0)\n",
+  "out": "",
+  "err": "ZeroDivisionError: integer division or modulo by zero"
+ },
+ {
+  "src": "print(10 % 0)\n",
+  "out": "",
+  "err": "ZeroDivisionError: integer modulo by zero"
+ },
+ {
+  "src": "xs = [1, 2]\nxs.add(3)\n",
+  "out": "",
+  "err": "AttributeError: 'list' object has no attribute 'add'"
+ },
+ {
+  "src": "\"abc\".append(\"d\")\n",
+  "out": "",
+  "err": "AttributeError: 'str' object has no attribute 'append'"
+ },
+ {
+  "src": "x = 5\nx.append(1)\n",
+  "out": "",
+  "err": "AttributeError: 'int' object has no attribute 'append'"
+ },
+ {
+  "src": "x = None\nx.upper()\n",
+  "out": "",
+  "err": "AttributeError: 'NoneType' object has no attribute 'upper'"
+ },
+ {
+  "src": "len(5)\n",
+  "out": "",
+  "err": "TypeError: object of type 'int' has no len()"
+ },
+ {
+  "src": "for i in 10:\n    print(i)\n",
+  "out": "",
+  "err": "TypeError: 'int' object is not iterable"
+ },
+ {
+  "src": "x = 5\nx()\n",
+  "out": "",
+  "err": "TypeError: 'int' object is not callable"
+ },
+ {
+  "src": "\"abc\"[0] = \"z\"\n",
+  "out": "",
+  "err": "TypeError: 'str' object does not support item assignment"
+ },
+ {
+  "src": "(1, 2)[0] = 5\n",
+  "out": "",
+  "err": "TypeError: 'tuple' object does not support item assignment"
+ },
+ {
+  "src": "def f(a, b):\n    return a + b\nf(1)\n",
+  "out": "",
+  "err": "TypeError: f() missing 1 required positional argument: 'b'"
+ },
+ {
+  "src": "def f(a):\n    return a\nf(1, 2)\n",
+  "out": "",
+  "err": "TypeError: f() takes 1 positional argument but 2 were given"
+ },
+ {
+  "src": "def f(a):\n    return a\nf(b=1)\n",
+  "out": "",
+  "err": "TypeError: f() got an unexpected keyword argument 'b'"
+ },
+ {
+  "src": "def bump():\n    count += 1\ncount = 0\nbump()\n",
+  "out": "",
+  "err": "UnboundLocalError: cannot access local variable 'count' where it is not associated with a value"
+ },
+ {
+  "src": "a, b = 1, 2, 3\n",
+  "out": "",
+  "err": "ValueError: too many values to unpack (expected 2)"
+ },
+ {
+  "src": "a, b, c = [1, 2]\n",
+  "out": "",
+  "err": "ValueError: not enough values to unpack (expected 3, got 2)"
+ },
+ {
+  "src": "[1, 2].remove(3)\n",
+  "out": "",
+  "err": "ValueError: list.remove(x): x not in list"
+ },
+ {
+  "src": "[1, 2].index(3)\n",
+  "out": "",
+  "err": "ValueError: 3 is not in list"
+ },
+ {
+  "src": "[].pop()\n",
+  "out": "",
+  "err": "IndexError: pop from empty list"
+ },
+ {
+  "src": "\"abc\".index(\"z\")\n",
+  "out": "",
+  "err": "ValueError: substring not found"
+ },
+ {
+  "src": "print(1 < \"2\")\n",
+  "out": "",
+  "err": "TypeError: '<' not supported between instances of 'int' and 'str'"
+ },
+ {
+  "src": "print(sorted([1, \"a\"]))\n",
+  "out": "",
+  "err": "TypeError: '<' not supported between instances of 'str' and 'int'"
+ },
+ {
+  "src": "print(max([]))\n",
+  "out": "",
+  "err": "ValueError: max() iterable argument is empty"
+ },
+ {
+  "src": "import random\nrandom.choice([])\n",
+  "out": "",
+  "err": "IndexError: Cannot choose from an empty sequence"
+ },
+ {
+  "src": "import math\nmath.sqrt(-1)\n",
+  "out": "",
+  "err": "ValueError: math domain error"
+ },
+ {
+  "src": "print(abs(\"x\"))\n",
+  "out": "",
+  "err": "TypeError: bad operand type for abs(): 'str'"
+ },
+ {
+  "src": "xs = [1, 2, 3]\nprint(xs[\"0\"])\n",
+  "out": "",
+  "err": "TypeError: list indices must be integers or slices, not str"
+ },
+ {
+  "src": "print({[1, 2]: \"x\"})\n",
+  "out": "",
+  "err": "TypeError: unhashable type: 'list'"
+ },
+ {
+  "src": "assert 1 + 1 == 3, \"sums are off\"\n",
+  "out": "",
+  "err": "AssertionError: sums are off"
+ },
+ {
+  "src": "assert False\n",
+  "out": "",
+  "err": "AssertionError"
+ },
+ {
+  "src": "raise ValueError(\"no good\")\n",
+  "out": "",
+  "err": "ValueError: no good"
+ },
+ {
+  "src": "raise RuntimeError\n",
+  "out": "",
+  "err": "RuntimeError"
+ },
+ {
+  "src": "x = int(input(\"n? \"))\n",
+  "out": "n? ",
+  "err": "EOFError: EOF when reading a line"
+ },
+ {
+  "src": "print(\"a\" * \"b\")\n",
+  "out": "",
+  "err": "TypeError: can't multiply sequence by non-int of type 'str'"
+ },
+ {
+  "src": "print([1, 2] + 3)\n",
+  "out": "",
+  "err": "TypeError: can only concatenate list (not \"int\") to list"
+ },
+ {
+  "src": "print(-\"a\")\n",
+  "out": "",
+  "err": "TypeError: bad operand type for unary -: 'str'"
+ },
+ {
+  "src": "range(1.5)\n",
+  "out": "",
+  "err": "TypeError: 'float' object cannot be interpreted as an integer"
+ },
+ {
+  "src": "print(round(\"x\"))\n",
+  "out": "",
+  "err": "TypeError: type str doesn't define __round__ method"
+ },
+ {
+  "src": "import nothing_like_this\n",
+  "out": "",
+  "err": "ModuleNotFoundError: No module named 'nothing_like_this'"
+ },
+ {
+  "src": "from math import nothing\n",
+  "out": "",
+  "err": "ImportError: cannot import name 'nothing' from 'math' (unknown location)"
+ },
+ {
+  "src": "import math\nmath.nothing\n",
+  "out": "",
+  "err": "AttributeError: module 'math' has no attribute 'nothing'"
+ },
+ {
+  "src": "x = 1\ndel x\nprint(x)\n",
+  "out": "",
+  "err": "NameError: name 'x' is not defined"
+ },
+ {
+  "src": "d = {\"a\": 1}\nfor k in d:\n    d[k + \"x\"] = 1\n",
+  "out": "",
+  "err": "RuntimeError: dictionary changed size during iteration"
+ },
+ {
+  "src": "print(sum([\"a\", \"b\"]))\n",
+  "out": "",
+  "err": "TypeError: unsupported operand type(s) for +: 'int' and 'str'"
+ },
+ {
+  "src": "print(\",\".join([1, 2]))\n",
+  "out": "",
+  "err": "TypeError: sequence item 0: expected str instance, int found"
+ },
+ {
+  "src": "print(chr(\"a\"))\n",
+  "out": "",
+  "err": "TypeError: 'str' object cannot be interpreted as an integer"
+ },
+ {
+  "src": "print(\"x\".zfill())\n",
+  "out": "",
+  "err": "TypeError: str.zfill() takes exactly one argument (0 given)"
+ },
+ {
+  "src": "print(len())\n",
+  "out": "",
+  "err": "TypeError: len() takes exactly one argument (0 given)"
+ },
+ {
+  "src": "print(1.5 // 0)\n",
+  "out": "",
+  "err": "ZeroDivisionError: float floor division by zero"
+ },
+ {
+  "src": "print(2.0 % 0)\n",
+  "out": "",
+  "err": "ZeroDivisionError: float modulo by zero"
+ },
+ {
+  "src": "print(1 / 0.0)\n",
+  "out": "",
+  "err": "ZeroDivisionError: float division by zero"
+ },
+ {
+  "src": "xs = [1, 2, 3]\nprint(*xs, sep=\"-\")\nprint(xs.length)\n",
+  "out": "1-2-3\n",
+  "err": "AttributeError: 'list' object has no attribute 'length'"
+ },
+ {
+  "src": "d = {\"a\": 1}\nprint(d.keys()[0])\n",
+  "out": "",
+  "err": "TypeError: 'dict_keys' object is not subscriptable"
+ },
+ {
+  "src": "z = zip([1], [2])\nprint(list(z), list(z))\nprint(len(z))\n",
+  "out": "[(1, 2)] []\n",
+  "err": "TypeError: object of type 'zip' has no len()"
+ }
+]

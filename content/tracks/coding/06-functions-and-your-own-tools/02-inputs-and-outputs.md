@@ -7,7 +7,7 @@ tags: [coding, python, functions]
 track: coding
 unit: functions-and-tools
 prerequisites: [coding.functions-and-tools.naming-steps]
-sims: []
+sims: [code-pad]
 sources:
   - { title: "OpenStax Introduction to Python Programming, 6.4 Parameters", url: "https://openstax.org/books/introduction-python-programming/pages/6-4-parameters", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "OpenStax Introduction to Python Programming, 6.5 Return values", url: "https://openstax.org/books/introduction-python-programming/pages/6-5-return-values", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -60,7 +60,11 @@ Names made inside a function belong to that call. The rest of the program can't 
 
 ## Play with it
 
-Run the program.
+[![Code pad simulation, inputs and outputs](../../../sims/code-pad/preview.png)](../../../sims/code-pad/index.html?mode=inputs)
+
+Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=inputs)
+
+The program is already in the code pad. Press **Run**.
 
 Try this:
 1. Change `return` to `print` inside `area`. Read the error on the last line. What was in `room`?

@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:b5aacdc5ab6f0565fc57a5ef6e147cd3f8865fa89165581fab683fa95180f315",
+  "version": "sha256:b3a5cc21e55d1cb476d9975c091503ebbd1fb08b4cd9e9c38d6dfa586be85838",
   "units": [
     {
       "id": "math.number-sense",
@@ -181,7 +181,8 @@
         "coding.from-blocks-to-python.print",
         "coding.from-blocks-to-python.variables",
         "coding.from-blocks-to-python.if",
-        "coding.from-blocks-to-python.for-and-while"
+        "coding.from-blocks-to-python.for-and-while",
+        "coding.from-blocks-to-python.asking-questions"
       ]
     },
     {
@@ -190,7 +191,8 @@
       "lessons": [
         "coding.functions-and-tools.naming-steps",
         "coding.functions-and-tools.inputs-and-outputs",
-        "coding.functions-and-tools.reusing-code"
+        "coding.functions-and-tools.reusing-code",
+        "coding.functions-and-tools.step-through-it"
       ]
     },
     {
@@ -200,6 +202,74 @@
         "coding.making-things-move.drawing-with-code",
         "coding.making-things-move.animation",
         "coding.making-things-move.bouncing-ball"
+      ]
+    },
+    {
+      "id": "coding.lists-and-text",
+      "title": "Lists and text (Coding)",
+      "lessons": [
+        "coding.lists-and-text.lists",
+        "coding.lists-and-text.walking-through-a-list",
+        "coding.lists-and-text.working-with-text",
+        "coding.lists-and-text.loops-inside-loops"
+      ]
+    },
+    {
+      "id": "coding.keeping-and-finding-data",
+      "title": "Keeping and finding data (Coding)",
+      "lessons": [
+        "coding.keeping-and-finding-data.dictionaries",
+        "coding.keeping-and-finding-data.reading-a-table",
+        "coding.keeping-and-finding-data.searching",
+        "coding.keeping-and-finding-data.sorting"
+      ]
+    },
+    {
+      "id": "coding.when-things-go-wrong",
+      "title": "When things go wrong (Coding)",
+      "lessons": [
+        "coding.when-things-go-wrong.reading-errors",
+        "coding.when-things-go-wrong.tests",
+        "coding.when-things-go-wrong.hunting-bugs"
+      ]
+    },
+    {
+      "id": "coding.drawing-and-games",
+      "title": "Drawing and games in Python (Coding)",
+      "lessons": [
+        "coding.drawing-and-games.draw-with-the-turtle",
+        "coding.drawing-and-games.functions-that-draw",
+        "coding.drawing-and-games.make-it-move",
+        "coding.drawing-and-games.keys-collisions-score"
+      ]
+    },
+    {
+      "id": "coding.a-programmers-tools",
+      "title": "A programmer's tools (Coding)",
+      "lessons": [
+        "coding.a-programmers-tools.the-terminal",
+        "coding.a-programmers-tools.editor-and-tests",
+        "coding.a-programmers-tools.version-control",
+        "coding.a-programmers-tools.the-browser-inspector",
+        "coding.a-programmers-tools.ai-assistants"
+      ]
+    },
+    {
+      "id": "coding.under-the-hood",
+      "title": "Under the hood (Coding)",
+      "lessons": [
+        "coding.under-the-hood.python-to-machine",
+        "coding.under-the-hood.counting-steps"
+      ]
+    },
+    {
+      "id": "coding.your-own-program",
+      "title": "Your own program (Coding)",
+      "lessons": [
+        "coding.your-own-program.plan-it-small",
+        "coding.your-own-program.build-in-steps",
+        "coding.your-own-program.let-someone-use-it",
+        "coding.your-own-program.keep-and-run"
       ]
     },
     {
