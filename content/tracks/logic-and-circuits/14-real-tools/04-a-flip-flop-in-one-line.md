@@ -200,7 +200,7 @@ One sentence to keep: at the tick, every flip-flop takes what was there before i
 
 Keep it: Keep my Verilog, under the box, puts every part you wrote in your bright notebook, and they are back in the box the next time you open this lesson.
 
-You started this course with true and false. You have now built gates from switches, an adder from gates, memory from latches, a computer from all of them, and a program for that computer in its own language. In this unit you used the tools of the people who do this for a living: you read a chip's datasheet, found a fault in a capture, and wrote your parts in the language real chips are designed in. Every computer you will ever use works on this plan, with more bits, more memory, and a faster clock.
+You finished the course when the processor you built ran a program you wrote. In this unit you went further with it, using the tools of the people who do this for a living: you read a chip's datasheet, found a fault in a capture of your own machine, and wrote your parts in the language real chips are designed in.
 
 ## Sources and credits
 

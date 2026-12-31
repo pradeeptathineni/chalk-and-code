@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:4b94613603e15926663ac8e3d2943b536df9ef74c4bc5413261964760267dd47",
+  "version": "sha256:c6ad98c7808d8ec2c2ce91cf7f5facb928a39501efec759b7f54591db3d227db",
   "units": [
     {
       "id": "math.number-sense",
@@ -453,7 +453,7 @@
     },
     {
       "id": "logic-and-circuits.real-tools",
-      "title": "The engineer's tools (Logic and circuits)",
+      "title": "Going further: the engineer's tools (Logic and circuits)",
       "lessons": [
         "logic-and-circuits.real-tools.reading-a-datasheet",
         "logic-and-circuits.real-tools.logic-analyzer",
