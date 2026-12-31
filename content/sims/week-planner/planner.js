@@ -36,7 +36,7 @@
       h("p", { id: "passed" }, h("b", {}, `Checks passed: ${ok} of ${all.length}.`), next ? "" : " This part is ready."),
       h("div", { class: "meter", "aria-hidden": "true" }, h("span", { style: `inline-size:${(100 * ok) / all.length}%` })),
       next ? h("p", { id: "next" }, h("b", {}, "Fix next: "), next.say) : null,
-      h("ul", { class: "plain checks small", id: "all-checks" }, all.map((c) => h("li", {}, h("span", { class: `mark ${c.ok ? "good" : "bad"}` }, c.ok ? "\u2713" : "\u2717"), h("span", {}, c.say)))));
+      all.length < 2 ? null : h("ul", { class: "plain checks small", id: "all-checks" }, all.map((c) => h("li", {}, h("span", { class: `mark ${c.ok ? "good" : "bad"}` }, c.ok ? "\u2713" : "\u2717"), h("span", {}, c.say)))));
   }
   const pageFold = () => fold("page", "The page", "your plan in plain words", () => [
     h("pre", { class: "page", id: "words" }, W.words(s) || "Nothing written yet."),
