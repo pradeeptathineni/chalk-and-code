@@ -337,7 +337,7 @@
   "n": 1,
   "src": "import random\n\nprint(random.randint(1, 6))\n",
   "typed": [],
-  "out": "2\n",
+  "out": "6\n",
   "err": "",
   "random": true
  },
@@ -1031,6 +1031,154 @@
   "src": "counts = {}\nfor word in \"the cat and the dog and the bird\".split():\n    counts[word] = counts.get(word, 0) + 1\nfor word in sorted(counts, key=counts.get, reverse=True):\n    print(word, counts[word])\n",
   "typed": [],
   "out": "the 3\nand 2\ncat 1\ndog 1\nbird 1\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/10-when-things-go-wrong/01-reading-errors.md",
+  "n": 0,
+  "src": "def to_number(text):\n    try:\n        return int(text)\n    except ValueError:\n        return None\n\nprint(to_number(\"12\"))\nprint(to_number(\"twelve\"))\n",
+  "typed": [],
+  "out": "12\nNone\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/10-when-things-go-wrong/01-reading-errors.md",
+  "n": 1,
+  "src": "def ask_number(low, high):\n    while True:\n        text = input(\"A number from \" + str(low) + \" to \" + str(high) + \": \")\n        try:\n            number = int(text)\n        except ValueError:\n            print(\"That isn't a whole number.\")\n            continue\n        if low <= number <= high:\n            return number\n        print(\"That is out of range.\")\n\nprint(\"You chose\", ask_number(1, 10))\n",
+  "typed": [
+   "ten",
+   "42",
+   "7"
+  ],
+  "out": "A number from 1 to 10: That isn't a whole number.\nA number from 1 to 10: That is out of range.\nA number from 1 to 10: You chose 7\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/10-when-things-go-wrong/01-reading-errors.md",
+  "n": 2,
+  "src": "prices = {\"apple\": 3, \"pear\": 4}\n\ndef price_of(item):\n    try:\n        return prices[item]\n    except KeyError:\n        return 0\n\nprint(price_of(\"pear\"), price_of(\"mango\"))\n",
+  "typed": [],
+  "out": "4 0\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/10-when-things-go-wrong/01-reading-errors.md",
+  "n": 3,
+  "src": "try:\n    numbers = [1, 2, 3]\n    print(numbers[5])\n    print(\"after\")\nexcept IndexError:\n    print(\"no such position\")\nprint(\"done\")\n",
+  "typed": [],
+  "out": "no such position\ndone\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/10-when-things-go-wrong/01-reading-errors.md",
+  "n": 4,
+  "src": "def safe_average(numbers):\n    if len(numbers) == 0:\n        return None\n    return sum(numbers) / len(numbers)\n\nprint(safe_average([4, 6]), safe_average([]))\n",
+  "typed": [],
+  "out": "5.0 None\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/10-when-things-go-wrong/02-tests.md",
+  "n": 0,
+  "src": "def clamp(value, low, high):\n    if value < low:\n        return low\n    if value > high:\n        return high\n    return value\n\ndef test_inside_stays():\n    assert clamp(5, 0, 10) == 5\n\ndef test_below_goes_to_low():\n    assert clamp(-3, 0, 10) == 0\n\ndef test_above_goes_to_high():\n    assert clamp(99, 0, 10) == 10\n\ntest_inside_stays()\ntest_below_goes_to_low()\ntest_above_goes_to_high()\nprint(\"all passed\")\n",
+  "typed": [],
+  "out": "all passed\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/10-when-things-go-wrong/02-tests.md",
+  "n": 1,
+  "src": "def middle(items):\n    return items[len(items) // 2]\n\ndef test_odd_length():\n    assert middle([1, 2, 3]) == 2\n\ndef test_single_item():\n    assert middle([7]) == 7\n\ndef test_even_length_takes_the_later_one():\n    assert middle([1, 2, 3, 4]) == 3\n\ntest_odd_length()\ntest_single_item()\ntest_even_length_takes_the_later_one()\nprint(middle(\"chalk\"))\n",
+  "typed": [],
+  "out": "a\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/10-when-things-go-wrong/02-tests.md",
+  "n": 2,
+  "src": "def initials(name):\n    letters = \"\"\n    for word in name.split():\n        letters += word[0].upper()\n    return letters\n\ndef test_two_words():\n    assert initials(\"ada lovelace\") == \"AL\"\n\ndef test_empty_name():\n    assert initials(\"\") == \"\"\n\ntest_two_words()\ntest_empty_name()\nprint(\"all passed\")\n",
+  "typed": [],
+  "out": "all passed\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/10-when-things-go-wrong/02-tests.md",
+  "n": 3,
+  "src": "def count_vowels(text):\n    count = 0\n    for letter in text.lower():\n        if letter in \"aeiou\":\n            count += 1\n    return count\n\ndef test_plain():\n    assert count_vowels(\"banana\") == 3\n\ndef test_capitals():\n    assert count_vowels(\"AEIOU\") == 5\n\ndef test_empty():\n    assert count_vowels(\"\") == 0\n\ntest_plain()\ntest_capitals()\ntest_empty()\nprint(\"all passed\")\n",
+  "typed": [],
+  "out": "all passed\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/10-when-things-go-wrong/03-hunting-bugs.md",
+  "n": 0,
+  "src": "def total_to(n):\n    total = 0\n    for i in range(n):\n        total += i\n    return total\n\nprint(total_to(4))\n",
+  "typed": [],
+  "out": "6\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/10-when-things-go-wrong/03-hunting-bugs.md",
+  "n": 1,
+  "src": "def total_to(n):\n    total = 0\n    for i in range(n):\n        total += i\n        print(\"i:\", i, \"total:\", total)\n    return total\n\ntotal_to(4)\n",
+  "typed": [],
+  "out": "i: 0 total: 0\ni: 1 total: 1\ni: 2 total: 3\ni: 3 total: 6\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/10-when-things-go-wrong/03-hunting-bugs.md",
+  "n": 2,
+  "src": "def average_of_passing(scores):\n    total = 0\n    for score in scores:\n        if score >= 50:\n            total += score\n    return total / len(scores)\n\nprint(average_of_passing([40, 60, 80]))\n",
+  "typed": [],
+  "out": "46.666666666666664\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/10-when-things-go-wrong/03-hunting-bugs.md",
+  "n": 3,
+  "src": "def average_of_passing(scores):\n    total = 0\n    count = 0\n    for score in scores:\n        if score >= 50:\n            total += score\n            count += 1\n    return total / count\n\ndef test_only_passing_scores_count():\n    assert average_of_passing([40, 60, 80]) == 70.0\n\ntest_only_passing_scores_count()\nprint(average_of_passing([40, 60, 80]))\n",
+  "typed": [],
+  "out": "70.0\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/10-when-things-go-wrong/03-hunting-bugs.md",
+  "n": 4,
+  "src": "def last_two(items):\n    return items[len(items) - 2:]\n\nprint(last_two([1, 2, 3, 4]))\n",
+  "typed": [],
+  "out": "[3, 4]\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/10-when-things-go-wrong/03-hunting-bugs.md",
+  "n": 5,
+  "src": "def count_down(n):\n    while n > 0:\n        n -= 1\n        print(n)\n\ncount_down(3)\n",
+  "typed": [],
+  "out": "2\n1\n0\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/10-when-things-go-wrong/03-hunting-bugs.md",
+  "n": 6,
+  "src": "def same_backward(word):\n    word = word.lower()\n    return word == word[::-1]\n\nprint(same_backward(\"Level\"), same_backward(\"chalk\"))\n",
+  "typed": [],
+  "out": "True False\n",
   "err": "",
   "random": false
  }

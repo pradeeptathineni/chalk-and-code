@@ -170,4 +170,66 @@ scores = [31, 8, 19, 8, 2]
 print(in_order(scores))
 print(scores)
 `,
+  errors: `def to_number(text):
+    try:
+        return int(text)
+    except ValueError:
+        return None
+
+
+def share(sweets, children):
+    if children == 0:
+        return 0
+    return sweets // children
+
+
+print(to_number("12"))
+print(to_number("twelve"))
+print(share(12, 0))
+`,
+  tests: `def is_leap(year):
+    if year % 400 == 0:
+        return True
+    if year % 100 == 0:
+        return False
+    return year % 4 == 0
+
+
+def test_ordinary_leap_year():
+    assert is_leap(2024)
+
+
+def test_century_is_not_leap():
+    assert not is_leap(1900)
+
+
+def test_four_hundred_is_leap():
+    assert is_leap(2000)
+
+
+def test_ordinary_year():
+    assert not is_leap(2023)
+
+
+print(is_leap(2024))
+`,
+  debug: `def longest_word(sentence):
+    longest = ""
+    for word in sentence.split():
+        if len(word) > len(longest):
+            longest = word
+    return longest
+
+
+def count_long(sentence, size):
+    count = 0
+    for word in sentence.split():
+        if len(word) >= size:
+            count += 1
+    return count
+
+
+print(longest_word("a zoo of elephants"))
+print(count_long("a zoo of elephants", 2))
+`,
 };

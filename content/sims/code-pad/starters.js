@@ -267,6 +267,93 @@ print(scores)
     done: "That is selection sort. Python's own sorted does the same job far faster, and now you know what it is doing for you.",
   },
 
+  errors: {
+    title: "Code pad: catching what goes wrong",
+    task: "Run it and read the error. Then make to_number and share handle bad input instead of stopping.",
+    stops: "ValueError",
+    code: `def to_number(text):
+    # Give back the whole number in text, or None when it isn't one.
+    return int(text)
+
+
+def share(sweets, children):
+    # How many sweets each child gets, or 0 when there are no children.
+    return sweets // children
+
+
+print(to_number("12"))
+print(to_number("twelve"))
+print(share(12, 0))
+`,
+    checks: [
+      { say: 'to_number("12") gives 12.', call: "to_number", args: ["12"], want: 12 },
+      { say: 'to_number("twelve") gives None.', call: "to_number", args: ["twelve"], want: null },
+      { say: 'to_number("") gives None.', call: "to_number", args: [""], want: null },
+      { say: "share(12, 5) gives 2.", call: "share", args: [12, 5], want: 2 },
+      { say: "share(12, 0) gives 0.", call: "share", args: [12, 0], want: 0 },
+      { say: "It names the error it catches, such as except ValueError.", has: "except\\s+\\w" },
+      { say: "The program runs to its end without an error." },
+    ],
+    done: "The program now finishes whatever it is given. Catch the error you expect, by name, and let surprises still stop the program.",
+  },
+  tests: {
+    title: "Code pad: tests find the bug",
+    task: "One test passes, but is_leap is wrong. Write tests for 1900, 2000, and 2023, watch one fail, then fix is_leap.",
+    code: `def is_leap(year):
+    # Leap years divide by 4. Century years (1900, 2000) are leap only when they divide by 400.
+    return year % 4 == 0
+
+
+def test_ordinary_leap_year():
+    assert is_leap(2024)
+
+
+# Write three more tests here: 1900 is not a leap year, 2000 is, and 2023 is not.
+
+
+print(is_leap(2024))
+`,
+    checks: [
+      { say: "There are at least four tests.", has: "(^def test_\\w+\\s*\\([\\s\\S]*){4}" },
+      { say: "is_leap(1900) gives False.", call: "is_leap", args: [1900], want: false },
+      { say: "is_leap(2000) gives True.", call: "is_leap", args: [2000], want: true },
+      { say: "is_leap(2023) gives False, and is_leap(2024) gives True.", call: "is_leap", args: [2023], want: false },
+      { say: "Every test passes.", tests: true },
+    ],
+    done: "A test caught a bug that one passing test hid. From now on the tests stand guard every time you change the function.",
+  },
+  debug: {
+    title: "Code pad: hunt two bugs",
+    task: "No error, but two wrong answers and three bugs. Step through with a short sentence, find each one, and fix it.",
+    code: `def longest_word(sentence):
+    longest = ""
+    for word in sentence.split():
+        if word > longest:
+            longest = word
+    return longest
+
+
+def count_long(sentence, size):
+    # How many words have at least size letters.
+    count = 0
+    for word in sentence.split():
+        if len(word) > size:
+            count = 1
+    return count
+
+
+print(longest_word("a zoo of elephants"))
+print(count_long("a zoo of elephants", 2))
+`,
+    checks: [
+      { say: 'longest_word("a zoo of elephants") gives "elephants".', call: "longest_word", args: ["a zoo of elephants"], want: "elephants" },
+      { say: 'longest_word("we go") gives "we", the first of the longest.', call: "longest_word", args: ["we go"], want: "we" },
+      { say: 'count_long("a zoo of elephants", 2) gives 3.', call: "count_long", args: ["a zoo of elephants", 2], want: 3 },
+      { say: 'count_long("a zoo of elephants", 10) gives 0.', call: "count_long", args: ["a zoo of elephants", 10], want: 0 },
+    ],
+    done: "Three bugs in two functions, found by watching the values instead of guessing. That is the whole method.",
+  },
+
   project: {
     title: "Your own program",
     task: "Build your program here. It needs a main function, at least three other functions, and tests that pass. Keep a copy when it works.",
