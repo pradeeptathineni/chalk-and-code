@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:113d94e7a5fe8b99de0a118cbdf7baf7eb4f2637f9d55fe4a916e2754d285b13",
+  "version": "sha256:77bd622fad363e295d0370ca86e9bd625fb2b0e54d1482cae757d30b09dab5ec",
   "units": [
     {
       "id": "math.number-sense",
@@ -798,7 +798,27 @@
         "study-skills.learning-that-sticks.mix-your-practice",
         "study-skills.learning-that-sticks.worked-examples-first",
         "study-skills.learning-that-sticks.getting-unstuck",
-        "study-skills.learning-that-sticks.exam-strategy"
+        "study-skills.learning-that-sticks.exam-strategy",
+        "study-skills.learning-that-sticks.explain-it-to-yourself"
+      ]
+    },
+    {
+      "id": "study-skills.habits-that-carry-it",
+      "title": "Habits that carry it (Study skills)",
+      "lessons": [
+        "study-skills.habits-that-carry-it.notes-you-can-test-yourself-from",
+        "study-skills.habits-that-carry-it.know-what-you-know",
+        "study-skills.habits-that-carry-it.starting-and-staying-with-it",
+        "study-skills.habits-that-carry-it.planning-a-week"
+      ]
+    },
+    {
+      "id": "study-skills.your-study-plan",
+      "title": "Your study plan (Study skills)",
+      "lessons": [
+        "study-skills.your-study-plan.choose-one-hard-thing",
+        "study-skills.your-study-plan.plan-the-two-weeks",
+        "study-skills.your-study-plan.teach-it"
       ]
     }
   ]

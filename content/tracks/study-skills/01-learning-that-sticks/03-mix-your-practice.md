@@ -7,7 +7,7 @@ tags: [study-skills, practice, interleaving]
 track: study-skills
 unit: learning-that-sticks
 prerequisites: [study-skills.learning-that-sticks.space-it-out]
-sims: []
+sims: [name-the-method]
 sources:
   - { title: "Rohrer and others (2020), A randomized controlled trial of interleaved mathematics practice", url: "https://files.eric.ed.gov/fulltext/ED595322.pdf", license: "all rights reserved", use: reference }
   - { title: "Rohrer (2012), Interleaving helps students distinguish among similar concepts", url: "https://files.eric.ed.gov/fulltext/ED536926.pdf", license: "all rights reserved", use: reference }
@@ -48,7 +48,23 @@ Swapping between history, spelling, and piano in one evening isn't the same thin
 
 ## Play with it
 
-Write these on eight cards, one each:
+[![Name the method simulation](../../../sims/name-the-method/preview.png)](../../../sims/name-the-method/index.html)
+
+Open the sim: [Name the method](../../../sims/name-the-method/index.html)
+
+Try this:
+1. Press **Start round 1**. For each problem, choose the method only. Don't work anything out.
+2. Do round 2 the same way. Its problems are new and come in a shuffled order.
+3. Read the table: how many you got right, and the seconds a problem took, for each round.
+4. In round 1, after the first problem of each four, how did you know the method?
+
+<details><summary>What to notice</summary>
+
+In the blocks, the problem before told you the method, so you didn't have to choose. In the mixed round you had to read each problem for what it asked. If your two rounds came out the same, these three methods are already easy for you to tell apart, and the gap would show with newer material.
+
+</details>
+
+**On paper.** Write these on eight cards, one each:
 
 $7 + 3$, $\quad 7 \times 3$, $\quad 12 - 4$, $\quad 12 \div 4$,
 area of a 5 by 2 rectangle, $\quad$ perimeter of a 5 by 2 rectangle,
@@ -56,7 +72,7 @@ half of 18, $\quad$ double 18
 
 Shuffle them face down. For each card, say the method **first**, then work out the answer.
 
-Try this:
+Then:
 1. Sort the cards by kind and solve them. Then shuffle and solve. Which felt easier?
 2. Make two new cards that are easy to mix up with each other.
 3. Time both ways if you like, but count how often you chose the right method.

@@ -128,6 +128,8 @@ About 2 minutes. Colder means down: $-3 - 5 = -8$ degrees. On a number line, sta
 
 Go back to [Test yourself](./01-test-yourself.md) after your next test. Turn each thing you missed into a card, and [space](./02-space-it-out.md) the reviews.
 
+[Explain it to yourself](./07-explain-it-to-yourself.md) is the last habit in this unit.
+
 ## Sources and credits
 
 The routine and problems are written fresh. Sources are listed above and in [Credits](../../../credits.md).

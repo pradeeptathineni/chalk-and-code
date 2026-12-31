@@ -7,7 +7,7 @@ tags: [study-skills, memory, spacing]
 track: study-skills
 unit: learning-that-sticks
 prerequisites: [study-skills.learning-that-sticks.test-yourself]
-sims: []
+sims: [memory-lab, card-box]
 sources:
   - { title: "Cepeda and others (2006), Distributed practice in verbal recall tasks", url: "https://pubmed.ncbi.nlm.nih.gov/16719566/", license: "all rights reserved", use: reference }
   - { title: "Cepeda and others (2008), Spacing effects in learning: a temporal ridgeline of optimal retention", url: "https://pubmed.ncbi.nlm.nih.gov/19076480/", license: "all rights reserved", use: reference }
@@ -55,7 +55,32 @@ Spacing helps with math too. College students who split ten practice problems ac
 
 ## Play with it
 
-Make twelve cards, each with a question on the front and the answer on the back. Label three envelopes or piles **1**, **2**, and **3**. All cards start in pile 1.
+[![Memory lab simulation](../../../sims/memory-lab/preview.png)](../../../sims/memory-lab/index.html)
+
+Open the sim: [Memory lab](../../../sims/memory-lab/index.html)
+
+The lab is a model. It follows the pattern the experiments above found, and it can't tell you your own numbers. Use it to compare one plan with another.
+
+Try this:
+1. It opens with three reviews on day 6, the night before a test on day 7. Read **On test day** and **A month after the test**.
+2. Press **Gaps that grow**. The same three reviews are now on days 1, 3, and 6. Read both numbers again.
+3. Change **Each review is** to reading it again. The days don't move. Which number drops more?
+4. Set the test to day 30 and press **Evenly spread**. The first review lands on day 10. Look at the line before it, then move review 1 earlier until it is on day 2.
+5. Still with the test on day 30, find three review days that leave at least 80 of 100 a month later.
+
+<details><summary>What the lab shows</summary>
+
+1. 81 on test day, 0 a month later.
+2. 98 and 48.
+3. Reading again gives 95 and 20. The test-day number barely moves. The month-later number falls by more than half.
+4. With the first review on day 10 almost everything has gone by then, so that review is learning it again: 61 and 0. With review 1 on day 2 it is 99 and 74.
+5. Days 2, 9, and 29 give 99 and 82. Other answers are close. They all start early and stretch the gaps.
+
+</details>
+
+The three piles below are a way to get growing gaps without planning them. The [Card box](../../../sims/card-box/index.html) keeps the piles for you.
+
+**On paper.** Make twelve cards, each with a question on the front and the answer on the back. Label three envelopes or piles **1**, **2**, and **3**. All cards start in pile 1.
 
 Count your study days 1, 2, 3, and so on. Review:
 
@@ -65,7 +90,7 @@ Count your study days 1, 2, 3, and so on. Review:
 
 Right answer: move the card up one pile, or keep it in pile 3. Wrong answer: send it back to pile 1.
 
-Try this:
+Then:
 1. Before day 1, predict which three cards will take longest to reach pile 3.
 2. Do four days. Count the cards in each pile after each day.
 3. Change the gaps to suit your test date, and say why you chose them.
