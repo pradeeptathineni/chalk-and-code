@@ -18,7 +18,7 @@ estimatedMinutes: 40
 > - explain what answers the radio in an MRI scanner, and why it needs a strong magnet
 > - explain how a field that grows across the body turns pitch into place
 > - work out where an answer came from, given its pitch
-> - say what MRI shows that X-rays show poorly, and what its one real danger is
+> - say what MRI shows that X-rays show poorly, and what its dangers are
 
 ## Start here
 
@@ -58,7 +58,7 @@ They have nothing in common. An MRI scanner sends no X-rays and nothing ionizing
 
 **Why soft parts show up.** After being tipped, water in different tissues settles back at different speeds: quickly in fat, slowly in fluid. By choosing when to listen, the scanner can make fluid bright, or fat bright. That is how it tells brain from fluid from swelling, which X-rays can't. Bone holds little free water and shows dark.
 
-**The one real danger is the magnet.** It is never switched off. A steel chair, a pair of scissors, or an oxygen cylinder brought into the room is pulled toward the scanner hard enough to fly. This is why you are asked about every piece of metal on you or in you before you go in. The loud knocking during a scan is the extra coils being switched on and off.
+**The biggest danger is the magnet.** It is never switched off. A steel chair, a pair of scissors, or an oxygen cylinder brought into the room is pulled toward the scanner hard enough to fly. This is why you are asked about every piece of metal on you or in you before you go in. There are two smaller risks. The radio pulse can warm the body, and metal or wires touching the skin can get hot enough to burn, so you change your clothes first. And the knocking during a scan, which is the extra coils being switched on and off, is loud enough to need ear protection.
 
 ## Play with it
 
@@ -75,7 +75,7 @@ Try this:
 6. Choose the line through a head and listen at every pitch. Where is the answer strongest? Where the skull is, the answer is weak. Why?
 7. Choose the hidden row. Listen, decide how many tubes there are and where, then tick **Show the water**.
 
-**Feel it with a compass.** Use a flat fridge magnet for this, not small loose magnets: those are dangerous if swallowed, so keep them away from young children. Keep any magnet away from bank cards. Lay a compass on a table and let the needle settle. Nudge it and it swings back and forth before settling again. Now bring the fridge magnet to about a hand's width away, let the needle settle toward it, and nudge again. The needle swings faster. Move the magnet closer and it swings faster still. A stronger field makes a quicker swing, and that one fact is what an MRI scanner is built on.
+**Feel it with a compass.** Use one solid bar magnet or one ceramic disc magnet for this, bigger than a coin, and not small loose magnets: those are dangerous if swallowed, so keep them away from young children. Keep any magnet away from bank cards. Lay a compass on a table and let the needle settle. Nudge it and it swings back and forth before settling again. Now slide the magnet toward the compass until the needle turns to point at it, let the needle settle, and nudge again. The needle swings faster. Move the magnet closer and it swings faster still. (The bendy flat kind of fridge magnet won't do: its pull fades within a centimeter or two.) A stronger field makes a quicker swing, and that one fact is what an MRI scanner is built on.
 
 **Use the whiteboard:** draw a row of five boxes, three with water, under a field that grows from left to right, and under it the chart of answers you would expect.
 
@@ -125,14 +125,14 @@ $42.58 \times 2 = 85.16$ MHz.
 1. What in the body answers the radio?
 2. What sets the pitch it answers at?
 3. How does the scanner tell where an answer came from?
-4. Why must nothing made of steel be taken into the scanner room?
+4. Why must nothing made of steel be taken into the scanner room, and what are the two smaller risks?
 
 <details><summary>Answer</summary>
 
 1. The hydrogen nuclei in water, and in fat.
 2. The strength of the magnetic field at the place where the water is.
 3. The field is made to grow across the body, so each place answers at its own pitch.
-4. The magnet is very strong and always on, and it pulls steel toward it hard enough to hurt someone.
+4. The magnet is very strong and always on, and it pulls steel toward it hard enough to hurt someone. The radio pulse can also heat metal on the skin, and the knocking is loud enough to need ear protection.
 
 </details>
 

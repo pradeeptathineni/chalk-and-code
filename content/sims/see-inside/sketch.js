@@ -13,7 +13,7 @@ const hints = {
 };
 const set = {
   xray: { kind: "leg", degrees: 0, show: true, shadows: [], seed: 1 + Math.floor(Math.random() * 9000) },
-  echo: { kind: "layers", at: 6, mhz: 3, seen: new Set(), sweeping: false, seed: 1 + Math.floor(Math.random() * 9000) },
+  echo: { kind: "layers", at: 6, mhz: 3, split: false, seen: new Set(), sweeping: false, seed: 1 + Math.floor(Math.random() * 9000) },
   radio: { kind: "tubes", khz: 0, tesla: 1.5, sloped: true, show: true, heard: new Map(), sweeping: false, seed: 1 + Math.floor(Math.random() * 9000) },
 }[mode];
 let readouts, redo = true, grid, sums, scene, water;
@@ -42,7 +42,7 @@ function describe() {
       : taken === 1 ? "One shadow, smeared back along its rays, gives only stripes. Everything along a ray looks the same. Turn the tube and take a shadow from another side."
       : taken < 8 ? `${taken} shadows. Where the stripes from different sides cross, something is there. The picture is still rough.`
       : taken < 30 ? `${taken} shadows. The slice is taking shape. More shadows, evenly spread, make it sharper.`
-      : `${taken} shadows from all the way round. This is what a CT scanner does: hundreds of shadows and a computer to add them up. It also means many times the X-rays of a single picture.`);
+      : `${taken} shadows from all the way around. This is what a CT scanner does: hundreds of shadows and a computer to add them up. It also means many times the X-rays of a single picture.`);
   } else if (mode === "echo") {
     const column = scene.columns[Math.min(S.columns - 1, Math.floor((set.at / S.wide) * S.columns))], heard = S.echoes(column, set.mhz);
     readouts.set("first", heard.length ? `${heard[0].time.toFixed(0)} µs` : "no echo");
@@ -54,8 +54,8 @@ function describe() {
     say(set.sweeping ? "Sweeping. Each spot adds one line of echoes to the picture."
       : !heard.length ? "Nothing came back from here at this pitch."
       : last && last.share === 1 ? "The last echo here is very strong. Something hard sent nearly all of the pulse back, so nothing below it can be heard: it casts a shadow in the picture."
-      : heard.some((e, n) => n && e.depth - heard[n - 1].depth < 0.1) ? "At this pitch the thin wall shows as two echoes, one from its front and one from its back, 0.3 mm apart. They are drawn farther apart than they really are so that you can see both."
-      : heard.some((e) => e.merged) ? "Two surfaces here are closer together than this pitch can split, so they come back as one echo. A higher pitch has shorter waves and can tell them apart."
+      : heard.some((e, n) => n && e.depth - heard[n - 1].depth < 0.1) ? ((set.split = true), "At this pitch the thin wall shows as two echoes, one from its front and one from its back, 0.3 mm apart. They are drawn farther apart than they really are so that you can see both.")
+      : heard.some((e) => e.merged) && set.split ? "Two surfaces here are closer together than this pitch can split, so they come back as one echo. A higher pitch has shorter waves and can tell them apart."
       : `${heard.length} echo${heard.length > 1 ? "es" : ""} from this spot. The pulse goes down and back, so the depth is half of the speed times the time.`);
   } else {
     const loud = S.answer(water, set.khz, set.sloped), base = S.pitch(set.tesla);
@@ -119,7 +119,7 @@ new p5((p) => {
       tick = SimKit.checkbox(controls, { label: "Show what is inside", checked: true, onChange: (on) => { set.show = on; redo = true; } });
       controls.append(buttons);
       SimKit.button(buttons, { label: "Take this shadow", primary: true, onClick: () => { if (!set.shadows.some((s) => s.degrees === set.degrees)) set.shadows.push({ degrees: set.degrees, sums }); describe(); } });
-      SimKit.button(buttons, { label: "Take 36 shadows all the way round", onClick: () => { set.shadows = Array.from({ length: 36 }, (_, n) => ({ degrees: n * 5, sums: S.shadow(grid, n * 5) })); describe(); } });
+      SimKit.button(buttons, { label: "Take 36 shadows all the way around", onClick: () => { set.shadows = Array.from({ length: 36 }, (_, n) => ({ degrees: n * 5, sums: S.shadow(grid, n * 5) })); describe(); } });
       SimKit.button(buttons, { label: "Clear the shadows", onClick: () => { set.shadows = []; describe(); } });
     } else if (mode === "echo") {
       readouts = SimKit.readouts($("readouts"), { first: "First echo back after", deep: "So that surface is", count: "Echoes from this spot", reach: "This pitch reaches", split: "It can split surfaces" });

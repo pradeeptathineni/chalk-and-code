@@ -24,7 +24,7 @@ estimatedMinutes: 35
 
 A scan of a baby months before it is born shows its heart beating.
 
-No light reached the baby and none came back. Nothing was sent through that could harm it. So what made the picture?
+No light reached the baby and none came back. No X-rays were used. So what made the picture?
 
 ## The common wrong idea
 
@@ -32,7 +32,7 @@ No light reached the baby and none came back. Nothing was sent through that coul
 
 It feels right because the result is a moving picture on a screen.
 
-A camera collects light. A scanner collects nothing but times: how long after each short pulse of sound an echo came back. The picture is drawn from those times by a computer. Every dot on the screen is a sum, worked out from a time and the speed of sound.
+A camera collects light. A scanner collects only times and loudness: how long after each short pulse of sound an echo came back, and how strong it was. The picture is drawn from those by a computer. Where each dot goes on the screen is worked out from a time and the speed of sound, and how bright it is from the loudness.
 
 ## The idea
 
@@ -44,7 +44,7 @@ A camera collects light. A scanner collects nothing but times: how long after ea
 
 $$\text{depth} = \frac{\text{speed} \times \text{time}}{2}$$
 
-This is the sum from [Echoes](../../physics/04-waves-and-sound/03-echoes.md), with a much shorter time.
+This is the calculation from [Echoes](../../physics/04-waves-and-sound/03-echoes.md), with a much shorter time.
 
 **From a line to a picture.** One pulse gives the depths of the surfaces along one line. Slide the probe a little and send another. Put the lines side by side, with a bright dot for each echo, and they draw the outline of whatever is underneath. A real probe holds a row of more than a hundred tiny senders and does this dozens of times a second, which is why the picture moves.
 
@@ -61,7 +61,7 @@ This is the sum from [Echoes](../../physics/04-waves-and-sound/03-echoes.md), wi
 
 MHz means a million vibrations a second. The highest sound you can hear is about 0.02 MHz.
 
-**Why it is the first choice for a baby.** Sound at these strengths shakes the flesh very slightly and does nothing else. There is no ionizing radiation. Ian Donald made the first scans of unborn babies in Glasgow in 1958. His first machine was one a factory used to find flaws in steel.
+**Why it is the first choice for a baby.** There is no ionizing radiation. Ultrasound has been used for decades with no harm shown, but it can warm flesh slightly, so it is used when there is a medical reason and not just for a keepsake picture. Ian Donald made the first scans of unborn babies in Glasgow in 1958. His first machine was one a factory used to find flaws in steel.
 
 ## Play with it
 
