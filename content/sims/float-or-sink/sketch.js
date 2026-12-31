@@ -76,7 +76,7 @@ new p5((p) => {
   p.windowResized = () => {
     narrow = (stage.clientWidth || 800) < 560;
     W = narrow ? 480 : 960;
-    H = narrow ? 560 : 400;
+    H = narrow ? 512 : 400;
     SimKit.fit(p, stage, W / H);
   };
 

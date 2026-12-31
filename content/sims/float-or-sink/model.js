@@ -64,7 +64,7 @@
     const real = materials[hidden.material];
     return guess === hidden.material
       ? { right: true, why: `Yes, it is ${real.name.toLowerCase()}: ${real.dense} grams in each cubic centimeter.` }
-      : { right: false, why: "Not that. In fresh water, the grams the scale loses are the block's size in cubic centimeters. Divide its mass by its size and compare: aluminum 2.7, steel 7.8, brass 8.5, gold 19.3 grams in each cubic centimeter." };
+      : { right: false, why: "Not that. The grams the scale loses in fresh water are the block's size in cm³. Divide its mass by its size. Grams in each cm³: aluminum 2.7, steel 7.8, brass 8.5, gold 19.3." };
   }
 
   // One small step of the block's motion. depth is how far its bottom is below the surface (negative is above it),
