@@ -13,6 +13,7 @@ Carry the number line past zero, then walk it to add and subtract.
 | 1 | [Below zero](./01-below-zero.md) | 1 |
 | 2 | [Adding negative numbers](./02-adding-negatives.md) | 2 |
 | 3 | [Subtracting negative numbers](./03-subtracting-negatives.md) | 3 |
+| 4 | [Multiplying and dividing negatives](./04-multiplying-and-dividing-negatives.md) | 2 | none, uses paper |
 
 **Before you start:** be able to add and subtract whole numbers. Bring two colors of counters and chalk or tape for a floor line.
 

@@ -121,7 +121,9 @@ new p5((p) => {
     stage = document.getElementById("stage");
     const canvas = p.createCanvas(W, H);
     canvas.parent(stage);
-    p.textFont(getComputedStyle(document.body).fontFamily);
+    // The page's own typeface. p5 puts quotes around a name with spaces, and a quoted list is not a font the
+    // canvas accepts, so this takes the first plain name in the page's list (system-ui)
+    p.textFont(getComputedStyle(document.body).fontFamily.split(",").map((name) => name.trim()).find((name) => !/[\s"]/.test(name)) || "sans-serif");
     canvas.elt.setAttribute("role", "img");
     canvas.elt.setAttribute("aria-label", "A board with one or two charges and a test point. Arrows on the test point show the push from each charge and the two together. The numbers below say the same.");
     readouts = SimKit.readouts(document.getElementById("readouts"), { a: "Push from A", b: "Push from B", sum: "Together", volts: "Voltage here", change: "Change from the flag" });

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Magnet and coil</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      .parts { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 8px; }
+      .check input { accent-color: var(--chalk-yellow); }
+      #say { margin: 6px 0 0; min-height: 1.4em; }
+      .buttons { margin: 8px 0; }
+      details { margin-top: 10px; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Magnet and coil</h1>
+      <p class="hint">A magnet, a coil of wire, and a meter. Nothing else: no battery. Move the magnet through the coil and watch the meter. Then hold the magnet still inside the coil and watch again.</p>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <div class="buttons" id="buttons"></div>
+      <div class="controls" id="controls"></div>
+      <div class="parts" id="parts"></div>
+      <details>
+        <summary>What is exact here, and what is simplified</summary>
+        <p class="hint">The voltage is worked out exactly from how fast the magnet's field through the coil is changing, times the number of turns. The magnet is treated as a very short, strong one sitting at the middle of the bar you see, moving along the coil's center line, and every turn of the coil is taken to sit in the same place. The coil is 4 cm across. A real coil's own resistance and the meter's would lower the reading a little.</p>
+      </details>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

@@ -11,6 +11,7 @@ Algebra is arithmetic with a box you haven't opened yet. First you name the box,
 | 1 | [Letters for numbers](./01-letters-for-numbers.md) | 1 | none, uses cups and counters |
 | 2 | [Keeping the balance](./02-keeping-the-balance.md) | 2 | balance scale |
 | 3 | [Solving for x](./03-solving-for-x.md) | 2 | balance scale |
+| 4 | [Inequalities](./04-inequalities.md) | 2 | none, uses paper |
 
 **Before you start:** know the order of operations and be comfortable multiplying and dividing. Bring a few opaque cups and some coins or counters.
 

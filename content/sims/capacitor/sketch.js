@@ -41,7 +41,9 @@ new p5((p) => {
     stage = document.getElementById("stage");
     const canvas = p.createCanvas(W, H);
     canvas.parent(stage);
-    p.textFont(getComputedStyle(document.body).fontFamily);
+    // The page's own typeface. p5 puts quotes around a name with spaces, and a quoted list is not a font the
+    // canvas accepts, so this takes the first plain name in the page's list (system-ui)
+    p.textFont(getComputedStyle(document.body).fontFamily.split(",").map((name) => name.trim()).find((name) => !/[\s"]/.test(name)) || "sans-serif");
     canvas.elt.setAttribute("role", "img");
     canvas.elt.setAttribute("aria-label", "Two plates seen from the side, with the charges on them and the push between them. The numbers below say the same.");
     readouts = SimKit.readouts(document.getElementById("readouts"), { c: "Holds per volt", q: "Charge on each plate", v: "Voltage across", e: "Push in the gap", u: "Energy stored" });
@@ -93,7 +95,7 @@ new p5((p) => {
       p.line(bx, top - 5, bx, cy - 4);
       p.line(bx, bottom + 5, bx, cy + 4);
       CircuitParts.battery(p, bx, cy - 22, bx, cy + 22);
-      words(`${set.volts} V`, bx + (narrow ? 34 : 44), cy, Chalk.yellow, 15);
+      words(`${set.volts} V`, bx + 20, cy, Chalk.yellow, 15, p.LEFT);
     } else {
       p.circle(bx, top - 5, 7);
       p.circle(bx, bottom + 5, 7);
@@ -133,7 +135,10 @@ new p5((p) => {
 
     words("+ plate", left + long + 12, top - 5, Chalk.pink, 14, p.LEFT);
     words("– plate", left + long + 12, bottom + 5, Chalk.blue, 14, p.LEFT);
-    words(`Each + or – is 0.1 nC. Arrows show the push in the gap.`, narrow ? W / 2 : cx, H - 18, Chalk.dim, 13);
+    if (narrow) {
+      words("Each + or – is 0.1 nC.", W / 2, H - 42, Chalk.dim, 13);
+      words("Arrows show the push in the gap.", W / 2, H - 18, Chalk.dim, 13);
+    } else words("Each + or – is 0.1 nC. Arrows show the push in the gap.", cx, H - 18, Chalk.dim, 13);
     words(`gap ${set.mm} mm, drawn much wider than it is`, narrow ? W / 2 : cx, 20, Chalk.dim, 13);
   };
 });

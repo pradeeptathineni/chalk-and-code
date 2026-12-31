@@ -1,6 +1,6 @@
 ---
 title: "Unit 4: Voltage, current and resistance"
-summary: "The water-pipe picture, Ohm's law, and choosing a resistor that keeps an LED alive."
+summary: "The water-pipe picture, Ohm's law, choosing a resistor that keeps an LED alive, and how fast a circuit uses energy."
 tags: [physics, electricity, ohms-law]
 ---
 
@@ -13,6 +13,7 @@ Three words run through all of electronics: voltage, current and resistance. Thi
 | 1 | [The water-pipe picture](./01-water-pipe-picture.md) | 2 | volts, amps and ohms |
 | 2 | [Ohm's law](./02-ohms-law.md) | 2 | volts, amps and ohms |
 | 3 | [Choosing a resistor for an LED](./03-led-resistor.md) | 3 | volts, amps and ohms |
+| 4 | [Power and energy: watts and kilowatt-hours](./04-power-and-energy.md) | 3 | [power meter](../../../sims/power-meter/index.html) |
 
 **Kit:** two AA cells in a holder, a red LED, a few resistors (100 Ω, 220 Ω, 1 kΩ), a small breadboard or clip wires.
 

@@ -13,6 +13,7 @@ One square split into a hundred small ones explains decimals, fractions and perc
 | 1 | [Tenths and hundredths](./01-tenths-and-hundredths.md) | 1 |
 | 2 | [Percent: out of 100](./02-percent.md) | 2 |
 | 3 | [Discounts and tips](./03-discounts-and-tips.md) | 3 |
+| 4 | [Multiplying and dividing decimals](./04-multiplying-and-dividing-decimals.md) | 2 | none, uses a calculator and squared paper |
 
 **Before you start:** know [what a fraction is](../02-fractions/01-what-a-fraction-is.md). Bring squared paper.
 

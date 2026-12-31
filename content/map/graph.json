@@ -481,6 +481,23 @@
       "href": "tracks/electricity/04-voltage-current-resistance/03-led-resistor"
     },
     {
+      "id": "electricity.voltage-current-resistance.power-and-energy",
+      "type": "lesson",
+      "label": "Power and energy: watts and kilowatt-hours",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "voltage-current-resistance",
+      "summary": "Work out how fast a circuit uses energy, how much it uses over time, and what that costs on a bill.",
+      "href": "tracks/electricity/04-voltage-current-resistance/04-power-and-energy"
+    },
+    {
+      "id": "sim.power-meter",
+      "type": "sim",
+      "label": "power-meter",
+      "href": "sims/power-meter/index.html"
+    },
+    {
       "id": "unit.electricity.parts-with-personality",
       "type": "unit",
       "label": "parts-with-personality"
@@ -664,6 +681,23 @@
       "href": "sims/capacitor/index.html"
     },
     {
+      "id": "electricity.fields-and-voltage.filling-and-emptying",
+      "type": "lesson",
+      "label": "Filling and emptying a capacitor",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "fields-and-voltage",
+      "summary": "Watch a capacitor fill and empty through a resistor, and use ohms times farads to say how long it takes.",
+      "href": "tracks/electricity/08-fields-and-voltage/05-filling-and-emptying"
+    },
+    {
+      "id": "sim.fill-and-empty",
+      "type": "sim",
+      "label": "fill-and-empty",
+      "href": "sims/fill-and-empty/index.html"
+    },
+    {
       "id": "track.invisible-world",
       "type": "track",
       "label": "invisible-world"
@@ -757,6 +791,74 @@
       "href": "tracks/invisible-world/02-magnets-and-electricity/03-motors-and-generators"
     },
     {
+      "id": "invisible-world.magnets-and-electricity.the-push-on-a-wire",
+      "type": "lesson",
+      "label": "The push on a wire: how a motor turns",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "magnets-and-electricity",
+      "summary": "See a magnet push a wire that carries current, work out how hard, and turn two pushes into a spinning motor.",
+      "href": "tracks/invisible-world/02-magnets-and-electricity/04-the-push-on-a-wire"
+    },
+    {
+      "id": "sim.motor-push",
+      "type": "sim",
+      "label": "motor-push",
+      "href": "sims/motor-push/index.html"
+    },
+    {
+      "id": "invisible-world.magnets-and-electricity.faradays-law",
+      "type": "lesson",
+      "label": "Faraday's law: a changing field makes a voltage",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "magnets-and-electricity",
+      "summary": "Move a magnet through a coil, see when a voltage appears, and work out how big it is from how fast the field through the coil changes.",
+      "href": "tracks/invisible-world/02-magnets-and-electricity/05-faradays-law"
+    },
+    {
+      "id": "sim.induction",
+      "type": "sim",
+      "label": "induction",
+      "href": "sims/induction/index.html"
+    },
+    {
+      "id": "invisible-world.magnets-and-electricity.alternating-current",
+      "type": "lesson",
+      "label": "Alternating current: back and forth",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "magnets-and-electricity",
+      "summary": "See why a turning coil makes a voltage that keeps reversing, and measure it by its frequency and its peak.",
+      "href": "tracks/invisible-world/02-magnets-and-electricity/06-alternating-current"
+    },
+    {
+      "id": "sim.alternating-current",
+      "type": "sim",
+      "label": "alternating-current",
+      "href": "sims/alternating-current/index.html"
+    },
+    {
+      "id": "invisible-world.magnets-and-electricity.inductors",
+      "type": "lesson",
+      "label": "Inductors: coils that resist a change",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "magnets-and-electricity",
+      "summary": "See why the current in a coil can't jump, and use henries over ohms to say how long it takes to build and to die away.",
+      "href": "tracks/invisible-world/02-magnets-and-electricity/07-inductors"
+    },
+    {
+      "id": "sim.coil-current",
+      "type": "sim",
+      "label": "coil-current",
+      "href": "sims/coil-current/index.html"
+    },
+    {
       "id": "unit.invisible-world.waves",
       "type": "unit",
       "label": "waves"
@@ -799,6 +901,74 @@
       "unit": "waves",
       "summary": "See what happens when waves hit a wall or run into each other: reflection, and waves that add up or cancel out.",
       "href": "tracks/invisible-world/03-waves/03-waves-meet-and-bounce"
+    },
+    {
+      "id": "invisible-world.waves.a-circuit-that-rings",
+      "type": "lesson",
+      "label": "A circuit that rings",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "waves",
+      "summary": "Join a capacitor to a coil and watch energy swing between them at a frequency the two parts set.",
+      "href": "tracks/invisible-world/03-waves/04-a-circuit-that-rings"
+    },
+    {
+      "id": "sim.ringing",
+      "type": "sim",
+      "label": "ringing",
+      "href": "sims/ringing/index.html"
+    },
+    {
+      "id": "invisible-world.waves.tuning",
+      "type": "lesson",
+      "label": "Tuning: picking one station out of many",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "waves",
+      "summary": "Push a ringing circuit at different frequencies, see it answer only the one that matches its own, and use that to pick one signal out of several.",
+      "href": "tracks/invisible-world/03-waves/05-tuning"
+    },
+    {
+      "id": "sim.tuning",
+      "type": "sim",
+      "label": "tuning",
+      "href": "sims/tuning/index.html"
+    },
+    {
+      "id": "invisible-world.waves.shake-a-charge",
+      "type": "lesson",
+      "label": "Shake a charge, make a wave",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "waves",
+      "summary": "See why a shaken charge sends out a wave, why the wave takes time to arrive, and how its length follows from how fast you shake.",
+      "href": "tracks/invisible-world/03-waves/06-shake-a-charge"
+    },
+    {
+      "id": "sim.shake-a-charge",
+      "type": "sim",
+      "label": "shake-a-charge",
+      "href": "sims/shake-a-charge/index.html"
+    },
+    {
+      "id": "invisible-world.waves.antennas-and-the-ground",
+      "type": "lesson",
+      "label": "Antennas and the ground",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "waves",
+      "summary": "See how a plain wire catches a radio wave, why a longer wire catches more, and why the wire needs a ground to be any use.",
+      "href": "tracks/invisible-world/03-waves/07-antennas-and-the-ground"
+    },
+    {
+      "id": "sim.antenna-wire",
+      "type": "sim",
+      "label": "antenna-wire",
+      "href": "sims/antenna-wire/index.html"
     },
     {
       "id": "unit.invisible-world.light-we-cant-see",
@@ -1732,6 +1902,23 @@
       "href": "tracks/math/01-number-sense/04-multiplication-as-area"
     },
     {
+      "id": "math.number-sense.the-abacus",
+      "type": "lesson",
+      "label": "The abacus",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "number-sense",
+      "summary": "Show numbers on an abacus and add with it, trading beads the way written sums carry.",
+      "href": "tracks/math/01-number-sense/05-the-abacus"
+    },
+    {
+      "id": "sim.abacus",
+      "type": "sim",
+      "label": "abacus",
+      "href": "sims/abacus/index.html"
+    },
+    {
       "id": "unit.math.fractions",
       "type": "unit",
       "label": "fractions"
@@ -1787,6 +1974,17 @@
       "href": "tracks/math/02-fractions/04-multiplying-fractions"
     },
     {
+      "id": "math.fractions.dividing-fractions",
+      "type": "lesson",
+      "label": "Dividing fractions",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "fractions",
+      "summary": "Divide by a fraction by asking how many fit, and see why flipping and multiplying works.",
+      "href": "tracks/math/02-fractions/05-dividing-fractions"
+    },
+    {
       "id": "unit.math.decimals-and-percents",
       "type": "unit",
       "label": "decimals-and-percents"
@@ -1831,6 +2029,17 @@
       "href": "tracks/math/03-decimals-and-percents/03-discounts-and-tips"
     },
     {
+      "id": "math.decimals-and-percents.multiplying-and-dividing-decimals",
+      "type": "lesson",
+      "label": "Multiplying and dividing decimals",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "decimals-and-percents",
+      "summary": "Multiply and divide decimals by working in whole numbers and placing the point with an estimate.",
+      "href": "tracks/math/03-decimals-and-percents/04-multiplying-and-dividing-decimals"
+    },
+    {
       "id": "unit.math.negative-numbers",
       "type": "unit",
       "label": "negative-numbers"
@@ -1873,6 +2082,17 @@
       "unit": "negative-numbers",
       "summary": "Subtract integers by adding the opposite, and explain why it works.",
       "href": "tracks/math/04-negative-numbers/03-subtracting-negatives"
+    },
+    {
+      "id": "math.negative-numbers.multiplying-and-dividing-negatives",
+      "type": "lesson",
+      "label": "Multiplying and dividing negatives",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "negative-numbers",
+      "summary": "Work out the sign of a product or quotient, and see why two negatives make a positive.",
+      "href": "tracks/math/04-negative-numbers/04-multiplying-and-dividing-negatives"
     },
     {
       "id": "unit.math.ratios-and-rates",
@@ -1963,6 +2183,17 @@
       "href": "tracks/math/06-expressions-and-equations/03-solving-for-x"
     },
     {
+      "id": "math.expressions-and-equations.inequalities",
+      "type": "lesson",
+      "label": "Inequalities",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "expressions-and-equations",
+      "summary": "Write, solve, and draw statements like 'at most' and 'more than', where the answer is a whole range.",
+      "href": "tracks/math/06-expressions-and-equations/04-inequalities"
+    },
+    {
       "id": "unit.math.geometry",
       "type": "unit",
       "label": "geometry"
@@ -2018,6 +2249,85 @@
       "href": "tracks/math/07-geometry/04-pythagorean-theorem"
     },
     {
+      "id": "math.geometry.circles-and-pi",
+      "type": "lesson",
+      "label": "Circles and pi",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Find the distance around a circle and the area inside it, and say where pi comes from.",
+      "href": "tracks/math/07-geometry/05-circles-and-pi"
+    },
+    {
+      "id": "sim.circle-unroll",
+      "type": "sim",
+      "label": "circle-unroll",
+      "href": "sims/circle-unroll/index.html"
+    },
+    {
+      "id": "math.geometry.compass-and-straightedge",
+      "type": "lesson",
+      "label": "Compass and straightedge",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Build exact triangles, midpoints, and half angles with only a compass and an unmarked ruler.",
+      "href": "tracks/math/07-geometry/06-compass-and-straightedge"
+    },
+    {
+      "id": "sim.compass-and-straightedge",
+      "type": "sim",
+      "label": "compass-and-straightedge",
+      "href": "sims/compass-and-straightedge/index.html"
+    },
+    {
+      "id": "math.geometry.moving-and-turning-shapes",
+      "type": "lesson",
+      "label": "Moving and turning shapes",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Slide, flip, and turn a shape on a grid, and use those moves to say when two shapes are the same.",
+      "href": "tracks/math/07-geometry/07-moving-and-turning-shapes"
+    },
+    {
+      "id": "sim.shape-moves",
+      "type": "sim",
+      "label": "shape-moves",
+      "href": "sims/shape-moves/index.html"
+    },
+    {
+      "id": "math.geometry.similar-shapes-and-scale",
+      "type": "lesson",
+      "label": "Similar shapes and scale drawings",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Enlarge a shape by a scale factor, read a scale drawing, and know what happens to lengths and to areas.",
+      "href": "tracks/math/07-geometry/08-similar-shapes-and-scale"
+    },
+    {
+      "id": "math.geometry.cylinders-cones-spheres",
+      "type": "lesson",
+      "label": "Cylinders, cones, and spheres",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Find the volume of a cylinder, a cone, and a ball, and see how the three are related.",
+      "href": "tracks/math/07-geometry/09-cylinders-cones-spheres"
+    },
+    {
+      "id": "sim.round-solids",
+      "type": "sim",
+      "label": "round-solids",
+      "href": "sims/round-solids/index.html"
+    },
+    {
       "id": "unit.math.graphs-and-functions",
       "type": "unit",
       "label": "graphs-and-functions"
@@ -2062,6 +2372,57 @@
       "href": "tracks/math/08-graphs-and-functions/03-slope-and-lines"
     },
     {
+      "id": "math.graphs-and-functions.spreadsheets",
+      "type": "lesson",
+      "label": "A spreadsheet does the arithmetic",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "graphs-and-functions",
+      "summary": "Name cells, write formulas that point at other cells, and fill a rule down a column.",
+      "href": "tracks/math/08-graphs-and-functions/04-spreadsheets"
+    },
+    {
+      "id": "sim.sheet",
+      "type": "sim",
+      "label": "sheet",
+      "href": "sims/sheet/index.html"
+    },
+    {
+      "id": "math.graphs-and-functions.two-equations-at-once",
+      "type": "lesson",
+      "label": "Two equations at once",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "graphs-and-functions",
+      "summary": "Find the one point that makes two line rules true together, by graph and by algebra.",
+      "href": "tracks/math/08-graphs-and-functions/05-two-equations-at-once"
+    },
+    {
+      "id": "sim.two-lines",
+      "type": "sim",
+      "label": "two-lines",
+      "href": "sims/two-lines/index.html"
+    },
+    {
+      "id": "math.graphs-and-functions.straight-or-curved",
+      "type": "lesson",
+      "label": "Straight or curved",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "graphs-and-functions",
+      "summary": "Tell a linear rule from one that isn't, from its table, its graph, or its formula.",
+      "href": "tracks/math/08-graphs-and-functions/06-straight-or-curved"
+    },
+    {
+      "id": "sim.straight-or-curved",
+      "type": "sim",
+      "label": "straight-or-curved",
+      "href": "sims/straight-or-curved/index.html"
+    },
+    {
       "id": "unit.math.data-and-chance",
       "type": "unit",
       "label": "data-and-chance"
@@ -2104,6 +2465,229 @@
       "type": "sim",
       "label": "dice-roller",
       "href": "sims/dice-roller/index.html"
+    },
+    {
+      "id": "math.data-and-chance.median-spread-and-box-plots",
+      "type": "lesson",
+      "label": "Spread, quartiles, and box plots",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "data-and-chance",
+      "summary": "Describe how spread out a set of numbers is, draw it as a box plot, and spot a value that doesn't belong.",
+      "href": "tracks/math/09-data-and-chance/04-median-spread-and-box-plots"
+    },
+    {
+      "id": "sim.spread",
+      "type": "sim",
+      "label": "spread",
+      "href": "sims/spread/index.html"
+    },
+    {
+      "id": "math.data-and-chance.scatter-plots-and-lines-of-fit",
+      "type": "lesson",
+      "label": "Scatter plots and lines of fit",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "data-and-chance",
+      "summary": "Plot two measurements against each other, fit a line by eye, and use it to predict.",
+      "href": "tracks/math/09-data-and-chance/05-scatter-plots-and-lines-of-fit"
+    },
+    {
+      "id": "sim.scatter-fit",
+      "type": "sim",
+      "label": "scatter-fit",
+      "href": "sims/scatter-fit/index.html"
+    },
+    {
+      "id": "unit.math.division-and-factors",
+      "type": "unit",
+      "label": "division-and-factors"
+    },
+    {
+      "id": "math.division-and-factors.what-division-means",
+      "type": "lesson",
+      "label": "What division means",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "division-and-factors",
+      "summary": "Read a division as sharing or as grouping, and tie it to the multiplication it undoes.",
+      "href": "tracks/math/10-division-and-factors/01-what-division-means"
+    },
+    {
+      "id": "sim.sharing-and-grouping",
+      "type": "sim",
+      "label": "sharing-and-grouping",
+      "href": "sims/sharing-and-grouping/index.html"
+    },
+    {
+      "id": "math.division-and-factors.remainders",
+      "type": "lesson",
+      "label": "Remainders: when it doesn't come out even",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "division-and-factors",
+      "summary": "Divide with a remainder, check it, and decide what the remainder means in a story.",
+      "href": "tracks/math/10-division-and-factors/02-remainders"
+    },
+    {
+      "id": "math.division-and-factors.long-division",
+      "type": "lesson",
+      "label": "Long division by chunks",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "division-and-factors",
+      "summary": "Divide a three-digit number by taking away easy chunks of groups, then shorten it to the standard method.",
+      "href": "tracks/math/10-division-and-factors/03-long-division"
+    },
+    {
+      "id": "math.division-and-factors.factors-and-primes",
+      "type": "lesson",
+      "label": "Factors, multiples, and primes",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "division-and-factors",
+      "summary": "List a number's factors, find primes with a sieve, and break any number into primes.",
+      "href": "tracks/math/10-division-and-factors/04-factors-and-primes"
+    },
+    {
+      "id": "sim.prime-sieve",
+      "type": "sim",
+      "label": "prime-sieve",
+      "href": "sims/prime-sieve/index.html"
+    },
+    {
+      "id": "math.division-and-factors.order-of-operations",
+      "type": "lesson",
+      "label": "Order of operations and the calculator",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "division-and-factors",
+      "summary": "Work out a sum with several operations in the agreed order, and know which calculators follow it.",
+      "href": "tracks/math/10-division-and-factors/05-order-of-operations"
+    },
+    {
+      "id": "sim.two-calculators",
+      "type": "sim",
+      "label": "two-calculators",
+      "href": "sims/two-calculators/index.html"
+    },
+    {
+      "id": "unit.math.powers-and-roots",
+      "type": "unit",
+      "label": "powers-and-roots"
+    },
+    {
+      "id": "math.powers-and-roots.exponents",
+      "type": "lesson",
+      "label": "Exponents: multiplying again and again",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "powers-and-roots",
+      "summary": "Read and work out powers, and use the rules for multiplying and dividing powers of the same number.",
+      "href": "tracks/math/11-powers-and-roots/01-exponents"
+    },
+    {
+      "id": "math.powers-and-roots.scientific-notation",
+      "type": "lesson",
+      "label": "Scientific notation",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "powers-and-roots",
+      "summary": "Write very large and very small numbers with powers of ten, compare them, and multiply them.",
+      "href": "tracks/math/11-powers-and-roots/02-scientific-notation"
+    },
+    {
+      "id": "sim.size-ruler",
+      "type": "sim",
+      "label": "size-ruler",
+      "href": "sims/size-ruler/index.html"
+    },
+    {
+      "id": "math.powers-and-roots.square-roots",
+      "type": "lesson",
+      "label": "Square roots and irrational numbers",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "powers-and-roots",
+      "summary": "Find and estimate square roots, and say what makes a number like the square root of 2 irrational.",
+      "href": "tracks/math/11-powers-and-roots/03-square-roots"
+    },
+    {
+      "id": "sim.root-zoom",
+      "type": "sim",
+      "label": "root-zoom",
+      "href": "sims/root-zoom/index.html"
+    },
+    {
+      "id": "math.powers-and-roots.the-slide-rule",
+      "type": "lesson",
+      "label": "The slide rule: multiplying by adding",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "powers-and-roots",
+      "summary": "Use two sliding scales to add, then to multiply, and explain why spacing numbers by powers turns one into the other.",
+      "href": "tracks/math/11-powers-and-roots/04-the-slide-rule"
+    },
+    {
+      "id": "sim.slide-rule",
+      "type": "sim",
+      "label": "slide-rule",
+      "href": "sims/slide-rule/index.html"
+    },
+    {
+      "id": "unit.math.build-a-park",
+      "type": "unit",
+      "label": "build-a-park"
+    },
+    {
+      "id": "math.build-a-park.draw-it-to-scale",
+      "type": "lesson",
+      "label": "Draw it to scale",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "build-a-park",
+      "summary": "Lay out a park on a scaled plot and read every real length and area off the drawing.",
+      "href": "tracks/math/12-build-a-park/01-draw-it-to-scale"
+    },
+    {
+      "id": "sim.park-planner",
+      "type": "sim",
+      "label": "park-planner",
+      "href": "sims/park-planner/index.html"
+    },
+    {
+      "id": "math.build-a-park.price-it",
+      "type": "lesson",
+      "label": "Price it",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "build-a-park",
+      "summary": "Turn a park plan into a bill, find what drives the cost, and change the plan until it fits the budget.",
+      "href": "tracks/math/12-build-a-park/02-price-it"
+    },
+    {
+      "id": "math.build-a-park.test-a-prediction",
+      "type": "lesson",
+      "label": "Test a prediction",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "build-a-park",
+      "summary": "Predict how long a walk through your park takes from timing data, then test it and report the miss.",
+      "href": "tracks/math/12-build-a-park/03-test-a-prediction"
     },
     {
       "id": "track.physics",
@@ -3409,6 +3993,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "electricity.voltage-current-resistance.power-and-energy",
+      "target": "unit.electricity.voltage-current-resistance",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.voltage-current-resistance.power-and-energy",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.power-and-energy",
+      "target": "sim.power-meter",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.electricity.parts-with-personality",
       "target": "track.electricity",
       "type": "part-of"
@@ -3604,6 +4203,26 @@
       "type": "uses-sim"
     },
     {
+      "source": "electricity.fields-and-voltage.filling-and-emptying",
+      "target": "unit.electricity.fields-and-voltage",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.fields-and-voltage.capacitors",
+      "target": "electricity.fields-and-voltage.filling-and-emptying",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.fields-and-voltage.filling-and-emptying",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.filling-and-emptying",
+      "target": "sim.fill-and-empty",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.invisible-world.pushes-without-touching",
       "target": "track.invisible-world",
       "type": "part-of"
@@ -3699,6 +4318,66 @@
       "type": "uses-sim"
     },
     {
+      "source": "invisible-world.magnets-and-electricity.the-push-on-a-wire",
+      "target": "unit.invisible-world.magnets-and-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.electromagnets",
+      "target": "invisible-world.magnets-and-electricity.the-push-on-a-wire",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-push-on-a-wire",
+      "target": "sim.motor-push",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.faradays-law",
+      "target": "unit.invisible-world.magnets-and-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.motors-and-generators",
+      "target": "invisible-world.magnets-and-electricity.faradays-law",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.faradays-law",
+      "target": "sim.induction",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.alternating-current",
+      "target": "unit.invisible-world.magnets-and-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.faradays-law",
+      "target": "invisible-world.magnets-and-electricity.alternating-current",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.alternating-current",
+      "target": "sim.alternating-current",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.inductors",
+      "target": "unit.invisible-world.magnets-and-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.faradays-law",
+      "target": "invisible-world.magnets-and-electricity.inductors",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.inductors",
+      "target": "sim.coil-current",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.invisible-world.waves",
       "target": "track.invisible-world",
       "type": "part-of"
@@ -3741,6 +4420,86 @@
     {
       "source": "invisible-world.waves.waves-meet-and-bounce",
       "target": "sim.wave-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.waves.a-circuit-that-rings",
+      "target": "unit.invisible-world.waves",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.inductors",
+      "target": "invisible-world.waves.a-circuit-that-rings",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.filling-and-emptying",
+      "target": "invisible-world.waves.a-circuit-that-rings",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.a-circuit-that-rings",
+      "target": "sim.ringing",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.waves.tuning",
+      "target": "unit.invisible-world.waves",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.waves.a-circuit-that-rings",
+      "target": "invisible-world.waves.tuning",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.tuning",
+      "target": "sim.tuning",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.waves.shake-a-charge",
+      "target": "unit.invisible-world.waves",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.waves.measuring-waves",
+      "target": "invisible-world.waves.shake-a-charge",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.field-arrows",
+      "target": "invisible-world.waves.shake-a-charge",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.faradays-law",
+      "target": "invisible-world.waves.shake-a-charge",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.shake-a-charge",
+      "target": "sim.shake-a-charge",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.waves.antennas-and-the-ground",
+      "target": "unit.invisible-world.waves",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.waves.shake-a-charge",
+      "target": "invisible-world.waves.antennas-and-the-ground",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.capacitors",
+      "target": "invisible-world.waves.antennas-and-the-ground",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.antennas-and-the-ground",
+      "target": "sim.antenna-wire",
       "type": "uses-sim"
     },
     {
@@ -4809,6 +5568,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.number-sense.the-abacus",
+      "target": "unit.math.number-sense",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.place-value",
+      "target": "math.number-sense.the-abacus",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.the-abacus",
+      "target": "sim.abacus",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.math.fractions",
       "target": "track.math",
       "type": "part-of"
@@ -4879,6 +5653,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.fractions.dividing-fractions",
+      "target": "unit.math.fractions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.fractions.multiplying-fractions",
+      "target": "math.fractions.dividing-fractions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.what-division-means",
+      "target": "math.fractions.dividing-fractions",
+      "type": "prerequisite"
+    },
+    {
       "source": "unit.math.decimals-and-percents",
       "target": "track.math",
       "type": "part-of"
@@ -4939,6 +5728,26 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.decimals-and-percents.multiplying-and-dividing-decimals",
+      "target": "unit.math.decimals-and-percents",
+      "type": "part-of"
+    },
+    {
+      "source": "math.decimals-and-percents.tenths-and-hundredths",
+      "target": "math.decimals-and-percents.multiplying-and-dividing-decimals",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.estimating",
+      "target": "math.decimals-and-percents.multiplying-and-dividing-decimals",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.long-division",
+      "target": "math.decimals-and-percents.multiplying-and-dividing-decimals",
+      "type": "prerequisite"
+    },
+    {
       "source": "unit.math.negative-numbers",
       "target": "track.math",
       "type": "part-of"
@@ -4987,6 +5796,21 @@
       "source": "math.negative-numbers.subtracting-negatives",
       "target": "sim.number-line-walk",
       "type": "uses-sim"
+    },
+    {
+      "source": "math.negative-numbers.multiplying-and-dividing-negatives",
+      "target": "unit.math.negative-numbers",
+      "type": "part-of"
+    },
+    {
+      "source": "math.negative-numbers.subtracting-negatives",
+      "target": "math.negative-numbers.multiplying-and-dividing-negatives",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.what-division-means",
+      "target": "math.negative-numbers.multiplying-and-dividing-negatives",
+      "type": "prerequisite"
     },
     {
       "source": "unit.math.ratios-and-rates",
@@ -5074,6 +5898,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.expressions-and-equations.inequalities",
+      "target": "unit.math.expressions-and-equations",
+      "type": "part-of"
+    },
+    {
+      "source": "math.expressions-and-equations.solving-for-x",
+      "target": "math.expressions-and-equations.inequalities",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.negative-numbers.multiplying-and-dividing-negatives",
+      "target": "math.expressions-and-equations.inequalities",
+      "type": "prerequisite"
+    },
+    {
       "source": "unit.math.geometry",
       "target": "track.math",
       "type": "part-of"
@@ -5134,6 +5973,106 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.geometry.circles-and-pi",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.area-and-perimeter",
+      "target": "math.geometry.circles-and-pi",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.what-division-means",
+      "target": "math.geometry.circles-and-pi",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.circles-and-pi",
+      "target": "sim.circle-unroll",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.compass-and-straightedge",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.angles",
+      "target": "math.geometry.compass-and-straightedge",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.circles-and-pi",
+      "target": "math.geometry.compass-and-straightedge",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.compass-and-straightedge",
+      "target": "sim.compass-and-straightedge",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.moving-and-turning-shapes",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.graphs-and-functions.the-coordinate-plane",
+      "target": "math.geometry.moving-and-turning-shapes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.angles",
+      "target": "math.geometry.moving-and-turning-shapes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.moving-and-turning-shapes",
+      "target": "sim.shape-moves",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.similar-shapes-and-scale",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.moving-and-turning-shapes",
+      "target": "math.geometry.similar-shapes-and-scale",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.ratios-and-rates.recipes-and-maps",
+      "target": "math.geometry.similar-shapes-and-scale",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.similar-shapes-and-scale",
+      "target": "sim.shape-moves",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.cylinders-cones-spheres",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.volume",
+      "target": "math.geometry.cylinders-cones-spheres",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.circles-and-pi",
+      "target": "math.geometry.cylinders-cones-spheres",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.cylinders-cones-spheres",
+      "target": "sim.round-solids",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.math.graphs-and-functions",
       "target": "track.math",
       "type": "part-of"
@@ -5184,6 +6123,66 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.graphs-and-functions.spreadsheets",
+      "target": "unit.math.graphs-and-functions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.graphs-and-functions.rules-tables-graphs",
+      "target": "math.graphs-and-functions.spreadsheets",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.order-of-operations",
+      "target": "math.graphs-and-functions.spreadsheets",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.spreadsheets",
+      "target": "sim.sheet",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.graphs-and-functions.two-equations-at-once",
+      "target": "unit.math.graphs-and-functions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.graphs-and-functions.slope-and-lines",
+      "target": "math.graphs-and-functions.two-equations-at-once",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.expressions-and-equations.solving-for-x",
+      "target": "math.graphs-and-functions.two-equations-at-once",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.two-equations-at-once",
+      "target": "sim.two-lines",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.graphs-and-functions.straight-or-curved",
+      "target": "unit.math.graphs-and-functions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.graphs-and-functions.slope-and-lines",
+      "target": "math.graphs-and-functions.straight-or-curved",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "math.graphs-and-functions.straight-or-curved",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.straight-or-curved",
+      "target": "sim.straight-or-curved",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.math.data-and-chance",
       "target": "track.math",
       "type": "part-of"
@@ -5216,6 +6215,286 @@
     {
       "source": "math.data-and-chance.chance",
       "target": "sim.dice-roller",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.data-and-chance.median-spread-and-box-plots",
+      "target": "unit.math.data-and-chance",
+      "type": "part-of"
+    },
+    {
+      "source": "math.data-and-chance.averages",
+      "target": "math.data-and-chance.median-spread-and-box-plots",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.charts",
+      "target": "math.data-and-chance.median-spread-and-box-plots",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.median-spread-and-box-plots",
+      "target": "sim.spread",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.data-and-chance.scatter-plots-and-lines-of-fit",
+      "target": "unit.math.data-and-chance",
+      "type": "part-of"
+    },
+    {
+      "source": "math.graphs-and-functions.slope-and-lines",
+      "target": "math.data-and-chance.scatter-plots-and-lines-of-fit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.charts",
+      "target": "math.data-and-chance.scatter-plots-and-lines-of-fit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.scatter-plots-and-lines-of-fit",
+      "target": "sim.scatter-fit",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.math.division-and-factors",
+      "target": "track.math",
+      "type": "part-of"
+    },
+    {
+      "source": "math.division-and-factors.what-division-means",
+      "target": "unit.math.division-and-factors",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.multiplication-as-area",
+      "target": "math.division-and-factors.what-division-means",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.what-division-means",
+      "target": "sim.sharing-and-grouping",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.division-and-factors.remainders",
+      "target": "unit.math.division-and-factors",
+      "type": "part-of"
+    },
+    {
+      "source": "math.division-and-factors.what-division-means",
+      "target": "math.division-and-factors.remainders",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.remainders",
+      "target": "sim.sharing-and-grouping",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.division-and-factors.long-division",
+      "target": "unit.math.division-and-factors",
+      "type": "part-of"
+    },
+    {
+      "source": "math.division-and-factors.remainders",
+      "target": "math.division-and-factors.long-division",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.estimating",
+      "target": "math.division-and-factors.long-division",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.long-division",
+      "target": "sim.sharing-and-grouping",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.division-and-factors.factors-and-primes",
+      "target": "unit.math.division-and-factors",
+      "type": "part-of"
+    },
+    {
+      "source": "math.division-and-factors.remainders",
+      "target": "math.division-and-factors.factors-and-primes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.factors-and-primes",
+      "target": "sim.prime-sieve",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.division-and-factors.order-of-operations",
+      "target": "unit.math.division-and-factors",
+      "type": "part-of"
+    },
+    {
+      "source": "math.division-and-factors.what-division-means",
+      "target": "math.division-and-factors.order-of-operations",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.order-of-operations",
+      "target": "sim.two-calculators",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.math.powers-and-roots",
+      "target": "track.math",
+      "type": "part-of"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "unit.math.powers-and-roots",
+      "type": "part-of"
+    },
+    {
+      "source": "math.division-and-factors.order-of-operations",
+      "target": "math.powers-and-roots.exponents",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.scientific-notation",
+      "target": "unit.math.powers-and-roots",
+      "type": "part-of"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "math.powers-and-roots.scientific-notation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.decimals-and-percents.tenths-and-hundredths",
+      "target": "math.powers-and-roots.scientific-notation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.scientific-notation",
+      "target": "sim.size-ruler",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.powers-and-roots.square-roots",
+      "target": "unit.math.powers-and-roots",
+      "type": "part-of"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "math.powers-and-roots.square-roots",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.pythagorean-theorem",
+      "target": "math.powers-and-roots.square-roots",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.square-roots",
+      "target": "sim.root-zoom",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.powers-and-roots.the-slide-rule",
+      "target": "unit.math.powers-and-roots",
+      "type": "part-of"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "math.powers-and-roots.the-slide-rule",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.scientific-notation",
+      "target": "math.powers-and-roots.the-slide-rule",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.the-slide-rule",
+      "target": "sim.slide-rule",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.math.build-a-park",
+      "target": "track.math",
+      "type": "part-of"
+    },
+    {
+      "source": "math.build-a-park.draw-it-to-scale",
+      "target": "unit.math.build-a-park",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.similar-shapes-and-scale",
+      "target": "math.build-a-park.draw-it-to-scale",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.area-and-perimeter",
+      "target": "math.build-a-park.draw-it-to-scale",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.build-a-park.draw-it-to-scale",
+      "target": "sim.park-planner",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.build-a-park.price-it",
+      "target": "unit.math.build-a-park",
+      "type": "part-of"
+    },
+    {
+      "source": "math.build-a-park.draw-it-to-scale",
+      "target": "math.build-a-park.price-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.spreadsheets",
+      "target": "math.build-a-park.price-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.circles-and-pi",
+      "target": "math.build-a-park.price-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.build-a-park.price-it",
+      "target": "sim.park-planner",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.build-a-park.price-it",
+      "target": "sim.sheet",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.build-a-park.test-a-prediction",
+      "target": "unit.math.build-a-park",
+      "type": "part-of"
+    },
+    {
+      "source": "math.build-a-park.price-it",
+      "target": "math.build-a-park.test-a-prediction",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.scatter-plots-and-lines-of-fit",
+      "target": "math.build-a-park.test-a-prediction",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.median-spread-and-box-plots",
+      "target": "math.build-a-park.test-a-prediction",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.build-a-park.test-a-prediction",
+      "target": "sim.park-planner",
       "type": "uses-sim"
     },
     {
