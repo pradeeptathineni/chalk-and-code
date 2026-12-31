@@ -29,7 +29,7 @@ There are 20 grapes in a bowl. You may eat $\frac{3}{4}$ of them. How many is th
 
 It feels right because both numbers of the fraction get used, one to divide and one to multiply.
 
-They are the wrong way round. Dividing 20 by 3 and multiplying by 4 gives more than 26, and three quarters of 20 can't be more than 20. The bottom number says how many equal parts to share into, so it does the dividing. The top number says how many parts to take, so it does the multiplying.
+They are the wrong way round. 20 ÷ 3 is more than 6, and 4 lots of that is more than 24. Three quarters of 20 can't be more than 20. The bottom number says how many equal parts to share into, so it does the dividing. The top number says how many parts to take, so it does the multiplying.
 
 ## The idea
 
@@ -38,15 +38,20 @@ Draw the amount as one long bar. To find $\frac{3}{4}$ of 20:
 1. **Share.** The bottom number is 4, so cut the bar into 4 equal parts. Each part is $20 \div 4 = 5$.
 2. **Count.** The top number is 3, so take 3 parts: $3 \times 5 = 15$.
 
+```text
+|  5 ✓  |  5 ✓  |  5 ✓  |  5    |
+|<------------- 20 ------------>|
+```
+
 So $\frac{3}{4}$ of 20 is 15. Divide by the bottom, multiply by the top.
 
 **Check the size.** $\frac{3}{4}$ is less than 1, so the answer must be less than 20. It is more than a half, so the answer must be more than 10. 15 fits.
 
-**When the sharing doesn't come out even.** $\frac{3}{4}$ of 10: each part is $10 \div 4$, which is $2\frac{1}{2}$. Three parts make $7\frac{1}{2}$. The method is the same, and the parts are mixed numbers.
+**When the sharing doesn't come out even.** $\frac{3}{4}$ of 10: sharing 10 into 4 gives 2 each with 2 left over. Cut the 2 left over into halves and each part gets one more half, so one part is $2\frac{1}{2}$. Three parts are $2\frac{1}{2}$ and $2\frac{1}{2}$ and $2\frac{1}{2}$, which is $7\frac{1}{2}$. The method is the same, and the parts can be fractions or mixed numbers.
 
 **All the parts.** $\frac{4}{4}$ of 20 is all of it: 20.
 
-**A real tool: a clock.** An hour is 60 minutes, and 60 shares evenly in many ways. $\frac{1}{4}$ of an hour is 15 minutes, so $\frac{3}{4}$ of an hour is 45. $\frac{1}{3}$ of an hour is 20 minutes, so $\frac{2}{3}$ of an hour is 40. People have said "a quarter of an hour" for centuries because the clock face makes the sharing easy to see.
+**A real tool: a clock.** An hour is 60 minutes, and 60 shares evenly in many ways. $\frac{1}{4}$ of an hour is 15 minutes, so $\frac{3}{4}$ of an hour is 45. $\frac{1}{3}$ of an hour is 20 minutes, so $\frac{2}{3}$ of an hour is 40. On a clock face, the minute hand goes a quarter of the way round in a quarter of an hour.
 
 ## Play with it
 
@@ -55,9 +60,9 @@ So $\frac{3}{4}$ of 20 is 15. Divide by the bottom, multiply by the top.
 Open the sim: [Share bar](../../../sims/share-bar/index.html?mode=of)
 
 Try this:
-1. The board opens with $\frac{3}{4}$ of 20. How much is one part? How much are the three ticked parts?
+1. The board opens with $\frac{3}{4}$ of 20. Find one part and the three ticked parts in the picture. Which sum gave each number?
 2. Slide **The whole amount** to 10. What is one part now? What are three parts?
-3. Predict $\frac{2}{5}$ of 30 on paper. Then set **The whole amount** to 30, **Bottom number: equal parts** to 5 and **Top number: parts shaded** to 2.
+3. Predict $\frac{2}{5}$ of 30 on paper. Then set **The whole amount** to 30, **Bottom number: equal parts** to 5 and **Top number: parts ticked** to 2.
 4. Set the amount to 24. Try every bottom number from 2 to 8. For which ones is one part a whole number?
 5. Make the top number the same as the bottom number. What is the answer, whatever the amount? Why?
 6. Keep the amount at 24 and the bottom number at 8. Slide the top number from 1 to 8. By how much does the answer grow each time?
@@ -90,11 +95,11 @@ $56 \div 7 = 8$, so one part is 8. Three parts are $3 \times 8 = 24$. Half of 56
 
 ## Practice
 
-1. Find $\frac{2}{3}$ of 18.
+1. Find $\frac{2}{3}$ of 27, and draw the bar that shows it.
 
 <details><summary>Answer</summary>
 
-$18 \div 3 = 6$, and $2 \times 6 = 12$.
+$27 \div 3 = 9$, and $2 \times 9 = 18$. The bar has 3 parts of 9, with 2 of them ticked.
 
 </details>
 
@@ -110,7 +115,7 @@ $45 \div 5 = 9$, and $3 \times 9 = 27$.
 
 <details><summary>Answer</summary>
 
-One part is $6 \div 4$, which is $1\frac{1}{2}$. Three parts make $4\frac{1}{2}$.
+Sharing 6 into 4 gives 1 each with 2 left over, and the 2 left over give each part one more half. One part is $1\frac{1}{2}$, and three parts make $4\frac{1}{2}$.
 
 </details>
 

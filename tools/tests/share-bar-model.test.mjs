@@ -40,5 +40,6 @@ test("the lessons' numbers", () => {
   assert.equal(M.whole({ known: 12, top: 2, bottom: 5 }).say, "2/5 of 30 is 12")
   assert.equal(M.whole({ known: 12, top: 2, bottom: 5 }).count, "5 × 6 = 30")
   assert.equal(M.whole({ known: 21, top: 3, bottom: 8 }).whole, "56")
-  assert.equal(M.whole({ known: 10, top: 4, bottom: 6 }).whole, "15")
+  assert.equal(M.whole({ known: 12, top: 4, bottom: 6 }).whole, "18")
+  assert.equal(M.whole({ known: 12, top: 2, bottom: 3 }).whole, "18")
 })

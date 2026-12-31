@@ -2,7 +2,7 @@
 //
 // Two views:
 //   ?mode=of     the whole amount is known: share it out, then count the shaded parts (default)
-//   ?mode=whole  the shaded parts are known: find one part, then the whole bar
+//   ?mode=whole  the ticked parts are known: find one part, then the whole bar
 // For pictures: ?mode=of&amount=10&top=3&bottom=4 and ?mode=whole&known=12&top=2&bottom=5
 // Every number comes from model.js. Nothing needs dragging, and nothing is kept or sent anywhere.
 
@@ -27,10 +27,10 @@ function refresh() {
   sliders.known.input.closest(".control").style.display = forwards ? "none" : "";
   const now = forwards ? M.of(fwd) : M.whole(back);
   document.getElementById("hint").textContent = forwards
-    ? "The whole bar is the amount. The bottom number cuts it into equal parts, and the top number says how many parts to take."
-    : "This time only the shaded parts are known. Share that amount among the shaded parts to find one part, then count every part of the bar.";
+    ? "The whole bar is the amount. The bottom number cuts it into equal parts, and the top number says how many parts to take. The top number can't pass the bottom number here."
+    : "This time only the ticked parts are known. Share that amount among the ticked parts to find one part, then count every part of the bar. The top number can't pass the bottom number here.";
   readouts.set("share", now.share);
-  readouts.label("count", forwards ? `The ${M.parts(now.top)}` : `All ${M.parts(now.bottom)}`);
+  readouts.label("count", forwards ? (now.top === 1 ? "The part" : `The ${M.parts(now.top)}`) : `All ${M.parts(now.bottom)}`);
   readouts.set("count", now.count);
   readouts.set("say", now.say);
 }
@@ -79,9 +79,9 @@ new p5((p) => {
       refresh();
     };
     sliders.amount = SimKit.slider(controls, { label: "The whole amount", min: 1, max: 40, step: 1, value: fwd.amount, digits: 0, onChange: (v) => { fwd.amount = v; refresh(); } });
-    sliders.known = SimKit.slider(controls, { label: "The shaded parts make", min: 1, max: 40, step: 1, value: back.known, digits: 0, onChange: (v) => { back.known = v; refresh(); } });
+    sliders.known = SimKit.slider(controls, { label: "The ticked parts make", min: 1, max: 40, step: 1, value: back.known, digits: 0, onChange: (v) => { back.known = v; refresh(); } });
     sliders.bottom = SimKit.slider(controls, { label: "Bottom number: equal parts", min: 2, max: 8, step: 1, value: fwd.bottom, digits: 0, onChange: both("bottom") });
-    sliders.top = SimKit.slider(controls, { label: "Top number: parts shaded", min: 1, max: 8, step: 1, value: fwd.top, digits: 0, onChange: both("top") });
+    sliders.top = SimKit.slider(controls, { label: "Top number: parts ticked", min: 1, max: 8, step: 1, value: fwd.top, digits: 0, onChange: both("top") });
 
     const asked = new URLSearchParams(window.location.search);
     // A lesson opens one view, so the buttons that change view show only when no view was asked for
@@ -129,15 +129,18 @@ new p5((p) => {
       p.strokeWeight(2);
       p.fill(i < now.top ? SimKit.fade(p, Chalk.yellow, 130) : SimKit.fade(p, Chalk.blue, 40));
       p.rect(bar.left + i * each, bar.top, each, bar.tall);
-      // Shaded parts also carry a mark, so they are told apart without color
+      // Ticked parts are shaded and carry a mark, so they are told apart without color
       if (i < now.top) words("✓", bar.left + (i + 0.5) * each, bar.top + bar.tall / 2, 22, Chalk.chalk);
     }
-    // Over the shaded parts: what they come to. Under the first part: one part. Under the whole bar: all of it.
+    // Over the ticked parts: what they come to. Under the first part: one part. Under the whole bar: all of it.
     const shaded = now.top * each;
     bracket(bar.left, bar.left + shaded, bar.top - 14, 8, Chalk.yellow);
     words(`${M.parts(now.top)}: ${now.taken}`, bar.left, bar.top - 34, 20, Chalk.yellow, p.LEFT);
-    bracket(bar.left, bar.left + each, bar.top + bar.tall + 12, -8, Chalk.green);
-    words(`1 part: ${now.one}`, bar.left, bar.top + bar.tall + 30, 20, Chalk.green, p.LEFT);
+    // With one part ticked, the bracket over it already says what one part is
+    if (now.top > 1) {
+      bracket(bar.left, bar.left + each, bar.top + bar.tall + 12, -8, Chalk.green);
+      words(`1 part: ${now.one}`, bar.left, bar.top + bar.tall + 30, 20, Chalk.green, p.LEFT);
+    }
     bracket(bar.left, bar.left + bar.wide, bar.top + bar.tall + 58, -8, Chalk.chalk);
     words(`the whole bar: ${now.whole}`, bar.left + bar.wide, bar.top + bar.tall + 76, 20, Chalk.chalk, p.RIGHT);
     words(`${now.top}/${now.bottom}`, W / 2, 26, 24, Chalk.chalk);

@@ -29,11 +29,16 @@ You have read 15 pages of a book, and that is $\frac{3}{4}$ of it. How long is t
 
 It feels right because "three quarters" and "15" are the only numbers in the question, and you know how to find three quarters of something.
 
-That finds a part of the part. $\frac{3}{4}$ of 15 is about 11, which is less than 15. But 15 is only some of the whole, so the whole has to be more than 15. The 15 is three of the parts, not all four.
+That takes three quarters of the pages you have already read. $\frac{3}{4}$ of 15 is about 11, which is less than 15. But 15 is only some of the whole, so the whole has to be more than 15. The 15 is three of the parts, not all four.
 
 ## The idea
 
-Draw the whole as a bar cut into 4 equal parts. Three of them are ticked, and together they make 15.
+Draw the whole as a bar cut into 4 equal parts. Tick three of them: together they make 15.
+
+```text
+|  ? ✓  |  ? ✓  |  ? ✓  |  ?    |
+|<------- 15 ---------->|
+```
 
 1. **Find one part.** Three parts make 15, so one part is $15 \div 3 = 5$.
 2. **Count all the parts.** The whole bar has 4 parts: $4 \times 5 = 20$.
@@ -42,27 +47,27 @@ So the whole is 20. This time you divide by the top number and multiply by the b
 
 **Check by going forwards.** $\frac{3}{4}$ of 20: $20 \div 4 = 5$, and $3 \times 5 = 15$. That matches.
 
-**Check the size.** If the fraction is less than 1, the whole must be bigger than the part you were told.
+**Check the size.** If the fraction is less than 1, the whole must be bigger than the amount you were told.
 
-**What is left.** Once you know one part, you can find anything. The book has $20 - 15 = 5$ pages left, which is the one part not ticked.
+**What is left.** Once you know one part, you can find how much any number of parts makes. The book has $20 - 15 = 5$ pages left, which is the one part not ticked.
 
 **A real tool: a price tag.** A sign says "Now $\frac{2}{3}$ of the old price" and the tag says USD 12. Two parts are 12, so one part is 6, and the old price was three parts: USD 18. Shoppers do this to see what a sale really saves.
 
 ## Play with it
 
-[![Share bar simulation, finding the whole](../../../sims/share-bar/preview.png)](../../../sims/share-bar/index.html?mode=whole)
+[![Share bar simulation](../../../sims/share-bar/preview.png)](../../../sims/share-bar/index.html?mode=whole)
 
 Open the sim: [Share bar, finding the whole](../../../sims/share-bar/index.html?mode=whole)
 
 Try this:
-1. The board opens with 3 ticked parts that make 15. How much is one part? How much is the whole bar?
-2. Predict on paper: $\frac{2}{5}$ of a number is 12. What is the number? Then set **The shaded parts make** to 12, **Bottom number: equal parts** to 5 and **Top number: parts shaded** to 2.
-3. Keep those settings and slide the bottom number from 2 up to 8. The ticked parts still make 12. Why does the whole bar keep growing?
+1. The board opens with 3 ticked parts that make 15. Find one part and the whole bar in the picture. Which sum gave each number?
+2. Predict on paper: $\frac{2}{5}$ of a number is 12. What is the number? Then set **The ticked parts make** to 12, **Bottom number: equal parts** to 5 and **Top number: parts ticked** to 2.
+3. Keep those settings and slide the bottom number from 2 up to 8. The ticked parts still make 12. The bar on the board stays the same length, but the number for the whole bar keeps growing. Why?
 4. Set the top number to 1. How do you get the whole bar from the ticked part now?
-5. Set the shaded parts to 10, the bottom number to 6 and the top number to 4. What is the whole? Now try the bottom number 3 and the top number 2. Why is the whole the same?
+5. Set **The ticked parts make** to 12, the bottom number to 6 and the top number to 4. What is the whole? Now try the bottom number 3 and the top number 2. Why is the whole the same?
 6. Predict: $\frac{3}{8}$ of a number is 21. Then check.
 
-Then with counters: put out 12 beans in 2 equal piles. Tell a friend these are $\frac{2}{5}$ of your beans, and ask them to build the rest.
+Then with counters: put out 8 beans in 2 equal piles. Tell a friend these are $\frac{2}{5}$ of your beans, and ask them to build the rest.
 
 ## Worked example
 
