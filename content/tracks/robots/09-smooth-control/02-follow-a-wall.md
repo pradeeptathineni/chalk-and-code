@@ -84,7 +84,7 @@ stop()
 Follow it through the first seconds.
 
 1. At the start the right sensor reads 5319. The error is $5319 - 3000 = 2319$: far too close.
-2. The turn would be $2319 \times 0.0005 = 1.16$. The limit cuts it to 0.5, so the robot swings left as hard as the program allows.
+2. The turn would be 2319 times 0.0005, which is about 1.16. The limit cuts it to 0.5, so the robot swings left as hard as the program allows.
 3. As the gap opens the reading falls toward 3000, the error shrinks, and the turn shrinks with it. From about 4 seconds on, the error stays within 300 of zero.
 4. At the step the wall is suddenly further away. The reading drops, the error goes negative, and the robot swings right to close the gap. About 4 seconds later it is steady again.
 
