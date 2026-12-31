@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Logic analyzer: every wire, every tick</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      .sim .lead { color: var(--chalk); }
+      .buttons button[aria-pressed="true"] { border-color: var(--chalk-yellow); box-shadow: inset 0 0 0 2px var(--chalk-yellow); }
+      .buttons { align-items: center; }
+      .buttons label { display: inline-flex; align-items: center; gap: 0.4em; font-size: 0.95rem; }
+      .buttons select { font: inherit; padding: 5px 8px; border-radius: 8px; border: 1px solid var(--chalk-dim); background: var(--board); color: var(--chalk); max-width: 11em; }
+      .buttons select:focus-visible { outline: 2px solid var(--chalk-blue); outline-offset: 2px; }
+      #written { margin: 0; border: 1px solid var(--board-line); border-radius: 8px; padding: 6px 10px; }
+      #written summary { cursor: pointer; }
+      #listing { margin: 0.4em 0 0.2em; font: 0.95rem/1.5 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; }
+      .stage canvas { touch-action: manipulation; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1 id="title">Logic analyzer: every wire, every tick</h1>
+      <p class="hint" id="hint">A clip sits on every control line and on the bus. At each tick the analyzer wrote down what it saw, and the record is drawn as rows against time. Move the marker with <b>Next tick</b> and <b>Previous tick</b>, or tap a column. When you have found where a faulty machine first goes wrong, press <b>The fault starts at this tick</b>.</p>
+      <div class="buttons" id="cases"></div>
+      <p class="hint lead" id="story" aria-live="polite"></p>
+      <details id="written" open>
+        <summary>The program as written</summary>
+        <pre id="listing"></pre>
+      </details>
+      <div class="stage" id="stage"></div>
+      <div class="buttons" id="moves"></div>
+      <div class="buttons" id="trigger">
+        <label>Trigger on <select id="line"></select></label>
+      </div>
+      <div class="buttons" id="looks">
+        <label>The analyzer looks <select id="every"><option value="1">at every tick</option><option value="2">at every 2nd tick</option><option value="4">at every 4th tick</option></select></label>
+      </div>
+      <div class="buttons" id="answer"></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="../the-machine/machine.js"></script>
+    <script src="rules.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

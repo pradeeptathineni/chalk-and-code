@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Datasheet: read what a chip promises</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      .sim .lead { color: var(--chalk); }
+      .buttons button[aria-pressed="true"] { border-color: var(--chalk-yellow); box-shadow: inset 0 0 0 2px var(--chalk-yellow); }
+      .buttons[hidden], .controls[hidden], .stage[hidden], #page[hidden] { display: none; }
+      .bar { text-decoration: overline; }
+      #page { max-width: 620px; }
+      #page h2 { font-size: 1.1rem; font-weight: 600; margin: 0 0 0.3em; }
+      #page p { margin: 0.4em 0; color: var(--chalk-dim); font-size: 0.95rem; }
+      #page table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+      #page th, #page td { border: 1px solid var(--chalk-dim); padding: 5px 8px; text-align: left; vertical-align: top; }
+      #page th { color: var(--chalk-yellow); font-weight: 600; }
+      #page td.num, #page th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+      #page td.on { background: rgba(242, 212, 107, 0.16); }
+      #page caption { caption-side: top; text-align: left; color: var(--chalk-dim); padding: 0 0 0.3em; font-size: 0.95rem; }
+      .stage canvas { touch-action: manipulation; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1 id="title">Datasheet: read what a chip promises</h1>
+      <p class="hint" id="hint">A datasheet is the maker's promise about a chip. Pick a part with <b>Register</b> or <b>Counter</b>, then turn its pages: <b>Pins</b>, <b>What it does</b>, <b>Limits</b> and <b>Timing</b>.</p>
+      <div class="buttons" id="parts"></div>
+      <p class="hint lead" id="about" aria-live="polite"></p>
+      <div class="buttons" id="views"></div>
+      <div id="page"></div>
+      <div class="buttons" id="volts" hidden></div>
+      <div class="buttons" id="tries" hidden></div>
+      <div class="controls" id="sliders" hidden></div>
+      <div class="stage" id="stage"></div>
+      <div class="buttons" id="steps"></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="sheet.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

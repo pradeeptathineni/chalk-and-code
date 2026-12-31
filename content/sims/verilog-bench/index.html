@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Verilog bench: describe a part in text</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      /* The part is typed, so it needs a text box: the board's own colors, and letters of one width so columns line up */
+      #source { display: block; width: 100%; max-width: 620px; box-sizing: border-box; min-height: 11em; padding: 0.6em 0.7em; font: 0.95rem/1.45 ui-monospace, Menlo, Consolas, monospace; color: var(--chalk, #f4f1e8); background: var(--board, #1f2f28); border: 2px solid var(--chalk-dim, #aab8b0); border-radius: 10px; resize: vertical; tab-size: 2; }
+      #source:focus-visible { outline: 3px solid var(--chalk-yellow, #f2d46b); outline-offset: 2px; }
+      label[for="source"] { display: block; margin: 0.4em 0; }
+      .sim .lead { color: var(--chalk); }
+      .buttons button[aria-pressed="true"] { border-color: var(--chalk-yellow); box-shadow: inset 0 0 0 2px var(--chalk-yellow); }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1 id="title">Verilog bench: describe a part in text</h1>
+      <p class="hint" id="hint"></p>
+      <div class="buttons" id="tasks"></div>
+      <p class="hint lead" id="goal" aria-live="polite"></p>
+      <label for="source">Your part, in Verilog</label>
+      <textarea id="source" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" wrap="off"></textarea>
+      <div class="buttons" id="buttons"></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="legend"></p>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="rules.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

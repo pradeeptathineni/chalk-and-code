@@ -200,6 +200,10 @@ Keep it: Keep this program, under the simulation, puts your words in your bright
 
 You started this course with true and false. You have now built gates from switches, an adder from gates, memory from latches, a computer from all of them, and a program for that computer in its own language. Every computer you will ever use works on this plan, with more bits, more memory, and a faster clock.
 
+That is the end of the course. To go further with your machine, the next unit hands you three tools that people who design computers use every day.
+
+- [Going further: reading a datasheet](../14-real-tools/01-reading-a-datasheet.md)
+
 ## Sources and credits
 
 Listed in the front matter and in [Credits](../../../credits.md).
