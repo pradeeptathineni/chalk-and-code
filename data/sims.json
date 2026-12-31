@@ -46,18 +46,23 @@
     "robot-yard": 1220,
     "root-zoom": 700,
     "round-solids": 760,
+    "scatter-fit": 900,
     "series-parallel": 720,
     "shape-moves": 900,
     "sharing-and-grouping": 780,
+    "sheet": 760,
     "signal-on-a-wave": 860,
     "size-ruler": 700,
     "slide-rule": 700,
+    "spread": 760,
     "states-of-matter": 820,
+    "straight-or-curved": 800,
     "stretchy-shapes": 700,
     "transistor-control": 720,
     "transistor-switch": 760,
     "truth-table-explorer": 760,
     "two-calculators": 900,
+    "two-lines": 900,
     "wave-machine": 840
   }
 }
