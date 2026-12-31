@@ -337,7 +337,7 @@
   "n": 1,
   "src": "import random\n\nprint(random.randint(1, 6))\n",
   "typed": [],
-  "out": "1\n",
+  "out": "2\n",
   "err": "",
   "random": true
  },
@@ -1219,6 +1219,36 @@
   "src": "def rating(count):\n    if count <= 3:\n        return \"Sharp!\"\n    if count <= 6:\n        return \"Good.\"\n    return \"Got there.\"\n\ndef test_rating():\n    assert rating(1) == \"Sharp!\"\n    assert rating(3) == \"Sharp!\"\n    assert rating(4) == \"Good.\"\n    assert rating(7) == \"Got there.\"\n\ntest_rating()\nprint(rating(5))\n",
   "typed": [],
   "out": "Good.\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-your-own-program/03-let-someone-use-it.md",
+  "n": 0,
+  "src": "LOW = 1\nHIGH = 20\n\ndef to_number(text):\n    try:\n        return int(text)\n    except ValueError:\n        return None\n\ndef in_range(number):\n    return LOW <= number <= HIGH\n\ndef test_in_range():\n    assert in_range(1) and in_range(20)\n    assert not in_range(0) and not in_range(21)\n\ndef main():\n    secret = 12\n    print(\"I am thinking of a number from\", LOW, \"to\", HIGH)\n    while True:\n        guess = to_number(input(\"Your guess (\" + str(LOW) + \" to \" + str(HIGH) + \"): \"))\n        if guess is None or not in_range(guess):\n            print(\"Type a whole number from\", LOW, \"to\", HIGH)\n            continue\n        if guess == secret:\n            break\n        print(\"higher\" if guess < secret else \"lower\")\n    print(\"Got it! Thanks for playing.\")\n\ntest_in_range()\nmain()\n",
+  "typed": [
+   "50",
+   "12"
+  ],
+  "out": "I am thinking of a number from 1 to 20\nYour guess (1 to 20): Type a whole number from 1 to 20\nYour guess (1 to 20): Got it! Thanks for playing.\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-your-own-program/03-let-someone-use-it.md",
+  "n": 1,
+  "src": "def wants_again(text):\n    text = text.strip().lower()\n    return text.startswith(\"y\")\n\nprint(wants_again(\"y\"), wants_again(\"Yes please\"), wants_again(\" no\"), wants_again(\"\"))\n",
+  "typed": [],
+  "out": "True True False False\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-your-own-program/04-keep-and-run.md",
+  "n": 0,
+  "src": "def main():\n    print(\"The program runs here.\")\n\nif __name__ == \"__main__\":\n    main()\n",
+  "typed": [],
+  "out": "The program runs here.\n",
   "err": "",
   "random": false
  }
