@@ -51,6 +51,7 @@
     const rises = steps.filter((step) => step.change > 0.005).reduce((sum, step) => sum + step.change, 0);
     const lines = [`Walk the ${loop} loop: you climb ${tidy(rises, "V")} in all and come down ${tidy(rises, "V")} in all, back to where you began.`];
     if (i1 < -0.00005) lines.push("Battery 1 is the weaker push here, so current is being driven backward through it. That is how a battery is charged.");
+    else if (Math.abs(i1) <= 0.00005) lines.push("Battery 1 exactly matches the voltage at the junction, so no current flows in its branch. Battery 2 drives all the current, down through resistor 2.");
     else if (set.v2 === 0) lines.push("Battery 2 is set to zero, so its branch is only resistor 3. Battery 1's current splits at the top junction and comes down through resistors 2 and 3.");
     else if (i3 < -0.00005) lines.push("Battery 2 is the weaker push here, so current is being driven backward through it. That is how a battery is charged.");
     else if (Math.abs(i3) <= 0.00005) lines.push("Battery 2 exactly matches the voltage at the junction, so no current flows in its branch.");

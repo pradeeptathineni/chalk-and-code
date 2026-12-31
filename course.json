@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:11680f82e0bd51275390cdb86bc1d1449ea0847b8ff98ae840a0648c2e4bea29",
+  "version": "sha256:718df85b9415b13b6195b8737d8ed20f27f2b1ba1942c9641d546b4c98a7441c",
   "units": [
     {
       "id": "math.number-sense",
@@ -556,6 +556,7 @@
         "invisible-world.magnets-and-electricity.moving-charges-curve",
         "invisible-world.magnets-and-electricity.motors-and-generators",
         "invisible-world.magnets-and-electricity.faradays-law",
+        "invisible-world.magnets-and-electricity.the-field-pushes-back",
         "invisible-world.magnets-and-electricity.alternating-current",
         "invisible-world.magnets-and-electricity.inductors"
       ]

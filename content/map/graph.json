@@ -1333,6 +1333,23 @@
       "href": "sims/charge-curve/index.html"
     },
     {
+      "id": "invisible-world.magnets-and-electricity.the-field-pushes-back",
+      "type": "lesson",
+      "label": "The field pushes back: a magnet falling slowly through a copper pipe",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "magnets-and-electricity",
+      "summary": "An induced current always opposes the change that made it. See why a magnet sinks slowly through a copper pipe, and where the energy goes.",
+      "href": "tracks/invisible-world/02-magnets-and-electricity/10-the-field-pushes-back"
+    },
+    {
+      "id": "sim.pipe-drop",
+      "type": "sim",
+      "label": "pipe-drop",
+      "href": "sims/pipe-drop/index.html"
+    },
+    {
       "id": "unit.invisible-world.waves",
       "type": "unit",
       "label": "waves"
@@ -5802,6 +5819,26 @@
     {
       "source": "invisible-world.magnets-and-electricity.moving-charges-curve",
       "target": "sim.charge-curve",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-field-pushes-back",
+      "target": "unit.invisible-world.magnets-and-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.faradays-law",
+      "target": "invisible-world.magnets-and-electricity.the-field-pushes-back",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
+      "target": "invisible-world.magnets-and-electricity.the-field-pushes-back",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-field-pushes-back",
+      "target": "sim.pipe-drop",
       "type": "uses-sim"
     },
     {

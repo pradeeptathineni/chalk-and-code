@@ -73,7 +73,7 @@ One more surprise: the time to go once around doesn't depend on the speed. A fas
 
 Most charges move partly across a field and partly along it. The part across makes them circle, and the part along carries on untouched. Together that is a **spiral** wound around a field line.
 
-Earth's field lines arch out from near one pole and come back in near the other. Charged particles from the Sun can't cross those lines easily: they are caught, and spiral along them. The lines lead down into the air only near the poles. There the particles strike the thin air about 100 km up, and it glows green and red. That is the aurora, and it is why it rings the poles.
+Earth's field lines arch out from the ground in one half of the world and come back down in the other. Charged particles from the Sun can't cross those lines easily: they are caught, and spiral along them. The lines that reach far enough out into space to catch them are the ones that come down near the poles. The lines that come down over Mexico stay close to Earth, and few of the Sun's particles ever get onto them. So it is near the poles that the particles follow the lines down, strike the thin air about 100 km up, and make it glow green and red. That is the aurora, and it is why it rings the poles.
 
 ## Play with it
 
@@ -89,16 +89,16 @@ Try this:
 5. Fire the positive twin. What is the same and what is different?
 6. Check one case with your right hand: field toward you, positive charge moving right. Which way does your palm face?
 
-**In your notebook:** make a table of radius against speed at 2 mT, for 10, 20, 30, 40, and 50 thousand km each second. Draw it as points. What shape do they make?
+**In your notebook:** make a table of radius against speed at 2 mT, for 20, 30, 40, and 50 thousand km each second. Draw it as points. What shape do they make?
 
 ## Worked example
 
-An electron moves at 20 thousand km each second across a field of 2 mT. What is the radius of its circle? What happens if the field is raised to 4 mT?
+An electron moves at 30 thousand km each second across a field of 1 mT. What is the radius of its circle? What happens if the field is raised to 2 mT?
 
 1. **The rule for an electron:** radius is about 0.57 × speed ÷ field.
-2. **The numbers:** 0.57 × 20 ÷ 2 = 5.7 cm.
-3. **Twice the field:** a harder push and a tighter circle. Half the radius: about 2.9 cm.
-4. **The speed:** still 20 thousand km each second. The field only turns it.
+2. **The numbers:** 0.57 × 30 ÷ 1 = 17.1 cm, about 17 cm.
+3. **Twice the field:** a harder push and a tighter circle. Half the radius: about 8.6 cm.
+4. **The speed:** still 30 thousand km each second. The field only turns it.
 
 ## Your turn (faded example)
 
@@ -146,7 +146,7 @@ Its push is always at right angles to the motion. A sideways push turns a thing 
 
 <details><summary>Answer</summary>
 
-Charged particles from the Sun spiral along Earth's field lines, and those lines come down into the air near the poles.
+Charged particles from the Sun spiral along Earth's field lines. The lines that reach far enough into space to catch them come down into the air near the poles.
 
 </details>
 
