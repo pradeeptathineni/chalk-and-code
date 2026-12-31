@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:9ab28d693bc60285d3155b7565b4d648684897856d977ba6b1549aea84c451ea",
+  "version": "sha256:3b82f6d67de270ccc619df308b270e49b58fedd72e1750b2ab31756204b42354",
   "units": [
     {
       "id": "math.number-sense",
@@ -405,7 +405,8 @@
       "lessons": [
         "logic-and-circuits.choosing.multiplexer",
         "logic-and-circuits.choosing.decoder",
-        "logic-and-circuits.choosing.alu"
+        "logic-and-circuits.choosing.alu",
+        "logic-and-circuits.choosing.build-the-choosing-parts"
       ]
     },
     {
@@ -415,14 +416,16 @@
         "logic-and-circuits.keeping-time.d-latch",
         "logic-and-circuits.keeping-time.clock-and-flip-flop",
         "logic-and-circuits.keeping-time.register",
-        "logic-and-circuits.keeping-time.counter"
+        "logic-and-circuits.keeping-time.counter",
+        "logic-and-circuits.keeping-time.build-the-keeping-parts"
       ]
     },
     {
       "id": "logic-and-circuits.memory",
       "title": "Memory (Logic and circuits)",
       "lessons": [
-        "logic-and-circuits.memory.sixteen-bytes"
+        "logic-and-circuits.memory.sixteen-bytes",
+        "logic-and-circuits.memory.build-a-memory"
       ]
     },
     {
@@ -441,6 +444,7 @@
         "logic-and-circuits.the-machine.instructions-are-numbers",
         "logic-and-circuits.the-machine.steps-and-control-signals",
         "logic-and-circuits.the-machine.jumps-and-flags",
+        "logic-and-circuits.the-machine.build-the-control-unit",
         "logic-and-circuits.the-machine.put-the-machine-together",
         "logic-and-circuits.the-machine.your-first-program-in-binary",
         "logic-and-circuits.the-machine.write-your-own-program",
@@ -558,6 +562,7 @@
         "invisible-world.magnets-and-electricity.faradays-law",
         "invisible-world.magnets-and-electricity.the-field-pushes-back",
         "invisible-world.magnets-and-electricity.alternating-current",
+        "invisible-world.magnets-and-electricity.transformers",
         "invisible-world.magnets-and-electricity.inductors"
       ]
     },
@@ -591,7 +596,8 @@
         "invisible-world.signals-through-the-air.a-message-on-a-wave",
         "invisible-world.signals-through-the-air.wifi-and-bluetooth",
         "invisible-world.signals-through-the-air.gps",
-        "invisible-world.signals-through-the-air.getting-the-message-back"
+        "invisible-world.signals-through-the-air.getting-the-message-back",
+        "invisible-world.signals-through-the-air.louder"
       ]
     },
     {

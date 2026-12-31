@@ -12,7 +12,7 @@ const TOP = 44;
 const H = TOP + 16 * ROW + 16;
 
 const EXAMPLES = {
-  add: ["LOAD 14   ; first number", "ADD 15    ; add the second", "OUT       ; show it", "HALT", "at 14", "28", "14"].join("\n"),
+  add: ["LOAD 12   ; first number", "ADD 13    ; add the second", "OUT       ; show it", "HALT", "at 12", "38", "27"].join("\n"),
   count: ["LOAD start", "again: OUT", "SUB one", "JUMPZ done  ; zero yet?", "JUMP again", "done: OUT", "HALT", "at 14", "one: 1", "start: 5"].join("\n"),
 };
 
@@ -28,7 +28,7 @@ function runIt() {
   if (made.errors.length) return (ran = "Fix the lines above first. A program with a mistake in it makes no bytes for that line.");
   const m = Machine.newMachine(made.bytes);
   const shown = Machine.run(m);
-  ran = `${shown.length ? `The display showed ${shown.join(", ")}` : "The display showed nothing"}${m.halted ? `, and the machine halted after ${m.ticks} ticks.` : ", and the machine had not halted after 2,000 ticks."}`;
+  ran = `${shown.length ? `The display showed ${shown.slice(0, 16).join(", ")}${shown.length > 16 ? " and more" : ""}` : "The display showed nothing"}${m.halted ? `, and the machine halted after ${m.ticks} ticks.` : ", and the machine had not halted after 2,000 ticks."}`;
 }
 function assembleNow() {
   made = Machine.assemble(box.value);

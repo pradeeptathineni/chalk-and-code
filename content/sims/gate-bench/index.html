@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gate bench: build a part from gates</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+  </head>
+  <body>
+    <main class="sim">
+      <h1 id="title">Gate bench: build a part from gates</h1>
+      <p class="hint" id="hint"></p>
+      <div class="buttons" id="tasks"></div>
+      <div class="stage" id="stage"></div>
+      <p class="hint lead" id="lead" aria-live="polite"></p>
+      <div class="buttons" id="places"></div>
+      <div class="buttons" id="sources" hidden></div>
+      <div class="buttons" id="inputs"></div>
+      <div class="buttons" id="buttons"></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+    </main>
+    <style>
+      .buttons[hidden], .buttons button[hidden] { display: none; }
+      .sim .lead { color: var(--chalk); min-height: 3em; }
+      .buttons button[aria-pressed="true"] { border-color: var(--chalk-yellow); box-shadow: inset 0 0 0 2px var(--chalk-yellow); }
+    </style>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="rules.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

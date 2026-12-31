@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Power down a long line</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      #say { margin: 6px 0 0; min-height: 4.2em; }
+      .buttons { margin: 8px 0 0; align-items: center; }
+      .buttons span { color: var(--chalk-dim, inherit); margin-right: 4px; }
+      details { margin-top: 12px; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Power down a long line</h1>
+      <p class="hint">A power station sends power to a town down a long line, with a transformer at each end. Change the transformers' turns and watch how much of the power is lost on the way.</p>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <div class="controls" id="controls"></div>
+      <details>
+        <summary>What is exact here, and what is simplified</summary>
+        <p>Exact: a transformer changes the voltage by the ratio of its turns and the current by the opposite ratio. The line wastes its current squared times its resistance. What is sent equals what is lost plus what arrives.</p>
+        <p>Simplified: the transformers here waste nothing, where real ones lose about 1 part in 100 as heat. The station sends the same power whatever the line does. The line is a plain resistance of a tenth of an ohm for each kilometer, and real lines also leak a little and store energy in the fields around them. Real grids use three wires and several steps of voltage.</p>
+      </details>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="../lib/circuit-parts.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

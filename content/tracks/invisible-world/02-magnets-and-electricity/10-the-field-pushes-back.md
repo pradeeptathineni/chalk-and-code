@@ -22,7 +22,7 @@ estimatedMinutes: 40
 
 ## Start here
 
-Hold a copper pipe upright and drop a strong magnet down it. Copper isn't magnetic: the magnet won't stick to it. A steel ball of the same size drops through in under half a second. The magnet takes six or seven seconds, drifting down as if through honey, touching nothing. What is holding it up?
+Hold a meter-long copper pipe upright and drop a strong magnet down it. Copper isn't magnetic: the magnet won't stick to it. A steel ball of the same size drops through in under half a second. The magnet takes six or seven seconds, drifting down as if through honey, touching nothing. What is holding it up?
 
 ## The common wrong idea
 
