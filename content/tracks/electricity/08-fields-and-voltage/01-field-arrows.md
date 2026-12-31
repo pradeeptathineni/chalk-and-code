@@ -154,7 +154,7 @@ An antenna works because a radio wave's field pushes the charges in the wire, fi
 
 ## Where this goes next
 
-- Next in this unit, voltage turns the same map into hills and valleys.
+- [Voltage as height](./03-voltage-as-height.md) turns the same map into hills and valleys.
 - [Signals through the air](../../invisible-world/05-signals-through-the-air/index.md) uses this push to catch a radio wave.
 
 ## Sources and credits

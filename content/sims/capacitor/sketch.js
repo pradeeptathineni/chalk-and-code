@@ -1,0 +1,139 @@
+// Capacitor: two plates, a battery, and what the plates hold. The physics is in model.js.
+
+const C = CapacitorModel;
+const set = { cm2: 100, mm: 2, volts: 6, on: true };
+let stuck = 0; // the charge left on the plates when the battery was taken away
+let readouts;
+
+const now = () => C.state({ cm2: set.cm2, mm: set.mm, volts: set.volts, charge: set.on ? undefined : stuck });
+const pico = (f) => `${(f * 1e12).toFixed(f < 1e-10 ? 1 : 0)} pF`;
+const nano = (c) => `${(c * 1e9).toFixed(2)} nC`;
+
+function describe() {
+  const s = now();
+  readouts.set("c", pico(s.farads));
+  readouts.set("q", nano(s.coulombs));
+  readouts.set("v", `${s.volts.toFixed(1)} V`);
+  readouts.set("e", `${Math.round(s.field).toLocaleString("en-US")} V/m`);
+  readouts.set("u", `${(s.joules * 1e9).toFixed(2)} nJ`);
+}
+
+new p5((p) => {
+  let stage;
+  let W = 960;
+  let H = 440;
+  let narrow = false;
+
+  const words = (text, x, y, color, size = 14, align = p.CENTER) => {
+    p.noStroke();
+    p.fill(color);
+    p.textSize(narrow ? size * 1.5 : size);
+    p.textAlign(align, p.CENTER);
+    p.text(text, x, y);
+  };
+
+  function changed() {
+    describe();
+    p.redraw();
+  }
+
+  p.setup = () => {
+    stage = document.getElementById("stage");
+    const canvas = p.createCanvas(W, H);
+    canvas.parent(stage);
+    p.textFont(getComputedStyle(document.body).fontFamily);
+    canvas.elt.setAttribute("role", "img");
+    canvas.elt.setAttribute("aria-label", "Two plates seen from the side, with the charges on them and the push between them. The numbers below say the same.");
+    readouts = SimKit.readouts(document.getElementById("readouts"), { c: "Holds per volt", q: "Charge on each plate", v: "Voltage across", e: "Push in the gap", u: "Energy stored" });
+    const controls = document.getElementById("controls");
+    SimKit.slider(controls, { label: "Plate area", min: 20, max: 200, step: 10, value: set.cm2, unit: "cm²", digits: 0, onChange: (v) => { set.cm2 = v; changed(); } });
+    SimKit.slider(controls, { label: "Gap", min: 0.5, max: 5, step: 0.5, value: set.mm, unit: "mm", digits: 1, onChange: (v) => { set.mm = v; changed(); } });
+    const battery = SimKit.slider(controls, { label: "Battery", min: 0, max: 12, step: 1, value: set.volts, unit: "V", digits: 0, onChange: (v) => { set.volts = v; changed(); } });
+    SimKit.checkbox(document.getElementById("parts"), { label: "Battery connected", checked: true, onChange: (on) => {
+      // Taking the battery away leaves the charge where it is. Putting it back resets the voltage to the battery's
+      if (!on) stuck = C.state({ ...set }).coulombs;
+      set.on = on;
+      battery.input.disabled = !on;
+      changed();
+    } });
+    window.addEventListener("chalk-theme-change", () => p.redraw());
+    p.noLoop();
+    p.windowResized();
+  };
+
+  p.windowResized = () => {
+    narrow = (stage.clientWidth || 800) < 560;
+    W = narrow ? 480 : 960;
+    H = narrow ? 520 : 440;
+    SimKit.fit(p, stage, W / H);
+    changed();
+  };
+
+  p.draw = () => {
+    p.scale(p.width / W);
+    p.background(Chalk.board);
+    const s = now();
+    const cx = narrow ? W / 2 : W * 0.6;
+    const cy = H / 2 + 10;
+    // The plates, seen edge on: length follows the area, the space between them follows the gap
+    const long = 60 + (set.cm2 / 200) * (narrow ? 250 : 300);
+    const gap = 24 + set.mm * 26;
+    const top = cy - gap / 2;
+    const bottom = cy + gap / 2;
+    const left = cx - long / 2;
+
+    // Wires to the battery, or loose ends when it is away
+    const bx = narrow ? 44 : W * 0.16;
+    p.stroke(Chalk.chalk);
+    p.strokeWeight(2.5);
+    p.noFill();
+    p.line(left, top - 5, bx, top - 5);
+    p.line(left, bottom + 5, bx, bottom + 5);
+    if (set.on) {
+      p.line(bx, top - 5, bx, cy - 4);
+      p.line(bx, bottom + 5, bx, cy + 4);
+      CircuitParts.battery(p, bx, cy - 22, bx, cy + 22);
+      words(`${set.volts} V`, bx + (narrow ? 34 : 44), cy, Chalk.yellow, 15);
+    } else {
+      p.circle(bx, top - 5, 7);
+      p.circle(bx, bottom + 5, 7);
+      words("battery", bx + 8, cy - 9, Chalk.dim, 13, narrow ? p.LEFT : p.CENTER);
+      words("taken away", bx + 8, cy + 9, Chalk.dim, 13, narrow ? p.LEFT : p.CENTER);
+    }
+
+    // Plates
+    p.noStroke();
+    p.fill(Chalk.pink);
+    p.rect(left, top - 10, long, 10, 3);
+    p.fill(Chalk.blue);
+    p.rect(left, bottom, long, 10, 3);
+
+    // Charges: one mark for each 0.1 nC, capped so they stay countable
+    const marks = Math.min(60, Math.round(Math.abs(s.coulombs) / 1e-10));
+    for (let i = 0; i < marks; i++) {
+      const x = left + ((i + 0.5) / marks) * long;
+      p.stroke(Chalk.pink);
+      p.strokeWeight(2);
+      p.line(x - 4, top - 20, x + 4, top - 20);
+      p.line(x, top - 24, x, top - 16);
+      p.stroke(Chalk.blue);
+      p.line(x - 4, bottom + 20, x + 4, bottom + 20);
+    }
+
+    // The push in the gap: the same everywhere between the plates, so evenly spaced arrows of one length.
+    // More arrows for a stronger push
+    const arrows = Math.max(0, Math.min(14, Math.round(s.field / 1500)));
+    for (let i = 0; i < arrows; i++) {
+      const x = left + ((i + 0.5) / arrows) * long;
+      p.push();
+      p.strokeWeight(2);
+      SimKit.arrow(p, x, top + 5, 0, gap - 12, Chalk.yellow);
+      p.pop();
+    }
+
+    words("+ plate", left + long + 12, top - 5, Chalk.pink, 14, p.LEFT);
+    words("– plate", left + long + 12, bottom + 5, Chalk.blue, 14, p.LEFT);
+    words(`Each + or – is 0.1 nC. Arrows show the push in the gap.`, narrow ? W / 2 : cx, H - 18, Chalk.dim, 13);
+    words(`gap ${set.mm} mm, drawn much wider than it is`, narrow ? W / 2 : cx, 20, Chalk.dim, 13);
+  };
+});

@@ -14,7 +14,10 @@ const things = {
   a: { name: "Charge A", gx: 18, gy: 8, nc: 2 },
   b: { name: "Charge B", gx: 30, gy: 8, nc: -2, off: true },
 };
-const show = { everywhere: false, tipToTail: true };
+const show = { everywhere: false, tipToTail: true, voltage: false };
+const STRIP = 190; // height of the side view under the board, when voltage is shown
+const TOP = 500; // volts at the top of the side view; nearer a charge the hill runs off the top
+let flag = null; // a spot to measure voltage from
 let readouts;
 let redraw = () => {};
 
@@ -42,6 +45,18 @@ function describe() {
   readouts.set("a", things.a.nc ? newtons(F.size(field.parts[0])) : "none: no charge");
   readouts.set("b", things.b.off ? "not on the board" : things.b.nc ? newtons(F.size(field.parts[1])) : "none: no charge");
   const total = F.size(field.total);
+  if (show.voltage) {
+    const volts = F.voltage(list, here.x, here.y);
+    const sign = (v) => `${v > 0 ? "+" : v < 0 ? "–" : ""}${Math.abs(v).toFixed(0)} V`;
+    readouts.set("volts", sign(volts));
+    if (flag) {
+      const change = volts - F.voltage(list, flag.x, flag.y);
+      readouts.set("change", Math.abs(change) < 0.5 ? "0 V: same height" : `${sign(change)}: ${change > 0 ? "uphill" : "downhill"} for a positive charge`);
+    } else readouts.set("change", "plant a flag first");
+  } else {
+    readouts.set("volts", "tick Show voltage");
+    readouts.set("change", "–");
+  }
   readouts.set("sum", total < 0.05 ? "0 N/C: the pushes cancel" : `${newtons(total)}, pointing ${way.words} (${way.degrees}°)`);
 }
 
@@ -109,7 +124,7 @@ new p5((p) => {
     p.textFont(getComputedStyle(document.body).fontFamily);
     canvas.elt.setAttribute("role", "img");
     canvas.elt.setAttribute("aria-label", "A board with one or two charges and a test point. Arrows on the test point show the push from each charge and the two together. The numbers below say the same.");
-    readouts = SimKit.readouts(document.getElementById("readouts"), { a: "Push from A", b: "Push from B", sum: "Together" });
+    readouts = SimKit.readouts(document.getElementById("readouts"), { a: "Push from A", b: "Push from B", sum: "Together", volts: "Voltage here", change: "Change from the flag" });
     for (const key of ["probe", "a", "b"]) {
       const el = document.createElement("button");
       el.type = "button";
@@ -152,6 +167,8 @@ new p5((p) => {
     } });
     SimKit.checkbox(parts, { label: "Add the arrows tip to tail", checked: true, onChange: (on) => { show.tipToTail = on; changed(); } });
     SimKit.checkbox(parts, { label: "Show the push everywhere", checked: false, onChange: (on) => { show.everywhere = on; changed(); } });
+    SimKit.checkbox(parts, { label: "Show voltage", checked: false, onChange: (on) => { show.voltage = on; p.windowResized(); } });
+    SimKit.button(document.getElementById("buttons"), { label: "Plant a flag at the ring", onClick: () => { flag = { ...meters(things.probe), gx: things.probe.gx, gy: things.probe.gy }; changed(); } });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     p.noLoop();
     p.windowResized();
@@ -161,7 +178,7 @@ new p5((p) => {
     narrow = (stage.clientWidth || 800) < 560;
     W = narrow ? 480 : 960;
     H = narrow ? 560 : 520;
-    SimKit.fit(p, stage, W / H);
+    SimKit.fit(p, stage, W / (H + (show.voltage ? STRIP : 0)));
     // On a phone's narrower board, start with everything in view
     if (!placed && narrow) Object.assign(things.a, { gx: 6 }), Object.assign(things.b, { gx: 18 }), Object.assign(things.probe, { gx: 10 });
     placed = true;
@@ -181,6 +198,19 @@ new p5((p) => {
     p.strokeWeight(1);
     for (let x = 0; x <= W; x += CELL) p.line(x, 0, x, H);
     for (let y = 0; y <= H; y += CELL) p.line(0, y, W, y);
+
+    if (show.voltage) {
+      // Height as color: warm where a positive charge would be high up, cool where it would be deep down
+      p.noStroke();
+      for (let gx = 0; gx < cols() * 2; gx++) {
+        for (let gy = 0; gy < rows() * 2; gy++) {
+          const volts = F.voltage(charges(), ((gx + 0.5) / 2) * SQUARE, ((gy + 0.5) / 2) * SQUARE);
+          if (!Number.isFinite(volts) || Math.abs(volts) < 2) continue;
+          p.fill(SimKit.fade(p, volts > 0 ? Chalk.pink : Chalk.blue, 150 * Math.tanh(Math.abs(volts) / 250)));
+          p.rect(gx * STEP, H - (gy + 1) * STEP, STEP, STEP);
+        }
+      }
+    }
     const list = charges();
 
     if (show.everywhere) {
@@ -242,6 +272,50 @@ new p5((p) => {
     p.strokeWeight(2.5);
     p.fill(Chalk.board);
     p.circle(here.x, here.y, 14);
+
+    if (flag) {
+      const at = { x: flag.gx * STEP, y: H - flag.gy * STEP };
+      p.stroke(Chalk.green);
+      p.strokeWeight(2.5);
+      p.line(at.x, at.y, at.x, at.y - 22);
+      p.fill(Chalk.green);
+      p.triangle(at.x, at.y - 22, at.x + 14, at.y - 17, at.x, at.y - 12);
+    }
+
+    if (show.voltage) {
+      // The side view: voltage along the ring's row, drawn as the height of the ground
+      const base = H + STRIP / 2 + 12;
+      const reach = STRIP / 2 - 26;
+      const row = meters(things.probe).y;
+      p.noStroke();
+      p.fill(Chalk.board);
+      p.rect(0, H, W, STRIP);
+      p.stroke(Chalk.dim);
+      p.strokeWeight(1);
+      p.line(0, H, W, H);
+      p.line(0, base, W, base);
+      words("Side view along the ring's row: voltage as height", 12, H + 16, Chalk.yellow, 14, p.LEFT);
+      words("0 V", W - 10, base - 10, Chalk.dim, 13, p.RIGHT);
+      const height = (x) => {
+        const volts = F.voltage(list, x, row);
+        return base - (Math.max(-TOP, Math.min(TOP, Number.isFinite(volts) ? volts : Math.sign(volts) * TOP)) / TOP) * reach;
+      };
+      p.noFill();
+      p.stroke(Chalk.chalk);
+      p.strokeWeight(2.5);
+      p.beginShape();
+      for (let x = 0; x <= W; x += 4) p.vertex(x, height(((x / CELL) * SQUARE)));
+      p.endShape();
+      const ball = px(things.probe);
+      p.stroke(Chalk.chalk);
+      p.fill(Chalk.yellow);
+      p.circle(ball.x, height(meters(things.probe).x) - 8, 14);
+      if (flag && flag.gy === things.probe.gy) {
+        p.stroke(Chalk.green);
+        const fx = flag.gx * STEP;
+        p.line(fx, height(flag.x), fx, height(flag.x) - 20);
+      }
+    }
 
     // What each arrow is, in a corner rather than on the arrows, where the words would pile up
     const key = list.map((c, i) => [colors[i], `push ${names[i]}`]);
