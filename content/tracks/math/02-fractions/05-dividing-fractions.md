@@ -61,8 +61,8 @@ $$\frac{a}{b} \div \frac{c}{d} = \frac{a}{b} \times \frac{d}{c}$$
 No screen for this one. Use paper strips.
 
 Try this:
-1. Cut three strips of paper the same length. Each is one whole. Fold each in half and count the halves. Write the division sum.
-2. Fold them again into quarters. How many quarters in 3 wholes? How many groups of three quarters can you make? Write both as division sums.
+1. Cut three strips of paper the same length. Each is one whole. Fold each in half and count the halves. Write the division.
+2. Fold them again into quarters. How many quarters in 3 wholes? How many groups of three quarters can you make? Write both as divisions.
 3. Take one strip that's folded into quarters and tear off one quarter, leaving $\frac{3}{4}$. How many eighths fit into it? Fold to find out, then check with the rule.
 4. Take half a strip. How many quarters fit in it? How many thirds? (The second answer isn't whole. What is it?)
 

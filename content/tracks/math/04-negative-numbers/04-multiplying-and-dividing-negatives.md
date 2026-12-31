@@ -22,7 +22,7 @@ defaultView: learn
 
 Fill in this table by following the pattern down. Don't use any rule you were told.
 
-| Sum | Answer |
+| Multiply | Answer |
 |---|---|
 | $3 \times 3$ | 9 |
 | $3 \times 2$ | 6 |
@@ -51,7 +51,7 @@ Three debts of 2 is a debt of 6. The order doesn't matter in multiplying, so $(-
 
 **Negative times negative is positive.** Carry the pattern on, this time counting the first number down:
 
-| Sum | Answer |
+| Multiply | Answer |
 |---|---|
 | $2 \times (-2)$ | −4 |
 | $1 \times (-2)$ | −2 |
