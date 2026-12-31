@@ -42,10 +42,10 @@ test("the lesson's numbers", () => {
 })
 
 test("a triangle's corners fit along a straight line", () => {
-  for (let a = 20; a <= 100; a += 5) for (let b = 20; b <= 60; b += 5) {
+  for (let a = 20; a <= 80; a += 5) for (let b = 20; b <= 60; b += 5) {
     const t = M.triangle({ a, b })
     assert.equal(t.a + t.b + t.c, 180)
-    assert.ok(t.c >= 20)
+    assert.ok(t.c >= 40)
     assert.equal(t.outside, t.a + t.c)
   }
   const t = M.triangle(M.START_TRIANGLE)

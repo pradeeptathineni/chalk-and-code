@@ -21,21 +21,21 @@ estimatedMinutes: 35
 
 ## Start here
 
-Take a sheet of lined paper. Rule one slanted line right across it. Look at the angle the slanted line makes with the first printed line, then with the next, then the next. What do you notice? Would it still happen if the printed lines were not evenly straight across?
+Take a sheet of lined paper. Rule one slanted line right across it. Look at the angle the slanted line makes with the first printed line, then with the next, then the next. What do you notice? Would it still happen if one of the printed lines were tilted?
 
 ## The common wrong idea
 
 "Alternate angles are equal."
 
-It feels right because every diagram in a book shows them equal, and the name sounds like a rule.
+It feels right because most diagrams in books show them equal, and the name sounds like a rule.
 
-"Alternate" only says where the two angles sit. They are equal when the two lines are parallel, and only then. Turn one line a little and the same pair of angles stops matching. So always look for the word "parallel", or the little arrows that mark it, before you use the rule.
+"Alternate" only says where the two angles sit. They are equal when the two lines are parallel, and only then. Turn one line a little and the same pair of angles stops matching. So always look for the word "parallel", or the matching arrowheads drawn on both lines to mark it, before you use the rule.
 
 ## The idea
 
 **Parallel lines** run in the same direction. They stay the same distance apart and never meet, however far you carry them on.
 
-A line that crosses two others is called a **transversal**. It makes four angles at each crossing, eight in all. You already know two things about each crossing: angles side by side on a straight line add to 180°, and opposite angles are equal. So each crossing has only two sizes of angle.
+A line that crosses two others is called a **transversal**. It makes four angles at each crossing, eight in all. You already know two things about each crossing: angles side by side on a straight line add to 180°, and opposite angles are equal. So each crossing has at most two sizes of angle.
 
 Letter the angles round the top crossing: **a** upper right, **b** upper left, **c** lower left, **d** lower right. Do the same at the bottom crossing with **e**, **f**, **g**, **h**.
 
@@ -43,17 +43,17 @@ When the two lines are parallel, the bottom crossing is a copy of the top one, s
 
 | Pair | Where they sit | Example | When the lines are parallel |
 |---|---|---|---|
-| Corresponding | the same corner at each crossing | a and e | equal |
-| Alternate | between the lines, on opposite sides of the transversal | c and e | equal |
-| Same side | between the lines, on the same side of the transversal | d and e | add to 180° |
+| Corresponding | one at each crossing, in the same corner | a and e | equal |
+| Alternate | one at each crossing, between the lines, on opposite sides of the transversal | c and e | equal |
+| Same side | one at each crossing, between the lines, on the same side of the transversal | d and e | add to 180° |
 
 Some people spot them by shape: corresponding angles sit in an F, alternate angles in a Z, and same-side angles in a C.
 
-**It works backwards too.** If one of these pairs behaves, the lines are parallel. If a same-side pair adds to less than 180°, the lines lean together and meet on that side.
+**It works backwards too.** If one of these pairs behaves, the lines are parallel. If a same-side pair adds to less than 180°, the lines lean together and meet on that side. If it adds to more than 180°, they meet on the other side.
 
 **Inside a triangle.** Draw a line through the top corner, parallel to the base. The two base angles turn up again beside the top angle, as alternate angles. The three now sit along a straight line, so they add to 180°. The same picture shows that an **outside angle** of a triangle, made by carrying one side on, equals the two far inside angles added together.
 
-**A real tool: a ruler and a set square.** Hold a ruler still and rest a set square against it. Rule a line along the set square's edge. Slide the set square along the ruler and rule another. The two lines make the same angle with the ruler, so they are parallel. Drafters drew parallel lines this way for centuries.
+**A real tool: a ruler and a set square.** A set square is a stiff flat triangle, usually plastic. Hold a ruler still and rest a set square against it. Rule a line along the set square's edge. Slide the set square along the ruler and rule another. The two lines make the same angle with the ruler, so they are parallel. Drafters drew parallel lines this way for centuries.
 
 ## Play with it
 
@@ -66,7 +66,7 @@ Try this:
 2. Press **Alternate**, then **Same side**. Which two letters are picked each time? What does "This pair" say about them?
 3. Press **Corresponding** again. Slide **Turn the bottom line** to 10°. What happened to the pair? What does the board say about the two lines?
 4. With the bottom line still turned, press **Same side**. Is the total more or less than 180°? Which side do the lines meet on? Now turn the bottom line to −15° and answer again.
-5. Set the turn back to 0. Set the crossing angle to 75°. Before you look at the readouts, write down all eight angles.
+5. Set the turn back to 0 and tick **Hide the sizes**. Set the crossing angle to 75° and write down all eight angles. Untick the box to check.
 6. Press **Inside a triangle**. Move the sliders "Corner A" and "Corner B". Find the angles at A and B again at the top. What do the three angles along the line at C always add to?
 7. Set Corner A to 40° and Corner B to 30°. What is the outside angle at B? Which two angles add up to it?
 
@@ -131,11 +131,11 @@ They add to 180°. Three equal parts make 180°, so one part is 60°. The angles
 
 </details>
 
-5. A ladder leans on a wall and makes 70° with the floor. A shelf on the wall is parallel to the floor, and the ladder passes it. What angle does the ladder make with the shelf, measured the same way?
+5. A ladder leans on a wall and makes 70° with the floor. A level handrail runs across behind the ladder, parallel to the floor. What angle does the ladder make with the rail, in the same corner as the 70° at the floor?
 
 <details><summary>Answer</summary>
 
-70°. The ladder is a transversal across two parallel lines, the floor and the shelf, and these are corresponding angles.
+70°. The ladder is a transversal across two parallel lines, the floor and the rail, and these are corresponding angles.
 
 </details>
 
@@ -156,7 +156,7 @@ They add to 180°. Three equal parts make 180°, so one part is 60°. The angles
 ## Where this goes next
 
 - [The Pythagorean theorem](./04-pythagorean-theorem.md) studies the triangle with a right angle.
-- [Moving and turning shapes](./07-moving-and-turning-shapes.md) slides shapes without turning them, which is why corresponding angles match.
+- [Moving and turning shapes](./07-moving-and-turning-shapes.md) shows that a slide keeps every angle the same, which is why corresponding angles match.
 
 ## Sources and credits
 

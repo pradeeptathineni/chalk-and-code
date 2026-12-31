@@ -21,7 +21,7 @@ estimatedMinutes: 35
 
 ## Start here
 
-Find an empty cereal box or tissue box. Before you open it up, guess: how many flat pieces will it have, and how many different sizes? Then cut along some edges, lay it flat, and see.
+Find an empty cereal box or tissue box. Before you open it up, guess: not counting the flaps, how many flat faces will it have, and how many different sizes? Then cut along some edges, lay it flat, and see.
 
 ## The common wrong idea
 
@@ -45,7 +45,7 @@ The **surface area** is the area of the whole net: every face added together. It
 
 Work out one of each, double it, and add. For a box 4 by 3 by 2: $2 \times 12 + 2 \times 8 + 2 \times 6 = 52$ squares.
 
-**A cube** is the box whose faces all match: 6 × edge × edge.
+**A cube** is a box whose faces all match, so its surface area is 6 × edge × edge.
 
 **A square pyramid** has a square base and four triangles that meet at a tip. On the flat net, each triangle stands on one side of the square. Its height there is called the **slant height**, because on the folded pyramid it runs up a leaning face. Each triangle is half of side × slant height.
 
@@ -53,9 +53,9 @@ For a base 4 on a side and a slant height of 5: the square is 16, each triangle 
 
 The slant height is not how tall the pyramid stands. The faces lean in, so the pyramid is shorter than its slant height.
 
-**Surface area and volume are different questions.** Volume asks how much fits inside. Surface area asks how much card, paint or wrapping covers the outside. Two boxes can hold the same and need different amounts of card.
+**Surface area and volume are different questions.** Volume asks how much fits inside. Surface area asks how much card, paint or wrapping covers the outside. Two boxes can hold the same and need different amounts of card. A long or flat box spreads its cubes out, so more of them have a side showing. The nearer a box is to a cube, the less card it needs.
 
-**A real tool: scissors and a cereal box.** Packaging designers work on the flat net first, because boxes are printed and cut flat, then folded. Unfold any carton and you are looking at their drawing.
+**A real tool: scissors and a cereal box.** Packaging designers work on the flat net first, because boxes are printed and cut flat, then folded. Unfold any carton and you are looking at their drawing: a net with a few extra flaps for gluing.
 
 ## Play with it
 
@@ -64,12 +64,12 @@ The slant height is not how tall the pyramid stands. The faces lean in, so the p
 Open the sim: [Fold a net](../../../sims/fold-a-net/index.html)
 
 Try this:
-1. The board opens with the flat net of a box 4 long, 3 wide and 2 high. Count the squares on each of the six faces. Which faces match?
-2. Slide **Fold** slowly to 100%. Which face ends up on top? Which faces does the front face touch?
+1. The board opens with the flat net of a box 4 long, 3 wide and 2 high. Each face has its name on it. Count the squares on each of the six faces. Which faces match?
+2. Slide **Fold** slowly to 100%. Watch the face named top. Which face is it joined to on the net, and where does it end up?
 3. Slide **Fold** back to 0. Set all three of **Length of the box**, **Width of the box** and **Height of the box** to 2. What solid is this? Why is its surface area six times one face?
 4. Make a box 3 by 2 by 2, then one 4 by 3 by 1. Both hold 12 cubes. Which needs more card?
 5. Make the surface area as big as you can, then as small as you can. Which sizes did you use?
-6. Press **A square pyramid**. Count the squares on the base. Each triangle is half of a rectangle 4 by 5. What is its area?
+6. Press **A square pyramid**. Count the squares on the base. The dashed line is the slant height. Each triangle is half of a rectangle 4 by 5. What is its area?
 7. Slide **Fold** to 100% and watch the tips meet. Then move the slider "Slant height" down to 3. Does the pyramid get taller or flatter?
 
 Then with scissors: on squared paper, draw the net of a box 3 by 2 by 1 with tabs, cut it out and fold it. Count the squares to check its surface area is 22.
@@ -129,7 +129,7 @@ Bottom: 80 cm², once only. Front and back: $2 \times 50 = 100$ cm². Ends: $2 \
 
 <details><summary>Answer</summary>
 
-The first: $2 \times 4 + 2 \times 12 + 2 \times 12 = 56$. The second: $2 \times 6 + 2 \times 8 + 2 \times 12 = 52$. The 2 by 3 by 4 box, the one nearer to a cube, needs less.
+The 2 by 3 by 4 box. For 2 by 2 by 6: $2 \times 4 + 2 \times 12 + 2 \times 12 = 56$. For 2 by 3 by 4: $2 \times 6 + 2 \times 8 + 2 \times 12 = 52$. The box nearer to a cube needs less.
 
 </details>
 
@@ -150,7 +150,7 @@ The net is two triangles and three rectangles, one rectangle for each side of th
 <details><summary>Answer</summary>
 
 1. The outside of a solid, cut along some edges and laid flat in one piece.
-2. Its faces come in three sizes, each used twice. Only a cube has six faces the same.
+2. Its faces come in three matching pairs, and the pairs can be three different sizes.
 3. The height of each triangle, from the side of the square to the tip.
 
 </details>

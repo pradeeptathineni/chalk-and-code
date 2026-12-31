@@ -37,7 +37,7 @@ function refresh() {
     readouts.set("front", b.rows.front);
     readouts.set("end", b.rows.end);
     readouts.set("boxArea", b.sum);
-    readouts.set("cubes", `${b.volume} cubes`);
+    readouts.set("cubes", `${b.volume} ${b.volume === 1 ? "cube" : "cubes"}`);
   } else {
     const y = M.pyramid(pyr);
     readouts.set("base", y.rows.base);
@@ -112,42 +112,58 @@ new p5((p) => {
   // front: depth then goes up and to the right, and height goes straight up
   const camera = (fold) => {
     const drop = Math.min(1, fold * 2.5);
-    return ([x, y, z]) => [x + 0.5 * drop * y, -(z + (1 - 0.6 * drop) * y)];
+    const [skew, depth] = [0.5 * drop, 1 - 0.6 * drop];
+    const see = ([x, y, z]) => [x + skew * y, -(z + depth * y)];
+    // How near a point is to the eye, so far faces can be drawn first and near ones over them
+    see.near = ([x, y, z]) => skew * x - y + depth * z;
+    return see;
   };
+  const middleOf = (face) => face[0].map((_, i) => face.reduce((sum, corner) => sum + corner[i], 0) / face.length);
 
-  function drawFaces(faces, flatFaces, fold, unit, order, tints, grids) {
-    // Center the flat net on the board, so folding never moves the bottom face
+  function drawFaces(faces, flatFaces, fold, tints, grids, names) {
     const above = camera(0);
     const flatten = camera(fold);
     const spread = Object.values(flatFaces).flat().map(above);
     const xs = spread.map((q) => q[0]);
     const ys = spread.map((q) => q[1]);
+    // As big as the board allows, so the squares can be counted on a phone
+    const unit = Math.min(44, 470 / (Math.max(...xs) - Math.min(...xs)), 280 / (Math.max(...ys) - Math.min(...ys)));
     // The middle of the bottom face stays where the flat net put it
-    const first = Object.values(flatFaces)[0];
-    const middle = first[0].map((v, i) => (v + first[2][i]) / 2);
-    const pin = [W / 2 - (unit * (Math.min(...xs) + Math.max(...xs))) / 2 + unit * above(middle)[0], 326 - unit * Math.max(...ys) + unit * above(middle)[1]];
+    const middle = middleOf(Object.values(flatFaces)[0]);
+    const pin = [W / 2 - (unit * (Math.min(...xs) + Math.max(...xs))) / 2 + unit * above(middle)[0], 328 - unit * Math.max(...ys) + unit * above(middle)[1]];
     const at = (corner) => {
       const [x, y] = flatten(corner);
       const [mx, my] = flatten(middle);
       return [pin[0] + unit * (x - mx), pin[1] + unit * (y - my)];
     };
     const between = (a, b, share) => a.map((v, i) => v + (b[i] - v) * share);
+    const order = Object.keys(faces).sort((a, b) => flatten.near(middleOf(faces[a])) - flatten.near(middleOf(faces[b])));
     for (const name of order) {
       const face = faces[name];
       p.stroke(Chalk.chalk);
-      p.strokeWeight(2);
-      p.fill(SimKit.fade(p, tints[name], 70));
+      p.strokeWeight(name === "top" && fold > 0 ? 4 : 2);
+      p.fill(Chalk.board);
+      p.beginShape();
+      for (const corner of face) p.vertex(...at(corner));
+      p.endShape(p.CLOSE);
+      p.fill(SimKit.fade(p, tints[name], 90));
       p.beginShape();
       for (const corner of face) p.vertex(...at(corner));
       p.endShape(p.CLOSE);
       const lines = grids[name];
       if (!lines) continue;
       // One thin line for every unit, both ways, so the squares on a face can be counted
-      p.stroke(SimKit.fade(p, Chalk.chalk, 90));
+      p.stroke(SimKit.fade(p, Chalk.chalk, 110));
       p.strokeWeight(1);
       for (let i = 1; i < lines[0]; i++) p.line(...at(between(face[0], face[1], i / lines[0])), ...at(between(face[3], face[2], i / lines[0])));
       for (let i = 1; i < lines[1]; i++) p.line(...at(between(face[0], face[3], i / lines[1])), ...at(between(face[1], face[2], i / lines[1])));
     }
+    // Names go on last so no face covers them: every face when flat, and the top all the way up
+    for (const [name, text] of Object.entries(names)) {
+      if (fold > 0 && name !== "top") continue;
+      words(text, ...at(middleOf(faces[name])), 20, Chalk.chalk);
+    }
+    return { at, unit };
   }
 
   p.draw = () => {
@@ -158,15 +174,27 @@ new p5((p) => {
     const fold = state.fold / 100;
     if (view === "box") {
       const [l, w, h] = [box.length, box.width, box.height];
-      drawFaces(M.boxFaces(box, fold), M.boxFaces(box, 0), fold, 20, ["bottom", "back", "left", "right", "top", "front"],
+      drawFaces(M.boxFaces(box, fold), M.boxFaces(box, 0), fold,
         { bottom: Chalk.blue, top: Chalk.blue, front: Chalk.yellow, back: Chalk.yellow, left: Chalk.green, right: Chalk.green },
-        { bottom: [l, w], top: [l, w], front: [l, h], back: [l, h], left: [w, h], right: [w, h] });
+        { bottom: [l, w], top: [l, w], front: [l, h], back: [l, h], left: [w, h], right: [w, h] },
+        { bottom: "bottom", top: "top", front: "front", back: "back", left: "end", right: "end" });
     } else {
-      drawFaces(M.pyramidFaces(pyr, fold), M.pyramidFaces(pyr, 0), fold, 19, ["base", "back", "left", "right", "front"],
+      const flat = M.pyramidFaces(pyr, 0);
+      const { at } = drawFaces(M.pyramidFaces(pyr, fold), flat, fold,
         { base: Chalk.blue, front: Chalk.yellow, back: Chalk.yellow, left: Chalk.yellow, right: Chalk.yellow },
-        { base: [pyr.side, pyr.side] });
+        { base: [pyr.side, pyr.side] }, {});
+      if (fold === 0) {
+        // The slant height is the height of a triangle on the flat net
+        const [foot, tip] = [at([pyr.side / 2, 0, 0]), at(flat.front[2])];
+        p.stroke(Chalk.pink);
+        p.strokeWeight(3);
+        p.drawingContext.setLineDash([6, 6]);
+        p.line(...foot, ...tip);
+        p.drawingContext.setLineDash([]);
+        words("slant height", foot[0] + 14, (foot[1] + tip[1]) / 2 + 8, 20, Chalk.pink, p.LEFT);
+      }
     }
-    words(state.fold === 0 ? "flat net" : state.fold === 100 ? "folded shut" : "folding", W / 2, 22, 20, state.fold === 100 ? Chalk.green : Chalk.chalk);
+    words(state.fold === 0 ? "flat net" : state.fold === 100 ? "folded shut" : "folding", 16, 22, 20, state.fold === 100 ? Chalk.green : Chalk.chalk, p.LEFT);
     p.pop();
   };
 });
