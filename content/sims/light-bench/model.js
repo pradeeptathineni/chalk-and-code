@@ -62,7 +62,7 @@ function lightBenchModel() {
   // A ray meeting a thin lens at height y (cm from the middle line) with a slope (cm up per cm along):
   // the lens turns it toward the middle line by y / f. Good for the gentle slopes on this bench.
   const turn = (ray, f) => ({ y: ray.y, slope: ray.slope - ray.y / f });
-  // The same ray after travelling `far` cm along the bench
+  // The same ray after traveling `far` cm along the bench
   const carry = (ray, far) => ({ y: ray.y + ray.slope * far, slope: ray.slope });
 
   return { materials, bend, critical, lens, pair, magnifier, looks, telescope, bucket, turn, carry };
