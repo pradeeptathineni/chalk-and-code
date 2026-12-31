@@ -12,7 +12,8 @@ Three habits protect most accounts: a different long password for each, a second
 |---|---|---|
 | 1 | [Long, unique passwords and password managers](./01-strong-passwords.md) | 1 |
 | 2 | [Two-factor sign-in](./02-two-factor.md) | 2 |
-| 3 | [Passkeys and getting back in](./03-passkeys.md) | 2 |
+| 3 | [Using a password manager](./03-using-a-password-manager.md) | 2 |
+| 4 | [Passkeys and getting back in](./04-passkeys.md) | 2 |
 
 **Before you start:** dice and paper. Practice passwords in these lessons are for practice only. Never write a real password on a worksheet or tell it to a tutor.
 

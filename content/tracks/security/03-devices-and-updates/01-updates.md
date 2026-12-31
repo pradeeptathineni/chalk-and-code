@@ -125,7 +125,7 @@ Turn on automatic updates, keep them charged and connected overnight on a set da
 
 ## Where this goes next
 
-- [Backups you can get back](./02-backups.md)
+- [Harmful software and how it gets in](./02-harmful-software.md)
 
 ## Sources and credits
 

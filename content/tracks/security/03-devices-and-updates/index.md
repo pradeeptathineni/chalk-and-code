@@ -11,8 +11,10 @@ Your phone or laptop holds your sign-ins and your work. This unit keeps it patch
 | # | Lesson | Level |
 |---|---|---|
 | 1 | [Why updates matter](./01-updates.md) | 1 |
-| 2 | [Backups you can get back](./02-backups.md) | 2 |
-| 3 | [Screen locks and lost devices](./03-locks-and-lost-devices.md) | 1 |
+| 2 | [Harmful software and how it gets in](./02-harmful-software.md) | 2 |
+| 3 | [Backups you can get back](./03-backups.md) | 2 |
+| 4 | [Screen locks and lost devices](./04-locks-and-lost-devices.md) | 1 |
+| 5 | [Your home network](./05-your-home-network.md) | 2 |
 
 **Before you start:** paper, a pencil, and a device you're allowed to look at. Looking at settings is enough; change nothing without permission.
 

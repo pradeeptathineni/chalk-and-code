@@ -141,7 +141,7 @@ Treat it as phishing. A QR code is a link you can't read just by looking, the fr
 
 ## Where this goes next
 
-- [Guessing and reuse: how passwords fall](./02-guessing-and-reuse.md)
+- [Reading a link and a sender](./02-reading-a-link-and-a-sender.md)
 
 ## Sources and credits
 

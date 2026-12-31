@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home network</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <link rel="stylesheet" href="../safety-plan/kit.css" />
+    
+  </head>
+  <body>
+    <main class="sim safe">
+      <h1 id="title">Home network</h1>
+      <p class="hint">A made-up home and its Wi-Fi box. Choose the box's settings, decide which gadgets go on the guest network, then see what four outsiders can reach. There is nothing to type, and nothing here touches a real network.</p>
+      <nav class="steps" aria-label="Steps" id="tabs"></nav>
+      <div id="stage" class="stack" data-stage></div>
+      <p class="hint small" id="status" role="status" aria-live="polite"></p>
+    </main>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="../safety-plan/kit.js"></script>
+    <script src="model.js"></script>
+    <script src="network.js"></script>
+  </body>
+</html>

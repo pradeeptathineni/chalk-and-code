@@ -7,7 +7,7 @@ tags: [security, backups]
 track: security
 unit: devices-and-updates
 prerequisites: []
-sims: []
+sims: [restore-test]
 sources:
   - { title: "US-CERT, Data Backup Options (Carnegie Mellon University)", url: "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf", license: "(c) 2012 Carnegie Mellon University; see the document", use: reference }
   - { title: "CISA, Cybersecurity Awareness Month (four core steps)", url: "https://www.cisa.gov/cybersecurity-awareness-month", license: "public domain (US government work)", use: reference }
@@ -45,16 +45,24 @@ It helps against spills, theft, fire, mistakes, and **ransomware**, a harmful pr
 
 Protect backups like the originals: a lock or encryption on the drive, a strong sign-in on the cloud account.
 
-**Test it.** Until you've restored a file, you only hope you have a backup.
+**Keep older copies too.** A backup that holds only its newest copy will copy yesterday's mistake over the good copy tonight. A backup that keeps **versions**, meaning earlier copies of each file, lets you go back to before the mistake.
+
+**Test it.** Until you've restored a file, you only hope you have a backup. Backups stop quietly: a drive fills up, or a folder was never included. A test restore is the only thing that finds out.
 
 ## Play with it
 
-Draw your files as boxes: one box per place a copy lives.
+[![Restore test simulation](../../../sims/restore-test/preview.png)](../../../sims/restore-test/index.html)
+
+Open the sim: [Restore test](../../../sims/restore-test/index.html)
 
 Try this:
-1. Cross out every box that a house fire would destroy. What's left?
-2. Cross out every box that changes when you delete the file. What's left?
-3. Add one box that would survive both.
+1. Leave the plan as it opens: a synced folder and a drive left plugged in. Press **3. Bad days** and try each day. Which two days lose the most?
+2. Go back to **1. Copies**. Add the drive in a drawer and the cloud backup, and watch the 3-2-1 lines.
+3. Press **2. Test** and restore one file from every place. Two of them have a surprise. Fix both.
+4. Run the six bad days again and compare the total with step 1.
+5. Last, set every place to "Not used" except the plugged-in drive, on "Every day", and try "Deleted by mistake". Then switch it to "Every week". Why does the slower backup do better here?
+
+On paper: draw one box for each place your own files live. Cross out every box a house fire would destroy, then every box that changes when you delete a file. What's left?
 
 ## Worked example
 
@@ -130,7 +138,7 @@ Keep the cards (1), photograph them into a computer or phone (2), and put a copy
 
 ## Where this goes next
 
-- [Screen locks and lost devices](./03-locks-and-lost-devices.md)
+- [Screen locks and lost devices](./04-locks-and-lost-devices.md)
 
 ## Sources and credits
 

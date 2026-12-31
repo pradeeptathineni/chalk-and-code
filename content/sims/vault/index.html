@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Practice vault</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <link rel="stylesheet" href="../safety-plan/kit.css" />
+    <link rel="stylesheet" href="vault.css" />
+  </head>
+  <body>
+    <main class="sim safe">
+      <h1 id="title">Practice vault</h1>
+      <p class="hint">A practice password manager with made-up sites. It makes every password and code itself, so there is nothing to type, and nothing made here is kept. Never use a password from a lesson on a real account.</p>
+      <nav class="row" aria-label="Missions" id="tabs"></nav>
+      <div id="stage" class="stack" data-stage></div>
+      <p class="hint small" id="status" role="status" aria-live="polite"></p>
+    </main>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="../safety-plan/kit.js"></script>
+    <script src="model.js"></script>
+    <script src="vault.js"></script>
+  </body>
+</html>

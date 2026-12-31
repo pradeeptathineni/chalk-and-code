@@ -782,6 +782,7 @@
       "title": "How attacks actually work (Security)",
       "lessons": [
         "security.how-attacks-work.phishing",
+        "security.how-attacks-work.reading-a-link-and-a-sender",
         "security.how-attacks-work.guessing-and-reuse",
         "security.how-attacks-work.scams-and-social-engineering"
       ]
@@ -792,6 +793,7 @@
       "lessons": [
         "security.accounts-and-passwords.strong-passwords",
         "security.accounts-and-passwords.two-factor",
+        "security.accounts-and-passwords.using-a-password-manager",
         "security.accounts-and-passwords.passkeys"
       ]
     },
@@ -800,8 +802,10 @@
       "title": "Devices and updates (Security)",
       "lessons": [
         "security.devices-and-updates.updates",
+        "security.devices-and-updates.harmful-software",
         "security.devices-and-updates.backups",
-        "security.devices-and-updates.locks-and-lost-devices"
+        "security.devices-and-updates.locks-and-lost-devices",
+        "security.devices-and-updates.your-home-network"
       ]
     },
     {

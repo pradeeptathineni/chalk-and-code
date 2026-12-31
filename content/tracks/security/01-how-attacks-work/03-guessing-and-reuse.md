@@ -139,7 +139,7 @@ No. The thief already knows it and needs only one try. Limits slow guessing. A u
 
 ## Where this goes next
 
-- [Scams and social engineering](./03-scams-and-social-engineering.md)
+- [Scams and social engineering](./04-scams-and-social-engineering.md)
 - [Long, unique passwords](../02-accounts-and-passwords/01-strong-passwords.md)
 
 ## Sources and credits

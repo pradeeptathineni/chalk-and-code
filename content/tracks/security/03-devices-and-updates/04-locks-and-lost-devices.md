@@ -136,7 +136,7 @@ Back up what you want, move sign-in apps and passkeys, sign out of accounts and 
 
 ## Where this goes next
 
-- [Privacy](../04-privacy/index.md)
+- [Your home network](./05-your-home-network.md)
 
 ## Sources and credits
 
