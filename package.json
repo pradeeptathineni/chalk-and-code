@@ -9,7 +9,8 @@
     "check": "node tools/build-indexes.mjs --check",
     "indexes": "node tools/build-indexes.mjs",
     "build": "node tools/build-indexes.mjs && cd site && npx quartz build -d ../content -o ../public",
-    "serve": "node tools/build-indexes.mjs && cd site && npx quartz build -d ../content -o ../public --serve"
+    "serve": "node tools/build-indexes.mjs && cd site && npx quartz build -d ../content -o ../public --serve",
+    "test": "node --test tools/tests/*.test.mjs"
   },
   "engines": {
     "node": ">=22"
