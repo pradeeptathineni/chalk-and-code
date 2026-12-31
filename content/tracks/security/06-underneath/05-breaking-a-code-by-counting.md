@@ -175,6 +175,7 @@ A pattern is coming through: the same input always gives the same output. Someon
 
 ## Where this goes next
 
+- [How a page reaches you](./06-how-a-page-reaches-you.md)
 - [Two keys: public-key encryption](./02-public-keys.md), to read again knowing what the mixing has to hide
 - [Security track](../index.md)
 

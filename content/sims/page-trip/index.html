@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page trip</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <link rel="stylesheet" href="../safety-plan/kit.css" />
+    <link rel="stylesheet" href="trip.css" />
+  </head>
+  <body>
+    <main class="sim safe">
+      <h1 id="title">Page trip</h1>
+      <p class="hint">Dana (made up) is at a cafe and opens her school's site on its Wi-Fi. Follow the page there and back. Every name, site, and number is invented, and there is nothing to type.</p>
+      <nav class="row" aria-label="Parts of the trip" id="tabs"></nav>
+      <div id="stage" class="stack" data-stage></div>
+      <p class="hint small" id="status" role="status" aria-live="polite"></p>
+    </main>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="../safety-plan/kit.js"></script>
+    <script src="model.js"></script>
+    <script src="trip.js"></script>
+  </body>
+</html>
