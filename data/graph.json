@@ -3154,6 +3154,45 @@
       "href": "sims/abacus/index.html"
     },
     {
+      "id": "math.number-sense.rounding-to-a-place",
+      "type": "lesson",
+      "label": "Thousands and beyond: round to any place",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "number-sense",
+      "summary": "Read numbers in the thousands and millions, and round one to the nearest ten, hundred or thousand by finding the round number it is nearer to.",
+      "href": "tracks/math/01-number-sense/06-rounding-to-a-place"
+    },
+    {
+      "id": "sim.paper-sums",
+      "type": "sim",
+      "label": "paper-sums",
+      "href": "sims/paper-sums/index.html"
+    },
+    {
+      "id": "math.number-sense.adding-on-paper",
+      "type": "lesson",
+      "label": "Adding on paper: carry the ten",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "number-sense",
+      "summary": "Add numbers of any size in columns, carrying a ten to the next column, and check the answer with a rounded sum.",
+      "href": "tracks/math/01-number-sense/07-adding-on-paper"
+    },
+    {
+      "id": "math.number-sense.subtracting-on-paper",
+      "type": "lesson",
+      "label": "Subtracting on paper: open a bigger piece",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "number-sense",
+      "summary": "Take one number from another in columns, opening a ten, a hundred or a thousand when a column runs short, even across zeros, and check by adding back.",
+      "href": "tracks/math/01-number-sense/08-subtracting-on-paper"
+    },
+    {
       "id": "unit.math.fractions",
       "type": "unit",
       "label": "fractions"
@@ -9531,6 +9570,66 @@
     {
       "source": "math.number-sense.the-abacus",
       "target": "sim.abacus",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.number-sense.rounding-to-a-place",
+      "target": "unit.math.number-sense",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.place-value",
+      "target": "math.number-sense.rounding-to-a-place",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.estimating",
+      "target": "math.number-sense.rounding-to-a-place",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.rounding-to-a-place",
+      "target": "sim.paper-sums",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.number-sense.adding-on-paper",
+      "target": "unit.math.number-sense",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.place-value",
+      "target": "math.number-sense.adding-on-paper",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.rounding-to-a-place",
+      "target": "math.number-sense.adding-on-paper",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.adding-on-paper",
+      "target": "sim.paper-sums",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.number-sense.subtracting-on-paper",
+      "target": "unit.math.number-sense",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.place-value",
+      "target": "math.number-sense.subtracting-on-paper",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.adding-on-paper",
+      "target": "math.number-sense.subtracting-on-paper",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.subtracting-on-paper",
+      "target": "sim.paper-sums",
       "type": "uses-sim"
     },
     {

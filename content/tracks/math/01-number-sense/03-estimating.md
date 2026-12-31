@@ -131,6 +131,7 @@ $20 \times 30 = 600$ suggests yes, but that is close to 550, so check: $19 \time
 
 ## Where this goes next
 
+- [Thousands and beyond: round to any place](./06-rounding-to-a-place.md)
 - [Multiplication as area](./04-multiplication-as-area.md)
 
 ## Sources and credits

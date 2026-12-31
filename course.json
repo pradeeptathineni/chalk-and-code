@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:99992408b5f7829485943a6467e30570e714b37da716719079571a675682c2da",
+  "version": "sha256:c64e34ea2c76f7e1caef4330196bc1f1c2118d2e4b3bb8b3da020758e7a1aba8",
   "units": [
     {
       "id": "math.number-sense",
@@ -15,6 +15,9 @@
         "math.number-sense.place-value",
         "math.number-sense.mental-math",
         "math.number-sense.estimating",
+        "math.number-sense.rounding-to-a-place",
+        "math.number-sense.adding-on-paper",
+        "math.number-sense.subtracting-on-paper",
         "math.number-sense.multiplication-as-area",
         "math.number-sense.the-abacus"
       ]
