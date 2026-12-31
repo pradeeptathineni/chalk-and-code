@@ -7,7 +7,7 @@ tags: [physics, energy]
 track: physics
 unit: energy
 prerequisites: []
-sims: []
+sims: [energy-chain]
 sources:
   - { title: "OpenStax College Physics 2e, 7.6 Conservation of Energy", url: "https://openstax.org/books/college-physics-2e/pages/7-6-conservation-of-energy", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["grades 4–8"]
@@ -55,6 +55,19 @@ Gather a rubber ball.
 1. Hold the ball high and name its energy. Drop it. Name the energy just before it lands, then while it is squashed.
 2. Watch the bounces shrink. Listen. Where is the energy going?
 3. Rub your palms together hard for ten seconds. What do you feel, and where did that energy come from?
+
+Now a chain you can put numbers on.
+
+[![Energy chain simulation](../../../sims/energy-chain/preview.png)](../../../sims/energy-chain/index.html)
+
+Open the sim: [Energy chain](../../../sims/energy-chain/index.html)
+
+4. The chain opens with **Sunlight**, a **Solar panel**, and an **LED lamp**. Read the three amounts that leave the chain each second: heat at the panel, heat at the lamp, and light. Add them. What do they come to?
+5. Predict what changes if you swap the lamp for a **Filament bulb**. Then swap it. Where did the missing light go?
+6. Choose **A cyclist** and the **Pedal generator**. How much light does the cyclist get from each kind of lamp?
+7. Keep the cyclist and choose the **Water turbine**. What does the sim say, and why?
+8. Try the **Heater**. Its second heat band is gone. Why doesn't a heater waste any of its electricity?
+9. Find the chain where the largest share does the job, and the chain where the smallest share does. Whatever you build, check that the amounts going out add up to the amount coming in.
 
 ## Worked example
 
@@ -129,6 +142,7 @@ Where does the lamp's energy come from? Every bit of light and heat leaving the 
 
 ## Where this goes next
 
+- [Work and power](./04-work-and-power.md), for how energy handed over is measured
 - [Roller coasters](./02-roller-coasters.md)
 - [Temperature and heat](../../invisible-world/08-heat-and-atoms/02-temperature-and-heat.md)
 

@@ -141,7 +141,7 @@ $340 \times 6 = 2{,}040$ m, about 2 km. The sound travels one way, from the ligh
 ## Where this goes next
 
 - [Too high to hear: ultrasound](../../invisible-world/06-sound-you-cant-hear/02-ultrasound.md), for bats and medical scans
-- [Unit 5: Space and gravity](../05-space-and-gravity/index.md)
+- [Standing waves: when a string picks its notes](./04-standing-waves.md)
 
 ## Sources and credits
 

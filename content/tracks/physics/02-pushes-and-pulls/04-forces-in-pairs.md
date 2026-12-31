@@ -138,7 +138,7 @@ Your foot pushes the boat backward as the boat pushes you forward. A small boat 
 
 ## Where this goes next
 
-- [Unit 3: Energy](../03-energy/index.md)
+- [Splitting an arrow: across and up](../07-two-directions/01-splitting-an-arrow.md), for forces and velocities that point anywhere
 - [Air pushes](../../invisible-world/07-air-and-pressure/01-air-pushes.md), a push you can't see
 
 ## Sources and credits

@@ -2773,6 +2773,23 @@
       "href": "sims/river-crossing/index.html"
     },
     {
+      "id": "physics.motion.frame-by-frame",
+      "type": "lesson",
+      "label": "Frame by frame: measuring motion from a picture",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "motion",
+      "summary": "Mark a strobe photograph, build a table of time and position, and read speed and acceleration off the slopes, the way video analysis and a motion sensor do.",
+      "href": "tracks/physics/01-motion/06-frame-by-frame"
+    },
+    {
+      "id": "sim.frame-by-frame",
+      "type": "sim",
+      "label": "frame-by-frame",
+      "href": "sims/frame-by-frame/index.html"
+    },
+    {
       "id": "unit.physics.pushes-and-pulls",
       "type": "unit",
       "label": "pushes-and-pulls"
@@ -2840,6 +2857,23 @@
       "href": "sims/two-pulls/index.html"
     },
     {
+      "id": "physics.pushes-and-pulls.springs",
+      "type": "lesson",
+      "label": "Springs and the spring scale",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "pushes-and-pulls",
+      "summary": "Hang known weights on a spring, find the rule it follows, and use the spring to weigh things nobody has weighed for you.",
+      "href": "tracks/physics/02-pushes-and-pulls/05-springs"
+    },
+    {
+      "id": "sim.spring-scale",
+      "type": "sim",
+      "label": "spring-scale",
+      "href": "sims/spring-scale/index.html"
+    },
+    {
       "id": "unit.physics.energy",
       "type": "unit",
       "label": "energy"
@@ -2854,6 +2888,12 @@
       "unit": "energy",
       "summary": "Name the common kinds of energy and trace how energy passes from one form to another.",
       "href": "tracks/physics/03-energy/01-kinds-and-changes"
+    },
+    {
+      "id": "sim.energy-chain",
+      "type": "sim",
+      "label": "energy-chain",
+      "href": "sims/energy-chain/index.html"
     },
     {
       "id": "physics.energy.roller-coasters",
@@ -2888,6 +2928,23 @@
       "type": "sim",
       "label": "levers",
       "href": "sims/levers/index.html"
+    },
+    {
+      "id": "physics.energy.work-and-power",
+      "type": "lesson",
+      "label": "Work and power",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "energy",
+      "summary": "Measure energy handed over as force times distance, see what a ramp really saves, and find how fast the work gets done.",
+      "href": "tracks/physics/03-energy/04-work-and-power"
+    },
+    {
+      "id": "sim.work-meter",
+      "type": "sim",
+      "label": "work-meter",
+      "href": "sims/work-meter/index.html"
     },
     {
       "id": "unit.physics.waves-and-sound",
@@ -3059,6 +3116,45 @@
       "unit": "measuring",
       "summary": "Turn repeated readings into one number with a doubt on it, and use the doubt to decide whether two results agree.",
       "href": "tracks/physics/06-measuring/03-how-sure"
+    },
+    {
+      "id": "unit.physics.two-directions",
+      "type": "unit",
+      "label": "two-directions"
+    },
+    {
+      "id": "physics.two-directions.splitting-an-arrow",
+      "type": "lesson",
+      "label": "Splitting an arrow: across and up",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "two-directions",
+      "summary": "Break any arrow into an across part and an up part with cosine and sine, build it back with Pythagoras, and add arrows part by part.",
+      "href": "tracks/physics/07-two-directions/01-splitting-an-arrow"
+    },
+    {
+      "id": "sim.arrow-parts",
+      "type": "sim",
+      "label": "arrow-parts",
+      "href": "sims/arrow-parts/index.html"
+    },
+    {
+      "id": "physics.two-directions.going-in-circles",
+      "type": "lesson",
+      "label": "Going in circles",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "physics",
+      "unit": "two-directions",
+      "summary": "Cut the string on a whirling ball, see where it goes, and work out the inward pull that any circle needs.",
+      "href": "tracks/physics/07-two-directions/02-going-in-circles"
+    },
+    {
+      "id": "sim.whirl",
+      "type": "sim",
+      "label": "whirl",
+      "href": "sims/whirl/index.html"
     },
     {
       "id": "unit.physics.momentum",
@@ -6714,6 +6810,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "physics.two-directions.splitting-an-arrow",
+      "target": "physics.motion.projectile-motion",
+      "type": "prerequisite"
+    },
+    {
       "source": "physics.motion.projectile-motion",
       "target": "sim.projectile-motion",
       "type": "uses-sim"
@@ -6731,6 +6832,31 @@
     {
       "source": "physics.motion.relative-velocity",
       "target": "sim.river-crossing",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.motion.frame-by-frame",
+      "target": "unit.physics.motion",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.motion.speeding-up",
+      "target": "physics.motion.frame-by-frame",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.measuring.how-sure",
+      "target": "physics.motion.frame-by-frame",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.motion.frame-by-frame",
+      "target": "sim.frame-by-frame",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.motion.frame-by-frame",
+      "target": "sim.sheet",
       "type": "uses-sim"
     },
     {
@@ -6809,6 +6935,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "physics.pushes-and-pulls.springs",
+      "target": "unit.physics.pushes-and-pulls",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-and-balance",
+      "target": "physics.pushes-and-pulls.springs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.springs",
+      "target": "sim.spring-scale",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.physics.energy",
       "target": "track.physics",
       "type": "part-of"
@@ -6817,6 +6958,11 @@
       "source": "physics.energy.kinds-and-changes",
       "target": "unit.physics.energy",
       "type": "part-of"
+    },
+    {
+      "source": "physics.energy.kinds-and-changes",
+      "target": "sim.energy-chain",
+      "type": "uses-sim"
     },
     {
       "source": "physics.energy.roller-coasters",
@@ -6851,6 +6997,36 @@
     {
       "source": "physics.energy.levers",
       "target": "sim.levers",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.energy.work-and-power",
+      "target": "unit.physics.energy",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.energy.kinds-and-changes",
+      "target": "physics.energy.work-and-power",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "physics.energy.work-and-power",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.springs",
+      "target": "physics.energy.work-and-power",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.work-and-power",
+      "target": "sim.work-meter",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.energy.work-and-power",
+      "target": "sim.spring-scale",
       "type": "uses-sim"
     },
     {
@@ -7041,6 +7217,56 @@
     {
       "source": "physics.measuring.how-sure",
       "target": "sim.sheet",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.physics.two-directions",
+      "target": "track.physics",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.two-directions.splitting-an-arrow",
+      "target": "unit.physics.two-directions",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-and-balance",
+      "target": "physics.two-directions.splitting-an-arrow",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.motion.how-fast",
+      "target": "physics.two-directions.splitting-an-arrow",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.two-directions.splitting-an-arrow",
+      "target": "sim.arrow-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.two-directions.going-in-circles",
+      "target": "unit.physics.two-directions",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.two-directions.splitting-an-arrow",
+      "target": "physics.two-directions.going-in-circles",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "physics.two-directions.going-in-circles",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.two-directions.going-in-circles",
+      "target": "sim.whirl",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.two-directions.going-in-circles",
+      "target": "sim.orbit-sandbox",
       "type": "uses-sim"
     },
     {

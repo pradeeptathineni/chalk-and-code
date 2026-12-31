@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:df31b67f3c1c3dc50a6eea4bcafe329dcd20ecbc29af22f7fd5499b44631ba90",
+  "version": "sha256:94cc92fc3be203231acfb0d5bd59a87229a5eddd39739ddadfb93896db26cf7d",
   "units": [
     {
       "id": "math.number-sense",
@@ -389,7 +389,8 @@
       "lessons": [
         "physics.motion.where-is-it",
         "physics.motion.how-fast",
-        "physics.motion.speeding-up"
+        "physics.motion.speeding-up",
+        "physics.motion.frame-by-frame"
       ]
     },
     {
@@ -397,6 +398,7 @@
       "title": "Pushes and pulls (Physics)",
       "lessons": [
         "physics.pushes-and-pulls.forces-and-balance",
+        "physics.pushes-and-pulls.springs",
         "physics.pushes-and-pulls.friction",
         "physics.pushes-and-pulls.force-mass-acceleration",
         "physics.pushes-and-pulls.forces-in-pairs"
@@ -406,8 +408,10 @@
       "id": "physics.two-directions",
       "title": "Two directions at once (Physics)",
       "lessons": [
+        "physics.two-directions.splitting-an-arrow",
         "physics.motion.projectile-motion",
-        "physics.motion.relative-velocity"
+        "physics.motion.relative-velocity",
+        "physics.two-directions.going-in-circles"
       ]
     },
     {
@@ -423,6 +427,7 @@
       "title": "Energy (Physics)",
       "lessons": [
         "physics.energy.kinds-and-changes",
+        "physics.energy.work-and-power",
         "physics.energy.roller-coasters",
         "physics.energy.levers"
       ]
