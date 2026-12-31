@@ -64,7 +64,7 @@ Open the sim: [Two pulls](../../../sims/two-pulls/index.html)
 Nothing joins these two bodies, and each still pulls on the other. Watch the arrows, not the numbers.
 
 1. Slide **Centers apart** from 384 out to 768. You made the distance 2 times bigger. Did the arrows shrink to about half, or to much less? Do the pulls ever drop to nothing?
-2. Now bring the two in, a step at a time, to 96. What happens to the arrows as the bodies get close?
+2. Put them back at 384, then bring them in one step, to 288. What happens to the arrows as the bodies get closer?
 3. Raise the **Mass of B**. Do the pulls grow? Does gravity ever push the two apart, at any setting?
 
 ## Worked example
