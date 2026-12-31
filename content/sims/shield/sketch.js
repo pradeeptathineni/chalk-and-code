@@ -113,11 +113,12 @@ new p5((p) => {
     p.strokeWeight(1.8);
     p.beginShape();
     let last = null;
+    let landed = false;
     for (let k = 0; k < 3000; k++) {
       const at = px(x, y);
       p.vertex(at.x, at.y);
       if (at.x < -20 || at.x > W + 20 || at.y < -20 || at.y > H + 20) break;
-      if (k > 4 && now.shell && Math.hypot(x, y) < S.R * 1.004) break; // it ends on the metal
+      if (k > 4 && now.shell && Math.hypot(x, y) < S.R * 1.004) { landed = true; break; } // it ends on the metal
       if (k > 4 && Math.hypot(x + now.d, y) < 4 / scale) break; // it ends on the charge
       const push = S.field(now, x, y);
       const size = S.size(push);
@@ -139,15 +140,17 @@ new p5((p) => {
       p.triangle(7, 0, -5, -5, -5, 5);
       p.pop();
     }
+    return landed;
   }
 
   function lines(now) {
     if (now.q === 0) return;
     const back = now.q < 0; // lines leave positive charge and arrive at negative, so trace backward from a negative one
-    const count = 16;
+    const count = 4 * Math.abs(set.nano); // four lines for each nanocoulomb, so the count is in step with the charge
+    let onBall = 0;
     for (let k = 0; k < count; k++) {
       const angle = ((k + 0.5) / count) * 2 * Math.PI;
-      line(now, -now.d + (Math.cos(angle) * 6) / scale, (Math.sin(angle) * 6) / scale, back);
+      if (line(now, -now.d + (Math.cos(angle) * 6) / scale, (Math.sin(angle) * 6) / scale, back)) onBall++;
     }
     if (!now.shell) return;
     // Lines that begin on the ball's far side, where its own charge has the same sign as the charge outside:
@@ -159,7 +162,7 @@ new p5((p) => {
       const here = S.surface(now, angle) * Math.sign(now.q);
       if (here > 0) { sum += here; marks.push([angle, sum]); }
     }
-    const far = 7;
+    const far = onBall; // the ball has no charge of its own, so as many lines leave it as end on it
     for (let n = 0; n < far; n++) {
       const want = ((n + 0.5) / far) * sum;
       const [angle] = marks.find(([, upTo]) => upTo >= want);

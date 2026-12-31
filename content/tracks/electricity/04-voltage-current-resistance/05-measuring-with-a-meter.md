@@ -38,17 +38,21 @@ It feels right because a good meter usually does give the right number. But a me
 
 ### One meter, three jobs
 
-A **multimeter** has a dial and two leads, red and black. The black lead stays in the socket marked COM.
+A **multimeter** has a dial and two leads, red and black. The black lead stays in the socket marked COM. The red lead has a socket for volts and ohms, and on many meters a separate socket for amps. **The socket matters as much as the dial:** a red lead left in the amps socket makes the meter a plain wire, whatever the dial says.
+
+Many meters have two V settings. Use the one for batteries: DC, marked with a V and a straight line. The V with a wavy line is for the kind of electricity in wall sockets.
+
+Resistances come in big numbers, so they get short names: 1 kΩ is a thousand ohms and 1 MΩ is a million ohms.
 
 | To measure | Dial | Leads go | The meter is |
 |---|---|---|---|
-| Voltage | V | **across** the part, one lead on each end | a very large resistance |
-| Current | A | **in the loop**: break the loop and put the meter in the gap | a very small resistance |
-| Resistance | Ω | across the part, **with the power off** | a tiny battery of its own, and a meter |
+| Voltage | V, red lead in the V socket | **across** the part, one lead on each end | a very large resistance |
+| Current | A, red lead in the A socket | **in the loop**: break the loop and put the meter in the gap | a very small resistance |
+| Resistance | Ω, red lead in the V socket | across the part, **with the power off** | a tiny battery of its own, and a meter |
 
 ### Volts: across
 
-Voltage is a difference between two spots, so the meter needs a lead on each. It sits beside the part, as a second path. For that path to steal almost no current, the meter's resistance has to be huge. A digital meter's is about 10 million ohms.
+Voltage is a difference between two spots, so the meter needs a lead on each: red on the end nearer the battery's positive end, black on the other. If the screen shows a minus sign, the leads are the other way round, and nothing is harmed. The meter sits beside the part, as a second path. For that path to steal almost no current, the meter's resistance has to be huge. A digital meter's is about 10 million ohms.
 
 Across a 10 thousand ohm resistor, that is a thousand times bigger, and the reading is good to one part in a thousand. Across a 10 million ohm resistor, the meter is as easy a path as the resistor itself. Half the current goes through the meter, and the reading comes out far too low.
 
@@ -58,9 +62,9 @@ Across a 10 thousand ohm resistor, that is a thousand times bigger, and the read
 
 Current is a flow through a spot, so the flow has to pass through the meter. You open the loop and close it again with the meter. To be no obstacle, the meter's resistance has to be tiny: about an ohm or less.
 
-That is what makes the amps setting dangerous. A meter set to amps is nearly a plain wire. Put it across a battery, the way you would to measure volts, and you have joined the battery's two ends with a wire. A huge current flows, and the fuse inside the meter blows. That is the fuse doing its job.
+That is what makes the amps setting dangerous. A meter set to amps is nearly a plain wire. Put it across a battery, the way you would to measure volts, and you have joined the battery's two ends with a wire. A huge current flows. In a good meter the fuse inside blows, which is the fuse doing its job. Some cheap meters have no fuse on the amps socket, and then the leads get hot enough to burn.
 
-**Rule of thumb:** before the leads touch anything, look at the dial. If it says A, the meter goes in the loop and nowhere else.
+**Rule of thumb:** before the leads touch anything, check the dial and the red lead's socket. If either says A, the meter goes in the loop and nowhere else. When you finish measuring current, move the red lead back to the V socket.
 
 ### Ohms: power off
 
@@ -80,7 +84,7 @@ Try this:
 3. Tick the old needle meter and go back through the resistor sizes. At which size does it start to mislead?
 4. Set the meter to Amps, in the loop. Compare the reading with what was there. Then try 100 Ω.
 5. Leave it on Amps and put the leads across the battery. What happens, and why?
-6. Set it to Volts and put it in the loop. What happened to the current in the loop?
+6. Set it to Volts, choose 100 Ω, and put it in the loop. What happened to the current in the loop?
 
 **In your notebook:** draw the loop three times, with the meter connected for volts, for amps, and the wrong way for each. Under each, write what the meter would do.
 
@@ -163,7 +167,7 @@ The meter measures resistance with a small current of its own. With the circuit'
 
 Electricians, car mechanics, and anyone who repairs things reach for a multimeter first. The same idea runs through all measuring: a tire gauge lets out a little air, a thermometer warms or cools what it touches, and a good instrument is one that takes so little that it doesn't matter.
 
-**Stay safe:** use a multimeter only on batteries and low-voltage circuits. Never put the leads into a wall socket or anything plugged into one. Check the dial before the leads touch anything, and never connect a meter set to amps across a battery or a power supply.
+**Stay safe:** use a multimeter only on batteries and low-voltage circuits. Never put the leads into a wall socket or anything plugged into one. Check the dial and the red lead's socket before the leads touch anything. Never connect a meter across a battery or a power supply while the dial is on amps or the red lead is in the amps socket.
 
 **One thing to do today:** if there is a multimeter at home, set it to volts and measure a fresh AA cell and an old one. A fresh one reads a little over 1.5 V. Then find the amps socket for the red lead, look at it, and leave it empty.
 
