@@ -8,7 +8,7 @@ const rate = 10; // seconds of heating shown in each real second
 let heat, time, trail, readouts, startButton;
 const kj = (joules) => `${(joules / 1000).toFixed(1)} kJ`;
 const clock = (seconds) => `${Math.floor(seconds / 60)} min ${String(Math.floor(seconds % 60)).padStart(2, "0")} s`;
-const names = { ice: "ice", melting: "ice and water together", water: "water", boiling: "water and steam together", steam: "steam" };
+const names = { ice: "ice", melting: "ice and water", water: "water", boiling: "water and steam", steam: "steam" };
 const sayings = {
   ice: "The ice is warming. Every joule makes its molecules jiggle harder in their places, so the thermometer climbs.",
   melting: "The thermometer has stopped at 0 °C, though the heater is still on. Every joule now goes into pulling molecules out of the ice's pattern, and none into making them faster.",
@@ -25,7 +25,7 @@ function fresh() {
 function tell() {
   const now = M.state(heat, set.grams);
   readouts.set("temp", `${now.temp.toFixed(1)} °C`);
-  readouts.set("state", now.stage === "melting" ? `${names.melting}: ${Math.round(now.liquid * 100)}% melted` : now.stage === "boiling" ? `${names.boiling}: ${Math.round(now.gas * 100)}% boiled away` : names[now.stage]);
+  readouts.set("state", now.stage === "melting" ? `${names.melting}, ${Math.round(now.liquid * 100)}% melted` : now.stage === "boiling" ? `${names.boiling}, ${Math.round(now.gas * 100)}% boiled` : names[now.stage]);
   readouts.set("heat", kj(heat));
   readouts.set("time", clock(time));
   const stuck = heat <= M.least * set.grams + 1 || heat >= M.most * set.grams - 1;

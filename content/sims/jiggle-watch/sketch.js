@@ -39,7 +39,7 @@ new p5((p) => {
     p.textFont(getComputedStyle(document.body).fontFamily.split(",").map((name) => name.trim()).find((name) => !/[\s"]/.test(name)) || "sans-serif");
     canvas.elt.setAttribute("role", "img");
     canvas.elt.setAttribute("aria-label", "A microscope's view of one speck of smoke jiggling in still air, with the crooked path it has taken. How far it has wandered is in the readings below.");
-    readouts = SimKit.readouts($("readouts"), { time: "Time", hits: "Knocks so far", now: "This go: from its start", mean: "Average wander in 5 s" });
+    readouts = SimKit.readouts($("readouts"), { time: "Time", hits: "Knocks so far", now: "This go", mean: "Average wander in 5 s" });
     const controls = $("controls");
     SimKit.slider(controls, { label: "Temperature of the air", min: -150, max: 450, step: 10, value: set.celsius, unit: "°C", digits: 0, onChange: (v) => { set.celsius = v; fresh(); } });
     SimKit.slider(controls, { label: "Width of the speck", min: 1.2, max: 4.8, step: 0.2, value: (2 * set.radius) / 10, unit: "µm", onChange: (v) => { set.radius = (v * 10) / 2; fresh(); } });

@@ -32,7 +32,7 @@ By 1910 almost all of them had changed their minds. Nobody had seen an atom in t
 
 It feels right because seeing is how we settle most things.
 
-Light is a wave, and it can't show anything much smaller than its own wavelength. An atom is thousands of times smaller than that, so no microscope that works by light will ever show one. (The unit on [lenses](../11-lenses/index.md) comes back to this.) Atoms were settled by an argument: from something you can see, a speck that won't keep still, to something you can't. Pictures of single atoms came about seventy years later, from a different kind of instrument.
+Light is a wave, and it can't show the shape of anything much smaller than its own wavelength. An atom is thousands of times smaller than that, so no microscope that works by light can show what one looks like or pick it out from its neighbors. (The unit on [lenses](../11-lenses/index.md) comes back to this.) Atoms were settled by an argument: from something you can see, a speck that won't keep still, to something you can't. Pictures of single atoms came decades later, from quite different kinds of instrument.
 
 ## The idea
 
@@ -67,7 +67,7 @@ Jean Perrin did the experiment in 1908. He marked where a speck was every 30 sec
 
 When unrelated roads all lead to the same number, the thing being counted is there. Within a few years the doubters had agreed.
 
-**And seeing?** In 1981 an instrument was built that moves a needle, with a tip a single atom wide, across a surface and feels each bump. Its pictures show atoms in neat rows. It confirmed what the jiggling speck had already settled.
+**And seeing?** In 1955 an instrument built around a needle sharpened to a few atoms across showed the atoms at its tip as separate bright dots. Since 1981 another kind has moved a needle, with a tip a single atom wide, across a surface and felt each bump. Its pictures show atoms in neat rows. They confirmed what the jiggling speck had already settled.
 
 ## Play with it
 
@@ -75,12 +75,12 @@ When unrelated roads all lead to the same number, the thing being counted is the
 
 Open the sim: [The jiggle watch](../../../sims/jiggle-watch/index.html)
 
-The watch shows one speck of smoke in air. Every 5 seconds it notes how far the speck got, then starts a new go from where the speck is. **Average wander in 5 s** is the average of all the goes so far.
+The watch shows one speck of smoke in air. Every 5 seconds it notes how far the speck got, then starts a new go from where the speck is. The reading "Average wander in 5 s" is the average of all the goes so far.
 
 Try this:
 1. Watch the speck for a few goes with nothing else showing. Is there any pattern to where it heads next?
-2. Predict first: if molecules are doing this, what should a hotter box do? Tick **Run 4 times faster**, let at least 10 goes pass, and write down the average. Slide **Temperature of the air** to 450 °C, let 10 goes pass, and write the average down again.
-3. Predict, then test the same way: slide **Width of the speck** to 1.2 µm, then to 4.8 µm. Which wanders farther?
+2. Predict first: if molecules are doing this, what should a hotter box do? Tick **Run 4 times faster**. Slide **Temperature of the air** down to −150 °C, let at least 20 goes pass, and write down the average. Slide it up to 450 °C, let 20 goes pass, and write the average down again.
+3. Predict, then test the same way: slide **Width of the speck** to 1.2 µm, then to 4.8 µm, with 20 goes each. Which wanders farther?
 4. Look at the separate goes as they pass. Do they agree with each other? What would you conclude from a single go?
 5. Only now tick **Show the molecules**. Is any molecule aimed at the speck? Pause and look at how many are near one side and how many near the other.
 6. Press **Start again** and watch the path being traced. Does it ever repeat?
