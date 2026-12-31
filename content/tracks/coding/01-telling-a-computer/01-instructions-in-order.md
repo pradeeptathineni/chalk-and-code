@@ -7,7 +7,7 @@ tags: ["coding", "algorithms", "debugging"]
 track: "coding"
 unit: "telling-a-computer"
 prerequisites: []
-sims: []
+sims: ["card-robot"]
 sources: []
 audience: ["grades K–3"]
 defaultView: "learn"
@@ -80,13 +80,16 @@ A list of steps, in order, that solves a problem is called an **algorithm**.
 
 ## Play with it
 
-Use a counter with a drawn arrow, or draw an arrow on scrap paper. Make one card for each command in the table.
+[![Card robot simulation, instructions in order](../../../sims/card-robot/preview.png)](../../../sims/card-robot/index.html?mode=order)
 
-1. Put the counter at (1, 1) facing north. Follow FORWARD, RIGHT, FORWARD.
-2. Reset to the same start. Follow RIGHT, FORWARD, FORWARD.
-3. Compare the final squares. Say which card first changes the direction.
+Open the sim: [Card robot](../../../sims/card-robot/index.html?mode=order)
 
-If you have no counter, draw the arrow in each square and cross out the old arrow after each card.
+Try this:
+1. Tap the square where you think FORWARD, RIGHT, FORWARD ends. Press **Step** three times and read the trace table under the board.
+2. Select the RIGHT card and press **Move earlier**, so the cards read RIGHT, FORWARD, FORWARD. Tap your new guess, then step again.
+3. Compare the two final squares. Say which card first changes the direction.
+
+No screen? Use a counter with a drawn arrow on a paper grid, and make one card for each command in the table. Follow the same three steps, and cross out the old arrow after each card.
 
 ## Worked example
 
@@ -141,7 +144,7 @@ Use RIGHT. A clockwise quarter turn takes south to west. The robot stays at (2, 
 
 <details><summary>Answer</summary>
 
-1. No. It turns in place to face right.
+1. No. It stays in the same square and makes one quarter turn clockwise, to the robot's own right.
 2. The robot follows one card at a time. A turn changes the direction of later moves.
 
 3. At (2, 2) facing east. The first move goes north and the last goes east.

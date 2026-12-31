@@ -7,7 +7,7 @@ tags: [coding, loops, algorithms]
 track: coding
 unit: loops-and-patterns
 prerequisites: [coding.telling-a-computer.instructions-in-order]
-sims: []
+sims: [card-robot]
 sources:
   - { title: "Blockly, loop blocks", url: "https://github.com/RaspberryPiFoundation/blockly/blob/master/blocks/loops.ts", license: "Apache-2.0", use: reference }
   - { title: "Scratch, repeat block", url: "https://scratch.mit.edu/help/studio/tips/blocks/repeat/", license: "free to use; see its terms", use: reference }
@@ -46,11 +46,20 @@ With zero passes, skip the group. The instruction after it still runs. Count the
 
 ## Play with it
 
-Write CLAP and TAP on two cards. Put them inside a rectangle drawn on paper. Write 3 at its top. Ask a partner to move a finger over the cards three times, then point to a DONE card outside the rectangle.
+[![Card robot simulation, a repeat with two cards inside](../../../sims/card-robot/preview.png)](../../../sims/card-robot/index.html?mode=repeat)
 
-Working alone? Make a tally mark each time you finish the pair. Stop at three tallies.
+Open the sim: [Card robot](../../../sims/card-robot/index.html?mode=repeat)
 
-In a Blockly workspace with a repeat block, put two available action blocks inside the repeat and set the count to 3. If your workspace has no sound actions, draw a mark on paper for each pass. In Scratch, use the repeat block in Control with two say blocks inside. Watch which word appears last on each pass. A short wait between say blocks can make the words easier to see.
+The sim's robot does a repeat too: FORWARD and RIGHT are inside it, and the count is 3.
+
+Try this:
+1. Before you step, say how many moves and how many turns three passes make. Step through and check the Moves and Turns counts.
+2. Set **Add a card to** to "after the repeat" and add FORWARD. Predict how many times that card runs, then run it.
+3. Set the count to 0. What runs? Then set it to 4. Where does the robot finish, and which way does it face?
+
+Away from the screen: write CLAP and TAP on two cards and put them inside a rectangle drawn on paper. Write 3 at its top. A partner moves a finger over the cards three times, then points to a DONE card outside the rectangle. Working alone, make a tally mark each time you finish the pair and stop at three tallies.
+
+In Scratch, the repeat block is under Control. Put two say blocks inside it and watch which word appears last on each pass.
 
 ## Worked example
 

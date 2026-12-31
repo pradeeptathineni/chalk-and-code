@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Card robot</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <link rel="stylesheet" href="robot.css" />
+  </head>
+  <body>
+    <main class="sim">
+      <h1 id="title">Card robot</h1>
+      <p class="hint" id="task"></p>
+      <div class="split">
+        <div class="stage" id="stage" data-stage></div>
+        <div class="side">
+          <div id="parts"></div>
+          <div class="controls" id="settings" hidden></div>
+          <div class="add" id="add">
+            <label class="where" id="where-row" hidden><span>Add a card to</span>
+              <select id="where">
+                <option value="before">before the repeat</option>
+                <option value="inside" selected>inside the repeat</option>
+                <option value="after">after the repeat</option>
+              </select>
+            </label>
+            <div class="buttons" id="palette"></div>
+            <div class="buttons" id="edit"></div>
+          </div>
+          <div class="buttons" id="buttons"></div>
+          <div class="readouts" id="readouts"></div>
+          <p class="say" id="say" role="status"></p>
+        </div>
+      </div>
+      <table class="trace" id="trace" aria-label="Trace: where the robot is after each card"></table>
+    </main>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="robot.js"></script>
+  </body>
+</html>

@@ -7,7 +7,7 @@ tags: ["coding", "algorithms", "debugging"]
 track: "coding"
 unit: "telling-a-computer"
 prerequisites: ["coding.telling-a-computer.acting-and-debugging"]
-sims: []
+sims: ["card-robot"]
 sources:
   - { title: "Blockly", url: "https://developers.google.com/blockly", license: "Apache-2.0", use: reference }
 audience: ["grades K–3"]
@@ -70,7 +70,11 @@ Number columns 0 to 3 from left to right and rows 0 to 3 from bottom to top. The
 
 ## Play with it
 
-Draw the board below. S is the start, X is blocked, and G is the goal.
+[![Card robot simulation, a route around a blocked square](../../../sims/card-robot/preview.png)](../../../sims/card-robot/index.html?mode=route)
+
+Open the sim: [Card robot](../../../sims/card-robot/index.html?mode=route)
+
+The board below is the one in the sim. S is the start, X is blocked, and G is the goal.
 
 ```text
 row 3   .  .  .  .
@@ -80,11 +84,12 @@ row 0   .  .  .  .
         0  1  2  3  column
 ```
 
-1. Point the start arrow north. Lay out FORWARD, RIGHT, FORWARD, FORWARD.
-2. Follow one card at a time. Mark every square you enter and the direction you face.
-3. Move RIGHT to the front of the sequence. Reset and test. Stop if a move enters X.
+Try this:
+1. The cards read FORWARD, RIGHT, FORWARD, FORWARD. Tap the square where you think they end, then step and name every square the robot enters.
+2. Select RIGHT and press **Move earlier** until it is the first card. Press **Run**. At which card does the run stop, and why?
+3. Press **New board**. Plan a route on paper first, then lay out the cards and test it. If the board says a shorter route exists, find it.
 
-Use a counter and cards with a partner, or draw the trace on paper. If your [Blockly](https://developers.google.com/blockly) workspace has movement and turn blocks, arrange the matching blocks and compare their order with your cards.
+No screen? Draw the board, use a counter and cards with a partner, and stop the moment a move would enter X.
 
 ## Worked example
 
