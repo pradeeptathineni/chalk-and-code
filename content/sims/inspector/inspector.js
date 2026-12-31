@@ -45,8 +45,9 @@
     }
   }
   function detail() {
-    $("detail").hidden = !picked;
-    if (!picked) return;
+    // Before anything is inspected the panel still shows where the editing will happen
+    $("text").disabled = !picked; $("text").placeholder = picked ? "" : "Tap a piece of the page first";
+    if (!picked) { $("picked").textContent = "Nothing inspected yet"; $("text").value = ""; $("text-row").hidden = false; $("attr-row").hidden = true; $("rules").replaceChildren(); $("norules").hidden = true; return; }
     $("picked").textContent = `<${picked.tag}>${picked.id ? `, id "${picked.id}"` : ""}`;
     $("text-row").hidden = Boolean(picked.children);
     if (document.activeElement !== $("text")) $("text").value = picked.text ?? "";
