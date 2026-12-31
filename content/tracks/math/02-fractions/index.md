@@ -15,8 +15,10 @@ Fractions make sense when you can see the pieces. Cut a whole into equal parts, 
 | 3 | [Fractions greater than 1: mixed numbers](./06-fractions-greater-than-one.md) | 2 | past one whole |
 | 4 | [Adding fractions](./03-adding-fractions.md) | 2 | fraction bars and pizzas |
 | 5 | [Adding and subtracting mixed numbers](./07-adding-mixed-numbers.md) | 2 | past one whole |
-| 6 | [Multiplying fractions](./04-multiplying-fractions.md) | 2 | fraction bars and pizzas |
-| 7 | [Dividing fractions](./05-dividing-fractions.md) | 2 | strips that fit |
+| 6 | [A fraction of an amount: share, then count](./08-a-fraction-of-an-amount.md) | 2 | share bar |
+| 7 | [Finding the whole: from some parts to all of them](./09-finding-the-whole.md) | 2 | share bar |
+| 8 | [Multiplying fractions](./04-multiplying-fractions.md) | 2 | fraction bars and pizzas |
+| 9 | [Dividing fractions](./05-dividing-fractions.md) | 2 | strips that fit |
 
 **Before you start:** know your times tables reasonably well. Bring paper strips, colored pencils, squared paper, and a ruler marked in inches.
 

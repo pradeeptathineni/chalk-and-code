@@ -10,7 +10,7 @@ I have tutored math from early grade school through middle school. The aim is al
 |---|---|---|---|---|---|
 | 1 | [Number sense](./01-number-sense/index.md) | place value, mental math, estimating, multiplication as area, the abacus | base-ten blocks, an abacus | K–5 | Ready |
 | 2 | [Division and factors](./10-division-and-factors/index.md) | what division means, remainders, long division, primes, order of operations | sharing and grouping, a prime sieve, two calculators | 3–6 | Ready |
-| 3 | [Fractions](./02-fractions/index.md) | what a fraction is, equivalent fractions, fractions greater than 1 and mixed numbers, adding, multiplying, and dividing them | fraction bars and pizzas, a number line past 1 | 3–6 | Ready |
+| 3 | [Fractions](./02-fractions/index.md) | what a fraction is, equivalent fractions, fractions greater than 1 and mixed numbers, adding, a fraction of an amount, finding the whole, multiplying, and dividing them | fraction bars and pizzas, a number line past 1 | 3–6 | Ready |
 | 4 | [Decimals and percents](./03-decimals-and-percents/index.md) | tenths, hundredths, and thousandths, adding and subtracting decimals, percent, discounts and tips, multiplying and dividing decimals, fractions as decimals | hundred grid, decimals in columns | 4–7 | Ready |
 | 5 | [Negative numbers](./04-negative-numbers/index.md) | the number line, adding, subtracting, multiplying, and dividing negatives | walk the number line | 6–7 | Ready |
 | 6 | [Ratios and rates](./05-ratios-and-rates/index.md) | ratio tables, unit rates, speed as a rate, scaling recipes and maps, proportional relationships | double number line, a tap and a bucket | 6–7 | Ready |

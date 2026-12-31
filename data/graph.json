@@ -3254,6 +3254,34 @@
       "href": "tracks/math/02-fractions/07-adding-mixed-numbers"
     },
     {
+      "id": "math.fractions.fraction-of-an-amount",
+      "type": "lesson",
+      "label": "A fraction of an amount: share, then count",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "fractions",
+      "summary": "Find a fraction of a number by sharing it into equal parts and counting the parts you need, with a bar to show it.",
+      "href": "tracks/math/02-fractions/08-a-fraction-of-an-amount"
+    },
+    {
+      "id": "sim.share-bar",
+      "type": "sim",
+      "label": "share-bar",
+      "href": "sims/share-bar/index.html"
+    },
+    {
+      "id": "math.fractions.finding-the-whole",
+      "type": "lesson",
+      "label": "Finding the whole: from some parts to all of them",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "fractions",
+      "summary": "When a fraction of an amount is known, find one part first and then the whole amount, with a bar to show it.",
+      "href": "tracks/math/02-fractions/09-finding-the-whole"
+    },
+    {
       "id": "unit.math.decimals-and-percents",
       "type": "unit",
       "label": "decimals-and-percents"
@@ -9633,6 +9661,41 @@
     {
       "source": "math.fractions.adding-mixed-numbers",
       "target": "sim.fraction-line",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.fractions.fraction-of-an-amount",
+      "target": "unit.math.fractions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.fractions.equivalent-fractions",
+      "target": "math.fractions.fraction-of-an-amount",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.fractions-greater-than-one",
+      "target": "math.fractions.fraction-of-an-amount",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.fraction-of-an-amount",
+      "target": "sim.share-bar",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.fractions.finding-the-whole",
+      "target": "unit.math.fractions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.fractions.fraction-of-an-amount",
+      "target": "math.fractions.finding-the-whole",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.finding-the-whole",
+      "target": "sim.share-bar",
       "type": "uses-sim"
     },
     {

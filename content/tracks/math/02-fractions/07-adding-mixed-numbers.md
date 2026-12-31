@@ -180,6 +180,7 @@ Sam took the first number's part away from the second's. Open a whole instead: $
 
 ## Where this goes next
 
+- [A fraction of an amount](./08-a-fraction-of-an-amount.md) shares a number into equal parts and takes some of them.
 - [Multiplying fractions](./04-multiplying-fractions.md) takes a part of a part. When a mixed number turns up there, you'll change it to one fraction first.
 
 ## Sources and credits
