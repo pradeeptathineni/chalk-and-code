@@ -26,7 +26,7 @@ You save a friend's phone number under their name. Later you ring them. Do you t
 
 The name. You already know this one. The phone still dials digits. It looks them up for you, and it never mistypes one.
 
-In the last two lessons you were the one looking things up: LOAD is 0001, ADD is 0010, address 14 is 1110. Could the machine's own kind do that job?
+In the last two lessons you were the one looking things up: LOAD is 0001, ADD is 0010, address 12 is 1100. Could the machine's own kind do that job?
 
 ## The common wrong idea
 
@@ -34,27 +34,27 @@ In the last two lessons you were the one looking things up: LOAD is 0001, ADD is
 
 It feels right because words look like a language and bytes look like noise.
 
-For this kind of writing it is the same program. Each line of words stands for exactly one byte, and the byte is all the machine ever sees. The words are for you. A tool swaps each word for its bits before the machine starts.
+For this kind of writing it is the same program. Each instruction or number you write stands for exactly one byte, and the byte is all the machine ever sees. The words are for you. A tool swaps each word for its bits before the machine starts.
 
 ## The idea
 
-**An assembler turns each line you write into the one byte it stands for.**
+**An assembler turns each instruction or number you write into the one byte it stands for.**
 
 Writing a program as instruction names and addresses is called **assembly language**. The tool that turns it into bytes is an **assembler**. It does by rule what you did by hand:
 
 1. Look up the instruction's four bits. LOAD is 0001.
-2. Write the address as four bits. 14 is 1110.
-3. Put them side by side: 0001 1110.
+2. Write the address as four bits. 12 is 1100.
+3. Put them side by side: 0001 1100.
 4. Put that byte in the next free row of memory.
 
 This lesson's assembler understands five things.
 
 | You write | It means |
 |---|---|
-| `LOAD 14` | an instruction, with its address or small number where it takes one |
-| `28` | a number alone is one byte of data |
-| `at 14` | carry on filling memory from address 14 |
-| `again:` | a name for the address of the line it stands on |
+| `LOAD 12` | an instruction, with its address or small number where it takes one |
+| `38` | a number alone is one byte of data |
+| `at 12` | carry on filling memory from address 12; this line makes no byte itself |
+| `again:` | a name for the address of the line it stands on; a name makes no byte either |
 | `; a note` | words for people; the assembler skips them |
 
 Names are the part that saves the most trouble. In your loop from the last lesson you wrote JUMP 1, because the loop began at address 1. Add one line at the top and the loop begins at address 2, and every jump has to be found and fixed. With a name you write `JUMP again`, and the assembler works out the address each time it runs. A name like that is called a **label**.
@@ -70,9 +70,9 @@ Open the sim: [Assembler](../../../sims/assembler/index.html)
 Type in the box. Memory is shown under it and changes as you type. Rows the program wrote are lit. Each byte is shown the two ways it can be read: as an instruction, and as a number.
 
 Try this:
-1. Read the adding program in the box, then find its seven bytes in memory. Which rows did `at 14` skip?
+1. Read the adding program in the box, then find its six bytes in memory. Which rows did `at 12` skip?
 2. Press **Run it**. What does the display show?
-3. Change `28` to `100` and run it again.
+3. Change `38` to `100` and run it again.
 4. Change `ADD` to `AD`. What does the assembler say, and which line does it name?
 5. Press **Example: count down with a loop**. Find `JUMP again` in memory. What address did the name become?
 6. Add a new first line, `LOADI 0`. Look at the JUMP row again. What happened to its address, and did you have to change anything?
@@ -178,13 +178,13 @@ A starts at 0. Each time round, 3 is added and the result is shown. The counting
 
 ## Check yourself
 
-1. How many bytes does one line of assembly language become?
+1. How many bytes does one instruction or one number become, and which lines make no byte?
 2. What is a label?
 3. Does the machine ever see the words?
 
 <details><summary>Answer</summary>
 
-1. One.
+1. One. A line that holds only `at`, a name, or a note makes none.
 2. A name for the address of a line.
 3. No. It only ever sees bytes.
 
@@ -197,6 +197,8 @@ One thing to do today: take the program you wrote in the last lesson and write i
 One sentence to keep: an assembler changes how a program is written, never what it is.
 
 Keep it: Keep this program, under the simulation, puts your words in your bright notebook, and they are back in the box the next time you open this lesson.
+
+You started this course with true and false. You have now built gates from switches, an adder from gates, memory from latches, a computer from all of them, and a program for that computer in its own language. Every computer you will ever use works on this plan, with more bits, more memory, and a faster clock.
 
 ## Sources and credits
 

@@ -1,10 +1,10 @@
 ---
 title: "Unit 12: The machine"
-summary: "Join the counter, registers, memory and ALU you built to one bus, and end with a computer that runs a program you wrote in binary."
+summary: "Build the control unit, join every part to one bus, wire every control line, and end with a computer you built that runs a program you wrote in binary."
 tags: [logic, circuits, computer-science]
 ---
 
-Every part is on the bench: a counter, registers, memory, an ALU, and a bus to join them. This unit turns them into a computer. You watch it fetch an instruction, learn to read a byte as an instruction, play the control unit by hand, put the whole machine together from your own parts, and finish by writing a program for it.
+Every part is on the bench: a counter, registers, memory, an ALU, and a bus to join them. This unit turns them into a computer. You watch it fetch an instruction, learn to read a byte as an instruction, play the control unit by hand, and then build the control unit for real by filling in its table. You put the whole machine together, part by part and wire by wire, write programs for it in binary, and finish with a tool that writes the bytes for you.
 
 **Who it's for:** grades 7 to 8 and up. Each lesson is one idea, but they stack, so take them in order.
 
@@ -14,10 +14,11 @@ Every part is on the bench: a counter, registers, memory, an ALU, and a bus to j
 | 2 | [Instructions are numbers](./02-instructions-are-numbers.md) | 3 | the machine |
 | 3 | [Steps and control signals](./03-steps-and-control-signals.md) | 3 | the machine |
 | 4 | [Jumps and flags](./04-jumps-and-flags.md) | 3 | the machine |
-| 5 | [Put the machine together](./05-put-the-machine-together.md) | 4 | the machine |
-| 6 | [Your first program in binary](./06-your-first-program-in-binary.md) | 4 | the machine |
-| 7 | [Write your own program](./07-write-your-own-program.md) | 4 | the machine |
-| 8 | [An assembler: words in, bytes out](./08-an-assembler.md) | 3 | assembler |
+| 5 | [Build the control unit](./05-build-the-control-unit.md) | 4 | the machine |
+| 6 | [Put the machine together](./06-put-the-machine-together.md) | 4 | the machine |
+| 7 | [Your first program in binary](./07-your-first-program-in-binary.md) | 4 | the machine |
+| 8 | [Write your own program](./08-write-your-own-program.md) | 4 | the machine |
+| 9 | [An assembler: words in, bytes out](./09-an-assembler.md) | 3 | assembler |
 
 **Before you start:** finish units 7 to 11. You need subtracting with an adder and what the carry and zero flags mean, the decoder and the ALU, the clock, the register and the counter, memory with its address, and the bus.
 

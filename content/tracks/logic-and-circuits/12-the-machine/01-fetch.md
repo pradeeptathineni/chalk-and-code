@@ -28,7 +28,7 @@ You are cooking from a recipe with ten steps. The phone rings in the middle of s
 
 Most people keep a finger on the page, or remember "I'm on step 3". You already know this one: to follow steps in order, you have to keep your place.
 
-A computer follows steps too. Its recipe is a list of bytes in memory. A byte is eight bits, such as 0001 1110. Where does it keep its finger?
+A computer follows steps too. Its recipe is a list of bytes in memory. A byte is eight bits, such as 0001 1100. Where does it keep its finger?
 
 ## The common wrong idea
 
@@ -71,14 +71,14 @@ Try this:
 
 ## Worked example
 
-Memory holds 0001 1110 at address 0 and 0010 1111 at address 1. Everything else starts at zero. Trace the first four ticks.
+Memory holds 0001 1100 at address 0 and 0010 1101 at address 1. Everything else starts at zero. Trace the first four ticks.
 
 | Tick | On the bus | Who sent it | Who took it | PC after | IR after |
 |---|---|---|---|---|---|
 | 1 | 0000 0000 | program counter | memory address register | 0 | 0000 0000 |
-| 2 | 0001 1110 | memory | instruction register | 1 | 0001 1110 |
-| 3 | 0000 0001 | program counter | memory address register | 1 | 0001 1110 |
-| 4 | 0010 1111 | memory | instruction register | 2 | 0010 1111 |
+| 2 | 0001 1100 | memory | instruction register | 1 | 0001 1100 |
+| 3 | 0000 0001 | program counter | memory address register | 1 | 0001 1100 |
+| 4 | 0010 1101 | memory | instruction register | 2 | 0010 1101 |
 
 Tick 1 sends address 0, so memory looks at row 0. Tick 2 brings back that row's byte, and the counter moves to 1. Ticks 3 and 4 do the same for address 1. Notice the instruction register keeps its old byte during tick 3. A register holds its value until it is told to take a new one.
 

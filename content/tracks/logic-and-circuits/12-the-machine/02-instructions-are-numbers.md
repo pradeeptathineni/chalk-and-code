@@ -34,9 +34,9 @@ The byte in the instruction register is a single number too. Where does the mach
 
 "A computer keeps instructions in one place and numbers in another, and it can tell them apart by looking."
 
-It feels right because on paper they look different. LOAD 14 is a command and 30 is a number.
+It feels right because on paper they look different. LOAD 12 is a command and 28 is a number.
 
-In memory they are the same thing. The byte 0001 1110 is LOAD 14, and it is also 30. Nothing about the byte says which. What settles it is how the byte gets used: if the program counter pointed at it and it was fetched into the instruction register, the machine treats it as an instruction.
+In memory they are the same thing. The byte 0001 1100 is LOAD 12, and it is also 28. Nothing about the byte says which. What settles it is how the byte gets used: if the program counter pointed at it and it was fetched into the instruction register, the machine treats it as an instruction.
 
 ## The idea
 
@@ -82,10 +82,10 @@ Open the sim: [The machine](../../../sims/the-machine/index.html?mode=decode)
 This view shows memory and a reader. Choose a row with **Previous address** and **Next address**, and press any of the eight bit buttons to flip that bit. The reader under memory cuts the chosen byte in two and decodes it. **The instruction codes** at the bottom opens the table.
 
 Try this:
-1. Address 0 holds 0001 1110. Before you look at the reader, decode it yourself. Then check.
+1. Address 0 holds 0001 1100. Before you look at the reader, decode it yourself. Then check.
 2. Go to address 1 and decode it the same way.
-3. Go back to address 0 and flip bits until it reads ADD 14. Which bits did you have to change?
-4. Go to address 14. The program uses this byte as the number 28. What instruction would it be if the machine fetched it?
+3. Go back to address 0 and flip bits until it reads ADD 12. Which bits did you have to change?
+4. Go to address 12. The program uses this byte as the number 38. What instruction would it be if the machine fetched it?
 5. On any row, make the left four bits 1001. What does the reader say, and why?
 
 ## Worked example
@@ -179,7 +179,7 @@ Five more. Four bits make $2^4 = 16$ codes and eleven are used. For 32 addresses
 
 1. Which half of the byte is the opcode, and what does it say?
 2. What does the other half say?
-3. The byte 0001 1110 sits in memory. Is it LOAD 14 or the number 30?
+3. The byte 0001 1100 sits in memory. Is it LOAD 12 or the number 28?
 
 <details><summary>Answer</summary>
 

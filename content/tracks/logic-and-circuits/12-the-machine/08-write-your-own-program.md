@@ -226,7 +226,7 @@ Keep it: when your program passes, press Keep this program. It goes into your br
 
 One sentence to keep: plan it, turn it into bytes, test it, and fix the first thing that goes wrong.
 
-You started this course with true and false. You have now built gates from switches, an adder from gates, memory from latches, a computer from all of them, and a program for that computer in its own language. Every computer you will ever use works on this plan, with more bits, more memory, and a faster clock.
+You have been the assembler for two lessons: looking up each code, counting addresses, and pressing every bit. In the last lesson of this unit, [An assembler: words in, bytes out](./09-an-assembler.md), the machine's own kind does that job for you.
 
 ## Sources and credits
 

@@ -156,7 +156,12 @@ function gatesFor(table, signal) {
     });
   }
   if (!terms.length) return `"${SIGNALS[signal].name}" is never on: no step in the table uses it yet.`;
-  return `"${SIGNALS[signal].name}" is on when ${terms.join(" or ")}. That is ${terms.length} AND gate${terms.length === 1 ? "" : "s"}${terms.length > 1 ? " feeding one OR gate" : ""}.`.replace("when step", "at step");
+  // A fetch step happens whatever the instruction is, so it needs no AND gate: the step line alone will do
+  const fetch = terms.filter((term) => term.startsWith("step"));
+  const ands = terms.filter((term) => !term.startsWith("step"));
+  const when = [fetch.length ? `at ${fetch.join(" and ")} of every instruction` : "", ands.length ? `when ${ands.join(" or ")}` : ""].filter(Boolean).join(", and ");
+  const gates = !ands.length ? "No AND gate is needed: the step line is the control line" : `That is ${ands.length} AND gate${ands.length === 1 ? "" : "s"}${terms.length > 1 ? `${fetch.length ? " and a step line" : ""} feeding one OR gate` : ""}`;
+  return `"${SIGNALS[signal].name}" is on ${when}. ${gates}.`;
 }
 
 // The pins of a place wired the way they belong: each to the control line of the same name
@@ -583,9 +588,9 @@ const GOALS = {
   },
   difference: {
     title: "Take one number from another",
-    task: "Show the number at address 14 minus the number at address 15.",
-    start: { 14: 50, 15: 8 },
-    cases: [{ set: { 14: 50, 15: 8 }, shows: [42] }, { set: { 14: 9, 15: 9 }, shows: [0] }, { set: { 14: 200, 15: 1 }, shows: [199] }],
+    task: "Show the number at address 12 minus the number at address 13.",
+    start: { 12: 53, 13: 18 },
+    cases: [{ set: { 12: 53, 13: 18 }, shows: [35] }, { set: { 12: 9, 13: 9 }, shows: [0] }, { set: { 12: 200, 13: 1 }, shows: [199] }],
   },
   triple: {
     title: "Three times a number",

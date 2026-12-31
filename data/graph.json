@@ -1809,6 +1809,17 @@
       "href": "tracks/logic-and-circuits/12-the-machine/04-jumps-and-flags"
     },
     {
+      "id": "logic-and-circuits.the-machine.build-the-control-unit",
+      "type": "lesson",
+      "label": "Build the control unit",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Build the part that runs the machine: a step counter, a decoder, and a control table you fill in yourself for every instruction.",
+      "href": "tracks/logic-and-circuits/12-the-machine/05-build-the-control-unit"
+    },
+    {
       "id": "logic-and-circuits.the-machine.put-the-machine-together",
       "type": "lesson",
       "label": "Put the machine together",
@@ -1816,8 +1827,8 @@
       "levelName": "Orbit",
       "track": "logic-and-circuits",
       "unit": "the-machine",
-      "summary": "Build the whole computer from a counter, registers, memory, an ALU and two flip-flops, and find a missing part from what the machine fails to do.",
-      "href": "tracks/logic-and-circuits/12-the-machine/05-put-the-machine-together"
+      "summary": "Build the whole computer: put in ten parts, connect each to the bus, run all sixteen control lines to their pins, and find a fault from what the machine fails to do.",
+      "href": "tracks/logic-and-circuits/12-the-machine/06-put-the-machine-together"
     },
     {
       "id": "logic-and-circuits.the-machine.your-first-program-in-binary",
@@ -1828,7 +1839,7 @@
       "track": "logic-and-circuits",
       "unit": "the-machine",
       "summary": "Plan a short program, turn each instruction into a byte, enter the bytes in memory, and watch the machine run what you wrote.",
-      "href": "tracks/logic-and-circuits/12-the-machine/06-your-first-program-in-binary"
+      "href": "tracks/logic-and-circuits/12-the-machine/07-your-first-program-in-binary"
     },
     {
       "id": "logic-and-circuits.the-machine.write-your-own-program",
@@ -1839,7 +1850,7 @@
       "track": "logic-and-circuits",
       "unit": "the-machine",
       "summary": "Write programs that loop and decide, test them, and fix them by finding the first thing that went wrong.",
-      "href": "tracks/logic-and-circuits/12-the-machine/07-write-your-own-program"
+      "href": "tracks/logic-and-circuits/12-the-machine/08-write-your-own-program"
     },
     {
       "id": "logic-and-circuits.the-machine.assembler",
@@ -1850,7 +1861,7 @@
       "track": "logic-and-circuits",
       "unit": "the-machine",
       "summary": "Write the machine's programs as words and names, and let an assembler do the lookups and the address counting you have been doing by hand.",
-      "href": "tracks/logic-and-circuits/12-the-machine/08-an-assembler"
+      "href": "tracks/logic-and-circuits/12-the-machine/09-an-assembler"
     },
     {
       "id": "sim.assembler",
@@ -5498,12 +5509,27 @@
       "type": "uses-sim"
     },
     {
-      "source": "logic-and-circuits.the-machine.put-the-machine-together",
+      "source": "logic-and-circuits.the-machine.build-the-control-unit",
       "target": "unit.logic-and-circuits.the-machine",
       "type": "part-of"
     },
     {
       "source": "logic-and-circuits.the-machine.jumps-and-flags",
+      "target": "logic-and-circuits.the-machine.build-the-control-unit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.build-the-control-unit",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.put-the-machine-together",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.build-the-control-unit",
       "target": "logic-and-circuits.the-machine.put-the-machine-together",
       "type": "prerequisite"
     },

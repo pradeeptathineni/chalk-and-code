@@ -50,7 +50,7 @@ Those wires are **control signals**. Each one does one small thing to one part. 
 
 The rule from the walkie-talkies holds for every step: **one out signal at most, and any number of in signals.** Two parts sending at once would push different bits onto the same wires, and no part could trust what it read.
 
-The part that switches the signals on is the **control unit**. It looks at two things: the opcode in the instruction register, and which step it is on. From those it turns on the right wires. It does not think. It is a lookup, built from gates like the ones you already know.
+The part that switches the signals on is the **control unit**. It looks at two things: the opcode in the instruction register, and which step it is on. From those it turns on the right wires. It does not think. It is a lookup, built from gates like the ones you already know, and in [Build the control unit](./05-build-the-control-unit.md) you build it.
 
 You have met the first two steps. A fetch is:
 
@@ -72,20 +72,20 @@ In this view you are the control unit. The line above the buttons says what the 
 Try this:
 1. The first step is to send the address of the next instruction to the memory address register. Which part sends, and which part takes? Turn on those two signals and tick.
 2. Do the second fetch step. It needs three signals.
-3. The instruction register now holds LOAD 14. Carry it out. It takes two more steps.
+3. The instruction register now holds LOAD 12. Carry it out. It takes two more steps.
 4. Turn on **PC out** and **A out** together and tick. Read what the machine says happened.
-5. Carry on to the end of the program. Count how many ticks ADD 15 takes, fetch included.
+5. Carry on to the end of the program. Count how many ticks ADD 13 takes, fetch included.
 
 ## Worked example
 
-Carry out LOAD 14. Memory holds the number 28 at address 14. The instruction has already been fetched, so the instruction register holds 0001 1110.
+Carry out LOAD 12. Memory holds the number 38 at address 12. The instruction has already been fetched, so the instruction register holds 0001 1100.
 
 | Step | Aim | Signals on | On the bus | After the tick |
 |---|---|---|---|---|
-| 3 | Tell memory which row to look at | IR out, MAR in | 0000 1110 | memory address register holds 14 |
-| 4 | Copy that row into A | memory out, A in | 0001 1100 | A holds 28 |
+| 3 | Tell memory which row to look at | IR out, MAR in | 0000 1100 | memory address register holds 12 |
+| 4 | Copy that row into A | memory out, A in | 0010 0110 | A holds 38 |
 
-Step 3: the address is the right half of the instruction, so the instruction register sends it. "IR out" sends only those four bits. The memory address register takes them, and from then on memory is looking at row 14.
+Step 3: the address is the right half of the instruction, so the instruction register sends it. "IR out" sends only those four bits. The memory address register takes them, and from then on memory is looking at row 12.
 
 Step 4: memory sends the byte in that row, and A takes it.
 
@@ -93,10 +93,10 @@ Each step has exactly one out signal. With the two fetch steps in front, LOAD ta
 
 ## Your turn (faded example)
 
-Carry out ADD 15. A holds 28, and memory holds 14 at address 15. The instruction has been fetched.
+Carry out ADD 13. A holds 38, and memory holds 27 at address 13. The instruction has been fetched.
 
 1. Step 3 sends the address to memory. The signals are ___ and ___.
-2. Step 4 copies the byte at address 15 into register B, the ALU's second input. The signals are ___ and ___.
+2. Step 4 copies the byte at address 13 into register B, the ALU's second input. The signals are ___ and ___.
 3. Step 5 puts the sum into A and lets the flags remember how it went. The signals are ___, ___ and ___.
 4. After step 5, A holds ___.
 5. With the fetch, ADD takes ___ ticks.
@@ -106,7 +106,7 @@ Carry out ADD 15. A holds 28, and memory holds 14 at address 15. The instruction
 1. IR out and MAR in, the same as step 3 of LOAD.
 2. Memory out and B in.
 3. ALU out, A in and flags in. The ALU is always adding whatever is in A and B, so its answer is ready as soon as B has its number.
-4. 42, which is 28 + 14.
+4. 65, which is 38 + 27.
 5. Five: two to fetch and three to carry out.
 
 </details>
@@ -121,7 +121,7 @@ A out and display in. A puts its value on the bus and the display takes it. A ke
 
 </details>
 
-2. The program is LOAD 14, ADD 15, OUT, HALT. HALT needs one step after the fetch. How many ticks does the whole program take?
+2. The program is LOAD 12, ADD 13, OUT, HALT. HALT needs one step after the fetch. How many ticks does the whole program take?
 
 <details><summary>Answer</summary>
 

@@ -54,7 +54,7 @@ Writing one takes four moves.
 Three habits keep a program out of trouble.
 
 - **Start at address 0.** The program counter starts at 0, so that is where the machine looks first.
-- **Keep the numbers at the far end of memory.** Instructions go at the low addresses and the numbers they use go at the high ones, such as 14 and 15. The machine works its way up from address 0, and you do not want it to reach a number and treat it as an instruction.
+- **Keep the numbers at the far end of memory.** Instructions go at the low addresses and the numbers they use go at the high ones, such as 12 and 13. The machine works its way up from address 0, and you do not want it to reach a number and treat it as an instruction.
 - **End with HALT.** Without it the machine keeps fetching whatever comes next.
 
 ## Play with it
@@ -63,19 +63,19 @@ Three habits keep a program out of trouble.
 
 Open the sim: [The machine](../../../sims/the-machine/index.html?mode=challenge&goal=sum)
 
-Memory is empty except for two numbers, 28 at address 14 and 14 at address 15. The goal is to show their sum. Choose a row with **Previous address** and **Next address**, and press the eight bit buttons to set the byte. The line marked **Chosen byte** decodes what you have entered. **Check my program** runs your program and says how it went.
+Memory is empty except for two numbers, 38 at address 12 and 27 at address 13. The goal is to show their sum. Choose a row with **Previous address** and **Next address**, and press the eight bit buttons to set the byte. The line marked **Chosen byte** decodes what you have entered. **Check my program** runs your program and says how it went.
 
 Try this:
-1. At address 0, press bits until the byte is 0001 1110. Read the Chosen byte line. Which instruction have you entered?
+1. At address 0, press bits until the byte is 0001 1100. Read the Chosen byte line. Which instruction have you entered?
 2. Enter the other three bytes of the worked example below at addresses 1, 2 and 3.
-3. Press **Tick the clock** and follow your program one step at a time. On which tick does 42 reach the display?
+3. Press **Tick the clock** and follow your program one step at a time. On which tick does 65 reach the display?
 4. Press **Check my program**. It runs your program with other numbers too. Which numbers did it try?
 5. Change the byte at address 3 to 0000 0000 and check again. What does the machine say, and what did the display do?
 6. Put HALT back, and check that the program passes again.
 
 ## Worked example
 
-Write a program that shows the sum of the numbers at addresses 14 and 15.
+Write a program that shows the sum of the numbers at addresses 12 and 13.
 
 **Plan in words**
 
@@ -88,8 +88,8 @@ Write a program that shows the sum of the numbers at addresses 14 and 15.
 
 | Address | Plan | Instruction | Opcode | Address part | Byte |
 |---|---|---|---|---|---|
-| 0 | get the first number into A | LOAD 14 | 0001 | 1110 | 0001 1110 |
-| 1 | add the second number | ADD 15 | 0010 | 1111 | 0010 1111 |
+| 0 | get the first number into A | LOAD 12 | 0001 | 1100 | 0001 1100 |
+| 1 | add the second number | ADD 13 | 0010 | 1101 | 0010 1101 |
 | 2 | show A | OUT | 1110 | 0000 | 1110 0000 |
 | 3 | stop | HALT | 1111 | 0000 | 1111 0000 |
 
@@ -97,67 +97,67 @@ Each line of the plan became exactly one instruction. That will not always happe
 
 **Test**
 
-With 28 and 14 in memory the display shows 42, and the clock stops after 15 ticks. With 100 and 23 it shows 123. The program never mentions 28 or 14. It mentions addresses 14 and 15, so it works for whatever numbers are kept there.
+With 38 and 27 in memory the display shows 65, and the clock stops after 15 ticks. With 100 and 23 it shows 123. The program never mentions 38 or 27. It mentions addresses 12 and 13, so it works for whatever numbers are kept there.
 
 ## Your turn (faded example)
 
-In the sim, press **Take one number from another**. The goal is to show the number at address 14 minus the number at address 15. Memory starts with 50 and 8.
+In the sim, press **Take one number from another**. The goal is to show the number at address 12 minus the number at address 13. Memory starts with 53 and 18.
 
 1. Plan: get the number at address ___ into A, subtract the number at address ___, show A, stop.
-2. The first instruction is LOAD 14, which is the byte ___.
+2. The first instruction is LOAD 12, which is the byte ___.
 3. The second instruction is ___, which is the byte ___.
 4. The last two bytes are ___ and ___.
 5. With 50 and 8 in memory, the display shows ___.
 
 <details><summary>Answer</summary>
 
-1. Get the number at address 14 into A, subtract the number at address 15.
-2. 0001 1110.
-3. SUB 15, which is 0011 1111.
+1. Get the number at address 12 into A, subtract the number at address 13.
+2. 0001 1100.
+3. SUB 13, which is 0011 1101.
 4. 1110 0000 for OUT and 1111 0000 for HALT.
-5. 42. Enter it and press Check my program: it also tries 9 minus 9 and 200 minus 1.
+5. 35. Enter it and press Check my program: it also tries 9 minus 9 and 200 minus 1.
 
 </details>
 
 ## Practice
 
-1. A learner enters LOAD 15, ADD 14, OUT, HALT for the adding goal, with the two addresses the other way round. Does it pass?
+1. A learner enters LOAD 13, ADD 12, OUT, HALT for the adding goal, with the two addresses the other way round. Does it pass?
 
 <details><summary>Answer</summary>
 
-Yes. It adds the same two numbers in the other order, and 14 + 28 is the same as 28 + 14. Its first two bytes are 0001 1111 and 0010 1110.
+Yes. It adds the same two numbers in the other order, and 27 + 38 is the same as 38 + 27. Its first two bytes are 0001 1101 and 0010 1100.
 
 </details>
 
-2. For the subtracting goal, a learner enters LOAD 15, SUB 14, OUT, HALT. With 50 at address 14 and 8 at address 15, the display shows 214. Why?
+2. For the subtracting goal, a learner enters LOAD 13, SUB 12, OUT, HALT. With 53 at address 12 and 18 at address 13, the display shows 221. Why?
 
 <details><summary>Answer</summary>
 
-The program worked out 8 minus 50. The true answer is below zero, and an 8-bit register has no room for that, so the result wraps around: $256 - 42 = 214$. Order does not matter for adding, and it does for subtracting. The number to start from has to be the one loaded into A.
+The program worked out 18 minus 53, which is −35. The display reads the byte as a plain count, so −35 shows as 221, which is $256 - 35$. Read as a signed number, the way [Numbers below zero](../07-taking-away/01-numbers-below-zero.md) taught, the same eight bits are −35. Order does not matter for adding, and it does for subtracting. The number to start from has to be the one loaded into A.
 
 </details>
 
-3. Write the bytes for a program that shows double the number at address 15.
+3. Write the bytes for a program that shows double the number at address 13.
 
 <details><summary>Answer</summary>
 
-LOAD 15, ADD 15, OUT, HALT, which is 0001 1111, 0010 1111, 1110 0000, 1111 0000. Adding a number to itself doubles it. The same address may be used as often as you like, because reading memory does not use it up.
+LOAD 13, ADD 13, OUT, HALT, which is 0001 1101, 0010 1101, 1110 0000, 1111 0000. Adding a number to itself doubles it. The same address may be used as often as you like, because reading memory does not use it up.
 
 </details>
 
-4. A learner leaves HALT off the adding program. With 28 and 14 in memory, the display shows 42 again and again. Follow the machine after OUT and explain why.
+4. A learner leaves HALT off the adding program. With 38 and 27 in memory, the display shows 65 again and again. Follow the machine after OUT and explain why.
 
 <details><summary>Answer</summary>
 
-After OUT the machine keeps fetching. Addresses 3 through 13 hold 0000 0000, which is NOP, so nothing happens. Address 14 holds 28, which is 0001 1100, and fetched as an instruction that is LOAD 12. Address 15 holds 14, which is 0000 1110: NOP again. Then the program counter wraps from 15 back to 0 and the whole program runs once more. The machine ran into its own numbers and treated them as instructions.
+After OUT the machine keeps fetching. Addresses 3 through 11 hold 0000 0000, which is NOP, so nothing happens. Address 12 holds 38, which is 0010 0110, and fetched as an instruction that is ADD 6: it adds the zero at address 6, and A stays 65. Address 13 holds 27, which is 0001 1011: LOAD 11, which copies the zero at address 11 into A. Addresses 14 and 15 are NOP again. Then the program counter wraps from 15 back to 0 and the whole program runs once more. The machine ran into its own numbers and treated them as instructions.
 
 </details>
 
-5. Stretch. Write a program that shows the sum of the numbers at addresses 14 and 15 and also keeps a copy of the sum at address 13.
+5. Stretch. Write a program that shows the sum of the numbers at addresses 12 and 13 and also keeps a copy of the sum at address 14.
 
 <details><summary>Answer</summary>
 
-LOAD 14, ADD 15, STORE 13, OUT, HALT, which is 0001 1110, 0010 1111, 0100 1101, 1110 0000, 1111 0000. STORE copies A into memory and leaves A as it was, so OUT can still show it. You can check a program like this in the sim under **My own idea**: type 42 as the number it should show.
+LOAD 12, ADD 13, STORE 14, OUT, HALT, which is 0001 1100, 0010 1101, 0100 1110, 1110 0000, 1111 0000. STORE copies A into memory and leaves A as it was, so OUT can still show it. You can check a program like this in the sim under **My own idea**: type 65 as the number it should show.
 
 </details>
 
@@ -183,7 +183,7 @@ Keep it: Keep this program, under the simulation, puts your sixteen bytes in you
 
 One sentence to keep: a program is a list of instructions, written as bytes, placed in memory from address 0.
 
-Every program so far has run straight down and stopped. In the last lesson of this unit, [Write your own program](./07-write-your-own-program.md), yours will loop and decide.
+Every program so far has run straight down and stopped. In the next lesson, [Write your own program](./08-write-your-own-program.md), yours will loop and decide.
 
 ## Sources and credits
 

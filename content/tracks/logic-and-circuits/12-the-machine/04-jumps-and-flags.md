@@ -188,7 +188,7 @@ One thing to do today: find a "repeat until" in your day, such as brushing until
 
 One sentence to keep: a jump puts a new address in the program counter, and a flag decides whether it happens.
 
-You have now seen every instruction this machine has. In the next lesson, [Put the machine together](./05-put-the-machine-together.md), you build it from your own parts.
+You have now seen every instruction this machine has. One part is still a mystery: the one that has been switching the signals on for you. In the next lesson, [Build the control unit](./05-build-the-control-unit.md), you make it.
 
 ## Sources and credits
 
