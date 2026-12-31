@@ -73,7 +73,7 @@ Open the sim: [Park planner: test](../../../sims/park-planner/index.html?step=te
 1. Check the line against the dots. It predicts 28, 42, 70, 84, and 105. The misses are 2, 1, 2, 4, and 3.
 2. Typical miss, as a share. The misses add up to 12 seconds, out of $28 + 42 + 70 + 84 + 105 = 329$ seconds predicted. $12 \div 329 \approx 0.04$, so about 4 seconds in every 100.
 3. Prediction: $0.7 \times 220 = 154$ seconds, about 2 and a half minutes.
-4. Give or take. A typical miss on 154 seconds is $154 \times 0.04 \approx 6$ seconds. Twice that is 12, so expect between 142 and 166 seconds.
+4. Give or take. A typical miss on 154 seconds is $154 \times 0.04 = 6.16$, about 6 seconds. Twice that is 12, so expect between 142 and 166 seconds.
 5. Measured: 161. Difference: 7 seconds, inside the give or take. The prediction held.
 6. One caution for the report: 220 m is beyond the longest timed distance of 150 m, so the line was stretched past its data. Timing some longer walks would make the next prediction safer.
 

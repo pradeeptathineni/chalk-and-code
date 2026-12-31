@@ -586,7 +586,7 @@ new p5((p) => {
     }
     if (!state.walks.length) {
       p.noStroke(); p.fill(Chalk.dim); p.textSize(13); p.textAlign(p.CENTER, p.CENTER);
-      p.textAlign(p.CENTER, p.TOP); p.text("No data yet. Press Time 5 walkers.", x + w / 2, y + 6);
+      p.textAlign(p.RIGHT, p.BOTTOM); p.text("No data yet. Press Time 5 walkers.", x + w - 6, y + h - 8);
     }
     // Key
     p.textSize(11); p.textAlign(p.LEFT, p.CENTER); p.noStroke();
