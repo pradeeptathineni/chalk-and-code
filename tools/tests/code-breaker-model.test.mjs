@@ -9,7 +9,7 @@ const coded = (n) => M.shift(M.NOTES[n].plain, M.NOTES[n].key);
 
 test("a shift code locks and unlocks, wraps past Z, and leaves other marks alone", () => {
   assert.equal(M.shift("ZOO, A-Z!", 3), "CRR, D-C!");
-  for (const { plain, key } of M.NOTES) for (let k = 0; k < 26; k++) assert.equal(M.shift(M.shift(plain, k), -k), plain);
+  for (const { plain } of M.NOTES) for (let k = 0; k < 26; k++) assert.equal(M.shift(M.shift(plain, k), -k), plain);
   assert.equal(M.shift(M.shift("NOTE", 3), 5), M.shift("NOTE", 8));
   assert.equal(M.ORDER.slice(0, 12), "ETAOINSHRDLC");
 });
