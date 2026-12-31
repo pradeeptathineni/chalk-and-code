@@ -47,6 +47,23 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Roller coaster energy](./energy-coaster/index.html) | height, motion and heat energy on a track | [Roller coasters: height and speed](../tracks/physics/03-energy/02-roller-coasters.md) |
 | [Levers](./levers/index.html) | turning effect, balance, force traded for distance | [Levers and simple machines](../tracks/physics/03-energy/03-levers.md) |
 | [Orbit sandbox](./orbit-sandbox/index.html) | fall, orbit or escape from one sideways launch | [Orbits: falling and missing](../tracks/physics/05-space-and-gravity/02-orbits.md) |
+| [Sharing and grouping](./sharing-and-grouping/index.html) | division as sharing, as grouping, and long division by chunks | [What division means](../tracks/math/10-division-and-factors/01-what-division-means.md) |
+| [Prime sieve](./prime-sieve/index.html) | primes left standing when multiples are crossed out; factors as rectangles | [Factors, multiples, and primes](../tracks/math/10-division-and-factors/04-factors-and-primes.md) |
+| [Two calculators](./two-calculators/index.html) | why two calculators give different answers: order of operations | [Order of operations](../tracks/math/10-division-and-factors/05-order-of-operations.md) |
+| [Abacus](./abacus/index.html) | place value and adding by trading beads | [The abacus](../tracks/math/01-number-sense/05-the-abacus.md) |
+| [Circle unroll](./circle-unroll/index.html) | pi as around divided by across; a circle's area from slices | [Circles and pi](../tracks/math/07-geometry/05-circles-and-pi.md) |
+| [Compass and straightedge](./compass-and-straightedge/index.html) | constructions with two tools: equal sides, bisectors, a hexagon | [Compass and straightedge](../tracks/math/07-geometry/06-compass-and-straightedge.md) |
+| [Shape moves](./shape-moves/index.html) | slides, flips, turns, and enlargements | [Moving and turning shapes](../tracks/math/07-geometry/07-moving-and-turning-shapes.md) |
+| [Round solids](./round-solids/index.html) | volumes of a cylinder, a cone, and a ball | [Cylinders, cones, and spheres](../tracks/math/07-geometry/09-cylinders-cones-spheres.md) |
+| [Size ruler](./size-ruler/index.html) | powers of ten and scientific notation, from atoms to galaxies | [Scientific notation](../tracks/math/11-powers-and-roots/02-scientific-notation.md) |
+| [Root zoom](./root-zoom/index.html) | trapping a square root between closer decimals | [Square roots](../tracks/math/11-powers-and-roots/03-square-roots.md) |
+| [Slide rule](./slide-rule/index.html) | multiplying by adding lengths | [The slide rule](../tracks/math/11-powers-and-roots/04-the-slide-rule.md) |
+| [Spreadsheet](./sheet/index.html) | cell names, formulas, and filling a rule down a column | [A spreadsheet does the arithmetic](../tracks/math/08-graphs-and-functions/04-spreadsheets.md) |
+| [Two lines](./two-lines/index.html) | the one point that makes two line rules true | [Two equations at once](../tracks/math/08-graphs-and-functions/05-two-equations-at-once.md) |
+| [Straight or curved](./straight-or-curved/index.html) | adding, squaring, and doubling rules side by side | [Straight or curved](../tracks/math/08-graphs-and-functions/06-straight-or-curved.md) |
+| [Middle and spread](./spread/index.html) | median, quartiles, box plots, and what one extreme value does | [Spread, quartiles, and box plots](../tracks/math/09-data-and-chance/04-median-spread-and-box-plots.md) |
+| [Scatter and fit](./scatter-fit/index.html) | scatter plots, a line of fit, misses, and prediction | [Scatter plots and lines of fit](../tracks/math/09-data-and-chance/05-scatter-plots-and-lines-of-fit.md) |
+| [Park planner](./park-planner/index.html) | a park to plan to scale, price against a budget, and test a prediction on | [Build a park](../tracks/math/12-build-a-park/index.md) |
 
 ## How a sim is put together
 
