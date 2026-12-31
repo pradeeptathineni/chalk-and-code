@@ -311,7 +311,7 @@
   // Opened by itself, the pad hands the file over directly.
   const framed = window.parent !== window, fileOf = () => (starter.file ?? "my_program") + ".py";
   let sent = null, asked = false;
-  const ask = (more) => window.parent.postMessage({ sim: "keep", name: fileOf(), ...more }, "*");
+  const ask = (more) => window.parent.postMessage({ sim: "keep", name: fileOf(), ...more }, location.origin);
   function autosave() {
     const text = code.value;
     if (!framed || text === sent || text === starter.code || !text.trim() || text.length > 8000) return;
