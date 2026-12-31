@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:5aa6d59442f4571a8539f187b3e3c4695e60ef2bcf321a8ec14996adafbfa145",
+  "version": "sha256:b77a7401a4d046e77ea23fffa7e84befcdd221a577102901739c6f86594c2915",
   "units": [
     {
       "id": "math.number-sense",
@@ -299,6 +299,21 @@
         "logic-and-circuits.keeping-time.clock-and-flip-flop",
         "logic-and-circuits.keeping-time.register",
         "logic-and-circuits.keeping-time.counter"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.memory",
+      "title": "Memory (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.memory.sixteen-bytes"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.the-bus",
+      "title": "The bus (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.the-bus.one-sender",
+        "logic-and-circuits.the-bus.moving-a-byte"
       ]
     },
     {

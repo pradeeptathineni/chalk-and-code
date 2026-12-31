@@ -113,7 +113,8 @@ const Parts = {
         lamp(x, y, on, color, size = 40) {
           p.stroke(color);
           p.strokeWeight(3);
-          p.fill(on ? color : SimKit.fade(p, color, 0));
+          // Board, not clear, when off: a wire that runs behind a lamp must not show through its digit
+          p.fill(on ? color : Chalk.board);
           p.circle(x, y, size);
           d.words(on ? 1 : 0, x, y + 1, size * 0.58, on ? Chalk.board : Chalk.dim);
         },

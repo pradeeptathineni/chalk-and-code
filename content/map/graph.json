@@ -1541,6 +1541,49 @@
       "href": "tracks/logic-and-circuits/09-keeping-time/04-the-counter"
     },
     {
+      "id": "unit.logic-and-circuits.memory",
+      "type": "unit",
+      "label": "memory"
+    },
+    {
+      "id": "logic-and-circuits.memory.sixteen-bytes",
+      "type": "lesson",
+      "label": "Memory: sixteen bytes and an address",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "memory",
+      "summary": "Line up sixteen registers, pick one with a four-bit address and a decoder, and read or store one byte at a time.",
+      "href": "tracks/logic-and-circuits/10-memory/01-sixteen-bytes-and-an-address"
+    },
+    {
+      "id": "unit.logic-and-circuits.the-bus",
+      "type": "unit",
+      "label": "the-bus"
+    },
+    {
+      "id": "logic-and-circuits.the-bus.one-sender",
+      "type": "lesson",
+      "label": "The bus: one sender at a time",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "the-bus",
+      "summary": "Join every part of the computer to one shared set of eight wires, and use out signals so that only one part puts its byte there at a time.",
+      "href": "tracks/logic-and-circuits/11-the-bus/01-one-sender-at-a-time"
+    },
+    {
+      "id": "logic-and-circuits.the-bus.moving-a-byte",
+      "type": "lesson",
+      "label": "Moving a byte across the bus",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "the-bus",
+      "summary": "Copy a byte from one register to another by hand: one out signal, one in signal, one tick.",
+      "href": "tracks/logic-and-circuits/11-the-bus/02-moving-a-byte"
+    },
+    {
       "id": "unit.logic-and-circuits.the-machine",
       "type": "unit",
       "label": "the-machine"
@@ -4536,6 +4579,66 @@
       "type": "uses-sim"
     },
     {
+      "source": "unit.logic-and-circuits.memory",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.memory.sixteen-bytes",
+      "target": "unit.logic-and-circuits.memory",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.counter",
+      "target": "logic-and-circuits.memory.sixteen-bytes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.decoder",
+      "target": "logic-and-circuits.memory.sixteen-bytes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.memory.sixteen-bytes",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.logic-and-circuits.the-bus",
+      "target": "track.logic-and-circuits",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-bus.one-sender",
+      "target": "unit.logic-and-circuits.the-bus",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.memory.sixteen-bytes",
+      "target": "logic-and-circuits.the-bus.one-sender",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-bus.one-sender",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.the-bus.moving-a-byte",
+      "target": "unit.logic-and-circuits.the-bus",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-bus.one-sender",
+      "target": "logic-and-circuits.the-bus.moving-a-byte",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-bus.moving-a-byte",
+      "target": "sim.logic-parts",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.logic-and-circuits.the-machine",
       "target": "track.logic-and-circuits",
       "type": "part-of"
@@ -4546,12 +4649,7 @@
       "type": "part-of"
     },
     {
-      "source": "logic-and-circuits.a-machine-that-adds.four-bit-adder",
-      "target": "logic-and-circuits.the-machine.fetch",
-      "type": "prerequisite"
-    },
-    {
-      "source": "logic-and-circuits.remembering.sr-latch",
+      "source": "logic-and-circuits.the-bus.moving-a-byte",
       "target": "logic-and-circuits.the-machine.fetch",
       "type": "prerequisite"
     },

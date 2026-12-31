@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: the-machine
-prerequisites: [logic-and-circuits.a-machine-that-adds.four-bit-adder, logic-and-circuits.remembering.sr-latch]
+prerequisites: [logic-and-circuits.the-bus.moving-a-byte]
 sims: [the-machine]
 sources:
   - { title: "Wikipedia, Program counter", url: "https://en.wikipedia.org/wiki/Program_counter", license: "CC-BY-SA-4.0", use: reference }
