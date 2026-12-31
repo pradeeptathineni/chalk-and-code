@@ -9,6 +9,7 @@ Two things have been missing from every program so far. The data had no shape of
 | # | Lesson | Level |
 |---|---|---|
 | 1 | [A class: your own kind of thing](./01-a-class-of-your-own.md) | 3 |
+| 2 | [Methods: what an object can do](./02-methods.md) | 3 |
 
 **Before you start:** finish [Unit 9](../09-keeping-and-finding-data/index.md) and [Unit 10](../10-when-things-go-wrong/index.md).
 

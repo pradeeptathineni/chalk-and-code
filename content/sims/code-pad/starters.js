@@ -724,6 +724,52 @@ print(first.pages + second.pages)
     ],
     done: "One class, three books. Each object carries its own title and pages.",
   },
+  "class-methods": {
+    title: "Code pad: methods",
+    task: "Write add, take, and __str__ for the coin jar. take must refuse to take more coins than the jar holds.",
+    code: `class Jar:
+    def __init__(self, owner):
+        self.owner = owner
+        self.coins = 0
+
+    def add(self, count):
+        # Put count coins in the jar.
+        pass
+
+    def take(self, count):
+        # Take count coins out, but only if the jar holds that many.
+        # Give back True if the coins came out, and False if they did not.
+        pass
+
+    # Write __str__ here, so that print(jar) shows:  Ana's jar: 7 coins
+
+
+def after(owner, adds, takes):
+    # The checks use this. Leave it as it is.
+    jar = Jar(owner)
+    for count in adds:
+        jar.add(count)
+    for count in takes:
+        jar.take(count)
+    return str(jar)
+
+
+jar = Jar("Ana")
+jar.add(5)
+jar.add(4)
+print(jar.take(2))
+print(jar.take(50))
+print(jar)
+`,
+    checks: [
+      { say: "It prints True, False, then Ana's jar: 7 coins.", out: "True\nFalse\nAna's jar: 7 coins" },
+      { say: "Bo adds 3 and 3 and takes 1: Bo's jar: 5 coins.", call: "after", args: ["Bo", [3, 3], [1]], want: "Bo's jar: 5 coins" },
+      { say: "Cy adds 2 and tries to take 5: Cy's jar: 2 coins.", call: "after", args: ["Cy", [2], [5]], want: "Cy's jar: 2 coins" },
+      { say: "Taking every coin is allowed: Di's jar: 0 coins.", call: "after", args: ["Di", [4], [4]], want: "Di's jar: 0 coins" },
+      { say: "__str__ gives the text back with return.", has: "def __str__\\(self\\):\\s*\\n\\s+return " },
+    ],
+    done: "The jar looks after its own coins. Nothing outside it can take more than it holds.",
+  },
 //UNIT14-END
   // ---- Unit 13: functions that call themselves
   recurse: {

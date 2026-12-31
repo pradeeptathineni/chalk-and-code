@@ -426,7 +426,7 @@
   "n": 1,
   "src": "import random\n\nprint(random.randint(1, 6))\n",
   "typed": [],
-  "out": "3\n",
+  "out": "5\n",
   "err": "",
   "random": true
  },
@@ -1694,6 +1694,96 @@
   "src": "class Counter:\n    def __init__(self):\n        self.count = 0\n\nfirst = Counter()\nsecond = Counter()\nfor i in range(3):\n    first.count = first.count + 1\nprint(first.count, second.count)\n",
   "typed": [],
   "out": "3 0\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/02-methods.md",
+  "n": 0,
+  "src": "class Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\ndef birthday(pet):\n    pet.age = pet.age + 1\n\nrex = Pet(\"Rex\", 3)\nbirthday(rex)\nprint(rex.age)\n",
+  "typed": [],
+  "out": "4\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/02-methods.md",
+  "n": 1,
+  "src": "class Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\n    def birthday(self):\n        self.age = self.age + 1\n\n    def is_grown(self):\n        return self.age >= 2\n\nrex = Pet(\"Rex\", 1)\nprint(rex.is_grown())\nrex.birthday()\nprint(rex.age, rex.is_grown())\n",
+  "typed": [],
+  "out": "False\n2 True\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/02-methods.md",
+  "n": 2,
+  "src": "class Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\n    def rename(self, new_name):\n        self.name = new_name\n\n    def older_than(self, other):\n        return self.age > other.age\n\nrex = Pet(\"Rex\", 3)\ntom = Pet(\"Tom\", 5)\nrex.rename(\"Max\")\nprint(rex.name, rex.older_than(tom), tom.older_than(rex))\n",
+  "typed": [],
+  "out": "Max False True\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/02-methods.md",
+  "n": 3,
+  "src": "class Pet:\n    def speak():\n        print(\"Hello\")\n\nrex = Pet()\nrex.speak()\n",
+  "typed": [],
+  "out": "",
+  "err": "TypeError: Pet.speak() takes 0 positional arguments but 1 was given",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/02-methods.md",
+  "n": 4,
+  "src": "class Pet:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\n    def __str__(self):\n        return f\"{self.name}, age {self.age}\"\n\nrex = Pet(\"Rex\", 3)\nprint(rex)\nprint(\"My pet: \" + str(rex))\n",
+  "typed": [],
+  "out": "Rex, age 3\nMy pet: Rex, age 3\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/02-methods.md",
+  "n": 5,
+  "src": "class Lamp:\n    def __init__(self):\n        self.level = 0\n\n    def up(self):\n        if self.level < 10:\n            self.level = self.level + 1\n\n    def down(self):\n        if self.level > 0:\n            self.level = self.level - 1\n\n    def __str__(self):\n        return \"*\" * self.level + \".\" * (10 - self.level)\n\nlamp = Lamp()\nlamp.down()\nfor press in range(12):\n    lamp.up()\nprint(lamp)\nlamp.down()\nlamp.down()\nprint(lamp)\nprint(lamp.level)\n",
+  "typed": [],
+  "out": "**********\n********..\n8\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/02-methods.md",
+  "n": 6,
+  "src": "class Score:\n    def __init__(self):\n        self.points = 0\n\n    def add(self, amount):\n        self.points = self.points + amount\n\n    def __str__(self):\n        return f\"Score: {self.points}\"\n\nscore = Score()\nscore.add(4)\nscore.add(3)\nprint(score.points)\nprint(score)\n",
+  "typed": [],
+  "out": "7\nScore: 7\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/02-methods.md",
+  "n": 7,
+  "src": "class Tank:\n    def __init__(self, liters):\n        self.liters = liters\n\n    def pour(self, amount):\n        if amount <= self.liters:\n            self.liters = self.liters - amount\n            return True\n        return False\n\ntank = Tank(20)\nprint(tank.pour(15), tank.pour(15), tank.liters)\n",
+  "typed": [],
+  "out": "True False 5\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/02-methods.md",
+  "n": 8,
+  "src": "class Tank:\n    def __init__(self, liters):\n        self.liters = liters\n\n    def pour(self, amount):\n        if amount <= self.liters:\n            self.liters = self.liters - amount\n            return True\n        return False\n\n    def fill(self):\n        self.liters = 20\n\n    def __str__(self):\n        return f\"{self.liters} of 20 liters\"\n\ntank = Tank(20)\ntank.pour(15)\nprint(tank)\ntank.fill()\nprint(tank)\n",
+  "typed": [],
+  "out": "5 of 20 liters\n20 of 20 liters\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-objects-and-files/02-methods.md",
+  "n": 9,
+  "src": "class Clock:\n    def __init__(self, hour):\n        self.hour = hour\n\n    def tick(self):\n        self.hour = (self.hour + 1) % 24\n\nclock = Clock(22)\nfor i in range(3):\n    clock.tick()\nprint(clock.hour)\n",
+  "typed": [],
+  "out": "1\n",
   "err": "",
   "random": false
  },

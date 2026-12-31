@@ -667,6 +667,17 @@
       "href": "tracks/coding/14-objects-and-files/01-a-class-of-your-own"
     },
     {
+      "id": "coding.objects-and-files.methods",
+      "type": "lesson",
+      "label": "Methods: what an object can do",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "objects-and-files",
+      "summary": "Put functions inside a class so each object can act on its own data, and tell print how to show it.",
+      "href": "tracks/coding/14-objects-and-files/02-methods"
+    },
+    {
       "id": "unit.coding.your-own-program",
       "type": "unit",
       "label": "your-own-program"
@@ -6518,6 +6529,21 @@
     },
     {
       "source": "coding.objects-and-files.a-class-of-your-own",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.objects-and-files.methods",
+      "target": "unit.coding.objects-and-files",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.objects-and-files.a-class-of-your-own",
+      "target": "coding.objects-and-files.methods",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.objects-and-files.methods",
       "target": "sim.code-pad",
       "type": "uses-sim"
     },

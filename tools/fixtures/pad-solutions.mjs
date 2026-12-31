@@ -481,5 +481,39 @@ print(first.pages + second.pages)
 third = Book("Wonder", 310)
 print(third.title)
 `,
+  "class-methods": `class Jar:
+    def __init__(self, owner):
+        self.owner = owner
+        self.coins = 0
+
+    def add(self, count):
+        self.coins = self.coins + count
+
+    def take(self, count):
+        if count <= self.coins:
+            self.coins = self.coins - count
+            return True
+        return False
+
+    def __str__(self):
+        return f"{self.owner}'s jar: {self.coins} coins"
+
+
+def after(owner, adds, takes):
+    jar = Jar(owner)
+    for count in adds:
+        jar.add(count)
+    for count in takes:
+        jar.take(count)
+    return str(jar)
+
+
+jar = Jar("Ana")
+jar.add(5)
+jar.add(4)
+print(jar.take(2))
+print(jar.take(50))
+print(jar)
+`,
 //SOL-END
 };

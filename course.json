@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:709be9917aa8d0bb01fb1144e8284009218081ca76c3f7f69a06c77ee9bf805c",
+  "version": "sha256:1bec594ba338c31d1ea5bd1ddf96c612f341d8b6e994ce4db08bb301ad44dd8b",
   "units": [
     {
       "id": "math.number-sense",
@@ -274,7 +274,8 @@
       "id": "coding.objects-and-files",
       "title": "Objects and files (Coding)",
       "lessons": [
-        "coding.objects-and-files.a-class-of-your-own"
+        "coding.objects-and-files.a-class-of-your-own",
+        "coding.objects-and-files.methods"
       ]
     },
     {
