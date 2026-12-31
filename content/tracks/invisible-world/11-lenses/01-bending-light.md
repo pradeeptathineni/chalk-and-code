@@ -37,7 +37,7 @@ Light does go straight while it stays in one material. At the surface between tw
 
 Light travels fastest in empty space, and nearly as fast in air. In water it goes about three-quarters as fast, in glass about two-thirds, and in diamond less than half.
 
-Picture a line of people marching side by side from pavement onto sand at a slant. The first to reach the sand slows down while the rest keep their speed, so the whole line swings round. Light does the same.
+Picture a cart rolling at a slant from pavement into mud. The wheel that reaches the mud first slows down while the other keeps its speed, so the cart swings around. A beam of light does the same: the side that enters the slower material first is held back, and the beam turns.
 
 - **Going into a slower material** (air into water), the beam turns **toward** a line standing straight out of the surface.
 - **Going into a faster material** (water into air), it turns **away** from that line.
@@ -66,8 +66,8 @@ Try this:
 A fish looks up at a slant and sees a fly above the pond. Does the fly look higher or lower to the fish than it really is?
 
 1. Light from the fly goes from air into water: into a slower material.
-2. So it turns toward the straight-out line. It arrives at the fish's eye traveling more steeply than it left the fly.
-3. The fish's eye follows that steeper line straight back up.
+2. So it turns toward the straight-out line. It arrives at the fish's eye traveling closer to straight down than it left the fly.
+3. The fish's eye follows that line straight back up.
 4. The fly looks **higher** than it really is.
 
 ## Your turn (faded example)
@@ -114,7 +114,7 @@ Light slows much more in diamond, so the angle past which it can't escape is sma
 
 1. The turning of light where it crosses from one clear material into another, because its speed changes.
 2. Toward the line standing straight out of the surface.
-3. When it meets the surface from inside at too steep a slant. Past that angle all of it bounces back in.
+3. When it meets the surface from inside too far from the straight-out line. Past that angle all of it bounces back in.
 
 </details>
 

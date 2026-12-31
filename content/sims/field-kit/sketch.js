@@ -24,13 +24,16 @@ function measure(target) {
   const book = books[at];
   const reading = { target, ...K.read(place, at, target) };
   book.log.push(reading);
-  if (book.log.length > 14) book.log.shift();
+  // Three readings for each place: a fourth pushes out the oldest one from that same place, never the control's
+  const here = book.log.filter((x) => x.target === target);
+  const dropped = here.length > 3;
+  if (dropped) book.log.splice(book.log.indexOf(here[0]), 1);
   book.verdict = null;
   last = { station: at, ...reading, born: performance.now() };
   touched = true;
   const s = K.stations[at];
   const tail = at === "mic" ? ` The loudest pitch was ${reading.pitch} kHz.` : "";
-  say(at === "scope" ? `${label(at, target)}: ${show(at, reading)}.` : `${label(at, target)}: ${show(at, reading)} ${s.unit}.${tail}`);
+  say(at === "scope" ? `${label(at, target)}: ${show(at, reading)}.` : `${label(at, target)}: ${show(at, reading)} ${s.unit}.${tail}${dropped ? " The logbook keeps three readings for each place, so the oldest one here was dropped." : ""}`);
   render();
   if (sketch) still ? sketch.redraw() : sketch.loop();
 }
@@ -77,7 +80,7 @@ function render() {
     const got = book.log.filter((x) => x.target === t);
     if (at === "scope") return [label(at, t), show(at, got[0])];
     const values = got.map((x) => x.value);
-    return [label(at, t), values.map((v) => v.toFixed(s.digits)).join(", "), (values.reduce((a, b) => a + b, 0) / values.length).toFixed(Math.max(1, s.digits))];
+    return [label(at, t), got.map((x) => `${x.value.toFixed(s.digits)}${x.pitch ? ` at ${x.pitch} kHz` : ""}`).join(", "), (values.reduce((a, b) => a + b, 0) / values.length).toFixed(Math.max(1, s.digits))];
   });
   table($("book"), at === "scope" ? ["Looked at", "Seen"] : ["Measured", `Readings (${s.unit})`, "Average"], rows);
   const claim = $("claim");
@@ -104,7 +107,7 @@ function summary() {
     lines.push("", `${s.unseen} (${s.name}). ${s.ask}`);
     for (const t of [-1, 99, ...s.suspects.map((_, i) => i)]) {
       const got = book.log.filter((x) => x.target === t);
-      if (got.length) lines.push(`  ${label(key, t)}: ${key === "scope" ? show(key, got[0]) : `${got.map((x) => x.value.toFixed(s.digits)).join(", ")} ${s.unit}`}`);
+      if (got.length) lines.push(`  ${label(key, t)}: ${key === "scope" ? show(key, got[0]) : `${got.map((x) => `${x.value.toFixed(s.digits)}${x.pitch ? ` dB at ${x.pitch} kHz` : ""}`).join(", ")}${key === "mic" ? "" : ` ${s.unit}`}`}`);
     }
     if (book.verdict) lines.push(`  Finding: ${book.claim === null ? "none" : s.suspects[book.claim]} (${grade(book.verdict)}).`);
     if (book.words) lines.push(`  In my words: ${book.words}`);
@@ -167,7 +170,7 @@ new p5((p) => {
   const fresh = (station) => (last && last.station === station ? last : null);
   // How far through its short showing-off the newest reading is, 0 to 1
   const grown = () => (still || !last ? 1 : Math.min(1, (performance.now() - last.born) / 1200));
-  const spots = (n) => Array.from({ length: n }, (_, i) => W * (narrow ? 0.2 + 0.3 * i : 0.3 + 0.2 * i));
+  const spots = (n) => Array.from({ length: n }, (_, i) => W * (narrow ? 0.32 + 0.27 * i : 0.3 + 0.2 * i));
 
   p.setup = () => {
     stage = $("stage");
@@ -216,9 +219,9 @@ new p5((p) => {
         words(`Rock ${"ABC"[i]}`, cx, y + 60, 15, Chalk.chalk, p.CENTER);
       });
       // The counter's tube sits wherever it was last pointed
-      const tx = !now ? 60 : now.target === -1 ? 60 : x[now.target] - 62;
-      p.stroke(Chalk.yellow); p.strokeWeight(6); p.line(tx, y - 40, tx + 30, y - 10);
-      words(now && now.target !== -1 ? "" : "far from the shelf", 16, y + 60, 13, Chalk.dim);
+      const away = !now || now.target === -1, tx = away ? 22 : x[now.target] - 62, ty = away ? 50 : y - 10;
+      p.stroke(Chalk.yellow); p.strokeWeight(6); p.line(tx, ty - 30, tx + 30, ty);
+      if (away) words("far from the shelf", 14, 76, 13, Chalk.dim);
       // Each count is one tick along 30 seconds
       const [left, right, base] = [40, W - 40, H - 46];
       p.stroke(Chalk.dim); p.strokeWeight(1); p.line(left, base, right, base);
@@ -242,7 +245,7 @@ new p5((p) => {
       const h = narrow ? 62 : 84, tube = books.scope.log.find((x) => x.target === 99), now = fresh("scope");
       const other = now && now.target !== 99 ? now : books.scope.log.filter((x) => x.target !== 99).slice(-1)[0];
       strip(40, h, tube, "The glowing tube");
-      strip(40 + h + 62, h, other, other ? (other.target === -1 ? "Filament bulb" : `Labelled ${label("scope", other.target).toLowerCase()} lamp`) : "A lamp to compare with");
+      strip(40 + h + 62, h, other, other ? (other.target === -1 ? "Filament bulb" : `Labeled ${label("scope", other.target).toLowerCase()} lamp`) : "A lamp to compare with");
       const sy = 40 + h + 8;
       p.stroke(Chalk.dim); p.strokeWeight(1); p.line(left, sy, right, sy);
       for (let nm = 400; nm <= 700; nm += 10) { const big = nm % 50 === 0; p.stroke(Chalk.dim); p.line(X(nm), sy, X(nm), sy + (big ? 9 : 4)); if (big && (!narrow || nm % 100 === 0)) words(`${nm}`, X(nm), sy + 24, 13, Chalk.dim, p.CENTER); }

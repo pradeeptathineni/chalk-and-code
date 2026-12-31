@@ -25,16 +25,18 @@ function describe() {
   } else if (mode === "lens") {
     const img = L.lens(set.f, set.object);
     readouts.set("where", img.none ? "no image" : `${one(Math.abs(img.distance))} cm ${img.real ? "behind the lens" : "on the thing's side"}`);
-    readouts.set("times", img.none ? "–" : `${one(Math.abs(img.times))} times`);
+    readouts.set("times", img.none ? "–" : `${one(Math.abs(img.times))} times the thing's`);
+    readouts.set("looks", img.none || img.real ? "–" : `about ${one(L.looks(set.object))} times bigger, to an eye at the lens`);
     readouts.set("way", img.none ? "–" : img.upright ? "upright" : "upside down");
     readouts.set("screen", img.none ? "–" : img.real ? "yes" : "no, only by looking through the lens");
     say(img.none ? "The thing is exactly one focal length away. The rays leave side by side and never meet: no image." : img.real ? "Farther than the focal length: the rays cross behind the lens and make an upside-down image you could catch on paper." : "Closer than the focal length: the rays spread apart. Your eye follows them back to a bigger, upright image. This is a magnifier.");
   } else {
     const m = L.pair(set.f1, set.object1, set.f2, set.gap);
-    const inside = m.second && m.first.real && set.gap - m.first.distance > 0 && set.gap - m.first.distance < set.f2;
+    const inside = m.second && m.first.real && set.gap - m.first.distance > 0 && set.gap - m.first.distance <= set.f2 + 1e-9;
+    const eyepiece = L.magnifier(set.f2);
     readouts.set("first", m.first.none || !m.first.real ? "no image in the tube" : `${one(Math.abs(m.first.times))} times, ${one(m.first.distance)} cm behind the first lens`);
-    readouts.set("second", inside ? `${one(Math.abs(m.second.times))} times` : "not a magnifier here");
-    readouts.set("all", inside ? `${one(Math.abs(m.times))} times` : "–");
+    readouts.set("second", inside ? `${one(eyepiece)} times` : "not a magnifier here");
+    readouts.set("all", inside ? `${one(Math.abs(m.first.times) * eyepiece)} times` : "–");
     say(m.first.none || !m.first.real ? "The thing is inside the first lens's focal length, so no image forms in the tube. Slide it a little farther out." : inside ? `The first image sits ${one(set.gap - m.first.distance)} cm in front of the eyepiece, inside its focal length, so the eyepiece magnifies it. The two magnifications multiply.` : "The first image is not inside the eyepiece's focal length. Slide the eyepiece until the image sits just inside it.");
   }
   if (sketch) sketch.redraw();
@@ -74,7 +76,7 @@ new p5((p) => {
       choice("to", set.to, (k) => (set.to = k));
     } else if (mode === "lens") {
       $("title").textContent = "The light bench: one lens";
-      readouts = SimKit.readouts($("readouts"), { where: "Image", times: "Size", way: "Which way up", screen: "Catch it on paper?" });
+      readouts = SimKit.readouts($("readouts"), { where: "Image", times: "Image height", looks: "Looks", way: "Which way up", screen: "Catch it on paper?" });
       slide("object", "Thing's distance from the lens", 2, 40, 0.5, "cm");
       slide("f", "Focal length of the lens", 4, 20, 0.5, "cm");
     } else {
@@ -160,7 +162,7 @@ new p5((p) => {
       const VS = narrow ? 5 : 9;
       arrow(X, VS, -set.object, h, Chalk.green, false);
       const img = through(X, VS, 0, set.f, -set.object, h, (W - X(0)) / S + 0, "lens");
-      if (img) { arrow(X, VS, img.x, img.h, Chalk.green, !img.real); if (X(img.x) > 0 && X(img.x) < W) words(img.real ? "image" : "image (seen through the lens)", X(img.x), base + (img.h > 0 ? 20 : -10), 13, Chalk.green, p.CENTER); }
+      if (img) { arrow(X, VS, img.x, img.h, Chalk.green, !img.real); if (X(img.x) > 0 && X(img.x) < W) words(img.real ? "image" : "image (seen through the lens)", X(img.x), img.real ? base - 10 : Math.max(16, base - img.h * VS - 10), 13, Chalk.green, p.CENTER); }
       words("thing", X(-set.object), base + 20, 13, Chalk.green, p.CENTER);
       words("Dots mark one focal length each side of the lens.", W - 12, H - 12, 13, Chalk.dim, p.RIGHT);
     } else {

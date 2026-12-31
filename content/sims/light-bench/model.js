@@ -18,7 +18,7 @@ function lightBenchModel() {
     const s = (materials[from].index / materials[to].index) * Math.sin(rad(angle));
     return Math.abs(s) > 1 ? null : deg(Math.asin(s));
   }
-  // The steepest angle at which any light still escapes into the thinner material
+  // The largest angle from the straight-out line at which any light still escapes into the thinner material
   function critical(from, to) {
     const ratio = materials[to].index / materials[from].index;
     return ratio >= 1 ? null : deg(Math.asin(ratio));
@@ -45,8 +45,11 @@ function lightBenchModel() {
   // How much bigger a magnifier of focal length f makes a thing look than the bare eye can manage at 25 cm,
   // the nearest most eyes focus comfortably
   const magnifier = (f) => 25 / f;
+  // A thing held `object` cm from a lens, inside its focal length, seen by an eye close to the lens: how many
+  // times bigger it looks than it would at 25 cm with no lens
+  const looks = (object) => 25 / object;
 
-  return { materials, bend, critical, lens, pair, magnifier };
+  return { materials, bend, critical, lens, pair, magnifier, looks };
 }
 
 globalThis.LightBenchModel = lightBenchModel();

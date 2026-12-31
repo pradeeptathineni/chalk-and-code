@@ -23,7 +23,7 @@ estimatedMinutes: 40
 
 A room looks empty and ordinary: a shelf of rocks, a glowing tube on the desk, three wall sockets, three chairs, three jars of water, three sealed cans.
 
-Six things in it can't be seen, heard, or felt. One rock is radioactive. The tube holds a gas you could name. A gadget in one socket is shrieking. Someone just left one chair. One jar is full of living things. One can was sealed on a mountain.
+Six things in it you would never notice. One rock is radioactive. The tube holds a gas you could name. A gadget in one socket is shrieking. Someone just left one chair. One jar is full of living things. One can was sealed on a mountain.
 
 Your eyes and ears say nothing is going on. How would you find even one of them?
 
@@ -48,7 +48,9 @@ Each instrument in the kit changes one thing your senses miss into one your sens
 | Living things too small to see | Microscope | shapes that swim | [Everything is jiggling](../08-heat-and-atoms/01-jiggling-particles.md) |
 | Air pressure in a sealed can | Pressure gauge | a needle on a dial | [Air pushes](../07-air-and-pressure/01-air-pushes.md) |
 
-**The spectroscope works a little differently.** It spreads light into its colors. A hot wire in a filament bulb gives every color with no gaps. A glowing gas gives only a few thin lines, and each gas has its own set, always at the same places, like a fingerprint. So here the comparison is between the mystery tube and labelled lamps: the gas whose lines sit exactly where the tube's do is the gas in the tube.
+**The spectroscope works a little differently.** It spreads light into its colors. A hot wire in a filament bulb gives every color with no gaps. A glowing gas gives only a few thin lines, and each gas has its own set, always at the same places, like a fingerprint. So here the comparison is between the mystery tube and labeled lamps: the gas whose lines sit exactly where the tube's do is the gas in the tube.
+
+**Three units to know.** Air pressure is measured in kilopascals (kPa): ordinary air at sea level is about 101 kPa. Loudness is measured in decibels (dB): a whisper is about 30 dB and a shout about 80 dB. The wavelength of light is measured in nanometers (nm), which are millionths of a millimeter: violet light is about 400 nm and red about 700 nm.
 
 **Plan before you measure.** For each instrument, say three things first:
 
@@ -68,7 +70,7 @@ Your room is not the same as anyone else's, so nobody can tell you the answers.
 
 Try this:
 1. Choose **Thermal camera**. Measure the wall twice for a control, then each chair twice. Which chair stands clear?
-2. Choose **Spectroscope**. Look at the filament bulb, then the glowing tube. Read the tube's lines off the scale. Then look at the labelled lamps until one matches line for line.
+2. Choose **Spectroscope**. Look at the filament bulb, then the glowing tube. Read the tube's lines off the scale. Then look at the labeled lamps until one matches line for line.
 3. Choose **Ultrasonic microphone**. The chart shows loudness at each pitch from 20 to 60 kHz. What does it look like out in the hallway? What changes at one socket?
 4. Work through **Geiger counter**, **Microscope**, and **Pressure gauge** the same way: control first, then every suspect.
 
@@ -107,7 +109,7 @@ The ultrasonic microphone. The control is the same spot with the charger unplugg
 
 </details>
 
-2. A tube's light shows a single bright yellow line near 589 nm. A labelled sodium lamp shows one line at 589 nm. A labelled helium lamp shows a yellow line at 588 nm and five others. Which gas is in the tube, and why not the other?
+2. A tube's light shows a single bright yellow line near 589 nm. A labeled sodium lamp shows one line at 589 nm. A labeled helium lamp shows a yellow line at 588 nm and five others. Which gas is in the tube, and why not the other?
 
 <details><summary>Answer</summary>
 

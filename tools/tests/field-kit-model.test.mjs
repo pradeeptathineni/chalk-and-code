@@ -88,3 +88,8 @@ test("random counts average out to their mean", () => {
     assert.ok(Math.abs(got - m) < 0.06 * m + 0.05, `${got} for ${m}`);
   }
 });
+
+test("the microphone's pitch is kept with its level", () => {
+  const back = K.unpack("mic", K.pack([{ target: -1, value: 13, pitch: 44 }, { target: 2, value: 62, pitch: 31 }], 2));
+  assert.deepEqual(back.log, [{ target: -1, value: 13, pitch: 44 }, { target: 2, value: 62, pitch: 31 }]);
+});

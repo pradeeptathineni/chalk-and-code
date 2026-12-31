@@ -45,7 +45,7 @@ So 17 against 13 is no evidence at all. But 100 against 13 is: no ordinary wobbl
 
 **Rule out the others.** If there are three rocks and you measured only one, a doubter can ask, "How do you know they aren't all like that?" Measure all three. When two read like the control and one stands far above it, there is nothing left to argue about.
 
-Those four habits are how every unseen thing in this course was found. Nobody saw an atom, a germ, or ultrasound first. They saw a reading that stood clear of its control.
+Those four habits are how every unseen thing in this course was found. Nobody saw an atom, heard ultrasound, or felt radiation first. They saw a reading that stood clear of its control.
 
 ## Play with it
 
@@ -61,10 +61,10 @@ Try this:
 
 ## Worked example
 
-Background counts in 30 seconds: 12, 15, 9. A rock gives 14 and 16. Another gives 88 and 97. What can you claim?
+Background counts in 30 seconds: 12, 15, 9. A rock gives 13 and 15. Another gives 88 and 97. What can you claim?
 
 1. The background wobbles between 9 and 15. Its average is $(12 + 15 + 9) \div 3 = 12$.
-2. The first rock's 14 and 16 sit at the top of that range. The gap is about 3, the same size as the scatter. No finding.
+2. The first rock's 13 and 15 sit inside that range. Its average is 14, a gap of about 2, smaller than the scatter. No finding.
 3. The second rock averages $(88 + 97) \div 2 = 92.5$. The gap from the background is about 80, many times the scatter, and it showed up twice.
 4. Claim: **the second rock is radioactive; the first is not shown to be.**
 
@@ -94,11 +94,11 @@ What would have happened without the vitamin. Plenty of people get no cold in a 
 
 </details>
 
-2. A pressure gauge reads the open air at 101.2, 101.4, and 101.1 kPa. A sealed can reads 101.0 kPa. Has the can lost pressure?
+2. Air pressure is measured in kilopascals (kPa), and ordinary air at sea level is about 101 kPa. A pressure gauge reads the open air at 101.2, 101.4, and 101.1 kPa. A sealed can reads 101.3 kPa. Has the can lost pressure?
 
 <details><summary>Answer</summary>
 
-Not that anyone can show. The open-air readings scatter by 0.3 kPa, and the can is within that of all of them.
+Not that anyone can show. The open-air readings scatter from 101.1 to 101.4 kPa, and the can's reading sits inside that range.
 
 </details>
 

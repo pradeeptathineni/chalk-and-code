@@ -48,3 +48,9 @@ test("two lenses multiply", () => {
   near(m.second.times, 5);
   near(m.times, -20);
 });
+
+test("how much bigger a thing looks through a magnifier follows the rule of thumb, not the image's height", () => {
+  near(L.looks(9.5), 2.63);
+  near(L.magnifier(10), 2.5);
+  assert.ok(Math.abs(L.lens(10, 9.5).times) > 19);
+});
