@@ -33,7 +33,7 @@ It feels right because the 4 is right there. But **percent** means out of each h
 
 **Interest** is money paid for the use of money. A bank pays it to you when you save. You pay it when you borrow.
 
-The amount you start with is the **principal**. The **rate** is the percent paid each year.
+The amount you start with is the **principal**. The **rate** is the percent paid for each period, usually a year. In the friend's loan above, USD 5 is one year of interest at 5%, and two years of simple interest is USD 10.
 
 With **simple interest**, every year's interest is a percent of the principal and nothing else:
 
@@ -51,9 +51,9 @@ For USD 600 at 4% a year for 3 years:
 
 **Working backward.** USD 500 earned USD 75 at 5% a year. One year earns $500 \times 0.05 = 25$, and $75 \div 25 = 3$, so it took 3 years.
 
-If you know the interest and the years, divide to find one year's interest, then divide by the principal to find the rate.
+If you know the interest and the years, divide to find one year's interest, then divide by the principal to find the rate. USD 1,000 earned USD 220 in 2 years. One year earned 110, and $110 \div 1{,}000 = 0.11$, so the rate is 11%.
 
-**Borrowing and saving.** The sum is the same in both. What changes is who pays. Always check whether a rate is for a year or for a shorter time, such as a month. A rate of 2% a month is far more than 2% a year.
+**Borrowing and saving.** You work it out the same way for both. What changes is who pays. Always check whether a rate is for a year or for a shorter time, such as a month. With simple interest, 3% a month is $3 \times 12 = 36$, so 36% a year.
 
 ## Play with it
 
@@ -118,11 +118,11 @@ USD 1,452\. One year is 84, three years are 252, and $1{,}200 + 252 = 1{,}452$.
 
 </details>
 
-4. USD 400 earned USD 60 in simple interest at 5% a year. For how many years?
+4. USD 1,100 earned USD 396 in simple interest at 9% a year. For how many years?
 
 <details><summary>Answer</summary>
 
-3 years. One year earns 20, and $60 \div 20 = 3$.
+4 years. One year earns 99, and $396 \div 99 = 4$.
 
 </details>
 
@@ -138,13 +138,13 @@ USD 1,452\. One year is 84, three years are 252, and $1{,}200 + 252 = 1{,}452$.
 
 1. What is the principal?
 2. Why does the total climb by the same step every year?
-3. Which costs more: 3% a year or 1% a month?
+3. Which costs more: 30% a year or 4% a month, both simple?
 
 <details><summary>Answer</summary>
 
 1. The amount you start with, saved or borrowed.
 2. Every year's interest is a percent of the principal, which does not change.
-3. 1% a month. Twelve months of 1% of the principal is 12% of it in a year.
+3. 4% a month. Twelve months of 4% of the principal is 48% of it in a year.
 
 </details>
 

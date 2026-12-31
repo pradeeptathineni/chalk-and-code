@@ -41,28 +41,30 @@ USD 500 at 10% a year:
 | 2 | 550 | 55 | 605 |
 | 3 | 605 | 60.50 | 665.50 |
 
+So the USD 100 from the start, growing 10% twice, goes to 110 and then 121. One rise of 20% gives only 120.
+
 Simple interest would give $500 + 3 \times 50 = 650$. The extra USD 15.50 is **interest on interest**.
 
 **One multiplication a year.** Adding 10% means having 110%, so multiply by 1.10, just as a tip does in [Discounts and tips](./03-discounts-and-tips.md). Three years are $500 \times 1.10 \times 1.10 \times 1.10 = 665.50$.
 
 **The steps grow.** The yearly interest went 50, 55, 60.50. Each step is bigger than the one before, so a graph of the total bends upward.
 
-**It works against a borrower too.** A debt that nothing is paid off can grow in the same way.
+**It works against a borrower too.** If nothing is paid back, a debt can grow in the same way.
 
-**Cents.** Banks work to the cent. The simulation rounds to the nearest cent at the end of each year. Many real accounts add interest every month or every day, which gives a little more than adding it once a year.
+**Cents.** Banks work to the cent. The simulation rounds to the nearest cent at the end of each year. Many real accounts add interest every month or every day, which at the same yearly rate gives a little more than adding it once a year.
 
 ## Play with it
 
-[![Interest simulation, compound interest](../../../sims/interest-jar/preview.png)](../../../sims/interest-jar/index.html?mode=both&amount=200&rate=10&years=2&hide=1)
+[![Interest simulation](../../../sims/interest-jar/preview.png)](../../../sims/interest-jar/index.html?mode=both&amount=200&rate=10&years=2&hide=1)
 
 Open the sim: [Interest, both ways](../../../sims/interest-jar/index.html?mode=both&amount=200&rate=10&years=2&hide=1)
 
 Try this:
 1. The board opens with USD 200 at 10% a year for 2 years, hidden. Work out both totals, then untick **Hide the answer**.
-2. Which color is the difference between the two bars in year 2, and why is there none in year 1?
-3. Slide **Number of years** to 10, then to 20. What happens to **Compound is ahead by**?
+2. Slide **Number of years** to 10. Which color is the difference between the two bars in year 10? Why is there none in year 1?
+3. Now slide to 20. What happens to **Compound is ahead by**?
 4. Keep 20 years and slide **Percent each year** down to 1. Is interest on interest still easy to see?
-5. Set **Starting amount in USD** to 100 and **Percent each year** to 10. Find the first year in which the compound bar reaches twice the start. Then find the year for the simple bar.
+5. Set **Starting amount in USD** to 100 and **Percent each year** to 10. Slide **Number of years** and watch the two totals. In which year does each first reach USD 200?
 
 On a calculator, type 100, then multiply by 1.1 again and again. Count the presses until it passes 200.
 
@@ -135,13 +137,13 @@ USD 16,200\. Multiply by 0.9 each year: 18,000, then 16,200. It is not 16,000, b
 
 1. What is interest on interest?
 2. Which number do you multiply by for a rise of 3% a year?
-3. After one year, which gives more, simple or compound?
+3. Why does compound interest pull ahead after the first year?
 
 <details><summary>Answer</summary>
 
-1. The percent earned on interest that was added in earlier years.
+1. The interest earned on interest that was added in earlier years.
 2. 1.03.
-3. Neither. With interest added once a year they are equal after one year.
+3. From year 2, the percent is also taken of the interest already added.
 
 </details>
 
