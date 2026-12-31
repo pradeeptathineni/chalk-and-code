@@ -15,8 +15,8 @@ const things = {
   b: { name: "Charge B", gx: 30, gy: 8, nc: -2, off: true },
 };
 const show = { everywhere: false, tipToTail: true, voltage: false };
-const STRIP = 190; // height of the side view under the board, when voltage is shown
-const TOP = 500; // volts at the top of the side view; nearer a charge the hill runs off the top
+const STRIP = 280; // height of the side view under the board, when voltage is shown
+const TOP = 250; // volts at the top of the side view; nearer a charge the hill runs off the top
 let flag = null; // a spot to measure voltage from
 let readouts;
 let redraw = () => {};
@@ -296,8 +296,8 @@ new p5((p) => {
       p.strokeWeight(1);
       p.line(0, H, W, H);
       p.line(0, base, W, base);
-      words("Side view along the ring's row: voltage as height", 12, H + 16, Chalk.yellow, 14, p.LEFT);
-      words("0 V", W - 10, base - 10, Chalk.dim, 13, p.RIGHT);
+      words(narrow ? "Side view: voltage as height" : "Side view along the ring's row: voltage as height", 16, H + (narrow ? 22 : 16), Chalk.yellow, 14, p.LEFT);
+      words("0 V", W - 10, base + (narrow ? 20 : 14), Chalk.dim, 13, p.RIGHT);
       const height = (x) => {
         const volts = F.voltage(list, x, row);
         return base - (Math.max(-TOP, Math.min(TOP, Number.isFinite(volts) ? volts : Math.sign(volts) * TOP)) / TOP) * reach;

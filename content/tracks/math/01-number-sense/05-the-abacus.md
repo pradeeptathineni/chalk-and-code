@@ -24,7 +24,7 @@ Put 9 coins in a row. Now, without counting one by one, glance at them and say h
 
 Push 5 of them into a tight group and leave 4 loose. Glance again. Easy: a five and a four.
 
-Your eye can take in up to about four things at once. Past that you have to count. Someone noticed this thousands of years ago and built a counting tool around it.
+Your eye can take in up to about four things at once. Past that you have to count. Counting tools with beads are very old, and one of them is built around exactly this: the Japanese soroban, with four beads for ones and one bead for five on every rod.
 
 ## The common wrong idea
 

@@ -7,7 +7,7 @@ tags: [math, algebra, inequalities, number-line]
 track: math
 unit: expressions-and-equations
 prerequisites: [math.expressions-and-equations.solving-for-x, math.negative-numbers.multiplying-and-dividing-negatives]
-sims: []
+sims: [flip-the-sign]
 sources: []
 audience: ["grades 6-7"]
 defaultView: learn
@@ -16,7 +16,7 @@ defaultView: learn
 > **After this lesson you can:**
 > - turn "at least", "at most", "more than", and "fewer than" into symbols
 > - solve an inequality and draw its answer on a number line
-> - say why the sign turns round when you multiply or divide by a negative
+> - say why the sign flips when you multiply or divide by a negative
 
 ## Start here
 
@@ -32,7 +32,7 @@ An equation has one answer. This question has several, and "0 rides" is one of t
 
 That's the edge, not the answer. The answer is everything on one side of the edge: any $x$ up to 7.5. For rides, which come in whole numbers, that's 0, 1, 2, 3, 4, 5, 6, or 7.
 
-A second slip: reading $<$ and $>$ backward. The small, pointed end always points at the smaller number: $3 < 8$.
+Another trap: reading $<$ and $>$ backward. The small, pointed end always points at the smaller number: $3 < 8$.
 
 ## The idea
 
@@ -70,17 +70,26 @@ $$x > -4 \quad \text{(divided by } -3\text{, so the sign turned)}$$
 
 ## Play with it
 
-No screen for this one. Use paper.
+[![Flip the sign simulation](../../../sims/flip-the-sign/preview.png)](../../../sims/flip-the-sign/index.html)
+
+Open the sim: [Flip the sign](../../../sims/flip-the-sign/index.html)
 
 Try this:
+1. It opens on $x > 3$. Slide **Try x =** along the line. Which values turn the marker yellow?
+2. Press **Multiply both sides by −1**. Every number goes to its opposite. Which side is shaded on the lower line, and what happened to the sign?
+3. Press **Undo**, choose **x ≤**, and set **Boundary** to −2. Predict the lower line before you multiply again.
+4. Find a value of x that fits the top statement, and check that its opposite fits the bottom one. Does that ever fail?
+
+Then on paper:
+
 1. Draw a number line from −10 to 10. Draw $x \ge 3$ on it. Then, in another color, $x < 6$. Which whole numbers are in both?
 2. Write five true statements such as $2 < 7$. Add 4 to both sides of each. Still true? Subtract 10 from both sides. Still true?
 3. Multiply both sides of each by 3. Still true? Now multiply both sides by $-1$. What do you have to do to keep them true?
-4. Find three rules from real life that are inequalities: a speed limit, a height to go on a ride, a weight a lift can carry. Write each with a symbol.
+4. Find three rules from real life that are inequalities: a speed limit, a height to go on a ride, a weight an elevator can carry. Write each with a symbol.
 
 ## Worked example
 
-**A lift carries at most 600 kg. A trolley of 120 kg is already in it. Boxes weigh 40 kg each. How many boxes can go in?**
+**An elevator carries at most 600 kg. A cart of 120 kg is already in it. Boxes weigh 40 kg each. How many boxes can go in?**
 
 1. Let $b$ be the number of boxes. The load is $40b + 120$.
 2. "At most 600" means $40b + 120 \le 600$.
@@ -95,12 +104,12 @@ Check the edge: $40 \times 12 + 120 = 600$. Allowed. Thirteen boxes would be 640
 **Solve $10 - 2x > 4$.**
 
 1. Subtract 10 from both sides: $-2x > \square$.
-2. Divide by $-2$. The sign $\square$ (stays / turns round): $x \square 3$.
+2. Divide by $-2$. The sign $\square$ (stays / flips): $x \square 3$.
 3. Check with $x = 0$: $10 - 0 = 10$, and $10 > 4$ is $\square$.
 
 <details><summary>Answer</summary>
 
-$-2x > -6$. The sign turns round: $x < 3$. Check: $10 > 4$ is true, and 0 is less than 3. ✓
+$-2x > -6$. The sign flips: $x < 3$. Check: $10 > 4$ is true, and 0 is less than 3. ✓
 
 </details>
 
@@ -166,7 +175,7 @@ $2r + 5 \le 20$, so $r \le 7.5$. Rides are whole, so 0 to 7 rides.
 
 1. How is the answer to an inequality different from the answer to an equation?
 2. What do an open circle and a filled circle mean?
-3. When does the sign turn round, and why?
+3. When does the sign flip, and why?
 
 <details><summary>Answer</summary>
 

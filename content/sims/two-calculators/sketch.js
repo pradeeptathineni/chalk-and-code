@@ -24,7 +24,7 @@ function work() {
   const verdict = document.getElementById("verdict");
   if (simple.error || ordered.error) verdict.textContent = "";
   else if (Math.abs(simple.value - ordered.value) < 1e-9) verdict.textContent = "They agree. Working left to right happens to follow the order of operations here.";
-  else verdict.textContent = `They disagree. The written sum means ${C.show(ordered.value)}; pressing the keys in order on a pocket calculator gives ${C.show(simple.value)}.`;
+  else verdict.textContent = `They disagree. The written expression means ${C.show(ordered.value)}; pressing the keys in order on a pocket calculator gives ${C.show(simple.value)}.`;
 }
 
 for (const key of KEYS) {

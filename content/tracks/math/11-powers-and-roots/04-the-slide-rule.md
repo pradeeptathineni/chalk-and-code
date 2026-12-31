@@ -40,6 +40,10 @@ $$10^2 \times 10^3 = 10^5$$
 
 Multiplying the numbers (100 times 1,000) was done by **adding** something (2 and 3). That is the whole trick.
 
+**Start with a ruler of doublings.** Mark 1, 2, 4, 8, 16 at equal steps. Each step multiplies by 2, so moving 2 steps and then 3 steps lands on $4 \times 8 = 32$: adding steps multiplies numbers. A ruler of tens works the same way: 1, 10, 100, 1,000 at equal steps.
+
+**Where does 2 go on the ruler of tens?** Ten doublings make 1,024, which is very nearly 1,000, and 1,000 is three steps of ten. So ten doublings cover about three steps of ten, and one doubling is about three tenths of a step. A mark between two whole steps has an in-between exponent, and for 2 it is close to 0.3.
+
 **A scale spaced by exponents.** Make a ruler where each number is placed at a distance equal to its **exponent of ten**. 10 goes at distance 1, 100 at distance 2, and 1 at distance 0 (since $10^0 = 1$). The numbers between need exponents that aren't whole: 2 is about $10^{0.301}$, so it goes at 0.301 of the way from 1 to 10. 3 goes at 0.477. That exponent has a name, the **logarithm**: "the logarithm of 2 is about 0.301".
 
 Now slide two such scales. Putting the length for 2 after the length for 3 adds their exponents:
@@ -68,6 +72,7 @@ Try this:
 1. In **Add**, work out $6 + 7$ with the rulers. Then read it backwards as a subtraction.
 2. In **Multiply**, set C's 1 over 2 and look at 3, 4, and 5 on C. You have the whole two-times table at once, without moving anything. Why?
 3. Work out $2.5 \times 3.2$. Then use the same setting to read $8 \div 3.2$.
+4. Work out $4 \times 5$. The sim's lower scale carries on past 10, so the answer is there to read. On a real rule, and on the paper strips below, both scales stop at 10 and the answer runs off the end. The fix: put C's 10 over the 4 instead of C's 1, and read under C's 5. It shows 2, and your estimate tells you that means 20.
 
 Then make one: print or draw two strips with marks at these fractions of the strip's length for 1 to 10: 0, 0.301, 0.477, 0.602, 0.699, 0.778, 0.845, 0.903, 0.954, 1. Slide one along the other and multiply.
 

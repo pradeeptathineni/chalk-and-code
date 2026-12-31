@@ -7,7 +7,7 @@ tags: [math, algebra, variables]
 track: math
 unit: expressions-and-equations
 prerequisites: []
-sims: []
+sims: [expression-tiles]
 sources:
   - { title: "Illustrative Mathematics, Grade 6 Unit 6: Expressions and Equations", url: "https://im.kendallhunt.com/MS/teachers/1/6/index.html", license: "CC-BY-4.0", use: reference }
   - { title: "OpenStax Prealgebra 2e, 2.2 Evaluate, Simplify, and Translate Expressions", url: "https://openstax.org/books/prealgebra-2e/pages/2-2-evaluate-simplify-and-translate-expressions", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -51,9 +51,21 @@ The answer is 5 for **every** $n$. That's what a letter lets you show.
 
 **Like terms** are the same kind of thing: $3n + 2n = 5n$, but $3n + 2$ can't be joined, because cups and loose coins are different.
 
-**Brackets** group terms. $2(x + 3)$ means two lots of $x + 3$, so it equals $2x + 6$.
+**Parentheses** group terms. $2(x + 3)$ means two lots of $x + 3$, so it equals $2x + 6$.
 
 ## Play with it
+
+[![Expression pieces simulation](../../../sims/expression-tiles/preview.png)](../../../sims/expression-tiles/index.html)
+
+Open the sim: [Expression pieces](../../../sims/expression-tiles/index.html)
+
+Try this:
+1. The row starts as x + 1 + x + 1 + 1. Before you tick **Collect like pieces**, say what it will collect to.
+2. Slide **x stands for** from 3 to 6. Predict the new value first. Which bars grew, and which stayed the same?
+3. Press **New goal**, then build it with **Add an x**, **Add a y**, and **Add a 1**, in any order you like.
+4. Set **x stands for** and **y stands for** to the same number. Do an x and a y now mean the same thing? Change one and see.
+
+Then try it with real things.
 
 A partner fills three cups with the same number of coins while you look away. Add some loose coins beside them and write the expression. Your partner then tells you the number in one cup. Work out the total, then tip everything out and count to check.
 

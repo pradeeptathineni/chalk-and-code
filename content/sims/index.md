@@ -22,7 +22,12 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Tuning](./tuning/index.html) | three signals pushing on one ringing circuit, and a capacitor that picks which one builds up | [Tuning](../tracks/invisible-world/03-waves/05-tuning.md) |
 | [Shake a charge](./shake-a-charge/index.html) | a shaken charge, the changing push that travels out from it, and a far charge that feels it late | [Shake a charge, make a wave](../tracks/invisible-world/03-waves/06-shake-a-charge.md) |
 | [Antenna and ground](./antenna-wire/index.html) | a radio wave passing a wire, with the wire's length and its ground setting the current | [Antennas and the ground](../tracks/invisible-world/03-waves/07-antennas-and-the-ground.md) |
+| [Getting the message back](./detector/index.html) | fast swings, a diode, and a smoothing capacitor: what reaches the earpiece | [Getting the message back](../tracks/invisible-world/05-signals-through-the-air/04-getting-the-message-back.md) |
+| [How hard do they push?](./inverse-square/index.html) | the force between two charges or two masses, and how it falls with distance | [How hard do charges push?](../tracks/invisible-world/01-pushes-without-touching/04-how-hard-do-charges-push.md) |
+| [Field lines and a metal shield](./shield/index.html) | a charge near a hollow metal ball, as arrows or field lines, with no push inside the metal | [Field lines, and why a metal box keeps a field out](../tracks/electricity/08-fields-and-voltage/02-field-lines-and-shielding.md) |
+| [The meter bench](./meter-bench/index.html) | a multimeter on a simple loop: volts across, amps in the loop, and what goes wrong the other way | [Measuring with a meter](../tracks/electricity/04-voltage-current-resistance/05-measuring-with-a-meter.md) |
 | [Power meter](./power-meter/index.html) | a battery and a heater: current, power, energy over time, cost, and a ladder of everyday powers | [Power and energy](../tracks/electricity/04-voltage-current-resistance/04-power-and-energy.md) |
+<<<<<<< HEAD
 | [The radio bench](./radio-bench/index.html) | a crystal radio to tune, take apart, and hear: antenna, tuned circuit, diode, earpiece | the electromagnetism course's final build |
 | [Table launch](./table-launch/index.html) | a ball off a table: timing a speed, predicting a landing, and judging the prediction against the scatter of real runs | the physics course's final build |
 | [Pendulum](./pendulum/index.html) | a bob on a string with a stopwatch and a light gate: what sets the time of a swing, and how well a thumb can time it | physics: timing, error, and vibrations |
@@ -36,6 +41,9 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Whirl](./whirl/index.html) | a ball on a string seen from above: cut the string, and the inward pull a circle needs | [Going in circles](../tracks/physics/07-two-directions/02-going-in-circles.md) |
 | [Work meter](./work-meter/index.html) | a crate, a dock, and a ramp of any length: force times distance, friction's cost, and power | [Work and power](../tracks/physics/03-energy/04-work-and-power.md) |
 | [Energy chain](./energy-chain/index.html) | a supply, a converter, and a user, with a band for every joule each second and the heat that leaves at each link | [Energy changing form](../tracks/physics/03-energy/01-kinds-and-changes.md) |
+=======
+| [The radio bench](./radio-bench/index.html) | a crystal radio to tune, take apart, and hear: antenna, tuned circuit, diode, earpiece | [Getting the message back](../tracks/invisible-world/05-signals-through-the-air/04-getting-the-message-back.md) |
+>>>>>>> origin/feat/courses
 | [Field lines](./field-lines/index.html) | magnetic and electric fields, attraction and repulsion | [Pushes without touching](../tracks/invisible-world/01-pushes-without-touching/index.md) |
 | [Electromagnets and generators](./electromagnet/index.html) | current makes magnetism; moving magnets make current | [Magnets and electricity](../tracks/invisible-world/02-magnets-and-electricity/index.md) |
 | [Wave machine](./wave-machine/index.html) | transverse and longitudinal waves, wavelength, frequency, speed, superposition | [Waves](../tracks/invisible-world/03-waves/index.md), [Vibrations: back and forth, on time](../tracks/physics/04-waves-and-sound/01-vibrations.md) |
@@ -82,6 +90,11 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Spreadsheet](./sheet/index.html) | cell names, formulas, and filling a rule down a column | [A spreadsheet does the arithmetic](../tracks/math/08-graphs-and-functions/04-spreadsheets.md) |
 | [Two lines](./two-lines/index.html) | the one point that makes two line rules true | [Two equations at once](../tracks/math/08-graphs-and-functions/05-two-equations-at-once.md) |
 | [Straight or curved](./straight-or-curved/index.html) | adding, squaring, and doubling rules side by side | [Straight or curved](../tracks/math/08-graphs-and-functions/06-straight-or-curved.md) |
+| [Expression pieces](./expression-tiles/index.html) | letters as lengths, like terms, and putting numbers in | [Letters for numbers](../tracks/math/06-expressions-and-equations/01-letters-for-numbers.md) |
+| [Level the cups](./level-the-cups/index.html) | the mean as the level after sharing out, beside the median | [Averages: mean, median and mode](../tracks/math/09-data-and-chance/01-averages.md) |
+| [Two thermometers](./thermometers/index.html) | comparing negative numbers and distance from zero | [Below zero: temperature, debt and the number line](../tracks/math/04-negative-numbers/01-below-zero.md) |
+| [Flip the sign](./flip-the-sign/index.html) | an inequality on a number line, and why multiplying by −1 flips it | [Inequalities](../tracks/math/06-expressions-and-equations/04-inequalities.md) |
+| [Strips that fit](./strips-that-fit/index.html) | dividing by a fraction as counting pieces | [Dividing fractions](../tracks/math/02-fractions/05-dividing-fractions.md) |
 | [Middle and spread](./spread/index.html) | median, quartiles, box plots, and what one extreme value does | [Spread, quartiles, and box plots](../tracks/math/09-data-and-chance/04-median-spread-and-box-plots.md) |
 | [Scatter and fit](./scatter-fit/index.html) | scatter plots, a line of fit, misses, and prediction | [Scatter plots and lines of fit](../tracks/math/09-data-and-chance/05-scatter-plots-and-lines-of-fit.md) |
 | [Park planner](./park-planner/index.html) | a park to plan to scale, price against a budget, and test a prediction on | [Build a park](../tracks/math/12-build-a-park/index.md) |

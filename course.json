@@ -6,7 +6,11 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
+<<<<<<< HEAD
   "version": "sha256:94cc92fc3be203231acfb0d5bd59a87229a5eddd39739ddadfb93896db26cf7d",
+=======
+  "version": "sha256:2b8654a7f5a6d6968bdcbc76a72cf18e0efbb26d58a3ab121f5b4711156ca6f7",
+>>>>>>> origin/feat/courses
   "units": [
     {
       "id": "math.number-sense",
@@ -27,6 +31,7 @@
         "math.division-and-factors.remainders",
         "math.division-and-factors.long-division",
         "math.division-and-factors.factors-and-primes",
+        "math.division-and-factors.prime-factors",
         "math.division-and-factors.order-of-operations"
       ]
     },
@@ -81,6 +86,18 @@
       ]
     },
     {
+      "id": "math.graphs-and-functions",
+      "title": "Graphs and functions (Math)",
+      "lessons": [
+        "math.graphs-and-functions.the-coordinate-plane",
+        "math.graphs-and-functions.rules-tables-graphs",
+        "math.graphs-and-functions.slope-and-lines",
+        "math.graphs-and-functions.spreadsheets",
+        "math.graphs-and-functions.two-equations-at-once",
+        "math.graphs-and-functions.straight-or-curved"
+      ]
+    },
+    {
       "id": "math.geometry",
       "title": "Geometry (Math)",
       "lessons": [
@@ -100,21 +117,10 @@
       "title": "Powers and roots (Math)",
       "lessons": [
         "math.powers-and-roots.exponents",
+        "math.powers-and-roots.zero-and-negative-exponents",
         "math.powers-and-roots.scientific-notation",
         "math.powers-and-roots.square-roots",
         "math.powers-and-roots.the-slide-rule"
-      ]
-    },
-    {
-      "id": "math.graphs-and-functions",
-      "title": "Graphs and functions (Math)",
-      "lessons": [
-        "math.graphs-and-functions.the-coordinate-plane",
-        "math.graphs-and-functions.rules-tables-graphs",
-        "math.graphs-and-functions.slope-and-lines",
-        "math.graphs-and-functions.spreadsheets",
-        "math.graphs-and-functions.two-equations-at-once",
-        "math.graphs-and-functions.straight-or-curved"
       ]
     },
     {
@@ -371,7 +377,8 @@
         "logic-and-circuits.the-machine.jumps-and-flags",
         "logic-and-circuits.the-machine.put-the-machine-together",
         "logic-and-circuits.the-machine.your-first-program-in-binary",
-        "logic-and-circuits.the-machine.write-your-own-program"
+        "logic-and-circuits.the-machine.write-your-own-program",
+        "logic-and-circuits.the-machine.assembler"
       ]
     },
     {
@@ -468,7 +475,8 @@
       "lessons": [
         "invisible-world.pushes-without-touching.forces-at-a-distance",
         "invisible-world.pushes-without-touching.magnets",
-        "invisible-world.pushes-without-touching.static-electricity"
+        "invisible-world.pushes-without-touching.static-electricity",
+        "invisible-world.pushes-without-touching.how-hard-do-charges-push"
       ]
     },
     {
@@ -513,7 +521,8 @@
       "lessons": [
         "invisible-world.signals-through-the-air.a-message-on-a-wave",
         "invisible-world.signals-through-the-air.wifi-and-bluetooth",
-        "invisible-world.signals-through-the-air.gps"
+        "invisible-world.signals-through-the-air.gps",
+        "invisible-world.signals-through-the-air.getting-the-message-back"
       ]
     },
     {
@@ -595,7 +604,8 @@
         "electricity.voltage-current-resistance.water-pipe-picture",
         "electricity.voltage-current-resistance.ohms-law",
         "electricity.voltage-current-resistance.led-resistor",
-        "electricity.voltage-current-resistance.power-and-energy"
+        "electricity.voltage-current-resistance.power-and-energy",
+        "electricity.voltage-current-resistance.measuring-with-a-meter"
       ]
     },
     {
@@ -629,6 +639,7 @@
       "title": "Fields and voltage (Electricity and electronics)",
       "lessons": [
         "electricity.fields-and-voltage.field-arrows",
+        "electricity.fields-and-voltage.field-lines-and-shielding",
         "electricity.fields-and-voltage.voltage-as-height",
         "electricity.fields-and-voltage.capacitors",
         "electricity.fields-and-voltage.filling-and-emptying"

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How hard do they push?</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      #say { margin: 6px 0 0; min-height: 2.8em; }
+      .buttons { margin: 8px 0; }
+      details { margin-top: 12px; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>How hard do they push?</h1>
+      <p class="hint">Two charges push or pull each other. Two masses pull each other. Change the amounts and the distance, and watch the force on each. The chart shows how the force falls as they move apart.</p>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <div class="buttons" id="modes" role="group" aria-label="What to compare"></div>
+      <div class="controls" id="charges"></div>
+      <div class="controls" id="masses"></div>
+      <details>
+        <summary>What is exact here, and what is simplified</summary>
+        <p>Exact: the size of each force, from the same rule for both: a constant times the two amounts, divided by the distance times itself. The force is the same size on each of the two, in opposite directions.</p>
+        <p>Simplified: each charge or mass is treated as a point at its center, and nothing else is nearby. The arrows are not to scale: an arrow twice as long means a force four times as big, so that small forces can still be seen, and the longest arrows are cut short. Read the numbers and the chart for exact sizes. The boulders are drawn smaller than they would really be.</p>
+      </details>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

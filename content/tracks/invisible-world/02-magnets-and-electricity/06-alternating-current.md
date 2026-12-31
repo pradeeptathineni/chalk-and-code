@@ -84,7 +84,7 @@ A generator's voltage completes one cycle in 0.02 seconds. What is its frequency
 2. **The rule:** frequency = 1 ÷ time for one cycle.
 3. **Work it out:** 1 ÷ 0.02 = 50 Hz.
 
-That is the frequency used in Europe, Asia, and Africa.
+That is the frequency used in Europe, Africa, and most of Asia.
 
 ## Your turn (faded example)
 
@@ -152,7 +152,7 @@ Facing the field, with the most flux through it. At that instant the flux has st
 
 ## Where this is used
 
-Almost all the world's electricity is made as AC, by coils and magnets turning past each other, and sent out as AC because its voltage is easy to change. A phone charger's first job is to turn AC back into DC. Sound in a wire is AC at the frequency of the note. And a radio signal is AC at a very high frequency: the current in the antenna of the radio you will build swings about a million times a second.
+Most of the world's electricity is made as AC, by coils and magnets turning past each other (solar panels are the exception: they make DC), and sent out as AC because its voltage is easy to change. A phone charger's first job is to turn AC back into DC. Sound in a wire is AC at the frequency of the note. And a radio signal is AC at a very high frequency: the current in the antenna of the radio you will build swings about a million times a second.
 
 **Stay safe:** wall-socket AC can kill. Everything in this course is built with batteries and small parts. Never open or probe anything that plugs into the wall.
 

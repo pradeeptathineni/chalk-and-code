@@ -424,7 +424,73 @@ function judge(bytes, goal, wanted = null) {
   return { pass, lines };
 }
 
-const Machine = { SIGNALS, INSTRUCTIONS, FETCH, FETCH_AIMS, AIMS, KINDS, PLACES, PROGRAMS, GOALS, fits, fullBuild, emptyBuild, newMachine, signalsFor, alu, apply, tick, tickWith, aimFor, run, bits, readAs, sayTick, testBuild, startBytes, judge };
+// An assembler: turns a program written in words into the sixteen bytes the machine runs.
+//   LOAD 14       an instruction and, where it takes one, an address or small number (0 to 15)
+//   28            a number alone is a byte of data (0 to 255)
+//   at 14         carry on filling memory from this address
+//   again:        a name for the address of the next line; JUMP again uses it
+//   ; words       anything after a semicolon is a note for people and is ignored
+// Returns { bytes, filled, errors }: filled lists the addresses the program wrote, and each error names its line.
+function assemble(source) {
+  const bytes = new Array(16).fill(0);
+  const errors = [];
+  const labels = {};
+  const lines = [];
+  const codes = Object.fromEntries(Object.entries(INSTRUCTIONS).map(([code, ins]) => [ins.name, { code: Number(code), ...ins }]));
+  // First pass: give every line its address, so a name can be used before the line that defines it
+  let at = 0;
+  String(source).split("\n").forEach((raw, i) => {
+    const fail = (message) => errors.push({ line: i + 1, message });
+    let text = raw.split(";")[0].trim();
+    const named = text.match(/^([A-Za-z_][A-Za-z0-9_]*):\s*(.*)$/);
+    if (named) {
+      if (codes[named[1].toUpperCase()]) return fail(`${named[1]} is an instruction, so it can't be used as a name.`);
+      if (named[1] in labels) return fail(`The name ${named[1]} is used twice.`);
+      labels[named[1]] = at;
+      text = named[2];
+    }
+    if (!text) return;
+    const place = text.match(/^at\s+(\d+)$/i);
+    if (place) {
+      if (Number(place[1]) > 15) return fail("Memory has addresses 0 to 15 only.");
+      at = Number(place[1]);
+      if (named) labels[named[1]] = at;
+      return;
+    }
+    if (at > 15) return fail("Memory is full: this line would go past address 15.");
+    if (lines.some((line) => line.at === at)) return fail(`Address ${at} already holds something.`);
+    lines.push({ line: i + 1, at, text });
+    at += 1;
+  });
+  // Second pass: turn each line into its byte
+  for (const { line, at: address, text } of lines) {
+    const fail = (message) => errors.push({ line, message });
+    const [word, operand, extra] = text.split(/\s+/);
+    if (/^\d+$/.test(word)) {
+      if (operand) fail("A number stands alone on its line.");
+      else if (Number(word) > 255) fail(`${word} does not fit in a byte (0 to 255).`);
+      else bytes[address] = Number(word);
+      continue;
+    }
+    const ins = codes[word.toUpperCase()];
+    if (!ins) fail(`"${word}" is not an instruction or a number.`);
+    else if (extra) fail(`${ins.name} takes one thing after it at most.`);
+    else if (!ins.operand) {
+      if (operand) fail(`${ins.name} takes nothing after it.`);
+      else bytes[address] = ins.code << 4;
+    } else if (operand === undefined) fail(`${ins.name} needs an address or a small number after it.`);
+    else {
+      const value = /^\d+$/.test(operand) ? Number(operand) : labels[operand];
+      if (value === undefined) fail(`No line is named "${operand}".`);
+      else if (value > 15) fail(`${operand} does not fit in four bits (0 to 15).`);
+      else bytes[address] = (ins.code << 4) | value;
+    }
+  }
+  errors.sort((x, y) => x.line - y.line);
+  return { bytes, filled: lines.map((line) => line.at), errors };
+}
+
+const Machine = { assemble, SIGNALS, INSTRUCTIONS, FETCH, FETCH_AIMS, AIMS, KINDS, PLACES, PROGRAMS, GOALS, fits, fullBuild, emptyBuild, newMachine, signalsFor, alu, apply, tick, tickWith, aimFor, run, bits, readAs, sayTick, testBuild, startBytes, judge };
 
 // Lets a test load this file with Node; in a page it is a plain script and `Machine` is a global
 if (typeof module !== "undefined") module.exports = Machine;

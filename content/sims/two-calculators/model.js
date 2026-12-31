@@ -1,6 +1,6 @@
 // content/sims/two-calculators/model.js - Two ways to work out the same row of keys: as pressed, and by the order of operations.
 //
-// A sum is a list of tokens: numbers, + − × ÷, brackets, and ² (square the thing before it).
+// A sum is a list of tokens: numbers, + − × ÷, parentheses, and ² (square the thing before it).
 // No drawing here, so both calculators can be tested without a browser (tools/tests/calculators.test.mjs).
 
 const CalcModel = (() => {
@@ -26,7 +26,7 @@ const CalcModel = (() => {
   const show = (n) => (typeof n !== "number" ? n : `${Math.round(n * 1e6) / 1e6}`.replace("-", "−"));
   const write = (tokens) => tokens.map(show).join(" ").replace(/\( /g, "(").replace(/ \)/g, ")").replace(/ ²/g, "²");
 
-  // A number, then (operation, number) pairs, with ² allowed after any number. No brackets.
+  // A number, then (operation, number) pairs, with ² allowed after any number. No parentheses.
   function wellFormed(tokens) {
     let wantNumber = true;
     for (const t of tokens) {
@@ -40,8 +40,8 @@ const CalcModel = (() => {
 
   // Works as you press: one running total, each operation finished before the next key is looked at.
   function asPressed(tokens) {
-    if (tokens.some((t) => t === "(" || t === ")")) return { error: "This calculator has no bracket keys." };
-    if (!wellFormed(tokens)) return { error: "Not a finished sum yet." };
+    if (tokens.some((t) => t === "(" || t === ")")) return { error: "This calculator has no parenthesis keys." };
+    if (!wellFormed(tokens)) return { error: "Not a finished expression yet." };
     let total = tokens[0], pending = null;
     const steps = [];
     for (let i = 1; i < tokens.length; i++) {
@@ -74,20 +74,20 @@ const CalcModel = (() => {
     const fail = (error) => ({ error, steps });
     for (let guard = 0; guard < 200; guard++) {
       if (list.length === 1 && typeof list[0] === "number") return { value: list[0], steps };
-      // The innermost pair of brackets, or the whole sum when there are none
+      // The innermost pair of parentheses, or the whole sum when there are none
       let open = -1, close = list.length;
       for (let i = 0; i < list.length; i++) {
         if (list[i] === "(") open = i;
         if (list[i] === ")") { close = i; break; }
       }
-      if ((open === -1) !== (close === list.length)) return fail("The brackets don't match.");
+      if ((open === -1) !== (close === list.length)) return fail("The parentheses don't match.");
       const inner = list.slice(open + 1, close);
-      if (!wellFormed(inner)) return fail("Not a finished sum yet.");
+      if (!wellFormed(inner)) return fail("Not a finished expression yet.");
       let at;
       if (inner.length === 1) {
-        list.splice(open, 3, inner[0]); // brackets around a single number just come off
+        list.splice(open, 3, inner[0]); // parentheses around a single number just come off
         // A number left sitting next to another with nothing between is a sum this calculator can't read
-        if (!wellFormed(list.filter((t) => t !== "(" && t !== ")")) ) return fail("Put an operation between a number and a bracket.");
+        if (!wellFormed(list.filter((t) => t !== "(" && t !== ")")) ) return fail("Put an operation between a number and a parenthesis.");
       } else if ((at = inner.indexOf("²")) > 0) {
         list.splice(open + 1 + at - 1, 2, inner[at - 1] ** 2);
       } else {

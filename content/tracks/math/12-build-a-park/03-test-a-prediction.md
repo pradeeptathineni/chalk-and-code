@@ -44,22 +44,24 @@ That's a line through the origin, since no distance takes no time. The slope is 
 
 **Fit a line through the origin.** Tilt it until it runs through the middle of the cloud. Its slope is your best estimate of seconds per meter.
 
-**The typical miss** is how far the dots sit from the line, on average. It's your "give or take."
+**The typical miss** is how far the dots sit from the line, on average. A slow walker is slow the whole way, so misses grow with distance: 3 seconds off over 40 m is a bad miss, and 3 seconds off over 300 m is a good one. So state it as a share: seconds missed in every 100 seconds predicted.
+
+**Your give or take is twice the typical miss.** The typical miss is an average, so about half of all walks miss by more than it. Double it, and most walks land inside.
 
 **Predict, then test.** Measure the route's length on the plan, multiply by your slope, and write the prediction down with its give or take. Only then walk it.
 
-**Report three numbers:** predicted, measured, and the difference. If the difference is about the size of the typical miss or less, the prediction held. If it's much bigger, something in the method needs another look, and saying so is part of the job.
+**Report three numbers:** predicted, measured, and the difference. If the measured time is inside your give or take, the prediction held. If it's well outside, something in the method needs another look, and saying so is part of the job. One walk just outside isn't proof of a mistake: now and then an honest walk lands there.
 
 ## Play with it
 
-[![Park planner, testing](../../../sims/park-planner/preview.png)](../../../sims/park-planner/index.html?mode=test)
+[![Park planner, testing](../../../sims/park-planner/preview.png)](../../../sims/park-planner/index.html?step=test)
 
-Open the sim: [Park planner: test](../../../sims/park-planner/index.html?mode=test)
+Open the sim: [Park planner: test](../../../sims/park-planner/index.html?step=test)
 
 1. Choose **3. Test**. Tap corners of squares to draw a walking route through your park, or use the route around the fence line. Read its length.
 2. Press **Time 5 walkers**. Five dots appear. Press it twice more. What shape is the cloud?
 3. Set **Your line** so it runs through the middle of the dots. Read your seconds per meter.
-4. Read the prediction for your route. Write it down, with the typical miss as your give or take.
+4. Read **Typical miss** and the prediction for your route. Write the prediction down with its give or take.
 5. Press **Walk the route**. Compare measured with predicted.
 6. Turn on **Show the best-fit line**. How close was your slope?
 7. Walk the route five times. Do the times agree with each other? What are their median and range?
@@ -69,25 +71,27 @@ Open the sim: [Park planner: test](../../../sims/park-planner/index.html?mode=te
 **Timing data gives these (distance in m, time in s) pairs: (40, 30), (60, 41), (100, 72), (120, 80), (150, 108). A line through the origin with slope 0.7 looks right. Predict the time for a 220 m loop, and judge a measured time of 161 s.**
 
 1. Check the line against the dots. It predicts 28, 42, 70, 84, and 105. The misses are 2, 1, 2, 4, and 3.
-2. Typical miss: $(2 + 1 + 2 + 4 + 3) \div 5 = 2.4$ seconds.
+2. Typical miss, as a share. The misses add up to 12 seconds, out of $28 + 42 + 70 + 84 + 105 = 329$ seconds predicted. $12 \div 329 \approx 0.04$, so about 4 seconds in every 100.
 3. Prediction: $0.7 \times 220 = 154$ seconds, about 2 and a half minutes.
-4. Measured: 161. Difference: 7 seconds.
-5. Judge it. 7 is about three times the typical miss, and 220 m is beyond the longest timed distance of 150 m. The prediction is in the right region but worse than the data suggested. A fair report says so, and suggests timing some longer walks.
+4. Give or take. A typical miss on 154 seconds is $154 \times 0.04 = 6.16$, about 6 seconds. Twice that is 12, so expect between 142 and 166 seconds.
+5. Measured: 161. Difference: 7 seconds, inside the give or take. The prediction held.
+6. One caution for the report: 220 m is beyond the longest timed distance of 150 m, so the line was stretched past its data. Timing some longer walks would make the next prediction safer.
 
 For the sign, "about 3 minutes" is honest. "154 seconds" would claim more than anyone knows.
 
 ## Your turn (faded example)
 
-**Your slope is 0.75 seconds per meter with a typical miss of 3 seconds. Your route is 160 m.**
+**Your slope is 0.75 seconds per meter with a typical miss of 5 seconds in every 100. Your route is 160 m.**
 
 1. Prediction: $0.75 \times \square = \square$ seconds.
-2. With give or take: from $\square$ to $\square$ seconds.
-3. The walk takes 118 seconds. The difference is $\square$ seconds.
-4. Did the prediction hold? $\square$.
+2. A typical miss on that time: $\square$ seconds. Give or take, twice that: $\square$ seconds.
+3. So expect from $\square$ to $\square$ seconds.
+4. The walk takes 129 seconds. The difference is $\square$ seconds.
+5. Did the prediction hold? $\square$.
 
 <details><summary>Answer</summary>
 
-$0.75 \times 160 = 120$ seconds, give or take 3: from 117 to 123. The difference is 2 seconds, less than the typical miss. The prediction held.
+$0.75 \times 160 = 120$ seconds. A typical miss is 5 in every 100, so 6 seconds here, and the give or take is 12: from 108 to 132. The difference is 9 seconds. That is more than the typical miss, as about half of walks are, and still inside the give or take. The prediction held.
 
 </details>
 
@@ -133,11 +137,11 @@ Median 152. Mean $775 \div 5 = 155$. The median: one slow walk pulled the mean u
 
 </details>
 
-**6.** Someone predicts 140 s, measures 163 s, then changes their slope so the prediction reads 163 s and reports "exactly right." What's wrong with that, and what should the report say?
+**6.** Someone predicts 140 s, give or take 14, measures 163 s, then changes their slope so the prediction reads 163 s and reports "exactly right." What's wrong with that, and what should the report say?
 
 <details><summary>Answer</summary>
 
-The prediction was changed after the test, so it tested nothing. The report should say: predicted 140, measured 163, off by 23, which is more than the typical miss, so the rate or the route length needs checking.
+The prediction was changed after the test, so it tested nothing. The report should say: predicted 140, measured 163, off by 23, which is outside the give or take of 14, so the rate or the route length needs checking.
 
 </details>
 
@@ -146,7 +150,7 @@ The prediction was changed after the test, so it tested nothing. The report shou
 1. Draw the walk you'd want on the gate sign: through the park, on the path where you can.
 2. Collect at least 15 timings.
 3. Fit your line and write down your seconds per meter and typical miss.
-4. Write your prediction for the route **before** you walk it.
+4. Write your prediction for the route, with its give or take, **before** you walk it.
 5. Walk it five times. Record all five.
 
 Press **Keep this park** one last time, and **Save a picture of the plan** for your page.

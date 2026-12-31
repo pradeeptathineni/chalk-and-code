@@ -7,7 +7,7 @@ tags: [math, negative-numbers, number-line]
 track: math
 unit: negative-numbers
 prerequisites: [math.number-sense.place-value]
-sims: [number-line-walk]
+sims: [number-line-walk, thermometers]
 sources:
   - { title: "Illustrative Mathematics, Grade 6 Unit 7: Rational Numbers", url: "https://im.kendallhunt.com/MS/teachers/1/7/index.html", license: "CC-BY-4.0", use: reference }
   - { title: "OpenStax Prealgebra 2e, 3.1 Introduction to Integers", url: "https://openstax.org/books/prealgebra-2e/pages/3-1-introduction-to-integers", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -60,6 +60,18 @@ Try this:
 1. It starts at −3 adding 5. Predict where the walker stops, then press **Walk**.
 2. Start at 2 and add −5. That is the night in the puzzle. Where do you land?
 3. Find a start and a number that end exactly at 0.
+
+A second one, for comparing:
+
+[![Two thermometers simulation](../../../sims/thermometers/preview.png)](../../../sims/thermometers/index.html)
+
+Open the sim: [Two thermometers](../../../sims/thermometers/index.html)
+
+Try this:
+1. Town A is at −8 and Town B at −3. Say which is colder before you read **Compare**.
+2. Tick **Show distance from zero**. Which town is farther from zero? Is that the greater number or the lesser one?
+3. Press **Swap the signs**. What happened to the order, and what stayed the same?
+4. Set **Town A** below zero and **Town B** above it so that the gap between them is exactly 10.
 
 ## Worked example
 

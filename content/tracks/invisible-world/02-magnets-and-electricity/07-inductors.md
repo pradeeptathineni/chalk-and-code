@@ -64,9 +64,9 @@ The curve is the one you met with the capacitor. After one time constant the cur
 | What can't jump | its voltage | its current |
 | Stores energy in | the push between its plates | its magnetic field |
 | Time constant | resistance × capacitance | inductance ÷ resistance |
-| Fast changes | pass through | are held back |
+| A fast change | current passes easily, voltage hardly moves | current hardly moves, voltage jumps |
 
-Each one does what the other won't. Put them together and something new happens. That is the next lesson.
+Each one does what the other won't. Put them together and something new happens. That is the lesson A circuit that rings.
 
 ### Breaking the circuit
 
@@ -78,6 +78,8 @@ A coil carrying current holds energy in its field. Open the switch with no other
 
 Open the sim: [Coil and current](../../../sims/coil-current/index.html)
 
+These coils are huge so that you can watch. Real ones do the same thing thousands of times faster.
+
 Try this:
 1. Flip the switch to Battery. Watch "Voltage across the coil". What is it at the first instant? What is it once the current is steady?
 2. Flip to Loop. The battery is out, but the current keeps going. Where is the energy coming from? Where is it going?
@@ -86,7 +88,7 @@ Try this:
 5. Put the coil back to 20 H and double the resistor to 20 Ω. Two things change. What are they?
 6. Find two different settings with the same time constant. Are their curves the same?
 
-**Keep this:** write in your notebook one line for the capacitor ("its voltage can't jump") and one for the coil ("its current can't jump"). The next lesson puts the two in one loop.
+**Keep this:** write in your notebook one line for the capacitor ("its voltage can't jump") and one for the coil ("its current can't jump"). A circuit that rings puts the two in one loop.
 
 ## Worked example
 
@@ -163,7 +165,7 @@ The current is being forced to stop at once. The coil's collapsing field makes a
 
 ## Where this is used
 
-Coils smooth the current in phone chargers and power supplies. Car engines fire their spark plugs by breaking the current in a coil. Traffic lights sense cars with a coil buried in the road, because a car's steel changes its inductance. And every radio has a coil: wound by hand on a cardboard tube, a few ten-thousandths of a henry, it is half of the circuit that picks out one station.
+Coils smooth the current in phone chargers and power supplies. Car engines fire their spark plugs by breaking the current in a coil. Traffic lights sense cars with a coil buried in the road, because a car's metal changes its inductance. And every radio has a coil: wound by hand on a cardboard tube, a few ten-thousandths of a henry, it is half of the circuit that picks out one station.
 
 **Stay safe:** breaking the current in a large coil can give a painful shock from a small battery. Build only the coils this course asks for, and never touch bare wire ends while a circuit with a coil is being switched.
 

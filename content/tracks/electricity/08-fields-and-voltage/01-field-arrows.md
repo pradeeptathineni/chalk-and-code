@@ -70,7 +70,7 @@ Try this:
 
 ## Worked example
 
-Charge A is +2 nC. Charge B is –2 nC, 6 squares (30 cm) to A's right. The test charge sits midway between them and 4 squares (20 cm) up. What is the push there?
+Charge A is +2 nC (the n means a billionth, so 2 nC is two billionths of a coulomb). Charge B is –2 nC, 6 squares (30 cm) to A's right. The test charge sits midway between them and 4 squares (20 cm) up. What is the push there?
 
 1. **How far from each charge?** 3 squares across and 4 up makes a 3-4-5 triangle: 5 squares, which is 25 cm, from each.
 2. **How hard does each push?** The sim reads 288 N/C from A and 288 N/C from B. Same size of charge, same distance, same push.

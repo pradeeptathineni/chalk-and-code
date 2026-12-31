@@ -13,6 +13,7 @@ Most pushes need a touch. Three don't: gravity, magnetism and the electric force
 | 1 | [Forces at a distance: gravity, magnetism and static](./01-forces-at-a-distance.md) | 1 | field lines |
 | 2 | [Magnets and their fields: poles, compasses and the Earth](./02-magnets.md) | 1 | field lines |
 | 3 | [Static electricity: balloons, sparks and lightning](./03-static-electricity.md) | 2 | field lines |
+| 4 | [How hard do charges push?](./04-how-hard-do-charges-push.md) | 3 | how hard do they push |
 
 **Hands on:** two bar magnets, a compass, a handful of paperclips, a balloon and a tap. Sprinkle iron filings on paper over a magnet to see real field lines (keep them in a sealed bag so they don't stick to the magnet).
 

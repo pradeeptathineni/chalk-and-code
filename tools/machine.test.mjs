@@ -166,3 +166,18 @@ test("fetching alone walks through memory without carrying anything out", () => 
   assert.equal(m.a, 0)
   assert.equal(m.halted, false)
 })
+
+test("the assembler makes the same bytes as each built-in program written out in words", () => {
+  const add = M.assemble("LOAD 14\nADD 15\nOUT\nHALT\nat 14\n28\n14")
+  assert.equal(add.errors.length, 0)
+  assert.deepEqual(Array.from(add.bytes), Array.from(M.PROGRAMS.add.bytes))
+  const count = M.assemble("LOAD start ; begin\nagain: OUT\nSUB one\nJUMPZ done\nJUMP again\ndone: OUT\nHALT\nat 14\none: 1\nstart: 5")
+  assert.equal(count.errors.length, 0)
+  assert.deepEqual(Array.from(count.bytes), Array.from(M.PROGRAMS.count.bytes))
+})
+
+test("the assembler names the line of each mistake and makes no byte for it", () => {
+  const bad = M.assemble("LOAD\nJUMP nowhere\nFETCH 3\nLOAD 16\n300\nOUT 2\nat 0\nHALT")
+  assert.deepEqual(Array.from(bad.errors, (e) => e.line), [1, 2, 3, 4, 5, 6, 8])
+  assert.equal(bad.bytes.every((byte) => byte === 0), true)
+})

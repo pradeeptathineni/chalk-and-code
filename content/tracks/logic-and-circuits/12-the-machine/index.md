@@ -17,6 +17,7 @@ Every part is on the bench: a counter, registers, memory, an ALU, and a bus to j
 | 5 | [Put the machine together](./05-put-the-machine-together.md) | 4 | the machine |
 | 6 | [Your first program in binary](./06-your-first-program-in-binary.md) | 4 | the machine |
 | 7 | [Write your own program](./07-write-your-own-program.md) | 4 | the machine |
+| 8 | [An assembler: words in, bytes out](./08-an-assembler.md) | 3 | assembler |
 
 **Before you start:** finish units 7 to 11. You need subtracting with an adder and what the carry and zero flags mean, the decoder and the ALU, the clock, the register and the counter, memory with its address, and the bus.
 

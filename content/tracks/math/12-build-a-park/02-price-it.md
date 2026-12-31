@@ -62,11 +62,11 @@ Any plan on the right side of that line is allowed. Your job is to find a good o
 
 ## Play with it
 
-[![Park planner, pricing](../../../sims/park-planner/preview.png)](../../../sims/park-planner/index.html?mode=price)
+[![Park planner, pricing](../../../sims/park-planner/preview.png)](../../../sims/park-planner/index.html?step=price)
 
-Open the sim: [Park planner: price](../../../sims/park-planner/index.html?mode=price)
+Open the sim: [Park planner: price](../../../sims/park-planner/index.html?step=price)
 
-1. Build or rebuild your park, then choose **2. Price**. Compare the total with your guess, and the dearest line with your second guess.
+1. Build or rebuild your park, then choose **2. Price**. Compare the total with your guess, and the most expensive line with your second guess.
 2. Pick one line of the bill and check it by hand from the part's real size.
 3. Make the lawn two squares narrower. How much did you save? Now put it back and make the playground one square narrower. Compare.
 4. Turn on the fence. How much does it add? Work it out from the plot's real size first.
@@ -75,7 +75,7 @@ Open the sim: [Park planner: price](../../../sims/park-planner/index.html?mode=p
 
 ## Worked example
 
-**At 2 m per square, a park has a lawn 8 squares by 6, a path 24 squares by 1, a playground 5 squares by 4, a pond of radius 2 squares, 4 trees, and 2 benches. Price it. The budget is USD 40,000.**
+**At 2 m per square, a park has a lawn 8 squares by 6, a path 24 squares by 1, a playground 5 squares by 4, a pond of radius 2 squares, 4 trees, and 2 benches. Price it. The budget is USD 20,000, and the town wants a fence.**
 
 1. Lawn: $16 \times 12 = 192$ m², times 8 is USD 1,536.
 2. Path: $48 \times 2 = 96$ m², times 40 is USD 3,840.
@@ -84,20 +84,20 @@ Open the sim: [Park planner: price](../../../sims/park-planner/index.html?mode=p
 5. Trees: $4 \times 180$ is USD 720. Benches: $2 \times 350$ is USD 700.
 6. Total: $1{,}536 + 3{,}840 + 7{,}200 + 5{,}529 + 754 + 720 + 700 = 20{,}279$.
 
-$20{,}279 \le 40{,}000$, so the plan is inside the budget with about USD 19,700 to spare. A fence around the 48 m by 32 m plot would add $160 \times 28 = 4{,}480$, and it would still fit.
+$20{,}279 > 20{,}000$, so the plan is already USD 279 over, before the fence. A fence around the 48 m by 32 m plot adds $160 \times 28 = 4{,}480$, which makes USD 24,759: over by 4,759. Something has to give, and choosing what is the real work of this lesson.
 
 ## Your turn (faded example)
 
-**The town cuts the budget to USD 15,000. Using the park above, which single change gets closest to fitting?**
+**The fenced park above costs USD 24,759 against a budget of 20,000. The brief says there must be a playground. Which single change makes it fit?**
 
 1. Removing the pond saves $5{,}529 + \square = \square$.
-2. The new total is $20{,}279 - \square = \square$.
-3. Is that at most 15,000? $\square$.
+2. The new total is $24{,}759 - \square = \square$.
+3. Is that at most 20,000? $\square$.
 4. Halving the lawn instead would save only $\square$.
 
 <details><summary>Answer</summary>
 
-Removing the pond saves $5{,}529 + 754 = 6{,}283$. The new total is 13,996, which is at most 15,000. Yes. Halving the lawn would save only 768, nowhere near enough.
+Removing the pond saves $5{,}529 + 754 = 6{,}283$. The new total is 18,476, which is at most 20,000. Yes. Halving the lawn would save only 768, nowhere near enough. Removing the playground would save 7,200 and fit too, but the brief requires one, so it stays.
 
 </details>
 
@@ -153,7 +153,7 @@ $350b + 180t \le 2{,}000$. For example 4 benches and 3 trees (USD 1,940), or 2 b
 
 ### The project, stage 2
 
-The town's budget is USD 40,000 and the park must be fenced.
+The town's budget is USD 20,000 and the park must be fenced.
 
 1. Price your park from stage 1 with the fence on.
 2. If it's over, change the plan until it fits. Keep everything the brief asked for.

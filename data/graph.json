@@ -498,6 +498,23 @@
       "href": "sims/power-meter/index.html"
     },
     {
+      "id": "electricity.voltage-current-resistance.measuring-with-a-meter",
+      "type": "lesson",
+      "label": "Measuring with a meter without fooling yourself",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "voltage-current-resistance",
+      "summary": "Use a multimeter the right way round: volts across, amps in the loop, ohms with the power off. And see how the meter changes the thing it measures.",
+      "href": "tracks/electricity/04-voltage-current-resistance/05-measuring-with-a-meter"
+    },
+    {
+      "id": "sim.meter-bench",
+      "type": "sim",
+      "label": "meter-bench",
+      "href": "sims/meter-bench/index.html"
+    },
+    {
       "id": "unit.electricity.parts-with-personality",
       "type": "unit",
       "label": "parts-with-personality"
@@ -653,6 +670,23 @@
       "href": "sims/field-map/index.html"
     },
     {
+      "id": "electricity.fields-and-voltage.field-lines-and-shielding",
+      "type": "lesson",
+      "label": "Field lines, and why a metal box keeps a field out",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "fields-and-voltage",
+      "summary": "Join the field arrows into lines, read what the lines tell you, and see why there is no push inside a hollow piece of metal.",
+      "href": "tracks/electricity/08-fields-and-voltage/02-field-lines-and-shielding"
+    },
+    {
+      "id": "sim.shield",
+      "type": "sim",
+      "label": "shield",
+      "href": "sims/shield/index.html"
+    },
+    {
       "id": "electricity.fields-and-voltage.voltage-as-height",
       "type": "lesson",
       "label": "Voltage as height",
@@ -745,6 +779,23 @@
       "unit": "pushes-without-touching",
       "summary": "See why rubbing a balloon makes it stick, what charge is, and how a spark and a lightning bolt are the same thing.",
       "href": "tracks/invisible-world/01-pushes-without-touching/03-static-electricity"
+    },
+    {
+      "id": "invisible-world.pushes-without-touching.how-hard-do-charges-push",
+      "type": "lesson",
+      "label": "How hard do charges push?",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "pushes-without-touching",
+      "summary": "Find the rule for the push between two charges: it grows with each charge and falls fast with distance. Then meet the same rule again in gravity.",
+      "href": "tracks/invisible-world/01-pushes-without-touching/04-how-hard-do-charges-push"
+    },
+    {
+      "id": "sim.inverse-square",
+      "type": "sim",
+      "label": "inverse-square",
+      "href": "sims/inverse-square/index.html"
     },
     {
       "id": "unit.invisible-world.magnets-and-electricity",
@@ -1074,6 +1125,29 @@
       "type": "sim",
       "label": "gps",
       "href": "sims/gps/index.html"
+    },
+    {
+      "id": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "type": "lesson",
+      "label": "Getting the message back: the diode and the earpiece",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "signals-through-the-air",
+      "summary": "See why a tuned-in station is still silent, how a diode and a capacitor turn it into sound, and put the whole radio together.",
+      "href": "tracks/invisible-world/05-signals-through-the-air/04-getting-the-message-back"
+    },
+    {
+      "id": "sim.detector",
+      "type": "sim",
+      "label": "detector",
+      "href": "sims/detector/index.html"
+    },
+    {
+      "id": "sim.radio-bench",
+      "type": "sim",
+      "label": "radio-bench",
+      "href": "sims/radio-bench/index.html"
     },
     {
       "id": "unit.invisible-world.sound-you-cant-hear",
@@ -1842,6 +1916,23 @@
       "href": "tracks/logic-and-circuits/12-the-machine/07-write-your-own-program"
     },
     {
+      "id": "logic-and-circuits.the-machine.assembler",
+      "type": "lesson",
+      "label": "An assembler: words in, bytes out",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Write the machine's programs as words and names, and let an assembler do the lookups and the address counting you have been doing by hand.",
+      "href": "tracks/logic-and-circuits/12-the-machine/08-an-assembler"
+    },
+    {
+      "id": "sim.assembler",
+      "type": "sim",
+      "label": "assembler",
+      "href": "sims/assembler/index.html"
+    },
+    {
       "id": "track.math",
       "type": "track",
       "label": "math"
@@ -1985,6 +2076,12 @@
       "href": "tracks/math/02-fractions/05-dividing-fractions"
     },
     {
+      "id": "sim.strips-that-fit",
+      "type": "sim",
+      "label": "strips-that-fit",
+      "href": "sims/strips-that-fit/index.html"
+    },
+    {
       "id": "unit.math.decimals-and-percents",
       "type": "unit",
       "label": "decimals-and-percents"
@@ -2060,6 +2157,12 @@
       "type": "sim",
       "label": "number-line-walk",
       "href": "sims/number-line-walk/index.html"
+    },
+    {
+      "id": "sim.thermometers",
+      "type": "sim",
+      "label": "thermometers",
+      "href": "sims/thermometers/index.html"
     },
     {
       "id": "math.negative-numbers.adding-negatives",
@@ -2155,6 +2258,12 @@
       "href": "tracks/math/06-expressions-and-equations/01-letters-for-numbers"
     },
     {
+      "id": "sim.expression-tiles",
+      "type": "sim",
+      "label": "expression-tiles",
+      "href": "sims/expression-tiles/index.html"
+    },
+    {
       "id": "math.expressions-and-equations.keeping-the-balance",
       "type": "lesson",
       "label": "Keeping the balance",
@@ -2192,6 +2301,12 @@
       "unit": "expressions-and-equations",
       "summary": "Write, solve, and draw statements like 'at most' and 'more than', where the answer is a whole range.",
       "href": "tracks/math/06-expressions-and-equations/04-inequalities"
+    },
+    {
+      "id": "sim.flip-the-sign",
+      "type": "sim",
+      "label": "flip-the-sign",
+      "href": "sims/flip-the-sign/index.html"
     },
     {
       "id": "unit.math.geometry",
@@ -2439,6 +2554,12 @@
       "href": "tracks/math/09-data-and-chance/01-averages"
     },
     {
+      "id": "sim.level-the-cups",
+      "type": "sim",
+      "label": "level-the-cups",
+      "href": "sims/level-the-cups/index.html"
+    },
+    {
       "id": "math.data-and-chance.charts",
       "type": "lesson",
       "label": "Charts that tell the truth",
@@ -2448,6 +2569,12 @@
       "unit": "data-and-chance",
       "summary": "Choose, read and question bar charts, dot plots and line graphs.",
       "href": "tracks/math/09-data-and-chance/02-charts"
+    },
+    {
+      "id": "sim.spread",
+      "type": "sim",
+      "label": "spread",
+      "href": "sims/spread/index.html"
     },
     {
       "id": "math.data-and-chance.chance",
@@ -2476,12 +2603,6 @@
       "unit": "data-and-chance",
       "summary": "Describe how spread out a set of numbers is, draw it as a box plot, and spot a value that doesn't belong.",
       "href": "tracks/math/09-data-and-chance/04-median-spread-and-box-plots"
-    },
-    {
-      "id": "sim.spread",
-      "type": "sim",
-      "label": "spread",
-      "href": "sims/spread/index.html"
     },
     {
       "id": "math.data-and-chance.scatter-plots-and-lines-of-fit",
@@ -2552,7 +2673,7 @@
       "levelName": "Rolling",
       "track": "math",
       "unit": "division-and-factors",
-      "summary": "List a number's factors, find primes with a sieve, and break any number into primes.",
+      "summary": "List a number's factors in pairs, tell primes from composite numbers, and find every prime up to 100 with a sieve.",
       "href": "tracks/math/10-division-and-factors/04-factors-and-primes"
     },
     {
@@ -2569,7 +2690,7 @@
       "levelName": "Rolling",
       "track": "math",
       "unit": "division-and-factors",
-      "summary": "Work out a sum with several operations in the agreed order, and know which calculators follow it.",
+      "summary": "Work out an expression with several operations in the agreed order, and know which calculators follow it.",
       "href": "tracks/math/10-division-and-factors/05-order-of-operations"
     },
     {
@@ -2577,6 +2698,17 @@
       "type": "sim",
       "label": "two-calculators",
       "href": "sims/two-calculators/index.html"
+    },
+    {
+      "id": "math.division-and-factors.prime-factors",
+      "type": "lesson",
+      "label": "Prime factors, common factors, and common multiples",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "division-and-factors",
+      "summary": "Break any number into primes, and use the pieces to find the greatest common factor and the least common multiple.",
+      "href": "tracks/math/10-division-and-factors/06-prime-factors"
     },
     {
       "id": "unit.math.powers-and-roots",
@@ -2644,6 +2776,17 @@
       "type": "sim",
       "label": "slide-rule",
       "href": "sims/slide-rule/index.html"
+    },
+    {
+      "id": "math.powers-and-roots.zero-and-negative-exponents",
+      "type": "lesson",
+      "label": "Zero and negative exponents",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "powers-and-roots",
+      "summary": "Follow the pattern of powers downward to see why a zero exponent gives 1 and a negative exponent divides.",
+      "href": "tracks/math/11-powers-and-roots/05-zero-and-negative-exponents"
     },
     {
       "id": "unit.math.build-a-park",
@@ -4265,6 +4408,26 @@
       "type": "uses-sim"
     },
     {
+      "source": "electricity.voltage-current-resistance.measuring-with-a-meter",
+      "target": "unit.electricity.voltage-current-resistance",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.voltage-current-resistance.measuring-with-a-meter",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.series-and-parallel.parallel",
+      "target": "electricity.voltage-current-resistance.measuring-with-a-meter",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.measuring-with-a-meter",
+      "target": "sim.meter-bench",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.electricity.parts-with-personality",
       "target": "track.electricity",
       "type": "part-of"
@@ -4430,6 +4593,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "electricity.fields-and-voltage.field-lines-and-shielding",
+      "target": "unit.electricity.fields-and-voltage",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.fields-and-voltage.field-arrows",
+      "target": "electricity.fields-and-voltage.field-lines-and-shielding",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.field-lines-and-shielding",
+      "target": "sim.shield",
+      "type": "uses-sim"
+    },
+    {
       "source": "electricity.fields-and-voltage.voltage-as-height",
       "target": "unit.electricity.fields-and-voltage",
       "type": "part-of"
@@ -4522,6 +4700,21 @@
     {
       "source": "invisible-world.pushes-without-touching.static-electricity",
       "target": "sim.field-lines",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.pushes-without-touching.how-hard-do-charges-push",
+      "target": "unit.invisible-world.pushes-without-touching",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.pushes-without-touching.static-electricity",
+      "target": "invisible-world.pushes-without-touching.how-hard-do-charges-push",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.pushes-without-touching.how-hard-do-charges-push",
+      "target": "sim.inverse-square",
       "type": "uses-sim"
     },
     {
@@ -4877,6 +5070,36 @@
     {
       "source": "invisible-world.signals-through-the-air.gps",
       "target": "sim.gps",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "target": "unit.invisible-world.signals-through-the-air",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.waves.tuning",
+      "target": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.antennas-and-the-ground",
+      "target": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.filling-and-emptying",
+      "target": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "target": "sim.detector",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "target": "sim.radio-bench",
       "type": "uses-sim"
     },
     {
@@ -5765,6 +5988,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "logic-and-circuits.the-machine.assembler",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.write-your-own-program",
+      "target": "logic-and-circuits.the-machine.assembler",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.assembler",
+      "target": "sim.assembler",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.math.number-sense",
       "target": "track.math",
       "type": "part-of"
@@ -5925,6 +6163,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.fractions.dividing-fractions",
+      "target": "sim.strips-that-fit",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.math.decimals-and-percents",
       "target": "track.math",
       "type": "part-of"
@@ -6022,6 +6265,11 @@
     {
       "source": "math.negative-numbers.below-zero",
       "target": "sim.number-line-walk",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.negative-numbers.below-zero",
+      "target": "sim.thermometers",
       "type": "uses-sim"
     },
     {
@@ -6125,6 +6373,11 @@
       "type": "part-of"
     },
     {
+      "source": "math.expressions-and-equations.letters-for-numbers",
+      "target": "sim.expression-tiles",
+      "type": "uses-sim"
+    },
+    {
       "source": "math.expressions-and-equations.keeping-the-balance",
       "target": "unit.math.expressions-and-equations",
       "type": "part-of"
@@ -6168,6 +6421,11 @@
       "source": "math.negative-numbers.multiplying-and-dividing-negatives",
       "target": "math.expressions-and-equations.inequalities",
       "type": "prerequisite"
+    },
+    {
+      "source": "math.expressions-and-equations.inequalities",
+      "target": "sim.flip-the-sign",
+      "type": "uses-sim"
     },
     {
       "source": "unit.math.geometry",
@@ -6430,11 +6688,6 @@
       "type": "prerequisite"
     },
     {
-      "source": "math.powers-and-roots.exponents",
-      "target": "math.graphs-and-functions.straight-or-curved",
-      "type": "prerequisite"
-    },
-    {
       "source": "math.graphs-and-functions.straight-or-curved",
       "target": "sim.straight-or-curved",
       "type": "uses-sim"
@@ -6450,6 +6703,11 @@
       "type": "part-of"
     },
     {
+      "source": "math.data-and-chance.averages",
+      "target": "sim.level-the-cups",
+      "type": "uses-sim"
+    },
+    {
       "source": "math.data-and-chance.charts",
       "target": "unit.math.data-and-chance",
       "type": "part-of"
@@ -6458,6 +6716,11 @@
       "source": "math.data-and-chance.averages",
       "target": "math.data-and-chance.charts",
       "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.charts",
+      "target": "sim.spread",
+      "type": "uses-sim"
     },
     {
       "source": "math.data-and-chance.chance",
@@ -6600,6 +6863,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.division-and-factors.prime-factors",
+      "target": "unit.math.division-and-factors",
+      "type": "part-of"
+    },
+    {
+      "source": "math.division-and-factors.factors-and-primes",
+      "target": "math.division-and-factors.prime-factors",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.prime-factors",
+      "target": "sim.prime-sieve",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.math.powers-and-roots",
       "target": "track.math",
       "type": "part-of"
@@ -6620,7 +6898,7 @@
       "type": "part-of"
     },
     {
-      "source": "math.powers-and-roots.exponents",
+      "source": "math.powers-and-roots.zero-and-negative-exponents",
       "target": "math.powers-and-roots.scientific-notation",
       "type": "prerequisite"
     },
@@ -6673,6 +6951,21 @@
       "source": "math.powers-and-roots.the-slide-rule",
       "target": "sim.slide-rule",
       "type": "uses-sim"
+    },
+    {
+      "source": "math.powers-and-roots.zero-and-negative-exponents",
+      "target": "unit.math.powers-and-roots",
+      "type": "part-of"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "math.powers-and-roots.zero-and-negative-exponents",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.what-a-fraction-is",
+      "target": "math.powers-and-roots.zero-and-negative-exponents",
+      "type": "prerequisite"
     },
     {
       "source": "unit.math.build-a-park",

@@ -145,7 +145,7 @@ Build your park in the planner. It must have:
 - a path at least 2 m wide that crosses the plot from one side to the opposite side
 - at least 100 m² of lawn
 - at least 3 trees and 2 benches
-- nothing overlapping (the planner won't let you)
+- no area laid over another (the planner won't let you). Trees and benches are the exception: they may stand on grass
 
 A pond and flowers are up to you. The pond is a circle, so its area and edge need $\pi$; the planner works them out, and you'll check them in the next lesson.
 
