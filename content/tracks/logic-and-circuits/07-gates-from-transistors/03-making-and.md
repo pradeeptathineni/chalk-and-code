@@ -165,7 +165,7 @@ Q = 1 needs a path up for A = 0 and B = 0 together, so two p-types in series. Q 
 
 ## Where this goes next
 
-You can build the adder and the latch from earlier lessons using NAND gates alone. Return to the [Logic and circuits track](../index.md), or visit [Electricity and electronics](../../electricity/index.md) to see how a transistor amplifies a signal.
+You can build the adder and the latch from earlier lessons using NAND gates alone. Next, [Taking away](../08-taking-away/index.md) makes the adder subtract, the first step toward a whole machine. Or visit [Electricity and electronics](../../electricity/index.md) to see how a transistor amplifies a signal.
 
 ## Sources and credits
 
