@@ -138,7 +138,7 @@ Call the club's bank on the number printed on its card or statement and ask it t
 
 ## Where this goes next
 
-- [What to protect, and from whom](../08-your-safety-plan/01-what-to-protect.md)
+- [What is legal and what isn't](./02-legal-and-not.md)
 
 **Do today:** find the number printed on the back of your bank card, so you know where it is.
 

@@ -134,7 +134,7 @@ One good rule: 1) No money, codes or passwords because of a call or message. 2) 
 
 ## Where this goes next
 
-- [Accounts and passwords](../02-accounts-and-passwords/index.md)
+- [Voices and faces that are faked](./05-faked-voices-and-faces.md)
 - [Talking about it with kids](../05-families-and-classrooms/01-talking-with-kids.md)
 
 ## Sources and credits

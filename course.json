@@ -784,7 +784,8 @@
         "security.how-attacks-work.phishing",
         "security.how-attacks-work.reading-a-link-and-a-sender",
         "security.how-attacks-work.guessing-and-reuse",
-        "security.how-attacks-work.scams-and-social-engineering"
+        "security.how-attacks-work.scams-and-social-engineering",
+        "security.how-attacks-work.faked-voices-and-faces"
       ]
     },
     {
@@ -840,7 +841,8 @@
       "id": "security.when-something-goes-wrong",
       "title": "When something goes wrong (Security)",
       "lessons": [
-        "security.when-something-goes-wrong.the-first-hour"
+        "security.when-something-goes-wrong.the-first-hour",
+        "security.when-something-goes-wrong.legal-and-not"
       ]
     },
     {

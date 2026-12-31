@@ -41,19 +41,19 @@ It feels right because the passphrase is the only part of the box most people ev
 The box has **two** sign-ins. People mix them up.
 
 - The **Wi-Fi passphrase** lets a device join the network.
-- The **settings sign-in** lets a person change how the box works. The box arrives with one printed in its manual, the same for thousands of boxes. Whoever gets into the settings can send every device in the house to pages of their choosing.
+- The **settings sign-in** lets a person change how the box works. Many boxes arrive with one printed in the manual, the same for every box of that model. Newer ones often have their own on a sticker underneath. Check which kind yours is. Whoever gets into the settings can send every device in the house to pages of their choosing.
 
 **Settings that keep strangers out:**
 
 | Setting | Set it to | Why |
 |---|---|---|
-| Settings sign-in | A long one of your own, saved in the password manager | The one from the manual can be looked up |
+| Settings sign-in | A long one of your own, saved in the password manager | One that is the same for every box of a model can be looked up |
 | Wi-Fi protection | **WPA3**, or WPA2 if an older device needs it | "Open" has no lock. WEP, the oldest kind, was broken long ago |
 | Wi-Fi passphrase | Long and random | A short one can be guessed by machine from outside the house |
 | The box's software | Updates itself | Old box software has known faults |
-| WPS (push-button joining) | Off | Its short PIN can be guessed, however long the passphrase |
+| WPS (push-button joining) | Off | On many boxes its short PIN can be guessed, however long the passphrase |
 | Remote management | Off | Settings should be reachable only from inside |
-| UPnP | Off | It lets any gadget make itself reachable from the internet without asking |
+| UPnP | Off | It lets any gadget make itself reachable from the internet without asking. If a games console then has trouble playing online, look up its maker's advice before turning it back on |
 
 If the maker has stopped updating a box, no setting fixes that. Plan to replace it.
 
@@ -62,7 +62,9 @@ If the maker has stopped updating a box, no setting fixes that. Plan to replace 
 - **Visitors.** You can't know what is on a friend's phone, and neither can they.
 - **Smart gadgets:** TVs, cameras, plugs, speakers. Many are rarely updated, and one that is taken over can see everything beside it.
 
-Laptops, phones, and the printer stay on the main network. Then a bad gadget reaches only other gadgets. Some boxes also keep guest devices apart from each other, which is better still.
+Laptops, phones, and the printer stay on the main network. Then a bad gadget reaches only other gadgets.
+
+One catch: a phone on the main network usually can't cast to a TV on the guest one. A family that casts has two fair choices. Keep the TV on the main network and make sure it updates itself, or join the phone to the guest network when casting. Some boxes also keep guest devices apart from each other, which is better still.
 
 **Away from home.** A café's or an airport's Wi-Fi is someone else's network, shared with strangers. Sites with `https` keep what you send private on the way. Still, save banking for home or for your phone's own connection, and when the phone asks whether to trust a network, say it is a public one.
 
@@ -85,7 +87,7 @@ Try this:
 
 The Rahman family (made up) has a five-year-old box, a laptop, three phones, a smart TV, and a new doorbell camera.
 
-1. Mr. Rahman finds the address of the settings page on the sticker under the box and signs in with the sign-in from the manual. That it still works is the first thing to fix. He changes it to a long one from the password manager.
+1. Mr. Rahman finds the address of the settings page on the sticker under the box and signs in with the sign-in printed in the manual. That it still works is the first thing to fix. He changes it to a long one from the password manager.
 2. The Wi-Fi is on WPA2 with the street name as its passphrase. He switches to "WPA2 and WPA3" and sets a long passphrase. Everyone joins again once.
 3. He turns off WPS, remote management, and UPnP. The doorbell's app still works.
 4. He looks for updates. The box installs one and offers to update itself from now on. He says yes.
@@ -95,7 +97,7 @@ It took forty minutes, once. Before, a guessed street name reached the laptop. N
 
 ## Your turn (faded example)
 
-A flat shared by four students has one network, the box's settings sign-in is the one from the manual, and a smart speaker of unknown age.
+An apartment shared by four students has one network, a box whose settings sign-in is the one it came with, and a smart speaker of unknown age.
 
 1. Which single change protects every device from a stranger changing the box's settings? ___
 2. Which change keeps the speaker from seeing the laptops? ___
@@ -123,7 +125,7 @@ The passphrase lets a device join the network. The settings sign-in lets a perso
 
 <details><summary>Answer</summary>
 
-No. The WPS PIN is short and can be guessed, and it hands over the network however long the passphrase is.
+Not reliably. On many boxes the WPS PIN can be guessed, and it hands over the network however long the passphrase is. Newer boxes lock after a few wrong tries, but off is the sure answer.
 
 </details>
 
@@ -143,11 +145,11 @@ None. Known faults stay open. The box needs replacing.
 
 </details>
 
-5. Transfer: a small dance studio lets parents use the Wi-Fi while they wait. The till and the office computer are on the same network. What one change matters most?
+5. Transfer: a small dance studio lets parents use the Wi-Fi while they wait. The cash register and the office computer are on the same network. What one change matters most?
 
 <details><summary>Answer</summary>
 
-A guest network for the parents, so their phones can't reach the till or the office computer.
+A guest network for the parents, so their phones can't reach the cash register or the office computer.
 
 </details>
 
