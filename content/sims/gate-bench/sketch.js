@@ -245,13 +245,18 @@ new p5((p) => {
 
   // A wire from a source to a pin: a smooth curve, bright and thick when it carries a 1
   function drawWire(source, to, picked) {
-    const from = endAt(source);
     const on = valueOf(source);
-    const reach = Math.max(36, Math.abs(to[0] - from[0]) / 2);
+    const route = wirePath(task, source, to);
     p.noFill();
     p.stroke(picked ? Chalk.pink : on ? Chalk.yellow : Chalk.dim);
     p.strokeWeight(on ? 3.5 : 2);
-    p.bezier(from[0], from[1], from[0] + reach, from[1], to[0] - reach, to[1], to[0], to[1]);
+    p.strokeJoin(p.ROUND);
+    if (route.curve) p.bezier(...route.curve.flat());
+    else {
+      p.beginShape();
+      route.line.forEach(([x, y]) => p.vertex(x, y));
+      p.endShape();
+    }
   }
   function lamp(x, y, on, name, side) {
     p.stroke(Chalk.chalk);
@@ -296,7 +301,8 @@ new p5((p) => {
       if (!kind) words("empty", x, y + 2, 15, Chalk.dim);
       else {
         const name = KINDS[kind].name.split(" ");
-        name.forEach((part, n) => words(part, x + 6, y + 2 + (n - (name.length - 1) / 2) * 18, 16, Chalk.chalk));
+        // A long name is set a little smaller, so it stays clear of the box's edge
+        name.forEach((part, n) => words(part, x + 6, y + 2 + (n - (name.length - 1) / 2) * 18, part.length > 9 ? 14 : 16, Chalk.chalk));
         KINDS[kind].pins.forEach((_, i) => {
           const [px, py] = pinAt(k, i, KINDS[kind].pins.length);
           p.stroke(picked && pin === i ? Chalk.pink : Chalk.chalk);
