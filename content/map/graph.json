@@ -5587,6 +5587,17 @@
       "href": "sims/mind-span/index.html"
     },
     {
+      "id": "study-skills.learning-that-sticks.memory-hooks",
+      "type": "lesson",
+      "label": "Memory hooks",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "study-skills",
+      "unit": "learning-that-sticks",
+      "summary": "Tie names, lists, and new words to pictures, places, and stories you already know, and know when a hook is the wrong tool.",
+      "href": "tracks/study-skills/01-learning-that-sticks/09-memory-hooks"
+    },
+    {
       "id": "unit.study-skills.habits-that-carry-it",
       "type": "unit",
       "label": "habits-that-carry-it"
@@ -12062,6 +12073,16 @@
       "source": "study-skills.learning-that-sticks.only-a-few-things-at-once",
       "target": "sim.mind-span",
       "type": "uses-sim"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.memory-hooks",
+      "target": "unit.study-skills.learning-that-sticks",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.only-a-few-things-at-once",
+      "target": "study-skills.learning-that-sticks.memory-hooks",
+      "type": "prerequisite"
     },
     {
       "source": "unit.study-skills.habits-that-carry-it",

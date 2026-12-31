@@ -18,6 +18,7 @@ Three units. The first is about what to do in a study session, the second about 
 | 6 | [Exam strategy](./01-learning-that-sticks/06-exam-strategy.md) | Reading the question, budgeting time, checking units and signs | Ready |
 | 7 | [Explain it to yourself](./01-learning-that-sticks/07-explain-it-to-yourself.md) | Ask why each fact is true and what each step is for | Ready |
 | 8 | [Only a few things at once](./01-learning-that-sticks/08-only-a-few-things-at-once.md) | You can hold about four things in mind, so build bigger pieces and let paper hold the rest | Ready |
+| 9 | [Memory hooks](./01-learning-that-sticks/09-memory-hooks.md) | Pictures, places, and stories for names and lists, and when a hook is the wrong tool | Ready |
 
 ## [Unit 2: Habits that carry it](./02-habits-that-carry-it/index.md)
 

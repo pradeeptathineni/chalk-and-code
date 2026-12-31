@@ -151,7 +151,7 @@ You're reading a science page about how a volcano erupts, and by the end of each
 
 ## Where this goes next
 
-[Notes you can test yourself from](../02-habits-that-carry-it/01-notes-you-can-test-yourself-from.md) is one way to let paper do the holding.
+[Memory hooks](./09-memory-hooks.md) uses pictures, places, and stories to build chunks on purpose.
 
 ## Sources and credits
 
