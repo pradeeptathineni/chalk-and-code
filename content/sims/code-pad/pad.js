@@ -115,7 +115,7 @@
     if (!m || !show) { box.hidden = true; return; }
     const n = m.names(), seen = new Map();
     const table = (rows, scope) => rows.length ? `<table><tr><th>Name</th><th>Value</th><th>Kind</th></tr>${rows.map((r) => { const k = scope + r.name; seen.set(k, r.value); return `<tr${before.has(k) && before.get(k) === r.value ? "" : ' class="changed"'}><td><code>${esc(r.name)}</code></td><td class="value"><code>${esc(r.value)}</code></td><td class="kind">${r.type}</td></tr>`; }).join("")}</table>` : `<p class="small">No names yet.</p>`;
-    $("names-body").innerHTML = (n.function ? `<p class="where">Inside ${esc(n.function)}():</p>${table(n.locals, n.function + ":")}<p class="where">The whole program's names:</p>` : "") + table(n.globals, "") +
+    $("names-body").innerHTML = (n.function ? `<p class="where">Inside ${esc(n.function)}():</p>${table(n.locals, n.function + ":")}` + (n.waiting.length ? `<p class="where">Waiting for it to finish (${n.waiting.length}):</p><ol class="waiting">${n.waiting.slice(0, 8).map((w) => `<li><code>${esc(w.name)}()</code> ${w.locals.map((r) => `<code>${esc(r.name)} = ${esc(r.value)}</code>`).join(", ")}</li>`).join("")}</ol>${n.waiting.length > 8 ? `<p class="small">and ${n.waiting.length - 8} more under those.</p>` : ""}` : "") + `<p class="where">The whole program's names:</p>` : "") + table(n.globals, "") +
       (n.functions.length ? `<p class="where">Functions: ${n.functions.map((f) => `<code>${esc(f)}()</code>`).join(", ")}</p>` : "");
     before = seen;
     box.hidden = false;

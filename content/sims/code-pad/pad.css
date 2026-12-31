@@ -51,6 +51,8 @@
 .names td.kind { color: var(--chalk-dim); }
 .names tr.changed td.value { color: var(--chalk-yellow); font-weight: 700; }
 .names .where { margin: 6px 0 2px; font-size: 0.85rem; color: var(--chalk-dim); }
+.names ol.waiting { margin: 2px 0 6px; padding-left: 1.4rem; font-size: 0.9rem; }
+.names ol.waiting li { margin: 2px 0; }
 .board { margin-bottom: 8px; }
 .board canvas { display: block; width: 100%; max-width: 400px; aspect-ratio: 1; margin: 0 auto; border-radius: 8px; border: 1px solid var(--board-line, #2b4237); touch-action: none; }
 .board canvas:focus-visible { outline: 2px solid var(--chalk-blue); outline-offset: 2px; }

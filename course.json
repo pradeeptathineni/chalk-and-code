@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:8ff88384eb8dcf73108593647449386d6782ec009a89b31894c9268759c2c083",
+  "version": "sha256:9d0f3f90696257ebe890190114930b8044db2fcf9e092ea2b247dcec56a943f9",
   "units": [
     {
       "id": "math.number-sense",
@@ -263,7 +263,9 @@
       "title": "Under the hood (Coding)",
       "lessons": [
         "coding.under-the-hood.python-to-machine",
-        "coding.under-the-hood.counting-steps"
+        "coding.under-the-hood.counting-steps",
+        "coding.under-the-hood.recursion",
+        "coding.under-the-hood.recursion-that-draws"
       ]
     },
     {

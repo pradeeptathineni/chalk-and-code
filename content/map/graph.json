@@ -629,6 +629,28 @@
       "href": "tracks/coding/13-under-the-hood/02-counting-steps"
     },
     {
+      "id": "coding.under-the-hood.recursion",
+      "type": "lesson",
+      "label": "Functions that call themselves",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "under-the-hood",
+      "summary": "Write a function that hands a smaller version of its own job to itself, give it a place to stop, and watch the calls wait for each other.",
+      "href": "tracks/coding/13-under-the-hood/03-recursion"
+    },
+    {
+      "id": "coding.under-the-hood.recursion-that-draws",
+      "type": "lesson",
+      "label": "Recursion that draws",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "under-the-hood",
+      "summary": "Draw a tree with a function that calls itself twice, count how fast the calls multiply, and learn the rule that keeps the pen from getting lost.",
+      "href": "tracks/coding/13-under-the-hood/04-recursion-that-draws"
+    },
+    {
       "id": "unit.coding.your-own-program",
       "type": "unit",
       "label": "your-own-program"
@@ -6072,6 +6094,51 @@
     },
     {
       "source": "coding.under-the-hood.counting-steps",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.under-the-hood.recursion",
+      "target": "unit.coding.under-the-hood",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.under-the-hood.counting-steps",
+      "target": "coding.under-the-hood.recursion",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.functions-and-tools.step-through-it",
+      "target": "coding.under-the-hood.recursion",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.working-with-text",
+      "target": "coding.under-the-hood.recursion",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.under-the-hood.recursion",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.under-the-hood.recursion-that-draws",
+      "target": "unit.coding.under-the-hood",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.under-the-hood.recursion",
+      "target": "coding.under-the-hood.recursion-that-draws",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.drawing-and-games.functions-that-draw",
+      "target": "coding.under-the-hood.recursion-that-draws",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.under-the-hood.recursion-that-draws",
       "target": "sim.code-pad",
       "type": "uses-sim"
     },

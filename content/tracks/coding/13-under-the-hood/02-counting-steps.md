@@ -207,6 +207,7 @@ That is the handshake count for 5 people: 5 × 4 ÷ 2.
 
 ## Where this goes next
 
+- [Functions that call themselves](./03-recursion.md)
 - [Your own program](../14-your-own-program/index.md)
 - Back to the [Coding track](../index.md)
 

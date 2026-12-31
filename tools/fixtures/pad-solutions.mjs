@@ -408,6 +408,51 @@ numbers = list(range(150))
 print(has_repeat(numbers), looks)
 print(has_repeat([4, 7, 4]), looks)
 `,
+  recurse: `def countdown(n):
+    if n == 0:
+        print("Lift off")
+        return
+    print(n)
+    countdown(n - 1)
+
+
+def total(items):
+    if items == []:
+        return 0
+    return items[0] + total(items[1:])
+
+
+countdown(3)
+print(total([4, 7, 2]))
+`,
+  branches: `import turtle
+
+pen = turtle.Turtle()
+pen.speed(0)
+pen.left(90)
+pen.penup()
+pen.goto(0, -150)
+pen.pendown()
+calls = 0
+
+
+def tree(size, depth):
+    global calls
+    calls += 1
+    if depth == 0:
+        return
+    pen.forward(size)
+    pen.left(25)
+    tree(size * 0.7, depth - 1)
+    pen.right(50)
+    tree(size * 0.7, depth - 1)
+    pen.left(25)
+    pen.backward(size)
+
+
+tree(80, 5)
+print(calls)
+`,
   ask: `name = input("What is your name? ")
 print("Hello,", name)
 minutes = input("How many minutes can you hold a plank? ")

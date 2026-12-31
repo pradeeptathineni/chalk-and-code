@@ -698,6 +698,77 @@ print(has_repeat([4, 7, 4]), looks)
     done: "From 22,500 looks to 150. For a million items that is the difference between hours and a blink.",
   },
 
+  // ---- Unit 13: functions that call themselves
+  recurse: {
+    title: "Code pad: a function that calls itself",
+    task: "countdown calls itself. Step through it, then write total the same way: the first item plus the total of the rest. No loop.",
+    code: `def countdown(n):
+    if n == 0:
+        print("Lift off")
+        return
+    print(n)
+    countdown(n - 1)
+
+
+def total(items):
+    # The sum of a list, with no loop:
+    # an empty list adds up to 0. Any other list is its first item plus the total of the rest.
+    return 0
+
+
+countdown(3)
+print(total([4, 7, 2]))
+`,
+    checks: [
+      { say: "total([4, 7, 2]) gives 13.", call: "total", args: [[4, 7, 2]], want: 13 },
+      { say: "total([]) gives 0.", call: "total", args: [[]], want: 0 },
+      { say: "total([9]) gives 9.", call: "total", args: [[9]], want: 9 },
+      { say: "total([1, 2, 3, 4, 5, 6]) gives 21.", call: "total", args: [[1, 2, 3, 4, 5, 6]], want: 21 },
+      { say: "total calls total.", has: "def total\\(items\\):[\\s\\S]*\\n[ \\t]+[^#\\n]*total\\(" },
+      { say: "It has no loop and doesn't use sum.", lacks: "^[ \\t]*(for|while) |sum\\(" },
+    ],
+    done: "total never adds up a whole list. Each call does one small thing and trusts a smaller call with the rest.",
+  },
+  branches: {
+    title: "Code pad: a tree that draws itself",
+    task: "tree draws a trunk, then calls itself for a smaller tree on the left. Add the missing call so every branch splits in two.",
+    code: `import turtle
+
+pen = turtle.Turtle()
+pen.speed(0)
+pen.left(90)
+pen.penup()
+pen.goto(0, -150)
+pen.pendown()
+calls = 0
+
+
+def tree(size, depth):
+    global calls  # lets this function change the counter made outside it
+    calls += 1
+    if depth == 0:
+        return
+    pen.forward(size)
+    pen.left(25)
+    tree(size * 0.7, depth - 1)
+    pen.right(50)
+    # The right-hand branch belongs here.
+    pen.left(25)
+    pen.backward(size)
+
+
+tree(80, 5)
+print(calls)
+`,
+    checks: [
+      { say: "A tree 5 deep takes 63 calls.", out: "63" },
+      { say: "It draws every branch.", drawn: { lines: 62 } },
+      { say: "The pen ends where it began.", drawn: { closed: true } },
+      { say: "It still counts its calls.", has: "calls \\+= 1" },
+    ],
+    done: "One short function drew 31 branches. Each call drew a single line and left the rest to two smaller calls.",
+  },
+
   project: {
     title: "Your own program",
     task: "Build your program here. It needs a main function, at least three other functions, and tests that pass. Keep a copy when it works.",

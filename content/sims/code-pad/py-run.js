@@ -961,7 +961,9 @@
     names() {
       const show = (sc) => [...sc.vars.entries()].filter(([, v]) => !(v instanceof PyModule) && !(v instanceof PyFunc) && !(v instanceof PyBuiltin)).map(([name, v]) => ({ name, value: clip(repr(v)), type: typeName(v) }));
       const top = this.stack[this.stack.length - 1];
-      return { function: top ? top.name : null, locals: top ? show(top.scope) : [], globals: show(this.globals), functions: [...this.globals.vars.entries()].filter(([, v]) => v instanceof PyFunc).map(([name]) => name) };
+      // waiting: the calls that are paused until the one on top returns, newest first, each with its own names
+      const waiting = this.stack.slice(0, -1).reverse().map((f) => ({ name: f.name, locals: show(f.scope) }));
+      return { function: top ? top.name : null, locals: top ? show(top.scope) : [], waiting, globals: show(this.globals), functions: [...this.globals.vars.entries()].filter(([, v]) => v instanceof PyFunc).map(([name]) => name) };
     }
   }
   const clip = (s) => (s.length > 200 ? s.slice(0, 197) + "..." : s);
