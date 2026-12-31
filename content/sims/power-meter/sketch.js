@@ -37,7 +37,9 @@ new p5((p) => {
     stage = document.getElementById("stage");
     const canvas = p.createCanvas(W, H);
     canvas.parent(stage);
-    p.textFont(getComputedStyle(document.body).fontFamily);
+    // The page's own typeface. p5 puts quotes around a name with spaces, and a quoted list is not a font the
+    // canvas accepts, so this takes the first plain name in the page's list (system-ui)
+    p.textFont(getComputedStyle(document.body).fontFamily.split(",").map((name) => name.trim()).find((name) => !/[\s"]/.test(name)) || "sans-serif");
     canvas.elt.setAttribute("role", "img");
     canvas.elt.setAttribute("aria-label", "A battery joined to a heater, with arrows for the current and a glow for the heat. Beside it, a ladder of everyday powers with a marker for this circuit. The numbers below say the same.");
     readouts = SimKit.readouts(document.getElementById("readouts"), { i: "Current", p: "Power", j: "Energy in that time", k: "The same in kilowatt-hours", c: `Cost at ${CENTS}¢ a kilowatt-hour` });

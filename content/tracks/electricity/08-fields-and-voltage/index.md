@@ -13,6 +13,7 @@ A battery's label says 1.5 volts. Volts of what? This unit answers that by mappi
 | 1 | [Drawing the push: field arrows](./01-field-arrows.md) | 3 | field map |
 | 2 | [Voltage as height](./03-voltage-as-height.md) | 3 | field map |
 | 3 | [Capacitors: holding charge apart](./04-capacitors.md) | 3 | capacitor |
+| 4 | [Filling and emptying a capacitor](./05-filling-and-emptying.md) | 3 | fill and empty |
 
 One more lesson is on the way: field lines, and why a metal box keeps a field out.
 

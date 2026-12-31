@@ -6,7 +6,11 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
+<<<<<<< HEAD
   "version": "sha256:b8fcf9c9950b710fad1d1bdc6b547cd0630a4d885c2badc1ed5cc4a4c6b8846b",
+=======
+  "version": "sha256:12bcaa8160af4f63e08aff04b60d591492ce4ba33b252cb19a89537cd481b4fd",
+>>>>>>> origin/feat/courses
   "units": [
     {
       "id": "math.number-sense",
@@ -382,6 +386,7 @@
       "lessons": [
         "invisible-world.magnets-and-electricity.a-wire-makes-a-magnet",
         "invisible-world.magnets-and-electricity.electromagnets",
+        "invisible-world.magnets-and-electricity.the-push-on-a-wire",
         "invisible-world.magnets-and-electricity.motors-and-generators"
       ]
     },
@@ -527,7 +532,8 @@
       "lessons": [
         "electricity.fields-and-voltage.field-arrows",
         "electricity.fields-and-voltage.voltage-as-height",
-        "electricity.fields-and-voltage.capacitors"
+        "electricity.fields-and-voltage.capacitors",
+        "electricity.fields-and-voltage.filling-and-emptying"
       ]
     },
     {

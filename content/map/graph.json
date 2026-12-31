@@ -681,6 +681,23 @@
       "href": "sims/capacitor/index.html"
     },
     {
+      "id": "electricity.fields-and-voltage.filling-and-emptying",
+      "type": "lesson",
+      "label": "Filling and emptying a capacitor",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "fields-and-voltage",
+      "summary": "Watch a capacitor fill and empty through a resistor, and use ohms times farads to say how long it takes.",
+      "href": "tracks/electricity/08-fields-and-voltage/05-filling-and-emptying"
+    },
+    {
+      "id": "sim.fill-and-empty",
+      "type": "sim",
+      "label": "fill-and-empty",
+      "href": "sims/fill-and-empty/index.html"
+    },
+    {
       "id": "track.invisible-world",
       "type": "track",
       "label": "invisible-world"
@@ -772,6 +789,23 @@
       "unit": "magnets-and-electricity",
       "summary": "See how electromagnets make motors spin and speakers sing, and how moving a magnet makes electricity in a generator.",
       "href": "tracks/invisible-world/02-magnets-and-electricity/03-motors-and-generators"
+    },
+    {
+      "id": "invisible-world.magnets-and-electricity.the-push-on-a-wire",
+      "type": "lesson",
+      "label": "The push on a wire: how a motor turns",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "magnets-and-electricity",
+      "summary": "See a magnet push a wire that carries current, work out how hard, and turn two pushes into a spinning motor.",
+      "href": "tracks/invisible-world/02-magnets-and-electricity/04-the-push-on-a-wire"
+    },
+    {
+      "id": "sim.motor-push",
+      "type": "sim",
+      "label": "motor-push",
+      "href": "sims/motor-push/index.html"
     },
     {
       "id": "unit.invisible-world.waves",
@@ -3782,6 +3816,26 @@
       "type": "uses-sim"
     },
     {
+      "source": "electricity.fields-and-voltage.filling-and-emptying",
+      "target": "unit.electricity.fields-and-voltage",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.fields-and-voltage.capacitors",
+      "target": "electricity.fields-and-voltage.filling-and-emptying",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.fields-and-voltage.filling-and-emptying",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.filling-and-emptying",
+      "target": "sim.fill-and-empty",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.invisible-world.pushes-without-touching",
       "target": "track.invisible-world",
       "type": "part-of"
@@ -3874,6 +3928,21 @@
     {
       "source": "invisible-world.magnets-and-electricity.motors-and-generators",
       "target": "sim.electromagnet",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-push-on-a-wire",
+      "target": "unit.invisible-world.magnets-and-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.electromagnets",
+      "target": "invisible-world.magnets-and-electricity.the-push-on-a-wire",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.the-push-on-a-wire",
+      "target": "sim.motor-push",
       "type": "uses-sim"
     },
     {
