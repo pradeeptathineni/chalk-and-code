@@ -1271,6 +1271,12 @@
       "href": "tracks/invisible-world/08-heat-and-atoms/02-temperature-and-heat"
     },
     {
+      "id": "sim.heat-flow",
+      "type": "sim",
+      "label": "heat-flow",
+      "href": "sims/heat-flow/index.html"
+    },
+    {
       "id": "invisible-world.heat-and-atoms.changing-state",
       "type": "lesson",
       "label": "Melting, boiling and changing state: why ice floats and sweat cools you",
@@ -1280,6 +1286,29 @@
       "unit": "heat-and-atoms",
       "summary": "Watch solids melt and liquids boil at the particle level, and discover two strange things about water.",
       "href": "tracks/invisible-world/08-heat-and-atoms/03-changing-state"
+    },
+    {
+      "id": "sim.melt-and-boil",
+      "type": "sim",
+      "label": "melt-and-boil",
+      "href": "sims/melt-and-boil/index.html"
+    },
+    {
+      "id": "invisible-world.heat-and-atoms.how-we-know-atoms",
+      "type": "lesson",
+      "label": "How do we know atoms are there? The speck that won't keep still",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "heat-and-atoms",
+      "summary": "Lay out the argument that settled the existence of atoms: a jiggling speck, the explanations that were ruled out, and the measurement that counted the molecules.",
+      "href": "tracks/invisible-world/08-heat-and-atoms/04-how-we-know-atoms"
+    },
+    {
+      "id": "sim.jiggle-watch",
+      "type": "sim",
+      "label": "jiggle-watch",
+      "href": "sims/jiggle-watch/index.html"
     },
     {
       "id": "unit.invisible-world.colour-and-seeing",
@@ -5340,6 +5369,11 @@
     },
     {
       "source": "invisible-world.heat-and-atoms.temperature-and-heat",
+      "target": "sim.heat-flow",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.heat-and-atoms.temperature-and-heat",
       "target": "sim.states-of-matter",
       "type": "uses-sim"
     },
@@ -5355,7 +5389,27 @@
     },
     {
       "source": "invisible-world.heat-and-atoms.changing-state",
+      "target": "sim.melt-and-boil",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.heat-and-atoms.changing-state",
       "target": "sim.states-of-matter",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.heat-and-atoms.how-we-know-atoms",
+      "target": "unit.invisible-world.heat-and-atoms",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.heat-and-atoms.jiggling-particles",
+      "target": "invisible-world.heat-and-atoms.how-we-know-atoms",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.heat-and-atoms.how-we-know-atoms",
+      "target": "sim.jiggle-watch",
       "type": "uses-sim"
     },
     {

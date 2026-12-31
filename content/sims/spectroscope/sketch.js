@@ -14,7 +14,7 @@ let readouts, sketch, slider;
 const about = {
   bulb: "A hot wire glows in every color at once: an unbroken rainbow, with no lines. It tells you the wire is hot and nothing about what it is made of.",
   sun: "Sunlight looks like the bulb's rainbow until you look closely: thin dark lines cross it. Each is a color taken out by a gas in the Sun's outer layers. Put a lamp below and see whose lines they match.",
-  edge: "In an eclipse the Moon covers the Sun's glare and only the glowing gas at its edge shows: bright lines. Two belong to a gas you can find below. One in the yellow belonged to nothing anyone had in 1868.",
+  edge: "In an eclipse the Moon covers the Sun's glare and only the glowing gas at its edge shows: bright lines. Four are hydrogen's, all of them. The strong yellow one, and the fainter ones left over, belonged to nothing anyone had in a lamp in 1868. Find the lamp that has every one of them.",
   tube: "A fluorescent tube looks white, but the spectroscope shows a few bright lines on a faint glow. Find the lamp whose lines match and you know what gas is inside the tube.",
   mystery: "A lamp holding one gas, or two mixed. Try each known lamp below it. A gas is in there only if every one of its lines is.",
 };
@@ -57,7 +57,7 @@ new p5((p) => {
     group("look", Object.entries(S.lights).map(([key, light]) => [key, light.name]), set.look, (key) => (set.look = key));
     group("lamp", Object.entries(S.gases).map(([key, gas]) => [key, gas.name]), set.lamp, (key) => (set.lamp = key));
     readouts = SimKit.readouts($("readouts"), { marker: "Marker at", top: "Top strip there", bottom: "Bottom strip there" });
-    slider = SimKit.slider($("controls"), { label: "Marker", min: S.range.from, max: S.range.to, step: 1, value: set.marker, unit: "nm", digits: 0, onChange: (v) => { set.marker = v; describe(); } });
+    slider = SimKit.slider($("controls"), { label: "Marker", min: 400, max: 710, step: 1, value: set.marker, unit: "nm", digits: 0, onChange: (v) => { set.marker = v; describe(); } });
     const jumps = document.createElement("div");
     jumps.className = "buttons";
     $("controls").append(jumps);
@@ -104,7 +104,7 @@ new p5((p) => {
     const line = narrow ? 3 : 4;
     light.bright.forEach((nm, rank) => {
       const [r, g, b] = S.color(nm);
-      ctx.globalAlpha = Math.max(0.6, 1 - rank * 0.08);
+      ctx.globalAlpha = Math.max(0.55, 1 - rank * 0.07);
       ctx.fillStyle = `rgb(${r},${g},${b})`;
       ctx.fillRect(x0 + ((nm - S.range.from) / span) * wide - line / 2, y, line, tall);
     });

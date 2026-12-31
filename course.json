@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:740a5c756685d64debd984003d927bd54b2e689ff7060bbb16e92ba7259cf313",
+  "version": "sha256:81b9a54aa8c8037135024f7670732a039eaa664b2f23e6b8271031acdc156a83",
   "units": [
     {
       "id": "math.number-sense",
@@ -545,7 +545,8 @@
       "lessons": [
         "invisible-world.heat-and-atoms.jiggling-particles",
         "invisible-world.heat-and-atoms.temperature-and-heat",
-        "invisible-world.heat-and-atoms.changing-state"
+        "invisible-world.heat-and-atoms.changing-state",
+        "invisible-world.heat-and-atoms.how-we-know-atoms"
       ]
     },
     {

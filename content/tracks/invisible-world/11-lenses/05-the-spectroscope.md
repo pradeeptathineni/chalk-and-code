@@ -22,9 +22,9 @@ estimatedMinutes: 45
 
 ## Start here
 
-The Sun is 150 million kilometers away. Nobody has been there, and nothing sent there could bring a piece back.
+The Sun is 150 million kilometers away. In 1835 a well-known philosopher picked the makeup of the stars as his example of something people would never be able to find out.
 
-Yet any science book will tell you the Sun is mostly hydrogen, with some helium and small amounts of sodium, iron, and many other things. How could anyone know?
+Within thirty years, long before any rocket, chemists could say that the Sun holds hydrogen, sodium, iron, and many other things. How could anyone know?
 
 ## The common wrong idea
 
@@ -52,7 +52,7 @@ Why each element can give out and take in only certain colors is a question abou
 
 **What the Sun is made of.** Around 1814 Joseph Fraunhofer spread sunlight very finely and found it crossed by hundreds of thin dark lines. Nobody knew what they were. In 1859 Gustav Kirchhoff and Robert Bunsen found that the yellow line of glowing sodium falls exactly on one of the Sun's dark lines. The hot inside of the Sun gives an unbroken rainbow, and the cooler gas around it takes its own colors out. Sodium is in that gas. So is hydrogen, and so is iron: their lines are all there. The makeup of something 150 million kilometers away had been read from a table on Earth.
 
-**An element found in the Sun first.** During an eclipse in 1868, with the Sun's glare covered by the Moon, astronomers looked at the thin glowing gas at its edge. It showed bright lines. Most were hydrogen's. One, in the yellow at 588 nm, sat close to sodium's 589 nm line but not on it, and matched no element known on Earth. It was put down to a new element and named helium, from the Greek word for the Sun. Helium was not found on Earth until 1895.
+**An element found in the Sun first.** During an eclipse in 1868, with the Sun's glare covered by the Moon, astronomers looked at the thin glowing gas at its edge. It showed bright lines. Four were hydrogen's. The strongest of the rest, in the yellow at 588 nm, sat close to sodium's 589 nm line but not on it, and matched no element known on Earth. It was put down to a new element and named helium, from the Greek word for the Sun. Helium was not found on Earth until 1895.
 
 Starlight gathered by a telescope and passed through a spectroscope shows lines too. That is how anyone knows what the stars are made of.
 
@@ -66,7 +66,7 @@ Try this:
 1. With **Filament bulb** in the top strip, is any color missing?
 2. Choose **The Sun**. Count the dark lines. With **Hydrogen** in the bottom strip, press **Next line** and watch what the two strips show at the marker. How many of hydrogen's lines fall on dark lines in sunlight?
 3. Choose **Sodium** below. Does its line fall on a dark line too?
-4. Choose **Sun's edge in an eclipse**. Two of its lines are hydrogen's. Put the marker on the yellow one and read it. Now try **Sodium** below, then **Helium**. Which one has a line at exactly that place?
+4. Choose **Sun's edge in an eclipse**. Check that all four of hydrogen's lines are there. Then put the marker on the strong yellow line and read it. Try **Sodium** below, then **Helium**. Which one has a line at exactly that place? Are all of that gas's other lines there too?
 5. Choose **Fluorescent tube**. Which lamp matches it? That gas is inside every tube of this kind.
 6. Choose **Mystery lamp**. Try each lamp below it, tick the gas or gases you think are inside, and press **Check my answer**. Press **New mystery lamp** and do it again until you get three right in a row.
 

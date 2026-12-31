@@ -3,7 +3,8 @@
 // lamp a learner studies here is the same one they meet in the final project.
 
 function spectroscopeModel(gases) {
-  const range = { from: 400, to: 700 };
+  // The strip runs a little past both ends of what an eye sees well, so that no line sits on its edge
+  const range = { from: 390, to: 715 };
 
   // Dark lines in sunlight, and the element in the Sun's outer layers that takes out each color
   const sunDark = [
@@ -21,7 +22,8 @@ function spectroscopeModel(gases) {
   const lights = {
     bulb: { name: "Filament bulb", glow: true, bright: [], dark: [] },
     sun: { name: "The Sun", glow: true, bright: [], dark: sunDark.map((line) => line.nm) },
-    edge: { name: "Sun's edge in an eclipse", glow: false, bright: [656, 588, 486], dark: [] },
+    // The thin gas at the Sun's edge glows with every line of hydrogen and of helium, strongest first
+    edge: { name: "Sun's edge in an eclipse", glow: false, bright: [656, 588, 486, 668, 434, 502, 410, 447, 471, 707], dark: [] },
     tube: { name: "Fluorescent tube", glow: false, dim: true, bright: gases.mercury.lines.slice(), dark: [] },
     mystery: { name: "Mystery lamp", glow: false, bright: [], dark: [] },
   };

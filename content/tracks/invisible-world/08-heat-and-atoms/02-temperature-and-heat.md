@@ -7,7 +7,7 @@ tags: [temperature, heat, conduction, convection, radiation]
 track: invisible-world
 unit: heat-and-atoms
 prerequisites: [invisible-world.heat-and-atoms.jiggling-particles]
-sims: [states-of-matter]
+sims: [heat-flow, states-of-matter]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 13 (Temperature, Kinetic Theory, and the Gas Laws) and 14 (Heat and Heat Transfer Methods)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["grades 4–8"]
@@ -46,14 +46,22 @@ There's no such thing as "cold" flowing anywhere. **Heat** flows, always from **
 
 ## Play with it
 
-[![Solid, liquid, gas simulation](../../../sims/states-of-matter/preview.png)](../../../sims/states-of-matter/index.html)
+[![Heat flow simulation](../../../sims/heat-flow/preview.png)](../../../sims/heat-flow/index.html)
 
-Open the sim: [Solid, liquid, gas](../../../sims/states-of-matter/index.html)
+Open the sim: [Heat flow](../../../sims/heat-flow/index.html)
+
+Heat is counted in joules. A joule is a small amount of energy: lifting an apple one meter takes about one.
 
 Try this:
-1. Turn the heat up slowly. Watch the colors. What happens to the number of yellow (fast) particles?
-2. Turn it all the way down. Do the particles ever stop completely?
-3. Pick out one particle and watch it bump into its neighbors. That's conduction, one bump at a time.
+1. Block A is iron at 80 °C and block B is water at 20 °C, a kilogram of each. Predict the temperature they will end at. Then press **Put them together**. Was it halfway? Which block's temperature changed more?
+2. Watch the yellow arrow. Does heat ever cross from the cooler block to the hotter one?
+3. Press the button again to pull them apart. Change **Block B is** to iron, and put them together. Where do they meet now?
+4. Now the bench from the start of this lesson. Set **Block A is** to your hand and **Block A starts at** 34 °C. Make block B iron at 5 °C, put them together, and read how many joules cross each second at the very start. Then make block B wood at 5 °C and do it again. Which pulls heat out of your hand faster? Was either one colder?
+5. Set both blocks to the same temperature. Does any heat cross, whatever they are made of?
+
+A real hand is not a block: blood keeps bringing it more heat. That is why your hand on a cold metal bench stays cold and keeps losing heat.
+
+To watch conduction one bump at a time, go back to [Solid, liquid, gas](../../../sims/states-of-matter/index.html), pick out one particle, and watch it knock its neighbors.
 
 ## Worked example
 

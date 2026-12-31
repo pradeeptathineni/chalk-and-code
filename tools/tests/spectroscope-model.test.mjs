@@ -23,9 +23,10 @@ test("sunlight is a rainbow with colors missing, and hydrogen's and sodium's lam
   for (const nm of S.gases.neon.lines) assert.equal(S.at(S.lights.sun, nm), "glow");
 });
 
-test("the Sun's edge in an eclipse shows hydrogen and a yellow line that is helium's, not sodium's", () => {
+test("the Sun's edge in an eclipse shows every line of hydrogen and of helium and nothing else, and its yellow line is helium's, not sodium's", () => {
   const edge = S.lights.edge.bright;
-  assert.ok(edge.includes(656) && edge.includes(486));
+  assert.deepEqual([...edge].sort(), S.lamp(["hydrogen", "helium"]));
+  assert.ok(S.judge(["helium", "hydrogen"], ["helium", "hydrogen"]).right);
   assert.ok(edge.includes(588) && !edge.includes(589));
   assert.ok(S.gases.helium.lines.includes(588));
   assert.ok(!S.gases.sodium.lines.includes(588));
@@ -67,8 +68,12 @@ test("the marker steps to the nearest line on either strip and stays put at the 
   assert.equal(S.step([[656, 486], [589]], 656, 1), 656);
 });
 
+test("every line of every lamp falls inside the strip and can be reached by the marker", () => {
+  for (const gas of Object.values(S.gases)) for (const nm of gas.lines) assert.ok(nm > S.range.from && nm < S.range.to && nm >= 400 && nm <= 710, `${gas.name} ${nm}`);
+});
+
 test("colors run violet to red, and no part leaves 0 to 255", () => {
   const [r1, , b1] = S.color(420), [r2, g2, b2] = S.color(530), [r3, g3, b3] = S.color(660);
   assert.ok(b1 > r1 && g2 > r2 && g2 > b2 && r3 > g3 && r3 > b3);
-  for (let nm = 400; nm <= 700; nm += 1) for (const part of S.color(nm)) assert.ok(part >= 0 && part <= 255 && Number.isInteger(part));
+  for (let nm = S.range.from; nm <= S.range.to; nm += 1) for (const part of S.color(nm)) assert.ok(part >= 0 && part <= 255 && Number.isInteger(part));
 });
