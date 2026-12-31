@@ -337,7 +337,7 @@
   "n": 1,
   "src": "import random\n\nprint(random.randint(1, 6))\n",
   "typed": [],
-  "out": "6\n",
+  "out": "3\n",
   "err": "",
   "random": true
  },
@@ -1279,6 +1279,59 @@
   "src": "import random\nimport turtle\n\npen = turtle.Turtle()\npen.hideturtle()\npen.penup()\nfor n in range(20):\n    pen.goto(random.randint(-180, 180), random.randint(-180, 180))\n    pen.dot(random.randint(5, 30), \"teal\")\n",
   "typed": [],
   "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/03-make-it-move.md",
+  "n": 0,
+  "src": "import turtle\n\nscreen = turtle.Screen()\nscreen.tracer(0)\n\nball = turtle.Turtle()\nball.shape(\"circle\")\nball.penup()\n\nmove = {\"dx\": 4, \"dy\": 0}\n\ndef frame():\n    ball.setx(ball.xcor() + move[\"dx\"])\n    if ball.xcor() > 180 or ball.xcor() < -180:\n        move[\"dx\"] = -move[\"dx\"]\n    screen.update()\n    screen.ontimer(frame, 20)\n\nframe()\nscreen.mainloop()\n",
+  "typed": [],
+  "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/03-make-it-move.md",
+  "n": 1,
+  "src": "import turtle\n\nFLOOR = -170\n\nscreen = turtle.Screen()\nscreen.tracer(0)\n\nball = turtle.Turtle()\nball.shape(\"circle\")\nball.color(\"tomato\")\nball.penup()\nball.goto(0, 150)\n\nmove = {\"dy\": 0}\n\ndef frame():\n    move[\"dy\"] -= 0.5\n    ball.sety(ball.ycor() + move[\"dy\"])\n    if ball.ycor() < FLOOR:\n        ball.sety(FLOOR)\n        move[\"dy\"] = -move[\"dy\"] * 0.8\n    screen.update()\n    screen.ontimer(frame, 20)\n\nframe()\nscreen.mainloop()\n",
+  "typed": [],
+  "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/03-make-it-move.md",
+  "n": 2,
+  "src": "import turtle\n\nscreen = turtle.Screen()\nscreen.tracer(0)\nball = turtle.Turtle()\nball.shape(\"circle\")\nball.penup()\nmove = {\"dx\": 4, \"dy\": 3}\n\ndef frame():\n    ball.goto(ball.xcor() + move[\"dx\"], ball.ycor() + move[\"dy\"])\n    if ball.xcor() > 180 or ball.xcor() < -180:\n        move[\"dx\"] = -move[\"dx\"]\n    if ball.ycor() > 180 or ball.ycor() < -180:\n        move[\"dy\"] = -move[\"dy\"]\n    screen.update()\n    screen.ontimer(frame, 20)\n\nframe()\nscreen.mainloop()\n",
+  "typed": [],
+  "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/04-keys-collisions-score.md",
+  "n": 0,
+  "src": "import turtle\n\nscreen = turtle.Screen()\nplayer = turtle.Turtle()\nplayer.shape(\"turtle\")\nplayer.penup()\n\ndef go_left():\n    player.setx(player.xcor() - 20)\n\ndef go_right():\n    player.setx(player.xcor() + 20)\n\nscreen.onkeypress(go_left, \"Left\")\nscreen.onkeypress(go_right, \"Right\")\nscreen.listen()\nscreen.mainloop()\n",
+  "typed": [],
+  "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/04-keys-collisions-score.md",
+  "n": 1,
+  "src": "def touching(x1, y1, x2, y2):\n    distance = ((x1 - x2) ** 2 + (y1 - y2) ** 2) ** 0.5\n    return distance < 20\n\nprint(touching(0, 0, 10, 10), touching(0, 0, 30, 0))\n",
+  "typed": [],
+  "out": "True False\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/04-keys-collisions-score.md",
+  "n": 2,
+  "src": "import turtle\n\npen = turtle.Turtle()\npen.hideturtle()\npen.penup()\npen.goto(-185, 170)\ngame = {\"score\": 0}\n\ndef show_score():\n    pen.clear()\n    pen.write(\"Score \" + str(game[\"score\"]), font=(\"Arial\", 12, \"bold\"))\n\ngame[\"score\"] += 1\nshow_score()\n",
+  "typed": [],
+  "skip": true
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/04-keys-collisions-score.md",
+  "n": 3,
+  "src": "def clamp(x, low, high):\n    if x < low:\n        return low\n    if x > high:\n        return high\n    return x\n\ndef test_clamp():\n    assert clamp(5, 0, 10) == 5\n    assert clamp(-3, 0, 10) == 0\n    assert clamp(99, 0, 10) == 10\n\ntest_clamp()\nprint(clamp(250, -180, 180))\n",
+  "typed": [],
+  "out": "180\n",
+  "err": "",
+  "random": false
  },
  {
   "file": "content/tracks/coding/14-your-own-program/01-plan-it-small.md",
