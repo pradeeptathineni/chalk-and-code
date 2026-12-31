@@ -1890,6 +1890,57 @@
       "href": "tracks/math/08-graphs-and-functions/03-slope-and-lines"
     },
     {
+      "id": "math.graphs-and-functions.spreadsheets",
+      "type": "lesson",
+      "label": "A spreadsheet does the arithmetic",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "graphs-and-functions",
+      "summary": "Name cells, write formulas that point at other cells, and fill a rule down a column.",
+      "href": "tracks/math/08-graphs-and-functions/04-spreadsheets"
+    },
+    {
+      "id": "sim.sheet",
+      "type": "sim",
+      "label": "sheet",
+      "href": "sims/sheet/index.html"
+    },
+    {
+      "id": "math.graphs-and-functions.two-equations-at-once",
+      "type": "lesson",
+      "label": "Two equations at once",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "graphs-and-functions",
+      "summary": "Find the one point that makes two line rules true together, by graph and by algebra.",
+      "href": "tracks/math/08-graphs-and-functions/05-two-equations-at-once"
+    },
+    {
+      "id": "sim.two-lines",
+      "type": "sim",
+      "label": "two-lines",
+      "href": "sims/two-lines/index.html"
+    },
+    {
+      "id": "math.graphs-and-functions.straight-or-curved",
+      "type": "lesson",
+      "label": "Straight or curved",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "graphs-and-functions",
+      "summary": "Tell a linear rule from one that isn't, from its table, its graph, or its formula.",
+      "href": "tracks/math/08-graphs-and-functions/06-straight-or-curved"
+    },
+    {
+      "id": "sim.straight-or-curved",
+      "type": "sim",
+      "label": "straight-or-curved",
+      "href": "sims/straight-or-curved/index.html"
+    },
+    {
       "id": "unit.math.data-and-chance",
       "type": "unit",
       "label": "data-and-chance"
@@ -1932,6 +1983,40 @@
       "type": "sim",
       "label": "dice-roller",
       "href": "sims/dice-roller/index.html"
+    },
+    {
+      "id": "math.data-and-chance.median-spread-and-box-plots",
+      "type": "lesson",
+      "label": "Spread, quartiles, and box plots",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "data-and-chance",
+      "summary": "Describe how spread out a set of numbers is, draw it as a box plot, and spot a value that doesn't belong.",
+      "href": "tracks/math/09-data-and-chance/04-median-spread-and-box-plots"
+    },
+    {
+      "id": "sim.spread",
+      "type": "sim",
+      "label": "spread",
+      "href": "sims/spread/index.html"
+    },
+    {
+      "id": "math.data-and-chance.scatter-plots-and-lines-of-fit",
+      "type": "lesson",
+      "label": "Scatter plots and lines of fit",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "data-and-chance",
+      "summary": "Plot two measurements against each other, fit a line by eye, and use it to predict.",
+      "href": "tracks/math/09-data-and-chance/05-scatter-plots-and-lines-of-fit"
+    },
+    {
+      "id": "sim.scatter-fit",
+      "type": "sim",
+      "label": "scatter-fit",
+      "href": "sims/scatter-fit/index.html"
     },
     {
       "id": "unit.math.division-and-factors",
@@ -4932,6 +5017,66 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.graphs-and-functions.spreadsheets",
+      "target": "unit.math.graphs-and-functions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.graphs-and-functions.rules-tables-graphs",
+      "target": "math.graphs-and-functions.spreadsheets",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.order-of-operations",
+      "target": "math.graphs-and-functions.spreadsheets",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.spreadsheets",
+      "target": "sim.sheet",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.graphs-and-functions.two-equations-at-once",
+      "target": "unit.math.graphs-and-functions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.graphs-and-functions.slope-and-lines",
+      "target": "math.graphs-and-functions.two-equations-at-once",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.expressions-and-equations.solving-for-x",
+      "target": "math.graphs-and-functions.two-equations-at-once",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.two-equations-at-once",
+      "target": "sim.two-lines",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.graphs-and-functions.straight-or-curved",
+      "target": "unit.math.graphs-and-functions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.graphs-and-functions.slope-and-lines",
+      "target": "math.graphs-and-functions.straight-or-curved",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "math.graphs-and-functions.straight-or-curved",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.straight-or-curved",
+      "target": "sim.straight-or-curved",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.math.data-and-chance",
       "target": "track.math",
       "type": "part-of"
@@ -4964,6 +5109,46 @@
     {
       "source": "math.data-and-chance.chance",
       "target": "sim.dice-roller",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.data-and-chance.median-spread-and-box-plots",
+      "target": "unit.math.data-and-chance",
+      "type": "part-of"
+    },
+    {
+      "source": "math.data-and-chance.averages",
+      "target": "math.data-and-chance.median-spread-and-box-plots",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.charts",
+      "target": "math.data-and-chance.median-spread-and-box-plots",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.median-spread-and-box-plots",
+      "target": "sim.spread",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.data-and-chance.scatter-plots-and-lines-of-fit",
+      "target": "unit.math.data-and-chance",
+      "type": "part-of"
+    },
+    {
+      "source": "math.graphs-and-functions.slope-and-lines",
+      "target": "math.data-and-chance.scatter-plots-and-lines-of-fit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.charts",
+      "target": "math.data-and-chance.scatter-plots-and-lines-of-fit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.scatter-plots-and-lines-of-fit",
+      "target": "sim.scatter-fit",
       "type": "uses-sim"
     },
     {

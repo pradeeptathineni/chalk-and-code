@@ -161,7 +161,7 @@ $320 = 3.2 \times 10^2$ and $0.015 = 1.5 \times 10^{-2}$. The powers of ten make
 
 ## Where this goes next
 
-- [What a function is](../08-graphs-and-functions/04-what-a-function-is.md)
+- [A spreadsheet does the arithmetic](../08-graphs-and-functions/04-spreadsheets.md)
 - Later courses call the "exponent of ten" a logarithm and study it in its own right.
 
 ## Sources and credits
