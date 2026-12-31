@@ -16,7 +16,7 @@ I have tutored math from early grade school through middle school. The aim is al
 | 6 | [Ratios and rates](./05-ratios-and-rates/index.md) | ratio tables, unit rates, speed as a rate, scaling recipes and maps, proportional relationships | double number line, a tap and a bucket | 6–7 | Ready |
 | 7 | [Expressions and equations](./06-expressions-and-equations/index.md) | variables, opening brackets and factoring, balancing equations, solving for x, inequalities | balance scale, brackets as a rectangle | 6–8 | Ready |
 | 8 | [Graphs and functions](./08-graphs-and-functions/index.md) | the coordinate plane, lines through zero, slope, spreadsheets, two equations at once, straight and curved rules | line plotter, a working spreadsheet | 6–8 | Ready |
-| 9 | [Geometry](./07-geometry/index.md) | area, volume, angles, Pythagoras, circles, constructions, moving shapes, scale, round solids | compass and straightedge, shapes you can stretch and move | 4–8 | Ready |
+| 9 | [Geometry](./07-geometry/index.md) | area, volume, nets and surface area, angles, parallel lines, Pythagoras, circles, constructions, moving shapes, scale, round solids | compass and straightedge, shapes you can stretch, move and fold | 4–8 | Ready |
 | 10 | [Powers and roots](./11-powers-and-roots/index.md) | exponents, scientific notation, square roots, the slide rule | a ruler from atoms to galaxies, a slide rule | 6–8 | Ready |
 | 11 | [Data and chance](./09-data-and-chance/index.md) | averages, charts, chance, spread and box plots, scatter plots and lines of fit | thousands of dice, data you can add to | 4–8 | Ready |
 | 12 | [Build a park](./12-build-a-park/index.md) | the final project: plan a park to scale, price it, and test a prediction | park planner | 6–8 | Ready |

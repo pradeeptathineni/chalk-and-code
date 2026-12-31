@@ -3688,6 +3688,40 @@
       "href": "sims/round-solids/index.html"
     },
     {
+      "id": "math.geometry.parallel-lines",
+      "type": "lesson",
+      "label": "Angles and parallel lines",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Name the pairs of angles a line makes when it crosses two others, use them to find missing angles, and test whether two lines are parallel.",
+      "href": "tracks/math/07-geometry/10-angles-and-parallel-lines"
+    },
+    {
+      "id": "sim.parallel-angles",
+      "type": "sim",
+      "label": "parallel-angles",
+      "href": "sims/parallel-angles/index.html"
+    },
+    {
+      "id": "math.geometry.nets-and-surface-area",
+      "type": "lesson",
+      "label": "Nets and surface area: unfold it",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Unfold a box or a pyramid into a flat net, and find its surface area by adding the areas of the faces.",
+      "href": "tracks/math/07-geometry/11-nets-and-surface-area"
+    },
+    {
+      "id": "sim.fold-a-net",
+      "type": "sim",
+      "label": "fold-a-net",
+      "href": "sims/fold-a-net/index.html"
+    },
+    {
       "id": "unit.math.graphs-and-functions",
       "type": "unit",
       "label": "graphs-and-functions"
@@ -10114,6 +10148,36 @@
     {
       "source": "math.geometry.cylinders-cones-spheres",
       "target": "sim.round-solids",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.parallel-lines",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.angles",
+      "target": "math.geometry.parallel-lines",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.parallel-lines",
+      "target": "sim.parallel-angles",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.nets-and-surface-area",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.volume",
+      "target": "math.geometry.nets-and-surface-area",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.nets-and-surface-area",
+      "target": "sim.fold-a-net",
       "type": "uses-sim"
     },
     {

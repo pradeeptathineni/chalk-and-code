@@ -140,6 +140,7 @@ It splits into 4 triangles, giving $4 \times 180 = 720$°. Each equal angle is $
 
 ## Where this goes next
 
+- [Angles and parallel lines](./10-angles-and-parallel-lines.md) names the angles a line makes when it crosses two others.
 - [The Pythagorean theorem](./04-pythagorean-theorem.md) studies the triangle with a right angle.
 
 ## Sources and credits

@@ -138,6 +138,7 @@ The big one is $4 \times 6 \times 8 = 192$ and the small one 24, so 8 small cart
 
 ## Where this goes next
 
+- [Nets and surface area](./11-nets-and-surface-area.md) unfolds a box to measure its outside.
 - [Angles](./03-angles.md)
 
 ## Sources and credits
