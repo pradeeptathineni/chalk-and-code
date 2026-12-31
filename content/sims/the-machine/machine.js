@@ -312,6 +312,9 @@ function sayTick(result, m) {
   if (!result.signals.length) line = m.fetchOnly ? "Fetched. In this view the instruction is not carried out." : INSTRUCTIONS[m.ir >> 4] && INSTRUCTIONS[m.ir >> 4].needs ? "The flag is 0, so this jump does nothing." : "No signals were on, so nothing moved.";
   if (result.gaps.length) line = result.gaps.join(" ");
   else if (result.bus !== null) line += ` On the bus: ${bits(result.bus)}.`;
+  // A jump whose flag is 0 ends with its fetch, so say why nothing more happens
+  const fetched = INSTRUCTIONS[m.ir >> 4];
+  if (result.done && result.step === 1 && !m.fetchOnly && fetched && fetched.needs && !result.gaps.length) line += ` This is ${readAs(m.ir)}, and the ${fetched.needs === "z" ? "zero" : "carry"} flag is 0, so the jump does nothing.`;
   if (result.done && !result.halted && !result.gaps.length) line += ` That finishes the instruction. Next comes the one at address ${m.pc}.`;
   return line;
 }

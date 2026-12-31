@@ -154,7 +154,7 @@ One thing to do today: open the simulation, cover the program counter with your 
 
 One sentence to keep: a computer keeps its place with a counter.
 
-The byte is now sitting in the instruction register. The next lesson, Instructions are numbers, shows how the machine reads it.
+The byte is now sitting in the instruction register. The next lesson, [Instructions are numbers](./02-instructions-are-numbers.md), shows how the machine reads it.
 
 ## Sources and credits
 

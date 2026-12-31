@@ -11,14 +11,12 @@ Every part is on the bench: a counter, registers, memory, an ALU, and a bus to j
 | # | Lesson | Level | Sim |
 |---|---|---|---|
 | 1 | [Fetch: how a computer finds its next instruction](./01-fetch.md) | 3 | the machine |
-| 2 | Instructions are numbers | 3 | the machine |
-| 3 | Steps and control signals | 3 | the machine |
-| 4 | Jumps and flags | 3 | the machine |
-| 5 | Put the machine together | 4 | the machine |
-| 6 | Your first program in binary | 4 | the machine |
-| 7 | Write your own program | 4 | the machine |
-
-Lessons without a link are being written.
+| 2 | [Instructions are numbers](./02-instructions-are-numbers.md) | 3 | the machine |
+| 3 | [Steps and control signals](./03-steps-and-control-signals.md) | 3 | the machine |
+| 4 | [Jumps and flags](./04-jumps-and-flags.md) | 3 | the machine |
+| 5 | [Put the machine together](./05-put-the-machine-together.md) | 4 | the machine |
+| 6 | [Your first program in binary](./06-your-first-program-in-binary.md) | 4 | the machine |
+| 7 | [Write your own program](./07-write-your-own-program.md) | 4 | the machine |
 
 **Before you start:** know binary, the four-bit adder, and how a latch holds a bit.
 

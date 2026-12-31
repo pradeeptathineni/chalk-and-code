@@ -614,6 +614,28 @@
       "href": "sims/latch-lab/index.html"
     },
     {
+      "id": "unit.electricity.fields-and-voltage",
+      "type": "unit",
+      "label": "fields-and-voltage"
+    },
+    {
+      "id": "electricity.fields-and-voltage.field-arrows",
+      "type": "lesson",
+      "label": "Drawing the push: field arrows",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "fields-and-voltage",
+      "summary": "Draw the push on a test charge as an arrow, and add two arrows to find the push from two charges at once.",
+      "href": "tracks/electricity/08-fields-and-voltage/01-field-arrows"
+    },
+    {
+      "id": "sim.field-map",
+      "type": "sim",
+      "label": "field-map",
+      "href": "sims/field-map/index.html"
+    },
+    {
       "id": "track.invisible-world",
       "type": "track",
       "label": "invisible-world"
@@ -1374,6 +1396,72 @@
       "type": "sim",
       "label": "the-machine",
       "href": "sims/the-machine/index.html"
+    },
+    {
+      "id": "logic-and-circuits.the-machine.instructions-are-numbers",
+      "type": "lesson",
+      "label": "Instructions are numbers",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Split a byte into what to do and where, and read it as an instruction the way the machine does.",
+      "href": "tracks/logic-and-circuits/12-the-machine/02-instructions-are-numbers"
+    },
+    {
+      "id": "logic-and-circuits.the-machine.steps-and-control-signals",
+      "type": "lesson",
+      "label": "Steps and control signals",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Carry out an instruction by hand, one clock tick at a time, by choosing which parts send and which parts take.",
+      "href": "tracks/logic-and-circuits/12-the-machine/03-steps-and-control-signals"
+    },
+    {
+      "id": "logic-and-circuits.the-machine.jumps-and-flags",
+      "type": "lesson",
+      "label": "Jumps and flags",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Trace a program that goes back, repeats, and stops by itself, and say what the program counter and the zero flag do at each jump.",
+      "href": "tracks/logic-and-circuits/12-the-machine/04-jumps-and-flags"
+    },
+    {
+      "id": "logic-and-circuits.the-machine.put-the-machine-together",
+      "type": "lesson",
+      "label": "Put the machine together",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Build the whole computer from a counter, registers, memory, an ALU and two flip-flops, and find a missing part from what the machine fails to do.",
+      "href": "tracks/logic-and-circuits/12-the-machine/05-put-the-machine-together"
+    },
+    {
+      "id": "logic-and-circuits.the-machine.your-first-program-in-binary",
+      "type": "lesson",
+      "label": "Your first program in binary",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Plan a short program, turn each instruction into a byte, enter the bytes in memory, and watch the machine run what you wrote.",
+      "href": "tracks/logic-and-circuits/12-the-machine/06-your-first-program-in-binary"
+    },
+    {
+      "id": "logic-and-circuits.the-machine.write-your-own-program",
+      "type": "lesson",
+      "label": "Write your own program",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Write programs that loop and decide, test them, and fix them by finding the first thing that went wrong.",
+      "href": "tracks/logic-and-circuits/12-the-machine/07-write-your-own-program"
     },
     {
       "id": "track.math",
@@ -3253,6 +3341,31 @@
       "type": "uses-sim"
     },
     {
+      "source": "unit.electricity.fields-and-voltage",
+      "target": "track.electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.fields-and-voltage.field-arrows",
+      "target": "unit.electricity.fields-and-voltage",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.pushes-without-touching.static-electricity",
+      "target": "electricity.fields-and-voltage.field-arrows",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.what-is-electricity.charge",
+      "target": "electricity.fields-and-voltage.field-arrows",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.field-arrows",
+      "target": "sim.field-map",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.invisible-world.pushes-without-touching",
       "target": "track.invisible-world",
       "type": "part-of"
@@ -4079,6 +4192,96 @@
     },
     {
       "source": "logic-and-circuits.the-machine.fetch",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.instructions-are-numbers",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.fetch",
+      "target": "logic-and-circuits.the-machine.instructions-are-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.instructions-are-numbers",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.steps-and-control-signals",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.instructions-are-numbers",
+      "target": "logic-and-circuits.the-machine.steps-and-control-signals",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.steps-and-control-signals",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.jumps-and-flags",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.steps-and-control-signals",
+      "target": "logic-and-circuits.the-machine.jumps-and-flags",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.jumps-and-flags",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.put-the-machine-together",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.jumps-and-flags",
+      "target": "logic-and-circuits.the-machine.put-the-machine-together",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.put-the-machine-together",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.your-first-program-in-binary",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.put-the-machine-together",
+      "target": "logic-and-circuits.the-machine.your-first-program-in-binary",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.your-first-program-in-binary",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.write-your-own-program",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.your-first-program-in-binary",
+      "target": "logic-and-circuits.the-machine.write-your-own-program",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.write-your-own-program",
       "target": "sim.the-machine",
       "type": "uses-sim"
     },
