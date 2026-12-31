@@ -87,7 +87,7 @@ Try this:
 5. Turn the signal down to 0.5 V and press **Silicon diode**. Which part of the message is lost? Switch back to germanium and compare.
 6. With silicon, how weak can the signal get before nothing gets through at all?
 
-## Build it: the radio bench
+### Build it: the radio bench
 
 [![The radio bench simulation](../../../sims/radio-bench/preview.png)](../../../sims/radio-bench/index.html)
 
