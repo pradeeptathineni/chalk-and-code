@@ -59,7 +59,7 @@ Try this:
 1. Press **Night light**. Lower the light slowly. Where does the lamp begin to glow?
 2. Is there a range where it is only partly on? Why might that be a problem for a switch?
 3. Predict what happens if the fixed resistor and sensor trade places.
-4. Set the light to 0. The sim reads **partly on**, not fully on. The most the base can get is $5.3 \div 47{,}000 \approx 0.11$ mA, and the sim's gain of exactly 100 turns that into 11 mA, just short of the lamp's 11.6 mA. There is no margin, which is the rule from [the last lesson](./02-small-controls-big.md). A real transistor often has a higher gain, and a smaller fixed resistor would give a margin.
+4. Set the light to 0. The sim reads **partly on**, not fully on. The most the base can get is 5.3 V through the 47 kΩ resistor: $5.3 \div 47 \approx 0.11$ mA (volts divided by kilohms give milliamps), and the sim's gain of exactly 100 turns that into 11 mA, just short of the lamp's 11.6 mA. There is no margin, which is the rule from [the last lesson](./02-small-controls-big.md). A real transistor often has a higher gain, and a smaller fixed resistor would give a margin.
 
 **Build it:** start from lesson 1's circuit with the battery out. Remove the button and 10 kΩ. Put 47 kΩ from + to the base and the sensor from the base to −. Fit the battery and cup your hand over the sensor. If the LED never goes off, try a larger fixed resistor, such as 100 kΩ. If it never comes on, try a smaller one, such as 10 kΩ.
 
