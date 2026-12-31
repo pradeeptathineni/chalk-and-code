@@ -139,5 +139,21 @@ test("a full plot of trees still fits in what can be kept", () => {
 });
 test("what comes back is checked: nonsense, overlaps, and parts off the plot are dropped", () => {
   assert.deepEqual(M.unpack(null).items, []);
-  assert.deepEqual(M.unpack({ parts1: "<script>.l2286.l3344.tzz.o115.q1111", scale: 7, budget: "lots", route: "zz00" }), { scale: 2, fenced: false, budget: 40000, slope: 1, items: [{ kind: "lawn", x: 2, y: 2, w: 8, h: 6 }], route: [{ x: 0, y: 0 }] });
+  assert.deepEqual(M.unpack({ parts1: "<script>.l2286.l3344.tzz.o115.q1111", scale: 7, budget: "lots", route: "zz00" }), { scale: 2, fenced: false, budget: 20000, slope: 1, items: [{ kind: "lawn", x: 2, y: 2, w: 8, h: 6 }], route: [{ x: 0, y: 0 }] });
+});
+
+test("the typical miss as a share, and a give or take most honest walks land inside", () => {
+  const M = globalThis.ParkModel ?? Park;
+  const points = [{ x: 40, y: 30 }, { x: 60, y: 41 }, { x: 100, y: 72 }, { x: 120, y: 80 }, { x: 150, y: 108 }];
+  assert.ok(Math.abs(M.missShare(points, 0.7) - 12 / 329) < 1e-9);
+  assert.ok(Math.abs(M.giveOrTake(points, 0.7, 154) - 2 * (12 / 329) * 154) < 1e-9);
+  assert.equal(M.missShare([], 0.7), 0);
+  let held = 0;
+  for (let i = 0; i < 400; i++) {
+    const rnd = M.random(i * 7 + 1), walks = [];
+    for (let k = 0; k < 15; k++) { const x = 20 + Math.floor(rnd() * 19) * 10; walks.push({ x, y: M.timedWalk(x, rnd) }); }
+    const slope = M.bestSlope(walks);
+    if (Math.abs(M.timedWalk(160, rnd) - slope * 160) <= M.giveOrTake(walks, slope, slope * 160)) held++;
+  }
+  assert.ok(held / 400 > 0.75, `held ${held} of 400`);
 });

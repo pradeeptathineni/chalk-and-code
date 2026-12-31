@@ -26,7 +26,7 @@ Now draw a square that covers exactly **2**. (It can be done. Hint: tilt it. Joi
 
 ## The common wrong idea
 
-"The square root of a number is half of it." It feels right because for 4 it works: half of 4 is 2, and $\sqrt{4} = 2$.
+"The square root of a number is half of it." People believe it because for 4 it works: half of 4 is 2, and $\sqrt{4} = 2$.
 
 Try 9: half is 4.5, but $4.5 \times 4.5$ is over 20. The square root of 9 is 3. A square root asks "what number **times itself** gives this?", which has nothing to do with halving.
 

@@ -48,7 +48,7 @@ $$V = \tfrac{2}{3} \times \pi r^2 \times 2r = \tfrac{4}{3} \pi r^3$$
 
 Archimedes found this about 2,250 years ago. He is said to have asked for a ball inside a can to be carved on his tomb.
 
-**Reading the formulas.** Each one multiplies three lengths, because volume is measured in cubic units. In the cylinder and cone, the radius counts twice and the height once, so doubling the radius does four times as much as doubling the height. In the ball, everything is the radius, so doubling it gives eight times the volume.
+**Reading the formulas.** Each one multiplies three lengths, because volume is measured in cubic units. In the cylinder and cone, the radius counts twice and the height once, so doubling the height doubles the volume, and doubling the radius makes it four times as big. In the ball, everything is the radius, so doubling it gives eight times the volume.
 
 ## Play with it
 

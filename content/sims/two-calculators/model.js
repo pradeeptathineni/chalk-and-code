@@ -41,7 +41,7 @@ const CalcModel = (() => {
   // Works as you press: one running total, each operation finished before the next key is looked at.
   function asPressed(tokens) {
     if (tokens.some((t) => t === "(" || t === ")")) return { error: "This calculator has no bracket keys." };
-    if (!wellFormed(tokens)) return { error: "Not a finished sum yet." };
+    if (!wellFormed(tokens)) return { error: "Not a finished expression yet." };
     let total = tokens[0], pending = null;
     const steps = [];
     for (let i = 1; i < tokens.length; i++) {
@@ -82,7 +82,7 @@ const CalcModel = (() => {
       }
       if ((open === -1) !== (close === list.length)) return fail("The brackets don't match.");
       const inner = list.slice(open + 1, close);
-      if (!wellFormed(inner)) return fail("Not a finished sum yet.");
+      if (!wellFormed(inner)) return fail("Not a finished expression yet.");
       let at;
       if (inner.length === 1) {
         list.splice(open, 3, inner[0]); // brackets around a single number just come off

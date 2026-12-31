@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:0c10f96edd3bfc0342d8748e3acf40e84ffd50d0a796b0602f3801f9c607f4f4",
+  "version": "sha256:24dac6c1f08eefb304e1b0ea63b78474f1a2acb60b1a7408a5ead86749345506",
   "units": [
     {
       "id": "math.number-sense",
@@ -81,6 +81,18 @@
       ]
     },
     {
+      "id": "math.graphs-and-functions",
+      "title": "Graphs and functions (Math)",
+      "lessons": [
+        "math.graphs-and-functions.the-coordinate-plane",
+        "math.graphs-and-functions.rules-tables-graphs",
+        "math.graphs-and-functions.slope-and-lines",
+        "math.graphs-and-functions.spreadsheets",
+        "math.graphs-and-functions.two-equations-at-once",
+        "math.graphs-and-functions.straight-or-curved"
+      ]
+    },
+    {
       "id": "math.geometry",
       "title": "Geometry (Math)",
       "lessons": [
@@ -103,18 +115,6 @@
         "math.powers-and-roots.scientific-notation",
         "math.powers-and-roots.square-roots",
         "math.powers-and-roots.the-slide-rule"
-      ]
-    },
-    {
-      "id": "math.graphs-and-functions",
-      "title": "Graphs and functions (Math)",
-      "lessons": [
-        "math.graphs-and-functions.the-coordinate-plane",
-        "math.graphs-and-functions.rules-tables-graphs",
-        "math.graphs-and-functions.slope-and-lines",
-        "math.graphs-and-functions.spreadsheets",
-        "math.graphs-and-functions.two-equations-at-once",
-        "math.graphs-and-functions.straight-or-curved"
       ]
     },
     {

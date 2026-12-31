@@ -26,7 +26,7 @@ Now try with 13 coins. What goes wrong?
 
 ## The common wrong idea
 
-"Prime means odd." It feels right because every prime you can name quickly (3, 5, 7, 11, 13) is odd.
+"Prime means odd." People believe it because every prime you can name quickly (3, 5, 7, 11, 13) is odd.
 
 But 9 is odd and is $3 \times 3$, so it isn't prime. And 2 is even and **is** prime. Being prime has nothing to do with odd or even. It is about rectangles.
 
@@ -52,8 +52,8 @@ Start with $60 = 4 \times 15$ instead and you end with the same primes. Every wh
 
 **Two uses.**
 
-- The **greatest common factor** of two numbers is the largest number that divides both. $12 = 2 \times 2 \times 3$ and $18 = 2 \times 3 \times 3$ share one 2 and one 3, so it is $2 \times 3 = 6$. It simplifies fractions: $\tfrac{12}{18} = \tfrac{2}{3}$.
-- The **least common multiple** is the smallest number both divide. For 4 and 6, the multiples of 6 are 6, 12, ... and 12 is the first that 4 also divides. It is the common denominator you need to add quarters and sixths.
+- The **greatest common factor** of two numbers is the largest number that divides both. $12 = 2 \times 2 \times 3$ and $18 = 2 \times 3 \times 3$ share one 2 and one 3, so it is $2 \times 3 = 6$. You'll use it in the fractions unit to write a fraction in its simplest form.
+- The **least common multiple** is the smallest number both divide. For 4 and 6, the multiples of 6 are 6, 12, ... and 12 is the first that 4 also divides. You'll use it in the fractions unit to add fractions with different bottoms.
 
 ## Play with it
 
@@ -115,11 +115,11 @@ $84 = 2 \times 42 = 2 \times 2 \times 21 = 2 \times 2 \times 3 \times 7$.
 
 </details>
 
-4. Simplify $\tfrac{18}{30}$ using the greatest common factor.
+4. You have 18 red beads and 30 blue beads. You want to make identical bracelets and use every bead. What is the largest number of bracelets, and what goes on each?
 
 <details><summary>Answer</summary>
 
-$18 = 2 \times 3 \times 3$ and $30 = 2 \times 3 \times 5$ share $2 \times 3 = 6$. Divide top and bottom by 6: $\tfrac{3}{5}$.
+$18 = 2 \times 3 \times 3$ and $30 = 2 \times 3 \times 5$ share $2 \times 3 = 6$, the greatest common factor. So 6 bracelets, each with 3 red beads and 5 blue.
 
 </details>
 

@@ -73,9 +73,9 @@ Open the sim: [Two lines](../../../sims/two-lines/index.html?mode=plans)
 
 1. The sim opens on the two phone plans. Read the crossing. Does it match your guess?
 2. Left of the crossing, which line is lower? Right of it? Say what that means for someone choosing a plan.
-3. Plan B is the pink line. Raise where it starts, which is its monthly price. Which way does the crossing move, and why?
-4. Make the two slopes equal. What happens to the crossing? What does the sim say?
-5. Now make the starting values equal too. How many points do the lines share?
+3. Plan B is the pink line. Raise **Plan B: monthly price**. Which way does the crossing move, and why?
+4. Make the two prices for each GB equal. What happens to the crossing? What does the sim say?
+5. Now make the monthly prices equal too. How many points do the lines share?
 
 ## Worked example
 

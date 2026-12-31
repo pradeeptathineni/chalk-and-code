@@ -26,11 +26,11 @@ Read those two numbers out loud to someone. Now ask them to write down what they
 
 ## The common wrong idea
 
-"The exponent is the number of zeros." It feels right because $10^3$ is 1,000, with three zeros.
+"The exponent is the number of zeros." That seems sensible, because $10^3$ is 1,000, with three zeros.
 
 It breaks as soon as the first part isn't 1. $3.84 \times 10^8$ is 384,000,000, which has six zeros. The exponent counts how many **places the decimal point moves**, which is the same as how many times you multiply by 10.
 
-A second slip: thinking $9 \times 10^3$ is larger than $2 \times 10^5$ because 9 is larger than 2. The power of ten matters far more. 9,000 against 200,000 isn't close.
+One more to watch for: thinking $9 \times 10^3$ is larger than $2 \times 10^5$ because 9 is larger than 2. The power of ten matters far more. 9,000 against 200,000 isn't close.
 
 ## The idea
 

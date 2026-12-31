@@ -26,7 +26,7 @@ You will get stuck at about seven folds. If you **could** fold it 20 times, how 
 
 ## The common wrong idea
 
-"$2^5$ means $2 \times 5$." It feels right because a small number sitting next to a big one usually means multiply.
+"$2^5$ means $2 \times 5$." It's tempting because a small number sitting next to a big one usually means multiply.
 
 $2 \times 5$ is five 2s **added**: 10. $2^5$ is five 2s **multiplied**: 32. The gap gets wide fast. $2 \times 20 = 40$, but $2^{20}$ is 1,048,576. That is your folded paper: over a million layers, taller than a 30-story building.
 
@@ -139,7 +139,7 @@ $2^{10} = 1{,}024$ is larger than $10^2 = 100$. And $3^4 = 81$ is larger than $4
 
 <details><summary>Answer</summary>
 
-4 hours is 12 lots of 20 minutes, so it doubles 12 times: $2^{12} = 4{,}096$.
+4 hours is 12 stretches of 20 minutes, so it doubles 12 times: $2^{12} = 4{,}096$.
 
 </details>
 

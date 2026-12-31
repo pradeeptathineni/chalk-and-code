@@ -171,12 +171,14 @@ new p5((p) => {
 
     // The same work written as a column of subtractions
     const cx = wide ? p.width - m - colW : m, cy = wide ? 12 : by0 + bh + 58;
-    const line = Math.min(22, (p.height - cy - 8) / (2 * Math.max(taken.length, 1) + 2));
-    p.textSize(Math.min(15, line * 0.8));
-    let rest = n, y = cy;
+    // The lines keep a readable size. When the chunks no longer fit, the early ones fold into one line
+    const line = 20, room = Math.max(1, Math.floor((p.height - cy - 8) / (2 * line)) - 1), folded = Math.max(0, taken.length - room);
+    p.textSize(14);
+    let rest = n - taken.slice(0, folded).reduce((sum, groups) => sum + groups * d, 0), y = cy;
     const num = (text, yy, color) => { p.fill(color); p.textAlign(p.RIGHT, p.TOP); p.text(text, cx + 70, yy); };
-    num(`${n}`, y, Chalk.chalk);
-    taken.forEach((groups) => {
+    num(`${rest}`, y, Chalk.chalk);
+    if (folded) { p.fill(Chalk.dim); p.textAlign(p.LEFT, p.TOP); p.text(`after ${folded} chunk${folded > 1 ? "s" : ""}`, cx + 84, y); }
+    taken.slice(folded).forEach((groups) => {
       y += line;
       num(`− ${groups * d}`, y, Chalk.dim);
       p.fill(Chalk.dim); p.textAlign(p.LEFT, p.TOP); p.text(`${groups} × ${d}`, cx + 84, y);
