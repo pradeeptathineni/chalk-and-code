@@ -33,7 +33,7 @@ But $236 \times 10$ is already 2,360, and 24 is more than 10. The answer can't b
 
 ## The idea
 
-**Split the multiplier.** $24 = 20 + 4$. So $236 \times 24$ is $236 \times 4$ plus $236 \times 20$. On a rectangle, this cuts one side into 20 and 4.
+**Split the multiplier**, the number you multiply by. $24 = 20 + 4$. So $236 \times 24$ is $236 \times 4$ plus $236 \times 20$. On a rectangle, this cuts one side into 20 and 4.
 
 **Row one: the ones digit.** Multiply by 4, as in [the last lesson](./11-multiplying-by-one-digit.md).
 
@@ -57,7 +57,7 @@ So $236 \times 24 = 5{,}664$.
 
 **A multiplier that ends in 0.** For $418 \times 30$ the ones row is $418 \times 0 = 0$, so there is nothing to write. One row does the job: put the 0, then multiply by 3. The answer is 12,540.
 
-**Check with a rounded product.** Round each number to its first digit. 236 is about 200, 24 is about 20, and $200 \times 20 = 4{,}000$. The answer 5,664 is the same size. Both numbers were rounded down, so it is right that the answer is bigger.
+**Check with a rounded product.** Round each number to the nearest hundred, or the nearest ten if it has two digits. 236 is about 200, 24 is about 20, and $200 \times 20 = 4{,}000$. The answer 5,664 is in the thousands too, so it is about the right size. Both numbers were rounded down, so it is right that the answer is bigger.
 
 ## Play with it
 
@@ -70,7 +70,7 @@ Try this:
 2. Tick **Leave out the zero in the second row**. What total does the board show now? Compare it with the line **Rounded first**. How could that line have warned you? Untick the box.
 3. Tick **Hide the answer**. Slide **Multiply by: ones digit** to 0. Say what each row will be, then untick.
 4. Tick **Hide the answer**. Set both the tens digit and the ones digit to 1. Work out 324 × 11, then untick. Why are the two rows so alike?
-5. Tick **Hide the answer**. Set **Top number: how many hundreds** to 0, **Top number: tens and ones** to 67, the tens digit to 8, and the ones digit to 9. Guess the size from rounded numbers, work it out, then untick.
+5. Before you move any slider, round 67 and 89 and guess the size of 67 × 89. Then tick **Hide the answer** and set **Top number: how many hundreds** to 0, **Top number: tens and ones** to 67, the tens digit to 8, and the ones digit to 9. Work it out, untick, and compare with your guess.
 6. Set the top number to 999 and the multiplier to 99. Why is the answer a little under 100,000?
 
 Then on paper: work out how many hours there are in a year of 365 days.
@@ -105,7 +105,7 @@ Find $62 \times 35$.
 
 <details><summary>Answer</summary>
 
-Row one is 310. Row two is 186 with a 0 after it: 1,860. The total is 2,170. The rounded product is 2,400, which is the same size.
+Row one is 310. Row two is 186 with a 0 after it: 1,860. The total is 2,170. The rounded product is 2,400, which is close.
 
 </details>
 
@@ -127,11 +127,11 @@ Row one is 310. Row two is 186 with a 0 after it: 1,860. The total is 2,170. The
 
 </details>
 
-3. Find $208 \times 45$.
+3. Find $208 \times 46$, and check it with a rounded product.
 
 <details><summary>Answer</summary>
 
-9,360\. The rows are 1,040 and 8,320.
+9,568\. The rows are 1,248 and 8,320. The check is $200 \times 50 = 10{,}000$, which is close.
 
 </details>
 
@@ -167,7 +167,7 @@ The second row is $46 \times 20 = 920$, not 92. The total is $138 + 920 = 1{,}05
 
 <details><summary>Answer</summary>
 
-1. The second digit of the multiplier counts tens, so its row is ten times what the digit alone would give.
+1. The second row is for the tens digit. That digit counts tens, so its row is ten times what the digit alone would give.
 2. The two strips you get by cutting one side into its tens and its ones.
 3. $80 \times 40 = 3{,}200$, and 972 is far smaller.
 

@@ -18,6 +18,7 @@ estimatedMinutes: 30
 > - multiply a number such as 347 by one digit on paper
 > - carry correctly, multiplying first and adding the carry second
 > - check the answer with a rounded product
+> - multiply a whole number by 10 or 100
 
 ## Start here
 
@@ -51,7 +52,7 @@ Here is $347 \times 6$:
 
 1. Ones: $7 \times 6 = 42$. Write 2. Carry 4 tens.
 2. Tens: $4 \times 6 = 24$, then add the 4: 28 tens. Write 8. Carry 2 hundreds.
-3. Hundreds: $3 \times 6 = 18$, then add the 2: 20 hundreds. Write 20, since there are no more columns.
+3. Hundreds: $3 \times 6 = 18$, then add the 2: 20 hundreds. Write 20, since there are no more digits to multiply. The simulation shows the 2 of that 20 as one more carry, into the thousands, which comes to the same thing.
 
 So $347 \times 6 = 2{,}082$.
 
@@ -61,7 +62,7 @@ So $347 \times 6 = 2{,}082$.
 
 **Times 10 and 100.** Multiplying by 10 makes every piece ten times bigger: ones become tens, and tens become hundreds. So $347 \times 10 = 3{,}470$. Multiplying by 100 moves every digit two places: $347 \times 100 = 34{,}700$.
 
-**Check with a rounded product.** Round the top number to its first digit and multiply in your head. 347 is about 300, and $300 \times 6 = 1{,}800$. The answer 2,082 is the right size. An answer of 208 or 20,802 would not be.
+**Check with a rounded product.** Round the top number to the nearest hundred, or the nearest ten if it has two digits, and multiply in your head. 758 is about 800. 347 is about 300, and $300 \times 6 = 1{,}800$. The answer 2,082 is the right size. An answer of 208 or 20,802 would not be.
 
 ## Play with it
 
@@ -150,6 +151,14 @@ Ones: 15, write 5, carry 1. Tens: $21 + 1 = 22$, write 2, carry 2. Hundreds: $12
 <details><summary>Answer</summary>
 
 1,296 cards. $144 \times 9$: ones 36, write 6, carry 3. Tens $36 + 3 = 39$, write 9, carry 3. Hundreds $9 + 3 = 12$.
+
+</details>
+
+6. Find $58 \times 10$ and $58 \times 100$.
+
+<details><summary>Answer</summary>
+
+580 and 5,800. The digits move one place, then two places, and zeros fill the empty places.
 
 </details>
 
