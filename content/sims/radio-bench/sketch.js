@@ -232,7 +232,7 @@ new p5((p) => {
       p.line(at(khz * 1e3), floor, at(khz * 1e3), floor + 5);
       if (narrow ? khz % 400 === 100 : khz !== 1600) words(khz === 1700 ? "1700 kHz" : `${khz}`, at(khz * 1e3), floor + 20, Chalk.dim, 13, khz === 1700 ? p.RIGHT : p.CENTER);
     }
-    const tall = h - (narrow ? 84 : 58);
+    const tall = h - (narrow ? 84 : 76);
     const strongest = Math.max(...M.STATIONS.map((st) => st.field));
     M.STATIONS.forEach((st) => {
       const top = floor - tall * Math.sqrt(st.field / strongest);
@@ -352,7 +352,7 @@ new p5((p) => {
     const po = peak(one);
     const pe = Math.max(peak(ear), 1e-4);
     const strips = [
-      ["1. On the coil", `with the sound on it, peaks at ${nice(peak(coil))}`, coil.map((v) => v / pc), Chalk.blue, false],
+      ["1. On the coil", `with its sound, up to ${nice(peak(coil))}`, coil.map((v) => v / pc), Chalk.blue, false],
       ["2. After the diode", po > 1e-11 ? "one way only, in bursts" : "nothing gets through", one.map((v) => Math.max(0, v) / Math.max(po, 1e-11)), Chalk.pink, true],
       ["3. In the earpiece", setup.earpiece ? `the sound, up to ${nice(peak(ear))}` : "no earpiece", ear.map((v) => v / pe), Chalk.green, true],
     ];
