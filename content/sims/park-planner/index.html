@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Park planner</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      [hidden] { display: none !important; }
+      .sim h2 { font-size: 1rem; font-weight: 600; margin: 14px 0 8px; }
+      .sim section { display: flex; flex-direction: column; gap: 10px; }
+      .sim section h2 { margin: 6px 0 -2px; }
+      .bill { width: 100%; border-collapse: collapse; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+      .bill th, .bill td { padding: 5px 8px; border-bottom: 1px solid var(--board-line); text-align: right; }
+      .bill th:first-child, .bill td:first-child { text-align: left; }
+      .bill thead th { color: var(--chalk-dim); font-weight: 400; }
+      .bill tfoot td, .bill tfoot th { color: var(--chalk-yellow); font-weight: 600; border-bottom: 0; }
+      .bill .over { color: var(--chalk-pink); }
+      .buttons button:disabled { opacity: 0.45; cursor: default; }
+      @media (max-width: 520px) { .bill th, .bill td { padding: 4px 3px; font-size: 0.85rem; } }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Park planner</h1>
+      <p class="hint" id="hint"></p>
+      <div class="buttons" id="modes"></div>
+      <div class="controls" id="scale"></div>
+      <div class="stage" id="stage"></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+      <p class="hint" id="say" role="status"></p>
+
+      <section id="plan">
+        <h2>Add a part</h2>
+        <div class="buttons" id="add"></div>
+        <h2>Change the chosen part</h2>
+        <div class="buttons" id="edit"></div>
+      </section>
+
+      <section id="price" hidden>
+        <table class="bill">
+          <thead><tr><th scope="col">Part</th><th scope="col">How much</th><th scope="col">Price of one</th><th scope="col">Cost</th></tr></thead>
+          <tbody id="bill"></tbody>
+          <tfoot>
+            <tr><th scope="row" colspan="3">Total</th><td id="total"></td></tr>
+            <tr><th scope="row" colspan="3" id="left-label">Left in the budget</th><td id="left"></td></tr>
+          </tfoot>
+        </table>
+        <div class="controls" id="price-controls"></div>
+      </section>
+
+      <section id="test" hidden>
+        <div class="buttons" id="route"></div>
+        <div class="buttons" id="watch"></div>
+        <div class="controls" id="test-controls"></div>
+      </section>
+      <div class="buttons" id="keep" hidden></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

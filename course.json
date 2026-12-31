@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:fc8ef1b57a30273828fa530026b9d6ba954d5c00dbe3ea016ef070f8597a2087",
+  "version": "sha256:9478ed99cc534dfc88c5641c927cabc37e3dbf3973cedf2864700be5b5dd81cd",
   "units": [
     {
       "id": "math.number-sense",
@@ -15,7 +15,19 @@
         "math.number-sense.place-value",
         "math.number-sense.mental-math",
         "math.number-sense.estimating",
-        "math.number-sense.multiplication-as-area"
+        "math.number-sense.multiplication-as-area",
+        "math.number-sense.the-abacus"
+      ]
+    },
+    {
+      "id": "math.division-and-factors",
+      "title": "Division and factors (Math)",
+      "lessons": [
+        "math.division-and-factors.what-division-means",
+        "math.division-and-factors.remainders",
+        "math.division-and-factors.long-division",
+        "math.division-and-factors.factors-and-primes",
+        "math.division-and-factors.order-of-operations"
       ]
     },
     {
@@ -25,7 +37,8 @@
         "math.fractions.what-a-fraction-is",
         "math.fractions.equivalent-fractions",
         "math.fractions.adding-fractions",
-        "math.fractions.multiplying-fractions"
+        "math.fractions.multiplying-fractions",
+        "math.fractions.dividing-fractions"
       ]
     },
     {
@@ -34,7 +47,8 @@
       "lessons": [
         "math.decimals-and-percents.tenths-and-hundredths",
         "math.decimals-and-percents.percent",
-        "math.decimals-and-percents.discounts-and-tips"
+        "math.decimals-and-percents.discounts-and-tips",
+        "math.decimals-and-percents.multiplying-and-dividing-decimals"
       ]
     },
     {
@@ -43,7 +57,8 @@
       "lessons": [
         "math.negative-numbers.below-zero",
         "math.negative-numbers.adding-negatives",
-        "math.negative-numbers.subtracting-negatives"
+        "math.negative-numbers.subtracting-negatives",
+        "math.negative-numbers.multiplying-and-dividing-negatives"
       ]
     },
     {
@@ -61,7 +76,8 @@
       "lessons": [
         "math.expressions-and-equations.letters-for-numbers",
         "math.expressions-and-equations.keeping-the-balance",
-        "math.expressions-and-equations.solving-for-x"
+        "math.expressions-and-equations.solving-for-x",
+        "math.expressions-and-equations.inequalities"
       ]
     },
     {
@@ -71,7 +87,22 @@
         "math.geometry.area-and-perimeter",
         "math.geometry.volume",
         "math.geometry.angles",
-        "math.geometry.pythagorean-theorem"
+        "math.geometry.pythagorean-theorem",
+        "math.geometry.circles-and-pi",
+        "math.geometry.compass-and-straightedge",
+        "math.geometry.moving-and-turning-shapes",
+        "math.geometry.similar-shapes-and-scale",
+        "math.geometry.cylinders-cones-spheres"
+      ]
+    },
+    {
+      "id": "math.powers-and-roots",
+      "title": "Powers and roots (Math)",
+      "lessons": [
+        "math.powers-and-roots.exponents",
+        "math.powers-and-roots.scientific-notation",
+        "math.powers-and-roots.square-roots",
+        "math.powers-and-roots.the-slide-rule"
       ]
     },
     {
@@ -80,7 +111,10 @@
       "lessons": [
         "math.graphs-and-functions.the-coordinate-plane",
         "math.graphs-and-functions.rules-tables-graphs",
-        "math.graphs-and-functions.slope-and-lines"
+        "math.graphs-and-functions.slope-and-lines",
+        "math.graphs-and-functions.spreadsheets",
+        "math.graphs-and-functions.two-equations-at-once",
+        "math.graphs-and-functions.straight-or-curved"
       ]
     },
     {
@@ -89,7 +123,18 @@
       "lessons": [
         "math.data-and-chance.averages",
         "math.data-and-chance.charts",
-        "math.data-and-chance.chance"
+        "math.data-and-chance.chance",
+        "math.data-and-chance.median-spread-and-box-plots",
+        "math.data-and-chance.scatter-plots-and-lines-of-fit"
+      ]
+    },
+    {
+      "id": "math.build-a-park",
+      "title": "Build a park (Math)",
+      "lessons": [
+        "math.build-a-park.draw-it-to-scale",
+        "math.build-a-park.price-it",
+        "math.build-a-park.test-a-prediction"
       ]
     },
     {
@@ -274,6 +319,62 @@
       ]
     },
     {
+      "id": "logic-and-circuits.taking-away",
+      "title": "Taking away (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.taking-away.numbers-below-zero",
+        "logic-and-circuits.taking-away.subtracting-with-an-adder",
+        "logic-and-circuits.taking-away.two-flags-zero-and-carry"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.choosing",
+      "title": "Choosing (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.choosing.multiplexer",
+        "logic-and-circuits.choosing.decoder",
+        "logic-and-circuits.choosing.alu"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.keeping-time",
+      "title": "Remembering and keeping time (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.keeping-time.d-latch",
+        "logic-and-circuits.keeping-time.clock-and-flip-flop",
+        "logic-and-circuits.keeping-time.register",
+        "logic-and-circuits.keeping-time.counter"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.memory",
+      "title": "Memory (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.memory.sixteen-bytes"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.the-bus",
+      "title": "The bus (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.the-bus.one-sender",
+        "logic-and-circuits.the-bus.moving-a-byte"
+      ]
+    },
+    {
+      "id": "logic-and-circuits.the-machine",
+      "title": "The machine (Logic and circuits)",
+      "lessons": [
+        "logic-and-circuits.the-machine.fetch",
+        "logic-and-circuits.the-machine.instructions-are-numbers",
+        "logic-and-circuits.the-machine.steps-and-control-signals",
+        "logic-and-circuits.the-machine.jumps-and-flags",
+        "logic-and-circuits.the-machine.put-the-machine-together",
+        "logic-and-circuits.the-machine.your-first-program-in-binary",
+        "logic-and-circuits.the-machine.write-your-own-program"
+      ]
+    },
+    {
       "id": "physics.motion",
       "title": "Motion (Physics)",
       "lessons": [
@@ -337,7 +438,11 @@
       "lessons": [
         "invisible-world.magnets-and-electricity.a-wire-makes-a-magnet",
         "invisible-world.magnets-and-electricity.electromagnets",
-        "invisible-world.magnets-and-electricity.motors-and-generators"
+        "invisible-world.magnets-and-electricity.the-push-on-a-wire",
+        "invisible-world.magnets-and-electricity.motors-and-generators",
+        "invisible-world.magnets-and-electricity.faradays-law",
+        "invisible-world.magnets-and-electricity.alternating-current",
+        "invisible-world.magnets-and-electricity.inductors"
       ]
     },
     {
@@ -346,7 +451,11 @@
       "lessons": [
         "invisible-world.waves.what-is-a-wave",
         "invisible-world.waves.measuring-waves",
-        "invisible-world.waves.waves-meet-and-bounce"
+        "invisible-world.waves.waves-meet-and-bounce",
+        "invisible-world.waves.a-circuit-that-rings",
+        "invisible-world.waves.tuning",
+        "invisible-world.waves.shake-a-charge",
+        "invisible-world.waves.antennas-and-the-ground"
       ]
     },
     {
@@ -446,7 +555,8 @@
       "lessons": [
         "electricity.voltage-current-resistance.water-pipe-picture",
         "electricity.voltage-current-resistance.ohms-law",
-        "electricity.voltage-current-resistance.led-resistor"
+        "electricity.voltage-current-resistance.led-resistor",
+        "electricity.voltage-current-resistance.power-and-energy"
       ]
     },
     {
@@ -473,6 +583,16 @@
       "lessons": [
         "electricity.from-switches-to-computers.signals-and-chips",
         "electricity.from-switches-to-computers.gates-to-a-computer"
+      ]
+    },
+    {
+      "id": "electricity.fields-and-voltage",
+      "title": "Fields and voltage (Electricity and electronics)",
+      "lessons": [
+        "electricity.fields-and-voltage.field-arrows",
+        "electricity.fields-and-voltage.voltage-as-height",
+        "electricity.fields-and-voltage.capacitors",
+        "electricity.fields-and-voltage.filling-and-emptying"
       ]
     },
     {

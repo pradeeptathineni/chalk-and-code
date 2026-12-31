@@ -14,6 +14,7 @@ See what digits are worth, move numbers around in your head, judge whether an an
 | 2 | [Mental math: make a friendly number](./02-mental-math.md) | 1 |
 | 3 | [Estimating: close enough, on purpose](./03-estimating.md) | 1 |
 | 4 | [Multiplication as area](./04-multiplication-as-area.md) | 2 |
+| 5 | [The abacus](./05-the-abacus.md) | 1 | abacus |
 
 **Before you start:** be able to count to 100. Bring beans or large pasta, cups, a deck of cards and squared paper.
 

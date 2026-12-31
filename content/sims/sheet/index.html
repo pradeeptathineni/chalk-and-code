@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Spreadsheet</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      .bar { display: flex; gap: 8px; align-items: center; }
+      .bar b { min-width: 2.2rem; color: var(--chalk-yellow); }
+      .bar input { flex: 1; min-width: 0; font: inherit; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--chalk-dim); background: transparent; color: var(--chalk); }
+      .grid { width: 100%; border-collapse: collapse; table-layout: fixed; font-variant-numeric: tabular-nums; }
+      .grid th { color: var(--chalk-dim); font-weight: 400; font-size: 0.85rem; padding: 2px; }
+      .grid th[scope="row"] { width: 1.8rem; }
+      .grid td { border: 1px solid var(--board-line); padding: 0; }
+      .grid input { width: 100%; font: inherit; font-size: 0.95rem; padding: 6px 5px; border: 0; background: transparent; color: var(--chalk); text-align: right; }
+      .grid input.words { text-align: left; }
+      .grid input.formula { color: var(--chalk-blue); }
+      .grid input.problem { color: var(--chalk-pink); }
+      .grid input.read { background: rgba(255, 255, 255, 0.09); }
+      .grid input:focus { outline: 2px solid var(--chalk-yellow); outline-offset: -2px; }
+      @media (max-width: 520px) { .grid input { font-size: 0.8rem; padding: 6px 2px; } }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Spreadsheet</h1>
+      <p class="hint">Type a number, a word, or a formula that starts with = (like =A2*3) into any cell. A formula reads other cells and updates by itself when they change.</p>
+      <div class="buttons" id="examples"></div>
+      <div class="bar"><b id="name">A1</b><input id="formula" aria-label="What is typed in the chosen cell" autocomplete="off" spellcheck="false" /></div>
+      <table class="grid" data-stage><thead id="head"></thead><tbody id="body"></tbody></table>
+      <p class="hint" id="say" role="status"></p>
+      <div class="buttons" id="buttons"></div>
+    </main>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Antenna and ground</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      #say { margin: 6px 0 0; min-height: 2.8em; }
+      details { margin-top: 12px; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Antenna and ground</h1>
+      <p class="hint">A radio wave from a far station passes a wire. Make the wire longer or shorter, pick a station, and take the ground wire off. Watch how much current the wave can drive through the set.</p>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <div class="controls" id="controls"></div>
+      <details>
+        <summary>What is exact here, and what is simplified</summary>
+        <p>Exact: the length of the wave (the speed of light divided by the frequency), the push a short upright wire gets (the wave's push per meter times half the wire's length), the wire's capacitance to the earth, and the current that follows from them.</p>
+        <p>Simplified: the wave's push is fixed at 5 thousandths of a volt per meter, what a strong local station gives a few kilometers away. The wire stands straight up; a real wire is often run up and then sideways, and its height counts for more than its length. The ground is a rod with 30 ohms, and with no ground wire the set reaches the earth through 20 picofarads of its own. The set is drawn as a plain connection, so the current shown is the most the wire can drive, not what a tuned set would take. The drawing is not to scale: the real wave is far longer than the picture, and the charges move far less.</p>
+      </details>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="../lib/circuit-parts.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

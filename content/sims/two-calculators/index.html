@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Two calculators</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      .entry { font: inherit; font-size: 1.5rem; width: 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--chalk-dim); background: transparent; color: var(--chalk); font-variant-numeric: tabular-nums; }
+      .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+      .calc { border: 1px solid var(--board-line); border-radius: 8px; padding: 10px 12px; background: rgba(255, 255, 255, 0.05); }
+      .calc h2 { font-size: 1rem; margin: 0 0 2px; font-weight: 600; }
+      .calc p { margin: 0; color: var(--chalk-dim); font-size: 0.9rem; }
+      .calc output { display: block; font-size: 1.9rem; color: var(--chalk-yellow); font-variant-numeric: tabular-nums; margin: 6px 0; min-height: 2.4rem; }
+      .calc ol { margin: 0; padding-left: 1.3rem; font-variant-numeric: tabular-nums; font-size: 0.95rem; }
+      .keys { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; max-width: 420px; }
+      .keys button { border-radius: 8px; padding: 10px 0; font-size: 1.1rem; }
+      .verdict { font-size: 1rem; margin: 0; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Two calculators</h1>
+      <p class="hint">Type a sum or press the keys. One calculator works out each step the moment you press. The other waits and follows the order of operations. When do they disagree?</p>
+      <label class="control"><span>The sum</span><input class="entry" id="entry" inputmode="text" autocomplete="off" spellcheck="false" value="3 + 4 × 2" /></label>
+      <div class="buttons keys" id="keys"></div>
+      <div class="buttons" id="tries"></div>
+      <div class="pair" data-stage>
+        <section class="calc">
+          <h2>Works as you press</h2>
+          <p>Like a pocket calculator: it finishes each operation before it looks at the next.</p>
+          <output id="simple" aria-live="polite"></output>
+          <ol id="simple-steps"></ol>
+        </section>
+        <section class="calc">
+          <h2>Follows the order of operations</h2>
+          <p>Like a scientific calculator or a spreadsheet: brackets, then powers, then × and ÷, then + and −.</p>
+          <output id="ordered" aria-live="polite"></output>
+          <ol id="ordered-steps"></ol>
+        </section>
+      </div>
+      <p class="verdict" id="verdict" role="status"></p>
+    </main>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>
