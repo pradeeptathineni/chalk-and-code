@@ -337,7 +337,7 @@
   "n": 1,
   "src": "import random\n\nprint(random.randint(1, 6))\n",
   "typed": [],
-  "out": "6\n",
+  "out": "1\n",
   "err": "",
   "random": true
  },
@@ -1179,6 +1179,46 @@
   "src": "def same_backward(word):\n    word = word.lower()\n    return word == word[::-1]\n\nprint(same_backward(\"Level\"), same_backward(\"chalk\"))\n",
   "typed": [],
   "out": "True False\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-your-own-program/01-plan-it-small.md",
+  "n": 0,
+  "src": "# Guess my number: the program picks a number from 1 to 20 and tells you higher or lower.\n#\n# Plan:\n#   1. Pick a secret number.\n#   2. Ask for a guess until it is right.\n#   3. After each guess say \"higher\", \"lower\", or \"got it\".\n#   4. At the end say how many guesses it took.\n#\n# Functions:\n#   hint(guess, secret)   two numbers in; \"higher\", \"lower\", or \"got it\" out\n#   to_number(text)       text in; a whole number out, or None\n#   rating(count)         a number of guesses in; a short remark out\n#   main()                runs the game\n#\n# Later: choose the range, keep a best score.\n\ndef main():\n    print(\"Guess my number. The game is not built yet.\")\n\nmain()\n",
+  "typed": [],
+  "out": "Guess my number. The game is not built yet.\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-your-own-program/02-build-in-steps.md",
+  "n": 0,
+  "src": "def hint(guess, secret):\n    if guess < secret:\n        return \"higher\"\n    if guess > secret:\n        return \"lower\"\n    return \"got it\"\n\ndef test_hint():\n    assert hint(3, 10) == \"higher\"\n    assert hint(15, 10) == \"lower\"\n    assert hint(10, 10) == \"got it\"\n\ndef main():\n    print(hint(3, 10))\n\ntest_hint()\nmain()\n",
+  "typed": [],
+  "out": "higher\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-your-own-program/02-build-in-steps.md",
+  "n": 1,
+  "src": "def hint(guess, secret):\n    if guess < secret:\n        return \"higher\"\n    if guess > secret:\n        return \"lower\"\n    return \"got it\"\n\ndef to_number(text):\n    try:\n        return int(text)\n    except ValueError:\n        return None\n\ndef test_hint():\n    assert hint(3, 10) == \"higher\"\n    assert hint(15, 10) == \"lower\"\n    assert hint(10, 10) == \"got it\"\n\ndef test_to_number():\n    assert to_number(\"12\") == 12\n    assert to_number(\"ten\") is None\n\ndef main():\n    secret = 12\n    count = 0\n    while True:\n        guess = to_number(input(\"Your guess: \"))\n        if guess is None:\n            print(\"Type a whole number.\")\n            continue\n        count += 1\n        print(hint(guess, secret))\n        if guess == secret:\n            break\n    print(\"That took\", count, \"guesses.\")\n\ntest_hint()\ntest_to_number()\nmain()\n",
+  "typed": [
+   "ten",
+   "5",
+   "12"
+  ],
+  "out": "Your guess: Type a whole number.\nYour guess: higher\nYour guess: got it\nThat took 2 guesses.\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/14-your-own-program/02-build-in-steps.md",
+  "n": 2,
+  "src": "def rating(count):\n    if count <= 3:\n        return \"Sharp!\"\n    if count <= 6:\n        return \"Good.\"\n    return \"Got there.\"\n\ndef test_rating():\n    assert rating(1) == \"Sharp!\"\n    assert rating(3) == \"Sharp!\"\n    assert rating(4) == \"Good.\"\n    assert rating(7) == \"Got there.\"\n\ntest_rating()\nprint(rating(5))\n",
+  "typed": [],
+  "out": "Good.\n",
   "err": "",
   "random": false
  }

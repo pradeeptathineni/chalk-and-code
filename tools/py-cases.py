@@ -2,6 +2,12 @@
 # Run it with python3 after adding a case.
 # Each case: a program run in real Python 3 and in the pad; outputs must match.
 CASES = r'''
+def main():
+    print("ran as", __name__)
+
+if __name__ == "__main__":
+    main()
+====
 print(7 / 2, 7 // 2, 7 % 2, -7 // 2, -7 % 2, 2 ** 10, 2 ** -1, 4 / 2, 2 ** 100)
 print(0.1 + 0.2, 1e16, 1.5e-7, 3.0, 10 / 3, round(2.5), round(3.5), round(2.675, 2), 1_000)
 print("a" + "b", "ab" * 3, [1, 2] + [3], [0] * 3, (1,), (1, 2), {"a": 1, 2: [3]}, None, True)

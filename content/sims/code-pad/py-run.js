@@ -656,6 +656,8 @@
       }
       if (this.globals.vars.has(name)) return this.globals.vars.get(name);
       if (this.builtins.has(name)) return this.builtins.get(name);
+      // A program run directly is named "__main__", here as on a computer, so the usual guard around main() works
+      if (name === "__name__") return "__main__";
       throw this.fail("NameError", `name '${name}' is not defined`);
     }
     store(name, value, sc) {

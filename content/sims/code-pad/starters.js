@@ -378,7 +378,8 @@ def test_nothing_yet():
     assert 1 + 1 == 2
 
 
-main()
+if __name__ == "__main__":
+    main()
 `,
     checks: [
       { say: "The program runs to its end without an error." },
@@ -456,7 +457,8 @@ def test_report():
     assert report(3, 4) == "You got 3 of 4: 75%."
 
 
-main()
+if __name__ == "__main__":
+    main()
 `,
   },
 
@@ -579,7 +581,8 @@ def test_next_speed():
     assert next_speed(12) == 6
 
 
-main()
+if __name__ == "__main__":
+    main()
 `,
   },
 };
