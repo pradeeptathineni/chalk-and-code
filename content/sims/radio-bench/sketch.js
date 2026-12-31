@@ -180,7 +180,7 @@ function keeping(sliders, boxes, silicon) {
       restored = true;
       button.style.display = "";
       const s = e.data.state;
-      if (!s || typeof s !== "object") return;
+      if (!e.data.found || !s || typeof s !== "object") return;
       for (const [key, [low, high]] of Object.entries(RANGES)) {
         if (typeof s[key] === "number" && s[key] >= low && s[key] <= high) { setup[key] = Math.round(s[key]); sliders[key].set(setup[key]); }
       }
