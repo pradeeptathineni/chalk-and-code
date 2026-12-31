@@ -3555,6 +3555,34 @@
       "href": "sims/scatter-fit/index.html"
     },
     {
+      "id": "math.data-and-chance.chance-trees",
+      "type": "lesson",
+      "label": "Two things in a row: chance trees",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "data-and-chance",
+      "summary": "Draw a tree for two draws from a bag, multiply along a path, add the paths you want, and see what changes when the first counter stays out.",
+      "href": "tracks/math/09-data-and-chance/06-chance-trees"
+    },
+    {
+      "id": "sim.chance-bag",
+      "type": "sim",
+      "label": "chance-bag",
+      "href": "sims/chance-bag/index.html"
+    },
+    {
+      "id": "math.data-and-chance.samples",
+      "type": "lesson",
+      "label": "Samples: what a handful says about the whole bag",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "data-and-chance",
+      "summary": "Estimate what a whole group is like from a part of it, see how much handfuls differ, and say how sure the estimate is.",
+      "href": "tracks/math/09-data-and-chance/07-samples"
+    },
+    {
       "id": "unit.math.division-and-factors",
       "type": "unit",
       "label": "division-and-factors"
@@ -9340,6 +9368,46 @@
     {
       "source": "math.data-and-chance.scatter-plots-and-lines-of-fit",
       "target": "sim.scatter-fit",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.data-and-chance.chance-trees",
+      "target": "unit.math.data-and-chance",
+      "type": "part-of"
+    },
+    {
+      "source": "math.data-and-chance.chance",
+      "target": "math.data-and-chance.chance-trees",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.multiplying-fractions",
+      "target": "math.data-and-chance.chance-trees",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.chance-trees",
+      "target": "sim.chance-bag",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.data-and-chance.samples",
+      "target": "unit.math.data-and-chance",
+      "type": "part-of"
+    },
+    {
+      "source": "math.data-and-chance.chance",
+      "target": "math.data-and-chance.samples",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.decimals-and-percents.percent",
+      "target": "math.data-and-chance.samples",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.samples",
+      "target": "sim.chance-bag",
       "type": "uses-sim"
     },
     {

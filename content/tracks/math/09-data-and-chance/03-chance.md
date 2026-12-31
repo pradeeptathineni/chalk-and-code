@@ -140,6 +140,7 @@ No, it favors you. Your ways are $5 + 6 + 5 = 16$. Your friend's are $1 + 2 + 3 
 ## Where this goes next
 
 - Try the dice game with a partner and design your own fair version.
+- [Two things in a row: chance trees](./06-chance-trees.md) handles draws where the first changes the second.
 - [Letters for numbers](../06-expressions-and-equations/01-letters-for-numbers.md) lets you write rules for any number of throws.
 
 ## Sources and credits
