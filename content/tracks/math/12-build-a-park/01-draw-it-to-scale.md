@@ -149,7 +149,9 @@ Build your park in the planner. It must have:
 
 A pond and flowers are up to you. The pond is a circle, so its area and edge need $\pi$; the planner works them out, and you'll check them in the next lesson.
 
-When it's done, write in your notebook: your scale, the real size of the plot, and the real size and area of each part. You'll need those numbers in the next lesson.
+When it's done, press **Keep this park** under the planner if the button is there. Your park is then saved with your notes, and the next lesson opens with it.
+
+Then write in your notebook: your scale, the real size of the plot, and the real size and area of each part. You'll need those numbers in the next lesson.
 
 ## Check yourself
 

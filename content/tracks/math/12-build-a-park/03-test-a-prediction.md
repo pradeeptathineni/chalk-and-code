@@ -149,6 +149,8 @@ The prediction was changed after the test, so it tested nothing. The report shou
 4. Write your prediction for the route **before** you walk it.
 5. Walk it five times. Record all five.
 
+Press **Keep this park** one last time, and **Save a picture of the plan** for your page.
+
 Then write one page, in your notebook, that a town council could read:
 
 - a picture of your park, with its scale

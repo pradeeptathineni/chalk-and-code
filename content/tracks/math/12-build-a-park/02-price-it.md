@@ -159,6 +159,8 @@ The town's budget is USD 40,000 and the park must be fenced.
 2. If it's over, change the plan until it fits. Keep everything the brief asked for.
 3. If it's well under, spend what's left on what makes the park better. Say why you chose it.
 
+Press **Keep this park** again. This time the bill is kept with it.
+
 Write in your notebook: the bill, line by line, the total, the inequality that shows it fits, and one sentence on the change that saved or used the most money.
 
 ## Check yourself

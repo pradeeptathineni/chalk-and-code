@@ -122,3 +122,22 @@ test("the usual best-fit line recovers a known line", () => {
   close(slope, 2);
   close(start, 3);
 });
+
+test("a park packs into short values and comes back the same", () => {
+  const park = { scale: 5, fenced: true, budget: 65000, slope: 0.72, items: [{ kind: "lawn", x: 2, y: 2, w: 8, h: 6 }, { kind: "pond", x: 18, y: 5, r: 2 }, { kind: "tree", x: 23, y: 15 }], route: [{ x: 0, y: 0 }, { x: 24, y: 16 }] };
+  const kept = M.pack(park);
+  assert.ok(Object.keys(kept).length <= 16);
+  assert.ok(Object.values(kept).every((v) => typeof v !== "string" || v.length <= 200));
+  assert.deepEqual(M.unpack(kept), park);
+});
+test("a full plot of trees still fits in what can be kept", () => {
+  const items = [];
+  for (let y = 0; y < M.ROWS; y++) for (let x = 0; x < M.COLS; x++) if ((x + y) % 2 === 0) items.push({ kind: "tree", x, y });
+  const kept = M.pack({ scale: 1, fenced: false, budget: 40000, slope: 1, items, route: [] });
+  assert.ok(Object.keys(kept).length <= 16);
+  assert.equal(M.unpack(kept).items.length, items.length);
+});
+test("what comes back is checked: nonsense, overlaps, and parts off the plot are dropped", () => {
+  assert.deepEqual(M.unpack(null).items, []);
+  assert.deepEqual(M.unpack({ parts1: "<script>.l2286.l3344.tzz.o115.q1111", scale: 7, budget: "lots", route: "zz00" }), { scale: 2, fenced: false, budget: 40000, slope: 1, items: [{ kind: "lawn", x: 2, y: 2, w: 8, h: 6 }], route: [{ x: 0, y: 0 }] });
+});
