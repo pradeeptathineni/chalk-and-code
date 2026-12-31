@@ -4059,6 +4059,23 @@
       "href": "tracks/security/01-how-attacks-work/04-scams-and-social-engineering"
     },
     {
+      "id": "security.how-attacks-work.faked-voices-and-faces",
+      "type": "lesson",
+      "label": "Voices and faces that are faked",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "how-attacks-work",
+      "summary": "Treat a voice, a photo, or a video as no proof of who is there, and check a surprising request by calling back and by a family code word.",
+      "href": "tracks/security/01-how-attacks-work/05-faked-voices-and-faces"
+    },
+    {
+      "id": "sim.safety-plan",
+      "type": "sim",
+      "label": "safety-plan",
+      "href": "sims/safety-plan/index.html"
+    },
+    {
       "id": "unit.security.accounts-and-passwords",
       "type": "unit",
       "label": "accounts-and-passwords"
@@ -4327,10 +4344,15 @@
       "href": "tracks/security/07-when-something-goes-wrong/01-the-first-hour"
     },
     {
-      "id": "sim.safety-plan",
-      "type": "sim",
-      "label": "safety-plan",
-      "href": "sims/safety-plan/index.html"
+      "id": "security.when-something-goes-wrong.legal-and-not",
+      "type": "lesson",
+      "label": "What is legal and what isn't",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "security",
+      "unit": "when-something-goes-wrong",
+      "summary": "Tell practice from trespass: what you may do on your own things or with permission, what the law forbids even as a joke, and what to do when you find a weakness.",
+      "href": "tracks/security/07-when-something-goes-wrong/02-legal-and-not"
     },
     {
       "id": "unit.security.your-safety-plan",
@@ -9044,6 +9066,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "security.how-attacks-work.faked-voices-and-faces",
+      "target": "unit.security.how-attacks-work",
+      "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.scams-and-social-engineering",
+      "target": "security.how-attacks-work.faked-voices-and-faces",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.how-attacks-work.faked-voices-and-faces",
+      "target": "sim.safety-plan",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.security.accounts-and-passwords",
       "target": "track.security",
       "type": "part-of"
@@ -9292,6 +9329,16 @@
       "source": "security.when-something-goes-wrong.the-first-hour",
       "target": "sim.safety-plan",
       "type": "uses-sim"
+    },
+    {
+      "source": "security.when-something-goes-wrong.legal-and-not",
+      "target": "unit.security.when-something-goes-wrong",
+      "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.guessing-and-reuse",
+      "target": "security.when-something-goes-wrong.legal-and-not",
+      "type": "prerequisite"
     },
     {
       "source": "unit.security.your-safety-plan",

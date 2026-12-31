@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:238c8b462f55851930829d801e6ada70cafa3bc06a206813b346d29ab300bb48",
+  "version": "sha256:4ee8a6229cd96e5ee614f851132be185f13503ce35aef04bc10b82f663599fe0",
   "units": [
     {
       "id": "math.number-sense",
@@ -719,7 +719,8 @@
         "security.how-attacks-work.phishing",
         "security.how-attacks-work.reading-a-link-and-a-sender",
         "security.how-attacks-work.guessing-and-reuse",
-        "security.how-attacks-work.scams-and-social-engineering"
+        "security.how-attacks-work.scams-and-social-engineering",
+        "security.how-attacks-work.faked-voices-and-faces"
       ]
     },
     {
@@ -775,7 +776,8 @@
       "id": "security.when-something-goes-wrong",
       "title": "When something goes wrong (Security)",
       "lessons": [
-        "security.when-something-goes-wrong.the-first-hour"
+        "security.when-something-goes-wrong.the-first-hour",
+        "security.when-something-goes-wrong.legal-and-not"
       ]
     },
     {
