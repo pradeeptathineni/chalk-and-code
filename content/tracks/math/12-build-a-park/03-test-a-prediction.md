@@ -141,13 +141,15 @@ The prediction was changed after the test, so it tested nothing. The report shou
 
 </details>
 
-## The project, stage 3
+### The project, stage 3
 
 1. Draw the walk you'd want on the gate sign: through the park, on the path where you can.
 2. Collect at least 15 timings.
 3. Fit your line and write down your seconds per meter and typical miss.
 4. Write your prediction for the route **before** you walk it.
 5. Walk it five times. Record all five.
+
+Press **Keep this park** one last time, and **Save a picture of the plan** for your page.
 
 Then write one page, in your notebook, that a town council could read:
 

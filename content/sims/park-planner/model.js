@@ -191,7 +191,63 @@ const ParkModel = (() => {
     return points.reduce((s, { x, y }) => s + Math.abs(y - slope * x), 0) / points.length;
   }
 
+  // ---------- keeping a park ----------
+  // A park as a few short values, small enough to be kept beside a notebook entry, and back again.
+  // One part is a letter for its kind, then its place and size as single characters (0-9, a-z for 10 to 35).
+  const LETTERS = { lawn: "l", path: "p", play: "y", flowers: "f", pond: "o", tree: "t", bench: "b" };
+  const KIND_OF = Object.fromEntries(Object.entries(LETTERS).map(([kind, letter]) => [letter, kind]));
+  const digit = (n) => Math.max(0, Math.min(35, Math.round(n))).toString(36);
+
+  function pack(park) {
+    const parts = park.items.map((item) => {
+      const shape = KINDS[item.kind].shape;
+      return LETTERS[item.kind] + digit(item.x) + digit(item.y) + (shape === "rect" ? digit(item.w) + digit(item.h) : shape === "circle" ? digit(item.r) : "");
+    });
+    const out = { scale: park.scale, fenced: !!park.fenced, budget: park.budget, slope: park.slope, route: park.route.slice(0, 100).map((q) => digit(q.x) + digit(q.y)).join("") };
+    // Up to eight values of at most 200 characters each: about 280 parts, more than the plot can hold
+    let line = "", n = 1;
+    for (const part of parts) {
+      if (line.length + part.length + 1 > 200) { if (n < 8) out[`parts${n++}`] = line; line = ""; }
+      line += (line ? "." : "") + part;
+    }
+    if (n <= 8) out[`parts${n}`] = line;
+    return out;
+  }
+
+  // Anything can arrive here, so every value is checked and a part that doesn't fit is left out
+  function unpack(kept) {
+    const park = { scale: 2, fenced: false, budget: 40000, slope: 1, items: [], route: [] };
+    if (!kept || typeof kept !== "object") return park;
+    if ([1, 2, 5].includes(Number(kept.scale))) park.scale = Number(kept.scale);
+    park.fenced = kept.fenced === true;
+    const budget = Number(kept.budget), slope = Number(kept.slope);
+    if (budget >= 10000 && budget <= 150000) park.budget = Math.round(budget / 5000) * 5000;
+    if (slope >= 0.3 && slope <= 1.5) park.slope = Math.round(slope * 100) / 100;
+    const num = (ch) => (/^[0-9a-z]$/.test(ch ?? "") ? parseInt(ch, 36) : NaN);
+    for (let n = 1; n <= 8; n++) {
+      const line = kept[`parts${n}`];
+      if (typeof line !== "string") continue;
+      for (const part of line.split(".")) {
+        const kind = KIND_OF[part[0]];
+        if (!kind) continue;
+        const shape = KINDS[kind].shape, [x, y, a, b] = [1, 2, 3, 4].map((i) => num(part[i]));
+        const item = shape === "rect" ? { kind, x, y, w: a, h: b } : shape === "circle" ? { kind, x, y, r: a } : { kind, x, y };
+        if (Object.values(item).some((v) => typeof v === "number" && !Number.isFinite(v))) continue;
+        if ((shape === "rect" && (a < 1 || b < 1)) || (shape === "circle" && a < 1)) continue;
+        if (allowed(park.items, item)) park.items.push(item);
+      }
+    }
+    if (typeof kept.route === "string") {
+      for (let i = 0; i + 1 < kept.route.length && park.route.length < 100; i += 2) {
+        const x = num(kept.route[i]), y = num(kept.route[i + 1]);
+        if (x >= 0 && x <= COLS && y >= 0 && y <= ROWS) park.route.push({ x, y });
+      }
+    }
+    return park;
+  }
+
   return {
+    pack, unpack,
     COLS, ROWS, KINDS, FENCE_PRICE,
     shapeOf, area, edge, lines, bill, box, inside, overlap, clash, allowed, place, cover,
     routeLength, random, timedWalk, bestSlope, bestLine, typicalMiss,

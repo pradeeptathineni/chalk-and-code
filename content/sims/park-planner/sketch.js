@@ -265,8 +265,60 @@ new p5((p) => {
     canvas.addEventListener("touchstart", (e) => { if (state.mode !== "test" && grab(at(e.touches[0]))) e.preventDefault(); }, { passive: false });
     canvas.addEventListener("touchmove", (e) => drag && e.preventDefault(), { passive: false });
     window.addEventListener("chalk-theme-change", () => p.redraw());
+    keeping();
     refresh();
   };
+
+  // ---------- keeping the park ----------
+  // Inside a lesson the page around this frame can keep the park in the learner's notebook and hand it back next time.
+  // The park goes as a few short values; the words that go with it are the bill and the test, for the notebook to show.
+
+  function summary() {
+    const s = state.scale, { rows, total } = M.bill(state.items, s, state.fenced);
+    const lines = [`My park: ${M.COLS * s} m by ${M.ROWS * s} m, drawn at 1 square = ${s} m.`, ""];
+    for (const row of rows) lines.push(`${row.label}: ${row.unit === "each" ? row.amount : `${tidy(row.amount)} ${row.unit}`}, ${money(row.cost)}`);
+    lines.push(`Total: ${money(total)}. Budget: ${money(state.budget)}. ${total <= state.budget ? `${money(state.budget - total)} left` : `${money(total - state.budget)} over`}.`);
+    if (state.route.length > 1) {
+      lines.push("", `Walk: ${tidy(routeMeters())} m. My line: ${state.slope.toFixed(2)} seconds for each meter. Prediction: ${tidy(prediction())} s.`);
+      if (state.measured !== null) lines.push(`Measured: ${tidy(state.measured)} s. Off by ${tidy(Math.abs(state.measured - prediction()))} s.`);
+    }
+    return lines.join("\n");
+  }
+
+  function restore(kept) {
+    const park = M.unpack(kept);
+    if (!park.items.length) return;
+    Object.assign(state, { items: park.items, route: park.route, chosen: park.items[0], walks: [] });
+    clearWalk();
+    // Through the controls, so each one shows what it holds
+    const set = (input, value, event = "input") => { if (!input) return; if (input.type === "checkbox") input.checked = value; else input.value = value; input.dispatchEvent(new Event(event)); };
+    set(scaleSlider.input, SCALES.indexOf(park.scale));
+    set(el("scale").querySelector("input[type=checkbox]"), park.fenced, "change");
+    set(el("price-controls").querySelector("input[type=range]"), park.budget);
+    set(slopeSlider.input, park.slope);
+    say("This is the park you kept. Carry on from here.");
+    refresh();
+  }
+
+  function keeping() {
+    if (window.parent === window) return;
+    const send = (message) => window.parent.postMessage({ sim: "keep", name: "My park", ...message }, "*");
+    el("keep").hidden = false;
+    SimKit.button(el("keep"), { label: "Keep this park", primary: true, onClick: () => { say("Keeping your park…"); send({ text: summary(), state: M.pack(state) }); } });
+    SimKit.button(el("keep"), { label: "Save a picture of the plan", onClick: () => {
+      // A copy 800 wide at most, plot only, so the picture stays small
+      const copy = document.createElement("canvas"), k = Math.min(1, 800 / p.canvas.width), tall = Math.min(p.canvas.height, (plotBottom + 8) * (p.canvas.width / p.width));
+      copy.width = Math.round(p.canvas.width * k); copy.height = Math.round(tall * k);
+      copy.getContext("2d").drawImage(p.canvas, 0, 0, p.canvas.width, tall, 0, 0, copy.width, copy.height);
+      send({ picture: copy.toDataURL("image/png") });
+      say("The picture is in your downloads.");
+    } });
+    window.addEventListener("message", (e) => {
+      if (e.source !== window.parent || !e.data || typeof e.data !== "object") return;
+      if (e.data.sim === "restore") restore(e.data.state);
+      if (e.data.sim === "kept") say(!e.data.ok ? "That didn't keep. Try again in a moment." : e.data.saved ? "Kept in your notebook. It opens here again next time, and in the next lesson." : "Sign in to keep your park in your notebook.");
+    });
+  }
 
   function size() {
     if (!stage) return;

@@ -36,7 +36,9 @@ But nobody drives 0.75 of a car. A division gives you numbers; the **story** dec
 
 Deal 23 counters onto 4 plates. After 5 rounds you have used 20 and have 3 left: too few to go round again. Those 3 are the **remainder**.
 
-$$23 \div 4 = 5 \text{ remainder } 3$$
+$$23 \div 4 \to 5 \text{ remainder } 3$$
+
+Read the arrow as "gives". Many books write this as 23 ÷ 4 = 5 R 3. The arrow is more careful, because "5 remainder 3" isn't a single number that the division equals.
 
 Two rules keep a remainder honest:
 
@@ -70,7 +72,7 @@ Try this:
 A class of 30 sits at tables of 4. How many tables are needed?
 
 1. Group 30 into fours: $4 \times 7 = 28$ is the closest without going over.
-2. $30 - 28 = 2$ left, so $30 \div 4 = 7$ remainder $2$. Check: $4 \times 7 + 2 = 30$.
+2. $30 - 28 = 2$ left, so $30 \div 4 \to 7$ remainder $2$. Check: $4 \times 7 + 2 = 30$.
 3. The 2 leftover children need a table too. Round up: **8 tables**.
 
 ## Your turn (faded example)
@@ -78,12 +80,12 @@ A class of 30 sits at tables of 4. How many tables are needed?
 You have 50 beads. A bracelet uses 8. How many bracelets can you finish, and how many beads are left?
 
 1. The closest multiple of 8 that is not over 50 is $8 \times \square = \square$.
-2. $50 - \square = \square$, so $50 \div 8 = \square$ remainder $\square$.
+2. $50 - \square = \square$, so $50 \div 8 \to \square$ remainder $\square$.
 3. An unfinished bracelet doesn't count, so round $\square$: $\square$ bracelets, with $\square$ beads left.
 
 <details><summary>Answer</summary>
 
-$8 \times 6 = 48$, and $50 - 48 = 2$, so $50 \div 8 = 6$ remainder $2$. Round down: 6 bracelets, with 2 beads left.
+$8 \times 6 = 48$, and $50 - 48 = 2$, so $50 \div 8 \to 6$ remainder $2$. Round down: 6 bracelets, with 2 beads left.
 
 </details>
 
@@ -97,11 +99,11 @@ $8 \times 6 = 48$, and $50 - 48 = 2$, so $50 \div 8 = 6$ remainder $2$. Round do
 
 </details>
 
-2. Someone says $29 \div 6 = 3$ remainder $11$. The check works: $6 \times 3 + 11 = 29$. What is wrong?
+2. Someone says $29 \div 6 \to 3$ remainder $11$. The check works: $6 \times 3 + 11 = 29$. What is wrong?
 
 <details><summary>Answer</summary>
 
-The remainder is larger than 6, so there are more groups to make. 11 holds one more 6 with 5 over: $29 \div 6 = 4$ remainder $5$.
+The remainder is larger than 6, so there are more groups to make. 11 holds one more 6 with 5 over: $29 \div 6 \to 4$ remainder $5$.
 
 </details>
 
@@ -109,7 +111,7 @@ The remainder is larger than 6, so there are more groups to make. 11 holds one m
 
 <details><summary>Answer</summary>
 
-$45 \div 12 = 3$ remainder $9$. The 9 eggs still need a carton: 4 cartons.
+$45 \div 12 \to 3$ remainder $9$. The 9 eggs still need a carton: 4 cartons.
 
 </details>
 
@@ -117,7 +119,7 @@ $45 \div 12 = 3$ remainder $9$. The 9 eggs still need a carton: 4 cartons.
 
 <details><summary>Answer</summary>
 
-$40 \div 6 = 6$ remainder $4$. Six full rides leave first. Yours is the seventh, with 4 people.
+$40 \div 6 \to 6$ remainder $4$. Six full rides leave first. Yours is the seventh, with 4 people.
 
 </details>
 
@@ -125,7 +127,7 @@ $40 \div 6 = 6$ remainder $4$. Six full rides leave first. Yours is the seventh,
 
 <details><summary>Answer</summary>
 
-Days repeat every 7. $30 \div 7 = 4$ remainder $2$: four whole weeks bring you back to Monday, and 2 more days make it Wednesday. Here the remainder is the whole answer.
+Days repeat every 7. $30 \div 7 \to 4$ remainder $2$: four whole weeks bring you back to Monday, and 2 more days make it Wednesday. Here the remainder is the whole answer.
 
 </details>
 
