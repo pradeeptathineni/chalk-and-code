@@ -9,12 +9,51 @@
   <body>
     <main class="sim">
       <h1>The machine: a computer you can step one tick at a time</h1>
-      <p class="hint">Pick a program, then press <b>Tick the clock</b> (<b>T</b>) and watch one value cross the bus. <b>R</b> runs and pauses, <b>S</b> starts over. To change memory, click or tap a bit, or press <b>0</b> or <b>1</b> to type bits one after another. With the picture focused, the arrow keys choose a bit. Nothing needs dragging.</p>
+      <p class="hint">Pick a program, then press Tick the clock and watch one value cross the bus.</p>
       <div class="buttons" id="modes"></div>
       <div class="stage" id="stage"></div>
-      <div class="readouts" id="readouts" aria-live="polite"></div>
+      <p class="hint lead" id="lead" aria-live="polite" hidden></p>
+      <div class="buttons" id="signals" hidden></div>
+      <div class="buttons" id="parts" hidden></div>
+      <div class="buttons" id="editor" hidden></div>
+      <div class="buttons" id="goal" hidden></div>
       <div class="buttons" id="buttons"></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+      <details class="codes">
+        <summary>The instruction codes</summary>
+        <table>
+          <thead><tr><th>Left four bits</th><th>Name</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td>0000</td><td>NOP</td><td>nothing</td></tr>
+            <tr><td>0001</td><td>LOAD</td><td>copies the byte at the address into A</td></tr>
+            <tr><td>0010</td><td>ADD</td><td>adds the byte at the address to A</td></tr>
+            <tr><td>0011</td><td>SUB</td><td>subtracts the byte at the address from A</td></tr>
+            <tr><td>0100</td><td>STORE</td><td>copies A into memory at the address</td></tr>
+            <tr><td>0101</td><td>LOADI</td><td>puts the right four bits themselves into A</td></tr>
+            <tr><td>0110</td><td>JUMP</td><td>carries on from the address</td></tr>
+            <tr><td>0111</td><td>JUMPC</td><td>carries on from the address if the carry flag is 1</td></tr>
+            <tr><td>1000</td><td>JUMPZ</td><td>carries on from the address if the zero flag is 1</td></tr>
+            <tr><td>1110</td><td>OUT</td><td>shows A on the display</td></tr>
+            <tr><td>1111</td><td>HALT</td><td>stops the clock</td></tr>
+          </tbody>
+        </table>
+      </details>
     </main>
+    <style>
+      /* The eight bit buttons sit together as one byte, and say which are on without color alone */
+      .buttons[hidden], .lead[hidden] { display: none; }
+      .sim .lead { color: var(--chalk); min-height: 4.4em; }
+      .byte { display: grid; grid-template-columns: repeat(8, minmax(0, 3rem)); gap: 6px; flex: 1 1 100%; }
+      .buttons button.bit { min-width: 0; padding-inline: 0; font-variant-numeric: tabular-nums; font-weight: 700; }
+      .buttons button[aria-pressed="true"] { border-color: var(--chalk-yellow); box-shadow: inset 0 0 0 2px var(--chalk-yellow); }
+      .codes { color: var(--chalk); }
+      .codes summary { cursor: pointer; padding: 6px 0; }
+      .codes table { border-collapse: collapse; font-size: 0.95rem; }
+      .codes th, .codes td { text-align: left; padding: 4px 12px 4px 0; border-bottom: 1px solid var(--board-line); }
+      .codes td:first-child { font-variant-numeric: tabular-nums; }
+      #goal .control { flex: 1 1 14rem; }
+      #goal input { font: inherit; padding: 6px 8px; border-radius: 6px; border: 1px solid var(--chalk-dim); background: transparent; color: var(--chalk); min-height: 40px; }
+    </style>
     <script src="../lib/p5.min.js"></script>
     <script src="../lib/sim-kit.js"></script>
     <script src="machine.js"></script>
