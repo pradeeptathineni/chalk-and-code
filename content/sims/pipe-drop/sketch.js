@@ -168,7 +168,8 @@ new p5((p) => {
     curve(free, M.fallTime(free), Chalk.dim, 2);
     curve(set, whole, Chalk.yellow, 3);
     const endFree = M.fallTime(free);
-    words("beside the pipe", Math.min(gx(endFree) + (narrow ? 70 : 60), gx1 - 50), gy(M.at(free, endFree).speed) + (narrow ? 0 : 0), Chalk.dim, 11);
+    if (metal) words("beside the pipe", Math.min(gx(endFree) + (narrow ? 70 : 60), gx1 - 50), gy(M.at(free, endFree).speed), Chalk.dim, 11);
+    else words("both magnets fall the same way", gx0 + (gx1 - gx0) * 0.62, gy(0.9), Chalk.yellow, 11);
     if (metal) words("in the pipe", gx(whole * 0.6), gy(M.steady(set)) - (narrow ? 22 : 16), Chalk.yellow, 11);
     // Where each is now
     p.noStroke();
