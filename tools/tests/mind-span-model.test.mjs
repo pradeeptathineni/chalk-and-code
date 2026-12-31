@@ -30,7 +30,7 @@ test("the span test starts at three, adds one for a right answer, and ends at th
   s = S.step(s, true); assert.deepEqual([s.len, s.best, s.misses], [5, 4, 0]); // a miss is forgiven by a right answer at that length
   s = S.step(s, false); s = S.step(s, false); assert.deepEqual([s.best, s.done], [4, true]);
   assert.deepEqual(S.step(s, true), s); // nothing changes after the end
-  let none = S.step(S.step(S.start(), false), false); assert.deepEqual([none.best, none.done], [0, true]);
+  const none = S.step(S.step(S.start(), false), false); assert.deepEqual([none.best, none.done], [0, true]);
   let all = S.start(); while (!all.done) all = S.step(all, true);
   assert.deepEqual([all.best, all.tries], [S.LONGEST, S.LONGEST - S.START + 1]);
 });
