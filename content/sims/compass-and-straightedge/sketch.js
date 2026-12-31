@@ -84,6 +84,7 @@ new p5((p) => {
   p.setup = () => {
     stage = document.getElementById("stage");
     const canvas = p.createCanvas(600, 380).parent(stage).elt;
+    if (SimKit.keepWords && !p.wordsFloor) SimKit.keepWords(p);
     p.textFont("Helvetica");
     p.noLoop();
     for (const [key, { label }] of Object.entries(G.CHALLENGES)) {

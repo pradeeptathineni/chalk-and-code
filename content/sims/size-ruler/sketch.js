@@ -33,6 +33,7 @@ new p5((p) => {
   p.setup = () => {
     stage = document.getElementById("stage");
     p.createCanvas(600, 300).parent(stage);
+    if (SimKit.keepWords && !p.wordsFloor) SimKit.keepWords(p);
     p.textFont("Helvetica");
     p.noLoop();
     document.getElementById("hint").textContent = "Every step to the right on this ruler is ten times as large. Pick two things and see how many times larger one is than the other.";

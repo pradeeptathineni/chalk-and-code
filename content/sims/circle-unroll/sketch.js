@@ -26,6 +26,7 @@ new p5((p) => {
   p.setup = () => {
     stage = document.getElementById("stage");
     p.createCanvas(600, 360).parent(stage);
+    if (SimKit.keepWords && !p.wordsFloor) SimKit.keepWords(p);
     p.textFont("Helvetica");
     p.noLoop();
     for (const [key, label] of Object.entries(MODES)) {
@@ -131,8 +132,9 @@ new p5((p) => {
     if (s === 1) {
       p.textAlign(p.CENTER, p.TOP);
       p.text("half the way around = π × r", cx, rowTop + r + 10);
-      p.textAlign(p.RIGHT, p.CENTER);
-      p.text("r", rowLeft - 6, cy);
+      // Above the slices, where the board is always clear
+      p.fill(Chalk.yellow); p.textAlign(p.LEFT, p.BOTTOM);
+      p.text("r", rowLeft + 4, rowTop - 3);
       p.stroke(Chalk.yellow); p.strokeWeight(2);
       p.line(rowLeft, rowTop + r + 4, rowLeft + Math.PI * r, rowTop + r + 4);
       p.line(rowLeft - 2, rowTop, rowLeft - 2, rowTop + r);

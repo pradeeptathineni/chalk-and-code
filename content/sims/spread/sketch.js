@@ -40,6 +40,7 @@ new p5((p) => {
   p.setup = () => {
     stage = document.getElementById("stage");
     p.createCanvas(600, 300).parent(stage);
+    if (SimKit.keepWords && !p.wordsFloor) SimKit.keepWords(p);
     p.textFont("Helvetica");
     p.noLoop();
     document.getElementById("hint").textContent = "Each dot is one value. The box holds the middle half of them. Add a very large or small value: what moves, and what barely does?";

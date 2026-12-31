@@ -20,6 +20,7 @@ new p5((p) => {
   p.setup = () => {
     stage = document.getElementById("stage");
     p.createCanvas(600, 400).parent(stage);
+    if (SimKit.keepWords && !p.wordsFloor) SimKit.keepWords(p);
     p.textFont("Helvetica");
     p.noLoop();
     document.getElementById("hint").textContent = "Tick the rules to compare. Read the steps between rows in the table: equal steps make a straight line.";

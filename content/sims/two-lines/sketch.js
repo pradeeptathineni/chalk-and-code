@@ -19,6 +19,7 @@ new p5((p) => {
   p.setup = () => {
     stage = document.getElementById("stage");
     p.createCanvas(600, 400).parent(stage);
+    if (SimKit.keepWords && !p.wordsFloor) SimKit.keepWords(p);
     p.textFont("Helvetica");
     p.noLoop();
     document.getElementById("hint").textContent = "Each line is every pair (x, y) that fits its equation. Move the sliders. Where is the pair that fits both?";
