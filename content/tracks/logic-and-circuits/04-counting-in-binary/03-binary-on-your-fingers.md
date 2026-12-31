@@ -165,7 +165,7 @@ Left ring (256) fits in 365, leaving 109. Left middle (128) doesn't fit. Left in
 
 ## Where this goes next
 
-You can now count and convert in binary. In the next unit you will build a machine out of gates that adds two binary numbers. Go on to [Adding two bits](../05-a-machine-that-adds/01-adding-two-bits.md).
+You can now count and convert in binary. Long rows of bits are hard to read, so the next lesson shows the short way people write them down. Go on to [Hexadecimal](./04-hexadecimal.md).
 
 ## Sources and credits
 

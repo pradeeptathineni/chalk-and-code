@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:9148b74a18cd6fe92a562691304d5c03733409b14f7587cfa57a7b89fc9b451b",
+  "version": "sha256:74b5994e091c8ff2f6575029d6130f41dcf82912bac5b4c53f5e5640a64de96a",
   "units": [
     {
       "id": "math.number-sense",
@@ -411,7 +411,9 @@
       "lessons": [
         "logic-and-circuits.counting-in-binary.why-two-digits",
         "logic-and-circuits.counting-in-binary.converting-numbers",
-        "logic-and-circuits.counting-in-binary.binary-on-your-fingers"
+        "logic-and-circuits.counting-in-binary.binary-on-your-fingers",
+        "logic-and-circuits.counting-in-binary.hexadecimal",
+        "logic-and-circuits.counting-in-binary.colors-in-hex"
       ]
     },
     {

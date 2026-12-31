@@ -36,7 +36,7 @@ The byte in the instruction register is a single number too. Where does the mach
 
 On paper they look different. LOAD 12 is a command and 28 is a number.
 
-In memory they are the same thing. The byte 0001 1100 is LOAD 12, and it is also 28. Nothing about the byte says which. What settles it is how the byte gets used: if the program counter pointed at it and it was fetched into the instruction register, the machine treats it as an instruction.
+In memory they are the same thing. The byte 0001 1100 is LOAD 12, and it is also 28. In hex it is 1C. Nothing about the byte says which. What settles it is how the byte gets used: if the program counter pointed at it and it was fetched into the instruction register, the machine treats it as an instruction.
 
 ## The idea
 

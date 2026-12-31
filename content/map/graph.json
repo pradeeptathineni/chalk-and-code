@@ -2389,6 +2389,34 @@
       "href": "tracks/logic-and-circuits/04-counting-in-binary/03-binary-on-your-fingers"
     },
     {
+      "id": "logic-and-circuits.counting-in-binary.hexadecimal",
+      "type": "lesson",
+      "label": "Hexadecimal: four bits in one digit",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "logic-and-circuits",
+      "unit": "counting-in-binary",
+      "summary": "Write any byte as two digits by reading its bits four at a time, with A to F for the values 10 to 15.",
+      "href": "tracks/logic-and-circuits/04-counting-in-binary/04-hexadecimal"
+    },
+    {
+      "id": "sim.hex-digits",
+      "type": "sim",
+      "label": "hex-digits",
+      "href": "sims/hex-digits/index.html"
+    },
+    {
+      "id": "logic-and-circuits.counting-in-binary.colors-in-hex",
+      "type": "lesson",
+      "label": "Colors as hex codes",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "logic-and-circuits",
+      "unit": "counting-in-binary",
+      "summary": "Read and write the six-digit codes that web pages and drawing programs use for colors: one byte each for red, green, and blue.",
+      "href": "tracks/logic-and-circuits/04-counting-in-binary/05-colors-in-hex"
+    },
+    {
       "id": "unit.logic-and-circuits.a-machine-that-adds",
       "type": "unit",
       "label": "a-machine-that-adds"
@@ -8048,6 +8076,36 @@
     {
       "source": "logic-and-circuits.counting-in-binary.binary-on-your-fingers",
       "target": "sim.binary-counter",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.hexadecimal",
+      "target": "unit.logic-and-circuits.counting-in-binary",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.converting-numbers",
+      "target": "logic-and-circuits.counting-in-binary.hexadecimal",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.hexadecimal",
+      "target": "sim.hex-digits",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.colors-in-hex",
+      "target": "unit.logic-and-circuits.counting-in-binary",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.hexadecimal",
+      "target": "logic-and-circuits.counting-in-binary.colors-in-hex",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.colors-in-hex",
+      "target": "sim.hex-digits",
       "type": "uses-sim"
     },
     {
