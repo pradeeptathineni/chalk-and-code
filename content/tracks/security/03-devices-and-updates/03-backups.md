@@ -45,7 +45,7 @@ It helps against spills, theft, fire, mistakes, and **ransomware**, a harmful pr
 
 Protect backups like the originals: a lock or encryption on the drive, a strong sign-in on the cloud account.
 
-**Keep older copies too.** A backup that holds only its newest copy will copy yesterday's mistake over the good copy tonight. A backup that keeps **versions**, meaning earlier copies of each file, lets you go back to before the mistake.
+**Keep older copies too.** Most automatic backups make the drive match the laptop. A backup like that, holding only its newest copy, will copy yesterday's mistake over the good copy tonight. A backup that keeps **versions**, meaning earlier copies of each file, lets you go back to before the mistake.
 
 **Test it.** Until you've restored a file, you only hope you have a backup. Backups stop quietly: a drive fills up, or a folder was never included. A test restore is the only thing that finds out.
 
@@ -56,11 +56,12 @@ Protect backups like the originals: a lock or encryption on the drive, a strong 
 Open the sim: [Restore test](../../../sims/restore-test/index.html)
 
 Try this:
-1. Leave the plan as it opens: a synced folder and a drive left plugged in. Press **3. Bad days** and try each day. Which two days lose the most?
-2. Go back to **1. Copies**. Add the drive in a drawer and the cloud backup, and watch the 3-2-1 lines.
-3. Press **2. Test** and restore one file from every place. Two of them have a surprise. Fix both.
-4. Run the six bad days again and compare the total with step 1.
-5. Last, set every place to "Not used" except the plugged-in drive, on "Every day", and try "Deleted by mistake". Then switch it to "Every week". Why does the slower backup do better here?
+1. Leave the plan as it opens: a synced folder and a drive left plugged in. Press **3. Bad days** and try each day. Which day loses the most? Which two lose one thing each, and why?
+2. Go back to **1. Copies**. Set the synced folder and the plugged-in drive to "Not used". Set the drive in a drawer to "Every week" and the cloud backup to "Every day". Watch the 3-2-1 lines: all three say yes.
+3. Press **3. Bad days** again. In "The bag is stolen", how old are the photos that come back? What happens to them in "A fire at home"? The rule was met, so what went wrong?
+4. Press **2. Test** and restore one file from each place. Each has a surprise. Fix both.
+5. Look at the stolen bag and the fire again. The test changed nothing about the plan, only what was true about it.
+6. Last, set every place to "Not used" except the plugged-in drive, on "Every day", and try "Deleted by mistake". Then switch it to "Every week". Why does the slower backup do better here?
 
 On paper: draw one box for each place your own files live. Cross out every box a house fire would destroy, then every box that changes when you delete a file. What's left?
 

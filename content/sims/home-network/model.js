@@ -5,8 +5,8 @@ const NetModel = (() => {
   // The box's settings. The first option of each is the weakest and is how many boxes arrive.
   const SETTINGS = [
     { id: "admin", ask: "The sign-in for the box's own settings page", weight: 3, options: [
-      { id: "d", say: "Still the one printed in the manual" }, { id: "c", say: "Changed to a long one, saved in the password manager" }],
-      gap: "Change the box's own sign-in. The one it came with is the same on thousands of boxes and is easy to look up." },
+      { id: "d", say: "Still the one it came with" }, { id: "c", say: "Changed to a long one, saved in the password manager" }],
+      gap: "Change the box's own sign-in. On many boxes the one it came with is the same for every box of that model, and easy to look up." },
     { id: "lock", ask: "How the Wi-Fi is protected", weight: 3, options: [
       { id: "o", say: "Open: no passphrase at all" }, { id: "w", say: "WEP, the oldest kind" }, { id: "2", say: "WPA2" }, { id: "3", say: "WPA3, or WPA2 and WPA3 together" }],
       gap: "Set the Wi-Fi to WPA3, or WPA2 if a device can't use WPA3. Open and WEP keep nobody out." },
@@ -18,16 +18,16 @@ const NetModel = (() => {
       gap: "Turn on automatic updates for the box. If the maker has stopped updating it, plan to replace it." },
     { id: "wps", ask: "The push-button and PIN way of joining (WPS)", weight: 2, options: [
       { id: "y", say: "On" }, { id: "n", say: "Off" }],
-      gap: "Turn off WPS. Its eight-digit PIN can be guessed, and that hands over the Wi-Fi however long the passphrase is." },
+      gap: "Turn off WPS. On many boxes its PIN can be guessed, and that hands over the Wi-Fi however long the passphrase is." },
     { id: "remote", ask: "Changing the box's settings from the internet", weight: 3, options: [
       { id: "y", say: "On" }, { id: "n", say: "Off" }],
       gap: "Turn off remote management. Settings should be reachable only from inside the house." },
     { id: "doors", ask: "Letting gadgets open their own doors to the internet (UPnP)", weight: 2, options: [
       { id: "y", say: "On" }, { id: "n", say: "Off" }],
-      gap: "Turn off UPnP. With it on, any gadget can make itself reachable from the internet without asking." },
+      gap: "Turn off UPnP. With it on, any gadget can make itself reachable from the internet without asking. If a games console then has trouble playing online, look up its maker's advice before turning this back on." },
     { id: "guest", ask: "A separate guest network", weight: 2, options: [
       { id: "n", say: "Off: everyone and everything shares one network" }, { id: "y", say: "On: visitors and smart gadgets are kept apart" }],
-      gap: "Turn on the guest network and put visitors and smart gadgets on it, away from the laptops and phones." },
+      gap: "Turn on the guest network and put visitors and smart gadgets on it, away from the laptops and phones. A phone on the main network usually can't cast to a TV on the guest one: if the family casts, the TV can stay on the main network, kept updated." },
   ];
   const settingById = Object.fromEntries(SETTINGS.map((setting) => [setting.id, setting]));
   // What is in the home. movable: can be put on the guest network. smart: a gadget that is rarely updated.
@@ -73,7 +73,7 @@ const NetModel = (() => {
   function wayIn(plan) {
     if (plan.set.lock === "o") return "The Wi-Fi is open, so anyone in range is on it.";
     if (plan.set.lock === "w") return "WEP was broken many years ago. It keeps nobody out.";
-    if (plan.set.wps === "y") return "WPS is on. Its PIN can be guessed, and the PIN hands over the passphrase.";
+    if (plan.set.wps === "y") return "WPS is on. On many boxes its PIN can be guessed, and the PIN hands over the passphrase.";
     if (plan.set.phrase === "s") return "The passphrase is short, so a machine can guess it without anyone coming inside.";
     return "";
   }
@@ -86,10 +86,10 @@ const NetModel = (() => {
     else {
       why = "From far away, only what the box holds open can be reached.";
       if (plan.set.doors === "y") for (const device of DEVICES) if (device.smart) direct[device.id] = "It opened its own door to the internet through UPnP.";
-      if (plan.set.remote === "y") { admin = plan.set.admin === "d" || plan.set.update === "n"; adminWhy = plan.set.admin === "d" ? "Remote management is on and the sign-in is the one from the manual." : plan.set.update === "n" ? "Remote management is on, and old box software has known faults that get past the sign-in." : "Remote management is on, but the sign-in is long and the software is up to date. The door is shut, though it would be better not to have it."; }
+      if (plan.set.remote === "y") { admin = plan.set.admin === "d" || plan.set.update === "n"; adminWhy = plan.set.admin === "d" ? "Remote management is on and the sign-in is the one the box came with." : plan.set.update === "n" ? "Remote management is on, and old box software has known faults that get past the sign-in." : "Remote management is on, but the sign-in is long and the software is up to date. The door is shut, though it would be better not to have it."; }
       else adminWhy = "Remote management is off, so the settings page can't be reached from outside.";
     }
-    if (on === "main") { admin = plan.set.admin === "d" || plan.set.update === "n"; adminWhy = plan.set.admin === "d" ? "They are on the main network, and the settings sign-in is the one from the manual." : plan.set.update === "n" ? "The sign-in was changed, but old box software has known faults that get past it." : "They are on the network, but the settings sign-in is long and the software is up to date."; }
+    if (on === "main") { admin = plan.set.admin === "d" || plan.set.update === "n"; adminWhy = plan.set.admin === "d" ? "They are on the main network, and the settings sign-in is the one the box came with." : plan.set.update === "n" ? "The sign-in was changed, but old box software has known faults that get past it." : "They are on the network, but the settings sign-in is long and the software is up to date."; }
     else if (on === "guest") adminWhy = "The settings page can't be opened from the guest network.";
     else if (actorId !== "internet") adminWhy = "They never get onto the network.";
     const rows = DEVICES.map((device) => {

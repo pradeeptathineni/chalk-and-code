@@ -11,6 +11,7 @@ sims: [restore-test]
 sources:
   - { title: "CISA, Protecting Against Malicious Code", url: "https://www.cisa.gov/news-events/news/protecting-against-malicious-code", license: "public domain (US government work)", use: reference }
   - { title: "CISA, #StopRansomware Guide", url: "https://www.cisa.gov/stopransomware/ransomware-guide", license: "public domain (US government work)", use: reference }
+  - { title: "National Domestic Violence Hotline", url: "https://www.thehotline.org/", license: "reference only", use: reference }
   - { title: "CISA Secure Our World, Update Software", url: "https://www.cisa.gov/secure-our-world/update-software", license: "public domain (US government work)", use: reference }
 audience: ["grades 6\u201312", "adults", "small teams"]
 defaultView: learn
@@ -32,7 +33,7 @@ What is it asking for, exactly? And what would a game need that for?
 
 "Harmful software breaks in. If I didn't do anything, I'm fine, and if I got it, someone clever must have picked me."
 
-It feels right because films show a hooded figure typing fast. In real life, nearly all harmful software is let in: someone installs it, opens it, or leaves an old fault unpatched. And nobody was picked. The same trap is set for millions of people at once, and it catches whoever steps in.
+It feels right because films show a hooded figure typing fast. In real life, nearly all harmful software is let in: someone installs it, opens it, or leaves an old fault unpatched. And almost nobody was picked. The same trap is set for millions of people at once, and it catches whoever steps in. (The exception is stalkerware, which is put on a device by someone the person knows. It has its own advice below.)
 
 That is good news. If it comes in by a few doors, you can learn the doors.
 
@@ -73,6 +74,8 @@ Go back to the free game. "Make changes to your device" means "let me do anythin
 3. From a different device, change the passwords for anything you signed in to on the strange one, starting with email.
 4. Run a scan with the built-in protection. If the trouble stays, the sure fix is to wipe the device and set it up again, which is why the backup matters.
 
+**If you think someone you know is watching your phone,** don't do those steps yet. Removing a watching app, or changing passwords, can tip that person off, and that can be dangerous. First, use a different device that they can't reach, such as a friend's phone or a library computer. Then talk to a trusted adult who isn't that person, or in the US call the National Domestic Violence Hotline at 1-800-799-7233. They help with a safety plan and with keeping evidence before anything is wiped.
+
 **If files are scrambled and money is demanded:** disconnect, keep backup drives away from the device, and tell an adult. US agencies advise against paying. Paying doesn't promise the files come back, and it pays for the next attack. A tested backup is the answer that works.
 
 ## Play with it
@@ -80,6 +83,8 @@ Go back to the free game. "Make changes to your device" means "let me do anythin
 [![Restore test simulation](../../../sims/restore-test/preview.png)](../../../sims/restore-test/index.html?step=day)
 
 Open the sim: [Restore test](../../../sims/restore-test/index.html?step=day)
+
+The 3-2-1 lines on the tool's first step are explained in the next lesson. Here, only the bad days matter.
 
 Try this:
 1. Press **Files scrambled** and read what comes back. The plan on the page is the one most homes have.
@@ -180,4 +185,4 @@ Unplug the network cable, keep the backup drive away from the laptop, then call.
 
 ## Sources and credits
 
-The kinds, the doors, and the advice on built-in protection follow CISA's Protecting Against Malicious Code. The steps for scrambled files, and the advice not to pay, follow CISA's #StopRansomware Guide (both checked December 31, 2026). The examples are original. See [Credits](../../../credits.md).
+The kinds, the doors, and the advice on built-in protection follow CISA's Protecting Against Malicious Code. The steps for scrambled files, and the advice not to pay, follow CISA's #StopRansomware Guide (both checked December 31, 2026). The advice on stalkerware follows the FTC's and the National Domestic Violence Hotline's: safety first, from a different device. The examples are original. See [Credits](../../../credits.md).

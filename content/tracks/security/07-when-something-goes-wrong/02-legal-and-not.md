@@ -92,7 +92,7 @@ Noor (made up) is looking at her grades on the school portal. The address ends i
 
 1. She stops. She doesn't try other numbers to see how many it works for.
 2. She doesn't take a screenshot of the other student's grades.
-3. She tells her form teacher that afternoon: "If you change the number at the end of the address, you see someone else's grades. I saw one by accident and stopped."
+3. She tells her homeroom teacher that afternoon: "If you change the number at the end of the address, you see someone else's grades. I saw one by accident and stopped."
 4. The teacher passes it to the school's IT staff, who fix it that week.
 5. Noor tells no one else until it is fixed.
 
