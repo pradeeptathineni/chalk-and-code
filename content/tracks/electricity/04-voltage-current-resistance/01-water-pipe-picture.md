@@ -42,7 +42,7 @@ Voltage does not flow. **Current** flows. Voltage is a difference between two po
 | **resistance**: how much a part holds back the flow | a narrow or clogged stretch of pipe | ohm (Ω) |
 | battery | pump | |
 | wire | wide pipe | |
-| switch | tap or valve | |
+| switch | faucet or valve | |
 
 Two rules follow from the picture:
 

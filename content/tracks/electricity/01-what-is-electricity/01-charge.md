@@ -31,7 +31,7 @@ Write your guess down. You will check it soon.
 
 "A wire is an empty pipe. The battery fills it with electricity."
 
-It feels right because a hose is empty until you turn on the tap. A wire is different. It is made of atoms, and atoms are made partly of charges. The wire is already packed with them.
+It feels right because a hose is empty until you turn on the faucet. A wire is different. It is made of atoms, and atoms are made partly of charges. The wire is already packed with them.
 
 ## The idea
 
