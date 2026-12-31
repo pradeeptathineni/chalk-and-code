@@ -62,7 +62,7 @@ So $347 \times 6 = 2{,}082$.
 
 **Times 10 and 100.** Multiplying by 10 makes every piece ten times bigger: ones become tens, and tens become hundreds. So $347 \times 10 = 3{,}470$. Multiplying by 100 moves every digit two places: $347 \times 100 = 34{,}700$.
 
-**Check with a rounded product.** Round the top number to the nearest hundred, or the nearest ten if it has two digits, and multiply in your head. 758 is about 800. 347 is about 300, and $300 \times 6 = 1{,}800$. The answer 2,082 is the right size. An answer of 208 or 20,802 would not be.
+**Check with a rounded product.** Round the top number to the nearest hundred, or the nearest ten if it has two digits, and multiply in your head. 271 is nearer 300 than 200, so it rounds up to 300. 347 is nearer 300 than 400, so it rounds to 300 too, and $300 \times 6 = 1{,}800$. The answer 2,082 is the right size. An answer of 208 or 20,802 would not be.
 
 ## Play with it
 
