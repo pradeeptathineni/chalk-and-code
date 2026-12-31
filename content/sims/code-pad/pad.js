@@ -99,7 +99,7 @@
     [/^EOFError/, "Run the program and type an answer when it asks."],
   ];
   function showError(e) {
-    const name = e.type === "StepLimit" ? "Stopped" : e.type;
+    const name = e.type === "StepLimit" ? "Stopped" : e.type === "NotInCodePad" ? "Not in the code pad" : e.type;
     const text = `${e.type}: ${e.message}`, hint = HINTS.find(([re]) => re.test(text))?.[1] ?? "";
     const where = (e.trace ?? []).filter((t) => t.name !== "<lambda>").map((t) => `${esc(t.name)}(), called on line ${t.line}`).reverse();
     errorBox.innerHTML = `<b>Line ${e.line}: ${esc(name)}</b><p>${esc(e.message || "(no message)")}</p>` + (hint ? `<p>${esc(hint)}</p>` : "") + (where.length ? `<p class="small">Inside ${where.join(", inside ")}.</p>` : "");

@@ -11,12 +11,31 @@ const { Py } = globalThis;
 const cases = JSON.parse(readFileSync(new URL("./fixtures/py-cases.json", import.meta.url), "utf8"));
 const error = (source, options) => { const e = Py.run(source, options).error; return e ? `${e.type}@${e.line}` : "none"; };
 
-test("programs print what Python prints", () => {
+// The pad may add a plain-word hint after Python's message, and says its own thing where there is no keyboard or file
+const OWN_WORDS = /^(EOFError|ImportError)/;
+test("programs print what Python prints, and stop with the error Python stops with", () => {
   cases.forEach((c, n) => {
-    const r = Py.run(c.src);
-    assert.equal(r.error, null, `case ${n}: ${r.error?.type}: ${r.error?.message} (line ${r.error?.line})`);
-    assert.equal(r.out, c.out, `case ${n}`);
+    const r = Py.run(c.src), mine = r.error ? `${r.error.type}: ${r.error.message}` : "";
+    assert.equal(r.out, c.out, `case ${n} printed something else`);
+    assert.equal(mine.split(":")[0], c.err.split(":")[0], `case ${n}: Python says "${c.err}", the pad says "${mine}" (line ${r.error?.line})`);
+    if (c.err && !OWN_WORDS.test(c.err)) assert.ok(mine.startsWith(c.err.replace(/\. Did you mean.*$/, "")), `case ${n}: Python says "${c.err}", the pad says "${mine}"`);
   });
+});
+
+test("what the pad leaves out stops plainly, and no except can swallow it", () => {
+  for (const source of ["s = set([1, 2])", "class A:\n    pass", "with open('f') as f:\n    pass", "import json", "print('%d' % 3)", "'a b'.partition(' ')", "f = open('x.txt')", "def f(*args):\n    pass",
+    "x = {1, 2}", "print(max([1, 2], key=abs))", "try:\n    s = set()\nexcept Exception:\n    print('hidden')", "x = [a for a in [1] for b in [2]]", "def g():\n    yield 1"]) {
+    const r = Py.run(source);
+    assert.ok(r.error && (r.error.type === "NotInCodePad" || r.error.type === "SyntaxError") && /code pad/.test(r.error.message), `${source}: ${r.error?.type}: ${r.error?.message}`);
+    assert.equal(r.out, "");
+  }
+});
+
+test("sizes that would freeze the page are refused", () => {
+  for (const source of ["x = 'a' * 10 ** 9", "x = [0] * 10 ** 8", "x = 2 ** 100000", "x = list(range(10 ** 9))", "print(sum(range(10 ** 12)))", "s = 'ab'\nwhile True:\n    s = s + s", "n = 3\nwhile True:\n    n = n * n"]) {
+    const r = Py.run(source, { maxSteps: 100000 });
+    assert.ok(r.error && ["MemoryError", "OverflowError"].includes(r.error.type), `${source}: ${r.error?.type}`);
+  }
 });
 
 test("mistakes get Python's error names, on the right line", () => {

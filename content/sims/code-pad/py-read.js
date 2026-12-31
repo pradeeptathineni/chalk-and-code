@@ -343,6 +343,8 @@
           const args = [], kw = [];
           while (!this.isOp(")")) {
             if (this.is("name") && this.t[this.p + 1].k === "op" && this.t[this.p + 1].v === "=") { const name = this.t[this.p].v; this.p += 2; kw.push([name, this.expr()]); }
+            else if (this.isOp("**")) this.fail("**dictionary in a call isn't in the code pad. Name each argument instead");
+            else if (this.take("op", "*")) args.push({ t: "Star", e: this.expr(), line });
             else { if (kw.length) this.fail("arguments with a name (like end=\"\") come after the ones without"); args.push(this.expr()); if (this.isKw("for")) { args[args.length - 1] = this.comprehension(args[args.length - 1], line); } }
             if (!this.take("op", ",")) break;
           }
@@ -450,14 +452,17 @@
         if (j >= s.length) throw new PyError("SyntaxError", "this f-string has a { that never closes", tok.line);
         const source = s.slice(i + 1, j);
         if (!source.trim()) throw new PyError("SyntaxError", "this f-string has empty { }. Put a name or a sum inside", tok.line);
+        // {name=} shows the expression's own text, then its value
+        const debug = /[^=!<>]=\s*$/.test(source) ? source : null;
         let conv = null, spec = "";
         if (s[j] === "!") { conv = s[j + 1]; j += 2; }
         if (s[j] === ":") { const end = s.indexOf("}", j); if (end < 0) throw new PyError("SyntaxError", "this f-string has a { that never closes", tok.line); spec = s.slice(j + 1, end); j = end; }
-        const inner = tokens(source);
+        const inner = tokens(debug ? debug.replace(/=\s*$/, "") : source);
         inner.forEach((x) => { x.line = tok.line; });
         const sub = new Parser(inner), e = sub.exprList();
         if (!sub.is("nl")) sub.fail("Python can't read what's inside the { } of this f-string", tok.line);
-        parts.push({ e, conv, spec });
+        if (debug) parts.push(debug);
+        parts.push({ e, conv: debug && !conv && !spec ? "r" : conv, spec });
         i = j + 1;
       }
       lit(text);

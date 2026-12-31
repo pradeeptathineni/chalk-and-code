@@ -28,6 +28,12 @@
   class PyModule { constructor(name, attrs) { this.name = name; this.attrs = attrs; } }
   // A thing with its own attributes, made by a module (a turtle, a screen)
   class PyObject { constructor(kind, attrs) { this.kind = kind; this.attrs = attrs; } }
+  // What enumerate, zip, map, filter, and reversed give back: something to loop over once. Dictionary views can be walked again
+  class PyIter {
+    // A view is given a function, so it always shows the dictionary as it is now
+    constructor(kind, list, view = false) { this.kind = kind; this.source = list; this.view = view; this.at = 0; }
+    get list() { return typeof this.source === "function" ? this.source() : this.source; }
+  }
   class PyExc { constructor(type, msg) { this.type = type; this.msg = msg; } }
   class PyExcClass { constructor(name) { this.name = name; } }
   // What sits between square brackets when it has a colon: xs[1:3]
@@ -41,10 +47,12 @@
   const isKind = (type, of) => { for (let t = type; t; t = PARENT[t]) if (t === of) return true; return of === "Exception"; };
 
   const err = (type, message) => new PyError(type, message);
+  // Real Python has it and the pad doesn't: stop and say so, rather than guess. No except can catch it
+  const limit = (what) => { const e = new PyError("NotInCodePad", `${what} is real Python, but this code pad doesn't have it yet. It will work in Python on your own computer`); e.fatal = true; return e; };
   const isInt = (v) => typeof v === "number" || typeof v === "bigint" || typeof v === "boolean";
   const isNum = (v) => isInt(v) || v instanceof PyFloat;
   const toNum = (v) => (v instanceof PyFloat ? v.v : Number(v));
-  const TOO_BIG = 2e6;
+  const TOO_BIG = 2e6, HUGE = 10n ** 3000n;
 
   function typeName(v) {
     if (v === null || v === undefined) return "NoneType";
@@ -56,6 +64,7 @@
     if (v instanceof PyTuple) return "tuple";
     if (v instanceof PyDict) return "dict";
     if (v instanceof PyRange) return "range";
+    if (v instanceof PyIter) return v.kind;
     if (v instanceof PyFunc) return "function";
     if (v instanceof PyBuiltin) return v.isType ? "type" : "builtin_function_or_method";
     if (v instanceof PyModule) return "module";
@@ -70,7 +79,7 @@
     if (!Number.isFinite(x)) return x > 0 ? "inf" : "-inf";
     if (Number.isInteger(x) && Math.abs(x) < 1e16) return x.toFixed(1);
     let s = String(x);
-    if (Math.abs(x) >= 1e16 && !s.includes("e")) s = x.toExponential();
+    if ((Math.abs(x) >= 1e16 || Math.abs(x) < 1e-4) && !s.includes("e")) s = x.toExponential();
     return s.replace(/e([+-])(\d)$/, "e$10$2");
   }
   // A number to a fixed count of decimals. JS rounds an exact tie up; Python rounds it to the even digit
@@ -95,6 +104,7 @@
     if (v instanceof PyTuple) return "(" + v.items.map(repr).join(", ") + (v.items.length === 1 ? ",)" : ")");
     if (v instanceof PyDict) return "{" + [...v.map.values()].map(([k, x]) => repr(k) + ": " + repr(x)).join(", ") + "}";
     if (v instanceof PyRange) return `range(${v.start}, ${v.stop}${v.step === 1 ? "" : ", " + v.step})`;
+    if (v instanceof PyIter) return v.view ? `${v.kind}([${v.list.map(repr).join(", ")}])` : `<${v.kind} object>`;
     if (v instanceof PyFunc) return `<function ${v.name}>`;
     if (v instanceof PyBuiltin) return v.isType ? `<class '${v.isType}'>` : `<built-in function ${v.name}>`;
     if (v instanceof PyModule) return `<module '${v.name}'>`;
@@ -115,6 +125,7 @@
     if (v instanceof PyFloat) return v.v !== 0;
     if (v instanceof PyTuple) return v.items.length > 0;
     if (v instanceof PyDict) return v.size > 0;
+    if (v instanceof PyIter) return v.view ? v.list.length > 0 : true;
     if (v instanceof PyRange) return v.length > 0;
     return true;
   }
@@ -125,7 +136,7 @@
     if (v === null) return "N";
     if (v instanceof PyTuple) return "t(" + v.items.map(hashKey).join(",") + ")";
     if (v instanceof PyFunc || v instanceof PyBuiltin) return "f" + v.name;
-    throw err("TypeError", `a ${typeName(v)} can't be a dictionary key, because it can change (unhashable type: '${typeName(v)}')`);
+    throw err("TypeError", `unhashable type: '${typeName(v)}'. A ${typeName(v)} can't be a dictionary key, because it can change. Use a string, a number, or a tuple`);
   }
 
   function eq(a, b) {
@@ -158,8 +169,9 @@
     const x = BigInt(a), y = BigInt(b);
     let r;
     if (op === "+") r = x + y; else if (op === "-") r = x - y; else if (op === "*") r = x * y;
-    else if (op === "**") { if (y > 20000n) throw err("OverflowError", "that power is too large for the code pad"); r = x ** y; }
+    else if (op === "**") { if (y > 10000n && x !== 1n && x !== 0n && x !== -1n) throw err("OverflowError", "that power is too large for the code pad"); r = x ** y; }
     else { const q = x / y, floor = (x % y !== 0n) && ((x < 0n) !== (y < 0n)) ? q - 1n : q; r = op === "//" ? floor : x - floor * y; }
+    if (r > HUGE || r < -HUGE) throw err("OverflowError", "that number has more than 3,000 digits, which is too large for the code pad");
     return r >= BigInt(Number.MIN_SAFE_INTEGER) && r <= BigInt(Number.MAX_SAFE_INTEGER) ? Number(r) : r;
   }
 
@@ -177,7 +189,7 @@
   function binop(op, a, b) {
     if (isNum(a) && isNum(b)) {
       const float = a instanceof PyFloat || b instanceof PyFloat;
-      if ((op === "/" || op === "//" || op === "%") && toNum(b) === 0) throw err("ZeroDivisionError", op === "/" ? "division by zero" : "integer division or modulo by zero");
+      if ((op === "/" || op === "//" || op === "%") && toNum(b) === 0) throw err("ZeroDivisionError", float ? (op === "/" ? "float division by zero" : op === "%" ? "float modulo by zero" : "float floor division by zero") : op === "/" ? "division by zero" : op === "%" ? "integer modulo by zero" : "integer division or modulo by zero");
       if (op === "/") return new PyFloat(toNum(a) / toNum(b));
       if (op === "**" && !float && b < 0) return new PyFloat(Math.pow(toNum(a), toNum(b)));
       if (!float) return whole(op, a, b);
@@ -185,14 +197,17 @@
       return new PyFloat(op === "+" ? x + y : op === "-" ? x - y : op === "*" ? x * y : op === "//" ? Math.floor(x / y) : op === "%" ? x - Math.floor(x / y) * y : Math.pow(x, y));
     }
     if (op === "+") {
+      if ((typeof a === "string" || Array.isArray(a)) && typeof a === typeof b && a.length + b.length > 3 * TOO_BIG) throw err("MemoryError", "that would make something too large for the code pad");
       if (typeof a === "string" && typeof b === "string") return a + b;
       if (Array.isArray(a) && Array.isArray(b)) return [...a, ...b];
       if (a instanceof PyTuple && b instanceof PyTuple) return new PyTuple([...a.items, ...b.items]);
-      if (typeof a === "string") throw err("TypeError", `can only concatenate str (not "${typeName(b)}") to str`);
+      if (typeof a === "string" || Array.isArray(a) || a instanceof PyTuple) throw err("TypeError", `can only concatenate ${typeName(a)} (not "${typeName(b)}") to ${typeName(a)}`);
     }
+    if (op === "%" && typeof a === "string") throw limit("Formatting text with %");
     if (op === "*") {
       if (isSeq(a) && isInt(b)) return repeat(a, b);
       if (isSeq(b) && isInt(a)) return repeat(b, a);
+      if (isSeq(a) || isSeq(b)) throw err("TypeError", `can't multiply sequence by non-int of type '${typeName(isSeq(a) ? b : a)}'`);
     }
     throw err("TypeError", `unsupported operand type(s) for ${op}: '${typeName(a)}' and '${typeName(b)}'`);
   }
@@ -203,7 +218,8 @@
     else if (v instanceof PyRange) { for (let i = 0; i < v.length; i++) yield v.at(i); }
     else if (typeof v === "string") yield* Array.from(v);
     else if (v instanceof PyTuple) yield* v.items;
-    else if (v instanceof PyDict) yield* v.keys();
+    else if (v instanceof PyDict) { const size = v.size; for (const k of v.keys()) { yield k; if (v.size !== size) throw err("RuntimeError", "dictionary changed size during iteration"); } }
+    else if (v instanceof PyIter) { if (v.view) yield* v.list; else while (v.at < v.list.length) yield v.list[v.at++]; }
     else throw err("TypeError", `'${typeName(v)}' object is not iterable`);
   }
   // The same, all at once
@@ -292,7 +308,7 @@
   // ---- Arguments. A builtin says what it takes, and the learner gets Python's own complaint when the call doesn't fit
   function want(name, args, min, max = min) {
     if (args.length < min || args.length > max) {
-      const n = min === max ? `exactly ${min}` : args.length < min ? `at least ${min}` : `at most ${max}`;
+      const n = min === max ? `exactly ${min === 1 ? "one" : min}` : args.length < min ? `at least ${min}` : `at most ${max}`;
       throw err("TypeError", `${name}() takes ${n} argument${(args.length < min ? min : max) === 1 ? "" : "s"} (${args.length} given)`);
     }
   }
@@ -372,8 +388,8 @@
   };
   const DICT = {
     get: (d, [k, other]) => (d.has(k) ? d.get(k) : other ?? null),
-    keys: (d) => d.keys(), values: (d) => d.values(),
-    items: (d) => [...d.map.values()].map(([k, v]) => new PyTuple([k, v])),
+    keys: (d) => new PyIter("dict_keys", () => d.keys(), true), values: (d) => new PyIter("dict_values", () => d.values(), true),
+    items: (d) => new PyIter("dict_items", () => [...d.map.values()].map(([k, v]) => new PyTuple([k, v])), true),
     pop(d, [k, other]) { if (!d.has(k)) { if (other === undefined) throw err("KeyError", repr(k)); return other; } const v = d.get(k); d.delete(k); return v; },
     setdefault(d, [k, v]) { if (!d.has(k)) d.set(k, v ?? null); return d.get(k); },
     update(d, [other]) { if (other instanceof PyDict) for (const [k, v] of other.map.values()) d.set(k, v); return null; },
@@ -381,17 +397,27 @@
     clear: (d) => { d.map.clear(); return null; },
   };
   const TUPLE = { index: (t, a) => LIST.index(t.items, a), count: (t, a) => LIST.count(t.items, a) };
+  // How many arguments each method takes, least and most
+  const TAKES = { upper: [0, 0], lower: [0, 0], title: [0, 0], capitalize: [0, 0], strip: [0, 1], lstrip: [0, 1], rstrip: [0, 1], split: [0, 2], splitlines: [0, 0], join: [1, 1], replace: [2, 2], find: [1, 1],
+    index: [1, 1], count: [1, 1], startswith: [1, 1], endswith: [1, 1], isdigit: [0, 0], isalpha: [0, 0], isalnum: [0, 0], isspace: [0, 0], isupper: [0, 0], islower: [0, 0], zfill: [1, 1], ljust: [1, 2],
+    rjust: [1, 2], center: [1, 2], append: [1, 1], extend: [1, 1], insert: [2, 2], pop: [0, 2], remove: [1, 1], reverse: [0, 0], copy: [0, 0], clear: [0, 0], sort: [0, 0], get: [1, 2], keys: [0, 0], values: [0, 0],
+    items: [0, 0], setdefault: [1, 2], update: [1, 1] };
   // Slips from other languages, answered with the Python word
   const NEAR = { list: { push: "append", add: "append", length: "len(the_list)", size: "len(the_list)", contains: "in", delete: "remove" }, str: { length: "len(the_text)", toUpperCase: "upper", toLowerCase: "lower", contains: "in", trim: "strip", append: "+" }, dict: { has_key: "in", add: "d[key] = value", length: "len(the_dict)" } };
 
+  // Methods real Python has that the pad leaves out, so the learner hears "not here yet" and not "no such thing"
+  const REAL = { str: "casefold encode expandtabs format_map isascii isdecimal isidentifier isnumeric isprintable istitle maketrans partition removeprefix removesuffix rfind rindex rpartition rsplit swapcase translate".split(" "),
+    list: [], dict: "fromkeys popitem".split(" "), tuple: [] };
   function getAttr(o, name) {
     const table = typeof o === "string" ? STR : Array.isArray(o) ? LIST : o instanceof PyDict ? DICT : o instanceof PyTuple ? TUPLE : null;
     if (table) {
       const f = Object.hasOwn(table, name) ? table[name] : null;
+      if (!f && REAL[typeName(o)].includes(name)) throw limit(`${typeName(o)}.${name}()`);
       if (!f) { const hint = NEAR[typeName(o)]?.[name]; throw err("AttributeError", `'${typeName(o)}' object has no attribute '${name}'` + (hint ? `. In Python that is ${hint}` : "")); }
       const label = `${typeName(o)}.${name}`;
-      if (f.gen) return new PyBuiltin(label, (args, kw, m) => f(o, args, kw, m), { gen: true });
-      return new PyBuiltin(label, (args, kw) => { if (name !== "format") noKw(name, kw); return f(o, args, kw); });
+      const count = (args) => { if (TAKES[name]) want(label, args, ...TAKES[name]); };
+      if (f.gen) return new PyBuiltin(label, (args, kw, m) => { count(args); return f(o, args, kw, m); }, { gen: true });
+      return new PyBuiltin(label, (args, kw) => { if (name !== "format") noKw(name, kw); count(args); return f(o, args, kw); });
     }
     if (o instanceof PyModule || o instanceof PyObject) {
       if (o.attrs.has(name)) return o.attrs.get(name);
@@ -439,14 +465,16 @@
     return new PyFloat(n >= 0 ? Number((x.v < 0 ? "-" : "") + fixed(Math.abs(x.v), Math.min(n, 60))) : Math.round(x.v / 10 ** -n) * 10 ** -n);
   }
   function best(name, args, kw, pick) {
+    if ("key" in kw) throw limit(`${name}(key=...)`);
     const list = args.length === 1 ? items(args[0]) : args;
-    if (!list.length) { if ("default" in kw) return kw.default; throw err("ValueError", `${name}() arg is an empty sequence`); }
+    if (!list.length) { if ("default" in kw) return kw.default; throw err("ValueError", `${name}() iterable argument is empty`); }
     return list.reduce((a, b) => (pick(b, a) ? b : a));
   }
 
   const BUILTINS = {
     print(args, kw, m) {
       const sep = kw.sep ?? " ", end = kw.end ?? "\n";
+      if ("file" in kw) throw limit("print(file=...)");
       for (const k of Object.keys(kw)) if (k !== "sep" && k !== "end" && k !== "flush") throw err("TypeError", `'${k}' is an invalid keyword argument for print()`);
       m.host.out(args.map(str).join(sep === null ? " " : needStr(sep, "print")) + (end === null ? "\n" : needStr(end, "print")));
       return null;
@@ -466,6 +494,7 @@
       if (Array.isArray(v) || v instanceof PyRange) return v.length;
       if (v instanceof PyTuple) return v.items.length;
       if (v instanceof PyDict) return v.size;
+      if (v instanceof PyIter && v.view) return v.list.length;
       throw err("TypeError", `object of type '${typeName(v)}' has no len()`);
     },
     range(args) {
@@ -480,16 +509,17 @@
     sum(args) {
       want("sum", args, 1, 2);
       let total = args[1] ?? 0;
+      if (args[0] instanceof PyRange && args[0].length > 3e7) throw err("MemoryError", "that range is too long for the code pad to add up");
       for (const b of each(args[0])) { if (!isNum(b)) throw err("TypeError", `unsupported operand type(s) for +: '${typeName(total)}' and '${typeName(b)}'`); total = binop("+", total, b); }
       return total;
     },
     round(args) { want("round", args, 1, 2); if (!isNum(args[0])) throw err("TypeError", `type ${typeName(args[0])} doesn't define __round__ method`); return round(args[0], args[1]); },
     sorted: Object.assign(function* (args, kw, m) { want("sorted", args, 1); return yield* sorted(m, [...items(args[0])], kw); }, { gen: true }),
-    reversed(args) { want("reversed", args, 1); return [...items(args[0])].reverse(); },
-    enumerate(args, kw) { want("enumerate", args, 1, 2); const start = Number(args[1] ?? kw.start ?? 0); return items(args[0]).map((v, i) => new PyTuple([i + start, v])); },
-    zip(args) { const lists = args.map(items), n = lists.length ? Math.min(...lists.map((l) => l.length)) : 0; return Array.from({ length: n }, (_, i) => new PyTuple(lists.map((l) => l[i]))); },
-    map: Object.assign(function* (args, kw, m) { want("map", args, 2); const out = []; for (const v of items(args[1])) out.push(yield* m.call(args[0], [v], {})); return out; }, { gen: true }),
-    filter: Object.assign(function* (args, kw, m) { want("filter", args, 2); const out = []; for (const v of items(args[1])) if (truthy(args[0] === null ? v : yield* m.call(args[0], [v], {}))) out.push(v); return out; }, { gen: true }),
+    reversed(args) { want("reversed", args, 1); if (args[0] instanceof PyDict || args[0] instanceof PyIter) return new PyIter("reversed", [...items(args[0])].reverse()); if (!isSeq(args[0]) && !(args[0] instanceof PyRange)) throw err("TypeError", `'${typeName(args[0])}' object is not reversible`); return new PyIter("reversed", [...items(args[0])].reverse()); },
+    enumerate(args, kw) { want("enumerate", args, 1, 2); const start = Number(args[1] ?? kw.start ?? 0); return new PyIter("enumerate", items(args[0]).map((v, i) => new PyTuple([i + start, v]))); },
+    zip(args) { const lists = args.map(items), n = lists.length ? Math.min(...lists.map((l) => l.length)) : 0; return new PyIter("zip", Array.from({ length: n }, (_, i) => new PyTuple(lists.map((l) => l[i])))); },
+    map: Object.assign(function* (args, kw, m) { want("map", args, 2); const out = []; for (const v of items(args[1])) out.push(yield* m.call(args[0], [v], {})); return new PyIter("map", out); }, { gen: true }),
+    filter: Object.assign(function* (args, kw, m) { want("filter", args, 2); const out = []; for (const v of items(args[1])) if (truthy(args[0] === null ? v : yield* m.call(args[0], [v], {}))) out.push(v); return new PyIter("filter", out); }, { gen: true }),
     any(args) { want("any", args, 1); return items(args[0]).some(truthy); },
     all(args) { want("all", args, 1); return items(args[0]).every(truthy); },
     chr(args) { want("chr", args, 1); return String.fromCodePoint(needInt(args[0])); },
@@ -506,6 +536,7 @@
     type(args) { want("type", args, 1); const name = typeName(args[0]); return args[0] instanceof PyExc ? new PyExcClass(name) : TYPES[name] ?? type(name, () => { throw err("TypeError", `cannot create '${name}' instances`); }); },
     callable(args) { want("callable", args, 1); return args[0] instanceof PyFunc || args[0] instanceof PyBuiltin || args[0] instanceof PyExcClass; },
     exit() { throw err("SystemExit", ""); },
+    ...Object.fromEntries("set frozenset open eval exec iter next super object bytes bytearray complex getattr setattr hasattr vars dir help id hash slice globals locals compile memoryview bin hex oct ascii breakpoint classmethod staticmethod property".split(" ").map((name) => [name, () => { throw limit(`${name}()`); }])),
     quit() { throw err("SystemExit", ""); },
   };
   type("int", (args) => { want("int", args, 0, 2); return args.length ? toInt(args[0], args[1]) : 0; });
@@ -532,6 +563,7 @@
     let a = seed >>> 0;
     return () => { a = (a + 0x6d2b79f5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
   }
+  const STDLIB = "os sys json re datetime collections itertools functools string statistics pathlib csv decimal fractions copy typing tkinter pygame unittest pytest".split(" ");
   const MODULES = {
     random(m) {
       const between = (a, b) => a + Math.floor(m.random() * (b - a));
@@ -768,6 +800,7 @@
     module(name) {
       if (this.modules.has(name)) return this.modules.get(name);
       const make = MODULES[name];
+      if (!make && STDLIB.includes(name)) throw limit(`The ${name} module`);
       if (!make) throw this.fail("ModuleNotFoundError", `No module named '${name}'. The code pad has ${Object.keys(MODULES).sort().join(", ")}`);
       const mod = new PyModule(name, new Map(Object.entries(make(this))));
       this.modules.set(name, mod);
@@ -779,7 +812,7 @@
       if (t.t === "Sub") { const o = yield* this.ev(t.o, sc), i = yield* this.key(t.i, sc); return void setItem(o, i, v); }
       if (t.t === "Attr") return void this.setAttr(yield* this.ev(t.o, sc), t.name, v);
       // a, b = ...  takes one value for each name
-      if (typeof v === "string" || !(isSeq(v) || v instanceof PyRange || v instanceof PyDict)) throw this.fail("TypeError", `cannot unpack non-iterable ${typeName(v)} object`);
+      if (!(isSeq(v) || v instanceof PyRange || v instanceof PyDict || v instanceof PyIter)) throw this.fail("TypeError", `cannot unpack non-iterable ${typeName(v)} object`);
       const values = items(v);
       if (values.length !== t.items.length) throw this.fail("ValueError", values.length > t.items.length ? `too many values to unpack (expected ${t.items.length})` : `not enough values to unpack (expected ${t.items.length}, got ${values.length})`);
       for (let i = 0; i < values.length; i++) yield* this.assign(t.items[i], values[i], sc);
@@ -856,7 +889,7 @@
         }
         case "Call": {
           const f = yield* this.ev(e.f, sc), args = [], kw = {};
-          for (const x of e.args) args.push(yield* this.ev(x, sc));
+          for (const x of e.args) { if (x.t === "Star") args.push(...items(yield* this.ev(x.e, sc))); else args.push(yield* this.ev(x, sc)); }
           for (const [name, x] of e.kw) kw[name] = yield* this.ev(x, sc);
           const line = e.line;
           this.line = line;
@@ -885,7 +918,7 @@
           if (typeof b === "string") { if (typeof a !== "string") throw this.fail("TypeError", `'in <string>' requires string as left operand, not ${typeName(a)}`); found = b.includes(a); }
           else if (b instanceof PyDict) found = b.has(a);
           else if (b instanceof PyRange) found = isInt(a) && (Number(a) - b.start) % b.step === 0 && (b.step > 0 ? a >= b.start && a < b.stop : a <= b.start && a > b.stop);
-          else if (Array.isArray(b) || b instanceof PyTuple) found = items(b).some((x) => eq(x, a));
+          else if (Array.isArray(b) || b instanceof PyTuple || b instanceof PyIter) found = items(b).some((x) => eq(x, a));
           else throw this.fail("TypeError", `argument of type '${typeName(b)}' is not iterable`);
           return op === "in" ? found : !found;
         }
