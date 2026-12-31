@@ -20,6 +20,7 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Coil and current](./coil-current/index.html) | current building and dying away in a coil with a resistor, drawn against time | [Inductors](../tracks/invisible-world/02-magnets-and-electricity/07-inductors.md) |
 | [Ringing circuit](./ringing/index.html) | a capacitor and a coil in one loop: energy swinging between them, the frequency they set, and how it fades | [A circuit that rings](../tracks/invisible-world/03-waves/04-a-circuit-that-rings.md) |
 | [Tuning](./tuning/index.html) | three signals pushing on one ringing circuit, and a capacitor that picks which one builds up | [Tuning](../tracks/invisible-world/03-waves/05-tuning.md) |
+| [Shake a charge](./shake-a-charge/index.html) | a shaken charge, the changing push that travels out from it, and a far charge that feels it late | [Shake a charge, make a wave](../tracks/invisible-world/03-waves/06-shake-a-charge.md) |
 | [Power meter](./power-meter/index.html) | a battery and a heater: current, power, energy over time, cost, and a ladder of everyday powers | [Power and energy](../tracks/electricity/04-voltage-current-resistance/04-power-and-energy.md) |
 | [The radio bench](./radio-bench/index.html) | a crystal radio to tune, take apart, and hear: antenna, tuned circuit, diode, earpiece | the electromagnetism course's final build |
 | [Field lines](./field-lines/index.html) | magnetic and electric fields, attraction and repulsion | [Pushes without touching](../tracks/invisible-world/01-pushes-without-touching/index.md) |

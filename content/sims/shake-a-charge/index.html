@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shake a charge</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      .parts { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 8px; }
+      .check input { accent-color: var(--chalk-yellow); }
+      #say { margin: 6px 0 0; min-height: 1.4em; }
+      .buttons { margin: 8px 0; }
+      details { margin-top: 10px; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Shake a charge</h1>
+      <p class="hint">The charge on the left pushes on every other charge, however far away. Shake it, and the push out there changes too, but not at once. The news travels outward at a fixed speed. That traveling change is a wave.</p>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <div class="buttons" id="buttons"></div>
+      <div class="controls" id="controls"></div>
+      <details>
+        <summary>What is exact here, and what is simplified</summary>
+        <p class="hint">The arrows show only the part of the charge's push that changes when it is shaken: the part that travels away as a wave. It is worked out the way the real one is, from how hard the charge was speeding up or slowing down at the moment the news left it, and it fades in step with distance. The wave here crawls at 4 squares a second so you can watch it. A real one covers 300,000 kilometers a second. Only the sideways part along one line is drawn. A real wave spreads in every direction, and has a magnetic part too.</p>
+      </details>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

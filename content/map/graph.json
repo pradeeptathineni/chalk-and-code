@@ -937,6 +937,23 @@
       "href": "sims/tuning/index.html"
     },
     {
+      "id": "invisible-world.waves.shake-a-charge",
+      "type": "lesson",
+      "label": "Shake a charge, make a wave",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "waves",
+      "summary": "See why a shaken charge sends out a wave, why the wave takes time to arrive, and how its length follows from how fast you shake.",
+      "href": "tracks/invisible-world/03-waves/06-shake-a-charge"
+    },
+    {
+      "id": "sim.shake-a-charge",
+      "type": "sim",
+      "label": "shake-a-charge",
+      "href": "sims/shake-a-charge/index.html"
+    },
+    {
       "id": "unit.invisible-world.light-we-cant-see",
       "type": "unit",
       "label": "light-we-cant-see"
@@ -4153,6 +4170,31 @@
     {
       "source": "invisible-world.waves.tuning",
       "target": "sim.tuning",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.waves.shake-a-charge",
+      "target": "unit.invisible-world.waves",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.waves.measuring-waves",
+      "target": "invisible-world.waves.shake-a-charge",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.field-arrows",
+      "target": "invisible-world.waves.shake-a-charge",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.faradays-law",
+      "target": "invisible-world.waves.shake-a-charge",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.shake-a-charge",
+      "target": "sim.shake-a-charge",
       "type": "uses-sim"
     },
     {

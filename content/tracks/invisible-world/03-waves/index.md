@@ -15,6 +15,7 @@ Sound, light, radio, wifi, ripples and earthquakes are all waves, so this unit i
 | 3 | [Waves meet and bounce: echoes, adding up and canceling out](./03-waves-meet-and-bounce.md) | 2 | wave machine |
 | 4 | [A circuit that rings](./04-a-circuit-that-rings.md) | 3 | ringing circuit |
 | 5 | [Tuning: picking one station out of many](./05-tuning.md) | 3 | tuning |
+| 6 | [Shake a charge, make a wave](./06-shake-a-charge.md) | 3 | shake a charge |
 
 **Hands on:** a long slinky stretched on the floor shows both kinds of wave. A skipping rope tied to a door handle shows wavelength changing as you shake faster. A tray of water and a dropped pea shows ripples and reflections off the sides.
 
