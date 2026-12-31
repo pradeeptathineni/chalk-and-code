@@ -573,6 +573,12 @@
       "href": "tracks/coding/12-a-programmers-tools/04-the-browser-inspector"
     },
     {
+      "id": "sim.inspector",
+      "type": "sim",
+      "label": "inspector",
+      "href": "sims/inspector/index.html"
+    },
+    {
       "id": "coding.a-programmers-tools.ai-assistants",
       "type": "lesson",
       "label": "AI assistants: a tool to check, not to trust",
@@ -4539,7 +4545,7 @@
     },
     {
       "source": "coding.a-programmers-tools.the-browser-inspector",
-      "target": "sim.terminal",
+      "target": "sim.inspector",
       "type": "uses-sim"
     },
     {

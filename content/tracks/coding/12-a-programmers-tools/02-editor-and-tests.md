@@ -53,7 +53,7 @@ Editors people use for Python include Visual Studio Code, PyCharm, and Thonny, w
 1. **Edit** the file and save it.
 2. **Run** it, or its tests, in the terminal.
 3. **Read** what came back.
-4. **Fix**, and go round again.
+4. **Fix**, and go around again.
 
 ```text
 ~/projects/guess $ python3 guess.py
@@ -73,11 +73,11 @@ Saving matters. The terminal runs the file as it is **on disk**. If you change t
 **On your own computer.** The practice terminal has Python and pytest ready. A real computer needs them installed once. Ask whoever looks after the computer first.
 
 1. Install Python from [python.org/downloads](https://www.python.org/downloads/). Many Linux computers already have it.
-2. In a terminal, go to your project folder and make a private place for this project's tools, called a **virtual environment**: `python3 -m venv .venv`
-3. Turn it on. On a Mac or Linux: `source .venv/bin/activate`. In Windows PowerShell: `.venv\Scripts\Activate.ps1`. The prompt now starts with `(.venv)`.
-4. Install pytest into it: `python -m pip install pytest`
+2. In a terminal, go to your project folder and make a private place for this project's tools, called a **virtual environment**: `python3 -m venv .venv` (on Windows, `py -m venv .venv`)
+3. On a Mac or Linux, turn it on: `source .venv/bin/activate`. The prompt now starts with `(.venv)`. Then install pytest into it: `python -m pip install pytest`
+4. On Windows, skip turning it on, because home computers often block the script that does it. Name the environment's own Python instead: `.venv\Scripts\python -m pip install pytest`, and later `.venv\Scripts\python -m pytest quiz.py`
 
-Turn the environment on each time you open a new terminal for the project. Installing into a virtual environment works on every kind of computer. Installing straight into the computer's own Python is refused on many Linux computers, with a message about an "externally managed environment".
+On a Mac or Linux, turn the environment on each time you open a new terminal for the project. Installing into a virtual environment works on every kind of computer. Installing straight into the computer's own Python is refused on many Linux computers, with a message about an "externally managed environment".
 
 ## Play with it
 

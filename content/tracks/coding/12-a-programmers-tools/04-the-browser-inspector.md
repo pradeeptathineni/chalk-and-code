@@ -7,7 +7,7 @@ tags: [coding, tools, browser, html, javascript]
 track: coding
 unit: a-programmers-tools
 prerequisites: [coding.a-programmers-tools.version-control]
-sims: [terminal]
+sims: [inspector]
 sources:
   - { title: "MDN Web Docs, What are browser developer tools?", url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools", license: "CC BY-SA 2.5, reference only", use: reference }
   - { title: "Chrome DevTools documentation", url: "https://developer.chrome.com/docs/devtools", license: "CC BY 4.0, reference only", use: reference }
@@ -48,7 +48,7 @@ It feels right because the page really does change in front of you. What you cha
 
 - Move the pointer over a line in the panel and the browser lights up that piece of the page.
 - Double-click the text in an element and type. The page changes at once.
-- Beside it, the **Styles** list shows the rules that set the element's color, size, and spacing, in a second language called **CSS**. Click a value and change it. Untick a rule to switch it off.
+- Beside it, the **Styles** list shows the rules that set the element's color, size, and spacing, in a second language called **CSS**. Click a value and change it. Clear a rule's check box to switch it off.
 
 **Console** is a place to type JavaScript, the language browsers run, one line at a time. It is also where a page's error messages appear. They read like Python's: a kind, a message, a file, and a line number.
 
@@ -67,19 +67,20 @@ It feels right because the page really does change in front of you. What you cha
 
 ## Play with it
 
-This lesson's simulation is the page you are reading, or any page you like.
+[![Practice inspector simulation, change your copy of a page](../../../sims/inspector/preview.png)](../../../sims/inspector/index.html?mode=first)
 
-1. Right-click this lesson's title and choose **Inspect**. Find the element that holds it.
-2. Double-click the title's text in the panel and change it to something of your own.
-3. In **Styles**, find a `color` and change it. Then untick a rule and watch what moves.
-4. Open the **Console**. Type `2 + 2`, then `document.title`, then `document.title = "Mine"` and look at the browser's tab.
-5. Reload the page. Everything is back as it was.
+Open the sim: [Practice inspector](../../../sims/inspector/index.html?mode=first)
 
-For a terminal to practice in without a computer of your own, the practice terminal is here:
+The practice inspector is a small made-up page with its own **Elements** and **Console**, so it works on a phone too.
 
-[![Practice terminal simulation](../../../sims/terminal/preview.png)](../../../sims/terminal/index.html)
+Try this:
+1. Tap the heading on the page. Its line lights up in **Elements**.
+2. Change the heading's text to something of your own.
+3. In **Styles**, change the `color`. Then switch a rule off with its check box and watch the page.
+4. Press **Reload the page**. What is left of your changes?
+5. Open the **Console**. Type `2 + 2`, then `document.title`, then `document.title = "Mine"`, and look at the tab above the page.
 
-Open the sim: [Practice terminal](../../../sims/terminal/index.html)
+On a desktop browser, do the same to this page: right-click the lesson's title, choose Inspect, change it, and reload.
 
 ## Worked example
 
@@ -96,6 +97,8 @@ Read it from the top, as JavaScript puts the message first: a name that doesn't 
 
 2. **Elements next.** Inspect the button. It says `onclick="addScore()"`.
 3. **Then the code.** The function in the file is called `addPoint`. A name was changed in one place and not the other.
+
+Do it yourself on the bake sale page, where the same slip is waiting: [Practice inspector, why does the button do nothing?](../../../sims/inspector/index.html?mode=fix)
 
 The same method as the bug-hunting lesson, with a different tool: make it happen, read the message, go to the line, compare what you expected with what is there.
 

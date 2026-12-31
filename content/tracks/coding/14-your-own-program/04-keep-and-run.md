@@ -72,7 +72,15 @@ python -m pip install pytest
 python -m pytest my_program.py
 ```
 
-On Windows the first line starts with `py` and the second is `.venv\Scripts\Activate.ps1`. pytest finds every function whose name starts with `test_`, runs each one, and prints a dot for each pass and a summary such as `4 passed`.
+On Windows, skip the second line and name the environment's own Python:
+
+```text
+py -m venv .venv
+.venv\Scripts\python -m pip install pytest
+.venv\Scripts\python -m pytest my_program.py
+```
+
+pytest finds every function whose name starts with `test_`, runs each one, and prints a dot for each pass and a summary such as `4 passed`.
 
 For this to work the last lines of your program must be:
 
@@ -103,7 +111,7 @@ The program runs here.
 | What is included | the parts these lessons use | everything: hundreds of modules, and many thousands more to install |
 | A feature that is missing | stops and says "not in the code pad" | it is there |
 
-Anything you wrote in the pad runs on a computer unchanged, with one addition: a drawing needs `turtle.done()` as its last line, or its window closes the moment the drawing ends. The other way round is not always true, because full Python is much bigger. That is the direction you want: nothing you learned here has to be unlearned.
+Anything you wrote in the pad runs on a computer unchanged, with one addition: a drawing needs `turtle.done()` as its last line, or its window closes the moment the drawing ends. The other way around is not always true, because full Python is much bigger. That is the direction you want: nothing you learned here has to be unlearned.
 
 ## Play with it
 

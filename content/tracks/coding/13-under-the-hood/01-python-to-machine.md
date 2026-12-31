@@ -106,7 +106,7 @@ Try this:
 
 A loop. This Python counts down from 5:
 
-`while True` goes round forever, and `break` jumps out of the loop to the line after it.
+`while True` goes around forever, and `break` jumps out of the loop to the line after it.
 
 ```python
 n = 5

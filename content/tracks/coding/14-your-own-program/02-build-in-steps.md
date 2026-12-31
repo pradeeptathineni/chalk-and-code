@@ -35,13 +35,13 @@ It feels right because a test is extra typing. The typing is seconds. What takes
 
 ## The idea
 
-Work in a loop. Each trip round is a few minutes.
+Work in a loop. Each trip around is a few minutes.
 
 1. **Pick the next function** from your plan. Start with ones that return a value.
 2. **Write a test for it first.** What should it give for an ordinary input, and for an edge?
 3. **Write the function.** Press **Run tests**.
 4. **When it passes, use it** from `main`, and press **Run** to see the program do one more thing than before.
-5. **Keep a copy** of the working program. Then go round again.
+5. **Keep a copy** of the working program. Then go around again.
 
 Three rules make the loop work:
 
@@ -61,13 +61,13 @@ Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=project)
 
 Try this:
 1. Your plan from the last lesson should be here. If the pad shows the blank starter, paste your plan in.
-2. Take the first function from your plan round the loop: test, function, **Run tests**, use it in `main`, **Run**.
+2. Take the first function from your plan around the loop: test, function, **Run tests**, use it in `main`, **Run**.
 3. Press **Keep a copy** after each step that works.
 4. Press **Check my work** now and then. It shows how much of the finished shape is in place: `main`, three other functions, three tests, all passing.
 
 ## Worked example
 
-The first two trips round the loop for the guessing game.
+The first two trips around the loop for the guessing game.
 
 **Trip 1: `hint`.** The test comes first and says what is wanted.
 
@@ -212,11 +212,11 @@ The tests sit on both sides of each boundary, 3 and 4, where a `<` typed for `<=
 
 ## Practice
 
-1. Take the first function in your plan round the loop.
-2. Take the second and third round. After each, run the whole program.
+1. Take the first function in your plan around the loop.
+2. Take the second and third around. After each, run the whole program.
 3. Break one of your functions on purpose: change a `<` to `<=`. Do your tests notice? If not, which test is missing?
 4. Your program has grown. Read `main` out loud. Does it read like a description of the program? If a stretch of it takes more than a few lines to do one job, move that job into a function with a name.
-5. Press **Check my work**. Which checks are still open, and which trip round the loop will close each?
+5. Press **Check my work**. Which checks are still open, and which trip around the loop will close each?
 
 <details><summary>Answer</summary>
 

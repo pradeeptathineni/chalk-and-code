@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Practice inspector</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <link rel="stylesheet" href="inspector.css" />
+  </head>
+  <body>
+    <main class="sim insp">
+      <h1 id="title">Practice inspector</h1>
+      <p class="hint" id="task"></p>
+      <div class="insp-grid">
+        <section aria-label="The page">
+          <div class="tabstrip"><span class="tabname" id="tabname" aria-label="The name on the browser's tab"></span></div>
+          <div class="site" id="site" aria-label="The web page. Tap a piece of it to inspect it."></div>
+          <div class="buttons"><button type="button" id="reload">Reload the page</button></div>
+        </section>
+        <section aria-label="The inspector">
+          <div class="tabs" role="tablist">
+            <button type="button" role="tab" id="tab-elements" aria-controls="elements">Elements</button>
+            <button type="button" role="tab" id="tab-console" aria-controls="console">Console <span id="errors" class="count" hidden></span></button>
+          </div>
+          <div id="elements" role="tabpanel" aria-labelledby="tab-elements">
+            <ul class="lines" id="lines" aria-label="The page's elements. Pick one to inspect it."></ul>
+            <div class="detail" id="detail" hidden>
+              <h2 id="picked"></h2>
+              <label id="text-row">Text <input id="text" type="text" spellcheck="false" autocomplete="off" /></label>
+              <label id="attr-row" hidden>onclick <input id="attr" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" /></label>
+              <h2>Styles</h2>
+              <ul class="rules" id="rules"></ul>
+              <p class="hint small" id="norules" hidden>This element has no rules of its own.</p>
+            </div>
+          </div>
+          <div id="console" role="tabpanel" aria-labelledby="tab-console" hidden>
+            <pre class="screen" id="screen" role="log" aria-live="polite" aria-label="What the console has printed" tabindex="0"></pre>
+            <div class="line">
+              <label for="command">&gt;</label>
+              <input id="command" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" />
+              <button type="button" class="primary" id="enter">Enter</button>
+            </div>
+            <p class="hint small">This practice console knows a small part of JavaScript: sums, text in quotes, <code>document.title</code>, <code>document.body.style</code>, <code>document.querySelector</code>, <code>document.querySelectorAll</code>, <code>textContent</code>, and <code>style</code>.</p>
+          </div>
+        </section>
+      </div>
+      <section aria-label="Your tasks" id="todo">
+        <h2>To do</h2>
+        <ol class="steps" id="steps"></ol>
+        <p class="hint small" id="done" aria-live="polite"></p>
+      </section>
+      <p class="hint small">This page and its inspector are made up, so they work on a phone and change nothing real. A desktop browser has the real thing: right-click any page and choose Inspect.</p>
+    </main>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="page.js"></script>
+    <script src="tasks.js"></script>
+    <script src="inspector.js"></script>
+  </body>
+</html>

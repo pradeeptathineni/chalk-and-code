@@ -423,7 +423,7 @@ def test_ordinary_leap_year():
 print(is_leap(2024))
 `,
     checks: [
-      { say: "There are at least four tests, and each one starts with an assert.", has: "(^def test_\\w+\\s*\\([^\\n]*\\n(\\s*#[^\\n]*\\n)*\\s+assert\\b[\\s\\S]*){4}" },
+      { say: "There are at least four tests, and each one has an assert.", has: "(^def test_\\w+\\s*\\([^\\n]*\\n(?:[ \\t]+[^\\n]*\\n|[ \\t]*\\n)*?[ \\t]+assert\\b[\\s\\S]*){4}" },
       { say: "is_leap(1900) gives False.", call: "is_leap", args: [1900], want: false },
       { say: "is_leap(2000) gives True.", call: "is_leap", args: [2000], want: true },
       { say: "is_leap(2023) gives False.", call: "is_leap", args: [2023], want: false },
@@ -729,7 +729,7 @@ if __name__ == "__main__":
       { say: "The program runs to its end without an error." },
       { say: "It has a main function.", has: "^def main\\s*\\(" },
       { say: "It has at least three functions besides main and the tests.", has: "(^def (?!main\\b|test_)\\w+\\s*\\([\\s\\S]*){3}" },
-      { say: "It has at least three tests, and each one starts with an assert.", has: "(^def test_\\w+\\s*\\([^\\n]*\\n(\\s*#[^\\n]*\\n)*\\s+assert\\b[\\s\\S]*){3}" },
+      { say: "It has at least three tests, and each one has an assert.", has: "(^def test_\\w+\\s*\\([^\\n]*\\n(?:[ \\t]+[^\\n]*\\n|[ \\t]*\\n)*?[ \\t]+assert\\b[\\s\\S]*){3}" },
       { say: "No function is left empty.", lacks: "^def \\w+\\s*\\([^\\n]*\\n(\\s*#[^\\n]*\\n)*\\s+pass\\s*$" },
       { say: "Every test passes.", tests: true },
       { say: "The first line says what the program does.", lacks: "\\(say in one line what it does\\)" },
@@ -827,7 +827,7 @@ screen.tracer(0)
 
 basket = turtle.Turtle()
 basket.shape("square")
-basket.shapesize(1, 3)
+basket.shapesize(1, 3)  # stretch the square: 1 high, 3 wide
 basket.color("brown")
 basket.penup()
 basket.goto(0, BASKET_Y)
@@ -857,11 +857,13 @@ def main():
 
 def clamp(x, low, high):
     """Keep x between low and high."""
+    # A line of text in triple quotes under a def says what the function is for. Python skips it.
     return max(low, min(high, x))
 
 
 def caught(apple_x, apple_y, basket_x):
     """Is the apple touching the basket?"""
+    # abs gives the size of a number without its sign: abs(-4) is 4. So this asks "how far apart?"
     return abs(apple_y - BASKET_Y) < 15 and abs(apple_x - basket_x) < 40
 
 
