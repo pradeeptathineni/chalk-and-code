@@ -134,7 +134,7 @@ $20 \times 10^9 = 2 \times 10^{10}$.
 
 <details><summary>Answer</summary>
 
-$\dfrac{1.4 \times 10^9}{1.3 \times 10^7} \approx 1.1 \times 10^2$: a little over 100.
+$\dfrac{1.4 \times 10^9}{1.3 \times 10^7} \approx 1.08 \times 10^2$: a little over 100.
 
 </details>
 

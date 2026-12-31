@@ -137,7 +137,7 @@ Each part covers a quarter as many squares: half as many along, half as many up.
 
 </details>
 
-## The project, stage 1
+### The project, stage 1
 
 Build your park in the planner. It must have:
 

@@ -141,7 +141,7 @@ The prediction was changed after the test, so it tested nothing. The report shou
 
 </details>
 
-## The project, stage 3
+### The project, stage 3
 
 1. Draw the walk you'd want on the gate sign: through the park, on the path where you can.
 2. Collect at least 15 timings.

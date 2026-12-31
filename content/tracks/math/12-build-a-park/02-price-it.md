@@ -151,7 +151,7 @@ $350b + 180t \le 2{,}000$. For example 4 benches and 3 trees (USD 1,940), or 2 b
 
 </details>
 
-## The project, stage 2
+### The project, stage 2
 
 The town's budget is USD 40,000 and the park must be fenced.
 

@@ -76,7 +76,7 @@ Divide 953 by 4.
 2. Take 200 groups: $200 \times 4 = 800$. Left: $953 - 800 = 153$.
 3. Take 30 groups: $30 \times 4 = 120$. Left: $153 - 120 = 33$.
 4. Take 8 groups: $8 \times 4 = 32$. Left: $33 - 32 = 1$, which is less than 4, so stop.
-5. Groups: $200 + 30 + 8 = 238$. So $953 \div 4 = 238$ remainder $1$.
+5. Groups: $200 + 30 + 8 = 238$. So $953 \div 4 \to 238$ remainder $1$.
 6. Check: $4 \times 238 + 1 = 952 + 1 = 953$.
 
 ## Your turn (faded example)
@@ -109,7 +109,7 @@ Between 100 and 200. After 100 groups, 175 is left. Take 30 groups (150), leavin
 
 <details><summary>Answer</summary>
 
-100 groups (600), leaving 142. 20 groups (120), leaving 22. 3 groups (18), leaving 4. $742 \div 6 = 123$ remainder $4$. Check: $6 \times 123 + 4 = 742$.
+100 groups (600), leaving 142. 20 groups (120), leaving 22. 3 groups (18), leaving 4. $742 \div 6 \to 123$ remainder $4$. Check: $6 \times 123 + 4 = 742$.
 
 </details>
 
