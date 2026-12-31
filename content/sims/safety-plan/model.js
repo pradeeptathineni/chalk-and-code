@@ -155,10 +155,14 @@ const PlanModel = (() => {
   const second = (mark) => mark === "t" || mark === "a" || mark === "k";
   function falls(plan, start) {
     const fallen = new Map([[start, "This is where it starts."]]), weak = new Map(), queue = [start];
+    // Once an unlocked phone is in a stranger's hands, codes by text or from an app arrive in those same hands
+    let codes = false;
+    const stands = (mark) => mark === "k" || (!codes && second(mark));
     const take = (id, why) => { if (plan.things[id] && !fallen.has(id)) { fallen.set(id, why); queue.push(id); } };
     while (queue.length) {
       const id = queue.shift();
       if (id === "phone" || id === "computer") {
+        if (id === "phone" && plan.things[id].answers.lock !== "y") codes = true;
         if (plan.things[id].answers.lock !== "y") for (const other of accounts(plan)) if (other !== "bank" && other !== "manager" && other !== "phonenum") take(other, `Already signed in on the ${byId[id].name.toLowerCase()}, which has no lock.`);
         continue;
       }
@@ -166,7 +170,7 @@ const PlanModel = (() => {
       if (signin(plan, id) === "r") for (const other of accounts(plan)) if (signin(plan, other) === "r") take(other, `Same password as ${byId[id].name.toLowerCase()}.`);
       if (id === "email") for (const other of accounts(plan)) {
         if (other === "manager" || other === "phonenum") continue;
-        if (!second(signin(plan, other))) take(other, "Its reset link goes to the email, and nothing else stands in the way.");
+        if (!stands(signin(plan, other))) take(other, second(signin(plan, other)) ? "Its reset link goes to the email, and its code comes to this phone." : "Its reset link goes to the email, and nothing else stands in the way.");
       }
       if (id === "manager") for (const other of accounts(plan)) if (signin(plan, other) === "u") take(other, "Its password was saved in the manager, and it has no second step.");
       if (id === "phonenum") for (const other of accounts(plan)) if (signin(plan, other) === "t" && !fallen.has(other)) weak.set(other, "Its text codes now go to someone else. Only the password still stands.");
@@ -197,7 +201,7 @@ const PlanModel = (() => {
     { id: "takeover", title: "Someone is in the email", open: { family: "A message says the email password was changed ten minutes ago. Nobody at home did it.", team: "A message says the shared mailbox password was changed ten minutes ago. Nobody on the team did it." },
       moves: [
         { ask: "How do you get to the account?", options: [["Type the email service's address yourself and use its \"can't sign in\" page.", "Right. You chose the door, so you know it's the real one."], ["Tap the \"wasn't you? secure your account\" button in the message.", "The warning itself may be the trap. Never use a link you were sent to fix a sign-in."], ["Reply to the message and ask what happened.", "A reply goes to whoever sent it, and that may be the intruder."]] },
-        { ask: "You're back in. What comes before anything else?", options: [["Sign out every other device, then change the password to a new one from the manager.", "Right. Otherwise they stay signed in while you tidy up."], ["Read through the sent mail to see what they did.", "Worth doing, but second. They are still signed in while you read."], ["Delete the account and start a new one.", "The reset links for every other account still point at this address."]] },
+        { ask: "You're back in. What comes before anything else?", options: [["Change the password to a new one from the manager, then sign out every other device.", "Right. The new password shuts the door, and signing out puts them on the far side of it."], ["Read through the sent mail to see what they did.", "Worth doing, but second. They are still signed in while you read."], ["Delete the account and start a new one.", "The reset links for every other account still point at this address."]] },
         { ask: "What do intruders leave behind?", options: [["A forwarding rule or a changed recovery address, so check both.", "Right. Either one lets them back in after you change the password."], ["Nothing. A new password ends it.", "A forwarding rule keeps sending them your mail, reset links included."], ["A warning to your contacts.", "They do the opposite: they write to your contacts as you, asking for money."]] },
       ],
       end(plan) {
@@ -231,7 +235,7 @@ const PlanModel = (() => {
         const say = ["No spare copy exists. What was on the computer is gone.", "The one copy was plugged in beside the computer and is locked too.", "The copy kept away from home is safe. Nobody has restored from it before, so tonight is the first try.", "The copy kept away from home is safe, and the restore went the way it did in practice."][level];
         const out = [{ id: plan.things.photos ? "photos" : "computer", held: level >= 2, say }];
         if (plan.things.computer) out.push(plan.things.computer.answers.updates === "y" ? { id: "computer", held: true, say: "Up to date, so the usual ways in were already closed." } : { id: "computer", held: false, say: "Missing updates are one of the common ways this gets in." });
-        out.push(plan.rules.includes("ask") ? { id: "", held: true, say: "Asking before installing stops many of these at the door." } : { id: "", held: false, say: "No ask-before-installing rule. A free game or a fake update is the usual carrier." });
+        out.push(plan.rules.includes("ask") ? { id: "", held: true, say: "Asking before installing stops many of these at the door." } : { id: "", held: false, say: "No ask-before-installing rule. A free game or a fake update is a common carrier." });
         return out;
       } },
     { id: "bag", title: "The bag is gone", open: { family: "A window is broken and the bag from the back seat is gone, with the laptop and a phone in it.", team: "A window is broken and the work bag is gone, with the laptop and a phone in it." },
