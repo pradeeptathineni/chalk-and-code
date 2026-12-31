@@ -9,7 +9,7 @@ const el = (id) => document.getElementById(id);
 const say = (text) => (el("say").textContent = text);
 const ABOUT = {
   gears: "A small gear on the motor turns a bigger gear on the wheel. Change the teeth, add some drag, and watch what the wheel gains and what it gives up.",
-  meter: "A battery, a switch, a motor, and the wires between them. Put the meter's probes on any two points to read the volts between them, or to test whether they are joined.",
+  meter: "A pack of six AA batteries, a switch, a motor, and the wires between them. Put the meter's probes on any two points to read the volts between them, or to test whether they are joined.",
 };
 
 // ---- the gear bench
@@ -18,7 +18,7 @@ const ratio = () => B.ratio(gear.driving, gear.driven);
 const tidy = (n, digits = 2) => String(Number(n.toFixed(digits)));
 
 // ---- the meter bench
-const bench = { on: true, broken: null, shown: true, battery: "fresh", load: 0, red: "M+", black: "M−", dial: "volts", probes: 0, spin: 0, flow: 0 };
+const bench = { on: true, broken: null, shown: true, battery: "fresh", load: 0, red: "M+", black: "M−", dial: "volts", probes: 0, taken: true, spin: 0, flow: 0 };
 const state = () => ({ on: bench.on, broken: bench.broken, battery: bench.battery, load: bench.load });
 const SPOT = { "B+": [0.04, 0.32], "1": [0.25, 0], "2": [0.47, 0], "3": [0.9, 0], "M+": [1, 0.32], "M−": [1, 0.68], "4": [0.78, 1], "5": [0.25, 1], "B−": [0.04, 0.68] };
 const PATH = {
@@ -30,8 +30,12 @@ const PATH = {
   "5 to B−": [[0.25, 1], [0.04, 1], [0.04, 0.68]],
 };
 
+// While a hidden break is being hunted, the meter shows nothing until a reading is taken, so each one can be counted
+const hunting = () => Boolean(bench.broken) && !bench.shown;
+
 function meterReading() {
   const s = state();
+  if (hunting() && !bench.taken) return { text: "ready", note: "wait" };
   if (bench.dial === "amps") return { text: `${B.current(s).toFixed(2)} A`, note: "amps" };
   if (bench.dial === "continuity") {
     if (bench.on) return { text: "– – –", note: "live" };
@@ -43,6 +47,7 @@ function meterReading() {
 function meterWords() {
   const s = state();
   const reading = meterReading();
+  if (reading.note === "wait") return "Set the dial and both probes, then press Take a reading. Each press counts as one reading.";
   const amps = B.current(s);
   const between = `${bench.red} and ${bench.black}`;
   if (bench.dial === "amps") {
@@ -197,11 +202,11 @@ new p5((p) => {
   function describeMeter() {
     const s = state();
     const amps = B.current(s);
-    readouts.set("meter", meterReading().text === "– – –" ? "power is on" : meterReading().text);
+    readouts.set("meter", { live: "power is on", wait: "not taken yet" }[meterReading().note] ?? meterReading().text);
     readouts.set("amps", `${amps.toFixed(2)} A`);
     readouts.set("battery", `${B.terminal(B.BATTERIES[bench.battery], amps).toFixed(2)} V`);
     readouts.set("motor", !B.whole(s) ? "stopped, no current" : bench.load >= 1 ? "held still (stalled)" : bench.load > 0 ? "working" : "running free");
-    readouts.set("probes", String(bench.probes));
+    readouts.set("probes", bench.broken ? String(bench.probes) : "–");
   }
 
   function drawMeter() {
@@ -235,7 +240,7 @@ new p5((p) => {
     p.line(bx - 22, by1 + (by2 - by1) * 0.42, bx + 22, by1 + (by2 - by1) * 0.42);
     p.strokeWeight(6);
     p.line(bx - 12, by2 - (by2 - by1) * 0.42, bx + 12, by2 - (by2 - by1) * 0.42);
-    words(`9 V battery, ${bench.battery}`, bx + 30, (by1 + by2) / 2 - (narrow ? 12 : 11), Chalk.dim, 13, p.LEFT);
+    words(`9 V pack, ${bench.battery}`, bx + 30, (by1 + by2) / 2 - (narrow ? 12 : 11), Chalk.dim, 13, p.LEFT);
     words(`${B.BATTERIES[bench.battery].volts.toFixed(1)} V at rest`, bx + 30, (by1 + by2) / 2 + (narrow ? 12 : 11), Chalk.dim, 13, p.LEFT);
     // switch
     const [sx1, sy] = at(SPOT["1"]);
@@ -355,8 +360,9 @@ new p5((p) => {
     p.redraw();
   }
 
+  // A probe or the dial has moved: in a hunt, the meter waits for the next reading to be taken
   const probed = () => {
-    bench.probes++;
+    if (hunting()) bench.taken = false;
     changed();
   };
 
@@ -394,7 +400,7 @@ new p5((p) => {
       picker("The rescue robot's gearings", [["", "Choose one"], ...Object.entries(B.GEARINGS).map(([name, [a, b]]) => [name, `${name[0].toUpperCase()}${name.slice(1)}: ${a} and ${b} teeth`])], "", (name) => name && setTeeth(...B.GEARINGS[name]));
       made.driving = SimKit.slider(el("controls"), { label: "Teeth on the motor's gear", min: 8, max: 24, step: 4, value: gear.driving, digits: 0, onChange: (v) => setTeeth(v, gear.driven) });
       made.driven = SimKit.slider(el("controls"), { label: "Teeth on the wheel's gear", min: 12, max: 60, step: 12, value: gear.driven, digits: 0, onChange: (v) => setTeeth(gear.driving, v) });
-      SimKit.slider(el("controls"), { label: "Drag on the wheel", min: 0, max: 1, step: 0.02, value: gear.drag, unit: "N", digits: 2, onChange: (v) => { gear.drag = v; changed(); } });
+      SimKit.slider(el("controls"), { label: "Drag on the wheel", min: 0, max: 1, step: 0.01, value: gear.drag, unit: "N", digits: 2, onChange: (v) => { gear.drag = v; changed(); } });
     } else {
       canvas.setAttribute("aria-label", "A loop of a battery, a switch, and a motor, with nine named points on its wires, and a meter with a red and a black probe. Tap a point to move the red probe. The line and the numbers below say the same.");
       readouts = SimKit.readouts(el("readouts"), { meter: "Meter reads", amps: "Current in the loop", battery: "Battery at its terminals", motor: "Motor", probes: "Readings taken" });
@@ -404,16 +410,29 @@ new p5((p) => {
         changed();
       } });
       SimKit.button(el("parts"), { label: "Hide a broken wire", onClick: () => {
-        bench.broken = B.WIRES[Math.floor(Math.random() * B.WIRES.length)];
+        // Only the wires past the switch, the stretch the lesson teaches how to search
+        const past = B.WIRES.filter((wire) => wire !== "B+ to 1");
+        bench.broken = past[Math.floor(Math.random() * past.length)];
         bench.shown = false;
         bench.probes = 0;
+        bench.taken = false;
+        made.take.disabled = false;
         made.guess.value = "";
         changed();
-        say("One wire is broken inside its cover, where you cannot see it. The motor has stopped. Find the wire with the meter, then say which one under My guess.");
+        say("One wire past the switch is broken inside its cover, where you cannot see it. The motor has stopped. Set the probes, press Take a reading for each test, then say which wire under My guess.");
       } });
+      made.take = SimKit.button(el("parts"), { label: "Take a reading", onClick: () => {
+        if (!hunting()) return;
+        if (!bench.taken) bench.probes++;
+        bench.taken = true;
+        changed();
+      } });
+      made.take.disabled = !hunting();
       SimKit.button(el("parts"), { label: "Mend the wires", onClick: () => {
         bench.broken = null;
         bench.shown = true;
+        bench.taken = true;
+        made.take.disabled = true;
         made.guess.value = "";
         changed();
       } });
@@ -426,8 +445,10 @@ new p5((p) => {
         if (!bench.broken) return say("No wire is broken just now. Press Hide a broken wire first.");
         if (v === bench.broken) {
           bench.shown = true;
+          bench.taken = true;
+          made.take.disabled = true;
           changed();
-          say(`Yes, ${v} is the broken wire. You found it in ${bench.probes} reading${bench.probes === 1 ? "" : "s"}. Halving the stretch each time finds any wire in three or four.`);
+          say(`Yes, ${v} is the broken wire. You found it in ${bench.probes} reading${bench.probes === 1 ? "" : "s"}. Halving the stretch each time finds any of them in three.`);
         } else say(`${v} is whole. Put the probes on its two ends to check, then try again.`);
       });
       SimKit.slider(el("controls"), { label: "Hold on the motor's shaft", min: 0, max: 100, step: 10, value: bench.load * 100, unit: "%", digits: 0, onChange: (v) => { bench.load = v / 100; changed(); } });

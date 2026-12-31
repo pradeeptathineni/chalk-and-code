@@ -39,7 +39,7 @@ A multimeter is three tools with one pair of probes, a red one and a black one. 
 | Amps (A) | how much current is flowing | power on, with the meter made part of the loop |
 | Continuity | whether two points are joined by an unbroken path | **power off**, one probe on each point |
 
-Voltage is always between two points. The bench has nine named points: B+ and B− on the battery, M+ and M− on the motor, and 1 to 5 along the wires. With the switch on and the motor running free, the meter reads 8.91 V from M+ to M−. From point 2 to point 3 it reads 0 V. Those two points are joined by a good wire, and a good wire takes almost none of the push. All of it is used where the work is done, across the motor.
+Voltage is always between two points. The bench runs a small motor from a pack of six AA batteries, 9 V when fresh. It has nine named points: B+ and B− on the battery pack, M+ and M− on the motor, and 1 to 5 along the wires. With the switch on and the motor running free, the meter reads 8.91 V from M+ to M−. From point 2 to point 3 it reads 0 V. Those two points are joined by a good wire, and a good wire takes almost none of the push. All of it is used where the work is done, across the motor.
 
 Swap the probes and the reading turns to −8.91 V. The minus sign only says the red probe is on the lower side.
 
@@ -78,7 +78,7 @@ A wire can break inside its plastic cover, where nothing shows. The motor stops,
 
 ### Before you use a real meter
 
-- The bench runs from a 9 V battery, which is safe to touch and to probe. **Never put meter probes into a wall socket** or into anything plugged into one.
+- The bench runs from a pack of six AA batteries, 9 V in all, which is safe to touch and to probe. **Never put meter probes into a wall socket** or into anything plugged into one.
 - Use continuity only with the power off and the battery disconnected.
 - Never set a meter to amps and touch its probes straight across a battery. On amps the meter is like a plain wire, and that short-circuits the battery through it.
 - A stalled motor and its wires get hot. Let go or switch off after a second or two.
@@ -94,7 +94,7 @@ Try this:
 2. Set **Meter dial** to amps. Predict what happens to the current as you slide **Hold on the motor's shaft** from 0 to 100, then do it. Watch **Battery at its terminals** as you go.
 3. Change **Battery** to Tired and repeat step 2. At which hold does the battery fall below 6 V?
 4. Switch the power off, set the dial to continuity, and test from 1 to 2. Then switch the power on and read what the bench tells you.
-5. Press **Hide a broken wire**. Find it, and choose it under **My guess**. **Readings taken** counts your readings. Play until you can do it in three.
+5. Press **Hide a broken wire**. One of the five wires past the switch breaks out of sight. Set the dial and the probes, and press **Take a reading** for each test. Choose the wire under **My guess**. **Readings taken** counts your readings. Play until you can do it in three.
 
 ## Worked example
 
@@ -108,7 +108,7 @@ The motor has stopped. The switch is on, and the amps setting reads 0.00 A. Find
 
 **Step 4: one more.** Leave black on M− and move red to 4. OL again. The broken wire is **M− to 4**.
 
-Three readings, and no wire was unplugged or guessed at. Checking each wire in turn would have taken four readings to reach this one, and up to six for the last.
+Three readings, and no wire was unplugged or guessed at. Checking each wire in turn would have taken four readings to reach this one, and five for the last.
 
 ## Your turn (faded example)
 
@@ -184,7 +184,7 @@ A tired battery. On the ramp the motors work near a stall and draw much more cur
 
 ## Away from the screen
 
-With an adult and a real multimeter, set the dial to DC volts and read a new AA battery and a used one from a drawer. A new one reads about 1.5 V or a little more. Then set the dial to continuity and test a paper clip, a strip of kitchen foil, a plastic ruler, and a pencil sharpened at both ends. Which beep? Keep the probes away from wall sockets and anything plugged in.
+With an adult and a real multimeter, set the dial to DC volts and read a new AA battery and a used one from a drawer. A new one reads about 1.5 V or a little more. Then set the dial to continuity and test a paper clip, a strip of kitchen foil, and a plastic ruler. Which beep? Last, try a pencil sharpened at both ends. Graphite carries current, but poorly, so some meters beep and some stay silent. Keep the probes away from wall sockets and anything plugged in.
 
 ## Where this goes next
 
