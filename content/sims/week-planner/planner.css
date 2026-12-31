@@ -9,7 +9,8 @@
 .safe .grid .head { text-align: center; font-size: 0.8rem; color: var(--chalk-dim); }
 .safe .grid .sum { text-align: center; font-size: 0.8rem; }
 .safe .grid button.free { font-weight: 400; font-size: 0.85rem; border-style: dashed; }
-.safe .addrow { display: grid; grid-template-columns: minmax(0, 1fr) 5.5rem auto; gap: 6px; align-items: end; }
+.safe .addrow { display: grid; grid-template-columns: minmax(0, 1fr) 6.25rem auto; gap: 6px; align-items: end; }
+.safe .addrow select { padding-inline: 8px; }
 .safe .day { display: grid; grid-template-columns: 3.6rem minmax(0, 1fr) 28px; gap: 8px; align-items: center; }
 .safe .reads { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
 .safe .reads .card { text-align: center; gap: 0; }
