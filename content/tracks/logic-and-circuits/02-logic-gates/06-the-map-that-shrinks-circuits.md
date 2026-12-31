@@ -78,8 +78,9 @@ Here is the judges' light from "A circuit from any table":
 
 ## Play with it
 
-In the [simulation](../../../sims/logic-map/index.html?mode=map&table=fan), which opens on the greenhouse fan:
+Open the sim: [The map that shrinks a circuit](../../../sims/logic-map/index.html?mode=map&table=fan)
 
+Try this:
 1. Press **Two of three**. Tap cells 011 and 111, then press **Circle the picked cells**. Read the AND it made. Circle the rest.
 2. Pick three 1s in an L and try to circle them. Read why not.
 3. Press **Greenhouse fan**. Circle the biggest block first. Which single input is it?
