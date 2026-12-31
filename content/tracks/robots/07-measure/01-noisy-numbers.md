@@ -132,13 +132,13 @@ How much better is the middle value? The yard's sensor was read 22,000 times wit
 
 Read down the "Close" column. A single reading is close less than half the time, and its worst miss is the whole reading: a 0 where a wall is.
 
-Now look at the two means. Taking more readings made the mean worse. With 21 readings there is nearly always at least one 0 among them, and every 0 pulls the mean down by about 160. More data does not help if the method lets the bad data in.
+Now look at the two means. Taking more readings made the mean worse. With 21 readings there is at least one 0 among them about 6 times in 10, and every 0 pulls the mean down by about 160. More data does not help if the method lets the bad data in.
 
 The middle value gets better with more readings, as you would hope, and its worst miss shrinks.
 
 The second column is the price. Each reading takes about a twentieth of a second, so 21 of them take a full second. A robot that stands still can afford that. A robot driving at a wall cannot, as the next lesson shows.
 
-The same trick deals with readings that appear from nowhere. Facing open floor, single readings were not 0 about 2 times in 100. Taking the middle of five, the answer was 0 in every one of 1,000 tries. Two false readings out of five would be needed to fool it, and that almost never happens.
+The same trick deals with readings that appear from nowhere. Facing open floor, single readings were not 0 about 2 times in 100. Taking the middle of five, the answer was 0 in every one of 1,000 tries. Three false readings out of five would be needed to fool it, because with two the middle one is still 0, and that almost never happens.
 
 **With a real robot:** stand it still, print 30 readings, and look before you write any more code. Some sensors jitter by a few counts and some by hundreds. You cannot choose how many readings to take until you have seen the noise.
 
@@ -205,7 +205,7 @@ A missed reading is 0, and 0 is always the smallest. Whenever the sensor misses 
 
 <details><summary>Answer</summary>
 
-The more readings, the more likely a 0 is among them. With 21 it is nearly always there, and it drags the mean down every time.
+The more readings, the more likely a 0 is among them. With 21 it is there more often than not, and each time it is, it drags the mean down.
 
 </details>
 

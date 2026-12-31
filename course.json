@@ -338,6 +338,14 @@
       ]
     },
     {
+      "id": "robots.motors-and-power",
+      "title": "Motors and power (Robots)",
+      "lessons": [
+        "robots.motors-and-power.motors-and-gears",
+        "robots.motors-and-power.the-meter-and-the-battery"
+      ]
+    },
+    {
       "id": "robots.smooth-control",
       "title": "Smooth control (Robots)",
       "lessons": [

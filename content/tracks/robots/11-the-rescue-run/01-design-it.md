@@ -6,7 +6,7 @@ level: 3
 tags: [robots, python, engineering, design]
 track: robots
 unit: rescue-run
-prerequisites: [robots.behaviors.safe-stops, robots.driving.never-quite-square]
+prerequisites: [robots.behaviors.safe-stops, robots.driving.never-quite-square, robots.motors-and-power.motors-and-gears]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -61,7 +61,7 @@ R6 is the one beginners leave out. A robot that worked once has not met a requir
 
 You may change two things about the robot's body.
 
-**Gearing.** The same motor can be geared for speed or for push.
+**Gearing.** The same motor can be geared for speed or for push, as you worked out in [Motors and gears](../08-motors-and-power/01-motors-and-gears.md).
 
 | Gearing | Top speed | Full-speed turning | On gravel it keeps |
 |---|---|---|---|

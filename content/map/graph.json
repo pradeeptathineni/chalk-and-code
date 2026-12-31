@@ -4329,6 +4329,39 @@
       "href": "tracks/robots/07-measure/03-where-am-i"
     },
     {
+      "id": "unit.robots.motors-and-power",
+      "type": "unit",
+      "label": "motors-and-power"
+    },
+    {
+      "id": "robots.motors-and-power.motors-and-gears",
+      "type": "lesson",
+      "label": "Motors and gears",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "robots",
+      "unit": "motors-and-power",
+      "summary": "Count teeth to find a gear ratio, see how it trades speed for push, and pick the gearing that crosses rough ground fastest.",
+      "href": "tracks/robots/08-motors-and-power/01-motors-and-gears"
+    },
+    {
+      "id": "sim.robot-bench",
+      "type": "sim",
+      "label": "robot-bench",
+      "href": "sims/robot-bench/index.html"
+    },
+    {
+      "id": "robots.motors-and-power.the-meter-and-the-battery",
+      "type": "lesson",
+      "label": "The meter and the battery",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "robots",
+      "unit": "motors-and-power",
+      "summary": "Use a meter's three settings to read a battery under load, measure what a stalled motor draws, and find a broken wire in three readings.",
+      "href": "tracks/robots/08-motors-and-power/02-the-meter-and-the-battery"
+    },
+    {
       "id": "unit.robots.smooth-control",
       "type": "unit",
       "label": "smooth-control"
@@ -9889,6 +9922,41 @@
       "type": "uses-sim"
     },
     {
+      "source": "unit.robots.motors-and-power",
+      "target": "track.robots",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.motors-and-power.motors-and-gears",
+      "target": "unit.robots.motors-and-power",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.measure.keep-a-log",
+      "target": "robots.motors-and-power.motors-and-gears",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.motors-and-power.motors-and-gears",
+      "target": "sim.robot-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "robots.motors-and-power.the-meter-and-the-battery",
+      "target": "unit.robots.motors-and-power",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.motors-and-power.motors-and-gears",
+      "target": "robots.motors-and-power.the-meter-and-the-battery",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.motors-and-power.the-meter-and-the-battery",
+      "target": "sim.robot-bench",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.robots.smooth-control",
       "target": "track.robots",
       "type": "part-of"
@@ -10005,6 +10073,11 @@
     },
     {
       "source": "robots.driving.never-quite-square",
+      "target": "robots.rescue-run.design-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.motors-and-power.motors-and-gears",
       "target": "robots.rescue-run.design-it",
       "type": "prerequisite"
     },
