@@ -14,10 +14,11 @@
   const coded = () => (note === LONG ? M.longKey(M.NOTES[LONG - 1].plain) : M.shift(M.NOTES[note].plain, M.NOTES[note].key));
 
   // One chart of 26 columns. names are the letters under the bars, shares the bar heights (any unit), onPress makes the columns buttons.
-  function chart(kind, label, names, shares, onPress) {
-    const most = Math.max(...shares, 1e-9);
+  // floor is the least value that counts as a full-height bar, so a note with no tall pile draws low bars and not a stretched copy of them.
+  function chart(kind, label, names, shares, onPress, floor = 0) {
+    const most = Math.max(...shares, 1e-9), full = Math.max(most, floor);
     return h("div", { class: `chart ${kind}`, role: "group", "aria-label": label }, names.map((name, i) => {
-      const inside = [h("span", { class: "bar", style: `block-size:${Math.round((shares[i] / most) * 60)}px` }), h("span", { class: "name" }, name)];
+      const inside = [h("span", { class: "bar", style: `block-size:${Math.round((shares[i] / full) * 60)}px` }), h("span", { class: "name" }, name)];
       const top = shares[i] === most ? " top" : "";
       return onPress ? h("button", { type: "button", class: `col${top}`, "aria-label": `${name}, ${shares[i]} times`, onclick: () => onPress(i) }, inside) : h("div", { class: `col${top}` }, inside);
     }));
@@ -36,7 +37,8 @@
       h("div", { class: "card" }, h("h2", {}, "The coded note"), h("pre", { class: "note" }, text)),
       h("div", { class: "card" },
         h("h2", {}, "Letters in the coded note"), h("p", { class: "small" }, "Press a bar to say \"this letter is really E\"."),
-        chart("coded", "Letters in the coded note", M.LETTERS, count, (c) => { key = (c - 4 + 26) % 26; draw(); }),
+        // A full-height bar is at least E's share of everyday English, so the long-key note's flat counts look flat beside the chart below
+        chart("coded", "Letters in the coded note", M.LETTERS, count, (c) => { key = (c - 4 + 26) % 26; draw(); }, (Math.max(...M.ENGLISH) / 100) * M.total(count)),
         h("h2", {}, "Letters in everyday English"),
         chart("usual", "Letters in everyday English, slid along", under.map((p) => M.LETTERS[p]), under.map((p) => M.ENGLISH[p])),
         h("div", { class: "slide" },

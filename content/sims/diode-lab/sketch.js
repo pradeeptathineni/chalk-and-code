@@ -224,11 +224,13 @@ new p5((p) => {
   function drawSwing() {
     const top = M.peak(set.kind, set.swing);
     words(`Tops reach ${two(top)} V of the source's ${set.swing.toFixed(1)} V`, W / 2, 22, 20, top >= 0.05 ? Chalk.green : Chalk.pink, p.CENTER);
-    const [left, right, mid, scale] = [40, W - 20, 230, 28];
+    // The chart's height stands for 1, 2, 4, or 6 volts each way, whichever is the least that holds the swing, so a small swing is still easy to see
+    const full = [1, 2, 4, 6].find((v) => set.swing <= v);
+    const [left, right, mid, scale] = [40, W - 20, 230, 168 / full];
     p.stroke(Chalk.dim);
     p.strokeWeight(1);
     p.line(left, mid, right, mid);
-    for (const v of [-6, -3, 3, 6]) {
+    for (const v of [-full, -full / 2, full / 2, full]) {
       p.stroke(Chalk.dim);
       p.line(left - 4, mid - v * scale, left + 4, mid - v * scale);
       words(`${v}`, left - 8, mid - v * scale, 17, Chalk.dim, p.RIGHT);

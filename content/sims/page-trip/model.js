@@ -30,8 +30,10 @@ const TripModel = (() => {
     if (id === "vpn" && !vpn) return { on: false, where: false, what: false, say: "Not in use." };
     const beforeTunnel = id === "nearby" || id === "cafe" || id === "provider";
     if (vpn && beforeTunnel) return { on: true, where: false, what: false, say: "Sees only that Dana is connected to a VPN." };
+    // Past the VPN company's computer, a packet carries that computer's number and not Dana's
+    const who = vpn && id === "between" ? "someone using the VPN" : "Dana";
     return lock
-      ? { on: true, where: true, what: false, say: `Sees that Dana is visiting ${SITE}, and nothing inside.` }
+      ? { on: true, where: true, what: false, say: `Sees that ${who} is visiting ${SITE}, and nothing inside.` }
       : { on: true, where: true, what: true, say: "Can read the page and the form Dana sends, and could change either." };
   }
   const table = (settings) => WATCHERS.map((w) => ({ ...w, ...sees(w.id, settings) }));
