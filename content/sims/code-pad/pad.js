@@ -190,6 +190,7 @@
     let tree;
     try { tree = Py.parse(code.value); } catch (e) { if (!(e instanceof Py.PyError)) throw e; m = null; draw(); showError(e); set("idle"); return false; }
     m = new Py.Machine(tree, { out: print });
+    autosave();
     sinceWait = 0;
     mark(0);
     draw();
@@ -300,15 +301,50 @@
     $("reset").textContent = set_aside === null ? "Start over" : "Bring mine back";
     status.textContent = set_aside === null ? "" : "Back to the starting program. \"Bring mine back\" undoes this.";
   });
-  $("keep").addEventListener("click", async () => {
-    const name = (starter.file ?? "my_program") + ".py", text = code.value.endsWith("\n") ? code.value : code.value + "\n";
-    let copied = false;
-    try { await navigator.clipboard.writeText(text); copied = true; } catch { code.select(); try { copied = document.execCommand("copy"); } catch { copied = false; } }
+  // Inside a lesson the frame can save nothing and hand over no file, so it asks the page (bright's "keep this" messages).
+  // Opened by itself, the pad hands the file over directly.
+  const framed = window.parent !== window, fileOf = () => (starter.file ?? "my_program") + ".py";
+  let sent = null, asked = false;
+  const ask = (more) => window.parent.postMessage({ sim: "keep", name: fileOf(), ...more }, "*");
+  function autosave() {
+    const text = code.value;
+    if (!framed || text === sent || text === starter.code || !text.trim() || text.length > 8000) return;
+    sent = text; ask({ text });
+  }
+  function give(blob, name) {
     const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([text], { type: "text/x-python" })); a.download = name; a.click();
+    a.href = URL.createObjectURL(blob); a.download = name; a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-    if (window.parent !== window) window.parent.postMessage({ sim: "keep", name, text }, "*");
+  }
+  $("keep").addEventListener("click", async () => {
+    const name = fileOf(), text = code.value.endsWith("\n") ? code.value : code.value + "\n";
+    if (!text.trim()) return;
+    let copied = false;
+    if (!framed) try { await navigator.clipboard.writeText(text); copied = true; } catch { code.select(); try { copied = document.execCommand("copy"); } catch { copied = false; } }
+    if (framed && text.length <= 8000) { asked = true; sent = code.value; ask({ text: code.value, download: true }); }
+    else if (!framed) give(new Blob([text], { type: "text/x-python" }), name);
     status.textContent = copied ? `Copied. If no file named ${name} was saved, paste the program into a new file with that name. It runs with: python3 ${name}` : `Look for ${name} in your downloads. It runs with: python3 ${name}`;
+  });
+  $("picture").addEventListener("click", () => {
+    // A copy at one size on every screen, small enough to send
+    const copy = document.createElement("canvas"); copy.width = copy.height = 800;
+    copy.getContext("2d").drawImage(canvas, 0, 0, 800, 800);
+    const picture = copy.toDataURL("image/png"), name = fileOf().replace(/\.py$/, "");
+    if (framed && picture.length <= 300000) ask({ picture });
+    else if (!framed) copy.toBlob((blob) => blob && give(blob, name + ".png"));
+    else { status.textContent = "This drawing is too big to save as a picture."; return; }
+    status.textContent = `Look for ${name}.png in your downloads.`;
+  });
+  // Only the page that holds this frame is listened to, and what it sends is used as text and nothing else
+  window.addEventListener("message", ({ source, data }) => {
+    if (source !== window.parent || !framed || !data || typeof data !== "object") return;
+    if (data.sim === "restore" && typeof data.text === "string" && data.text.length <= 8000 && data.text.trim() && code.value === starter.code && mode === "idle") {
+      sent = data.text; set_aside = null; code.value = data.text; repaint();
+      status.textContent = "This is your program from last time. \"Start over\" brings back the starting one.";
+    } else if (data.sim === "kept" && asked) {
+      asked = false;
+      if (data.saved === true) status.textContent += " It is also in your notebook.";
+    }
   });
 
   // ---- Start
