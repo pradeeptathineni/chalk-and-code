@@ -1,7 +1,7 @@
 ---
 id: math.number-sense.rounding-to-a-place
 title: "Thousands and beyond: round to any place"
-summary: "Read numbers in the thousands and millions, and round one to the nearest ten, hundred or thousand by finding the round number it is nearer to."
+summary: "Read numbers in the thousands, and round one to the nearest ten, hundred or thousand by finding the round number it is nearer to."
 level: 1
 tags: [math, number-sense, place-value, rounding]
 track: math
@@ -67,7 +67,7 @@ Then every digit to the right of the hundreds becomes 0. In 3,437 the tens digit
 
 **Exactly halfway.** 3,450 is as far from 3,400 as from 3,500. Neither is nearer, so people agreed on a rule: halfway goes up. 3,450 rounds to 3,500.
 
-**The same number, three places.** 3,437 to the nearest ten is 3,440. To the nearest hundred it is 3,400. To the nearest thousand it is 3,000. A bigger place gives more zeros and a rougher number. Bigger places work the same way: to the nearest ten thousand, the thousands digit decides. All three are right. Which one to use depends on how close you need to be.
+**The same number, three places.** 3,437 to the nearest ten is 3,440. To the nearest hundred it is 3,400. To the nearest thousand it is 3,000. A bigger place gives more zeros and a rougher number. All three are right. Which one to use depends on how close you need to be. Bigger places work the same way: to the nearest ten thousand, the thousands digit decides.
 
 **A real use: signs and headlines.** A sign that says "Population 3,400" has been rounded, because a town's count changes every week. A headline that says "about 52,000 fans" has been rounded to the nearest thousand. When a number ends in zeros, ask what place it was rounded to.
 
