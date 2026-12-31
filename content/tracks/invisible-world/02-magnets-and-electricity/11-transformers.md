@@ -54,7 +54,7 @@ Ten times the turns on the second coil gives ten times the voltage: a **step-up*
 
 ### Only with changing current
 
-Connect the first coil to a battery instead. The current is steady, so the field in the iron is steady, and a steady field makes no voltage in the second coil. Nothing comes out. This is the reason the world's power is alternating current: only alternating current can be transformed this simply.
+Connect the first coil to a battery instead. The current is steady, so the field in the iron is steady, and a steady field makes no voltage in the second coil. Nothing comes out. This is the reason the world's power is alternating current: only alternating current can be transformed this simply. (A few very long lines today do carry steady current at high voltage, but it takes costly electronics at each end to do what a transformer does with two coils.)
 
 ### Power in, power out
 
@@ -174,6 +174,7 @@ Every phone charger and laptop supply has a small transformer inside, bringing t
 
 ## Where this goes next
 
+- [Inductors: coils that resist a change](./07-inductors.md) looks at what one coil does to its own changing current.
 - [Alternating current: back and forth](./06-alternating-current.md) is the kind of current a transformer needs.
 - [Faraday's law: a changing field makes a voltage](./05-faradays-law.md) is what happens in the second coil.
 

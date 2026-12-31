@@ -40,7 +40,9 @@
     const t = trip(set);
     const part = Math.round((1 - t.share) * 1000) / 10;
     if (set.turns === 100) return `With no step up, the line carries ${tidy(t.amps, "A")}, and ${part}% of the power is lost heating the wire. The town gets ${tidy(t.townVolts, "V")} where it should get 10 kV.`;
-    return `The first transformer raises the voltage ${set.turns / 100} times, so the same power needs only a ${set.turns / 100}th of the current. The heating goes as the current squared, so the loss is ${(set.turns / 100) ** 2} times smaller: ${part < 0.1 ? "less than 0.1" : part}% of the power.`;
+    const times = set.turns / 100;
+    const share = times === 2 ? "half" : times === 3 ? "a third" : `1/${times}`;
+    return `The first transformer raises the voltage ${times} times, so the same power needs only ${share} of the current. The heating goes as the current squared, so the loss is ${(set.turns / 100) ** 2} times smaller: ${part < 0.1 ? "less than 0.1" : part}% of the power.`;
   }
 
   globalThis.PowerLineModel = { STATION, OHMS_PER_KM, out, currentOut, trip, tidy, say };

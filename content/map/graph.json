@@ -1607,6 +1607,23 @@
       "href": "sims/radio-bench/index.html"
     },
     {
+      "id": "invisible-world.signals-through-the-air.louder",
+      "type": "lesson",
+      "label": "Louder: one transistor after the diode",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "signals-through-the-air",
+      "summary": "A crystal set is quiet because its only energy is what the antenna catches. Add one transistor and a battery, and see what an amplifier really does.",
+      "href": "tracks/invisible-world/05-signals-through-the-air/05-louder"
+    },
+    {
+      "id": "sim.louder",
+      "type": "sim",
+      "label": "louder",
+      "href": "sims/louder/index.html"
+    },
+    {
       "id": "unit.invisible-world.sound-you-cant-hear",
       "type": "unit",
       "label": "sound-you-cant-hear"
@@ -6205,6 +6222,31 @@
     },
     {
       "source": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "target": "sim.radio-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.louder",
+      "target": "unit.invisible-world.signals-through-the-air",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "target": "invisible-world.signals-through-the-air.louder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.the-transistor.small-controls-big",
+      "target": "invisible-world.signals-through-the-air.louder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.louder",
+      "target": "sim.louder",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.louder",
       "target": "sim.radio-bench",
       "type": "uses-sim"
     },

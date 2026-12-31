@@ -65,6 +65,9 @@ test("numbers and words read the way a person would say them", () => {
   assert.equal(M.tidy(9000, "V"), "9.0 kV");
   assert.equal(M.tidy(2.5, "A"), "2.5 A");
   assert.match(M.say(base), /no step up.*100 A.*10% of the power.*9\.0 kV/);
-  assert.match(M.say({ ...base, turns: 1000 }), /10 times.*10th of the current.*100 times smaller: 0\.1%/);
+  assert.match(M.say({ ...base, turns: 1000 }), /10 times.*only 1\/10 of the current.*100 times smaller: 0\.1%/);
   assert.match(M.say({ ...base, turns: 4000 }), /less than 0\.1%/);
+  assert.match(M.say({ ...base, turns: 200 }), /only half of the current.*4 times smaller/);
+  assert.match(M.say({ ...base, turns: 300 }), /only a third of the current/);
+  assert.doesNotMatch(M.say({ ...base, turns: 800 }), /8th/);
 });
