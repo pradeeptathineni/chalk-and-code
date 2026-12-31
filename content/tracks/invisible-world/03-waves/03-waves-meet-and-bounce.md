@@ -59,6 +59,8 @@ Try this:
 5. Press **Free to slide on a pole** and send another pulse. Which way up now? How high does the ring swing compared with the pulse?
 6. With the wall, watch the very end of the rope as the pulse arrives. Does it ever move? What must the rope be adding to the pulse to keep it still?
 
+What happened at the wall: the end can't move, so as the pulse lifts it, the wall pulls the rope back down just as hard. That pull sends an upside-down copy of the pulse back along the rope. At the wall the pulse and its copy always cancel, and the copy is what you see coming back. On the pole nothing holds the end down, so it swings up twice as high, and the pulse comes back the same way up.
+
 **On the whiteboard:** draw a pulse heading for a wall, and the same rope a moment after the bounce. Then draw both again for the sliding ring.
 
 ## Worked example

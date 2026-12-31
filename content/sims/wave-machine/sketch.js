@@ -189,7 +189,7 @@ new p5((p) => {
     p.textAlign(p.LEFT, p.TOP);
     p.textSize(14);
     p.fill(Chalk.chalk);
-    p.text(mode === "steady" ? "Watch the red bead: it only goes " + (slinky.value() ? "back and forth." : "up and down.") + " The wave moves along; the " + (slinky.value() ? "slinky" : "rope") + " stays put." : (farEnd === "wall" ? "Tied to a wall: the end can't move, so the pulse comes back upside down." : farEnd === "ring" ? "Free to slide: the end swings up, and the pulse comes back the same way up." : "Pulses pass right through each other. Where they overlap, they add up."), X0, 30);
+    p.text(mode === "steady" ? "Watch the red bead: it only goes " + (slinky.value() ? "back and forth." : "up and down.") + " The wave moves along; the " + (slinky.value() ? "slinky" : "rope") + " stays put." : (farEnd === "wall" ? "The far end is tied to a wall and can't move. Send a pulse from the left." : farEnd === "ring" ? "The far end is a ring, free to slide up and down a pole. Send a pulse from the left." : "Pulses pass right through each other. Where they overlap, they add up."), X0, 30);
 
     steadyBtn.className = mode === "steady" ? "primary" : "";
     if (mode === "steady") {
