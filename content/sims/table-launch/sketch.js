@@ -31,11 +31,11 @@ const cm = (m, digits = 1) => `${(m * 100).toFixed(digits)} cm`;
 const sec = (s) => `${s.toFixed(3)} s`;
 const say = (text) => (document.getElementById("say").textContent = text);
 
-// Average and spread, written the way a lab notebook writes them
+// Average and spread, each named: ± is kept for the doubt of an average, which the learner works out
 function plusMinus(list, show) {
   if (!list.length) return "none yet";
   if (list.length === 1) return `${show(list[0])} (1 run)`;
-  return `${show(L.mean(list))} ± ${show(L.spread(list))} (${list.length} runs)`;
+  return `average ${show(L.mean(list))}, spread ${show(L.spread(list))} (${list.length} runs)`;
 }
 
 function describe() {

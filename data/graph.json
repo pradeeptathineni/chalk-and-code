@@ -1350,6 +1350,23 @@
       "href": "sims/pipe-drop/index.html"
     },
     {
+      "id": "invisible-world.magnets-and-electricity.transformers",
+      "type": "lesson",
+      "label": "Transformers: how power crosses a country",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "magnets-and-electricity",
+      "summary": "Two coils on an iron core trade voltage for current. See why that needs alternating current, and why power lines run at hundreds of thousands of volts.",
+      "href": "tracks/invisible-world/02-magnets-and-electricity/11-transformers"
+    },
+    {
+      "id": "sim.power-line",
+      "type": "sim",
+      "label": "power-line",
+      "href": "sims/power-line/index.html"
+    },
+    {
       "id": "unit.invisible-world.waves",
       "type": "unit",
       "label": "waves"
@@ -1588,6 +1605,23 @@
       "type": "sim",
       "label": "radio-bench",
       "href": "sims/radio-bench/index.html"
+    },
+    {
+      "id": "invisible-world.signals-through-the-air.louder",
+      "type": "lesson",
+      "label": "Louder: one transistor after the diode",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "signals-through-the-air",
+      "summary": "A crystal set is quiet because its only energy is what the antenna catches. Add one transistor and a battery, and see what an amplifier really does.",
+      "href": "tracks/invisible-world/05-signals-through-the-air/05-louder"
+    },
+    {
+      "id": "sim.louder",
+      "type": "sim",
+      "label": "louder",
+      "href": "sims/louder/index.html"
     },
     {
       "id": "unit.invisible-world.sound-you-cant-hear",
@@ -5892,6 +5926,31 @@
       "type": "uses-sim"
     },
     {
+      "source": "invisible-world.magnets-and-electricity.transformers",
+      "target": "unit.invisible-world.magnets-and-electricity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.alternating-current",
+      "target": "invisible-world.magnets-and-electricity.transformers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.faradays-law",
+      "target": "invisible-world.magnets-and-electricity.transformers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.power-and-energy",
+      "target": "invisible-world.magnets-and-electricity.transformers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.transformers",
+      "target": "sim.power-line",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.invisible-world.waves",
       "target": "track.invisible-world",
       "type": "part-of"
@@ -6163,6 +6222,31 @@
     },
     {
       "source": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "target": "sim.radio-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.louder",
+      "target": "unit.invisible-world.signals-through-the-air",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "target": "invisible-world.signals-through-the-air.louder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.the-transistor.small-controls-big",
+      "target": "invisible-world.signals-through-the-air.louder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.louder",
+      "target": "sim.louder",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.signals-through-the-air.louder",
       "target": "sim.radio-bench",
       "type": "uses-sim"
     },

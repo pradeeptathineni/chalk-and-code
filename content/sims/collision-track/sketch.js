@@ -157,7 +157,9 @@ new p5((p) => {
     p.circle(x + w * 0.25, y - 5, 10);
     p.circle(x + w * 0.75, y - 5, 10);
     words(name, x + w / 2, y - h / 2 - 8, color, 14);
-    words(`${mass.toFixed(1)} kg`, x + w / 2, y - h - (narrow ? 26 : 20), color, 12);
+    // On a phone the two labels would meet when the carts touch, so each keeps to its own cart's outer side
+    if (narrow) words(`${mass.toFixed(1)} kg`, name === "A" ? x + w - 4 : x + 4, y - h - 26, color, 12, name === "A" ? p.RIGHT : p.LEFT);
+    else words(`${mass.toFixed(1)} kg`, x + w / 2, y - h - 20, color, 12);
     if (Math.abs(velocity) > 0.01) {
       p.push();
       p.strokeWeight(2);

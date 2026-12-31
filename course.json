@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:82af2cfbf67cd0a8bc29dd04609de2a218b8d597a2a1497cb9bf6f360fc702ec",
+  "version": "sha256:910a0e09552a985bee0f092972a605327a9ba2352426f00612b5bf8a1bd4fc55",
   "units": [
     {
       "id": "math.number-sense",
@@ -562,6 +562,7 @@
         "invisible-world.magnets-and-electricity.faradays-law",
         "invisible-world.magnets-and-electricity.the-field-pushes-back",
         "invisible-world.magnets-and-electricity.alternating-current",
+        "invisible-world.magnets-and-electricity.transformers",
         "invisible-world.magnets-and-electricity.inductors"
       ]
     },
@@ -595,7 +596,8 @@
         "invisible-world.signals-through-the-air.a-message-on-a-wave",
         "invisible-world.signals-through-the-air.wifi-and-bluetooth",
         "invisible-world.signals-through-the-air.gps",
-        "invisible-world.signals-through-the-air.getting-the-message-back"
+        "invisible-world.signals-through-the-air.getting-the-message-back",
+        "invisible-world.signals-through-the-air.louder"
       ]
     },
     {

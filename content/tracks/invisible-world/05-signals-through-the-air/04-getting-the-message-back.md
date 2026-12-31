@@ -102,6 +102,7 @@ Every part you have met is here, with its real size. Three stations are in the a
 5. Take the ground off. Then shorten the antenna wire. Which hurts more?
 6. Change the turns on the coil. Where do the stations move on the capacitor's dial?
 7. Make the faintest station as loud as you can. Which settings did it?
+8. When your radio plays a station the way you want it, press **Keep my radio**. It goes into your notebook, and from there you can put it in your portfolio. It opens again still working, set as you left it.
 
 **In your notebook:** draw the radio from memory, four jobs in a row, and write one line under each part saying what would happen without it. Check your lines against the bench.
 

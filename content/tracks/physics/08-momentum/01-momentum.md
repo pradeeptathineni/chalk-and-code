@@ -68,10 +68,10 @@ Open the sim: [Collision track](../../../sims/collision-track/index.html)
 
 The arrows under the track show momentum. Watch them, not the carts.
 
-1. Set **Mass of cart A** to 3 kg and **A starts at** to 0.5 m/s. Read the length of A's arrow. Now make A 0.5 kg. How fast must it go to have the same momentum?
+1. Set **Mass of cart A** to 2 kg and **A starts at** to 0.5 m/s. Read the length of A's arrow. Now make A 0.5 kg. How fast must it go to have the same momentum?
 2. Choose **Sticky**. Make both carts 1 kg. Set **A starts at** to 1.5 m/s and **B starts at (minus is leftward)** to −1.5 m/s. Look at the arrow for Both before you press **Go**. Predict what the carts do after they meet. Then press it.
 3. Make cart A 3 kg and leave the speeds alone. Predict which way the stuck pair moves. Check.
-4. Find a speed for B that stops the 3 kg cart dead.
+4. Choose **Springy**. Find a speed for B that stops the 3 kg cart dead.
 
 ## Worked example
 

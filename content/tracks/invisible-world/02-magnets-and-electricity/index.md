@@ -19,7 +19,8 @@ Electricity and magnetism look like separate subjects until you put a compass ne
 | 7 | [Faraday's law: a changing field makes a voltage](./05-faradays-law.md) | 3 | magnet and coil |
 | 8 | [The field pushes back: a magnet falling slowly through a copper pipe](./10-the-field-pushes-back.md) | 3 | [a magnet dropped down a pipe](../../../sims/pipe-drop/index.html) |
 | 9 | [Alternating current: back and forth](./06-alternating-current.md) | 3 | turning coil |
-| 10 | [Inductors: coils that resist a change](./07-inductors.md) | 3 | coil and current |
+| 10 | [Transformers: how power crosses a country](./11-transformers.md) | 3 | [power down a long line](../../../sims/power-line/index.html) |
+| 11 | [Inductors: coils that resist a change](./07-inductors.md) | 3 | coil and current |
 
 **Before you start:** [Magnets and their fields](../01-pushes-without-touching/02-magnets.md).
 

@@ -122,6 +122,7 @@ $4.9 \times 2^2 = 19.6$ m. This ignores air and the short time the sound takes t
 
 ## Where this goes next
 
+- [Gravity with numbers](./05-gravity-with-numbers.md)
 - [Orbits](./02-orbits.md)
 - [Forces at a distance](../../invisible-world/01-pushes-without-touching/01-forces-at-a-distance.md)
 

@@ -14,6 +14,7 @@ Every phone call, text, video and map on your phone travels as invisible light. 
 | 2 | [Wifi and Bluetooth: invisible light all through your house](./02-wifi-and-bluetooth.md) | 2 | message on a wave |
 | 3 | [GPS: finding yourself with clocks in space](./03-gps.md) | 2 | GPS |
 | 4 | [Getting the message back: the diode and the earpiece](./04-getting-the-message-back.md) | 3 | getting the message back, the radio bench |
+| 5 | [Louder: one transistor after the diode](./05-louder.md) | 3 | [louder: one transistor](../../../sims/louder/index.html) |
 
 **Before you start:** [Measuring waves](../03-waves/02-measuring-waves.md) and [The electromagnetic spectrum](../04-light-we-cant-see/02-the-spectrum.md).
 
