@@ -30,3 +30,4 @@
 
 /* The two keys a phone keyboard lacks, as buttons under the command line */
 .keys { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-block-start: 0.5rem; }
+.keys button { font: inherit; min-height: 44px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--chalk-dim); background: transparent; color: var(--chalk); cursor: pointer; touch-action: manipulation; }
