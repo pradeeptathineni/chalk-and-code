@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+Which has more people passing through: a door where 2 people go by each second, or one where 10 go by each second?
+
+<details><summary>Answer</summary>
+
+The door with 10. You already know this one: you compared how many pass in each second. This lesson counts charge the same way.
+
+</details>
+
 A bulb is joined to a battery by two long wires. You close the switch, and the bulb lights at once.
 
 Did an electron race from the battery to the bulb in that instant? Make a guess and a reason.
@@ -34,6 +42,8 @@ Did an electron race from the battery to the bulb in that instant? Make a guess 
 It seems sensible, because the battery runs down and the bulb gets warm. Something is being used. It is **energy**, not charge. Every electron that enters the bulb leaves it again.
 
 ## The idea
+
+**Current is how much charge passes one point each second, and none of it is used up.**
 
 **Electric current** is charge on the move. We measure how much charge passes one point each second.
 
@@ -133,7 +143,9 @@ One minute is 60 s, so $I = 30 / 60 = 0.5$ A. Change the time to seconds first.
 
 ## Try it outside the lesson
 
-Four or more people stand in a ring, each holding a ball. On "go", everyone passes to the right at the same moment. One person counts balls arriving in 10 seconds. Pass faster and the count goes up. No ball leaves the ring.
+**One thing to do today:** Four or more people stand in a ring, each holding a ball. On "go", everyone passes to the right at the same moment. One person counts balls arriving in 10 seconds. Pass faster and the count goes up. No ball leaves the ring.
+
+**Worth keeping:** current is charge passing each second, and what goes into a bulb comes out.
 
 ## Where this goes next
 

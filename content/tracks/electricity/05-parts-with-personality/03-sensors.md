@@ -24,6 +24,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+Your eyes narrow in bright sun and open wide in a dark room. Does your eye react to how much light there is?
+
+<details><summary>Answer</summary>
+
+Yes. You already know this one: something that changes with the light can be used to notice it.
+
+</details>
+
 A street lamp comes on by itself at dusk. Nobody presses anything. What must the circuit be able to notice, and what could it turn that into?
 
 ## The common wrong idea
@@ -129,6 +137,12 @@ Put the thermistor on top, so that less resistance when warm leaves more voltage
 3. Their shares of the total.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** find one thing that reacts on its own, such as a night light or an automatic door, and say what it must be noticing.
+
+**Worth keeping:** a sensor changes its resistance, and a divider turns that change into a voltage.
 
 ## Where this goes next
 

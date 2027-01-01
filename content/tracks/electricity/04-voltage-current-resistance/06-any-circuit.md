@@ -24,7 +24,11 @@ estimatedMinutes: 40
 
 You set off on a hike from your tent, climb a ridge, drop into a valley, and wander back to the tent by another path. Add up every climb and every descent. What do you get?
 
+<details><summary>Answer</summary>
+
 Zero. You are back at the height you started from, whichever path you took. Think of voltage as height: a battery lifts charges, and a resistor lets them down. Then the same thing is true of any trip around a circuit.
+
+</details>
 
 ## The common wrong idea
 
@@ -36,7 +40,7 @@ It feels right because a battery does run down, and a bulb does seem to use some
 
 **At any junction, the current flowing in equals the current flowing out. Around any loop, the voltage rises and drops add to zero.**
 
-These are **Kirchhoff's rules**, after Gustav Kirchhoff, who wrote them down in 1845 as a student of 21. Series and parallel circuits are two easy cases of them. The rules still work when a circuit is neither.
+These are **Kirchhoff's rules**, after Gustav Kirchhoff, who wrote them down in 1845 as a student of 21. Series and parallel circuits are two special cases of them. The rules still work when a circuit is neither.
 
 ### The junction rule: what goes in comes out
 

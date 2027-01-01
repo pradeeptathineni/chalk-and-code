@@ -11,6 +11,7 @@ sims: [circuit-loop, circuit-kit]
 sources:
   - { title: "Wikipedia, Switch", url: "https://en.wikipedia.org/wiki/Switch", license: "CC-BY-SA-4.0", use: reference }
   - { title: "Wikipedia, Short circuit", url: "https://en.wikipedia.org/wiki/Short_circuit", license: "CC-BY-SA-4.0", use: reference }
+  - { title: "MedlinePlus, Burns", url: "https://medlineplus.gov/ency/article/000030.htm", license: "reference only", use: reference }
 audience: ["grades 3–6"]
 defaultView: learn
 estimatedMinutes: 40
@@ -24,6 +25,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+A drawbridge is raised, leaving a gap in the road. Can cars get across?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: a gap stops the traffic. A switch makes a gap on purpose.
+
+</details>
+
 Your circuit was working. Now the bulb is dark and nothing looks wrong. List every reason you can think of. Which would you check first, and why?
 
 ## The common wrong idea
@@ -35,6 +44,8 @@ It feels right because it sounds as if current leaves the battery and reaches th
 It doesn't. It moves all round the loop together, or not at all. A gap after the bulb stops it just as well as a gap before.
 
 ## The idea
+
+**A switch is a gap in the loop that you can open and close on purpose.**
 
 A **switch** is a gap you can open and close on purpose.
 
@@ -79,7 +90,9 @@ Nine posts, and loose parts to put between them. Choose a gap, then choose a par
 3. Take one of those two wires out again. What came back?
 4. Have someone take out one wire, or open one switch, while you look away. Find the gap by following the loop post by post.
 
-A short circuit is the fault that is the opposite of a gap: the loop is complete, but the current has an easy way around the bulb. With a real battery, the wire and the battery get hot. Never join the two ends of a battery with a bare wire.
+A short circuit is the fault that is the opposite of a gap: the loop is complete, but the current has a way around the bulb that hardly holds it back. With a real battery, the wire and the battery get hot. Never join the two ends of a battery with a bare wire.
+
+**If a wire or battery has already got hot:** stop, and open the loop by lifting a cell out of the holder, with a dry cloth if it is too hot to touch. This can happen to anyone who builds circuits. A child also tells an adult right away. Hold a burn under cool running water, and for a burn as big as your palm or larger call 911 or your local emergency number (MedlinePlus, Burns, checked January 1, 2027).
 
 **Make a switch.** Push two brass paper fasteners through cardboard, a paper clip's length apart. Put the clip under the head of one. Fold the legs flat underneath and clip a circuit wire to each fastener's legs. Swing the clip to touch the second head, and the loop closes. Unhook the battery while you build.
 
@@ -154,6 +167,12 @@ One loop: supply, wire to the button, wire to the bell, wire back to the supply.
 3. A path across the battery with nothing to limit the current.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** flip one light switch and say which position leaves a gap. Look and flip only; never open the switch cover.
+
+**Worth keeping:** closed means on, and when something fails you change one thing at a time.
 
 ## Where this goes next
 

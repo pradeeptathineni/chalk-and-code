@@ -25,6 +25,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+A traffic light shows red. Do you need to know exactly how bright the red is to know it means stop?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: only which state it is in matters. Chips read voltages the same way.
+
+</details>
+
 Your night light turned a smooth change in light into an LED that was mostly on or off. Suppose its output went to another transistor's base instead of an LED. What could a chain of them do?
 
 ## The common wrong idea
@@ -36,6 +44,8 @@ It feels right because voltage can have any value, like a dial.
 Most computers use only two states. A voltage counts as **0** or **1**, and a small wobble does not change which. Bigger numbers are made from many of these, side by side.
 
 ## The idea
+
+**A voltage stands for 0 or 1 by which band it falls in, not by its exact value.**
 
 **A signal is a voltage with a meaning.** In a 3 V system you might read anything near 0 V as **0** and anything near 3 V as **1**, with a gap between that no working output should stay in.
 
@@ -139,6 +149,12 @@ The tape keeps every small wobble as part of the sound, and each copy adds more.
 3. Many transistors and their connections made together on one piece of silicon.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** find one thing near you with only two states, such as a light switch or a door latch, and call them 0 and 1.
+
+**Worth keeping:** two bands with a gap between them let small wobbles do no harm.
 
 ## Where this goes next
 

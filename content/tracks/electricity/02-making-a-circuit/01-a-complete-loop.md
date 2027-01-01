@@ -11,6 +11,7 @@ sims: [circuit-loop, circuit-kit]
 sources:
   - { title: "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits", url: "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "Wikipedia, Incandescent light bulb (the two contacts and the filament)", url: "https://en.wikipedia.org/wiki/Incandescent_light_bulb", license: "CC-BY-SA-4.0", use: reference }
+  - { title: "MedlinePlus, Burns", url: "https://medlineplus.gov/ency/article/000030.htm", license: "reference only", use: reference }
 audience: ["grades 3–6"]
 defaultView: learn
 estimatedMinutes: 35
@@ -24,6 +25,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+A toy train runs on a round track. You lift out one piece of the track. Can the train still go all the way round?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: one gap breaks the whole round trip. Current needs a round trip too.
+
+</details>
+
 You have one battery, one bulb in a holder and **one** wire. Can you light the bulb? Draw your best idea before you try anything.
 
 Now you are given a second wire. What changes?
@@ -35,6 +44,8 @@ Now you are given a second wire. What changes?
 It feels like a faucet and a sink: water goes one way, into the sink. Charge does not end in the bulb. It has to come out of the bulb and get back to the battery.
 
 ## The idea
+
+**Current flows only when there is an unbroken loop from one end of the battery back to the other.**
 
 A **circuit** is a loop that current can go all the way around.
 
@@ -106,7 +117,7 @@ Mina clips both wires to the **same** screw of the bulb holder.
 
 <details><summary>Answer</summary>
 
-No. The current can go from one wire to the other through the screw, skipping the filament, so the bulb stays dark. That is also a direct path from one end of the battery to the other, a **short circuit**, which makes the wires and cells hot. Disconnect at once, then move one wire to the other screw.
+No. The current can go from one wire to the other through the screw, skipping the filament, so the bulb stays dark. That is also a direct path from one end of the battery to the other, a **short circuit**, which makes the wires and cells hot. Disconnect at once, then move one wire to the other screw. This can happen to anyone who builds circuits. If you got burned, hold the burn under cool running water (a child also tells an adult), and for a burn as big as your palm or larger call 911 or your local emergency number (MedlinePlus, Burns, checked January 1, 2027).
 
 </details>
 
@@ -157,6 +168,12 @@ Metal conducts. Current goes along the wire to the lamp and comes back through t
 3. The current stops everywhere in the loop.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** open nothing, but find one thing at home that runs on batteries and say where its loop must go: out of the battery, through the part that works, and back.
+
+**Worth keeping:** no loop, no current: one gap stops it everywhere.
 
 ## Where this goes next
 

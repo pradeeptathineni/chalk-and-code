@@ -23,6 +23,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+A shop has two checkout lanes. One of them closes. Can people still pay at the other?
+
+<details><summary>Answer</summary>
+
+Yes. You already know this one: a second way through keeps working when the first is shut.
+
+</details>
+
 You want two bulbs on one battery, both as bright as one on its own. You also want each to work when the other is removed. Sketch a way to wire them.
 
 ## The common wrong idea
@@ -34,6 +42,8 @@ It feels right because sharing one thing between two usually gives each half.
 That happens in series. In parallel each bulb is connected straight across the battery, so each gets the full push. The battery pays for it: it has to supply **more** current.
 
 ## The idea
+
+**Parts in parallel each have their own path, so each gets the full voltage and their currents add.**
 
 Parts are **in parallel** when each sits on its own path between the same two points.
 
@@ -128,6 +138,12 @@ Removing B leaves A and C in series, so everything left still lights. The path i
 3. Each has its own complete path to the battery.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** switch off one light at home and check that another stays on. Use the wall switches only.
+
+**Worth keeping:** each branch gets the same voltage, and the battery supplies the sum of the currents.
 
 ## Where this goes next
 

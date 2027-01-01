@@ -23,6 +23,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+A light tap on a wall switch turns on a large lamp. Does your finger supply the lamp's energy?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: something small can be in charge of something big.
+
+</details>
+
 A sensor can supply only a tiny current. A lamp needs a hundred times more. How can the tiny one be in charge of the big one without supplying it?
 
 ## The common wrong idea
@@ -35,6 +43,8 @@ Only up to a point. The lamp and battery set a ceiling. Once the transistor is f
 
 ## The idea
 
+**While partly on, a transistor's collector current is many times its base current, and fully on, the lamp and battery set the limit.**
+
 While partly on, the collector current is many times the base current. That number is the **current gain**:
 
 $$I_C \approx \text{gain} \times I_B$$
@@ -45,7 +55,7 @@ When the base current is large enough, the transistor is **fully on**, also call
 
 For a switch we want fully on or fully off. In between, the transistor itself gets warm. So give the base about two or more times the current that the gain says is needed. That margin covers a weak transistor.
 
-A motor or relay coil gives a voltage kick when switched off. Put a **flyback diode** across it, pointing toward +, to protect the transistor.
+A motor, or the coil of wire in a relay (a switch worked by a magnet), gives a voltage kick when switched off. Put a **flyback diode** across it, pointing toward +, to protect the transistor.
 
 ## Play with it
 
@@ -131,6 +141,12 @@ Yes. It needs at least 0.3 mA of base current. For 1 mA: $(3.3 - 0.7) / 0.001 = 
 3. Gain varies between parts, and you want it fully on anyway.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** name one small control near you that runs something bigger, and say where the energy really comes from.
+
+**Worth keeping:** for a switch, give the base enough current, with a margin, to be fully on.
 
 ## Where this goes next
 

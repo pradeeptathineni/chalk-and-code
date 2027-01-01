@@ -24,6 +24,14 @@ estimatedMinutes: 60
 
 ## Start here
 
+Some garden lights come on by themselves in the evening. What change are they noticing?
+
+<details><summary>Answer</summary>
+
+The light fading. You already know this one. This lesson builds the part that notices.
+
+</details>
+
 You have a light sensor whose resistance rises in the dark, and a transistor that turns on when its base reaches about 0.7 V. Sketch a circuit whose LED lights when you cover the sensor.
 
 ## The common wrong idea
@@ -35,6 +43,8 @@ It feels right because you cover the sensor and the LED reacts at once.
 The sensor only changes its resistance. The divider turns that into a voltage, and the transistor turns the voltage into an on or off.
 
 ## The idea
+
+**A sensor changes, a divider turns the change into a voltage, and a transistor acts on it.**
 
 Three stages, each doing one job:
 
@@ -134,6 +144,12 @@ From + to the base, with a 1 kΩ protection resistor, and a fixed resistor from 
 3. Swap the sensor and the fixed resistor, keeping the base protected.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** watch or think of one light that turns itself on, and name its three stages: sense, signal, act.
+
+**Worth keeping:** sense, make a signal, act.
 
 ## Where this goes next
 

@@ -12,6 +12,8 @@ sources:
   - { title: "Wikipedia, Electrical wiring", url: "https://en.wikipedia.org/wiki/Electrical_wiring", license: "CC-BY-SA-4.0", use: reference }
   - { title: "Wikipedia, Circuit breaker", url: "https://en.wikipedia.org/wiki/Circuit_breaker", license: "CC-BY-SA-4.0", use: reference }
   - { title: "OpenStax College Physics 2e, 20.6 Electric Hazards and the Human Body", url: "https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body", license: "CC-BY-NC-SA-4.0", use: reference }
+  - { title: "MedlinePlus, Electrical injury", url: "https://medlineplus.gov/ency/article/000053.htm", license: "reference only", use: reference }
+  - { title: "Electrical Safety Foundation International, Winter Downed Power Lines", url: "https://www.esfi.org/winter-downed-power-lines/", license: "reference only", use: reference }
 audience: ["grades 5–8"]
 defaultView: learn
 estimatedMinutes: 40
@@ -24,6 +26,14 @@ estimatedMinutes: 40
 > - list safety rules for mains electricity
 
 ## Start here
+
+You switch off the light in one room. Do you expect the refrigerator to stop?
+
+<details><summary>Answer</summary>
+
+No. You already know this one from living with it. This lesson explains why.
+
+</details>
 
 Switch off a lamp in one room and the refrigerator keeps running. What does that tell you about how they are wired? Think it through from your chair. There is nothing to open.
 
@@ -110,7 +120,7 @@ Parallel. Each plug works on its own, and their currents add in the strip's one 
 
 <details><summary>Answer</summary>
 
-The breaker trips because something is wrong: too much current or a fault. Holding it on lets the wires heat and can start a fire. Tell an adult and have the cause found.
+The breaker trips because something is wrong: too much current or a fault. Holding it on lets the wires heat and can start a fire. Leave it off and have the cause found. A child tells an adult; an adult calls an electrician.
 
 </details>
 
@@ -132,15 +142,21 @@ No. Two ordinary switches in series would need both closed, and in parallel eith
 
 1. Parallel.
 2. Mainly the wiring, from getting too hot.
-3. Do not touch it. Tell an adult.
+3. Do not touch it. A child tells an adult. An adult switches off that circuit at the breaker and gets the cord replaced.
 
 </details>
 
 ## Try it outside the lesson
 
-Make a paper plan of one room. Mark each light, switch and socket you can see, and draw how you think they join: parallel to the supply, each switch in series with its light. Look only. Touch nothing.
+**One thing to do today:** Make a paper plan of one room. Mark each light, switch and socket you can see, and draw how you think they join: parallel to the supply, each switch in series with its light. Look only. Touch nothing.
 
 **Safety rules to keep:** dry hands, no water near anything plugged in, nothing poked into sockets, stay well away from fallen power lines, and leave repairs to an electrician.
+
+**If someone is getting a shock:** don't touch them. Switch off the power at the breaker, or unplug the cord, only if you can do it safely, and call 911 or your local emergency number (MedlinePlus, Electrical injury, checked January 1, 2027).
+
+**If you see a fallen power line:** treat it as live, stay at least 35 feet (about 3 car lengths) away, warn others, and call 911 (Electrical Safety Foundation International, checked January 1, 2027). Both can happen to anyone.
+
+**Worth keeping:** homes are wired in parallel, and the breaker is there to guard the wires.
 
 ## Where this goes next
 

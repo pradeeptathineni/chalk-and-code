@@ -23,6 +23,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+Water flows through one long hose with no branches. You pinch it shut near the far end. Does water still move at the near end?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: with a single path, a stop anywhere stops all of it.
+
+</details>
+
 One bulb on two AA cells shines brightly. You add a second bulb in the same loop, one after the other. Predict: will the first bulb be brighter, the same or dimmer? Will the second bulb differ from the first?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ One bulb on two AA cells shines brightly. You add a second bulb in the same loop
 It sounds like sharing a cake. But current is not eaten. Every bit of charge that goes through the first bulb goes on to the second. Two matching bulbs in one loop are **equally** bright, whichever comes first.
 
 ## The idea
+
+**Parts in series share one path, so the same current goes through every one of them.**
 
 Parts are **in series** when they are one after another on a single path.
 
@@ -127,6 +137,12 @@ $60 / 20 = 3$ V each. With a plain gap the whole string goes dark. Many real str
 3. All the bulbs get dimmer.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** find a single path near you, such as a straw or a one-lane bridge, and say what happens to everything on it if one spot is blocked.
+
+**Worth keeping:** one path, one current, and one gap stops everything.
 
 ## Where this goes next
 

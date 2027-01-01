@@ -11,6 +11,7 @@ sims: [charge-flow]
 sources:
   - { title: "OpenStax College Physics 2e, 18.2 Conductors and Insulators", url: "https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "OpenStax College Physics 2e, 20.6 Electric Hazards and the Human Body", url: "https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body", license: "CC-BY-NC-SA-4.0", use: reference }
+  - { title: "MedlinePlus, Electrical injury", url: "https://medlineplus.gov/ency/article/000053.htm", license: "reference only", use: reference }
 audience: ["grades 3–8"]
 defaultView: learn
 estimatedMinutes: 40
@@ -24,6 +25,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+You need to lift a hot pan. Do you take it by a bare metal handle, or with a thick oven glove?
+
+<details><summary>Answer</summary>
+
+The oven glove. You already know this one: some things let heat through and others hold it back. Electricity has its own list.
+
+</details>
+
 Gather a coin, a key, a plastic spoon, a wooden pencil, a rubber eraser, a piece of kitchen foil and a paper clip. Sort them into two piles: "will let electricity through" and "will not". Keep the piles to check.
 
 ## The common wrong idea
@@ -35,6 +44,8 @@ It feels right because no current gets through, so it seems there is nothing ins
 A plastic spoon is made of atoms like everything else, so it is full of charges. The difference is that they cannot travel. Each electron stays with its own atom or molecule.
 
 ## The idea
+
+**A conductor lets charge travel through it, and an insulator holds its charge in place.**
 
 A **conductor** has charges that are free to move through it. Metals are good conductors because of their free electrons. Graphite, the gray core of a pencil, conducts too.
 
@@ -64,6 +75,8 @@ Try this:
 5. Now touch the free ends to two places on one object. A lit bulb means it conducts.
 
 **Safety:** use only AA or AAA cells. Never test a wall socket, a plug or anything that plugs in. Always keep the bulb in the loop: wires straight from one end of a battery to the other get hot.
+
+**If someone is getting a shock** from something plugged into the wall: don't touch them. Switch off the power at the breaker, or unplug the cord, only if you can do it safely, and call 911 or your local emergency number. Anyone hurt by electricity needs to be checked. This can happen to careful people too (MedlinePlus, Electrical injury, checked January 1, 2027).
 
 ## Worked example
 
@@ -135,6 +148,12 @@ String picks up damp from the air, and damp carries ions. Very high voltages can
 3. Ordinary water carries ions, so it conducts, and it can make a path through you.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** look over a charger cord that is unplugged: where is the metal, and where is the plastic? If bare wire shows through the coat, stop using it.
+
+**Worth keeping:** charge travels through conductors and is held in insulators, and tap water counts as a conductor.
 
 ## Where this goes next
 

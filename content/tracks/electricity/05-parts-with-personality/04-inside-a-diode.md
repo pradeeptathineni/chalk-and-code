@@ -22,6 +22,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+A bike tire valve lets air in but does not let it back out. Is that one-way or two-way?
+
+<details><summary>Answer</summary>
+
+One-way. You already know this one. A diode does the same for current, with no moving part.
+
+</details>
+
 An LED lights one way round and stays dark the other way. A resistor doesn't care. Both are small solid lumps with two legs, and nothing inside either one moves that you could see.
 
 What could be different inside the LED? Write down a guess before reading on.
@@ -188,6 +196,12 @@ The charged atoms in the empty layer push loose electrons to the N side and hole
 3. Each electron that drops into a hole gives out one bit of light, and blue light takes more energy than red. The voltage has to supply it.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** look at one LED light near you and name its color, then say how the voltage it needs compares with a red one's.
+
+**Worth keeping:** a diode has no moving parts: the empty layer at its junction closes one way round and widens the other.
 
 ## Where this goes next
 

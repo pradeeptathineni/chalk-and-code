@@ -10,6 +10,7 @@ prerequisites: [electricity.fields-and-voltage.voltage-as-height]
 sims: [capacitor]
 sources:
   - { title: "OpenStax Physics (high school), 18.5 Capacitors and Dielectrics", url: "https://openstax.org/books/physics/pages/18-5-capacitors-and-dielectrics", license: "CC-BY-4.0", use: reference }
+  - { title: "MedlinePlus, Electrical injury", url: "https://medlineplus.gov/ency/article/000053.htm", license: "reference only", use: reference }
 audience: ["grades 8–12"]
 defaultView: learn
 estimatedMinutes: 25
@@ -24,7 +25,11 @@ estimatedMinutes: 25
 
 You pull a rubber band back and hold it. Is anything stored in it?
 
+<details><summary>Answer</summary>
+
 Yes. You already know this one: let go and it snaps. Holding things apart that want to come together stores energy. A capacitor does that with charge.
+
+</details>
 
 ## The common wrong idea
 
@@ -146,9 +151,11 @@ The voltage rises. The plates carry opposite charges that attract, so pulling th
 
 ## Try it outside the lesson
 
-**One thing to do today:** look at the plug-in charger for a phone or laptop. Unplug it from the wall and watch its light. If it fades over a second or two instead of going out at once, you are watching a capacitor empty.
+**One thing to do today:** find a plug-in charger for a phone or laptop that has a light. With dry hands, unplug it from the wall and watch the light. If it fades over a second or two instead of going out at once, you are watching a capacitor empty.
 
 **Stay safe:** a capacitor can stay charged long after the power is off. Never open a camera flash, a microwave oven, or a power supply. The capacitors in this course's projects are small ones run from batteries.
+
+**If someone has had a shock from one:** don't touch them while they touch the part. Switch off the power if you can do it safely, and call 911 or your local emergency number, even if they seem fine. It can happen to anyone who opens equipment (MedlinePlus, Electrical injury, checked January 1, 2027).
 
 **Worth keeping:** a capacitor holds charge apart, and charge = capacitance × voltage.
 

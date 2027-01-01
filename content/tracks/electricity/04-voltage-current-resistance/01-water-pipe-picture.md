@@ -11,6 +11,7 @@ sims: [ohms-law]
 sources:
   - { title: "OpenStax College Physics 2e, 19.1 Electric Potential Energy: Potential Difference", url: "https://openstax.org/books/college-physics-2e/pages/19-1-electric-potential-energy-potential-difference", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "Wikipedia, Hydraulic analogy", url: "https://en.wikipedia.org/wiki/Hydraulic_analogy", license: "CC-BY-SA-4.0", use: reference }
+  - { title: "Electrical Safety Foundation International, Winter Downed Power Lines", url: "https://www.esfi.org/winter-downed-power-lines/", license: "reference only", use: reference }
 audience: ["grades 6–8"]
 defaultView: learn
 estimatedMinutes: 30
@@ -23,6 +24,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You open a faucet a little, then all the way. When does more water come out each second?
+
+<details><summary>Answer</summary>
+
+All the way. You already know this one: open the path more and more flows. This lesson gives that a name for electricity.
+
+</details>
+
 A pump pushes water round a closed loop of pipe. One part of the loop is very narrow. Name two different changes you could make so that more water passes each second.
 
 ## The common wrong idea
@@ -34,6 +43,8 @@ It feels right because people say "voltage" and "current" as if they meant the s
 Voltage does not flow. **Current** flows. Voltage is a difference between two points, like a difference in water pressure. You can have voltage with no flow at all: a battery sitting in a drawer has 1.5 V between its ends.
 
 ## The idea
+
+**Voltage pushes, current flows, and resistance holds the flow back.**
 
 | Electricity | Water | Unit |
 |---|---|---|
@@ -125,7 +136,7 @@ It stays the same. Doubling the push doubles the flow, and doubling the resistan
 
 <details><summary>Answer</summary>
 
-Both of the bird's feet are on the same wire, so there is almost no voltage between them and almost no current goes through the bird. Danger comes from touching two places at different voltages, such as a wire and the ground. Never test this yourself: stay far from power lines.
+Both of the bird's feet are on the same wire, so there is almost no voltage between them and almost no current goes through the bird. Danger comes from touching two places at different voltages, such as a wire and the ground. Never test this yourself. If you see a fallen line, treat it as live, stay at least 35 feet away and call 911 (Electrical Safety Foundation International, checked January 1, 2027).
 
 </details>
 
@@ -142,6 +153,12 @@ Both of the bird's feet are on the same wire, so there is almost no voltage betw
 3. A cut wire does not spill, or the wire already holds its own moving charges.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** run a faucet gently and then hard, and say which part of the picture you changed.
+
+**Worth keeping:** voltage is the push, current is the flow, resistance holds it back.
 
 ## Where this goes next
 

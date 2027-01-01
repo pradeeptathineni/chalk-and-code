@@ -24,6 +24,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+A garden hose is at full pressure and your plant needs a gentle trickle. Do you open the faucet all the way, or only partway?
+
+<details><summary>Answer</summary>
+
+Only partway. You already know this one: when something is delicate, you hold the flow back. A resistor does that for an LED.
+
+</details>
+
 A red LED wants about 2 V and no more than 20 mA. You have a 9 V battery. What goes wrong if you connect them directly, and where do the other 7 V need to go?
 
 ## The common wrong idea
@@ -151,6 +159,12 @@ Each takes about 2 V, so the resistor has $9 - 4 = 5$ V and $R = 5 / 0.01 = 500$
 3. The longer one.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** find one small light on a device near you and say why something in its loop has to limit the current.
+
+**Worth keeping:** an LED cannot limit its own current, so a resistor in series must.
 
 ## Where this goes next
 

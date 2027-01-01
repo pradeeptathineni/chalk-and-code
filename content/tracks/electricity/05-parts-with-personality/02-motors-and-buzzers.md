@@ -24,6 +24,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+A fan and a doorbell both run on electricity. Which one makes things move, and which one makes a sound?
+
+<details><summary>Answer</summary>
+
+The fan moves and the doorbell sounds. You already know this one. A motor and a buzzer are the small versions.
+
+</details>
+
 You swap the two wires on a small motor. Then you swap the two wires on a buzzer. Do they react the same way? Say what you expect for each.
 
 ## The common wrong idea
@@ -131,6 +139,12 @@ Turning a coil near magnets pushes charges round, so the motor is working as a *
 3. When it is held still, and in the moment it starts.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** find one thing near you with a motor inside and one that beeps.
+
+**Worth keeping:** a motor turns the other way when its leads are swapped, and a stuck motor draws a large current.
 
 ## Where this goes next
 
