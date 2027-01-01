@@ -21,7 +21,7 @@ estimatedMinutes: 40
 
 ## Start here
 
-First, one from daily life. Two balls roll across the same table. One takes 1 second and the other takes 3 seconds. Which is faster?
+First, one from daily life. Two balls roll from one end of the same table to the other. One takes 1 second and the other takes 3 seconds. Which is faster?
 
 <details><summary>Answer</summary>
 

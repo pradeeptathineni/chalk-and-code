@@ -31,7 +31,7 @@ No, that reading is wrong. You already know this one.
 
 </details>
 
-Step on a bathroom scale three times and you may see three slightly different numbers. Which one is your weight? Now suppose that once in a while the scale flashes 0 while you are standing on it. What would you do with that one?
+Step on a bathroom scale three times and you may see three slightly different numbers. Which one is your weight? And what would you do with a reading you know is wrong, like that 0?
 
 ## The common wrong idea
 
