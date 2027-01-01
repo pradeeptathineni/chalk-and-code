@@ -60,7 +60,7 @@ Letters and digits run in order: C is 67, and the digit 1 is 49. A small letter 
 
 **Unicode** is the table that covers far more: other alphabets, symbols and picture characters. Its first 128 numbers are the same as ASCII's. Numbers are often written in hex after U+, so A is U+0041.
 
-Numbers that big don't all fit in one byte of eight bits. **UTF-8** is a common way to store them: one byte for each ASCII character, and two to four bytes for the others ([Unicode Consortium](https://www.unicode.org/faq/utf_bom.html), checked January 1, 2027).
+Unicode's numbers run far past 255, the most that one byte of eight bits can hold. **UTF-8** is a common way to store them: one byte for each ASCII character, and two to four bytes for the others ([Unicode Consortium](https://www.unicode.org/faq/utf_bom.html), checked January 1, 2027).
 
 Both sides must use the same rules. Read with the wrong one, an é can show as two odd characters.
 
@@ -72,8 +72,8 @@ Open the sim: [Text as numbers](../../../sims/text-codes/index.html)
 
 Try this:
 1. The box holds **Hi!**. Find the number for each of the three characters. Which of them is a capital, and what would its small letter's number be? Type it to check.
-2. Press **Aa and 7**. Compare A with a in the bit column. How many bits differ?
-3. Type your first name. Before you look, use the table above to guess the number of one letter.
+2. Press **Aa and 7**. Compare the eight bits shown for A with those for a. How many bits differ?
+3. Pick a letter from your first name and use the table above to work out its number. Then type your name and check.
 4. Press **Accents**. There are 6 characters. Why are there more bytes than that?
 5. Press **A smile**. Which character takes the most bytes?
 

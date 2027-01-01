@@ -45,7 +45,7 @@ The wire has its own electrons and keeps them. What the battery holds is two mat
 
 ## The idea
 
-**A battery makes a voltage because one of its materials gives up electrons more readily than the other takes them back.**
+**A battery makes a voltage because one of its materials gives up electrons readily and the other takes them readily.**
 
 A single battery is also called a **cell**. It has two ends made of different materials, with a wet paste between them called the **electrolyte**.
 
@@ -68,7 +68,7 @@ Lithium-ion batteries are in phones, laptops, tools and scooters. They store a l
 - Use the charger made for the device, and don't leave a damaged one in use.
 - **Stop using** a battery that smells odd, changes color or shape, swells, leaks, makes noises or gets too hot ([U.S. Fire Administration](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/), checked January 1, 2027).
 - Keep them out of hot cars and direct sun.
-- Don't put them in household trash or recycling. Tape over the ends and take them to a battery or hazardous waste collection point ([EPA](https://www.epa.gov/recycle/used-lithium-ion-batteries), checked January 1, 2027).
+- Don't put them in household trash or recycling. Tape over the ends and take them to a battery or hazardous waste collection point. If one is damaged or swollen, ask the maker of the battery or device how to hand it in ([EPA](https://www.epa.gov/recycle/used-lithium-ion-batteries), checked January 1, 2027).
 
 **If a battery is smoking or on fire,** get out quickly and call 911 or your local emergency number from outside. This can happen to anyone.
 
@@ -84,7 +84,7 @@ The picture is simplified, and a cell here empties in about 20 seconds.
 
 Try this:
 1. With **Alkaline** chosen, press **Switch on**. Which way do the electrons go in the wire, and which way do the ions go inside?
-2. Press **Switch off**. Why do the electrons stop, when the materials are still there?
+2. Press **Switch off** and watch **Left to react**. Why does it stop falling, when both materials are still there?
 3. Switch on again and wait until nothing moves. Read **Left to react** and **Voltage**.
 4. Press **Charge**. What does the simulation tell you, and why?
 5. Choose **Lithium-ion**, switch on, and wait about 10 seconds. Then press **Charge** and compare the directions with before.

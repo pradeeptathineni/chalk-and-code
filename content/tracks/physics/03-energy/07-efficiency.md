@@ -52,7 +52,7 @@ Nothing is lost from the total:
 
 $$\text{energy in} = \text{useful energy out} + \text{wasted energy out}$$
 
-So efficiency is never more than 100%. A share above that would mean energy made from nothing.
+Here **energy in** means all the energy that goes in, so efficiency is never more than 100%. A share above that would mean energy made from nothing. A heat pump can give a room more heat than the electricity it uses, because heat from outdoors goes in too.
 
 The same machine can be counted both ways. A lamp's warmth is waste in summer. If warmth is the job, as in a heater, then heat is the useful part.
 

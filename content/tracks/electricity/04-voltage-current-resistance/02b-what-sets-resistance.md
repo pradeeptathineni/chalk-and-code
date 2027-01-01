@@ -11,6 +11,7 @@ sims: [wire-resistance]
 sources:
   - { title: "OpenStax College Physics 2e, 20.3 Resistance and Resistivity", url: "https://openstax.org/books/college-physics-2e/pages/20-3-resistance-and-resistivity", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "U.S. Consumer Product Safety Commission, Household Extension Cords Can Cause Fires (checked January 1, 2027)", url: "https://www.cpsc.gov/s3fs-public/5032.pdf", license: "public domain (US government work)", use: reference }
+  - { title: "U.S. Consumer Product Safety Commission, Keep Warm and Safe This Winter (checked January 1, 2027)", url: "https://www.cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters", license: "public domain (US government work)", use: reference }
 audience: ["grades 6–8"]
 defaultView: learn
 estimatedMinutes: 25
@@ -64,6 +65,10 @@ $$R = \frac{\text{resistivity} \times \text{length}}{\text{area}}$$
 These are rounded. Copper is used for house and cord wiring because it resists little. Nichrome is a mix of metals used for heating wires, because it resists a lot more.
 
 **Why cords matter.** A current through any resistance makes heat. A cord whose wires are too thin for what is plugged into it can overheat and start a fire. Check the cord's rating on its tag, and unplug a cord that feels hot and tell whoever looks after the building, or an adult at home ([CPSC](https://www.cpsc.gov/s3fs-public/5032.pdf), checked January 1, 2027).
+
+Plug a space heater straight into a wall outlet, never into an extension cord or power strip ([CPSC](https://www.cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters), checked January 1, 2027). If one is plugged into a cord now, turn it off and move its plug to the wall. This happens in many homes. If a cord is smoking or on fire, get out and call 911 or your local emergency number from outside.
+
+In an old filament bulb, the same current goes through the cord and the thin wire inside the bulb. That thin wire has far more ohms, so it is where most of the heat appears.
 
 ## Play with it
 
@@ -132,7 +137,7 @@ Nichrome. Its higher resistance suits a wire that is meant to give off heat, whi
 
 <details><summary>Answer</summary>
 
-Length adds resistance and thinness adds more, so a large current heats the cord. A heater draws a large current.
+A heater draws a large current, and in a thin cord that current makes a lot of heat, more of it the longer the cord. A space heater belongs in a wall outlet, not on any extension cord.
 
 </details>
 
@@ -152,7 +157,7 @@ Length adds resistance and thinness adds more, so a large current heats the cord
 
 ## Try it outside the lesson
 
-**One thing to do today:** look at two cords at home, such as a phone charger's and a heater's or kettle's, without opening or cutting either. Which is thicker, and why might that be?
+**One thing to do today:** look at two cords at home, such as a phone charger's and a heater's or kettle's, unplugged, without opening or cutting either. Which is thicker, and why might that be?
 
 **Worth keeping:** longer means more ohms, thicker means fewer.
 

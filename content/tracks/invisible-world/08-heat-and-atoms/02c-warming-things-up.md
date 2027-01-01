@@ -73,7 +73,7 @@ Open the sim: [Heat flow](../../../sims/heat-flow/index.html)
 You will measure how much heat water takes. Hot iron is the heater, and **Crossed so far** is the heat it hands over. Draw a table with columns for mass of water, water's rise, and heat crossed.
 
 1. Set **Block A starts at** 100 °C. Block A is 1 kg of iron, and block B is 1 kg of water at 20 °C. Press **Put them together** and wait until the graph stops. Write down the heat crossed and block B's temperature. How far did the water rise?
-2. Change one thing: set **Mass of block B** to 2 kg. Predict whether the water will rise more or less than before. Run it and fill in a row.
+2. Change one thing: the water's mass. Before you touch a slider, predict whether 2 kg of water will rise more or less than 1 kg did. Then set **Mass of block B** to 2 kg, run it and fill in a row.
 3. For each row, divide the heat crossed by the water's mass and then by its rise. Use joules. What do you notice about the two answers?
 4. Change a different thing: put the mass of block B back to 1 kg and set **Block B is** to aluminum. Run it. Do the same two divisions. Which row of the table above does your answer match?
 5. Do the same two divisions for block A, the iron, using how far it fell. The heat it gave up is the heat block B took in.
