@@ -24,6 +24,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+A timetable says math at 9 and lunch at 12. It is 12. What happens now?
+
+<details><summary>Answer</summary>
+
+Lunch. You already know this one: you looked up the time and did what the table said. A control unit looks up each step the same way.
+
+</details>
+
 Open a music box and turn the handle. A drum with small pins on it goes around, and each pin plucks one note as it passes.
 
 Who decides which note comes next?
