@@ -93,7 +93,7 @@ Q = (NOT A AND B AND C) OR (A AND NOT B AND C) OR (A AND B AND NOT C) OR (A AND 
 
 **Three tables that need less.** If no row is 1, tie Q to 0. If every row is 1, tie Q to 1. If just one row is 1, its AND is the whole circuit and there is nothing for an OR to join.
 
-**What the method doesn't promise.** It gives a circuit that is right. It doesn't give the smallest one. The judges' light can be built with 4 gates. The next two lessons show how.
+**What the method doesn't promise.** It gives a circuit that is right. It doesn't give the smallest one. The judges' light can be built with 4 gates. The next lessons show how.
 
 ## Play with it
 
@@ -209,7 +209,7 @@ Each AND fits exactly one row. The inputs are in only one row at a time.
 
 ## Where this goes next
 
-- [The rules of logic](./05-the-rules-of-logic.md), for telling when two different circuits do the same job
+- [Same circuit, and De Morgan's rules](./05-the-rules-of-logic.md), for telling when two different circuits do the same job
 - [The map that shrinks circuits](./06-the-map-that-shrinks-circuits.md), for turning 8 gates into 4
 
 ## Sources and credits

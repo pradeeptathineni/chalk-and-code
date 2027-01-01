@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science, design]
 track: logic-and-circuits
 unit: logic-gates
-prerequisites: [logic-and-circuits.logic-gates.the-rules-of-logic]
+prerequisites: [logic-and-circuits.logic-gates.rules-that-shrink-circuits]
 sims: [logic-map]
 sources:
   - { title: "Wikipedia, Karnaugh map", url: "https://en.wikipedia.org/wiki/Karnaugh_map", license: "CC-BY-SA-4.0", use: reference }
@@ -33,7 +33,7 @@ No. You already know this one: when both versions will do, you can stop mentioni
 
 A greenhouse fan has four sensors. A is 1 when it is too hot. B is 1 when the air is damp. C is 1 when the roof vents are open. D is 1 in daytime. The grower filled in all 16 rows by hand, and ten of them are 1.
 
-The method from two lessons ago gives ten AND gates, four NOT gates, and an OR: 15 gates. The grower's daughter looks at the same table for a minute and builds it with 3.
+The method in [A circuit from any table](./04-a-circuit-from-any-table.md) gives ten AND gates, four NOT gates, and an OR: 15 gates. The grower's daughter looks at the same table for a minute and builds it with 3.
 
 [![Logic map simulation](../../../sims/logic-map/preview.png)](../../../sims/logic-map/index.html?mode=map&table=fan)
 

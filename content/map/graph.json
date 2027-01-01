@@ -2585,13 +2585,24 @@
     {
       "id": "logic-and-circuits.logic-gates.the-rules-of-logic",
       "type": "lesson",
-      "label": "The rules of logic",
+      "label": "Same circuit, and De Morgan's rules",
       "level": 2,
       "levelName": "Rolling",
       "track": "logic-and-circuits",
       "unit": "logic-gates",
-      "summary": "Prove that two circuits are the same by testing every row, use De Morgan's rules to move a NOT, and trade one circuit for a smaller one.",
+      "summary": "Prove that two circuits are the same by testing every row, and use De Morgan's rules to move a NOT.",
       "href": "tracks/logic-and-circuits/02-logic-gates/05-the-rules-of-logic"
+    },
+    {
+      "id": "logic-and-circuits.logic-gates.rules-that-shrink-circuits",
+      "type": "lesson",
+      "label": "Rules that shrink a circuit",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "logic-and-circuits",
+      "unit": "logic-gates",
+      "summary": "Use a few rules to trade one circuit for a smaller one with the same table.",
+      "href": "tracks/logic-and-circuits/02-logic-gates/05b-rules-that-shrink-circuits"
     },
     {
       "id": "logic-and-circuits.logic-gates.the-map-that-shrinks-circuits",
@@ -9219,12 +9230,32 @@
       "type": "uses-sim"
     },
     {
-      "source": "logic-and-circuits.logic-gates.the-map-that-shrinks-circuits",
+      "source": "logic-and-circuits.logic-gates.rules-that-shrink-circuits",
       "target": "unit.logic-and-circuits.logic-gates",
       "type": "part-of"
     },
     {
       "source": "logic-and-circuits.logic-gates.the-rules-of-logic",
+      "target": "logic-and-circuits.logic-gates.rules-that-shrink-circuits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.everything-from-nand",
+      "target": "logic-and-circuits.logic-gates.rules-that-shrink-circuits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.rules-that-shrink-circuits",
+      "target": "sim.logic-map",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.the-map-that-shrinks-circuits",
+      "target": "unit.logic-and-circuits.logic-gates",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.rules-that-shrink-circuits",
       "target": "logic-and-circuits.logic-gates.the-map-that-shrinks-circuits",
       "type": "prerequisite"
     },
