@@ -11,7 +11,7 @@ These are the security lessons and workshops I teach, written for learners rathe
 | 1 | [How attacks actually work](./01-how-attacks-work/index.md) | phishing, password guessing and reuse, scams, social engineering, checking a picture or a claim | Ready |
 | 2 | [Accounts and passwords](./02-accounts-and-passwords/index.md) | password managers, passkeys, two-factor sign-in | Ready |
 | 3 | [Devices and updates](./03-devices-and-updates/index.md) | why updates matter, backups, screen locks, lost devices | Ready |
-| 4 | [Privacy](./04-privacy/index.md) | what apps collect, settings that matter, sharing with care | Ready |
+| 4 | [Privacy](./04-privacy/index.md) | what apps collect, settings that matter, sharing with care, what stays behind | Ready |
 | 5 | [Security for families and classrooms](./05-families-and-classrooms/index.md) | talking about it with kids, school accounts, a household plan | Ready |
 | 6 | [How security works underneath](./06-underneath/index.md) | encryption with a padlock analogy, then the real idea; hashing; certificates; breaking a code by counting letters; how a page reaches you | Ready |
 | 7 | [When something goes wrong](./07-when-something-goes-wrong/index.md) | the first hour after a takeover or a scam; cruelty online | Ready |

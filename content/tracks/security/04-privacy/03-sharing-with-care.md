@@ -136,7 +136,7 @@ Ask permission from each child's parent or guardian, leave out full names with f
 
 ## Where this goes next
 
-- [Security for families and classrooms](../05-families-and-classrooms/index.md)
+- [What stays behind](./04-what-stays-behind.md)
 
 ## Sources and credits
 

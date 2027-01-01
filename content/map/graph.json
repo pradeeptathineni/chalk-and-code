@@ -6018,6 +6018,17 @@
       "href": "tracks/security/04-privacy/03-sharing-with-care"
     },
     {
+      "id": "security.privacy.what-stays-behind",
+      "type": "lesson",
+      "label": "What stays behind",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "security",
+      "unit": "privacy",
+      "summary": "Say what can remain after you delete something, including what you type into an AI chatbot, and choose what not to type.",
+      "href": "tracks/security/04-privacy/04-what-stays-behind"
+    },
+    {
       "id": "unit.security.families-and-classrooms",
       "type": "unit",
       "label": "families-and-classrooms"
@@ -13472,6 +13483,11 @@
     },
     {
       "source": "security.privacy.sharing-with-care",
+      "target": "unit.security.privacy",
+      "type": "part-of"
+    },
+    {
+      "source": "security.privacy.what-stays-behind",
       "target": "unit.security.privacy",
       "type": "part-of"
     },
