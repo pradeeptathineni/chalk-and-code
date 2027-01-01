@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You pour a hot drink and leave it on the table for an hour. Is it hotter or cooler when you come back?
+
+<details><summary>Answer</summary>
+
+Cooler. You already know this one: hot things left out cool down. Here you'll find out what moves, and which way.
+
+</details>
+
 On a cold morning, a metal bench feels much colder than a wooden one right next to it. They've been sitting in the same air all night. Is the metal really colder?
 
 ## The common wrong idea
@@ -115,6 +123,12 @@ Convection: warm air is lighter than cool air, so it rises and collects at the t
 3. Metal carries heat away from your hand faster, so your skin cools more quickly.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** indoors, away from the stove, heaters and sun, touch something metal and something wooden that have been in the room a while. Notice which feels colder, and say why.
+
+**Worth keeping:** heat moves from hotter to colder, and metal takes it from your hand faster than wood does.
 
 ## Where this goes next
 

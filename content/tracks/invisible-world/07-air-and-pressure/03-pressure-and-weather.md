@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You press your thumb on a well pumped-up ball, then on a nearly flat one. Which one pushes back harder?
+
+<details><summary>Answer</summary>
+
+The pumped-up one. You already know this one: air squeezed into a space pushes on the walls. Here you'll find out what changes that push, and what it does to the weather.
+
+</details>
+
 Take a sealed bag of chips up a mountain or on a plane, and it puffs up like a pillow. Your ears pop on the way too. Nobody opened the bag. What changed?
 
 ## The common wrong idea
@@ -105,6 +113,12 @@ Clouds and probably rain, maybe wind. In low pressure, air rises and cools, and 
 3. Pressure differences move air and make wind. Air flows from higher pressure toward lower pressure.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** look up today's weather where you live and find the air pressure. Look again tomorrow and say whether it rose or fell.
+
+**Worth keeping:** air pressure drops as you go up, rises when sealed air is heated, and its differences make wind.
 
 ## Where this goes next
 
