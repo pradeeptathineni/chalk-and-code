@@ -144,6 +144,8 @@ Less weight presses the bookcase into the floor, so friction is smaller. On flat
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** slide the same cup across two surfaces, such as a table and a towel, with the same gentle push, and see which stops it sooner.
 
 **Worth keeping:** friction acts against sliding, and it only pushes back as hard as it needs to, up to a limit.

@@ -119,6 +119,8 @@ $(-6 - 4)/(5 - 0) = -2\text{ m/s}$.
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** time yourself walking 10 m indoors, then divide 10 by the seconds. That is your walking speed in meters each second.
 
 **Worth keeping:** velocity is the change in position divided by the time it took, and its sign says which way.

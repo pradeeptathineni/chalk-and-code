@@ -141,6 +141,8 @@ Nothing did. The bag was already moving with the bus. The brakes slowed the bus,
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** pick one thing on your table and sketch it with an arrow for each push or pull on it.
 
 **Worth keeping:** forces that balance leave the motion as it was; a net force changes it.

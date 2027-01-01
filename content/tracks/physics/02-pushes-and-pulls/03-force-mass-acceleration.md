@@ -140,6 +140,8 @@ Mostly friction on the dragged brake, plus a little air resistance. The velocity
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** push a light chair and a heavy one with about the same effort and compare how quickly each gets going.
 
 **Worth keeping:** net force = mass × acceleration, so more mass needs more force to change speed just as quickly.

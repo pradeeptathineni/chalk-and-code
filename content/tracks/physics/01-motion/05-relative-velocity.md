@@ -121,6 +121,8 @@ $2.5\text{ m/s}$ with it. Against it, $1.5 - 1 = 0.5\text{ m/s}$ in the directio
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** as a passenger in a car, watch a car in the next lane going the same way, and say whether it is faster or slower than yours from how it seems to move.
 
 **Worth keeping:** a velocity always means relative to something, so name what.

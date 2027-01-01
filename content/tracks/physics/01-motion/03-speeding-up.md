@@ -140,6 +140,8 @@ Slope: $(14-2)/6 = 2\text{ m/s}^2$. Area (a trapezoid): $\tfrac12(2+14)(6) = 48\
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** on your next ride as a passenger, notice when you are pushed back, pushed forward, or not at all, and say whether the speed is rising, falling, or steady.
 
 **Worth keeping:** acceleration is how fast velocity changes, not how fast something is going.

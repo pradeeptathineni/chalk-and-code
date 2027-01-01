@@ -144,6 +144,8 @@ Your foot pushes the boat backward as the boat pushes you forward. A small boat 
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** push off from a wall or a counter and say out loud both forces: what you push on, and what pushes on you.
 
 **Worth keeping:** forces come in pairs that are equal and opposite and act on two different things.

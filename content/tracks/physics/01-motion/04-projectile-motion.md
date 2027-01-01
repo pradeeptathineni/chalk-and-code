@@ -125,6 +125,8 @@ Purely horizontal: $v_0\cos\theta$. The vertical part is zero at that instant, b
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** roll a coin off a table twice, once slowly and once fast, and mark where each lands.
 
 **Worth keeping:** the sideways motion and the falling happen at the same time, and neither one changes the other.
