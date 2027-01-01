@@ -2468,8 +2468,19 @@
       "levelName": "At rest",
       "track": "logic-and-circuits",
       "unit": "true-or-false",
-      "summary": "Join two statements with AND or OR, flip one with NOT, and work out when the result is true.",
+      "summary": "Join two statements with AND or OR, flip one with NOT, and fill in a table that shows every case.",
       "href": "tracks/logic-and-circuits/01-true-or-false/02-and-or-not-in-words"
+    },
+    {
+      "id": "logic-and-circuits.true-or-false.mixing-and-or-not",
+      "type": "lesson",
+      "label": "Mixing AND, OR, and NOT",
+      "level": 0,
+      "levelName": "At rest",
+      "track": "logic-and-circuits",
+      "unit": "true-or-false",
+      "summary": "Work out a rule that mixes AND, OR and NOT, using parentheses and one column of a table at a time.",
+      "href": "tracks/logic-and-circuits/01-true-or-false/02b-mixing-and-or-not"
     },
     {
       "id": "logic-and-circuits.true-or-false.logic-puzzles",
@@ -9061,12 +9072,22 @@
       "type": "prerequisite"
     },
     {
-      "source": "logic-and-circuits.true-or-false.logic-puzzles",
+      "source": "logic-and-circuits.true-or-false.mixing-and-or-not",
       "target": "unit.logic-and-circuits.true-or-false",
       "type": "part-of"
     },
     {
       "source": "logic-and-circuits.true-or-false.and-or-not-in-words",
+      "target": "logic-and-circuits.true-or-false.mixing-and-or-not",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.true-or-false.logic-puzzles",
+      "target": "unit.logic-and-circuits.true-or-false",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.true-or-false.mixing-and-or-not",
       "target": "logic-and-circuits.true-or-false.logic-puzzles",
       "type": "prerequisite"
     },

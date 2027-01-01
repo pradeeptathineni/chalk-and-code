@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:9b02c907c405e48266e0923c5c529e9202bb2a519d5f468d7b81f8356dc3e509",
+  "version": "sha256:f1a363bdbcaa3e1faef07a87c6e7b345ea62891e438ffae0ce301e844f8b5127",
   "units": [
     {
       "id": "math.number-sense",
@@ -433,6 +433,7 @@
       "lessons": [
         "logic-and-circuits.true-or-false.statements",
         "logic-and-circuits.true-or-false.and-or-not-in-words",
+        "logic-and-circuits.true-or-false.mixing-and-or-not",
         "logic-and-circuits.true-or-false.logic-puzzles"
       ]
     },
