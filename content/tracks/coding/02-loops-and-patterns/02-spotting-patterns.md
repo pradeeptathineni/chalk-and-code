@@ -23,13 +23,13 @@ estimatedMinutes: 30
 
 ## Start here
 
-Lay out these cards:
+Write these colors in a row:
 
 ```text
 red blue red blue red blue red
 ```
 
-Circle a group that repeats. Is the last red a whole pair? Predict the next color if the pattern continues. You've been spotting patterns like this for years.
+Circle a group that repeats. Is the last red part of a whole pair? Predict the next color if the pattern continues. You've been spotting patterns like this for years.
 
 ## The common wrong idea
 

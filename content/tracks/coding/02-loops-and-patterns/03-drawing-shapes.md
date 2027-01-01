@@ -28,7 +28,7 @@ How many sides does a square window have, and how many corners? You already know
 
 Now draw one.
 
-Draw a square on paper. Put the tip of your pencil at its top left corner, pointing right. Trace one side, turn at the corner, and repeat. Count the sides and turns. Does your pencil finish pointing the way it started?
+Draw a square on paper. Put your pencil on its top left corner and picture an arrow on it pointing right. Trace one side, then turn the arrow at the corner to face along the next side. Do that four times. Does the arrow finish pointing the way it started?
 
 ## The common wrong idea
 
@@ -132,7 +132,7 @@ A square garden plan needs four equal sides. Sketch it on grid paper with the mo
 
 ## Keep this
 
-Today, draw a square with the move-and-turn steps, turning the paper as little as you can.
+Today, draw a square with the move-and-turn steps. Keep the paper still and turn only your arrow.
 
 **Worth keeping:** a turn is measured from the way you already face.
 

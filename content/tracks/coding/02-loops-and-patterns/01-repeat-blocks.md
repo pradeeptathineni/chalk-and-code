@@ -23,7 +23,7 @@ estimatedMinutes: 30
 
 ## Start here
 
-Clap, tap the desk, clap, tap the desk, clap, tap the desk. How many pairs did you do? Draw a box around one pair. Write the number of boxes beside it. You already know this one: you counted repeats.
+Clap, tap the desk, clap, tap the desk, clap, tap the desk. Now write it down: clap tap clap tap clap tap. Draw a box around each pair. How many boxes are there? You already know this one: you counted repeats.
 
 ## The common wrong idea
 

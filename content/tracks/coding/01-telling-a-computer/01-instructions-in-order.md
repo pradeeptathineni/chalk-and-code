@@ -54,7 +54,7 @@ To make toast, you put the bread in, press the lever, then spread the butter. Wh
 
 Now try it on paper.
 
-Draw a grid with four columns and four rows. Number columns from 0 at the left and rows from 0 at the bottom. Put a counter at column 1, row 1, and point its arrow north. Give someone these cards in order.
+Draw a grid with four columns and four rows. Number columns from 0 at the left and rows from 0 at the bottom. Draw an arrow on a counter. Put it at column 1, row 1, with the arrow pointing north, which is up the page. Give someone these cards in order.
 
 1. FORWARD
 2. RIGHT
