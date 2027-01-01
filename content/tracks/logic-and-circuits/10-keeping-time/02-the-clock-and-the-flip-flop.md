@@ -43,7 +43,7 @@ But signals in a circuit don't all arrive together. The carry in an adder ripple
 
 A **clock** is a wire that goes 0, 1, 0, 1 without stopping, like a beat. One change from 0 up to 1 is called a tick. The same clock wire runs to every memory part in the machine.
 
-A **flip-flop** has an input D, an output Q and a clock input. It behaves like this:
+A **flip-flop** is a memory part for one bit. It has an input D, an output Q and a clock input. It behaves like this:
 
 - At the moment the clock rises from 0 to 1, Q takes the value D has right then.
 - At every other time Q holds. The clock sitting at 1 does nothing. The clock falling back to 0 does nothing. D can change as it likes.

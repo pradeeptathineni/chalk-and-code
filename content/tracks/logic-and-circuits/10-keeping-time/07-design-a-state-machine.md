@@ -24,6 +24,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+A door code is 1 then 2. You have just pressed 1. Which key comes next?
+
+<details><summary>Answer</summary>
+
+2. You already know this one: you only had to know how far along you were. That is what a machine's state holds.
+
+</details>
+
 A lock has two buttons, Left and Right. It opens when the last three presses were Left, Right, Right.
 
 Someone presses Left, then Left again, then Right, then Right. Should the lock open?
