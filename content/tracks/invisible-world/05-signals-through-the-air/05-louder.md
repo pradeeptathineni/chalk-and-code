@@ -22,6 +22,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. A phone's battery has run flat. Can it still play music out loud?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: making a loud sound takes energy, and something has to supply it.
+
+</details>
+
 The radio you built needs no battery, and that is a marvel. But only one person can hear it, with the earpiece pushed into one ear, in a quiet room. Everyone who has ever built one asks the same two questions. Why is it so quiet? And what would a battery buy?
 
 ## The common wrong idea

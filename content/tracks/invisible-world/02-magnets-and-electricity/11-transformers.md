@@ -22,6 +22,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You pay for something that costs ten dollars with ten one-dollar bills instead of one ten. Have you paid more, less, or the same?
+
+<details><summary>Answer</summary>
+
+The same. You already know this one: one amount can be split up in different ways. A transformer does that with voltage and current.
+
+</details>
+
 The outlets in your home give 120 volts. The lines on the tall towers outside town carry 400,000 volts or more, enough to jump through the air to anything that comes near. The power company goes to great trouble to raise the voltage that high, and then to bring it all the way down again before it reaches you. Why not just send it at 120 volts?
 
 ## The common wrong idea
@@ -166,7 +174,7 @@ None. A battery gives steady current, the field in the iron doesn't change, and 
 
 **Where this is used:** Every phone charger and laptop supply has a small transformer inside, bringing the outlet's voltage down to a few volts. A welder's transformer also steps the voltage down, to get hundreds of amps. In the 1880s the first power companies used steady current and had to build a power station every mile or two, because they had no way to raise the voltage for the trip. Transformers ended that: one station at a waterfall could light a city far away.
 
-**Stay safe:** stay well away from substations, pole transformers, and any power line on the ground, even if it looks dead. A fallen line can make the ground around it deadly: stay at least 35 feet (about 11 meters) away, and call the emergency number or get an adult to. Never open a charger or a power supply.
+**Stay safe:** stay well away from substations, pole transformers, and any power line on the ground, even if it looks dead. A fallen line can make the ground around it deadly: stay at least 35 feet (about 11 meters) away, and call the emergency number or get an adult to ([ESFI on downed power lines](https://www.esfi.org/downed-power-lines/), checked January 1, 2027). Never open a charger or a power supply.
 
 **One thing to do today:** read the small print on a phone charger. It lists an input, such as 100 to 240 V, and an output, such as 5 V. Then look for the gray can or green box nearest your home that does the same job for the whole street.
 

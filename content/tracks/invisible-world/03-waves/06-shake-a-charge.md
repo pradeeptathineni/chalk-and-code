@@ -156,9 +156,9 @@ Shaking them back and forth at the wave's frequency, which makes a tiny alternat
 
 **Where this is used:** Radio, television, wifi, phone signals, radar, microwaves, heat lamps, light, and X-rays are all this one kind of wave at different frequencies. An AM radio tower shakes charges about a million times a second. The glowing wire in a lamp shakes them about 500 million million times a second. Your eye is a receiving antenna for that.
 
-**Stay safe:** nothing to build here. Never climb or touch a broadcast or other high-power transmitting antenna, and obey the fences and warning signs around it: close up, it can burn you.
+**Stay safe:** nothing to build here. Never climb or touch a broadcast or other high-power transmitting antenna, and obey the fences and warning signs around it: close up, it can burn you ([OSHA on radio-frequency burns](https://www.osha.gov/publications/hib19900905), a 1990 bulletin; [federal rule on AM tower fences](https://www.ecfr.gov/current/title-47/section-73.49); both checked January 1, 2027).
 
-**One thing to do today:** switch a lamp on and off near an AM radio tuned between stations. You may hear a click: a wave made by charges jerked in the switch. Hertz made his first waves much the same way, with a spark. No AM radio? If there is a thunderstorm, stay indoors, well back from windows and doors, and notice the flash and the thunder. The flash reaches you at once and the thunder seconds later. The flash is this wave, and nothing arrives sooner.
+**One thing to do today:** switch a lamp on and off near an AM radio tuned between stations. You may hear a click: a wave made by charges jerked in the switch. Hertz made his first waves much the same way, with a spark. No AM radio? If there is a thunderstorm, stay indoors, well back from windows and doors ([National Weather Service](https://www.weather.gov/safety/lightning-indoors), checked January 1, 2027), and notice the flash and the thunder. The flash reaches you at once and the thunder seconds later. The flash is this wave, and nothing arrives sooner.
 
 **Worth keeping:** shake a charge and a wave leaves at the speed of light, with wavelength = speed ÷ frequency.
 

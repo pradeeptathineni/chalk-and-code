@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. Water goes down a drain only if it has somewhere to go. Can water keep pouring into a sink whose drain is plugged and already full?
+
+<details><summary>Answer</summary>
+
+No, not without spilling. You already know this one: a flow needs a way through. An electric current needs a complete path too.
+
+</details>
+
 Old radios had a wire strung out of the window to a tree, and a second wire clamped to a water pipe. Why two? One wire catches the wave. What is the other one for?
 
 ## The common wrong idea
@@ -152,7 +160,7 @@ It more than doubles. The voltage doubles, and the longer wire is also a bigger 
 
 **Where this is used:** Every radio, phone, router, and car key has an antenna sized to its wave. Most of a phone's waves are between a few centimeters and half a meter long, and its antennas are small enough to fit inside the case. A broadcast tower for 1,000 kHz stands 75 meters tall, and has wires buried in the soil all around its foot for a ground.
 
-**Stay safe:** never put up an antenna wire anywhere near a power line, or where it could fall on one. People are killed this way. Take an outdoor wire down, or disconnect it, before a storm arrives. Once you hear thunder, leave it alone and stay indoors. Clamp a ground wire only to a metal cold-water pipe or a ground rod (a plastic pipe is no ground at all), never to a gas pipe or to anything in a wall socket.
+**Stay safe:** never put up an antenna wire anywhere near a power line, or where it could fall on one. People are killed this way ([US antenna safety standard](https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1204), checked January 1, 2027). Take an outdoor wire down, or disconnect it, before a storm arrives. Once you hear thunder, leave it alone and stay indoors: lightning can travel in through radio and television wiring ([National Weather Service](https://www.weather.gov/safety/lightning-indoors), checked January 1, 2027). Clamp a ground wire only to a metal cold-water pipe or a ground rod (a plastic pipe is no ground at all), never to a gas pipe or to anything in a wall socket.
 
 **One thing to do today:** tune a portable AM radio to a faint station and turn the whole radio slowly around. The signal fades and returns. Its antenna is a coil inside, and it catches the wave best when it faces the right way.
 
