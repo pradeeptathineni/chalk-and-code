@@ -23,6 +23,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+First, one from daily life. A friend holds up a red card over on your left. Which way do you turn your head to look at it?
+
+<details><summary>Answer</summary>
+
+To the left. You already know this one.
+
+</details>
+
 You hide your eyes while a friend holds up a red card somewhere in front of you. You open them. What two questions does your brain answer almost at once?
 
 ## The common wrong idea
@@ -165,6 +173,12 @@ Near the middle, between them, where there is no card. It may drive forward into
 3. Real pictures vary with light and distance.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** look for one color in the room and say whether most of it is to your left, your right or ahead.
+
+**Worth keeping:** count the matching pixels to learn if it is there, and average their x to learn where.
 
 ## Where this goes next
 

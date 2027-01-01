@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You walk across a room with your eyes shut, with someone watching out for you. Will you stop exactly where you aimed, or a bit off?
+
+<details><summary>Answer</summary>
+
+A bit off, most likely. You already know this one. A robot that can't sense where it is has the same trouble.
+
+</details>
+
 Close your eyes, walk four paces, turn, and repeat until you have walked a square. (Have someone watch so you don't bump into things.) Do you end where you started?
 
 ## The common wrong idea
@@ -136,6 +144,12 @@ Calibrate again on the rug. The wheels grip and slip differently there, so the o
 3. Sensors that tell it something about where it is.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** take ten steps from the same mark three times, and see whether you finish in the same spot each time.
+
+**Worth keeping:** code says what to ask of the motors, not what they did, so measure.
 
 ## Where this goes next
 

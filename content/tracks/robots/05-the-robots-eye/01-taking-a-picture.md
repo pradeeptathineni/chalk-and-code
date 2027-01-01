@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. On a page of writing, is the first line near the top or the bottom?
+
+<details><summary>Answer</summary>
+
+Near the top. You already know this one. Pictures are counted from the top too.
+
+</details>
+
 Look closely at a screen with a magnifying glass, or zoom far into a photo. What do you see? How does a smooth picture get made from that?
 
 ## The common wrong idea
@@ -138,6 +146,12 @@ To the right. The camera's view swings left, so things that were in the middle e
 3. Downward.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** pick a photo and say roughly where one thing in it is: how far across from the left, and how far down from the top.
+
+**Worth keeping:** x counts across from the left and y counts down from the top, both starting at 0.
 
 ## Where this goes next
 

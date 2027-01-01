@@ -25,6 +25,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You leave your front door open and walk away. Can someone else walk in?
+
+<details><summary>Answer</summary>
+
+Yes. You already know this one. A signed-in computer is like that open door.
+
+</details>
+
 A student leaves a classroom computer signed in. The next student sits down. List what they could do without any technical skill.
 
 ## The common wrong idea
@@ -33,7 +41,7 @@ A student leaves a classroom computer signed in. The next student sits down. Lis
 
 It feels right because there is no money in it.
 
-It can hold personal details, grades, messages with teachers and shared files. It also looks trustworthy, so someone who takes it over can phish classmates.
+It can hold personal details, grades, messages with teachers and shared files. It also looks trustworthy, so someone who takes it over can send classmates fake messages that trick them (called phishing).
 
 ## The idea
 
@@ -54,7 +62,7 @@ It can hold personal details, grades, messages with teachers and shared files. I
 
 **Student records.** In the US, the Family Educational Rights and Privacy Act (FERPA) gives parents rights to see their child's education records, to ask for changes, and some control over disclosure. The rights pass to the student at 18 or on entering college. Other places have other laws. Ask your school which services hold student data and who to contact.
 
-**If an account is taken over:** tell the school's technology staff at once, reset the password, sign out other sessions, and warn people who got messages from it.
+**If an account is taken over:** tell the school's technology staff at once, reset the password, sign out other sessions, and warn people who got messages from it. It happens to anyone, staff included.
 
 ## Play with it
 
@@ -135,6 +143,12 @@ Two minutes: a signed-in computer story. Three: sign out practice. Three: spot o
 3. The school's technology staff, right away.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** sign out of one school account on a device you share or no longer use.
+
+**Worth keeping:** sign out when you step away, because closing the window may not be enough.
 
 ## Where this goes next
 

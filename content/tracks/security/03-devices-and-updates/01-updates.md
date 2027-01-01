@@ -43,6 +43,8 @@ Software has mistakes. Some let an attacker in: these are **vulnerabilities**. A
 
 **Fake updates.** A web page shouting "Your computer is infected, click to update" is not an update. Update from the device's own settings or its official app store.
 
+**If you already installed something from a pop-up,** it happens to careful people too. First update your security software, run a scan and remove what it finds, with help from someone you trust. A child tells an adult. If you typed a password, change it. If you paid, call your bank or card company. In the US, report it at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/).
+
 ## Play with it
 
 With permission, open the settings on one device and find the update screen.
@@ -122,6 +124,12 @@ Turn on automatic updates, keep them charged and connected overnight on a set da
 3. A router, TV, console or watch.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** open the update screen on one device you use and check that automatic updates are on.
+
+**Worth keeping:** a fix protects only the devices that install it.
 
 ## Where this goes next
 

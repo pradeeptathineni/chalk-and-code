@@ -24,6 +24,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You are walking toward a closed door with a full cup. Do you stop before you reach it, or after you bump it?
+
+<details><summary>Answer</summary>
+
+Before you reach it. You already know this one.
+
+</details>
+
 In a dark room you can find a wall by holding your hand out. Could a robot "reach" without touching anything?
 
 ## The common wrong idea
@@ -151,6 +159,12 @@ A white surface sends back more infrared light, so the reading reaches the thres
 3. When its test is false at the start of a pass.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** walk slowly toward a wall with your hand out and say your own rule aloud: while there is space, take a step.
+
+**Worth keeping:** a while loop checks its test before every pass, and stops when the test is false.
 
 ## Where this goes next
 

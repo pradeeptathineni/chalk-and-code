@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. A birthday card says "Happy birthday, ____" and it is for your friend Ana. What goes in the gap?
+
+<details><summary>Answer</summary>
+
+Ana. You already know this one. A program can have a gap like that too.
+
+</details>
+
 A greeting card can say "Happy birthday, ____" with a gap for a name. How could a program have a gap like that, so you fill it in once and use it many times?
 
 ## The common wrong idea
@@ -138,6 +146,12 @@ For example: `name = "Lee"`, `beep(0.5, 880)`, `speak("Hello, " + name)`, `print
 3. It turns a value such as a number into text.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** pick one sentence you say often and mark the part that changes each time. That part is what a variable would hold.
+
+**Worth keeping:** quotes mean the text itself; no quotes means look up what the name holds.
 
 ## Where this goes next
 

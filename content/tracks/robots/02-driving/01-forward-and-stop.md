@@ -148,6 +148,12 @@ Speed 0.8 is $0.8 \times 20 = 16$ cm per second. 3 m is 300 cm, so $300 \div 16 
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** count the seconds it takes you to walk across a room, then guess how far you would get in twice the time.
+
+**Worth keeping:** at a steady speed, distance is speed times time.
+
 ## Where this goes next
 
 - [Turning, and drawing a square](./02-turning-and-squares.md)

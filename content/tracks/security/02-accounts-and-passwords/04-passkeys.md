@@ -24,6 +24,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. A friend watches you unlock your front door. To get it open, do you have to give your friend the key?
+
+<details><summary>Answer</summary>
+
+No. You already know this one. A passkey also proves something without handing the secret over.
+
+</details>
+
 Suppose you could sign in by unlocking your own phone, and there was no password to type, forget or give away. What would a phishing page ask you for?
 
 ## The common wrong idea
@@ -43,7 +51,7 @@ A **passkey** is a pair of matched keys made for one site.
 
 To sign in, the site sends a fresh puzzle. Your device asks you to unlock, then answers the puzzle with the private key. Your browser ties the answer to the site's real name, so a passkey made for one site is not offered to a look-alike. That is what **phishing-resistant** means: it doesn't depend on you noticing the fake.
 
-Many passkeys **sync** between your devices through an account, so a lost phone doesn't lose them. That makes the sync account very important: protect it well. Don't add your passkey to someone else's device, and don't use one on a shared computer in a way that saves it there.
+Many passkeys **sync** (copy themselves) between your devices through an account, so a lost phone doesn't lose them. That makes the sync account very important: protect it well. Don't add your passkey to someone else's device, and don't use one on a shared computer in a way that saves it there.
 
 **Getting back in.** Before anything goes wrong:
 
@@ -52,6 +60,8 @@ Many passkeys **sync** between your devices through an account, so a lost phone 
 3. Check that the recovery email and phone number are yours and current.
 
 Passkeys don't stop every attack. Someone who can unlock your device can use what is on it, so keep a screen lock, and watch for scams that ask you to add **their** device to your account.
+
+**If you already added a stranger's device or typed your password on a fake page:** it happens to anyone. Open the real site yourself, change the password, remove devices and passkeys you don't know, and check the recovery email and phone. A child tells a grown-up right away.
 
 ## Play with it
 
@@ -133,6 +143,12 @@ The screen lock guards the passkey. Without it, whoever holds the phone can sign
 3. A second way in, or saved recovery codes.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** check that the recovery email and phone number on your main email account are yours and current. A child does this with a grown-up.
+
+**Worth keeping:** set up a second way in before you need it.
 
 ## Where this goes next
 

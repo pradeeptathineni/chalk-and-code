@@ -23,6 +23,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+First, one from daily life. You lock a box and send it to a friend. What does your friend need to open it?
+
+<details><summary>Answer</summary>
+
+The key. You already know this one.
+
+</details>
+
 You want to send a friend a note through five classmates. How could it arrive so only your friend can read it?
 
 ## The common wrong idea
@@ -46,9 +54,9 @@ ABCDEFGHIJKLMNOPQRSTUVWXYZ
 DEFGHIJKLMNOPQRSTUVWXYZABC
 ```
 
-It is easy to break: there are only 25 useful keys, so you can try them all.
+It can be broken by hand: there are only 25 useful keys, so you can try them all.
 
-**The real idea** is the same shape with far better machinery. A standard cipher called **AES** works on bits, mixes them over many rounds and has keys of 128 bits or more. A 128-bit key allows $2^{128}$ choices, a number with 39 digits. Using one shared key to lock and unlock is called **symmetric** encryption.
+**The real idea** is the same shape with far better machinery. A standard cipher called **AES** works on bits (the 0s and 1s a computer stores), mixes them over many rounds and has keys of 128 bits or more. A 128-bit key allows $2^{128}$ choices, a number with 39 digits. Using one shared key to lock and unlock is called **symmetric** encryption.
 
 Its puzzle: how do two people agree on the key if others are listening? The next lesson answers that.
 
@@ -148,6 +156,12 @@ Each pair needs one: $4 \times 3 \div 2 = 6$, and $30 \times 29 \div 2 = 435$. S
 3. There are so few keys that all can be tried by hand.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** write your first name with a shift of 3, then turn it back.
+
+**Worth keeping:** the method can be public; the key is what stays secret.
 
 ## Where this goes next
 

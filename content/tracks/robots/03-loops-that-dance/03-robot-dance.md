@@ -156,6 +156,12 @@ Many answers work. For example, a 2 second move and a 1 second move inside a loo
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** clap a steady beat to a song and fit one small move into exactly two claps.
+
+**Worth keeping:** one line finishes before the next, so start the motors with no time if you want sound and motion together.
+
 ## Where this goes next
 
 - [Sensing the world](../04-sensing-the-world/index.md): a dance follows a plan. Next the robot reacts to what is around it.

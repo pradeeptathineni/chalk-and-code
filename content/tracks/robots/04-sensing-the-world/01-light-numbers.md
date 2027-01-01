@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You are in a dark room and someone switches on a lamp to your left. Which side of you is brighter?
+
+<details><summary>Answer</summary>
+
+The left side. You already know this one. A robot has to work it out from numbers.
+
+</details>
+
 Shade one of your eyes with your hand, then the other. You know which side is brighter without thinking. A robot gets numbers instead. What numbers would help it decide?
 
 ## The common wrong idea
@@ -141,6 +149,12 @@ It acts when it is dark, because big means dark. In a dim room the readings may 
 3. A chosen number that separates two cases.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** name one thing near you that switches on by itself when it gets dark, and say what it must be comparing.
+
+**Worth keeping:** on the Scribbler's light sensors, a small number means bright.
 
 ## Where this goes next
 

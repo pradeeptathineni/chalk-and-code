@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. A stranger at the door asks who else is home. Do you have to tell them?
+
+<details><summary>Answer</summary>
+
+No. You already know this one. Settings let you make that kind of choice ahead of time.
+
+</details>
+
 If a stranger searched for your game name today, what would they see? Could they send you a message?
 
 ## The common wrong idea
@@ -80,7 +88,7 @@ A game has open voice chat with strangers.
 
 <details><summary>Answer</summary>
 
-Strangers can talk to you and try to learn personal things. Set voice chat to friends only or off. Mute, block, report, and tell a trusted adult.
+Strangers can talk to you and try to learn personal things. Set voice chat to friends only or off. Mute, block and report. This happens to many people. A child also tells a trusted adult. An adult can tell someone they trust, and call the police if there is a threat.
 
 </details>
 
@@ -131,6 +139,12 @@ Example: 1) Is the age rating right? 2) Account private? 3) Who can contact us? 
 3. After big updates and every few months.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** on one app you use, check who can message you and set it to people you know.
+
+**Worth keeping:** settings decide who can reach you, but they cannot stop a screenshot.
 
 ## Where this goes next
 
