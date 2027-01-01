@@ -162,7 +162,7 @@ It rises by 3 V. Current flows from high to low, so walking against it takes you
 
 ## Where this goes next
 
-- [Measuring with a meter without fooling yourself](./06-measuring-with-a-meter.md) lets you check both rules on a real circuit.
+- [Measuring with a meter without fooling yourself](./07-measuring-with-a-meter.md) lets you check both rules on a real circuit.
 - [Voltage as height](../08-fields-and-voltage/03-voltage-as-height.md) is the picture behind the loop rule.
 
 ## Sources and credits

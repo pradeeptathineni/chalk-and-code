@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:8dbed8decd279f9d30d67148133677272bb6f385d2e09ad4ebe87eb4fe8fa7f9",
+  "version": "sha256:0a694b144194a113aaeb2fc58e2ee9696311624ca9f9121888fd54a90b4654fb",
   "units": [
     {
       "id": "math.number-sense",
@@ -842,6 +842,7 @@
         "electricity.voltage-current-resistance.led-resistor",
         "electricity.voltage-current-resistance.resistor-color-codes",
         "electricity.voltage-current-resistance.power-and-energy",
+        "electricity.voltage-current-resistance.energy-and-cost",
         "electricity.voltage-current-resistance.measuring-with-a-meter",
         "electricity.voltage-current-resistance.any-circuit"
       ]
