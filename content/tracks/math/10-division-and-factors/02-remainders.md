@@ -74,8 +74,8 @@ Open the sim: [Sharing and grouping](../../../sims/sharing-and-grouping/index.ht
 
 Try this:
 1. In **Share**, set 23 counters and 4 plates and press **All the way**. Read the check line.
-2. Keep 4 plates and move the counters from 20 up to 28, one at a time. Write the remainders in a row. What pattern do you see, and what is the largest remainder?
-3. Now keep 23 counters and change the plates from 1 to 12. For which numbers of plates is the remainder zero? (Hold on to that. It comes back in the lesson on factors.)
+2. Keep 4 plates and move the counters from 20 up to 28, one at a time, pressing **All the way** after each move. Write the remainders in a row. What pattern do you see, and what is the largest remainder?
+3. Now keep 23 counters and change the plates from 1 to 12, pressing **All the way** each time. For which numbers of plates is the remainder zero? (Hold on to that. It comes back in the lesson on factors.)
 
 ## Worked example
 

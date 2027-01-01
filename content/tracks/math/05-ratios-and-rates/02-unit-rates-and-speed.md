@@ -58,7 +58,7 @@ Once you have it, you can go both ways: distance is speed times time, and time i
 |---|---|---|---|---|---|
 | Meters | 0 | 1.5 | 3 | 6 | 15 |
 
-When the speed changes during a trip, **average speed** is total distance ÷ total time. It is usually not the mean of the two speeds.
+When the speed changes during a trip, **average speed** is total distance ÷ total time. It is usually not the number halfway between the two speeds.
 
 ## Play with it
 

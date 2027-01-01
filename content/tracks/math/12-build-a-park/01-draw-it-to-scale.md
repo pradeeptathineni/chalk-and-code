@@ -79,7 +79,7 @@ Open the sim: [Park planner](../../../sims/park-planner/index.html)
 
 1. Read the scale and the plot size. How many squares wide is the plot? Check the plot's real width by multiplying.
 2. Add a lawn. Drag its yellow corner until it's 6 squares by 4. Read its area and the distance around it. Check both by hand.
-3. Change the scale to 2 m per square. Predict the lawn's new area before you look.
+3. Change the scale to 1 m per square and read the lawn's area. Predict its area at 2 m per square, then change back and check.
 4. Change the scale to 5 m. Is this plot now a small garden, a town park, or bigger? What would a 1-square path be like to walk on?
 5. Pick the scale you want for your park and clear the plot.
 

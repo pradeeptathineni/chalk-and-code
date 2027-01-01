@@ -37,8 +37,9 @@ new p5((p) => {
   function refresh() {
     readouts.set("goal", `build ${goalText()}`);
     readouts.set("written", T.written(tiles));
-    readouts.set("collected", T.collected(tiles));
-    readouts.set("value", T.worked(tiles, xs.value(), ys.value()));
+    // Hidden until the box is ticked, so the learner can predict it. The worked sum would give it away too.
+    readouts.set("collected", grouped ? T.collected(tiles) : "tick Collect like pieces");
+    readouts.set("value", grouped ? T.worked(tiles, xs.value(), ys.value()) : String(T.value(tiles, xs.value(), ys.value())));
     say(T.same(tiles, GOALS[goal]) ? `That is ${goalText()}. However you order the pieces, it collects to the same thing.` : "");
     SimKit.fit(p, stage, (stage.clientWidth || 800) < 600 ? 1.7 : 2.6);
     p.redraw();

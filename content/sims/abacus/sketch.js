@@ -46,8 +46,8 @@ new p5((p) => {
 
   function fresh(renew) {
     if (renew) {
-      target = 11 + Math.floor(random() * 9980);
-      start = 12 + Math.floor(random() * 80); plus = 12 + Math.floor(random() * 80);
+      if (mode === "show") target = 11 + Math.floor(random() * 9980);
+      else { start = 12 + Math.floor(random() * 80); plus = 12 + Math.floor(random() * 80); }
     }
     rods = mode === "show" ? AbacusModel.empty() : AbacusModel.fromNumber(start);
     say(mode === "show" ? "Tap beads to push them to the beam, or use the buttons." : `The abacus shows ${start}. Add ${plus} to it, starting with whichever rod you like.`);

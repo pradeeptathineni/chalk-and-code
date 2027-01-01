@@ -136,11 +136,11 @@ Not linear. The steps are 3, 6, 12, 24. Each value is the one before times 2.
 
 </details>
 
-**4.** A square's side is $x$ centimeters. Is its perimeter a linear rule in $x$? Is its area?
+**4.** A square's side is $x$ centimeters. Is the distance all the way around it a linear rule in $x$? Is its area?
 
 <details><summary>Answer</summary>
 
-Perimeter is $4x$, linear. Area is $x^2$, not linear.
+The distance around is $4x$, linear. Area is $x^2$, not linear.
 
 </details>
 

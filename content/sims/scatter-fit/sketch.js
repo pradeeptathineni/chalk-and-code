@@ -39,7 +39,7 @@ new p5((p) => {
     // Start the learner's line flat through the middle: plainly not right yet
     const my = points.reduce((s, q) => s + q[1], 0) / points.length;
     const reach = (set.hi[1] - set.lo[1]) / (set.hi[0] - set.lo[0]);
-    for (const [slider, min, max, value, step] of [[slope, -3 * reach, 3 * reach, 0, reach / 50], [guess, set.lo[0], set.hi[0], (set.lo[0] + set.hi[0]) / 2, (set.hi[0] - set.lo[0]) / 100]]) {
+    for (const [slider, min, max, value, step] of [[slope, -3 * reach, 3 * reach, 0, reach / 50], [guess, set.lo[0], set.hi[0], (set.lo[0] + set.hi[0]) / 2, 0.5]]) {
       Object.assign(slider.input, { min, max, step }); slider.set(value);
     }
     Object.assign(start.input, { min: set.lo[1] - (set.hi[1] - set.lo[1]) * 0.5, max: set.hi[1] + (set.hi[1] - set.lo[1]) * 0.5, step: (set.hi[1] - set.lo[1]) / 200 }); start.set(my);

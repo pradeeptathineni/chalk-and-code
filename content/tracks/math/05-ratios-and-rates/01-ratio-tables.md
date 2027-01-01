@@ -66,7 +66,7 @@ Open the sim: [Double number line](../../../sims/double-number-line/index.html?m
 Try this:
 1. With 4 pancakes for each cup of flour, move the marker to 2 cups, then 6 cups. What happens to the pancakes when the flour triples?
 2. Tick **Hide the bottom value**. Set the marker to 5 cups and say the pancake number before you untick.
-3. Change the unit rate to 6. Which pairs change, and which one stays the same?
+3. Move the first slider so that each cup of flour makes 6 pancakes. Which pairs change, and which one stays the same?
 
 At home: mix 1 spoon of juice or squash with 4 spoons of water. Then mix 2 with 8. Taste both. Then try 2 with 5 and describe the difference.
 

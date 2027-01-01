@@ -81,7 +81,7 @@ Open the sim: [Park planner: price](../../../sims/park-planner/index.html?step=p
 3. Make the lawn two squares narrower. How much did you save? Now put it back and make the playground one square narrower. Compare.
 4. Turn on the fence. How much does it add? Work it out from the plot's real size first.
 5. Change the scale and watch which lines jump the most. Then set it back.
-6. Open the [spreadsheet](../../../sims/sheet/index.html?mode=bill), choose **A bill**, and type in your own amounts and prices. Does its total match the planner's?
+6. Open the [spreadsheet](../../../sims/sheet/index.html?mode=empty) and type your bill, one line to a row from row 1, with the amount in column B and the price in column C. In D1 type `=B1*C1`, choose D1 again, and press **Fill down**. In E1 type `=SUM(D1:D10)`. Does that total match the planner's, give or take a few dollars of rounding?
 
 ## Worked example
 

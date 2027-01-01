@@ -75,7 +75,7 @@ You need one page of your own notes, from any subject.
 Try this:
 1. The box opens on **Cards**, with every card you have kept so far. Leave them in.
 2. Take the first idea on your page. Write the question it answers in **Question (front)** and a short answer in **Answer (back)**. Press **Add the card**.
-3. Add five cards. At least two should start with "Why" or "How".
+3. Add four more cards, for five in all. At least two of the five should start with "Why" or "How".
 4. Put the notes away. Open **Today** and answer the cards that are due, your five among them.
 5. For each miss, look at the notes. Was the note unclear, or had you only copied it?
 

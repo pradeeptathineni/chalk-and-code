@@ -73,7 +73,7 @@ Try this:
 1. It opens with three reviews on day 6, the night before a test on day 7. Read **On test day** and **A month after the test**.
 2. Press **Gaps that grow**. The same three reviews are now on days 1, 3, and 6. Read both numbers again.
 3. Change **Each review is** to reading it again. The days don't move. Which number drops more?
-4. Set the test to day 30 and press **All on the night before**. Read both numbers. Then press **Evenly spread** and read them again.
+4. Change **Each review is** back to a quiz from memory. Set the test to day 30 and press **All on the night before**. Read both numbers. Then press **Evenly spread** and read them again.
 5. Press **Take one away** twice, so one review is left on day 10. What did the other two reviews add?
 
 <details><summary>What the lab shows</summary>
