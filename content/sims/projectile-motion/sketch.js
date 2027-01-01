@@ -2,7 +2,7 @@
 // Sideways: no force, so vx stays constant.  Up/down: gravity, so vy changes by g every second.
 // Optional air drag (linear, F = -k v) shows drag cutting a path short. A real ball's drag grows with speed squared.
 
-const WORLD_W = 60; // metres shown across
+const WORLD_W = 60; // metres shown across, unless a flight needs more room
 let speed, angle, gravity, height, drag;
 let showComponents, showGhosts;
 let ball = null; // {x, y, vx, vy, t, path: []}
@@ -10,6 +10,7 @@ let ghosts = []; // earlier paths, kept faintly for comparison
 let peak = null;
 let landed = null;
 let readouts;
+let worldW = WORLD_W; // metres across now: zooms out so every path on screen fits
 
 new p5((p) => {
   window.addEventListener("chalk-theme-change", () => p.redraw());
@@ -33,7 +34,7 @@ new p5((p) => {
 
     const buttons = document.getElementById("buttons");
     SimKit.button(buttons, { label: "Launch", primary: true, onClick: launch });
-    SimKit.button(buttons, { label: "Clear paths", onClick: () => (ghosts = []) });
+    SimKit.button(buttons, { label: "Clear paths", onClick: () => { ghosts = []; zoom(true); } });
     SimKit.button(buttons, { label: "Try: Moon (g = 1.6)", onClick: () => gravity.set(1.6) });
     SimKit.button(buttons, { label: "Try: 30° vs 60°", onClick: complementary });
 
@@ -63,6 +64,22 @@ new p5((p) => {
     };
     peak = { x: 0, y: height.value() };
     landed = null;
+    zoom(!showGhosts.value());
+  }
+
+  // Room for this flight, worked out without drag (drag only shortens it). Earlier paths still shown keep their room
+  function zoom(startOver) {
+    if (startOver) worldW = WORLD_W;
+    if (!ball) return;
+    const th = (angle.value() * Math.PI) / 180;
+    const vx = speed.value() * Math.cos(th);
+    const vy = speed.value() * Math.sin(th);
+    const g = gravity.value();
+    const h = height.value();
+    const far = (vx * (vy + Math.sqrt(vy * vy + 2 * g * h))) / g;
+    const high = h + (vy * vy) / (2 * g);
+    const tall = (high * (p.width - 80)) / (p.height - 60); // the width that goes with that height
+    worldW = Math.max(worldW, Math.ceil((Math.max(far, tall) * 1.05) / 10) * 10);
   }
 
   // Two launches whose angles add to 90°: same range on flat ground with no drag.
@@ -108,10 +125,11 @@ new p5((p) => {
   const sy = (m) => p.height - 40 - m * scale;
 
   p.draw = () => {
-    scale = (p.width - 80) / WORLD_W;
-    SimKit.grid(p, 5 * scale);
+    scale = (p.width - 80) / worldW;
+    const mark = [10, 20, 50, 100, 200].find((m) => worldW / m <= 8) ?? 500;
+    SimKit.grid(p, (mark / 2) * scale);
 
-    // Ground and distance marks every 10 m.
+    // Ground and distance marks.
     p.stroke(Chalk.chalk);
     p.strokeWeight(2);
     p.line(0, sy(0), p.width, sy(0));
@@ -119,7 +137,7 @@ new p5((p) => {
     p.fill(Chalk.dim);
     p.textSize(12);
     p.textAlign(p.CENTER, p.TOP);
-    for (let m = 0; m <= WORLD_W; m += 10) p.text(`${m} m`, sx(m), sy(0) + 6);
+    for (let m = 0; m <= worldW; m += mark) p.text(`${m} m`, sx(m), sy(0) + 6);
     p.textAlign(p.LEFT, p.BASELINE);
 
     // Launch platform.

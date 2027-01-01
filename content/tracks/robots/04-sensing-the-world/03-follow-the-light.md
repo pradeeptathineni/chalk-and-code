@@ -56,6 +56,7 @@ stop()
 ```
 
 - `timeRemaining(40)` is true until 40 seconds have passed.
+- `if` runs its lines when its test is true. `elif` means "otherwise, if", and `else` catches everything left over. On each pass only the first branch that fits runs.
 - `C < 300` means very bright straight ahead: we have arrived. These numbers fit the yard.
 - `L < R - 200` means the left is **clearly** brighter. Small means bright.
 - The 200 is a **dead band**, a gap too small to act on. Without it, tiny differences make the robot twitch left and right and never go forward.

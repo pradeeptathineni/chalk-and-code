@@ -24,7 +24,7 @@ const say = (text) => (document.getElementById("say").textContent = text);
 function describe() {
   const running = watch.from !== null;
   readouts.set("watch", `${(running ? clock - watch.from : watch.at).toFixed(2)} s`);
-  readouts.set("swings", set.count ? String(running ? swings - watch.swingsAtStart : laps.length ? laps[laps.length - 1].swings : 0) : "count them yourself");
+  readouts.set("swings", set.count ? String(running ? swings - watch.swingsAtStart : laps.length ? (laps[laps.length - 1].swings ?? 0) : 0) : "count them yourself");
   readouts.set("gate", !set.gate ? "gate is off" : gatePeriod === null ? "waiting for two passes" : `${gatePeriod.toFixed(3)} s`);
 }
 

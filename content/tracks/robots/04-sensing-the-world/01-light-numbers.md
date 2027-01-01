@@ -83,7 +83,7 @@ if C < 1250:
     beep(0.3, 880)
 ```
 
-The robot beeps only when you shine the light. More on `if` comes in [Robots that decide](../06-robots-that-decide/index.md).
+`<` means "is less than", and `if` runs its indented line only when the test is true. So the robot beeps only when you shine the light. More on `if` comes in [Robots that decide](../06-robots-that-decide/index.md).
 
 **With a real robot:** use a flashlight and never shine it into anyone's eyes.
 

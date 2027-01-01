@@ -116,7 +116,7 @@ The motor has stopped. The switch is on, and the amps setting reads 0.00 A. Find
 
 **Step 4: one more.** Leave black on M− and move red to 4. OL again. The broken wire is **M− to 4**.
 
-Three readings, and no wire was unplugged or guessed at. Checking each wire in turn would have taken four readings to reach this one, and five for the last.
+Three readings, and no wire was unplugged or guessed at. Checking each piece in turn would have taken four readings to reach this one, and five for the last.
 
 ## Your turn (faded example)
 

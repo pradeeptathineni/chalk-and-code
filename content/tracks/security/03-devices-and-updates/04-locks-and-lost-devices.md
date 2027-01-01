@@ -45,9 +45,9 @@ It probably holds your email, and email can reset other accounts. It holds photo
 1. Under 18, tell an adult or teacher straight away. An adult goes on to step 2, and tells work or school if the device is theirs.
 2. From another device, use find-my-device to locate, ring or lock it.
 3. Don't go to collect it from a stranger or an unfamiliar place. Give the location to police.
-4. Change the passwords of your email and other key accounts, and sign the device out from their security pages.
+4. Change the passwords of your email and other key accounts, and sign the device out of them from their security pages. Leave it on the account that runs find-my-device: signing it out or removing it there can stop you from locating or erasing it.
 5. Phone: contact the carrier to suspend service. Payment cards on it: tell the bank.
-6. If it won't come back, erase it remotely.
+6. If it won't come back, erase it remotely. Keep an iPhone or iPad in your account even after that, so a thief still can't set it up as new.
 
 Watch out afterwards: a text saying "Your phone has been found, sign in here" may be phishing, a message that tricks you into giving away a sign-in. Open the official site yourself.
 

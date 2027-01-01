@@ -84,7 +84,7 @@ Open the sim: [Work meter](../../../sims/work-meter/index.html)
 3. Compare the Force column with the Work column in your table. What changed, and what didn't?
 4. Keep the 4 m ramp and tick **Rough ramp**. Pull it up and write it down. How much more work did it take, and where did that energy go?
 5. Untick **Rough ramp**. Change **Time taken** from 4 s to 2 s to 1 s, pulling it up each time. What happens to the work? What happens to the power?
-6. You can pull with 100 N at most. Using the longest smooth ramp, what is the heaviest crate you can get onto the dock? Work it out, then test it.
+6. You can pull with 100 N at most. Using the longest smooth ramp, what is the heaviest crate you can get onto the dock? Work it out. The mass slider moves in steps of 5 kg, so then test the steps just below and just above your answer.
 
 Now the spring. Open the [Spring scale](../../../sims/spring-scale/index.html) and tick **Stored energy**.
 
