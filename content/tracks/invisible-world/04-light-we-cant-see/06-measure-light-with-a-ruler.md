@@ -24,6 +24,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You want to know how thick one sheet of paper is, and all you have is a ruler. Do you measure one sheet, or a thick stack of them?
+
+<details><summary>Answer</summary>
+
+A stack, then divide by the number of sheets. You already know this one: measure many together and a tiny size becomes readable. Here you'll do something like it with light.
+
+</details>
+
 The wavelength of orange light is about 0.0006 mm. A hair is about a hundred times wider. No ruler has marks that fine.
 
 Yet Thomas Young worked out the wavelengths of the colors in the early 1800s, from the patterns light makes when it overlaps with itself. The bands from two slits are a few millimeters apart, which a ruler can read. How could a pattern that size tell you about a wave that small? Think about what you saw in the ripple tank when you changed the wavelength.
@@ -166,6 +174,8 @@ Red. It has the longest wavelength of the colors we see, so the track turns it t
 </details>
 
 ## Try it outside the lesson
+
+**One thing to do today:** pinch together the pages of a book from page 1 to page 200, which is 100 sheets, measure that thickness in millimeters, and divide by 100. That is one sheet.
 
 **Worth keeping:** your three mystery lamp measurements. Write them in your notebook, with the spacing, the wavelength you worked out, and the color. You measured something no ruler can reach.
 

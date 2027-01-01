@@ -30,7 +30,7 @@ Down, with nothing pushing it from above. You already know this one: it is gravi
 
 </details>
 
-Hold a small, solid magnet (not a flat, bendy one) very close to the fridge door, not touching it. Let go. It jumps the gap. Nothing touched it. So what pushed it?
+Hold a solid fridge magnet (not a flat, bendy one) very close to the fridge door, not touching it. Let go. It jumps the gap. Nothing touched it. So what pushed it?
 
 ## The common wrong idea
 
@@ -141,7 +141,7 @@ The Moon has an enormous mass, so the total pull is huge. It also moves sideways
 
 ## Try it outside the lesson
 
-**One thing to do today:** drop a sock, then hold a solid magnet (not a flat, bendy one) very close to the fridge door, not touching, and let go. Name the force that moved each one. Use one magnet that is small but still too big to swallow, never tiny loose ones: swallowed magnets can badly injure you, and a swallowed magnet needs a doctor right away ([CPSC on magnets](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Magnets), checked January 1, 2027).
+**One thing to do today:** drop a sock, then hold a solid magnet (not a flat, bendy one) very close to the fridge door, not touching, and let go. Name the force that moved each one. Ask a grown-up for one whole fridge magnet (a solid one, not a flat, bendy sheet) that is too big to swallow, never small or loose ones: swallowed magnets can badly injure you, and a swallowed magnet needs a doctor right away ([CPSC on magnets](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Magnets), checked January 1, 2027).
 
 **Worth keeping:** some pushes and pulls work without touching, and they get weaker with distance.
 

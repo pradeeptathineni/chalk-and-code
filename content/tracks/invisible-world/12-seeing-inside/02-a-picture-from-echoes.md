@@ -22,6 +22,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+First, one from daily life. You shout "hello" toward a distant cliff. What comes back to you a moment later?
+
+<details><summary>Answer</summary>
+
+Your own voice: an echo. You already know this one: sound can bounce back. Here you'll find out how a scanner turns echoes into a picture.
+
+</details>
+
 A scan of a baby months before it is born shows its heart beating.
 
 No light reached the baby and none came back. No X-rays were used. So what made the picture?
@@ -136,6 +144,12 @@ Nearer 10 MHz. The tendon is close to the surface, so reach doesn't matter, and 
 4. You gain finer detail, because the waves are shorter. You lose depth, because flesh soaks up high pitches sooner.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** clap once in a bathroom, then once in a room with a sofa and curtains, and say which one rings more.
+
+**Worth keeping:** a scanner times echoes, and the longer an echo takes to come back, the deeper the surface.
 
 ## Where this goes next
 

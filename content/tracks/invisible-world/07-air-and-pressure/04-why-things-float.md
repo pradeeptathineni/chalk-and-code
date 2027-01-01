@@ -22,6 +22,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+First, one from daily life. You drop a metal coin and a wooden spoon into a sink full of water. Which one goes to the bottom?
+
+<details><summary>Answer</summary>
+
+The coin. The spoon floats. You already know this one: some things sink and some float. Here you'll find out what decides it, and why weight alone doesn't.
+
+</details>
+
 A steel sewing pin weighs less than a gram. Drop it in a bowl of water and it goes straight to the bottom.
 
 One of the biggest cargo ships, loaded, is made of the same steel and weighs about 200,000 tons. It floats.
@@ -155,6 +163,12 @@ The water. Salt makes it denser, so the same size of egg now pushes aside a grea
 4. It is a shell full of air, so its mass shared over its whole size comes to less than water's density.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** put a metal spoon, an apple, and a plastic bottle cap in a bowl of water, guessing first whether each will float. Wipe up spills, keep the water away from anything electrical, and keep the cap away from young children.
+
+**Worth keeping:** a thing floats when it is less dense than the liquid, which means less mass for its size.
 
 ## Where this goes next
 
