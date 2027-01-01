@@ -22,6 +22,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+First, one from daily life. At night you turn off the only lamp in a room with the curtains closed. Do the things around you get easier or harder to see?
+
+<details><summary>Answer</summary>
+
+Much harder. You already know this one: seeing needs light. Here you'll find out how light gets into your eyes and how they tell colors apart.
+
+</details>
+
 In a room with no light at all, can your eyes get used to the dark and eventually see? Most people think yes. Think again before you read on: what do eyes actually need?
 
 ## The common wrong idea
@@ -107,6 +115,12 @@ Seeing needs light to bounce off things into your eyes. With no light at all, th
 3. People usually have three kinds of cone. Each responds best to a different range of colors.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** sit down with a few colored things in front of you, then turn off the bright light and leave only a little, from a doorway perhaps. Notice how the colors fade. Stay sitting while it's dim.
+
+**Worth keeping:** you see a thing when light from it enters your eyes; cones tell colors apart, and rods help you in dim light.
 
 ## Where this goes next
 
