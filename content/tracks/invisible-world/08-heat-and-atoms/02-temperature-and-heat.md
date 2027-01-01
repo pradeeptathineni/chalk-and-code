@@ -126,7 +126,7 @@ Convection: warm air is lighter than cool air, so it rises and collects at the t
 
 <details><summary>Answer</summary>
 
-1. Temperature measures the particles’ average kinetic energy. Faster average motion means a higher temperature.
+1. Temperature measures how fast the particles jiggle on average. Faster average motion means a higher temperature.
 2. Heat flows from warmer objects to cooler ones. Energy moves down the temperature difference.
 3. Metal carries heat away from your hand faster, so your skin cools more quickly.
 

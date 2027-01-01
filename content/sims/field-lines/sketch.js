@@ -95,6 +95,9 @@ new p5((p) => {
     p.createCanvas(W, H).parent(stage);
     SimKit.fit(p, stage, W / H);
     p.textFont("Helvetica");
+    // Bigger letters on a phone, where the whole board is drawn small
+    const plain = p.textSize.bind(p);
+    p.textSize = (n) => plain(p.width < 560 ? n * 1.5 : n);
 
     const controls = document.getElementById("controls");
     showCompass = SimKit.checkbox(controls, { label: "Show compass needles", checked: true });
@@ -109,6 +112,7 @@ new p5((p) => {
 
     readouts = SimKit.readouts(document.getElementById("readouts"), { what: "The two are", how: "How strongly" });
     setup2Magnets();
+    if (new URLSearchParams(location.search).get("mode") === "charges") { setupCharges(); pick(2); }
   };
 
   p.windowResized = () => SimKit.fit(p, stage, W / H);

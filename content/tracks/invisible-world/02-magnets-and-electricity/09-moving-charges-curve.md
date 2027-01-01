@@ -30,7 +30,7 @@ It bends. You already know this one: a push from the side turns you. Here a magn
 
 </details>
 
-The northern lights shimmer over Alaska, Canada, and Norway, and the southern lights over Antarctica. The particles that cause them stream out from the Sun in every direction and reach the whole Earth. So why do the lights appear in rings near the two poles, and almost never over Mexico?
+The northern lights shimmer over Alaska, Canada, and Norway, and the southern lights over Antarctica. The Sun throws out a stream of charged particles in every direction, and that stream sweeps past the whole Earth. So why do the lights appear in rings near the two poles, and almost never over Mexico?
 
 ## The common wrong idea
 
@@ -81,7 +81,7 @@ One more surprise: the time to go once around doesn't depend on the speed. A fas
 
 Most charges move partly across a field and partly along it. The part across makes them circle, and the part along carries on untouched. Together that is a **spiral** wound around a field line.
 
-Earth's field lines arch out from the ground in one half of the world and come back down in the other. Charged particles from the Sun can't cross those lines easily: they are caught, and spiral along them. The lines that reach far enough out into space to catch them are the ones that come down near the poles. The lines that come down over Mexico stay close to Earth, and few of the Sun's particles ever get onto them. So it is near the poles that the particles follow the lines down, strike the thin air about 100 km up, and make it glow green and red. That is the aurora, and it is why it rings the poles.
+Earth's field lines arch out from the ground in one half of the world and come back down in the other. Charged particles can't cross those lines easily: they spiral along them. Earth's field turns most of the Sun's stream aside, but the stream passes energy into the field, mostly through its long tail on the side away from the Sun. That energy speeds up electrons already out there, and they spiral down the field lines. The lines that reach that far into space come down near the poles. The lines that come down over Mexico stay close to Earth. So it is near the poles that these fast electrons strike the thin air, 100 km up and higher, and make it glow green and red. That is the aurora, and it is why it rings the poles.
 
 ## Play with it
 
@@ -154,7 +154,7 @@ Its push is always at right angles to the motion. A sideways push turns a thing 
 
 <details><summary>Answer</summary>
 
-Charged particles from the Sun spiral along Earth's field lines. The lines that reach far enough into space to catch them come down into the air near the poles.
+The Sun's stream of particles puts energy into Earth's field. That energy speeds up electrons far out in space, and they spiral down the field lines. Lines that reach that far come down into the air near the poles.
 
 </details>
 

@@ -53,7 +53,7 @@ function describe() {
     const last = heard[heard.length - 1];
     say(set.sweeping ? "Sweeping. Each spot adds one line of echoes to the picture."
       : !heard.length ? "Nothing came back from here at this pitch."
-      : last && last.share === 1 ? "The last echo here is very strong. Something hard sent nearly all of the pulse back, so nothing below it can be heard: it casts a shadow in the picture."
+      : last && last.share === 1 ? "The last echo here is very strong. Something hard sent much of the pulse back and soaked up the rest, so nothing below it can be heard: it casts a shadow in the picture."
       : heard.some((e, n) => n && e.depth - heard[n - 1].depth < 0.1) ? ((set.split = true), "At this pitch the thin wall shows as two echoes, one from its front and one from its back, 0.3 mm apart. They are drawn farther apart than they really are so that you can see both.")
       : heard.some((e) => e.merged) && set.split ? "Two surfaces here are closer together than this pitch can split, so they come back as one echo. A higher pitch has shorter waves and can tell them apart."
       : `${heard.length} echo${heard.length > 1 ? "es" : ""} from this spot. The pulse goes down and back, so the depth is half of the speed times the time.`);

@@ -87,7 +87,7 @@ Try this:
 5. Raise the resistance to 10 Ω. What changes, and what stays almost the same?
 6. Find a coil and a capacitor that ring at 1 Hz.
 
-**Keep this:** write in your notebook the coil and capacitor you found in step 6. In the next lesson you will push this circuit at 1 Hz and see what it does.
+**Keep this:** write in your notebook the coil and capacitor you found in step 6. In the next lesson you will push a circuit like this one and see what it does.
 
 ## Worked example
 

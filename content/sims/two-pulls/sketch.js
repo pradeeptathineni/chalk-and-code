@@ -47,7 +47,7 @@ new p5((p) => {
     canvas.parent(stage);
     p.textFont(getComputedStyle(document.body).fontFamily.split(",").map((name) => name.trim()).find((name) => !/[\s"]/.test(name)) || "sans-serif");
     canvas.elt.setAttribute("role", "img");
-    canvas.elt.setAttribute("aria-label", "Two round bodies, A on the left and B on the right, with two arrows in a row below them: the pull on A points toward B and the pull on B points toward A. The two arrows are always the same length, and they grow as the bodies come closer. The readings below give the pull on each and how fast each speeds up.");
+    canvas.elt.setAttribute("aria-label", "Two round bodies, A on the left and B on the right, with two arrows below them: the pull on A points toward B and the pull on B points toward A. The two arrows are always the same length, and they grow as the bodies come closer. The readings below give the pull on each and how fast each speeds up.");
     readouts = SimKit.readouts(document.getElementById("readouts"), { onA: "Pull on A", onB: "Pull on B", upA: "A speeds up by", upB: "B speeds up by" });
     const go = document.getElementById("go");
     SimKit.button(go, { label: "Earth and Moon", primary: true, onClick: () => {
@@ -109,15 +109,17 @@ new p5((p) => {
     const fits = times <= 16.0001 ? 16 : 1024;
     const edge = narrow ? 20 : 40;
     const row = mid + (narrow ? 100 : 96);
-    const len = Math.max(2, (times / fits) * (W / 2 - edge - 10));
+    const next = row + 40;
+    // Each arrow has a row to itself, so the smallest pull in the lesson still shows on a phone
+    const len = Math.max(2, (times / fits) * (W - 2 * edge));
     words("pull on A", edge, row - 16, Chalk.pink, 12, p.LEFT);
-    words("pull on B", W - edge, row - 16, Chalk.pink, 12, p.RIGHT);
+    words("pull on B", W - edge, next - 16, Chalk.pink, 12, p.RIGHT);
     p.push();
     p.strokeWeight(3);
     SimKit.arrow(p, edge, row, len, 0, Chalk.pink);
-    SimKit.arrow(p, W - edge, row, -len, 0, Chalk.pink);
+    SimKit.arrow(p, W - edge, next, -len, 0, Chalk.pink);
     p.pop();
-    if (fits > 16) words("arrows drawn 64 times shorter, to fit", W / 2, row + 20, Chalk.dim, 12);
+    if (fits > 16) words("arrows drawn 64 times shorter, to fit", W / 2, next + 20, Chalk.dim, 12);
     if (set.effect) {
       const f = force();
       const big = P.speedingUp(f, set.b * P.MOON);

@@ -91,6 +91,8 @@ new p5((p) => {
 
   p.draw = () => {
     p.scale(p.width / W);
+    // On a phone the whole board shrinks, so its words are drawn bigger to stay readable
+    const small = p.width < 560 ? 2.3 : 1;
     SimKit.grid(p, 50);
     t += Math.min(p.deltaTime, 100) / 1000; // real time, so periods are right on any screen
     pulses = pulses.filter((pl) => speed.value() * PX_PER_M * (t - pl.t0) < (pl.from === "left" && farEnd !== "open" ? 2 * LEN + 200 : LEN + 200));
@@ -174,7 +176,7 @@ new p5((p) => {
       p.strokeWeight(1);
       p.noStroke();
       p.fill(Chalk.yellow);
-      p.textSize(14);
+      p.textSize(14 * small);
       p.textAlign(p.CENTER, p.TOP);
       p.text(`one wavelength = ${lambdaM.toFixed(2)} m`, startX + len / 2, ry + 12);
     }
@@ -182,14 +184,14 @@ new p5((p) => {
     // Metre marks
     p.fill(Chalk.dim);
     p.noStroke();
-    p.textSize(12);
+    p.textSize(12 * small);
     p.textAlign(p.CENTER, p.TOP);
     for (let m = 0; m <= 8; m++) p.text(`${m} m`, X0 + m * PX_PER_M, H - 30);
 
     p.textAlign(p.LEFT, p.TOP);
-    p.textSize(14);
+    p.textSize(14 * small);
     p.fill(Chalk.chalk);
-    p.text(mode === "steady" ? "Watch the red bead: it only goes " + (slinky.value() ? "back and forth." : "up and down.") + " The wave moves along; the " + (slinky.value() ? "slinky" : "rope") + " stays put." : (farEnd === "wall" ? "The far end is tied to a wall and can't move. Send a pulse from the left." : farEnd === "ring" ? "The far end is a ring, free to slide up and down a pole. Send a pulse from the left." : "Pulses pass right through each other. Where they overlap, they add up."), X0, 30);
+    p.text(mode === "steady" ? "Watch the red bead: it only goes " + (slinky.value() ? "back and forth." : "up and down.") + " The wave moves along; the " + (slinky.value() ? "slinky" : "rope") + " stays put." : (farEnd === "wall" ? "The far end is tied to a wall and can't move. Send a pulse from the left." : farEnd === "ring" ? "The far end is a ring, free to slide up and down a pole. Send a pulse from the left." : "Pulses pass right through each other. Where they overlap, they add up."), X0, 12, LEN);
 
     steadyBtn.className = mode === "steady" ? "primary" : "";
     if (mode === "steady") {

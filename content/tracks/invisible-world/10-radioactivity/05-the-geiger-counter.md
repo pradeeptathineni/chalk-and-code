@@ -40,7 +40,7 @@ Is it broken? And if it clicks with nothing there, how can it tell you anything 
 
 It feels right because in films the clicking always means trouble.
 
-A counter clicks everywhere on Earth, about 20 to 30 times a minute, because a little radiation is always arriving from rocks, the air, and space. That steady trickle is called the background. The counter tells you something only when you compare a count with the background count.
+A counter clicks everywhere on Earth, because a little radiation is always arriving from rocks, the air, and space. A small counter often clicks about 20 to 30 times a minute. Depending on the counter and the place, it can be anywhere from about 5 to 60, or more ([US Nuclear Regulatory Commission](https://www.nrc.gov/reading-rm/basic-ref/students/science-101/what-is-a-geiger-counter.html), checked January 1, 2027). That steady trickle is called the background. The counter tells you something only when you compare a count with the background count.
 
 ## The idea
 

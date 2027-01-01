@@ -88,6 +88,8 @@ Charge has one thing mass doesn't: two kinds. They can cancel. That is why the f
 
 Open the sim: [How hard do they push?](../../../sims/inverse-square/index.html)
 
+The sim writes small forces in **mN** (thousandths of a newton) and **µN** (millionths of a newton), so 1 mN is 1,000 µN.
+
 Try this:
 1. Read the force at 10 cm. Before you move anything: what will it be at 20 cm? Check.
 2. Go to 30 cm. How does the force compare with 10 cm?

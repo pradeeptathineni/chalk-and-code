@@ -61,7 +61,12 @@ new p5((p) => {
       document.getElementById("say").textContent = on ? (still ? "A loop on an axle. Motion is reduced, so turn it with the slider and read the turning effect." : "A loop on an axle. One side is pushed up and the other down.") : "One wire. The magnet's field points from N to S.";
       changed();
     } });
-    SimKit.checkbox(parts, { label: "Swap the current every half turn", checked: false, onChange: (on) => { set.commutator = on; changed(); } });
+    SimKit.checkbox(parts, { label: "Swap the current every half turn", checked: false, onChange: (on) => {
+      set.commutator = on;
+      // A loop resting upright gets no push. Flick it just past, as a real motor coasts through
+      if (on && set.loop && !still && set.amps !== 0 && Math.abs(spin.speed) < 0.3 && Math.abs(Math.cos(spin.angle)) < 0.1) spin = { angle: spin.angle + 0.3 * Math.sign(set.amps), speed: 0 };
+      changed();
+    } });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     document.getElementById("say").textContent = "One wire. The magnet's field points from N to S.";
     if (still) p.noLoop();

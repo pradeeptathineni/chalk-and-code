@@ -61,8 +61,8 @@ new p5((p) => {
   p.mouseReleased = () => (dragging = false);
 
   p.draw = () => {
-    p.scale(p.width / W);
     SimKit.grid(p, 40);
+    p.scale(p.width / W);
 
     // Travel time for each signal, plus the phone's clock error (a slow clock makes every signal look later).
     const times = SATS.map((s) => (Math.hypot(phone.x - s.x, phone.y - s.y) * KM_PER_PX) / C_KM_PER_MS + clockError.value());

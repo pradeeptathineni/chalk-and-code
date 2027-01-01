@@ -173,7 +173,7 @@ new p5((p) => {
       const len = (f) => 18 + 70 * Math.min(1, Math.sqrt(f / big));
       SimKit.arrow(p, bx - rx - 4, by - ry - 12, -len(toSweater) * 0.6, 0, Chalk.pink);
       SimKit.arrow(p, bx + rx + 4, by - ry - 12, len(toWall) * 0.6, 0, Chalk.pink);
-      words("pulls on the balloon", bx, by - ry - (narrow ? 44 : 30), Chalk.dim, 12);
+      words("pulls on the balloon", narrow ? Math.max(bx, 225) : bx, by - ry - (narrow ? 44 : 30), Chalk.dim, 12);
     }
   }
 

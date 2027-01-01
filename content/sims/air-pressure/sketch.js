@@ -50,7 +50,7 @@ new p5((p) => {
     SimKit.button(buttons, { label: "Pump in double", onClick: () => { count.set(200); setCount(); } });
     SimKit.button(buttons, { label: "Suck out most of the air", onClick: () => { count.set(10); setCount(); } });
 
-    readouts = SimKit.readouts(document.getElementById("readouts"), { p: "Pressure", hits: "Hits on the walls", speed: "Particle speed" });
+    readouts = SimKit.readouts(document.getElementById("readouts"), { p: "Pressure", hits: "Hits on each bit of wall", speed: "Particle speed" });
     setCount();
   };
 
@@ -162,7 +162,7 @@ new p5((p) => {
     p.text("pressure", gx, gy + 100);
 
     readouts.set("p", `${rel.toFixed(2)} × normal`);
-    readouts.set("hits", `${Math.round(hitRate)} per second in the sim (real air: trillions of trillions on every fingernail-sized patch)`);
+    readouts.set("hits", `${((count.value() / 100) * (500 / boxW) * Math.sqrt((t + 273) / 293)).toFixed(2)} × normal (real air: trillions of trillions a second on every fingernail-sized patch)`);
     readouts.set("speed", `real air at ${t} °C: about ${Math.round(470 * Math.sqrt((t + 273) / 293))} m/s, faster than a jet airliner`);
   };
 });
