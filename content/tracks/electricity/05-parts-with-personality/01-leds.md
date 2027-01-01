@@ -24,6 +24,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+A turnstile lets people walk in one direction only. Can you walk back out through it?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: some things let traffic through one way. An LED does that with current.
+
+</details>
+
 You have a bulb and an LED that look about the same size. You turn each one around in the circuit. Predict what happens to each.
 
 ## The common wrong idea
@@ -33,6 +41,8 @@ You have a bulb and an LED that look about the same size. You turn each one arou
 It feels right because a small bulb glows whichever way you connect it. An LED lets current through one way only. Swap its two legs and it goes dark. Swap them back and it lights.
 
 ## The idea
+
+**An LED lets current through one way only, and lights when it does.**
 
 An LED is a **light-emitting diode**. A **diode** lets current through one way only.
 
@@ -140,6 +150,12 @@ Connect a green LED with its resistor one way across the battery leads, and a re
 3. The LED.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** find one small indicator light near you and say what it is telling you.
+
+**Worth keeping:** an LED is a one-way part: longer leg to +.
 
 ## Where this goes next
 

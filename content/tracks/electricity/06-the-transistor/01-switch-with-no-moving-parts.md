@@ -23,6 +23,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+You turn a faucet handle a little and a strong stream comes out. Does the water come from your hand, or from the pipe?
+
+<details><summary>Answer</summary>
+
+From the pipe. You already know this one: your hand only controls it. A transistor works the same way.
+
+</details>
+
 A push button turns on a lamp because a finger moves a piece of metal. Now imagine the thing that should turn the lamp on is another circuit, with no fingers. What would a switch need to have?
 
 ## The common wrong idea
@@ -34,6 +42,8 @@ It feels right because a tiny base current seems to produce a much bigger one.
 It adds nothing. The energy comes from the battery. Take the battery away and the lamp stays dark. The transistor only decides how much the battery's current gets through.
 
 ## The idea
+
+**A small current into the base switches on a bigger current from collector to emitter.**
 
 The **NPN transistor** has three legs.
 
@@ -64,7 +74,7 @@ Try this:
 3. Return the input to 0 V. Is the lamp's path broken, and what broke it?
 
 **Build it** with the battery out:
-1. Push the transistor's three legs into three different rows of the breadboard.
+1. Push the transistor's three legs into three different rows of the breadboard (a plastic board with rows of holes that join parts without solder).
 2. Emitter to the battery's −.
 3. From +, a 330 Ω resistor, then the LED (long leg toward +), then the collector.
 4. From +, the push button, then a 10 kΩ resistor, then the base.
@@ -140,6 +150,12 @@ Any three: the LED's direction, the order of the transistor's legs, that each le
 3. The battery.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** find something that switches on without a finger pressing anything, and name what you think controls it.
+
+**Worth keeping:** the base controls, and the battery supplies the energy.
 
 ## Where this goes next
 
