@@ -541,6 +541,17 @@
       "href": "tracks/coding/11-drawing-and-games/04-keys-collisions-score"
     },
     {
+      "id": "coding.drawing-and-games.a-chart-from-a-table",
+      "type": "lesson",
+      "label": "A bar chart from a table",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "drawing-and-games",
+      "summary": "Read numbers from a table, scale them to fit the board, and draw one bar for each with the turtle.",
+      "href": "tracks/coding/11-drawing-and-games/05-a-chart-from-a-table"
+    },
+    {
       "id": "unit.coding.a-programmers-tools",
       "type": "unit",
       "label": "a-programmers-tools"
@@ -7113,6 +7124,26 @@
     },
     {
       "source": "coding.drawing-and-games.keys-collisions-score",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.drawing-and-games.a-chart-from-a-table",
+      "target": "unit.coding.drawing-and-games",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.reading-a-table",
+      "target": "coding.drawing-and-games.a-chart-from-a-table",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.drawing-and-games.functions-that-draw",
+      "target": "coding.drawing-and-games.a-chart-from-a-table",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.drawing-and-games.a-chart-from-a-table",
       "target": "sim.code-pad",
       "type": "uses-sim"
     },

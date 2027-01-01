@@ -18,7 +18,7 @@ This is the path I take students along, usually starting in grade school. Every 
 | 8 | [Lists and text](./08-lists-and-text/index.md) | lists, loops over lists, text as a sequence, grids | Python, code pad | 6–8 | Ready |
 | 9 | [Keeping and finding data](./09-keeping-and-finding-data/index.md) | dictionaries, reading a table, searching, sorting | Python, code pad | 6–8 | Ready |
 | 10 | [When things go wrong](./10-when-things-go-wrong/index.md) | reading error messages, writing tests, hunting a bug step by step | Python, tests, debugger | 6–8 | Ready |
-| 11 | [Drawing and games in Python](./11-drawing-and-games/index.md) | turtle drawing, functions that draw, animation, keys, collisions, score | Python turtle | 6–8 | Ready |
+| 11 | [Drawing and games in Python](./11-drawing-and-games/index.md) | turtle drawing, functions that draw, animation, keys, collisions, score, a bar chart from a table | Python turtle | 6–8 | Ready |
 | 12 | [A programmer's tools](./12-a-programmers-tools/index.md) | the terminal, an editor with tests, version control, the browser inspector, AI assistants used with judgment | terminal, git, editor, browser | 6–8 | Ready |
 | 13 | [Under the hood](./13-under-the-hood/index.md) | one Python line down to the instructions a processor runs; counting steps | Python, the machine | 7–8 | Ready |
 | 14 | [Objects and files](./14-objects-and-files/index.md) | classes and objects, methods, a kind of a kind, reading and writing files, saving a program's data as JSON | Python, code pad | 6–8 | Ready |

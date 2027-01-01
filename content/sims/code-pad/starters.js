@@ -1156,6 +1156,67 @@ print(calls)
     done: "One short function drew 31 branches. Each call drew a single line and left the rest to two smaller calls.",
   },
 
+  chart: {
+    title: "Code pad: a chart from a table",
+    task: "Run it. The bars are only a few steps tall. Finish biggest and bar_height, label the bars, then press Check my work.",
+    code: `import turtle
+
+table = """club,members
+Chess,12
+Art,20
+Robots,8
+Garden,16"""
+
+rows = []
+for line in table.split("\\n")[1:]:
+    name, members = line.split(",")
+    rows.append({"name": name, "members": int(members)})
+
+
+def biggest(rows):
+    # 1. Give the largest "members" in the rows.
+    return 0
+
+
+def bar_height(value, most):
+    # 2. The largest value gets a bar 300 steps tall. The others follow it.
+    return value
+
+
+pen = turtle.Turtle()
+pen.hideturtle()
+pen.color("navy", "gold")
+
+
+def bar(x, height):
+    pen.penup()
+    pen.goto(x, -150)
+    pen.pendown()
+    pen.begin_fill()
+    pen.goto(x + 50, -150)
+    pen.goto(x + 50, -150 + height)
+    pen.goto(x, -150 + height)
+    pen.goto(x, -150)
+    pen.end_fill()
+
+
+most = biggest(rows)
+x = -180
+for row in rows:
+    bar(x, bar_height(row["members"], most))
+    # 3. Write the club's name under its bar with pen.goto and pen.write.
+    x = x + 95
+`,
+    checks: [
+      { say: "biggest gives the largest number of members.", call: "biggest", args: [[{ name: "a", members: 3 }, { name: "b", members: 30 }, { name: "c", members: 7 }]], want: 30 },
+      { say: "The largest value gets a bar 300 tall.", call: "bar_height", args: [50, 50], want: 300 },
+      { say: "A value half the largest gets a bar half as tall.", call: "bar_height", args: [10, 20], want: 150 },
+      { say: "Four filled bars are drawn.", drawn: { fills: 4 } },
+      { say: "Each bar's name is written on the board.", has: "^[ \\t]+[A-Za-z_]+\\.write\\(" },
+    ],
+    done: "A table became a picture: one scale for every bar, and all of them standing on the same line.",
+  },
+
   // ---- Problem sets at the end of the Python units. Each has three problems in one program, and a check for each
   unit5: {
     title: "Code pad: Unit 5 problems",

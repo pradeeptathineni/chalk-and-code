@@ -226,7 +226,7 @@ Today, pick a game you know and write down what moves, what you steer, what coun
 
 You have every piece of a game. In [Your own program](../15-your-own-program/index.md) you can build one of your own.
 
-- [A programmer's tools](../12-a-programmers-tools/index.md)
+- [A bar chart from a table](./05-a-chart-from-a-table.md)
 
 ## Sources and credits
 

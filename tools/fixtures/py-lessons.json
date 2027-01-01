@@ -444,7 +444,7 @@
   "n": 1,
   "src": "import random\n\nprint(random.randint(1, 6))\n",
   "typed": [],
-  "out": "4\n",
+  "out": "2\n",
   "err": "",
   "random": true
  },
@@ -1491,6 +1491,24 @@
   "src": "def clamp(x, low, high):\n    if x < low:\n        return low\n    if x > high:\n        return high\n    return x\n\ndef test_clamp():\n    assert clamp(5, 0, 10) == 5\n    assert clamp(-3, 0, 10) == 0\n    assert clamp(99, 0, 10) == 10\n\ntest_clamp()\nprint(clamp(250, -180, 180))\n",
   "typed": [],
   "out": "180\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/05-a-chart-from-a-table.md",
+  "n": 0,
+  "src": "def bar_height(value, most):\n    return value * 300 / most\n\nprint(bar_height(20, 20), bar_height(10, 20), bar_height(5, 20))\n",
+  "typed": [],
+  "out": "300.0 150.0 75.0\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/11-drawing-and-games/05-a-chart-from-a-table.md",
+  "n": 1,
+  "src": "def bar_height(value, most, room):\n    return value * room / most\n\nprint(bar_height(12, 60, 200))\n",
+  "typed": [],
+  "out": "40.0\n",
   "err": "",
   "random": false
  },

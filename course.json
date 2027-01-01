@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:1d46bf97683ca394be3931a1a53445d9423a7f6d5486c481dd958c00c13cbfe2",
+  "version": "sha256:a34368206d2fdd982415ca96ef305c6e4a8eaf510ebfe5a4f6d72a2ccf1f6c1f",
   "units": [
     {
       "id": "math.number-sense",
@@ -272,7 +272,8 @@
         "coding.drawing-and-games.draw-with-the-turtle",
         "coding.drawing-and-games.functions-that-draw",
         "coding.drawing-and-games.make-it-move",
-        "coding.drawing-and-games.keys-collisions-score"
+        "coding.drawing-and-games.keys-collisions-score",
+        "coding.drawing-and-games.a-chart-from-a-table"
       ]
     },
     {
