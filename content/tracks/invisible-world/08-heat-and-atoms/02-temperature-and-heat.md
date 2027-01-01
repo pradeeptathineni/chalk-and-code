@@ -1,26 +1,26 @@
 ---
 id: invisible-world.heat-and-atoms.temperature-and-heat
-title: "Hot and cold: what temperature really is, and how heat moves"
-summary: "Find out that temperature is how fast particles jiggle, and that heat moves in three ways: touching, flowing and glowing."
+title: "Hot and cold: what temperature really is"
+summary: "Find out that temperature is how fast particles jiggle, and that heat always moves from hotter to colder."
 level: 2
-tags: [temperature, heat, conduction, convection, radiation]
+tags: [temperature, heat]
 track: invisible-world
 unit: heat-and-atoms
 prerequisites: [invisible-world.heat-and-atoms.jiggling-particles]
-sims: [heat-flow, states-of-matter]
+sims: [heat-flow]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 13 (Temperature, Kinetic Theory, and the Gas Laws) and 14 (Heat and Heat Transfer Methods)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "NASA, Building a Thermometer (checked January 1, 2027)", url: "https://www.nasa.gov/stem-content/building-a-thermometer/", license: "public domain (US government work)", use: reference }
   - { title: "Federal Highway Administration, Eliminating Bridge Joints with Link Slabs (checked January 1, 2027)", url: "https://www.fhwa.dot.gov/bridge/preservation/docs/hif20062.pdf", license: "public domain (US government work)", use: reference }
 audience: ["grades 4–8"]
 defaultView: learn
-estimatedMinutes: 30
+estimatedMinutes: 20
 ---
 
 > **After this lesson you can:**
-> - explain temperature in terms of jiggling particles
-> - explain the difference between temperature and heat
-> - name the three ways heat moves, with an example of each
+> - explain temperature in terms of particles
+> - say which way heat flows
+> - explain why metal feels colder than wood in the same room
 
 ## Start here
 
@@ -44,15 +44,13 @@ There's no such thing as "cold" flowing anywhere. **Heat** flows, always from **
 
 ## The idea
 
+**Temperature is how fast particles jiggle, and heat flows from hotter to colder.**
+
 **Temperature is jiggling.** The temperature of something is a measure of how fast its particles are jiggling on average. Hotter means faster.
 
 **There's a coldest possible temperature.** If you slow the particles down as much as possible, you reach **absolute zero**: −273 °C. Nothing can get colder, because the particles can't jiggle any less.
 
-**Heat is energy on the move** from hot things to cold things. It moves three ways:
-
-- **Conduction (touching):** fast-jiggling particles bump into their neighbors and pass the jiggle along. A metal spoon in hot soup gets hot all the way up the handle. Metals conduct heat very well; wood, plastic, air and wool conduct it badly, which is why they keep you warm.
-- **Convection (flowing):** hot liquids and gases spread out, become lighter and rise, while cooler ones sink. That flow carries heat around a pot of soup, a room, or the whole atmosphere.
-- **Radiation (glowing):** everything gives off infrared light, and hotter things give off more. That's how the Sun warms you across 150 million km of empty space, and how you feel the warmth of a campfire on your face.
+**Heat is energy on the move** from hot things to cold things. A cold can left on the table warms up until it matches the room, and then the flow evens out. How fast heat crosses depends on the material: metal carries it quickly, and wood slowly.
 
 **Things grow when they are heated.** Faster-jiggling particles push each other a little farther apart, so most things take up slightly more room when warm and shrink when cooled ([NASA, Building a Thermometer](https://www.nasa.gov/stem-content/building-a-thermometer/), checked January 1, 2027). The change is small, but it matters:
 
@@ -77,15 +75,13 @@ Try this:
 
 A real hand is not a block: blood keeps bringing it more heat. That is why your hand on a cold metal bench stays cold and keeps losing heat.
 
-To watch conduction one bump at a time, go back to [Solid, liquid, gas](../../../sims/states-of-matter/index.html), pick out one particle, and watch it knock its neighbors.
-
 ## Worked example
 
-Why does a wool sweater keep you warm, even though it doesn't make any heat?
+On a cold morning the bench and your hand touch. Why does a metal bench feel colder than a wooden one beside it?
 
-1. Your body makes heat, and heat flows from hot (you) to cold (the air around you).
-2. Wool is full of tiny pockets of trapped air, and still air conducts heat very badly.
-3. So the heat leaks away from you **much more slowly**. The sweater doesn't add warmth; it keeps yours in.
+1. Both benches have sat in the same air, so they are at the same temperature.
+2. Your hand is warmer than either, so heat flows out of your hand.
+3. Metal carries that heat away much faster, so your skin cools faster and feels colder.
 
 ## Your turn (faded example)
 
@@ -102,19 +98,19 @@ Heat flows from your hand (hotter) to the can (colder). Your hand gets cooler an
 
 ## Practice
 
-1. Why do pans often have plastic or wooden handles?
+1. A hot mug of tea stands in a cool room. Which way does heat flow, and when does it stop?
 
 <details><summary>Answer</summary>
 
-Plastic and wood conduct heat badly, so the handle stays cool enough to hold while the metal pan conducts heat well into the food.
+From the tea to the room, until the tea is at the room's temperature.
 
 </details>
 
-2. Why is the top floor of a house often the warmest?
+2. A metal lid is stuck tight on a glass jar. Why can warm tap water run over the lid help?
 
 <details><summary>Answer</summary>
 
-Convection: warm air is lighter than cool air, so it rises and collects at the top of the house.
+The warmed metal grows a little, because its particles jiggle faster and push a little farther apart. The slightly bigger lid loosens.
 
 </details>
 
@@ -126,8 +122,8 @@ Convection: warm air is lighter than cool air, so it rises and collects at the t
 
 <details><summary>Answer</summary>
 
-1. Temperature measures how fast the particles jiggle on average. Faster average motion means a higher temperature.
-2. Heat flows from warmer objects to cooler ones. Energy moves down the temperature difference.
+1. It measures how fast the particles jiggle on average.
+2. From warmer things to cooler ones.
 3. Metal carries heat away from your hand faster, so your skin cools more quickly.
 
 </details>
@@ -140,9 +136,8 @@ Convection: warm air is lighter than cool air, so it rises and collects at the t
 
 ## Where this goes next
 
-- [Melting, boiling and changing state](./03-changing-state.md)
-- [Infrared all around you](../04-light-we-cant-see/03-infrared.md), for more on heat as light
-- What that infrared has to do with the whole planet: [The greenhouse effect](./06-greenhouse-effect.md)
+- [How heat moves: touching, flowing and glowing](./02b-how-heat-moves.md)
+- [Melting and boiling](./03-changing-state.md)
 
 ## Sources and credits
 

@@ -52,7 +52,7 @@ Each instrument in the kit changes one thing your senses miss into one your sens
 | Radiation | Geiger counter | clicks you can count | [Living with radiation](../10-radioactivity/03-living-with-radiation.md) |
 | Which gas is glowing | Spectroscope | bright lines at fixed places | [The spectroscope](../11-lenses/05-the-spectroscope.md) |
 | Sound above 20 kHz | Ultrasonic microphone | a peak on a chart | [Ultrasound](../06-sound-you-cant-hear/02-ultrasound.md) |
-| Warmth left behind | Thermal camera | a temperature and a color | [Hot and cold](../08-heat-and-atoms/02-temperature-and-heat.md) |
+| Warmth left behind | Thermal camera | a temperature and a color | [How heat moves](../08-heat-and-atoms/02b-how-heat-moves.md) |
 | Living things too small to see | Microscope | shapes that swim | [The microscope](../11-lenses/03-the-microscope.md) |
 | Air pressure in a sealed can | Pressure gauge | a needle on a dial | [Air pushes](../07-air-and-pressure/01-air-pushes.md) |
 

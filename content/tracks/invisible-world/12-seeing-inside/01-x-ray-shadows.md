@@ -6,7 +6,7 @@ level: 3
 tags: [x-rays, shadows, ct, medicine, evidence]
 track: invisible-world
 unit: seeing-inside
-prerequisites: [invisible-world.radioactivity.the-geiger-counter]
+prerequisites: [invisible-world.radioactivity.distance-and-shields]
 sims: [see-inside]
 sources: []
 audience: ["grades 6–10"]
@@ -48,7 +48,7 @@ A photograph is made from light that bounced off the front of something. An X-ra
 
 ## The idea
 
-**X-rays are light with very short waves.** From [Ultraviolet and beyond](../04-light-we-cant-see/04-ultraviolet-and-beyond.md), each packet of X-ray light carries enough energy to pass through things that stop ordinary light. Wilhelm Röntgen found them in November 1895, when a screen across his dark laboratory glowed although the tube he was working with was wrapped in black cardboard. He called them X, for unknown. Within weeks he had a picture of the bones in his wife's hand, with her ring on it. Within a year doctors were using X-rays to find bullets and set broken bones.
+**X-rays are light with very short waves.** From [X-rays and gamma rays](../04-light-we-cant-see/04b-x-rays-and-gamma-rays.md), each packet of X-ray light carries enough energy to pass through things that stop ordinary light. Wilhelm Röntgen found them in November 1895, when a screen across his dark laboratory glowed although the tube he was working with was wrapped in black cardboard. He called them X, for unknown. Within weeks he had a picture of the bones in his wife's hand, with her ring on it. Within a year doctors were using X-rays to find bullets and set broken bones.
 
 **What stops them.** Some rays get through and some are stopped, and how many depends on what is in the way.
 
@@ -60,7 +60,7 @@ A photograph is made from light that bounced off the front of something. An X-ra
 | bone | about 1.4 cm |
 | steel | less than 2 mm |
 
-Bone stops more because it is denser and because it holds calcium, a heavier atom than the ones in water. It is the same halving pattern as lead and gamma rays in [The Geiger counter](../10-radioactivity/05-the-geiger-counter.md): each extra halving thickness halves what is left.
+Bone stops more because it is denser and because it holds calcium, a heavier atom than the ones in water. It is the same halving pattern as lead and gamma rays in [What is the source giving out?](../10-radioactivity/05b-distance-and-shields.md): each extra halving thickness halves what is left.
 
 **Reading the picture.** Film that many rays reached turns dark. Film in the shadow stays pale. So bone is pale, flesh is gray, and lungs full of air are dark. A crack in a bone shows as a thin dark line, because along that line the rays met less bone.
 

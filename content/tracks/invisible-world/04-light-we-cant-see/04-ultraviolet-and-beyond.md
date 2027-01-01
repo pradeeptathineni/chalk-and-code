@@ -1,26 +1,25 @@
 ---
 id: invisible-world.light-we-cant-see.ultraviolet-and-beyond
-title: "Ultraviolet and beyond: sunburn, glowing posters and X-rays"
-summary: "Meet the light past violet: what ultraviolet, X-rays and gamma rays do, and how we stay safe."
+title: "Ultraviolet: sunburn and glowing posters"
+summary: "Meet the light just past violet: why it burns skin, why posters glow under it, and how to keep it off."
 level: 2
-tags: [light, ultraviolet, x-rays, safety]
+tags: [light, ultraviolet, safety]
 track: invisible-world
 unit: light-we-cant-see
 prerequisites: [invisible-world.light-we-cant-see.the-spectrum]
 sims: [light-spectrum]
 sources:
   - { title: "NASA Science, Ultraviolet Waves", url: "https://science.nasa.gov/ems/10_ultravioletwaves/", license: "public domain (US government work)", use: reference }
-  - { title: "NASA Science, X-Rays", url: "https://science.nasa.gov/ems/11_xrays/", license: "public domain (US government work)", use: reference }
   - { title: "OpenStax College Physics 2e, 24.3 The Electromagnetic Spectrum", url: "https://openstax.org/books/college-physics-2e/pages/24-3-the-electromagnetic-spectrum", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "NASA Ozone Watch, Ozone facts (checked January 1, 2027)", url: "https://ozonewatch.gsfc.nasa.gov/facts/", license: "public domain (US government work)", use: reference }
 audience: ["grades 5–8"]
 defaultView: learn
-estimatedMinutes: 30
+estimatedMinutes: 20
 ---
 
 > **After this lesson you can:**
 > - explain why ultraviolet causes sunburn but visible light doesn't
-> - explain how an X-ray picture shows your bones
+> - choose ways to keep ultraviolet off your skin
 > - decide when "radiation" is something to worry about
 
 ## Start here
@@ -45,6 +44,8 @@ It feels right because you mostly hear the word "radiation" in warnings.
 
 ## The idea
 
+**Ultraviolet light carries enough energy in each packet to damage skin, so what matters is keeping it off.**
+
 **Ultraviolet** ("beyond violet") was found in 1801 by Johann Ritter, a year after infrared. He noticed that a chemical that darkens in light darkened fastest *past* the violet end of a rainbow, where nothing could be seen.
 
 - Ultraviolet from the Sun has enough energy to damage skin cells. Your skin's response is a sunburn, and over many years, worse damage. Sunscreen, hats and shade help block it ([FDA on sun safety](https://www.fda.gov/consumers/consumer-updates/tips-stay-safe-sun-sunscreen-sunglasses), checked January 1, 2027).
@@ -54,9 +55,7 @@ It feels right because you mostly hear the word "radiation" in warnings.
 
 **Ozone** is a gas made of three oxygen atoms stuck together. High in the atmosphere, a thin spread of it absorbs most of the Sun's ultraviolet before it reaches the ground, though not all of it, which is why shade and sunscreen still matter ([NASA Ozone Watch](https://ozonewatch.gsfc.nasa.gov/facts/), checked January 1, 2027).
 
-**X-rays** were found in 1895 by Wilhelm Röntgen. They have so much energy that they pass straight through skin and muscle, but bone stops more of them. Put a detector behind your hand and you get a shadow picture of your bones. X-rays can damage cells, so they are used when there is a medical reason, with the dose kept as low as will still give a clear picture ([FDA on X-ray imaging](https://www.fda.gov/radiation-emitting-products/medical-imaging/medical-x-ray-imaging), checked January 1, 2027). At the dentist you may not be given a heavy lead apron: since 2024 the American Dental Association no longer recommends one, because it is not needed to protect patients from today's dental X-rays ([ADA on X-ray safety](https://www.ada.org/about/press-releases/ada-releases-updated-recommendations-to-enhance-radiography-safety-in-dentistry), checked January 1, 2027).
-
-**Gamma rays** have the shortest waves and the most energy of all. They come from radioactive atoms and from the most violent events in space, like exploding stars. Doctors aim them very carefully to destroy cancer cells.
+Past ultraviolet come X-rays and gamma rays, with even more energy in each packet. They are the next lesson.
 
 ## Play with it
 
@@ -66,51 +65,34 @@ Open the sim: [Light spectrum](../../../sims/light-spectrum/index.html)
 
 Try this:
 1. Press **Violet**, then **Sunburn UV**. Are they far apart on the bar? What changes in the "Safe?" box?
-2. Press **X-ray**. How big is one wave? X-rays carry a lot of energy. Why might they go through skin and muscle but not bone?
-3. Slide slowly from violet to the right. Watch the frequency. Higher frequency goes with more energy.
+2. Slide slowly from violet to the right. Watch the frequency. Higher frequency goes with more energy.
+3. Press **Wifi**, then **Sunburn UV**. Which has the longer wave? Which carries more energy in each packet?
 
 ## Worked example
 
-Why does an X-ray picture show bones white and the rest of the hand dark?
+A classmate sits all afternoon in a sunny spot indoors by a closed window and asks why their arm did not burn. What is going on?
 
-1. X-rays pass through soft tissue (skin, muscle) easily.
-2. Bone is denser and stops more of them.
-3. The detector behind the hand turns *dark* where X-rays reach it.
-4. Behind the bone, fewer X-rays arrive, so those parts stay **light**. The picture is a shadow of your bones.
+1. Burning is done by ultraviolet light.
+2. Ordinary window glass blocks most of the ultraviolet that burns.
+3. Visible light and warmth still get through, so it feels sunny, but much less burning light arrives.
 
 ## Your turn (faded example)
 
-A bag goes through an X-ray scanner. Inside are a wool sweater and a metal key. The picture turns dark where X-rays reach it.
+A white T-shirt glows in a dark room under a black light.
 
-1. X-rays pass through the sweater ___, because it is soft and not dense.
-2. The key is dense metal, so it stops ___ of them.
-3. So behind the key the picture is ___.
+1. A black light gives out mostly ___ light, which our eyes can't see.
+2. The shirt soaks it up and gives the energy back as ___ light.
+3. So the shirt seems to ___.
 
 <details><summary>Answer</summary>
 
-Easily, more, light. Fewer X-rays arrive behind the key, so the picture shows its shape as a light shadow, just like bone.
+Ultraviolet, visible, glow.
 
 </details>
 
 ## Practice
 
-1. Put these in order of energy per packet, lowest first: X-ray, wifi, visible, ultraviolet.
-
-<details><summary>Answer</summary>
-
-Wifi, visible, ultraviolet, X-ray. This is also the order from longest wave to shortest.
-
-</details>
-
-2. Why might a dentist put a heavy apron on you before an X-ray?
-
-<details><summary>Answer</summary>
-
-The apron has lead in it, which stops X-rays. It adds some shielding for the rest of your body. Modern X-rays use such small, well-aimed doses that many dentists no longer use one.
-
-</details>
-
-3. You lie on a beach under an umbrella and still get a little sunburned. How?
+1. You lie on a beach under an umbrella and still get a little sunburned. How?
 
 <details><summary>Answer</summary>
 
@@ -118,17 +100,25 @@ The umbrella blocks the direct sunlight, but ultraviolet also bounces off the sa
 
 </details>
 
+2. A flower looks plain yellow to you. Why might a bee see a pattern on it?
+
+<details><summary>Answer</summary>
+
+Bees can see ultraviolet and we cannot. Many flowers have ultraviolet patterns that guide bees to the nectar.
+
+</details>
+
 ## Check yourself
 
 1. Why can a radio signal pass through you safely when ultraviolet can burn you?
 2. Why does a window protect you from sunburn?
-3. Which kinds of light carry enough energy to damage cells?
+3. What does the ozone high in the air do?
 
 <details><summary>Answer</summary>
 
 1. Each photon of radio carries too little energy to damage cells. Each ultraviolet photon carries more.
-2. Glass blocks much of the ultraviolet that causes sunburn. Less of that radiation reaches your skin through a window.
-3. Ultraviolet and X-rays carry enough energy to damage cells, and gamma rays do too. Their short wavelengths mean higher photon energy.
+2. Glass blocks much of the ultraviolet that causes sunburn.
+3. It absorbs most of the Sun's ultraviolet before it reaches the ground, though not all.
 
 </details>
 
@@ -140,8 +130,8 @@ The umbrella blocks the direct sunlight, but ultraviolet also bounces off the sa
 
 ## Where this goes next
 
-- Signals through the air, coming in Unit 5 of [The invisible world](../index.md): how radio and wifi carry a message on a wave.
-- [How we know light is a wave: two slits](./05-two-slits.md), for grades 7–8 and up: the experiment that proves it.
+- [X-rays and gamma rays](./04b-x-rays-and-gamma-rays.md)
+- [How we know light is a wave: two slits](./05-two-slits.md), for grades 7–8 and up.
 - [Light is a wave](./01-light-is-a-wave.md), if you want to revisit wavelength and frequency.
 
 ## Sources and credits

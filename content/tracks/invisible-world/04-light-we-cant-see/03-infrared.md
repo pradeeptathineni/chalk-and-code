@@ -123,7 +123,7 @@ The signal is light, and your hand blocks it, just as it would block a flashligh
 
 ## Where this goes next
 
-- [Ultraviolet and beyond](./04-ultraviolet-and-beyond.md)
+- [Ultraviolet: sunburn and glowing posters](./04-ultraviolet-and-beyond.md)
 - The [Robots](../../robots/index.md) track uses these sensors for real.
 
 ## Sources and credits

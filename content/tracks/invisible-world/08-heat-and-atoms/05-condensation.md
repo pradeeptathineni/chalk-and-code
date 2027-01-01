@@ -6,7 +6,7 @@ level: 2
 tags: [states-of-matter, condensation, water-vapor, weather]
 track: invisible-world
 unit: heat-and-atoms
-prerequisites: [invisible-world.heat-and-atoms.changing-state]
+prerequisites: [invisible-world.heat-and-atoms.evaporation]
 sims: [cold-glass]
 sources:
   - { title: "NOAA JetStream, Learning Lesson: Sweatin' to the Coldies (checked January 1, 2027)", url: "https://www.noaa.gov/jetstream/ll-sweatin", license: "public domain (US government work)", use: reference }

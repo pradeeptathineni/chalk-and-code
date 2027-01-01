@@ -12,7 +12,8 @@ Sound, light, radio, wifi, ripples and earthquakes are all waves, so this unit i
 |---|---|---|---|
 | 1 | [What is a wave? Energy on the move](./01-what-is-a-wave.md) | 1 | wave machine |
 | 2 | [Measuring waves: amplitude, wavelength, frequency and speed](./02-measuring-waves.md) | 2 | wave machine |
-| 3 | [Waves meet and bounce: echoes, adding up and canceling out](./03-waves-meet-and-bounce.md) | 2 | wave machine |
+| 3 | [Waves meet: adding up and canceling out](./03-waves-meet-and-bounce.md) | 2 | wave machine |
+| 3b | [Waves bounce: echoes and bending](./03b-waves-bounce.md) | 2 | wave machine |
 | 4 | [A circuit that rings](./04-a-circuit-that-rings.md) | 3 | ringing circuit |
 | 5 | [Tuning: picking one station out of many](./05-tuning.md) | 3 | tuning |
 | 6 | [Shake a charge, make a wave](./06-shake-a-charge.md) | 3 | shake a charge |
