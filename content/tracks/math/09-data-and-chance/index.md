@@ -14,8 +14,9 @@ One result surprises you. A thousand results tell you something. This unit is ab
 | 4 | [Spread, quartiles, and box plots](./04-median-spread-and-box-plots.md) | 2 | middle and spread |
 | 5 | [Histograms and the shape of data](./08-histograms.md) | 2 | histogram builder |
 | 6 | [Scatter plots and lines of fit](./05-scatter-plots-and-lines-of-fit.md) | 3 | scatter and fit |
-| 7 | [Two things in a row: chance trees](./06-chance-trees.md) | 3 | chance bag |
-| 8 | [Samples: what a handful says about the whole bag](./07-samples.md) | 3 | chance bag |
+| 7 | [Two-way tables: compare shares, not counts](./09-two-way-tables.md) | 3 | two-way table |
+| 8 | [Two things in a row: chance trees](./06-chance-trees.md) | 3 | chance bag |
+| 9 | [Samples: what a handful says about the whole bag](./07-samples.md) | 3 | chance bag |
 
 **Before you start:** know addition, division and simple fractions. Bring two dice, a coin, and a handful of counters or sugar lumps.
 

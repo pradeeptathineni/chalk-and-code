@@ -4530,6 +4530,23 @@
       "href": "sims/histogram/index.html"
     },
     {
+      "id": "math.data-and-chance.two-way-tables",
+      "type": "lesson",
+      "label": "Two-way tables: compare shares, not counts",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "data-and-chance",
+      "summary": "Sort people two ways into a table, and use shares to see whether the two things go together.",
+      "href": "tracks/math/09-data-and-chance/09-two-way-tables"
+    },
+    {
+      "id": "sim.two-way",
+      "type": "sim",
+      "label": "two-way",
+      "href": "sims/two-way/index.html"
+    },
+    {
       "id": "unit.math.division-and-factors",
       "type": "unit",
       "label": "division-and-factors"
@@ -11769,6 +11786,26 @@
     {
       "source": "math.data-and-chance.histograms",
       "target": "sim.histogram",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.data-and-chance.two-way-tables",
+      "target": "unit.math.data-and-chance",
+      "type": "part-of"
+    },
+    {
+      "source": "math.data-and-chance.charts",
+      "target": "math.data-and-chance.two-way-tables",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.decimals-and-percents.percent",
+      "target": "math.data-and-chance.two-way-tables",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.two-way-tables",
+      "target": "sim.two-way",
       "type": "uses-sim"
     },
     {
