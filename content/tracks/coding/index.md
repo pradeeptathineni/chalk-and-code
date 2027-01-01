@@ -23,5 +23,6 @@ This is the path I take students along, usually starting in grade school. Every 
 | 13 | [Under the hood](./13-under-the-hood/index.md) | one Python line down to the instructions a processor runs; counting steps | Python, the machine | 7–8 | Ready |
 | 14 | [Objects and files](./14-objects-and-files/index.md) | classes and objects, methods, a kind of a kind, reading and writing files, saving a program's data as JSON | Python, code pad | 6–8 | Ready |
 | 15 | [Your own program](./15-your-own-program/index.md) | plan, build in steps, let someone use it, keep the file and run it in real Python | Python on a computer | 6–8 | Ready |
+| 16 | [A page of your own](./16-a-page-of-your-own/index.md) | HTML tags, links, CSS rules, a page kept as a file; best taken after unit 12 | HTML, CSS, page pad | 6–8 | Ready |
 
 Two other tracks pick up from here: [Robots](../robots/index.md), where your Python program drives a real robot, and [Physics](../physics/index.md), where the animation loop `v += a·dt; x += v·dt` turns out to be the same idea as the equations of motion, done one small step at a time.

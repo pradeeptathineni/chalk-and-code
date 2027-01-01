@@ -782,6 +782,61 @@
       "href": "tracks/coding/15-your-own-program/04-keep-and-run"
     },
     {
+      "id": "unit.coding.a-page-of-your-own",
+      "type": "unit",
+      "label": "a-page-of-your-own"
+    },
+    {
+      "id": "coding.a-page-of-your-own.tags",
+      "type": "lesson",
+      "label": "Tags: naming the pieces of a page",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "a-page-of-your-own",
+      "summary": "Write a heading and paragraphs in HTML, and watch them become a web page.",
+      "href": "tracks/coding/16-a-page-of-your-own/01-tags"
+    },
+    {
+      "id": "sim.page-pad",
+      "type": "sim",
+      "label": "page-pad",
+      "href": "sims/page-pad/index.html"
+    },
+    {
+      "id": "coding.a-page-of-your-own.links",
+      "type": "lesson",
+      "label": "Links: a way to another page",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "a-page-of-your-own",
+      "summary": "Add a link: the words the reader sees, and the address it goes to.",
+      "href": "tracks/coding/16-a-page-of-your-own/02-links"
+    },
+    {
+      "id": "coding.a-page-of-your-own.style-rules",
+      "type": "lesson",
+      "label": "Style rules: how a page looks",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "a-page-of-your-own",
+      "summary": "Write a CSS rule to change a color or a text size, and leave the words as they are.",
+      "href": "tracks/coding/16-a-page-of-your-own/03-style-rules"
+    },
+    {
+      "id": "coding.a-page-of-your-own.your-page",
+      "type": "lesson",
+      "label": "Your page, in a file",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "a-page-of-your-own",
+      "summary": "Put a whole page together, save it as a file on your computer, and open it in a browser.",
+      "href": "tracks/coding/16-a-page-of-your-own/04-your-page"
+    },
+    {
       "id": "track.electricity",
       "type": "track",
       "label": "electricity"
@@ -7091,6 +7146,71 @@
     {
       "source": "coding.your-own-program.keep-and-run",
       "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "unit.coding.a-page-of-your-own",
+      "target": "track.coding",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-page-of-your-own.tags",
+      "target": "unit.coding.a-page-of-your-own",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-programmers-tools.the-browser-inspector",
+      "target": "coding.a-page-of-your-own.tags",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-page-of-your-own.tags",
+      "target": "sim.page-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.a-page-of-your-own.links",
+      "target": "unit.coding.a-page-of-your-own",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-page-of-your-own.tags",
+      "target": "coding.a-page-of-your-own.links",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-page-of-your-own.links",
+      "target": "sim.page-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.a-page-of-your-own.style-rules",
+      "target": "unit.coding.a-page-of-your-own",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-page-of-your-own.links",
+      "target": "coding.a-page-of-your-own.style-rules",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-page-of-your-own.style-rules",
+      "target": "sim.page-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.a-page-of-your-own.your-page",
+      "target": "unit.coding.a-page-of-your-own",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-page-of-your-own.style-rules",
+      "target": "coding.a-page-of-your-own.your-page",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-page-of-your-own.your-page",
+      "target": "sim.page-pad",
       "type": "uses-sim"
     },
     {

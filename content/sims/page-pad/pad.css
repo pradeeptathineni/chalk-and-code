@@ -1,0 +1,18 @@
+/* page-pad/pad.css - The page pad's layout: what the learner writes beside the page it makes. */
+
+.page [hidden] { display: none !important; }
+.page { --paper: color-mix(in srgb, var(--chalk) 7%, var(--board)); }
+.page h2 { font-size: 0.95rem; margin: 10px 0 4px; color: var(--chalk-dim); font-weight: 600; }
+.page .small { font-size: 0.85rem; }
+.page-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+@media (min-width: 760px) { .page-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; } }
+.page textarea { box-sizing: border-box; display: block; width: 100%; resize: vertical; padding: 10px; margin-bottom: 8px; border: 1px solid var(--board-line, #2b4237); border-radius: 8px;
+  background: var(--paper); color: var(--chalk); font: 16px / 1.5 ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; tab-size: 2; white-space: pre-wrap; overflow-wrap: anywhere; }
+.page textarea:focus-visible { outline: 2px solid var(--chalk-blue); outline-offset: 1px; }
+.tabstrip { border: 1px solid var(--board-line, #2b4237); border-bottom: 0; border-radius: 8px 8px 0 0; padding: 4px 10px; background: var(--paper); color: var(--chalk); font-size: 0.85rem; overflow-wrap: anywhere; }
+#view { box-sizing: border-box; display: block; width: 100%; height: 300px; border: 1px solid var(--board-line, #2b4237); border-radius: 0 0 8px 8px; background: #fff; }
+#links, #notes { margin: 0; padding-left: 1.2rem; overflow-wrap: anywhere; }
+.page .results { margin-top: 8px; border: 1px solid var(--board-line, #2b4237); border-radius: 8px; padding: 8px 10px; }
+.page .results ul { margin: 4px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+.page .results .pass b { color: var(--chalk-green); }
+.page .results .fail b { color: var(--chalk-pink); }

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page pad</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <link rel="stylesheet" href="pad.css" />
+  </head>
+  <body>
+    <main class="sim page">
+      <h1 id="title">Page pad: write a web page</h1>
+      <p class="hint" id="task"></p>
+      <div class="page-grid">
+        <section aria-label="What you write">
+          <h2>What you write</h2>
+          <textarea id="code" rows="14" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Your page's HTML"></textarea>
+          <div class="buttons">
+            <button type="button" class="primary" id="check" hidden>Check my work</button>
+            <button type="button" id="reset">Start over</button>
+            <button type="button" id="copy">Copy all</button>
+            <button type="button" id="keep">Keep a copy</button>
+          </div>
+        </section>
+        <section aria-label="The page it makes">
+          <h2>The page it makes</h2>
+          <div class="tabstrip"><span class="tabname" id="tabname" aria-label="The name on the browser's tab"></span></div>
+          <iframe id="view" title="Preview of your page" sandbox="" referrerpolicy="no-referrer"></iframe>
+          <div id="links-box" hidden><h2>Links on your page</h2><ul id="links"></ul><p class="hint small">Links don't open from this pad.</p></div>
+          <div id="notes-box" aria-live="polite" hidden><h2>To look at</h2><ul id="notes"></ul></div>
+        </section>
+      </div>
+      <div class="results" id="results" aria-live="polite" hidden></div>
+      <p class="hint small" id="status" aria-live="polite"></p>
+      <p class="hint small">This pad reads the parts of HTML and CSS these lessons use. It runs no JavaScript and loads nothing from the internet.</p>
+    </main>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="page-read.js"></script>
+    <script src="starters.js"></script>
+    <script src="checks.js"></script>
+    <script src="pad.js"></script>
+  </body>
+</html>
