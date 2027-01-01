@@ -66,7 +66,7 @@ The best preparation happens before the day: [quiz yourself](./01-test-yourself.
 - Plus and minus signs as you meant them.
 - Size sensible. Can a person walk 300 km in an hour? No.
 
-Follow your test's own rules. If wrong answers lose marks, guessing changes. If you have extra time or other support arranged, use it. If tests worry you a lot, tell someone who can help. At school that can be a parent or teacher. As an adult, it can be your instructor or a doctor.
+Follow your test's own rules. If wrong answers lose marks, guessing changes. If you have extra time or other support arranged, use it. If tests worry you a lot, tell someone who can help. At school that can be a parent or teacher. As an adult, it can be your instructor or a doctor. [Test nerves](../02-habits-that-carry-it/08-test-nerves.md) has more.
 
 ## Play with it
 

@@ -955,7 +955,8 @@
       "lessons": [
         "security.privacy.what-apps-collect",
         "security.privacy.settings-that-matter",
-        "security.privacy.sharing-with-care"
+        "security.privacy.sharing-with-care",
+        "security.privacy.what-stays-behind"
       ]
     },
     {
@@ -984,7 +985,8 @@
       "title": "When something goes wrong (Security)",
       "lessons": [
         "security.when-something-goes-wrong.the-first-hour",
-        "security.when-something-goes-wrong.legal-and-not"
+        "security.when-something-goes-wrong.legal-and-not",
+        "security.when-something-goes-wrong.cruelty-online"
       ]
     },
     {
@@ -1019,7 +1021,10 @@
         "study-skills.habits-that-carry-it.know-what-you-know",
         "study-skills.habits-that-carry-it.starting-and-staying-with-it",
         "study-skills.habits-that-carry-it.planning-a-week",
-        "study-skills.habits-that-carry-it.sleep-on-it"
+        "study-skills.habits-that-carry-it.sleep-on-it",
+        "study-skills.habits-that-carry-it.studying-with-a-chatbot",
+        "study-skills.habits-that-carry-it.learning-from-a-hard-page",
+        "study-skills.habits-that-carry-it.test-nerves"
       ]
     },
     {

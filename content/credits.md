@@ -32,6 +32,12 @@ You're welcome to teach with, adapt and share this material:
 | Source | Licence | Use | Where |
 |---|---|---|---|
 | [OpenStax College Physics 2e](https://openstax.org/details/books/college-physics-2e) | CC BY-NC-SA 4.0 | reference | Physics: Motion; every unit of The invisible world |
+| [StopBullying.gov](https://www.stopbullying.gov/) | public domain (US government work) | reference | Security: cruelty online |
+| [988 Suicide and Crisis Lifeline](https://988lifeline.org/get-help/) | reference only | reference | Security: cruelty online; Study skills: test nerves |
+| [CISA, Limit Your Digital Footprint](https://www.cisa.gov/resources-tools/training/limit-your-digital-footprint) | public domain (US government work) | reference | Security: what stays behind |
+| [OpenStax College Success, 5.2](https://openstax.org/books/college-success/pages/5-2-effective-reading-strategies) | CC BY-NC-SA 4.0 | reference | Study skills: learning from a hard page |
+| [NHS, exam and breathing advice](https://www.nhs.uk/mental-health/children-and-young-adults/help-for-teenagers-young-adults-and-students/tips-on-preparing-for-exams/) | reference only | reference | Study skills: test nerves |
+| [NIMH, I'm So Stressed Out!](https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet) | public domain (US government work) | reference | Study skills: test nerves |
 | [PhET Projectile Motion](https://phet.colorado.edu/en/simulations/projectile-motion) | CC BY 4.0 | reference (linked for comparison) | Projectile motion |
 | [OpenStax College Physics 2e, 24.3 The Electromagnetic Spectrum](https://openstax.org/books/college-physics-2e/pages/24-3-the-electromagnetic-spectrum) | CC BY-NC-SA 4.0 | reference | The light we can't see |
 | [NASA Science, Tour of the Electromagnetic Spectrum](https://science.nasa.gov/ems/) (including the Infrared, Ultraviolet and X-Rays pages) | public domain (US government work) | reference | The light we can't see |

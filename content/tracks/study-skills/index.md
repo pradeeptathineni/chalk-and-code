@@ -29,6 +29,9 @@ Three units. The first is about what to do in a study session, the second about 
 | 3 | [Starting, and staying with it](./02-habits-that-carry-it/03-starting-and-staying-with-it.md) | A tiny first step, a when-then plan, and a timed block | Ready |
 | 4 | [Planning a week](./02-habits-that-carry-it/04-planning-a-week.md) | Short blocks on real days, spread out, with room to slip | Ready |
 | 5 | [Sleep on it](./02-habits-that-carry-it/05-sleep-on-it.md) | Sleep keeps the day's learning, so plan your hours and don't trade them for study | Ready |
+| 6 | [Study with a chatbot, keep the learning](./02-habits-that-carry-it/06-studying-with-a-chatbot.md) | Try first, ask for hints, and check with it closed | Ready |
+| 7 | [Learning from a hard page](./02-habits-that-carry-it/07-learning-from-a-hard-page.md) | Look over, ask, read a small piece, say it back | Ready |
+| 8 | [Test nerves](./02-habits-that-carry-it/08-test-nerves.md) | Steady yourself, and know who to tell if worry stays | Ready |
 
 ## [Unit 3: Your study plan](./03-your-study-plan/index.md)
 

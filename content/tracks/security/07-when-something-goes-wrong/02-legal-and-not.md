@@ -188,7 +188,7 @@ Tell whoever runs the food bank's files, privately, and say how she found it. Sh
 
 ## Where this goes next
 
-- [What to protect, and from whom](../08-your-safety-plan/01-what-to-protect.md)
+- [When people are cruel online](./03-cruelty-online.md)
 
 ## Sources and credits
 

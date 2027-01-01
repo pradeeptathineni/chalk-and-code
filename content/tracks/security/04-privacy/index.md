@@ -1,6 +1,6 @@
 ---
 title: "Unit 4: Privacy"
-summary: "What apps collect, the settings that matter and how to share with care."
+summary: "What apps collect, the settings that matter, how to share with care and what stays behind."
 tags: [security, privacy]
 ---
 
@@ -13,6 +13,7 @@ Privacy is deciding who learns what about you. This unit follows the data, turns
 | 1 | [What apps collect](./01-what-apps-collect.md) | 1 |
 | 2 | [Settings that matter](./02-settings-that-matter.md) | 2 |
 | 3 | [Sharing with care](./03-sharing-with-care.md) | 1 |
+| 4 | [What stays behind](./04-what-stays-behind.md) | 1 |
 
 **Before you start:** paper and, with permission, one app to look at. Don't write down real personal details in the activities.
 

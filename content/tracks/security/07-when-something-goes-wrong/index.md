@@ -1,6 +1,6 @@
 ---
 title: "Unit 7: When something goes wrong"
-summary: "What to do in the first hour after an account is taken or a scam has worked, and where the line is between practice and trespass."
+summary: "What to do in the first hour after an account is taken or a scam has worked, where the line is between practice and trespass, and what to do about cruelty online."
 tags: [security, recovery]
 ---
 
@@ -12,6 +12,7 @@ Something will go wrong one day, for everyone. This unit is about the hour after
 |---|---|---|
 | 1 | [The first hour](./01-the-first-hour.md) | 2 |
 | 2 | [What is legal and what isn't](./02-legal-and-not.md) | 2 |
+| 3 | [When people are cruel online](./03-cruelty-online.md) | 1 |
 
 **Before you start:** nothing is needed. The practice uses made-up bad days, never a real account.
 
