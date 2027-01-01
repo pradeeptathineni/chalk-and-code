@@ -1048,8 +1048,19 @@
       "levelName": "Accelerating",
       "track": "electricity",
       "unit": "voltage-current-resistance",
-      "summary": "Work out a safe series resistor for an LED, round to a real value and read its color bands.",
+      "summary": "Work out a safe series resistor for an LED and round to a real value in the safe direction.",
       "href": "tracks/electricity/04-voltage-current-resistance/03-led-resistor"
+    },
+    {
+      "id": "electricity.voltage-current-resistance.resistor-color-codes",
+      "type": "lesson",
+      "label": "Reading a resistor's color bands",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "voltage-current-resistance",
+      "summary": "Read the color bands on a resistor to find its value.",
+      "href": "tracks/electricity/04-voltage-current-resistance/04-resistor-color-codes"
     },
     {
       "id": "electricity.voltage-current-resistance.power-and-energy",
@@ -1060,7 +1071,7 @@
       "track": "electricity",
       "unit": "voltage-current-resistance",
       "summary": "Work out how fast a circuit uses energy, how much it uses over time, and what that costs on a bill.",
-      "href": "tracks/electricity/04-voltage-current-resistance/04-power-and-energy"
+      "href": "tracks/electricity/04-voltage-current-resistance/05-power-and-energy"
     },
     {
       "id": "sim.power-meter",
@@ -1077,7 +1088,7 @@
       "track": "electricity",
       "unit": "voltage-current-resistance",
       "summary": "Use a multimeter the right way round: volts across, amps in the loop, ohms with the power off. And see how the meter changes the thing it measures.",
-      "href": "tracks/electricity/04-voltage-current-resistance/05-measuring-with-a-meter"
+      "href": "tracks/electricity/04-voltage-current-resistance/06-measuring-with-a-meter"
     },
     {
       "id": "sim.meter-bench",
@@ -1094,7 +1105,7 @@
       "track": "electricity",
       "unit": "voltage-current-resistance",
       "summary": "Two rules that hold in every circuit ever built: current into a junction equals current out, and the voltage rises and drops around any loop add to zero.",
-      "href": "tracks/electricity/04-voltage-current-resistance/06-any-circuit"
+      "href": "tracks/electricity/04-voltage-current-resistance/07-any-circuit"
     },
     {
       "id": "sim.loop-walk",
@@ -7467,6 +7478,21 @@
     },
     {
       "source": "electricity.voltage-current-resistance.led-resistor",
+      "target": "sim.ohms-law",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.resistor-color-codes",
+      "target": "unit.electricity.voltage-current-resistance",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.led-resistor",
+      "target": "electricity.voltage-current-resistance.resistor-color-codes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.resistor-color-codes",
       "target": "sim.ohms-law",
       "type": "uses-sim"
     },

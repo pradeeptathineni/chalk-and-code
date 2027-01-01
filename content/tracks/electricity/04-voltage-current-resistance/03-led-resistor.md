@@ -1,7 +1,7 @@
 ---
 id: electricity.voltage-current-resistance.led-resistor
 title: "Choosing a resistor for an LED"
-summary: "Work out a safe series resistor for an LED, round to a real value and read its color bands."
+summary: "Work out a safe series resistor for an LED and round to a real value in the safe direction."
 level: 3
 tags: [physics, electricity, led, resistance]
 track: electricity
@@ -10,17 +10,15 @@ prerequisites: [electricity.voltage-current-resistance.ohms-law]
 sims: [ohms-law]
 sources:
   - { title: "Wikipedia, LED circuit (series resistor calculation)", url: "https://en.wikipedia.org/wiki/LED_circuit", license: "CC-BY-SA-4.0", use: reference }
-  - { title: "Wikipedia, Electronic color code", url: "https://en.wikipedia.org/wiki/Electronic_color_code", license: "CC-BY-SA-4.0", use: reference }
 audience: ["grades 6–8"]
 defaultView: learn
-estimatedMinutes: 45
+estimatedMinutes: 25
 ---
 
 > **After this lesson you can:**
 > - explain why an LED needs a resistor
 > - calculate the resistor from the supply, the LED's voltage and a chosen current
 > - round to a standard value in the safe direction
-> - read the bands on a resistor
 
 ## Start here
 
@@ -44,6 +42,8 @@ An LED does not hold itself back. A little above its working voltage, the curren
 
 ## The idea
 
+**A resistor in series takes the voltage the LED leaves over, and so sets the current.**
+
 While it is lit, an LED keeps roughly a fixed voltage across it, its **forward voltage** $V_f$. It depends mostly on the color:
 
 | LED color | Typical $V_f$ |
@@ -52,7 +52,7 @@ While it is lit, an LED keeps roughly a fixed voltage across it, its **forward v
 | green | about 2.2 V |
 | blue or white | about 3.0 V |
 
-Check the data for your own part when you have it. Put a resistor **in series**. The resistor gets what the LED leaves:
+Check the data for your own part when you have it. The resistor gets what the LED leaves:
 
 $$R = \frac{V_\text{supply} - V_f}{I}$$
 
@@ -61,14 +61,6 @@ Pick a current of about 10 to 15 mA. It is bright enough and safely under 20 mA.
 Shops sell set values: 100, 150, 220, 330, 390, 470, 560, 680, 1000 Ω and others. **Round up**, so the current comes out a little less than planned.
 
 An LED is also one-way. Its longer leg is usually **+**. The flat spot on the rim marks the **−** side.
-
-**Color bands.** Start at the end away from the gold band. Two digits, then how many zeros.
-
-| 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-|---|---|---|---|---|---|---|---|---|---|
-| black | brown | red | orange | yellow | green | blue | violet | gray | white |
-
-So yellow, violet, brown is 4, 7, one zero: 470 Ω. Gold means within 5 in every 100 of that value.
 
 ## Play with it
 
@@ -114,15 +106,7 @@ The share is $6 - 2.2 = 3.8$ V. $R = 3.8 / 0.01 = 380$ Ω. Round up to 390 Ω. T
 
 ## Practice
 
-1. What are the bands of a 220 Ω resistor?
-
-<details><summary>Answer</summary>
-
-Red, red, brown: 2, 2 and one zero. Usually followed by gold.
-
-</details>
-
-2. Red LED on 3 V, aiming for 10 mA. Which resistor?
+1. Red LED on 3 V, aiming for 10 mA. Which resistor?
 
 <details><summary>Answer</summary>
 
@@ -130,11 +114,19 @@ $(3 - 2) / 0.01 = 100$ Ω.
 
 </details>
 
-3. Red LED on 6 V with a 1 kΩ resistor. What current flows, and is that a problem?
+2. Red LED on 6 V with a 1 kΩ resistor. What current flows, and is that a problem?
 
 <details><summary>Answer</summary>
 
 $(6 - 2) / 1000 = 0.004$ A, or 4 mA. It is safe. The LED is just dimmer.
+
+</details>
+
+3. Your sum gives 360 Ω and the shop has 330 and 390. Which do you take?
+
+<details><summary>Answer</summary>
+
+390 Ω. The larger value lets through a little less current than planned.
 
 </details>
 
@@ -168,7 +160,7 @@ Each takes about 2 V, so the resistor has $9 - 4 = 5$ V and $R = 5 / 0.01 = 500$
 
 ## Where this goes next
 
-- [Unit 5: Parts with personality](../05-parts-with-personality/index.md)
+- [Reading a resistor's color bands](./04-resistor-color-codes.md)
 
 ## Sources and credits
 
