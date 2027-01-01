@@ -65,7 +65,7 @@ It feels right because the page really does change in front of you. What you cha
 
 `document` is the page, as an object your code can ask questions of and change. That last line is what every interactive page does all day: JavaScript changing the page while you look at it. [Making things move in JavaScript](../07-making-things-move/index.md) is written in this language.
 
-**A rule for the console.** Only type what you understand. If a website, a message, or a stranger tells you to paste something into the console, don't. A line pasted there runs with your sign-in on that site, and it is a common way accounts are stolen.
+**A rule for the console.** Only type what you understand. If a website, a message, or a stranger tells you to paste something into the console, don't. A line pasted there runs with your sign-in on that site, and it is a common way accounts are stolen. If you already pasted one, sign out of that site, change your password, and tell an adult you trust.
 
 ## Play with it
 

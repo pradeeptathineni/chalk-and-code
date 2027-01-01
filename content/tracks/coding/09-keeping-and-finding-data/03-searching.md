@@ -90,7 +90,7 @@ It prints:
 
 Follow the search for 26: `low` 0 and `high` 9 give middle 4, which holds 19, too small. `low` becomes 5 and the middle is 7, which holds 47, too big. `high` becomes 6 and the middle is 5, which holds 26. Three looks, where one by one would take six.
 
-Each look halves what is left, so the number of looks is how many times you can halve the list before one item remains:
+Each look halves what is left. So count how many times you can halve the list, dropping any remainder, before one item remains, then add one last look at that item:
 
 | Items | One by one, at worst | By halves, at worst |
 |---|---|---|

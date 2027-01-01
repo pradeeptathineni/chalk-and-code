@@ -168,7 +168,7 @@ $ python3 guess.py
 $ python3 -m pytest guess.py
 ```
 
-On Windows each `python3` is `py`.
+On Windows, use `py guess.py` to run it and `.venv\Scripts\python -m pytest guess.py` to test it.
 
 </details>
 

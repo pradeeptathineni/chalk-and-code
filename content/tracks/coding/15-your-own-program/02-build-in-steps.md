@@ -176,6 +176,7 @@ def test_rating():
     assert rating(1) == "Sharp!"
     assert rating(3) == ______
     assert rating(4) == ______
+    assert rating(6) == ______
     assert rating(7) == "Got there."
 
 test_rating()
@@ -196,6 +197,7 @@ def test_rating():
     assert rating(1) == "Sharp!"
     assert rating(3) == "Sharp!"
     assert rating(4) == "Good."
+    assert rating(6) == "Good."
     assert rating(7) == "Got there."
 
 test_rating()
@@ -208,7 +210,7 @@ It prints:
 Good.
 ```
 
-The tests sit on both sides of each boundary, 3 and 4, where a `<` typed for `<=` would hide.
+The tests sit on both sides of each boundary, 3 and 4, 6 and 7, where a `<` typed for `<=` would hide.
 
 </details>
 

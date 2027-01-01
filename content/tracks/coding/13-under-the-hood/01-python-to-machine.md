@@ -45,7 +45,7 @@ So something has to stand between your four lines and the chip.
 
 "The computer understands Python."
 
-It feels right because you type Python and the computer does what it says. The computer runs a program that understands Python. That program, the **interpreter**, reads your lines one at a time and carries out each as many tiny steps of the processor. Python is a language for people. The processor's own language is numbers.
+It feels right because you type Python and the computer does what it says. The computer runs a program that understands Python. That program, the **interpreter**, reads your program and carries out each instruction as many tiny steps of the processor. Python is a language for people. The processor's own language is numbers.
 
 ## The idea
 

@@ -99,7 +99,7 @@ The same loop on a computer, with a real editor. The file has the same bug.
 
 1. Open the folder `projects/guess` in the editor. `guess.py` is in the panel on the left. Click it.
 2. Open the editor's terminal. It starts in the project's folder, so there is no `cd` to do.
-3. Run `python3 -m pytest guess.py` (on Windows, `py -m pytest guess.py`). One test fails, at line 27.
+3. With the virtual environment on, run `python3 -m pytest guess.py` (on Windows, `.venv\Scripts\python -m pytest guess.py`). One test fails, at line 27.
 4. Line 27 is in the test. The test is right: three guesses should be "Sharp!". So the bug is in `rating`. Read it: `if count < 3` leaves 3 out. Change `<` to `<=`.
 5. **Save.** Press the up arrow in the terminal and Enter. `2 passed`.
 

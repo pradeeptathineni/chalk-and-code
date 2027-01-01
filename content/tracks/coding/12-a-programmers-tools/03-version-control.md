@@ -39,7 +39,7 @@ It feels right because the famous use of git is thousands of people working on o
 
 ## The idea
 
-A **repository** is a project folder that git is watching. A **commit** is one snapshot of every file in it, with a message saying what changed. The history is the list of commits, newest first.
+A **repository** is a project folder that git is watching. A **commit** is one snapshot of the project's files as you have added them, with a message saying what changed. The history is the list of commits, newest first.
 
 Making a commit takes two steps, and the gap between them is on purpose:
 

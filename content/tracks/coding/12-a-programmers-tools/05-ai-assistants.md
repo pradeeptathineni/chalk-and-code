@@ -82,7 +82,7 @@ If it passes all three, it is yours, and you answer for it. "The AI wrote it" ex
 
 **Good sense with any online service:**
 
-- **Don't paste secrets.** No passwords, no home address, nobody's private details. What you type is sent to a company's computers.
+- **Don't paste secrets.** No passwords, no home address, nobody's private details. What you type is sent to a company's computers. If you already pasted a password, change it and tell a parent or another adult you trust.
 - **Mind the age rules.** Most assistants require users to be at least 13, some 18, and under 18 usually needs a parent's permission. Ask first.
 - **Follow your school's rules,** and say when you used an assistant. Passing off its work as your own is the same as copying from a friend.
 
