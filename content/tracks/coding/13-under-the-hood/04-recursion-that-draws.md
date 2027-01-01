@@ -23,6 +23,8 @@ estimatedMinutes: 45
 
 ## Start here
 
+A branch splits into 2 smaller branches, and each of those splits into 2. How many of the smallest branches are there? You already know this one: 4.
+
 Break a floret off a head of broccoli and look at it. It's a small head of broccoli. Break a piece off that, and you have a smaller one again. A fern leaf and a tree in winter are built the same way.
 
 Suppose you wanted the turtle to draw a tree with 31 branches. How many lines of Python do you think it takes? Write down a guess.
@@ -202,6 +204,12 @@ The first makes 12: one for each depth from 11 down to 0. The second makes 4,095
 3. The number of calls. They grow by doubling, while the depth grows by 1 for each level.
 
 </details>
+
+## Try it outside the lesson
+
+Today, draw a tree on paper by one rule: a branch with two smaller branches on its end, three levels deep.
+
+**Worth keeping:** each call should leave the pen where it found it, facing the same way.
 
 ## Where this goes next
 

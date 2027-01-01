@@ -21,6 +21,8 @@ defaultView: learn
 
 ## Start here
 
+A form asks "How old are you?" and someone writes "blue". Does that answer the question? You already know this one: no.
+
 Your program works. You have run it thirty times. Here is the catch: every one of those thirty times, the person at the keyboard was the one person on Earth who already knows what to type.
 
 Hand it to someone else and watch. Within a minute they will type something you never thought of, or sit looking at a prompt that is perfectly clear to you. Nothing else teaches you as much about your own program.
@@ -192,6 +194,12 @@ The empty answer counts as no. That is a decision, and a test should record it.
 3. The first person has already learned how the program works, so they won't get stuck where a new person would.
 
 </details>
+
+## Try it outside the lesson
+
+Today, ask one person to try your program, and write down where they pause without helping them.
+
+**Worth keeping:** fix the program instead of explaining it.
 
 ## Where this goes next
 

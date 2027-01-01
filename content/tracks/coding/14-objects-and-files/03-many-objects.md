@@ -22,6 +22,8 @@ defaultView: learn
 
 ## Start here
 
+Your friend Samantha also goes by Sam. Sam gets a haircut. Did Samantha get a haircut? You already know this one: yes. Two names, one person.
+
 A shelter has forty pets. You are not going to write `pet1`, `pet2`, and on to `pet40`. In Unit 8 the answer to "many of something" was a list, and it still is. A list can hold objects as easily as it holds numbers.
 
 ```python
@@ -409,6 +411,12 @@ Tue
 3. Yes. The loop hands over the real objects, not copies.
 
 </details>
+
+## Try it outside the lesson
+
+Today, think of someone or something you know by two names, and say how many of them there are.
+
+**Worth keeping:** `b = a` makes a second name, not a second object.
 
 ## Where this goes next
 

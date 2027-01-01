@@ -21,6 +21,8 @@ defaultView: learn
 
 ## Start here
 
+You build a tower one block at a time, and it falls just as you add the fifth block. Which block do you check first? You already know this one: the fifth.
+
 Two people build the same game. The first writes all 80 lines, then presses Run for the first time, and gets an error on line 12. After fixing it there is another on line 30, then a wrong answer with no error at all. Somewhere in 80 untested lines are an unknown number of bugs.
 
 The second writes one function, 5 lines, with a test. Runs it. Writes the next. When something breaks, the bug is in the last 5 lines, because everything before them was working a minute ago.
@@ -239,6 +241,12 @@ If a test doesn't notice the break in question 3, add a test at that boundary. Y
 3. It makes you decide what the function should do before you write it, and you see the test fail first, so you know it can.
 
 </details>
+
+## Try it outside the lesson
+
+Today, take one function from your plan, write one test for it, and make it pass.
+
+**Worth keeping:** keep the program working at the end of every step.
 
 ## Where this goes next
 

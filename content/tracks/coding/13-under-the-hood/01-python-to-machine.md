@@ -22,6 +22,8 @@ defaultView: learn
 
 ## Start here
 
+A note is written in a language your friend can't read. Can your friend follow it before someone translates it? You already know this one: no.
+
 ```python
 a = 38
 b = 27
@@ -219,6 +221,12 @@ dis.dis(add)
 3. Jumps: a jump backward for a loop, and a jump that happens only when a test says so.
 
 </details>
+
+## Try it outside the lesson
+
+Today, write the steps for adding two numbers the way the small machine would: load one, add the other, show the answer, and stop.
+
+**Worth keeping:** a processor follows only its own few instructions, so a program has to turn your Python into them.
 
 ## Where this goes next
 

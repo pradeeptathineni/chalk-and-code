@@ -23,6 +23,8 @@ defaultView: learn
 
 ## Start here
 
+A shop sign reads OPNE. What word was meant? You already know this one: OPEN. You spotted two letters in the wrong order, and a computer is far less forgiving about that.
+
 A Python program is plain text. You could write one in the simplest notes app on the computer. So why does every programmer use a special editor?
 
 Try reading 200 lines of code with every word in the same color, no line numbers, and no warning when a bracket is left open. The code pad you have used all course is a small code editor. It colors the words, numbers the lines, and indents for you. A full editor on a computer does all of that and a great deal more.
@@ -157,6 +159,12 @@ Both commands are the same line, which is why the up arrow is worth knowing.
 3. That the file was saved.
 
 </details>
+
+## Try it outside the lesson
+
+Today, change one line of a small program so that a test fails, save, run the test, read the report, and put the line back.
+
+**Worth keeping:** edit, save, run, read, and fix. If a fix changes nothing, check that you saved.
 
 ## Where this goes next
 

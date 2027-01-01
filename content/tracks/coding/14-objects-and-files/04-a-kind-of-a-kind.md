@@ -22,6 +22,8 @@ defaultView: learn
 
 ## Start here
 
+Is every dog an animal? You already know this one: yes. The other way around is not true, because a cat is an animal too.
+
 The shelter takes in dogs. A dog is a pet: it has a name, an age, and a birthday. It also knows tricks, which a goldfish does not.
 
 You could copy the whole `Pet` class, call the copy `Dog`, and add the tricks. Then the same `birthday` method would be written in two places. The day you fix a mistake in one, you will forget the other.
@@ -406,6 +408,12 @@ Hi, Ana (captain)
 3. When "a child **is a** parent" is a true sentence, such as "a dog is a pet".
 
 </details>
+
+## Try it outside the lesson
+
+Today, write two "is a" sentences and two "has a" sentences about things in your home.
+
+**Worth keeping:** build one class on another only when the child really is a kind of the parent.
 
 ## Where this goes next
 

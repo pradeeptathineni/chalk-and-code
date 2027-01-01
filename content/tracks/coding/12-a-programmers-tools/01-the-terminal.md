@@ -22,7 +22,9 @@ defaultView: learn
 
 ## Start here
 
-You already know how to open a folder: you click it. To open the folder inside, you click again. Now imagine doing that for a thousand folders, or telling a friend over the phone how to do it, or asking a computer on the other side of the world, which has no screen, to do it.
+A coat is in a closet, and the closet is in the hall. You are standing in the hall. What do you open to reach the coat? You already know this one: the closet.
+
+You know how to open a folder: you click it. To open the folder inside, you click again. Now imagine doing that for a thousand folders, or telling a friend over the phone how to do it, or asking a computer on the other side of the world, which has no screen, to do it.
 
 Clicking can't be written down. Words can. A **terminal** is a window where you tell the computer what to do in words, one line at a time. A line you can type is a line you can save, repeat, send to a friend, or hand to a program to run a thousand times.
 
@@ -73,7 +75,7 @@ Commands that make and change things:
 | `mv a.txt b.txt` | move, or rename: to the computer they are the same thing |
 | `rm a.txt` | delete. **There is no trash.** The file is gone |
 
-A command is a word, then a space, then what it should act on. `cd projects` works. `cdprojects` is an unknown word. Capital letters matter: `Notes.txt` and `notes.txt` are different names.
+A command is a word, then a space, then what it should act on. `cd projects` works. `cdprojects` is an unknown word. Capital letters matter on Linux and in the practice terminal, where `Notes.txt` and `notes.txt` are different names. Windows and most Macs treat them as the same name, so type names as they are shown.
 
 Two keys make typing far quicker. **Tab** finishes a name for you: type `cd pro`, press Tab, and it becomes `cd projects/`. The **up arrow** brings back the last command so you can run it again or fix a slip.
 
@@ -173,6 +175,12 @@ math
 3. `rm`. There is no trash: the file is gone for good.
 
 </details>
+
+## Try it outside the lesson
+
+Today, type `pwd` and then `ls` in a terminal, the practice one or your own, and say what each one told you.
+
+**Worth keeping:** a terminal does what the line says, and `rm` has no trash.
 
 ## Where this goes next
 
