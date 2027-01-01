@@ -13,6 +13,7 @@ sources:
   - { title: "StopBullying.gov, Bystanders to Bullying", url: "https://www.stopbullying.gov/prevention/bystanders-to-bullying", license: "public domain (US government work)", use: reference }
   - { title: "StopBullying.gov, Get Help Now", url: "https://www.stopbullying.gov/resources/get-help-now", license: "public domain (US government work)", use: reference }
   - { title: "988 Suicide and Crisis Lifeline, Get Help", url: "https://988lifeline.org/get-help/", license: "reference only", use: reference }
+  - { title: "NCMEC, CyberTipline", url: "https://report.cybertip.org/", license: "free to use; see its terms", use: reference }
 audience: ["grades 5 and up", "adults"]
 defaultView: learn
 estimatedMinutes: 12
@@ -52,7 +53,7 @@ A **pile-on** is many people going after one person at once, with comments, mess
 3. **Block and report** using the app or game's own tools.
 4. **Tell someone.** You don't have to carry this alone.
 
-**One exception.** Never save, screenshot, or forward a nude or sexual picture of anyone under 18. [Sharing with care](../04-privacy/03-sharing-with-care.md) says what to do instead.
+**One exception.** Never save, screenshot, or forward a nude or sexual picture of anyone under 18, even as evidence. A child tells a trusted adult. An adult reports it to the police or, in the US, to the [CyberTipline](https://report.cybertip.org/). A young person in that picture is not in trouble.
 
 **If you only see it,** you still count:
 
