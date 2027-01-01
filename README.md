@@ -49,6 +49,25 @@ npm run serve   # builds and serves at http://localhost:8080
 3. Write the sections in order. Keep **The idea** short and let the sim do the work.
 4. Run `npm run check`.
 
+## Hints and wrong answers never state the answer
+
+A learner reads a hint before answering, and reads why a wrong choice is wrong before trying again. Neither may state the answer, name the right choice, or write out the sum with the numbers in place so that only the arithmetic is left. The worked solution comes after, and it says everything.
+
+A hint says what to look at or which method to use. The second hint goes further than the first and still leaves the last step to the learner.
+
+Question: *42 stickers are shared equally among 6 children. How many does each child get?*
+
+- Good: "Deal them out in rounds of 6."
+- Good: "Count by 6s until you reach 42, and count your steps."
+- Bad: "6 × 7." It states the answer.
+
+Question: *You push a cart with a steady 50 N for 6 m, in the direction it moves. How much work do you do?*
+
+- Good: "Work is force times the distance moved along the force."
+- Bad: "Multiply 50 by 6." Only the arithmetic is left.
+
+bright's `npm test` checks every banked question for this. The check reads text, so it can be wrong in both directions: a flag judged fine is recorded once with its reason, and a hint that passes can still give too much away. Read your hints as someone who does not know the answer.
+
 ## Levels
 
 | Level | Name | Meaning |
