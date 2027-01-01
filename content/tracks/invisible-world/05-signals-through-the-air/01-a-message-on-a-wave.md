@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. A porch light stays on all evening. Then someone flicks it off and on three times. Which looks more like they are telling you something?
+
+<details><summary>Answer</summary>
+
+The flicking. You already know this one: a message needs a change. Here you'll find out how a radio wave is changed to carry songs.
+
+</details>
+
 A radio wave is a steady wiggle of invisible light, millions to billions of times a second. A steady wiggle says nothing at all, just like a flashlight that's always on. So how does a radio station get a whole song into it?
 
 ## The common wrong idea
@@ -106,6 +114,12 @@ Lightning sends out bursts of radio noise that add bumps to the size of every wa
 3. Wifi turns letters into binary bits and changes a radio wave to encode those bits. A receiver reads the changes back into data.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** point a flashlight at a wall, not at anyone's eyes, and switch it on and off in short and long flashes. Make up a code for "yes" and "no" and try it on someone.
+
+**Worth keeping:** a steady wave carries no message until something about it is changed.
 
 ## Where this goes next
 

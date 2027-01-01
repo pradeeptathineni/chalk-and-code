@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You take an ice cube out of the freezer and leave it on a plate in the kitchen. What happens to it?
+
+<details><summary>Answer</summary>
+
+It melts into water. You already know this one. Here you'll find out what its particles are doing when that happens.
+
+</details>
+
 Ice is frozen water. So why does ice float on water instead of sinking? Almost every other solid sinks in its own liquid. Is water just weird?
 
 ## The common wrong idea
@@ -121,6 +129,12 @@ When the water inside freezes, it expands by about 9%. The pipe can't stretch th
 3. Ice is less dense than liquid water because its crystal structure spaces molecules farther apart. Less density makes it float.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** dab a little cool water on the back of one hand, leave the other dry, and wave both gently in the air. Notice which feels cooler.
+
+**Worth keeping:** particles jiggle and stick, and the winner decides whether something is a solid, a liquid or a gas.
 
 ## Where this goes next
 

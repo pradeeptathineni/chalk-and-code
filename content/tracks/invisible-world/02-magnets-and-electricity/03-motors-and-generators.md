@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You plug in an electric fan and switch it on. What do you get out of it: movement or light?
+
+<details><summary>Answer</summary>
+
+Movement, which pushes the air. You already know this one. Here you'll find out how magnets turn electricity into that movement.
+
+</details>
+
 A motor turns electricity into movement. Could you run it backwards: turn movement into electricity? Make a guess, then try the **Generator** mode in the sim.
 
 ## The common wrong idea
@@ -104,6 +112,12 @@ Faster pedaling spins the generator's magnet faster, so the field through its co
 3. Move the magnet or coil faster, or use a stronger magnet or more coil turns. Each change gives a bigger push on the charges in the coil.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** name three things in your home that have a motor, such as a fan, a blender or a washing machine. Listen for the hum when one runs. Leave them all closed.
+
+**Worth keeping:** a motor turns electricity into movement, and a generator turns movement into electricity.
 
 ## Where this goes next
 

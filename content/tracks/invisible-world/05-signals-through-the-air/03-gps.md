@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You see lightning, and the thunder arrives a long time later. Is the storm close or far away?
+
+<details><summary>Answer</summary>
+
+Far. You already know this one: a longer wait means a longer trip. Here you'll find out how a phone uses waiting times to find where it is.
+
+</details>
+
 Your phone knows where you are to within a few meters, anywhere on Earth, even in the middle of the ocean. It isn't sending anything to do it. It's only *listening*. How can listening tell you where you are?
 
 ## The common wrong idea
@@ -110,6 +118,12 @@ Light travels $300{,}000{,}000 \times 0.000001 = 300$ m in that time. Your map w
 3. A known distance from one satellite places you somewhere on a sphere around it, which meets the ground in a circle. More satellite distances narrow down your location.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** while sitting or standing somewhere safe, open a map app and find your dot. If there is a shaded circle around it, compare its size indoors and outdoors.
+
+**Worth keeping:** a phone works out where it is from how long signals from several satellites took to arrive.
 
 ## Where this goes next
 

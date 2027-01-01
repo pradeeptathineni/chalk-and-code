@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. Someone talks to you from the next room. Is it easier to hear them with the door open or closed?
+
+<details><summary>Answer</summary>
+
+Open. You already know this one: things in the way take some of the signal. Here you'll find out what wifi is and why walls weaken it.
+
+</details>
+
 Right now, if you're near a router, your room is full of invisible light wiggling billions of times a second. It's carrying videos, messages and games straight through the walls. Why can't you see it? And why does it get worse two rooms away?
 
 ## The common wrong idea
@@ -110,6 +118,12 @@ Bluetooth sends very weak signals to save battery. After a few meters and a wall
 3. Microwave ovens use microwaves near the 2.4 GHz wifi band. Their leakage can add noise on nearby channels.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** if you have wifi, look at the signal bars next to the router, then stop in the room farthest from it and look again. Count the walls in between.
+
+**Worth keeping:** wifi is microwave light that carries bits, and it gets weaker with distance and walls.
 
 ## Where this goes next
 
