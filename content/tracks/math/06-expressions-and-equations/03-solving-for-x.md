@@ -56,7 +56,7 @@ With parentheses, such as $3(x + 2) = 21$, either divide both sides by 3 or mult
 
 **When the $x$s all drop out.** Sometimes taking $x$s off both sides leaves none at all. Then read what is left.
 
-- $2x + 3 = 2x + 8$ leaves $3 = 8$. That is false whatever $x$ is, so there is **no solution**.
+- $2x + 3 = 2x + 8$ leaves 3 = 8. That is false whatever $x$ is, so there is **no solution**.
 - $2(x + 3) = 2x + 6$ leaves $6 = 6$. That is true whatever $x$ is, so **every number** is a solution.
 
 If some $x$ is left, as in $3x + 5 = x + 5$, there is one solution. Here it is $x = 0$, which is a solution like any other.
@@ -84,7 +84,7 @@ Solve $5x + 2 = 2x + 14$.
 **A second one.** Solve $4(x + 1) = 4x + 9$.
 
 1. Multiply out: $4x + 4 = 4x + 9$.
-2. Subtract $4x$ from both sides: $4 = 9$.
+2. Subtract $4x$ from both sides: 4 = 9.
 3. That is false, and no choice of $x$ can change it. The equation has no solution.
 
 ## Your turn (faded example)
@@ -148,7 +148,7 @@ $10 + 2g = 4 + 3.5g$. Subtract $2g$ and then 4: $6 = 1.5g$, so $g = 4$. Both cos
 
 <details><summary>Answer</summary>
 
-None. Subtracting $5x$ leaves $-2 = 4$, which is false.
+None. Subtracting $5x$ leaves −2 = 4, which is false.
 
 </details>
 
