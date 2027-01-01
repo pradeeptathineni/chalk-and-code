@@ -159,7 +159,7 @@ Connect a green LED with its resistor one way across the battery leads, and a re
 
 ## Where this goes next
 
-- [Motors and buzzers](./02-motors-and-buzzers.md)
+- [Motors](./02-motors-and-buzzers.md)
 
 ## Sources and credits
 

@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:8233ef60fd7acde8c332b39068445db3bd47b42c92d150a199d84c4e862d3a96",
+  "version": "sha256:45292820e96b61fed1571a6ec5a255b5cc004ca005ad3bf703ee6552d43fb042",
   "units": [
     {
       "id": "math.number-sense",
@@ -854,6 +854,7 @@
       "lessons": [
         "electricity.parts-with-personality.leds",
         "electricity.parts-with-personality.motors-and-buzzers",
+        "electricity.parts-with-personality.buzzers",
         "electricity.parts-with-personality.sensors",
         "electricity.parts-with-personality.inside-a-diode"
       ]

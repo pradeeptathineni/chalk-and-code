@@ -1160,13 +1160,24 @@
     {
       "id": "electricity.parts-with-personality.motors-and-buzzers",
       "type": "lesson",
-      "label": "Motors and buzzers",
+      "label": "Motors",
       "level": 2,
       "levelName": "Rolling",
       "track": "electricity",
       "unit": "parts-with-personality",
-      "summary": "Connect a small motor and a buzzer within their ratings and predict what reversing them does.",
+      "summary": "Connect a small motor within its rating and predict what reversing or stalling it does.",
       "href": "tracks/electricity/05-parts-with-personality/02-motors-and-buzzers"
+    },
+    {
+      "id": "electricity.parts-with-personality.buzzers",
+      "type": "lesson",
+      "label": "Buzzers",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "electricity",
+      "unit": "parts-with-personality",
+      "summary": "Connect a buzzer the right way round and within its rating, and join it in parallel with a motor.",
+      "href": "tracks/electricity/05-parts-with-personality/03-buzzers"
     },
     {
       "id": "electricity.parts-with-personality.sensors",
@@ -1177,7 +1188,7 @@
       "track": "electricity",
       "unit": "parts-with-personality",
       "summary": "Turn a change in light into a change in voltage with a light sensor and a resistor.",
-      "href": "tracks/electricity/05-parts-with-personality/03-sensors"
+      "href": "tracks/electricity/05-parts-with-personality/04-sensors"
     },
     {
       "id": "electricity.parts-with-personality.inside-a-diode",
@@ -1188,7 +1199,7 @@
       "track": "electricity",
       "unit": "parts-with-personality",
       "summary": "See why a diode lets current through one way only, read its curve, and say why a blue LED needs more voltage than a red one.",
-      "href": "tracks/electricity/05-parts-with-personality/04-inside-a-diode"
+      "href": "tracks/electricity/05-parts-with-personality/05-inside-a-diode"
     },
     {
       "id": "sim.diode-lab",
@@ -7640,6 +7651,21 @@
     },
     {
       "source": "electricity.parts-with-personality.motors-and-buzzers",
+      "target": "sim.parts-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.parts-with-personality.buzzers",
+      "target": "unit.electricity.parts-with-personality",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.parts-with-personality.motors-and-buzzers",
+      "target": "electricity.parts-with-personality.buzzers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.parts-with-personality.buzzers",
       "target": "sim.parts-bench",
       "type": "uses-sim"
     },
