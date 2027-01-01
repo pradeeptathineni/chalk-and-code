@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Histogram builder</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Histogram builder</h1>
+      <p class="hint">A histogram sorts values into bins of equal width. Each bar counts the values in one bin.</p>
+      <div class="stage" id="stage"></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+      <div class="controls" id="controls"></div>
+      <div class="buttons" id="buttons" role="group" aria-label="Data sets"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

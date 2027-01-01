@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:adb4a17a639bcf69e6d111f6f13fcd69413b39aca83cb7e8346b94f985e2c00d",
+  "version": "sha256:51009fac146f1e1d31fb67af93d348f8f6e5a09a0ed717b8fa5ed13769feb620",
   "units": [
     {
       "id": "math.number-sense",
@@ -153,6 +153,7 @@
         "math.data-and-chance.charts",
         "math.data-and-chance.chance",
         "math.data-and-chance.median-spread-and-box-plots",
+        "math.data-and-chance.histograms",
         "math.data-and-chance.scatter-plots-and-lines-of-fit",
         "math.data-and-chance.chance-trees",
         "math.data-and-chance.samples"

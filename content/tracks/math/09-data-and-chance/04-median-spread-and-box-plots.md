@@ -177,6 +177,7 @@ Median stays 430. Upper quartile becomes $(460 + 480) \div 2 = 470$, unchanged. 
 
 ## Where this goes next
 
+- [Histograms and the shape of data](./08-histograms.md)
 - [Scatter plots and lines of fit](./05-scatter-plots-and-lines-of-fit.md)
 - [Test a prediction](../12-build-a-park/03-test-a-prediction.md): timings that never come out the same twice.
 

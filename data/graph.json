@@ -4468,6 +4468,23 @@
       "href": "tracks/math/09-data-and-chance/07-samples"
     },
     {
+      "id": "math.data-and-chance.histograms",
+      "type": "lesson",
+      "label": "Histograms and the shape of data",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "data-and-chance",
+      "summary": "Group numbers into equal bins, draw a histogram, and say what shape the data makes.",
+      "href": "tracks/math/09-data-and-chance/08-histograms"
+    },
+    {
+      "id": "sim.histogram",
+      "type": "sim",
+      "label": "histogram",
+      "href": "sims/histogram/index.html"
+    },
+    {
       "id": "unit.math.division-and-factors",
       "type": "unit",
       "label": "division-and-factors"
@@ -11637,6 +11654,26 @@
     {
       "source": "math.data-and-chance.samples",
       "target": "sim.chance-bag",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.data-and-chance.histograms",
+      "target": "unit.math.data-and-chance",
+      "type": "part-of"
+    },
+    {
+      "source": "math.data-and-chance.charts",
+      "target": "math.data-and-chance.histograms",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.median-spread-and-box-plots",
+      "target": "math.data-and-chance.histograms",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.histograms",
+      "target": "sim.histogram",
       "type": "uses-sim"
     },
     {
