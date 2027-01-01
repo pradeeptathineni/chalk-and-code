@@ -81,7 +81,7 @@ test("git: status, add, commit, diff, log, restore", () => {
   assert.equal(said(s, "git init"), "Initialized empty Git repository in /home/you/p/.git/");
   assert.equal(said(s, "ls"), "a.py\nb.txt"); assert.equal(said(s, "ls -a"), ".git/\na.py\nb.txt");
   assert.match(said(s, "git status"), /No commits yet[\s\S]*Untracked files:\n {8}a\.py\n {8}b\.txt/);
-  assert.match(said(s, 'git commit -m "x"'), /nothing to commit|no changes added/);
+  assert.match(said(s, 'git commit -m "x"'), /nothing added to commit but untracked files present/);
   s.run("git add a.py");
   assert.match(said(s, "git status"), /Changes to be committed:\n {8}new file: {3}a\.py[\s\S]*Untracked files:\n {8}b\.txt/);
   assert.match(said(s, "git commit"), /Give the commit a message/);

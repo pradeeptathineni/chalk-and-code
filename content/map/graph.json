@@ -279,18 +279,13 @@
       "href": "tracks/coding/06-functions-and-your-own-tools/03-reusing-code"
     },
     {
-      "id": "unit.coding.functions-and-your-own-tools",
-      "type": "unit",
-      "label": "functions-and-your-own-tools"
-    },
-    {
       "id": "coding.functions-and-tools.step-through-it",
       "type": "lesson",
       "label": "Step through it: watch a program run",
       "level": 2,
       "levelName": "Rolling",
       "track": "coding",
-      "unit": "functions-and-your-own-tools",
+      "unit": "functions-and-tools",
       "summary": "Run a program one line at a time, watch every name change, follow a call into a function and back, and use that to find a wrong answer.",
       "href": "tracks/coding/06-functions-and-your-own-tools/04-step-through-it"
     },
@@ -6765,13 +6760,8 @@
       "type": "uses-sim"
     },
     {
-      "source": "unit.coding.functions-and-your-own-tools",
-      "target": "track.coding",
-      "type": "part-of"
-    },
-    {
       "source": "coding.functions-and-tools.step-through-it",
-      "target": "unit.coding.functions-and-your-own-tools",
+      "target": "unit.coding.functions-and-tools",
       "type": "part-of"
     },
     {

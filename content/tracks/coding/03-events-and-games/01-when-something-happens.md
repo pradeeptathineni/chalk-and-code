@@ -28,6 +28,8 @@ Name one more thing at home that waits for you to do something first.
 
 ## The common wrong idea
 
+Scratch is a free program where you snap blocks together to tell a sprite (a character on the screen, such as a cat) what to do. The common wrong idea about it is this:
+
 "Scratch runs all my blocks, from the top of the screen to the bottom."
 
 It feels right because we read pages that way. Scratch does not care where a stack (a column of blocks snapped together) sits. A stack runs when **its own** top block's event happens. A stack with no event block on top waits until you click it yourself.

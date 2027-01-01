@@ -70,14 +70,14 @@ Open the sim: [A moving source of sound](../../../sims/doppler/index.html)
 Try this:
 1. The source sets off by itself. Set **Source speed** to 0. Look at the spacing of the rings to the left and to the right of the source. What does the listener hear?
 2. Set the speed to 100 m/s. Compare the spacing ahead of the source and behind it. Then read "Heard straight ahead" and "Heard straight behind".
-3. Watch "The listener hears now" as the source goes by. Write down the highest and lowest values you see. At about what moment does it show the true 400 Hz? Tick **Play what the listener hears** and listen to it.
+3. Press **From the start** and watch "The listener hears now" as the source goes by. Write down the highest and lowest values you see. At about what moment does it show the true 400 Hz? Tick **Play what the listener hears** and listen to it.
 4. Set the speed to 170 m/s, half the speed of sound. Predict the pitch ahead before you read it.
 5. Change **Pitch sent** to 800 Hz. Did the squeeze change, or only the numbers?
 6. Set the speed to 340 m/s, then 400 m/s. What happens to the rings ahead of the source? What does the listener get before the edge reaches them?
 
 Each ring in the picture stands for 80 waves, because real sound waves are far too close together to draw.
 
-At home, hear it for yourself: set a phone to play a steady tone, put it in a sock or a small bag, and swing it in a circle on a string, outdoors and away from anything it could hit. Someone standing a few meters away hears the note wobble up and down. You, in the middle, don't. Why not?
+At home, hear it for yourself: set a phone to play a steady tone, put it in a sock or a small bag, tie it shut with a firm knot, and swing it in a circle on a string, outdoors and away from anything it could hit. Someone standing a few meters away hears the note wobble up and down. You, in the middle, don't. Why not?
 
 ## Worked example
 

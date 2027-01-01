@@ -56,6 +56,7 @@ Remember that `0` means something is close.
 
 - `and` is true only when both sides are true.
 - `or` is true when at least one side is true.
+- `>=` means "is at least", `<=` means "is at most", and `!=` means "is not equal to".
 - `elif` is "otherwise, if".
 - `else` catches everything left over.
 - `getStall()` is `True` when the robot is trying to move but cannot.

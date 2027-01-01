@@ -97,6 +97,8 @@ No screen? Use a counter with a drawn arrow on a paper grid, and make one card f
 
 ## Worked example
 
+To **trace** cards means to follow them one at a time and note where the robot is after each one.
+
 Start at (1, 1) facing north. Follow FORWARD, RIGHT, FORWARD.
 
 | Card just used | Position | Facing |

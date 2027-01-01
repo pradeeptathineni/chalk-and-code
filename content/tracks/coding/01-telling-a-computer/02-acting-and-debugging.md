@@ -62,7 +62,7 @@ It can be tempting to move the last card because the robot ends in the wrong pla
 
 ## The idea
 
-A **bug** is a mistake that makes a program behave differently from what you intended. **Debugging** means finding and fixing it, then checking the result.
+A **program** is the list of cards the robot follows. A **bug** is a mistake that makes a program behave differently from what you intended. **Debugging** means finding and fixing it, then checking the result.
 
 Write down the goal and the starting position and direction. Trace each card. Compare the trace with your plan until you find the first difference. A different route can still be correct if it meets every rule of the task.
 

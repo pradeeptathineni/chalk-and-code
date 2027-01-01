@@ -94,7 +94,7 @@
     if (!s.started) body.push(h("p", {}, "Off. Anyone with the password can get in."), h("button", { type: "button", id: "turn-on", onclick: () => { s.started = true; draw(); } }, "Turn it on"));
     else if (!s.added) body.push(h("p", {}, "Scan this square with your vault or authenticator app. It holds a secret that this site and your app will share."), square);
     else if (!s.accepted) body.push(h("p", {}, "Enter the six-digit code from your app to finish."), slot("Code", s.given ?? ""), s.refused ? h("p", { class: "bad" }, h("b", {}, "That code has run out.")) : null);
-    else body.push(h("p", { class: "good" }, h("b", {}, "Two-step sign-in is on.")), h("p", {}, "Spare codes, for the day your phone is lost. Each works once."), h("div", { class: "spare", id: "spare" }, (s.spare ??= V.recovery(fresh())).map((one) => h("span", {}, one))));
+    else body.push(h("p", { class: "good" }, h("b", {}, "Two-step sign-in is on.")), h("p", {}, "Spare codes, for the day your phone is lost. Each works once."), h("div", { class: "spare", id: "spare" }, (s.codes ??= V.recovery(fresh())).map((one) => h("span", {}, one))));
     const clock = s.added ? [h("p", {}, "Pine Mail: ", h("span", { class: "code", id: "code" }, codeNow())), h("div", { class: "meter", "aria-hidden": "true" }, h("span", { id: "clock", style: `inline-size:${(100 * V.left(Date.now())) / 30}%` })),
       h("p", { class: "small", id: "left" }, `A new code in ${V.left(Date.now())} seconds. The site works out the same six digits from the shared secret and the time.`)] : [];
     return [

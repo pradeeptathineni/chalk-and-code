@@ -67,7 +67,7 @@ With paper: use two colors of scrap paper. Lay out red, red, blue, red, red, blu
 
 ## Worked example
 
-Compress this sequence:
+Write this sequence in a shorter way:
 
 ```text
 step step turn | step step turn | step step turn | step
@@ -82,7 +82,7 @@ The vertical bars mark the groups. The group is step, step, turn. It appears thr
 | 3 | step, step, turn | 9 |
 | After loop | step | 10 |
 
-Write repeat 3 around step, step, turn. Put one step after it. Expand the loop and compare each action with the original. The last step is part of the program even though it does not finish another group.
+Write repeat 3 around step, step, turn. Put one step after it. Then expand the loop, which means writing out every pass, and compare each action with the original. The last step is part of the program even though it does not finish another group.
 
 ## Your turn (faded example)
 

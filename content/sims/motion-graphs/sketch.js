@@ -98,9 +98,9 @@ new p5((p) => {
     const gy = H * 0.38;
     const gh = H * 0.58;
     const gw = (W - 40) / 3;
-    drawGraph(10, gy, gw, gh, "position x (m)", X_RANGE, (s) => s.x, Chalk.yellow);
-    drawGraph(20 + gw, gy, gw, gh, "velocity v (m/s)", V_RANGE, (s) => s.v, Chalk.blue);
-    drawGraph(30 + 2 * gw, gy, gw, gh, "acceleration a (m/s²)", A_RANGE, () => a.value(), Chalk.pink);
+    drawGraph(10, gy, gw, gh, p.width < 560 ? "x (m)" : "position x (m)", X_RANGE, (s) => s.x, Chalk.yellow);
+    drawGraph(20 + gw, gy, gw, gh, p.width < 560 ? "v (m/s)" : "velocity v (m/s)", V_RANGE, (s) => s.v, Chalk.blue);
+    drawGraph(30 + 2 * gw, gy, gw, gh, p.width < 560 ? "a (m/s²)" : "acceleration a (m/s²)", A_RANGE, () => a.value(), Chalk.pink);
 
     const now = state(t);
     readouts.set("t", `${t.toFixed(2)} s`);

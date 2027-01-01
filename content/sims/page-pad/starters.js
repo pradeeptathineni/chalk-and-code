@@ -45,7 +45,7 @@
       title: "Page pad: your own page",
       task: "Make a whole page about something you like. Leave out your name, address, school, and phone number.",
       file: "my_page",
-      code: "<!doctype html>\n<html>\n<head>\n  <title>My page</title>\n  <style>\n  </style>\n</head>\n<body>\n  <h1></h1>\n  <p></p>\n</body>\n</html>\n",
+      code: "<!doctype html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>My page</title>\n  <style>\n  </style>\n</head>\n<body>\n  <h1></h1>\n  <p></p>\n</body>\n</html>\n",
       checks: [
         { say: "The <title> names your page", kind: "own", tag: "title", not: "My page" },
         { say: "There is an <h1> heading with words", kind: "count", tag: "h1", min: 1 },

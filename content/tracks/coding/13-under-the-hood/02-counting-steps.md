@@ -94,7 +94,7 @@ Try this:
 1. Run it. `has_repeat` took 22,500 looks to be sure 150 different numbers have no repeat. Why that number?
 2. Rewrite it with one loop. Keep a dictionary of what has been seen. For each item: if it is already a key, return `True`; otherwise add it.
 3. Run again. How many looks now? Press **Check my work**.
-4. Change 150 to 300 in both versions, old and new. What happens to each count?
+4. Change 150 to 300 and run it. What happens to your count? Then press **Start over**, change 150 to 300 in the first version, and run that. What happens to its count?
 
 ## Worked example
 

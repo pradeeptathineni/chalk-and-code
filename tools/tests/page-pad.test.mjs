@@ -45,6 +45,8 @@ test("the pad says what is unfinished, in plain words", () => {
   assert.match(PagePad.build("<a href=\"https://x.example>a</a>").notes.join(" "), /isn't finished/);
   assert.match(PagePad.build("<style>h1 { color green; }</style>").notes[0], /no colon/);
   assert.match(PagePad.build("<style>h1 { color: green font-size: 20px }</style>").notes[0], /semicolon is missing/);
+  assert.match(PagePad.build("<a href=\u201chttps://x.example\u201d>a</a>").notes[0], /curly/);
+  assert.match(PagePad.build("<style>p { font-size: 20; }</style>").notes[0], /needs a unit/);
   assert.deepEqual(PagePad.build("<!doctype html>\n<h1>Tom &amp; Jo</h1>").notes, []);
 });
 

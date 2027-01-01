@@ -250,9 +250,13 @@
       }
       if (sub === "commit") {
         const at = args.indexOf("-m"), message = at < 0 ? "" : args[at + 1] ?? "";
-        if (!message.trim()) return [bad("Give the commit a message that says what changed: git commit -m \"Add the guessing game\"")];
         const staged = differ(repo.index, head);
-        if (!staged.length) return [line("On branch main"), line(differ(work, repo.index).length ? "no changes added to commit (use \"git add\")" : "nothing to commit, working tree clean")];
+        // As git does: with nothing staged it says so, before it asks for a message
+        if (!staged.length) {
+          const loose = differ(work, repo.index), fresh = loose.length && loose.every((d) => !(d.f in repo.index));
+          return [line("On branch main"), line(fresh ? "nothing added to commit but untracked files present (use \"git add\" to track)" : loose.length ? "no changes added to commit (use \"git add\")" : "nothing to commit, working tree clean")];
+        }
+        if (!message.trim()) return [bad("Give the commit a message that says what changed: git commit -m \"Add the guessing game\"")];
         const id = short(message + JSON.stringify(repo.index) + repo.commits.length);
         repo.commits.push({ id, message, files: { ...repo.index } });
         return [line(`[main ${repo.commits.length === 1 ? "(root-commit) " : ""}${id}] ${message}`), line(` ${staged.length} file${staged.length === 1 ? "" : "s"} changed`)];

@@ -94,7 +94,7 @@ Follow it through the first seconds.
 1. At the start the right sensor reads 5319. The error is $5319 - 3000 = 2319$: far too close.
 2. The turn would be 2319 times 0.0005, which is about 1.16. The limit cuts it to 0.5, so the robot swings left as hard as the program allows.
 3. The robot is heavy, so it swings too far. Within a second the wall is out of the sensor's sight, the reading is 0, and the error is −3000. The turn changes sign and brings the robot back. Each swing is smaller than the one before, and from about 4 seconds on the error stays within 300 of zero.
-4. At the step the wall is suddenly further away. The reading drops, the error goes negative, and the robot swings right to close the gap. About 4 seconds later it is steady again.
+4. At the step the wall is suddenly further away. The reading drops, the error goes negative, and the robot swings right to close the gap. About 9 seconds later it is steady again.
 
 Nobody told the program about the step. A loop that measures and corrects handles surprises it was never told about.
 
@@ -104,7 +104,7 @@ Now tune it. These are three runs in the yard.
 |---|---|
 | 0.00001 | The corrections are so weak that the robot wanders off and loses the wall. The reading falls to 0. |
 | 0.00003 | It holds the wall, but slowly: the error is still over 300 after 8 seconds. |
-| 0.0005 | The error is inside 300 by about 4 seconds, and the step is handled in about 4. |
+| 0.0005 | The error is inside 300 by about 4 seconds, and after the step it is steady again in about 9. |
 
 A much bigger gain, such as 0.01, does not crash here, because the limit of 0.5 caps every turn. Look at its chart, though: the line jitters back and forth across zero. The robot is twitching left and right instead of holding a line. On a real robot that wastes battery and wears the gears.
 

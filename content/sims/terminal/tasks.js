@@ -87,7 +87,7 @@ if __name__ == "__main__":
         { say: "Run the program: <code>python3 guess.py</code>", ok: (s) => s.ran.some((r) => r.kind === "run" && r.path.endsWith("/guess.py")) },
         { say: "Run its tests: <code>python3 -m pytest guess.py</code>", ok: (s) => s.ran.some((r) => r.kind === "pytest") },
         { say: "Read which test failed and why. Open the file with <code>edit guess.py</code> and fix <code>rating</code>", ok: (s) => s.edited.some((p) => p.endsWith("/guess.py")) },
-        { say: "Run the tests again until both pass", ok: (s) => s.ran.some((r) => r.kind === "pytest" && r.ok && r.passed === 2) },
+        { say: "Run the tests again until both pass", ok: (s) => s.ran.some((r) => r.kind === "pytest" && r.ok && r.passed === 2) && /assert rating\(3\) == ["']Sharp!["']/.test(s.read(G + "/guess.py") ?? "") },
       ],
       done: "Run, test, read the failure, fix, test again. On a computer the commands are these same ones.",
     },

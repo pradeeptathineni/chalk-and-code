@@ -42,6 +42,7 @@ A whole page has these parts:
 <!doctype html>
 <html>
 <head>
+  <meta charset="utf-8">
   <title>Frogs</title>
   <style>
     h1 { color: green; }
@@ -54,7 +55,7 @@ A whole page has these parts:
 </html>
 ```
 
-`<!doctype html>` says this is a modern page. The `head` holds what is about the page: its title, which shows on the browser's tab, and its rules. The `body` holds what the reader sees.
+`<!doctype html>` says this is a modern page. `<meta charset="utf-8">` tells the browser how the letters were saved, so an é or a curly apostrophe shows as you typed it. The `head` holds what is about the page: its title, which shows on the browser's tab, and its rules. The `body` holds what the reader sees.
 
 ## Play with it
 
@@ -74,12 +75,16 @@ Try this:
 
 Turning the pad's page into a file on a computer:
 
-1. Open a plain text editor: Notepad on Windows, or TextEdit on a Mac after choosing **Format**, then **Make Plain Text**.
-2. Paste the page.
-3. Save it with the name `my_page.html`. The ending matters: `.txt` would open as plain words.
-4. Open the file. It appears in your browser, with your title on the tab.
+First, make the computer show the endings of file names, such as `.txt`. On Windows, open File Explorer and choose **View**, **Show**, **File name extensions**. On a Mac, in Finder choose **Finder**, **Settings**, **Advanced**, and turn on **Show all filename extensions**.
 
-**Keep a copy** in the pad gives you the text as `my_page.txt`. Rename it to `my_page.html`, and say yes if the computer asks whether to change the ending.
+1. Open a plain text editor: Notepad on Windows. On a Mac, open TextEdit, choose **File**, **New**, then **Format**, **Make Plain Text**.
+2. Paste the page.
+3. Save it with the name `my_page.html`. The ending matters: `.txt` would open as plain words. If the Mac asks which ending, choose **Use .html**.
+4. Double-click the file. It appears in your browser, with your title on the tab.
+
+**Keep a copy** in a lesson's pad gives you the text as `my_page.txt`. Rename it to `my_page.html`. The computer asks if you are sure about changing the ending: on Windows say **Yes**, and on a Mac choose **Use .html**.
+
+To change the page later, open the file from the editor, because double-clicking opens the browser. On Windows, right-click the file and choose **Open with**, **Notepad**. On a Mac, in TextEdit choose **File**, **Open**, pick the file, click **Show Options**, turn on **Ignore rich text commands**, and click **Open**.
 
 No computer today? The pad keeps your page in your notebook, and the steps will work whenever you have one.
 

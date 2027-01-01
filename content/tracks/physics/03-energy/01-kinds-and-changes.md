@@ -75,7 +75,7 @@ Open the sim: [Energy chain](../../../sims/energy-chain/index.html)
 6. Choose **A cyclist** and the **Pedal generator**. How much light does the cyclist get from each kind of lamp?
 7. Keep the cyclist and choose the **Water turbine**. What does the sim say, and why?
 8. Try the **Heater**. Its second heat band is gone. Why doesn't a heater waste any of its electricity?
-9. Find the chain where the largest share does the job, and the chain where the smallest share does. Whatever you build, check that the amounts going out add up to the amount coming in.
+9. Find the chain where the largest share does the job. Then, among the chains that work, find the one where the smallest share does. Whatever you build, check that the amounts going out add up to the amount coming in.
 
 ## Worked example
 

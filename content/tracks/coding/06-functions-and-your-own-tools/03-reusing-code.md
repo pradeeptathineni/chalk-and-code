@@ -76,6 +76,8 @@ Don't name your own file `random.py`. Python would import your file instead of t
 
 ## Play with it
 
+The code pad can't import a file you write, so this part needs Python on a computer. [Keep it and run it on your own computer](../15-your-own-program/04-keep-and-run.md) shows how to set that up. No computer for that yet? Say what you expect for each step, then go on to the code pad below.
+
 Make both files and run `main.py`.
 
 Try this:
