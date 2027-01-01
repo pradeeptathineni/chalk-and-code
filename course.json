@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:51009fac146f1e1d31fb67af93d348f8f6e5a09a0ed717b8fa5ed13769feb620",
+  "version": "sha256:9915d3a4285a5bf3aab62f43e348386ce6791c0b3ace13960c2fc209d7e5e2fc",
   "units": [
     {
       "id": "math.number-sense",
@@ -122,6 +122,7 @@
         "math.geometry.area-and-perimeter",
         "math.geometry.volume",
         "math.geometry.nets-and-surface-area",
+        "math.geometry.protractor",
         "math.geometry.angles",
         "math.geometry.parallel-lines",
         "math.geometry.polygon-angles",

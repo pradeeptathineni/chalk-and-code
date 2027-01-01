@@ -4250,6 +4250,23 @@
       "href": "tracks/math/07-geometry/13-symmetry"
     },
     {
+      "id": "math.geometry.protractor",
+      "type": "lesson",
+      "label": "Measure angles with a protractor",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Measure an angle, and draw one of a given size, with a protractor.",
+      "href": "tracks/math/07-geometry/14-measuring-angles"
+    },
+    {
+      "id": "sim.protractor",
+      "type": "sim",
+      "label": "protractor",
+      "href": "sims/protractor/index.html"
+    },
+    {
       "id": "unit.math.graphs-and-functions",
       "type": "unit",
       "label": "graphs-and-functions"
@@ -11404,6 +11421,16 @@
     {
       "source": "math.geometry.symmetry",
       "target": "sim.shape-mirror",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.protractor",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.protractor",
+      "target": "sim.protractor",
       "type": "uses-sim"
     },
     {

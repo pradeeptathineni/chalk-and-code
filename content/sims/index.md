@@ -143,6 +143,7 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Page trip](./page-trip/index.html) | the steps one page request takes, who along the way knows the site and who can read what is sent with https and a VPN on or off, and a router map that finds another way | [How a page reaches you](../tracks/security/06-underneath/06-how-a-page-reaches-you.md) |
 | [Claim check](./claim-check/index.html) | checking a post four ways before judging it: who is behind it, where it started, where the picture has been, and what others say | [Is it true?](../tracks/security/01-how-attacks-work/06-is-it-true.md) |
 | [Histogram builder](./histogram/index.html) | values grouped into bins of any width, with the mean and median, on four shapes of data | [Histograms](../tracks/math/09-data-and-chance/08-histograms.md) |
+| [Protractor](./protractor/index.html) | a half-circle protractor with both scales, to measure an angle or draw one | [Measure angles](../tracks/math/07-geometry/14-measuring-angles.md) |
 
 ## How a sim is put together
 
