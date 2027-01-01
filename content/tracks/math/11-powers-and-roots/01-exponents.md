@@ -20,7 +20,15 @@ defaultView: learn
 
 ## Start here
 
-Take a sheet of paper and fold it in half. Two layers. Fold it in half again: four. Keep going and count the layers each time.
+You fold a sheet of paper in half once. How many layers of paper are there now?
+
+<details><summary>Answer</summary>
+
+Two. You already know this one: folding in half doubles the layers.
+
+</details>
+
+Now try it with a real sheet. Fold it in half, then in half again: four layers. Keep going and count the layers each time.
 
 You will get stuck at about seven folds. If you **could** fold it 20 times, how many layers would there be? Guess first: hundreds? Thousands? Then work it out by doubling.
 
@@ -146,6 +154,12 @@ $2^{10} = 1{,}024$ is larger than $10^2 = 100$. And $3^4 = 81$ is larger than $4
 3. No. The bases differ, so there is nothing to count together. It is just $8 \times 25 = 200$.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Fold a napkin or a towel in half three times, count the layers, and write that count as a power of 2.
+
+**Worth keeping:** An exponent counts how many times the base is multiplied.
 
 ## Where this goes next
 

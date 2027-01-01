@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+A bus ride costs 2 dollars. What do 3 rides cost?
+
+<details><summary>Answer</summary>
+
+6 dollars. You already know this one: the total grows by 2 with every ride, which is a rule like the ones below.
+
+</details>
+
 Two phone plans:
 
 - **Plan A:** USD 10 a month, plus USD 2 for each gigabyte of data.
@@ -36,6 +44,8 @@ There must be some amount of data where the two bills are exactly the same. Gues
 Neither number decides it alone. Plan A wins for light use and Plan B wins for heavy use. The whole answer hangs on **where they swap**, and that's a point you can find exactly.
 
 ## The idea
+
+The point where two lines cross is where both of their rules are true at once.
 
 Write each plan as a rule, with $x$ for gigabytes and $y$ for the bill:
 
@@ -57,12 +67,12 @@ Then put $x = 10$ into either rule: $y = 2 \times 10 + 10 = 30$. The crossing is
 
 **Check in the other rule.** $0.5 \times 10 + 25 = 30$. It agrees, so the point is right.
 
-**Three things can happen:**
+A **solution** is a pair $(x, y)$ that makes both rules true. **Three things can happen:**
 
 | The lines | Slopes | Solutions |
 |---|---|---|
 | cross | different | exactly one |
-| are parallel | same slope, different start | none |
+| are parallel (side by side, never meeting) | same slope, different start | none |
 | are the same line | same slope, same start | every point on the line |
 
 ## Play with it
@@ -167,6 +177,12 @@ Equal when $40 + 5x = 9x$, so $x = 10$. For more than 10 visits, Gym A is cheape
 3. They're parallel and never meet, or they're the same line and share every point.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Find two ways to pay for the same thing, such as a single ticket and a pass. Work out the number of uses where they cost the same.
+
+**Worth keeping:** The crossing point makes both rules true.
 
 ## Where this goes next
 

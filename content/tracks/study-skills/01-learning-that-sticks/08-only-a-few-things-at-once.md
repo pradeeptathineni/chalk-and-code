@@ -27,7 +27,15 @@ estimatedMinutes: 30
 
 ## Start here
 
-Someone reads you a new phone number while you look for a pen. By the time you find one, the last digits are gone. You were paying attention. What went wrong?
+You're walking to the store with no list. Which is more likely to all get bought: two things, or twelve?
+
+<details><summary>Answer</summary>
+
+Two things. You already know this one: your head holds only so much at once.
+
+</details>
+
+Now think about this. Someone reads you a new phone number while you look for a pen. By the time you find one, the last digits are gone. You were paying attention. What went wrong?
 
 ## The common wrong idea
 
@@ -36,6 +44,8 @@ Someone reads you a new phone number while you look for a pen. By the time you f
 Nobody can. The space you think with is small in every person, including people who are very good at the subject. They don't have more space. They have learned bigger pieces to put in it, and they write the rest down.
 
 ## The idea
+
+**You can hold only a few things in mind at once, so study goes better when the page holds some and practice joins small pieces into bigger ones.**
 
 **Working memory** is what you are holding in mind right now: the number you're about to dial, the start of this sentence, the 3 you carried in a sum. It differs from the long-term memory that the earlier lessons were about in two ways.
 
@@ -148,6 +158,12 @@ You're reading a science page about how a volcano erupts, and by the end of each
 3. A fact you know at once takes almost no space, so the space is free for the new idea.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** In your next piece of work, write down each result as soon as you find it, so you don't have to hold it.
+
+**Worth keeping:** Let the page hold, so your head can think.
 
 ## Where this goes next
 

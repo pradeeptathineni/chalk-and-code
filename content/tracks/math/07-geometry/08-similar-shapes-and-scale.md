@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+You make a bigger print of a photo of a friend, without stretching it either way. Does the face keep the same shape?
+
+<details><summary>Answer</summary>
+
+Yes. You already know this one: a bigger copy made this way is the same shape at a larger size.
+
+</details>
+
 A floor plan is drawn so that 1 cm on paper stands for 2 m of real floor. On the plan, a bedroom is a rectangle 2 cm by 1.5 cm.
 
 How big is the real room? And here is the one that catches people: how many times larger is the real room's **area** than the drawing's?
@@ -28,9 +36,11 @@ How big is the real room? And here is the one that catches people: how many time
 
 "If every length is doubled, the area is doubled too." People believe it because one number went in, so one number should come out.
 
-Doubling stretches the shape in **two** directions. A 1 by 1 square becomes 2 by 2, which holds four of the original. Lengths go up by the scale factor. Areas go up by the scale factor **squared**.
+Doubling stretches the shape in **two** directions. A 1 by 1 square becomes 2 by 2, which holds four of the original. The number that every length is multiplied by is called the **scale factor**. Areas go up by the scale factor **squared**.
 
 ## The idea
+
+Enlarging a shape multiplies every length by the same number.
 
 **Enlargement.** An enlargement from the origin multiplies both coordinates of every point by the same number $k$, the **scale factor**:
 
@@ -154,6 +164,12 @@ The sun's rays make similar triangles. Height to shadow is $2 : 3$ for the pole,
 3. One unit on the drawing stands for 100 of the same unit in real life: 1 cm for 1 m.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Pick a small rectangle, such as a postcard. Measure its sides, double both, and work out how many times the area grows.
+
+**Worth keeping:** Lengths go up by the scale factor, and areas go up by the scale factor squared.
 
 ## Where this goes next
 

@@ -23,6 +23,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+You want to get from one corner of a park to the opposite corner. Which is shorter: walking along two edges, or straight across the grass?
+
+<details><summary>Answer</summary>
+
+Straight across. You already know this one: the long side of a triangle is shorter than the other two put together.
+
+</details>
+
 A rectangular field is 30 m by 40 m. Walking along two edges from one corner to the opposite one is 70 m. Guess the length of the straight path across.
 
 ## The common wrong idea
@@ -35,7 +43,7 @@ That would make cutting across no shorter than going round. A straight line is a
 
 ## The idea
 
-In a right triangle, call the two sides at the right angle $a$ and $b$, and the longest side, opposite the right angle, $c$. Then
+In a **right triangle**, a triangle with one square corner of 90°, call the two sides at the right angle $a$ and $b$, and the longest side, opposite the right angle, $c$. Then
 
 $$a^2 + b^2 = c^2$$
 
@@ -111,7 +119,7 @@ $16 + 25 = 41$ but $36$ is not 41, so no. Since $6^2$ is smaller than the sum, t
 
 <details><summary>Answer</summary>
 
-$h^2 = 25 - 1.96 = 23.04$, so $h = 4.8$ m. (This is a paper problem; real ladder work is for adults.)
+$h^2 = 25 - 1.96 = 23.04$, so $h = 4.8$ m. (This is a paper problem, not a guide to setting up a real ladder.)
 
 </details>
 
@@ -136,6 +144,12 @@ Across the floor: $9 + 16 = 25$, so 5. That floor diagonal and the height 12 mak
 3. The answer is 10, because $36 + 64 = 100$ and $10 \times 10 = 100$.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Measure the two sides of a book that meet at a corner. Work out the distance between the far corners, then measure it to check.
+
+**Worth keeping:** In a right triangle, the squares add up, not the sides.
 
 ## Where this goes next
 

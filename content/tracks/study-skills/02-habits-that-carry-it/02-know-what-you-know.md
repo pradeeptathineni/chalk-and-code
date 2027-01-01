@@ -30,6 +30,14 @@ Now this one: when it is summer in Canada, is it summer in Australia too? How su
 
 Hold on to both answers and both feelings. You'll meet questions like these in a moment.
 
+<details><summary>Answer</summary>
+
+One half is larger. You already know this one: half a sandwich is more than a third of it.
+
+No. When it is summer in Canada, it is winter in Australia.
+
+</details>
+
 ## The common wrong idea
 
 "I'll stop when it feels like I know it."
@@ -147,6 +155,12 @@ Give the talk once out loud, with no notes, to a person or a wall. That is the t
 3. A rule based on a test from memory, such as right on two different days.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Pick one thing you feel sure you know, hide the answer, and say it before you look.
+
+**Worth keeping:** Ask a test, not the feeling.
 
 ## Where this goes next
 

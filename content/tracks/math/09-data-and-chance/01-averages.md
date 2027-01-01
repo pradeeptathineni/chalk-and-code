@@ -23,17 +23,27 @@ estimatedMinutes: 30
 
 ## Start here
 
+You share 6 crackers fairly between 2 people. How many does each get?
+
+<details><summary>Answer</summary>
+
+3 each. You already know this one: sharing fairly is where this lesson starts.
+
+</details>
+
 Five friends have 2, 3, 3, 4 and 18 stickers. A newcomer asks, "How many does a typical friend have?" What would you say?
 
 ## The common wrong idea
 
 "The average is always a typical value."
 
-It feels right because the mean uses every number, so it seems to speak for all of them.
+It feels right because the mean (all the values added, then shared equally) uses every number, so it seems to speak for all of them.
 
 Add the stickers and share them equally: $30 \div 5 = 6$. Yet four of the five friends have 4 or fewer. One big number can pull the mean away from most of the group.
 
 ## The idea
+
+One number can stand in for a whole list, and different ways of choosing it tell you different things.
 
 - **Mean:** add all values and divide by how many. It's the fair share.
 - **Median:** put them in order and take the middle one. With an even count, take the mean of the two middle ones.
@@ -141,6 +151,12 @@ The mean is $300 \div 5 = 60$ thousand, so it's correct arithmetic. But four of 
 3. The data is spread widely between the smallest and largest.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Write down how many minutes five things took you today or yesterday, put them in order, and find the middle one.
+
+**Worth keeping:** Before you trust an average, ask which kind it is.
 
 ## Where this goes next
 

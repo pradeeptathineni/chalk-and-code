@@ -20,21 +20,31 @@ defaultView: learn
 
 ## Start here
 
+One pen costs 3 dollars. What do 2 pens cost?
+
+<details><summary>Answer</summary>
+
+6 dollars. You already know this one: you multiplied the number of pens by the price.
+
+</details>
+
 By hand, fill in this table for the rule $y = 3x + 2$, for every $x$ from 0 to 20. Time yourself.
 
 Done? Now someone says, "Sorry, the rule was $y = 3x + 5$." How long will the second table take you?
 
-A spreadsheet is the tool that makes the second table take one second. People run shops, labs, and whole budgets on that one trick.
+A spreadsheet, a table on a computer that can do the arithmetic, is the tool that makes the second table take one second. People run shops, labs, and whole budgets on that one trick.
 
 ## The common wrong idea
 
 "A spreadsheet is a table you type numbers into." You can use it that way, the way you can use a calculator as a paperweight.
 
-The point of a sheet is that a cell can hold a **formula**, an instruction that says where its number comes from. Type the number 14 and the cell is stuck at 14. Type the formula `=3*A2+2` and the cell works itself out again every time A2 changes.
+The point of a sheet is that a cell, one box in the table, can hold a **formula**, an instruction that says where its number comes from. Type the number 14 and the cell is stuck at 14. Type the formula `=3*A2+2` and the cell works itself out again every time A2 changes.
 
 One more to watch for: thinking the sheet "knows" what you meant. It does exactly what the formula says, in the usual order of operations, and nothing more.
 
 ## The idea
+
+A cell can hold a formula, a rule that works out its number from other cells.
 
 **Cells have names.** Columns are lettered, rows are numbered. The cell in column B, row 3 is **B3**. It's a coordinate, like a point on a graph or a square on a chessboard.
 
@@ -164,6 +174,12 @@ One way: A2 is `0` and A3 is `=A2+1` for the week number. B2 is `20` and B3 is `
 3. One column holds inputs, the formula is the rule, and the other column holds the output for each input.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Take a short bill or shopping list. On paper or in a spreadsheet, put a price in one column and a count in the next, and write the formula for each total.
+
+**Worth keeping:** A formula says where a number comes from.
 
 ## Where this goes next
 

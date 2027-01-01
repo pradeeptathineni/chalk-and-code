@@ -23,6 +23,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+You face a window. You turn until your back is to it. You start again and turn only until the window is at your side. Which turn was bigger?
+
+<details><summary>Answer</summary>
+
+The first one, where your back ended up to the window. You already know this one: an angle is a measure of how much you turn.
+
+</details>
+
 Cut out any paper triangle. Tear off its three corners and put them point to point. What shape do they make together? Try a very thin triangle too.
 
 ## The common wrong idea
@@ -41,7 +49,7 @@ A full turn is 360°. Half a turn, a straight line, is 180°. A quarter turn, a 
 - Where two lines cross, the opposite angles are equal.
 - The three angles of any flat triangle add to 180°.
 
-Why the triangle rule holds: draw a line through corner C parallel to side AB. The angles at A and B reappear beside the angle at C (alternate angles between parallel lines are equal), and the three together make a straight line.
+Why the triangle rule holds: draw a line through corner C parallel to side AB, which means running in the same direction so the two never meet. The angles at A and B reappear beside the angle at C (alternate angles between parallel lines are equal), and the three together make a straight line.
 
 ## Play with it
 
@@ -104,7 +112,7 @@ Four equal parts make 180°, so one part is 45°. The angles are 45° and 135°.
 
 <details><summary>Answer</summary>
 
-A diagonal splits it into two triangles, so its angles add to 360°. The fourth is $360 - 290 = 70$°.
+A diagonal, a line from one corner to the opposite corner, splits it into two triangles, so its angles add to 360°. The fourth is $360 - 290 = 70$°.
 
 </details>
 
@@ -137,6 +145,12 @@ It splits into 4 triangles, giving $4 \times 180 = 720$°. Each equal angle is $
 3. No. Two angles each over 90° would already total more than 180°.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Find three corners around you, such as on a book, a slice of food or an open pair of scissors. Say whether each is less than, equal to or more than a quarter turn.
+
+**Worth keeping:** An angle measures the turn, not the length of the lines.
 
 ## Where this goes next
 

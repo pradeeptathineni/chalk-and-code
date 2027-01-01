@@ -24,6 +24,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+A friend says, "Take an umbrella today." What one-word question would tell you what is behind that advice?
+
+<details><summary>Answer</summary>
+
+"Why?" You already know this one: a reason tells you more than the bare instruction does.
+
+</details>
+
 Here is a fact: metal feels colder than wood in the same room.
 
 You could read it three times. Or you could ask one question: **why would that be true?** Try to answer before you read on, even if you're not sure.
@@ -32,7 +40,7 @@ You could read it three times. Or you could ask one question: **why would that b
 
 "If I can follow it, I understand it."
 
-Following is easy when the page does the thinking. Each step looks fine as you read it. Then the book closes and you can't say why step 3 came after step 2. You followed it, and you didn't yet understand it.
+Following asks little of you when the page does the thinking. Each step looks fine as you read it. Then the book closes and you can't say why step 3 came after step 2. You followed it, and you didn't yet understand it.
 
 ## The idea
 
@@ -140,6 +148,12 @@ After each rule, say back why the rule is there or what it stops: "You can't pla
 3. Mark it, finish, and come back to it. It shows what to study.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Pick one fact you heard or read today. Ask why it would be true, and answer out loud with the word "because".
+
+**Worth keeping:** If you can say why, you're starting to understand it.
 
 ## Where this goes next
 

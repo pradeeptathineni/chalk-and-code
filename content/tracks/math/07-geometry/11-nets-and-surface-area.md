@@ -21,7 +21,15 @@ estimatedMinutes: 35
 
 ## Start here
 
-Find an empty cereal box or tissue box. Before you open it up, guess: not counting the flaps, how many flat faces will it have, and how many different sizes? Then cut along some edges, lay it flat, and see.
+A cereal box has a front. What is on the opposite side, and is it the same size as the front?
+
+<details><summary>Answer</summary>
+
+The back, and it is the same size. You already know this one: the sides of a box come in matching pairs.
+
+</details>
+
+Find an empty cereal box or tissue box. Before you open it up, guess: not counting the flaps, how many flat sides, called faces, will it have, and how many different sizes? Then cut along some edges, lay it flat, and see.
 
 ## The common wrong idea
 
@@ -71,8 +79,6 @@ Try this:
 5. Make the surface area as big as you can, then as small as you can. Which sizes did you use?
 6. Press **A square pyramid**. Count the squares on the base. The dashed line is the slant height. Each triangle is half of a rectangle 4 by 5. What is its area?
 7. Slide **Fold** to 100% and watch the tips meet. Then move the slider "Slant height" down to 3. Does the pyramid get taller or flatter?
-
-Then with scissors: on squared paper, draw the net of a box 3 by 2 by 1 with tabs, cut it out and fold it. Count the squares to check its surface area is 22.
 
 ## Worked example
 
@@ -133,7 +139,7 @@ The 2 by 3 by 4 box. For 2 by 2 by 6: $2 \times 4 + 2 \times 12 + 2 \times 12 = 
 
 </details>
 
-5. A tent is a prism whose two ends are triangles with sides of 3 m, 4 m and 5 m, and a right angle between the 3 m and 4 m sides. The tent is 10 m long. Describe its net and find its surface area, floor included.
+5. A tent is a prism, a solid with the same shape all the way along, whose two ends are triangles with sides of 3 m, 4 m and 5 m, and a right angle between the 3 m and 4 m sides. The tent is 10 m long. Describe its net and find its surface area, floor included.
 
 <details><summary>Answer</summary>
 
@@ -154,6 +160,12 @@ The net is two triangles and three rectangles, one rectangle for each side of th
 3. The height of each triangle, from the side of the square to the tip.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** On squared paper, draw the net of a box 3 by 2 by 1 with tabs, cut it out and fold it. Count the squares to check that its surface area is 22.
+
+**Worth keeping:** Surface area is every face added together.
 
 ## Where this goes next
 

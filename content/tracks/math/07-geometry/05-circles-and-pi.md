@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+You have a small plate and a large plate. Which one needs the longer string to go once around its edge?
+
+<details><summary>Answer</summary>
+
+The large plate. You already know this one: a wider circle has a longer way around.
+
+</details>
+
 Collect three round things of different sizes: a mug, a plate, a roll of tape. For each one, wrap a string once around it and measure the string. Then measure straight across the widest part.
 
 Divide the first number by the second, on a calculator. Do it for all three. What do you notice about the three answers?
@@ -28,9 +36,9 @@ Divide the first number by the second, on a calculator. Do it for all three. Wha
 
 "A circle twice as wide has twice the area." It feels right because the distance around **does** double.
 
-But area grows in two directions at once. A pizza twice as wide is four times as much pizza. The formula says so: the radius is multiplied in twice.
+But area grows in two directions at once. A pizza twice as wide is four times as much pizza. The formula says so: the radius, the distance from the center to the edge, is multiplied in twice.
 
-One more to watch for: mixing up the two formulas, $2 \pi r$ and $\pi r^2$. The check is the units. A distance around is a length (cm), so it has one $r$. An area is in square centimeters, so it needs $r \times r$.
+One more to watch for: mixing up the two formulas, $2 \pi r$ for the distance around and $\pi r^2$ for the space inside. The check is the units. A distance around is a length (cm), so it has one $r$. An area is in square centimeters, so it needs $r \times r$.
 
 ## The idea
 
@@ -150,6 +158,12 @@ $d = 31.4 \div 3.14 = 10$ cm, so $r = 5$ cm and $A = 3.14 \times 25 = 78.5$ cm²
 3. The circumference triples. The area becomes nine times as large.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Find one round thing. Measure straight across it, multiply by 3, and check your estimate with a string around the edge.
+
+**Worth keeping:** The distance around a circle is a little more than three times the distance across.
 
 ## Where this goes next
 

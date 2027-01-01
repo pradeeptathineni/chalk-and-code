@@ -25,6 +25,12 @@ estimatedMinutes: 30
 
 A bag and 3 marbles on one side of a scale balance 8 marbles on the other. The bag is weightless. How many marbles are inside? How did you know?
 
+<details><summary>Answer</summary>
+
+5 marbles. You already know this one: take the 3 loose marbles off one side and 3 off the other, and the bag balances 5.
+
+</details>
+
 ## The common wrong idea
 
 "The equals sign means **here comes the answer**." With that idea, $3 + 4 = \square + 2$ looks like it needs 7 in the box. It feels right because most early sums put the answer just after the sign.
@@ -32,6 +38,8 @@ A bag and 3 marbles on one side of a scale balance 8 marbles on the other. The b
 The sign means both sides have the **same value**. Here both sides must be 7, so the box holds 5.
 
 ## The idea
+
+An equation stays true when you do the same thing to both sides.
 
 An **equation** says two expressions are equal. A **solution** is a number that makes it true.
 
@@ -138,6 +146,12 @@ Take two apples off both sides. One apple is left against 150 g, so each apple w
 3. Put 4 in: $2 \times 4 = 8$, not 9, so it isn't a solution.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Take an amount you know, such as the USD 2 that turns a price into USD 9. Write it as $x + 2 = 9$, solve it, and check.
+
+**Worth keeping:** Do the same thing to both sides.
 
 ## Where this goes next
 

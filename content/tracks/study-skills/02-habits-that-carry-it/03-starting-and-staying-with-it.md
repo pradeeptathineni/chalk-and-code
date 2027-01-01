@@ -24,7 +24,15 @@ estimatedMinutes: 30
 
 ## Start here
 
-Think of something you've been putting off. Picture sitting down to do it.
+The sink is full of dishes and you don't want to begin. Which is more likely to get you up: "clean the whole kitchen" or "wash one cup"?
+
+<details><summary>Answer</summary>
+
+"Wash one cup". You already know this one: a small, clear job gets started sooner than a big, vague one.
+
+</details>
+
+Now think of something you've been putting off. Picture sitting down to do it.
 
 What is the very first thing your hands would do? If you can't say, that may be why it hasn't started.
 
@@ -38,7 +46,9 @@ It feels true because some days starting is easy. But waiting for the mood hands
 
 A review of hundreds of studies found that people put a task off most when it is unpleasant, when its reward is far away, and when they doubt they can do it. You can work on all three.
 
-**1. Shrink the first step.** "Write the essay" is unpleasant and vague. "Write the title and three headings" takes two minutes and can't really go wrong. You only have to start the small thing. Starting is the hard part, and once you're in, going on is easier.
+**Make the start small, settle when it happens, and then protect a short stretch of work.**
+
+**1. Shrink the first step.** "Write the essay" is unpleasant and vague. "Write the title and three headings" takes two minutes. You only have to start the small thing. Starting is the hard part, and once you're in, going on is easier.
 
 **2. Decide when and where, ahead of time.** A plan in the form "When X happens, I will do Y" works better than a plain intention. Across 94 studies, people who made such plans were clearly more likely to act on their goals.
 
@@ -142,6 +152,12 @@ A distraction that is in sight still pulls at attention. Out of sight and out of
 3. Notice it, make a mark, and come back.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Pick one thing you've put off, and write its two-minute first step and when you'll do it.
+
+**Worth keeping:** Make the first step small, and decide the time ahead.
 
 ## Where this goes next
 

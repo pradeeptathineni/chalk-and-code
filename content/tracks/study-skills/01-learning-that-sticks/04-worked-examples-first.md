@@ -24,7 +24,15 @@ estimatedMinutes: 30
 
 ## Start here
 
-"I think of a number. I double it and add 6. I get 20." If you've never met a puzzle like this, what would help more: ten of them to struggle with, or one solved in front of you?
+You're going to tie a knot you have never tied. Which gets you started sooner: watching someone tie it slowly first, or being handed the rope with nothing to look at?
+
+<details><summary>Answer</summary>
+
+Watching someone first. You already know this one: when something is new, seeing it done shows you where to start.
+
+</details>
+
+Now picture a number puzzle. "I think of a number. I double it and add 6. I get 20." If you've never met a puzzle like this, what would help more: ten of them to struggle with, or one solved in front of you?
 
 ## The common wrong idea
 
@@ -113,6 +121,12 @@ $21 \div 3 = 7$, because the number was tripled. Check: $7 \times 3 + 4 = 25$.
 3. When you can say the next step before reading it, and can solve a fresh one alone.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Find one solved example in a book or your notes. Cover the last step, do it yourself, then compare.
+
+**Worth keeping:** Study one, finish one, then do one alone.
 
 ## Where this goes next
 

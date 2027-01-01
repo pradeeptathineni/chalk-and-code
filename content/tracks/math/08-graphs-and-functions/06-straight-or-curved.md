@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+You save 2 coins every day. How many coins do you have after 3 days?
+
+<details><summary>Answer</summary>
+
+6 coins. You already know this one: you added the same amount each day.
+
+</details>
+
 Two piles of paper grow for 20 steps:
 
 - **Pile 1:** add 1,000 sheets at every step.
@@ -34,6 +42,8 @@ Choose which pile ends up taller, on instinct. Then work out how many sheets thi
 Steady growth is one kind. Pile 2 is another kind, and after 10 steps it still looks hopeless: 1,024 sheets against 10,000. After 20 steps it's 1,048,576 sheets against 20,000. At a tenth of a millimeter a sheet, that's about 105 meters of paper beside a pile 2 meters tall. Straight-line thinking misses this completely.
 
 ## The idea
+
+Adding the same amount at each step makes a straight line, and a rule whose steps change makes a bend.
 
 **The step test.** Make a table where $x$ goes up by 1 each row. Then look at how much $y$ changes from each row to the next.
 
@@ -163,6 +173,12 @@ The first multiplies by 2 each week: 80, 160, then 320 in week 7. The second add
 3. It starts slower than a steady rule, so it looks harmless, and then it overtakes everything.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Pick something that grows, such as savings or a stack of chairs. Write three steps of it and check whether the same amount is added each time.
+
+**Worth keeping:** Equal steps make a straight line.
 
 ## Where this goes next
 

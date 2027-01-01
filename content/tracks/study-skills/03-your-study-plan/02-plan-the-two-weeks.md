@@ -31,6 +31,12 @@ Here are two plans. Which would you trust?
 - **Plan A:** days 1 to 8 off. Learn one piece a day on days 9, 10, 11, and 12. Practice the teaching on day 13.
 - **Plan B:** learn a piece every second day from day 1, with a quiz on the days between. Mixed practice, a spare day, and a practice run near the end.
 
+<details><summary>Answer</summary>
+
+Plan B. You already know this one: when everything is left to the last few days, one bad evening can spoil it.
+
+</details>
+
 ## The common wrong idea
 
 "Plan A is fine. It'll all be fresh on day 14."
@@ -168,11 +174,15 @@ Start all four early instead of one at a time to the end. Come back to each on s
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** Do day 1 of your plan, and tick it when it's done.
+
+**Worth keeping:** Give every day a job, and bring every piece back.
+
 ## Where this goes next
 
 - [Teach it](./03-teach-it.md)
-
-**Do today:** day 1 of your plan. Tick it when it's done.
 
 ## Sources and credits
 

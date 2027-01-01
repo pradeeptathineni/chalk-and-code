@@ -23,7 +23,15 @@ estimatedMinutes: 40
 
 ## Start here
 
-Ten people are in a room. Everyone shakes hands with everyone else, once. How many handshakes is that?
+Your keys aren't in the first place you look. Do you stand there, or try something else?
+
+<details><summary>Answer</summary>
+
+You try something else: another pocket, or thinking back to where you last had them. You already know this one: when one move fails, you make another.
+
+</details>
+
+Now a puzzle. Ten people are in a room. Everyone shakes hands with everyone else, once. How many handshakes is that?
 
 Don't solve it yet. If you're not sure where to start, what's one thing you could do with a pencil?
 
@@ -36,6 +44,8 @@ It feels right when others seem to answer at once.
 A problem you can solve at a glance is practice. Being stuck is where problem solving starts. What helps is having a next move.
 
 ## The idea
+
+**When you're stuck on a problem, what helps is a next move to try, and you can learn a few.**
 
 The mathematician George Pólya described four stages: understand, plan, do, and look back. You can go back to an earlier one whenever you need to.
 
@@ -121,6 +131,12 @@ A game is like a handshake. Each team plays 7 others. $8 \times 7 = 56$ counts e
 3. What you're trying to find, what you tried, and where it stopped.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** The next time something stops you, write one line saying what you want and one saying what you know.
+
+**Worth keeping:** Stuck means it's time for your next move.
 
 ## Where this goes next
 

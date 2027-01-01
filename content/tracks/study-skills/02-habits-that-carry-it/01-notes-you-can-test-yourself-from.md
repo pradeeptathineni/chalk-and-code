@@ -24,7 +24,15 @@ estimatedMinutes: 30
 
 ## Start here
 
-Find a page of notes you wrote more than a week ago. Cover it. How much of it can you say?
+You want to know whether you'll remember a shopping list once you're in the store. Do you read it one more time, or look away and say it?
+
+<details><summary>Answer</summary>
+
+Look away and say it. You already know this one: reading a list doesn't show what you'll have when it's out of sight.
+
+</details>
+
+Now find a page of notes you wrote more than a week ago. Cover it. How much of it can you say?
 
 Now look at the page. Is there anything on it that would have let you check yourself, or is it only a record of what was said?
 
@@ -162,6 +170,12 @@ Write the steps in your own short words, with a small drawing where it helps. Af
 3. Put it on a card in pile 1, so it comes back tomorrow.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Take one page of notes you already have and write three questions beside its ideas.
+
+**Worth keeping:** Write notes you can cover and answer.
 
 ## Where this goes next
 

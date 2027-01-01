@@ -23,7 +23,15 @@ estimatedMinutes: 35
 
 ## Start here
 
-A test has 40 marks and lasts 45 minutes. You spend 20 minutes on one question worth 4 marks. What did that cost you?
+You have one hour for three chores. The first one goes slowly and you stay on it for 55 minutes. What happens to the other two?
+
+<details><summary>Answer</summary>
+
+They get 5 minutes between them, so they may not get done. You already know this one: time you spend on one thing is gone for the rest.
+
+</details>
+
+Now the same thing on a test. A test has 40 marks and lasts 45 minutes. You spend 20 minutes on one question worth 4 marks. What did that cost you?
 
 ## The common wrong idea
 
@@ -58,7 +66,7 @@ The best preparation happens before the day: [quiz yourself](./01-test-yourself.
 - Plus and minus signs as you meant them.
 - Size sensible. Can a person walk 300 km in an hour? No.
 
-Follow your test's own rules. If wrong answers lose marks, guessing changes. If you have extra time or other support arranged, use it. Feeling very worried about tests is worth telling a parent or teacher.
+Follow your test's own rules. If wrong answers lose marks, guessing changes. If you have extra time or other support arranged, use it. If tests worry you a lot, tell someone who can help. At school that can be a parent or teacher. As an adult, it can be your instructor or a doctor.
 
 ## Play with it
 
@@ -123,6 +131,12 @@ About 2 minutes. Colder means down: $-3 - 5 = -8$ degrees. On a number line, sta
 3. Any three: every question answered, units, signs, sensible size, and the units the question asked for.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Take any task list you have today. Give each item a number of minutes before you start, and move on when a task's time is up if others are waiting.
+
+**Worth keeping:** Share your time by what each question is worth.
 
 ## Where this goes next
 

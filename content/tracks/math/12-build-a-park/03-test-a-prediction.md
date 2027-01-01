@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+Your walk to a shop took 5 minutes yesterday and 5 minutes the day before. About how long do you expect it to take today?
+
+<details><summary>Answer</summary>
+
+About 5 minutes. You already know this one: you used past timings to say what happens next.
+
+</details>
+
 The town wants a sign at the gate: "Loop walk: about ___ minutes."
 
 How would you find the number to put on it? Write down your method before reading on.
@@ -33,6 +41,8 @@ If your method was "walk it and time it," good. Now: you walk it in 95 seconds. 
 Measurements wobble. Walkers differ, and a thumb on a stopwatch is never perfectly on time. A good prediction is one made **before** the test, with an honest "give or take," and a result that lands inside it. Changing a prediction after seeing the answer isn't predicting.
 
 ## The idea
+
+A prediction is tested only when you write it down first, with a give or take, and then measure.
 
 **Time is distance times a rate.** If walking takes about 0.7 seconds for each meter:
 
@@ -178,6 +188,12 @@ That page, with the park itself, is the finished project. Show it to someone and
 3. What was predicted, what was measured, and the difference between them.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Before a short walk or a chore, write down how many minutes you think it will take. Time it, and write the difference.
+
+**Worth keeping:** Write the prediction down before you test it.
 
 ## Where this goes next
 

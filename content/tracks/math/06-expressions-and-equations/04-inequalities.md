@@ -24,6 +24,12 @@ You have USD 20. A ticket to the fair costs USD 5 and each ride costs USD 2. How
 
 Don't give one number. List **every** number of rides that works.
 
+<details><summary>Answer</summary>
+
+0, 1, 2, 3, 4, 5, 6, or 7 rides. You already know this one: after the ticket you have USD 15, which pays for up to 7 rides.
+
+</details>
+
 An equation has one answer. This question has several, and "0 rides" is one of them. You need a way to write "any of these."
 
 ## The common wrong idea
@@ -35,6 +41,8 @@ That's the edge, not the answer. The answer is everything on one side of the edg
 Another trap: reading $<$ and $>$ backward. The small, pointed end always points at the smaller number: $3 < 8$.
 
 ## The idea
+
+An **inequality** is a statement such as $x < 5$ that is true for a whole range of numbers, not just one.
 
 **Four symbols.**
 
@@ -184,6 +192,12 @@ $2r + 5 \le 20$, so $r \le 7.5$. Rides are whole, so 0 to 7 rides.
 3. When you multiply or divide both sides by a negative number, because that flips the order of numbers on the number line.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Find one limit near you, such as a speed limit or a weight limit, and write it with a symbol.
+
+**Worth keeping:** An inequality answers with a range of numbers.
 
 ## Where this goes next
 

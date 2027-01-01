@@ -21,6 +21,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+Think of two lines on a sheet of lined paper. If you carried them on past the edge of the page, side by side as they are, would they ever meet?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: lines that run side by side and stay the same distance apart never meet.
+
+</details>
+
 Take a sheet of lined paper. Rule one slanted line right across it. Look at the angle the slanted line makes with the first printed line, then with the next, then the next. What do you notice? Would it still happen if one of the printed lines were tilted?
 
 ## The common wrong idea
@@ -29,9 +37,11 @@ Take a sheet of lined paper. Rule one slanted line right across it. Look at the 
 
 It feels right because most diagrams in books show them equal, and the name sounds like a rule.
 
-"Alternate" only says where the two angles sit. They are equal when the two lines are parallel, and only then. Turn one line a little and the same pair of angles stops matching. So always look for the word "parallel", or the matching arrowheads drawn on both lines to mark it, before you use the rule.
+"Alternate" only says where the two angles sit. They are equal when the two lines are parallel, meaning side by side and never meeting, and only then. Turn one line a little and the same pair of angles stops matching. So always look for the word "parallel", or the matching arrowheads drawn on both lines to mark it, before you use the rule.
 
 ## The idea
+
+A straight line that crosses two parallel lines meets both at the same slant.
 
 **Parallel lines** run in the same direction. They stay the same distance apart and never meet, however far you carry them on.
 
@@ -69,8 +79,6 @@ Try this:
 5. Set the turn back to 0 and tick **Hide the sizes**. Set the crossing angle to 75° and write down all eight angles. Untick the box to check.
 6. Press **Inside a triangle**. Move the sliders "Corner A" and "Corner B". Find the angles at A and B again at the top. What do the three angles along the line at C always add to?
 7. Set Corner A to 40° and Corner B to 30°. What is the outside angle at B? Which two angles add up to it?
-
-At home: on lined paper, rule a slanted line and measure one angle with a protractor. Write in the other seven without measuring, then measure two of them to check.
 
 ## Worked example
 
@@ -152,6 +160,12 @@ They add to 180°. Three equal parts make 180°, so one part is 60°. The angles
 3. A line through one corner, parallel to the opposite side, shows the three angles sitting together along a straight line.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** On lined paper, rule a slanted line across two printed lines and measure one angle with a protractor. Write in the other seven without measuring, then measure two of them to check.
+
+**Worth keeping:** When the lines are parallel, one angle tells you all eight.
 
 ## Where this goes next
 
