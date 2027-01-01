@@ -26,6 +26,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+A door with a spring closes by itself. You hold it open, then let go. What does the door do?
+
+<details><summary>Answer</summary>
+
+It closes. You already know this one: when nothing else acts on it, it goes back to its usual position. This lesson gives a wire a usual value too.
+
+</details>
+
 In the logic gates unit, NOT needed a trick. A switch sat across a bulb, and a resistor kept the battery safe. Now you have a switch that a voltage controls. Can you make NOT with it?
 
 Try this one. Wire the supply to a resistor. Wire the resistor to a point called Q. Wire Q to an n-type transistor, and wire the transistor to ground. The transistor's gate is A.
@@ -40,11 +48,13 @@ It feels right because "off" and 0 sound like the same thing.
 
 OFF tells you the transistor has opened the path to ground. What else is Q connected to?
 
-Leave out the resistor for a moment. When A = 0, the transistor is OFF, so Q **floats**. It may hold its old voltage for a while. A change in voltage on a nearby wire can shift it.
+Leave out the resistor for a moment. When A = 0, the transistor is OFF, so Q **floats**, joined to neither side. It may hold its old voltage for a while. A change in voltage on a nearby wire can shift it.
 
 Put the resistor back. Now Q has a path to the supply, so it rises to 1.
 
 ## The idea
+
+**Two transistors that take turns make NOT: one joins the output to the supply while the other is cut off.**
 
 A **pull-up** gives Q a path to the supply. A **pull-down** gives it a path to ground.
 

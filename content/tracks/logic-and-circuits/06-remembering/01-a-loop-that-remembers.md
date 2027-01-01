@@ -24,6 +24,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+You flip a wall switch up and walk away. Is the light still on a minute later?
+
+<details><summary>Answer</summary>
+
+Yes. You already know this one: something that stays after you let go is remembering. This lesson makes gates do that.
+
+</details>
+
 Every circuit you've built so far forgets. Let go of the switch and the bulb goes dark. Change the inputs of your adder and the sum changes at once. The output always depends on the inputs right now.
 
 Here's a puzzle. You have a push button and a lamp. You want the lamp to come on when you tap the button and stay on after you let go. The only parts you may use are gates and wire. Nothing mechanical holds the button down.
@@ -39,6 +47,8 @@ It feels right because every circuit so far worked that way. The same inputs gav
 That's true only when no output is wired back to an input. Add a loop and the output can depend on what happened earlier. The gates still just calculate, but now they can use their own last answer.
 
 ## The idea
+
+A microphone too close to its own speaker hears itself, and the sound goes round and round. A circuit can be wired to hear itself too.
 
 **Feedback** means sending a circuit's output back around to one of its own inputs.
 

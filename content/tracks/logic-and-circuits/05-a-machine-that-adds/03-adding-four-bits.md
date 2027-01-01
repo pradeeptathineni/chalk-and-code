@@ -26,9 +26,17 @@ estimatedMinutes: 45
 
 ## Start here
 
+You add 27 and 5 on paper. The right column makes 12. Where does the 1 from the 12 go?
+
+<details><summary>Answer</summary>
+
+Into the next column to the left. You already know this one: that is carrying, and adders wired in a row do the same.
+
+</details>
+
 You have four full adders. You want to add 6 and 7, written 0110 and 0111.
 
-Each full adder has three inputs (A, B, and carry in) and two outputs (sum and carry out). Draw four of them in a row, one per column. The inputs A and B for each column are easy: they're the digits of the two numbers.
+Each full adder has three inputs (A, B, and carry in) and two outputs (sum and carry out). Draw four of them in a row, one per column. The inputs A and B for each column are the digits of the two numbers.
 
 Here's the puzzle. Which wires go between the adders? Which way do they point? And what goes into the carry in of the very first column, where there's nothing to carry?
 

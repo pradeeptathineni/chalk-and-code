@@ -25,6 +25,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+Three people may each raise a hand. Two of them raise one. How many hands are up?
+
+<details><summary>Answer</summary>
+
+Two. You already know this one: you counted who said yes. A full adder counts the 1s on its three inputs and writes the count in binary.
+
+</details>
+
 Add 11 and 01 in binary, the way you'd add on paper. Start at the right.
 
 The right column is 1 + 1. That gives 0, and you carry a 1. Now the left column. It has a 1 on top, a 0 below, and the carry you just made.

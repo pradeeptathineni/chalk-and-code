@@ -26,6 +26,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+To reach the street you go through a door and then a gate. The door is open and the gate is shut. Can you get out?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: two things in a row both have to be open. Two switches in series work the same way.
+
+</details>
+
 Build a gate with two inputs, A and B, where Q is 0 only when A and B are both 1. Use n-types for the path from Q to ground.
 
 Sketch the pull-down first. Then sketch the pull-up, so Q is never left floating. Which transistors do you use there, and how do you wire them?

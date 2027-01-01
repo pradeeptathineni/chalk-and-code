@@ -26,6 +26,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+You turn a tap handle and water comes out of the spout. Did the water come out of the handle?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: the handle only controls the flow. A transistor's control wire works like that handle.
+
+</details>
+
 In the logic gates unit, you pressed switches with your finger. In a computer, the output of one logic gate can switch the next one.
 
 How could a voltage do what your finger did?
@@ -44,6 +52,8 @@ In the lamp circuit, the gate acts like the handle. Its voltage controls a separ
 
 ## The idea
 
+**A voltage on one wire can open or close a path for current, with no finger and no moving part.**
+
 The kind of transistor we'll use is called a **MOSFET**. We'll draw it as a switch with three connections.
 
 | Connection | Job |
@@ -56,7 +66,7 @@ A thin layer insulates the gate from the silicon underneath. Almost no steady cu
 
 A MOSFET has no moving parts. Billions of these tiny switches can fit on one chip. The first working transistor was built at Bell Labs in 1947. Before that, computers used relays and vacuum tubes.
 
-In the sim, 1 means the supply voltage and 0 means ground. Treat each transistor as an ideal switch. The two kinds respond to opposite inputs.
+In the sim, 1 means the supply voltage and 0 means **ground**, the side of the supply that current returns to. Treat each transistor as an ideal switch. The two kinds respond to opposite inputs.
 
 | Kind | Closed (ON) when the gate is | Open (OFF) when the gate is |
 |---|---|---|
