@@ -141,7 +141,7 @@ It rises, because the warmer thermistor has less resistance.
 
 ## Where this goes next
 
-- [Two resistors sharing a voltage](./05-voltage-divider.md)
+- [Two resistors sharing a voltage](./03b-voltage-divider.md)
 
 ## Sources and credits
 

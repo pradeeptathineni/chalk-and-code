@@ -143,7 +143,7 @@ The bag is full of charges, both kinds. Neutral means the amounts are equal.
 
 ## Where this goes next
 
-- [What is already in the wire](./02-free-electrons.md)
+- [What is already in the wire](./01b-free-electrons.md)
 
 ## Sources and credits
 

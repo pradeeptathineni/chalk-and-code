@@ -47,7 +47,7 @@ Think of voltage as height. Pick any closed path in a circuit and walk around it
 
 Back at the start, the total is zero. It has to be: you are at the same spot, and a spot has only one height.
 
-This is Kirchhoff's second rule. With [the junction rule](./08-any-circuit.md) it is enough to find every current in a tangled circuit, by writing one sum for each junction and each loop.
+This is Kirchhoff's second rule. With [the junction rule](./06-any-circuit.md) it is enough to find every current in a tangled circuit, by writing one sum for each junction and each loop.
 
 ## Play with it
 

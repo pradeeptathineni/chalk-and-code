@@ -141,7 +141,7 @@ No. That would be 0.8 A out for 0.4 A in.
 
 ## Where this goes next
 
-- [The loop rule: every loop adds to zero](./09-loop-rule.md)
+- [The loop rule: every loop adds to zero](./06b-loop-rule.md)
 
 ## Sources and credits
 

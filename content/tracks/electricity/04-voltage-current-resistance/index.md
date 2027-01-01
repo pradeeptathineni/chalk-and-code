@@ -13,12 +13,12 @@ Three words run through all of electronics: voltage, current and resistance. Thi
 | 1 | [The water-pipe picture](./01-water-pipe-picture.md) | 2 | volts, amps and ohms |
 | 2 | [Ohm's law](./02-ohms-law.md) | 2 | volts, amps and ohms |
 | 3 | [Choosing a resistor for an LED](./03-led-resistor.md) | 3 | volts, amps and ohms |
-| 4 | [Reading a resistor's color bands](./04-resistor-color-codes.md) | 3 | volts, amps and ohms |
-| 5 | [Power: how fast energy is used](./05-power-and-energy.md) | 3 | [power meter](../../../sims/power-meter/index.html) |
-| 6 | [Energy and cost: kilowatt-hours](./06-energy-and-cost.md) | 3 | [power meter](../../../sims/power-meter/index.html) |
-| 7 | [Measuring with a meter without fooling yourself](./07-measuring-with-a-meter.md) | 3 | [the meter bench](../../../sims/meter-bench/index.html) |
-| 8 | [Any circuit: what goes in comes out](./08-any-circuit.md) | 4 | [two loops, two rules](../../../sims/loop-walk/index.html) |
-| 9 | [The loop rule: every loop adds to zero](./09-loop-rule.md) | 4 | [two loops, two rules](../../../sims/loop-walk/index.html) |
+| 4 | [Reading a resistor's color bands](./03b-resistor-color-codes.md) | 3 | volts, amps and ohms |
+| 5 | [Power: how fast energy is used](./04-power-and-energy.md) | 3 | [power meter](../../../sims/power-meter/index.html) |
+| 6 | [Energy and cost: kilowatt-hours](./04b-energy-and-cost.md) | 3 | [power meter](../../../sims/power-meter/index.html) |
+| 7 | [Measuring with a meter without fooling yourself](./05-measuring-with-a-meter.md) | 3 | [the meter bench](../../../sims/meter-bench/index.html) |
+| 8 | [Any circuit: what goes in comes out](./06-any-circuit.md) | 4 | [two loops, two rules](../../../sims/loop-walk/index.html) |
+| 9 | [The loop rule: every loop adds to zero](./06b-loop-rule.md) | 4 | [two loops, two rules](../../../sims/loop-walk/index.html) |
 
 **Kit:** two AA cells in a holder, a red LED, a few resistors (100 Ω, 220 Ω, 1 kΩ), a small breadboard or clip wires.
 

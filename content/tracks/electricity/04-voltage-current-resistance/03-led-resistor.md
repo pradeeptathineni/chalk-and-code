@@ -160,7 +160,7 @@ Each takes about 2 V, so the resistor has $9 - 4 = 5$ V and $R = 5 / 0.01 = 500$
 
 ## Where this goes next
 
-- [Reading a resistor's color bands](./04-resistor-color-codes.md)
+- [Reading a resistor's color bands](./03b-resistor-color-codes.md)
 
 ## Sources and credits
 

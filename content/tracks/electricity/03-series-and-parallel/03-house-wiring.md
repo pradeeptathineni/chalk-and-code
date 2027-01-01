@@ -139,7 +139,7 @@ No. Two ordinary switches in series would need both closed, and in parallel eith
 
 ## Where this goes next
 
-- [Breakers, fuses and staying safe](./04-breakers-and-safety.md)
+- [Breakers, fuses and staying safe](./03b-breakers-and-safety.md)
 
 ## Sources and credits
 

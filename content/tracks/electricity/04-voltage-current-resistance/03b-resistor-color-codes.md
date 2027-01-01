@@ -141,7 +141,7 @@ Yellow, violet, brown.
 
 ## Where this goes next
 
-- [Power: how fast energy is used](./05-power-and-energy.md)
+- [Power: how fast energy is used](./04-power-and-energy.md)
 
 ## Sources and credits
 

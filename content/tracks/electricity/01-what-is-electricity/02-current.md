@@ -149,7 +149,7 @@ One minute is 60 s, so $I = 30 / 60 = 0.5$ A. Change the time to seconds first.
 
 ## Where this goes next
 
-- [Conductors and insulators](./04-conductors-and-insulators.md)
+- [Conductors and insulators](./03-conductors-and-insulators.md)
 
 ## Sources and credits
 

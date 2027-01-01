@@ -145,7 +145,7 @@ Turning a coil near magnets pushes charges round, so the motor is working as a *
 
 ## Where this goes next
 
-- [Buzzers](./03-buzzers.md)
+- [Buzzers](./02b-buzzers.md)
 
 ## Sources and credits
 

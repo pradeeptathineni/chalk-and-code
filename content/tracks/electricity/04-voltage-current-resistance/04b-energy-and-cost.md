@@ -148,7 +148,7 @@ Both use 0.1 kWh, the same amount.
 
 ## Where this goes next
 
-- [Measuring with a meter without fooling yourself](./07-measuring-with-a-meter.md)
+- [Measuring with a meter without fooling yourself](./05-measuring-with-a-meter.md)
 - [Capacitors: holding charge apart](../08-fields-and-voltage/04-capacitors.md) store energy instead of turning it to heat.
 
 ## Sources and credits

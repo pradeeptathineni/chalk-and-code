@@ -13,7 +13,7 @@ Two bulbs, one battery, two ways to wire them, and very different results. This 
 | 1 | [Bulbs in series](./01-series.md) | 2 | series and parallel |
 | 2 | [Bulbs in parallel](./02-parallel.md) | 2 | series and parallel |
 | 3 | [How your house is wired](./03-house-wiring.md) | 3 | series and parallel |
-| 4 | [Breakers, fuses and staying safe](./04-breakers-and-safety.md) | 3 | series and parallel |
+| 4 | [Breakers, fuses and staying safe](./03b-breakers-and-safety.md) | 3 | series and parallel |
 
 **Kit:** two AA cells in a holder, two or three matching 3 V flashlight bulbs in holders, and wires with clips.
 

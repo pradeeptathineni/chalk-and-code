@@ -6,7 +6,7 @@ tags: [physics, electricity, electronics, transistor]
 
 A push switch needs a finger. A transistor is worked by another part of the circuit. This unit uses a real three-legged transistor and the [small current, big current](../../../sims/transistor-control/index.html) simulation, ending with a night light.
 
-**Who it's for:** grades 7 to 8, after [Ohm's law](../04-voltage-current-resistance/02-ohms-law.md) and [sensors](../05-parts-with-personality/04-sensors.md).
+**Who it's for:** grades 7 to 8, after [Ohm's law](../04-voltage-current-resistance/02-ohms-law.md) and [sensors](../05-parts-with-personality/03-sensors.md).
 
 This unit is about the transistor as a part you hold. [Logic and circuits, unit 7](../../logic-and-circuits/07-gates-from-transistors/index.md) uses another kind, the MOSFET, to build logic gates.
 

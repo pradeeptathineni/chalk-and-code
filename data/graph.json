@@ -872,7 +872,7 @@
       "track": "electricity",
       "unit": "what-is-electricity",
       "summary": "Explain why a metal wire is full of electrons that are free to move, even with no battery.",
-      "href": "tracks/electricity/01-what-is-electricity/02-free-electrons"
+      "href": "tracks/electricity/01-what-is-electricity/01b-free-electrons"
     },
     {
       "id": "sim.charge-flow",
@@ -889,7 +889,7 @@
       "track": "electricity",
       "unit": "what-is-electricity",
       "summary": "Describe current as charge passing a point each second, and explain why a bulb lights at once although electrons drift slowly.",
-      "href": "tracks/electricity/01-what-is-electricity/03-current"
+      "href": "tracks/electricity/01-what-is-electricity/02-current"
     },
     {
       "id": "electricity.what-is-electricity.conductors-and-insulators",
@@ -900,7 +900,7 @@
       "track": "electricity",
       "unit": "what-is-electricity",
       "summary": "Test materials with a battery and bulb and explain the results with charges that can or cannot move.",
-      "href": "tracks/electricity/01-what-is-electricity/04-conductors-and-insulators"
+      "href": "tracks/electricity/01-what-is-electricity/03-conductors-and-insulators"
     },
     {
       "id": "unit.electricity.making-a-circuit",
@@ -1005,7 +1005,7 @@
       "track": "electricity",
       "unit": "series-and-parallel",
       "summary": "Explain what a fuse or circuit breaker protects, and what to do about the dangers of mains electricity.",
-      "href": "tracks/electricity/03-series-and-parallel/04-breakers-and-safety"
+      "href": "tracks/electricity/03-series-and-parallel/03b-breakers-and-safety"
     },
     {
       "id": "unit.electricity.voltage-current-resistance",
@@ -1060,7 +1060,7 @@
       "track": "electricity",
       "unit": "voltage-current-resistance",
       "summary": "Read the color bands on a resistor to find its value.",
-      "href": "tracks/electricity/04-voltage-current-resistance/04-resistor-color-codes"
+      "href": "tracks/electricity/04-voltage-current-resistance/03b-resistor-color-codes"
     },
     {
       "id": "electricity.voltage-current-resistance.power-and-energy",
@@ -1071,7 +1071,7 @@
       "track": "electricity",
       "unit": "voltage-current-resistance",
       "summary": "Work out how fast a circuit uses energy from its voltage and current, in watts.",
-      "href": "tracks/electricity/04-voltage-current-resistance/05-power-and-energy"
+      "href": "tracks/electricity/04-voltage-current-resistance/04-power-and-energy"
     },
     {
       "id": "sim.power-meter",
@@ -1088,7 +1088,7 @@
       "track": "electricity",
       "unit": "voltage-current-resistance",
       "summary": "Turn power and time into energy, and work out what running something costs.",
-      "href": "tracks/electricity/04-voltage-current-resistance/06-energy-and-cost"
+      "href": "tracks/electricity/04-voltage-current-resistance/04b-energy-and-cost"
     },
     {
       "id": "electricity.voltage-current-resistance.measuring-with-a-meter",
@@ -1099,7 +1099,7 @@
       "track": "electricity",
       "unit": "voltage-current-resistance",
       "summary": "Use a multimeter the right way round: volts across, amps in the loop, ohms with the power off. And see how the meter changes the thing it measures.",
-      "href": "tracks/electricity/04-voltage-current-resistance/07-measuring-with-a-meter"
+      "href": "tracks/electricity/04-voltage-current-resistance/05-measuring-with-a-meter"
     },
     {
       "id": "sim.meter-bench",
@@ -1116,7 +1116,7 @@
       "track": "electricity",
       "unit": "voltage-current-resistance",
       "summary": "The current flowing into a junction equals the current flowing out, in every circuit.",
-      "href": "tracks/electricity/04-voltage-current-resistance/08-any-circuit"
+      "href": "tracks/electricity/04-voltage-current-resistance/06-any-circuit"
     },
     {
       "id": "sim.loop-walk",
@@ -1133,7 +1133,7 @@
       "track": "electricity",
       "unit": "voltage-current-resistance",
       "summary": "Walk around any closed loop in a circuit: the voltage rises and drops add to zero.",
-      "href": "tracks/electricity/04-voltage-current-resistance/09-loop-rule"
+      "href": "tracks/electricity/04-voltage-current-resistance/06b-loop-rule"
     },
     {
       "id": "unit.electricity.parts-with-personality",
@@ -1177,7 +1177,7 @@
       "track": "electricity",
       "unit": "parts-with-personality",
       "summary": "Connect a buzzer the right way round and within its rating, and join it in parallel with a motor.",
-      "href": "tracks/electricity/05-parts-with-personality/03-buzzers"
+      "href": "tracks/electricity/05-parts-with-personality/02b-buzzers"
     },
     {
       "id": "electricity.parts-with-personality.sensors",
@@ -1188,7 +1188,7 @@
       "track": "electricity",
       "unit": "parts-with-personality",
       "summary": "See that a light sensor and a temperature sensor change their resistance, and what that does to the current.",
-      "href": "tracks/electricity/05-parts-with-personality/04-sensors"
+      "href": "tracks/electricity/05-parts-with-personality/03-sensors"
     },
     {
       "id": "electricity.parts-with-personality.voltage-divider",
@@ -1199,7 +1199,7 @@
       "track": "electricity",
       "unit": "parts-with-personality",
       "summary": "Work out the voltage between two series resistors, and turn a sensor's change into a changing voltage.",
-      "href": "tracks/electricity/05-parts-with-personality/05-voltage-divider"
+      "href": "tracks/electricity/05-parts-with-personality/03b-voltage-divider"
     },
     {
       "id": "electricity.parts-with-personality.inside-a-diode",
@@ -1210,7 +1210,7 @@
       "track": "electricity",
       "unit": "parts-with-personality",
       "summary": "See why a diode lets current through one way only, read its curve, and say why a blue LED needs more voltage than a red one.",
-      "href": "tracks/electricity/05-parts-with-personality/06-inside-a-diode"
+      "href": "tracks/electricity/05-parts-with-personality/04-inside-a-diode"
     },
     {
       "id": "sim.diode-lab",

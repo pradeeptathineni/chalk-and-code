@@ -145,7 +145,7 @@ It becomes four times as large: 3 W on 6 V, 12 W on 12 V. Twice the voltage also
 
 ## Where this goes next
 
-- [Energy and cost: kilowatt-hours](./06-energy-and-cost.md)
+- [Energy and cost: kilowatt-hours](./04b-energy-and-cost.md)
 
 ## Sources and credits
 

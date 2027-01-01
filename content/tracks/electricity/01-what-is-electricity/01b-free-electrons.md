@@ -140,7 +140,7 @@ Small coins are a swallowing risk, so keep them away from little children. If a 
 
 ## Where this goes next
 
-- [Current: charge on the move](./03-current.md)
+- [Current: charge on the move](./02-current.md)
 
 ## Sources and credits
 

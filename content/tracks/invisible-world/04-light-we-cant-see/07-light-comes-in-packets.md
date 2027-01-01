@@ -99,7 +99,7 @@ Nobody has a simpler picture than that. It's how light behaves.
 
 - **Sunburn.** One ultraviolet packet carries enough energy to damage the DNA in a skin cell. Red and infrared packets don't. A fire's light warms your skin, and too much heat burns, but no single packet of it can do that damage. It's the same cut-off rule.
 - **Cameras and solar panels.** A packet that lands in the silicon can free one electron inside it. A camera counts them, and a solar panel collects them as current.
-- **LEDs run it backward.** In [Inside a diode](../../electricity/05-parts-with-personality/06-inside-a-diode.md), each electron that drops into a hole gives out one packet. A red packet is about 2 eV, so a red LED needs about 2 volts. A blue packet is nearer 2.7 eV, so a blue LED needs about 3.
+- **LEDs run it backward.** In [Inside a diode](../../electricity/05-parts-with-personality/04-inside-a-diode.md), each electron that drops into a hole gives out one packet. A red packet is about 2 eV, so a red LED needs about 2 volts. A blue packet is nearer 2.7 eV, so a blue LED needs about 3.
 
 ## Play with it
 

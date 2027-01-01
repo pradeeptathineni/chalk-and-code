@@ -136,7 +136,7 @@ The motor turns the other way and the active buzzer goes silent.
 
 ## Where this goes next
 
-- [Sensors](./04-sensors.md)
+- [Sensors](./03-sensors.md)
 
 ## Sources and credits
 
