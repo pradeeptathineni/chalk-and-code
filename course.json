@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:982864ef205666c2206008eb1d48a7b9d558ddc07d720b93ed7cd8c4470cd76b",
+  "version": "sha256:6621a1b73d0474d86009899b9f5b0ae84a2cad2e645bfbcfb803c2d0edab6eb9",
   "units": [
     {
       "id": "math.number-sense",
@@ -253,7 +253,8 @@
         "coding.keeping-and-finding-data.dictionaries",
         "coding.keeping-and-finding-data.reading-a-table",
         "coding.keeping-and-finding-data.searching",
-        "coding.keeping-and-finding-data.sorting"
+        "coding.keeping-and-finding-data.sorting",
+        "coding.keeping-and-finding-data.tuples-and-comprehensions"
       ]
     },
     {

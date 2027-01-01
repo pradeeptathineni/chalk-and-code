@@ -12,6 +12,7 @@ A list answers "what is in position 3?" Most questions aren't like that. They ar
 | 2 | [Reading a table of data](./02-reading-a-table.md) | 3 |
 | 3 | [Searching: one by one, or by halves](./03-searching.md) | 3 |
 | 4 | [Sorting: putting things in order](./04-sorting.md) | 3 |
+| 5 | [Reading short Python: tuples and comprehensions](./05-tuples-and-comprehensions.md) | 3 |
 
 **Before you start:** finish [Unit 8](../08-lists-and-text/index.md).
 

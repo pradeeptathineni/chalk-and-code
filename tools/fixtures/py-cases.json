@@ -245,6 +245,31 @@
   "err": ""
  },
  {
+  "src": "x = 10\nys = [x * 2 for x in range(3)]\nprint(x, ys)\npin = (4, 7)\neast, north = pin\nprint(pin, pin[1], east + north, len(pin), (7,), ())\npairs = [(\"a\", 1), (\"b\", 2)]\nprint([name for name, n in pairs if n > 1])\nfor name, n in pairs:\n    print(name, n)\nprint([a for a in range(20) if a % 2 == 0 if a % 3 == 0], [\"even\" if n % 2 == 0 else \"odd\" for n in range(3)])\ndef both(x):\n    return x - 1, x + 1\nlow, high = both(5)\nprint(low, high, both(0), sum(n * n for n in range(4)))\ng = [[0] * 2 for _ in range(3)]\ng[0][0] = 1\nprint(g, sorted([(2, \"b\"), (1, \"z\"), (2, \"a\")]))\n",
+  "out": "10 [0, 2, 4]\n(4, 7) 7 11 2 (7,) ()\n['b']\na 1\nb 2\n[0, 6, 12, 18] ['even', 'odd', 'even']\n4 6 (-1, 1) 14\n[[1, 0], [0, 0], [0, 0]] [(1, 'z'), (2, 'a'), (2, 'b')]\n",
+  "err": ""
+ },
+ {
+  "src": "t = (3, 4)\nt[0] = 9\n",
+  "out": "",
+  "err": "TypeError: 'tuple' object does not support item assignment"
+ },
+ {
+  "src": "t = (3, 4)\nt.append(5)\n",
+  "out": "",
+  "err": "AttributeError: 'tuple' object has no attribute 'append'"
+ },
+ {
+  "src": "a, b, c = (1, 2)\n",
+  "out": "",
+  "err": "ValueError: not enough values to unpack (expected 3, got 2)"
+ },
+ {
+  "src": "a, b = (1, 2, 3)\n",
+  "out": "",
+  "err": "ValueError: too many values to unpack (expected 2)"
+ },
+ {
   "src": "score = 0\ndef add():\n    score = score + 1\nadd()\n",
   "out": "",
   "err": "UnboundLocalError: cannot access local variable 'score' where it is not associated with a value"

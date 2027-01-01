@@ -463,6 +463,7 @@
           pairs.push([k, this.expr()]);
           if (!this.take("op", ",")) break;
         }
+        if (this.isKw("for")) this.fail("dictionary comprehensions aren't in the code pad. Use a for loop");
         if (!this.take("op", "}")) this.fail(`expected , or } in this dictionary but found ${this.seen()}`);
         return { t: "Dict", pairs, line };
       }

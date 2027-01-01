@@ -1217,6 +1217,41 @@ for row in rows:
     done: "A table became a picture: one scale for every bar, and all of them standing on the same line.",
   },
 
+  short: {
+    title: "Code pad: tuples and comprehensions",
+    task: "Press Run and read what the first lines print. Then write the three functions and press Check my work.",
+    code: `scores = [("Ana", 7), ("Bo", 12), ("Cy", 9)]
+name, score = scores[0]
+print(name, score)
+print([s * 2 for n, s in scores])
+
+
+# 1. Give a list of just the names. Use one comprehension.
+def names(pairs):
+    return []
+
+
+# 2. Give the names whose score is at least \`least\`. Use one comprehension with an if.
+def passing(pairs, least):
+    return []
+
+
+# 3. Give the smallest and the largest number together, as a tuple.
+def low_high(numbers):
+    return (0, 0)
+`,
+    checks: [
+      { say: "names gives every name, in order.", call: "names", args: [[{ tuple: ["Dee", 1] }, { tuple: ["Eli", 2] }]], want: ["Dee", "Eli"] },
+      { say: "passing with least 9 keeps a score of exactly 9.", call: "passing", args: [[{ tuple: ["Ana", 7] }, { tuple: ["Bo", 12] }, { tuple: ["Cy", 9] }], 9], want: ["Bo", "Cy"] },
+      { say: "passing gives an empty list when nobody has enough.", call: "passing", args: [[{ tuple: ["Ana", 7] }], 20], want: [] },
+      { say: "low_high([4, 9, 2]) gives (2, 9).", call: "low_high", args: [[4, 9, 2]], want: { tuple: [2, 9] } },
+      { say: "low_high works with numbers below zero too.", call: "low_high", args: [[-3, -8]], want: { tuple: [-8, -3] } },
+      { say: "names and passing are written with comprehensions.", has: "^def names\\b[^\\n]*\\n(?:[ \\t][^\\n]*\\n|\\n)*?[ \\t][^\\n#]*\\[[^\\n]*\\bfor\\b" },
+      { say: "passing uses an if inside its comprehension.", has: "^def passing\\b[^\\n]*\\n(?:[ \\t][^\\n]*\\n|\\n)*?[ \\t][^\\n#]*\\[[^\\n]*\\bfor\\b[^\\n]*\\bif\\b" },
+    ],
+    done: "You can now read the short forms you will meet in other people's code.",
+  },
+
   // ---- Problem sets at the end of the Python units. Each has three problems in one program, and a check for each
   unit5: {
     title: "Code pad: Unit 5 problems",

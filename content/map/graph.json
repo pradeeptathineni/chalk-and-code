@@ -454,6 +454,17 @@
       "href": "tracks/coding/09-keeping-and-finding-data/04-sorting"
     },
     {
+      "id": "coding.keeping-and-finding-data.tuples-and-comprehensions",
+      "type": "lesson",
+      "label": "Reading short Python: tuples and comprehensions",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "keeping-and-finding-data",
+      "summary": "Read a pair of values kept together, and a loop written inside square brackets.",
+      "href": "tracks/coding/09-keeping-and-finding-data/05-tuples-and-comprehensions"
+    },
+    {
       "id": "unit.coding.when-things-go-wrong",
       "type": "unit",
       "label": "when-things-go-wrong"
@@ -7037,6 +7048,21 @@
     },
     {
       "source": "coding.keeping-and-finding-data.sorting",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.tuples-and-comprehensions",
+      "target": "unit.coding.keeping-and-finding-data",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.sorting",
+      "target": "coding.keeping-and-finding-data.tuples-and-comprehensions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.tuples-and-comprehensions",
       "target": "sim.code-pad",
       "type": "uses-sim"
     },

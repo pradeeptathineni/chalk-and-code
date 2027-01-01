@@ -16,7 +16,7 @@ This is the path I take students along, usually starting in grade school. Every 
 | 6 | [Functions and your own tools](./06-functions-and-your-own-tools/index.md) | naming a set of steps, inputs and outputs, reusing your code | Python | 6–8 | Ready |
 | 7 | [Making things move](./07-making-things-move/index.md) | drawing and animation with p5.js; a bouncing ball with real gravity | p5.js | 6–8 | Ready |
 | 8 | [Lists and text](./08-lists-and-text/index.md) | lists, loops over lists, text as a sequence, grids | Python, code pad | 6–8 | Ready |
-| 9 | [Keeping and finding data](./09-keeping-and-finding-data/index.md) | dictionaries, reading a table, searching, sorting | Python, code pad | 6–8 | Ready |
+| 9 | [Keeping and finding data](./09-keeping-and-finding-data/index.md) | dictionaries, reading a table, searching, sorting, tuples and list comprehensions | Python, code pad | 6–8 | Ready |
 | 10 | [When things go wrong](./10-when-things-go-wrong/index.md) | reading error messages, writing tests, hunting a bug step by step | Python, tests, debugger | 6–8 | Ready |
 | 11 | [Drawing and games in Python](./11-drawing-and-games/index.md) | turtle drawing, functions that draw, animation, keys, collisions, score, a bar chart from a table | Python turtle | 6–8 | Ready |
 | 12 | [A programmer's tools](./12-a-programmers-tools/index.md) | the terminal, an editor with tests, version control, the browser inspector, AI assistants used with judgment, learning from examples | terminal, git, editor, browser | 6–8 | Ready |

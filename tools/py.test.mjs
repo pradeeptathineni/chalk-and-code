@@ -194,7 +194,7 @@ test("no check's pattern is slow on a long program that doesn't fit it", () => {
   }
 });
 
-test("the unit problem sets take a second right answer, and each common mistake is caught", () => {
+test("the unit problem sets and later exercises take a second right answer, and each common mistake is caught", () => {
   const { check } = globalThis.PadChecks;
   const units = JSON.parse(readFileSync(new URL("./fixtures/pad-units.json", import.meta.url), "utf8"));
   for (const [mode, { right, wrong }] of Object.entries(units)) {

@@ -624,10 +624,39 @@ def plus(score):
     return score + 1
 score = plus(score)
 print(score)
+====
+x = 10
+ys = [x * 2 for x in range(3)]
+print(x, ys)
+pin = (4, 7)
+east, north = pin
+print(pin, pin[1], east + north, len(pin), (7,), ())
+pairs = [("a", 1), ("b", 2)]
+print([name for name, n in pairs if n > 1])
+for name, n in pairs:
+    print(name, n)
+print([a for a in range(20) if a % 2 == 0 if a % 3 == 0], ["even" if n % 2 == 0 else "odd" for n in range(3)])
+def both(x):
+    return x - 1, x + 1
+low, high = both(5)
+print(low, high, both(0), sum(n * n for n in range(4)))
+g = [[0] * 2 for _ in range(3)]
+g[0][0] = 1
+print(g, sorted([(2, "b"), (1, "z"), (2, "a")]))
 '''
 
 # Common beginner mistakes. Each stops with an error; the pad must stop with the same kind, and for most the same words.
 ERRORS = r"""
+t = (3, 4)
+t[0] = 9
+----
+t = (3, 4)
+t.append(5)
+----
+a, b, c = (1, 2)
+----
+a, b = (1, 2, 3)
+----
 score = 0
 def add():
     score = score + 1
