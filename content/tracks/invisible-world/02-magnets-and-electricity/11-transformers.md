@@ -164,9 +164,9 @@ None. A battery gives steady current, the field in the iron doesn't change, and 
 
 ## Try it outside the lesson
 
-**Where this is used:** Every phone charger and laptop supply has a small transformer inside, bringing the outlet's voltage down to a few volts. A welder's transformer goes the other way with current: it steps the voltage down to get hundreds of amps. In the 1880s the first power companies used steady current and had to build a power station every mile or two, because they had no way to raise the voltage for the trip. Transformers ended that: one station at a waterfall could light a city far away.
+**Where this is used:** Every phone charger and laptop supply has a small transformer inside, bringing the outlet's voltage down to a few volts. A welder's transformer also steps the voltage down, to get hundreds of amps. In the 1880s the first power companies used steady current and had to build a power station every mile or two, because they had no way to raise the voltage for the trip. Transformers ended that: one station at a waterfall could light a city far away.
 
-**Stay safe:** stay well away from substations, pole transformers, and any power line on the ground, even if it looks dead. A fallen line can kill from several steps away. Never open a charger or a power supply.
+**Stay safe:** stay well away from substations, pole transformers, and any power line on the ground, even if it looks dead. A fallen line can make the ground around it deadly: stay at least 35 feet (about 11 meters) away, and call the emergency number or get an adult to. Never open a charger or a power supply.
 
 **One thing to do today:** read the small print on a phone charger. It lists an input, such as 100 to 240 V, and an output, such as 5 V. Then look for the gray can or green box nearest your home that does the same job for the whole street.
 

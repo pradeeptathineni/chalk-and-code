@@ -167,7 +167,7 @@ Red. It has the longest wavelength of the colors we see, so the track turns it t
 
 ## Try it outside the lesson
 
-**Worth keeping:** Keep your three mystery lamp measurements in your notebook, with the spacing, the wavelength you worked out, and the color. You measured something no ruler can reach.
+**Worth keeping:** your three mystery lamp measurements. Write them in your notebook, with the spacing, the wavelength you worked out, and the color. You measured something no ruler can reach.
 
 ## Where this goes next
 

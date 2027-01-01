@@ -156,9 +156,9 @@ The current in the loop has to be swapped every half turn, as the loop passes up
 
 ## Try it outside the lesson
 
-**Where this is used:** Every electric motor is this lesson, wound many times: fans, drills, washing machines, electric cars, the buzz in a phone. A speaker is the same push used back and forth: a coil glued to a paper cone sits in a magnet's gap, and the changing current pushes the cone in and out. So is the earpiece at the end of this course's radio.
+**Where this is used:** Every electric motor is this lesson, wound many times: fans, drills, washing machines, electric cars, the buzz in a phone. A speaker is the same push used back and forth: a coil glued to a paper cone sits in a magnet's gap, and the changing current pushes the cone in and out. The crystal earpiece in this course's radio works differently: a changing voltage bends a tiny plate.
 
-**Stay safe:** a wire straight across a battery carries a large current and gets hot fast. In the motor project, connect for a few seconds at a time, and let go if anything feels warm. Keep strong magnets away from phones, cards, and anyone with a pacemaker.
+**Stay safe:** a wire straight across a battery carries a large current and gets hot fast. If you build a battery motor, connect it for only a few seconds at a time, and let go if anything feels warm. Keep strong magnets away from phones, cards, and anyone with a pacemaker.
 
 **One thing to do today:** hold a phone or a small speaker playing music and feel it tremble. That is a coil being pushed back and forth by a magnet.
 

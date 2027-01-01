@@ -162,7 +162,7 @@ Lower the resting current, or make the signal going in smaller. (A battery with 
 
 ## Try it outside the lesson
 
-**Where this is used:** An early hearing aid was this lesson in a small case: a microphone, a few transistors, a tiny cell, and an earpiece. Today's do the same job with a chip. A phone's microphone signal passes through amplifier after amplifier before it reaches the antenna. And an electric guitar player often clips on purpose: the growl of a rock guitar is the sound of waves with their tops cut off.
+**Where this is used:** An early transistor hearing aid was this lesson in a small case: a microphone, a few transistors, a tiny cell, and an earpiece. Today's do the same job with a chip. A phone's microphone signal passes through amplifier after amplifier before it reaches the antenna. And an electric guitar player often clips on purpose: the growl of a rock guitar is the sound of waves with their tops cut off.
 
 **One thing to do today:** play a song on a small, cheap speaker, or a phone's own speaker, and turn it up to the top. Listen for the point where it stops getting louder and starts getting rougher. That is clipping. (Many phones hold the sound back before it clips, so a cheap speaker shows it better.)
 

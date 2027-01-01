@@ -166,7 +166,7 @@ Into the currents in the pipe, which warmed the copper.
 
 **Stay safe:** strong magnets snap together hard enough to pinch skin and chip. Keep them away from small children, who may swallow them, and from anyone with a pacemaker.
 
-**One thing to do today:** tilt an aluminum baking sheet and let a strong magnet slide down it. Then slide a coin of the same size down beside it. If you have no strong magnet, a few fridge magnets stacked together show a small effect.
+**One thing to do today:** tilt an aluminum baking sheet and let a strong magnet slide down it. Then slide a coin of the same size down beside it. Fridge magnets are too weak to show this, so if you have no strong magnet, use the simulation A magnet dropped down a pipe instead.
 
 **Worth keeping:** an induced current always opposes the change that made it. That is why the magnet sinks slowly, and why you can never get out more energy than you put in.
 
