@@ -22,6 +22,14 @@ estimatedMinutes: 20
 
 ## Start here
 
+Two mailboxes are numbered 0 and 1. A note says "box 1". Which box do you open?
+
+<details><summary>Answer</summary>
+
+Box 1. You already know this one: a number picks one place. In a memory, that number is called the address.
+
+</details>
+
 Two lockers stand side by side, numbered 0 and 1. Each can hold one thing. You have one key, and a slip of paper with a locker number on it.
 
 To put something away, you look at the slip and open that locker only. To see what is stored, you look at the slip and peer into that locker only. The slip does the same job both times.
