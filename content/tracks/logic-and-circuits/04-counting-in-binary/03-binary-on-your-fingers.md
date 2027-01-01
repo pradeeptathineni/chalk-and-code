@@ -24,7 +24,7 @@ estimatedMinutes: 30
 
 ## Start here
 
-You hold a 5 dollar bill and a 1 dollar bill. How much money is that?
+You hold a 5-dollar bill and a 1-dollar bill. How much money is that?
 
 <details><summary>Answer</summary>
 

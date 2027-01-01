@@ -211,7 +211,7 @@ The Side green row splits in two, as the Main green row does. Side green with a 
 
 ## Try it outside the lesson
 
-**One thing to do today:** stand at a real crossing and write down its states in order. Most have more than four. Look for the moment when every road shows red.
+**One thing to do today:** watch a real crossing from the sidewalk and write down its states in order. Most have more than four. Look for the moment when every road shows red.
 
 **Worth keeping:** flip-flops hold the state, gates pick the next one, and a tick makes the move.
 

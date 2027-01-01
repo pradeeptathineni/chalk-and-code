@@ -85,7 +85,7 @@ In the sim's **NOT** circuit, the switch is wired across the bulb. A **resistor*
 
 The resistor limits the current. Without it, closing the switch would short the battery, which means joining its two ends by a path that hardly holds current back. The wires and battery could overheat. Never connect a switch directly across a battery.
 
-**If a wire or battery has already got hot:** stop, and break the loop by lifting a battery cell out of its holder, with a dry cloth if it is too hot to touch. This happens to people who build circuits, and a child should get an adult straight away. Hold a burn under cool running water. For a deep burn, or a blistered one wider than 2 to 3 inches (5 to 8 cm), call 911 or your local emergency number (MedlinePlus, Burns, checked January 1, 2027).
+**If a wire or battery has already got hot:** stop, and break the loop: open the switch, or lift a battery cell out of its holder, using a dry cloth if the part is hot. If a battery smokes or swells, don't touch it; move away and get help. This happens to people who build circuits, and a child should get an adult straight away. Hold a burn under cool running water. For a deep burn, or a blistered one wider than 2 to 3 inches (5 to 8 cm), call 911 or your local emergency number (MedlinePlus, Burns, checked January 1, 2027).
 
 You can also wire a normally closed push button in series with the bulb. Here, 1 means you press the button. That opens the circuit and turns the bulb off.
 

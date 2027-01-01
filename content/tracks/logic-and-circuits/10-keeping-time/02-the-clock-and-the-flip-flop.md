@@ -162,7 +162,7 @@ Two flip-flops, one for each flag. Each takes its flag wire from the ALU at a ti
 
 ## Try it outside the lesson
 
-**One thing to do today:** in the simulation, draw a timing diagram with six ticks and predict the Q row on paper before you press anything.
+**One thing to do today:** plan six ticks on paper, with the D value for each, and write the Q row you expect. Then run them in the simulation and compare its timing diagram.
 
 **Worth keeping:** a flip-flop looks at D only on the tick.
 
