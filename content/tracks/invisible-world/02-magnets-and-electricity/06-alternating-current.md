@@ -98,7 +98,7 @@ A radio station's signal has a frequency of 1,000,000 Hz.
 
 1. 1 ÷ 1,000,000 = 0.000001 s, one millionth of a second.
 2. 2,000,000 times.
-3. 120. Two for each cycle.
+3. There are 120 pulses, two for each cycle.
 
 </details>
 

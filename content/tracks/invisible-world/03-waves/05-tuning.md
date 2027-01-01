@@ -78,7 +78,7 @@ Try this:
 
 ## Worked example
 
-A circuit is tuned to a signal at 600 kHz. You want the station at 1200 kHz, twice the frequency. The coil stays the same. How must the capacitor change?
+A circuit is tuned to a signal at 600 kHz (kilohertz, or thousands of hertz). You want the station at 1200 kHz, twice the frequency. The coil stays the same. How must the capacitor change?
 
 1. **What do we know?** The frequency must double.
 2. **The rule:** frequency goes as 1 ÷ √(inductance × capacitance).

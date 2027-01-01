@@ -64,7 +64,7 @@ Try this:
 4. Slide the balloon to 30 and press **Let go**. Then slide it to 90 and let go. Where does it end up each time?
 5. The wall has no extra charge. Hold the balloon at 95 and look at the − signs in the wall. What did the balloon do to them?
 6. Press **Start again**, rub once, and let go at 95. Why does the balloon slide down this time?
-7. Switch to **Carpet and doorknob**. Scuff 6 times. How close must your hand get before the spark jumps? Predict from the numbers, then move your hand.
+7. Switch to **Carpet and doorknob**. Scuff 6 times. The sim measures how hard the charge pushes to get away in volts: more volts, a longer spark. How close must your hand get before the spark jumps? Predict from the numbers, then move your hand.
 8. Tick **A damp day** and scuff 6 times again. What changed?
 
 **In your notebook:** draw the sweater and the balloon before and after rubbing, with their + and −. Write the totals under each drawing.

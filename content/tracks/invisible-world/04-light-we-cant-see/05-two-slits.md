@@ -64,7 +64,7 @@ A whole extra wavelength changes nothing, because one full wave later a crest is
 
 **Why you don't see it every day.** The wavelength of light is less than a thousandth of a millimeter. For bands wide enough to see, the slits have to be a fraction of a millimeter apart and the light has to come from one small source. Two lamps in a room don't keep step with each other, so their bands shift too fast to see and blur into even light.
 
-**What the experiment doesn't say.** It shows that light travels as a wave. A hundred years later, other experiments showed that light also arrives in separate packets. Both are true, and that story belongs to a later course.
+**What the experiment doesn't say.** It shows that light travels as a wave. A hundred years later, other experiments showed that light also arrives in separate packets. Both are true, and that story comes two lessons from now, in Light comes in packets.
 
 ## Play with it
 

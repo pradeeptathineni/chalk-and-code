@@ -14,10 +14,10 @@ const farads = () => set.millifarads / 1000;
 function describe() {
   const best = T.strongest(farads(), set.ohms);
   readouts.set("f", `${T.ringsAt(farads()).toFixed(2)} Hz`);
-  readouts.set("s", best.share < 0.3 ? "none of them, clearly" : `the one at ${best.hertz} Hz, ${best.lead >= 10 ? Math.round(best.lead) : best.lead.toFixed(1)} times the next`);
+  readouts.set("s", best.share < 0.3 ? "none of them, clearly" : best.lead < 1.3 ? "two of them, about equally" : `the one at ${best.hertz} Hz, ${best.lead >= 10 ? Math.round(best.lead) : best.lead.toFixed(1)} times the next`);
   readouts.set("b", `${T.bandwidth(set.ohms).toFixed(2)} Hz wide`);
   const say = document.getElementById("say");
-  const text = best.share > 0.9 && best.lead > 5 ? `Tuned in. The circuit rings in time with the ${best.hertz} Hz signal, and the line below is almost that signal alone.` : best.share > 0.5 ? "Close. One signal is building up, but it is not alone yet." : "Between stations. No signal is in time with the circuit, so none builds up.";
+  const text = best.share > 0.9 && best.lead > 5 ? `Tuned in. The circuit rings in time with the ${best.hertz} Hz signal, and the line below is almost that signal alone.` : best.share > 0.5 ? "Close. One signal is building up, but it is not alone yet." : best.share > 0.3 && best.lead < 1.3 ? "Two signals are getting through about equally. The hill is too wide to keep them apart." : "Between stations. No signal is in time with the circuit, so none builds up.";
   if (say.textContent !== text) say.textContent = text;
 }
 

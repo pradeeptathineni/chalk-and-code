@@ -30,7 +30,7 @@ The same. You already know this one: one amount can be split up in different way
 
 </details>
 
-The outlets in your home give 120 volts. The lines on the tall towers outside town carry 400,000 volts or more, enough to jump through the air to anything that comes near. The power company goes to great trouble to raise the voltage that high, and then to bring it all the way down again before it reaches you. Why not just send it at 120 volts?
+The outlets in your home give 120 volts. The lines on the tall towers outside town often carry hundreds of thousands of volts, enough to jump through the air to anything that comes near. The power company goes to great trouble to raise the voltage that high, and then to bring it all the way down again before it reaches you. Why not just send it at 120 volts?
 
 ## The common wrong idea
 

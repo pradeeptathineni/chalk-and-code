@@ -53,7 +53,7 @@ Most atoms, the tiny building blocks of everything, do stay the same forever. Bu
 | **Beta** | a fast electron | a thin sheet of aluminum |
 | **Gamma** | very high-energy light (see [Ultraviolet and beyond](../04-light-we-cant-see/04-ultraviolet-and-beyond.md)) | thick lead or concrete, and even then not all of it |
 
-**Marie Curie** took up Becquerel's mystery. Working with her husband, Pierre, she named it "radioactivity" and discovered two brand-new elements, polonium and radium. She became the first person to win two Nobel prizes, in two different sciences. Nobody then knew how dangerous radiation could be, and her notebooks are **still radioactive** today, over a century later. Visitors to the library that keeps them must sign a form and wear protective clothing.
+**Marie Curie** took up Becquerel's mystery. Working with her husband, Pierre, she named it "radioactivity" and discovered two brand-new elements, polonium and radium. She became the first person to win two Nobel prizes, in two different sciences. Nobody then knew how dangerous radiation could be, and her notebooks are **still radioactive** today, over a century later. The French national library that keeps them lets people study them only on special request, under strict rules. Some are on show in its museum, where the dose to a visitor is tiny ([BnF, in French](https://www.bnf.fr/fr/les-cahiers-de-marie-curie-conserves-la-bnf-sont-ils-radioactifs), checked January 1, 2027).
 
 ## Play with it
 

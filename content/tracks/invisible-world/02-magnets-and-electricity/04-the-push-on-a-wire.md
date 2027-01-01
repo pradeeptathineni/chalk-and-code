@@ -79,7 +79,7 @@ The part that does the swapping is the **commutator**: a split ring on the axle 
 Open the sim: [The push on a wire](../../../sims/motor-push/index.html)
 
 Try this:
-1. One wire, 2 A, 0.2 T. Check the push yourself: field × current × length, with 0.05 m of wire.
+1. One wire, 2 A, 0.2 T. Check the push yourself: field × current × length, with 0.05 m of wire. The sim shows it in **mN**, thousandths of a newton.
 2. Slide the current through zero to –2 A. Before you look: what happens to the arrow?
 3. Find two different settings that give the same push.
 4. Tick **Bend the wire into a loop**. Watch it swing and settle. At what angle does it stop? Why are the pushes no use there?

@@ -53,7 +53,7 @@ Each instrument in the kit changes one thing your senses miss into one your sens
 | Which gas is glowing | Spectroscope | bright lines at fixed places | [The spectroscope](../11-lenses/05-the-spectroscope.md) |
 | Sound above 20 kHz | Ultrasonic microphone | a peak on a chart | [Ultrasound](../06-sound-you-cant-hear/02-ultrasound.md) |
 | Warmth left behind | Thermal camera | a temperature and a color | [Hot and cold](../08-heat-and-atoms/02-temperature-and-heat.md) |
-| Living things too small to see | Microscope | shapes that swim | [Everything is jiggling](../08-heat-and-atoms/01-jiggling-particles.md) |
+| Living things too small to see | Microscope | shapes that swim | [The microscope](../11-lenses/03-the-microscope.md) |
 | Air pressure in a sealed can | Pressure gauge | a needle on a dial | [Air pushes](../07-air-and-pressure/01-air-pushes.md) |
 
 **The spectroscope works a little differently.** It spreads light into its colors. A hot wire in a filament bulb gives every color with no gaps. A glowing gas gives only a few thin lines, and each gas has its own set, always at the same places, like a fingerprint. So here the comparison is between the mystery tube and labeled lamps: the gas whose lines sit exactly where the tube's do is the gas in the tube.
@@ -81,6 +81,7 @@ Try this:
 2. Choose **Spectroscope**. Look at the filament bulb, then the glowing tube. Read the tube's lines off the scale. Then look at the labeled lamps until one matches line for line.
 3. Choose **Ultrasonic microphone**. The chart shows loudness at each pitch from 20 to 60 kHz. What does it look like out in the hallway? What changes at one socket?
 4. Work through **Geiger counter**, **Microscope**, and **Pressure gauge** the same way: control first, then every suspect.
+5. If you are signed in, press the **Keep the file** button under the sim before you leave. The next lesson needs these readings, and it opens the same room from what you kept.
 
 ## Worked example
 

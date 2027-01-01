@@ -86,7 +86,7 @@ new p5((p) => {
     }
     words(`${set.width} cm across`, cx, cy + 15 * S + size + (narrow ? -6 : 8), size, Chalk.chalk, p.CENTER);
     // The chart: one bar for each generation
-    const gx = narrow ? 56 : 470, gy = narrow ? 320 : 40, gw = W - gx - 24, gh = narrow ? H - 320 - 44 : H - 100;
+    const gx = narrow ? 88 : 470, gy = narrow ? 320 : 40, gw = W - gx - 24, gh = narrow ? H - 320 - 44 : H - 100;
     p.stroke(Chalk.dim); p.strokeWeight(1.5); p.line(gx, gy, gx, gy + gh); p.line(gx, gy + gh, gx + gw, gy + gh);
     const top = Math.max(40, ...list), bar = gw / (most + 1);
     list.forEach((n, i) => { p.noStroke(); p.fill(i === list.length - 1 ? Chalk.yellow : Chalk.blue); const tall = (Math.min(n, top) / top) * gh; p.rect(gx + i * bar + 1, gy + gh - tall, Math.max(1.5, bar - 1), tall); });

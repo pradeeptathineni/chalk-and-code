@@ -121,16 +121,16 @@ The lamp holds **hydrogen and sodium**.
 
 ## Your turn (faded example)
 
-Another lamp has lines at 405, 436, 546, 578, and 640 nm. Neon's lines are 585, 603, 614, 633, 640, 651, and 693 nm. Use the table above for the rest.
+Another lamp has lines at 405, 436, 546, 578, and 640 nm. Neon has many lines. This lesson lists seven of them: 585, 603, 614, 633, 640, 651, and 693 nm. Use the table above for the rest.
 
 1. Mercury's four lines are 405, 436, 546, and 578. Are all four there? $\square$
-2. Neon has seven lines. How many of them are in this lamp? $\square$ So is neon in the lamp? $\square$
+2. How many of neon's seven listed lines are in this lamp? $\square$ So is neon in the lamp? $\square$
 3. Which line is left without an owner? $\square$ nm
 
 <details><summary>Answer</summary>
 
 1. Yes, all four: mercury is in the lamp.
-2. Only one, 640. Neon shows all seven or none, so neon is not in the lamp.
+2. Only one, 640. A neon lamp would show all seven, so neon is not in the lamp.
 3. 640 nm. Something else is in there that is not on your list of known lamps. An honest report says so.
 
 </details>

@@ -109,7 +109,7 @@ new p5((p) => {
       run.x += run.passing.speed * dt;
       if ((run.passing.to - run.x) * run.passing.speed <= 0) {
         run.x = run.passing.to;
-        say(`${run.passing.name}: the biggest voltage was ${(run.passing.top * 1000).toFixed(0)} mV.`);
+        say(`${run.passing.name}: the biggest voltage was ${(F.peak(Math.abs(run.passing.speed), set.turns) * 1000).toFixed(0)} mV.`);
         run.passing = null;
       }
       set.goal = run.x;
