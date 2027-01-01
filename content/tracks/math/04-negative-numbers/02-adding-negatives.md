@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You owe a friend 2 dollars and then borrow 1 more. How much do you owe now?
+
+<details><summary>Answer</summary>
+
+3 dollars. You already know this one: you owe both amounts together.
+
+</details>
+
 You have USD 5 and you owe USD 8. If you hand over all your money, where do you stand?
 
 ## The common wrong idea
@@ -133,6 +141,12 @@ $-3 + 8 = 5$, then $5 + (-11) = -6$. It is −6 °C.
 3. Negative, because the negative number has the bigger size.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** With two kinds of coins or buttons, make one kind +1 and the other -1. Put down a few of each and pair them off to find the total.
+
+**Worth keeping:** A +1 and a -1 together make 0.
 
 ## Where this goes next
 

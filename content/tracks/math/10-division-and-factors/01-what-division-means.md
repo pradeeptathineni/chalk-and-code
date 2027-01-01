@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+You and a friend share 6 crackers fairly. How many do you each get?
+
+<details><summary>Answer</summary>
+
+3. You already know this one: you dealt them out until none were left.
+
+</details>
+
 You have 24 stickers.
 
 - Story A: you give them out fairly to 4 friends. How many does each friend get?
@@ -34,6 +42,8 @@ Work out both with beans or coins before reading on. Are the two answers the sam
 It stops being true later: $3 \div 4$ is a perfectly good question (three pizzas shared by four people), and dividing by a half makes a number *bigger*. Division isn't "making smaller". It is a question about equal groups.
 
 ## The idea
+
+Division answers one of two questions: how many in each group, or how many groups.
 
 Every equal-groups picture has three numbers:
 
@@ -142,6 +152,12 @@ $0 \div 9 = 0$, because $9 \times 0 = 0$. $9 \div 0$ has no answer: no number ti
 3. Multiply the answer by the number you divided by. You should get the total back.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Take 12 coins. Share them into 3 piles, then put them into packs of 3, and write both divisions.
+
+**Worth keeping:** Ask whether you are looking for the size of a group or the number of groups.
 
 ## Where this goes next
 

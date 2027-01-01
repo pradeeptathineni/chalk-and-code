@@ -21,6 +21,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+Half of a bag of apples is 4 apples. How many apples are in the whole bag?
+
+<details><summary>Answer</summary>
+
+8. You already know this one: two halves make the whole.
+
+</details>
+
 You have read 15 pages of a book, and that is $\frac{3}{4}$ of it. How long is the book? Draw a bar for the whole book before you work anything out. Which parts of the bar do you know?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ It feels right because "three quarters" and "15" are the only numbers in the que
 That takes three quarters of the pages you have already read. $\frac{3}{4}$ of 15 is about 11, which is less than 15. But 15 is only some of the whole, so the whole has to be more than 15. The 15 is three of the parts, not all four.
 
 ## The idea
+
+When you know some of the parts, find one part first and then count all of them.
 
 Draw the whole as a bar cut into 4 equal parts. Tick three of them: together they make 15.
 
@@ -148,6 +158,12 @@ One part is $10 \div 2 = 5$ cups. The full jar is 3 parts: 15 cups.
 3. More. 12 is only two of the five parts.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** In a book you are reading, note how many pages you have read and guess what fraction of the book that is. Work back to the whole, rounding the pages if they don't share evenly, and compare with the last page number.
+
+**Worth keeping:** Find one part, then take all the parts.
 
 ## Where this goes next
 

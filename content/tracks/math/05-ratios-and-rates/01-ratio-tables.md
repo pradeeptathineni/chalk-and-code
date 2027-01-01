@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+One sandwich takes 2 slices of bread. How many slices do 3 sandwiches take?
+
+<details><summary>Answer</summary>
+
+6 slices. You already know this one: three times the sandwiches, three times the bread.
+
+</details>
+
 Jug A has 2 scoops of lemon mix in 5 cups of water. Jug B has 3 scoops in 7 cups of water. Which tastes more lemony? Guess first and say why.
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ Jug A has 2 scoops of lemon mix in 5 cups of water. Jug B has 3 scoops in 7 cups
 It feels right because adding keeps the **difference** tidy. Taste doesn't follow the difference. It follows how much mix goes with each cup of water. Try an extreme: 1 scoop in 1 cup is very strong. Add 100 of each and you have 101 scoops in 101 cups, still very strong. But 1 scoop in 2 cups plus 100 of each gives 101 in 102, far stronger than before.
 
 ## The idea
+
+A mix stays the same when both amounts are multiplied or divided by the same number (not zero).
 
 A **ratio** compares amounts that go together. "2 scoops for every 5 cups" is written $2 : 5$. Order matters: $2 : 5$ scoops to water isn't $5 : 2$.
 
@@ -130,6 +140,12 @@ The difference between 4 parts and 3 parts is 1 part, so 1 part is 6 students. Y
 3. One out of $1 + 3 = 4$ parts, so $\frac{1}{4}$, not $\frac{1}{3}$.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Make a ratio table for a drink or a food you make, with one column for a single batch and one for a double batch.
+
+**Worth keeping:** Multiply both amounts by the same number (not zero) and the mix stays the same.
 
 ## Where this goes next
 

@@ -23,6 +23,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+A bag of apples costs about 5 dollars. You have 20 dollars. Can you buy two bags?
+
+<details><summary>Answer</summary>
+
+Yes: two bags are about 10 dollars. You already know this one: a rough number was enough to decide.
+
+</details>
+
 Someone says $48 + 33 = 711$. Can you tell it is wrong without working out the right answer? How?
 
 ## The common wrong idea
@@ -128,6 +136,12 @@ $20 \times 30 = 600$ suggests yes, but that is close to 550, so check: $19 \time
 3. When adding up prices to check you have enough money.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Pick three prices on a menu or a receipt. Round each up to a whole dollar and add them in your head. Then add the three exact prices on paper or a calculator and compare.
+
+**Worth keeping:** Round first, then calculate.
 
 ## Where this goes next
 

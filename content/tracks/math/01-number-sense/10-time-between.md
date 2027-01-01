@@ -21,6 +21,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+A show starts at 3 o'clock and ends at 5 o'clock. How long is it?
+
+<details><summary>Answer</summary>
+
+2 hours. You already know this one: you counted from 3 up to 5.
+
+</details>
+
 A film starts at 6:45 p.m. and ends at 8:20 p.m. A friend types 8.20 − 6.45 into a calculator, gets 1.75, and says the film is "1 hour 75 minutes" long. Is the film really that long? Count from 6:45 to 8:20 and see. What has gone wrong?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ It feels right because a time looks like a number with two parts, and [taking aw
 But columns work because each place is worth ten of the place on its right. A clock breaks that pattern: one hour is 60 minutes, not 100. The calculator opened an hour as if it held 100 minutes, so its answer came out 40 minutes too big. The film is 1 hour 35 minutes long.
 
 ## The idea
+
+To find how long something takes, count up from the start to the end, remembering that an hour holds 60 minutes.
 
 **Hours and minutes.** One hour is 60 minutes. To change hours into minutes, count 60 for each hour: 2 hours is 120 minutes, and 2 hours 15 minutes is 135 minutes. To change minutes into hours, take out 60s: 95 minutes is 60 and 35 more, so it is 1 hour 35 minutes.
 
@@ -166,6 +176,12 @@ Swimming practice runs from 3:25 p.m. to 6:10 p.m. How long is it?
 3. 7:00 p.m., because 19 − 12 = 7.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Note the time when you start a meal or a walk and again when you finish. Count up in hops to find how long it took.
+
+**Worth keeping:** An hour is 60 minutes, so count up in hops.
 
 ## Where this goes next
 

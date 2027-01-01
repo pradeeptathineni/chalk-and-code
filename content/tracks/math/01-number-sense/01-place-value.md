@@ -23,15 +23,25 @@ estimatedMinutes: 25
 
 ## Start here
 
+You have one 10-dollar bill and three 1-dollar bills. How many dollars is that?
+
+<details><summary>Answer</summary>
+
+13 dollars. You already know this one: a ten and three ones make thirteen.
+
+</details>
+
 Put a big handful of dry beans or pasta on the table. How many are there? Count them one at a time. Now find a faster way, so that you could stop halfway, take a break and not lose your place.
 
 ## The common wrong idea
 
 "In 25, the 2 is just 2."
 
-It looks like a 2, so it feels like two things. But where a digit sits says what it counts. The 2 in 25 counts tens, so it is worth 20.
+It looks like a 2, so it feels like two things. But the 2 in 25 counts tens, so it is worth 20.
 
 ## The idea
+
+Where a digit sits in a number says what it counts.
 
 We count in groups of ten.
 
@@ -141,6 +151,12 @@ The crate holds 100 pencils, so 160 more are needed. 160 is 16 tens, which is 16
 3. No. It is the same amount in different pieces.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Find a house number or a page number with three digits. Say what each digit is worth.
+
+**Worth keeping:** Where a digit sits says how much it counts.
 
 ## Where this goes next
 

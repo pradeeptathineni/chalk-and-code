@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You cut a sandwich into 2 equal pieces and eat 1 of them. How much of the sandwich did you eat?
+
+<details><summary>Answer</summary>
+
+Half. You already know this one: 1 of 2 equal pieces is a half.
+
+</details>
+
 Would you rather have 2 slices of a pizza cut into 4, or 4 slices of the same pizza cut into 8?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ Would you rather have 2 slices of a pizza cut into 4, or 4 slices of the same pi
 It feels fair to do the same thing to both. But $\frac{1}{2}$ with 1 added to each is $\frac{2}{3}$, which is a bigger piece. Splitting parts is multiplying, not adding.
 
 ## The idea
+
+One amount has many fraction names, and multiplying or dividing top and bottom by the same number (not zero) moves between them.
 
 Cut every part of $\frac{1}{2}$ into 3. Now there are $2 \times 3 = 6$ parts, and you have $1 \times 3 = 3$ of them. The colored amount never moved.
 
@@ -129,6 +139,12 @@ $\frac{9}{12} = \frac{3}{4} = \frac{15}{20}$, which beats $\frac{14}{20}$. The f
 3. The parts are the same size, so you only compare how many.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Fold a strip of paper in half, open it, and color one half. Fold it back, fold it in half once more, then open it and count the colored parts and all the parts.
+
+**Worth keeping:** Cutting every part smaller changes the name, not the amount.
 
 ## Where this goes next
 

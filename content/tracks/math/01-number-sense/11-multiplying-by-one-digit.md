@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You buy 3 packs of stickers with 10 stickers in each. How many stickers do you have?
+
+<details><summary>Answer</summary>
+
+30. You already know this one: 10, 20, 30.
+
+</details>
+
 A theater has 6 rows with 47 seats in each. You could draw the rectangle from [Multiplication as area](./04-multiplication-as-area.md) and split it into $6 \times 40$ and $6 \times 7$. Which of the two would you work out first? Does the order change the answer?
 
 ## The common wrong idea
@@ -33,6 +41,8 @@ In $47 \times 6$, the ones make $7 \times 6 = 42$, so 4 tens are carried. This w
 But 47 is less than 50, and $50 \times 6 = 300$. The answer can't be near 500. The 4 you carried is already 4 tens of the answer. Multiplying it by 6 again counts it six times.
 
 ## The idea
+
+To multiply a long number by one digit, multiply each of its digits from the right and add what was carried.
 
 **Set it out.** Write the bigger number on top and the digit under its ones.
 
@@ -175,6 +185,12 @@ Ones: 15, write 5, carry 1. Tens: $21 + 1 = 22$, write 2, carry 2. Hundreds: $12
 3. Every digit moves one place to the left, and a 0 fills the ones.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Find a number with two or three digits and no decimal point, such as a page count, and work out 4 times it on paper. Check with a rounded product.
+
+**Worth keeping:** Multiply first, then add the carry.
 
 ## Where this goes next
 
