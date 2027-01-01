@@ -1187,8 +1187,19 @@
       "levelName": "Accelerating",
       "track": "electricity",
       "unit": "parts-with-personality",
-      "summary": "Turn a change in light into a change in voltage with a light sensor and a resistor.",
+      "summary": "See that a light sensor and a temperature sensor change their resistance, and what that does to the current.",
       "href": "tracks/electricity/05-parts-with-personality/04-sensors"
+    },
+    {
+      "id": "electricity.parts-with-personality.voltage-divider",
+      "type": "lesson",
+      "label": "Two resistors sharing a voltage",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "parts-with-personality",
+      "summary": "Work out the voltage between two series resistors, and turn a sensor's change into a changing voltage.",
+      "href": "tracks/electricity/05-parts-with-personality/05-voltage-divider"
     },
     {
       "id": "electricity.parts-with-personality.inside-a-diode",
@@ -1199,7 +1210,7 @@
       "track": "electricity",
       "unit": "parts-with-personality",
       "summary": "See why a diode lets current through one way only, read its curve, and say why a blue LED needs more voltage than a red one.",
-      "href": "tracks/electricity/05-parts-with-personality/05-inside-a-diode"
+      "href": "tracks/electricity/05-parts-with-personality/06-inside-a-diode"
     },
     {
       "id": "sim.diode-lab",
@@ -7681,6 +7692,21 @@
     },
     {
       "source": "electricity.parts-with-personality.sensors",
+      "target": "sim.parts-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.parts-with-personality.voltage-divider",
+      "target": "unit.electricity.parts-with-personality",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.parts-with-personality.sensors",
+      "target": "electricity.parts-with-personality.voltage-divider",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.parts-with-personality.voltage-divider",
       "target": "sim.parts-bench",
       "type": "uses-sim"
     },

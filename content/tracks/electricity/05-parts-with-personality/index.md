@@ -14,7 +14,8 @@ A resistor does not care which way round it goes. Many other parts do. In this u
 | 2 | [Motors](./02-motors-and-buzzers.md) | 2 | parts bench |
 | 3 | [Buzzers](./03-buzzers.md) | 2 | parts bench |
 | 4 | [Sensors](./04-sensors.md) | 3 | parts bench |
-| 5 | [Inside a diode: what a semiconductor is](./05-inside-a-diode.md) | 3 | diode lab |
+| 5 | [Two resistors sharing a voltage](./05-voltage-divider.md) | 3 | parts bench |
+| 6 | [Inside a diode: what a semiconductor is](./06-inside-a-diode.md) | 3 | diode lab |
 
 **Kit:** two AA cells in a holder, a red LED, a white or blue LED, a 330 Ω resistor, a 3 V hobby motor, a 3 V active buzzer, a light sensor (photoresistor), a 10 kΩ resistor, clip wires or a small breadboard.
 
