@@ -21,6 +21,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+First, one from daily life. You want to see the tiny threads in your shirt better. Do you look from across the room, or from close up?
+
+<details><summary>Answer</summary>
+
+From close up. You already know this one: something close looks bigger. Here you'll find out how two lenses take that much further.
+
+</details>
+
 A single lens can magnify perhaps 10 times before it has to be so small and so close to your eye that it is miserable to use. Yet a school microscope magnifies 400 times with ordinary lenses.
 
 You have two lenses and a tube. How would you arrange them to magnify more than either can alone?
@@ -116,6 +124,12 @@ The first lens's. It is a real image, where light comes together. The eyepiece's
 3. An atom is thousands of times smaller than the wavelength of light, and a wave can't show detail much finer than its wavelength.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** look closely at the weave of a piece of cloth. If you have a phone with a camera, take a photo of it, zoom in, and name one thing the zoom shows that you missed.
+
+**Worth keeping:** a microscope magnifies twice: one lens makes a bigger picture, and a second lens magnifies that picture.
 
 ## Where this goes next
 
