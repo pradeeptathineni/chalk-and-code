@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:daec1cc85da7ac2a4fc9ab9abd7dd304a9ad16949b28b4c91dc49dd5f363b5b0",
+  "version": "sha256:c0ca1873993ab824ea795116a51661052165da0c800f16b37c083a1c304df733",
   "units": [
     {
       "id": "math.number-sense",
@@ -125,6 +125,7 @@
         "math.geometry.protractor",
         "math.geometry.angles",
         "math.geometry.parallel-lines",
+        "math.geometry.which-three-lengths",
         "math.geometry.polygon-angles",
         "math.geometry.symmetry",
         "math.geometry.pythagorean-theorem",

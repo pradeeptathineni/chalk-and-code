@@ -1,6 +1,7 @@
 {
   "_note": "Frame height in pixels for each embedded sim, by folder name. 'map' is the topic map. Read by the SimEmbed transformer and tools/build-indexes.mjs.",
   "heights": {
+    "three-sticks": 700,
     "two-way": 580,
     "grid-triangle": 800,
     "protractor": 660,

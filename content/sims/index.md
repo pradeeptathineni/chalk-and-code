@@ -146,6 +146,7 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Protractor](./protractor/index.html) | a half-circle protractor with both scales, to measure an angle or draw one | [Measure angles](../tracks/math/07-geometry/14-measuring-angles.md) |
 | [Grid triangle](./grid-triangle/index.html) | the straight distance between two grid points, and the squared sides that show whether a corner is square | [Distance between two points](../tracks/math/07-geometry/15-distance-on-a-grid.md), [Is the corner square?](../tracks/math/07-geometry/16-testing-a-right-angle.md) |
 | [Two-way table](./two-way/index.html) | a two-by-two table as counts, or as shares of each row, each column, or everyone | [Two-way tables](../tracks/math/09-data-and-chance/09-two-way-tables.md) |
+| [Three sticks](./three-sticks/index.html) | whether three lengths close into a triangle, with the circles the free ends can reach | [Which three lengths?](../tracks/math/07-geometry/17-which-three-lengths.md) |
 
 ## How a sim is put together
 

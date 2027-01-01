@@ -4295,6 +4295,23 @@
       "href": "tracks/math/07-geometry/16-testing-a-right-angle"
     },
     {
+      "id": "math.geometry.which-three-lengths",
+      "type": "lesson",
+      "label": "Which three lengths make a triangle?",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Tell from three lengths whether they can be the sides of a triangle.",
+      "href": "tracks/math/07-geometry/17-which-three-lengths"
+    },
+    {
+      "id": "sim.three-sticks",
+      "type": "sim",
+      "label": "three-sticks",
+      "href": "sims/three-sticks/index.html"
+    },
+    {
       "id": "unit.math.graphs-and-functions",
       "type": "unit",
       "label": "graphs-and-functions"
@@ -11516,6 +11533,21 @@
     {
       "source": "math.geometry.testing-a-right-angle",
       "target": "sim.grid-triangle",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.which-three-lengths",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.angles",
+      "target": "math.geometry.which-three-lengths",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.which-three-lengths",
+      "target": "sim.three-sticks",
       "type": "uses-sim"
     },
     {
