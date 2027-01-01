@@ -10,6 +10,7 @@ prerequisites: [electricity.series-and-parallel.parallel]
 sims: [series-parallel]
 sources:
   - { title: "Wikipedia, Electrical wiring", url: "https://en.wikipedia.org/wiki/Electrical_wiring", license: "CC-BY-SA-4.0", use: reference }
+  - { title: "MedlinePlus, Electrical injury", url: "https://medlineplus.gov/ency/article/000053.htm", license: "reference only", use: reference }
 audience: ["grades 5–8"]
 defaultView: learn
 estimatedMinutes: 15
@@ -133,7 +134,7 @@ No. Two ordinary switches in series would need both closed, and in parallel eith
 
 ## Try it outside the lesson
 
-**One thing to do today:** Make a paper plan of one room. Mark each light, switch and socket you can see, and draw how you think they join: parallel to the supply, each switch in series with its light. Look only. Touch nothing: the current from a wall socket can kill.
+**One thing to do today:** Make a paper plan of one room. Mark each light, switch and socket you can see, and draw how you think they join: parallel to the supply, each switch in series with its light. Look only. Touch nothing: the current from a wall socket can kill (MedlinePlus, Electrical injury, checked January 1, 2027). If someone gets a shock, call 911 or your local emergency number. The next lesson gives the steps.
 
 **Worth keeping:** homes are wired in parallel, so each thing gets the full voltage and the currents add.
 

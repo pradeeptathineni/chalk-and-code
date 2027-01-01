@@ -34,7 +34,7 @@ Zero. You already know this one: you are back at the height you started from, wh
 
 "A resistor always counts as a drop."
 
-It feels right because current loses height going through a resistor. But the rule is about your walk. Cross a resistor against the current and you are walking uphill.
+It feels right because the voltage does drop across a resistor in the direction the current flows. But the rule is about your walk. Cross the resistor against the current and the voltage rises.
 
 ## The idea
 

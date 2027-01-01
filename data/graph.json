@@ -7837,6 +7837,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "electricity.parts-with-personality.voltage-divider",
+      "target": "electricity.the-transistor.a-circuit-that-decides",
+      "type": "prerequisite"
+    },
+    {
       "source": "electricity.the-transistor.a-circuit-that-decides",
       "target": "sim.transistor-control",
       "type": "uses-sim"
@@ -9187,7 +9192,7 @@
       "type": "part-of"
     },
     {
-      "source": "logic-and-circuits.logic-gates.and-or-not",
+      "source": "logic-and-circuits.logic-gates.gates-from-switches",
       "target": "logic-and-circuits.logic-gates.more-inputs",
       "type": "prerequisite"
     },

@@ -6,7 +6,7 @@ level: 1
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: logic-gates
-prerequisites: [logic-and-circuits.logic-gates.and-or-not]
+prerequisites: [logic-and-circuits.logic-gates.gates-from-switches]
 sims: [truth-table-explorer]
 sources:
   - { title: "Wikipedia, Truth table (rows, counting order, how tables are read)", url: "https://en.wikipedia.org/wiki/Truth_table", license: "CC-BY-SA-4.0", use: reference }

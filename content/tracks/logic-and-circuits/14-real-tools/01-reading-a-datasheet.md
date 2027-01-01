@@ -84,7 +84,7 @@ Now OE goes to 1. The row for OE at 1 says the output lets go of its pin, so Q3 
 
 ## Your turn (faded example)
 
-The counter shows 0011. MR and PE are at 1, and CEP and CET are at 1. The clock rises.
+The counter shows 0011. Its reset pin MR and its load pin PE both have bars, and both are at 1. Its two count pins, CEP and CET, are at 1. The clock rises.
 
 1. The row that fits is the one where the part ___.
 2. Q shows ___.

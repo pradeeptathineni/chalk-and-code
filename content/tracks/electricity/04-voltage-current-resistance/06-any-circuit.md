@@ -113,7 +113,7 @@ No. That would be 0.8 A out for 0.4 A in.
 
 <details><summary>Answer</summary>
 
-0.1 A is leaving by some other path. It is a fault. Unplug it if that is safe to do, and have it checked.
+0.1 A is leaving by some other path. It is a fault, and the other path could be a person. Don't touch the heater. Switch off its circuit at the breaker, and have it checked. A child gets an adult to do that.
 
 </details>
 
@@ -133,11 +133,11 @@ No. That would be 0.8 A out for 0.4 A in.
 
 ## Try it outside the lesson
 
-**One thing to do today:** find an outlet at home with TEST and RESET buttons, usually in a bathroom or kitchen. That is a GFCI outlet. It compares the current going out with the current coming back. Look only.
+**One thing to do today:** find an outlet at home with TEST and RESET buttons, usually in a bathroom or kitchen. That is a GFCI outlet, and it uses this lesson's rule. Look only.
 
 **Worth keeping:** in equals out at every junction.
 
-**Where this is used:** The safety switch in a bathroom outlet, called a GFCI, watches whether the current going out matches the current coming back. If it doesn't, some of it is leaking somewhere it shouldn't, and the switch cuts the power in a fraction of a second. An electrician finds faults with the same idea.
+**Where this is used:** The safety switch in a GFCI outlet watches whether the current going out matches the current coming back. If it doesn't, some of it is leaking somewhere it shouldn't, and the switch cuts the power in a fraction of a second. An electrician finds faults with the same idea.
 
 ## Where this goes next
 

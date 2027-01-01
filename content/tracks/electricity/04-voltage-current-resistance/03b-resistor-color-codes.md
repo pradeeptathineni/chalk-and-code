@@ -48,7 +48,9 @@ Start at the end away from the gold band.
 |---|---|---|---|---|---|---|---|---|---|
 | black | brown | red | orange | yellow | green | blue | violet | gray | white |
 
-So yellow, violet, brown is 4, 7, one zero: 470 Ω. A gold band at the other end means the real value is within 5 in every 100 of that.
+So yellow, violet, brown is 4, 7, one zero: 470 Ω. A gold band at the other end means the real value is within 5 in every 100 of that. A silver one means within 10 in every 100.
+
+This is the four-band kind. Some resistors have five bands: three digits, then the zeros, then the band for how exact it is.
 
 ## Play with it
 
@@ -57,8 +59,8 @@ So yellow, violet, brown is 4, 7, one zero: 470 Ω. A gold band at the other end
 Open the sim: [Volts, amps and ohms](../../../sims/ohms-law/index.html)
 
 Try this:
-1. Move the resistance slider to 100 Ω. Name the three bands before you look at the table.
-2. Move it to 1000 Ω. Which band changed?
+1. Work out the three bands of a 100 Ω resistor. Then move the resistance slider to 100 Ω and check them on the drawn resistor.
+2. Move it to 10 Ω. Which band changed?
 3. Press **Light an LED**, set a value, and read the bands on that resistor back to ohms.
 
 ## Worked example

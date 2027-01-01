@@ -174,7 +174,7 @@ At the very start. The capacitor has no voltage yet, so the whole battery voltag
 ## Where this goes next
 
 - [Capacitors: holding charge apart](./04-capacitors.md) is what is being filled.
-- [Power and energy](../04-voltage-current-resistance/04-power-and-energy.md) says where the energy goes while the resistor carries current.
+- [Power: how fast energy is used](../04-voltage-current-resistance/04-power-and-energy.md) says where the energy goes while the resistor carries current.
 
 ## Sources and credits
 
