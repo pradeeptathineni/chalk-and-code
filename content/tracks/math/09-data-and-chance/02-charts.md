@@ -53,6 +53,8 @@ Pick the chart that fits the data, and check where its axis starts before you be
 
 A **dot plot** is a number line with one dot above it for each person.
 
+A **line graph** puts time along the bottom and the amount up the side. Each point is one measurement, and a line joins each point to the next. Say the temperature is 12° at 8 a.m., 18° at noon, and 15° at 4 p.m. The line climbs 6° and then drops 3°. The steeper part is where the change was bigger for the same four hours.
+
 Before reading any chart, read the **title**, both **axes** and their **units**, and check where the axis starts. Bar charts should start at zero, because the bar's length is the message.
 
 A **circle chart**, also called a pie chart, shows parts of one whole. The full circle is 360°, so a group that is one quarter of the total gets a slice of $360° \div 4 = 90°$.
