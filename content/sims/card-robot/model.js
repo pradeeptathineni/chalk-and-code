@@ -4,6 +4,9 @@
 // Lessons without loops leave the repeat empty. Running a program gives a trace: one row per card, in the order the
 // robot follows them, so the page can show the same table a learner would write by hand.
 //
+// Two later lessons add to this. A card inside the repeat may be a repeat of its own, { card: "P", count, cards }.
+// A program may define one block of the learner's own, `block`, and the card "B" anywhere else runs its cards.
+//
 // Two kinds of board share this file:
 //   grid: FORWARD moves one square the way the robot faces; RIGHT and LEFT turn a quarter turn in place.
 //   pen:  MOVE draws a line of a set length; TURN turns right by a set number of degrees.
@@ -17,19 +20,31 @@ const CardRobot = (() => {
   const empty = () => ({ before: [], count: 0, inside: [], after: [] });
 
   // The cards in the order the robot follows them. Each has `card`, `part`, `at` (its place in that part),
-  // and `pass` (which trip through the repeat, from 1) for cards inside the repeat.
+  // and `pass` (which trip through the repeat, from 1) for cards inside the repeat. A card from an inner repeat also
+  // has `inner` (which trip through that one); a card from the learner's block has `use` (which time the block ran)
+  // and `step` (its place in the block).
   function expand(program) {
     const out = [];
-    program.before.forEach((card, at) => out.push({ card, part: "before", at }));
+    let uses = 0;
+    const follow = (card, where) => {
+      if (out.length >= MOST) return;
+      if (card === "B") {
+        const use = ++uses;
+        (program.block ?? []).forEach((c, step) => { if (c !== "B") follow(c, { ...where, use, step }); });
+      } else if (card.card === "P") {
+        for (let inner = 1; inner <= card.count && out.length < MOST; inner++) card.cards.forEach((c) => follow(c, { ...where, inner }));
+      } else out.push({ card, ...where });
+    };
+    program.before.forEach((card, at) => follow(card, { part: "before", at }));
     for (let pass = 1; pass <= program.count && out.length < MOST; pass++) {
-      program.inside.forEach((card, at) => out.push({ card, part: "inside", at, pass }));
+      program.inside.forEach((card, at) => follow(card, { part: "inside", at, pass }));
     }
-    program.after.forEach((card, at) => out.push({ card, part: "after", at }));
-    return out.slice(0, MOST);
+    program.after.forEach((card, at) => follow(card, { part: "after", at }));
+    return out;
   }
 
   const letters = (program) => expand(program).map((s) => s.card).join("");
-  const size = (program) => program.before.length + program.inside.length + program.after.length + (program.count > 0 || program.inside.length ? 1 : 0);
+  const size = (program) => program.before.length + program.inside.length + program.after.length + (program.count > 0 || program.inside.length ? 1 : 0) + (program.block?.length ?? 0);
 
   // ---- The grid
   // board: { cols, rows, start: { x, y, dir }, blocked: [[x, y]], goal: { x, y, dir? } | null }

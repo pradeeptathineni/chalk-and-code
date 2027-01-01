@@ -102,3 +102,29 @@ test("drawing: a triangle closes with turns of 120, not 60", () => {
   assert.equal(R.draw(tri(120)).turned, 360);
   assert.equal(R.draw(tri(60)).closed, false);
 });
+
+test("a repeat inside a repeat: the lesson's rosette of squares", () => {
+  const nest = (outer, inner, turn) => ({ before: [], count: outer, inside: [{ card: "P", count: inner, cards: [{ card: "M", n: 40 }, { card: "T", n: 90 }] }, { card: "T", n: turn }], after: [] });
+  const three = R.draw(nest(3, 4, 120));
+  assert.equal(three.rows.filter((r) => r.card?.card === "M").length, 12);
+  assert.deepEqual([three.rows.at(-1).pass, three.closed, three.sameWay, three.turned], [3, true, true, 1440]);
+  assert.deepEqual(R.expand(nest(2, 2, 90)).map((s) => [s.pass, s.inner ?? 0]), [[1, 1], [1, 1], [1, 2], [1, 2], [1, 0], [2, 1], [2, 1], [2, 2], [2, 2], [2, 0]]);
+  assert.equal(R.draw(nest(6, 4, 60)).sameWay, true);
+  assert.equal(R.draw(nest(4, 4, 90)).rows.filter((r) => r.card?.card === "M").length, 16);
+  assert.equal(R.draw(nest(0, 4, 90)).moved, 0);
+  assert.equal(R.expand(nest(12, 12, 90)).length, 300);
+});
+
+test("a block of your own: three stairs reach the goal, and one change moves all three", () => {
+  const b = board(0, 0, N, { goal: { x: 3, y: 3, dir: N } });
+  const program = (block) => ({ ...R.empty(), before: ["B", "B", "B"], block: [...block] });
+  assert.equal(R.run(b, program("")).rows.length, 1);
+  const stairs = R.run(b, program("FRFL"));
+  assert.equal(stairs.reached, true);
+  assert.equal(stairs.rows.length - 1, 12);
+  assert.equal(R.size(program("FRFL")), 7);
+  assert.deepEqual(stairs.rows.slice(5, 7).map((r) => [r.use, r.step, r.at]), [[2, 0, 1], [2, 1, 1]]);
+  assert.equal(R.run(b, program("FRF")).reached, false);
+  // A block can't run itself
+  assert.equal(R.expand(program("FB")).length, 3);
+});

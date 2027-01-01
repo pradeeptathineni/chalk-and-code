@@ -4,7 +4,7 @@ summary: "Draw with Python's turtle, write functions that draw, make things move
 tags: [coding, python, turtle, drawing, games]
 ---
 
-Python comes with a drawing tool called **turtle**: a pen you steer with commands. It has been used to teach programming since the 1960s, when the turtle was a real robot that crawled over paper on the floor. In this unit you draw with it, then make it move by itself, then steer it with the keyboard. By the end you have every piece of a game.
+Python comes with a drawing tool called **turtle**: a pen you steer with commands. It has been used to teach programming since the 1960s, when the turtle was a real robot that crawled over paper on the floor. In this unit you draw with it, then make it move by itself, then steer it with the keyboard. By the end you have every piece of a game. The last lesson uses the turtle to draw a chart from a table of numbers.
 
 Everything here also runs in Python on a computer, where the drawing appears in its own window.
 
@@ -14,6 +14,7 @@ Everything here also runs in Python on a computer, where the drawing appears in 
 | 2 | [Functions that draw](./02-functions-that-draw.md) | 2 |
 | 3 | [Make it move](./03-make-it-move.md) | 3 |
 | 4 | [Keys, collisions, and a score](./04-keys-collisions-score.md) | 3 |
+| 5 | [A bar chart from a table](./05-a-chart-from-a-table.md) | 3 |
 
 **Before you start:** finish [Unit 10](../10-when-things-go-wrong/index.md).
 

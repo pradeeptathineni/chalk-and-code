@@ -88,6 +88,28 @@
       "href": "tracks/coding/02-loops-and-patterns/03-drawing-shapes"
     },
     {
+      "id": "coding.loops-and-patterns.repeat-inside-repeat",
+      "type": "lesson",
+      "label": "A repeat inside a repeat",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "coding",
+      "unit": "loops-and-patterns",
+      "summary": "Put one repeat inside another, follow the order the actions happen, and count them.",
+      "href": "tracks/coding/02-loops-and-patterns/04-a-repeat-inside-a-repeat"
+    },
+    {
+      "id": "coding.loops-and-patterns.your-own-block",
+      "type": "lesson",
+      "label": "Make your own block",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "coding",
+      "unit": "loops-and-patterns",
+      "summary": "Give a group of instructions a name, use the name as one instruction, and change every use by changing the block once.",
+      "href": "tracks/coding/02-loops-and-patterns/05-your-own-block"
+    },
+    {
       "id": "unit.coding.events-and-games",
       "type": "unit",
       "label": "events-and-games"
@@ -432,6 +454,17 @@
       "href": "tracks/coding/09-keeping-and-finding-data/04-sorting"
     },
     {
+      "id": "coding.keeping-and-finding-data.tuples-and-comprehensions",
+      "type": "lesson",
+      "label": "Reading short Python: tuples and comprehensions",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "keeping-and-finding-data",
+      "summary": "Read a pair of values kept together, and a loop written inside square brackets.",
+      "href": "tracks/coding/09-keeping-and-finding-data/05-tuples-and-comprehensions"
+    },
+    {
       "id": "unit.coding.when-things-go-wrong",
       "type": "unit",
       "label": "when-things-go-wrong"
@@ -519,6 +552,17 @@
       "href": "tracks/coding/11-drawing-and-games/04-keys-collisions-score"
     },
     {
+      "id": "coding.drawing-and-games.a-chart-from-a-table",
+      "type": "lesson",
+      "label": "A bar chart from a table",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "drawing-and-games",
+      "summary": "Read numbers from a table, scale them to fit the board, and draw one bar for each with the turtle.",
+      "href": "tracks/coding/11-drawing-and-games/05-a-chart-from-a-table"
+    },
+    {
       "id": "unit.coding.a-programmers-tools",
       "type": "unit",
       "label": "a-programmers-tools"
@@ -589,6 +633,34 @@
       "unit": "a-programmers-tools",
       "summary": "What an AI coding assistant is, what it is good and bad at, and the rule for using one: never keep code you haven't read, run, and tested.",
       "href": "tracks/coding/12-a-programmers-tools/05-ai-assistants"
+    },
+    {
+      "id": "coding.a-programmers-tools.learning-from-examples",
+      "type": "lesson",
+      "label": "How a machine learns from examples",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "a-programmers-tools",
+      "summary": "Label a new thing by the examples nearest to it, by hand, the way one kind of learning program does.",
+      "href": "tracks/coding/12-a-programmers-tools/06-learning-from-examples"
+    },
+    {
+      "id": "sim.learn-from-examples",
+      "type": "sim",
+      "label": "learn-from-examples",
+      "href": "sims/learn-from-examples/index.html"
+    },
+    {
+      "id": "coding.a-programmers-tools.bad-examples",
+      "type": "lesson",
+      "label": "Bad examples, bad answers",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "a-programmers-tools",
+      "summary": "Teach the same program with different examples, test it on new ones, and see how gaps and wrong labels turn into wrong answers.",
+      "href": "tracks/coding/12-a-programmers-tools/07-bad-examples"
     },
     {
       "id": "unit.coding.under-the-hood",
@@ -6785,6 +6857,36 @@
       "type": "uses-sim"
     },
     {
+      "source": "coding.loops-and-patterns.repeat-inside-repeat",
+      "target": "unit.coding.loops-and-patterns",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.loops-and-patterns.drawing-shapes",
+      "target": "coding.loops-and-patterns.repeat-inside-repeat",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.loops-and-patterns.repeat-inside-repeat",
+      "target": "sim.card-robot",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.loops-and-patterns.your-own-block",
+      "target": "unit.coding.loops-and-patterns",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.loops-and-patterns.repeat-inside-repeat",
+      "target": "coding.loops-and-patterns.your-own-block",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.loops-and-patterns.your-own-block",
+      "target": "sim.card-robot",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.coding.events-and-games",
       "target": "track.coding",
       "type": "part-of"
@@ -7185,6 +7287,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "coding.keeping-and-finding-data.tuples-and-comprehensions",
+      "target": "unit.coding.keeping-and-finding-data",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.sorting",
+      "target": "coding.keeping-and-finding-data.tuples-and-comprehensions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.tuples-and-comprehensions",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.coding.when-things-go-wrong",
       "target": "track.coding",
       "type": "part-of"
@@ -7300,6 +7417,26 @@
       "type": "uses-sim"
     },
     {
+      "source": "coding.drawing-and-games.a-chart-from-a-table",
+      "target": "unit.coding.drawing-and-games",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.reading-a-table",
+      "target": "coding.drawing-and-games.a-chart-from-a-table",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.drawing-and-games.functions-that-draw",
+      "target": "coding.drawing-and-games.a-chart-from-a-table",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.drawing-and-games.a-chart-from-a-table",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.coding.a-programmers-tools",
       "target": "track.coding",
       "type": "part-of"
@@ -7377,6 +7514,36 @@
     {
       "source": "coding.a-programmers-tools.ai-assistants",
       "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.a-programmers-tools.learning-from-examples",
+      "target": "unit.coding.a-programmers-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-programmers-tools.ai-assistants",
+      "target": "coding.a-programmers-tools.learning-from-examples",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-programmers-tools.learning-from-examples",
+      "target": "sim.learn-from-examples",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.a-programmers-tools.bad-examples",
+      "target": "unit.coding.a-programmers-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-programmers-tools.learning-from-examples",
+      "target": "coding.a-programmers-tools.bad-examples",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-programmers-tools.bad-examples",
+      "target": "sim.learn-from-examples",
       "type": "uses-sim"
     },
     {

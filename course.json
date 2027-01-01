@@ -188,7 +188,9 @@
       "lessons": [
         "coding.loops-and-patterns.repeat-blocks",
         "coding.loops-and-patterns.spotting-patterns",
-        "coding.loops-and-patterns.drawing-shapes"
+        "coding.loops-and-patterns.drawing-shapes",
+        "coding.loops-and-patterns.repeat-inside-repeat",
+        "coding.loops-and-patterns.your-own-block"
       ]
     },
     {
@@ -257,7 +259,8 @@
         "coding.keeping-and-finding-data.dictionaries",
         "coding.keeping-and-finding-data.reading-a-table",
         "coding.keeping-and-finding-data.searching",
-        "coding.keeping-and-finding-data.sorting"
+        "coding.keeping-and-finding-data.sorting",
+        "coding.keeping-and-finding-data.tuples-and-comprehensions"
       ]
     },
     {
@@ -276,7 +279,8 @@
         "coding.drawing-and-games.draw-with-the-turtle",
         "coding.drawing-and-games.functions-that-draw",
         "coding.drawing-and-games.make-it-move",
-        "coding.drawing-and-games.keys-collisions-score"
+        "coding.drawing-and-games.keys-collisions-score",
+        "coding.drawing-and-games.a-chart-from-a-table"
       ]
     },
     {
@@ -287,7 +291,9 @@
         "coding.a-programmers-tools.editor-and-tests",
         "coding.a-programmers-tools.version-control",
         "coding.a-programmers-tools.the-browser-inspector",
-        "coding.a-programmers-tools.ai-assistants"
+        "coding.a-programmers-tools.ai-assistants",
+        "coding.a-programmers-tools.learning-from-examples",
+        "coding.a-programmers-tools.bad-examples"
       ]
     },
     {

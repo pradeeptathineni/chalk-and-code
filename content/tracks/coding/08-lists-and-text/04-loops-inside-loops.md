@@ -140,6 +140,10 @@ Try this:
 2. Change the program so `count_in(grid, mark)` counts how many squares hold `mark`.
 3. Write `show(grid)` so it prints each row on its own line with no brackets or quotes. Press **Check my work**.
 
+**Unit 8 problems.** You have reached the end of the unit. The pad below has problems that use what the whole unit taught, each with a check. Write them without looking back, then go back for anything you needed.
+
+Open the sim: [Unit 8 problems](../../../sims/code-pad/index.html?mode=unit8)
+
 ## Worked example
 
 Draw a triangle of stars 4 rows tall.

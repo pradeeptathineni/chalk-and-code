@@ -279,7 +279,7 @@ Today, put five things in order of size by picking out the smallest, then the sm
 
 ## Where this goes next
 
-- [Unit 10: When things go wrong](../10-when-things-go-wrong/index.md)
+- [Reading short Python](./05-tuples-and-comprehensions.md)
 
 ## Sources and credits
 

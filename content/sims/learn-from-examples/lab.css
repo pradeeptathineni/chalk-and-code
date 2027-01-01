@@ -1,0 +1,18 @@
+/* learn-from-examples/lab.css - The chart of tomatoes and the table of marks. Colors come from ../lib/sim.css. */
+[hidden] { display: none !important; }
+.lab .chart { display: block; width: 100%; max-width: 440px; margin: 0 auto; border: 1px solid var(--board-line); border-radius: 8px; background: rgba(255, 255, 255, 0.04); }
+.chart .grid { stroke: var(--board-line); stroke-width: 1; }
+.chart text { fill: var(--chalk-dim); font-size: 13px; }
+.chart .ripe { fill: var(--chalk-pink); stroke: var(--chalk-pink); }
+.chart .not { fill: none; stroke: var(--chalk-green); stroke-width: 2.5; }
+.chart .new { fill: var(--chalk-yellow); }
+.chart .new-mark { fill: var(--board); font-size: 14px; font-weight: 700; }
+.chart .line { stroke: var(--chalk-yellow); stroke-width: 2; stroke-dasharray: 5 4; fill: none; }
+.chart .miss { stroke: var(--chalk-yellow); stroke-width: 3; fill: none; }
+.lab .say { min-height: 1.4em; margin: 0; }
+.buttons button[aria-pressed="true"] { border-color: var(--chalk-yellow); box-shadow: 0 0 0 2px var(--chalk-yellow); }
+.buttons button:disabled { opacity: 0.5; cursor: default; }
+.marks { border-collapse: collapse; width: 100%; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+.marks th, .marks td { text-align: left; padding: 3px 6px; border-bottom: 1px solid var(--board-line); }
+.marks th { color: var(--chalk-dim); font-weight: 600; }
+.marks tr.wrong td { color: var(--chalk-yellow); }

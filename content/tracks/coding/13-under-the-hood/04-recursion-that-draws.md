@@ -98,6 +98,10 @@ Try this:
 5. Delete the line `pen.backward(size)` and run it. What happened to the promise?
 6. Put the line back. Add `pen.pensize(depth)` just before `pen.forward(size)`. What does it do to the trunk and the twigs?
 
+**Unit 13 problems.** You have reached the end of the unit. The pad below has problems that use what the whole unit taught, each with a check. Write them without looking back, then go back for anything you needed.
+
+Open the sim: [Unit 13 problems](../../../sims/code-pad/index.html?mode=unit13)
+
 ## Worked example
 
 **A bush splits three ways at every branch. How many calls does it take at depth 3?**

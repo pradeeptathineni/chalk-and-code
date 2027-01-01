@@ -45,15 +45,27 @@ const MODES = {
     task: "The pen starts facing east. Each pass moves, which draws a side, then turns right in place, which draws nothing. Change the passes, the move, and the turn. Which settings close the shape?",
     pen: true, start: { x: -40, y: 40, heading: 0 }, program: { before: [], count: 4, inside: [{ card: "M", n: 40 }, { card: "T", n: 90 }], after: [] },
   },
+  nest: {
+    title: "Card robot: a repeat inside a repeat",
+    task: "The inside repeat draws one whole shape. The outside repeat runs the inside repeat again and again, with one more turn after each shape. Predict how many sides get drawn, then run it.",
+    pen: true, nest: true, start: { x: 0, y: 0, heading: 0 },
+    program: { before: [], count: 3, inside: [{ card: "P", count: 4, cards: [{ card: "M", n: 40 }, { card: "T", n: 90 }] }, { card: "T", n: 120 }], after: [] },
+  },
+  block: {
+    title: "Card robot: make your own block",
+    task: "STAIR is a new card, and it does nothing yet. Put cards in the STAIR block so that the three STAIR cards in the program take the robot to the goal. One stair is one square forward and one square to the right, ending facing north.",
+    board: grid({ x: 0, y: 0, dir: N }, { goal: { x: 3, y: 3, dir: N } }), program: { ...R.empty(), before: ["B", "B", "B"], block: [] }, own: "STAIR",
+  },
 };
 
 const asked = new URLSearchParams(location.search).get("mode");
 const M = MODES[asked] ?? MODES.order;
-const copy = (p) => ({ before: [...p.before], count: p.count, inside: p.inside.map((c) => (typeof c === "string" ? c : { ...c })), after: [...p.after] });
+const clone = (c) => (typeof c === "string" ? c : c.cards ? { ...c, cards: c.cards.map(clone) } : { ...c });
+const copy = (p) => ({ before: [...p.before], count: p.count, inside: p.inside.map(clone), after: [...p.after], ...(p.block && { block: [...p.block] }) });
 
 let board = M.board, program = copy(M.program), result, shown = 0, guess = null, picked = null, timer = null;
 
-const name = (card) => (typeof card === "string" ? R.NAMES[card] : card.card === "M" ? `MOVE ${card.n}` : `TURN RIGHT ${card.n}°`);
+const name = (card) => (card === "B" ? M.own : typeof card === "string" ? R.NAMES[card] : card.card === "M" ? `MOVE ${card.n}` : `TURN RIGHT ${card.n}°`);
 const last = () => result.rows.length - 1;
 const work = () => { result = M.pen ? R.draw(program, M.start) : R.run(board, program); };
 
@@ -132,32 +144,32 @@ function drawParts() {
   const box = $("parts");
   box.replaceChildren();
   const now = shown > 0 ? result.rows[shown] : null;
-  for (const [part, title] of PARTS) {
-    if (!M.loop && part !== "before") continue;
+  for (const [part, title] of M.own ? [["block", `My block: ${M.own}`], ["before", "The program"]] : PARTS) {
+    if (!M.loop && !M.own && part !== "before") continue;
     const head = el("h2");
     if (part === "inside") {
       const count = el("input", { type: "number", min: 0, max: 12, value: program.count, id: "count" });
       count.setAttribute("aria-label", "How many passes");
       count.addEventListener("change", () => { program.count = Math.max(0, Math.min(12, Math.round(Number(count.value) || 0))); changed(); });
       head.append("Repeat ", count, " times:");
-    } else head.textContent = M.loop ? title : "The cards, in order";
+    } else head.textContent = M.loop || M.own ? title : "The cards, in order";
     const row = el("div", { className: "cards" });
     program[part].forEach((card, i) => {
       const chip = el("button", { type: "button", className: "card", textContent: name(card) });
       const on = picked && picked.part === part && picked.at === i;
       chip.setAttribute("aria-pressed", on ? "true" : "false");
-      if (now && now.part === part && now.at === i) chip.classList.add("now");
+      if (now && (part === "block" ? now.use && now.step === i : now.part === part && now.at === i)) chip.classList.add("now");
       chip.addEventListener("click", () => { picked = on ? null : { part, at: i }; render(); });
       row.append(chip);
     });
-    if (!program[part].length) row.append(el("span", { className: "none", textContent: part === "inside" ? "Nothing inside yet." : "No cards here." }));
-    box.append(el("section", { className: part === "inside" ? "part loop" : "part" }, [head, row]));
+    if (!program[part].length) row.append(el("span", { className: "none", textContent: part === "inside" || part === "block" ? "Nothing inside yet." : "No cards here." }));
+    box.append(el("section", { className: part === "inside" || part === "block" ? "part loop" : "part" }, [head, row]));
   }
 }
 
 function addCard(card) {
-  const part = M.loop ? $("where").value : "before";
-  if (R.size(program) >= 30) return;
+  const part = M.loop || M.own ? $("where").value : "before";
+  if (R.size(program) >= 30 || (card === "B" && part === "block")) return;
   program[part].push(card);
   picked = null;
   changed();
@@ -183,12 +195,26 @@ function buildControls() {
       input.addEventListener("change", () => { set(Math.max(min, Math.min(max, Math.round(Number(input.value) || 0)))); input.value = get(); changed(); });
       $("settings").append(el("label", { className: "control" }, [el("span", { textContent: label }), input]));
     };
-    field("Passes (repeat this many times)", 0, 12, () => program.count, (v) => { program.count = v; });
-    field("Move this far each pass", 5, 100, () => program.inside[0].n, (v) => { program.inside[0].n = v; });
-    field("Then turn right, in degrees", 0, 180, () => program.inside[1].n, (v) => { program.inside[1].n = v; });
+    if (M.nest) {
+      field("Outside passes (how many shapes)", 0, 12, () => program.count, (v) => { program.count = v; });
+      field("Inside passes (sides per shape)", 0, 12, () => program.inside[0].count, (v) => { program.inside[0].count = v; });
+      field("Inside: move this far", 5, 100, () => program.inside[0].cards[0].n, (v) => { program.inside[0].cards[0].n = v; });
+      field("Inside: then turn right, in degrees", 0, 180, () => program.inside[0].cards[1].n, (v) => { program.inside[0].cards[1].n = v; });
+      field("Outside: turn right after each shape", 0, 180, () => program.inside[1].n, (v) => { program.inside[1].n = v; });
+    } else {
+      field("Passes (repeat this many times)", 0, 12, () => program.count, (v) => { program.count = v; });
+      field("Move this far each pass", 5, 100, () => program.inside[0].n, (v) => { program.inside[0].n = v; });
+      field("Then turn right, in degrees", 0, 180, () => program.inside[1].n, (v) => { program.inside[1].n = v; });
+    }
   } else {
-    $("where-row").hidden = !M.loop;
+    $("where-row").hidden = !M.loop && !M.own;
+    if (M.own) {
+      $("where-row").firstElementChild.textContent = "Add a card to";
+      $("where").replaceChildren(el("option", { value: "block", textContent: `the ${M.own} block` }), el("option", { value: "before", textContent: "the program" }));
+      $("where").addEventListener("change", render);
+    }
     for (const card of ["F", "R", "L"]) SimKit.button($("palette"), { label: `Add ${R.NAMES[card]}`, onClick: () => addCard(card) });
+    if (M.own) SimKit.button($("palette"), { label: `Add ${M.own}`, onClick: () => addCard("B") }).id = "own";
     SimKit.button($("edit"), { label: "Move earlier", onClick: () => movePicked(-1) }).id = "earlier";
     SimKit.button($("edit"), { label: "Move later", onClick: () => movePicked(1) }).id = "later";
     SimKit.button($("edit"), { label: "Remove", onClick: () => { program[picked.part].splice(picked.at, 1); picked = null; changed(); } }).id = "remove";
@@ -196,14 +222,15 @@ function buildControls() {
   SimKit.button($("buttons"), { label: "Step", primary: true, onClick: () => { stop(); if (shown < last()) shown++; render(); } }).id = "step";
   SimKit.button($("buttons"), { label: "Run", onClick: run }).id = "run";
   SimKit.button($("buttons"), { label: "Back to the start", onClick: () => { stop(); shown = 0; render(); } });
-  SimKit.button($("buttons"), { label: M.pen ? "The lesson's square" : M.target ? "Clear the cards" : "The lesson's cards", onClick: () => { program = copy(M.program); board = M.board; guess = null; picked = null; rebuildSettings(); changed(); } });
+  SimKit.button($("buttons"), { label: M.nest ? "The lesson's shapes" : M.pen ? "The lesson's square" : M.target ? "Clear the cards" : "The lesson's cards", onClick: () => { program = copy(M.program); board = M.board; guess = null; picked = null; rebuildSettings(); changed(); } });
   if (M.boards) SimKit.button($("buttons"), { label: "New board", onClick: () => { board = R.newBoard(); program = R.empty(); guess = null; picked = null; changed(); } });
 }
 
 function rebuildSettings() {
   if (!M.pen) return;
   const inputs = $("settings").querySelectorAll("input");
-  [program.count, program.inside[0].n, program.inside[1].n].forEach((v, i) => { inputs[i].value = v; });
+  const [a, b] = program.inside;
+  (M.nest ? [program.count, a.count, a.cards[0].n, a.cards[1].n, b.n] : [program.count, a.n, b.n]).forEach((v, i) => { inputs[i].value = v; });
 }
 
 function run() {
@@ -217,11 +244,15 @@ function run() {
 // ---- The trace and what the page says
 function drawTrace() {
   const table = $("trace");
-  const cols = [M.loop || M.pen ? "Pass" : null, "Card just used", "Position", "Facing"].filter(Boolean);
+  const cols = [M.nest ? "Outside" : M.loop || M.pen ? "Pass" : null, M.nest ? "Inside" : null, M.own ? "Which block" : null, "Card just used", "Position", "Facing"].filter(Boolean);
   table.replaceChildren(el("tr", {}, cols.map((c) => el("th", { textContent: c, scope: "col" }))));
-  result.rows.slice(0, shown + 1).forEach((r, i) => {
-    const cells = [];
+  // Two repeats make a long trace, so that page shows the newest rows
+  const from = M.nest ? Math.max(0, shown - 8) : 0;
+  result.rows.slice(from, shown + 1).forEach((r, n) => {
+    const i = from + n, cells = [];
     if (M.loop || M.pen) cells.push(r.pass ? String(r.pass) : r.part === "after" && M.loop ? "after" : "");
+    if (M.nest) cells.push(r.inner ? String(r.inner) : "");
+    if (M.own) cells.push(r.use ? `${M.own} ${r.use}` : "");
     cells.push(i === 0 ? "Start" : name(r.card));
     if (r.stopped) cells.push(r.stopped === "edge" ? `stays at ${at(r.x, r.y)}: the edge` : `stays at ${at(r.x, r.y)}: ${at(...r.tried)} is blocked`);
     else cells.push(at(r.x, r.y));
@@ -230,10 +261,16 @@ function drawTrace() {
     if (r.stopped) row.classList.add("stopped");
     table.append(row);
   });
+  if (from) table.append(el("caption", { textContent: `The newest ${shown - from + 1} rows. Outside and Inside are the pass of each repeat.` }));
 }
 
 function verdict() {
   const end = result.rows[last()];
+  if (M.nest) {
+    const sides = result.rows.filter((r) => r.card?.card === "M").length, inner = program.inside[0].count;
+    if (!sides) return "Nothing is drawn. Both repeats need at least one pass to draw a side.";
+    return `${program.count} outside ${program.count === 1 ? "pass" : "passes"}, each with ${inner} inside ${inner === 1 ? "pass" : "passes"}: ${sides} sides drawn. The pen finishes at ${at(end.x, end.y)} facing ${R.compass(end.heading)}.`;
+  }
   if (M.pen) {
     const where = `The pen finishes at ${at(end.x, end.y)} facing ${R.compass(end.heading)}, after moving ${result.moved} and turning ${result.turned}° in all.`;
     if (!result.moved) return "Nothing is drawn. A pass needs a move to draw a side.";
@@ -246,6 +283,7 @@ function verdict() {
   const where = `${at(end.x, end.y)} facing ${R.FACING[end.dir]}`;
   if (result.stopped === "blocked") return `Stopped. ${name(end.card)} would enter the blocked square ${at(...end.tried)}. Find the first card that sends the robot the wrong way, change it, and test again.`;
   if (result.stopped === "edge") return `Stopped. ${name(end.card)} would leave the board from ${at(end.x, end.y)}. Check which way the robot faces at that card.`;
+  if (M.own && result.reached) return `Reached the goal. The robot followed ${result.rows.length - 1} cards, and you wrote only ${R.size(program)}.`;
   if (M.target) {
     const mine = R.letters(program), n = R.size(program);
     if (!mine) return "Add a card to start.";
@@ -271,7 +309,8 @@ function render() {
   drawTrace();
   const total = last(), now = result.rows[shown];
   const say = $("say");
-  if (!total) say.textContent = M.pen ? "Zero passes: the move and the turn are skipped, so nothing is drawn." : program.inside.length ? "Zero passes: the cards inside the repeat are skipped, and there is no card after it to run." : "Add a card to start.";
+  if (!total && M.own) say.textContent = program.block.length ? `Add a ${M.own} card to the program.` : `The ${M.own} block is empty, so each ${M.own} card does nothing. Add cards to the block.`;
+  else if (!total) say.textContent = M.pen ? "Zero passes: the move and the turn are skipped, so nothing is drawn." : program.inside.length ? "Zero passes: the cards inside the repeat are skipped, and there is no card after it to run." : "Add a card to start.";
   else if (shown >= total) say.textContent = verdict();
   else if (shown === 0) say.textContent = M.guess ? (guess ? `Your guess: ${at(...guess)}. Press Step to follow one card, or Run for all of them.` : "Tap the square where you think the robot will finish. Then press Step to follow one card, or Run for all of them.") : "Press Step to follow one card, or Run for all of them.";
   else say.textContent = `Card ${shown} of ${total}: ${name(now.card)}${now.pass ? `, pass ${now.pass} of ${program.count}` : ""}.`;
@@ -280,12 +319,13 @@ function render() {
   if (M.pen) facts.push(["Moved so far", done.filter((r) => r.card.card === "M").reduce((s, r) => s + r.card.n, 0)], ["Turned so far", `${done.filter((r) => r.card.card === "T").reduce((s, r) => s + r.card.n, 0)}°`]);
   else {
     facts.push(["Moves", done.filter((r) => r.card === "F" && !r.stopped).length], ["Turns", done.filter((r) => r.card !== "F").length]);
-    if (M.loop) facts.push(["Cards in your program", R.size(program)]);
+    if (M.loop || M.own) facts.push(["Cards in your program", R.size(program)]);
   }
   $("readouts").replaceChildren(...facts.map(([k, v]) => el("span", {}, [`${k}: `, el("b", { textContent: v })])));
   $("step").disabled = shown >= total;
   $("run").disabled = !total;
   if (!M.pen) {
+    if (M.own) $("own").disabled = $("where").value === "block";
     $("remove").disabled = !picked;
     $("earlier").disabled = !picked || picked.at === 0;
     $("later").disabled = !picked || picked.at === program[picked.part].length - 1;

@@ -242,7 +242,7 @@ Today, take one function you have written, think of an input that might break it
 
 ## Where this goes next
 
-- [Under the hood](../13-under-the-hood/index.md)
+- [How a machine learns from examples](./06-learning-from-examples.md)
 - Back to the [Coding track](../index.md)
 
 ## Sources and credits

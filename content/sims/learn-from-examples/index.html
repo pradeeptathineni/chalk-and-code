@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Learning from examples</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <link rel="stylesheet" href="lab.css" />
+  </head>
+  <body>
+    <main class="sim lab">
+      <h1 id="title">Learning from examples</h1>
+      <p class="hint" id="task"></p>
+      <div class="buttons" id="sets" role="group" aria-label="Which examples the machine is taught with"></div>
+      <p class="hint small" id="about"></p>
+      <div class="stage" id="stage" data-stage></div>
+      <p class="hint small">A filled circle is a ripe example. An open square is one that is not ripe. Redness runs across and softness runs up.</p>
+      <div class="buttons" id="buttons"></div>
+      <p class="say" id="say" role="status" aria-live="polite"></p>
+      <table class="marks" id="marks" hidden></table>
+    </main>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="lab.js"></script>
+  </body>
+</html>
