@@ -2894,6 +2894,23 @@
       "href": "tracks/logic-and-circuits/04-counting-in-binary/05-colors-in-hex"
     },
     {
+      "id": "logic-and-circuits.counting-in-binary.text-as-numbers",
+      "type": "lesson",
+      "label": "Text is numbers too: ASCII and Unicode",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "logic-and-circuits",
+      "unit": "counting-in-binary",
+      "summary": "See how every letter, digit and picture character is stored as an agreed number, and read those numbers back.",
+      "href": "tracks/logic-and-circuits/04-counting-in-binary/06-text-as-numbers"
+    },
+    {
+      "id": "sim.text-codes",
+      "type": "sim",
+      "label": "text-codes",
+      "href": "sims/text-codes/index.html"
+    },
+    {
       "id": "unit.logic-and-circuits.a-machine-that-adds",
       "type": "unit",
       "label": "a-machine-that-adds"
@@ -9779,6 +9796,21 @@
     {
       "source": "logic-and-circuits.counting-in-binary.colors-in-hex",
       "target": "sim.hex-digits",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.text-as-numbers",
+      "target": "unit.logic-and-circuits.counting-in-binary",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.hexadecimal",
+      "target": "logic-and-circuits.counting-in-binary.text-as-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.text-as-numbers",
+      "target": "sim.text-codes",
       "type": "uses-sim"
     },
     {

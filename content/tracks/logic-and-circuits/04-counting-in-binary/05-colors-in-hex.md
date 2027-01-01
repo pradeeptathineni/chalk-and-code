@@ -188,6 +188,8 @@ A light blue-green called cyan. Green and blue are full, and red is off.
 
 ## Where this goes next
 
+- [Text is numbers too](./06-text-as-numbers.md)
+
 You can now count and convert in binary and read it in hex. In the next unit you will build a machine out of gates that adds two binary numbers. Go on to [Adding two bits](../05-a-machine-that-adds/01-adding-two-bits.md).
 
 ## Sources and credits
