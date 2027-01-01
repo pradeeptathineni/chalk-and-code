@@ -17,13 +17,15 @@ Draw it, cut it out, build it from cubes. Most geometry formulas are short ways 
 | 7 | [Polygons: names and angle sums](./12-polygons-and-angle-sums.md) | 3 | fold, turn, and split |
 | 8 | [Symmetry: fold it, turn it](./13-symmetry.md) | 2 | fold, turn, and split |
 | 9 | [The Pythagorean theorem](./04-pythagorean-theorem.md) | 3 | stretchy shapes |
-| 10 | [Circles and pi](./05-circles-and-pi.md) | 2 | unroll a circle |
-| 11 | [Compass and straightedge](./06-compass-and-straightedge.md) | 2 | compass and straightedge |
-| 12 | [Moving and turning shapes](./07-moving-and-turning-shapes.md) | 3 | move a shape |
-| 13 | [Similar shapes and scale drawings](./08-similar-shapes-and-scale.md) | 3 | move a shape |
-| 14 | [Cylinders, cones, and spheres](./09-cylinders-cones-spheres.md) | 3 | round solids |
+| 10 | [The distance between two points](./15-distance-on-a-grid.md) | 3 | grid triangle |
+| 11 | [Is the corner square?](./16-testing-a-right-angle.md) | 3 | grid triangle |
+| 12 | [Circles and pi](./05-circles-and-pi.md) | 2 | unroll a circle |
+| 13 | [Compass and straightedge](./06-compass-and-straightedge.md) | 2 | compass and straightedge |
+| 14 | [Moving and turning shapes](./07-moving-and-turning-shapes.md) | 3 | move a shape |
+| 15 | [Similar shapes and scale drawings](./08-similar-shapes-and-scale.md) | 3 | move a shape |
+| 16 | [Cylinders, cones, and spheres](./09-cylinders-cones-spheres.md) | 3 | round solids |
 
-**Who it's for:** lessons 1, 2 and 4 work from about grade 4, lessons 3 and 5 to 8 from grade 4 or 5, and the Pythagorean theorem is for grade 8 or a learner ready for squares and square roots.
+**Who it's for:** lessons 1, 2 and 4 work from about grade 4, lessons 3 and 5 to 8 from grade 4 or 5, and the Pythagorean theorem and the two lessons after it are for grade 8 or a learner ready for squares and square roots.
 
 **Before you start:** bring squared paper, a pencil, scissors, a ruler, a compass, and some string. Cubes or sugar lumps help for volume.
 

@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:9915d3a4285a5bf3aab62f43e348386ce6791c0b3ace13960c2fc209d7e5e2fc",
+  "version": "sha256:c46c647bb2443b32817e4280baf685fec6d8304562c6c0cc7f8e534c054a4b62",
   "units": [
     {
       "id": "math.number-sense",
@@ -128,6 +128,8 @@
         "math.geometry.polygon-angles",
         "math.geometry.symmetry",
         "math.geometry.pythagorean-theorem",
+        "math.geometry.distance-on-a-grid",
+        "math.geometry.testing-a-right-angle",
         "math.geometry.circles-and-pi",
         "math.geometry.compass-and-straightedge",
         "math.geometry.moving-and-turning-shapes",

@@ -153,7 +153,7 @@ Across the floor: $9 + 16 = 25$, so 5. That floor diagonal and the height 12 mak
 
 ## Where this goes next
 
-- [The coordinate plane](../08-graphs-and-functions/01-the-coordinate-plane.md) lets you measure slanted distances on a grid.
+- [The distance between two points](./15-distance-on-a-grid.md) uses the theorem on a grid.
 
 ## Sources and credits
 

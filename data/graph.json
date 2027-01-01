@@ -4267,6 +4267,34 @@
       "href": "sims/protractor/index.html"
     },
     {
+      "id": "math.geometry.distance-on-a-grid",
+      "type": "lesson",
+      "label": "The distance between two points",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Find the straight distance between two points on a grid, even when the line is slanted.",
+      "href": "tracks/math/07-geometry/15-distance-on-a-grid"
+    },
+    {
+      "id": "sim.grid-triangle",
+      "type": "sim",
+      "label": "grid-triangle",
+      "href": "sims/grid-triangle/index.html"
+    },
+    {
+      "id": "math.geometry.testing-a-right-angle",
+      "type": "lesson",
+      "label": "Is the corner square?",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Decide from its three sides whether a triangle has a right angle.",
+      "href": "tracks/math/07-geometry/16-testing-a-right-angle"
+    },
+    {
       "id": "unit.math.graphs-and-functions",
       "type": "unit",
       "label": "graphs-and-functions"
@@ -11431,6 +11459,46 @@
     {
       "source": "math.geometry.protractor",
       "target": "sim.protractor",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.distance-on-a-grid",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.pythagorean-theorem",
+      "target": "math.geometry.distance-on-a-grid",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.the-coordinate-plane",
+      "target": "math.geometry.distance-on-a-grid",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.distance-on-a-grid",
+      "target": "sim.grid-triangle",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.geometry.testing-a-right-angle",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.pythagorean-theorem",
+      "target": "math.geometry.testing-a-right-angle",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.distance-on-a-grid",
+      "target": "math.geometry.testing-a-right-angle",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.testing-a-right-angle",
+      "target": "sim.grid-triangle",
       "type": "uses-sim"
     },
     {

@@ -144,6 +144,7 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Claim check](./claim-check/index.html) | checking a post four ways before judging it: who is behind it, where it started, where the picture has been, and what others say | [Is it true?](../tracks/security/01-how-attacks-work/06-is-it-true.md) |
 | [Histogram builder](./histogram/index.html) | values grouped into bins of any width, with the mean and median, on four shapes of data | [Histograms](../tracks/math/09-data-and-chance/08-histograms.md) |
 | [Protractor](./protractor/index.html) | a half-circle protractor with both scales, to measure an angle or draw one | [Measure angles](../tracks/math/07-geometry/14-measuring-angles.md) |
+| [Grid triangle](./grid-triangle/index.html) | the straight distance between two grid points, and the squared sides that show whether a corner is square | [Distance between two points](../tracks/math/07-geometry/15-distance-on-a-grid.md), [Is the corner square?](../tracks/math/07-geometry/16-testing-a-right-angle.md) |
 
 ## How a sim is put together
 
