@@ -105,7 +105,9 @@ new p5((p) => {
     // Where the root really is
     const root = power === 2 ? Math.sqrt(target) : Math.cbrt(target);
     p.stroke(Chalk.yellow); p.strokeWeight(1.5); p.drawingContext.setLineDash([4, 4]);
-    p.line(X(root), y - 44, X(root), y + 14);
+    // In two pieces, so the line doesn't strike out the number above a mark
+    p.line(X(root), y - 44, X(root), y - 31);
+    p.line(X(root), y - 13, X(root), y + 14);
     p.drawingContext.setLineDash([]);
     p.noStroke(); p.fill(Chalk.yellow); p.textSize(14); p.textAlign(X(root) > p.width - 110 ? p.RIGHT : p.LEFT, p.BOTTOM);
     p.text(`${power === 2 ? "√" : "∛"}${target} is here`, X(root) + (X(root) > p.width - 110 ? -6 : 6), y - 46);

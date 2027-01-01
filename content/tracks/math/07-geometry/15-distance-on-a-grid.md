@@ -61,7 +61,7 @@ A difference may come out negative if you subtract the other way round. Its squa
 Open the sim: [Grid triangle](../../../sims/grid-triangle/index.html?mode=distance)
 
 Try this:
-1. The board opens with A at $(1, 2)$ and B at $(5, 5)$. Count the level side and the upright side, work out the distance, then untick **Hide the answer**.
+1. The board opens with A at $(1, 2)$ and B at $(5, 5)$. Count the level side and the upright side along the dashed lines, work out the distance, then untick **Hide the answer**.
 2. Tick **Hide the answer** and move **Point B, across** to 9. Decide which two whole numbers the distance falls between, then untick.
 3. Tick **Hide the answer**. Set B to 5 across and 9 up. Work out the squares added, then untick.
 4. Set B to 1 across and 8 up. What has happened to the level side, and how is the distance found now?

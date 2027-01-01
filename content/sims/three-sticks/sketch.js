@@ -44,6 +44,7 @@ new p5((p) => {
     }
     hidden = asked.get("hide") === "1";
     circles = asked.get("circles") === "1";
+    document.getElementById("hint").textContent = "The longest stick lies flat. The other two swing from its ends and try to meet.";
     readouts = SimKit.readouts(document.getElementById("readouts"), { sum: "Two shorter sticks", long: "Longest stick", verdict: "A triangle?" });
     const controls = document.getElementById("controls");
     for (const [k, label] of [["a", "First stick"], ["b", "Second stick"], ["c", "Third stick"]]) {

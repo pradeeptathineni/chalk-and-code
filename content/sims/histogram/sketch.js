@@ -84,7 +84,8 @@ new p5((p) => {
     const axis = 262;
     const X = (v) => left + ((v - lo) / (hi - lo)) * (right - left);
     const most = M.tallest(list).n;
-    const unit = Math.min(30, 210 / most);
+    // The tallest bar and its count stay under the words "mean" and "median"
+    const unit = Math.min(30, 180 / most);
 
     p.noStroke();
     p.fill(Chalk.dim);
@@ -97,10 +98,6 @@ new p5((p) => {
         p.stroke(Chalk.green);
         p.strokeWeight(2);
         if (bin.n) p.rect(X(bin.from), axis - bin.n * unit, X(bin.to) - X(bin.from), bin.n * unit);
-        p.noStroke();
-        p.fill(Chalk.chalk);
-        p.textAlign(p.CENTER, p.BOTTOM);
-        if (bin.n && X(bin.to) - X(bin.from) >= 20) p.text(String(bin.n), (X(bin.from) + X(bin.to)) / 2, axis - bin.n * unit - 3);
       }
     }
     // The axis, with a tick at every bin edge and a number wherever one fits
@@ -143,6 +140,20 @@ new p5((p) => {
         p.fill(color);
         p.textAlign(X(v) > W / 2 ? p.RIGHT : p.LEFT, p.TOP);
         p.text(name, X(v) + (X(v) > W / 2 ? -4 : 4), y);
+      }
+    }
+    // The counts go on last, each on a patch of board, so the dashed lines don't cross them
+    if (!hidden) {
+      for (const bin of list) {
+        if (!bin.n || X(bin.to) - X(bin.from) < 20) continue;
+        const x = (X(bin.from) + X(bin.to)) / 2;
+        const y = axis - bin.n * unit - 3;
+        p.noStroke();
+        p.fill(Chalk.board);
+        p.rect(x - p.textWidth(String(bin.n)) / 2 - 2, y - 13, p.textWidth(String(bin.n)) + 4, 13);
+        p.fill(Chalk.chalk);
+        p.textAlign(p.CENTER, p.BOTTOM);
+        p.text(String(bin.n), x, y);
       }
     }
   };

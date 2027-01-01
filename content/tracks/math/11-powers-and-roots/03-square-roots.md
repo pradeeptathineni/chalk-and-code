@@ -83,7 +83,7 @@ Try this:
 1. With the target at 2, predict which two tenths the root lies between, then press **Zoom into the gap**. Keep zooming. Does a square ever come out as exactly 2?
 2. Set the target to 9, then 16. What does the sim say, and why?
 3. Set the target to 10. Before you zoom, estimate $\sqrt{10}$ to one decimal place. How close were you?
-4. Press **Cube root** and set the target to 8, then 27. Then set 20. Predict the two whole numbers it lies between, and zoom.
+4. Press **Cube root** and set the target to 8, then 27. Before you move it to 20, predict which two whole numbers the cube root of 20 lies between. Then set 20 and zoom.
 
 ## Worked example
 

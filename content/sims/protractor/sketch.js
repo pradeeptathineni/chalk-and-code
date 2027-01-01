@@ -37,7 +37,7 @@ function refresh() {
     : "One side lies along a zero. Move the other side until the angle is the size asked for.";
   readouts.set("task", measure ? "measure this angle" : `draw an angle of ${target()}°`);
   readouts.set("size", !shown ? "hidden" : `${turn()}°`);
-  readouts.set("kind", !shown ? "hidden" : M.kind(turn()));
+  readouts.set("kind", !shown ? "hidden" : turn() < 90 ? "narrower" : turn() === 90 ? "the same" : "wider");
   readouts.set("check", measure || !shown ? "not yet" : drawn === target() ? "yes, that is the size asked for" : `not yet, it is ${Math.abs(drawn - target())}° ${drawn < target() ? "too small" : "too big"}`);
 }
 
@@ -59,7 +59,7 @@ new p5((p) => {
     viewBtns = [["measure", "Measure an angle"], ["draw", "Draw an angle"]].map(([name, label]) =>
       SimKit.button(document.getElementById("views"), { label, onClick: () => { view = name; shown = false; refresh(); } }),
     );
-    readouts = SimKit.readouts(document.getElementById("readouts"), { task: "Your task", size: "Size of the angle", kind: "Kind of angle", check: "Check" });
+    readouts = SimKit.readouts(document.getElementById("readouts"), { task: "Your task", size: "Size of the angle", kind: "Next to a paper corner", check: "Check" });
     const controls = document.getElementById("controls");
     slider = SimKit.slider(controls, { label: "Move the second side", min: 0, max: 180, step: 5, value: 0, digits: 0, onChange: (v) => { drawn = Math.round(v); shown = false; refresh(); } });
     // The slider's own number would be the reading, so the protractor is the only place to read it
@@ -104,17 +104,6 @@ new p5((p) => {
     p.arc(CX, CY, 476, 476, p.PI, p.TWO_PI);
     p.line(CX - 238, CY, CX + 238, CY);
     for (let d = 0; d <= 180; d += 5) p.line(...spot(d, 238), ...spot(d, d % 10 ? 231 : 224));
-    p.textAlign(p.CENTER, p.CENTER);
-    p.textSize(13);
-    for (let d = 0; d <= 180; d += 20) {
-      // The numbers at the two ends sit just above the base line, clear of the sides
-      const lift = d === 0 ? 4 : d === 180 ? 176 : d;
-      p.noStroke();
-      p.fill(Chalk.yellow);
-      p.text(String(180 - d), ...spot(lift, 204));
-      p.fill(Chalk.blue);
-      p.text(String(d), ...spot(lift, 156));
-    }
     p.fill(Chalk.yellow);
     p.textAlign(p.LEFT, p.TOP);
     p.text("outer scale", 14, CY + 12);
@@ -134,6 +123,23 @@ new p5((p) => {
       const a = (Math.min(base, other) * Math.PI) / 180;
       const b = (Math.max(base, other) * Math.PI) / 180;
       p.arc(CX, CY, 84, 84, -b, -a);
+    }
+    // The scales go on after the sides, each number on a patch of board, so a side never strikes one out
+    p.textAlign(p.CENTER, p.CENTER);
+    p.textSize(13);
+    const number = (value, deg, r, color) => {
+      const [x, y] = spot(deg, r);
+      p.noStroke();
+      p.fill(Chalk.board);
+      p.rect(x - p.textWidth(value) / 2 - 2, y - 8, p.textWidth(value) + 4, 16);
+      p.fill(color);
+      p.text(value, x, y);
+    };
+    for (let d = 0; d <= 180; d += 20) {
+      // The numbers at the two ends sit just above the base line, clear of the sides
+      const lift = d === 0 ? 4 : d === 180 ? 176 : d;
+      number(String(180 - d), lift, 204, Chalk.yellow);
+      number(String(d), lift, 156, Chalk.blue);
     }
     p.noStroke();
     p.fill(Chalk.chalk);

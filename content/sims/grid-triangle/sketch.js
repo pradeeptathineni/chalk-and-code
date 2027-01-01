@@ -31,8 +31,8 @@ function refresh() {
     const x = Math.abs(B[0] - A[0]);
     const y = Math.abs(B[1] - A[1]);
     const n = M.square(A, B);
-    readouts.set("level", String(x));
-    readouts.set("upright", String(y));
+    readouts.set("level", hidden ? "hidden" : String(x));
+    readouts.set("upright", hidden ? "hidden" : String(y));
     readouts.set("sum", hidden ? "hidden" : `${x * x} + ${y * y} = ${n}`);
     readouts.set("length", hidden ? "hidden" : M.length(n));
     return;

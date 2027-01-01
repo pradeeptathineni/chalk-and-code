@@ -85,11 +85,11 @@ An angle's zero side points to the left. The other side crosses a mark labeled 3
 1. The angle must be more than $\square$°.
 2. Count from the zero on the $\square$.
 3. The angle is $\square$°.
-4. It is $\square$ (acute or obtuse).
+4. It is $\square$ than a paper corner.
 
 <details><summary>Answer</summary>
 
-More than 90°, counting from the zero on the left, so the angle is 145°. It is obtuse.
+More than 90°, counting from the zero on the left, so the angle is 145°. It is wider than a paper corner.
 
 </details>
 

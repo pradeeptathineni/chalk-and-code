@@ -59,10 +59,10 @@ Open the sim: [Grid triangle](../../../sims/grid-triangle/index.html?mode=corner
 
 Try this:
 1. A is at $(1, 1)$ and B at $(7, 4)$. The board opens with C at $(3, 8)$. Is any corner square? Guess, then untick **Hide the answer**.
-2. Move C to 7 across and 1 up. Read the two sums. Where is the square corner?
+2. Tick **Hide the answer** and move C to 7 across and 1 up. Which corner looks square? Work out the three squares, then untick.
 3. Tick **Hide the answer**. Move C to 0 across and 3 up. Work out the three squares yourself, then untick.
-4. Move C to 8 across and 1 up. It looks nearly square. Which numbers show that it is not?
-5. Find one more place for C that puts a square corner at B.
+4. Move C to 8 across and 1 up. The corner at B looks nearly square. Which numbers show that it is not?
+5. Find a place for C that puts a square corner at B.
 
 ## Worked example
 
