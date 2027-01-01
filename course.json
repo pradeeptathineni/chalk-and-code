@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:01c6dbe097cc45f2fdaef8c05aa0f7b53b69d64c30a7c86434024130cd7d53b3",
+  "version": "sha256:79372fad7ba442c624ce1bb3006a3f3fc9a2cbf812136d7b966de5342765d327",
   "units": [
     {
       "id": "math.number-sense",
@@ -749,6 +749,7 @@
       "title": "Color and seeing (The invisible world)",
       "lessons": [
         "invisible-world.colour-and-seeing.how-we-see",
+        "invisible-world.colour-and-seeing.flat-mirrors",
         "invisible-world.colour-and-seeing.mixing-colours",
         "invisible-world.colour-and-seeing.why-things-have-colour"
       ]

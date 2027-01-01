@@ -2065,6 +2065,23 @@
       "href": "sims/colour-mixing/index.html"
     },
     {
+      "id": "invisible-world.colour-and-seeing.flat-mirrors",
+      "type": "lesson",
+      "label": "Behind the glass: where your mirror image is",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "invisible-world",
+      "unit": "colour-and-seeing",
+      "summary": "Work out where the image in a flat mirror is, explain why with two equal angles, and say what a mirror really turns around.",
+      "href": "tracks/invisible-world/09-colour-and-seeing/01b-flat-mirrors"
+    },
+    {
+      "id": "sim.flat-mirror",
+      "type": "sim",
+      "label": "flat-mirror",
+      "href": "sims/flat-mirror/index.html"
+    },
+    {
       "id": "invisible-world.colour-and-seeing.mixing-colours",
       "type": "lesson",
       "label": "Mixing light and mixing paint: why screens and printers use different colors",
@@ -8468,6 +8485,21 @@
     {
       "source": "invisible-world.colour-and-seeing.how-we-see",
       "target": "sim.colour-mixing",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.colour-and-seeing.flat-mirrors",
+      "target": "unit.invisible-world.colour-and-seeing",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.colour-and-seeing.how-we-see",
+      "target": "invisible-world.colour-and-seeing.flat-mirrors",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.colour-and-seeing.flat-mirrors",
+      "target": "sim.flat-mirror",
       "type": "uses-sim"
     },
     {
