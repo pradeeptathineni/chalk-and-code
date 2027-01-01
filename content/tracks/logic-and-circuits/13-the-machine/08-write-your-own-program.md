@@ -218,13 +218,15 @@ Two, and both are numbers. Put 3 at address 14 (0000 0011) so the loop adds 3 ea
 
 </details>
 
-## Where this goes next
+## Try it outside the lesson
 
-One thing to do today: write a program nobody asked for. Decide what it should show, and get it to pass under My own idea.
+**One thing to do today:** write a program nobody asked for. Decide what it should show, and get it to pass under My own idea.
+
+**Worth keeping:** plan it, turn it into bytes, test it, and fix the first thing that goes wrong.
 
 Keep it: when your program passes, press Keep this program. It goes into your bright notebook as sixteen bytes that open and run again here, and from the notebook one press puts it in your portfolio. Write the line that goes with it yourself: "I can write a program in binary that ..."
 
-One sentence to keep: plan it, turn it into bytes, test it, and fix the first thing that goes wrong.
+## Where this goes next
 
 You have been the assembler for two lessons: looking up each code, counting addresses, and pressing every bit. In the last lesson of this unit, [An assembler: words in, bytes out](./09-an-assembler.md), the machine's own kind does that job for you.
 

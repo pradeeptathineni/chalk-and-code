@@ -25,6 +25,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+Someone says, "A week has seven days." Is that true or false?
+
+<details><summary>Answer</summary>
+
+True. You already know this one: some sentences can be judged true or false. This lesson is about telling which ones.
+
+</details>
+
 Read these six sentences. Which ones make a claim that can be true or false?
 
 1. Seven plus five is twelve.
@@ -73,7 +81,7 @@ Some sentences have a blank in them. "$x + 2 = 5$" is true if $x$ is 3 and false
 | true | false |
 | false | true |
 
-In these circuits, **1** stands for true and **0** stands for false. For "The door is closed," set the input to 1 when the door is closed and 0 otherwise.
+In these circuits, **1** stands for true and **0** stands for false. For "The door is closed," set the **input**, the value you feed into a circuit, to 1 when the door is closed and 0 otherwise.
 
 ## Play with it
 
@@ -179,6 +187,12 @@ If it's true, then what it says is right, so it's false. If it's false, then wha
 3. The first is true, or 1. The second is false, or 0. "Not" flips the value.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** listen for three sentences people say at home. Say for each whether it is a statement, a question, a command, or an opinion.
+
+**Worth keeping:** a statement is true or false, even when you don't know which.
 
 ## Where this goes next
 

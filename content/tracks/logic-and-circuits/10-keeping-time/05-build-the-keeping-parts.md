@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You have tested a flashlight and it works. Do you need to take it apart again before you use it tonight?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: once something is tested, you can use it as one whole thing. This lesson does that with parts you built.
+
+</details>
+
 A builder lays one brick, then another on top, then a third. By the end of the day there is a wall. Tomorrow the builder does not think about bricks. The plan says "wall here, wall there, roof across".
 
 At what moment did the bricks turn into a wall? When the wall could be trusted to stand, so it could be used without looking inside it.
@@ -56,7 +64,7 @@ Each row uses the row above it.
 
 **The register bit.** Slot 1 is a multiplexer: Select from In, A from slot 2, B from Bus. Slot 2 is a flip-flop: D from slot 1, Clock from Clock. The wire from slot 2 back to slot 1 is a loop, and it is safe, because the flip-flop only looks at its D at a tick. On the bench, put both parts in before you wire them, so each one can name the other. The counter has loops too, and is built the same way.
 
-**The counter.** Counting in binary has a simple rule for each bit. The ones bit flips at every tick. The twos bit flips only when the ones bit is 1. "Flip" is NOT. "Flip only when" is XOR.
+**The counter.** Counting in binary has one rule for each bit. The ones bit flips at every tick. The twos bit flips only when the ones bit is 1. "Flip" is NOT. "Flip only when" is XOR.
 
 Testing changes too. A multiplexer gives the same output for the same inputs every time, so the bench could try its combinations in any order. A part that remembers depends on what happened before. So the bench runs a script: change one input, look, change another, look. A failed test now starts with the number of the look, and says what had just happened.
 
@@ -167,11 +175,13 @@ It flips only when Twos and Ones are both 1, which is the tick from 011 to 100 a
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** build the flip-flop again from an empty bench, and say out loud which latch is open before and after you flip Clock.
+
+**Worth keeping:** build it once, test it, then use it as a block.
+
 ## Where this goes next
-
-One thing to do today: build the flip-flop again from an empty bench, and say out loud which latch is open before and after you flip Clock.
-
-One sentence to keep: build it once, test it, then use it as a block.
 
 The register in this course's machine is eight of your register bits side by side, sharing one In wire and one Clock. The next lesson, [Machines with states](./06-machines-with-states.md), puts gates around two flip-flops and gets a traffic light. After that the unit Memory lines up sixteen registers and uses a decoder to pick one of them.
 

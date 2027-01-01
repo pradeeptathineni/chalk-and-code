@@ -175,11 +175,13 @@ Put a multiplexer in front of each D, as you did for the register bit: it hands 
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** search the web for "74HC574 datasheet" and open the PDF from any chip maker. Find the pin list and the setup time. It is the real part this lesson's register is modeled on, and you can now read it.
+
+**Worth keeping:** a chip keeps its promises only inside the conditions on its datasheet.
+
 ## Where this goes next
-
-One thing to do today: search the web for "74HC574 datasheet" and open the PDF from any chip maker. Find the pin list and the setup time. It is the real part this lesson's register is modeled on, and you can now read it.
-
-One sentence to keep: a chip keeps its promises only inside the conditions on its datasheet.
 
 - [A logic analyzer: every wire, every tick](./02-a-logic-analyzer.md)
 

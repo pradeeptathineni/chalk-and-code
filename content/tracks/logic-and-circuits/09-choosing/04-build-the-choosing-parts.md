@@ -181,11 +181,13 @@ With Subtract at 0, slot 1 passes B unchanged, so B and slot 1 are the same valu
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** start the multiplexer again and build it with no table in front of you.
+
+**Worth keeping:** a part is built when every input has been tried.
+
 ## Where this goes next
-
-One thing to do today: start the multiplexer again and build it with no table in front of you.
-
-One sentence to keep: a part is built when every input has been tried.
 
 An answer that vanishes when the inputs change is no use to a program. The next unit, Remembering and keeping time, has the parts that catch a value and hold it. At the end of it the bench hands you your multiplexer as a single block.
 

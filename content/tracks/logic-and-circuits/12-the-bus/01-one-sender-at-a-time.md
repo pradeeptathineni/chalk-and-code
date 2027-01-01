@@ -169,11 +169,13 @@ It takes three turns, one after another. This is why the machine at the end of t
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** in the simulation, put each part's byte on the bus in turn without ever causing a clash.
+
+**Worth keeping:** everyone listens to the bus, and one part at a time may speak.
+
 ## Where this goes next
-
-One thing to do today: in the simulation, put each part's byte on the bus in turn without ever causing a clash.
-
-One sentence to keep: everyone listens to the bus, and one part at a time may speak.
 
 A byte on the bus is only on show. The next lesson, [Moving a byte](./02-moving-a-byte.md), has a register take it.
 

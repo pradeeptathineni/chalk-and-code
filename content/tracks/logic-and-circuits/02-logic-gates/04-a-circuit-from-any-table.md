@@ -23,6 +23,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+A porch light should come on when it is dark and someone is at the door. It is dark, and nobody is there. Should the light be on?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: you read a rule and decided the output for one case. A table does that for every case.
+
+</details>
+
 A talent show has three judges: A, B, and C. Each has a button. A light, Q, should come on when **at least two** judges press yes.
 
 | A | B | C | Q |
@@ -49,6 +57,8 @@ Most people who try the judges' light poke at it: an AND here, an OR there, test
 There is a method that needs no cleverness. It works on every table ever written, and it works the first time.
 
 ## The idea
+
+**Any truth table can be built: make one AND for each row that gives 1, then join them with one OR.**
 
 **Step 1. Make an AND that fits one row.**
 
@@ -190,6 +200,12 @@ Each AND fits exactly one row. The inputs are in only one row at a time.
 3. No. It gives a circuit that is right. Making it smaller is a second job.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** make a two-input table for a rule of your own. Write one AND for each row that is 1, and join them with OR.
+
+**Worth keeping:** one AND for each 1 row, then one OR, matches any table.
 
 ## Where this goes next
 

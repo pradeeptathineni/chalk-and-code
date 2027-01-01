@@ -25,6 +25,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+Three people may each raise a hand. Two of them raise one. How many hands are up?
+
+<details><summary>Answer</summary>
+
+Two. You already know this one: you counted who said yes. A full adder counts the 1s on its three inputs and writes the count in binary.
+
+</details>
+
 Add 11 and 01 in binary, the way you'd add on paper. Start at the right.
 
 The right column is 1 + 1. That gives 0, and you carry a 1. Now the left column. It has a 1 on top, a 0 below, and the carry you just made.
@@ -160,6 +168,12 @@ The rows are 001, 010, 100, and 111. Each has an odd number of 1s: one or three.
 3. 1 + 1 + 1 = 3, written 11. That's Cout 1 and Sum 1, which fits in two wires.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** pick three coins, count heads as 1, and write the total as carry and sum. Try it with no heads, one, two, and three.
+
+**Worth keeping:** a full adder counts three bits and writes the count in binary.
 
 ## Where this goes next
 

@@ -158,11 +158,13 @@ Four. Four bits count from 0 to 15, which is sixteen numbers, one for each input
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** find one switch around you that picks between two sources, such as the input button on a television, and say what its select is.
+
+**Worth keeping:** a multiplexer chooses and never changes what it chooses.
+
 ## Where this goes next
-
-One thing to do today: find one switch around you that picks between two sources, such as the input button on a television, and say what its select is.
-
-One sentence to keep: a multiplexer chooses and never changes what it chooses.
 
 A multiplexer takes a number and picks one input. The next lesson, [The decoder](./02-the-decoder.md), turns that around: it takes a number and turns on one output.
 
