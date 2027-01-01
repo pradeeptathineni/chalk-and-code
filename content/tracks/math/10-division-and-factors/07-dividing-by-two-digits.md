@@ -71,8 +71,8 @@ A guess that needs changing is part of the method. It happens to everyone who di
 **A longer one.** For $1{,}472 \div 32$, there are no 32s in 1 or in 14, so start with 147 tens. Four 32s are 128, leaving 19 tens. Bring down the 2 to make 192. Six 32s are 192. The answer is 46.
 
 ```text
-       4 6
-     -----
+         4 6
+     -------
 32 ) 1 4 7 2
      1 2 8        4 × 32   (40 groups, 1,280)
      -----
@@ -91,9 +91,9 @@ Open the sim: [Sharing and grouping](../../../sims/sharing-and-grouping/index.ht
 The sim's group size stops at 12, so it shows the smaller two-digit numbers. Use paper for bigger ones.
 
 Try this:
-1. Set **Number to divide** to 864 and **Size of one group** to 12. Estimate first. Why is **Take 100 groups** refused?
+1. Set **Number to divide** to 876 and **Size of one group** to 12. Estimate first. Why is **Take 100 groups** refused?
 2. Take 10 groups as many times as you can, then single groups. Write each chunk on paper as you go.
-3. Set 500 and 11. Predict whether anything will be left over, then divide.
+3. Set 520 and 11. Predict whether anything will be left over, then divide.
 
 Then on paper, make the 1, 2, 5, 10 list for 24 and use it to divide 600.
 
@@ -113,14 +113,14 @@ Divide 2,190 by 37.
 Divide 952 by 28.
 
 1. Estimate: 28 is about 30, so the answer is about ___.
-2. Take 30 groups: $30 \times 28 =$ ___. Left: ___.
+2. Take that many groups: ___ $\times 28 =$ ___. Left: ___.
 3. Take ___ groups: ___ $\times 28 =$ ___. Left: 0.
 4. $952 \div 28 =$ ___.
 
 <details><summary>Answer</summary>
 
 1. About 30, since $30 \times 30 = 900$.
-2. 840, leaving 112.
+2. $30 \times 28 = 840$, leaving 112.
 3. 4 groups: $4 \times 28 = 112$.
 4. $30 + 4 = 34$.
 
@@ -172,7 +172,7 @@ $430 \div 52 \to 8$ remainder $14$. The 14 people still need seats: 9 buses.
 
 <details><summary>Answer</summary>
 
-$31 \times 10 + 28$ is only 338, so the check fails. After 31 tens there are 2 tens and 8 ones, and no group fits in the tens place. Writing that 0 gives $100$ remainder $28$. Check: $31 \times 100 + 28 = 3{,}128$.
+$31 \times 10 + 28$ is only 338, so the check fails. After 31 hundreds there are 2 tens and 8 ones. No group of 31 fits in the 2 tens or in the 28 ones, so both places need a 0. That gives $100$ remainder $28$. Check: $31 \times 100 + 28 = 3{,}128$.
 
 </details>
 
@@ -186,7 +186,7 @@ $31 \times 10 + 28$ is only 338, so the check fails. After 31 tens there are 2 t
 
 1. Too big: its product is more than what you have. Too small: what is left is not less than the number you divide by.
 2. The one being divided.
-3. Multiply the two whole numbers and add the remainder. You should get the total.
+3. Multiply the answer by the number you divide by, then add the remainder. You should get the total.
 
 </details>
 

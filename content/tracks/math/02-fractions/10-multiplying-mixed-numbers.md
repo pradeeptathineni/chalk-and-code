@@ -29,7 +29,7 @@ Three. You already know this one: two wholes, and the two halves make one more.
 
 </details>
 
-A poster is $2\frac{1}{2}$ feet wide and $1\frac{1}{2}$ feet tall. How many square feet of wall does it cover? Write a guess before you read on.
+A poster is $2\frac{1}{2}$ feet wide and $1\frac{1}{2}$ feet tall. How many square feet of wall does it cover? A square foot is a square 1 foot on each side. Write a guess before you read on.
 
 ## The common wrong idea
 
