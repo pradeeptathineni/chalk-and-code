@@ -22,6 +22,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+First, one from daily life. You stir a spoonful of sugar into a cup of water until you can't see it. If you take a sip, can you tell the sugar is there?
+
+<details><summary>Answer</summary>
+
+Yes, the water tastes sweet. You already know this one: the sugar is still there, in pieces too small to see.
+
+</details>
+
 Drop a little food coloring into a glass of still water and don't stir. Come back in ten minutes. The color has spread all through the glass. Nobody touched it. What moved it?
 
 ## The common wrong idea
@@ -106,6 +114,12 @@ They only jiggle on the spot, over tiny distances, and they all jiggle in differ
 3. Yes. Solid particles vibrate around fixed places. They cannot travel freely through the solid.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** add one drop of food coloring to a clear glass of cool water, don't stir, and look every few minutes.
+
+**Worth keeping:** everything is made of tiny particles that never stop moving.
 
 ## Where this goes next
 

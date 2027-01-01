@@ -34,6 +34,8 @@ It feels right because a small sound goes in and a big sound comes out. But ener
 
 **A transistor lets a tiny current control a large one. Feed it the crystal set's signal, and a battery drives the earpiece with a bigger copy of the same shape.**
 
+The earpiece in this circuit is not the crystal one from your radio. It is a 2,000-ohm earpiece with a coil of wire and a magnet inside, which lets the battery's steady current flow through it, as a crystal earpiece would not.
+
 ### Why the crystal set is quiet
 
 A crystal set has only one supply of energy: the radio wave that its antenna catches. From a middling station, that is a few billionths of a watt by the time it reaches the earpiece. Close to a big transmitter it can be thousands of times more, but for most stations it is a sound for one ear in a quiet room. Nothing in the set can add to it, because nothing in the set has any energy of its own.
