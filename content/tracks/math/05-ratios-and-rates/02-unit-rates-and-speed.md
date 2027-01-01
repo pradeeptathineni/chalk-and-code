@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+3 tickets cost 15 dollars, all at the same price. What does 1 ticket cost?
+
+<details><summary>Answer</summary>
+
+5 dollars. You already know this one: you shared the cost among the tickets.
+
+</details>
+
 One shop sells 6 juice boxes for USD 3. Another sells 10 for USD 4.50. Which is the better buy? You can't compare 3 with 4.50 directly. Why not?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ One shop sells 6 juice boxes for USD 3. Another sells 10 for USD 4.50. Which is 
 The bigger pack costs more **and** holds more, so neither number alone says much. And the order of dividing changes the meaning: $150 \div 3$ for 150 km in 3 hours is 50 km each hour, while $3 \div 150$ is 0.02 hours for each km. Say the units out loud before you divide.
 
 ## The idea
+
+To compare two rates, find how much goes with 1.
 
 A **rate** compares two different kinds of amount, like dollars and boxes or meters and seconds. A **unit rate** says how much of one goes with **1** of the other.
 
@@ -140,6 +150,10 @@ There: $2 \div 4 = \frac{1}{2}$ hour. Back: $2 \div 6 = \frac{1}{3}$ hour. Total
 3. No. The first takes 3 minutes for one page. The second reads 3 pages in one minute, nine times as fast.
 
 </details>
+
+**One thing to do today:** In a shop or a kitchen cupboard, compare two sizes of one food by the price of 1 unit of weight.
+
+**Worth keeping:** Find the amount for 1, then compare.
 
 ## Where this goes next
 

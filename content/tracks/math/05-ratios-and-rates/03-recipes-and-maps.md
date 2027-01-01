@@ -23,6 +23,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+A recipe for 2 people uses 1 cup of rice. How much rice do 4 people need?
+
+<details><summary>Answer</summary>
+
+2 cups. You already know this one: twice the people, twice the rice.
+
+</details>
+
 A pancake recipe for 4 people uses 200 g flour, 2 eggs and 300 ml milk. Six people are coming. What do you change?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ A pancake recipe for 4 people uses 200 g flour, 2 eggs and 300 ml milk. Six peop
 It's tempting because 4 became 6 by adding 2. But 2 more eggs would double the eggs while 2 more grams of flour would change nothing you could taste. Every amount has to grow by the same **factor**, not the same amount.
 
 ## The idea
+
+To make something bigger or smaller and keep it the same, multiply every amount by one number.
 
 The **scale factor** is new divided by old. From 4 servings to 6 it is $6 \div 4 = 1.5$. Multiply every ingredient by it:
 
@@ -134,6 +144,10 @@ No. Both sides are 50 times as long, so the area is $50 \times 50 = 2500$ times 
 3. It becomes $3 \times 3 = 9$ times as big.
 
 </details>
+
+**One thing to do today:** Measure a room and draw it on squared paper, with one square for each step. Write the scale on the drawing.
+
+**Worth keeping:** New divided by old is the scale factor, and everything gets multiplied by it.
 
 ## Where this goes next
 

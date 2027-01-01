@@ -23,6 +23,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+A thermometer shows 3 degrees. It gets 1 degree colder. What does it show now?
+
+<details><summary>Answer</summary>
+
+2 degrees. You already know this one: colder means moving down the scale.
+
+</details>
+
 It is 2 degrees outside. Overnight it gets 5 degrees colder. What does the thermometer say?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ It is 2 degrees outside. Overnight it gets 5 degrees colder. What does the therm
 It is a bigger **debt** and a colder **temperature**. But −8 is the smaller number: it lies further left.
 
 ## The idea
+
+The sign of a number says which side of zero it is on.
 
 Extend the number line past zero to the left.
 
@@ -150,6 +160,10 @@ The diver: 12 m against 9 m. They are $12 + 9 = 21$ m apart in height, because t
 3. It is 0, because 0 is no distance from itself on either side.
 
 </details>
+
+**One thing to do today:** Look up today's temperature in a very cold place. Say whether it is above or below zero, and by how much.
+
+**Worth keeping:** On the number line, farther right is always greater.
 
 ## Where this goes next
 

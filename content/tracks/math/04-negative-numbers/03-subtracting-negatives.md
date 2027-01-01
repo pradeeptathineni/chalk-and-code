@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You owe 4 dollars. Your friend says you don't have to pay any of it. How much do you owe now?
+
+<details><summary>Answer</summary>
+
+Nothing. You already know this one: taking a debt away leaves you better off.
+
+</details>
+
 You owe USD 5 for a snack. Your friend says, "Forget USD 3 of it." Did you gain or lose? Which calculation describes it?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ You owe USD 5 for a snack. Your friend says, "Forget USD 3 of it." Did you gain 
 The slogan drops the question of **which** minuses. $-5 - 3$ starts in debt and takes away more: $-8$. Only subtracting a **negative** turns into adding.
 
 ## The idea
+
+Taking away a negative number has the same effect as adding.
 
 Taking away a debt leaves you better off. Removing $-3$ does the same as adding 3.
 
@@ -143,6 +153,10 @@ $5 - (-2) = 7$ up. $-1 - 5 = -6$, so 6 down. Net change $7 + (-6) = 1$, which ma
 3. Add the answer to the number subtracted. You should get the starting number.
 
 </details>
+
+**One thing to do today:** Walk it on a floor: face left for subtract, step backwards for a negative number, and see which way you end up moving.
+
+**Worth keeping:** Subtracting a number is adding its opposite.
 
 ## Where this goes next
 

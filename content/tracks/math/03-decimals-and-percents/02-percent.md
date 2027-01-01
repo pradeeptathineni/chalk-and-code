@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+A jar holds 100 beads and 40 of them are red. How many of every 100 beads are red?
+
+<details><summary>Answer</summary>
+
+40. You already know this one: the word **percent** is a short way to say exactly that, "out of every 100".
+
+</details>
+
 A phone says its battery is at 50%. A laptop says 50% too. Do they hold the same amount of energy?
 
 ## The common wrong idea
@@ -47,7 +55,7 @@ $$35 \text{ percent} = \frac{35}{100} = 0.35$$
 | 1% | one hundredth | 0.01 |
 | 100% | the whole | 1 |
 
-To find a percent **of** a number, multiply by the decimal. Or build it from easy pieces: 10% is one tenth, so divide by 10. 5% is half of that. 1% is divide by 100.
+To find a percent **of** a number, multiply by the decimal. Or build it from pieces you know: 10% is one tenth, so divide by 10. 5% is half of that. 1% is divide by 100.
 
 Percents can pass 100. 150% of 20 is one and a half twenties: 30.
 
@@ -144,6 +152,10 @@ $\frac{12}{25} = \frac{48}{100}$, which is 48%. $\frac{15}{30}$ is 50%. The seco
 3. Yes, when the amount is more than the whole it is compared with.
 
 </details>
+
+**One thing to do today:** Find a percent on a package, a sign, or a battery. Say it as so many out of 100, and say what the 100 stands for.
+
+**Worth keeping:** A percent means that many out of every 100.
 
 ## Where this goes next
 

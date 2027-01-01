@@ -23,6 +23,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+A sandwich is cut into one big piece and one small piece. You are hungry. Which piece do you pick?
+
+<details><summary>Answer</summary>
+
+The big one. You already know this one: two pieces of one sandwich need not be the same size.
+
+</details>
+
 Two children share a sandwich. One gets a piece, the other gets a piece. One child says, "I got half." Could they be wrong? Draw how.
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ Two children share a sandwich. One gets a piece, the other gets a piece. One chi
 It feels right because you can count 4 pieces. But a quarter means one of 4 **equal** parts. Four uneven pieces are not quarters.
 
 ## The idea
+
+A fraction counts equal parts of one whole.
 
 In $\frac{3}{4}$:
 
@@ -142,6 +152,10 @@ The first cake was much bigger. Fractions compare parts of their own whole. To c
 3. It is 1, because all 6 of the 6 equal parts make one whole.
 
 </details>
+
+**One thing to do today:** Share something at a meal into equal parts, and name one part as a fraction of the whole.
+
+**Worth keeping:** First check that the parts are equal, then count them.
 
 ## Where this goes next
 
