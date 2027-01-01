@@ -145,9 +145,9 @@ The first swing hasn't happened yet when you press start. Counting "one" at the 
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
-Write your reaction time in your notebook, and your best time for one swing of the 1 m pendulum. You'll put a doubt on that swing time in the next lesson.
+**Keep this:** Write your reaction time in your notebook, and your best time for one swing of the 1 m pendulum. You'll put a doubt on that swing time in the next lesson.
 
 ## Where this goes next
 

@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. Which warms your face more: the Sun high at noon, or low in the evening?
+
+<details><summary>Answer</summary>
+
+High at noon. You already know this one, and it is half of why seasons happen.
+
+</details>
+
 In December, people in New York wear coats while people in Sydney go to the beach. Both are on the same Earth, the same distance from the Sun. How can that be?
 
 ## The common wrong idea
@@ -121,6 +129,12 @@ The midday Sun stays high in every month and the days stay about 12 hours long, 
 3. In early January.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** at noon, notice the length of your shadow. Check it again in a month.
+
+**Worth keeping:** seasons come from Earth's tilt, not from its distance to the Sun.
 
 ## Where this goes next
 

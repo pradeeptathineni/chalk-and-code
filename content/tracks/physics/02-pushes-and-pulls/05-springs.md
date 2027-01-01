@@ -160,9 +160,9 @@ Only that it weighs more than 5 N. Past its limit the spring no longer follows t
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
-Draw your graph for spring A in your notebook, with your value of $k$ beside it and the weight you found for the stone. You have made a measuring tool and checked it.
+**Keep this:** Draw your graph for spring A in your notebook, with your value of $k$ beside it and the weight you found for the stone. You have made a measuring tool and checked it.
 
 ## Where this goes next
 

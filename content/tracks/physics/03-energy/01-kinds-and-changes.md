@@ -22,6 +22,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+First, one from daily life. A phone has been playing videos all afternoon and feels warm. What is running down inside it?
+
+<details><summary>Answer</summary>
+
+The battery. You already know this one. Here you'll follow what it holds as it moves and changes.
+
+</details>
+
 You eat breakfast, climb the stairs, and slide down the banister. Where did the energy for the slide come from? Try to trace it back as far as you can.
 
 ## The common wrong idea
@@ -139,6 +147,12 @@ Where does the lamp's energy come from? Every bit of light and heat leaving the 
 3. Mostly into heat in the ball, the floor, and the air, with a little sound.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** pick one thing you switch on and say its energy chain out loud, from the store to where it ends up.
+
+**Worth keeping:** energy is never used up; it moves or changes form.
 
 ## Where this goes next
 

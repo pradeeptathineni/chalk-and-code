@@ -162,9 +162,9 @@ Slope: $(2.3 - 0.3) \div 4 = 0.5$ m/s. The 0.3 m is where the thing was when the
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
-Copy one of your tables into your notebook, with the slope you read from it and one sentence on what the motion was. In the final unit you will measure a real launch speed, and this is the method.
+**Keep this:** Copy one of your tables into your notebook, with the slope you read from it and one sentence on what the motion was. In the final unit you will measure a real launch speed, and this is the method.
 
 ## Where this goes next
 

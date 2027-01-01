@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. Does the Moon always look the same shape?
+
+<details><summary>Answer</summary>
+
+No. Some nights it is round and some nights a thin curve. You already know this one.
+
+</details>
+
 Have you ever seen the Moon in the daytime? Draw what it looked like, and mark where the Sun was. Which side of the Moon was bright?
 
 ## The common wrong idea
@@ -50,7 +58,7 @@ You need a ball and one lamp with its shade off, in a dark room. A flashlight he
 2. Turn left in place, keeping the ball in front of you. Stop every quarter turn and draw it.
 3. Where is the ball when it looks fully lit? Hold it high enough that your head's shadow misses it.
 
-A grown-up should handle the lamp: the bulb gets hot. Don't stare at the bulb, and never look at the real Sun.
+The bulb gets hot, so a child lets a grown-up handle the lamp. Don't stare at the bulb, and never look at the real Sun.
 
 ## Worked example
 
@@ -121,6 +129,12 @@ The Moon's orbit is tilted a little compared with Earth's path around the Sun. M
 3. About 29 and a half days.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** look for the Moon, in the day or at night, and draw its shape with the date. Look again in three days.
+
+**Worth keeping:** the Sun always lights half the Moon; we see more or less of that half.
 
 ## Where this goes next
 

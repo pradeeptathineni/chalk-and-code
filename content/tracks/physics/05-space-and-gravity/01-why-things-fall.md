@@ -23,6 +23,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+First, one from daily life. You let go of a spoon. Which way does it go?
+
+<details><summary>Answer</summary>
+
+Down. You already know this one. The question here is what "down" means on a round Earth.
+
+</details>
+
 Drop a flat sheet of paper and a coin at the same moment. Then crumple the paper into a tight ball and try again. The paper weighs the same both times. What changed?
 
 ## The common wrong idea
@@ -119,6 +127,12 @@ $4.9 \times 2^2 = 19.6$ m. This ignores air and the short time the sound takes t
 3. No. Only your weight changes.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** drop a flat sheet and a crumpled one together, and say what the air did.
+
+**Worth keeping:** down means toward Earth's center, and without air all things speed up alike.
 
 ## Where this goes next
 

@@ -153,9 +153,9 @@ $1.60 / 1.62 \approx 0.988$, and the square root is about 0.994 s. Reach $= 1.65
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
-Write in your notebook, as one sentence with numbers in it: "I predict the ball lands ___ cm from the foot of the table, give or take ___ cm." Sign it. In the next lesson the catch comes off.
+**Keep this:** Write in your notebook, as one sentence with numbers in it: "I predict the ball lands ___ cm from the foot of the table, give or take ___ cm." Sign it. In the next lesson the catch comes off.
 
 ## Where this goes next
 

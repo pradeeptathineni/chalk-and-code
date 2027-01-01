@@ -152,9 +152,9 @@ A glass rings for a long time when tapped, so it has very little friction and a 
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
-Write in your notebook the peak sizes you found for light and heavy friction, and sketch the two curves on one set of axes.
+**Keep this:** Write in your notebook the peak sizes you found for light and heavy friction, and sketch the two curves on one set of axes.
 
 ## Where this goes next
 

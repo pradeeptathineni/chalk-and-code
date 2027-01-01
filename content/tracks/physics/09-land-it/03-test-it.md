@@ -151,7 +151,9 @@ The gates measured the speed the ball really had, spin, heat, and all. The short
 
 </details>
 
-## Finish the project
+## Try it outside the lesson
+
+**Finish the project:**
 
 Write one page in your notebook that someone who wasn't there could check:
 

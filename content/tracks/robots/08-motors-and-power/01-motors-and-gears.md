@@ -186,9 +186,9 @@ About twice the drag: 1.0 N. That is 1.0 ÷ 0.2 = 5 to 1, the Strong gearing, fo
 
 </details>
 
-## Away from the screen
+## Try it outside the lesson
 
-Turn a bicycle upside down, with an adult nearby, and keep fingers, hair, and sleeves away from the chain and the spokes. Count the teeth on the front ring and on one back sprocket. Mark the tire with tape, turn the pedals once by hand, and count the wheel's turns. A bicycle is geared the other way from a robot: the big ring drives the small one, so the wheel turns more times than the pedals. Check your count against front teeth ÷ back teeth.
+**Away from the screen:** Turn a bicycle upside down, with an adult nearby, and keep fingers, hair, and sleeves away from the chain and the spokes. Count the teeth on the front ring and on one back sprocket. Mark the tire with tape, turn the pedals once by hand, and count the wheel's turns. A bicycle is geared the other way from a robot: the big ring drives the small one, so the wheel turns more times than the pedals. Check your count against front teeth ÷ back teeth.
 
 ## Where this goes next
 
