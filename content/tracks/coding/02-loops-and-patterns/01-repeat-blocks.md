@@ -23,7 +23,7 @@ estimatedMinutes: 30
 
 ## Start here
 
-Clap, tap the desk, clap, tap the desk, clap, tap the desk. How many pairs did you do? Draw a box around one pair. Write the number of boxes beside it.
+Clap, tap the desk, clap, tap the desk, clap, tap the desk. How many pairs did you do? Draw a box around one pair. Write the number of boxes beside it. You already know this one: you counted repeats.
 
 ## The common wrong idea
 
@@ -129,6 +129,12 @@ After two passes there are two taps and two claps. Four passes give four taps an
 ## Try it outside the lesson
 
 Imagine packing three bags with a notebook and a pencil in each. Repeat “put in notebook, put in pencil” three times. Check that the loop gives three notebooks and three pencils.
+
+## Keep this
+
+Today, find a job you do the same way several times, and say it once with a count.
+
+**Worth keeping:** what is inside the repeat happens on every pass; what is after it happens once.
 
 ## Where this goes next
 

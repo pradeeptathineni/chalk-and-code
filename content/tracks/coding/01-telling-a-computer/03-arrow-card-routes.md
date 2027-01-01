@@ -54,6 +54,10 @@ notebookPrompts:
 
 ## Start here
 
+A chair stands between you and the door. Do you walk through it or around it? You already know this one: a route has to reach the place and miss what is in the way.
+
+Now plan one on a grid.
+
 On a four by four grid, start at (0, 1) facing north. The square (1, 1) is blocked. Your goal is (2, 2). Which way could the robot go?
 
 ## The common wrong idea
@@ -161,6 +165,12 @@ Answers vary. Check the starting direction, each entered square, and the final p
 3. It changes the direction while the robot stays in the same square.
 
 </details>
+
+## Keep this
+
+Today, plan a route across a room that goes around one object, and walk it one step at a time.
+
+**Worth keeping:** a route is right only when every move follows the rules.
 
 ## Where this goes next
 

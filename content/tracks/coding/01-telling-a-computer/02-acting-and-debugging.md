@@ -50,6 +50,10 @@ notebookPrompts:
 
 ## Start here
 
+You get dressed and find one sock still on the bed, with both shoes tied. Which step was missed, and when would you have caught it? You already know this one: go back through the steps in order.
+
+Now do it with a robot.
+
 A robot should go from (1, 1) facing north to (2, 2) facing east. Its cards say RIGHT, FORWARD, FORWARD. Act them out. Where does it finish?
 
 ## The common wrong idea
@@ -145,6 +149,12 @@ Check the final direction and each move along the way. A turn can leave the posi
 3. The goal, starting position, and starting direction.
 
 </details>
+
+## Keep this
+
+Today, when something you made comes out wrong, go back to the start and check one step at a time.
+
+**Worth keeping:** look for the first step that differs from the plan.
 
 ## Where this goes next
 

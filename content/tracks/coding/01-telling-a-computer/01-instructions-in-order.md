@@ -50,6 +50,10 @@ notebookPrompts:
 
 ## Start here
 
+To make toast, you put the bread in, press the lever, then spread the butter. What goes wrong if you butter it first? You already know this one: the order of steps matters.
+
+Now try it on paper.
+
 Draw a grid with four columns and four rows. Number columns from 0 at the left and rows from 0 at the bottom. Put a counter at column 1, row 1, and point its arrow north. Give someone these cards in order.
 
 1. FORWARD
@@ -150,6 +154,12 @@ Use RIGHT. A clockwise quarter turn takes south to west. The robot stays at (2, 
 3. At (2, 2) facing east. The first move goes north and the last goes east.
 
 </details>
+
+## Keep this
+
+Today, tell someone the steps for a small job, one at a time, and have them do only what you say.
+
+**Worth keeping:** a computer follows the steps in the order they are given.
 
 ## Where this goes next
 

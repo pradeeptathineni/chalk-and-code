@@ -24,6 +24,10 @@ estimatedMinutes: 35
 
 ## Start here
 
+How many sides does a square window have, and how many corners? You already know this one: four of each.
+
+Now draw one.
+
 Draw a square on paper. Put the tip of your pencil at its top left corner, pointing right. Trace one side, turn at the corner, and repeat. Count the sides and turns. Does your pencil finish pointing the way it started?
 
 ## The common wrong idea
@@ -125,6 +129,12 @@ Pass 2 reaches (20, -20), facing west. Pass 3 reaches (0, -20), facing north. Pa
 ## Try it outside the lesson
 
 A square garden plan needs four equal sides. Sketch it on grid paper with the move-and-turn loop. If each side is 3 grid squares, the boundary is 12 grid squares long. Label the starting corner to check closure.
+
+## Keep this
+
+Today, draw a square with the move-and-turn steps, turning the paper as little as you can.
+
+**Worth keeping:** a turn is measured from the way you already face.
 
 ## Where this goes next
 

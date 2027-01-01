@@ -29,7 +29,7 @@ Lay out these cards:
 red blue red blue red blue red
 ```
 
-Circle a group that repeats. Is the last red a whole pair? Predict the next color if the pattern continues.
+Circle a group that repeats. Is the last red a whole pair? Predict the next color if the pattern continues. You've been spotting patterns like this for years.
 
 ## The common wrong idea
 
@@ -136,6 +136,12 @@ Three full pairs use six actions. Put 3 in the repeat count and tap after the lo
 ## Try it outside the lesson
 
 Design a border with two light tiles followed by one dark tile. For a border of eight tiles, lay out two complete groups and then two light tiles. Check the order by reading it back.
+
+## Keep this
+
+Today, find a repeating pattern on a floor, a fence, or a shirt, and say its group and count.
+
+**Worth keeping:** check a repeat by writing it all out again.
 
 ## Where this goes next
 
