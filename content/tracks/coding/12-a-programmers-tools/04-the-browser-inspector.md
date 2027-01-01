@@ -10,6 +10,8 @@ prerequisites: [coding.a-programmers-tools.version-control]
 sims: [inspector]
 sources:
   - { title: "MDN Web Docs, What are browser developer tools?", url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools", license: "CC BY-SA 2.5, reference only", use: reference }
+  - { title: "Chrome for Developers, What are self-XSS attacks?", url: "https://developer.chrome.com/blog/self-xss", license: "reference only", use: reference }
+  - { title: "FTC, How To Recover Your Hacked Email or Social Media Account", url: "https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account", license: "Public domain (US government work)", use: reference }
   - { title: "Chrome DevTools documentation", url: "https://developer.chrome.com/docs/devtools", license: "CC BY 4.0, reference only", use: reference }
 audience: ["grades 6–8"]
 defaultView: learn
@@ -63,9 +65,9 @@ It feels right because the page really does change in front of you. What you cha
 "lightyellow"
 ```
 
-`document` is the page, as an object your code can ask questions of and change. That last line is what every interactive page does all day: JavaScript changing the page while you look at it. [Making things move in JavaScript](../07-making-things-move/index.md) is written in this language.
+`document` is the page, as something your code can ask questions of and change. That last line is what every interactive page does all day: JavaScript changing the page while you look at it. [Making things move in JavaScript](../07-making-things-move/index.md) is written in this language.
 
-**A rule for the console.** Only type what you understand. If a website, a message, or a stranger tells you to paste something into the console, don't. A line pasted there runs with your sign-in on that site, and it is a common way accounts are stolen. If you already pasted one, sign out of that site, change your password, and tell an adult you trust.
+**A rule for the console.** Only type what you understand. If a website, a message, or a stranger tells you to paste something into the console, don't. A line pasted there runs with your sign-in on that site, and it can hand your account to someone else. If you already pasted one, change your password, sign out of that site on every device, and tell someone you trust (under 18, an adult). It happens to people of any age.
 
 ## Play with it
 
@@ -166,4 +168,4 @@ Today, open the practice inspector, change one word on the page, reload, and see
 
 ## Sources and credits
 
-The explanations and the exercises are original. Listed in the front matter and in [Credits](../../../credits.md).
+The explanations and the exercises are original. The console warning follows Chrome's What are self-XSS attacks?, and what to do afterward follows the FTC's How To Recover Your Hacked Email or Social Media Account (both checked January 1, 2027). Listed in the front matter and in [Credits](../../../credits.md).

@@ -48,7 +48,7 @@ Call the number of items **n**. Count how many times the busiest line runs, as n
 
 The Sorting lesson counted selection sort as about n × n ÷ 2 looks. Half of a square grows in the same way as the square, so this table drops the half.
 
-A computer does very roughly a hundred million simple steps a second in Python's fastest built-in parts, and far fewer in plain Python loops. At a hundred million a second, a million steps is a blink and a million million is about three hours.
+A computer does very roughly a hundred million small steps a second in Python's fastest built-in parts, and far fewer in plain Python loops. At a hundred million a second, a million steps is a blink and a million million is about three hours.
 
 **How to count.** Look at the loops.
 

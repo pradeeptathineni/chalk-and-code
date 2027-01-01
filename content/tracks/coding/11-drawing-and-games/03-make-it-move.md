@@ -25,7 +25,7 @@ You take one step toward a door, then another, then another. Is the door closer 
 
 Draw a ball in the corner of each page of a notepad, a little further along on each page. Flick the pages. The ball moves.
 
-Nothing on any page moved. You saw twenty still pictures in a second, each slightly different, and your eyes joined them up. Every film, every cartoon, and every game works this way. A game draws a still picture, changes the numbers a little, and draws again, 30 or 60 times a second.
+Nothing on any page moved. You saw twenty still pictures in a second, each slightly different, and your eyes joined them up. Every film, every cartoon, and every game works this way. Each of those still pictures is called a **frame**. A game draws a still picture, changes the numbers a little, and draws again, 30 or 60 times a second.
 
 ## The common wrong idea
 
@@ -76,7 +76,7 @@ The new parts:
 
 **Bouncing** is one line: when the ball passes a wall, flip the sign of the step. `-move["dx"]` turns 4 into -4 and -4 into 4.
 
-**Why not a `while True` loop with `time.sleep`?** It works for a simple animation. It also blocks everything else: while your loop runs, the program can't hear the keyboard. A timer hands control back between frames, which the next lesson needs.
+**Why not a `while True` loop with `time.sleep`?** It does animate, but it also blocks everything else: while your loop runs, the program can't hear the keyboard. A timer hands control back between frames, which the next lesson needs.
 
 ## Play with it
 

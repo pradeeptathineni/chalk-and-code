@@ -63,7 +63,7 @@ cd Downloads
 python3 my_program.py
 ```
 
-On Windows: `py my_program.py`. Your program runs in the terminal. Prompts appear there and you type your answers there.
+On Windows: `py my_program.py`. Your program runs in the terminal. Its questions appear there and you type your answers there.
 
 **5. Run the tests.** pytest has to be installed once, in a virtual environment, as in [An editor, and running your tests](../12-a-programmers-tools/02-editor-and-tests.md):
 
@@ -73,6 +73,8 @@ source .venv/bin/activate
 python -m pip install pytest
 python -m pytest my_program.py
 ```
+
+On Ubuntu or Debian, if the first line fails, run `sudo apt install python3-venv` and try again.
 
 On Windows, skip the second line and name the environment's own Python:
 
@@ -110,7 +112,7 @@ The program runs here.
 | Step and "What the names hold" | built in | a debugger, in an editor or with `python3 -m pdb` |
 | Turtle drawings | the drawing board | a window that opens on screen |
 | Files | pretend files that last while the page is open | `open` reads and writes real files |
-| What is included | the parts these lessons use | everything: hundreds of modules, and many thousands more to install |
+| What is included | the parts these lessons use | everything: hundreds of modules (ready-made sets of tools), and many thousands more to install |
 | A feature that is missing | stops and says "not in the code pad" | it is there |
 
 Anything you wrote in the pad runs on a computer unchanged, with one addition: a drawing needs `turtle.done()` as its last line, or its window closes the moment the drawing ends. The other way around is not always true, because full Python is much bigger. That is the direction you want: nothing you learned here has to be unlearned.
@@ -218,7 +220,7 @@ Today, save a copy of your program in a folder of its own, with a name you will 
 
 You have planned a program, built it in tested steps, watched a person use it, and run it with the same tool professionals use. That is the whole job, in small.
 
-From here: make the "later" list from your plan real, one item at a time. Read [A programmer's tools](../12-a-programmers-tools/index.md) to learn the editor, version control, and the rest. Or start a second program. The second one is always easier.
+From here: make the "later" list from your plan real, one item at a time. Read [A programmer's tools](../12-a-programmers-tools/index.md) to learn the editor, version control, and the rest. Or start a second program.
 
 - Back to the [Coding track](../index.md)
 

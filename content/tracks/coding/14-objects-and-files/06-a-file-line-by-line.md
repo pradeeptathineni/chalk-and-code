@@ -114,7 +114,7 @@ It prints:
 26
 ```
 
-Once the rows are a list of dictionaries, the file is behind you. Totals, best so far, filters, and `sorted` with a key all work as before. You could build objects from the rows just as easily: `Player(parts[0], int(parts[1]))`.
+Once the rows are a list of dictionaries, the file is behind you. Totals, best so far, filters, and `sorted` with a key all work as before. You could build objects from the rows the same way: `Player(parts[0], int(parts[1]))`.
 
 **Skip what isn't a row.** Files made by people have empty lines, often one at the very end. An empty line splits into one empty piece, and `parts[1]` is then an `IndexError`. Check before you split.
 
