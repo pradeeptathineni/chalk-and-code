@@ -154,6 +154,7 @@ Each has 6 V, so each draws 0.06 A, and the battery supplies 0.12 A. One resisto
 
 ## Where this goes next
 
+- [What sets a wire's resistance](./02b-what-sets-resistance.md)
 - [Choosing a resistor for an LED](./03-led-resistor.md)
 
 ## Sources and credits

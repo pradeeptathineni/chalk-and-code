@@ -1,6 +1,6 @@
 ---
 title: "Unit 5: Parts with personality"
-summary: "LEDs, motors, buzzers and sensors each want something different. Learn to read what a part needs before you connect it."
+summary: "LEDs, motors, buzzers and sensors each want something different, and batteries have rules of their own. Learn to read what a part needs before you connect it."
 tags: [physics, electricity, electronics]
 ---
 
@@ -16,6 +16,7 @@ A resistor does not care which way round it goes. Many other parts do. In this u
 | 4 | [Sensors](./03-sensors.md) | 3 | parts bench |
 | 5 | [Two resistors sharing a voltage](./03b-voltage-divider.md) | 3 | parts bench |
 | 6 | [Inside a diode: what a semiconductor is](./04-inside-a-diode.md) | 3 | diode lab |
+| 7 | [Inside a battery](./05-inside-a-battery.md) | 3 | inside a battery |
 
 **Kit:** two AA cells in a holder, a red LED, a white or blue LED, a 330 Ω resistor, a 3 V hobby motor, a 3 V active buzzer, a light sensor (photoresistor), a 10 kΩ resistor, clip wires or a small breadboard.
 

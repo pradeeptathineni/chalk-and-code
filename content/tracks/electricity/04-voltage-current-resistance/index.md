@@ -12,6 +12,7 @@ Three words run through all of electronics: voltage, current and resistance. Thi
 |---|---|---|---|
 | 1 | [The water-pipe picture](./01-water-pipe-picture.md) | 2 | volts, amps and ohms |
 | 2 | [Ohm's law](./02-ohms-law.md) | 2 | volts, amps and ohms |
+| 2b | [What sets a wire's resistance](./02b-what-sets-resistance.md) | 2 | [wire resistance](../../../sims/wire-resistance/index.html) |
 | 3 | [Choosing a resistor for an LED](./03-led-resistor.md) | 3 | volts, amps and ohms |
 | 4 | [Reading a resistor's color bands](./03b-resistor-color-codes.md) | 3 | volts, amps and ohms |
 | 5 | [Power: how fast energy is used](./04-power-and-energy.md) | 3 | [power meter](../../../sims/power-meter/index.html) |

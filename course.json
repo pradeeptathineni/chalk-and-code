@@ -475,7 +475,8 @@
         "logic-and-circuits.counting-in-binary.converting-numbers",
         "logic-and-circuits.counting-in-binary.binary-on-your-fingers",
         "logic-and-circuits.counting-in-binary.hexadecimal",
-        "logic-and-circuits.counting-in-binary.colors-in-hex"
+        "logic-and-circuits.counting-in-binary.colors-in-hex",
+        "logic-and-circuits.counting-in-binary.text-as-numbers"
       ]
     },
     {
@@ -636,7 +637,9 @@
         "physics.energy.roller-coasters",
         "physics.energy.levers",
         "physics.energy.balance-point",
-        "physics.energy.will-it-tip"
+        "physics.energy.will-it-tip",
+        "physics.energy.efficiency",
+        "physics.energy.energy-sources"
       ]
     },
     {
@@ -765,6 +768,7 @@
         "invisible-world.heat-and-atoms.jiggling-particles",
         "invisible-world.heat-and-atoms.temperature-and-heat",
         "invisible-world.heat-and-atoms.how-heat-moves",
+        "invisible-world.heat-and-atoms.warming-things-up",
         "invisible-world.heat-and-atoms.changing-state",
         "invisible-world.heat-and-atoms.evaporation",
         "invisible-world.heat-and-atoms.condensation",
@@ -861,6 +865,7 @@
       "lessons": [
         "electricity.voltage-current-resistance.water-pipe-picture",
         "electricity.voltage-current-resistance.ohms-law",
+        "electricity.voltage-current-resistance.what-sets-resistance",
         "electricity.voltage-current-resistance.led-resistor",
         "electricity.voltage-current-resistance.resistor-color-codes",
         "electricity.voltage-current-resistance.power-and-energy",
@@ -879,7 +884,8 @@
         "electricity.parts-with-personality.buzzers",
         "electricity.parts-with-personality.sensors",
         "electricity.parts-with-personality.voltage-divider",
-        "electricity.parts-with-personality.inside-a-diode"
+        "electricity.parts-with-personality.inside-a-diode",
+        "electricity.parts-with-personality.inside-a-battery"
       ]
     },
     {

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Text as numbers</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      .type { display: flex; flex-direction: column; gap: 4px; margin: 8px 0; }
+      .type input { font: inherit; font-size: 1.25rem; padding: 8px 10px; border-radius: 8px; background: var(--board); color: var(--chalk); border: 1px solid var(--chalk-dim); width: 100%; max-width: 22rem; box-sizing: border-box; }
+      .type input:focus-visible { outline: 2px solid var(--chalk-blue); outline-offset: 2px; }
+      #table { margin: 10px 0 0; overflow-x: auto; font-variant-numeric: tabular-nums; }
+      table { border-collapse: collapse; font-size: 0.95rem; }
+      th, td { text-align: left; padding: 4px 10px 4px 0; vertical-align: top; border-bottom: 1px solid var(--board-line); }
+      th { font-weight: 600; color: var(--chalk-dim); }
+      td.ch { font-size: 1.25rem; color: var(--chalk-yellow); }
+      td span { display: block; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Text as numbers</h1>
+      <p class="hint">Type up to 12 characters. Each one has an agreed number, and that number is stored as one or more bytes. What you type stays on this page.</p>
+      <label class="type">Your text
+        <input type="text" id="text" maxlength="12" value="Hi!" autocomplete="off" spellcheck="false" />
+      </label>
+      <div class="buttons" id="try" role="group" aria-label="Examples"></div>
+      <div class="readouts" id="readouts" aria-live="polite"></div>
+      <div id="table"></div>
+    </main>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>
