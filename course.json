@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:f1a363bdbcaa3e1faef07a87c6e7b345ea62891e438ffae0ce301e844f8b5127",
+  "version": "sha256:ed5db671dbb150543555f2993735e38963b62ac0f92256a93b02cb64e460b4dc",
   "units": [
     {
       "id": "math.number-sense",
@@ -442,6 +442,7 @@
       "title": "Logic gates (Logic and circuits)",
       "lessons": [
         "logic-and-circuits.logic-gates.and-or-not",
+        "logic-and-circuits.logic-gates.gates-from-switches",
         "logic-and-circuits.logic-gates.more-inputs",
         "logic-and-circuits.logic-gates.nand-nor-xor",
         "logic-and-circuits.logic-gates.a-circuit-from-any-table",

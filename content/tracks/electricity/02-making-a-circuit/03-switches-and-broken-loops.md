@@ -177,7 +177,7 @@ One loop: supply, wire to the button, wire to the bell, wire back to the supply.
 ## Where this goes next
 
 - [Unit 3: Series and parallel](../03-series-and-parallel/index.md)
-- [AND, OR and NOT](../../logic-and-circuits/02-logic-gates/01-and-or-not.md), where two switches make decisions
+- [Gates made from switches](../../logic-and-circuits/02-logic-gates/01b-gates-from-switches.md), where two switches make decisions
 
 ## Sources and credits
 

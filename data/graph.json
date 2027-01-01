@@ -2501,12 +2501,12 @@
     {
       "id": "logic-and-circuits.logic-gates.and-or-not",
       "type": "lesson",
-      "label": "AND, OR, and NOT: gates as switches and bulbs",
+      "label": "AND, OR, and NOT gates",
       "level": 1,
       "levelName": "Nudge",
       "track": "logic-and-circuits",
       "unit": "logic-gates",
-      "summary": "Read the symbols for AND, OR, and NOT, fill in their truth tables, and wire each one with switches and a light bulb.",
+      "summary": "Read the symbols for AND, OR and NOT and fill in the truth table for each gate.",
       "href": "tracks/logic-and-circuits/02-logic-gates/01-and-or-not"
     },
     {
@@ -2514,6 +2514,17 @@
       "type": "sim",
       "label": "logic-gates",
       "href": "sims/logic-gates/index.html"
+    },
+    {
+      "id": "logic-and-circuits.logic-gates.gates-from-switches",
+      "type": "lesson",
+      "label": "Gates made from switches",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "logic-and-circuits",
+      "unit": "logic-gates",
+      "summary": "Wire switches and a bulb so the bulb behaves like AND, OR or NOT.",
+      "href": "tracks/logic-and-circuits/02-logic-gates/01b-gates-from-switches"
     },
     {
       "id": "logic-and-circuits.logic-gates.more-inputs",
@@ -9108,6 +9119,21 @@
     },
     {
       "source": "logic-and-circuits.logic-gates.and-or-not",
+      "target": "sim.logic-gates",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.gates-from-switches",
+      "target": "unit.logic-and-circuits.logic-gates",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.and-or-not",
+      "target": "logic-and-circuits.logic-gates.gates-from-switches",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.gates-from-switches",
       "target": "sim.logic-gates",
       "type": "uses-sim"
     },
