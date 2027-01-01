@@ -164,11 +164,11 @@ It falls to a third. Three times the distance, a third of the field.
 
 </details>
 
-## Where this is used
+## Try it outside the lesson
 
-An electrician's clamp meter closes a ring around one wire and reads the current from the field circling it, without cutting anything. A hospital scanner is a coil big enough to lie in, wound from wire that carries hundreds of amps with no resistance at all. And the wires to a ship's compass light are twisted together in pairs, so that the two opposite currents make fields that cancel and leave the needle alone.
+**Where this is used:** An electrician's clamp meter closes a ring around one wire and reads the current from the field circling it, without cutting anything. A hospital scanner is a coil big enough to lie in, wound from wire that carries hundreds of amps with no resistance at all. And the wires to a ship's compass light are twisted together in pairs, so that the two opposite currents make fields that cancel and leave the needle alone.
 
-**Stay safe:** use an ordinary alkaline AA cell for this, never a rechargeable or lithium one: those can push far more current and get dangerously hot. Touch the wire to the cell for one second, then let go. Never try it with a car battery or anything plugged into the wall.
+**Stay safe:** use an ordinary alkaline AA cell for the compass test below, never a rechargeable or lithium one: those can push far more current and get dangerously hot. Touch the wire to the cell for one second, then let go. Never try it with a car battery or anything plugged into the wall.
 
 **One thing to do today:** lay a compass on a table and let it settle. Hold a wire just above it, along the needle, north to south. Touch the wire's ends to an alkaline AA cell for one second, then let go. Which way does the needle kick? Swap the cell's ends and try again.
 
