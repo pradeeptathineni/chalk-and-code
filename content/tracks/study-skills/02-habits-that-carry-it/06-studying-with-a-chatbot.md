@@ -138,7 +138,7 @@ For example: "Ask me five questions about these notes, one at a time, and wait f
 
 ## Where this goes next
 
-- [Your study plan](../03-your-study-plan/index.md)
+- [Learning from a hard page](./07-learning-from-a-hard-page.md)
 
 ## Sources and credits
 
