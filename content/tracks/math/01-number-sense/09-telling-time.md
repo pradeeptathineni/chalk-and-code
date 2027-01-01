@@ -43,7 +43,7 @@ The hour is the number the short hand is on or **last passed**, not the number i
 
 ## The idea
 
-The short hand shows the hour it last passed, and the long hand counts the minutes.
+The short hand shows the hour it is on or last passed, and the long hand counts the minutes.
 
 **One face, two scales.** A clock face has the numbers 1 to 12 round its edge, and 60 small marks. The two hands read the same face in two different ways.
 

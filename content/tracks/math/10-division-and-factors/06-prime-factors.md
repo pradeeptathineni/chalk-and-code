@@ -42,13 +42,13 @@ Another trap: mixing up the two ideas. A common **factor** is small: it divides 
 
 ## The idea
 
-Every whole number above 1 splits into primes in only one set, and that set shows what two numbers share.
+Every whole number above 1 has exactly one set of prime factors, and comparing two sets shows what the numbers share.
 
 **Breaking a number into primes.** Split a composite number into two factors, then split those, until only primes are left:
 
 $$60 = 6 \times 10 = 2 \times 3 \times 2 \times 5 = 2 \times 2 \times 3 \times 5$$
 
-Start with $60 = 4 \times 15$ instead and you end with the same primes. Every whole number above 1 has **exactly one** set of prime factors. That is why 1 is left out of the primes: if 1 counted, you could tack on as many $\times 1$s as you liked and the set would no longer be the only one.
+Start with $60 = 4 \times 15$ instead and you end with the same primes. Every way of splitting a number ends at **the same** primes. That is why 1 is left out of the primes: if 1 counted, you could tack on as many $\times 1$s as you liked and the set would no longer be the only one.
 
 A number's primes are like its parts list. Two numbers can be compared by laying their lists side by side.
 
@@ -157,7 +157,7 @@ For example 8 and 15. They share no primes, so nothing can be saved: the least c
 
 </details>
 
-**One thing to do today:** Split your age, or a house number, into primes. Start with a different first split and compare.
+**One thing to do today:** Split 90 into primes. Then split it again with a different first step, and compare.
 
 **Worth keeping:** Keep splitting until only primes are left.
 

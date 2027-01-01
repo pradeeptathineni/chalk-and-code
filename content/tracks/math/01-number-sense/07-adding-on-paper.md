@@ -177,7 +177,7 @@ About $3{,}200 + 100 + 800 = 4{,}100$. In columns, with the right-hand ends line
 
 </details>
 
-**One thing to do today:** Write down two prices or two distances with three digits each, add them in columns, and check with a rounded sum.
+**One thing to do today:** Write down two whole-number distances or page counts with three digits each, add them in columns, and check with a rounded sum.
 
 **Worth keeping:** Ten in one column makes one in the column to its left.
 

@@ -51,7 +51,7 @@ The other trouble is that the rule sounds like magic. It isn't. It's the only an
 
 ## The idea
 
-When you multiply or divide, matching signs give a positive answer and different signs give a negative one.
+When you multiply or divide two numbers that aren't zero, matching signs give a positive answer and different signs give a negative one.
 
 **Positive times negative is negative.** $3 \times (-2)$ means three groups of $-2$:
 
@@ -194,7 +194,7 @@ $-15 \div 5 = -3$ degrees each hour.
 
 **One thing to do today:** Write the pattern for 4 times 2, 1, 0, -1, and -2, and check that it drops by the same step each line.
 
-**Worth keeping:** Same signs give plus, different signs give minus.
+**Worth keeping:** When you multiply or divide, same signs give plus and different signs give minus.
 
 ## Where this goes next
 

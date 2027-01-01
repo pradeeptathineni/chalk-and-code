@@ -26,7 +26,7 @@ You have one and a half apples and someone gives you one more. How many apples d
 
 <details><summary>Answer</summary>
 
-Two and a half. You already know this one: the whole one joins the whole one.
+Two and a half. You already know this one: the new apple joins the whole one, and the half stays.
 
 </details>
 
@@ -44,7 +44,7 @@ Check it by adding back. $1\frac{3}{4} + 2\frac{1}{2}$ is $4\frac{1}{4}$, a mete
 
 ## The idea
 
-Add or take away wholes with wholes and parts with parts, trading a whole for parts when you run short.
+Work with the wholes and the parts separately, and trade between them when you need to.
 
 **Adding: wholes with wholes, parts with parts.** Take $2\frac{3}{4} + 1\frac{2}{4}$.
 

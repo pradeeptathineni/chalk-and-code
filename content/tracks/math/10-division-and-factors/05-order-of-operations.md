@@ -44,9 +44,7 @@ Another trap comes from the memory word some people learn (PEMDAS or BODMAS): th
 
 ## The idea
 
-Everyone works out a calculation in the same agreed order, so that it has one answer.
-
-People agreed on an order so that a written expression means the same thing to everyone:
+People agreed on one order for working out a calculation, so that it means the same thing to everyone:
 
 1. **Parentheses (also called brackets)** first, innermost first.
 2. **Powers** next: $3^2$ means $3 \times 3$.

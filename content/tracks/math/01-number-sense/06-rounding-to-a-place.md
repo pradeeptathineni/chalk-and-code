@@ -180,7 +180,7 @@ The nearest thousand: the hundreds digit, 7, sent 48,000 up to 49,000. To the ne
 
 </details>
 
-**One thing to do today:** Find a large number in the news or on a sign. Say which place you think it was rounded to.
+**One thing to do today:** Find a large number that ends in zeros, in the news or on a sign. Say which place you think it was rounded to.
 
 **Worth keeping:** Round once, from the number you were given.
 

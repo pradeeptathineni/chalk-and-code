@@ -42,7 +42,7 @@ But nobody drives part of a car. A division gives you numbers; the **story** dec
 
 ## The idea
 
-What you do with a remainder depends on the question.
+What you do with the leftover, called the remainder, depends on the question.
 
 Deal 23 counters onto 4 plates. After 5 rounds you have used 20 and have 3 left: too few to go round again. Those 3 are the **remainder**.
 

@@ -50,7 +50,7 @@ Start with an empty bucket and a tap that runs at 2 liters each minute.
 | Liters | 2 | 4 | 6 | 10 | 20 |
 | Liters ÷ minutes | 2 | 2 | 2 | 2 | 2 |
 
-Two amounts are **proportional** when one is always the same number times the other. That number is the **constant of proportionality**. Here it is 2, and it is the unit rate you met earlier: 2 liters for each minute.
+The liters are always 2 times the minutes, so these two amounts are **proportional**. That number is the **constant of proportionality**. Here it is 2, and it is the unit rate you met earlier: 2 liters for each minute.
 
 Three tests, and a proportional pair passes all of them:
 
@@ -172,7 +172,7 @@ $150 \div 6 = 25$, so 25 g for each pancake. Fifteen need $25 \times 15 = 375$ g
 
 </details>
 
-**One thing to do today:** Find a price by weight or by count. Make a table for 0, 1, 2, and 5 of them and check that cost divided by amount stays the same.
+**One thing to do today:** Find a price by weight or by count. Make a table for 0, 1, 2, and 5 of them. Check that 0 of them costs 0, and that cost ÷ amount is the same in the other rows.
 
 **Worth keeping:** Proportional means the same multiplier every time, and zero goes with zero.
 

@@ -44,7 +44,7 @@ A second slip: "multiplying makes bigger." Multiply by a number less than 1 and 
 
 ## The idea
 
-Work with the digits as whole numbers, then use an estimate to check where the point belongs.
+Change the calculation so that you can work with whole numbers, then use an estimate to check where the point belongs.
 
 **Multiplying: ignore the points, multiply, then put the point back.**
 

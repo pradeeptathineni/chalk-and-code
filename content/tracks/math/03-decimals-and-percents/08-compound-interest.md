@@ -25,7 +25,7 @@ A jar has 2 coins. You double them, then double again. How many coins are in the
 
 <details><summary>Answer</summary>
 
-8. You already know this one: the second doubling works on 4, not on 2.
+8. You already know this one: 2 becomes 4, and 4 becomes 8.
 
 </details>
 
@@ -39,9 +39,7 @@ It feels right because $10 + 10 + 10 = 30$. That is true when every 10% is of th
 
 ## The idea
 
-With compound interest, each year's percent is taken of the new total.
-
-With **compound interest**, each year's interest is a percent of everything that is there, including the interest from earlier years.
+With **compound interest**, each year's percent is taken of everything that is there, including the interest from earlier years.
 
 USD 500 at 10% a year:
 

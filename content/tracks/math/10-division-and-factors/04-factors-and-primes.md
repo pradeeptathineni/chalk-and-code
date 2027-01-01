@@ -42,7 +42,7 @@ A second slip: calling 1 a prime. It isn't: a prime has exactly two factors, and
 
 ## The idea
 
-A number's factors are the ways it splits into equal rows, and a prime is a number with exactly two of them.
+A number's factors are the row lengths that split it into equal rows, and a prime is a number with exactly two of them.
 
 **Factors.** A factor of a number divides it with no remainder. Twelve coins make rectangles of $1 \times 12$, $2 \times 6$, and $3 \times 4$, so the factors of 12 are 1, 2, 3, 4, 6, and 12. Factors come in **pairs**, one for each rectangle.
 

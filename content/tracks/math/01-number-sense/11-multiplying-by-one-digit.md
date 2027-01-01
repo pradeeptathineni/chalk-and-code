@@ -186,7 +186,7 @@ Ones: 15, write 5, carry 1. Tens: $21 + 1 = 22$, write 2, carry 2. Hundreds: $12
 
 </details>
 
-**One thing to do today:** Find a price with two or three digits and work out what 4 of them would cost, on paper. Check with a rounded price.
+**One thing to do today:** Find a number with two or three digits and no decimal point, such as a page count, and work out 4 times it on paper. Check with a rounded product.
 
 **Worth keeping:** Multiply first, then add the carry.
 

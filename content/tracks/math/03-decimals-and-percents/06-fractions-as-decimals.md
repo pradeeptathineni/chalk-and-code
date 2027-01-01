@@ -41,7 +41,7 @@ Three thirds make a whole, but $3 \times 0.33 = 0.99$. Something is missing. One
 
 ## The idea
 
-A fraction is a division, and its decimal either ends or repeats.
+Dividing the top of a fraction by the bottom gives a decimal that either ends or repeats.
 
 **A fraction is a division.** $\frac{3}{8}$ means 3 shared among 8, which is $3 \div 8$.
 

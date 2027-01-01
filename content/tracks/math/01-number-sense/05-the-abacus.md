@@ -42,7 +42,7 @@ A real abacus is a calculator. Each rod holds one digit using only five beads, a
 
 ## The idea
 
-On an abacus, each rod shows one digit, made from a five and some ones.
+On an abacus, one bead worth 5 and four beads worth 1 can show any digit from 0 to 9.
 
 **One rod is one digit.** The rightmost rod is the ones, the next is the tens, then hundreds, exactly like written place value.
 
@@ -175,7 +175,7 @@ Trade with the next rod: 6 is 10 take away 4. Take 4 off this rod, leaving 4, an
 
 </details>
 
-**One thing to do today:** Draw a rod with one bead above a line and four below. Use coins for beads and show the digits of your age.
+**One thing to do today:** Draw two rods side by side with one line across them. Give each rod five coins as beads, one above the line and four below, and show your age.
 
 **Worth keeping:** One rod, one digit: the top bead counts 5 and each lower bead counts 1.
 
