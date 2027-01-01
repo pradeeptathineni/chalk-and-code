@@ -11,6 +11,7 @@ sims: [charge-flow, rub-and-spark]
 sources:
   - { title: "OpenStax College Physics 2e, 18.1 Static Electricity and Charge: Conservation of Charge", url: "https://openstax.org/books/college-physics-2e/pages/18-1-static-electricity-and-charge-conservation-of-charge", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "OpenStax College Physics 2e, 18.2 Conductors and Insulators", url: "https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators", license: "CC-BY-NC-SA-4.0", use: reference }
+  - { title: "National Capital Poison Center, Swallowed a coin", url: "https://www.poison.org/articles/swallowed-a-coin", license: "reference only", use: reference }
 audience: ["grades 3–8"]
 defaultView: learn
 estimatedMinutes: 25
@@ -23,6 +24,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+A glass of milk sits on the table and nobody is pouring it. Is there still milk in the glass?
+
+<details><summary>Answer</summary>
+
+Yes. You already know this one: a thing can be there without moving. Keep that in mind for the wire below.
+
+</details>
+
 A new copper wire sits on the table. No battery, no socket, nothing attached. How much electricity is inside it: none, a little, or a lot?
 
 Write your guess down. You will check it soon.
@@ -34,6 +43,8 @@ Write your guess down. You will check it soon.
 It feels right because a hose is empty until you turn on the faucet. A wire is different. It is made of atoms, and atoms are made partly of charges. The wire is already packed with them.
 
 ## The idea
+
+**A wire is already full of charge before any battery is joined to it.**
 
 Everything is made of **atoms**. Atoms hold two kinds of **charge**:
 
@@ -144,9 +155,11 @@ The wire's electrons belong to the metal and stay in it. A battery does not supp
 
 ## Try it outside the lesson
 
-On paper, draw 10 circles in a row and mark each with +. Put a coin on each circle as its free electron. Slide every coin one circle to the right, moving the last one round to the start. Each circle still has one coin. Charge moved, and the line stayed neutral.
+**One thing to do today:** On paper, draw 10 circles in a row and mark each with +. Put a coin on each circle as its free electron. Slide every coin one circle to the right, moving the last one round to the start. Each circle still has one coin. Charge moved, and the line stayed neutral.
 
-Small coins are a swallowing risk, so keep them away from little children.
+Small coins are a swallowing risk, so keep them away from little children. If a child swallows one, call Poison Control at 1-800-222-1222 (in the US) or your local emergency number. It can happen in any home (National Capital Poison Center, checked January 1, 2027).
+
+**Worth keeping:** a wire is already full of charge, and neutral does not mean empty.
 
 ## Where this goes next
 

@@ -24,6 +24,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+Two people push a stuck door in the same direction. Is that more push than one person, or less?
+
+<details><summary>Answer</summary>
+
+More. You already know this one: pushes the same way add up. Two battery cells do the same.
+
+</details>
+
 One AA cell makes the bulb glow faintly. You add a second cell. Predict: the same, brighter, or out?
 
 Would your answer change if the new cell went in the wrong way round?
@@ -35,6 +43,8 @@ Would your answer change if the new cell went in the wrong way round?
 It feels right because a second tank of fuel makes a car go further, not faster. Put two cells end to end, facing the same way. The push doubles and the bulb gets **brighter**.
 
 ## The idea
+
+**Cells facing the same way add their voltages, and a cell turned backwards takes its voltage away.**
 
 A **cell** turns stored chemical energy into an electrical push. A **battery** is one or more cells. In everyday talk, one AA cell is often called a battery too.
 
@@ -153,7 +163,9 @@ Turning both cells keeps 3 V but reverses the current. A bulb does not care. A m
 
 ## Try it outside the lesson
 
-Find three things at home that use cells. Without opening anything sealed, count the cells shown by the battery door and work out the voltage. Ask an adult first. Put used cells in a battery recycling box, not in the fire or the trash.
+**One thing to do today:** Find three things at home that use cells. Without opening anything sealed, count the cells shown by the battery door and work out the voltage. If you're a child, ask an adult first; if you're the adult, check that no cell has leaked. Put used cells in a battery recycling box, not in the fire or the trash.
+
+**Worth keeping:** same way, the volts add; backwards, they subtract.
 
 ## Where this goes next
 
