@@ -108,10 +108,12 @@ new p5((p) => {
     p.noFill();
     p.stroke(Chalk.blue);
     p.strokeWeight(3);
-    p.line(mx - 80, 58, left, 58);
-    p.line(left, 58, left, y);
-    p.line(mx + 80, 32, left + long, 32);
-    p.line(left + long, 32, left + long, y);
+    // Both leave the bottom of the meter and turn at different heights, so they never cross
+    for (const [from, turn, to] of [[mx - 40, 96, left], [mx + 40, 112, left + long]]) {
+      p.line(from, 74, from, turn);
+      p.line(from, turn, to, turn);
+      p.line(to, turn, to, y);
+    }
     p.noStroke();
     p.fill(Chalk.blue);
     p.circle(left, y, 12);
