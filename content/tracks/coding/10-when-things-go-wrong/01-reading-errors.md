@@ -21,7 +21,7 @@ defaultView: learn
 
 ## Start here
 
-A note on your door says a parcel is waiting at number 12 on your street. Which house do you go to? You already know this one: number 12. A message that names a place tells you where to look.
+A friend asks you to meet at number 12 on your street. Which house do you go to? You already know this one: number 12. A message that names a place tells you where to look.
 
 This program stops with an error. Before reading on, find three facts in the message: the kind of error, the line, and what Python says is wrong.
 
@@ -250,7 +250,7 @@ It prints:
 
 ## Try it outside the lesson
 
-Today, take one error name from the table above and write a line of code that would cause it.
+Today, take one error name from this lesson and write a line of code that would cause it.
 
 **Worth keeping:** read an error from the last line up.
 
