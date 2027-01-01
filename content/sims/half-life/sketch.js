@@ -22,14 +22,12 @@ let t = 0;
 let running = false;
 let halfLife, readouts;
 let history = [{ t: 0, n: N }];
-let coinFlips = 0;
 let startBtn;
 
 function reset() {
   atoms = new Array(N).fill(true);
   flashes = [];
   t = 0;
-  coinFlips = 0;
   running = false;
   history = [{ t: 0, n: N }];
   if (startBtn) startBtn.textContent = "Start";
@@ -70,8 +68,7 @@ new p5((p) => {
     running = false;
     startBtn.textContent = "Start";
     for (let i = 0; i < N; i++) if (atoms[i] && Math.random() < 0.5) decay(i);
-    coinFlips++;
-    t = coinFlips * halfLife.value();
+    t += halfLife.value(); // one flip is one half-life, added to any time already run
     history.push({ t, n: left() });
   }
 

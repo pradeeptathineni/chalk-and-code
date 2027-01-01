@@ -58,7 +58,7 @@ A diode also takes a step off the top. A **germanium** diode needs about 0.2 vol
 
 ### The capacitor: smoothing
 
-After the diode you have a row of bumps. Put a small capacitor across the earpiece. Each bump fills the capacitor fast, through the diode. Between bumps the capacitor empties slowly, through the earpiece. You know this from filling and emptying: the time it takes is set by the resistance and the capacitance.
+After the diode you have a row of bumps. Put a small capacitor across the earpiece, and a resistor beside it. Each bump fills the capacitor fast, through the diode. Between bumps the capacitor empties slowly, through the resistor. You know this from filling and emptying: the time it takes is set by the resistance and the capacitance.
 
 Choose that time well and the capacitor's voltage rides along the tops of the bumps:
 
@@ -70,7 +70,7 @@ In a real radio that is easy: the carrier swings about a thousand times for each
 
 ### The earpiece
 
-The smoothed voltage rises and falls a few hundred times a second. That is slow enough for an earpiece to follow. A crystal earpiece bends a tiny plate when the voltage across it changes, the plate pushes the air, and you hear the voice. It needs almost no current, which is all this radio has to give.
+The smoothed voltage rises and falls a few hundred times a second. That is slow enough for an earpiece to follow. A crystal earpiece bends a tiny plate when the voltage across it changes, the plate pushes the air, and you hear the voice. It needs almost no current, which is all this radio has to give. It also lets no steady current through. That is why the set needs the resistor across it, often about 47,000 ohms: it gives the capacitor's charge a way out.
 
 ### The whole radio
 
@@ -79,7 +79,7 @@ Four jobs in a row, and nothing but the wave's own energy to do them:
 1. **Antenna and ground:** the wave pushes charge up and down the wire.
 2. **Coil and capacitor:** they ring with one station, so that one builds up and the rest don't.
 3. **Diode:** it lets through one direction, so the swings stop canceling.
-4. **Earpiece and its capacitor:** they follow the size of the swings, which is the sound.
+4. **Earpiece, with its capacitor and resistor:** they follow the size of the swings, which is the sound.
 
 ## Play with it
 
@@ -116,7 +116,7 @@ Every part you have met is here, with its real size. Three stations are in the a
 
 ## Worked example
 
-A crystal set's earpiece is 47,000 ohms with a capacitor of 0.0000000047 farads (4.7 nF) across it. How long does the capacitor take to empty, and does that fit between the carrier and the sound?
+A crystal set has a 47,000 ohm resistor and a capacitor of 0.0000000047 farads (4.7 nF) across its earpiece. How long does the capacitor take to empty, and does that fit between the carrier and the sound?
 
 1. **The rule:** time = resistance × capacitance.
 2. **Work it out:** 47,000 × 0.0000000047 = 0.00022 seconds, about a fifth of a thousandth of a second.
@@ -193,7 +193,7 @@ The coil and the tuning capacitor. They ring at one frequency, so only the stati
 
 **Where this is used:** AM radios do this job too, and most then use a battery to make the sound louder. The same two steps, one-way and then smooth, turn the alternating current from a wall socket into the steady current a phone charger gives out. A diode and a capacitor are in nearly every power supply you own.
 
-**Stay safe:** a crystal radio is safe to build: its only power is the radio wave. Follow the antenna safety rules in [Antennas and the ground](../03-waves/07-antennas-and-the-ground.md). Use only a crystal earpiece or high-resistance headphones made for the job, and never connect any part of the set to a wall socket.
+**Stay safe:** a crystal radio needs no battery, but its antenna can be dangerous: one that touches a power line can electrocute you ([US safety standard for CB base station antennas, on power-line electrocution](https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1204), checked January 1, 2027). Follow the antenna safety rules in [Antennas and the ground](../03-waves/07-antennas-and-the-ground.md), and never connect any part of the set to a wall socket, which can kill ([OSHA electrical safety](https://www.osha.gov/sites/default/files/publications/OSHA3294.pdf), checked January 1, 2027).
 
 **One thing to do today:** look at the plug-in charger for a phone. Its label says something like "input 100 to 240 V AC, output 5 V DC". Inside, diodes and capacitors are doing to the wall's current what your radio does to the wave.
 

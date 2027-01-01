@@ -13,7 +13,7 @@ const SOUND_SPEED = 340;
 
 // Approximate hearing ranges in Hz. Every animal (and person) differs, so treat these as rough.
 const HEARERS = [
-  { name: "Elephant", lo: 16, hi: 12000 },
+  { name: "Elephant", lo: 14, hi: 12000 },
   { name: "Young person", lo: 20, hi: 20000 },
   { name: "Older adult", lo: 20, hi: 12000 },
   { name: "Dog", lo: 67, hi: 45000 },
@@ -49,7 +49,7 @@ function niceLen(m) {
   if (m >= 1) return `${+m.toFixed(1)} m`;
   if (m >= 0.01) return `${+(m * 100).toFixed(1)} cm`;
   if (m >= 0.001) return `${+(m * 1000).toFixed(1)} mm`;
-  return `${+(m * 1e6).toFixed(0)} micrometers (thinner than a hair)`;
+  return `${+(m * 1e6).toFixed(0)} micrometers (${m > 5e-5 ? "about the width of a hair" : "thinner than a hair"})`;
 }
 
 function play() {

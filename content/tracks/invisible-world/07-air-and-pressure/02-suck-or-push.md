@@ -68,7 +68,7 @@ Try this:
 The sim shows normal pressure in a box of size 500. You push the piston to 250. What happens to the pressure?
 
 1. Same particles, same speed, but half the space.
-2. Each particle crosses the box and hits a wall twice as often.
+2. Each bit of the wall now gets hit about twice as often.
 3. So the pressure roughly **doubles**: about 2 × normal.
 
 ## Your turn (faded example)

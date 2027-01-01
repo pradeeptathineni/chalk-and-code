@@ -52,13 +52,13 @@ A camera collects light. A scanner collects only times and loudness: how long af
 
 $$\text{depth} = \frac{\text{speed} \times \text{time}}{2}$$
 
-This is the calculation from [Echoes](../../physics/04-waves-and-sound/03-echoes.md), with a much shorter time.
+This is the echo calculation from [Ultrasound](../06-sound-you-cant-hear/02-ultrasound.md), with a much shorter time.
 
 **From a line to a picture.** One pulse gives the depths of the surfaces along one line. Slide the probe a little and send another. Put the lines side by side, with a bright dot for each echo, and they draw the outline of whatever is underneath. A real probe holds a row of more than a hundred tiny senders and does this dozens of times a second, which is why the picture moves.
 
 **Why the gel.** Air and flesh carry sound so differently that at a surface between them almost the whole pulse turns back. A film of air between the probe and the skin would stop nearly all of it going in. The gel fills that gap.
 
-**Shadows.** The same thing happens inside the body at bone, at a hard stone, or at a pocket of gas: nearly everything comes back in one strong echo and nothing goes on. Behind it the picture is blank. That is why ultrasound can't show the inside of the lungs or see well through the skull. A blank stripe behind a bright spot is also how a stone gives itself away.
+**Shadows.** Something like this happens inside the body at bone, at a hard stone, or at a pocket of gas: a strong echo comes back and hardly any sound goes on. Gas turns back nearly all of the pulse. Bone and stones send back a large part and soak up the rest. Behind them the picture is blank. That is why ultrasound can't show the inside of the lungs or see well through the skull. A blank stripe behind a bright spot is also how a stone gives itself away.
 
 **Pitch is a trade.** Two surfaces show as two echoes only if they are farther apart than about one wavelength, and a higher pitch has shorter waves. But flesh soaks up high pitches faster, so they fade before they get deep.
 
@@ -117,7 +117,7 @@ An echo comes back 40 µs after the pulse.
 
 <details><summary>Answer</summary>
 
-Something hard, such as a stone or a bone, which sent back nearly all of the pulse. The stripe is its shadow: no sound got past it, so no echoes came back from below.
+Something hard, such as a stone or a bone, which sent back a large part of the pulse and soaked up the rest. The stripe is its shadow: hardly any sound got past it, so no echoes came back from below.
 
 </details>
 

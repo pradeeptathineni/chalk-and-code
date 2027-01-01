@@ -88,6 +88,8 @@ Charge has one thing mass doesn't: two kinds. They can cancel. That is why the f
 
 Open the sim: [How hard do they push?](../../../sims/inverse-square/index.html)
 
+The sim writes small forces in **mN** (thousandths of a newton) and **µN** (millionths of a newton), so 1 mN is 1,000 µN.
+
 Try this:
 1. Read the force at 10 cm. Before you move anything: what will it be at 20 cm? Check.
 2. Go to 30 cm. How does the force compare with 10 cm?
@@ -177,7 +179,7 @@ Everyday objects hold equal amounts of positive and negative charge, so the push
 
 **Where this is used:** A photocopier and a laser printer place toner with charge. Paint sprayers charge the paint so it wraps around a car body. Dust sticks to a screen because of it. And the same falling-off with distance shapes how planets orbit, how bright a lamp looks across a room, and how loud a shout is across a field.
 
-**Stay safe:** rubbing balloons and cloth is safe. The charges in this lesson are tiny.
+**Stay safe:** young children can suffocate on uninflated balloons and pieces of broken ones, so keep those away from them ([CPSC on balloons](https://www.cpsc.gov/safety-education/safety-guides/toys/balloons-can-be-suffocation-danger-kids), checked January 1, 2027).
 
 **One thing to do today:** rub a balloon on your hair and bring it slowly toward a thin stream of water from a faucet. Find the distance at which the stream first bends. Then halve the distance and watch how much more it bends. It grows even faster than this lesson's rule says, and here is why: the water has no charge of its own. The balloon pulls the water's two kinds of charge slightly apart, and then pulls the near kind a little harder than it pushes the far kind. That leftover pull dies away with distance much faster than the push between two charged things.
 

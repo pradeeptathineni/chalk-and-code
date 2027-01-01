@@ -102,7 +102,7 @@ There are **1,024 splits** in the 10th generation. Ten more generations would mu
 
 ## Your turn (faded example)
 
-Now suppose control rods hold each split to exactly half a split more, on average. A generation has 64 splits.
+Now suppose control rods soak up so many neutrons that, on average, every 2 splits lead to just 1 new split. A generation has 64 splits.
 
 1. Next generation: $64 \div 2 = \square$.
 2. The one after: $\square \div 2 = \square$.
@@ -146,7 +146,7 @@ The rods are drawn out slightly, so each split leads to a little more than one m
 1. Two smaller nuclei moving fast, two or three neutrons, and gamma rays.
 2. Escape from the lump, be soaked up without a split, or split another nucleus.
 3. How many more splits each split leads to, on average: fewer than 1, exactly 1, or more than 1.
-4. Joining hydrogen nuclei into helium. Nuclei repel each other, so it takes temperatures over 100 million degrees to make them meet.
+4. Joining hydrogen nuclei into helium. Nuclei repel each other, so they only meet when it is very hot. The Sun's middle, crushed by its own weight, manages at about 15 million degrees. A machine on Earth needs over 100 million.
 
 </details>
 

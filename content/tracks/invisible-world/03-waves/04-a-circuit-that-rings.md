@@ -87,7 +87,7 @@ Try this:
 5. Raise the resistance to 10 Ω. What changes, and what stays almost the same?
 6. Find a coil and a capacitor that ring at 1 Hz.
 
-**Keep this:** write in your notebook the coil and capacitor you found in step 6. In the next lesson you will push this circuit at 1 Hz and see what it does.
+**Keep this:** write in your notebook the coil and capacitor you found in step 6. In the next lesson you will push a circuit like this one and see what it does.
 
 ## Worked example
 
@@ -165,7 +165,7 @@ Resistance in the wire turns a little energy into heat on every pass of current.
 
 **Where this is used:** Every radio, phone, and wifi router has circuits like this, each ringing at one chosen frequency. A quartz watch counts the swings of a crystal that behaves the same way. In the radio you will build, a coil wound on a tube and a capacitor with moving plates ring about a million times a second, and turning the capacitor changes which frequency that is.
 
-**Stay safe:** the coil and capacitor in the radio you will build are small, and that radio uses no battery at all. Don't try the big, slow version from the simulation: a coil of many henries can give a painful kick when its circuit is broken.
+**Stay safe:** the coil and capacitor in the radio you will build are small, and that radio uses no battery at all. Don't try the big, slow version from the simulation: breaking the circuit of a large coil can make a dangerously high voltage ([US Department of Energy electrical safety handbook](https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1092-2013.pdf), checked January 1, 2027).
 
 **One thing to do today:** flick a glass gently with a fingernail and listen. It rings at its own note and fades. A bigger glass rings lower. Same idea, different stuff.
 

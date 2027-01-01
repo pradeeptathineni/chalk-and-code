@@ -34,6 +34,9 @@ new p5((p) => {
     p.createCanvas(W, H).parent(stage);
     SimKit.fit(p, stage, W / H);
     p.textFont("Helvetica");
+    // Bigger labels on a phone, where the whole board is drawn small
+    const plain = p.textSize.bind(p);
+    p.textSize = (n) => plain(p.width < 560 ? n * (n < 14 ? 2 : 1.5) : n);
 
     const controls = document.getElementById("controls");
     turns = SimKit.slider(controls, { label: "Turns of wire", min: 5, max: 50, step: 1, value: 20, digits: 0 });

@@ -10,6 +10,8 @@ prerequisites: [invisible-world.heat-and-atoms.jiggling-particles]
 sims: [heat-flow, states-of-matter]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 13 (Temperature, Kinetic Theory, and the Gas Laws) and 14 (Heat and Heat Transfer Methods)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
+  - { title: "NASA, Building a Thermometer (checked January 1, 2027)", url: "https://www.nasa.gov/stem-content/building-a-thermometer/", license: "public domain (US government work)", use: reference }
+  - { title: "Federal Highway Administration, Eliminating Bridge Joints with Link Slabs (checked January 1, 2027)", url: "https://www.fhwa.dot.gov/bridge/preservation/docs/hif20062.pdf", license: "public domain (US government work)", use: reference }
 audience: ["grades 4–8"]
 defaultView: learn
 estimatedMinutes: 30
@@ -51,6 +53,12 @@ There's no such thing as "cold" flowing anywhere. **Heat** flows, always from **
 - **Conduction (touching):** fast-jiggling particles bump into their neighbors and pass the jiggle along. A metal spoon in hot soup gets hot all the way up the handle. Metals conduct heat very well; wood, plastic, air and wool conduct it badly, which is why they keep you warm.
 - **Convection (flowing):** hot liquids and gases spread out, become lighter and rise, while cooler ones sink. That flow carries heat around a pot of soup, a room, or the whole atmosphere.
 - **Radiation (glowing):** everything gives off infrared light, and hotter things give off more. That's how the Sun warms you across 150 million km of empty space, and how you feel the warmth of a campfire on your face.
+
+**Things grow when they are heated.** Faster-jiggling particles push each other a little farther apart, so most things take up slightly more room when warm and shrink when cooled ([NASA, Building a Thermometer](https://www.nasa.gov/stem-content/building-a-thermometer/), checked January 1, 2027). The change is small, but it matters:
+
+- Bridges have joints with gaps, so they can grow in summer and shrink in winter ([Federal Highway Administration](https://www.fhwa.dot.gov/bridge/preservation/docs/hif20062.pdf), checked January 1, 2027).
+- A tight metal jar lid often loosens after warm tap water runs over it: the lid grows a little.
+- In a liquid thermometer, the liquid grows when warmed and climbs a thin tube.
 
 ## Play with it
 
@@ -118,7 +126,7 @@ Convection: warm air is lighter than cool air, so it rises and collects at the t
 
 <details><summary>Answer</summary>
 
-1. Temperature measures the particles’ average kinetic energy. Faster average motion means a higher temperature.
+1. Temperature measures how fast the particles jiggle on average. Faster average motion means a higher temperature.
 2. Heat flows from warmer objects to cooler ones. Energy moves down the temperature difference.
 3. Metal carries heat away from your hand faster, so your skin cools more quickly.
 
@@ -134,6 +142,7 @@ Convection: warm air is lighter than cool air, so it rises and collects at the t
 
 - [Melting, boiling and changing state](./03-changing-state.md)
 - [Infrared all around you](../04-light-we-cant-see/03-infrared.md), for more on heat as light
+- What that infrared has to do with the whole planet: [The greenhouse effect](./06-greenhouse-effect.md)
 
 ## Sources and credits
 

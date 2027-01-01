@@ -78,7 +78,7 @@ Try this:
 
 ## Worked example
 
-A circuit is tuned to a signal at 600 kHz. You want the station at 1200 kHz, twice the frequency. The coil stays the same. How must the capacitor change?
+A circuit is tuned to a signal at 600 kHz (kilohertz, or thousands of hertz). You want the station at 1200 kHz, twice the frequency. The coil stays the same. How must the capacitor change?
 
 1. **What do we know?** The frequency must double.
 2. **The rule:** frequency goes as 1 ÷ √(inductance × capacitance).
@@ -154,7 +154,7 @@ Its hill is too wide: too much energy is being taken out of the circuit, which a
 
 **Where this is used:** Every radio, television, phone, and wifi device tunes this way, with many tuned circuits where a simple radio has one. A singer who holds the right note can set a wine glass ringing. Engineers check that a bridge's own frequencies don't match the rhythm of footsteps or wind. And a hospital scanner tunes to the frequency at which the hydrogen in your body answers.
 
-**Stay safe:** nothing to build here. When you do build the radio, its tuned circuit runs on the tiny power of the radio wave alone.
+**Stay safe:** nothing to build here. When you do build the radio, keep its antenna wire well away from power lines: an antenna that touches one can electrocute you ([US safety standard for CB base station antennas, on power-line electrocution](https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1204), checked January 1, 2027).
 
 **One thing to do today:** find a swing, or hang a weight on a string. Push it gently at random, then gently in time. Feel how little it takes when the timing is right.
 

@@ -56,7 +56,7 @@ They have nothing in common. An MRI scanner sends no X-rays and nothing ionizing
 | 1.5 tesla | 63.87 MHz |
 | 3 tesla | 127.74 MHz |
 
-**A radio pulse at that pitch tips them over.** From [Tuning](../03-waves/05-tuning.md), a circuit answers strongly to one frequency and ignores the rest, the way a swing only builds up if you push in time with it. The nuclei are the same. A short radio pulse at exactly their rate tips them over. A pulse at any other pitch does nothing.
+**A radio pulse at that pitch tips them over.** From [Tuning](../03-waves/05-tuning.md), a circuit answers strongly to one frequency and ignores the rest, the way a swing only builds up if you push in time with it. The nuclei are the same. A short radio pulse at exactly their rate tips them over. A pulse at a pitch well away from theirs does almost nothing.
 
 **Then they sing.** As the tipped nuclei swing back into line, they give out a faint radio signal of their own, at the same pitch. A coil around the body picks it up. More water gives a stronger signal. That is the "listening".
 
@@ -64,7 +64,7 @@ They have nothing in common. An MRI scanner sends no X-rays and nothing ionizing
 
 **The trick: make the field uneven on purpose.** Extra coils make the field a little stronger at each step across the body. Now water on the left circles a little slower than water on the right, and each place has its own pitch. Listen at one pitch and you hear only the water at one place. Sweep through the pitches and you have a map of the water along a line. Do it again with the field growing in other directions and you have a slice. Paul Lauterbur made the first picture this way in 1973. It showed two small tubes of water. Peter Mansfield found how to do it in seconds instead of hours, and the first scan of a whole person followed in 1977.
 
-**Why soft parts show up.** After being tipped, water in different tissues settles back at different speeds: quickly in fat, slowly in fluid. By choosing when to listen, the scanner can make fluid bright, or fat bright. That is how it tells brain from fluid from swelling, which X-rays can't. Bone holds little free water and shows dark.
+**Why soft parts show up.** Fat has hydrogen of its own, which answers too. After being tipped, the hydrogen in different tissues settles back at different speeds: quickly in fat, slowly in fluid. By choosing when to listen, the scanner can make fluid bright, or fat bright. That is how it tells brain from fluid from swelling, which X-rays can't. Bone holds little free water and shows dark.
 
 **The biggest danger is the magnet.** It is never switched off. A steel chair, a pair of scissors, or an oxygen cylinder brought into the room is pulled toward the scanner hard enough to fly. This is why you are asked about every piece of metal on you or in you before you go in. There are two smaller risks. The radio pulse can warm the body, and metal or wires touching the skin can get hot enough to burn, so you change your clothes first. And the knocking during a scan, which is the extra coils being switched on and off, is loud enough to need ear protection ([FDA on MRI risks](https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks), checked January 1, 2027).
 

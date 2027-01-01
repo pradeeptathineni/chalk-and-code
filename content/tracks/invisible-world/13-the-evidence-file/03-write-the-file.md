@@ -51,7 +51,7 @@ A finding has three parts.
 2. **The readings.** The control, the suspect, and the others, with their numbers and units.
 3. **The reason.** Why those readings point to the claim and not to chance: the gap is much bigger than the scatter, it repeated, and the others were ruled out.
 
-**Say how sure you are.** The field kit grades each finding. *Not yet* means the logbook doesn't back the claim. *Holds* means a control and the suspect stand clearly apart. *Strong* means the readings repeated and the other suspects were ruled out. Writing "holds, not yet strong" is not a weakness. It tells the reader exactly how far to trust you.
+**Say how sure you are.** The field kit grades each finding. *Not yet* means the logbook doesn't back the claim. *Holds* means a control and the suspect stand clearly apart. *Strong* means the readings repeated and the other suspects were ruled out. The spectroscope differs: there, *strong* means you also looked at the filament bulb and ruled out two other gases. Writing "holds, not yet strong" is not a weakness. It tells the reader exactly how far to trust you.
 
 **Say what would change your mind.** A good finding can be wrong, and says how. "If the control also read near 90 counts, the whole shelf is in a radioactive spot and rock B is nothing special."
 

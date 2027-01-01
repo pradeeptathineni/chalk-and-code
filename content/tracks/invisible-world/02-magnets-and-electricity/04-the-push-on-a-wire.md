@@ -79,7 +79,7 @@ The part that does the swapping is the **commutator**: a split ring on the axle 
 Open the sim: [The push on a wire](../../../sims/motor-push/index.html)
 
 Try this:
-1. One wire, 2 A, 0.2 T. Check the push yourself: field × current × length, with 0.05 m of wire.
+1. One wire, 2 A, 0.2 T. Check the push yourself: field × current × length, with 0.05 m of wire. The sim shows it in **mN**, thousandths of a newton.
 2. Slide the current through zero to –2 A. Before you look: what happens to the arrow?
 3. Find two different settings that give the same push.
 4. Tick **Bend the wire into a loop**. Watch it swing and settle. At what angle does it stop? Why are the pushes no use there?
@@ -166,7 +166,7 @@ The current in the loop has to be swapped every half turn, as the loop passes up
 
 **Where this is used:** Every electric motor is this lesson, wound many times: fans, drills, washing machines, electric cars, the buzz in a phone. A speaker is the same push used back and forth: a coil glued to a paper cone sits in a magnet's gap, and the changing current pushes the cone in and out. The crystal earpiece in this course's radio works differently: a changing voltage bends a tiny plate.
 
-**Stay safe:** a wire straight across a battery carries a large current and gets hot fast. If you build a battery motor, connect it for only a few seconds at a time, and let go if anything feels warm. Keep strong magnets away from phones, cards, and anyone with a pacemaker.
+**Stay safe:** a wire straight across a battery is a short circuit: it can heat fast, and the battery can overheat or catch fire ([PHMSA battery guide](https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/docs/PHMSA_battery_guide.pdf) and [HSE on battery safety](https://www.hse.gov.uk/PUBNS/indg139.pdf), both checked January 1, 2027). If you build a battery motor, connect it for only a few seconds at a time, and let go if anything feels warm. Keep strong magnets at least 6 inches (15 centimeters) from a pacemaker or other implanted medical device ([FDA on magnets and implanted devices](https://www.fda.gov/radiation-emitting-products/cell-phones/magnets-cell-phones-and-smart-watches-may-affect-pacemakers-and-other-implanted-medical-devices), checked January 1, 2027).
 
 **One thing to do today:** hold a phone or a small speaker playing music and feel it tremble. That is a coil being pushed back and forth by a magnet.
 

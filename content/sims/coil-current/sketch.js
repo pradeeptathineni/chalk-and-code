@@ -94,8 +94,10 @@ new p5((p) => {
       changed();
     } });
     const controls = document.getElementById("controls");
-    SimKit.slider(controls, { label: "Resistor", min: 5, max: 50, step: 5, value: set.ohms, unit: "Ω", digits: 0, onChange: (v) => { set.ohms = v; changed(); } });
-    SimKit.slider(controls, { label: "Coil", min: 5, max: 50, step: 5, value: set.henries, unit: "H", digits: 0, onChange: (v) => { set.henries = v; changed(); } });
+    // The line about the last flip goes stale when a part changes, so say where things stand now
+    const retell = () => say(`One time constant is now ${seconds(constant())}, and the current is heading for ${target().toFixed(2)} A.`);
+    SimKit.slider(controls, { label: "Resistor", min: 5, max: 50, step: 5, value: set.ohms, unit: "Ω", digits: 0, onChange: (v) => { set.ohms = v; retell(); changed(); } });
+    SimKit.slider(controls, { label: "Coil", min: 5, max: 50, step: 5, value: set.henries, unit: "H", digits: 0, onChange: (v) => { set.henries = v; retell(); changed(); } });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     if (still) p.noLoop();
     say("No current. The switch is on Loop, with the battery out.");
@@ -123,7 +125,7 @@ new p5((p) => {
     trace.push({ t: run.clock, i: run.amps });
     if (!run.settled && Math.abs(target() - run.amps) < 0.01 * (BATTERY / set.ohms)) {
       run.settled = true;
-      say(set.on ? `Steady at ${run.amps.toFixed(2)} A. The coil has stopped pushing back and now acts like plain wire.` : "The current has died away. The coil's energy went into the resistor as heat.");
+      say(set.on ? `Steady at ${target().toFixed(2)} A. The coil has stopped pushing back and now acts like plain wire.` : "The current has died away. The coil's energy went into the resistor as heat.");
     }
     if (p.frameCount % 6 === 0) describe();
   }

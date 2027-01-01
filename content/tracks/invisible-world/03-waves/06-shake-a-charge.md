@@ -72,7 +72,7 @@ Open the sim: [Shake a charge](../../../sims/shake-a-charge/index.html)
 
 Try this:
 1. Press **Give it one jerk**. Watch the kink travel. Count the seconds until the far charge moves.
-2. Just after a jerk, look at the arrows beyond the kink. What do they show? Why?
+2. Just after a jerk, look beyond the kink, toward the far charge. Are there any arrows there yet? Why?
 3. Press **Keep shaking it**. Read the length of one wave. Check it: the wave moves 4 squares a second, so wavelength = 4 ÷ frequency.
 4. Double the frequency. Before you look: what happens to the wavelength? What happens to the size of the arrows?
 5. Watch the far charge. How does its motion compare with the motion of the charge you shake? Is it in step, or late?

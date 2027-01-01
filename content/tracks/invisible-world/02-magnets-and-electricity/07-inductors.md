@@ -167,7 +167,7 @@ The current is being forced to stop at once. The coil's collapsing field makes a
 
 **Where this is used:** Coils smooth the current in phone chargers and power supplies. Car engines fire their spark plugs by breaking the current in a coil. Traffic lights sense cars with a coil buried in the road, because a car's metal changes its inductance. And the radio in this course has a coil: wound by hand on a cardboard tube, with a few ten-thousandths of a henry, it is half of the circuit that picks out one station.
 
-**Stay safe:** breaking the current in a large coil can give a painful shock from a small battery. Build only the coils this course asks for, and never touch bare wire ends while a circuit with a coil is being switched.
+**Stay safe:** breaking the current in a coil can make a dangerously high voltage ([US Department of Energy electrical safety handbook](https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1092-2013.pdf), checked January 1, 2027). Build only the coils this course asks for, and never touch bare wire ends while a circuit with a coil is being switched.
 
 **One thing to do today:** run a small battery toy motor in a dark room and look in through its vent holes. You may see tiny sparks where the current in its coils is broken over and over. Never look for sparks in anything plugged into the wall.
 

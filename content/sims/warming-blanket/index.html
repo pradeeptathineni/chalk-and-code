@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Warming blanket</title>
+    <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      /* Nothing below the picture may change height while it runs: the page around it must not jump */
+      #say { margin: 6px 0 0; min-height: 3em; }
+      @media (max-width: 560px) { #say { min-height: 5.8em; } .readouts { display: grid; grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <main class="sim">
+      <h1>Warming blanket</h1>
+      <p class="hint">Sunlight passes through the air and warms the ground. The ground shines infrared back up, and some gases in the air catch part of it. The thermometer stops changing when as much energy leaves for space as comes in.</p>
+      <div class="stage" id="stage"></div>
+      <p class="hint" id="say" aria-live="polite"></p>
+      <div class="readouts" id="readouts"></div>
+      <div class="controls" id="controls"></div>
+    </main>
+    <script src="../lib/p5.min.js"></script>
+    <script src="../lib/sim-kit.js"></script>
+    <script src="model.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

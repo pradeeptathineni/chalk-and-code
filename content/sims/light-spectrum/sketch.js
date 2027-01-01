@@ -27,7 +27,8 @@ const SIZES = [
   { min: 0.05, text: "your hand, or a ruler" },
   { min: 1e-3, text: "between a grain of rice and a coin" },
   { min: 1e-5, text: "between a hair's width and a grain of sand" },
-  { min: 1e-7, text: "a bacterium, far too small to see" },
+  { min: 7.5e-7, text: "a bacterium, far too small to see" },
+  { min: 3.8e-7, text: "smaller than a bacterium, far too small to see" },
   { min: 1e-9, text: "a virus" },
   { min: 1e-11, text: "an atom" },
   { min: 0, text: "the tiny nucleus at the center of an atom" },
@@ -305,7 +306,7 @@ new p5((p) => {
     let safe = "Yes. This light passes harmlessly around and through us every day.";
     if (b.name === "Infrared") safe = "Yes. Your skin soaks up everyday infrared as gentle warmth. Very strong infrared can burn.";
     if (b.name === "Ultraviolet") safe = "Too much is harmful: it causes sunburn. Sunscreen and shade block it.";
-    if (b.name === "X-ray" || b.name === "Gamma ray") safe = "Enough energy to damage cells, so doctors use small, careful doses and lead shields.";
+    if (b.name === "X-ray" || b.name === "Gamma ray") safe = "Enough energy to damage cells, so doctors use them only when needed, and keep the dose small.";
     if (b.name === "Visible") safe = "Yes, but never stare at the Sun or into a laser.";
     p.text(safe, 500, safeAt + line, 420);
   }
