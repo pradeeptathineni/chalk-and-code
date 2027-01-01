@@ -206,6 +206,8 @@ Inches are smaller than feet, so the count grows. $10 \times 12 = 120$ inches. $
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Measure something in centimeters and then in millimeters, or in feet and then in inches. Check which count is bigger and why.
 
 **Worth keeping:** A smaller unit gives a bigger count.

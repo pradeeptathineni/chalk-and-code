@@ -179,6 +179,8 @@ The pieces total $0.75 + 1.125 + 2.3 = 4.175$ m. Left: $5 - 4.175 = 0.825$ m.
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Add two prices from a receipt or a shelf in columns, with the points lined up.
 
 **Worth keeping:** Line up the points, not the last digits.

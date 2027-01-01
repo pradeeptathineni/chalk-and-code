@@ -151,6 +151,8 @@ The garden is $9 \times 19 = 9 \times 20 - 9 = 180 - 9 = 171$ square meters. The
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Find something set out in rows, such as floor tiles or a muffin pan. Count the rows and the number in one row, then multiply.
 
 **Worth keeping:** Every part of one side meets every part of the other.

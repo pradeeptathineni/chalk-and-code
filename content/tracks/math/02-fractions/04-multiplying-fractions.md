@@ -144,6 +144,8 @@ After the first gift $\frac{2}{3}$ remain. Half of that is $\frac{1}{2} \times \
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Fold a sheet of paper in half one way and in three the other way. Color one box and say what fraction of the sheet it is.
 
 **Worth keeping:** A fraction **of** something means multiply.

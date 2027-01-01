@@ -152,6 +152,8 @@ Factors pair up, so an odd count means one factor is paired with itself: the num
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Take a number of coins between 10 and 30 and build every rectangle you can with them.
 
 **Worth keeping:** A prime makes only one rectangle: a single row.

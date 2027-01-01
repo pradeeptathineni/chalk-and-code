@@ -159,6 +159,8 @@ $250 \div 10 = 25$, and $7 \times 25 = 175$ g.
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Take a small pile of coins and set aside three quarters of it. Pick a number that shares into 4 equally.
 
 **Worth keeping:** The bottom number shares, and the top number counts.

@@ -170,6 +170,8 @@ $6 \div \frac{3}{4} = 6 \times \frac{4}{3} = 8$ stretches, which is 80 minutes.
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Fill a one-cup measure using a half cup, then a quarter cup. Count the scoops each time and write both divisions.
 
 **Worth keeping:** Dividing by a fraction asks how many of that piece fit.

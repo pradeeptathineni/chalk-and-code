@@ -161,6 +161,8 @@ The diver: 12 m against 9 m. They are $12 + 9 = 21$ m apart in height, because t
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Look up today's temperature in a very cold place. Say whether it is above or below zero, and by how much.
 
 **Worth keeping:** On the number line, farther right is always greater.

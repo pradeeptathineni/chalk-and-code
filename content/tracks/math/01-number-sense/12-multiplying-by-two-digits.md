@@ -183,6 +183,8 @@ The second row is $46 \times 20 = 920$, not 92. The total is $138 + 920 = 1{,}05
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Work out how many hours there are in the days of this month. Write both rows and add them.
 
 **Worth keeping:** One row for the ones, one row for the tens, then add.

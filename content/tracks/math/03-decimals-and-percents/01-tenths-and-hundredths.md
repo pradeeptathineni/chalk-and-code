@@ -146,6 +146,8 @@ The smallest time wins: 12.38. As hundredths of a second the times are 1240, 123
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Find a price or a weight with a decimal point. Say what each digit after the point is worth.
 
 **Worth keeping:** Compare decimals place by place, not by how long they look.

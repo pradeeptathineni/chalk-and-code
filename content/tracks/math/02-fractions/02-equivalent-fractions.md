@@ -140,6 +140,8 @@ $\frac{9}{12} = \frac{3}{4} = \frac{15}{20}$, which beats $\frac{14}{20}$. The f
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Fold a strip of paper in half, open it, and color one half. Fold it back, fold it in half once more, then open it and count the colored parts and all the parts.
 
 **Worth keeping:** Cutting every part smaller changes the name, not the amount.

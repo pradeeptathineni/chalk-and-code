@@ -138,6 +138,8 @@ One way: $48 + 27 = 75$, and $100 - 75 = 25$. Another: $100 - 48 = 52$, then $52
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** The next time you add two prices, jump to a ten first and say your steps out loud.
 
 **Worth keeping:** Move whole chunks instead of one digit at a time.

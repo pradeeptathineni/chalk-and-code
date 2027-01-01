@@ -152,6 +152,8 @@ The crate holds 100 pencils, so 160 more are needed. 160 is 16 tens, which is 16
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Find a house number or a page number with three digits. Say what each digit is worth.
 
 **Worth keeping:** Where a digit sits says how much it counts.

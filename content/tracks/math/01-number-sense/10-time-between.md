@@ -177,6 +177,8 @@ Swimming practice runs from 3:25 p.m. to 6:10 p.m. How long is it?
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Note the time when you start a meal or a walk and again when you finish. Count up in hops to find how long it took.
 
 **Worth keeping:** An hour is 60 minutes, so count up in hops.

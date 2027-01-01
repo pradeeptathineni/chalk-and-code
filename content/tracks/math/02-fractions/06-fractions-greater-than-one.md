@@ -186,6 +186,8 @@ $\frac{31}{2}$ is 31 halves, which is more than 15. The 3 is three wholes, and e
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Measure something longer than one inch or one centimeter and write its length as a whole number and a part.
 
 **Worth keeping:** When the top is bigger than the bottom, there is more than one whole.

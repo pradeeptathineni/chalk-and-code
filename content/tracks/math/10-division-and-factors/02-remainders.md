@@ -155,6 +155,8 @@ Days repeat every 7. $30 \div 7 \to 4$ remainder $2$: four whole weeks bring you
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Deal a handful of coins into groups of 4. Count the groups and what is left over.
 
 **Worth keeping:** The remainder is always smaller than the number you divide by.

@@ -153,6 +153,8 @@ The first cake was much bigger. Fractions compare parts of their own whole. To c
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Share something at a meal into equal parts, and name one part as a fraction of the whole.
 
 **Worth keeping:** First check that the parts are equal, then count them.

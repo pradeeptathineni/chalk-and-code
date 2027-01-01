@@ -142,6 +142,8 @@ $-3 + 8 = 5$, then $5 + (-11) = -6$. It is −6 °C.
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** With two kinds of coins or buttons, make one kind +1 and the other -1. Put down a few of each and pair them off to find the total.
 
 **Worth keeping:** A +1 and a -1 together make 0.

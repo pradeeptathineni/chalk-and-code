@@ -158,6 +158,8 @@ USD 1,452\. One year is 84, three years are 252, and $1{,}200 + 252 = 1{,}452$.
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Find an interest rate on a bank's page or an advertisement. Say whether it is for a year or a month.
 
 **Worth keeping:** Check whether a rate is for a year or for a month.

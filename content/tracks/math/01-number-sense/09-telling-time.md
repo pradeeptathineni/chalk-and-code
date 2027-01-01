@@ -174,6 +174,8 @@ The long hand on the 6 means half past. By then the short hand has crept halfway
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Find a clock with hands. Read the time from the short hand first, then the long hand, and check it against a phone.
 
 **Worth keeping:** The hour is the number the short hand is on or last passed.

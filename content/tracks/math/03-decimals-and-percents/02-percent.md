@@ -153,6 +153,8 @@ $\frac{12}{25} = \frac{48}{100}$, which is 48%. $\frac{15}{30}$ is 50%. The seco
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Find a percent on a package, a sign, or a battery. Say it as so many out of 100, and say what the 100 stands for.
 
 **Worth keeping:** A percent means that many out of every 100.

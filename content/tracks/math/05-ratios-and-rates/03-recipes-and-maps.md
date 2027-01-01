@@ -145,6 +145,8 @@ No. Both sides are 50 times as long, so the area is $50 \times 50 = 2500$ times 
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Measure a room and draw it on squared paper, with one square for each step. Write the scale on the drawing.
 
 **Worth keeping:** New divided by old is the scale factor, and every ingredient or length gets multiplied by it.

@@ -184,6 +184,8 @@ $48{,}215 - 47{,}638 = 577$ km. Check: $577 + 47{,}638 = 48{,}215$.
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Pick a year from before you were born and take it from this year, in columns. Check by adding back.
 
 **Worth keeping:** Opening a bigger piece changes how a number is set out, not how much it is.

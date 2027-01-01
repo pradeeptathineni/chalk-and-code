@@ -137,6 +137,8 @@ $20 \times 30 = 600$ suggests yes, but that is close to 550, so check: $19 \time
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Pick three prices on a menu or a receipt. Round each up to a whole dollar and add them in your head. Then add the three exact prices on paper or a calculator and compare.
 
 **Worth keeping:** Round first, then calculate.

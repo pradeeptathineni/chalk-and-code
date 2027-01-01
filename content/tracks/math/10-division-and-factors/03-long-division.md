@@ -180,6 +180,8 @@ Between 100 and 200. After 100 groups, 175 is left. Take 30 groups (150), leavin
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Divide the number of pages in a book by 7, using chunks. Then check by multiplying back and adding what is left.
 
 **Worth keeping:** Take away the biggest round chunk you can, and count the groups.

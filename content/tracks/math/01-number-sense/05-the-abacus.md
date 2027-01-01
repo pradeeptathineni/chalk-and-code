@@ -175,6 +175,8 @@ Trade with the next rod: 6 is 10 take away 4. Take 4 off this rod, leaving 4, an
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Draw two rods side by side with one line across them. Give each rod five coins as beads, one above the line and four below, and show your age.
 
 **Worth keeping:** One rod, one digit: the top bead counts 5 and each lower bead counts 1.

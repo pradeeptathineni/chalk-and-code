@@ -192,6 +192,8 @@ $-15 \div 5 = -3$ degrees each hour.
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Write the pattern for 4 times 2, 1, 0, -1, and -2, and check that it drops by the same step each line.
 
 **Worth keeping:** When you multiply or divide, same signs give plus and different signs give minus.

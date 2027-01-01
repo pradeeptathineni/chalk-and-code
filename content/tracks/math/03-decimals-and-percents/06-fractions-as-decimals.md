@@ -175,6 +175,8 @@ $\frac{5}{8}$ is 0.625, and 0.625 is bigger than 0.600.
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Divide 1 by 4 and then 1 by 3 on paper, digit by digit. Notice which one stops.
 
 **Worth keeping:** A fraction's decimal either ends or falls into a repeat.

@@ -155,6 +155,8 @@ USD 16,200\. Multiply by 0.9 each year: 18,000, then 16,200. It is not 16,000, b
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Start with 100 and add 10 percent three times on paper, each time to the latest total.
 
 **Worth keeping:** Each year's interest is figured on last year's total.

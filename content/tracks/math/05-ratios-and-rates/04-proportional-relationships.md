@@ -172,6 +172,8 @@ $150 \div 6 = 25$, so 25 g for each pancake. Fifteen need $25 \times 15 = 375$ g
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Find a price by weight or by count. Make a table for 0, 1, 2, and 5 of them. Check that 0 of them costs 0, and that cost ÷ amount is the same in the other rows.
 
 **Worth keeping:** Proportional means the same multiplier every time, and zero goes with zero.

@@ -169,6 +169,8 @@ It multiplied first: $6 \div 6 = 1$. By the agreed order, dividing and multiplyi
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Type 2 + 3 × 4 into a calculator you own. Check whether it follows the agreed order.
 
 **Worth keeping:** Parentheses first, then powers, then multiply and divide, then add and subtract.

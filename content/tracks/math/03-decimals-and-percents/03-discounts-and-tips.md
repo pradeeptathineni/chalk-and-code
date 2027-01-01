@@ -147,6 +147,8 @@ No. $100 \times 0.8 = 80$, then $80 \times 0.8 = 64$. That is 36% off, because t
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Find a sale that says a percent off. Work out what percent you would pay, write it as a decimal, and multiply the old price by it.
 
 **Worth keeping:** Ask: a percent of what?

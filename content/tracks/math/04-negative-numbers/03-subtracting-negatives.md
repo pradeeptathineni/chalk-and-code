@@ -152,6 +152,8 @@ $5 - (-2) = 7$ up. $-1 - 5 = -6$, so 6 down. Net change $7 + (-6) = 1$, which ma
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Mark zero on a clear floor with nothing behind you. Walk $-5 - (-3)$: start 5 steps left of zero, face left, step 3 backwards, and check that you are at $-2$.
 
 **Worth keeping:** Subtracting a number is adding its opposite.

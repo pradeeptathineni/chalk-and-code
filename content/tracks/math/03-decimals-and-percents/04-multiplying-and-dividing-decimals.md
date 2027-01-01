@@ -181,6 +181,8 @@ $35 \div 0.07 = 3{,}500 \div 7 = 500$ kilometers.
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Find a price per pound or per kilogram and work out the cost of one and a half. Estimate first.
 
 **Worth keeping:** Estimate first, so you know where the point goes.

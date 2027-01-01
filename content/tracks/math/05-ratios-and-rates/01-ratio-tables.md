@@ -141,6 +141,8 @@ The difference between 4 parts and 3 parts is 1 part, so 1 part is 6 students. Y
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Make a ratio table for a drink or a food you make, with one column for a single batch and one for a double batch.
 
 **Worth keeping:** Multiply both amounts by the same number (not zero) and the mix stays the same.

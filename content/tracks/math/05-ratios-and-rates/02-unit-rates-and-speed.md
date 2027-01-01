@@ -151,6 +151,8 @@ There: $2 \div 4 = \frac{1}{2}$ hour. Back: $2 \div 6 = \frac{1}{3}$ hour. Total
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** In a shop, compare two sizes of one food by the price of 1 gram or 1 ounce.
 
 **Worth keeping:** Find the amount for 1, then compare.

@@ -157,6 +157,8 @@ For example 8 and 15. They share no primes, so nothing can be saved: the least c
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Split 90 into primes. Then split it again with a different first step, and compare.
 
 **Worth keeping:** Keep splitting until only primes are left.

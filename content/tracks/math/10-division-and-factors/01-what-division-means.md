@@ -153,6 +153,8 @@ $0 \div 9 = 0$, because $9 \times 0 = 0$. $9 \div 0$ has no answer: no number ti
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Take 12 coins. Share them into 3 piles, then put them into packs of 3, and write both divisions.
 
 **Worth keeping:** Ask whether you are looking for the size of a group or the number of groups.

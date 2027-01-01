@@ -188,6 +188,8 @@ Sam took the first number's part away from the second's. Open a whole instead: $
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Measure two pieces of string in whole and half inches or centimeters, and work out the total before you lay them end to end.
 
 **Worth keeping:** One whole can always be opened into equal parts.

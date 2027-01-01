@@ -159,6 +159,8 @@ One part is $10 \div 2 = 5$ cups. The full jar is 3 parts: 15 cups.
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** In a book you are reading, note how many pages you have read and guess what fraction of the book that is. Work back to the whole, rounding the pages if they don't share evenly, and compare with the last page number.
 
 **Worth keeping:** Find one part, then take all the parts.

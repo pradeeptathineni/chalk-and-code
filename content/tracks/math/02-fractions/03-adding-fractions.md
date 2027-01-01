@@ -146,6 +146,8 @@ In twelfths: $\frac{8}{12} - \frac{6}{12} + \frac{3}{12} = \frac{5}{12}$ full. A
 
 </details>
 
+## Try it outside the lesson
+
 **One thing to do today:** Pour half a cup of water into a one-cup measure, then add a quarter cup. Read where the water stops.
 
 **Worth keeping:** Match the size of the parts, then count them.
