@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:adb4a17a639bcf69e6d111f6f13fcd69413b39aca83cb7e8346b94f985e2c00d",
+  "version": "sha256:c12c0466f83636321f8291e8d4f8560c29722b0be6d2c944d88e7454f22071f6",
   "units": [
     {
       "id": "math.number-sense",
@@ -182,7 +182,9 @@
       "lessons": [
         "coding.loops-and-patterns.repeat-blocks",
         "coding.loops-and-patterns.spotting-patterns",
-        "coding.loops-and-patterns.drawing-shapes"
+        "coding.loops-and-patterns.drawing-shapes",
+        "coding.loops-and-patterns.repeat-inside-repeat",
+        "coding.loops-and-patterns.your-own-block"
       ]
     },
     {

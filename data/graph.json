@@ -88,6 +88,28 @@
       "href": "tracks/coding/02-loops-and-patterns/03-drawing-shapes"
     },
     {
+      "id": "coding.loops-and-patterns.repeat-inside-repeat",
+      "type": "lesson",
+      "label": "A repeat inside a repeat",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "coding",
+      "unit": "loops-and-patterns",
+      "summary": "Put one repeat inside another, follow the order the actions happen, and count them.",
+      "href": "tracks/coding/02-loops-and-patterns/04-a-repeat-inside-a-repeat"
+    },
+    {
+      "id": "coding.loops-and-patterns.your-own-block",
+      "type": "lesson",
+      "label": "Make your own block",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "coding",
+      "unit": "loops-and-patterns",
+      "summary": "Give a group of instructions a name, use the name as one instruction, and change every use by changing the block once.",
+      "href": "tracks/coding/02-loops-and-patterns/05-your-own-block"
+    },
+    {
       "id": "unit.coding.events-and-games",
       "type": "unit",
       "label": "events-and-games"
@@ -6546,6 +6568,36 @@
     },
     {
       "source": "coding.loops-and-patterns.drawing-shapes",
+      "target": "sim.card-robot",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.loops-and-patterns.repeat-inside-repeat",
+      "target": "unit.coding.loops-and-patterns",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.loops-and-patterns.drawing-shapes",
+      "target": "coding.loops-and-patterns.repeat-inside-repeat",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.loops-and-patterns.repeat-inside-repeat",
+      "target": "sim.card-robot",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.loops-and-patterns.your-own-block",
+      "target": "unit.coding.loops-and-patterns",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.loops-and-patterns.repeat-inside-repeat",
+      "target": "coding.loops-and-patterns.your-own-block",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.loops-and-patterns.your-own-block",
       "target": "sim.card-robot",
       "type": "uses-sim"
     },

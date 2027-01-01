@@ -136,7 +136,7 @@ A square garden plan needs four equal sides. Sketch it on grid paper with the mo
 
 ## Where this goes next
 
-Return to the [Coding track](../index.md) for the Events and games unit. A game can start a drawing loop when a player clicks a sprite.
+[A repeat inside a repeat](./04-a-repeat-inside-a-repeat.md) draws a whole square again and again, turning a little each time.
 
 ## Sources and credits
 

@@ -57,3 +57,5 @@ button.square { cursor: pointer; }
 .trace th { color: var(--chalk-dim); font-weight: 600; }
 .trace tr.stopped td { color: var(--chalk-pink); }
 .trace tr:last-child td { color: var(--chalk-yellow); }
+.trace caption { color: var(--chalk-dim); font-size: 0.85rem; text-align: left; }
+@media (max-width: 420px) { .trace th, .trace td { padding: 4px 5px; font-size: 0.85rem; } }

@@ -426,7 +426,7 @@
   "n": 1,
   "src": "import random\n\nprint(random.randint(1, 6))\n",
   "typed": [],
-  "out": "2\n",
+  "out": "3\n",
   "err": "",
   "random": true
  },
@@ -1189,7 +1189,7 @@
  {
   "file": "content/tracks/coding/10-when-things-go-wrong/01-reading-errors.md",
   "n": 1,
-  "src": "def ask_number(low, high):\n    while True:\n        text = input(\"A number from \" + str(low) + \" to \" + str(high) + \": \")\n        try:\n            number = int(text)\n        except ValueError:\n            print(\"That isn't a whole number.\")\n            continue\n        if low <= number <= high:\n            return number\n        print(\"That is out of range.\")\n\nprint(\"You chose\", ask_number(1, 10))\n",
+  "src": "def ask_number(low, high):\n    while True:\n        text = input(f\"A number from {low} to {high}: \")\n        try:\n            number = int(text)\n        except ValueError:\n            print(\"That isn't a whole number.\")\n            continue\n        if low <= number <= high:\n            return number\n        print(\"That is out of range.\")\n\nprint(\"You chose\", ask_number(1, 10))\n",
   "typed": [
    "ten",
    "42",
