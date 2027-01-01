@@ -1,7 +1,7 @@
 ---
 id: logic-and-circuits.logic-gates.nand-nor-xor
 title: "NAND, NOR, and XOR"
-summary: "Learn three more gates, fill in their truth tables, and see how to build NOT and AND using only NAND gates."
+summary: "Learn three more gates and fill in their truth tables."
 level: 2
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
@@ -12,22 +12,26 @@ sources:
   - { title: "Wikipedia, NAND gate", url: "https://en.wikipedia.org/wiki/NAND_gate", license: "CC-BY-SA-4.0", use: reference }
   - { title: "Wikipedia, NOR gate", url: "https://en.wikipedia.org/wiki/NOR_gate", license: "CC-BY-SA-4.0", use: reference }
   - { title: "Wikipedia, Exclusive or", url: "https://en.wikipedia.org/wiki/Exclusive_or", license: "CC-BY-SA-4.0", use: reference }
-  - { title: "Wikipedia, Functional completeness (why NAND alone is enough)", url: "https://en.wikipedia.org/wiki/Functional_completeness", license: "CC-BY-SA-4.0", use: reference }
   - { title: "CircuitVerse (browser circuit simulator)", url: "https://circuitverse.org", license: "MIT", use: reference }
 audience: ["grades 5–8"]
 defaultView: learn
-estimatedMinutes: 35
+estimatedMinutes: 20
 ---
 
 > **After this lesson you can:**
 > - fill in the truth tables for NAND, NOR, and XOR
 > - recognize their symbols, including the small circle
 > - say in words when each one gives 1
-> - build NOT and AND from NAND gates alone
 
 ## Start here
 
-A staircase light has one switch at the top and another at the bottom. Both switches are down and the light is off. Flip either switch and the light turns on. Flip the other one too, and it turns off again.
+A staircase light has one switch at the top and another at the bottom. Both switches are down and the light is off. You flip one of them. Does the light turn on?
+
+<details><summary>Answer</summary>
+
+Yes. You already know this one: either switch can change the light. Flip the other one too, and it turns off again.
+
+</details>
 
 Use 0 for down and 1 for up. Write down what the light does for 00, 01, 10, and 11. Which row disagrees with OR?
 
@@ -43,11 +47,13 @@ NAND flips the **output** of AND. With the same inputs, 1 AND 0 gives 0. Flip th
 
 ## The idea
 
+**NAND, NOR and XOR are three more gates, each a small change to AND or OR.**
+
 **NAND** is "NOT AND." It gives 0 only when **both** inputs are 1.
 
 **NOR** is "NOT OR." It gives 1 only when **both** inputs are 0.
 
-**XOR** is "exclusive OR." It gives 1 when the inputs are **different**. It is the "one or the other, but not both" gate from lesson 1.
+**XOR** is "exclusive OR." It gives 1 when the inputs are **different**. It is the "one or the other, but not both" gate that [AND, OR, and NOT gates](./01-and-or-not.md) mentioned.
 
 | A | B | AND | OR | NAND | NOR | XOR |
 |---|---|---|---|---|---|---|
@@ -60,11 +66,9 @@ Compare the columns. NAND is AND flipped in every row. NOR is OR flipped in ever
 
 The staircase light is on for 01 and 10 and off for 00 and 11. That's XOR. In the US, the switch at each end is called a three-way switch.
 
-**The symbols.** Remember the circle from lesson 1. It flips the signal. So NAND is the AND shape with a circle on its tip. NOR is the OR shape with a circle. XOR is the OR shape with a second curved line behind its back edge.
+**The symbols.** The small circle flips the signal, as on the NOT gate. So NAND is the AND shape with a circle on its tip. NOR is the OR shape with a circle. XOR is the OR shape with a second curved line behind its back edge.
 
 **More inputs.** NAND and NOR take three inputs the same way: NAND is 0 only when all inputs are 1, and NOR is 1 only when all inputs are 0. XOR with three inputs gives 1 when an odd number of inputs are 1.
-
-**Why NAND matters.** You can build every other logic gate using only NAND gates. One NAND gate can make NOT. Two can make AND. Unit 7 builds NAND from transistors.
 
 ## Play with it
 
@@ -82,26 +86,22 @@ Try this:
 
 ## Worked example
 
-Build a NOT gate using only a NAND gate.
+A car warning should be on (1) unless both front belts are fastened. Each belt sensor gives 1 when its belt is fastened. Which gate?
 
-1. Remember the NAND table: the output is 0 only when both inputs are 1.
-2. Join the two inputs together, so one signal A goes into both. Now the gate only ever sees the rows 00 and 11. The other two rows can't happen.
-3. When A = 0, both inputs are 0, so NAND gives 1.
-4. When A = 1, both inputs are 1, so NAND gives 0.
-5. That's NOT: 0 becomes 1 and 1 becomes 0. A NAND with its inputs tied is a NOT gate.
+1. List the rows for A and B: 00, 01, 10, 11.
+2. Fill in the warning. It is off only when both are fastened, so it is 1, 1, 1, 0.
+3. Find the column in the table above that reads 1, 1, 1, 0. It is NAND.
 
 ## Your turn (faded example)
 
-Now build AND from NAND gates only. You already know that AND is NAND followed by NOT.
+A garden light should be on only when neither of two sensors sees daylight. A sensor gives 1 when it sees daylight.
 
-1. Put A and B into a NAND gate. Call its output X.
-2. X is NAND(A, B). What is X for rows 00, 01, 10, and 11?
-3. Connect X to both inputs of a second NAND gate. What does it output for each row?
-4. Compare that final column with AND.
+1. For the rows 00, 01, 10, 11, the light is ___, ___, ___, ___.
+2. The gate with that column is ___.
 
 <details><summary>Answer</summary>
 
-X is 1, 1, 1, 0 for the rows 00, 01, 10, 11. The second gate flips it, so the final output is 0, 0, 0, 1. That's the AND table. Two NAND gates make an AND gate.
+The light is 1, 0, 0, 0. That is NOR: it gives 1 only when both inputs are 0.
 
 </details>
 
@@ -123,23 +123,7 @@ NAND does AND first, then flips the result. 1 AND 0 is 0, and NOT 0 is 1, so NAN
 
 </details>
 
-3. Name the gate for each situation. (a) A hall lamp is on when its two switches are in different positions. (b) A sprinkler runs when neither sensor detects rain. (c) An alarm sounds unless both doors are locked.
-
-<details><summary>Answer</summary>
-
-(a) XOR, because it's 1 when the inputs differ. (b) NOR, because it's 1 only when both inputs are 0. (c) NAND, because it's 0 only when both inputs are 1, which means both doors are locked.
-
-</details>
-
-4. Tie input B of an XOR gate to 1. What does the gate do to A? Do the same for a NAND gate.
-
-<details><summary>Answer</summary>
-
-XOR with B = 1: A = 0 gives 1 and A = 1 gives 0, so the output is NOT A. NAND with B = 1: NAND(A, 1) is NOT(A AND 1), which is NOT A. Both act as NOT. XOR with B = 0 would instead pass A through unchanged.
-
-</details>
-
-5. Stretch. Write the eight-row table for a three-input XOR, in order from 000 to 111.
+3. Stretch. Write the eight-row table for a three-input XOR, in order from 000 to 111.
 
 <details><summary>Answer</summary>
 
@@ -169,11 +153,7 @@ XOR gives 1 when an odd number of inputs are 1. In order, Q is 0, 1, 1, 0, 1, 0,
 
 ## Where this goes next
 
-Next is [A circuit from any table](./04-a-circuit-from-any-table.md): so far you have read circuits, and there you start designing them.
-
-To build on screen, go to [Your first circuit](../03-building-in-logisim/01-your-first-circuit.md), where you place a gate in Logisim-evolution and test it.
-
-To try the NAND trick now, open [CircuitVerse](https://circuitverse.org). Place one NAND gate, join its two inputs to one input switch, and connect an output light. Flip the switch and check that it acts as NOT.
+Next, [Everything from NAND](./03b-everything-from-nand.md) shows that one of these gates can do the work of the others.
 
 ## Sources and credits
 

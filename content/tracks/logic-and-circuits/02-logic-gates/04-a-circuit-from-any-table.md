@@ -106,7 +106,7 @@ Try this:
 2. Press **Only one**. Before you look at the drawing, say how many AND gates it will have.
 3. Make your own table: tap outputs until Q is 1 exactly when A and C are equal. Read the circuit under the drawing. Does each AND match its row?
 4. Set every output to 1. How many gates does the method use? What would you build?
-5. Change to 2 inputs. Make Q 1 for rows 01 and 10, the staircase light from the last lesson. How many gates?
+5. Change to 2 inputs. Make Q 1 for rows 01 and 10, the staircase light from [NAND, NOR, and XOR](./03-nand-nor-xor.md). How many gates?
 
 **On the whiteboard:** draw the three ANDs for **Only one**, with a bar over each flipped letter, and the OR that joins them.
 

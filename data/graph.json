@@ -2551,8 +2551,19 @@
       "levelName": "Rolling",
       "track": "logic-and-circuits",
       "unit": "logic-gates",
-      "summary": "Learn three more gates, fill in their truth tables, and see how to build NOT and AND using only NAND gates.",
+      "summary": "Learn three more gates and fill in their truth tables.",
       "href": "tracks/logic-and-circuits/02-logic-gates/03-nand-nor-xor"
+    },
+    {
+      "id": "logic-and-circuits.logic-gates.everything-from-nand",
+      "type": "lesson",
+      "label": "Everything from NAND",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "logic-and-circuits",
+      "unit": "logic-gates",
+      "summary": "Build NOT, AND and OR using only NAND gates.",
+      "href": "tracks/logic-and-circuits/02-logic-gates/03b-everything-from-nand"
     },
     {
       "id": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
@@ -9166,6 +9177,16 @@
       "source": "logic-and-circuits.logic-gates.nand-nor-xor",
       "target": "sim.truth-table-explorer",
       "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.everything-from-nand",
+      "target": "unit.logic-and-circuits.logic-gates",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.nand-nor-xor",
+      "target": "logic-and-circuits.logic-gates.everything-from-nand",
+      "type": "prerequisite"
     },
     {
       "source": "logic-and-circuits.logic-gates.a-circuit-from-any-table",

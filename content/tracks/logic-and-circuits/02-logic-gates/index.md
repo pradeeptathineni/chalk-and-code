@@ -6,7 +6,7 @@ tags: [logic, circuits, computer-science]
 
 A logic gate takes inputs that are 1 or 0 and gives one output. This unit covers the gates one at a time, from AND, OR, and NOT to gates with three inputs and the NAND, NOR, and XOR family. You'll write truth tables, read them back, and wire the first three with switches and a bulb. The last three lessons turn it around: you start from a table and design the circuit, prove when two circuits are the same, and shrink a circuit with a map.
 
-**Who it's for:** grades 5 to 8. The first two lessons are a gentle start, and the second uses a battery and a bulb. Lessons 5 to 7 are for grades 6 to 8: they ask for patience with eight-row tables, and nothing else new.
+**Who it's for:** grades 5 to 8. The first two lessons are a gentle start, and the second uses a battery and a bulb. Lessons 6 to 8 are for grades 6 to 8: they ask for patience with eight-row tables, and nothing else new.
 
 | # | Lesson | Level | Sim |
 |---|---|---|---|
@@ -14,9 +14,10 @@ A logic gate takes inputs that are 1 or 0 and gives one output. This unit covers
 | 2 | [Gates made from switches](./01b-gates-from-switches.md) | 1 | logic gates |
 | 3 | [More inputs: three-input gates and eight-row tables](./02-more-inputs.md) | 1 | truth table explorer |
 | 4 | [NAND, NOR, and XOR](./03-nand-nor-xor.md) | 2 | truth table explorer |
-| 5 | [A circuit from any table](./04-a-circuit-from-any-table.md) | 2 | logic map |
-| 6 | [The rules of logic](./05-the-rules-of-logic.md) | 2 | logic map |
-| 7 | [The map that shrinks circuits](./06-the-map-that-shrinks-circuits.md) | 3 | logic map |
+| 5 | [Everything from NAND](./03b-everything-from-nand.md) | 2 | none |
+| 6 | [A circuit from any table](./04-a-circuit-from-any-table.md) | 2 | logic map |
+| 7 | [The rules of logic](./05-the-rules-of-logic.md) | 2 | logic map |
+| 8 | [The map that shrinks circuits](./06-the-map-that-shrinks-circuits.md) | 3 | logic map |
 
 **Before you start:** be comfortable with true and false statements and with AND, OR, and NOT in plain English, as in [Unit 1](../01-true-or-false/index.md). A battery, a bulb, and a switch should be familiar, but you don't need to build anything.
 
