@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+A dime is one of the equal coins that make a dollar. How many dimes do you need for one dollar?
+
+<details><summary>Answer</summary>
+
+10 dimes. You already know this one: so each dime is one tenth of a dollar.
+
+</details>
+
 Which is more money, USD 0.5 or USD 0.45? Which is the bigger number, 0.5 or 0.45? How would you convince someone?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ Which is more money, USD 0.5 or USD 0.45? Which is the bigger number, 0.5 or 0.4
 With whole numbers, more digits means bigger. After the decimal point, each step to the right is ten times **smaller**, so length tells you nothing.
 
 ## The idea
+
+Each place to the right of the decimal point is worth a tenth of the place before it.
 
 Cut one whole into 10 equal parts. Each is a **tenth**, 0.1. Cut each tenth into 10. Now there are 100 **hundredths**, 0.01 each.
 
@@ -135,6 +145,10 @@ The smallest time wins: 12.38. As hundredths of a second the times are 1240, 123
 3. The answer is 10, because a tenth splits into 10 hundredths.
 
 </details>
+
+**One thing to do today:** Find a price or a weight with a decimal point. Say what each digit after the point is worth.
+
+**Worth keeping:** Compare decimals place by place, not by how long they look.
 
 ## Where this goes next
 

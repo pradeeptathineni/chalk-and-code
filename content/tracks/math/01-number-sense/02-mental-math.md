@@ -23,6 +23,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+You have 9 dollars and someone gives you 1 more. How much is that? Then they give you 5 more. How much now?
+
+<details><summary>Answer</summary>
+
+10 dollars, then 15. You already know this one: getting to 10 first and then adding the rest is the move this lesson uses.
+
+</details>
+
 What is $38 + 25$? Do it in your head, then tell someone exactly what you did. Can you find a second way?
 
 ## The common wrong idea
@@ -35,7 +43,9 @@ That method is fine on paper. In your head it asks you to hold many small digits
 
 ## The idea
 
-A **friendly number** is one that is easy to work with, such as 10, 40 or 100. Change the problem into friendly pieces.
+To work in your head, change the problem into pieces you can hold.
+
+A **friendly number** is one you can add or take away in one step, such as 10, 40, or 100. Change the problem into friendly pieces.
 
 - **Jump to a ten.** $38 + 25$: take 2 from the 25 to make 40, then add the other 23. $40 + 23 = 63$.
 - **Split by place.** $30 + 20 = 50$ and $8 + 5 = 13$, so $50 + 13 = 63$.
@@ -124,11 +134,15 @@ One way: $48 + 27 = 75$, and $100 - 75 = 25$. Another: $100 - 48 = 52$, then $52
 
 <details><summary>Answer</summary>
 
-1. Add 3. It makes 70, which is easy to add to.
+1. Add 3. It makes 70, which adds in one step.
 2. Take 1 away from the result.
 3. Add the answer to the number you took away. You should get the number you started with.
 
 </details>
+
+**One thing to do today:** The next time you add two prices, jump to a ten first and say your steps out loud.
+
+**Worth keeping:** Move whole chunks instead of one digit at a time.
 
 ## Where this goes next
 

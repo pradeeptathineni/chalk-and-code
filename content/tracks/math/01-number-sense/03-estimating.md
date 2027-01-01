@@ -23,6 +23,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+A bag of apples costs about 5 dollars. You have 20 dollars. Can you buy two bags?
+
+<details><summary>Answer</summary>
+
+Yes: two bags are about 10 dollars. You already know this one: a rough number was enough to decide.
+
+</details>
+
 Someone says $48 + 33 = 711$. Can you tell it is wrong without working out the right answer? How?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ Someone says $48 + 33 = 711$. Can you tell it is wrong without working out the r
 It feels right because the exact answer is usually what gets marked. But $48 + 33 = 81$, then "about 80", saves no work and checks nothing. Round first: $50 + 30 = 80$.
 
 ## The idea
+
+To estimate, round first and then calculate, so you know roughly what the answer has to be.
 
 To **round** to the nearest ten, ask which ten is closer. 48 sits between 40 and 50 and is closer to 50.
 
@@ -128,6 +138,10 @@ $20 \times 30 = 600$ suggests yes, but that is close to 550, so check: $19 \time
 3. When adding up prices to check you have enough money.
 
 </details>
+
+**One thing to do today:** Pick three prices on a menu or a receipt. Round each one up, add them in your head, and compare with the real total.
+
+**Worth keeping:** Round first, then calculate.
 
 ## Where this goes next
 

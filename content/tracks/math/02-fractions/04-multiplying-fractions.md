@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You have 8 crackers and eat half of them. How many did you eat?
+
+<details><summary>Answer</summary>
+
+4 crackers. You already know this one: you took a fraction **of** an amount.
+
+</details>
+
 Half a pan of brownies is left. You eat a third of what is left. What fraction of the whole pan did you eat?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ Half a pan of brownies is left. You eat a third of what is left. What fraction o
 It does when you multiply by whole numbers above 1. Taking $\frac{1}{3}$ **of** something gives you less than you started with.
 
 ## The idea
+
+To take a fraction of a fraction, multiply the tops and multiply the bottoms.
 
 Draw the pan as a square. Color $\frac{1}{2}$ going one way. Cut the square into 3 the other way. The piece that is in your third **and** in the half is one small box out of 6.
 
@@ -133,6 +143,10 @@ After the first gift $\frac{2}{3}$ remain. Half of that is $\frac{1}{2} \times \
 3. Less, because $\frac{9}{10}$ is less than 1. It is 45.
 
 </details>
+
+**One thing to do today:** Fold a sheet of paper in half one way and in three the other way. Color one box and say what fraction of the sheet it is.
+
+**Worth keeping:** A fraction **of** something means multiply.
 
 ## Where this goes next
 

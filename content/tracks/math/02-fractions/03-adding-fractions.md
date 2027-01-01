@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+A pizza is cut into 8 equal slices. You eat 2 and a friend eats 3. How many slices are gone?
+
+<details><summary>Answer</summary>
+
+5 slices, which is 5 of the 8. You already know this one: the slices are the same size, so you count them.
+
+</details>
+
 You eat $\frac{1}{2}$ of a pizza and a friend eats $\frac{1}{3}$ of it. Was that more or less than the whole pizza? How much is left?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ You eat $\frac{1}{2}$ of a pizza and a friend eats $\frac{1}{3}$ of it. Was that
 That gives $\frac{1}{2} + \frac{1}{3} = \frac{2}{5}$. It looks tidy, but $\frac{2}{5}$ is less than half, and you started with a half and added to it.
 
 ## The idea
+
+Fractions can be added or taken away once their parts are the same size.
 
 The denominator names the size of the part, like a unit. 2 eighths and 3 eighths make 5 eighths:
 
@@ -135,6 +145,10 @@ In twelfths: $\frac{8}{12} - \frac{6}{12} + \frac{3}{12} = \frac{5}{12}$ full. A
 3. A little under 2, because each fraction is a little under 1.
 
 </details>
+
+**One thing to do today:** Pour half a cup of water into a one-cup measure, then add a quarter cup. Read where the water stops.
+
+**Worth keeping:** Match the size of the parts, then count them.
 
 ## Where this goes next
 

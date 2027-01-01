@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+An egg carton has 2 rows with 6 cups in each. How many eggs does it hold?
+
+<details><summary>Answer</summary>
+
+12 eggs. You already know this one: 2 rows of 6 is 6 and 6.
+
+</details>
+
 A chocolate bar has 4 rows of 6 squares. How many squares are there? Find a way that does not count one at a time. What if you turn the bar sideways?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ A chocolate bar has 4 rows of 6 squares. How many squares are there? Find a way 
 That gives 112. It feels right because adding works that way: tens with tens, ones with ones. A rectangle shows that two pieces are missing.
 
 ## The idea
+
+Multiplying counts the squares in a rectangle, and you can cut the rectangle into parts and add them.
 
 $4 \times 6$ is 4 rows with 6 squares in each. The number of squares is the **area** of the rectangle. Turn it and you have 6 rows of 4: the same squares, so the same number.
 
@@ -64,7 +74,7 @@ On paper, draw the rectangles on squared paper and color each part.
 Find $14 \times 22$.
 
 1. Draw 14 rows of 22.
-2. Cut both sides into tens and ones, because those are easy to multiply: 10 and 4, 20 and 2.
+2. Cut both sides into tens and ones, because you can multiply each of those in one step: 10 and 4, 20 and 2.
 3. That makes four parts, and each needs counting: $10 \times 20 = 200$, $10 \times 2 = 20$, $4 \times 20 = 80$, $4 \times 2 = 8$.
 4. Add the parts to get the whole rectangle: $200 + 20 + 80 + 8 = 308$.
 
@@ -140,6 +150,10 @@ The garden is $9 \times 19 = 9 \times 20 - 9 = 180 - 9 = 171$ square meters. The
 3. Four, because each part of one side meets each part of the other.
 
 </details>
+
+**One thing to do today:** Find something set out in rows, such as floor tiles or a muffin pan. Count the rows and the number in one row, then multiply.
+
+**Worth keeping:** Every part of one side meets every part of the other.
 
 ## Where this goes next
 
