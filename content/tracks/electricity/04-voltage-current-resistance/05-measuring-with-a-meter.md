@@ -10,6 +10,7 @@ prerequisites: [electricity.voltage-current-resistance.ohms-law, electricity.ser
 sims: [meter-bench]
 sources:
   - { title: "OpenStax College Physics 2e, 21.4 DC Voltmeters and Ammeters", url: "https://openstax.org/books/college-physics-2e/pages/21-4-dc-voltmeters-and-ammeters", license: "CC-BY-4.0", use: reference }
+  - { title: "MedlinePlus, Burns", url: "https://medlineplus.gov/ency/article/000030.htm", license: "reference only", use: reference }
 audience: ["grades 8–12"]
 defaultView: learn
 estimatedMinutes: 35
@@ -24,7 +25,7 @@ estimatedMinutes: 35
 
 A thermometer dropped into a cup of tea tells you how hot the tea is. Now drop the same thermometer, cold from the drawer, into a thimble of tea. Is the reading still the temperature the tea had?
 
-No. The cold thermometer cooled the thimble. The reading is right for the tea as it is now, and wrong for the tea you wanted to know about. A meter does the same thing to a circuit.
+No. You already know this one: something cold cools what it touches. The cold thermometer cooled the thimble. The reading is right for the tea as it is now, and wrong for the tea you wanted to know about. A meter does the same thing to a circuit.
 
 ## The common wrong idea
 
@@ -54,7 +55,7 @@ Resistances come in big numbers, so they get short names: 1 kΩ is a thousand oh
 
 Voltage is a difference between two spots, so the meter needs a lead on each: red on the end nearer the battery's positive end, black on the other. If the screen shows a minus sign, the leads are the other way round, and nothing is harmed. The meter sits beside the part, as a second path. For that path to steal almost no current, the meter's resistance has to be huge. A digital meter's is about 10 million ohms.
 
-Across a 10 thousand ohm resistor, that is a thousand times bigger, and the reading is good to one part in a thousand. Across a 10 million ohm resistor, the meter is as easy a path as the resistor itself. Half the current goes through the meter, and the reading comes out far too low.
+Across a 10 thousand ohm resistor, that is a thousand times bigger, and the reading is good to one part in a thousand. Across a 10 million ohm resistor, the meter is as good a path as the resistor itself. Half the current goes through the meter, and the reading comes out far too low.
 
 **Rule of thumb:** trust a voltage reading when the meter's resistance is at least a hundred times the resistance you are measuring across.
 
@@ -168,6 +169,8 @@ The meter measures resistance with a small current of its own. With the circuit'
 **One thing to do today:** if there is a multimeter at home, set it to volts and measure a fresh AA cell and an old one. A fresh one reads a little over 1.5 V. Then find the amps socket for the red lead, look at it, and leave it empty.
 
 **Stay safe:** use a multimeter only on batteries and low-voltage circuits. Never put the leads into a wall outlet or anything plugged into one. Check the dial and the red lead's socket before the leads touch anything. Never connect a meter across a battery or a power supply while the dial is on amps or the red lead is in the amps socket.
+
+**If a lead or a battery has got hot:** stop, and pull the leads away holding them only by the plastic. This happens to many people learning a meter. Hold a burn under cool running water, and for a burn as big as your palm or larger call 911 or your local emergency number (MedlinePlus, Burns, checked January 1, 2027).
 
 **Worth keeping:** volts across, amps in the loop, ohms with the power off. The meter is part of the circuit.
 

@@ -24,6 +24,14 @@ estimatedMinutes: 50
 
 ## Start here
 
+A recipe says: crack the eggs, whisk them, then cook them. Can you cook them before cracking them?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: the steps happen one at a time, in order. A processor works the same way.
+
+</details>
+
 You can build a circuit that [adds two numbers](../../logic-and-circuits/05-a-machine-that-adds/index.md) and one that [remembers a bit](../../logic-and-circuits/06-remembering/index.md). What else would you need before a machine could add three numbers on its own?
 
 ## The common wrong idea
@@ -36,11 +44,13 @@ A computer does one very small step, then the next, exactly as written. Ask for 
 
 ## The idea
 
+**A processor fetches an instruction, decodes it, carries it out, and repeats.**
+
 A simple computer needs:
 
 | Part | Job | Built from |
 |---|---|---|
-| **memory** | holds numbers and instructions | latch-like cells that keep 0s and 1s |
+| **memory** | holds numbers and instructions | latches, which are small circuits that keep a 0 or a 1 |
 | **arithmetic unit** | adds, compares | gates, such as the adder |
 | **control** | picks which part acts | more gates |
 | **clock** | a signal ticking on, off, on, off | a timing circuit |
@@ -68,7 +78,7 @@ Open the sim: [Latch lab](../../../sims/latch-lab/index.html), the memory part.
 
 Try this:
 1. In the adder lab, pick **Four-bit adder** and make it add 3 and 2.
-2. In the latch lab, pick the **SR latch**. Set Q with S, then let go of S. What keeps the value?
+2. In the latch lab, pick the **SR latch**, the latch with a set switch and a reset switch. Set Q with S, then let go of S. What keeps the value?
 3. Press **Power off and on** in the latch lab. Does the stored value survive? Does the adder store anything at all?
 
 **Paper computer.** Draw one box marked **Total**, a coin as the **pointer**, and a column of numbered memory slips:
@@ -160,6 +170,12 @@ The ticks are: LOAD 0 (0), ADD 3 (3), JUMP, ADD 3 (6), JUMP, ADD 3 (9), JUMP. It
 3. The arithmetic unit, built from gates.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** write a four-step program for a morning routine, and notice what happens if two steps swap places.
+
+**Worth keeping:** a computer does one small step at a time, exactly as written.
 
 ## Where this goes next
 

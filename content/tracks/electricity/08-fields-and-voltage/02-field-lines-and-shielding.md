@@ -10,6 +10,7 @@ prerequisites: [electricity.fields-and-voltage.field-arrows]
 sims: [shield]
 sources:
   - { title: "OpenStax College Physics 2e, 18.5 Electric Field Lines, and 18.7 Conductors and Electric Fields in Static Equilibrium", url: "https://openstax.org/books/college-physics-2e/pages/18-5-electric-field-lines-multiple-charges", license: "CC-BY-4.0", use: reference }
+  - { title: "National Weather Service, Lightning Safety Overview", url: "https://www.weather.gov/safety/lightning-safety-overview", license: "reference only", use: reference }
 audience: ["grades 8–12"]
 defaultView: learn
 estimatedMinutes: 30
@@ -21,6 +22,14 @@ estimatedMinutes: 30
 > - name things that use a metal shell as a shield
 
 ## Start here
+
+Two people pull a rope in opposite directions, exactly as hard as each other. Does the rope move?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: equal pushes in opposite directions cancel. Keep that in mind for the car below.
+
+</details>
 
 Lightning strikes a car. The people inside are usually unhurt, and often don't know why. It isn't the rubber tires: lightning has just crossed a kilometer of air, and a few centimeters of rubber won't stop it. So what protects them?
 
@@ -158,6 +167,8 @@ The airliner's metal skin is a shell. The charge runs along the outside of the m
 **One thing to do today:** put a small radio, playing, inside a metal cooking pot and put the lid on. Then try a plastic box. Which one quiets it? If the pot doesn't silence it completely, look for the gap: a loose lid leaves one. Press the lid down, or seal it with foil, and listen again.
 
 **Stay safe:** in a thunderstorm a closed, metal-bodied car is a good place to be. Keep the windows shut and don't touch the metal frame. A convertible, a car with a plastic or fiberglass body, a tent, or a spot under a tree is no protection.
+
+**If someone is struck by lightning:** call 911 or your local emergency number. They carry no charge, so it is safe to touch them and start first aid (National Weather Service, checked January 1, 2027). A strike can happen to anyone caught outside.
 
 **Worth keeping:** crowded lines, strong push. Inside hollow metal, no push at all, because the metal's own charges cancel it.
 
