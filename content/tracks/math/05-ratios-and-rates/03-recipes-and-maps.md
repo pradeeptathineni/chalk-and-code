@@ -41,7 +41,7 @@ It's tempting because 4 became 6 by adding 2. But 2 more eggs would double the e
 
 ## The idea
 
-To make something bigger or smaller and keep it the same, multiply every amount by one number.
+To make something bigger or smaller with the same mix or shape, multiply every ingredient or length by one number.
 
 The **scale factor** is new divided by old. From 4 servings to 6 it is $6 \div 4 = 1.5$. Multiply every ingredient by it:
 
@@ -147,7 +147,7 @@ No. Both sides are 50 times as long, so the area is $50 \times 50 = 2500$ times 
 
 **One thing to do today:** Measure a room and draw it on squared paper, with one square for each step. Write the scale on the drawing.
 
-**Worth keeping:** New divided by old is the scale factor, and everything gets multiplied by it.
+**Worth keeping:** New divided by old is the scale factor, and every ingredient or length gets multiplied by it.
 
 ## Where this goes next
 

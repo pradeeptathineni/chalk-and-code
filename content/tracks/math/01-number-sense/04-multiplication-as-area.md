@@ -45,7 +45,7 @@ Multiplying counts the squares in a rectangle, and you can cut the rectangle int
 
 $4 \times 6$ is 4 rows with 6 squares in each. The number of squares is the **area** of the rectangle. Turn it and you have 6 rows of 4: the same squares, so the same number.
 
-You can cut a rectangle into parts and add the parts. For $13 \times 14$, cut each side into tens and ones.
+For $13 \times 14$, cut each side into tens and ones.
 
 | | 10 | 4 |
 |---|---|---|

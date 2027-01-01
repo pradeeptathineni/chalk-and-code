@@ -27,7 +27,7 @@ A jar holds 100 beads and 40 of them are red. How many of every 100 beads are re
 
 <details><summary>Answer</summary>
 
-40. You already know this one: the word **percent** is a short way to say exactly that, "out of every 100".
+40. You already know this one: 40 of the 100 beads are red.
 
 </details>
 

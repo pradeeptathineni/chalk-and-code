@@ -41,7 +41,7 @@ It is a bigger **debt** and a colder **temperature**. But −8 is the smaller nu
 
 ## The idea
 
-The sign of a number says which side of zero it is on.
+A minus sign says that a number is below zero.
 
 Extend the number line past zero to the left.
 

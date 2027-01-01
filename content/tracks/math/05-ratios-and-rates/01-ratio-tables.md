@@ -41,7 +41,7 @@ It feels right because adding keeps the **difference** tidy. Taste doesn't follo
 
 ## The idea
 
-A mix stays the same when both amounts are multiplied or divided by the same number.
+A mix stays the same when both amounts are multiplied or divided by the same number (not zero).
 
 A **ratio** compares amounts that go together. "2 scoops for every 5 cups" is written $2 : 5$. Order matters: $2 : 5$ scoops to water isn't $5 : 2$.
 
@@ -141,9 +141,9 @@ The difference between 4 parts and 3 parts is 1 part, so 1 part is 6 students. Y
 
 </details>
 
-**One thing to do today:** Write the ratio for a drink or a food you make, and one more column for a double batch.
+**One thing to do today:** Make a ratio table for a drink or a food you make, with one column for a single batch and one for a double batch.
 
-**Worth keeping:** Multiply both amounts by the same number and the mix stays the same.
+**Worth keeping:** Multiply both amounts by the same number (not zero) and the mix stays the same.
 
 ## Where this goes next
 

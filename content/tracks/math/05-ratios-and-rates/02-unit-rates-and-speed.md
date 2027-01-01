@@ -41,7 +41,7 @@ The bigger pack costs more **and** holds more, so neither number alone says much
 
 ## The idea
 
-To compare two rates, find how much goes with 1.
+To compare prices or speeds, find how much goes with 1.
 
 A **rate** compares two different kinds of amount, like dollars and boxes or meters and seconds. A **unit rate** says how much of one goes with **1** of the other.
 
@@ -151,7 +151,7 @@ There: $2 \div 4 = \frac{1}{2}$ hour. Back: $2 \div 6 = \frac{1}{3}$ hour. Total
 
 </details>
 
-**One thing to do today:** In a shop or a kitchen cupboard, compare two sizes of one food by the price of 1 unit of weight.
+**One thing to do today:** In a shop, compare two sizes of one food by the price of 1 gram or 1 ounce.
 
 **Worth keeping:** Find the amount for 1, then compare.
 

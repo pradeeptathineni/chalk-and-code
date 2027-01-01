@@ -41,7 +41,7 @@ It feels fair to do the same thing to both. But $\frac{1}{2}$ with 1 added to ea
 
 ## The idea
 
-One amount has many fraction names, and multiplying or dividing top and bottom by the same number moves between them.
+One amount has many fraction names, and multiplying or dividing top and bottom by the same number (not zero) moves between them.
 
 Cut every part of $\frac{1}{2}$ into 3. Now there are $2 \times 3 = 6$ parts, and you have $1 \times 3 = 3$ of them. The colored amount never moved.
 
@@ -140,7 +140,7 @@ $\frac{9}{12} = \frac{3}{4} = \frac{15}{20}$, which beats $\frac{14}{20}$. The f
 
 </details>
 
-**One thing to do today:** Fold a strip of paper in half and color one side. Fold it in half again, then count the colored parts and all the parts.
+**One thing to do today:** Fold a strip of paper in half, open it, and color one half. Fold it back, fold it in half once more, then open it and count the colored parts and all the parts.
 
 **Worth keeping:** Cutting every part smaller changes the name, not the amount.
 

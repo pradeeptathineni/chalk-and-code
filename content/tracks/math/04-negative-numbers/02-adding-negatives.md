@@ -27,7 +27,7 @@ You owe a friend 2 dollars and then borrow 1 more. How much do you owe now?
 
 <details><summary>Answer</summary>
 
-3 dollars. You already know this one: a debt added to a debt is a bigger debt.
+3 dollars. You already know this one: you owe both amounts together.
 
 </details>
 
@@ -40,8 +40,6 @@ You have USD 5 and you owe USD 8. If you hand over all your money, where do you 
 It feels right because with counting numbers it always did. Adding a positive number does make it bigger. Adding a debt leaves you with less: $5 + (-3) = 2$.
 
 ## The idea
-
-Adding a negative number moves the opposite way from adding a positive one.
 
 On the line, adding a **positive** number steps right. Adding a **negative** number steps left.
 

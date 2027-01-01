@@ -23,11 +23,11 @@ estimatedMinutes: 30
 
 ## Start here
 
-A dime is one of the equal coins that make a dollar. How many dimes do you need for one dollar?
+A dime is worth 10 cents and a dollar is 100 cents. How many dimes make one dollar?
 
 <details><summary>Answer</summary>
 
-10 dimes. You already know this one: so each dime is one tenth of a dollar.
+10 dimes. You already know this one. So each dime is one tenth of a dollar.
 
 </details>
 

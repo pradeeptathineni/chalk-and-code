@@ -41,8 +41,6 @@ It feels right because the exact answer is usually what gets marked. But $48 + 3
 
 ## The idea
 
-To estimate, round first and then calculate, so you know roughly what the answer has to be.
-
 To **round** to the nearest ten, ask which ten is closer. 48 sits between 40 and 50 and is closer to 50.
 
 A number exactly in the middle, such as 45, is usually rounded up, to 50.
@@ -139,7 +137,7 @@ $20 \times 30 = 600$ suggests yes, but that is close to 550, so check: $19 \time
 
 </details>
 
-**One thing to do today:** Pick three prices on a menu or a receipt. Round each one up, add them in your head, and compare with the real total.
+**One thing to do today:** Pick three prices on a menu or a receipt. Round each up to a whole dollar and add them in your head. Then add the three exact prices on paper or a calculator and compare.
 
 **Worth keeping:** Round first, then calculate.
 

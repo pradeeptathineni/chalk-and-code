@@ -27,7 +27,7 @@ You owe 4 dollars. Your friend says you don't have to pay any of it. How much do
 
 <details><summary>Answer</summary>
 
-Nothing. You already know this one: taking a debt away leaves you better off.
+Nothing. You already know this one: once your friend cancels a debt, you don't owe it.
 
 </details>
 
@@ -41,13 +41,11 @@ The slogan drops the question of **which** minuses. $-5 - 3$ starts in debt and 
 
 ## The idea
 
-Taking away a negative number has the same effect as adding.
+Subtracting a number does the same as adding its opposite.
 
 Taking away a debt leaves you better off. Removing $-3$ does the same as adding 3.
 
 $$-5 - (-3) = -5 + 3 = -2$$
-
-In general, **subtracting a number is the same as adding its opposite**.
 
 A pattern shows why. Each time the number taken away drops by 1, the answer rises by 1.
 
@@ -154,7 +152,7 @@ $5 - (-2) = 7$ up. $-1 - 5 = -6$, so 6 down. Net change $7 + (-6) = 1$, which ma
 
 </details>
 
-**One thing to do today:** Walk it on a floor: face left for subtract, step backwards for a negative number, and see which way you end up moving.
+**One thing to do today:** Mark zero on a clear floor with nothing behind you. Walk $-5 - (-3)$: start 5 steps left of zero, face left, step 3 backwards, and check that you are at $-2$.
 
 **Worth keeping:** Subtracting a number is adding its opposite.
 

@@ -43,9 +43,7 @@ That method is fine on paper. In your head it asks you to hold many small digits
 
 ## The idea
 
-To work in your head, change the problem into pieces you can hold.
-
-A **friendly number** is one you can add or take away in one step, such as 10, 40, or 100. Change the problem into friendly pieces.
+A **friendly number** is one that ends in 0, such as 10, 40, or 100. Change the problem into friendly pieces.
 
 - **Jump to a ten.** $38 + 25$: take 2 from the 25 to make 40, then add the other 23. $40 + 23 = 63$.
 - **Split by place.** $30 + 20 = 50$ and $8 + 5 = 13$, so $50 + 13 = 63$.
@@ -134,7 +132,7 @@ One way: $48 + 27 = 75$, and $100 - 75 = 25$. Another: $100 - 48 = 52$, then $52
 
 <details><summary>Answer</summary>
 
-1. Add 3. It makes 70, which adds in one step.
+1. Add 3. It makes 70, which ends in 0.
 2. Take 1 away from the result.
 3. Add the answer to the number you took away. You should get the number you started with.
 
