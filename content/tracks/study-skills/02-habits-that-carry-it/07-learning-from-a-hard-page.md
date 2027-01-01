@@ -72,8 +72,8 @@ Jon (made up) has a science chapter on how water changes.
 1. **Look over.** He sees the headings "Evaporation" and "Condensation" and a drawing of a kettle.
 2. **Ask.** "Why do drops form on a cold glass?"
 3. **Read** the condensation section only.
-4. **Say it back.** "Water vapor in the air touches the cold glass, cools, and turns into drops."
-5. **Check.** He looks again: he had left out that the water came from the air, and had thought it leaked through. Now he has it right.
+4. **Say it back.** "The glass is cold, so water leaks through it and makes drops."
+5. **Check.** He looks again. The water did not leak through: it came from the air. He says it again: "Water vapor in the air touches the cold glass, cools, and turns into drops."
 
 ## Your turn (faded example)
 

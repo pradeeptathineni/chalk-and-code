@@ -53,24 +53,24 @@ Where copies can stay:
 - **With the company.** A deleted item may stay on its computers for a while, and sometimes much longer. A 2024 report by the US Federal Trade Commission found that some social media and video companies did not fully delete people's data when asked.
 - **In your account.** Removing an app from your phone usually does not close the account or delete what it holds.
 
-**AI chatbots** are apps you type to that write answers back. What you type goes to the company's computers. As of January 1, 2027, the help pages of three large ones say:
+**AI chatbots** are apps you type to that write answers back. What you type goes to the company's computers. On January 1, 2027, the help pages of three large ones (ChatGPT, Gemini, and Claude) each showed that deleting a chat may not remove every copy at once:
 
-| Chatbot | What can be kept |
-|---|---|
-| ChatGPT | Deleted chats are removed within 30 days, with exceptions such as security or legal reasons |
-| Gemini | People may review some chats. Reviewed chats can be kept up to three years, even if you delete yours |
-| Claude | Deleted chats leave its storage within 30 days. Chats flagged as breaking its rules can be kept longer |
+- A deleted chat can stay on the company's computers for a while before it is removed.
+- Some can be kept much longer, such as for safety or legal reasons.
+- People at or working for the company may be able to read some chats.
 
-Many let you switch off using your chats to train the model (to improve the program). Some offer a temporary chat. Neither means nothing is kept. Rules change, so read the current page.
+Many let you switch off using your chats to train the model (to improve the program). Some offer a temporary chat. Neither means nothing is kept. Rules change, so read the current page of the one you use.
 
 **Don't type** passwords, codes from texts, card or ID numbers, your address, health details you want private, other people's secrets, or your school's or workplace's private files.
 
-**If you already did:** it happens to people of all ages. First, delete the chat or post. Then:
+**If you already did:** it happens to people of all ages. The first step depends on what it was:
 
 - **A password:** change it everywhere you used it.
 - **A card or bank number:** call the bank on the number printed on the card.
 - **If you're under 18,** tell a parent or another adult you trust, and do the steps together.
 - **If you're an adult** and it was work information, tell your workplace's IT or security team today.
+
+Then delete the chat or post. That hides it from you and starts its removal, though a copy may last.
 
 ## Play with it
 

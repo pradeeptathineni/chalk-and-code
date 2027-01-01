@@ -56,7 +56,7 @@ It feels right because the feeling is loud. Nerves are a normal response to a te
 
 **If you go blank,** it happens to many people. Take a few slow breaths and write anything you do know about the topic: a word, a formula, a drawing. Then try the next question.
 
-**When it is more than nerves.** Tell someone if worry doesn't go away after the test, is there most of the time, gets in the way of sleeping, eating, or everyday life, or makes you avoid school, work, or other things. That isn't weakness, and help works.
+**When it is more than nerves.** Tell someone if worry doesn't go away after the test, is there most of the time, gets in the way of sleeping, eating, or everyday life, or makes you avoid school, work, or other things. That isn't weakness. Help is there, and many people feel better with it.
 
 - **If you're under 18,** tell a parent or another adult you trust, such as a teacher or school counselor. A doctor can help.
 - **If you're an adult,** tell a doctor, or student services or your instructor if you're studying.

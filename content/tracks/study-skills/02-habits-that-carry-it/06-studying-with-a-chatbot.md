@@ -36,7 +36,7 @@ No. You already know this one: the one who does the riding gets the practice.
 
 It feels right because the page is full of correct work and each explanation made sense. Following an answer is not the same as producing one.
 
-A study of about 1,000 high school math students in Turkey tried this. Students practicing with an ordinary chatbot did 48% better on the practice problems than students without one. On a later test with no chatbot, they did 17% **worse**.
+A study of about 1,000 high school math students in Turkey tried this. Students practicing with an ordinary chatbot did 48% better on the practice problems than students without one. On a later test with no chatbot, they did 17% **worse** than the students who never had one.
 
 ## The idea
 
@@ -50,7 +50,7 @@ A **chatbot** is an app you type to that writes answers back. Use it in three st
 
 Other good jobs for it: explain a sentence in plainer words, give another example, or quiz you on your notes.
 
-In the same study, a version set up to give hints instead of answers did not hurt the later test. It didn't raise it above the students without a chatbot either. Your own practice is still the part that counts.
+In the same study, a version set up to give hints instead of answers mostly avoided that harm on the later test. It didn't raise scores above the students without a chatbot either. Your own practice is still the part that counts.
 
 **Chatbots can be wrong** and sound sure. Check facts and worked steps against your book, your notes, or your teacher.
 
@@ -132,7 +132,7 @@ For example: "Ask me five questions about these notes, one at a time, and wait f
 
 ## Try it outside the lesson
 
-**One thing to do today:** pick one thing you asked a chatbot about lately, close it, and explain the idea out loud.
+**One thing to do today:** pick one thing you recently looked up or asked a chatbot, close it, and explain the idea out loud.
 
 **Worth keeping:** if you can't do it with the chatbot closed, you haven't learned it yet.
 
