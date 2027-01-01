@@ -125,13 +125,13 @@ What the reader sees goes inside the ______ tag.
 
 </details>
 
-If you want to publish one day, ask an adult first when you are under 18, and check the host's age rule. If something private is already on a published page, take the page down and tell an adult or someone you trust. Copies may remain, and it happens to people of any age.
-
 ## Try it outside the lesson
 
 Today, save your page as a file and open it, or write down the three things you want on it if you have no computer.
 
 **Worth keeping:** a page is a text file, and it stays yours until someone publishes it.
+
+If you want to publish one day, ask an adult first when you are under 18, and check the host's age rule. If something private is already on a published page, take the page down and tell an adult or someone you trust. Copies may remain, and it happens to people of any age.
 
 ## Where this goes next
 

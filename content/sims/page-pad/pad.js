@@ -91,5 +91,7 @@
   document.title = starter.title;
   $("check").hidden = !starter.checks?.length;
   code.value = starter.code;
+  // Tall enough for the starting page and a few lines more, so the preview is near on a phone
+  code.rows = Math.min(15, Math.max(8, starter.code.split("\n").length + 4));
   draw();
 })();
