@@ -158,7 +158,7 @@ Where does the lamp's energy come from? Every bit of light and heat leaving the 
 
 - [Work and power](./04-work-and-power.md), for how energy handed over is measured
 - [Roller coasters](./02-roller-coasters.md)
-- [Temperature and heat](../../invisible-world/08-heat-and-atoms/02-temperature-and-heat.md)
+- [How heat moves](../../invisible-world/08-heat-and-atoms/02b-how-heat-moves.md)
 
 ## Sources and credits
 

@@ -20,7 +20,7 @@ estimatedMinutes: 30
 > - work out a distance from an echo time
 > - say why soft things make a room quieter
 
-An **echo** is sound that has bounced off a surface and come back, the way a ball comes back off a wall. [Waves meet and bounce](../../invisible-world/03-waves/03-waves-meet-and-bounce.md), in Electromagnetism, shows any wave doing it. Here you'll measure with one.
+An **echo** is sound that has bounced off a surface and come back, the way a ball comes back off a wall. [Waves bounce](../../invisible-world/03-waves/03b-waves-bounce.md), in Electromagnetism, shows any wave doing it. Here you'll measure with one.
 
 ## Start here
 

@@ -1,25 +1,24 @@
 ---
 id: invisible-world.colour-and-seeing.why-things-have-colour
-title: "Why things have color: red apples, blue skies and orange sunsets"
-summary: "Discover that color isn't inside objects but in the light they reflect, and why the sky is blue and sunsets are red."
+title: "Why things have color: red apples and black T-shirts"
+summary: "Discover that color isn't inside objects but in the light they reflect."
 level: 2
-tags: [color, light, scattering]
+tags: [color, light, reflection]
 track: invisible-world
 unit: colour-and-seeing
 prerequisites: [invisible-world.colour-and-seeing.mixing-colours]
 sims: [colour-mixing]
 sources:
   - { title: "OpenStax College Physics 2e, chapter 26 (Vision and Optical Instruments)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
-  - { title: "NASA Space Place, Why Is the Sky Blue?", url: "https://spaceplace.nasa.gov/blue-sky/en/", license: "public domain (US government work)", use: reference }
 audience: ["grades 4–8"]
 defaultView: learn
-estimatedMinutes: 30
+estimatedMinutes: 20
 ---
 
 > **After this lesson you can:**
-> - explain why an object looks the color it does
-> - predict what color something will look under colored light
-> - explain why the sky is blue and sunsets are red
+> - explain why a thing looks the color it does
+> - predict what color a thing looks under colored light
+> - explain why black things get hot in the sun
 
 ## Start here
 
@@ -43,15 +42,11 @@ An apple doesn't *have* red the way it has a stalk. It **reflects** red light an
 
 ## The idea
 
+**A thing's color is the light it sends to your eyes.**
+
 - **White** things reflect all colors. **Black** things soak up all colors (which is why a black T-shirt gets hot in the sun: the light it soaks up turns into heat).
 - A colored thing reflects the light that makes its color and soaks up the rest. A yellow banana, for example, reflects red and green light, which together look yellow.
 - So what color something *looks* depends on two things: what light shines on it, and what it reflects.
-
-**Why is the sky blue?** Sunlight is white, a mix of all colors. On its way through the air, it bumps into air molecules (the tiny particles air is made of), and these scatter **blue** light (short waves) all over the sky much more than red light (long waves). Look anywhere in the sky and you see that scattered blue.
-
-**Why are sunsets red and orange?** At sunset, sunlight travels through much more air to reach you. By the time it arrives, most of the blue has been scattered away sideways, leaving the reds and oranges.
-
-And in space, with no air to scatter light, the sky is black even when the Sun is shining. Astronauts on the Moon saw a pitch-black sky in full daylight.
 
 ## Play with it
 
@@ -108,13 +103,13 @@ Red. A banana reflects red and green; only red is arriving, so it reflects red.
 
 1. Why does a red apple look red in sunlight?
 2. What color does a red apple look under blue light, and why?
-3. Why is the sky blue?
+3. Why does a black T-shirt get hot in the sun?
 
 <details><summary>Answer</summary>
 
-1. It reflects red light and absorbs most other visible colors. The reflected red light reaches your eyes.
-2. It looks dark, because blue light has no red light for the apple to reflect. The apple absorbs most blue light.
-3. Air scatters shorter blue wavelengths more than red wavelengths. Sunlight scattered across the sky makes it look blue.
+1. It reflects red light and soaks up most other colors. The reflected red light reaches your eyes.
+2. It looks dark, because blue light has no red light for the apple to reflect.
+3. It soaks up nearly all the light, and that light turns into heat.
 
 </details>
 
@@ -126,6 +121,7 @@ Red. A banana reflects red and green; only red is arriving, so it reflects red.
 
 ## Where this goes next
 
+- [Why the sky is blue and sunsets are red](./03b-why-the-sky-is-blue.md)
 - [The light we can't see](../04-light-we-cant-see/index.md), for the colors beyond red and violet
 
 ## Sources and credits

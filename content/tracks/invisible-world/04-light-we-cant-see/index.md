@@ -13,7 +13,8 @@ Our eyes see one thin slice of all the light there is. This unit opens up the re
 | 1 | [Light is a wave: wavelength, frequency and one speed for all](./01-light-is-a-wave.md) | 1 | light spectrum |
 | 2 | [The electromagnetic spectrum: from radio to gamma rays](./02-the-spectrum.md) | 1 | light spectrum |
 | 3 | [Infrared all around you: remotes, warm bodies and robot eyes](./03-infrared.md) | 2 | light spectrum |
-| 4 | [Ultraviolet and beyond: sunburn, glowing posters and X-rays](./04-ultraviolet-and-beyond.md) | 2 | light spectrum |
+| 4 | [Ultraviolet: sunburn and glowing posters](./04-ultraviolet-and-beyond.md) | 2 | light spectrum |
+| 4b | [X-rays and gamma rays: light that goes through you](./04b-x-rays-and-gamma-rays.md) | 2 | light spectrum |
 | 5 | [How we know light is a wave: two slits](./05-two-slits.md) | 3 | two slits |
 | 6 | [Measure light with a ruler](./06-measure-light-with-a-ruler.md) | 3 | two slits |
 | 7 | [Light comes in packets: the experiment waves can't explain](./07-light-comes-in-packets.md) | 3 | photon gate |

@@ -11,8 +11,10 @@ Look closely enough at anything and it's made of tiny particles that never stop 
 | # | Lesson | Level | Sim |
 |---|---|---|---|
 | 1 | [Everything is jiggling: the tiny particles that make up the world](./01-jiggling-particles.md) | 1 | solid, liquid, gas |
-| 2 | [Hot and cold: what temperature really is, and how heat moves](./02-temperature-and-heat.md) | 2 | heat flow |
-| 3 | [Melting, boiling and changing state](./03-changing-state.md) | 2 | melt and boil |
+| 2 | [Hot and cold: what temperature really is](./02-temperature-and-heat.md) | 2 | heat flow |
+| 2b | [How heat moves: touching, flowing and glowing](./02b-how-heat-moves.md) | 2 | solid, liquid, gas |
+| 3 | [Melting and boiling: why ice floats](./03-changing-state.md) | 2 | melt and boil |
+| 3b | [Evaporation: why sweating cools you](./03b-evaporation.md) | 2 | solid, liquid, gas |
 | 4 | [How do we know atoms are there? The speck that won't keep still](./04-how-we-know-atoms.md) | 3 | the jiggle watch |
 | 5 | [Water out of the air: why a cold glass gets wet](./05-condensation.md) | 2 | the cold glass |
 | 6 | [The greenhouse effect](./06-greenhouse-effect.md) | 3 | warming blanket |

@@ -6,7 +6,7 @@ level: 3
 tags: [infrared, radiation, atmosphere, energy-balance]
 track: invisible-world
 unit: heat-and-atoms
-prerequisites: [invisible-world.light-we-cant-see.infrared, invisible-world.heat-and-atoms.temperature-and-heat]
+prerequisites: [invisible-world.light-we-cant-see.infrared, invisible-world.heat-and-atoms.how-heat-moves]
 sims: [warming-blanket]
 sources:
   - { title: "NASA Science, What is the greenhouse effect? (checked January 1, 2027)", url: "https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/", license: "public domain (US government work)", use: reference }

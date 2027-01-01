@@ -1679,13 +1679,24 @@
     {
       "id": "invisible-world.waves.waves-meet-and-bounce",
       "type": "lesson",
-      "label": "Waves meet and bounce: echoes, adding up and canceling out",
+      "label": "Waves meet: adding up and canceling out",
       "level": 2,
       "levelName": "Rolling",
       "track": "invisible-world",
       "unit": "waves",
-      "summary": "See what happens when waves hit a wall or run into each other: reflection, and waves that add up or cancel out.",
+      "summary": "See what happens when two waves run into each other: they add up or cancel out, then carry on.",
       "href": "tracks/invisible-world/03-waves/03-waves-meet-and-bounce"
+    },
+    {
+      "id": "invisible-world.waves.waves-bounce",
+      "type": "lesson",
+      "label": "Waves bounce: echoes and bending",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "invisible-world",
+      "unit": "waves",
+      "summary": "See what a wave does when it reaches a wall or a new material: it bounces back, or changes speed and bends.",
+      "href": "tracks/invisible-world/03-waves/03b-waves-bounce"
     },
     {
       "id": "invisible-world.waves.a-circuit-that-rings",
@@ -1802,13 +1813,24 @@
     {
       "id": "invisible-world.light-we-cant-see.ultraviolet-and-beyond",
       "type": "lesson",
-      "label": "Ultraviolet and beyond: sunburn, glowing posters and X-rays",
+      "label": "Ultraviolet: sunburn and glowing posters",
       "level": 2,
       "levelName": "Rolling",
       "track": "invisible-world",
       "unit": "light-we-cant-see",
-      "summary": "Meet the light past violet: what ultraviolet, X-rays and gamma rays do, and how we stay safe.",
+      "summary": "Meet the light just past violet: why it burns skin, why posters glow under it, and how to keep it off.",
       "href": "tracks/invisible-world/04-light-we-cant-see/04-ultraviolet-and-beyond"
+    },
+    {
+      "id": "invisible-world.light-we-cant-see.x-rays-and-gamma-rays",
+      "type": "lesson",
+      "label": "X-rays and gamma rays: light that goes through you",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "invisible-world",
+      "unit": "light-we-cant-see",
+      "summary": "Find out how an X-ray picture shows bones, what gamma rays are used for, and why both are used with care.",
+      "href": "tracks/invisible-world/04-light-we-cant-see/04b-x-rays-and-gamma-rays"
     },
     {
       "id": "invisible-world.light-we-cant-see.two-slits",
@@ -2092,12 +2114,12 @@
     {
       "id": "invisible-world.heat-and-atoms.temperature-and-heat",
       "type": "lesson",
-      "label": "Hot and cold: what temperature really is, and how heat moves",
+      "label": "Hot and cold: what temperature really is",
       "level": 2,
       "levelName": "Rolling",
       "track": "invisible-world",
       "unit": "heat-and-atoms",
-      "summary": "Find out that temperature is how fast particles jiggle, and that heat moves in three ways: touching, flowing and glowing.",
+      "summary": "Find out that temperature is how fast particles jiggle, and that heat always moves from hotter to colder.",
       "href": "tracks/invisible-world/08-heat-and-atoms/02-temperature-and-heat"
     },
     {
@@ -2107,14 +2129,25 @@
       "href": "sims/heat-flow/index.html"
     },
     {
-      "id": "invisible-world.heat-and-atoms.changing-state",
+      "id": "invisible-world.heat-and-atoms.how-heat-moves",
       "type": "lesson",
-      "label": "Melting, boiling and changing state: why ice floats and sweat cools you",
+      "label": "How heat moves: touching, flowing and glowing",
       "level": 2,
       "levelName": "Rolling",
       "track": "invisible-world",
       "unit": "heat-and-atoms",
-      "summary": "Watch solids melt and liquids boil at the particle level, and discover two strange things about water.",
+      "summary": "Learn the three ways heat gets from one place to another: conduction, convection and radiation.",
+      "href": "tracks/invisible-world/08-heat-and-atoms/02b-how-heat-moves"
+    },
+    {
+      "id": "invisible-world.heat-and-atoms.changing-state",
+      "type": "lesson",
+      "label": "Melting and boiling: why ice floats",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "invisible-world",
+      "unit": "heat-and-atoms",
+      "summary": "Watch solids melt and liquids boil at the particle level, and find out why ice floats.",
       "href": "tracks/invisible-world/08-heat-and-atoms/03-changing-state"
     },
     {
@@ -2122,6 +2155,17 @@
       "type": "sim",
       "label": "melt-and-boil",
       "href": "sims/melt-and-boil/index.html"
+    },
+    {
+      "id": "invisible-world.heat-and-atoms.evaporation",
+      "type": "lesson",
+      "label": "Evaporation: why sweating cools you",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "invisible-world",
+      "unit": "heat-and-atoms",
+      "summary": "See how a liquid loses its fastest particles below boiling, and why that cools what is left behind.",
+      "href": "tracks/invisible-world/08-heat-and-atoms/03b-evaporation"
     },
     {
       "id": "invisible-world.heat-and-atoms.how-we-know-atoms",
@@ -2227,13 +2271,24 @@
     {
       "id": "invisible-world.colour-and-seeing.why-things-have-colour",
       "type": "lesson",
-      "label": "Why things have color: red apples, blue skies and orange sunsets",
+      "label": "Why things have color: red apples and black T-shirts",
       "level": 2,
       "levelName": "Rolling",
       "track": "invisible-world",
       "unit": "colour-and-seeing",
-      "summary": "Discover that color isn't inside objects but in the light they reflect, and why the sky is blue and sunsets are red.",
+      "summary": "Discover that color isn't inside objects but in the light they reflect.",
       "href": "tracks/invisible-world/09-colour-and-seeing/03-why-things-have-colour"
+    },
+    {
+      "id": "invisible-world.colour-and-seeing.why-the-sky-is-blue",
+      "type": "lesson",
+      "label": "Why the sky is blue and sunsets are red",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "invisible-world",
+      "unit": "colour-and-seeing",
+      "summary": "See how air scatters blue light more than red, which colors the sky by day and at sunset.",
+      "href": "tracks/invisible-world/09-colour-and-seeing/03b-why-the-sky-is-blue"
     },
     {
       "id": "unit.invisible-world.radioactivity",
@@ -2271,13 +2326,24 @@
     {
       "id": "invisible-world.radioactivity.living-with-radiation",
       "type": "lesson",
-      "label": "Living with radiation: bananas, smoke alarms and staying safe",
+      "label": "Radiation all around us: bananas, bricks and smoke alarms",
       "level": 2,
       "levelName": "Rolling",
       "track": "invisible-world",
       "unit": "radioactivity",
-      "summary": "Find the radiation that's naturally all around us, see how people put radioactivity to work, and learn the three rules for staying safe.",
+      "summary": "Find the radiation that's naturally all around us, and see how people put radioactivity to work.",
       "href": "tracks/invisible-world/10-radioactivity/03-living-with-radiation"
+    },
+    {
+      "id": "invisible-world.radioactivity.time-distance-and-shielding",
+      "type": "lesson",
+      "label": "Time, distance and shielding: staying safe near radiation",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "invisible-world",
+      "unit": "radioactivity",
+      "summary": "Learn the three rules people who work with radiation use, and why twice as far means a quarter as much.",
+      "href": "tracks/invisible-world/10-radioactivity/03b-time-distance-and-shielding"
     },
     {
       "id": "invisible-world.radioactivity.the-cloud-chamber",
@@ -2299,12 +2365,12 @@
     {
       "id": "invisible-world.radioactivity.the-geiger-counter",
       "type": "lesson",
-      "label": "The Geiger counter: counting what you can't see",
+      "label": "The Geiger counter: clicks, background and luck",
       "level": 3,
       "levelName": "Accelerating",
       "track": "invisible-world",
       "unit": "radioactivity",
-      "summary": "Use a count, a background count, distance, and shields to say how much radiation a source gives and of which kind, and say how far to trust a count.",
+      "summary": "Use a count and a background count to say what a source adds, and say how far to trust a count.",
       "href": "tracks/invisible-world/10-radioactivity/05-the-geiger-counter"
     },
     {
@@ -2312,6 +2378,17 @@
       "type": "sim",
       "label": "geiger-counter",
       "href": "sims/geiger-counter/index.html"
+    },
+    {
+      "id": "invisible-world.radioactivity.distance-and-shields",
+      "type": "lesson",
+      "label": "What is the source giving out? Distance and shields",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "invisible-world",
+      "unit": "radioactivity",
+      "summary": "Use distance and shields with a Geiger counter to tell alpha, beta and gamma apart.",
+      "href": "tracks/invisible-world/10-radioactivity/05b-distance-and-shields"
     },
     {
       "id": "invisible-world.radioactivity.splitting-and-joining-atoms",
@@ -8338,6 +8415,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "invisible-world.waves.waves-bounce",
+      "target": "unit.invisible-world.waves",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.waves.waves-meet-and-bounce",
+      "target": "invisible-world.waves.waves-bounce",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.waves-bounce",
+      "target": "sim.wave-machine",
+      "type": "uses-sim"
+    },
+    {
       "source": "invisible-world.waves.a-circuit-that-rings",
       "target": "unit.invisible-world.waves",
       "type": "part-of"
@@ -8474,6 +8566,21 @@
     },
     {
       "source": "invisible-world.light-we-cant-see.ultraviolet-and-beyond",
+      "target": "sim.light-spectrum",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.light-we-cant-see.x-rays-and-gamma-rays",
+      "target": "unit.invisible-world.light-we-cant-see",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.light-we-cant-see.ultraviolet-and-beyond",
+      "target": "invisible-world.light-we-cant-see.x-rays-and-gamma-rays",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.light-we-cant-see.x-rays-and-gamma-rays",
       "target": "sim.light-spectrum",
       "type": "uses-sim"
     },
@@ -8793,8 +8900,23 @@
       "type": "uses-sim"
     },
     {
+      "source": "invisible-world.heat-and-atoms.how-heat-moves",
+      "target": "unit.invisible-world.heat-and-atoms",
+      "type": "part-of"
+    },
+    {
       "source": "invisible-world.heat-and-atoms.temperature-and-heat",
+      "target": "invisible-world.heat-and-atoms.how-heat-moves",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.heat-and-atoms.how-heat-moves",
       "target": "sim.states-of-matter",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.heat-and-atoms.how-heat-moves",
+      "target": "sim.heat-flow",
       "type": "uses-sim"
     },
     {
@@ -8813,7 +8935,17 @@
       "type": "uses-sim"
     },
     {
+      "source": "invisible-world.heat-and-atoms.evaporation",
+      "target": "unit.invisible-world.heat-and-atoms",
+      "type": "part-of"
+    },
+    {
       "source": "invisible-world.heat-and-atoms.changing-state",
+      "target": "invisible-world.heat-and-atoms.evaporation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.heat-and-atoms.evaporation",
       "target": "sim.states-of-matter",
       "type": "uses-sim"
     },
@@ -8838,7 +8970,7 @@
       "type": "part-of"
     },
     {
-      "source": "invisible-world.heat-and-atoms.changing-state",
+      "source": "invisible-world.heat-and-atoms.evaporation",
       "target": "invisible-world.heat-and-atoms.condensation",
       "type": "prerequisite"
     },
@@ -8858,7 +8990,7 @@
       "type": "prerequisite"
     },
     {
-      "source": "invisible-world.heat-and-atoms.temperature-and-heat",
+      "source": "invisible-world.heat-and-atoms.how-heat-moves",
       "target": "invisible-world.heat-and-atoms.greenhouse-effect",
       "type": "prerequisite"
     },
@@ -8928,6 +9060,16 @@
       "type": "uses-sim"
     },
     {
+      "source": "invisible-world.colour-and-seeing.why-the-sky-is-blue",
+      "target": "unit.invisible-world.colour-and-seeing",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.colour-and-seeing.why-things-have-colour",
+      "target": "invisible-world.colour-and-seeing.why-the-sky-is-blue",
+      "type": "prerequisite"
+    },
+    {
       "source": "unit.invisible-world.radioactivity",
       "target": "track.invisible-world",
       "type": "part-of"
@@ -8943,7 +9085,7 @@
       "type": "prerequisite"
     },
     {
-      "source": "invisible-world.light-we-cant-see.ultraviolet-and-beyond",
+      "source": "invisible-world.light-we-cant-see.x-rays-and-gamma-rays",
       "target": "invisible-world.radioactivity.unstable-atoms",
       "type": "prerequisite"
     },
@@ -8983,6 +9125,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "invisible-world.radioactivity.time-distance-and-shielding",
+      "target": "unit.invisible-world.radioactivity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.radioactivity.living-with-radiation",
+      "target": "invisible-world.radioactivity.time-distance-and-shielding",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.multiplying-fractions",
+      "target": "invisible-world.radioactivity.time-distance-and-shielding",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.radioactivity.the-cloud-chamber",
       "target": "unit.invisible-world.radioactivity",
       "type": "part-of"
@@ -9003,12 +9160,27 @@
       "type": "part-of"
     },
     {
-      "source": "invisible-world.radioactivity.living-with-radiation",
+      "source": "invisible-world.radioactivity.time-distance-and-shielding",
       "target": "invisible-world.radioactivity.the-geiger-counter",
       "type": "prerequisite"
     },
     {
       "source": "invisible-world.radioactivity.the-geiger-counter",
+      "target": "sim.geiger-counter",
+      "type": "uses-sim"
+    },
+    {
+      "source": "invisible-world.radioactivity.distance-and-shields",
+      "target": "unit.invisible-world.radioactivity",
+      "type": "part-of"
+    },
+    {
+      "source": "invisible-world.radioactivity.the-geiger-counter",
+      "target": "invisible-world.radioactivity.distance-and-shields",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.radioactivity.distance-and-shields",
       "target": "sim.geiger-counter",
       "type": "uses-sim"
     },
@@ -9123,7 +9295,7 @@
       "type": "part-of"
     },
     {
-      "source": "invisible-world.radioactivity.the-geiger-counter",
+      "source": "invisible-world.radioactivity.distance-and-shields",
       "target": "invisible-world.seeing-inside.x-ray-shadows",
       "type": "prerequisite"
     },

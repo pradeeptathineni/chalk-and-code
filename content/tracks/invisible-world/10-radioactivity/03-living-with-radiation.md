@@ -1,7 +1,7 @@
 ---
 id: invisible-world.radioactivity.living-with-radiation
-title: "Living with radiation: bananas, smoke alarms and staying safe"
-summary: "Find the radiation that's naturally all around us, see how people put radioactivity to work, and learn the three rules for staying safe."
+title: "Radiation all around us: bananas, bricks and smoke alarms"
+summary: "Find the radiation that's naturally all around us, and see how people put radioactivity to work."
 level: 2
 tags: [radioactivity, safety, medicine]
 track: invisible-world
@@ -13,21 +13,21 @@ sources:
   - { title: "US Nuclear Regulatory Commission, Doses in Our Daily Lives", url: "https://www.nrc.gov/about-nrc/radiation/around-us/doses-daily-lives.html", license: "public domain (US government work)", use: reference }
 audience: ["grades 7–8"]
 defaultView: learn
-estimatedMinutes: 30
+estimatedMinutes: 20
 ---
 
 > **After this lesson you can:**
-> - name natural sources of radiation all around us
-> - describe ways radioactivity is used to help people
-> - explain the three ways to stay safe: time, distance and shielding
+> - name natural sources of radiation around you
+> - give some ways people use radioactivity
+> - say why a home should be tested for radon
 
 ## Start here
 
-First, one from daily life. You stand close to a campfire, then take two steps back. Do you feel more of its warmth or less?
+First, one from daily life. On a sunny day, does warmth reach you from the Sun even though nothing is touching you?
 
 <details><summary>Answer</summary>
 
-Less. You already know this one: distance helps. Here you'll find out where radiation comes from and how the same idea keeps people safe.
+Yes. You already know this one: energy can travel out from a source. Here you'll find out which kinds of radiation are around you every day.
 
 </details>
 
@@ -43,6 +43,8 @@ Radiation has been all around us since before life began. It comes from rocks, f
 
 ## The idea
 
+**Radiation is all around us, and how much matters more than whether there is any.**
+
 **Where natural radiation comes from:**
 - **Rocks and soil**, which contain small amounts of uranium and other radioactive atoms. Some give off radon gas, which can collect in homes, often in basements, and raises the risk of lung cancer. The US Environmental Protection Agency (EPA) says to test every home, and to fix one measuring 4 picocuries per liter of air or more ([EPA radon levels](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean), [EPA radon](https://www.epa.gov/radon), checked January 1, 2027).
 - **Space**: fast particles called cosmic rays rain down all the time. On a long plane flight, higher up with less air above you to block them, you get a little more.
@@ -53,11 +55,6 @@ Radiation has been all around us since before life began. It comes from rocks, f
 - **Medicine**: doctors aim gamma rays at tumors to destroy cancer cells, and inject short-half-life "tracers" that show how organs are working.
 - **Power**: nuclear power stations use the heat from splitting uranium atoms to boil water and spin generators, the same way as in [Motors, speakers and generators](../02-magnets-and-electricity/03-motors-and-generators.md).
 - **Dating**: carbon-14 tells us the age of ancient bones and wood. Uranium tells us the age of the Earth's oldest rocks.
-
-**The three rules for staying safe**, used by everyone who works with radiation ([EPA](https://www.epa.gov/radiation/protecting-yourself-radiation), checked January 1, 2027):
-1. **Time**: spend as little time near it as you can.
-2. **Distance**: stay as far away as you can. Radiation spreads out, so moving twice as far from a small source cuts it to a quarter. This pattern is called the **inverse-square law**: divide by the distance multiplier times itself.
-3. **Shielding**: put something in the way: paper for alpha, metal for beta, lead or concrete for gamma.
 
 ## Play with it
 
@@ -72,37 +69,29 @@ Try this:
 
 ## Worked example
 
-You stand 1 meter from a weak source, then step back to 2 meters. How much of the radiation do you get now?
+A friend says, "My banana is radioactive, so I should not eat it." What do you tell them?
 
-1. Compare the distances: $2 \div 1 = 2$, so you're 2 times further away.
-2. Radiation spreads out both across and up. At 2 times the distance, it covers an area $2 \times 2 = 4$ times as big.
-3. The same radiation is shared over 4 times the area, so you get **one-quarter** as much. That's why distance keeps you safer.
+1. **Is it true?** Yes, a little: bananas contain potassium, and a tiny part of all potassium is radioactive.
+2. **What matters?** How much. Your body already holds potassium of its own.
+3. The amount from a banana is tiny, so it is no reason to skip it.
 
 ## Your turn (faded example)
 
-You stand 1 meter from a weak source, then step back to 3 meters.
+A friend says, "Only nuclear power stations give off radiation."
 
-1. You're ___ times further away.
-2. Radiation spreads out both across and up, so it covers an area ___ $\times$ ___ = ___ times as big.
-3. You get about ___ of what you got before.
+1. One natural source from the ground is ___ gas.
+2. One natural source from above is ___ rays.
+3. So radiation was around before any power station: it is called ___ radiation.
 
 <details><summary>Answer</summary>
 
-3 times further away, so the radiation drops by $3 \times 3 = 9$. You get about one-ninth as much.
+Radon, cosmic, background.
 
 </details>
 
 ## Practice
 
-1. Why do dentists step out of the room, or behind a screen, when they take an X-ray?
-
-<details><summary>Answer</summary>
-
-Distance and shielding. They take many X-rays every day, so even small amounts would add up. Stepping away and behind a screen keeps their dose tiny.
-
-</details>
-
-2. Why do people sometimes test their basements for radon?
+1. Why do people sometimes test their basements for radon?
 
 <details><summary>Answer</summary>
 
@@ -110,17 +99,25 @@ Radon is a radioactive gas from rocks and soil that can collect in low, closed s
 
 </details>
 
+2. Name one use of radioactivity in a home and one in a hospital.
+
+<details><summary>Answer</summary>
+
+A smoke alarm in a home. In a hospital, gamma rays aimed at tumors, or tracers that show how organs work.
+
+</details>
+
 ## Check yourself
 
 1. Name two natural sources of radiation.
 2. Name two ways people use radioactivity.
-3. What are the three rules for staying safe?
+3. What level of radon does the EPA say to fix?
 
 <details><summary>Answer</summary>
 
-1. Radon from rocks and cosmic rays from space are natural sources. They reach us without human activity.
-2. People use radioactivity in medical treatment and to generate electricity. Radiation can damage cells or release heat.
-3. Limit time near a source, increase distance, and use shielding. These reduce exposure.
+1. Radon from rocks and soil, and cosmic rays from space.
+2. Medical treatment and making electricity, among others.
+3. 4 picocuries per liter of air or more.
 
 </details>
 
@@ -132,8 +129,7 @@ Radon is a radioactive gas from rocks and soil that can collect in low, closed s
 
 ## Where this goes next
 
-- The instruments that make radiation show itself: [The cloud chamber](./04-the-cloud-chamber.md) and [The Geiger counter](./05-the-geiger-counter.md)
-- [The light we can't see](../04-light-we-cant-see/index.md), for gamma rays as part of the spectrum
+- [Time, distance and shielding](./03b-time-distance-and-shielding.md)
 - [Electricity and electronics](../../electricity/index.md)
 
 ## Sources and credits
