@@ -22,6 +22,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+Which is harder to walk on without slipping, a dry sidewalk or a sheet of ice?
+
+<details><summary>Answer</summary>
+
+The ice. You already know this one: your shoes can grip the sidewalk and can hardly grip the ice.
+
+</details>
+
 Put a coin on a hardback book and slowly tilt the book. The coin stays, stays, stays, and then slides. What was holding it, and why did it give up?
 
 ## The common wrong idea
@@ -135,6 +143,10 @@ Less weight presses the bookcase into the floor, so friction is smaller. On flat
 3. Walking, braking, holding a pencil, and striking a match all rely on it.
 
 </details>
+
+**One thing to do today:** slide the same cup across two surfaces, such as a table and a towel, with the same gentle push, and see which stops it sooner.
+
+**Worth keeping:** friction acts against sliding, and it only pushes back as hard as it needs to, up to a limit.
 
 ## Where this goes next
 

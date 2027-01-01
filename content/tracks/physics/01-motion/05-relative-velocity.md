@@ -22,6 +22,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+You walk forward on a moving walkway at an airport. Do you pass the shops faster or slower than if you stood still on it?
+
+<details><summary>Answer</summary>
+
+Faster. Your walking adds to the walkway's motion. You already know this one.
+
+</details>
+
 You swim straight across a river, aiming at a tree on the far bank. The current pushes you as you swim. Do you reach the tree? If not, which way should you have aimed?
 
 ## The common wrong idea
@@ -112,6 +120,10 @@ $2.5\text{ m/s}$ with it. Against it, $1.5 - 1 = 0.5\text{ m/s}$ in the directio
 3. Landing straight opposite is impossible when the current is at least as fast as the boat’s speed across the water. The boat cannot cancel the full downstream current.
 
 </details>
+
+**One thing to do today:** as a passenger in a car, watch a car in the next lane going the same way, and say whether it is faster or slower than yours from how it seems to move.
+
+**Worth keeping:** a velocity always means relative to something, so name what.
 
 ## Where this goes next
 

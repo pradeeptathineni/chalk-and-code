@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You kick a soccer ball and then, just as hard, a heavy rock you would never really kick. Which would move off faster?
+
+<details><summary>Answer</summary>
+
+The ball. You already know this one: the heavier thing is harder to get moving.
+
+</details>
+
 You give the same hard shove to an empty shopping cart and a full one. Which speeds up more? If the full one has twice the mass, guess how much more.
 
 ## The common wrong idea
@@ -131,6 +139,10 @@ Mostly friction on the dragged brake, plus a little air resistance. The velocity
 3. Mass is the amount of matter, in kilograms. Weight is gravity's pull on it, in newtons.
 
 </details>
+
+**One thing to do today:** push a light chair and a heavy one with about the same effort and compare how quickly each gets going.
+
+**Worth keeping:** net force = mass × acceleration, so more mass needs more force for the same change in speed.
 
 ## Where this goes next
 

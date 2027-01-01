@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+A shopping cart is standing still and you want it to move. What do you do?
+
+<details><summary>Answer</summary>
+
+Push it, or pull it. You already know this one, and physics calls that push or pull a force.
+
+</details>
+
 A book sits on a table. Is anything pushing or pulling on it? Write down your list before you read on.
 
 ## The common wrong idea
@@ -115,7 +123,7 @@ Zero, or very close to it. Steady speed in a straight line means the motion isn'
 
 <details><summary>Answer</summary>
 
-Nothing did. The bag was already moving with the bus. The brakes slowed the bus, but little force slowed the bag, so it kept going. That is inertia.
+Nothing did. The bag was already moving with the bus. The brakes slowed the bus, but little force slowed the bag, so it kept going. That is inertia: a moving thing keeps moving until a force changes that.
 
 </details>
 
@@ -132,6 +140,10 @@ Nothing did. The bag was already moving with the bus. The brakes slowed the bus,
 3. Yes. Balance means the motion doesn't change, not that there is no motion.
 
 </details>
+
+**One thing to do today:** pick one thing on your table and sketch it with an arrow for each push or pull on it.
+
+**Worth keeping:** forces that balance leave the motion as it was; a net force changes it.
 
 ## Where this goes next
 

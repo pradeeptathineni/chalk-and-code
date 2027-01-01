@@ -22,6 +22,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+You and a friend walk the same path to school. You take 10 minutes and your friend takes 20. Who walked faster?
+
+<details><summary>Answer</summary>
+
+You did. Same path, less time. You already know this one, and this lesson puts a number on it.
+
+</details>
+
 Two friends both finish a 400 m lap of a track in 80 s. One ran steadily; the other sprinted, stopped to tie a shoe, and sprinted again. Did they have the same speed?
 
 ## The common wrong idea
@@ -110,6 +118,10 @@ $(-6 - 4)/(5 - 0) = -2\text{ m/s}$.
 3. B. Speed shows in the steepness, not the height, and a flat line means at rest.
 
 </details>
+
+**One thing to do today:** time yourself walking 10 m indoors, then divide 10 by the seconds. That is your walking speed in meters each second.
+
+**Worth keeping:** velocity is the change in position divided by the time it took, and its sign says which way.
 
 ## Where this goes next
 

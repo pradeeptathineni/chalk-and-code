@@ -23,6 +23,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+You roll a ball off the edge of a table. Does it drop straight down, or does it keep moving forward while it falls?
+
+<details><summary>Answer</summary>
+
+It keeps moving forward while it falls, so it lands away from the table. You already know this one from anything you have knocked off a table.
+
+</details>
+
 You drop one coin and flick another off the edge of a table at the same moment. Which one hits the floor first?
 
 ## The common wrong idea
@@ -116,6 +124,10 @@ Purely horizontal: $v_0\cos\theta$. The vertical part is zero at that instant, b
 3. The other angle is 70°. Complementary launch angles have the same value of $\sin 2\theta$ and range.
 
 </details>
+
+**One thing to do today:** roll a coin off a table twice, once slowly and once fast, and mark where each lands.
+
+**Worth keeping:** the sideways motion and the falling happen at the same time, and neither one changes the other.
 
 ## Where this goes next
 
