@@ -47,6 +47,8 @@ Inside, a computer holds bits and nothing else. Hexadecimal is for people. It is
 
 **One hexadecimal digit stands for four bits.**
 
+You already use one short name for a group: you say "a dozen" instead of counting out twelve eggs one by one.
+
 Four bits make 16 patterns, from 0000 to 1111. To give each pattern a digit of its own you need sixteen digits. The usual ten cover 0 to 9, and the letters A to F cover 10 to 15:
 
 | Bits | Digit | Value | | Bits | Digit | Value |

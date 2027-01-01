@@ -26,6 +26,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+You have one coin and someone hands you one more. How many coins do you have?
+
+<details><summary>Answer</summary>
+
+Two. You already know this one: one and one make two. What is new is writing two with only the digits 0 and 1.
+
+</details>
+
 Add these in binary, one bit each:
 
 - 0 + 0

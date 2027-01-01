@@ -24,6 +24,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You hold a 5 dollar bill and a 1 dollar bill. How much money is that?
+
+<details><summary>Answer</summary>
+
+Six dollars. You already know this one: you added what each bill is worth, not how many bills you hold. Fingers can work the same way.
+
+</details>
+
 Hold up your hands. What is the biggest number you can show on your fingers?
 
 Raise your right thumb. Now lower it and raise your index finger instead.

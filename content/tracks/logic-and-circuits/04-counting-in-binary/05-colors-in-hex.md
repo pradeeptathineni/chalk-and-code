@@ -24,6 +24,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+A room has a red lamp, a green lamp, and a blue lamp. Only the blue one is on. What color is the light in the room?
+
+<details><summary>Answer</summary>
+
+Blue. You already know this one: the color depends on which lamps are on. A color code says how bright each of three lights is.
+
+</details>
+
 Open a drawing program or a web page's settings and pick a color. Somewhere near the color you will see something like #3366CC.
 
 It looks like a serial number. It is a recipe.
