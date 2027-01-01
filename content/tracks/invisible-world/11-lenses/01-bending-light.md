@@ -21,6 +21,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You shine a flashlight at a wall and hold your hand in the beam. What shows up on the wall behind your hand?
+
+<details><summary>Answer</summary>
+
+A shadow. You already know this one: light travels straight and doesn't go around your hand. Here you'll find out what can make it turn.
+
+</details>
+
 Put a straw in a glass of water and look from the side. The straw looks snapped at the surface. Pull it out and it is perfectly straight.
 
 Nothing happened to the straw. So what did the water do, and to what?
@@ -117,6 +125,12 @@ Light slows much more in diamond, so the angle past which it can't escape is sma
 3. When it meets the surface from inside too far from the straight-out line. Past that angle all of it bounces back in.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** stand a pencil or spoon in a clear glass of water and look from the side and from above. Keep the glass out of direct sunlight, which glass can focus enough to start a fire ([Cheshire Fire and Rescue](https://www.cheshirefire.gov.uk/your-safety/home-safety/fire-safety-in-the-home/-mirror/), checked January 1, 2027).
+
+**Worth keeping:** light can turn where it crosses from one clear material into another.
 
 ## Where this goes next
 

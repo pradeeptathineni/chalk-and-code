@@ -22,6 +22,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. Which lets more daylight into a room: a small window or a big one?
+
+<details><summary>Answer</summary>
+
+The big one. You already know this one: a wider opening lets in more light. Here you'll find out why that matters for seeing stars.
+
+</details>
+
 On a dark night, far from street lamps, you can see about 3,000 stars. Through a small telescope you can see hundreds of thousands. They were there all along.
 
 The telescope did not bring them closer. So what did it do to make them show?
@@ -72,7 +80,7 @@ Try this:
 
 **Use the whiteboard:** draw the tube with both lenses, mark the point where one star's light meets, and write the two focal lengths under the tube.
 
-**Try it at home.** Never look at the Sun through a telescope, binoculars, or any lens, not even for a moment: the lens gathers enough sunlight to burn the inside of an eye before you can blink. With that in mind: on a night when Jupiter is up (it is the brightest steady point in the sky that isn't the Moon or Venus), rest any pair of binoculars against a wall or a fence post to hold them still, and look at it. Up to four tiny points sit in a line beside it. Look again the next night. They will have moved.
+**Try it at home.** Never look at the Sun through a telescope, binoculars, or any lens, not even for a moment: the lens gathers enough sunlight to burn the inside of an eye before you can blink ([NASA eye safety](https://science.nasa.gov/eclipses/safety/), checked January 1, 2027). With that in mind: on a night when Jupiter is up (it is the brightest steady point in the sky that isn't the Moon or Venus), rest any pair of binoculars against a wall or a fence post to hold them still, and look at it. Up to four tiny points sit in a line beside it. Look again the next night. They will have moved.
 
 ## Worked example
 
@@ -134,6 +142,12 @@ Magnification is cheap: any telescope can be given a short eyepiece. What limits
 4. They showed that not everything in the sky circles the Earth.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** after dark, from a window or doorway, count the stars you can see in one patch of sky. Wait a few minutes for your eyes to adjust and count again.
+
+**Worth keeping:** a telescope's first job is to collect light, and a wider one collects more.
 
 ## Where this goes next
 

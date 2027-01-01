@@ -22,6 +22,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+First, one from daily life. You see a rainbow in the sky after rain. Is it one color or several?
+
+<details><summary>Answer</summary>
+
+Several. You already know this one: sunlight can be spread out into colors. Here you'll find out what spreading light out can tell you about what made it.
+
+</details>
+
 The Sun is 150 million kilometers away. In 1835 a well-known philosopher picked the makeup of the stars as his example of something people would never be able to find out.
 
 Within thirty years, long before any rocket, chemists could say that the Sun holds hydrogen, sodium, iron, and many other things. How could anyone know?
@@ -72,7 +80,7 @@ Try this:
 
 **Use the whiteboard:** draw a number line from 400 to 700, mark the mystery lamp's lines on it, and then mark each suspect gas's lines underneath in another color.
 
-**Make one at home.** Before you build: **never point a spectroscope at the Sun, and never look at the Sun through anything.** Use a lamp, a screen, or a patch of bright sky or white cloud well away from the Sun. Don't cut or snap the disc: a broken disc has sharp edges. Ask before you use a disc or a box that belongs to someone else, and ask an adult to help if the cardboard is too stiff for ordinary scissors.
+**Make one at home.** Before you build: **never point a spectroscope at the Sun, and never look at the Sun through anything.** ([NASA eye safety](https://science.nasa.gov/eclipses/safety/), checked January 1, 2027) Use a lamp, a screen, or a patch of bright sky or white cloud well away from the Sun. Don't cut or snap the disc: a broken disc has sharp edges. Ask before you use a disc or a box that belongs to someone else, and ask an adult to help if the cardboard is too stiff for ordinary scissors.
 
 You need an empty cereal box, an old music or data disc, scissors, tape, and two strips of thin card.
 
@@ -160,6 +168,12 @@ Hydrogen in the star's outer layers is taking those colors out of the light from
 4. As a bright yellow line from the Sun's edge in the eclipse of 1868 that matched no element known on Earth.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** indoors, away from windows, tilt an old disc under a lamp and look for bands of color on it. Look at the disc, not into the lamp. No disc? Compare the color of light from two lamps.
+
+**Worth keeping:** spread out light, and its lines can tell you which gas is there.
 
 ## Where this goes next
 

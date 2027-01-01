@@ -23,6 +23,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You drop one pebble into still water. What do you see spreading out from where it lands?
+
+<details><summary>Answer</summary>
+
+Rings of ripples. You already know this one: a wave spreads out across water. Here you'll find out what happens when two sets of ripples meet, and what that says about light.
+
+</details>
+
 The first lesson of this unit said light is a wave. It gave no proof. For about a hundred years most scientists believed the opposite: Isaac Newton had argued that light is a stream of tiny particles, and Newton was hard to argue with.
 
 So here is the question to settle. You shine a lamp through two thin slits, side by side, onto a wall.
@@ -163,6 +171,12 @@ At 4 cm the difference is 1 wavelength, so the waves add. At 6 cm it is 1.5 wave
 3. That light is a wave: only waves cancel.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** fill a wide bowl or tray with water, away from plugs and electrical things. Tap two fingers of one hand, held apart, on the surface again and again, and watch where the two sets of ripples cross.
+
+**Worth keeping:** two waves can add up or cancel, and light does both.
 
 ## Where this goes next
 

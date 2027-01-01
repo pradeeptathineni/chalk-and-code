@@ -22,6 +22,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+First, one from daily life. You put on sunglasses on a bright day. Does the ground look brighter or darker?
+
+<details><summary>Answer</summary>
+
+Darker. You already know this one: a filter takes some light away. Here you'll find out how adding a filter can sometimes let more light through.
+
+</details>
+
 Two polarizing filters, like the lenses of some sunglasses, are held one behind the other and turned until they look black. No light gets through the pair.
 
 Now a third filter is slid in between them, at a slant. Does the view get darker, stay black, or get brighter? Decide before reading on.
@@ -105,7 +113,7 @@ You need a pair of polarized sunglasses and a screen: a laptop, a calculator, or
 
 1. Look at the screen through one lens and slowly turn the glasses a quarter turn. Many screens go dark at one angle. (Some phone screens don't. Their top layer is built differently.)
 2. With two pairs, hold one lens behind another and turn one. Find the crossed position.
-3. Outdoors, look at the glare on a car or a puddle through the glasses, then tilt your head sideways. What happens to the glare? Never look at the Sun, with or without the glasses.
+3. Outdoors, look at the glare on a car or a puddle through the glasses, then tilt your head sideways. What happens to the glare? Never look at the Sun, with or without the glasses ([NASA eye safety](https://science.nasa.gov/eclipses/safety/), checked January 1, 2027).
 
 ## Worked example
 
@@ -185,6 +193,12 @@ They're polarized up and down, most likely because the station's own antenna is 
 3. The middle filter turns the shaking partway toward the last filter's direction, so the last filter has a part it can pass.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** find the shine of a lamp on a glossy table and move your head to see it change. If you have polarized sunglasses, look at the shine through one lens and tilt your head. Never look at the Sun.
+
+**Worth keeping:** a polarizing filter passes part of the light and turns the direction it shakes.
 
 ## Where this goes next
 

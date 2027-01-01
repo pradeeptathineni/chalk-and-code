@@ -21,6 +21,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+First, one from daily life. The print on a medicine label is too small to read. What could you hold over it to make the letters look bigger?
+
+<details><summary>Answer</summary>
+
+A magnifying glass. You already know this one: a lens can change how big something looks. Here you'll find out how, and why it doesn't always make things bigger.
+
+</details>
+
 Hold a magnifying glass close to this page and the words look big and the right way up. Now hold it at arm's length and look through it at something across the room. The room is tiny and upside down.
 
 Same glass. What changed?
@@ -60,7 +68,7 @@ Try this:
 4. Go inside the focal length, to 9 cm. Where is the image now, and which way up? Read how many times bigger it looks.
 5. Move the thing to 5 cm, then shorten **Focal length of the lens** to 6 cm. How many times bigger does it look now? A shorter focal length lets you bring the thing closer.
 
-**Try it at home.** Never look at the Sun through any lens, and never leave a magnifying glass where sunlight can pass through it: a lens gathers sunlight to a point hot enough to burn skin and start a fire. With that in mind: stretch clear plastic wrap over a page of small print and put one drop of water on it. The drop is a lens. Look straight down through it.
+**Try it at home.** Never look at the Sun through any lens, and never leave a magnifying glass where sunlight can pass through it: a lens gathers sunlight to a point hot enough to burn skin and start a fire ([NASA eye safety](https://science.nasa.gov/eclipses/safety/), checked January 1, 2027); ([Cheshire Fire and Rescue](https://www.cheshirefire.gov.uk/your-safety/home-safety/fire-safety-in-the-home/-mirror/), checked January 1, 2027). With that in mind: stretch clear plastic wrap over a page of small print and put one drop of water on it. The drop is a lens. Look straight down through it.
 
 ## Worked example
 
@@ -117,6 +125,12 @@ The light never comes together anywhere. It leaves the lens spreading out, and o
 3. About 5 times.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** find two things at home that use a lens, such as a phone camera or a pair of glasses, and say what each one helps someone see or record. Keep lenses out of sunlight.
+
+**Worth keeping:** what you see through a lens depends on how far the thing is from it.
 
 ## Where this goes next
 

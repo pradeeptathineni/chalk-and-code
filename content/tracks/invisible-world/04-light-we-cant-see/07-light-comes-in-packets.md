@@ -22,6 +22,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. A shop sells eggs only by the carton. Can you pay for one carton and a half?
+
+<details><summary>Answer</summary>
+
+No, you buy whole cartons. You already know this one: some things come only in whole pieces. Here you'll find out that light's energy does too.
+
+</details>
+
 Light can knock electrons out of a clean piece of metal. Dim violet light does it to sodium. Red light doesn't.
 
 You're given a red lamp a thousand times brighter. Will that do it? Decide, and say why, before reading on.
@@ -186,6 +194,12 @@ It takes a packet of at least a certain energy, like freeing an electron from a 
 3. If energy arrived smoothly, enough of any color would free electrons in time. A cut-off means each electron gets one packet's worth or nothing.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** find one red light or red patch on a screen and one blue one, and say which color's light comes in bigger packets. (It is the blue.)
+
+**Worth keeping:** light travels as a wave and hands over its energy in packets, bigger for bluer light.
 
 ## Where this goes next
 
