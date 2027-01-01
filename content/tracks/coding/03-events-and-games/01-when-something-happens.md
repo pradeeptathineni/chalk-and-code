@@ -22,7 +22,9 @@ estimatedMinutes: 30
 
 ## Start here
 
-A doorbell does nothing all day. Then someone presses it, and it rings. Name two more things at home that wait for you to do something first.
+A doorbell does nothing all day. Then someone presses it. What does it do? You already know this one: it rings, because something happened.
+
+Name one more thing at home that waits for you to do something first.
 
 ## The common wrong idea
 
@@ -141,6 +143,12 @@ when [c] key pressed
 3. Yes. Every script waiting for that key starts.
 
 </details>
+
+## Keep this
+
+Today, pick one thing that waits for you, such as a light switch, and say what it waits for and what it then does.
+
+**Worth keeping:** a script starts only when the event on its top block happens.
 
 ## Where this goes next
 

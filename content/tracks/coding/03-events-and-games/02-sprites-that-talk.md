@@ -22,7 +22,9 @@ estimatedMinutes: 30
 
 ## Start here
 
-A coach blows a whistle once. The whole team starts running, and the coach never names anyone. How does each player know to run?
+A coach blows a whistle and the whole team starts running. Did the coach have to name each player? You already know this one: no. Each player was waiting for the whistle.
+
+A computer program can send a signal like that.
 
 ## The common wrong idea
 
@@ -142,6 +144,12 @@ Add `when green flag clicked` with `show` to each so you can play again.
 3. The name is how sender and receiver match, and it tells you later what the message is for.
 
 </details>
+
+## Keep this
+
+Today, agree on a signal word with someone, and have each of you do one thing when you hear it.
+
+**Worth keeping:** a broadcast reaches everyone, and only those waiting for its name act.
 
 ## Where this goes next
 

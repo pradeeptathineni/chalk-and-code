@@ -22,7 +22,9 @@ estimatedMinutes: 30
 
 ## Start here
 
-Count down from 5 out loud. Say what you do between one number and the next, and how you know when to stop.
+Count down from 3 out loud. What comes after 1? You already know this one: 0, and then you stop.
+
+A program can count down the same way, once you tell it how to count and when to stop.
 
 ## The common wrong idea
 
@@ -132,6 +134,12 @@ The `timer` block holds the seconds since `reset timer`. To keep the number, use
 3. It sets the built-in timer back to zero.
 
 </details>
+
+## Keep this
+
+Today, count down a short job, such as 20 seconds of tidying, and say what tells you to stop.
+
+**Worth keeping:** a repeat until loop checks its question before each pass.
 
 ## Where this goes next
 

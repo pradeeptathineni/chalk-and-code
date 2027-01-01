@@ -22,7 +22,9 @@ estimatedMinutes: 30
 
 ## Start here
 
-You are keeping score in a game of catch. Where do you keep the number between one catch and the next?
+You have 2 points in a game and you score 1 more. How many do you have? You already know this one: 3. You remembered the old number and added to it.
+
+A program needs a place to keep that number.
 
 ## The common wrong idea
 
@@ -127,6 +129,12 @@ Write the value after each line.
 3. So every game starts from the same number.
 
 </details>
+
+## Keep this
+
+Today, keep score of something on paper, crossing out the old number each time it changes.
+
+**Worth keeping:** set replaces the value, and change adds to it.
 
 ## Where this goes next
 

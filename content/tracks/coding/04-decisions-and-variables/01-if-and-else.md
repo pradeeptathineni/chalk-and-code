@@ -22,7 +22,7 @@ estimatedMinutes: 30
 
 ## Start here
 
-"If it is raining, take an umbrella. Otherwise, wear a cap." How many of those two things do you take on one morning?
+If it is raining, you take an umbrella. Otherwise, you wear a cap. It is raining. Which do you take? You already know this one: the umbrella, and not the cap.
 
 ## The common wrong idea
 
@@ -127,6 +127,12 @@ The condition is `height > 120`. It is false for 119, false for 120, and true fo
 3. Put the `if` inside a loop such as `forever`.
 
 </details>
+
+## Keep this
+
+Today, say one choice you make as "if this, then that, otherwise the other".
+
+**Worth keeping:** an if checks once, when the program reaches it, and runs one branch.
 
 ## Where this goes next
 

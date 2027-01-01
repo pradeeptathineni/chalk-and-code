@@ -22,7 +22,9 @@ estimatedMinutes: 30
 
 ## Start here
 
-Roll a die six times. Did you get each number once? Roll six more. No die? Put six numbered slips in a cup and put each slip back after you draw it.
+You roll an ordinary die. Can you say for sure which number will come up? You already know this one: no, and that is why games use dice.
+
+Roll one six times and write down what you get. No die? Put six numbered slips in a cup and put each slip back after you draw it.
 
 ## The common wrong idea
 
@@ -112,6 +114,12 @@ List the pairs that total 5. What is the chance of 5?
 3. No. Each roll is independent.
 
 </details>
+
+## Keep this
+
+Today, roll a die or draw slips ten times, and see how uneven a fair result can look.
+
+**Worth keeping:** each random pick is new, and earlier picks do not change it.
 
 ## Where this goes next
 

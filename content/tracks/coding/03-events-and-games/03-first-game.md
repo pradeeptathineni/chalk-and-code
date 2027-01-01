@@ -23,7 +23,9 @@ estimatedMinutes: 45
 
 ## Start here
 
-Think of a game you like. What can you press? What moves even when you press nothing? How do you know you scored? Write one line for each.
+In a game of catch with a real ball, what do you do, what does the ball do, and how do you know you caught it? You already know this one: you move, it falls, and you feel it land.
+
+A computer game has the same three jobs.
 
 ## The common wrong idea
 
@@ -154,6 +156,12 @@ when I receive [hit]
 3. Run it and test that part before adding the next one.
 
 </details>
+
+## Keep this
+
+Today, think of a game you like and list its jobs, one line for each thing that moves or keeps count.
+
+**Worth keeping:** give each sprite a short job, and test each one before adding the next.
 
 ## Where this goes next
 
