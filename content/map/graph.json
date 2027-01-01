@@ -1036,6 +1036,23 @@
       "href": "tracks/electricity/04-voltage-current-resistance/02-ohms-law"
     },
     {
+      "id": "electricity.voltage-current-resistance.what-sets-resistance",
+      "type": "lesson",
+      "label": "What sets a wire's resistance",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "electricity",
+      "unit": "voltage-current-resistance",
+      "summary": "Find how a wire's length, thickness and material decide how many ohms it has.",
+      "href": "tracks/electricity/04-voltage-current-resistance/02b-what-sets-resistance"
+    },
+    {
+      "id": "sim.wire-resistance",
+      "type": "sim",
+      "label": "wire-resistance",
+      "href": "sims/wire-resistance/index.html"
+    },
+    {
       "id": "electricity.voltage-current-resistance.led-resistor",
       "type": "lesson",
       "label": "Choosing a resistor for an LED",
@@ -7725,6 +7742,21 @@
     {
       "source": "electricity.voltage-current-resistance.ohms-law",
       "target": "sim.ohms-law",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.what-sets-resistance",
+      "target": "unit.electricity.voltage-current-resistance",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.voltage-current-resistance.what-sets-resistance",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.what-sets-resistance",
+      "target": "sim.wire-resistance",
       "type": "uses-sim"
     },
     {
