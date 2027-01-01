@@ -61,7 +61,7 @@ Since electrons cannot cross the middle, they can only get from one end to the o
 
 **Voltage and size.** The materials set the voltage: about 1.5 V for an alkaline cell and about 3.7 V for a lithium-ion cell. A bigger cell of the same kind holds more of the materials, so it lasts longer at the same voltage. Cells joined end to end add their voltages.
 
-## Handling lithium batteries safely
+### Handling lithium batteries safely
 
 Lithium-ion batteries are in phones, laptops, tools and scooters. They store a lot of energy in a small space.
 
