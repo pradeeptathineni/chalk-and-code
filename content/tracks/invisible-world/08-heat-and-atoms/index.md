@@ -4,9 +4,9 @@ summary: "Everything is made of jiggling particles: what temperature really is, 
 tags: [physics, heat, atoms]
 ---
 
-Look closely enough at anything and it's made of tiny particles that never stop moving. This unit shows how that one idea explains temperature, heat, melting, boiling, and two of water's strangest tricks. Six sims run through it: [solid, liquid, gas](../../../sims/states-of-matter/index.html), where you heat and cool a cup of particles; [heat flow](../../../sims/heat-flow/index.html), two blocks trading heat; [melt and boil](../../../sims/melt-and-boil/index.html), a pot whose thermometer stops while its contents change; and [the jiggle watch](../../../sims/jiggle-watch/index.html), the evidence for the particles themselves; [the cold glass](../../../sims/cold-glass/index.html), water coming back out of the air; and [warming blanket](../../../sims/warming-blanket/index.html), energy in and out of the whole planet.
+Look closely enough at anything and it's made of tiny particles that never stop moving. This unit shows how that one idea explains temperature, heat, melting, boiling, and two of water's strangest tricks. Six sims run through it: [solid, liquid, gas](../../../sims/states-of-matter/index.html), where you heat and cool a cup of particles; [heat flow](../../../sims/heat-flow/index.html), two blocks trading heat; [melt and boil](../../../sims/melt-and-boil/index.html), a pot whose thermometer stops while its contents change; [the jiggle watch](../../../sims/jiggle-watch/index.html), the evidence for the particles themselves; [the cold glass](../../../sims/cold-glass/index.html), water coming back out of the air; and [warming blanket](../../../sims/warming-blanket/index.html), energy in and out of the whole planet.
 
-**Grades:** 4–8 for the first three lessons, which work from grade 4 with the experiments doing a lot of the explaining. Lessons 4 and 6 are for grades 6–10.
+**Grades:** 4–8 for lessons 1–3 and 5, which work from grade 4 with the experiments doing a lot of the explaining. Lessons 4 and 6 are for grades 6–10.
 
 | # | Lesson | Level | Sim |
 |---|---|---|---|

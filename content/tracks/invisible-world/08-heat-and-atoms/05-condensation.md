@@ -74,8 +74,8 @@ It starts with the glass as warm as the room, so it is dry. The numbers compare 
 Try this:
 1. Read the two numbers while the glass is dry. Which is bigger?
 2. Predict first: which of the two numbers will change when the glass gets colder? Press **Add ice** and check.
-3. Slide **Temperature of the glass** up slowly until the drops stop growing. Write that temperature down. Then tick **Show the dew point** and compare.
-4. Set **Dampness of the room** to 90%. How cold does the glass have to be now? Then try 20%.
+3. Slide **Temperature of the glass** up slowly until **On the glass** stops saying "drops growing". Write that temperature down. Then tick **Show the dew point** and compare.
+4. Set **Dampness of the room** to 90%. How cold does the glass have to be now? Then try 30%. Last, try 20%: can even the coldest setting make drops? Why not?
 5. Press **Room temperature** while there are drops on the glass. What happens to them?
 
 The sim holds the glass at the temperature you set. A real glass slowly warms up, and the air right next to it gets drier as water leaves it.

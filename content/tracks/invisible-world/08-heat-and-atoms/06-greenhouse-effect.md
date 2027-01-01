@@ -102,7 +102,7 @@ Now the gas catches less, and the ground has settled sending up 125 parts. The g
 
 <details><summary>Answer</summary>
 
-75; 25; $75 + 25 = 100$. Cooler: it shines less, and a cooler ground shines less.
+75; 25; $75 + 25 = 100$. Cooler: it sends up 125 parts instead of 160, and the less a ground shines, the cooler it must be.
 
 </details>
 

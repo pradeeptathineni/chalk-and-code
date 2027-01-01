@@ -82,7 +82,9 @@ new p5((p) => {
     p.background(Chalk.board);
 
     const skyW = narrow ? 384 : 700, airTop = 190, airH = 84, ground = narrow ? 432 : 420;
-    const xSun = skyW * 0.16, xPast = skyW * 0.42, xAir = skyW * 0.74;
+    // On a phone each arrow keeps clear room beside it for its words
+    const xSun = narrow ? 34 : skyW * 0.16, xPast = narrow ? 150 : skyW * 0.42, xCaught = narrow ? 246 : skyW * 0.74 - 30;
+    const xUp = narrow ? 262 : skyW * 0.74, xBack = narrow ? 304 : skyW * 0.74 + 34;
     // The layer of air and the gas in it
     p.noStroke(); p.fill(SimKit.fade(p, Chalk.blue, 38)); p.rect(8, airTop, skyW - 16, airH, 10);
     p.fill(SimKit.fade(p, Chalk.green, 200));
@@ -95,20 +97,23 @@ new p5((p) => {
     flow(xSun, 56, ground, f.sun, SimKit.fade(p, Chalk.yellow, 220));
     // Ground's infrared: past the gas straight to space, and into the gas
     flow(xPast, ground, 60, f.past, SimKit.fade(p, Chalk.pink, 220));
-    flow(xAir - 30, ground, airTop + airH, f.caught, SimKit.fade(p, Chalk.pink, 220));
-    flow(xAir, airTop, 60, f.outFromAir, SimKit.fade(p, Chalk.pink, 220));
-    flow(xAir + 34, airTop + airH, ground, f.back, SimKit.fade(p, Chalk.pink, 140));
+    flow(xCaught, ground, airTop + airH, f.caught, SimKit.fade(p, Chalk.pink, 220));
+    flow(xUp, airTop, 60, f.outFromAir, SimKit.fade(p, Chalk.pink, 220));
+    flow(xBack, airTop + airH, ground, f.back, SimKit.fade(p, Chalk.pink, 140));
 
     words("space", skyW - 10, 26, Chalk.dim, p.RIGHT);
-    words("sunlight", xSun + 28, 100, Chalk.yellow);
-    words("100", xSun + 28, 100 + size + 4, Chalk.yellow);
+    words("sunlight", xSun + (narrow ? 18 : 28), 100, Chalk.yellow);
+    words("100", xSun + (narrow ? 18 : 28), 100 + size + 4, Chalk.yellow);
     words(`past the gas ${Math.round(f.past)}`, xPast, 52, Chalk.pink, p.CENTER);
     words("gas in air", skyW - 14, airTop - 8, Chalk.green, p.RIGHT);
-    const left = xAir - 30 - (f.caught * (narrow ? 0.22 : 0.4)) / 2 - 8;
+    const left = xCaught - (f.caught * (narrow ? 0.22 : 0.4)) / 2 - 8;
     words("caught", left, ground - 20 - size, Chalk.pink, p.RIGHT);
     words(`${Math.round(f.caught)}`, left, ground - 16, Chalk.pink, p.RIGHT);
-    words(`up ${Math.round(f.outFromAir)}`, xAir + 24, 130, Chalk.pink);
-    words(`down ${Math.round(f.back)}`, skyW - 10, ground - 56, Chalk.pink, p.RIGHT);
+    words(`up ${Math.round(f.outFromAir)}`, xUp + (narrow ? 20 : 24), 130, Chalk.pink);
+    if (narrow) {
+      words("down", xBack + 22, ground - 56, Chalk.pink);
+      words(`${Math.round(f.back)}`, xBack + 22, ground - 56 + size + 4, Chalk.pink);
+    } else words(`down ${Math.round(f.back)}`, skyW - 10, ground - 56, Chalk.pink, p.RIGHT);
 
     // Thermometer
     const tx = narrow ? 420 : 760, ty = 60, th = ground - 60, lo = -40, hi = 40;

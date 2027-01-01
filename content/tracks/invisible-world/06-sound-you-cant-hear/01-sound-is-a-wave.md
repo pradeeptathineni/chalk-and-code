@@ -57,7 +57,7 @@ People hear from about **20 Hz** (20 vibrations a second, a deep rumble) to abou
 
 **Loud sound can harm your hearing for good.** How loud a sound is gets counted in **decibels** (dB). Sounds of 70 decibels or less are unlikely to do harm, even for a long time. At 85 and above, hours of listening can damage the inner ear. The louder it is, the less time it takes: at 100, about 14 minutes; at 110, about 2 minutes. Headphones and earbuds at full volume can reach that. The damage can be permanent, so turn the volume down, move away from loud speakers, or wear earplugs ([NIDCD, How Loud is Too Loud?](https://www.nidcd.nih.gov/health/how-loud-too-loud), checked January 1, 2027).
 
-If your ears ring or sounds seem dull after something loud, it happens to many people. Get somewhere quiet. If you think your hearing has changed, ask a doctor for a hearing test ([NIDCD on noise and hearing](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss), checked January 1, 2027). If you are a child, tell a parent or another adult who looks after you.
+If your ears ring or sounds seem dull after something loud, that is a warning: it was too loud, and some damage can remain even if the feeling passes. Get somewhere quiet. If you think your hearing has changed, ask a doctor for a hearing test ([NIDCD on noise and hearing](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss), checked January 1, 2027). If you are a child, tell a parent or another adult who looks after you.
 
 ## Play with it
 
