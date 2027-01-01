@@ -1,29 +1,24 @@
 ---
 id: electricity.series-and-parallel.house-wiring
 title: "How your house is wired"
-summary: "Explain why home circuits are wired in parallel, what a fuse or circuit breaker does, and how to stay safe."
+summary: "Explain why the lights and sockets in a home are wired in parallel, and where a wall switch sits."
 level: 3
-tags: [physics, electricity, safety]
+tags: [physics, electricity, circuits]
 track: electricity
 unit: series-and-parallel
 prerequisites: [electricity.series-and-parallel.parallel]
 sims: [series-parallel]
 sources:
   - { title: "Wikipedia, Electrical wiring", url: "https://en.wikipedia.org/wiki/Electrical_wiring", license: "CC-BY-SA-4.0", use: reference }
-  - { title: "Wikipedia, Circuit breaker", url: "https://en.wikipedia.org/wiki/Circuit_breaker", license: "CC-BY-SA-4.0", use: reference }
-  - { title: "OpenStax College Physics 2e, 20.6 Electric Hazards and the Human Body", url: "https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body", license: "CC-BY-NC-SA-4.0", use: reference }
-  - { title: "MedlinePlus, Electrical injury", url: "https://medlineplus.gov/ency/article/000053.htm", license: "reference only", use: reference }
-  - { title: "Electrical Safety Foundation International, Winter Downed Power Lines", url: "https://www.esfi.org/winter-downed-power-lines/", license: "reference only", use: reference }
 audience: ["grades 5–8"]
 defaultView: learn
-estimatedMinutes: 40
+estimatedMinutes: 15
 ---
 
 > **After this lesson you can:**
 > - give reasons why homes use parallel wiring
-> - explain what a circuit breaker or fuse protects
-> - tell why many appliances on one socket can be a problem
-> - list safety rules for mains electricity
+> - say how a wall switch is joined to its light
+> - add up the currents of things that share a circuit
 
 ## Start here
 
@@ -39,30 +34,21 @@ Switch off a lamp in one room and the refrigerator keeps running. What does that
 
 ## The common wrong idea
 
-"A circuit breaker is there to protect the appliance from too much electricity."
+"The sockets are in one long line, so the current goes through one appliance and then the next."
 
-It feels right because the breaker switches off when an appliance goes wrong.
-
-Its main job is to protect the **wires in the walls**. Wires carrying too much current get hot and can start a fire. The breaker opens the circuit before that happens.
+It feels right because one cable seems to run along the wall from socket to socket. The cable holds two wires, and each socket bridges from one to the other. That gives every appliance its own path.
 
 ## The idea
 
-A home's lights and sockets are wired **in parallel**:
+**The lights and sockets in a home are wired in parallel.**
 
 - Each one gets the full supply voltage, about 120 V in some countries and about 230 V in others.
 - Each can be switched on or off on its own.
 - One broken bulb does not darken the house.
 
-The catch you found last lesson: parallel currents **add**. Several strong appliances on the same circuit, such as a heater and a kettle, can ask for more current than the wires should carry.
+The catch you found [last lesson](./02-parallel.md): parallel currents **add**. Everything running at once on one circuit draws its current through the same supply wires.
 
-So each circuit has a guard **in series** with everything on it:
-
-- A **fuse** holds a thin strip that melts when the current is too high. You replace it.
-- A **circuit breaker** is a switch that trips open. An adult can reset it after the cause is found.
-
-A **wall switch** is also in series, but only with the light it controls.
-
-Mains electricity can kill. A battery's few volts cannot push a dangerous current through dry skin. The wall supply can, and wet skin makes it worse.
+A **wall switch** is different. It is **in series**, and only with the light it controls. Open it and that one path has a gap.
 
 ## Play with it
 
@@ -72,43 +58,34 @@ Open the sim: [Series and parallel](../../../sims/series-parallel/index.html?mod
 
 Try this:
 1. Pick **Parallel** and treat each bulb as a room. Unscrew one. Which rooms notice?
-2. Watch **Battery current** as you add bulbs. Where in the picture would a fuse go so it feels all of it?
+2. Add bulbs one at a time. What happens to **Battery current**?
 3. Switch to **Series**. Describe a house wired this way.
 
 ## Worked example
 
-A circuit is protected by a 15 A breaker on a 120 V supply. A heater draws 12.5 A and a kettle draws 10 A. What happens if both run on this circuit?
+A heater drawing 12.5 A and a kettle drawing 10 A are plugged into two sockets on the same circuit, on a 120 V supply. What does each get, and what do the supply wires carry?
 
-1. They are in parallel, so add the currents: $12.5 + 10 = 22.5$ A.
-2. Compare with the limit: 22.5 A is more than 15 A.
-3. The breaker trips, after a short delay or at once depending on how big the excess is. Everything on that circuit goes off.
-4. The fix is to run them on separate circuits or at different times. A bigger breaker would leave the wires unprotected.
+1. They are in parallel, so each gets the full 120 V.
+2. Each draws its own current, as if the other were not there.
+3. The supply wires carry both: $12.5 + 10 = 22.5$ A. That is a lot for one circuit, and the next lesson shows what guards against it.
 
 ## Your turn (faded example)
 
-On the same 15 A circuit: a lamp draws 0.5 A, a laptop charger 1 A and a heater 12.5 A.
+On one circuit: a lamp draws 0.5 A, a laptop charger 1 A and a fan 2 A.
 
-1. Total current: $\square$ A.
-2. Does the breaker trip? $\square$
-3. Room left: $\square$ A.
+1. Current in the supply wires: $\square$ A.
+2. Unplug the fan. Now they carry $\square$ A.
+3. Voltage across the lamp after that: $\square$ (more, less, the same).
 
 <details><summary>Answer</summary>
 
-$0.5 + 1 + 12.5 = 14$ A, under the limit, so it does not trip. Only 1 A is left, so one more strong appliance would be too much.
+$0.5 + 1 + 2 = 3.5$ A, then 1.5 A. The lamp's voltage is the same, because it has its own path to the supply.
 
 </details>
 
 ## Practice
 
-1. Why is a fuse wired in series and not in parallel?
-
-<details><summary>Answer</summary>
-
-All the current has to pass through it. When it opens, that one gap stops the whole circuit. A fuse on a side path would not feel the current or be able to stop it.
-
-</details>
-
-2. A power strip has four sockets. Are they in series or parallel?
+1. A power strip has four sockets. Are they in series or parallel?
 
 <details><summary>Answer</summary>
 
@@ -116,11 +93,19 @@ Parallel. Each plug works on its own, and their currents add in the strip's one 
 
 </details>
 
-3. A breaker keeps tripping. A friend says to tape it in the on position. What is wrong with that?
+2. Where does the switch for a ceiling light go?
 
 <details><summary>Answer</summary>
 
-The breaker trips because something is wrong: too much current or a fault. Holding it on lets the wires heat and can start a fire. Leave it off and have the cause found. A child tells an adult; an adult calls an electrician.
+In series with that light, so opening it breaks only the light's path.
+
+</details>
+
+3. One bulb in a house burns out. Why do the others stay on?
+
+<details><summary>Answer</summary>
+
+Each has its own path across the supply, so one gap does not break the others.
 
 </details>
 
@@ -135,32 +120,26 @@ No. Two ordinary switches in series would need both closed, and in parallel eith
 ## Check yourself
 
 1. Series or parallel: the sockets in a house?
-2. What does a breaker protect?
-3. What should you do if you see a damaged cord?
+2. How is a wall switch joined to its light?
+3. What happens to the supply current when you switch on one more appliance?
 
 <details><summary>Answer</summary>
 
 1. Parallel.
-2. Mainly the wiring, from getting too hot.
-3. Do not touch it. A child tells an adult. An adult switches off that circuit at the breaker and gets the cord replaced.
+2. In series.
+3. It goes up, because parallel currents add.
 
 </details>
 
 ## Try it outside the lesson
 
-**One thing to do today:** Make a paper plan of one room. Mark each light, switch and socket you can see, and draw how you think they join: parallel to the supply, each switch in series with its light. Look only. Touch nothing.
+**One thing to do today:** Make a paper plan of one room. Mark each light, switch and socket you can see, and draw how you think they join: parallel to the supply, each switch in series with its light. Look only. Touch nothing: the current from a wall socket can kill.
 
-**Safety rules to keep:** dry hands, no water near anything plugged in, nothing poked into sockets, stay well away from fallen power lines, and leave repairs to an electrician.
-
-**If someone is getting a shock:** don't touch them. Switch off the power at the breaker, or unplug the cord, only if you can do it safely, and call 911 or your local emergency number (MedlinePlus, Electrical injury, checked January 1, 2027).
-
-**If you see a fallen power line:** treat it as live, stay at least 35 feet (about 3 car lengths) away, warn others, and call 911 (Electrical Safety Foundation International, checked January 1, 2027). Both can happen to anyone.
-
-**Worth keeping:** homes are wired in parallel, and the breaker is there to guard the wires.
+**Worth keeping:** homes are wired in parallel, so each thing gets the full voltage and the currents add.
 
 ## Where this goes next
 
-- [Unit 4: Voltage, current and resistance](../04-voltage-current-resistance/index.md)
+- [Breakers, fuses and staying safe](./04-breakers-and-safety.md)
 
 ## Sources and credits
 

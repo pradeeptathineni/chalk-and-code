@@ -993,8 +993,19 @@
       "levelName": "Accelerating",
       "track": "electricity",
       "unit": "series-and-parallel",
-      "summary": "Explain why home circuits are wired in parallel, what a fuse or circuit breaker does, and how to stay safe.",
+      "summary": "Explain why the lights and sockets in a home are wired in parallel, and where a wall switch sits.",
       "href": "tracks/electricity/03-series-and-parallel/03-house-wiring"
+    },
+    {
+      "id": "electricity.series-and-parallel.breakers-and-safety",
+      "type": "lesson",
+      "label": "Breakers, fuses and staying safe",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "series-and-parallel",
+      "summary": "Explain what a fuse or circuit breaker protects, and what to do about the dangers of mains electricity.",
+      "href": "tracks/electricity/03-series-and-parallel/04-breakers-and-safety"
     },
     {
       "id": "unit.electricity.voltage-current-resistance",
@@ -7391,6 +7402,21 @@
     },
     {
       "source": "electricity.series-and-parallel.house-wiring",
+      "target": "sim.series-parallel",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.series-and-parallel.breakers-and-safety",
+      "target": "unit.electricity.series-and-parallel",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.series-and-parallel.house-wiring",
+      "target": "electricity.series-and-parallel.breakers-and-safety",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.series-and-parallel.breakers-and-safety",
       "target": "sim.series-parallel",
       "type": "uses-sim"
     },
