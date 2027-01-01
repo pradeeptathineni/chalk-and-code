@@ -66,7 +66,7 @@ Try this:
 2. Keep 20 N and change the mass to 10 kg. Predict first.
 3. Find three pairs of push and mass that give $5 \text{ m/s}^2$. What do they share?
 
-At home, flick a small coin and a stack of three coins with the same gentle flick. Which leaves your finger faster?
+At home, tape three coins into a stack. Flick it, then a single coin, with the same gentle flick. Which leaves your finger faster?
 
 ## Worked example
 
@@ -142,7 +142,7 @@ Mostly friction on the dragged brake, plus a little air resistance. The velocity
 
 **One thing to do today:** push a light chair and a heavy one with about the same effort and compare how quickly each gets going.
 
-**Worth keeping:** net force = mass × acceleration, so more mass needs more force for the same change in speed.
+**Worth keeping:** net force = mass × acceleration, so more mass needs more force to change speed just as quickly.
 
 ## Where this goes next
 
