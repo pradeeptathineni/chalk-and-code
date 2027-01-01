@@ -21,7 +21,7 @@ defaultView: learn
 
 ## Start here
 
-Four friends stack blocks: 3, 6, 2, and 5. Who has the tallest stack, and who has about half of it? You already know this one: you compared the heights.
+Four friends stack blocks: 3, 6, 2, and 5. Who has the tallest stack, and who has half as many blocks as that? You already know this one: you compared the heights.
 
 A **bar chart** does the same with numbers from a table, so the eye can compare them at once.
 

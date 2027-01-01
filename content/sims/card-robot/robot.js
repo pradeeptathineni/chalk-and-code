@@ -244,7 +244,7 @@ function run() {
 // ---- The trace and what the page says
 function drawTrace() {
   const table = $("trace");
-  const cols = [M.nest ? "Outer" : M.loop || M.pen ? "Pass" : null, M.nest ? "Inner" : null, M.own ? "Which block" : null, "Card just used", "Position", "Facing"].filter(Boolean);
+  const cols = [M.nest ? "Outside" : M.loop || M.pen ? "Pass" : null, M.nest ? "Inside" : null, M.own ? "Which block" : null, "Card just used", "Position", "Facing"].filter(Boolean);
   table.replaceChildren(el("tr", {}, cols.map((c) => el("th", { textContent: c, scope: "col" }))));
   // Two repeats make a long trace, so that page shows the newest rows
   const from = M.nest ? Math.max(0, shown - 8) : 0;
@@ -261,7 +261,7 @@ function drawTrace() {
     if (r.stopped) row.classList.add("stopped");
     table.append(row);
   });
-  if (from) table.append(el("caption", { textContent: `The newest ${shown - from + 1} rows. Outer and Inner are the pass of each repeat.` }));
+  if (from) table.append(el("caption", { textContent: `The newest ${shown - from + 1} rows. Outside and Inside are the pass of each repeat.` }));
 }
 
 function verdict() {

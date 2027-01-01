@@ -104,7 +104,7 @@ Each outside pass gives 2 taps and 1 wave. Four passes give 8 taps and 4 waves.
 
 1. Write every action for: repeat 2 times: (repeat 2 times: clap), then stomp.
 2. Repeat 5 times: (repeat 3 times: jump). How many jumps?
-3. A wave is moved from inside the outside repeat to below it. How does the number of waves change?
+3. In Your turn, the wave line is moved to below both repeats, with no indent. How does the number of waves change?
 
 <details><summary>Answer</summary>
 

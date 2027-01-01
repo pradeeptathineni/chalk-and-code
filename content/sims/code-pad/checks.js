@@ -51,6 +51,28 @@
         c.drawn.closed && !closed && "The pen did not end where it began.", c.drawn.fills && fills < c.drawn.fills && "Nothing is filled in yet.", c.drawn.colors && colors < c.drawn.colors && `It used ${colors} pen ${colors === 1 ? "color" : "colors"}.`].filter(Boolean);
       return short.length ? { pass: false, note: short.join(" ") } : { pass: true };
     }
+    // A bar chart: one filled bar for each row, side by side, its height the value's share of `tall`.
+    // With `label`, each row's own text is written below the line the bars stand on, under its bar
+    if (c.chart) {
+      const held = r.machine.globals.vars.get(c.chart.rows);
+      const rows = Array.isArray(held) ? held.map((row) => ({ value: Number(row.get?.(c.chart.value)), label: c.chart.label ? String(row.get?.(c.chart.label) ?? "") : "" })) : [];
+      if (!rows.length || rows.some((row) => !Number.isFinite(row.value))) return { pass: false, note: `The list ${c.chart.rows} no longer holds the table's rows.` };
+      const items = r.machine.turtle?.items ?? [];
+      const bars = items.filter((i) => i.k === "fill" && i.done && i.points.length > 2).map((i) => {
+        const xs = i.points.map((p) => p[0]), ys = i.points.map((p) => p[1]);
+        return { left: Math.min(...xs), right: Math.max(...xs), tall: Math.max(...ys) - Math.min(...ys) };
+      });
+      if (bars.length !== rows.length) return { pass: false, note: `It filled ${bars.length} ${bars.length === 1 ? "shape" : "shapes"} for ${rows.length} rows.` };
+      if (c.chart.label) {
+        const texts = items.filter((i) => i.k === "text");
+        const missing = rows.find((row, n) => !texts.some((t) => t.text.includes(row.label) && t.y < c.chart.base && t.x > bars[n].left - 15 && t.x < bars[n].right + 15));
+        return missing ? { pass: false, note: `${missing.label} is not written under its bar.` } : { pass: true };
+      }
+      if (bars.some((a, n) => bars.some((b, m) => m > n && a.left < b.right - 1 && b.left < a.right - 1))) return { pass: false, note: "Some bars are drawn over each other." };
+      const most = Math.max(...rows.map((row) => row.value));
+      const off = rows.findIndex((row, n) => Math.abs(bars[n].tall - (row.value * c.chart.tall) / most) > 1);
+      return off < 0 ? { pass: true } : { pass: false, note: `Bar ${off + 1} is ${Math.round(bars[off].tall)} steps tall.` };
+    }
     const clean = (s) => s.replace(/[ \t]+$/gm, "").trim();
     // A file the program should leave behind: its whole text, or a pattern in it
     if (c.file) {

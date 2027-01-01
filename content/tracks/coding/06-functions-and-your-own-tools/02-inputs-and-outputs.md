@@ -62,7 +62,7 @@ Names made inside a function belong to that call. The rest of the program can't 
 
 ### A function can't change an outside name
 
-A function may **read** a name made outside it. It can't give that name a new value:
+A function may **read** a name made outside it. A line such as `score = ...` inside the function doesn't give the outside name a new value:
 
 ```python
 score = 0

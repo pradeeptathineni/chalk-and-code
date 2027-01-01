@@ -62,8 +62,8 @@ Open the sim: [Card robot](../../../sims/card-robot/index.html?mode=block)
 The program has three STAIR cards and an empty STAIR block.
 
 Try this:
-1. Press Step before you add anything. What does the page say about the empty block?
-2. Add cards to the STAIR block so that the robot reaches the goal: forward one, right one, ending facing north. Then run it.
+1. Before you add anything, read the line under the board. What does it say about the empty block?
+2. Add cards to the STAIR block so that one STAIR takes the robot one square forward and one square to the right, ending facing north. Then press **Run**.
 3. Compare "Cards in your program" with "Cards followed". Why is one bigger?
 4. Remove the last card of the block. Predict where the three stairs go now, then step through them.
 

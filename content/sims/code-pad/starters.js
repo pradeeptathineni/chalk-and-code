@@ -3,6 +3,7 @@
 //   { say, call, args, want }  call a function and compare      { say, out }      the whole output
 //   { say, prints }            a pattern somewhere in the output { say, name, want } what a name holds at the end
 //   { say, has } / { say, lacks }  a pattern in the program's text   { say, tests: true }  the learner's own tests pass
+//   { say, chart }  a bar chart the program draws from its rows: one bar each, scaled, labelled
 //   { say, file, holds } / { say, file, matches }  a file the program leaves: its whole text, or a pattern in it
 // `inputs` are the lines typed for the checks when the program calls input(). `files` are the pad's files when the lesson opens,
 // name to text. A check may bring its own `files`, and `runs: 2` runs the program twice, the second time with the first run's files.
@@ -1211,8 +1212,8 @@ for row in rows:
       { say: "biggest gives the largest number of members.", call: "biggest", args: [[{ name: "a", members: 3 }, { name: "b", members: 30 }, { name: "c", members: 7 }]], want: 30 },
       { say: "The largest value gets a bar 300 tall.", call: "bar_height", args: [50, 50], want: 300 },
       { say: "A value half the largest gets a bar half as tall.", call: "bar_height", args: [10, 20], want: 150 },
-      { say: "Four filled bars are drawn.", drawn: { fills: 4 } },
-      { say: "Each bar's name is written on the board.", has: "^[ \\t]+[A-Za-z_]+\\.write\\(" },
+      { say: "Four bars stand side by side, each as tall as its number calls for.", chart: { rows: "rows", value: "members", tall: 300 } },
+      { say: "Each club's name is written under its own bar.", chart: { rows: "rows", value: "members", label: "name", base: -150 } },
     ],
     done: "A table became a picture: one scale for every bar, and all of them standing on the same line.",
   },
@@ -1246,8 +1247,8 @@ def low_high(numbers):
       { say: "passing gives an empty list when nobody has enough.", call: "passing", args: [[{ tuple: ["Ana", 7] }], 20], want: [] },
       { say: "low_high([4, 9, 2]) gives (2, 9).", call: "low_high", args: [[4, 9, 2]], want: { tuple: [2, 9] } },
       { say: "low_high works with numbers below zero too.", call: "low_high", args: [[-3, -8]], want: { tuple: [-8, -3] } },
-      { say: "names and passing are written with comprehensions.", has: "^def names\\b[^\\n]*\\n(?:[ \\t][^\\n]*\\n|\\n)*?[ \\t][^\\n#]*\\[[^\\n]*\\bfor\\b" },
-      { say: "passing uses an if inside its comprehension.", has: "^def passing\\b[^\\n]*\\n(?:[ \\t][^\\n]*\\n|\\n)*?[ \\t][^\\n#]*\\[[^\\n]*\\bfor\\b[^\\n]*\\bif\\b" },
+      { say: "names is written with a comprehension.", has: "^def names\\b(?:[^\\n]*\\n(?=[ \\t#\\n]))*?[^\\n#]*\\[(?:[^\\[\\]]|\\[(?:[^\\[\\]]|\\[[^\\[\\]]*\\])*\\])*?\\bfor\\b" },
+      { say: "passing uses an if inside its comprehension.", has: "^def passing\\b(?:[^\\n]*\\n(?=[ \\t#\\n]))*?[^\\n#]*\\[(?:[^\\[\\]]|\\[(?:[^\\[\\]]|\\[[^\\[\\]]*\\])*\\])*?\\bfor\\b(?:[^\\[\\]]|\\[(?:[^\\[\\]]|\\[[^\\[\\]]*\\])*\\])*?\\bif\\b" },
     ],
     done: "You can now read the short forms you will meet in other people's code.",
   },
@@ -1269,8 +1270,8 @@ total = 0
 number = int(input("A number? "))
 `,
     checks: [
-      { say: "Problem 1: it counts down from 5 to 1, then prints Go!", prints: "^5\\n4\\n3\\n2\\n1\\nGo!$" },
-      { say: "Problem 1: the numbers are printed from inside a loop, not typed one by one.", has: "^[ \\t]+print\\(\\s*[A-Za-z_]" },
+      { say: "Problem 1: it counts down from 5 to 1, then prints Go!", prints: "(?<!^6 *\\n)^5\\n4\\n3\\n2\\n1\\nGo!$" },
+      { say: "Problem 1: the numbers are printed from inside a loop, not typed one by one.", has: "(?:^[ \\t]+|^(?:for|while)\\b[^\\n#]*:[ \\t]*)print\\(\\s*[A-Za-z_]" },
       { say: "Problem 2: total holds the right sum.", name: "total", want: 2418 },
       { say: "Problem 3: with 7 typed it prints odd, and not even.", inputs: ["7"], prints: "(?<![\\s\\S])(?![\\s\\S]*\\b[Ee]ven\\b)[\\s\\S]*\\b[Oo]dd\\b" },
       { say: "Problem 3: with 10 typed it prints even, and not odd.", inputs: ["10"], prints: "(?<![\\s\\S])(?![\\s\\S]*\\b[Oo]dd\\b)[\\s\\S]*\\b[Ee]ven\\b" },
@@ -1302,7 +1303,7 @@ def is_even(n):
       { say: "fare(18) gives 4.", call: "fare", args: [18], want: 4 },
       { say: "total_fare(3, 10, 40) gives 6.", call: "total_fare", args: [3, 10, 40], want: 6 },
       { say: "total_fare(30, 30, 30) gives 12.", call: "total_fare", args: [30, 30, 30], want: 12 },
-      { say: "total_fare calls fare, so the prices are written in one place.", has: "^def total_fare\\b[^\\n]*\\n(?:[ \\t][^\\n]*\\n|\\n)*?[ \\t][^\\n#]*(?<![A-Za-z_])fare\\(" },
+      { say: "total_fare uses fare, so the prices are written in one place.", has: "^def total_fare\\b(?:[^\\n]*\\n(?=[ \\t#\\n]))*?[^\\n#]*(?<![A-Za-z0-9_])fare(?=[ \\t]*[(,)\\]])" },
       { say: "is_even(8) gives True.", call: "is_even", args: [8], want: true },
       { say: "is_even(7) gives False.", call: "is_even", args: [7], want: false },
       { say: "is_even(0) gives True.", call: "is_even", args: [0], want: true },
@@ -1330,6 +1331,7 @@ def count_x(grid):
     checks: [
       { say: 'longest(["a", "ccc", "bb"]) gives "ccc".', call: "longest", args: [["a", "ccc", "bb"]], want: "ccc" },
       { say: 'longest(["to", "be", "or"]) gives "to", the first of the equal ones.', call: "longest", args: [["to", "be", "or"]], want: "to" },
+      { say: 'longest(["zoo", "apple", "by"]) gives "apple": length counts, not the alphabet.', call: "longest", args: [["zoo", "apple", "by"]], want: "apple" },
       { say: "longest([]) gives empty text.", call: "longest", args: [[]], want: "" },
       { say: 'acronym("as soon as possible") gives "ASAP".', call: "acronym", args: ["as soon as possible"], want: "ASAP" },
       { say: 'acronym("Light Emitting Diode") gives "LED".', call: "acronym", args: ["Light Emitting Diode"], want: "LED" },
@@ -1392,12 +1394,14 @@ def average(numbers):
 `,
     checks: [
       { say: "share(12, 4) gives 3.", call: "share", args: [12, 4], want: 3 },
+      { say: "share(5, 2) gives 2.5.", call: "share", args: [5, 2], want: { float: 2.5 } },
       { say: "share(5, 0) gives None.", call: "share", args: [5, 0], want: null },
       { say: 'to_number("12") gives 12.', call: "to_number", args: ["12"], want: 12 },
       { say: 'to_number("-3") gives -3.', call: "to_number", args: ["-3"], want: -3 },
       { say: 'to_number("twelve") gives 0.', call: "to_number", args: ["twelve"], want: 0 },
       { say: 'to_number("") gives 0.', call: "to_number", args: [""], want: 0 },
       { say: "average([2, 4, 9]) gives 5.", call: "average", args: [[2, 4, 9]], want: 5 },
+      { say: "average([1, 2]) gives 1.5.", call: "average", args: [[1, 2]], want: { float: 1.5 } },
       { say: "average([]) gives 0.", call: "average", args: [[]], want: 0 },
       { say: "Your test_average function passes.", tests: true },
       { say: "One of your asserts tries the empty list.", has: "^[ \\t]+assert\\b[^\\n]*average\\(\\s*\\[\\s*\\]\\s*\\)" },
@@ -1426,11 +1430,11 @@ def halvings(n):
       { say: "power(2, 5) gives 32.", call: "power", args: [2, 5], want: 32 },
       { say: "power(7, 0) gives 1.", call: "power", args: [7, 0], want: 1 },
       { say: "power calls itself.", has: "^def power\\b[^\\n]*\\n(?:[ \\t][^\\n]*\\n|\\n)*?[ \\t][^\\n#]*(?<![A-Za-z_])power\\(" },
-      { say: "Neither ** nor a loop is used in the program.", lacks: "^[^#\\n]*(?:\\*\\*|\\bfor\\b.*\\bin\\b.*range\\(n)" },
+      { say: "power uses no **, no pow, and no loop.", lacks: "^def power\\b(?:[^\\n]*\\n(?=[ \\t#\\n]))*?(?:[^\\n#\"']|\"[^\"\\n]*\"|'[^'\\n]*')*(?:\\*\\*|\\bfor\\b|\\bwhile\\b|\\bpow *\\()" },
       { say: 'backwards("stop") gives "pots".', call: "backwards", args: ["stop"], want: "pots" },
       { say: 'backwards("") gives empty text.', call: "backwards", args: [""], want: "" },
       { say: "backwards calls itself.", has: "^def backwards\\b[^\\n]*\\n(?:[ \\t][^\\n]*\\n|\\n)*?[ \\t][^\\n#]*(?<![A-Za-z_])backwards\\(" },
-      { say: "It doesn't use [::-1] or reversed.", lacks: "^[^#\\n]*(?:\\[ *: *: *-1 *\\]|reversed\\()" },
+      { say: "backwards uses no loop, no [::-1], and no reversed.", lacks: "^def backwards\\b(?:[^\\n]*\\n(?=[ \\t#\\n]))*?(?:[^\\n#\"']|\"[^\"\\n]*\"|'[^'\\n]*')*(?:\\bfor\\b|\\bwhile\\b|\\[ *: *: *-1 *\\]|\\breversed *\\()" },
       { say: "halvings(1) gives 0.", call: "halvings", args: [1], want: 0 },
       { say: "halvings(8) gives 3.", call: "halvings", args: [8], want: 3 },
       { say: "halvings(1000) gives 9.", call: "halvings", args: [1000], want: 9 },
@@ -1476,6 +1480,7 @@ def save_and_load(names):
       { say: "A jar can be emptied exactly.", call: "try_jar", args: [2, 2, 4], want: [true, 0, 0] },
       { say: "Asked for more than it holds, the jar gives False and keeps them all.", call: "try_jar", args: [1, 2, 4], want: [false, 3, 0] },
       { say: 'Names saved are the names loaded, and "old" is gone.', call: "save_and_load", args: [["Ana", "Bo"]], want: ["Ana", "Bo"] },
+      { say: "A name with a space in it stays one name.", call: "save_and_load", args: [["Ana Lee", "Bo"]], want: ["Ana Lee", "Bo"] },
       { say: "load_names reads a file that is already there.", files: { "names.txt": "Cy\nDee\n" }, call: "load_names", want: ["Cy", "Dee"] },
       { say: "With no file yet, load_names gives an empty list.", call: "load_names", want: [] },
     ],

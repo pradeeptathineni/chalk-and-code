@@ -32,3 +32,12 @@ test("steps are across plus up, and the lesson's worked example", () => {
   assert.equal(L.TEST.filter((t) => t.label === "ripe").length, 6);
   assert.equal(new Set([...L.TEST, ...L.SETS.good.examples].map((t) => `${t.red},${t.soft}`)).size, 24);
 });
+
+test("no new tomato leaves two labels tied for a vote, so a careful count can't disagree with the machine", () => {
+  const { examples } = L.SETS.good;
+  for (const k of [1, 3]) for (const p of L.NEW) {
+    const all = L.nearest(examples, p, examples.length), cut = all[k - 1].steps;
+    const tied = all.filter((e) => e.steps === cut), places = k - all.filter((e) => e.steps < cut).length;
+    assert.ok(tied.length <= places || new Set(tied.map((e) => e.label)).size === 1, `${p.red}, ${p.soft} with ${k}`);
+  }
+});

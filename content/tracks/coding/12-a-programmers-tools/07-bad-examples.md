@@ -37,9 +37,9 @@ A learning program is **only as good as its examples**. Three ways they go wrong
 - **Labels are wrong.** A tomato labelled wrongly passes its wrong label to the ones near it.
 - **A kind is missing.** If no firm tomato was ever shown, firm ones are judged by soft ones.
 
-You find out by **testing** on things the program was not taught with. It would score perfectly on its own examples with nearest neighbor, because each is its own nearest one.
+You find out by **testing** on things the program was not taught with. Testing it on its own examples shows little: with nearest neighbor, each example is its own nearest one, so the program copies the label it was given, right or wrong.
 
-This happens in real tools. In 2019 the US National Institute of Standards and Technology tested many face recognition programs and found that most made more false matches for some groups of people than for others. It did not study why, and said the training examples may be part of it.
+This happens in real tools. In 2019 the US National Institute of Standards and Technology tested many face recognition programs and found that most of them did better for some groups of people than for others. The study did not look for the cause. Its lead author suggested that training on a wider mix of examples may help.
 
 ## Play with it
 

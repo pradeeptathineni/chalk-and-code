@@ -20,8 +20,9 @@ const Learn = (() => {
   };
   // Twelve tomatoes the machine has never seen, six of them ripe
   const TEST = fair([[9, 4], [7, 7], [5, 8], [10, 2], [3, 9], [8, 4], [9, 1], [6, 2], [2, 6], [4, 5], [1, 4], [7, 2]]);
-  // New tomatoes for labelling by hand, one at a time
-  const NEW = fair([[8, 7], [3, 3], [9, 3], [2, 7], [6, 6], [6, 1]]);
+  // New tomatoes for labelling by hand, one at a time. None has examples with different labels tied for the last vote,
+  // so two careful counts can't disagree
+  const NEW = fair([[8, 7], [3, 3], [9, 5], [2, 7], [7, 5], [4, 2]]);
 
   const steps = (a, b) => Math.abs(a.red - b.red) + Math.abs(a.soft - b.soft);
   // The k nearest examples; between two the same distance away, the one listed first

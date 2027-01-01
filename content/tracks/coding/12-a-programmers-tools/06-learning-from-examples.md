@@ -56,7 +56,7 @@ You are the machine. The yellow question mark is a new tomato.
 Try this:
 1. Find the nearest example by counting steps, then press **Ripe** or **Not ripe**. The page draws the path it counted.
 2. Press **Next tomato** and do two more.
-3. Press **Ask the three nearest**. Which examples vote now?
+3. Press **Ask the three nearest**. Find the three that will vote, choose a label, and compare with the paths the page draws.
 4. Find a place on the chart where you would not trust the answer. What is missing near it?
 
 ## Worked example
