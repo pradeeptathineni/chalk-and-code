@@ -21,6 +21,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You save 5 dollars every week. How much have you saved after 3 weeks?
+
+<details><summary>Answer</summary>
+
+15 dollars. You already know this one: the same amount, three times.
+
+</details>
+
 A friend lends you USD 100 and asks for USD 105 back a year from now. What is the extra USD 5 for? What would be fair after two years?
 
 ## The common wrong idea
@@ -30,6 +38,8 @@ A friend lends you USD 100 and asks for USD 105 back a year from now. What is th
 It feels right because the 4 is right there. But **percent** means out of each hundred. 4% is USD 4 for every USD 100, and there are six hundreds in 600. One year of interest is USD 24.
 
 ## The idea
+
+Simple interest adds the same amount every year, a percent of what was first lent or saved.
 
 **Interest** is money paid for the use of money. A bank pays it to you when you save. You pay it when you borrow.
 
@@ -147,6 +157,10 @@ USD 1,452\. One year is 84, three years are 252, and $1{,}200 + 252 = 1{,}452$.
 3. 4% a month. Twelve months of 4% of the principal is 48% of it in a year.
 
 </details>
+
+**One thing to do today:** Find an interest rate on a bank's page or an advertisement. Say whether it is for a year or a month.
+
+**Worth keeping:** Check whether a rate is for a year or for a month.
 
 ## Where this goes next
 

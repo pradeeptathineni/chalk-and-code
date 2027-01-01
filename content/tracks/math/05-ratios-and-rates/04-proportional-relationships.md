@@ -21,6 +21,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+1 ticket costs 4 dollars and every ticket costs the same. What do 2 tickets cost?
+
+<details><summary>Answer</summary>
+
+8 dollars. You already know this one: twice the tickets, twice the cost.
+
+</details>
+
 A tap runs into a bucket. After 2 minutes the bucket holds 7 liters. After 4 minutes it holds 11 liters. The time doubled. Did the water double? What could explain it?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ It feels right because a steady climb looks like the amounts are keeping in step
 The bucket above gains 2 liters every minute, as steadily as anything can. But it had 3 liters in it before the tap was turned on. Going up by the same amount is about **adding**. Proportional is about **multiplying**: one amount is always the same number times the other. Double the minutes must give double the liters, and here 7 liters became 11, not 14.
 
 ## The idea
+
+Two amounts are proportional when one is always the same number times the other.
 
 Start with an empty bucket and a tap that runs at 2 liters each minute.
 
@@ -161,6 +171,10 @@ $150 \div 6 = 25$, so 25 g for each pancake. Fifteen need $25 \times 15 = 375$ g
 3. Divide that row's second amount by its first.
 
 </details>
+
+**One thing to do today:** Find a price by weight or by count. Make a table for 0, 1, 2, and 5 of them and check that cost divided by amount stays the same.
+
+**Worth keeping:** Proportional means the same multiplier every time, and zero goes with zero.
 
 ## Where this goes next
 

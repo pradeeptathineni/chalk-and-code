@@ -33,6 +33,8 @@ But 57 and 68 are each less than 100, so together they are less than 200. The an
 
 ## The idea
 
+To add on paper, add one column at a time from the right, and trade every ten for one in the next column.
+
 **Set it out in columns.** Write one number under the other with ones under ones, tens under tens, hundreds under hundreds. The right-hand ends line up.
 
 **Work from the right.** Start with the ones, because a trade in the ones changes the tens.
@@ -174,6 +176,10 @@ About $3{,}200 + 100 + 800 = 4{,}100$. In columns, with the right-hand ends line
 3. It tells you roughly what the answer should be, so a slip that makes the answer far too big or too small shows up.
 
 </details>
+
+**One thing to do today:** Write down two prices or two distances with three digits each, add them in columns, and check with a rounded sum.
+
+**Worth keeping:** Ten in one column makes one in the column to its left.
 
 ## Where this goes next
 

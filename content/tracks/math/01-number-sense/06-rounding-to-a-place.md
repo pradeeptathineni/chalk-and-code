@@ -21,6 +21,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+A trip takes 58 minutes. A friend asks how long it takes. Would "about an hour" be a fair answer?
+
+<details><summary>Answer</summary>
+
+Yes. You already know this one: 58 is very close to 60.
+
+</details>
+
 A town has 3,437 people. A sign at the edge of town has room for a short number. Would you paint "about 3,000", "about 3,400" or "about 4,000"? There is more than one good answer. Which would you never paint, and why?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ It feels right because each step on its own follows the rule. 3,449 to the neare
 But 3,449 is 49 above 3,400 and 51 below 3,500, so 3,400 is nearer. Rounding twice moved the number past the halfway mark before the real question was asked. Round once, from the number you were given.
 
 ## The idea
+
+To round is to pick the nearest round number of the size you need.
 
 **Places past the hundreds.** [Place value](./01-place-value.md) stopped at hundreds. The pattern carries on: 10 hundreds make 1 **thousand**, 10 thousands make 1 ten thousand, and so on. Every place is worth ten of the place on its right.
 
@@ -169,6 +179,10 @@ The nearest thousand: the hundreds digit, 7, sent 48,000 up to 49,000. To the ne
 3. Rounding twice can push a number across halfway. 2,348 is nearer 2,300 than 2,400. But rounding to the nearest ten first gives 2,350, and rounding that gives 2,400. Round once, from the number you were given.
 
 </details>
+
+**One thing to do today:** Find a large number in the news or on a sign. Say which place you think it was rounded to.
+
+**Worth keeping:** Round once, from the number you were given.
 
 ## Where this goes next
 

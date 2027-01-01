@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+You put on socks and then shoes. Would it work the other way round?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: some steps only work in one order.
+
+</details>
+
 Find two calculators: a cheap pocket one and the one on a phone turned sideways (or any scientific one). On each, press
 
 $$3 + 4 \times 2 =$$
@@ -35,6 +43,8 @@ But a written expression isn't a list of key presses. $3 + 4 \times 2$ means "3,
 Another trap comes from the memory word some people learn (PEMDAS or BODMAS): thinking multiplication always comes before division because M is before D, or addition before subtraction. It doesn't. They are **partners of equal rank**, done left to right.
 
 ## The idea
+
+Everyone works out a calculation in the same agreed order, so that it has one answer.
 
 People agreed on an order so that a written expression means the same thing to everyone:
 
@@ -160,6 +170,10 @@ It multiplied first: $6 \div 6 = 1$. By the agreed order, dividing and multiplyi
 3. To say "do this part first", overriding the usual order.
 
 </details>
+
+**One thing to do today:** Type 2 + 3 × 4 into a calculator you own. Check whether it follows the agreed order.
+
+**Worth keeping:** Parentheses first, then powers, then multiply and divide, then add and subtract.
 
 ## Where this goes next
 

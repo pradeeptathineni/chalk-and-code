@@ -33,6 +33,8 @@ But add that back: 2,352 and 1,276 make 3,628, which is more than the 3,524 ther
 
 ## The idea
 
+To take away on paper, work one column at a time, and when a column runs short, open one piece from the left.
+
 **Set it out in columns.** The number you start with goes on top. The number you take away goes under it, with ones under ones, tens under tens. Work from the right.
 
 **When a column runs short, open a bigger piece.** If the top digit is smaller than the one under it, go to the next column on the left. Cross out its digit and write one less. That one piece becomes ten of the smaller size, so add 10 to the short column. The top number is worth the same as before. Only its pieces have changed, as in [Place value](./01-place-value.md). Many people call this **borrowing** or **regrouping**.
@@ -181,6 +183,10 @@ $48{,}215 - 47{,}638 = 577$ km. Check: $577 + 47{,}638 = 48{,}215$.
 3. Add the answer to the number you took away. You should get the number you started with.
 
 </details>
+
+**One thing to do today:** Pick a year from before you were born and take it from this year, in columns. Check by adding back.
+
+**Worth keeping:** Opening a bigger piece changes how a number is set out, not how much it is.
 
 ## Where this goes next
 

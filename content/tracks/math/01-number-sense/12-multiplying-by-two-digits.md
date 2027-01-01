@@ -21,6 +21,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+There are 10 rows of chairs with 12 chairs in each row. How many chairs are there?
+
+<details><summary>Answer</summary>
+
+120. You already know this one: ten twelves.
+
+</details>
+
 A school orders 24 boxes of pencils with 36 pencils in each box. You know how to multiply by one digit. How could you use that twice to deal with 24?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ For $236 \times 24$ this way finds $236 \times 4 = 944$ and $236 \times 2 = 472$
 But $236 \times 10$ is already 2,360, and 24 is more than 10. The answer can't be smaller than 2,360. The 2 in 24 is not 2. It is 2 tens, so its row is $236 \times 20$.
 
 ## The idea
+
+To multiply by a two-digit number, multiply by its ones and by its tens in two rows, then add the rows.
 
 **Split the multiplier**, the number you multiply by. $24 = 20 + 4$. So $236 \times 24$ is $236 \times 4$ plus $236 \times 20$. On a rectangle, this cuts one side into 20 and 4.
 
@@ -172,6 +182,10 @@ The second row is $46 \times 20 = 920$, not 92. The total is $138 + 920 = 1{,}05
 3. $80 \times 40 = 3{,}200$, and 972 is far smaller.
 
 </details>
+
+**One thing to do today:** Work out how many hours there are in the days of this month. Write both rows and add them.
+
+**Worth keeping:** One row for the ones, one row for the tens, then add.
 
 ## Where this goes next
 

@@ -21,6 +21,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+What part of a dollar is 50 cents?
+
+<details><summary>Answer</summary>
+
+Half. You already know this one: two of them make a dollar.
+
+</details>
+
 On many calculators, 1 ÷ 3 shows 0.3333333 and 2 ÷ 3 shows 0.6666667. Two thirds is twice one third. So where did that 7 come from?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ It feels right because 0.33 is what we write on price tags and what a short scre
 Three thirds make a whole, but $3 \times 0.33 = 0.99$. Something is missing. One third is 0.333… with threes that never stop, and any string of 3s that stops is a little short of it. The calculator ran out of screen. Many round the last digit they can show, which is why two thirds can end in a 7. Some just cut the digits off and show 0.6666666.
 
 ## The idea
+
+A fraction is a division, and its decimal either ends or repeats.
 
 **A fraction is a division.** $\frac{3}{8}$ means 3 shared among 8, which is $3 \div 8$.
 
@@ -164,6 +174,10 @@ $\frac{5}{8}$ is 0.625, and 0.625 is bigger than 0.600.
 3. No. The sixes go on forever, and the screen rounded the last digit it had room for.
 
 </details>
+
+**One thing to do today:** Divide 1 by 4 and then 1 by 3 on paper, digit by digit. Notice which one stops.
+
+**Worth keeping:** A fraction's decimal either ends or falls into a repeat.
 
 ## Where this goes next
 

@@ -21,6 +21,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+How many days are there in 2 weeks?
+
+<details><summary>Answer</summary>
+
+14. You already know this one: 7 and 7.
+
+</details>
+
 A ribbon is 3 meters long. Jo says that is 300 centimeters. Kai says it is 0.03 centimeters. Before you work anything out, one of those numbers can't be right. Which one, and how can you tell?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ It feels right because a meter really is more than a centimeter, and multiplying
 But the ribbon does not change when you change the unit. Only the count changes, and it changes the other way. A bigger unit covers more with each one, so it takes **fewer** of them to cover the same ribbon. Take a different ribbon, 450 centimeters long. Multiplying 450 by 100 gives 45,000 meters, a ribbon 45 kilometers long. The right move is to divide: 450 centimeters is 4.5 meters.
 
 ## The idea
+
+Changing the unit changes the count but not the amount.
 
 **One amount, two counts.** A length, a weight or a stretch of time stays the same whatever you measure it with. Measure it in a smaller unit and you count more of them. Measure it in a bigger unit and you count fewer.
 
@@ -195,6 +205,10 @@ Inches are smaller than feet, so the count grows. $10 \times 12 = 120$ inches. $
 3. Inches are smaller than feet, so the count should have grown. They divided by 12 and should have multiplied: 6 feet is 72 inches.
 
 </details>
+
+**One thing to do today:** Measure something in centimeters and then in millimeters, or in feet and then in inches. Check which count is bigger and why.
+
+**Worth keeping:** A smaller unit gives a bigger count.
 
 ## Where this goes next
 

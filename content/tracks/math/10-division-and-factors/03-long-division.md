@@ -1,7 +1,7 @@
 ---
 id: math.division-and-factors.long-division
 title: "Long division by chunks"
-summary: "Divide a three-digit number by taking away easy chunks of groups, then shorten it to the standard method."
+summary: "Divide a three-digit number by taking away big chunks of groups, then shorten it to the standard method."
 level: 2
 tags: [math, division, long-division]
 track: math
@@ -15,10 +15,18 @@ defaultView: learn
 
 > **After this lesson you can:**
 > - divide a three-digit number by a one-digit number, with or without a remainder
-> - estimate the answer first, so a slip is easy to catch
+> - estimate the answer first, so a slip shows up
 > - explain what each line of the standard long division is doing
 
 ## Start here
+
+3 friends share 30 dollars equally. How much does each one get?
+
+<details><summary>Answer</summary>
+
+10 dollars. You already know this one: 3 tens are 30.
+
+</details>
 
 A book has 868 pages. You want to finish it in exactly 7 days, reading the same amount each day.
 
@@ -32,7 +40,9 @@ The recipe is only a tidy way of writing down something simpler: **keep taking a
 
 ## The idea
 
-Taking away one 7 at a time from 868 would take 124 subtractions. So take them away in **chunks** that are easy to multiply: 100 groups, 10 groups, 1 group.
+Long division takes away big groups first and keeps count of how many.
+
+Taking away one 7 at a time from 868 would take 124 subtractions. So take them away in round **chunks** that you can multiply at once: 100 groups, 10 groups, 1 group.
 
 | Left | Chunk taken | Groups |
 |---|---|---|
@@ -169,6 +179,10 @@ Between 100 and 200. After 100 groups, 175 is left. Take 30 groups (150), leavin
 3. 100 groups of 7, which is 700.
 
 </details>
+
+**One thing to do today:** Divide the number of pages in a book by 7, using chunks. Then check by multiplying back and adding what is left.
+
+**Worth keeping:** Take away the biggest round chunk you can, and count the groups.
 
 ## Where this goes next
 

@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+You have 10 coins. Can you lay them out in 2 equal rows?
+
+<details><summary>Answer</summary>
+
+Yes, 5 in each row. You already know this one: 2 × 5 is 10.
+
+</details>
+
 Two friends each break 60 into smaller and smaller factors. One starts with $6 \times 10$. The other starts with $4 \times 15$. Each keeps splitting until nothing splits any further.
 
 Before you try it: will they end with the same numbers?
@@ -33,6 +41,8 @@ But they both divide 12 as well, and 12 is smaller. Multiplying gives **a** comm
 Another trap: mixing up the two ideas. A common **factor** is small: it divides both numbers. A common **multiple** is big: both numbers divide it.
 
 ## The idea
+
+Every whole number above 1 splits into primes in only one set, and that set shows what two numbers share.
 
 **Breaking a number into primes.** Split a composite number into two factors, then split those, until only primes are left:
 
@@ -146,6 +156,10 @@ For example 8 and 15. They share no primes, so nothing can be saved: the least c
 3. The least common multiple: it is the first moment both line up.
 
 </details>
+
+**One thing to do today:** Split your age, or a house number, into primes. Start with a different first split and compare.
+
+**Worth keeping:** Keep splitting until only primes are left.
 
 ## Where this goes next
 

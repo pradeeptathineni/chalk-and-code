@@ -21,6 +21,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+It is time for lunch, and the clock shows 12 o'clock. What time will it be one hour later?
+
+<details><summary>Answer</summary>
+
+1 o'clock. You already know this one: after 12, a clock starts again at 1.
+
+</details>
+
 On a clock, the short hand is very nearly on the 4. The long hand is on the 10. One friend says, "It's ten to four." Another says, "No, it's 4:50." Only one of them is right. Which one, and how could you tell from the short hand alone?
 
 ## The common wrong idea
@@ -34,6 +42,8 @@ But the short hand never jumps. It creeps from one number to the next, and it ta
 The hour is the number the short hand is on or **last passed**, not the number it is nearest to.
 
 ## The idea
+
+The short hand shows the hour it last passed, and the long hand counts the minutes.
 
 **One face, two scales.** A clock face has the numbers 1 to 12 round its edge, and 60 small marks. The two hands read the same face in two different ways.
 
@@ -163,6 +173,10 @@ The long hand on the 6 means half past. By then the short hand has crept halfway
 3. An hour is 60 minutes. Cut into four equal parts, each part is 15 minutes, and a quarter is one of four equal parts.
 
 </details>
+
+**One thing to do today:** Find a clock with hands. Read the time from the short hand first, then the long hand, and check it against a phone.
+
+**Worth keeping:** The hour is the number the short hand is on or last passed.
 
 ## Where this goes next
 

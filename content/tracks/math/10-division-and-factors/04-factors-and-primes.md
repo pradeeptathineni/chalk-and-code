@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+You have 4 chairs. Can you set them in 2 rows with the same number in each?
+
+<details><summary>Answer</summary>
+
+Yes, 2 rows of 2. You already know this one.
+
+</details>
+
 Take 12 coins and arrange them in a rectangle with no gaps. Find every rectangle you can.
 
 Now try with 13 coins. What goes wrong?
@@ -33,6 +41,8 @@ But 9 is odd and is $3 \times 3$, so it isn't prime. And 2 is even and **is** pr
 A second slip: calling 1 a prime. It isn't: a prime has exactly two factors, and 1 has only one. The next lesson shows why that rule is worth keeping.
 
 ## The idea
+
+A number's factors are the ways it splits into equal rows, and a prime is a number with exactly two of them.
 
 **Factors.** A factor of a number divides it with no remainder. Twelve coins make rectangles of $1 \times 12$, $2 \times 6$, and $3 \times 4$, so the factors of 12 are 1, 2, 3, 4, 6, and 12. Factors come in **pairs**, one for each rectangle.
 
@@ -141,6 +151,10 @@ Factors pair up, so an odd count means one factor is paired with itself: the num
 3. When the next pair would repeat one you already have with the numbers swapped.
 
 </details>
+
+**One thing to do today:** Take a number of coins between 10 and 30 and build every rectangle you can with them.
+
+**Worth keeping:** A prime makes only one rectangle: a single row.
 
 ## Where this goes next
 

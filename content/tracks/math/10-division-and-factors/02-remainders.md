@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+You have 5 socks. How many pairs can you make, and how many socks are left alone?
+
+<details><summary>Answer</summary>
+
+2 pairs, with 1 sock left. You already know this one.
+
+</details>
+
 23 people are going on a trip. Each car holds 4 people.
 
 How many cars do they need? Now a second question about the same numbers: 23 cookies are packed 4 to a box for sale. How many full boxes can be sold?
@@ -33,6 +41,8 @@ The division is the same. Are the answers?
 But nobody drives part of a car. A division gives you numbers; the **story** decides what to do with the leftover.
 
 ## The idea
+
+What you do with a remainder depends on the question.
 
 Deal 23 counters onto 4 plates. After 5 rounds you have used 20 and have 3 left: too few to go round again. Those 3 are the **remainder**.
 
@@ -144,6 +154,10 @@ Days repeat every 7. $30 \div 7 \to 4$ remainder $2$: four whole weeks bring you
 3. When the leftover still needs a whole one of something: a car, a table, a carton.
 
 </details>
+
+**One thing to do today:** Deal a handful of coins into groups of 4. Count the groups and what is left over.
+
+**Worth keeping:** The remainder is always smaller than the number you divide by.
 
 ## Where this goes next
 

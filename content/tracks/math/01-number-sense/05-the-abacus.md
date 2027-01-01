@@ -20,9 +20,17 @@ defaultView: learn
 
 ## Start here
 
+Hold up one whole hand and two fingers of the other. How many fingers is that?
+
+<details><summary>Answer</summary>
+
+7. You already know this one: a full hand is 5, and 2 more make 7.
+
+</details>
+
 Put 9 coins in a row. Now, without counting one by one, glance at them and say how many there are. Hard.
 
-Push 5 of them into a tight group and leave 4 loose. Glance again. Easy: a five and a four.
+Push 5 of them into a tight group and leave 4 loose. Glance again. Now one look is enough: a five and a four.
 
 Your eye can take in up to about four things at once. Past that you have to count. Counting tools with beads are very old, and one of them is built around exactly this: the Japanese soroban, with four beads for ones and one bead for five on every rod.
 
@@ -33,6 +41,8 @@ Your eye can take in up to about four things at once. Past that you have to coun
 A real abacus is a calculator. Each rod holds one digit using only five beads, and a practiced user adds a column of prices on it faster than most people can type them. Shopkeepers across Asia used one daily well into the age of electronic calculators.
 
 ## The idea
+
+On an abacus, each rod shows one digit, made from a five and some ones.
 
 **One rod is one digit.** The rightmost rod is the ones, the next is the tens, then hundreds, exactly like written place value.
 
@@ -164,6 +174,10 @@ Trade with the next rod: 6 is 10 take away 4. Take 4 off this rod, leaving 4, an
 3. Taking beads off a full rod and pushing one bead on the next rod to the left: ten of one place traded for one of the next.
 
 </details>
+
+**One thing to do today:** Draw a rod with one bead above a line and four below. Use coins for beads and show the digits of your age.
+
+**Worth keeping:** One rod, one digit: the top bead counts 5 and each lower bead counts 1.
 
 ## Where this goes next
 

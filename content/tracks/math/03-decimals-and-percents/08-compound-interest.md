@@ -21,6 +21,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+A jar has 2 coins. You double them, then double again. How many coins are in the jar?
+
+<details><summary>Answer</summary>
+
+8. You already know this one: the second doubling works on 4, not on 2.
+
+</details>
+
 USD 100 grows by 10% this year and by 10% again next year. Is that the same as growing by 20% once? Make a guess before you work it out.
 
 ## The common wrong idea
@@ -30,6 +38,8 @@ USD 100 grows by 10% this year and by 10% again next year. Is that the same as g
 It feels right because $10 + 10 + 10 = 30$. That is true when every 10% is of the same amount. But after one year there is more money, and the next 10% is of the new amount.
 
 ## The idea
+
+With compound interest, each year's percent is taken of the new total.
 
 With **compound interest**, each year's interest is a percent of everything that is there, including the interest from earlier years.
 
@@ -146,6 +156,10 @@ USD 16,200\. Multiply by 0.9 each year: 18,000, then 16,200. It is not 16,000, b
 3. From year 2, the percent is also taken of the interest already added.
 
 </details>
+
+**One thing to do today:** Start with 100 and add 10 percent three times on paper, each time to the latest total.
+
+**Worth keeping:** Each year's interest is figured on last year's total.
 
 ## Where this goes next
 

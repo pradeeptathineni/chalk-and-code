@@ -21,6 +21,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You have 10 grapes and eat half of them. How many did you eat?
+
+<details><summary>Answer</summary>
+
+5. You already know this one: you split them into 2 equal shares.
+
+</details>
+
 There are 20 grapes in a bowl. You may eat $\frac{3}{4}$ of them. How many is that? Try it with 20 counters or coins before you read on. What did you do first?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ It feels right because both numbers of the fraction get used, one to divide and 
 They are the wrong way round. 20 ÷ 3 is more than 6, and 4 lots of that is more than 24. Three quarters of 20 can't be more than 20. The bottom number says how many equal parts to share into, so it does the dividing. The top number says how many parts to take, so it does the multiplying.
 
 ## The idea
+
+To take a fraction of an amount, share it into equal parts and count the parts you want.
 
 Draw the amount as one long bar. To find $\frac{3}{4}$ of 20:
 
@@ -148,6 +158,10 @@ $250 \div 10 = 25$, and $7 \times 25 = 175$ g.
 3. All of it. Five parts out of five is the whole amount.
 
 </details>
+
+**One thing to do today:** Take a small pile of coins and set aside three quarters of it. Pick a number that shares into 4 equally.
+
+**Worth keeping:** The bottom number shares, and the top number counts.
 
 ## Where this goes next
 

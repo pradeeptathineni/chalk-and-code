@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+One pen costs 2 dollars. What do 3 pens cost?
+
+<details><summary>Answer</summary>
+
+6 dollars. You already know this one: price times how many.
+
+</details>
+
 Apples cost USD 2.40 a kilogram. You buy 1.5 kilograms.
 
 Don't calculate yet. Is the bill nearer USD 0.36, USD 3.60, or USD 36? How do you know?
@@ -35,6 +43,8 @@ Think about what it means. $0.3 \times 0.2$ is three tenths **of** two tenths, a
 A second slip: "multiplying makes bigger." Multiply by a number less than 1 and you get less than you started with.
 
 ## The idea
+
+Work with the digits as whole numbers, then use an estimate to check where the point belongs.
 
 **Multiplying: ignore the points, multiply, then put the point back.**
 
@@ -170,6 +180,10 @@ $35 \div 0.07 = 3{,}500 \div 7 = 500$ kilometers.
 3. Round the numbers and estimate. The answer should be near the estimate, not ten times off.
 
 </details>
+
+**One thing to do today:** Find a price per pound or per kilogram and work out the cost of one and a half. Estimate first.
+
+**Worth keeping:** Estimate first, so you know where the point goes.
 
 ## Where this goes next
 
