@@ -31,7 +31,7 @@ Tue,19,11
 Wed,24,14
 ```
 
-Which day was warmest? Notice what your eyes did: found the `high` column in the first row, then ran down it. A program has to be told every one of those steps.
+Which day had the highest temperature? You already know this one: Wednesday, at 24. Notice what your eyes did: found the `high` column in the first row, then ran down it. A program has to be told every one of those steps.
 
 ## The common wrong idea
 
@@ -272,6 +272,12 @@ Real data always has gaps. Deciding what to do about them is part of the job.
 3. A list of dictionaries, one dictionary per row.
 
 </details>
+
+## Try it outside the lesson
+
+Today, find a table you already have, such as a timetable or a receipt, and say what each column would be called.
+
+**Worth keeping:** a value read from a text table is text, so turn it into a number before you calculate.
 
 ## Where this goes next
 

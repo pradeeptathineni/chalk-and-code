@@ -22,6 +22,8 @@ defaultView: learn
 
 ## Start here
 
+In a game of catch, you get 1 point for each catch. You catch the ball 3 times. What is your score? You already know this one: 3.
+
 Think of the simplest game you know. Something moves. You steer something. When two things meet, a number changes. At some point it ends.
 
 That is four parts: movement, control, collision, and score. You built movement in the last lesson. This lesson adds the other three, and then you read a finished game that is nothing but those four parts, in about a hundred lines.
@@ -211,6 +213,12 @@ The game writes the same thing in one line with `max(low, min(high, x))`.
 3. Rules that only take and return values can be tested. Drawing can't, easily.
 
 </details>
+
+## Try it outside the lesson
+
+Today, pick a game you know and write down what moves, what you steer, what counts as a hit, and how it ends.
+
+**Worth keeping:** keep the rules of a game apart from the drawing, so you can test them.
 
 ## Where this goes next
 

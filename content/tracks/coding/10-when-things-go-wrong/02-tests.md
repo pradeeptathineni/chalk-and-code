@@ -22,6 +22,8 @@ defaultView: learn
 
 ## Start here
 
+Apples cost 2 each. What should 3 apples cost? You already know this one: 6. If the receipt says 5, you know something is wrong, because you worked out the answer first.
+
 You wrote a function that works out a game score. You tried it once, it looked right, and you moved on. Three weeks later you change it to add a bonus. How do you know the old scores are still right?
 
 You could try them all again by hand, every time, forever. Or you could write the checks down once, as code, and let the computer run them in a second.
@@ -244,6 +246,12 @@ all passed
 3. Any two of: a boundary value, just outside the boundary, empty or zero, a single item, negatives, repeats.
 
 </details>
+
+## Try it outside the lesson
+
+Today, work out one answer in your head, such as the change from a payment, before you look at what the receipt or the calculator says.
+
+**Worth keeping:** a passing test proves only the cases it checks.
 
 ## Where this goes next
 
