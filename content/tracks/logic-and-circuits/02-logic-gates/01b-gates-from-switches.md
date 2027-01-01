@@ -12,6 +12,7 @@ sources:
   - { title: "Wikipedia, Logic gate (symbols, truth tables, the two symbol sets)", url: "https://en.wikipedia.org/wiki/Logic_gate", license: "CC-BY-SA-4.0", use: reference }
   - { title: "OpenStax College Physics 2e, 21.1 Resistors in Series and Parallel", url: "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "MedlinePlus, Burns", url: "https://medlineplus.gov/ency/article/000030.htm", license: "reference only", use: reference }
+  - { title: "Oregon State Fire Marshal, Battery Safety", url: "https://www.oregon.gov/osfm/education/pages/battery-safety.aspx", license: "reference only", use: reference }
 audience: ["grades 5–8"]
 defaultView: learn
 estimatedMinutes: 15
@@ -52,11 +53,11 @@ For a switch, 1 means closed (on) and 0 means open (off). For a bulb, 1 means li
 
 **OR** is two switches **in parallel**, on separate paths between the same two points. Current can take either path, so one closed switch is enough.
 
-**NOT** is one switch wired across the bulb. A **resistor**, a part that holds current back, sits in series with the battery. When the switch is open, current flows through the bulb and it lights. Close the switch and almost all the current goes through the switch. That leaves too little voltage across the bulb to light it.
+**NOT** is one switch wired across the bulb. A **resistor**, a part that holds current back, sits in series with the battery. When the switch is open, current flows through the bulb and it lights. Close the switch and almost all the current goes through the switch. That leaves too little push to send current through the bulb, so it stays dark.
 
 The resistor limits the current. Without it, closing the switch would short the battery, which means joining its two ends by a path that hardly holds current back. The wires and battery could overheat. Never connect a switch directly across a battery.
 
-**If a wire or battery has already got hot:** stop, and break the loop: open the switch, or lift a battery cell out of its holder, using a dry cloth if the part is hot. If a battery smokes or swells, don't touch it; move away and get help. This happens to people who build circuits, and a child should get an adult straight away. Hold a burn under cool running water. For a deep burn, or a blistered one wider than 2 to 3 inches (5 to 8 cm), call 911 or your local emergency number (MedlinePlus, Burns, checked January 1, 2027).
+**If a wire or battery has already got hot:** stop. Open the switch only if you can do it without touching anything hot. Don't handle a battery that is too hot to touch. If a battery smokes or swells, don't touch it: get everyone out and call 911 or your local emergency number from outside. This happens to people who build circuits, and a child should get an adult straight away. Hold a burn under cool running water for at least 5 minutes. Call 911 or your local emergency number for a deep burn; for a blistered one on a hand, foot, face, the groin or a major joint, or wider than 2 to 3 inches (5 to 8 cm); for a burn as large as your palm; or if you aren't sure how serious it is (Oregon State Fire Marshal, Rechargeable Battery Safety, and MedlinePlus, Burns, checked January 1, 2027).
 
 You can also wire a **normally closed** push button, one that stays closed until you press it, in series with the bulb. Here, 1 means you press the button. That opens the circuit and turns the bulb off.
 

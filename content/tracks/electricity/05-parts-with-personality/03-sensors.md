@@ -59,7 +59,7 @@ The sim keeps a fixed 10 kΩ resistor in the loop with the sensor.
 
 Try this:
 1. Pick **Light sensor** with 6 V. Slide the light from 0 to 100. Which way does **Current** go?
-2. Leave the light at 50 and change the battery. Does the current change? Has the sensor's resistance?
+2. Leave the light at 50 and change the battery. The current changes. Did the light change, and so did the sensor's resistance?
 
 **Feel the change.** Connect two AA cells, the sensor, a red LED and a 330 Ω resistor in one loop. Fit a short cardboard tube over the sensor, so you can shine a flashlight down it while the LED stays in shade. Then cover the tube. If your sensor's resistance falls low enough, the LED glows faintly in the light and goes out when covered. Little voltage is left over, so do not expect much.
 

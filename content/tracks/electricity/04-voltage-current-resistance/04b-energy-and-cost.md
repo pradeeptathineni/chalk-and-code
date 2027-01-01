@@ -52,6 +52,8 @@ A joule is small, so an electricity bill uses a bigger unit. A **kilowatt-hour**
 
 > kilowatt-hours = kilowatts × hours
 
+A **watt-hour** is the same idea with one watt for one hour. 1000 watt-hours make a kilowatt-hour.
+
 A 1500 W kettle is 1.5 kW. It boils in about 4 minutes, which is 4 ÷ 60 of an hour. That is 1.5 × 4 ÷ 60 = 0.1 kWh. If a kilowatt-hour costs 17 cents, one boil costs under 2 cents.
 
 ## Play with it
@@ -63,7 +65,7 @@ Open the sim: [Power meter](../../../sims/power-meter/index.html)
 Try this:
 1. Set the heater as strong as it goes and leave it on for 24 hours. What does that cost?
 2. Halve the time. What happens to the energy and the cost?
-3. Now look up the ladder: how many times more powerful is a kettle?
+3. Now look up the ladder: about how many times more powerful than your heater is a kettle?
 4. Look down the ladder to the radio with no battery. How many marks below your heater is it? Each mark is ten times.
 
 ## Worked example

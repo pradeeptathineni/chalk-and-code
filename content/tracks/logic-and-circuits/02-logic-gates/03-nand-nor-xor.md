@@ -147,7 +147,7 @@ XOR gives 1 when an odd number of inputs are 1. In order, Q is 0, 1, 1, 0, 1, 0,
 
 ## Try it outside the lesson
 
-**One thing to do today:** find a light with two switches, if your home has one. Try the four positions and write whether the light is on in each. Use the switches only, and leave the covers on.
+**One thing to do today:** find a light with two switches, if your home has one. Try the four positions and write whether the light is on in each. Yours may be on when the two match instead of when they differ. Both are normal. Use the switches only, and leave the covers on.
 
 **Worth keeping:** NAND and NOR are AND and OR flipped, and XOR gives 1 when two inputs differ.
 

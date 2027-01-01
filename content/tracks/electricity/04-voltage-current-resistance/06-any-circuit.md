@@ -133,7 +133,7 @@ No. That would be 0.8 A out for 0.4 A in.
 
 ## Try it outside the lesson
 
-**One thing to do today:** find an outlet at home with TEST and RESET buttons, usually in a bathroom or kitchen. That is a GFCI outlet, and it uses this lesson's rule. Look only.
+**One thing to do today:** find an outlet at home with TEST and RESET buttons, usually in a bathroom or kitchen. That is most likely a GFCI outlet, and it uses this lesson's rule. Look only.
 
 **Worth keeping:** in equals out at every junction.
 

@@ -62,7 +62,7 @@ Take two statements. Call them A and B. AND and OR join two statements. NOT work
 
 **NOT A** is true when A is false, and false when A is true.
 
-A **truth table** is a list of every case and its result. With two statements there are four cases, because each can be true or false: $2 \times 2 = 4$. List them in the same order every time.
+A **truth table** is a list of every case and its result. With two statements there are four cases, because each can be true or false: $2 \times 2 = 4$. Each new statement doubles the cases, so three statements make 8. List them in the same order every time.
 
 | A | B | A AND B | A OR B |
 |---|---|---|---|

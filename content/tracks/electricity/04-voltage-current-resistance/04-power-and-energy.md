@@ -137,9 +137,9 @@ It becomes four times as large: 3 W on 6 V, 12 W on 12 V. Twice the voltage also
 
 **One thing to do today:** find the label on a phone charger, a lamp, or a kettle, and read its watts. If it gives only volts and amps, multiply them.
 
-**Stay safe:** the wall-socket things in this lesson are for reading labels and working out on paper. Build only with batteries. A resistor using more than about a quarter of a watt gets hot enough to burn, so if a part feels warm, disconnect it.
+**Stay safe:** the wall-socket things in this lesson are for reading labels and working out on paper. Build only with batteries. A common small resistor is made for about a quarter of a watt. Above that it overheats and can burn you, so if a part feels warm, disconnect it.
 
-**If you have already been burned:** hold the burn under cool running water. It happens to many people who build circuits. For a burn as big as your palm or larger, call 911 or your local emergency number (MedlinePlus, Burns, checked January 1, 2027).
+**If you have already been burned:** hold the burn under cool running water for at least 5 minutes. It happens to many people who build circuits. Get medical care right away, by calling 911 or your local emergency number, if the skin is white or blackened, if a blistering burn is wider than 2 inches (5 cm), or if a burn that blisters is on the hands, feet, face, groin, buttocks or a large joint (MedlinePlus, Burns, checked January 1, 2027).
 
 **Worth keeping:** power = voltage × current.
 

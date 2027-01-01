@@ -40,7 +40,7 @@ Is it the same thing? Decide, then try row 10: door locked, alarm not set.
 
 ## The common wrong idea
 
-"A NOT outside the brackets can be handed to each thing inside, the way 2 × (3 + 4) is 2 × 3 + 2 × 4."
+"A NOT outside the parentheses can be handed to each thing inside, the way 2 × (3 + 4) is 2 × 3 + 2 × 4."
 
 It is a fair guess, because the habit comes from arithmetic and works there.
 

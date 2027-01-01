@@ -10,6 +10,7 @@ prerequisites: [electricity.voltage-current-resistance.ohms-law]
 sims: [ohms-law]
 sources:
   - { title: "Wikipedia, LED circuit (series resistor calculation)", url: "https://en.wikipedia.org/wiki/LED_circuit", license: "CC-BY-SA-4.0", use: reference }
+  - { title: "Kingbright, WP7083ZGD-G green LED datasheet", url: "https://www.kingbrightusa.com/images/catalog/SPEC/WP7083ZGD-G.pdf", license: "reference only", use: reference }
 audience: ["grades 6–8"]
 defaultView: learn
 estimatedMinutes: 25
@@ -49,7 +50,7 @@ While it is lit, an LED keeps roughly a fixed voltage across it, its **forward v
 | LED color | Typical $V_f$ |
 |---|---|
 | red | about 2.0 V |
-| green | about 2.2 V |
+| green | about 2.2 V (yellow-green, used here) or 3.2 V (pure green) |
 | blue or white | about 3.0 V |
 
 Check the data for your own part when you have it. The resistor gets what the LED leaves:

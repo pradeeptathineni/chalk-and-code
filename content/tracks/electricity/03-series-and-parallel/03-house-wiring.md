@@ -37,7 +37,7 @@ Switch off a lamp in one room and the refrigerator keeps running. What does that
 
 "The sockets are in one long line, so the current goes through one appliance and then the next."
 
-It feels right because one cable seems to run along the wall from socket to socket. The cable holds two wires, and each socket bridges from one to the other. That gives every appliance its own path.
+It feels right because one cable seems to run along the wall from socket to socket. The cable holds two wires that carry the current (usually with a third for safety), and each socket bridges from one of the two to the other. That gives every appliance its own path.
 
 ## The idea
 
@@ -134,7 +134,7 @@ No. Two ordinary switches in series would need both closed, and in parallel eith
 
 ## Try it outside the lesson
 
-**One thing to do today:** Make a paper plan of one room. Mark each light, switch and socket you can see, and draw how you think they join: parallel to the supply, each switch in series with its light. Look only. Touch nothing: the current from a wall socket can kill (MedlinePlus, Electrical injury, checked January 1, 2027). If someone gets a shock, call 911 or your local emergency number. The next lesson gives the steps.
+**One thing to do today:** Make a paper plan of one room. Mark each light, switch and socket you can see, and draw how you think they join: parallel to the supply, each switch in series with its light. Look only. Touch nothing: the current from a wall socket can kill (MedlinePlus, Electrical injury, checked January 1, 2027). If someone is getting a shock, do not touch them, and call 911 or your local emergency number. The next lesson gives the steps.
 
 **Worth keeping:** homes are wired in parallel, so each thing gets the full voltage and the currents add.
 

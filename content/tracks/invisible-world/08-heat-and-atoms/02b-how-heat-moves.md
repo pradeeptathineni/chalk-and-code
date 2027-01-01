@@ -10,6 +10,7 @@ prerequisites: [invisible-world.heat-and-atoms.temperature-and-heat]
 sims: [states-of-matter, heat-flow]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 13 (Temperature, Kinetic Theory, and the Gas Laws) and 14 (Heat and Heat Transfer Methods)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
+  - { title: "NOAA NESDIS, Understanding infrared light", url: "https://www.nesdis.noaa.gov/s3/2023-04/understanding-infrared-light-activity-manual-web.pdf", license: "reference only", use: reference }
 audience: ["grades 4–8"]
 defaultView: learn
 estimatedMinutes: 15
@@ -46,7 +47,7 @@ A sweater makes no heat. Your body does. The sweater **slows** that heat on its 
 
 - **Conduction (touching):** fast-jiggling particles bump into their neighbors and pass the jiggle along. A metal spoon in hot soup gets hot all the way up the handle. To conduct heat is to pass it on like this. Metals conduct heat very well; wood, plastic, air and wool conduct it badly, which is why they keep you warm.
 - **Convection (flowing):** hot liquids and gases spread out, become lighter and rise, while cooler ones sink. That flow carries heat around a pot of soup, a room, or the whole atmosphere.
-- **Radiation (glowing):** everything gives off infrared light, and hotter things give off more. That's how the Sun warms you across 150 million km of empty space, and how you feel the warmth of a campfire on your face.
+- **Radiation (glowing):** everything gives off infrared light, and hotter things give off more. That's how the Sun warms you across 150 million km of empty space, with the light you see as well as infrared ([NOAA](https://www.nesdis.noaa.gov/s3/2023-04/understanding-infrared-light-activity-manual-web.pdf)), and how you feel the warmth of a campfire on your face.
 
 ## Play with it
 

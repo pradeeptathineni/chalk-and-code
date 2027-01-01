@@ -50,6 +50,8 @@ From a small source, radiation spreads out across **and** up. Twice as far away,
 2. **Distance**: stay as far away as you can. Radiation spreads out, so moving twice as far from a small source cuts it to a quarter. This pattern is called the **inverse-square law**: divide by the distance multiplier times itself.
 3. **Shielding**: put something in the way: paper for alpha, metal for beta, lead or concrete for gamma.
 
+**If you come across something marked as radioactive, or think you have touched one:** leave it, move away, tell an adult at home if you are a child, and contact your state radiation control office ([EPA](https://www.epa.gov/radiation/protecting-yourself-radiation), checked January 1, 2027). Finding one is nobody's fault.
+
 ## Play with it
 
 You can watch the distance rule with light, which spreads out the same way. You need a flashlight, a sheet of squared paper, and a ruler.

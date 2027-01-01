@@ -48,6 +48,7 @@ Inside, current in coils makes a magnet that pushes against other magnets. See [
 
 - More voltage, within its rating: faster.
 - Swap the leads: it turns the **other way**.
+- It works backwards too: turn the shaft by hand and the motor pushes charges round.
 - **Stalled** (held still): large current and heat. Disconnect it.
 
 The **rating** is what the maker designed for, such as "DC 3 V". DC means direct current, the one-way kind from batteries.

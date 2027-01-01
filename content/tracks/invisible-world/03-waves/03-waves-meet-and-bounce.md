@@ -47,7 +47,7 @@ Waves **pass straight through** each other. While they overlap they **add up**, 
 - **Crest meets crest**: they add up to a bigger crest. Louder sound, taller water wave.
 - **Crest meets trough** (up meets down): they **cancel out**, for a moment leaving the rope flat.
 
-**Noise-canceling headphones** use this trick. A tiny microphone listens to the noise around you, and the speaker plays the exact same sound wave **upside down**. Crest meets trough, and the noise cancels before it reaches your ear.
+**Noise-canceling headphones** use this trick. A tiny microphone listens to the noise around you, and the speaker plays the exact same sound wave **upside down**. Crest meets trough, and the noise cancels before it reaches your ear. It has only a split second to make that copy, so it does better with a steady hum that hardly changes than with sudden sounds like a voice.
 
 ## Play with it
 

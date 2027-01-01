@@ -12,6 +12,9 @@ sources:
   - { title: "NASA Science, Ultraviolet Waves", url: "https://science.nasa.gov/ems/10_ultravioletwaves/", license: "public domain (US government work)", use: reference }
   - { title: "OpenStax College Physics 2e, 24.3 The Electromagnetic Spectrum", url: "https://openstax.org/books/college-physics-2e/pages/24-3-the-electromagnetic-spectrum", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "NASA Ozone Watch, Ozone facts (checked January 1, 2027)", url: "https://ozonewatch.gsfc.nasa.gov/facts/", license: "public domain (US government work)", use: reference }
+  - { title: "FDA, Ultraviolet (UV) Radiation", url: "https://www.fda.gov/radiation-emitting-products/tanning/ultraviolet-uv-radiation", license: "reference only", use: reference }
+  - { title: "NICE NG34, sunlight exposure", url: "https://www.nice.org.uk/guidance/ng34/chapter/supporting-information-for-practitioners", license: "reference only", use: reference }
+  - { title: "MedlinePlus, Sunburn", url: "https://medlineplus.gov/ency/article/003227.htm", license: "reference only", use: reference }
 audience: ["grades 5–8"]
 defaultView: learn
 estimatedMinutes: 20
@@ -40,7 +43,7 @@ You can sit by a sunny window all afternoon and not get sunburned. Sit outside i
 
 It feels right because you mostly hear the word "radiation" in warnings.
 
-"Radiation" just means energy spreading out from somewhere. The light from a lamp is radiation. So is the warmth from a campfire, and the radio signal in your car. What matters most is **how much energy each photon, each little packet of light, carries**, and that depends on the wavelength. (Strength matters too: a laser can hurt your eyes.) Only the short waves on the right of the spectrum, ultraviolet and beyond, carry enough in each photon to damage cells.
+"Radiation" just means energy spreading out from somewhere. The light from a lamp is radiation. So is the warmth from a campfire, and the radio signal in your car. What matters most is **how much energy each photon, each little packet of light, carries**, and that depends on the wavelength. (Strength matters too: a laser can hurt your eyes.) Only the shortest waves, ultraviolet and beyond, carry enough in each photon to damage cells.
 
 ## The idea
 
@@ -49,9 +52,12 @@ It feels right because you mostly hear the word "radiation" in warnings.
 **Ultraviolet** ("beyond violet") was found in 1801 by Johann Ritter, a year after infrared. He noticed that a chemical that darkens in light darkened fastest *past* the violet end of a rainbow, where nothing could be seen.
 
 - Ultraviolet from the Sun has enough energy to damage skin cells. Your skin's response is a sunburn, and over many years, worse damage. Sunscreen, hats and shade help block it ([FDA on sun safety](https://www.fda.gov/consumers/consumer-updates/tips-stay-safe-sun-sunscreen-sunglasses), checked January 1, 2027).
-- Ordinary window glass blocks most of the ultraviolet that burns. That's the window's secret.
+- Sand, water and snow reflect ultraviolet, so some can reach you from below or from the side, even in the shade ([FDA on ultraviolet](https://www.fda.gov/radiation-emitting-products/tanning/ultraviolet-uv-radiation), checked January 1, 2027).
+- Ordinary window glass blocks most of the ultraviolet that burns. That's the window's secret. It does not block all ultraviolet: some still gets through and can harm skin over long periods ([NICE, sunlight exposure](https://www.nice.org.uk/guidance/ng34/chapter/supporting-information-for-practitioners), checked January 1, 2027).
 - Some materials soak up ultraviolet and give the energy back as visible light. That's why posters and white T-shirts glow under a "black light".
 - Bees can see ultraviolet. Many flowers have ultraviolet patterns, invisible to us, that guide bees to the nectar.
+
+**If you already have a sunburn:** it happens to anyone. Get out of the sun and cool the skin with a cool shower or clean, cool, wet cloths. Call a health care provider right away if there is a fever, faintness, chills or severe blisters, or if your eyes hurt in light. A child tells a grown-up at home first ([MedlinePlus, Sunburn](https://medlineplus.gov/ency/article/003227.htm), checked January 1, 2027).
 
 **Ozone** is a gas made of three oxygen atoms stuck together. High in the atmosphere, a thin spread of it absorbs most of the Sun's ultraviolet before it reaches the ground, though not all of it, which is why shade and sunscreen still matter ([NASA Ozone Watch](https://ozonewatch.gsfc.nasa.gov/facts/), checked January 1, 2027).
 

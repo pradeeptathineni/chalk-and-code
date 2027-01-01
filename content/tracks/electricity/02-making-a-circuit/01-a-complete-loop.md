@@ -117,7 +117,7 @@ Mina clips both wires to the **same** screw of the bulb holder.
 
 <details><summary>Answer</summary>
 
-No. The current can go from one wire to the other through the screw, skipping the filament, so the bulb stays dark. That is also a direct path from one end of the battery to the other, a **short circuit**, which makes the wires and cells hot. Disconnect at once, then move one wire to the other screw. This can happen to anyone who builds circuits. If you got burned, hold the burn under cool running water (a child also tells an adult), and for a burn as big as your palm or larger call 911 or your local emergency number (MedlinePlus, Burns, checked January 1, 2027).
+No. The current can go from one wire to the other through the screw, skipping the filament, so the bulb stays dark. That is also a direct path from one end of the battery to the other, a **short circuit**, which makes the wires and cells hot. Disconnect at once, then move one wire to the other screw. This can happen to anyone who builds circuits. If you got burned, hold the burn under cool running water (a child also tells an adult), and call 911 or your local emergency number if the skin is white or blackened, if a blistering burn is wider than 2 inches (5 cm), or if a burn that blisters is on the hands, feet, face, groin, buttocks or a large joint (MedlinePlus, Burns, checked January 1, 2027).
 
 </details>
 

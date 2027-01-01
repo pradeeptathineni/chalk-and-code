@@ -49,7 +49,7 @@ Its main job is to protect the **wires in the walls**. Wires carrying too much c
 
 Parallel currents add, so several strong appliances on one circuit can ask for more than the wires should carry. All of it has to pass through the guard:
 
-- A **fuse** holds a thin strip that melts when the current is too high. You replace it.
+- A **fuse** holds a thin strip that melts when the current is too high. An adult replaces it with one of the same rating, never a bigger one.
 - A **circuit breaker** is a switch that trips open. An adult can reset it after the cause is found.
 
 **Mains electricity**, the supply at a wall socket, can kill. A battery's few volts cannot push a dangerous current through dry skin. The wall supply can, and wet skin makes it worse. A damaged cord can have live metal showing, so don't touch it: have that circuit switched off at the breaker and the cord replaced.

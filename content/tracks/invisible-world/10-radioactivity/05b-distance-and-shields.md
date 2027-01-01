@@ -8,7 +8,8 @@ track: invisible-world
 unit: radioactivity
 prerequisites: [invisible-world.radioactivity.the-geiger-counter]
 sims: [geiger-counter]
-sources: []
+sources:
+  - { title: "US EPA, Radiation Basics (checked January 1, 2027)", url: "https://www.epa.gov/radiation/radiation-basics", license: "public domain (US government work)", use: reference }
 audience: ["grades 6–10"]
 defaultView: learn
 estimatedMinutes: 25
