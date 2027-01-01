@@ -10,6 +10,7 @@ prerequisites: [electricity.fields-and-voltage.capacitors, electricity.voltage-c
 sims: [fill-and-empty]
 sources:
   - { title: "OpenStax College Physics 2e, 21.6 DC Circuits Containing Resistors and Capacitors", url: "https://openstax.org/books/college-physics-2e/pages/21-6-dc-circuits-containing-resistors-and-capacitors", license: "CC-BY-4.0", use: reference }
+  - { title: "MedlinePlus, Electrical injury", url: "https://medlineplus.gov/ency/article/000053.htm", license: "reference only", use: reference }
 audience: ["grades 8–12"]
 defaultView: learn
 estimatedMinutes: 30
@@ -159,6 +160,8 @@ At the very start. The capacitor has no voltage yet, so the whole battery voltag
 **One thing to do today:** find something that fades or takes a moment to be ready, such as a charger light after it is unplugged. Count the seconds. A resistor and a capacitor are probably setting that time.
 
 **Stay safe:** use batteries and small capacitors. Some capacitors have a + and a – end and must go in the right way around. A large capacitor can hold its charge after the battery is gone, so empty it through a resistor before you touch its legs.
+
+**If someone gets a shock from one:** don't touch them while they touch the part, switch off the power if you can do it safely, and call 911 or your local emergency number. It can happen to anyone who handles electronics (MedlinePlus, Electrical injury, checked January 1, 2027).
 
 **Worth keeping:** a capacitor's voltage can't jump, and resistance × capacitance sets how long it takes.
 

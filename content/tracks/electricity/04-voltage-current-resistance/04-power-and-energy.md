@@ -10,6 +10,7 @@ prerequisites: [electricity.voltage-current-resistance.ohms-law]
 sims: [power-meter]
 sources:
   - { title: "OpenStax College Physics 2e, 20.4 Electric Power and Energy", url: "https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy", license: "CC-BY-4.0", use: reference }
+  - { title: "MedlinePlus, Burns", url: "https://medlineplus.gov/ency/article/000030.htm", license: "reference only", use: reference }
 audience: ["grades 6–8"]
 defaultView: learn
 estimatedMinutes: 30
@@ -152,6 +153,8 @@ It becomes four times as large: 3 W on 6 V, 12 W on 12 V. Twice the voltage also
 **One thing to do today:** find the label on a phone charger, a lamp, or a kettle, and read its watts. If it gives only volts and amps, multiply them.
 
 **Stay safe:** the wall-socket numbers in this lesson are for working out on paper. Build only with batteries. A resistor using more than about a quarter of a watt gets hot enough to burn, so if a part feels warm, disconnect it.
+
+**If you have already been burned:** hold the burn under cool running water. It happens to many people who build circuits. For a burn as big as your palm or larger, call 911 or your local emergency number (MedlinePlus, Burns, checked January 1, 2027).
 
 **Worth keeping:** power = voltage × current, and energy = power × time.
 
