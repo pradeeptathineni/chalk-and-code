@@ -65,7 +65,7 @@ It prints:
 Total: 20
 ```
 
-The signs are `+`, `-`, `*` for times, and `/` for divide. A comma in `print` shows both items with a space between. A line starting with `#` is a note for people. Python skips it.
+The signs are `+`, `-`, `*` for times, and `/` for divide. As in math, `*` and `/` are worked out before `+` and `-`. A comma in `print` shows both items with a space between. A line starting with `#` is a note for people. Python skips it.
 
 With text, `+` joins two strings with no space, so `"sun" + "set"` gives `sunset`. `*` repeats a string, so `"ab" * 3` gives `ababab`.
 
@@ -81,6 +81,8 @@ Try this:
 1. Change `*` to `+`. Predict the last line first.
 2. Remove the closing quote on the first line and run. Which line does the message point at?
 3. Try `print("ha" * 3)`. What does times do to a string?
+
+The program in the code pad ends with a task in its comments. Do it there, then press **Check my work** to see what is done and what is still missing. **Start over** brings the first program back.
 
 ## Worked example
 

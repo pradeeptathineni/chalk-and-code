@@ -17,7 +17,7 @@ estimatedMinutes: 30
 
 > **After this lesson you can:**
 > - write a question that is true or false
-> - predict which branch of `if / else` runs
+> - predict which branch (group of blocks) of `if / else` runs
 > - tell when a program checks its question
 
 ## Start here
@@ -43,9 +43,11 @@ else:
     say "left side or middle"
 ```
 
-One branch runs, never both and never neither. The program then carries on below the whole block.
+`if` and `else` each hold a group of blocks, called a **branch**. One branch runs, never both and never neither. The program then carries on below the whole block.
 
-Scratch compares with `<`, `>`, and `=`. You can join questions with `and`, `or`, and `not`. At exactly x 0, `x position > 0` is false, so the `else` branch runs.
+Scratch compares with `<`, `>`, and `=`. You can join questions with `and` (both must be true) and `or` (at least one must be true). `not` turns true into false and false into true. At exactly x 0, `x position > 0` is false, so the `else` branch runs.
+
+A program can also keep a number under a name such as `score`. `set score to 8` makes it 8, and `change score by 5` then makes it 13.
 
 ## Play with it
 

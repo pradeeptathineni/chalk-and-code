@@ -37,7 +37,7 @@ It prints:
 65
 ```
 
-Four lines, and nothing in them is hard. Now the uncomfortable fact: the chip in your computer has no idea what `total` is, what `=` means, or what `print` does. It can't read. It can do perhaps a dozen kinds of tiny thing: copy a number from memory, add two numbers, put a number somewhere, jump to another instruction. Everything a computer has ever done is built out of those.
+Four lines. Now the uncomfortable fact: the chip in your computer has no idea what `total` is, what `=` means, or what `print` does. It can't read. It can do perhaps a dozen kinds of tiny thing: copy a number from memory, add two numbers, put a number somewhere, jump to another instruction. Everything a computer has ever done is built out of those.
 
 So something has to stand between your four lines and the chip.
 
@@ -77,7 +77,7 @@ There are no names and no types in that list, and no `while` or `if`. There are 
 
 One line of Python, `total = a + b`, took two instructions, and that is on a good day. A real `print` is thousands.
 
-Each instruction is stored as one byte: the first half says **what to do**, the second half says **where**. `LOAD` is 1, so `LOAD 12` is `1` then `12`, written `1c` in hexadecimal, where `c` is the digit for 12. The whole program, as the machine holds it:
+Each instruction is stored as one byte: the first half says **what to do**, the second half says **where**. `LOAD` is 1, so `LOAD 12` is `1` then `12`, written `1c` in hexadecimal (counting in sixteens, with the digits 0 to 9 and then a to f), where `c` is the digit for 12. The whole program, as the machine holds it:
 
 ```text
 1c 2d e0 f0 00 00 00 00 00 00 00 00 26 1b 00 00

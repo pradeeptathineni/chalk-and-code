@@ -96,6 +96,21 @@ O
 
 `board[1]` is the second row. `board[1][2]` is the third square of that row. The row comes first, then the column.
 
+`["."] * 3` makes `[".", ".", "."]`. Putting one list into a grid twice does not copy it. Both rows are the same list, so a change in one shows in both.
+
+```python
+row = ["."] * 3
+grid = [row, row]
+grid[0][1] = "X"
+print(grid)
+```
+
+It prints:
+
+```text
+[['.', 'X', '.'], ['.', 'X', '.']]
+```
+
 Two loops visit every square:
 
 ```python

@@ -21,22 +21,47 @@ for count in range(3):
   // ---- Units 5 and 6: the first Python lessons
   print: {
     title: "Code pad: your first program",
-    task: "Press Run. Then change it and run it again.",
+    task: "Press Run, then change the program. Then add the two lines the comments ask for and press Check my work.",
     code: `print("2 + 3")
 print(2 + 3)
 print("Total:", 4 * 5)
+
+# Your task: add two lines under these comments.
+# 1. Print 6 * 7 just as it is written, as text.
+# 2. Print what 6 * 7 comes to. Let Python work it out.
 `,
+    checks: [
+      { say: "One line shows 6 * 7 as written. That needs quotes around it.", prints: "^6 *\\* *7 *$" },
+      { say: "Another line shows the answer, 42. That needs no quotes.", prints: "^42 *$" },
+      { say: "Python works the answer out: the program has 6 * 7 outside quotes.", has: "^[^#\"'\\n]*\\b(?:6 *\\* *7|7 *\\* *6)\\b" },
+    ],
+    done: "Quotes keep the text as it is. Without quotes, Python does the sum first.",
   },
   variables: {
     title: "Code pad: variables and input",
-    task: "Press Run and answer the question in the box under the output.",
+    task: "Press Run and answer the question under the output. Then do the task in the comments and press Check my work.",
+    inputs: ["10"],
     code: `age = input("How old are you? ")
 print("Next year:", int(age) + 1)
+
+# Your task: share 17 stickers among 5 friends. Write it under these comments.
+# 1. Make a name stickers that holds 17.
+# 2. Use stickers to set a name each: how many whole stickers each friend gets.
+# 3. Use stickers to set a name left: how many are left over.
 `,
+    checks: [
+      { say: "stickers holds 17.", name: "stickers", want: 17 },
+      { say: "each holds how many one friend gets, which is 3. The // sign keeps the whole number.", name: "each", want: 3 },
+      { say: "left holds how many are left over, which is 2. The % sign gives the remainder.", name: "left", want: 2 },
+      { say: "each is worked out from stickers, not typed in.", has: "^[^#\\n]*\\beach\\b[^#\\n=]*=[^#\\n]*\\bstickers\\b" },
+      { say: "left is worked out from stickers, not typed in.", has: "^[^#\\n]*\\bleft\\b[^#\\n=]*=[^#\\n]*\\b(?:stickers|each)\\b" },
+    ],
+    done: "You stored a number once and worked two more out from it.",
   },
   "if": {
     title: "Code pad: decisions",
-    task: "Press Run. Change the score and predict the word before each run.",
+    task: "Press Run and change the score. Then do the task in the comments and press Check my work.",
+    inputs: ["18"],
     code: `score = 82
 
 if score >= 95:
@@ -46,11 +71,25 @@ elif score >= 70:
 else:
     print("try again")
 print("done")
+
+# Your task: the next line asks for a temperature.
+temperature = int(input("Temperature? "))
+# Under these comments, print one word for it:
+#   cold  if it is under 10
+#   hot   if it is 25 or more
+#   mild  for anything in between
 `,
+    checks: [
+      { say: "With 9 typed, it prints cold and neither of the other two words.", inputs: ["9"], prints: "(?<![\\s\\S])(?![\\s\\S]*\\b(?:[Mm]ild|[Hh]ot)\\b)[\\s\\S]*\\b[Cc]old\\b" },
+      { say: "With 10 typed, it prints mild and neither of the other two words.", inputs: ["10"], prints: "(?<![\\s\\S])(?![\\s\\S]*\\b(?:[Cc]old|[Hh]ot)\\b)[\\s\\S]*\\b[Mm]ild\\b" },
+      { say: "With 24 typed, it prints mild and neither of the other two words.", inputs: ["24"], prints: "(?<![\\s\\S])(?![\\s\\S]*\\b(?:[Cc]old|[Hh]ot)\\b)[\\s\\S]*\\b[Mm]ild\\b" },
+      { say: "With 25 typed, it prints hot and neither of the other two words.", inputs: ["25"], prints: "(?<![\\s\\S])(?![\\s\\S]*\\b(?:[Cc]old|[Mm]ild)\\b)[\\s\\S]*\\b[Hh]ot\\b" },
+    ],
+    done: "You checked both sides of each edge, which is where mistakes in an if usually hide.",
   },
   loops: {
     title: "Code pad: for and while",
-    task: "Press Step again and again and watch i and time_left change.",
+    task: "Press Step and watch i and time_left change. Then do the tasks in the comments and press Check my work.",
     code: `for i in range(1, 6):
     print(i, end=" ")
 print()
@@ -60,11 +99,25 @@ while time_left > 0:
     print(time_left)
     time_left -= 1
 print("Time!")
+
+# Your tasks: write them under these comments.
+# 1. With a for loop, add up the even numbers from 2 to 20 in a name total.
+# 2. You save 8 a week. With a while loop, keep saving until you have 50 or more.
+#    Keep the money in a name saved, and count the weeks in a name weeks.
 `,
+    checks: [
+      { say: "total ends up as 110, the even numbers from 2 to 20 added together.", name: "total", want: 110 },
+      { say: "total grows inside a loop, one number at a time.", has: "(?:^[ \\t]+|[:;][ \\t]*)total[ \\t]*(?:\\+=|=[^\\n]*\\btotal\\b)" },
+      { say: "saved ends up as 56, the first amount that is 50 or more.", name: "saved", want: 56 },
+      { say: "weeks ends up as 7.", name: "weeks", want: 7 },
+      { say: "A while loop does the saving.", has: "^[ \\t]*while\\b[^\\n]*\\bsaved\\b|^[ \\t]*while\\b[^\\n]*\\bweeks\\b|^[ \\t]*while +True\\b" },
+      { say: "weeks is counted up inside the loop.", has: "(?:^[ \\t]+|[:;][ \\t]*)weeks[ \\t]*(?:\\+=|=[^\\n]*\\bweeks\\b)" },
+    ],
+    done: "A for loop suits a known set of numbers. A while loop suits going on until something is true.",
   },
   naming: {
     title: "Code pad: naming steps",
-    task: "Press Step and watch the marked line jump into cheer and back.",
+    task: "Press Step and watch the jump into cheer and back. Then do the task in the comments and press Check my work.",
     code: `def cheer():
     print("Hip hip")
     print("Hooray!")
@@ -73,18 +126,38 @@ print("start")
 cheer()
 cheer()
 print("end")
+
+# Your task: write it under these comments.
+# 1. Make a function called dance that prints step on one line and spin on the next.
+# 2. Call dance three times.
 `,
+    checks: [
+      { say: "There is a function called dance, with empty brackets: def dance():", has: "^def dance[ \\t]*\\([ \\t]*\\)[ \\t]*:" },
+      { say: "The program calls it by writing dance() on a line.", has: "^[ \\t]*(?:(?:for|while)\\b[^\\n]*:[ \\t]*)?dance[ \\t]*\\([ \\t]*\\)" },
+      { say: "step and then spin are printed three times over.", prints: "^[Ss]tep *\\n[Ss]pin *$[\\s\\S]*^[Ss]tep *\\n[Ss]pin *$[\\s\\S]*^[Ss]tep *\\n[Ss]pin *$" },
+    ],
+    done: "The dance is written once and used three times. Change it in one place and all three change.",
   },
   inputs: {
     title: "Code pad: inputs and outputs",
-    task: "Press Step and watch width and height appear inside area, then vanish.",
+    task: "Press Step and watch width and height come and go. Then do the task in the comments and press Check my work.",
     code: `def area(width, height):
     return width * height
 
 room = area(4, 3)
 rug = area(2, 1)
 print(room - rug)
+
+# Your task: write it under these comments.
+# Make a function perimeter(width, height) that gives back the distance
+# all the way round a rectangle. Use return.
 `,
+    checks: [
+      { say: "perimeter(4, 3) gives back 14. To give a value back, use return, not print.", call: "perimeter", args: [4, 3], want: 14 },
+      { say: "perimeter(10, 1) gives back 22.", call: "perimeter", args: [10, 1], want: 22 },
+      { say: "perimeter(2.5, 2) gives back 9.", call: "perimeter", args: [{"float": 2.5}, 2], want: 9 },
+    ],
+    done: "Your function takes any two sides and hands the answer back, so other code can use it.",
   },
   ask: {
     title: "Code pad: ask, work out, answer",
@@ -125,6 +198,35 @@ print("Change:", left)
       { say: 'It prints "Change: 25".', prints: "^Change: 25$" },
     ],
     done: "You found it by watching a value go wrong on one line. No guessing was needed.",
+  },
+
+  reuse: {
+    title: "Code pad: build on what you have",
+    task: "Write the two functions the comments ask for, then press Check my work.",
+    code: `import math
+
+
+def area(width, height):
+    return width * height
+
+
+# 1. Write floor_cost(width, height, price). It gives back what it costs to
+#    cover a floor when one square unit costs price. Call area to get the size.
+
+# 2. Write side_of_square(size). It gives back the side of a square whose area
+#    is size. math.sqrt can work that out.
+
+
+print(area(5, 3))
+`,
+    checks: [
+      { say: "floor_cost(5, 3, 2) gives back 30.", call: "floor_cost", args: [5, 3, 2], want: 30 },
+      { say: "floor_cost(4, 4, 10) gives back 160.", call: "floor_cost", args: [4, 4, 10], want: 160 },
+      { say: "floor_cost calls area instead of doing that sum again.", has: "^def floor_cost\\b(?:[^\\n]|\\n(?=[ \\t#\\n]))*?\\barea[ \\t]*\\(" },
+      { say: "side_of_square(16) gives back 4.", call: "side_of_square", args: [16], want: 4 },
+      { say: "side_of_square(81) gives back 9.", call: "side_of_square", args: [81], want: 9 },
+    ],
+    done: "One function used another, and a module did the hard sum. That is how bigger programs are built.",
   },
 
   // ---- Unit 8: lists and text

@@ -23,7 +23,7 @@ defaultView: learn
 
 A friend asks you to meet at number 12 on your street. Which house do you go to? You already know this one: number 12. A message that names a place tells you where to look.
 
-This program stops with an error. Before reading on, find three facts in the message: the kind of error, the line, and what Python says is wrong.
+This program stops with an error. The message opens with `Traceback`, Python's word for the trail of steps that led there. Before reading on, find three facts in the message: the kind of error, the line, and what Python says is wrong.
 
 ```text
 Traceback (most recent call last):
@@ -83,7 +83,7 @@ It prints:
 None
 ```
 
-Python tries the lines under `try`. If one of them raises a `ValueError`, it jumps to the lines under `except ValueError` and carries on from there. If nothing goes wrong, the `except` part is skipped.
+Python tries the lines under `try`. If one of them raises a `ValueError` (runs into that error), it jumps to the lines under `except ValueError` and carries on from there. If nothing goes wrong, the `except` part is skipped.
 
 `None` is Python's value for "nothing here". A function that can't give a real answer often gives back `None`, and the caller checks for it with `is None`.
 

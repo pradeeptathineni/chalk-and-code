@@ -29,7 +29,7 @@ You have two lists: `names = ["Ana", "Bo", "Cy"]` and `scores = [7, 3, 8]`. What
 
 "A dictionary is a list with words for positions, so it has a first item I can get with `[0]`."
 
-It feels right because a dictionary prints in the order you filled it. But `[0]` in a dictionary means "the entry whose **key** is 0". If there is no such key, Python stops with `KeyError`. You reach into a dictionary by key, never by position.
+It feels right because a dictionary prints in the order you filled it. But `[0]` in a dictionary means "the entry whose **key** (the name it is stored under) is 0". If there is no such key, Python stops with `KeyError`. You reach into a dictionary by key, never by position.
 
 ## The idea
 

@@ -53,7 +53,7 @@ It feels right because the games and apps you use are enormous. Those were built
 
 **4. Name the data.** What does the program have to remember? A quiz remembers a list of questions with their answers, and a score. Choose the shape: a list, a dictionary, a list of dictionaries. You know all three.
 
-**5. List the functions.** For each one write its name, what goes in, and what comes back. Aim for functions that **take inputs and return a value** without printing or asking. Those are easy to test. Keep the printing and the `input` calls in `main` or close to it.
+**5. List the functions.** For each one write its name, what goes in, and what comes back. Aim for functions that **take inputs and return a value** without printing or asking. Those can be tested with `assert`. Keep the printing and the `input` calls in `main` or close to it.
 
 For the quiz:
 

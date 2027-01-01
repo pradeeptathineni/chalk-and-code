@@ -46,7 +46,7 @@ when green flag clicked
 
 `repeat until` checks its question **before** each pass. It stops looping once the answer is true. Each pass takes a little over a second, which is close enough for a game.
 
-Scratch also has a `timer` block that counts seconds by itself. `reset timer` sets it to 0.
+Scratch also has a `timer` block that counts seconds by itself. `reset timer` sets it to 0. `round` gives the nearest whole number, so `round (timer)` turns 3.02 into 3.
 
 ## Play with it
 

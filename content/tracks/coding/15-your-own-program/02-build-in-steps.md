@@ -156,7 +156,7 @@ Your guess: got it
 That took 2 guesses.
 ```
 
-1. The secret is fixed at 12 for now. A fixed secret makes the game easy to check by hand. `random.randint(1, 20)` goes in on a later trip, as one change.
+1. The secret is fixed at 12 for now. A fixed secret lets you check the game by hand. `random.randint(1, 20)` goes in on a later trip, as one change.
 2. `break` leaves the loop. The bad guess was not counted, a decision the plan didn't mention, so it gets a line in the plan.
 3. Two functions, two tests, and a game that can be played. The next trip adds `rating`.
 

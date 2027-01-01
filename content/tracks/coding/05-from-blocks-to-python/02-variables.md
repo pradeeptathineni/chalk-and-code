@@ -57,6 +57,10 @@ It prints:
 score is 7
 ```
 
+`-=` takes away the same way `+=` adds: `score -= 1` means `score = score - 1`.
+
+Two more signs help with sharing. `//` divides and keeps only the whole number, so `17 // 5` is 3. `%` gives the remainder, what is left over, so `17 % 5` is 2.
+
 `input` always gives back a **string**, even when you type digits. `int(...)` turns it into a whole number.
 
 ```text
@@ -80,6 +84,8 @@ Try this:
 1. Remove `int(...)` so the line says `age + 1`. Read the error. Which two kinds of thing did it try to add?
 2. Put `int(...)` back. Change `"Next year:"` to `"Age in months:"` and `+ 1` to `* 12`. Predict what it shows for 10.
 3. Type `ten` instead of 10. What happens?
+
+The program in the code pad ends with a task in its comments. Do it there, then press **Check my work** to see what is done and what is still missing. **Start over** brings the first program back.
 
 ## Worked example
 
