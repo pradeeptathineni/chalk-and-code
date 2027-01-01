@@ -169,6 +169,7 @@ Open drawers move weight forward, and full top drawers put it high. Both carry t
 
 ## Where this goes next
 
+- [Efficiency: where the wasted energy goes](./07-efficiency.md)
 - [Waves and sound](../04-waves-and-sound/index.md), where energy travels
 
 ## Sources and credits

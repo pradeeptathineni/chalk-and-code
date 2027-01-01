@@ -4980,6 +4980,28 @@
       "href": "tracks/physics/03-energy/06-will-it-tip"
     },
     {
+      "id": "physics.energy.efficiency",
+      "type": "lesson",
+      "label": "Efficiency: where the wasted energy goes",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "energy",
+      "summary": "Work out what share of the energy put in does the job you wanted, and follow the rest.",
+      "href": "tracks/physics/03-energy/07-efficiency"
+    },
+    {
+      "id": "physics.energy.energy-sources",
+      "type": "lesson",
+      "label": "Comparing energy sources",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "physics",
+      "unit": "energy",
+      "summary": "Compare coal, gas, nuclear, water, wind and sunlight by asking the same questions of each.",
+      "href": "tracks/physics/03-energy/08-energy-sources"
+    },
+    {
       "id": "unit.physics.waves-and-sound",
       "type": "unit",
       "label": "waves-and-sound"
@@ -12258,6 +12280,36 @@
     {
       "source": "physics.energy.will-it-tip",
       "target": "sim.balance-point",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.energy.efficiency",
+      "target": "unit.physics.energy",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.energy.kinds-and-changes",
+      "target": "physics.energy.efficiency",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.efficiency",
+      "target": "sim.energy-chain",
+      "type": "uses-sim"
+    },
+    {
+      "source": "physics.energy.energy-sources",
+      "target": "unit.physics.energy",
+      "type": "part-of"
+    },
+    {
+      "source": "physics.energy.efficiency",
+      "target": "physics.energy.energy-sources",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.energy-sources",
+      "target": "sim.energy-chain",
       "type": "uses-sim"
     },
     {

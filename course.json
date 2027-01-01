@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:664ccf47cc9756560b877926710e5c8e7e23d8733a5ad160d910d30941bf1c7c",
+  "version": "sha256:b852e4bc745b534fcf33117043aeab0df1042396c898efb792b759bb2597adfc",
   "units": [
     {
       "id": "math.number-sense",
@@ -630,7 +630,9 @@
         "physics.energy.roller-coasters",
         "physics.energy.levers",
         "physics.energy.balance-point",
-        "physics.energy.will-it-tip"
+        "physics.energy.will-it-tip",
+        "physics.energy.efficiency",
+        "physics.energy.energy-sources"
       ]
     },
     {
