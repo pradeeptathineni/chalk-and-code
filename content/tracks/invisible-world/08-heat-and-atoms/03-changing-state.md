@@ -138,6 +138,7 @@ When the water inside freezes, it expands by about 9%. The pipe can't stretch th
 
 ## Where this goes next
 
+- The water that evaporated comes back: [Water out of the air](./05-condensation.md)
 - Nobody has seen these particles through a microscope. So how does anyone know? [How do we know atoms are there?](./04-how-we-know-atoms.md)
 - [Air and pressure](../07-air-and-pressure/index.md), for what gas particles do to the walls around them
 

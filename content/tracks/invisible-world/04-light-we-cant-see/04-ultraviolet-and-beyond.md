@@ -12,6 +12,7 @@ sources:
   - { title: "NASA Science, Ultraviolet Waves", url: "https://science.nasa.gov/ems/10_ultravioletwaves/", license: "public domain (US government work)", use: reference }
   - { title: "NASA Science, X-Rays", url: "https://science.nasa.gov/ems/11_xrays/", license: "public domain (US government work)", use: reference }
   - { title: "OpenStax College Physics 2e, 24.3 The Electromagnetic Spectrum", url: "https://openstax.org/books/college-physics-2e/pages/24-3-the-electromagnetic-spectrum", license: "CC-BY-NC-SA-4.0", use: reference }
+  - { title: "NASA Ozone Watch, Ozone facts (checked January 1, 2027)", url: "https://ozonewatch.gsfc.nasa.gov/facts/", license: "public domain (US government work)", use: reference }
 audience: ["grades 5–8"]
 defaultView: learn
 estimatedMinutes: 30
@@ -50,6 +51,8 @@ It feels right because you mostly hear the word "radiation" in warnings.
 - Ordinary window glass blocks most of the ultraviolet that burns. That's the window's secret.
 - Some materials soak up ultraviolet and give the energy back as visible light. That's why posters and white T-shirts glow under a "black light".
 - Bees can see ultraviolet. Many flowers have ultraviolet patterns, invisible to us, that guide bees to the nectar.
+
+**Ozone** is a gas made of three oxygen atoms stuck together. High in the atmosphere, a thin spread of it absorbs most of the Sun's ultraviolet before it reaches the ground, though not all of it, which is why shade and sunscreen still matter ([NASA Ozone Watch](https://ozonewatch.gsfc.nasa.gov/facts/), checked January 1, 2027).
 
 **X-rays** were found in 1895 by Wilhelm Röntgen. They have so much energy that they pass straight through skin and muscle, but bone stops more of them. Put a detector behind your hand and you get a shadow picture of your bones. X-rays can damage cells, so they are used when there is a medical reason, with the dose kept as low as will still give a clear picture ([FDA on X-ray imaging](https://www.fda.gov/radiation-emitting-products/medical-imaging/medical-x-ray-imaging), checked January 1, 2027). At the dentist you may not be given a heavy lead apron: since 2024 the American Dental Association no longer recommends one, because it is not needed to protect patients from today's dental X-rays ([ADA on X-ray safety](https://www.ada.org/about/press-releases/ada-releases-updated-recommendations-to-enhance-radiography-safety-in-dentistry), checked January 1, 2027).
 
