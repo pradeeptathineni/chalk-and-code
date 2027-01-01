@@ -16,7 +16,7 @@ let fromLeft = false;
 let shown = false;
 let at = { measure: 0, draw: 0 };
 let drawn = 0;
-let readouts, viewBtns, slider, showBtn;
+let readouts, viewBtns, slider, showBtn, checkBtn;
 
 const target = () => (view === "measure" ? M.MEASURE[at.measure] : M.DRAW[at.draw]);
 const turn = () => (view === "measure" ? target() : drawn);
@@ -30,7 +30,8 @@ function refresh() {
     b.className = on ? "primary" : "";
   });
   slider.input.closest(".control").style.display = measure ? "none" : "";
-  showBtn.textContent = measure ? "Show the size" : "Check my angle";
+  showBtn.style.display = measure ? "" : "none";
+  checkBtn.style.display = measure ? "none" : "";
   document.getElementById("hint").textContent = measure
     ? "The protractor's center is on the corner, and one side lies along a zero. Read where the other side crosses."
     : "One side lies along a zero. Move the other side until the angle is the size asked for.";
@@ -65,7 +66,9 @@ new p5((p) => {
     slider.input.closest(".control").querySelector("output").style.display = "none";
     const left = SimKit.checkbox(controls, { label: "Start from the left side", onChange: (v) => { fromLeft = v; refresh(); } });
     const buttons = document.getElementById("buttons");
-    showBtn = SimKit.button(buttons, { label: "Show the size", primary: true, onClick: () => { shown = true; refresh(); } });
+    const show = () => { shown = true; refresh(); };
+    showBtn = SimKit.button(buttons, { label: "Show the size", primary: true, onClick: show });
+    checkBtn = SimKit.button(buttons, { label: "Check my angle", primary: true, onClick: show });
     SimKit.button(buttons, { label: "Next angle", onClick: () => {
       at[view] = (at[view] + 1) % (view === "measure" ? M.MEASURE : M.DRAW).length;
       drawn = 0; slider.set(0); shown = false; refresh();
