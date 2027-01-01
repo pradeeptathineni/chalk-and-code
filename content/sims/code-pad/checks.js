@@ -14,7 +14,8 @@
       r = Py.run(source, { inputs: c.inputs ?? starter.inputs ?? [], seed: c.seed ?? 1, maxSteps: 400000, files });
       if (r.machine) files = Object.fromEntries(r.machine.files);
     }
-    if (r.error && !(c.call && r.error.type === "EOFError")) return { pass: false, note: `Line ${r.error.line}: ${r.error.type}: ${r.error.message}` };
+    // A program that stops to ask, with nothing typed for it, hasn't gone wrong: `asks` and the tests allow for that
+    if (r.error && !((c.call || c.asks || c.tests) && r.error.type === "EOFError")) return { pass: false, note: `Line ${r.error.line}: ${r.error.type}: ${r.error.message}` };
     if (c.call) {
       const got = Py.callIn(r.machine, c.call, (c.args ?? []).map(Py.toPy));
       if (got.error) return { pass: false, note: `${got.error.type}: ${got.error.message}` };
@@ -22,10 +23,29 @@
     }
     if (c.name) { const v = r.machine.globals.vars.get(c.name); return v !== undefined && Py.eq(v, Py.toPy(c.want)) ? { pass: true } : { pass: false, note: v === undefined ? `There is no name ${c.name}.` : `${c.name} holds ${show(v)}.` }; }
     if (c.tests) { const t = tests(source, starter); return { pass: t.ok && t.rows.length > 0 && t.rows.every((x) => x.pass), note: t.rows.length ? "" : "There are no test_ functions yet." }; }
+    // A key press: the player (the turtle-shaped one) must end higher (rise: 1) or lower (rise: -1) than it was
+    if (c.press) {
+      const turtles = r.machine.turtle?.turtles ?? [], player = turtles.find((t) => t.shape === "turtle") ?? turtles.find((t) => t.used), before = player?.y;
+      const out = Py.turtle.play(r.machine, { ms: 0, keys: [{ at: 0, key: c.press }] });
+      if (out.error) return { pass: false, note: `Line ${out.error.line}: ${out.error.type}: ${out.error.message}` };
+      return player && Math.sign(player.y - before) === c.rise ? { pass: true } : { pass: false, note: `The player did not move ${c.rise > 0 ? "up" : "down"}.` };
+    }
+    // A ball in a box: watched over many frames, it reaches the floor and the ceiling and never goes past `walls`
+    if (c.walls) {
+      const turtles = r.machine.turtle?.turtles ?? [], ball = turtles.find((t) => t.shape === "circle") ?? turtles.find((t) => t.used);
+      let low = 0, high = 0;
+      for (let n = 0; n < 1000 && ball; n++) {
+        const out = Py.turtle.play(r.machine, { ms: 0 });
+        if (out.error) return { pass: false, note: `Line ${out.error.line}: ${out.error.type}: ${out.error.message}` };
+        low = Math.min(low, ball.y); high = Math.max(high, ball.y);
+        if (Math.abs(ball.y) > c.walls) return { pass: false, note: "The ball went off the top or the bottom of the board." };
+      }
+      return high > 160 && low < -160 ? { pass: true } : { pass: false, note: "The ball never got to both the floor and the ceiling." };
+    }
     // A drawing: how many lines, whether the pen came back to where it began, how many filled shapes, how many pen colors
     if (c.drawn) {
       const scene = r.machine.turtle, items = scene?.items ?? [], lines = items.filter((i) => i.k === "line");
-      const first = lines[0], last = lines[lines.length - 1], colors = new Set(lines.map((i) => i.color)).size, fills = items.filter((i) => i.k === "fill").length;
+      const first = lines[0], last = lines[lines.length - 1], colors = new Set(lines.map((i) => i.color)).size, fills = items.filter((i) => i.k === "fill" && i.done && i.points.length > 2).length;
       const closed = !!first && Math.hypot(last.x2 - first.x1, last.y2 - first.y1) < 1;
       const short = [c.drawn.lines && lines.length < c.drawn.lines && `It drew ${lines.length} ${lines.length === 1 ? "line" : "lines"}.`, c.drawn.most && lines.length > c.drawn.most && `It drew ${lines.length} lines.`,
         c.drawn.closed && !closed && "The pen did not end where it began.", c.drawn.fills && fills < c.drawn.fills && "Nothing is filled in yet.", c.drawn.colors && colors < c.drawn.colors && `It used ${colors} pen ${colors === 1 ? "color" : "colors"}.`].filter(Boolean);

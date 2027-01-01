@@ -58,6 +58,7 @@
         open.pop(); continue;
       }
       const attrs = {};
+      if (/=\s*[\u2018\u2019\u201c\u201d]/.test(rawAttrs)) say(`The quote marks on line ${startLine} are curly. Type straight ones, like this: "`);
       for (const a of rawAttrs.matchAll(/([^\s"'<>\/=]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'<>]+)))?/g)) attrs[a[1].toLowerCase()] ??= plain(a[2] ?? a[3] ?? a[4] ?? "");
       if (LEFT_OUT[tag]) say(LEFT_OUT[tag]);
       else if (!TAGS.has(tag) && !["meta", "link"].includes(tag)) say(`This pad doesn't know the tag <${tag}> (line ${startLine}). Check the spelling.`);
@@ -106,6 +107,7 @@
       const property = part.slice(0, colon).trim().toLowerCase(), value = part.slice(colon + 1).trim().replace(/\s+/g, " ");
       if (value.includes(":")) { say(`In the rule for ${where}, a semicolon is missing after the ${property} line.`); continue; }
       if (!PROPS.has(property)) { say(`This pad doesn't use the property "${property.slice(0, 40)}". Check the spelling.`); continue; }
+      if (property === "font-size" && /^(\d*\.)?\d+$/.test(value) && Number(value) !== 0) { say(`In the rule for ${where}, font-size needs a unit, such as ${value}px.`); continue; }
       if (!VALUE.test(value) || FETCHES.test(value)) { say(`This pad can't use that value for ${property}.`); continue; }
       out.push([property, value]);
     }

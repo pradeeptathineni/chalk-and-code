@@ -32,8 +32,8 @@ print("Total:", 4 * 5)
 `,
     checks: [
       { say: "One line shows 6 * 7 as written. That needs quotes around it.", prints: "^6 *\\* *7 *$" },
-      { say: "Another line shows the answer, 42. That needs no quotes.", prints: "^42 *$" },
-      { say: "Python works the answer out: the program has 6 * 7 outside quotes.", has: "^[^#\"'\\n]*\\b(?:6 *\\* *7|7 *\\* *6)\\b" },
+      { say: "Another line shows the answer, 42. That needs no quotes.", prints: "^(?:[^0-9\\n]*[ :=])?42 *$" },
+      { say: "Python works the answer out: the program has 6 * 7 outside quotes.", has: "^(?:[^#\"'\\n]|\"[^\"\\n]*\"|'[^'\\n]*')*\\b(?:6 *\\* *7|7 *\\* *6)\\b" },
     ],
     done: "Quotes keep the text as it is. Without quotes, Python does the sum first.",
   },
@@ -246,6 +246,8 @@ print(len(scores))
     checks: [
       { say: "scores ends up as [10, 3, 8, 9].", name: "scores", want: [10, 3, 8, 9] },
       { say: "The last thing printed is the last score, 9.", prints: "(^|\\n)9\\n$" },
+      { say: "The 9 you print is read from the list, not typed into print.", lacks: "print\\s*\\(\\s*[\"']?9\\b" },
+      { say: "The first score is changed by its position. The list is not typed out again.", lacks: "\\[\\s*10\\s*," },
     ],
     done: "You made a list longer, changed an item in place, and read from the end.",
   },
@@ -291,11 +293,11 @@ def initials(name):
     return ""
 
 
-print(same("Paris", " paris "))
+print(same(" paris ", "Paris"))
 print(initials("ada lovelace"))
 `,
     checks: [
-      { say: 'same("Paris", " paris ") gives True.', call: "same", args: ["Paris", " paris "], want: true },
+      { say: 'same(" paris ", "Paris") gives True.', call: "same", args: [" paris ", "Paris"], want: true },
       { say: 'same("Paris", "London") gives False.', call: "same", args: ["Paris", "London"], want: false },
       { say: 'initials("ada lovelace") gives "AL".', call: "initials", args: ["ada lovelace"], want: "AL" },
       { say: 'initials("Katherine Coleman Johnson") gives "KCJ".', call: "initials", args: ["Katherine Coleman Johnson"], want: "KCJ" },
@@ -334,6 +336,7 @@ print(count_in(grid, "X"))
       { say: 'count_in(grid, "X") gives 4.', call: "count_in", args: [[["X", "O", "X"], [".", "X", "O"], ["O", ".", "X"]], "X"], want: 4 },
       { say: 'count_in works on a board of another size.', call: "count_in", args: [[["O", "O"], ["O", "X"], ["O", "O"]], "O"], want: 5 },
       { say: "show prints the three rows as XOX, .XO, and O.X.", prints: "XOX\\n\\.XO\\nO\\.X\\n" },
+      { say: "show builds each line from the grid, not from typed-out rows.", lacks: "[\"']XOX[\"']" },
     ],
     done: "Rows first, then columns. Every board game, picture, and spreadsheet is a grid like this one.",
   },
@@ -443,7 +446,7 @@ print(find(numbers, 7), looks)
       { say: "find([1, 3, 5, 7, 9], 4) gives -1.", call: "find", args: [[1, 3, 5, 7, 9], 4], want: -1 },
       { say: "find([], 4) gives -1.", call: "find", args: [[], 4], want: -1 },
       { say: "It finds 1998 among 1,000 numbers in 10 looks or fewer.", prints: "^999 ([1-9]|10)\\n" },
-      { say: "It still counts its looks.", has: "looks \\+= 1" },
+      { say: "It still counts its looks.", has: "looks\\s*(\\+=\\s*1\\b|=\\s*looks\\s*\\+\\s*1\\b|=\\s*1\\s*\\+\\s*looks\\b)" },
     ],
     done: "A thousand items in ten looks, a million in twenty. That only works because the list is sorted.",
   },
@@ -504,7 +507,7 @@ print(share(12, 0))
       { say: 'to_number("") gives None.', call: "to_number", args: [""], want: null },
       { say: "share(12, 5) gives 2.", call: "share", args: [12, 5], want: 2 },
       { say: "share(12, 0) gives 0.", call: "share", args: [12, 0], want: 0 },
-      { say: "It names the error it catches, such as except ValueError.", has: "except\\s+\\w" },
+      { say: "It names the error it catches, such as except ValueError.", has: "except\\b\\s*\\(?\\s*[A-Za-z_]" },
       { say: "The program runs to its end without an error." },
     ],
     done: "The program now finishes whatever it is given. Catch the error you expect, by name, and let surprises still stop the program.",
@@ -587,7 +590,7 @@ turtle.done()
     checks: [
       { say: "The square has four sides.", drawn: { lines: 4, most: 4 } },
       { say: "The pen ends where it began.", drawn: { closed: true } },
-      { say: "It uses a loop.", has: "^(for \\w+ in |while )" },
+      { say: "It uses a loop.", has: "^[ \\t]*(for \\w+ in |while )" },
       { say: "The square is filled in.", drawn: { fills: 1 } },
     ],
     done: "Forward, turn, repeat. Every shape with straight sides is that one idea with different numbers.",
@@ -666,7 +669,7 @@ screen.mainloop()
       { say: "bounce(185, 5) gives -5: past the right wall, it turns back.", call: "bounce", args: [185, 5], want: -5 },
       { say: "bounce(-185, -5) gives 5: past the left wall, it turns back.", call: "bounce", args: [-185, -5], want: 5 },
       { say: "bounce(185, -5) gives -5: already heading back, it is left alone.", call: "bounce", args: [185, -5], want: -5 },
-      { say: "The floor and ceiling bounce too.", has: 'move\\["dy"\\] = bounce\\(' },
+      { say: "The floor and ceiling bounce too.", walls: 200 },
     ],
     done: "Move, check, draw, wait, repeat. That loop is inside every game you have played.",
   },
@@ -732,8 +735,8 @@ screen.mainloop()
       { say: "touching(0, 0, 30, 0) gives False.", call: "touching", args: [0, 0, 30, 0], want: false },
       { say: "touching(100, 60, 100, 60) gives True.", call: "touching", args: [100, 60, 100, 60], want: true },
       { say: "touching(0, 0, 15, 15) gives False: that is more than 20 away.", call: "touching", args: [0, 0, 15, 15], want: false },
-      { say: "The Up key is wired to a function.", has: 'onkeypress\\(\\w+, "Up"\\)' },
-      { say: "The Down key is wired to a function.", has: 'onkeypress\\(\\w+, "Down"\\)' },
+      { say: "Pressing Up moves the player up.", press: "Up", rise: 1 },
+      { say: "Pressing Down moves the player down.", press: "Down", rise: -1 },
     ],
     done: "Keys, movement, touching, score. You have every piece of the catching game, and of your own.",
   },
@@ -762,7 +765,7 @@ print(scores)
       { say: "median([3, 1, 2]) gives 2: the middle by size, not by position.", call: "median", args: [[3, 1, 2]], want: 2 },
       { say: "median([1, 2, 3, 4]) gives 2.5: halfway between the middle two.", call: "median", args: [[1, 2, 3, 4]], want: 2.5 },
       { say: "median([5]) gives 5.", call: "median", args: [[5]], want: 5 },
-      { say: "The list it was given is left in the order it came in.", prints: "\\n\\[3, 1, 2\\]\\n$" },
+      { say: "The list it was given is left in the order it came in.", prints: "^\\[3, 1, 2\\]$" },
       { say: "There are at least three tests.", has: "(^def test_\\w+\\s*\\([\\s\\S]*){3}" },
       { say: "Every test passes.", tests: true },
     ],
@@ -797,7 +800,8 @@ print(has_repeat([4, 7, 4]), looks)
       { say: 'has_repeat(["a", "b", "a"]) gives True.', call: "has_repeat", args: [["a", "b", "a"]], want: true },
       { say: "has_repeat([]) gives False.", call: "has_repeat", args: [[]], want: false },
       { say: "150 different numbers take 150 looks or fewer.", prints: "^False (\\d{1,2}|1[0-4]\\d|150)\\n" },
-      { say: "It still counts its looks.", has: "looks \\+= 1" },
+      { say: "It still counts its looks.", has: "looks (\\+=|= *looks *\\+) *1\\b" },
+      { say: "It remembers what it has seen in a dictionary, not a list.", has: "= *(\\{ *\\}|dict\\(\\))" },
     ],
     done: "From 22,500 looks to 150. For a million items that is the difference between hours and a blink.",
   },
@@ -820,9 +824,10 @@ print(first.pages + second.pages)
 `,
     checks: [
       { say: "It prints Holes, then 419.", prints: "^Holes\\n419\\n" },
-      { say: "__init__ stores the title on the object.", has: "self\\.title\\s*=" },
-      { say: "__init__ stores the pages on the object.", has: "self\\.pages\\s*=" },
-      { say: "A third book's title is printed.", prints: "^Holes\\n419\\n.+" },
+      { say: "__init__ stores the title on the object.", has: "self\\.title\\b[^=\\n]*=" },
+      { say: "__init__ stores the pages on the object.", has: "self\\.pages\\b[^=\\n]*=" },
+      { say: "There are three books.", has: "(\\bBook\\([\\s\\S]*){3}" },
+      { say: "A third book's title is printed.", prints: "^Holes\\n419\\n(?!<).+" },
     ],
     done: "One class, three books. Each object carries its own title and pages.",
   },
@@ -868,7 +873,7 @@ print(jar)
       { say: "Bo adds 3 and 3 and takes 1: Bo's jar: 5 coins.", call: "after", args: ["Bo", [3, 3], [1]], want: "Bo's jar: 5 coins" },
       { say: "Cy adds 2 and tries to take 5: Cy's jar: 2 coins.", call: "after", args: ["Cy", [2], [5]], want: "Cy's jar: 2 coins" },
       { say: "Taking every coin is allowed: Di's jar: 0 coins.", call: "after", args: ["Di", [4], [4]], want: "Di's jar: 0 coins" },
-      { say: "__str__ gives the text back with return.", has: "def __str__\\(self\\):\\s*\\n\\s+return " },
+      { say: "__str__ gives the text back with return.", has: "def __str__\\(self\\):[^\\n]*\\n(?:(?![ \\t]*def |\\S)[^\\n]*\\n)*?[ \\t]+return\\b" },
     ],
     done: "The jar looks after its own coins. Nothing outside it can take more than it holds.",
   },
@@ -918,7 +923,7 @@ print(names_in_order(runners))
       { say: "The race prints 4, then Bo: 58 s, then the names from fastest to slowest.", out: "4\nBo: 58 s\n['Bo', 'Di', 'Ana', 'Cy']" },
       { say: "Another race: Lu 45, Mo 44, Ny 50 gives Mo first.", call: "check", args: [[["Lu", 45], ["Mo", 44], ["Ny", 50]]], want: [3, "Mo", ["Mo", "Lu", "Ny"]] },
       { say: "A race of one runner works.", call: "check", args: [[["Zed", 90]]], want: [1, "Zed", ["Zed"]] },
-      { say: "make_runners makes Runner objects.", has: "Runner\\(row\\[0\\], ?row\\[1\\]\\)|Runner\\(\\*row\\)|Runner\\(\\w+, ?\\w+\\)" },
+      { say: "make_runners makes Runner objects.", has: "\\bRunner\\( *[*A-Za-z_][^\\n]*\\)" },
     ],
     done: "Rows went in, objects came out, and every question after that was asked of the objects.",
   },
@@ -970,7 +975,7 @@ print(GroupTicket("Class 6B", 12, 20))
       { say: "It prints Adult: 12, Child: 6.0, 18.0, True, then Class 6B: 240.", out: "Adult: 12\nChild: 6.0\n18.0\nTrue\nClass 6B: 240" },
       { say: "At a price of 10 with a group of 4, the bill is 55.", call: "bill", args: [10, 4], want: 55 },
       { say: "At a price of 8 with a group of 1, the bill is 20.", call: "bill", args: [8, 1], want: 20 },
-      { say: "GroupTicket lets Ticket store the name and price, with super().", has: "super\\(\\)\\.__init__\\(name, ?price\\)" },
+      { say: "GroupTicket lets Ticket store the name and price, with super().", has: "super\\(\\)\\.__init__\\( *\\w+, *\\w+ *\\)" },
       { say: "Neither child class writes __str__ again.", lacks: "def __str__[\\s\\S]*def __str__" },
     ],
     done: "Both kinds of ticket print themselves with a method they never wrote. They got it from Ticket.",
@@ -998,7 +1003,7 @@ with open("chores.txt", "w") as f:
       { say: "The program prints the file's text.", out: "feed the cat\nwater the plants\ntake out the bins\nsweep the hall" },
       { say: "count.txt holds 4.", file: "count.txt", holds: "4" },
       { say: "Run twice, chores.txt still holds four chores.", runs: 2, file: "chores.txt", holds: "feed the cat\nwater the plants\ntake out the bins\nsweep the hall" },
-      { say: "The fourth chore is added with \"a\".", has: "open\\(\"chores\\.txt\", ?\"a\"\\)" },
+      { say: "The fourth chore is added with \"a\".", has: "open\\( *[\"']chores\\.txt[\"'], *(mode *= *)?[\"']a[\"']" },
     ],
     done: "\"w\" started the list again on every run, and \"a\" added to it. Both letters did their job.",
   },
@@ -1145,7 +1150,8 @@ print(calls)
       { say: "A tree 5 deep takes 63 calls.", out: "63" },
       { say: "It draws every branch.", drawn: { lines: 62 } },
       { say: "The pen ends where it began.", drawn: { closed: true } },
-      { say: "It still counts its calls.", has: "calls \\+= 1" },
+      { say: "It still counts its calls.", has: "calls (\\+=|= *calls *\\+) *1\\b" },
+      { say: "Both smaller trees are smaller than the one they grow from.", lacks: "^[ \\t]+tree\\( *size *," },
     ],
     done: "One short function drew 31 branches. Each call drew a single line and left the rest to two smaller calls.",
   },
@@ -1178,7 +1184,7 @@ if __name__ == "__main__":
     main()
 `,
     checks: [
-      { say: "The program runs to its end without an error." },
+      { say: "The program runs without an error, up to where it first asks you to type.", asks: true },
       { say: "It has a main function.", has: "^def main\\s*\\(" },
       { say: "It has at least three functions besides main and the tests.", has: "(^def (?!main\\b|test_)\\w+\\s*\\([\\s\\S]*){3}" },
       { say: "It has at least three tests, and each one has an assert.", has: "(^def test_\\w+\\s*\\([^\\n]*\\n(?:[ \\t][^\\n]*\\n|\\n)*?[ \\t]+assert\\b[\\s\\S]*){3}" },
@@ -1381,6 +1387,7 @@ def test_next_speed():
     assert next_speed(12) == 6
 
 
+# Start the game when this file is the program being run.
 if __name__ == "__main__":
     main()
 `,

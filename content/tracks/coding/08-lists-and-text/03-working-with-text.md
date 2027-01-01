@@ -103,6 +103,8 @@ a b c
 True True
 ```
 
+`count` says how many times a piece appears, and `find` gives the position of its first appearance. `startswith` and `isdigit` answer `True` or `False`: does the text start this way, and is it all digits?
+
 Two methods connect strings and lists. `split` cuts text into a list, and `join` glues a list into text.
 
 ```python
@@ -142,7 +144,7 @@ Ana has 7 points, 3 to go.
 Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=text)
 
 Try this:
-1. Run the program. `same("Paris", " paris ")` says `False`. Change `same` so it ignores capitals and spaces around the answer.
+1. Run the program. `same(" paris ", "Paris")` says `False`. Change `same` so it ignores capitals and spaces around the answer.
 2. Write `initials`, so that `initials("ada lovelace")` gives `"AL"`. Split the name, then walk through the words.
 3. Press **Check my work**. Then try `"abc"[0] = "z"` on a line of its own and read the error.
 

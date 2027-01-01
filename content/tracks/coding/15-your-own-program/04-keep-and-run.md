@@ -38,7 +38,7 @@ It feels right because this is the only place you have seen it run. The website 
 
 ## The idea
 
-**1. Keep the file.** In the code pad press **Keep a copy**. You get a file such as `my_program.py`. If no file appears, the page tells you; then select all of your program, copy it, and paste it into a new file in a text editor, saved with a name ending in `.py`. If you are signed in, the program is also kept in your notebook.
+**1. Keep the file.** In the code pad press **Keep a copy**. You get a file such as `my_program.py`. If no file appears, the page tells you; then select all of your program, copy it, and paste it into a new file in a plain text editor (Notepad, or TextEdit after **Format**, **Make Plain Text**), saved with a name ending in `.py`. If you kept copies before, the new one may have a number added, such as `my_program (1).py`, while `my_program.py` is still the oldest. Delete or move the old ones, then press **Keep a copy** once more. If you are signed in, the program is also kept in your notebook.
 
 **2. Get Python.** It is free.
 

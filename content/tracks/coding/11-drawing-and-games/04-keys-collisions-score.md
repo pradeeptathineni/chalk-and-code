@@ -78,7 +78,7 @@ It prints:
 True False
 ```
 
-`** 0.5` is the square root. `touching` takes four numbers and returns `True` or `False`, with no turtles in it at all, so it can be tested like any function from Unit 10. Turtles can also do the sum themselves: `player.distance(star)` gives the distance between two turtles.
+In Python, `**` means "to the power of": `** 2` squares a number, and `** 0.5` is the square root. `touching` takes four numbers and returns `True` or `False`, with no turtles in it at all, so it can be tested like any function from Unit 10. Turtles can also do the sum themselves: `player.distance(star)` gives the distance between two turtles.
 
 **Score.** Keep the number in a dictionary, as with the steps in the last lesson, and use a hidden turtle as a pen to write it:
 

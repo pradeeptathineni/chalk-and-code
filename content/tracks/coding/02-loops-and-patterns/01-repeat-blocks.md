@@ -27,7 +27,7 @@ Clap, tap the desk, clap, tap the desk, clap, tap the desk. Now write it down: c
 
 ## The common wrong idea
 
-A repeat block can look like a shortcut for the next line only. It feels right because a repeat often has just one action inside it. Look at the blocks tucked inside it. If both clap and tap are inside, both happen on every pass. A block below the loop runs after all the passes.
+A **repeat block** tells you to do some actions again. It can look like a shortcut for the next line only. It feels right because a repeat often has just one action inside it. Look at the actions tucked inside it. If both clap and tap are inside, both happen every time round. An action below the repeat happens after all the times round.
 
 ## The idea
 
@@ -40,7 +40,7 @@ repeat 3 times:
 say "done"
 ```
 
-The indentation shows what belongs inside the repeat. A set of instructions like this is also called a **script**. Start at the top of the group after each pass. After the third pass, leave the loop and say "done" once.
+The indentation, the space at the start of a line, shows what belongs inside the repeat. A line with that space is indented. A set of instructions like this is also called a **script**. Start at the top of the group after each pass. After the third pass, leave the loop and say "done" once.
 
 With zero passes, skip the group. The instruction after it still runs. Count the passes before counting the actions inside them.
 
