@@ -426,7 +426,7 @@
   "n": 1,
   "src": "import random\n\nprint(random.randint(1, 6))\n",
   "typed": [],
-  "out": "1\n",
+  "out": "2\n",
   "err": "",
   "random": true
  },

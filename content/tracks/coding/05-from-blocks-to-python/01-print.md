@@ -82,7 +82,7 @@ Try this:
 2. Remove the closing quote on the first line and run. Which line does the message point at?
 3. Try `print("ha" * 3)`. What does times do to a string?
 
-Then press **Start over** and do the task in the comments at the bottom of the program. Press **Check my work** to see what is done and what is still missing.
+The program in the code pad ends with a task in its comments. Do it there, then press **Check my work** to see what is done and what is still missing. **Start over** brings the first program back.
 
 ## Worked example
 

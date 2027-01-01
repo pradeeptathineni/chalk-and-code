@@ -73,7 +73,7 @@ Try this:
 2. Call `area(3, 4)` and `area(4, 3)`. Same result? Would that be true for `width - height`?
 3. Print `width` below the function. What does Python say?
 
-Then press **Start over** and do the task in the comments at the bottom of the program. Press **Check my work** to see what is done and what is still missing.
+The program in the code pad ends with a task in its comments. Do it there, then press **Check my work** to see what is done and what is still missing. **Start over** brings the first program back.
 
 ## Worked example
 

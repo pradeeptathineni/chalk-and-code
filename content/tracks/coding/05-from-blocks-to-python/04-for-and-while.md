@@ -94,7 +94,7 @@ Try this:
 2. Delete `time_left -= 1`. Say what you expect, run it, and stop it with the **Stop** button (in a terminal, with Ctrl and C).
 3. Start `time_left` at 0. How many numbers print?
 
-Then press **Start over** and do the task in the comments at the bottom of the program. Press **Check my work** to see what is done and what is still missing.
+The program in the code pad ends with a task in its comments. Do it there, then press **Check my work** to see what is done and what is still missing. **Start over** brings the first program back.
 
 ## Worked example
 

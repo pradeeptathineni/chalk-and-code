@@ -85,7 +85,7 @@ Try this:
 2. Put `int(...)` back. Change `"Next year:"` to `"Age in months:"` and `+ 1` to `* 12`. Predict what it shows for 10.
 3. Type `ten` instead of 10. What happens?
 
-Then press **Start over** and do the task in the comments at the bottom of the program. Press **Check my work** to see what is done and what is still missing.
+The program in the code pad ends with a task in its comments. Do it there, then press **Check my work** to see what is done and what is still missing. **Start over** brings the first program back.
 
 ## Worked example
 
