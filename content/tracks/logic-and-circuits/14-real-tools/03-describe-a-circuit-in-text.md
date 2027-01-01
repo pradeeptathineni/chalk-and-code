@@ -24,6 +24,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+On the phone, you ask a friend to draw a square with a dot in the middle. Can words alone get it drawn?
+
+<details><summary>Answer</summary>
+
+Yes. You already know this one: words can describe a picture well enough to make it. This lesson does that with circuits.
+
+</details>
+
 You built a multiplexer on the gate bench: four gates and eight wires. A friend is on the phone and wants to build the same one. You can't send the picture. What do you say?
 
 Something like: "Out is A and not Select, or B and Select."
@@ -32,7 +40,7 @@ That one sentence holds the whole circuit. Your friend could build it from the s
 
 ## The common wrong idea
 
-"Verilog looks like a program, so its lines run one after another, top to bottom."
+"Verilog, a way of writing a circuit as text, looks like a program, so its lines run one after another, top to bottom."
 
 The machine you built runs its instructions in order, and this text has lines and semicolons, so it looks like the same kind of thing.
 

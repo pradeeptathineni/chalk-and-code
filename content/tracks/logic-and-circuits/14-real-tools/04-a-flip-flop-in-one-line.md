@@ -32,7 +32,7 @@ Now suppose they went one at a time instead. The first person passes a card, so 
 
 ## The common wrong idea
 
-"The lines inside a clocked block run from top to bottom, so the second line sees what the first line just changed."
+"The lines inside a clocked block, a group of lines that act at each tick, run from top to bottom, so the second line sees what the first line just changed."
 
 That is how the instructions of a program run, and the block has lines in an order, so it reads like one.
 
