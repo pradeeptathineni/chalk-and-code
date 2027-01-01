@@ -122,6 +122,7 @@ Convection: warm air is lighter than cool air, so it rises and collects at the t
 
 ## Where this goes next
 
+- [How much heat does it take to warm something?](./02c-warming-things-up.md)
 - [Melting and boiling](./03-changing-state.md)
 - [Infrared all around you](../04-light-we-cant-see/03-infrared.md), for more on heat as light
 - What that infrared has to do with the whole planet: [The greenhouse effect](./06-greenhouse-effect.md)
