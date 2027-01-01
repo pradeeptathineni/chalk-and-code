@@ -103,6 +103,10 @@ Try this:
 3. Press **Check my work**. It runs your program with two different sets of answers.
 4. Run it once more and type `three` for the minutes. Read the error message.
 
+**Unit 5 problems.** You have reached the end of the unit. The pad below has problems that use what the whole unit taught, each with a check. Write them without looking back, then go back for anything you needed.
+
+Open the sim: [Unit 5 problems](../../../sims/code-pad/index.html?mode=unit5)
+
 ## Worked example
 
 A tip sharer: ask for a bill and how many people, and say what each pays.

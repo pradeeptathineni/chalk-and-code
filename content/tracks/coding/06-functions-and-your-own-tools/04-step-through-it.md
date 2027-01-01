@@ -82,6 +82,10 @@ Try this:
 3. On which line does `spent` stop being what you expected? Fix that line.
 4. Press **Check my work**.
 
+**Unit 6 problems.** You have reached the end of the unit. The pad below has problems that use what the whole unit taught, each with a check. Write them without looking back, then go back for anything you needed.
+
+Open the sim: [Unit 6 problems](../../../sims/code-pad/index.html?mode=unit6)
+
 ## Worked example
 
 Stepping through a loop inside a function. What does `total` hold after each trip?

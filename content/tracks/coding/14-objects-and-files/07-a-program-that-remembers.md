@@ -210,6 +210,10 @@ Try this:
 3. Press **Run** three times and watch `visits.json` grow under "The pad's files". Press "Reset the files" to start again from nothing.
 4. Press **Check my work**.
 
+**Unit 14 problems.** You have reached the end of the unit. The pad below has problems that use what the whole unit taught, each with a check. Write them without looking back, then go back for anything you needed.
+
+Open the sim: [Unit 14 problems](../../../sims/code-pad/index.html?mode=unit14)
+
 ## Worked example
 
 A high-score table keeps the best three scores, with names, between runs.

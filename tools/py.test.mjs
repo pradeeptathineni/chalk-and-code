@@ -193,3 +193,13 @@ test("no check's pattern is slow on a long program that doesn't fit it", () => {
     assert.ok(performance.now() - began < 200, `${mode}: "${c.say}" took ${Math.round(performance.now() - began)} ms`);
   }
 });
+
+test("the unit problem sets take a second right answer, and each common mistake is caught", () => {
+  const { check } = globalThis.PadChecks;
+  const units = JSON.parse(readFileSync(new URL("./fixtures/pad-units.json", import.meta.url), "utf8"));
+  for (const [mode, { right, wrong }] of Object.entries(units)) {
+    const s = globalThis.PAD_STARTERS[mode], failed = (source) => s.checks.filter((c) => !check(c, source, s).pass).map((c) => c.say);
+    assert.deepEqual(failed(right), [], mode);
+    wrong.forEach((source, n) => assert.ok(failed(source).length, `${mode}: wrong answer ${n} passes every check`));
+  }
+});

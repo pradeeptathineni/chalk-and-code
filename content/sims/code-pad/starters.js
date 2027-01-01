@@ -1156,6 +1156,236 @@ print(calls)
     done: "One short function drew 31 branches. Each call drew a single line and left the rest to two smaller calls.",
   },
 
+  // ---- Problem sets at the end of the Python units. Each has three problems in one program, and a check for each
+  unit5: {
+    title: "Code pad: Unit 5 problems",
+    task: "Three problems from this unit. Write each one under its comment, run it, then press Check my work.",
+    inputs: ["7"],
+    code: `# Problem 1. With a loop, print 5, 4, 3, 2, 1, each on its own line. Then print Go!
+
+
+# Problem 2. Add up every number from 1 to 100 that divides by 3 or by 5.
+#            A number that divides by both is added once. Keep the sum in total.
+total = 0
+
+
+# Problem 3. Print even or odd for the number typed.
+number = int(input("A number? "))
+`,
+    checks: [
+      { say: "Problem 1: it counts down from 5 to 1, then prints Go!", prints: "^5\\n4\\n3\\n2\\n1\\nGo!$" },
+      { say: "Problem 1: the numbers are printed from inside a loop, not typed one by one.", has: "^[ \\t]+print\\(\\s*[A-Za-z_]" },
+      { say: "Problem 2: total holds the right sum.", name: "total", want: 2418 },
+      { say: "Problem 3: with 7 typed it prints odd, and not even.", inputs: ["7"], prints: "(?<![\\s\\S])(?![\\s\\S]*\\b[Ee]ven\\b)[\\s\\S]*\\b[Oo]dd\\b" },
+      { say: "Problem 3: with 10 typed it prints even, and not odd.", inputs: ["10"], prints: "(?<![\\s\\S])(?![\\s\\S]*\\b[Oo]dd\\b)[\\s\\S]*\\b[Ee]ven\\b" },
+      { say: "Problem 3: with 0 typed it prints even, and not odd.", inputs: ["0"], prints: "(?<![\\s\\S])(?![\\s\\S]*\\b[Oo]dd\\b)[\\s\\S]*\\b[Ee]ven\\b" },
+    ],
+    done: "A countdown, a running total, and a choice: most first programs are made of these three.",
+  },
+  unit6: {
+    title: "Code pad: Unit 6 problems",
+    task: "Three functions to write. Each one should return its answer. Then press Check my work.",
+    code: `# Problem 1. A bus fare: under 5 years rides free (0), under 18 pays 2, everyone else pays 4.
+def fare(age):
+    return 0
+
+
+# Problem 2. The fare for three riders together. Use fare to work it out.
+def total_fare(first, second, third):
+    return 0
+
+
+# Problem 3. Give True when n is even and False when it is odd.
+def is_even(n):
+    return False
+`,
+    checks: [
+      { say: "fare(4) gives 0.", call: "fare", args: [4], want: 0 },
+      { say: "fare(5) gives 2.", call: "fare", args: [5], want: 2 },
+      { say: "fare(17) gives 2.", call: "fare", args: [17], want: 2 },
+      { say: "fare(18) gives 4.", call: "fare", args: [18], want: 4 },
+      { say: "total_fare(3, 10, 40) gives 6.", call: "total_fare", args: [3, 10, 40], want: 6 },
+      { say: "total_fare(30, 30, 30) gives 12.", call: "total_fare", args: [30, 30, 30], want: 12 },
+      { say: "total_fare calls fare, so the prices are written in one place.", has: "^def total_fare\\b[^\\n]*\\n(?:[ \\t][^\\n]*\\n|\\n)*?[ \\t][^\\n#]*(?<![A-Za-z_])fare\\(" },
+      { say: "is_even(8) gives True.", call: "is_even", args: [8], want: true },
+      { say: "is_even(7) gives False.", call: "is_even", args: [7], want: false },
+      { say: "is_even(0) gives True.", call: "is_even", args: [0], want: true },
+    ],
+    done: "Each function does one job and hands its answer back, so another function can build on it.",
+  },
+  unit8: {
+    title: "Code pad: Unit 8 problems",
+    task: "Three functions about lists and text. Write each one, then press Check my work.",
+    code: `# Problem 1. The longest word in a list. With two of the same length, give the first.
+#            For an empty list, give empty text.
+def longest(words):
+    return ""
+
+
+# Problem 2. The first letter of every word, as capitals: "as soon as possible" gives "ASAP".
+def acronym(phrase):
+    return ""
+
+
+# Problem 3. How many squares in the grid hold "x". A grid is a list of rows.
+def count_x(grid):
+    return 0
+`,
+    checks: [
+      { say: 'longest(["a", "ccc", "bb"]) gives "ccc".', call: "longest", args: [["a", "ccc", "bb"]], want: "ccc" },
+      { say: 'longest(["to", "be", "or"]) gives "to", the first of the equal ones.', call: "longest", args: [["to", "be", "or"]], want: "to" },
+      { say: "longest([]) gives empty text.", call: "longest", args: [[]], want: "" },
+      { say: 'acronym("as soon as possible") gives "ASAP".', call: "acronym", args: ["as soon as possible"], want: "ASAP" },
+      { say: 'acronym("Light Emitting Diode") gives "LED".', call: "acronym", args: ["Light Emitting Diode"], want: "LED" },
+      { say: 'acronym("") gives empty text.', call: "acronym", args: [""], want: "" },
+      { say: "count_x finds all four in a grid of three rows.", call: "count_x", args: [[["x", "."], [".", "x"], ["x", "x"]]], want: 4 },
+      { say: "count_x gives 0 when there are none.", call: "count_x", args: [[[".", "."]]], want: 0 },
+    ],
+    done: "You kept the best so far, built up text, and walked a grid with a loop inside a loop.",
+  },
+  unit9: {
+    title: "Code pad: Unit 9 problems",
+    task: "Three functions about looking things up and putting them in order. Write each one, then press Check my work.",
+    code: `# Problem 1. Count each word in a text. Capitals don't matter.
+#            "Tea tea cake" gives {"tea": 2, "cake": 1}
+def count_words(text):
+    return {}
+
+
+# Problem 2. The table is text with one "name,score" line for each player.
+#            Give the name with the highest score.
+def top_player(table):
+    return ""
+
+
+# Problem 3. The three highest scores, biggest first. With fewer than three, give them all.
+def top_three(scores):
+    return []
+`,
+    checks: [
+      { say: 'count_words("Tea tea cake") gives {"tea": 2, "cake": 1}.', call: "count_words", args: ["Tea tea cake"], want: { tea: 2, cake: 1 } },
+      { say: 'count_words("") gives an empty dictionary.', call: "count_words", args: [""], want: {} },
+      { say: "top_player finds the best of three.", call: "top_player", args: ["Ana,7\nBo,12\nCy,9"], want: "Bo" },
+      { say: "top_player compares scores as numbers, so 10 beats 9.", call: "top_player", args: ["Dee,9\nEli,10"], want: "Eli" },
+      { say: "top_three([3, 9, 1, 7, 5]) gives [9, 7, 5].", call: "top_three", args: [[3, 9, 1, 7, 5]], want: [9, 7, 5] },
+      { say: "top_three([10, 9, 100]) gives [100, 10, 9].", call: "top_three", args: [[10, 9, 100]], want: [100, 10, 9] },
+      { say: "top_three([2, 2]) gives [2, 2].", call: "top_three", args: [[2, 2]], want: [2, 2] },
+    ],
+    done: "A dictionary to count, a loop to find the best, and sorting to rank: the usual questions asked of data.",
+  },
+  unit10: {
+    title: "Code pad: Unit 10 problems",
+    task: "Handle two things that can go wrong, then fix a function and prove it with tests. Press Check my work.",
+    code: `# Problem 1. a divided by b. When b is 0, give None instead of stopping with an error.
+def share(a, b):
+    return a / b
+
+
+# Problem 2. Turn text into a whole number. When the text isn't one, give 0.
+def to_number(text):
+    return int(text)
+
+
+# Problem 3. average is wrong in two ways: one answer is off, and an empty list stops it.
+#            An empty list should give 0. Fix it, then write def test_average(): with asserts.
+def average(numbers):
+    total = 0
+    for n in numbers[1:]:
+        total = total + n
+    return total / len(numbers)
+`,
+    checks: [
+      { say: "share(12, 4) gives 3.", call: "share", args: [12, 4], want: 3 },
+      { say: "share(5, 0) gives None.", call: "share", args: [5, 0], want: null },
+      { say: 'to_number("12") gives 12.', call: "to_number", args: ["12"], want: 12 },
+      { say: 'to_number("-3") gives -3.', call: "to_number", args: ["-3"], want: -3 },
+      { say: 'to_number("twelve") gives 0.', call: "to_number", args: ["twelve"], want: 0 },
+      { say: 'to_number("") gives 0.', call: "to_number", args: [""], want: 0 },
+      { say: "average([2, 4, 9]) gives 5.", call: "average", args: [[2, 4, 9]], want: 5 },
+      { say: "average([]) gives 0.", call: "average", args: [[]], want: 0 },
+      { say: "Your test_average function passes.", tests: true },
+      { say: "One of your asserts tries the empty list.", has: "^[ \\t]+assert\\b[^\\n]*average\\(\\s*\\[\\s*\\]\\s*\\)" },
+    ],
+    done: "You decided what each function does when things go wrong, and wrote that down as a test.",
+  },
+  unit13: {
+    title: "Code pad: Unit 13 problems",
+    task: "Three functions. Two of them must call themselves. Write each one, then press Check my work.",
+    code: `# Problem 1. base multiplied by itself n times, with no ** and no loop.
+#            power(base, 0) is 1. Make power call itself.
+def power(base, n):
+    return 0
+
+
+# Problem 2. The text backwards, with no loop and no [::-1]. Make backwards call itself.
+def backwards(text):
+    return ""
+
+
+# Problem 3. How many times can n be halved (with //) before it reaches 1?
+def halvings(n):
+    return 0
+`,
+    checks: [
+      { say: "power(2, 5) gives 32.", call: "power", args: [2, 5], want: 32 },
+      { say: "power(7, 0) gives 1.", call: "power", args: [7, 0], want: 1 },
+      { say: "power calls itself.", has: "^def power\\b[^\\n]*\\n(?:[ \\t][^\\n]*\\n|\\n)*?[ \\t][^\\n#]*(?<![A-Za-z_])power\\(" },
+      { say: "Neither ** nor a loop is used in the program.", lacks: "^[^#\\n]*(?:\\*\\*|\\bfor\\b.*\\bin\\b.*range\\(n)" },
+      { say: 'backwards("stop") gives "pots".', call: "backwards", args: ["stop"], want: "pots" },
+      { say: 'backwards("") gives empty text.', call: "backwards", args: [""], want: "" },
+      { say: "backwards calls itself.", has: "^def backwards\\b[^\\n]*\\n(?:[ \\t][^\\n]*\\n|\\n)*?[ \\t][^\\n#]*(?<![A-Za-z_])backwards\\(" },
+      { say: "It doesn't use [::-1] or reversed.", lacks: "^[^#\\n]*(?:\\[ *: *: *-1 *\\]|reversed\\()" },
+      { say: "halvings(1) gives 0.", call: "halvings", args: [1], want: 0 },
+      { say: "halvings(8) gives 3.", call: "halvings", args: [8], want: 3 },
+      { say: "halvings(1000) gives 9.", call: "halvings", args: [1000], want: 9 },
+    ],
+    done: "Each call took a smaller piece, and one case stopped without calling again.",
+  },
+  unit14: {
+    title: "Code pad: Unit 14 problems",
+    task: "A class, and a pair of functions that save names to a file and read them back. Then press Check my work.",
+    code: `# Problem 1. A Jar holds marbles. A new jar holds 0. add(n) puts n more in.
+#            take(n) removes n and gives True, or gives False and removes nothing
+#            when the jar holds fewer than n. Keep the number in self.count.
+class Jar:
+    pass
+
+
+# Problem 2. Write each name on its own line of names.txt, replacing what was there.
+def save_names(names):
+    pass
+
+
+# Problem 3. Give the names in names.txt as a list. With no file yet, give an empty list.
+def load_names():
+    return None
+
+
+# These two try your work. Leave them as they are.
+def try_jar(first, second, wanted):
+    jar = Jar()
+    jar.add(first)
+    jar.add(second)
+    ok = jar.take(wanted)
+    return [ok, jar.count, Jar().count]
+
+
+def save_and_load(names):
+    save_names(["old"])
+    save_names(names)
+    return load_names()
+`,
+    checks: [
+      { say: "A jar with 5 and 3 marbles gives up 6, and holds 2. A new jar holds 0.", call: "try_jar", args: [5, 3, 6], want: [true, 2, 0] },
+      { say: "A jar can be emptied exactly.", call: "try_jar", args: [2, 2, 4], want: [true, 0, 0] },
+      { say: "Asked for more than it holds, the jar gives False and keeps them all.", call: "try_jar", args: [1, 2, 4], want: [false, 3, 0] },
+      { say: 'Names saved are the names loaded, and "old" is gone.', call: "save_and_load", args: [["Ana", "Bo"]], want: ["Ana", "Bo"] },
+      { say: "load_names reads a file that is already there.", files: { "names.txt": "Cy\nDee\n" }, call: "load_names", want: ["Cy", "Dee"] },
+      { say: "With no file yet, load_names gives an empty list.", call: "load_names", want: [] },
+    ],
+    done: "The class looks after its own numbers, and the file keeps the names after the program ends.",
+  },
+
   project: {
     title: "Your own program",
     task: "Build your program here. It needs a main function, at least three other functions, and tests that pass. Keep a copy when it works.",

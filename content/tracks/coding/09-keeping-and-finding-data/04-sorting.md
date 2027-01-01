@@ -124,6 +124,10 @@ Try this:
 2. Finish `in_order` with a `while` loop, without `sorted`, `.sort()`, or `min`.
 3. Press **Step** and watch `left` shrink while `result` grows. Then press **Check my work**.
 
+**Unit 9 problems.** You have reached the end of the unit. The pad below has problems that use what the whole unit taught, each with a check. Write them without looking back, then go back for anything you needed.
+
+Open the sim: [Unit 9 problems](../../../sims/code-pad/index.html?mode=unit9)
+
 ## Worked example
 
 Print a week's days from warmest to coolest, then the three most common letters in a word.

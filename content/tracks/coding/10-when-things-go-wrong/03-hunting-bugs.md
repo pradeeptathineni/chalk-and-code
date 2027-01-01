@@ -102,6 +102,10 @@ Try this:
 2. Press **Step** through `longest_word`. Watch `word` and `longest`. On which line does `longest` take a value you didn't expect, and what is that line comparing?
 3. `count_long` has two bugs. Step through it and fix one at a time. Then press **Check my work**.
 
+**Unit 10 problems.** You have reached the end of the unit. The pad below has problems that use what the whole unit taught, each with a check. Write them without looking back, then go back for anything you needed.
+
+Open the sim: [Unit 10 problems](../../../sims/code-pad/index.html?mode=unit10)
+
 ## Worked example
 
 `average_of_passing` should average the scores of 50 or more. For `[40, 60, 80]` it should say 70.0. It says 46.666…
