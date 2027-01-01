@@ -130,10 +130,6 @@ Pass 2 reaches (20, -20), facing west. Pass 3 reaches (0, -20), facing north. Pa
 
 A square garden plan needs four equal sides. Sketch it on grid paper with the move-and-turn loop. If each side is 3 grid squares, the boundary is 12 grid squares long. Label the starting corner to check closure.
 
-## Keep this
-
-Today, draw a square with the move-and-turn steps. Keep the paper still and turn only your arrow.
-
 **Worth keeping:** a turn is measured from the way you already face.
 
 ## Where this goes next

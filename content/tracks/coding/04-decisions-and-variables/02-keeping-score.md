@@ -130,7 +130,7 @@ Write the value after each line.
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
 Today, keep score of something on paper, crossing out the old number each time it changes.
 

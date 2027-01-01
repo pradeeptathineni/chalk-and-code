@@ -130,10 +130,6 @@ After two passes there are two taps and two claps. Four passes give four taps an
 
 Imagine packing three bags with a notebook and a pencil in each. Repeat “put in notebook, put in pencil” three times. Check that the loop gives three notebooks and three pencils.
 
-## Keep this
-
-Today, find a job you do the same way several times, and say it once with a count.
-
 **Worth keeping:** what is inside the repeat happens on every pass; what is after it happens once.
 
 ## Where this goes next

@@ -150,7 +150,7 @@ Check the final direction and each move along the way. A turn can leave the posi
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
 Today, when something you made comes out wrong, go back to the start and check one step at a time.
 

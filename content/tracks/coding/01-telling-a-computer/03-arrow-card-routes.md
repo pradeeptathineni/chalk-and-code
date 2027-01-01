@@ -166,7 +166,7 @@ Answers vary. Check the starting direction, each entered square, and the final p
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
 Today, plan a route across a room that goes around one object, and walk it one step at a time.
 

@@ -115,7 +115,7 @@ List the pairs that total 5. What is the chance of 5?
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
 Today, roll a die or draw slips ten times, and see how uneven a fair result can look.
 

@@ -157,7 +157,7 @@ when I receive [hit]
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
 Today, think of a game you like and list its jobs, one line for each thing that moves or keeps count.
 

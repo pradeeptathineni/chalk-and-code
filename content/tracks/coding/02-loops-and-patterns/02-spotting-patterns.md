@@ -137,10 +137,6 @@ Three full pairs use six actions. Put 3 in the repeat count and tap after the lo
 
 Design a border with two light tiles followed by one dark tile. For a border of eight tiles, lay out two complete groups and then two light tiles. Check the order by reading it back.
 
-## Keep this
-
-Today, find a repeating pattern on a floor, a fence, or a shirt, and say its group and count.
-
 **Worth keeping:** check a repeat by writing it all out again.
 
 ## Where this goes next
