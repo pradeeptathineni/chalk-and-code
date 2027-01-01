@@ -42,7 +42,7 @@ A wave carries energy, and at a wall that energy mostly has nowhere to go but ba
 
 ## The idea
 
-**A wave that reaches a boundary turns back or changes direction.**
+**A wave that reaches a wall or a new material can bounce back or change direction.**
 
 **Reflection.** When a wave hits a wall or the end of a rope, it bounces back. A sound that bounces off a cliff and comes back to you is an **echo**. Light bouncing off a mirror is reflection too.
 
@@ -86,19 +86,19 @@ A boat sends a click straight down. The echo returns after 2 seconds. Sound trav
 
 ## Practice
 
-1. You shout towards a cliff 170 m away and hear the echo 1 second later. Sound travels at about 340 m/s. Does that make sense?
+1. You shout towards a cliff 510 m away. Sound travels at about 340 m/s. How long until you hear the echo?
 
 <details><summary>Answer</summary>
 
-Yes. The sound goes 170 m there and 170 m back, 340 m in total, which takes 340 ÷ 340 = 1 second.
+3 seconds. The sound goes 510 m there and 510 m back, 1020 m in total, and $1020 \div 340 = 3$.
 
 </details>
 
-2. You send a pulse along a rope tied to a wall, pulse upward. Which way up does it come back?
+2. When you look at your face in a mirror, what has the light done on the way to your eyes?
 
 <details><summary>Answer</summary>
 
-Downward. The wall holds the end still, and sends back an upside-down copy.
+It has bounced. Light from your face reaches the mirror and reflects back to your eyes.
 
 </details>
 
@@ -120,7 +120,7 @@ Downward. The wall holds the end still, and sends back an upside-down copy.
 
 **One thing to do today:** stand about 30 big steps from a large bare wall outdoors, well away from any road, clap once, and listen for the sound coming back. Close to the wall the echo blends into the clap.
 
-**Worth keeping:** a wave that meets a boundary bounces back or bends.
+**Worth keeping:** a wave that meets a wall or a new material can bounce back or bend.
 
 ## Where this goes next
 

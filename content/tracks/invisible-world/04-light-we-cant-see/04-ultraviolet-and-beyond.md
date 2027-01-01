@@ -55,7 +55,7 @@ It feels right because you mostly hear the word "radiation" in warnings.
 
 **Ozone** is a gas made of three oxygen atoms stuck together. High in the atmosphere, a thin spread of it absorbs most of the Sun's ultraviolet before it reaches the ground, though not all of it, which is why shade and sunscreen still matter ([NASA Ozone Watch](https://ozonewatch.gsfc.nasa.gov/facts/), checked January 1, 2027).
 
-Past ultraviolet come waves with even more energy in each packet. They are the next lesson.
+Past ultraviolet come X-rays and gamma rays, with even more energy in each packet. They are the next lesson.
 
 ## Play with it
 
@@ -100,11 +100,11 @@ The umbrella blocks the direct sunlight, but ultraviolet also bounces off the sa
 
 </details>
 
-2. Why does a warm arm by a closed window not tell you that it is burning?
+2. A flower looks plain yellow to you. Why might a bee see a pattern on it?
 
 <details><summary>Answer</summary>
 
-Warmth comes mostly from visible and infrared light. Glass lets those through and blocks most of the ultraviolet that burns.
+Bees can see ultraviolet and we cannot. Many flowers have ultraviolet patterns that guide bees to the nectar.
 
 </details>
 

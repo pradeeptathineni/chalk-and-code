@@ -43,7 +43,7 @@ No thickness of lead stops every gamma ray. Each extra centimeter, for the sourc
 
 **What a shield or a distance removes from a count tells you what kind was there.**
 
-**Distance.** From [Living with radiation](./03-living-with-radiation.md), radiation from a small source spreads out: twice as far away, a quarter as much. This is true only of what the source adds. The background is the same wherever the tube is.
+**Distance.** From [Time, distance and shielding](./03b-time-distance-and-shielding.md), radiation from a small source spreads out: twice as far away, a quarter as much, and three times as far away, a ninth. This is true only of what the source adds. The background is the same wherever the tube is.
 
 **Shields tell the kinds apart.** From [Unstable atoms](./01-unstable-atoms.md), paper stops alpha, a few millimeters of aluminum stops beta, and gamma needs thick lead. Alpha particles are also stopped by a few centimeters of air. So:
 

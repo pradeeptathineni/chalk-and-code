@@ -55,16 +55,16 @@ Three things make a liquid evaporate faster: more warmth, so more molecules are 
 Open the sim: [Solid, liquid, gas](../../../sims/states-of-matter/index.html)
 
 Try this:
-1. Set the heat just below boiling and watch the surface. Do any particles leave?
-2. Which particles escape: slow ones or fast ones?
-3. Lower the heat. Do more particles escape, or fewer?
+1. Press **Melt it**. While the readout still says liquid, watch the top surface. Does a particle ever break away?
+2. The color shows speed: blue is slow and yellow is fast. Which kind gets away?
+3. Slide **Heat** a little toward hot, then a little toward cold. Watch **Particles flying free**. When are there more?
 
 ## Worked example
 
 You leave a puddle out on a warm day. It's not boiling, but by evening it's gone. Where did it go?
 
 1. The water molecules are all jiggling, some faster than others.
-2. The fastest ones at the surface break free and fly off into the air as water vapor.
+2. The fastest ones at the surface break free and fly off into the air as water vapor (water as a gas).
 3. Bit by bit, the whole puddle **evaporates** into the air, without ever boiling.
 4. The fast ones take energy with them, so the water left behind is a little cooler. That is why sweat cools you.
 
@@ -92,11 +92,11 @@ Heat makes more molecules fast enough to escape, and wind carries escaped molecu
 
 </details>
 
-2. The same amount of water is in a wide tray and in a narrow glass. Which dries first?
+2. Why does blowing on a spoonful of hot soup cool it?
 
 <details><summary>Answer</summary>
 
-The tray. More of its molecules are at the surface, where they can leave.
+Your breath sweeps away the molecules that have just left, so fewer fall back. The fastest ones keep leaving, and the soup left behind is cooler.
 
 </details>
 

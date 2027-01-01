@@ -43,7 +43,7 @@ The sky is blue far inland too, with no sea for hundreds of miles. The blue come
 
 ## The idea
 
-**Air scatters blue light in all directions much more than red light.**
+**Air scatters blue light (bounces it off in all directions) much more than red light.**
 
 **Why is the sky blue?** Sunlight is white, a mix of all colors. On its way through the air, it bumps into air molecules (the tiny particles air is made of), and these scatter **blue** light (short waves) all over the sky much more than red light (long waves). Look anywhere in the sky and you see that scattered blue.
 

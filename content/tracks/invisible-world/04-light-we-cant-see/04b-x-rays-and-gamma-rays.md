@@ -46,9 +46,9 @@ A camera catches light that **bounces off** you. An X-ray picture catches what g
 
 **X-rays and gamma rays carry so much energy in each packet that they go through much of the body, and can damage cells on the way.**
 
-**X-rays** were found in 1895 by Wilhelm Röntgen. They have so much energy that they pass straight through skin and muscle, but bone stops more of them. Put a detector behind your hand and you get a shadow picture of your bones. X-rays can damage cells, so they are used when there is a medical reason, with the dose kept as low as will still give a clear picture ([FDA on X-ray imaging](https://www.fda.gov/radiation-emitting-products/medical-imaging/medical-x-ray-imaging), checked January 1, 2027). At the dentist you may not be given a heavy lead apron: since 2024 the American Dental Association no longer recommends one, because it is not needed to protect patients from today's dental X-rays ([ADA on X-ray safety](https://www.ada.org/about/press-releases/ada-releases-updated-recommendations-to-enhance-radiography-safety-in-dentistry), checked January 1, 2027).
+**X-rays** were found in 1895 by Wilhelm Röntgen. They have so much energy that they pass straight through skin and muscle, but bone stops more of them. Put a detector, a plate or sensor that records where X-rays arrive, behind your hand and you get a shadow picture of your bones. X-rays can damage cells, so they are used when there is a medical reason, with the dose (how much reaches you) kept as low as will still give a clear picture ([FDA on X-ray imaging](https://www.fda.gov/radiation-emitting-products/medical-imaging/medical-x-ray-imaging), checked January 1, 2027). At the dentist you may not be given a heavy lead apron: since 2024 the American Dental Association no longer recommends one, because it is not needed to protect patients from today's dental X-rays ([ADA on X-ray safety](https://www.ada.org/about/press-releases/ada-releases-updated-recommendations-to-enhance-radiography-safety-in-dentistry), checked January 1, 2027).
 
-**Gamma rays** have the shortest waves and the most energy of all. They come from radioactive atoms and from the most violent events in space, like exploding stars. Doctors aim them very carefully to destroy cancer cells.
+**Gamma rays** have the shortest waves and the most energy of all. They come from radioactive atoms (atoms that break apart and give off energy) and from the most violent events in space, like exploding stars. Doctors aim them very carefully to destroy cancer cells.
 
 ## Play with it
 
@@ -94,11 +94,11 @@ The apron has lead in it, which stops X-rays. Since 2024 the American Dental Ass
 
 </details>
 
-2. Why does the person taking X-ray pictures step behind a screen, when one picture is fine for you?
+2. Why can't a photo made with ordinary light show the bones in your hand?
 
 <details><summary>Answer</summary>
 
-They would get a small dose from every patient, all day. Stepping behind the screen stops that adding up.
+Ordinary light does not get through your hand: it bounces off or is soaked up. X-rays pass through skin and muscle, and bone stops more of them, so the shadow shows the bones.
 
 </details>
 

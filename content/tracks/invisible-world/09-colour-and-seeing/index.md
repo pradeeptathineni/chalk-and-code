@@ -6,7 +6,7 @@ tags: [physics, light, color]
 
 Color feels like something objects simply have. It isn't: it's a conversation between light, objects and the three kinds of color sensor in your eyes. One sim runs through most of the unit: [mixing colors](../../../sims/colour-mixing/index.html), with spotlights, paints, and colored lamps shining on everyday things. Another, [the flat mirror](../../../sims/flat-mirror/index.html), traces the light behind a reflection.
 
-**Grades:** 4–8. All four lessons work from grade 4, and a flashlight with colored cellophane makes a great live demo.
+**Grades:** 4–8. All these lessons work from grade 4, and a flashlight with colored cellophane makes a great live demo.
 
 | # | Lesson | Level | Sim |
 |---|---|---|---|

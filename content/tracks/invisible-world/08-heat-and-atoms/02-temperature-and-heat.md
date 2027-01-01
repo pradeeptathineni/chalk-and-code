@@ -106,11 +106,11 @@ From the tea to the room, until the tea is at the room's temperature.
 
 </details>
 
-2. Why are bridges built with small gaps between their sections?
+2. A metal lid is stuck tight on a glass jar. Why can warm tap water run over the lid help?
 
 <details><summary>Answer</summary>
 
-The sections grow a little when warm and shrink when cold. The gaps give them room.
+The warmed metal grows a little, because its particles jiggle faster and push a little farther apart. The slightly bigger lid loosens.
 
 </details>
 
