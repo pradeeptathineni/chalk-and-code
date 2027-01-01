@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+Which is more money, 1,000 dollars or 1,000,000 dollars?
+
+<details><summary>Answer</summary>
+
+1,000,000 dollars. You already know this one: a million is far more than a thousand, and the longer number shows it.
+
+</details>
+
 The Sun is about 150,000,000,000 m from Earth. A red blood cell is about 0.000008 m across.
 
 Read those two numbers out loud to someone. Now ask them to write down what they heard. How did it go? What made it hard?
@@ -159,6 +167,12 @@ $17.28 \times 10^{13} = 1.728 \times 10^{14}$ steps.
 3. The exponents.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Find a large number in the news or on a package, and write it in scientific notation.
+
+**Worth keeping:** Compare the powers of ten first, then the front numbers.
 
 ## Where this goes next
 

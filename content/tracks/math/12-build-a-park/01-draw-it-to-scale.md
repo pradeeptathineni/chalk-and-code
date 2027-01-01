@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+On a drawing of a room, each square stands for 1 meter. A rug is drawn 3 squares long. How long is the real rug?
+
+<details><summary>Answer</summary>
+
+3 meters. You already know this one: count the squares, and each is 1 meter.
+
+</details>
+
 The town's brief:
 
 > The plot is a rectangle. We want somewhere to play, somewhere to sit, a path from one side to the other that a wheelchair can use, some grass, and some trees. Nothing may overlap. We'd like a pond if there's room.
@@ -35,6 +43,8 @@ Now answer from your sketch: how wide is your path, in meters? Is your playgroun
 The area went from 24 m² to 96 m². That's **four** times. Area has two directions, and each one doubled. This is the mistake that wrecks budgets, because grass is paid for by area.
 
 ## The idea
+
+A scale says what one square of a plan stands for, so you can read real sizes from the drawing.
 
 **A scale is a promise.** "1 square = 2 m" means every square side on the plan is 2 real meters, everywhere, in both directions.
 
@@ -56,8 +66,10 @@ At 2 m per square, each square of the plan is $2 \times 2 = 4$ m² of ground.
 |---|---|
 | a path two people can pass on | 2 m wide |
 | a bench with room to sit | 2 m by 1 m |
-| a swing set with safe space | 6 m by 8 m |
+| a swing set with room around it | 6 m by 8 m |
 | a tree's shade when grown | 5 m across |
+
+These are rough sizes for this project, not building or safety rules.
 
 ## Play with it
 
@@ -166,6 +178,12 @@ Then write in your notebook: your scale, the real size of the plot, and the real
 3. Small enough per square to draw the narrowest thing you need (here a 2 m path), and large enough for the whole place to fit on the plot.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Draw one room or table to scale on squared paper, and write the scale beside it.
+
+**Worth keeping:** Lengths multiply by the scale once, and areas twice.
 
 ## Where this goes next
 

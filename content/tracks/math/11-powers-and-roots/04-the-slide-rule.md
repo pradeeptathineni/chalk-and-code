@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+You have 3 coins and someone gives you 4 more. How many do you have?
+
+<details><summary>Answer</summary>
+
+7. You already know this one. Next, two rulers will do the same adding for you.
+
+</details>
+
 Take two ordinary rulers. Lay one above the other. Slide the top one along until its 0 sits over the 3 on the bottom one. Now find 4 on the top ruler and look straight down.
 
 You are looking at 7. You just added without doing any arithmetic. Could a ruler be marked differently so that the same two moves **multiply**?
@@ -28,9 +36,11 @@ You are looking at 7. You just added without doing any arithmetic. Could a ruler
 
 "The marks on a ruler have to be evenly spaced." It feels right because every ruler you have used is.
 
-Even spacing is a choice. It makes distances add. Space the marks another way and distances do something else. On a slide rule the gap from 1 to 2 is the same as the gap from 2 to 4, and from 4 to 8: each equal step **doubles**.
+Even spacing is a choice. It makes distances add. Space the marks another way and distances do something else. On a slide rule, a tool with marked strips that slide past each other, the gap from 1 to 2 is the same as the gap from 2 to 4, and from 4 to 8: each equal step **doubles**.
 
 ## The idea
+
+A slide rule multiplies numbers by adding lengths, because its marks are placed by their exponents.
 
 **Adding with rulers.** Sliding the top ruler puts one length after another. Lengths add, so the numbers add.
 
@@ -163,6 +173,12 @@ $320 = 3.2 \times 10^2$ and $0.015 = 1.5 \times 10^{-2}$. The powers of ten make
 3. To multiply powers of the same base, add the exponents.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Cut two paper strips, mark them like two rulers from 0 to 10, and use them to add 2 and 5.
+
+**Worth keeping:** Put lengths end to end, and a scale spaced by exponents multiplies.
 
 ## Where this goes next
 

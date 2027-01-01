@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+Two friends ask for help. One says, "Help me with cooking." The other says, "Help me make an omelet tonight." With which one can you tell when you're done?
+
+<details><summary>Answer</summary>
+
+The omelet. You already know this one: when the finish can be seen, you know what to do and when to stop.
+
+</details>
+
 This unit is the course's project. Over two weeks you learn one hard thing, using every habit so far. On day 14 you teach it to someone.
 
 So: what is one thing you've wanted to understand, or have to, that you don't yet? Say the first one that comes to mind.
@@ -142,6 +150,12 @@ Choose one thing with a finish someone could watch, such as "run 3 kilometers wi
 3. Expecting to explain it changes how you learn it: you look for the main points and how they connect.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Write one sentence that starts "By day 14 I can" and ends with something a person could watch you do.
+
+**Worth keeping:** A goal you can check tells you what to do next.
 
 ## Where this goes next
 

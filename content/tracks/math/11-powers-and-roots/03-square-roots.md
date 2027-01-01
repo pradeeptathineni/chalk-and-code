@@ -20,7 +20,15 @@ defaultView: learn
 
 ## Start here
 
-On squared paper, draw a square that covers exactly 4 small squares. Easy: its side is 2. Now draw one that covers exactly 9.
+A floor has 3 rows of tiles with 3 tiles in each row. How many tiles is that?
+
+<details><summary>Answer</summary>
+
+9 tiles. You already know this one: you found the area of a square from its side.
+
+</details>
+
+On squared paper, draw a square that covers exactly 4 small squares. Its side is 2. Now draw one that covers exactly 9.
 
 Now draw a square that covers exactly **2**. (It can be done. Hint: tilt it. Join the middles of the sides of your 4-square.) How long is its side? Measure it as carefully as you can.
 
@@ -153,6 +161,12 @@ You get 2.99999997..., not 3. The display is a rounded value. The true decimal g
 3. It can't be written as a fraction of whole numbers. Its decimal never ends and never repeats.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Find something square, such as a floor tile or a sheet of sticky notes. Measure one side, work out the area, then take its square root on a calculator.
+
+**Worth keeping:** A square root is the side of a square with that area.
 
 ## Where this goes next
 

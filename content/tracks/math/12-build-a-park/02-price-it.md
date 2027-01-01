@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+Paint costs USD 8 a can, and you need 3 cans. What do you pay?
+
+<details><summary>Answer</summary>
+
+USD 24. You already know this one: the number of cans times the price of one.
+
+</details>
+
 Look at your park from the last lesson. Without working anything out, write down a guess for what it costs to build. Then guess which single part costs the most.
 
 Keep both guesses. Most people are wrong about the second one, and the reason is worth finding.
@@ -31,6 +39,8 @@ Keep both guesses. Most people are wrong about the second one, and the reason is
 Cost is amount **times price**. Lawn is USD 8 a square meter. Playground surfacing is USD 90. A playground a tenth the size of the lawn costs more than the lawn. Shrinking the lawn to save money barely moves the bill, and you lose the grass.
 
 ## The idea
+
+A bill is each amount times its price, added up.
 
 **Three ways things are priced.**
 
@@ -176,6 +186,12 @@ Write in your notebook: the bill, line by line, the total, the inequality that s
 3. They become four times as much.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Take a receipt or a shopping list and find the line that costs the most. Check whether it is also the one you bought the most of.
+
+**Worth keeping:** Cost is amount times price.
 
 ## Where this goes next
 

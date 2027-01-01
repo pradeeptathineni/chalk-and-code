@@ -23,6 +23,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+Your cinema ticket says row 3, seat 5. A friend sits in row 5, seat 3. Is that your seat?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: which number is the row and which is the seat makes a difference.
+
+</details>
+
 You're guiding a friend to a hidden coin on a tiled floor without pointing. You may say two numbers. What must you both agree on first?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ You're guiding a friend to a hidden coin on a tiled floor without pointing. You 
 The order carries the meaning: **across first, then up**. $(2, 5)$ is 2 across and 5 up. $(5, 2)$ is 5 across and 2 up, a different spot.
 
 ## The idea
+
+Two numbers, across first and then up, name any point on a flat grid, and those two numbers are its **coordinates**.
 
 Two number lines cross at the **origin**, $(0, 0)$. The flat one is the **x-axis**, the upright one the **y-axis**. A point is an **ordered pair** $(x, y)$:
 
@@ -130,6 +140,12 @@ The first is level: only $x$ changes, from 1 to 4, so it is 3. The second is upr
 3. Its $y$ is 0.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Find something laid out in rows, such as a calendar or a shelf of jars. Name one spot with two numbers, across first.
+
+**Worth keeping:** Across first, then up.
 
 ## Where this goes next
 

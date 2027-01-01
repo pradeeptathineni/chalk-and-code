@@ -21,17 +21,27 @@ estimatedMinutes: 30
 
 ## Start here
 
+A tap puts 2 liters a minute into an empty bucket. How much water is in it after 3 minutes?
+
+<details><summary>Answer</summary>
+
+6 liters. You already know this one: 2 liters for each of 3 minutes.
+
+</details>
+
 Two taps fill two buckets, and someone graphs the liters against the minutes. Both graphs are straight lines. One starts in the corner where the axes meet. The other starts partway up the side. Which bucket was empty at the start?
 
 ## The common wrong idea
 
 "A straight line means the amounts are proportional."
 
-It feels right because proportional graphs are straight, so it is easy to turn the sentence around.
+Two amounts are **proportional** when doubling one doubles the other. The idea feels right because proportional graphs are straight, so it is easy to turn the sentence around.
 
 Straight is only half of it. A straight line says that equal steps across always add the same amount up. A proportional pair must also start from nothing, so its line passes through the point $(0, 0)$. A straight line that starts partway up the side has a head start added on, and adding breaks the multiplying.
 
 ## The idea
+
+Two proportional amounts draw a straight line that passes through zero.
 
 Take a tap at 2 liters each minute into an empty bucket, and plot its table: $(1, 2)$, $(2, 4)$, $(3, 6)$.
 
@@ -40,7 +50,7 @@ Take a tap at 2 liters each minute into an empty bucket, and plot its table: $(1
 
 A proportional pair always draws a straight line through $(0, 0)$, and a straight line through $(0, 0)$ always shows a proportional pair.
 
-**The rule in letters.** Call the amount across $x$, the amount up $y$, and the constant of proportionality $k$. "Second amount = constant × first amount" becomes $y = kx$. For this tap, $y = 2x$.
+**The rule in letters.** Call the amount across $x$, the amount up $y$, and the constant of proportionality, the number you multiply by, $k$. "Second amount = constant × first amount" becomes $y = kx$. For this tap, $y = 2x$.
 
 **Reading the constant.** The point above 1 on the line is $(1, k)$: after 1 minute, the tap has given $k$ liters. If that point is hard to read, use any point on the line and divide up by across. A line through $(4, 10)$ has $k = 10 \div 4 = 2.5$, so its rule is $y = 2.5x$.
 
@@ -149,6 +159,12 @@ No. Up divided by across gives 2, 4 and 6, so the points bend upward. The rule i
 3. Its constant is bigger: the second amount grows faster for each 1 of the first.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Find something sold by weight or by the item. Check whether buying none of it costs nothing, and whether twice as much costs twice as much.
+
+**Worth keeping:** Proportional means a straight line through zero.
 
 ## Where this goes next
 

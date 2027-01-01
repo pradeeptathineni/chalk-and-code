@@ -178,6 +178,7 @@ $6 \div \frac{3}{4} = 6 \times \frac{4}{3} = 8$ stretches, which is 80 minutes.
 
 ## Where this goes next
 
+- [Multiplying mixed numbers](./10-multiplying-mixed-numbers.md) multiplies wholes and parts together.
 - [Tenths and hundredths](../03-decimals-and-percents/01-tenths-and-hundredths.md)
 - [Multiplying and dividing decimals](../03-decimals-and-percents/04-multiplying-and-dividing-decimals.md)
 

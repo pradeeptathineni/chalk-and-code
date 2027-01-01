@@ -28,7 +28,15 @@ estimatedMinutes: 30
 
 ## Start here
 
-It's 11 at night. The test is at 9 tomorrow morning, and there are two chapters you haven't reviewed. You could stay up until 2, or review for half an hour and go to bed. Which would you choose, and what are you giving up either way?
+Someone tells you a new name. Are you more likely to take it in after a good night's sleep, or after staying up all night?
+
+<details><summary>Answer</summary>
+
+After a good night's sleep. You already know this one: a tired head lets new things slide past.
+
+</details>
+
+Now picture this. It's 11 at night. The test is at 9 tomorrow morning, and there are two chapters you haven't reviewed. You could stay up until 2, or review for half an hour and go to bed. Which would you choose, and what are you giving up either way?
 
 ## The common wrong idea
 
@@ -56,11 +64,13 @@ So an all-nighter costs you twice. You take in less of what you study while tire
 | 13 to 18 | 8 to 10 |
 | Adults | 7 or more |
 
+The rows for children, teens, and adults come from statements by sleep medicine groups. CDC's page gives the same hours (except that it counts 18-year-olds as adults), and for older adults gives 7 to 9 from age 61 to 64, and 7 to 8 from age 65 ([CDC, About Sleep](https://www.cdc.gov/sleep/about/index.html), checked January 1, 2027).
+
 People differ within those ranges. If you wake without an alarm and stay alert through a dull afternoon, you're probably getting enough.
 
 **What gets in the way.**
 
-- **Caffeine, later than you'd think.** Adults in one experiment took 400 milligrams of caffeine, roughly what is in four small cups of coffee, six hours before bed. They slept more than an hour less, as measured by a monitor. In their own sleep diaries they didn't notice the loss. That is a large dose, and a smaller one may cost less, but it shows that you can't judge the loss by how you feel. Coffee, tea, cola, energy drinks, and chocolate all have caffeine.
+- **Caffeine, later than you'd think.** Adults in one experiment took 400 milligrams of caffeine, roughly what is in four small cups of coffee, six hours before bed. They slept more than an hour less, as measured by a monitor. Their own sleep diaries didn't clearly show the loss. That is a large dose, and a smaller one may cost less, but it suggests you can't always judge the loss by how you feel. Coffee, tea, cola, energy drinks, and chocolate all have caffeine.
 - **Bright screens in the last hour.** Young adults who read on a bright screen in the hours before bed took about ten minutes longer to fall asleep, and were sleepier the next morning, than on nights when they read a printed book.
 - **A bedtime that moves.** Public health advice is to go to bed and get up at about the same time every day, weekends too. A steady time is easier to fall asleep at.
 
@@ -69,9 +79,9 @@ People differ within those ranges. If you wake without an alarm and stay alert t
 1. **Plan the bedtime back from the wake-up time.** The wake-up time is usually fixed. Subtract the hours you need.
 2. **Put the hard review in the evening,** then stop and sleep. Quiz yourself on it once more in the morning.
 3. **Spread study over several nights.** Each session of [spaced practice](../01-learning-that-sticks/02-space-it-out.md) is followed by a night's sleep. One long night of cramming is followed by none.
-4. **No caffeine from mid-afternoon on,** and screens off or dimmed for the last half hour or more.
+4. **No caffeine in the afternoon or evening,** and screens off for at least the last half hour. Both are on CDC's page above.
 
-If you often can't fall asleep, or you get enough hours and are still sleepy all day, tell a parent or a doctor. That is a health question, not a study habit.
+Trouble with sleep happens to many people. If you regularly can't fall asleep, or you get enough hours and are still sleepy all day, that is a health question, not a study habit. The first step is to ask for help. If you're under 18, tell a parent and ask to see a doctor. If you're an adult, call your doctor or another healthcare provider. A week of the sleep log below is useful to bring.
 
 ## Play with it
 
@@ -102,7 +112,7 @@ Maya is 14. She has to be up at 6:30 on school days. When should she be asleep, 
 2. **Count back from 6:30 in the morning.** Nine hours before 6:30 AM is 9:30 PM.
 3. **Allow time to fall asleep.** Lights out at 9:15.
 4. **Screens.** Off by 8:45, half an hour before lights out.
-5. **Caffeine.** In the experiment, six hours before bed was still too late, so nothing with caffeine after 3 in the afternoon. Earlier is safer.
+5. **Caffeine.** In the experiment, six hours before bed was still too late, and CDC advises none in the afternoon or evening. So she has nothing with caffeine after noon.
 6. **Study.** Her review of the hardest subject goes at 8:00, and it ends by 8:45.
 
 One fixed fact, the 6:30 alarm, set the whole evening.
@@ -134,7 +144,7 @@ Leo is 10 and gets up at 7:00 AM. Plan his evening.
 <details><summary>Answer</summary>
 
 1. 10:15 PM. Seven and a half hours before 5:45 AM is 10:15 PM.
-2. In the experiment, caffeine six hours before bed cut sleep by more than an hour, and the people didn't notice it themselves. Feeling that you sleep fine doesn't show that you do. Try a week without it after lunch and see how the afternoons feel.
+2. In the experiment, caffeine six hours before bed cut sleep by more than an hour, and the people's own diaries didn't clearly show it. Feeling that you sleep fine doesn't show that you do. Try a week without it after lunch and see how the afternoons feel.
 3. One hour on each of four evenings, Monday to Thursday, with a short self-quiz each morning. Each session then has a night's sleep after it, and none of them costs any sleep.
 4. What was studied during the night gets no sleep after it, so less of it is kept. And the new topic the next morning is taken in by a tired brain, so less of that goes in too.
 5. In the experiment, students who missed the first night's sleep still remembered less two days later, after they had caught up. The sleep that helps most is the sleep that comes soon after the learning.
@@ -154,6 +164,12 @@ Leo is 10 and gets up at 7:00 AM. Plan his evening.
 3. You take in less while tired, and you miss the sleep that would have kept what you studied.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Count back from tomorrow's wake-up time and choose tonight's lights-out.
+
+**Worth keeping:** Sleep is part of the studying.
 
 ## Where this goes next
 

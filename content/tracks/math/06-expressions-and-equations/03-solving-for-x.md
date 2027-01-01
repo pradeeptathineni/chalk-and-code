@@ -25,13 +25,21 @@ estimatedMinutes: 35
 
 Two boxes and 3 marbles balance 11 marbles. What would you take away first?
 
+<details><summary>Answer</summary>
+
+The 3 loose marbles, from both sides, which leaves 2 boxes against 8 marbles. You already know this one: clear what is beside the boxes, then share.
+
+</details>
+
 ## The common wrong idea
 
 "Divide just the parts I feel like." From $2x + 6 = 14$, someone writes $x + 6 = 7$. It feels right because both sides did get divided by something.
 
-Dividing by 2 has to act on **everything** on each side: $x + 3 = 7$. Another slip is "moving a number across and it changes sign" without knowing why. It's subtraction from both sides, so write it that way until it feels obvious.
+Dividing by 2 has to act on **everything** on each side: $x + 3 = 7$. Another slip is "moving a number across and it changes sign" without knowing why. It's subtraction from both sides, so write it that way until you can say why it works.
 
 ## The idea
+
+To solve an equation, undo its steps in reverse order, doing the same to both sides.
 
 To build $2x + 3$, you multiply by 2, then add 3. To undo it, go **backwards**: subtract 3, then divide by 2. Shoes go on after socks and come off first.
 
@@ -135,6 +143,12 @@ $10 + 2g = 4 + 3.5g$. Subtract $2g$ and then 4: $6 = 1.5g$, so $g = 4$. Both cos
 3. Substitute it into the original equation and see that both sides match.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Make a puzzle for someone: think of a number, double it, and add 3. Tell them the result, then write the equation and solve it backwards.
+
+**Worth keeping:** Undo the last step first.
 
 ## Where this goes next
 

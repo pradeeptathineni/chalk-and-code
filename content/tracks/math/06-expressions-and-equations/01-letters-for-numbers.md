@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+3 bags hold 4 apples each, and 2 more apples sit beside them. How many apples are there?
+
+<details><summary>Answer</summary>
+
+14 apples. You already know this one: 3 lots of 4 is 12, and 2 more makes 14.
+
+</details>
+
 Think of a number. Double it. Add 10. Halve the result. Now take away the number you started with. Try it with two different starting numbers. Why do you keep getting the same answer?
 
 ## The common wrong idea
@@ -34,6 +42,8 @@ It feels right because a 3 written first in 35 means thirty, and words often get
 A letter in math stands for a **number**, often one you don't know yet. $3x$ means $3 \times x$, so when $x = 5$ it is 15, not 35. Writing "$a$ = apples" hides the difference between an apple and **how many** apples or **how much** one costs. Say what the letter counts: "$a$ is the number of apples."
 
 ## The idea
+
+A letter can stand for a number, so one line of math works for every number you put in.
 
 A **variable** is a letter that holds a number. An **expression** is a recipe of numbers, variables and operations, such as $2n + 10$. It has a **value** once you know $n$.
 
@@ -49,7 +59,7 @@ The start-here trick with cups:
 
 The answer is 5 for **every** $n$. That's what a letter lets you show.
 
-**Like terms** are the same kind of thing: $3n + 2n = 5n$, but $3n + 2$ can't be joined, because cups and loose coins are different.
+A **term** is one piece of an expression, such as $3n$ or 2. **Like terms** are the same kind of thing: $3n + 2n = 5n$, but $3n + 2$ can't be joined, because cups and loose coins are different.
 
 **Parentheses** group terms. $2(x + 3)$ means two lots of $x + 3$, so it equals $2x + 6$.
 
@@ -148,6 +158,12 @@ You get your number back. In letters: $n + 4$, then $3n + 12$, then $3n$, then $
 3. A letter standing for a number, which may be unknown or may change.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Pick something sold at one price each. Call the number you buy $n$ and write the cost as an expression.
+
+**Worth keeping:** A letter stands for a number.
 
 ## Where this goes next
 

@@ -23,6 +23,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+Two ramps cover the same stretch of ground. One ends as high as your knee, the other as high as your shoulder. Which is steeper?
+
+<details><summary>Answer</summary>
+
+The one that ends at your shoulder. You already know this one: it climbs more over the same ground.
+
+</details>
+
 One ramp climbs 1 m over 2 m of ground. Another climbs 2 m over 6 m. The second is higher. Is it steeper?
 
 ## The common wrong idea
@@ -35,11 +43,13 @@ Height tells you **where** the line is. Steepness is how much it rises **for eac
 
 ## The idea
 
+**Slope** is how steep a line is: how much it goes up or down for each step across.
+
 $$\text{slope} = \frac{\text{change in } y}{\text{change in } x}$$
 
 People say **rise over run**. A positive slope climbs to the right, a negative one falls, and a slope of 0 is flat.
 
-Every non-vertical line can be written $y = mx + b$:
+Every line except a vertical one, which goes straight up and down, can be written $y = mx + b$:
 
 - $m$ is the slope, the change in $y$ for each 1 in $x$
 - $b$ is the **y-intercept**, the value of $y$ when $x = 0$
@@ -137,6 +147,12 @@ $h = 20 - 2t$. The slope $-2$ is 2 cm lost each hour, and 20 is the starting hei
 3. The rise is 0 for any run, and 0 divided by the run is 0.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Look at a ramp or a flight of stairs. Estimate how much it goes up and how far it goes across, then divide.
+
+**Worth keeping:** Slope is the change up or down for each step across.
 
 ## Where this goes next
 

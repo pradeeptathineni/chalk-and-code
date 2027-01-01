@@ -26,7 +26,15 @@ estimatedMinutes: 35
 
 ## Start here
 
-You probably know the colors of the rainbow in order, and you may know them from a made-up name or a sentence. You learned that years ago. Why has it lasted when so much else from that year is gone?
+A new neighbor is named Rose. You have known the flower of that name for years. Does that give you a head start on remembering the neighbor's name?
+
+<details><summary>Answer</summary>
+
+Yes. You already know this one: a new thing is easier to keep when it ties to something you already have.
+
+</details>
+
+Now a question about something older. You probably know the colors of the rainbow in order, and you may know them from a made-up name or a sentence. You learned that years ago. Why has it lasted when so much else from that year is gone?
 
 ## The common wrong idea
 
@@ -52,9 +60,9 @@ Four kinds are worth having.
 
 - The two things **do something together**. A cart piled with letters works. A cart next to a letter doesn't.
 - **You made it.** Your own picture usually holds better than one you were given, because making it is work, and the work is what stays.
-- **It is easy to see** in your mind: big, moving, a little odd.
+- **You can see it clearly** in your mind: big, moving, a little odd.
 
-**What a hook can't do.** A hook gets back a name, an order, or a word. It doesn't tell you why anything is true, and it won't help you use an idea in a new problem. A large review of study methods found that picture hooks help with some kinds of material, mostly words that are easy to picture, and that the gain can fade. So:
+**What a hook can't do.** A hook gets back a name, an order, or a word. It doesn't tell you why anything is true, and it won't help you use an idea in a new problem. A large review of study methods found that picture hooks help with some kinds of material, mostly words that you can picture, and that the gain can fade. So:
 
 1. Use a hook for things with no reason behind them. Use [explaining](./07-explain-it-to-yourself.md) for things that have one.
 2. A hook is a start. [Test yourself](./01-test-yourself.md) on later days, as with anything else. After enough tests the answer comes without the hook, and that is the goal.
@@ -141,6 +149,12 @@ A list with "and" between the things, such as "candles and rice and soap and a k
 3. It can't tell you why something is true, or help you use an idea in a new problem.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Take one name or word you keep losing. Make a picture that joins it to something you know, and test yourself on it tonight.
+
+**Worth keeping:** Tie the new thing to something you already have.
 
 ## Where this goes next
 

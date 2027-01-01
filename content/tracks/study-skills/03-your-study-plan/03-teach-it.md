@@ -24,7 +24,15 @@ estimatedMinutes: 40
 
 ## Start here
 
-Pick something you know well: tying a shoe, a rule in a game, how to boil an egg. Explain it out loud, right now, to nobody, in three sentences.
+A friend says they know the way to your home. Which shows it better: nodding while you describe the route, or telling it to you without looking anything up?
+
+<details><summary>Answer</summary>
+
+Telling it to you. You already know this one: saying it yourself shows what you have and what you don't.
+
+</details>
+
+Now pick something you know well: tying a shoe, a rule in a game, how to boil an egg. Explain it out loud, right now, to nobody, in three sentences.
 
 Did you stop anywhere to search for a word or the next step? That stop is what this lesson is about.
 
@@ -153,11 +161,15 @@ Write the one sentence the talk is about, one example, and the wrong idea you wa
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** Explain one idea from your hard thing out loud, with your notes closed.
+
+**Worth keeping:** Test yourself, space it, mix it, explain it, plan it, teach it.
+
 ## Where this goes next
 
 You've finished the course. Its last advice is to do this again: [choose another hard thing](./01-choose-one-hard-thing.md), and start from what you couldn't explain.
-
-**Worth keeping:** test yourself, space it, mix it, explain it, plan it, teach it.
 
 ## Sources and credits
 

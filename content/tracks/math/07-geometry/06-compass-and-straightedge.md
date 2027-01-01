@@ -20,9 +20,17 @@ defaultView: learn
 
 ## Start here
 
+A goat is tied to a post. It walks all the way around with the rope pulled tight. What shape is its path?
+
+<details><summary>Answer</summary>
+
+A circle. You already know this one: every point on the path is one rope length from the post, and that is what a compass draws.
+
+</details>
+
 Draw a line 10 cm long. Now, **without measuring anything**, find its exact middle.
 
-You may fold nothing and read no numbers off a ruler. All you have is a compass and something with a straight edge. Try for a few minutes before reading on.
+You may fold nothing and read no numbers off a ruler. All you have is a compass (the drawing tool with a needle on one leg and a pencil on the other) and something with a straight edge. Try for a few minutes before reading on.
 
 ## The common wrong idea
 
@@ -30,7 +38,7 @@ You may fold nothing and read no numbers off a ruler. All you have is a compass 
 
 A compass is really a **distance copier**. Set it to a gap and it remembers that gap. Every point it draws is exactly that far from the needle. A circle is just "all the points at this distance", and that is the fact every construction uses.
 
-A second slip: "close enough by eye". Sliding a ruler until something looks like the middle is a drawing. A construction is exact because of a reason you can say out loud.
+A second slip: "close enough by eye". Sliding a ruler until something looks like the middle is a drawing. A **construction**, a drawing made with only these two tools, is exact because of a reason you can say out loud.
 
 ## The idea
 
@@ -83,7 +91,7 @@ Then do all three on paper with a real compass. Paper is where the skill is.
 Construct a right angle at the middle of a line, using only the two tools.
 
 1. Draw a line and mark two points on it, A and B.
-2. Open the compass to more than half of AB. Needle on A: draw an arc above and below the line. Same gap, needle on B: draw arcs that cross the first pair.
+2. Open the compass to more than half of AB. Needle on A: draw an arc (part of a circle) above and below the line. Same gap, needle on B: draw arcs that cross the first pair.
 3. Join the two crossing points. That line meets AB at a right angle, at its midpoint.
 
 You never needed the full circles, only the bits near the crossings. Using a gap other than AB is fine, as long as it is the **same** gap from A and from B and long enough for the arcs to meet.
@@ -140,7 +148,7 @@ The two circles are too small to reach each other, so they never cross and there
 
 <details><summary>Answer</summary>
 
-Six steps. Each step, with the center, makes an equal-sided triangle with 60° at the center, and six 60° angles make a full turn of 360°. Joining the marks gives a regular hexagon.
+Six steps. Each step, with the center, makes an equal-sided triangle with 60° at the center, and six 60° angles make a full turn of 360°. Joining the marks gives a regular hexagon, a shape with six equal sides and six equal angles.
 
 </details>
 
@@ -157,6 +165,12 @@ Six steps. Each step, with the center, makes an equal-sided triangle with 60° a
 3. It lies on two circles of the same radius, one centered on A and one on B.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Tie a string to a pencil, hold the other end down on paper, and draw with the string pulled tight. Look at the shape you get.
+
+**Worth keeping:** A compass copies a distance.
 
 ## Where this goes next
 

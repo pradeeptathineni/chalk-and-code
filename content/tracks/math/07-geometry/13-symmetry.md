@@ -21,7 +21,15 @@ estimatedMinutes: 30
 
 ## Start here
 
-Cut a rectangle from paper that is clearly longer than it is wide. Fold it corner to opposite corner. Do the two halves cover each other?
+A butterfly rests with its wings spread flat. Picture folding it down the middle. Does one wing land on the other?
+
+<details><summary>Answer</summary>
+
+Yes, as near as the eye can tell. You already know this one: the two wings are mirror pictures of each other.
+
+</details>
+
+Cut a rectangle from paper that is clearly longer than it is wide. Fold it along the line from one corner to the opposite corner. Do the two halves cover each other?
 
 ## The common wrong idea
 
@@ -59,8 +67,6 @@ Try this:
 3. Press **Isosceles triangle**, then **Scalene triangle**. Which has a fold line?
 4. Press **Parallelogram**. Look for a fold line. Then tick **Show every line of symmetry** and read both counts. Trace it on paper, hold the middle with a pencil point, and give the tracing a half turn. What can this shape do that a fold can't show? Untick the box.
 5. Slide the tilt to 20, press **Kite**, and predict both counts for this kite before you tick the box.
-
-At home, fold paper shapes, or hold a small mirror upright on a picture and look for the line where it looks unchanged.
 
 ## Worked example
 
@@ -141,6 +147,12 @@ Many work. A trapezoid with only one pair of parallel sides, whose two slanted s
 3. As many as you like: every line through the center.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Fold a paper shape, or hold a small mirror upright on a picture, and find a line where it looks unchanged.
+
+**Worth keeping:** A fold line needs two halves that are mirror images.
 
 ## Where this goes next
 

@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+Who would you expect to need longer sleeves, a tall adult or a small child?
+
+<details><summary>Answer</summary>
+
+The tall adult. You already know this one: taller people tend to have longer arms.
+
+</details>
+
 Stand against a wall and have someone measure your height. Then stretch your arms out sideways and have them measure fingertip to fingertip.
 
 Do it for four or five people. Write each person as a pair: (height, arm span).
@@ -28,13 +36,15 @@ Now someone you haven't measured tells you they're 150 cm tall. How wide is thei
 
 ## The common wrong idea
 
-"The line of fit should go through the points," so people join the first dot to the last, or bend the line through every dot in turn.
+"The line of fit should go through the points." A line of fit is a straight line drawn to follow the dots on a graph. The mistake is to force it through them, so people join the first dot to the last, or bend the line through every dot in turn.
 
-Real measurements wobble. A line of fit goes through the **middle of the cloud**, with about as many points above as below, and it may touch no point at all. It describes the trend, not any one person.
+Real measurements wobble. A line of fit goes through the **middle of the cloud**, with about as many points above as below, and it may touch no point at all. It describes the trend (the general direction of the dots), not any one person.
 
 A second wrong idea, and a more dangerous one: "If two things rise together, one causes the other." Taller children read better. Height doesn't teach reading. Both come with age.
 
 ## The idea
+
+When two measurements move together, a straight line through the middle of the dots can help you guess one from the other.
 
 **Scatter plot.** Each thing you measured twice becomes one dot: one measurement along, the other up. Don't join the dots.
 
@@ -161,6 +171,12 @@ Week 5: 19 cm, inside the data, reasonable. Week 100: 304 cm, far beyond the dat
 3. Single points wobble around the line by about the typical miss, and beyond the range of the data the trend may not hold.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Name two things you think rise together, then ask what else could be raising both.
+
+**Worth keeping:** Two things can move together without one causing the other.
 
 ## Where this goes next
 

@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+You turn a playing card a quarter of the way around on a table. Does the card get bigger, get smaller or stay the same size?
+
+<details><summary>Answer</summary>
+
+It stays the same size. You already know this one: moving a thing doesn't change its size or shape.
+
+</details>
+
 Cut an L shape out of squared paper and lay it on another sheet. Trace it. Now move the cut-out somewhere else on the sheet, any way you like, and trace it again.
 
 How could you describe to someone on the phone **exactly** how to get from the first tracing to the second? What is the smallest set of instructions that would do?
@@ -30,11 +38,11 @@ How could you describe to someone on the phone **exactly** how to get from the f
 
 In geometry, two shapes are the same (**congruent**) when every side and every angle matches. A flip changes which way the shape faces. It doesn't change any length or any angle.
 
-Another trap: turning a shape "about its own middle" when the question says "about the origin". A turn always has a center, and the whole plane swings around that point.
+Another trap: turning a shape "about its own middle" when the question says "about the origin". A turn always has a center, and the whole plane (the flat surface the grid is on) swings around that point. The origin is the point $(0, 0)$.
 
 ## The idea
 
-There are three **rigid moves**. Each is a rule for what happens to any point $(x, y)$.
+There are three **rigid moves**, ways to carry a shape without changing its size or shape. Each is a rule for what happens to any point $(x, y)$.
 
 | Move | Its proper name | Rule (for the cases used here) |
 |---|---|---|
@@ -138,6 +146,12 @@ Slide 4 left and 1 up. (A flip over the y-axis followed by a slide of 1 up also 
 3. One shape can be carried exactly onto the other by slides, flips, and turns.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Pick up a book and set it down somewhere else on the table. Say which slides and turns would take it from the first place to the second.
+
+**Worth keeping:** Slides, flips and turns move a shape without changing its size or shape.
 
 ## Where this goes next
 

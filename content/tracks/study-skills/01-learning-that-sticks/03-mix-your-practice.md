@@ -26,6 +26,12 @@ estimatedMinutes: 30
 
 A page is titled "Multiplication" and has twenty questions. Before reading question 7, what do you already know about how to solve it?
 
+<details><summary>Answer</summary>
+
+That you'll multiply. You already know this one: the title told you the method before you read the question.
+
+</details>
+
 ## The common wrong idea
 
 "I got every one right in the set, so I've learned it."
@@ -60,7 +66,7 @@ Try this:
 
 <details><summary>What to notice</summary>
 
-In the blocks, the problem before told you the method, so you didn't have to choose. In the mixed round you had to read each problem for what it asked. If your two rounds came out the same, these three methods are already easy for you to tell apart, and the gap would show with newer material.
+In the blocks, the problem before told you the method, so you didn't have to choose. In the mixed round you had to read each problem for what it asked. If your two rounds came out the same, you can already tell these three methods apart, and the gap would show with newer material.
 
 </details>
 
@@ -137,6 +143,12 @@ A square table is 2 m on each side.
 3. When the method is brand new and you don't yet know the steps.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Take two kinds of problem or two words you sometimes confuse. Write three of each, shuffle them, and say which kind each one is before you answer it.
+
+**Worth keeping:** Practice choosing the method, as well as using it.
 
 ## Where this goes next
 

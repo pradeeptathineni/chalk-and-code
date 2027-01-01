@@ -23,11 +23,19 @@ estimatedMinutes: 35
 
 ## Start here
 
+A floor has 3 rows of square tiles with 4 tiles in each row. How many tiles is that?
+
+<details><summary>Answer</summary>
+
+12 tiles. You already know this one: counting the squares that cover a floor is the start of this lesson.
+
+</details>
+
 You have 16 m of fence to make a rectangular pen. A 4 by 4 pen and a 7 by 1 pen both use all of it. Do they give a rabbit the same room?
 
 ## The common wrong idea
 
-"Same perimeter, same area." Or "a longer fence always holds more."
+"Same perimeter (distance around), same area (space inside)." Or "a longer fence always holds more."
 
 It feels right because a bigger shape often has both more edge and more room.
 
@@ -36,6 +44,8 @@ The fence measures the edge. Room to move is what's **inside**. On squared paper
 ## The idea
 
 **Perimeter** is the distance around, measured in units such as meters. **Area** is how many unit squares cover the inside, measured in square units such as m².
+
+The **base** is the side you measure the height from. A **parallelogram** is a four-sided shape whose opposite sides are parallel, which means they run in the same direction and never meet.
 
 | Shape | Area |
 |---|---|
@@ -139,6 +149,12 @@ If each of the two sides coming out from the wall is $w$, the third side is $24 
 3. The straight-up distance from the base to the opposite side or corner, at a right angle to the base.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Pick a table or a book. Measure two sides that meet at a corner, then work out the distance around it and the space on top.
+
+**Worth keeping:** Perimeter goes around the edge, and area covers the inside.
 
 ## Where this goes next
 

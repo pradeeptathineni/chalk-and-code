@@ -23,6 +23,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+A bag holds 9 red buttons and 1 green one. You pull one out without looking. Which color do you expect?
+
+<details><summary>Answer</summary>
+
+Red. You already know this one: when there are more ways to get red, red is more likely.
+
+</details>
+
 Flip a coin 10 times. Did you get exactly 5 heads? If you got 7, is the coin unfair?
 
 ## The common wrong idea
@@ -35,11 +43,11 @@ The coin has no memory. The next flip is still one half heads. What happens over
 
 ## The idea
 
-When the results are **equally likely**,
+The chance of something is the share of all the results that give it, as long as the results are **equally likely**. **Probability** is the math word for that chance.
 
 $$\text{probability} = \frac{\text{ways it can happen}}{\text{all possible ways}}$$
 
-It runs from 0 (never) to 1 (certain). A fair die gives each face $\frac{1}{6}$. An **experiment** counts what happened. Its share of heads tends to get **closer to** the probability as you do more trials, though it is rarely exact.
+It runs from 0 (never) to 1 (certain). A fair die gives each face $\frac{1}{6}$. An **experiment** counts what happened. Its share of heads tends to get **closer to** the probability as you do more trials (more flips or throws), though it is rarely exact.
 
 Two dice have $6 \times 6 = 36$ results. Call one red and one blue: (1, 6) and (6, 1) are different results.
 
@@ -137,9 +145,14 @@ No, it favors you. Your ways are $5 + 6 + 5 = 16$. Your friend's are $1 + 2 + 3 
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** Play the dice game from the last practice question with two real dice or the sim, with a partner if you like, then design your own fair version.
+
+**Worth keeping:** A coin or a die has no memory of the throws before.
+
 ## Where this goes next
 
-- Try the dice game with a partner and design your own fair version.
 - [Two things in a row: chance trees](./06-chance-trees.md) handles draws where the first changes the second.
 - [Letters for numbers](../06-expressions-and-equations/01-letters-for-numbers.md) lets you write rules for any number of throws.
 
