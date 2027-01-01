@@ -49,7 +49,7 @@ Radiation has been all around us since before life began. It comes from rocks, f
 - **Food and your body**: bananas contain potassium, and a tiny part of all potassium is radioactive. Your body has some too.
 
 **Radioactivity put to work:**
-- **Smoke alarms**: many have a speck of a radioactive element called americium inside. They are safe to use, but never open or tamper with one ([EPA](https://www.epa.gov/radtown/americium-ionization-smoke-detectors), checked January 1, 2027). Its alpha radiation lets a tiny current flow through the air; smoke blocks it and sets off the alarm.
+- **Smoke alarms**: many have a speck of a radioactive element called americium inside. Its alpha radiation lets a tiny current flow through the air; smoke blocks it and sets off the alarm. Smoke alarms are safe to use, but never open or tamper with one ([EPA](https://www.epa.gov/radtown/americium-ionization-smoke-detectors), checked January 1, 2027).
 - **Medicine**: doctors aim gamma rays at tumors to destroy cancer cells, and inject short-half-life "tracers" that show how organs are working.
 - **Power**: nuclear power stations use the heat from splitting uranium atoms to boil water and spin generators, the same way as in [Motors, speakers and generators](../02-magnets-and-electricity/03-motors-and-generators.md).
 - **Dating**: carbon-14 tells us the age of ancient bones and wood. Uranium tells us the age of the Earth's oldest rocks.

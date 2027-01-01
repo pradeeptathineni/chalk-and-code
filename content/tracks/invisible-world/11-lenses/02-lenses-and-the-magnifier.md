@@ -68,7 +68,7 @@ Try this:
 4. Go inside the focal length, to 9 cm. Where is the image now, and which way up? Read how many times bigger it looks.
 5. Move the thing to 5 cm, then shorten **Focal length of the lens** to 6 cm. How many times bigger does it look now? A shorter focal length lets you bring the thing closer.
 
-**Try it at home.** Never look at the Sun through any lens, and never leave a magnifying glass where sunlight can pass through it: a lens gathers sunlight to a point hot enough to burn skin and start a fire ([NASA eye safety](https://science.nasa.gov/eclipses/safety/), checked January 1, 2027); ([Cheshire Fire and Rescue](https://www.cheshirefire.gov.uk/your-safety/home-safety/fire-safety-in-the-home/-mirror/), checked January 1, 2027). With that in mind: stretch clear plastic wrap over a page of small print and put one drop of water on it. The drop is a lens. Look straight down through it.
+**Try it at home.** Never look at the Sun through any lens, and never leave a magnifying glass where sunlight can pass through it: a lens gathers sunlight to a point hot enough to burn skin and start a fire ([NASA eye safety](https://science.nasa.gov/eclipses/safety/) and [Cheshire Fire and Rescue](https://www.cheshirefire.gov.uk/your-safety/home-safety/stay-safe-at-home/-mirror/), both checked January 1, 2027). With that in mind: stretch clear plastic wrap over a page of small print and put one drop of water on it. The drop is a lens. Look straight down through it.
 
 ## Worked example
 

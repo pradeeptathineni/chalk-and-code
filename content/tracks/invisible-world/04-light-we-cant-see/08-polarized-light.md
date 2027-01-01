@@ -198,7 +198,7 @@ They're polarized up and down, most likely because the station's own antenna is 
 
 **One thing to do today:** find the shine of a lamp on a glossy table and move your head to see it change. If you have polarized sunglasses, look at the shine through one lens and tilt your head. Never look at the Sun.
 
-**Worth keeping:** a polarizing filter passes part of the light and turns the direction it shakes.
+**Worth keeping:** a polarizing filter passes only the part of the light that shakes along its own direction, so the light comes out shaking that way.
 
 ## Where this goes next
 
