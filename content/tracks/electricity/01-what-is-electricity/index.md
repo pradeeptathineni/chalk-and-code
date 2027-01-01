@@ -15,7 +15,7 @@ Before you wire anything, it helps to have a picture of what is inside the wire.
 | 3 | [Current: charge on the move](./03-current.md) | 1 | charges in a wire |
 | 4 | [Conductors and insulators](./04-conductors-and-insulators.md) | 2 | charges in a wire |
 
-**Hands on:** paper circles or beads for the role plays. Lesson 3 uses two AA cells in a holder, a 3 V flashlight bulb, three wires and household objects.
+**Hands on:** paper circles or beads for the role plays. Lesson 4 uses two AA cells in a holder, a 3 V flashlight bulb, three wires and household objects.
 
 **Safety:** never test anything with a wall socket, and never join the two ends of a battery with metal.
 
