@@ -135,7 +135,7 @@ The `timer` block holds the seconds since `reset timer`. To keep the number, use
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
 Today, count down a short job, such as 20 seconds of tidying, and say what tells you to stop.
 

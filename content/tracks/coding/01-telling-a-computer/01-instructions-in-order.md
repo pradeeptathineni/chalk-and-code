@@ -155,7 +155,7 @@ Use RIGHT. A clockwise quarter turn takes south to west. The robot stays at (2, 
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
 Today, tell someone the steps for a small job, one at a time, and have them do only what you say.
 

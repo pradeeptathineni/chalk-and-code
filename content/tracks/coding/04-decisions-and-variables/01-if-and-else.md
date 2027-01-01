@@ -128,7 +128,7 @@ The condition is `height > 120`. It is false for 119, false for 120, and true fo
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
 Today, say one choice you make as "if this, then that, otherwise the other".
 

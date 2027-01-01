@@ -144,7 +144,7 @@ when [c] key pressed
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
 Today, pick one thing that waits for you, such as a light switch, and say what it waits for and what it then does.
 

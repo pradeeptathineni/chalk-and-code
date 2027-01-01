@@ -145,7 +145,7 @@ Add `when green flag clicked` with `show` to each so you can play again.
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
 Today, agree on a signal word with someone, and have each of you do one thing when you hear it.
 
