@@ -80,12 +80,12 @@ They changed one account and one rule, and the chain that reached the email is b
 On your own plan, set **Bank and money** to "Its own password, plus a code from an app", then put the main email in a stranger's hands.
 
 1. Does the bank fall or hold? ___
-2. What does the page say about a way back in for the bank, if you haven't chosen one? ___
-3. What would you choose? ___
+2. Open **Bank and money**. What could still keep you out of this account, even though it holds? ___
+3. Which choice under **The way back in** would you pick? ___
 
 <details><summary>Answer</summary>
 
-The bank holds: a reset link changes the password, but the code from the app is still asked for. The gap list says there is no way back in if the phone with the codes is lost. Recovery codes on paper kept somewhere safe, or a second device, closes it.
+The bank holds: a reset link changes the password, but the code from the app is still asked for. You could still be locked out if the phone with the codes is lost. Recovery codes on paper kept somewhere safe, or a second device or trusted person, closes that gap.
 
 </details>
 

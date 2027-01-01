@@ -56,6 +56,8 @@ For a river of width $w$, current $u$, and a boat speed $v$ through the water at
 **Fastest crossing:** $\theta = 0$, because that makes $\cos\theta$ as big as possible.
 **Land opposite:** make the downstream speed zero, $\sin\theta = -u/v$. This is only possible if $v > u$.
 
+To get the angle back from its sine, use the calculator's **inverse sine** key, marked $\sin^{-1}$. It answers the question "which angle has this sine?" For example, $\sin 30° = 0.5$, so $\sin^{-1}(0.5) = 30°$.
+
 ## Play with it
 
 [![River crossing simulation](../../../sims/river-crossing/preview.png)](../../../sims/river-crossing/index.html)

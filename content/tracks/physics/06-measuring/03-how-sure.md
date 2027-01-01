@@ -78,12 +78,12 @@ Open the sim: [Pendulum](../../../sims/pendulum/index.html)
 
 1. Set **String length** to 1.00 m and **Start angle** to 5°. Press **Let go**.
 2. Time ten swings with **Start the stopwatch**. Do it five times. The table under the simulation keeps your readings.
-3. Open the spreadsheet: [Spreadsheet](../../../sims/sheet/index.html). Type your five times into A1 to A5.
+3. Open the spreadsheet: [Spreadsheet](../../../sims/sheet/index.html), and press **Empty sheet**. Type your five times into A1 to A5.
 4. In B1 type `=AVERAGE(A1:A5)`. In B2 type `=STDEV(A1:A5)`. In B3 type `=B2/COUNT(A1:A5)^0.5`. That last one is the doubt of your average.
 5. Write your time for ten swings as a value, give or take a doubt. Divide both by ten for one swing.
 6. Tick **Light gate at the bottom**. Is the gate's value inside your range?
 
-Now make a systematic error on purpose. Set **Start angle** to 30° and repeat. Your readings will agree with each other beautifully, and all of them will be wrong the same way.
+Now make a systematic error on purpose. Set **Start angle** to 30° and repeat. Your readings will agree with each other, and the gate will agree with them. Yet all of them will be longer than at 5°, by the same share. The formula for working out gravity from a swing time assumes small swings, so gravity worked out from these times would be wrong the same way every time.
 
 ## Worked example
 
@@ -120,7 +120,7 @@ Four readings of a length: 12.4, 12.7, 12.5, and 12.8 cm.
 
 <details><summary>Answer</summary>
 
-The sum is 50.4, so the average is 12.6 cm. The distances are −0.2, 0.1, −0.1, and 0.2. Their squares add to 0.10. Divided by 3 that is about 0.033, and the square root is about 0.18 cm. The doubt of the average is $0.18 / 2 = 0.09$ cm. Result: $12.6 \pm 0.1$ cm.
+The sum is 50.4, so the average is 12.6 cm. The distances are −0.2, 0.1, −0.1, and 0.2. Their squares add to 0.10. Divided by 3 that is about 0.033, and the square root is about 0.18 cm. The doubt of the average is $0.18 / 2 = 0.09$ cm. Round the doubt to one digit, 0.09, and the value to the same place. Result: $12.60 \pm 0.09$ cm.
 
 </details>
 

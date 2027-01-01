@@ -7,6 +7,7 @@ const RIVER_L = 80; // metres of river shown along the flow
 let boatSpeed, heading, current;
 let boat = null; // {x, y, t, path, moving}
 let readouts;
+let under = 50; // pixels below the near bank: more on a phone, where the velocity box goes there
 
 new p5((p) => {
   window.addEventListener("chalk-theme-change", () => p.redraw());
@@ -16,7 +17,7 @@ new p5((p) => {
   p.setup = () => {
     stage = document.getElementById("stage");
     p.createCanvas(960, 560).parent(stage);
-    SimKit.fit(p, stage, 12 / 7);
+    fit();
     p.textFont("Helvetica");
 
     const controls = document.getElementById("controls");
@@ -48,7 +49,15 @@ new p5((p) => {
     reset();
   };
 
-  p.windowResized = () => SimKit.fit(p, stage, 12 / 7);
+  // On a narrow screen the velocity box would cover the river, so the canvas grows and the box sits below it
+  function fit() {
+    const w = Math.min(stage.clientWidth || 800, 960);
+    const narrow = w < 560;
+    under = narrow ? 260 : 50;
+    SimKit.fit(p, stage, narrow ? w / (((w - 40) * RIVER_W) / RIVER_L + 50 + under) : 12 / 7);
+  }
+
+  p.windowResized = fit;
 
   function velocity() {
     const th = (heading.value() * Math.PI) / 180;
@@ -77,10 +86,10 @@ new p5((p) => {
   }
 
   const sx = (m) => 20 + m * scale;
-  const sy = (m) => p.height - 50 - m * scale;
+  const sy = (m) => p.height - under - m * scale;
 
   p.draw = () => {
-    scale = Math.min((p.width - 40) / RIVER_L, (p.height - 100) / RIVER_W);
+    scale = Math.min((p.width - 40) / RIVER_L, (p.height - under - 50) / RIVER_W);
     p.background(Chalk.board);
 
     // Banks and water.
@@ -143,8 +152,9 @@ new p5((p) => {
     const k = 16; // pixels per m/s
     const boxW = 230;
     const boxH = 200;
-    const bx0 = sx(RIVER_L) - boxW - 10;
-    const by0 = sy(RIVER_W) + 12;
+    const narrow = under > 50;
+    const bx0 = narrow ? (p.width - boxW) / 2 : sx(RIVER_L) - boxW - 10;
+    const by0 = narrow ? sy(0) + 55 : sy(RIVER_W) + 12;
     p.noStroke();
     p.fill(SimKit.fade(p, Chalk.board, 220));
     p.rect(bx0, by0, boxW, boxH, 8);

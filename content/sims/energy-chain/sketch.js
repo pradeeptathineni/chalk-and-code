@@ -22,7 +22,7 @@ function describe() {
   readouts.set("share", `${(f.share * 100).toFixed(1)}%`);
   const el = document.getElementById("say");
   if (!f.fits) el.textContent = `A ${low(names.converter[set.converter])} takes ${E.converters[set.converter].takes}, not ${E.sources[set.source].form}. All ${J(f.supplied)} go by unused each second. Change a link.`;
-  else el.textContent = `Each second: ${J(f.supplied)} in. ${J(f.heatAtConverter)} become heat at the ${low(names.converter[set.converter])}, ${J(f.heatAtUser)} become ${set.user === "heater" ? "nothing but what it is for" : `heat at the ${low(names.user[set.user])}`}, and ${J(f.useful)} come out as ${E.users[set.user].makes}. Add them up.`;
+  else el.textContent = `Each second: ${J(f.supplied)} in. ${J(f.heatAtConverter)} become heat at the ${low(names.converter[set.converter])}, ${set.user === "heater" ? "" : `${J(f.heatAtUser)} become heat at the ${low(names.user[set.user])}, `}and ${J(f.useful)} come out as ${E.users[set.user].makes}. Add them up.`;
 }
 
 new p5((p) => {

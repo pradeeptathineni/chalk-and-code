@@ -80,9 +80,9 @@ Open the sim: [Frame by frame](../../../sims/frame-by-frame/index.html)
 4. Look at the position graph for the cart with the best line on it. Does a straight line suit those points? What does that tell you?
 5. Choose **A sliding block**. Before you mark anything, sketch what you expect the speed graph to look like. Then mark it and check. At about what time would the speed line reach zero?
 6. Press **Clear the marks** and mark the block again by tapping, this time a little carelessly. Compare the position graph with the speed graph. Which one shows your carelessness more?
-7. Tick **Motion sensor**. The table fills by itself. Check one row: multiply the echo time, in seconds, by 343 and halve it.
+7. Tick **Motion sensor**. The table fills by itself. Check one row: the table gives the echo time in milliseconds, so divide it by 1000 to get seconds, then multiply by 343 and halve it.
 
-To go further, open the [Spreadsheet](../../../sims/sheet/index.html). Type your times into column A and positions into column B. In C3 type `=(B3-B2)/(A3-A2)` and press **Fill down**. Column C is your speed column, made by one formula.
+To go further, open the [Spreadsheet](../../../sims/sheet/index.html) and press **Empty sheet**. Type your times into column A and positions into column B. In C3 type `=(B3-B2)/(A3-A2)` and press **Fill down**. Column C is your speed column, made by one formula.
 
 ## Worked example
 

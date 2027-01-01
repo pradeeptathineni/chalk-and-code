@@ -137,7 +137,7 @@ Test: home in 7 of 20 runs, about one in three. Every one of the 7 was a run whe
             turnLeft(0.5, quarter / 2)
 ```
 
-Test: home in 20 of 20 runs. Requirement R4 is met. But the robot gets home by hitting the wall, backing off, and hitting it again a little further along: 10 to 12 bumps in every run. It passes the "must" and does badly on the "should".
+Test: home in 20 of 20 runs. Requirement R4 is met. But the robot gets home by hitting the wall, backing off, and hitting it again a little further along. The count depends on where the red plate hangs: none from the bottom, about 5 from the middle, and close to 30 from the top, which is about 11 a run on average. It passes the "must" and does badly on the "should".
 
 **Version 3: add a wall rule.** See the wall before touching it. If something is close ahead, turn left until the way is clear, then drive on for a while before looking for the lamp again.
 
@@ -152,13 +152,13 @@ Test: home in 20 of 20 runs. Requirement R4 is met. But the robot gets home by h
             stop()
 ```
 
-This goes below the stall check and above the seeking. Test: home in 40 of 40 runs, in about 42 seconds, with 3 to 5 bumps a run.
+This goes below the stall check and above the seeking. Test: home in 40 of 40 runs, in about 42 seconds, with about 4 bumps a run on average.
 
 | Version | Home | Bumps in a run | What the test showed |
 |---|---|---|---|
 | 1: seek | 7 of 20 | under 1 | trapped behind the tall wall |
-| 2: seek and escape | 20 of 20 | 10 to 12 | gets home by bumping along the wall |
-| 3: seek, escape, wall rule | 40 of 40 | 3 to 5 | goes around the wall, clips its end |
+| 2: seek and escape | 20 of 20 | about 11 on average | gets home by bumping along the wall |
+| 3: seek, escape, wall rule | 40 of 40 | about 4 on average | goes around the wall, clips its end |
 
 Two things in version 3 are worth a second look.
 
