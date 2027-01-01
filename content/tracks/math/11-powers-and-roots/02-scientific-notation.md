@@ -20,11 +20,11 @@ defaultView: learn
 
 ## Start here
 
-Which is more money, $1,000 or $1,000,000?
+Which is more money, 1,000 dollars or 1,000,000 dollars?
 
 <details><summary>Answer</summary>
 
-$1,000,000. You already know this one: a million is far more than a thousand, and the longer number shows it.
+1,000,000 dollars. You already know this one: a million is far more than a thousand, and the longer number shows it.
 
 </details>
 
