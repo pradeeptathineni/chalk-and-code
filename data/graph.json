@@ -1110,12 +1110,12 @@
     {
       "id": "electricity.voltage-current-resistance.any-circuit",
       "type": "lesson",
-      "label": "Any circuit: what goes in comes out, and every loop adds to zero",
+      "label": "Any circuit: what goes in comes out",
       "level": 4,
       "levelName": "Orbit",
       "track": "electricity",
       "unit": "voltage-current-resistance",
-      "summary": "Two rules that hold in every circuit ever built: current into a junction equals current out, and the voltage rises and drops around any loop add to zero.",
+      "summary": "The current flowing into a junction equals the current flowing out, in every circuit.",
       "href": "tracks/electricity/04-voltage-current-resistance/08-any-circuit"
     },
     {
@@ -1123,6 +1123,17 @@
       "type": "sim",
       "label": "loop-walk",
       "href": "sims/loop-walk/index.html"
+    },
+    {
+      "id": "electricity.voltage-current-resistance.loop-rule",
+      "type": "lesson",
+      "label": "The loop rule: every loop adds to zero",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "electricity",
+      "unit": "voltage-current-resistance",
+      "summary": "Walk around any closed loop in a circuit: the voltage rises and drops add to zero.",
+      "href": "tracks/electricity/04-voltage-current-resistance/09-loop-rule"
     },
     {
       "id": "unit.electricity.parts-with-personality",
@@ -7563,11 +7574,6 @@
       "type": "part-of"
     },
     {
-      "source": "electricity.voltage-current-resistance.ohms-law",
-      "target": "electricity.voltage-current-resistance.any-circuit",
-      "type": "prerequisite"
-    },
-    {
       "source": "electricity.series-and-parallel.series",
       "target": "electricity.voltage-current-resistance.any-circuit",
       "type": "prerequisite"
@@ -7579,6 +7585,26 @@
     },
     {
       "source": "electricity.voltage-current-resistance.any-circuit",
+      "target": "sim.loop-walk",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.loop-rule",
+      "target": "unit.electricity.voltage-current-resistance",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.any-circuit",
+      "target": "electricity.voltage-current-resistance.loop-rule",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.voltage-current-resistance.loop-rule",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.loop-rule",
       "target": "sim.loop-walk",
       "type": "uses-sim"
     },

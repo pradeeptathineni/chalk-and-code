@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:0a694b144194a113aaeb2fc58e2ee9696311624ca9f9121888fd54a90b4654fb",
+  "version": "sha256:8233ef60fd7acde8c332b39068445db3bd47b42c92d150a199d84c4e862d3a96",
   "units": [
     {
       "id": "math.number-sense",
@@ -844,7 +844,8 @@
         "electricity.voltage-current-resistance.power-and-energy",
         "electricity.voltage-current-resistance.energy-and-cost",
         "electricity.voltage-current-resistance.measuring-with-a-meter",
-        "electricity.voltage-current-resistance.any-circuit"
+        "electricity.voltage-current-resistance.any-circuit",
+        "electricity.voltage-current-resistance.loop-rule"
       ]
     },
     {
