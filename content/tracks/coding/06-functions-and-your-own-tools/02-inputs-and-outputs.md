@@ -73,6 +73,8 @@ Try this:
 2. Call `area(3, 4)` and `area(4, 3)`. Same result? Would that be true for `width - height`?
 3. Print `width` below the function. What does Python say?
 
+Then press **Start over** and do the task in the comments at the bottom of the program. Press **Check my work** to see what is done and what is still missing.
+
 ## Worked example
 
 Write a function that gives the price of tickets: USD 8 each, with USD 5 off when you buy 4 or more.

@@ -82,6 +82,8 @@ Try this:
 2. Remove the closing quote on the first line and run. Which line does the message point at?
 3. Try `print("ha" * 3)`. What does times do to a string?
 
+Then press **Start over** and do the task in the comments at the bottom of the program. Press **Check my work** to see what is done and what is still missing.
+
 ## Worked example
 
 This program has two mistakes.

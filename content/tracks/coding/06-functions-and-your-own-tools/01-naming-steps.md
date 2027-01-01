@@ -76,6 +76,8 @@ Try this:
 2. Write `cheer` without brackets on its own line. Does anything happen?
 3. Put `cheer()` inside `for i in range(3):`. Count the lines before you run it.
 
+Then press **Start over** and do the task in the comments at the bottom of the program. Press **Check my work** to see what is done and what is still missing.
+
 On paper: write a three-step dance on a card headed `spin`. Then write a program that says `spin` twice and have someone act it out, going to the card each time.
 
 ## Worked example

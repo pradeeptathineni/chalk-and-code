@@ -160,10 +160,32 @@ test("every Python example in the coding lessons does in the pad what it does in
   }
 });
 
+// The first lessons' checks: a second way of writing it passes, and a common mistake does not
+const FIRST = {
+  print: { right: 'label = "6 * 7"\nanswer = 7 * 6\nprint(label)\nprint(answer)\n', wrong: 'print("6 * 7")\nprint("6 * 7")\n' },
+  variables: { right: 'stickers = 17\nfriends = 5\neach = int(stickers / friends)\nleft = stickers - each * friends\n', wrong: 'stickers = 17\neach = stickers / 5\nleft = stickers % 5\n' },
+  if: { right: 't = int(input("Temperature? "))\nword = "mild"\nif t <= 9:\n    word = "Cold"\nif t > 24:\n    word = "Hot"\nprint("It is", word)\n', wrong: 't = int(input("Temperature? "))\nif t < 10:\n    print("cold")\nelif t > 25:\n    print("hot")\nelse:\n    print("mild")\n' },
+  loops: { right: 'total = 0\nn = 1\nwhile n <= 20:\n    if n % 2 == 0:\n        total = total + n\n    n += 1\nweeks = saved = 0\nwhile True:\n    if saved >= 50: break\n    weeks = weeks + 1\n    saved = weeks * 8\n', wrong: 'total = 0\nfor n in range(2, 20, 2):\n    total += n\nsaved = 0\nweeks = 0\nwhile saved < 50:\n    saved += 8\n    weeks += 1\n' },
+  naming: { right: "def dance():\n    print('Step\\nSpin')\nfor i in range(3):\n    dance()\n", wrong: 'def dance():\n    print("step")\n    print("spin")\ndance\ndance\ndance\n' },
+  inputs: { right: 'def perimeter(w, h):\n    sides = w + h + w + h\n    return sides\n', wrong: 'def perimeter(width, height):\n    print(2 * (width + height))\n' },
+  reuse: { right: 'from math import sqrt\ndef area(w, h): return w * h\ndef floor_cost(w, h, price):\n    size = area(w, h)\n\n    return size * price\ndef side_of_square(size): return size ** 0.5\n', wrong: 'def floor_cost(width, height, price):\n    return width * height * price\ndef side_of_square(size):\n    return size / 4\nprint(area(1, 1))\n' },
+};
+
+test("the first lessons' checks take other right answers and say no to common mistakes", () => {
+  const { check } = globalThis.PadChecks;
+  for (const [mode, { right, wrong }] of Object.entries(FIRST)) {
+    const s = globalThis.PAD_STARTERS[mode], failed = (source) => s.checks.filter((c) => !check(c, source, s).pass).map((c) => c.say);
+    assert.deepEqual(failed(right), [], mode);
+    assert.ok(failed(wrong).length, `${mode}: the wrong answer passes`);
+    assert.ok(failed(s.code).length, `${mode}: the starting program passes`);
+  }
+});
+
 test("no check's pattern is slow on a long program that doesn't fit it", () => {
   // A test function with a long body and no assert once took a pattern over half a minute: the page froze on Check my work
   const body = Array.from({ length: 60 }, (_, i) => `    value_${i} = ${i} + 1   # a line with    several   gaps`).join("\n");
-  const long = Array.from({ length: 6 }, (_, i) => `def test_${i}():\n${body}\n\n\ndef helper_${i}(a, b):\n${body}\n    pass\n`).join("\n") + "\n" + "x = 1\n".repeat(200);
+  const long = Array.from({ length: 6 }, (_, i) => `def test_${i}():\n${body}\n\n\ndef helper_${i}(a, b):\n${body}\n    pass\n`).join("\n") + "\n" + "x = 1\n".repeat(200)
+    + "def floor_cost(w, h, p):\n" + "    for n in range(3):\n        x = n   ; y = n\n".repeat(300) + "dance = 1   \n\n".repeat(200) + "# each left total weeks stickers\n".repeat(200);
   for (const [mode, starter] of Object.entries(globalThis.PAD_STARTERS)) for (const c of starter.checks ?? []) for (const pattern of [c.has, c.lacks]) {
     if (!pattern) continue;
     const began = performance.now();

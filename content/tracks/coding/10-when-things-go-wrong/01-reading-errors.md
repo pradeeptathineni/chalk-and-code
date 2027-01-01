@@ -83,7 +83,7 @@ It prints:
 None
 ```
 
-Python tries the lines under `try`. If one of them raises a `ValueError` (stops with that error), it jumps to the lines under `except ValueError` and carries on from there. If nothing goes wrong, the `except` part is skipped.
+Python tries the lines under `try`. If one of them raises a `ValueError` (runs into that error), it jumps to the lines under `except ValueError` and carries on from there. If nothing goes wrong, the `except` part is skipped.
 
 `None` is Python's value for "nothing here". A function that can't give a real answer often gives back `None`, and the caller checks for it with `is None`.
 

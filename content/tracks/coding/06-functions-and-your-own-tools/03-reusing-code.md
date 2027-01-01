@@ -7,7 +7,7 @@ tags: [coding, python, functions, modules]
 track: coding
 unit: functions-and-tools
 prerequisites: [coding.functions-and-tools.inputs-and-outputs]
-sims: []
+sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, Modules", url: "https://docs.python.org/3/tutorial/modules.html", license: "PSF-2.0", use: reference }
   - { title: "The Python Standard Library, random", url: "https://docs.python.org/3/library/random.html", license: "PSF-2.0", use: reference }
@@ -82,6 +82,14 @@ Try this:
 1. Change `paint_tins` in `tools.py`. Do you need to touch `main.py`?
 2. Add `print("tools loaded")` at the bottom of `tools.py`. When does it show? Then remove it.
 3. Write `import tools` and call `tools.area(2, 2)`. When would the longer name help?
+
+Then build on a function in the code pad.
+
+[![Code pad simulation, build on what you have](../../../sims/code-pad/preview.png)](../../../sims/code-pad/index.html?mode=reuse)
+
+Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=reuse)
+
+Do the two tasks in the comments, then press **Check my work**.
 
 ## Worked example
 

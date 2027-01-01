@@ -10,7 +10,7 @@ prerequisites: [coding.a-programmers-tools.version-control]
 sims: [inspector]
 sources:
   - { title: "MDN Web Docs, What are browser developer tools?", url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools", license: "CC BY-SA 2.5, reference only", use: reference }
-  - { title: "Chrome for Developers, What are self-XSS attacks?", url: "https://developer.chrome.com/blog/self-xss", license: "reference only", use: reference }
+  - { title: "Chrome for Developers, How Chrome DevTools helps to defend against self-XSS attacks", url: "https://developer.chrome.com/blog/self-xss", license: "reference only", use: reference }
   - { title: "FTC, How To Recover Your Hacked Email or Social Media Account", url: "https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account", license: "Public domain (US government work)", use: reference }
   - { title: "Chrome DevTools documentation", url: "https://developer.chrome.com/docs/devtools", license: "CC BY 4.0, reference only", use: reference }
 audience: ["grades 6–8"]
@@ -168,4 +168,4 @@ Today, open the practice inspector, change one word on the page, reload, and see
 
 ## Sources and credits
 
-The explanations and the exercises are original. The console warning follows Chrome's What are self-XSS attacks?, and what to do afterward follows the FTC's How To Recover Your Hacked Email or Social Media Account (both checked January 1, 2027). Listed in the front matter and in [Credits](../../../credits.md).
+The explanations and the exercises are original. The console warning follows Chrome's How Chrome DevTools helps to defend against self-XSS attacks, and what to do afterward follows the FTC's How To Recover Your Hacked Email or Social Media Account (both checked January 1, 2027). Listed in the front matter and in [Credits](../../../credits.md).

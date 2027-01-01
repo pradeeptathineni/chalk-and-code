@@ -18,7 +18,7 @@
       "levelName": "At rest",
       "track": "coding",
       "unit": "telling-a-computer",
-      "summary": "Put simple commands in order and trace where a pretend robot goes.",
+      "summary": "Put commands in order and trace where a pretend robot goes.",
       "href": "tracks/coding/01-telling-a-computer/01-instructions-in-order"
     },
     {
@@ -6410,6 +6410,11 @@
       "source": "coding.functions-and-tools.inputs-and-outputs",
       "target": "coding.functions-and-tools.reusing-code",
       "type": "prerequisite"
+    },
+    {
+      "source": "coding.functions-and-tools.reusing-code",
+      "target": "sim.code-pad",
+      "type": "uses-sim"
     },
     {
       "source": "unit.coding.functions-and-your-own-tools",

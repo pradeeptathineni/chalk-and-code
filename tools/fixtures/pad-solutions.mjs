@@ -2,6 +2,55 @@
 // prove each exercise can be finished. These are not sent to learners.
 
 export const SOLUTIONS = {
+  print: `print("2 + 3")
+print("6 * 7")
+print(6 * 7)
+`,
+  variables: `age = input("How old are you? ")
+print("Next year:", int(age) + 1)
+stickers = 17
+each = stickers // 5
+left = stickers % 5
+`,
+  "if": `temperature = int(input("Temperature? "))
+if temperature < 10:
+    print("cold")
+elif temperature >= 25:
+    print("hot")
+else:
+    print("mild")
+`,
+  loops: `total = 0
+for n in range(2, 21, 2):
+    total += n
+saved = 0
+weeks = 0
+while saved < 50:
+    saved += 8
+    weeks += 1
+`,
+  naming: `def dance():
+    print("step")
+    print("spin")
+
+dance()
+dance()
+dance()
+`,
+  inputs: `def perimeter(width, height):
+    return 2 * (width + height)
+`,
+  reuse: `import math
+
+def area(width, height):
+    return width * height
+
+def floor_cost(width, height, price):
+    return area(width, height) * price
+
+def side_of_square(size):
+    return math.sqrt(size)
+`,
   lists: `scores = [7, 3, 8]
 print(scores[0])
 print(len(scores))
