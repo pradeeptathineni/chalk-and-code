@@ -22,6 +22,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You walk through water up to your waist. Is it harder or easier than walking on dry ground?
+
+<details><summary>Answer</summary>
+
+Harder. You already know this one: something pushing back slows you down. Here you'll find what pushes back on a falling magnet.
+
+</details>
+
 Hold a meter-long copper pipe upright and drop a strong magnet down it. Copper isn't magnetic: the magnet won't stick to it. A steel ball of the same size drops through in under half a second. The magnet takes six or seven seconds, drifting down as if through honey, touching nothing. What is holding it up?
 
 ## The common wrong idea
@@ -164,9 +172,9 @@ Into the currents in the pipe, which warmed the copper.
 
 **Where this is used:** Roller coasters brake by sweeping a metal fin on the car between strong magnets on the track. Nothing touches, so nothing wears out, and the brake needs no power to work. Some fast trains brake the same way, with electromagnets held just above the rail. An induction cooktop does the reverse on purpose: a coil under the glass makes a rapidly changing field, eddy currents swirl in the bottom of the pan, and the pan heats itself. And a generator is harder to turn the more current you draw from it, which is Lenz's law again: an electric car slows down by letting its motor run as a generator and charge the battery.
 
-**Stay safe:** strong magnets snap together hard enough to pinch skin and chip. Keep them away from small children, who may swallow them, and from anyone with a pacemaker.
+**Stay safe:** strong magnets snap together hard enough to pinch skin and chip. Keep them away from children: swallowed magnets can badly injure, and a swallowed magnet needs a doctor right away ([CPSC on magnets](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Magnets), checked January 1, 2027). Keep strong magnets well away from anyone with a pacemaker or other implant: the FDA advises at least 6 inches (15 cm) even for the magnets in phones ([FDA](https://www.fda.gov/radiation-emitting-products/cell-phones/magnets-cell-phones-and-smart-watches-may-affect-pacemakers-and-other-implanted-medical-devices), checked January 1, 2027).
 
-**One thing to do today:** tilt an aluminum baking sheet and let a strong magnet slide down it. Then slide a coin of the same size down beside it. Fridge magnets are too weak to show this, so if you have no strong magnet, use the simulation A magnet dropped down a pipe instead.
+**One thing to do today:** tilt an aluminum baking sheet and let a strong magnet, one too big to swallow, slide down it. Then slide a coin of the same size down beside it. Fridge magnets are too weak to show this, so if you have no strong magnet, use the simulation A magnet dropped down a pipe instead.
 
 **Worth keeping:** an induced current always opposes the change that made it. That is why the magnet sinks slowly, and why you can never get out more energy than you put in.
 

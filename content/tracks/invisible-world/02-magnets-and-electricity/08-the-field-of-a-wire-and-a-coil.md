@@ -22,6 +22,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You stir a cup of tea with a spoon. Does the tea move straight out from the middle, or round and round?
+
+<details><summary>Answer</summary>
+
+Round and round. You already know this one: some things go around instead of out. The field of a current is one of them.
+
+</details>
+
 A compass next to a wire twitches when the current is switched on. You have seen that. But which way does it turn? And if you double the current, or move the compass twice as far away, how much does the twitch change?
 
 ## The common wrong idea
@@ -35,6 +43,8 @@ It feels right because that is how every push so far has worked. But a magnetic 
 **The field of a current circles the wire. Its direction comes from your right hand, and its strength goes up with the current and down with the distance.**
 
 ### Which way: the right-hand rule
+
+Start with a jar lid. Turn most lids counterclockwise and they come up toward you. Point your right thumb at yourself and your fingers curl the same way: one hand shows both motions.
 
 Hold the wire in your right hand with your thumb pointing the way the current flows, from the battery's positive end around to its negative end. Your fingers curl the way the field circles.
 

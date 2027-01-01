@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. A shopping cart stands still. You give it a gentle push, and another time a hard one. Which push gets it moving faster?
+
+<details><summary>Answer</summary>
+
+The hard one. You already know this one: a bigger push does more. Here you'll find what sets the size of a magnet's push on a wire.
+
+</details>
+
 Two magnets push and pull each other without touching. A wire with a current in it acts like a magnet. So what should happen when you put that wire next to a real magnet?
 
 It gets pushed. You could have guessed that from what you know already. The surprise is the direction, and that is where this lesson starts. In Motors and generators you saw a motor spin. Here you find what pushes it, which way, and how hard.
@@ -44,7 +52,7 @@ Use your right hand. Point your fingers along the field, from the N pole to the 
 
 ### How hard
 
-Three things set the size of the push, and they multiply:
+Think of a sail. A stronger wind pushes it harder, and so does a bigger sail. The push on a wire also grows with what you give it. Three things set its size, and they multiply:
 
 > push = field × current × length
 
@@ -52,13 +60,13 @@ Three things set the size of the push, and they multiply:
 - **current** is in amps.
 - **length** is how much wire sits inside the field, in meters.
 
-The answer comes out in newtons. A field of 0.2 T on 0.05 m of wire carrying 2 A gives 0.2 × 2 × 0.05 = 0.02 N. That is small, about the weight of two paperclips. A motor gets a useful push by winding hundreds of turns, so the length adds up.
+The answer comes out in **newtons** (N), the unit of force. One newton is about the weight of a small apple. A field of 0.2 T on 0.05 m of wire carrying 2 A gives 0.2 × 2 × 0.05 = 0.02 N. That is small, about the weight of two paperclips. A motor gets a useful push by winding hundreds of turns, so the length adds up.
 
 This only counts the wire that *crosses* the field. A wire lying along the field, pointing from N to S, feels no push at all.
 
 ### From a push to a spin
 
-Bend the wire into a loop on an axle. Current goes away from you down one side and comes back toward you up the other. The two sides carry opposite currents, so one is pushed up and the other down. Together they turn the loop.
+Bend the wire into a loop on an axle, a thin rod that the loop can turn on. Current goes away from you down one side and comes back toward you up the other. The two sides carry opposite currents, so one is pushed up and the other down. Together they turn the loop.
 
 There is a catch. Once the loop has turned to stand upright, the two pushes only pull its sides apart. It stops there. To keep going, the current in the loop has to be swapped every half turn, just as the loop coasts through upright. Then the side that has arrived on the left is always the one pushed down, and the loop goes around and around.
 

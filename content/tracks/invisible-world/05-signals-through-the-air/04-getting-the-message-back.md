@@ -22,6 +22,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You take one step forward, then one step back, a hundred times over. How far from your starting spot do you end up?
+
+<details><summary>Answer</summary>
+
+Not at all: you are where you began. You already know this one: equal moves each way add up to nothing.
+
+</details>
+
 You have an antenna and a ground. You have a coil and a capacitor tuned to one station. The station's wave is in your circuit, swinging a million times a second, and its size is rising and falling with someone's voice. You connect an earpiece straight across it.
 
 Silence. Why?

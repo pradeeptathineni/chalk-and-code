@@ -49,7 +49,7 @@ A coil used like this is an **inductor**. How hard it pushes back for a given ra
 
 ### How long it takes
 
-Join a battery to a coil through a resistor. The current heads for battery volts ÷ ohms, as Ohm's law says, but it takes time to get there:
+Join a battery to a coil through a resistor. The current heads for battery volts ÷ ohms, as Ohm's law says, but it takes time to get there. The **time constant** is a number of seconds that says how quickly the current climbs:
 
 > time constant = inductance ÷ resistance
 
