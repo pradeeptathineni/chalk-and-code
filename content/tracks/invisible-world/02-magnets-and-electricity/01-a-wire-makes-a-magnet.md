@@ -22,6 +22,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+First, one from daily life. You switch a flashlight off. Does the bulb keep shining?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: the switch stops what the battery was sending through the wires. That matters for what comes next.
+
+</details>
+
 Put a compass next to a wire in a working circuit, with a battery and a bulb. Before you look at the sim: will the compass care? Wires aren't magnets... are they?
 
 ## The common wrong idea
@@ -104,6 +112,12 @@ Wind more turns of wire, so more loops add their fields together. (The next less
 3. Reversing current reverses the magnetic field’s direction. The field follows the direction of charge flow.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** tell someone what Ørsted saw, and what the needle does when the battery is turned around.
+
+**Worth keeping:** a current makes a magnetic field around its wire; stop the current and that field is gone.
 
 ## Where this goes next
 

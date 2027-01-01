@@ -23,6 +23,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+First, one from daily life. You want a paper note to stay on the fridge door. What little thing do people often hold it there with?
+
+<details><summary>Answer</summary>
+
+A fridge magnet. You already know this one. Here you'll find out how magnets pull and push.
+
+</details>
+
 Break a bar magnet in half, right between its north and south ends. Do you get one north piece and one south piece? Guess before you read on.
 
 ## The common wrong idea
@@ -105,6 +113,12 @@ At any spot, the field points in just one direction. If two lines crossed, the f
 3. A compass needle lines up with Earth’s magnetic field. Its north end points toward Earth’s magnetic south near the geographic North Pole.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** try one fridge magnet on a spoon, a key and a food can, and note which it sticks to. Keep it away from bank cards, phones and computers. Use one fridge magnet too big to swallow, never small loose ones: swallowed magnets can badly injure you, and a swallowed magnet needs a doctor right away ([CPSC on magnets](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Magnets), checked January 1, 2027).
+
+**Worth keeping:** every magnet has a north and a south pole; like poles push apart and unlike poles pull together.
 
 ## Where this goes next
 

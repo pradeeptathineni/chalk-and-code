@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You hold a steel paperclip close to a fridge magnet. What does the paperclip do?
+
+<details><summary>Answer</summary>
+
+It jumps to the magnet and stays. You already know this one. Here you'll build a magnet that can also let go.
+
+</details>
+
 A scrapyard crane picks up a whole car with a giant magnet, swings it over a pile, and drops it. How does it let go? An ordinary magnet would hang on forever.
 
 ## The common wrong idea
@@ -108,6 +116,12 @@ So it can let go. Switch off the current and the electromagnet stops being a mag
 3. Doorbells and speakers use electromagnets. Current in a coil creates a changing magnetic force.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** find one thing at home that uses an electromagnet, such as a doorbell or a speaker. Look only: don't open it, and leave anything that plugs into the wall closed.
+
+**Worth keeping:** more turns, more current or an iron core make an electromagnet stronger, and switching it off lets go.
 
 ## Where this goes next
 
