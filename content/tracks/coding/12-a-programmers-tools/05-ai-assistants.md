@@ -10,6 +10,10 @@ prerequisites: [coding.a-programmers-tools.the-browser-inspector]
 sims: [code-pad]
 sources:
   - { title: "NIST AI 600-1, Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile", url: "https://doi.org/10.6028/NIST.AI.600-1", license: "Public domain (US government work)", use: reference }
+  - { title: "OpenAI Terms of Use", url: "https://openai.com/policies/row-terms-of-use/", license: "reference only", use: reference }
+  - { title: "Anthropic Consumer Terms of Service", url: "https://assets.claude.com/43c13f51a6d9755341433f79cf63c966ed9200ea.pdf", license: "reference only", use: reference }
+  - { title: "NSPCC, Talking to children about AI", url: "https://www.nspcc.org.uk/keeping-children-safe/online-safety/talking-to-children-about-ai/", license: "reference only", use: reference }
+  - { title: "FTC, How To Recover Your Hacked Email or Social Media Account", url: "https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account", license: "Public domain (US government work)", use: reference }
 audience: ["grades 6–8"]
 defaultView: learn
 ---
@@ -65,7 +69,7 @@ It feels right because the answers arrive instantly, in tidy code, in a confiden
 **How it goes wrong:**
 
 - **Plausible and wrong.** Code that looks right and fails at the edges, like the median.
-- **Made-up parts.** It may use a function or a module that doesn't exist, because the name sounded likely.
+- **Made-up parts.** It may use a function or a module (a set of ready-made tools) that doesn't exist, because the name sounded likely.
 - **Out of date.** It may describe an older version of a tool.
 - **It answers the question you asked,** not the one you meant, and doesn't know what your program is for.
 - **It agrees too easily.** Tell it a correct answer is wrong and it will often apologize and change it.
@@ -82,8 +86,8 @@ If it passes all three, it is yours, and you answer for it. "The AI wrote it" ex
 
 **Good sense with any online service:**
 
-- **Don't paste secrets.** No passwords, no home address, nobody's private details. What you type is sent to a company's computers. If you already pasted a password, change it and tell a parent or another adult you trust.
-- **Mind the age rules.** Most assistants require users to be at least 13, some 18, and under 18 usually needs a parent's permission. Ask first.
+- **Don't paste secrets.** No passwords, no home address, nobody's private details. What you type is sent to a company's computers. If you already pasted a password, change it and sign out of that account on every device. It happens to people of any age. Tell someone you trust (under 18, a parent or another adult).
+- **Mind the age rules.** ChatGPT requires users to be at least 13, or older where the country says so, and under 18 needs a parent's or guardian's permission. Claude requires 18. Check the rules of any other, and ask first.
 - **Follow your school's rules,** and say when you used an assistant. Passing off its work as your own is the same as copying from a friend.
 
 ## Play with it
@@ -95,7 +99,7 @@ Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=ai-check)
 Try this:
 1. Press **Run tests**. The assistant's one test passes.
 2. Write a test with a list that is out of order, and one with an even number of items. Run them and watch them fail.
-3. Fix `median`. Careful: one easy fix sorts the caller's own list, which changes data that isn't yours to change. The last check looks for that.
+3. Fix `median`. Careful: one tempting fix sorts the caller's own list, which changes data that isn't yours to change. The last check looks for that.
 4. Press **Check my work**.
 
 ## Worked example
@@ -243,4 +247,4 @@ Today, take one function you have written, think of an input that might break it
 
 ## Sources and credits
 
-The programs and the exercises are original. Listed in the front matter and in [Credits](../../../credits.md).
+The programs and the exercises are original. The age rules follow OpenAI's Terms of Use and Anthropic's Consumer Terms of Service; keeping personal details out follows the NSPCC's Talking to children about AI; the steps after a pasted password follow the FTC's How To Recover Your Hacked Email or Social Media Account (all checked January 1, 2027). Listed in the front matter and in [Credits](../../../credits.md).

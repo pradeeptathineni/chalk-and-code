@@ -7,7 +7,7 @@ tags: [coding, python, functions, modules]
 track: coding
 unit: functions-and-tools
 prerequisites: [coding.functions-and-tools.inputs-and-outputs]
-sims: []
+sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, Modules", url: "https://docs.python.org/3/tutorial/modules.html", license: "PSF-2.0", use: reference }
   - { title: "The Python Standard Library, random", url: "https://docs.python.org/3/library/random.html", license: "PSF-2.0", use: reference }
@@ -56,7 +56,9 @@ wall = area(5, 3)
 print(wall, paint_tins(wall, 6))
 ```
 
-Running `main.py` shows `15 3`. One tin covers 6, so 15 needs 2.5 tins, and you must buy 3. Adding `covers - 1` before `//` rounds up for positive whole numbers.
+Running `main.py` shows `15 3`. Importing a file runs its lines from top to bottom, so a `print` that is not inside a function shows at the moment of the import. `from tools import area` brings in the name `area` only. To write `tools.area`, use `import tools` instead.
+
+One tin covers 6, so 15 needs 2.5 tins, and you must buy 3. Adding `covers - 1` before `//` rounds up for positive whole numbers.
 
 Python comes with modules too:
 
@@ -80,6 +82,14 @@ Try this:
 1. Change `paint_tins` in `tools.py`. Do you need to touch `main.py`?
 2. Add `print("tools loaded")` at the bottom of `tools.py`. When does it show? Then remove it.
 3. Write `import tools` and call `tools.area(2, 2)`. When would the longer name help?
+
+Then build on a function in the code pad.
+
+[![Code pad simulation, build on what you have](../../../sims/code-pad/preview.png)](../../../sims/code-pad/index.html?mode=reuse)
+
+Open the sim: [Code pad](../../../sims/code-pad/index.html?mode=reuse)
+
+Do the two tasks in the comments, then press **Check my work**.
 
 ## Worked example
 
@@ -111,7 +121,7 @@ It prints:
 all checks passed
 ```
 
-1. `assert` does nothing when its condition is true, and stops the program when it is false.
+1. `assert` does nothing when its condition is true, and stops the program with an `AssertionError` when it is false.
 2. The checks cover inside, below, above, and on an edge.
 3. `heal` is built from `clamp`, so the limit rule is written only once. 90 + 30 is 120, and `clamp` brings it down to 100.
 4. After any change to `clamp`, run the checks again.

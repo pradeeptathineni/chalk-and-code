@@ -17,7 +17,7 @@ estimatedMinutes: 45
 ---
 
 > **After this lesson you can:**
-> - update a velocity with gravity, then a position with the velocity
+> - update a velocity (speed with a direction) with gravity, then a position with the velocity
 > - bounce a ball and make each bounce lower
 > - turn real gravity, in meters and seconds, into pixels and frames
 
@@ -59,6 +59,8 @@ function draw() {
   circle(200, y, 2 * r);
 }
 ```
+
+`const` makes a name whose value never changes, and `height` is the height of the canvas, 400 here. `vy` is the up-and-down velocity. A ball that also moves sideways has a second one, `vx`, added to `x` each frame. At a side wall the code flips it with `vx = -vx;`.
 
 Each frame:
 

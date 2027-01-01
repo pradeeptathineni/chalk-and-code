@@ -48,7 +48,7 @@ Run number 1
 
 Run it again and it prints `Run number 2`, then 3. Nothing in the program's text changed. The file did. Every program that remembers has these three steps: **load** what was saved or start fresh, **change** it, and **save** it.
 
-One number is easy to save. A list of dictionaries took a whole lesson of stripping and splitting. For anything with more shape than that, such as a list inside a dictionary inside a list, writing your own lines gets slow and full of mistakes. There is a standard way to write data as text, and Python can read and write it for you. It is called **JSON**.
+One number takes one line to save. A list of dictionaries took a whole lesson of stripping and splitting. For anything with more shape than that, such as a list inside a dictionary inside a list, writing your own lines gets slow and full of mistakes. There is a standard way to write data as text, and Python can read and write it for you. It is called **JSON**.
 
 ## The common wrong idea
 

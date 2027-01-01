@@ -40,7 +40,7 @@ repeat 3 times:
 say "done"
 ```
 
-The indentation shows what belongs inside the repeat. Start at the top of the group after each pass. After the third pass, leave the loop and say "done" once.
+The indentation shows what belongs inside the repeat. A set of instructions like this is also called a **script**. Start at the top of the group after each pass. After the third pass, leave the loop and say "done" once.
 
 With zero passes, skip the group. The instruction after it still runs. Count the passes before counting the actions inside them.
 

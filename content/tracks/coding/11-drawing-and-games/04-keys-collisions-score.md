@@ -62,7 +62,7 @@ Key names are `"Left"`, `"Right"`, `"Up"`, `"Down"`, `"space"`, and single lette
 
 In the code pad, click the drawing board first so it hears the keys. On a phone, the pad shows a button for each key your program listens for.
 
-**Collisions.** Two things touch when the distance between their middles is less than some amount. The distance between (x1, y1) and (x2, y2) comes from Pythagoras: square the difference in x, square the difference in y, add them, and take the square root.
+**Collisions.** Two things touch when the distance between their middles is less than some amount. The distance between (x1, y1) and (x2, y2) comes from Pythagoras' rule about right-angled triangles: square the difference in x, square the difference in y, add them, and take the square root.
 
 ```python
 def touching(x1, y1, x2, y2):
@@ -128,9 +128,9 @@ How it is built:
 1. **The setup** at the top makes the screen, the basket, the apple, and a pen for the score, and one dictionary, `game`, that holds the score, the misses, and the apple's speed.
 2. **`main`** is seven lines: drop an apple, show the score, wire two keys, listen, start the frames, stay alive. Read it and you know the whole game.
 3. **Three small functions return values and touch no turtles:** `clamp` keeps a number between two limits, so the basket can't leave the board. `caught` says whether an apple at one place is touching a basket at another. `next_speed` says how fast apples fall at a given score. Each has a test, and **Run tests** runs them without playing the game.
-4. **`frame`** is the loop: move the apple down, check for a catch or a miss, draw, and ask for the next frame, unless three apples have been missed. Then it writes "Game over" and simply doesn't ask again. That is how the game ends.
+4. **`frame`** is the loop: move the apple down, check for a catch or a miss, draw, and ask for the next frame, unless three apples have been missed. Then it writes "Game over" and doesn't ask again. That is how the game ends.
 
-Notice what was done to make a game testable: the rules (`caught`, `next_speed`, `clamp`) are kept apart from the drawing. The drawing is hard to test. The rules are easy.
+Notice what was done to make a game testable: the rules (`caught`, `next_speed`, `clamp`) are kept apart from the drawing. The drawing is hard to test; the rules are not.
 
 ## Your turn (faded example)
 

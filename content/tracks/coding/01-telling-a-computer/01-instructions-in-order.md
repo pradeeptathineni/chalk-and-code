@@ -1,7 +1,7 @@
 ---
 id: coding.telling-a-computer.instructions-in-order
 title: "Telling a computer: instructions in order"
-summary: "Put simple commands in order and trace where a pretend robot goes."
+summary: "Put commands in order and trace where a pretend robot goes."
 level: 0
 tags: ["coding", "algorithms", "debugging"]
 track: "coding"

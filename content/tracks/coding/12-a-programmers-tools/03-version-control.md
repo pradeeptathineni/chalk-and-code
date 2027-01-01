@@ -93,7 +93,7 @@ git config --global user.name "Sky"
 git config --global user.email "sky@example.com"
 ```
 
-Both are written into every commit and travel with the project if it is ever shared. Use a nickname, not your full name, and ask a parent which email address to use.
+Both are written into every commit and travel with the project if it is ever shared. Pick a name and an email address you don't mind others seeing. If you are under 18, use a nickname and ask a parent which address.
 
 Your git may say `master` where this lesson's output says `main`. It is only the name of the first line of history, and everything works the same.
 

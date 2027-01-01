@@ -17,7 +17,7 @@ estimatedMinutes: 40
 ---
 
 > **After this lesson you can:**
-> - find a point on the canvas from its x and y
+> - find a point on the canvas (the drawing area on the screen) from its x and y
 > - draw circles and rectangles and choose their color
 > - use a loop to draw a row of shapes
 
@@ -62,9 +62,10 @@ function draw() {
 }
 ```
 
-- `setup` runs once. It makes a canvas 400 wide and 300 tall.
+- `setup` runs once. It makes a canvas 400 wide and 300 tall, counted in **pixels**, the tiny dots that make up the screen.
+- `background(220)` paints the whole canvas light gray.
 - `draw` runs over and over. The next lesson uses that.
-- `circle(x, y, d)`: center and **diameter**.
+- `circle(x, y, d)`: center and **diameter**, the distance straight across. The **radius** is half of that, from the center to the edge.
 - `rect(x, y, w, h)`: **top left** corner, width, and height.
 - `fill(red, green, blue)`: each from 0 to 255. It stays until you change it.
 
