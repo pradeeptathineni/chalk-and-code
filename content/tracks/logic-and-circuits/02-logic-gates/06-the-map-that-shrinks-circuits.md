@@ -23,6 +23,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+A friend says, "Bring a red sock with stripes, or a red sock without stripes." Do the stripes matter?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: when both versions will do, you can stop mentioning the difference. The map uses that to drop inputs.
+
+</details>
+
 A greenhouse fan has four sensors. A is 1 when it is too hot. B is 1 when the air is damp. C is 1 when the roof vents are open. D is 1 in daytime. The grower filled in all 16 rows by hand, and ten of them are 1.
 
 The method from two lessons ago gives ten AND gates, four NOT gates, and an OR: 15 gates. The grower's daughter looks at the same table for a minute and builds it with 3.

@@ -26,6 +26,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+A hallway has two lamps, each with its own switch. You try one switch and its lamp lights. Do you know yet that the other one works?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: what you haven't tried, you haven't checked. A circuit's rows are the same.
+
+</details>
+
 A friend gives you a sealed box with two switches, A and B, and one bulb. They say it's an OR gate.
 
 You flip A on, with B off. The bulb lights. You flip B on, with A off. The bulb lights. It behaves like OR so far.
@@ -147,7 +155,7 @@ All eight tests count. To put them in counting order, swap 100 and 011. In binar
 
 </details>
 
-4. Stretch. A circuit matches the AND table on rows 00, 01, and 11, but not on row 10. Write its table. What simple circuit is it?
+4. Stretch. A circuit matches the AND table on rows 00, 01, and 11, but not on row 10. Write its table. Which circuit is it?
 
 <details><summary>Answer</summary>
 

@@ -24,6 +24,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+A sign says, "Do not bring both food and drink in." You bring food and no drink. Are you following the sign?
+
+<details><summary>Answer</summary>
+
+Yes. You already know this one: the sign rules out only having both. The logic for that is NOT (food AND drink).
+
+</details>
+
 Two students write a rule for a shop's back door. A is 1 when the door is locked. B is 1 when the alarm is set. A warning light should be off only when both are done.
 
 Maya writes: NOT (A AND B).
