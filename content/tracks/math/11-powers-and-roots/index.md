@@ -13,7 +13,7 @@ It comes after [Geometry](../07-geometry/index.md) in the course, because it use
 | 1 | [Exponents: multiplying again and again](./01-exponents.md) | 2 | none, uses paper folding |
 | 2 | [Zero and negative exponents](./05-zero-and-negative-exponents.md) | 3 | none, uses paper and a calculator |
 | 3 | [Scientific notation](./02-scientific-notation.md) | 3 | powers of ten ruler |
-| 4 | [Square roots and irrational numbers](./03-square-roots.md) | 3 | zoom in on a square root |
+| 4 | [Square roots, cube roots, and irrational numbers](./03-square-roots.md) | 3 | zoom in on a square root |
 | 5 | [The slide rule: multiplying by adding](./04-the-slide-rule.md) | 3 | slide rule |
 
 **Before you start:** know the order of operations and how to multiply decimals. Bring scrap paper, squared paper, two rulers, and a calculator.

@@ -4699,12 +4699,12 @@
     {
       "id": "math.powers-and-roots.square-roots",
       "type": "lesson",
-      "label": "Square roots and irrational numbers",
+      "label": "Square roots, cube roots, and irrational numbers",
       "level": 3,
       "levelName": "Accelerating",
       "track": "math",
       "unit": "powers-and-roots",
-      "summary": "Find and estimate square roots, and say what makes a number like the square root of 2 irrational.",
+      "summary": "Find and estimate square roots and cube roots, and say what makes a number like the square root of 2 irrational.",
       "href": "tracks/math/11-powers-and-roots/03-square-roots"
     },
     {

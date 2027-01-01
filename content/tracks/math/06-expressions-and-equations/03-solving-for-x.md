@@ -19,6 +19,7 @@ estimatedMinutes: 35
 > **After this lesson you can:**
 > - solve equations that need two steps
 > - solve equations with $x$ on both sides
+> - say when an equation has no solution, or every number solves it
 > - turn a story into an equation and check your answer
 
 ## Start here
@@ -53,6 +54,13 @@ Finish every time with a **check** in the original equation.
 
 With parentheses, such as $3(x + 2) = 21$, either divide both sides by 3 or multiply out first: $3x + 6 = 21$.
 
+**When the $x$s all drop out.** Sometimes taking $x$s off both sides leaves none at all. Then read what is left.
+
+- $2x + 3 = 2x + 8$ leaves $3 = 8$. That is false whatever $x$ is, so there is **no solution**.
+- $2(x + 3) = 2x + 6$ leaves $6 = 6$. That is true whatever $x$ is, so **every number** is a solution.
+
+If some $x$ is left, as in $3x + 5 = x + 5$, there is one solution. Here it is $x = 0$, which is a solution like any other.
+
 ## Play with it
 
 [![Balance scale simulation](../../../sims/balance-scale/preview.png)](../../../sims/balance-scale/index.html?mode=both)
@@ -72,6 +80,12 @@ Solve $5x + 2 = 2x + 14$.
 2. Undo the add 2: subtract 2 from both sides: $3x = 12$.
 3. Undo the times 3: divide both sides by 3: $x = 4$.
 4. Check in the first equation: $5 \times 4 + 2 = 22$ and $2 \times 4 + 14 = 22$.
+
+**A second one.** Solve $4(x + 1) = 4x + 9$.
+
+1. Multiply out: $4x + 4 = 4x + 9$.
+2. Subtract $4x$ from both sides: $4 = 9$.
+3. That is false, and no choice of $x$ can change it. The equation has no solution.
 
 ## Your turn (faded example)
 
@@ -130,17 +144,35 @@ $10 + 2g = 4 + 3.5g$. Subtract $2g$ and then 4: $6 = 1.5g$, so $g = 4$. Both cos
 
 </details>
 
+6. How many solutions does $5x - 2 = 5x + 4$ have?
+
+<details><summary>Answer</summary>
+
+None. Subtracting $5x$ leaves $-2 = 4$, which is false.
+
+</details>
+
+7. How many solutions does $6x + 3 = 3(2x + 1)$ have?
+
+<details><summary>Answer</summary>
+
+Every number. Both sides are $6x + 3$.
+
+</details>
+
 ## Check yourself
 
 1. In $3x + 8 = 20$, which operation do you undo first?
 2. With $x$ on both sides, what is your first aim?
 3. How do you check a solution?
+4. What does it mean if the $x$s drop out and a true line is left?
 
 <details><summary>Answer</summary>
 
 1. The addition of 8, by subtracting it from both sides.
 2. Get the $x$ terms onto one side by subtracting the same amount of $x$ from both.
 3. Substitute it into the original equation and see that both sides match.
+4. Every number is a solution.
 
 </details>
 
