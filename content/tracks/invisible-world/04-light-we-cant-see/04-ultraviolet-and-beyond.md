@@ -24,6 +24,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. On a bright summer day, what do people put on their skin to help stop it burning?
+
+<details><summary>Answer</summary>
+
+Sunscreen. You already know this one. Here you'll find out what it helps block.
+
+</details>
+
 You can sit by a sunny window all afternoon and not get sunburned. Sit outside in the same sun for the same time and you might. What's the window doing?
 
 ## The common wrong idea
@@ -38,12 +46,12 @@ It feels right because you mostly hear the word "radiation" in warnings.
 
 **Ultraviolet** ("beyond violet") was found in 1801 by Johann Ritter, a year after infrared. He noticed that a chemical that darkens in light darkened fastest *past* the violet end of a rainbow, where nothing could be seen.
 
-- Ultraviolet from the Sun has enough energy to damage skin cells. Your skin's response is a sunburn, and over many years, worse damage. Sunscreen, hats and shade block it.
+- Ultraviolet from the Sun has enough energy to damage skin cells. Your skin's response is a sunburn, and over many years, worse damage. Sunscreen, hats and shade help block it ([FDA on sun safety](https://www.fda.gov/consumers/consumer-updates/tips-stay-safe-sun-sunscreen-sunglasses), checked January 1, 2027).
 - Ordinary window glass blocks most of the ultraviolet that burns. That's the window's secret.
 - Some materials soak up ultraviolet and give the energy back as visible light. That's why posters and white T-shirts glow under a "black light".
 - Bees can see ultraviolet. Many flowers have ultraviolet patterns, invisible to us, that guide bees to the nectar.
 
-**X-rays** were found in 1895 by Wilhelm Röntgen. They have so much energy that they pass straight through skin and muscle, but bone stops more of them. Put a detector behind your hand and you get a shadow picture of your bones. Doctors keep X-ray doses small and aim them only at the part being pictured.
+**X-rays** were found in 1895 by Wilhelm Röntgen. They have so much energy that they pass straight through skin and muscle, but bone stops more of them. Put a detector behind your hand and you get a shadow picture of your bones. X-rays can damage cells, so they are used when there is a medical reason, with the dose kept as low as will still give a clear picture ([FDA on X-ray imaging](https://www.fda.gov/radiation-emitting-products/medical-imaging/medical-x-ray-imaging), checked January 1, 2027).
 
 **Gamma rays** have the shortest waves and the most energy of all. They come from radioactive atoms and from the most violent events in space, like exploding stars. Doctors aim them very carefully to destroy cancer cells.
 
@@ -120,6 +128,12 @@ The umbrella blocks the direct sunlight, but ultraviolet also bounces off the sa
 3. Ultraviolet and X-rays carry enough energy to damage cells, and gamma rays do too. Their short wavelengths mean higher photon energy.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** look at a pair of sunglasses for a label that says "UV400" or "100% UV protection". A dark tint alone doesn't show that ([FDA on sun safety](https://www.fda.gov/consumers/consumer-updates/tips-stay-safe-sun-sunscreen-sunglasses), checked January 1, 2027). Never look straight at the sun, even with sunglasses on.
+
+**Worth keeping:** what matters is the energy in each packet of light and how much arrives; against ultraviolet, use shade, clothing and sunscreen.
 
 ## Where this goes next
 
