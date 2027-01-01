@@ -172,9 +172,9 @@ The ruler. The length is the weaker measurement, so improving the timing further
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
-Write in your notebook: your time for one swing of the 1 m pendulum, with its doubt, and one sentence on what happened at 30°. Every measurement you write from here on gets a doubt.
+**Keep this:** Write in your notebook: your time for one swing of the 1 m pendulum, with its doubt, and one sentence on what happened at 30°. Every measurement you write from here on gets a doubt.
 
 ## Where this goes next
 

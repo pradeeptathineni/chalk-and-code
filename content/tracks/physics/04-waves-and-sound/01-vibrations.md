@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. On a playground swing, does pumping higher change much how long each swing takes?
+
+<details><summary>Answer</summary>
+
+Not much. If that surprises you, you'll be able to test it here with a string and a washer.
+
+</details>
+
 Two swings hang from the same frame, one with long chains and one with short. A grown-up on one, a child on the other. Which gets back first: does it depend on the person, or the chain?
 
 ## The common wrong idea
@@ -141,6 +149,12 @@ Up. A slow clock has too long a period. A shorter pendulum swings with a shorter
 3. Its length. The weight makes hardly any difference.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** count your pulse for 30 seconds while sitting still, and turn it into hertz: beats divided by 30.
+
+**Worth keeping:** frequency is cycles each second, and period is the time for one.
 
 ## Where this goes next
 

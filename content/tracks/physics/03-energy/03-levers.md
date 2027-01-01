@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. To push a door open with the least effort, do you push near the hinges or near the handle?
+
+<details><summary>Answer</summary>
+
+Near the handle, far from the hinges. You already know this one.
+
+</details>
+
 A small child and a grown-up want to balance on a seesaw. Where should each sit?
 
 ## The common wrong idea
@@ -125,6 +133,12 @@ The engine gains $300 \times 0.5 = 150$ J. Your pull gives the same energy over 
 3. Distance. Your end moves farther than the load.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** find one lever at home, such as scissors, a bottle opener, or a door, and point to its pivot, load, and effort.
+
+**Worth keeping:** force times distance from the pivot decides it, and a smaller push has to travel farther.
 
 ## Where this goes next
 

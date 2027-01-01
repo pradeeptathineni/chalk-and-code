@@ -162,9 +162,9 @@ The microwaves reflect off the metal walls and form standing waves, with antinod
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
-Write in your notebook the three rates you found for the string held at both ends, and the rule that connects them. Sketch the two-loop pattern with its nodes marked.
+**Keep this:** Write in your notebook the three rates you found for the string held at both ends, and the rule that connects them. Sketch the two-loop pattern with its nodes marked.
 
 ## Where this goes next
 

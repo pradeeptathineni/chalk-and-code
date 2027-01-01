@@ -158,9 +158,9 @@ Throw the wrench directly away from the ship. The astronaut gets an equal and op
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
-Keep your table of eight collisions in your notebook, with your claim written under it in your own words. It is a discovery, and it is the same one Newton's generation made with pendulums and clay balls.
+**Keep this:** Keep your table of eight collisions in your notebook, with your claim written under it in your own words. It is a discovery, and it is the same one Newton's generation made with pendulums and clay balls.
 
 ## Where this goes next
 

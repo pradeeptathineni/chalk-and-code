@@ -166,9 +166,9 @@ A scale reads how hard the floor pushes up on you, not how hard gravity pulls. T
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
-Keep your table of pull against distance in your notebook, with the sketch. You'll meet the same curve again whenever something spreads out from a point.
+**Keep this:** Keep your table of pull against distance in your notebook, with the sketch. You'll meet the same curve again whenever something spreads out from a point.
 
 ## Where this goes next
 

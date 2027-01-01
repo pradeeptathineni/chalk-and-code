@@ -153,9 +153,9 @@ Safer for whom, and stopped by what? More momentum means more to remove in a cra
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
-Write in your notebook what happened when the two equal carts met head-on with sticky pads, and what the arrow for Both had already told you. You'll build on that in the next lesson.
+**Keep this:** Write in your notebook what happened when the two equal carts met head-on with sticky pads, and what the arrow for Both had already told you. You'll build on that in the next lesson.
 
 ## Where this goes next
 

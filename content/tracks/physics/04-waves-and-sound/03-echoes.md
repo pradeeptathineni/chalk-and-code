@@ -24,6 +24,14 @@ An **echo** is sound that has bounced off a surface and come back, the way a bal
 
 ## Start here
 
+First, one from daily life. Where does your clap ring longer: a bare bathroom or a bedroom full of soft things?
+
+<details><summary>Answer</summary>
+
+The bare bathroom. You already know this one.
+
+</details>
+
 Sound crosses a room too fast to time with a stopwatch. How could you still measure its speed with nothing but claps, a wall, and a phone timer?
 
 ## The common wrong idea
@@ -46,7 +54,7 @@ Sound needs something to travel through. It goes faster in water than in air, fa
 
 ## Play with it
 
-Find a large blank wall with open ground in front, well away from roads. Go with a grown-up.
+Find a large blank wall with open ground in front, well away from roads. A child goes with a grown-up.
 
 1. Stand about 50 m from the wall. Measure it with a tape or counted paces.
 2. Clap once and listen.
@@ -137,6 +145,12 @@ $340 \times 6 = 2{,}040$ m, about 2 km. The sound travels one way, from the ligh
 3. Soft, bumpy, or porous ones.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** clap once in two rooms and compare how long each one rings.
+
+**Worth keeping:** an echo travels there and back, so halve the trip to find the distance.
 
 ## Where this goes next
 

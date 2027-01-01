@@ -152,9 +152,9 @@ Each division is $19 / 20 = 0.95$ mm, which is 0.05 mm short. They read to a twe
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
-Measure one coin both ways, with a ruler and with a caliper or the simulation, and write both readings in your notebook. Next to each, write how far off you think it could be.
+**Keep this:** Measure one coin both ways, with a ruler and with a caliper or the simulation, and write both readings in your notebook. Next to each, write how far off you think it could be.
 
 ## Where this goes next
 

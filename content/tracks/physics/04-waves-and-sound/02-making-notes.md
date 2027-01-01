@@ -25,6 +25,14 @@ From [Vibrations](./01-vibrations.md) you have frequency, the number of cycles e
 
 ## Start here
 
+First, one from daily life. A ruler hangs far off a table and you flick it. You pull most of it back onto the table and flick again. Does the note go up or down?
+
+<details><summary>Answer</summary>
+
+Up. If you've tried it, you already know this one.
+
+</details>
+
 Pour different amounts of water into two identical glass bottles. Tap the sides, then blow across the tops. Which bottle sounds higher each time? Are you surprised?
 
 ## The common wrong idea
@@ -136,6 +144,12 @@ Higher: shorten or tighten the band. Louder: pluck with a bigger pull, or use a 
 3. The body vibrates with the strings and moves much more air, so you hear more.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** stretch a band around an open box, pluck it, then pinch it halfway and pluck one side. Say which way the note went. Keep the band away from your eyes.
+
+**Worth keeping:** what vibrates sets the note: shorter, lighter, or tighter usually means higher.
 
 ## Where this goes next
 

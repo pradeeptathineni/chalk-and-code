@@ -140,9 +140,9 @@ They were readings of a different experiment. Averaging times from two release h
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
-Write in your notebook: the release height, the table height, your five gate times, their average, and the speed with its doubt. You'll need that speed in the next lesson, and the simulation will not give it back to you.
+**Keep this:** Write in your notebook: the release height, the table height, your five gate times, their average, and the speed with its doubt. You'll need that speed in the next lesson, and the simulation will not give it back to you.
 
 ## Where this goes next
 
