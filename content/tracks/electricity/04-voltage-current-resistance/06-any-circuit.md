@@ -56,7 +56,7 @@ Open the sim: [Two loops, two rules](../../../sims/loop-walk/index.html)
 Try this:
 1. Read the three currents. Which flow into the top junction, and which out? Add each side. (The numbers are rounded, so the two sides can differ by one in the last digit.)
 2. Change any resistor. Do the two sides still match?
-3. Raise battery 2 until the current in its branch stops. What do the other two currents do at the junction now?
+3. Put resistors 1, 2, and 3 back to 100 Ω, 200 Ω, and 100 Ω. Raise battery 2 until the current in its branch stops. What do the other two currents do at the junction now?
 4. Raise it further, so that current turns around. Which currents count as "in" now?
 
 ## Worked example
