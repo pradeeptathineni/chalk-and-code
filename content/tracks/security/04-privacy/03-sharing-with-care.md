@@ -44,7 +44,7 @@ Before you share, ask five questions:
 
 Don't post full names with school, home address, phone number, travel plans, passwords, codes or pictures of ID cards and tickets.
 
-**If something goes wrong,** tell a trusted adult. You won't make it worse by telling. Save evidence such as names and times, block and report the account, and don't pay or send more.
+**If something goes wrong,** it happens to many people. A child tells a trusted adult, and won't make it worse by telling. An adult can tell someone they trust, report threats to the police and, in the US, to [ic3.gov](https://www.ic3.gov/). Save evidence such as names and times, block and report the account, and don't pay or send more.
 
 If anyone pressures or threatens a young person over private or nude pictures, **that young person is not in trouble**. Don't forward the image, even as evidence. An adult can report to the [CyberTipline](https://report.cybertip.org/) and police. [Take It Down](https://takeitdown.ncmec.org/) can help stop the spread of nude or sexual images taken when the person was under 18, even if they are an adult now. In an emergency, call your local emergency number.
 
@@ -76,7 +76,7 @@ A classmate asks you to forward an embarrassing video of another student.
 
 <details><summary>Answer</summary>
 
-It isn't yours. Forwarding spreads harm and you become part of it. Don't send it on. Tell a trusted adult, ask the school whether to keep or delete your copy, and check in kindly with the student.
+It isn't yours. Forwarding spreads harm and you become part of it. Don't send it on. A student tells a trusted adult, asks the school whether to keep or delete your copy, and checks in kindly with the other student. An adult who is sent one doesn't pass it on, and tells the person in it or reports it.
 
 </details>
 
@@ -102,7 +102,7 @@ The barcode or number on it could be copied and used.
 
 <details><summary>Answer</summary>
 
-Ask them directly and politely to take it down. If they won't, or it's harmful, use the app's report tool and tell an adult.
+Ask them directly and politely to take it down. If they won't, or it's harmful, use the app's report tool. A child also tells an adult.
 
 </details>
 
@@ -123,10 +123,16 @@ Ask permission from each child's parent or guardian, leave out full names with f
 <details><summary>Answer</summary>
 
 1. Anyone who receives it.
-2. Tell a trusted adult.
+2. Save the details and report it. A child tells a trusted adult first.
 3. No. Stop replying, keep the details and get an adult to report it.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** look at the background of one photo before you share it, and ask anyone who is in it.
+
+**Worth keeping:** once it leaves your device, you do not control where it goes.
 
 ## Where this goes next
 

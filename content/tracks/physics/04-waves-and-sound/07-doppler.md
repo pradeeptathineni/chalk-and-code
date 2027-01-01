@@ -21,6 +21,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. An ambulance with its siren on is coming toward you. Does the siren get louder or quieter as it gets closer?
+
+<details><summary>Answer</summary>
+
+Louder. You already know this one.
+
+</details>
+
 An ambulance comes down the street with its siren on. As it passes you, the note drops: "neee" turns into "yowww". The driver hears one steady note the whole time.
 
 The siren didn't change. So what did?
@@ -149,6 +157,12 @@ Toward us. Blue light has a higher frequency than red, so a shift toward blue is
 3. Light from a source moving away arriving stretched, toward the red end of the spectrum.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** from indoors or well back from the road, listen to one vehicle go past and notice how its sound changes as it goes by.
+
+**Worth keeping:** pitch shifts because the source is coming toward you or going away, not because it is near or far.
 
 ## Where this goes next
 

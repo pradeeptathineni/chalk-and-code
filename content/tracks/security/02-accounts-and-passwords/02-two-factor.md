@@ -40,20 +40,22 @@ A sign-in can ask for something you **know** (password), something you **have** 
 
 | Second step | How it works | Protection |
 |---|---|---|
-| Security key or passkey | your device answers only the real site | strongest, resists phishing |
+| Security key (a small device you plug in or tap) or passkey | your device answers only the real site | strongest, resists phishing |
 | Authenticator app code | a short code that changes | good, but can be typed into a fake page |
 | App prompt | tap approve | good if you only approve sign-ins you started |
 | Text or voice code | a code sent to your phone number | weakest of these, still far better than none |
 
-NIST calls phone-network codes (text and voice) a **restricted** method, because numbers can be taken over and messages intercepted. It also says codes you type by hand are not phishing-resistant.
+NIST calls phone-network codes (text and voice) a **restricted** method, because numbers can be taken over and messages intercepted. It also says codes you type by hand are not phishing-resistant: a fake page can collect one and use it.
 
 Three rules:
 
 1. Turn it on, starting with email.
 2. Never read a code to anyone. Never approve a prompt you didn't start. If one appears, deny it and change your password from the real app or site.
-3. Save the **recovery codes** somewhere safe, away from the phone.
+3. Save the **recovery codes** (spare codes that get you in without your phone) somewhere safe, away from the phone.
 
 Some authenticator entries don't copy to a new phone. Move them and test sign-in before you erase the old one.
+
+**If you already gave away a code or approved a prompt:** it happens to anyone. Open the real app or site yourself, change the password, and sign out devices you don't know. If money is involved, call the bank on the number on your card. A child tells a grown-up right away.
 
 ## Play with it
 
@@ -83,7 +85,7 @@ A text says "Your code is 482913". A minute later a caller says, "I sent that by
 
 <details><summary>Answer</summary>
 
-It is probably a sign-in or password-reset code for your account, which the caller is trying to use. Hang up and don't read it. Change the password of the account named in the text, going there yourself, and tell an adult.
+It is probably a sign-in or password-reset code for your account, which the caller is trying to use. Hang up and don't read it. Change the password of the account named in the text, going there yourself. A child also tells a grown-up.
 
 </details>
 
@@ -134,6 +136,12 @@ A small security key on a lanyard, or a passkey on a school-managed laptop. Both
 3. Somewhere safe and private that doesn't depend on the phone, such as a locked drawer or your password manager.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** turn on a second sign-in step for your email and save its recovery codes away from your phone. A child does this with a grown-up.
+
+**Worth keeping:** never read out a code, and never approve a sign-in you didn't start.
 
 ## Where this goes next
 

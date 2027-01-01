@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You ask a friend to sit down and then stand up. Which do they do first?
+
+<details><summary>Answer</summary>
+
+Sit down, because you asked for that first. You already know this one. A robot takes its list in order too.
+
+</details>
+
 You want a friend across the room to clap twice. You say it, they do it. Now imagine a friend who only understands a handful of exact words, spelled exactly right. How would you talk to them?
 
 That friend is the robot.
@@ -147,6 +155,12 @@ One after the other: low for one second, then high for one second. A program run
 3. It connects your computer to a real robot.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** write three exact instructions for something you do often, such as washing your hands, and read them back in order from top to bottom.
+
+**Worth keeping:** a program runs one command at a time, from top to bottom.
 
 ## Where this goes next
 

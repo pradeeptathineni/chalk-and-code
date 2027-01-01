@@ -23,6 +23,14 @@ estimatedMinutes: 60
 
 ## Start here
 
+First, one from daily life. A friend makes one long basketball shot. Does that show they will make it every time?
+
+<details><summary>Answer</summary>
+
+No, one shot is not enough to tell. You already know this one.
+
+</details>
+
 A friend shows you a video of their robot finishing the rescue. It is a great run. How many times did they film before they got it? What would you want to see before you believed the robot was good?
 
 ## The common wrong idea
@@ -243,6 +251,12 @@ It passed this test, but it sits right on the line, and the next ten could give 
 3. The test gives one result and you cannot tell which change caused it.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** toss a balled-up piece of paper into a bin 10 times from the same spot, and write down how many go in.
+
+**Worth keeping:** one run shows that something can happen, and many runs show how often.
 
 ## Where this goes next
 

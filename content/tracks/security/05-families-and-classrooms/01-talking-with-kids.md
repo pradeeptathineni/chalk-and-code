@@ -25,6 +25,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+First, one from daily life. You spill something and tell someone, and they shout. Next time, are you more likely or less likely to tell them?
+
+<details><summary>Answer</summary>
+
+Less likely. You already know this one.
+
+</details>
+
 A child clicks a fake "free coins" link and types a password. What is the first sentence you would say? Would that sentence make them tell you next time?
 
 ## The common wrong idea
@@ -70,7 +78,7 @@ Try this:
 2. **Fix it together:** change that password from the real site, and anywhere else it was used.
 3. **Protect:** turn on a second sign-in step and check recent activity.
 4. **Learn, briefly:** "What made it look real?"
-5. No blame. The goal is that they tell you again.
+5. No blame: this happens to anyone, adults too. The goal is that they tell you again.
 
 ## Your turn (faded example)
 
@@ -133,6 +141,12 @@ What the message looks like, what it asks for, how to check with the school on i
 3. Briefly and often.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** ask one child you know an open question, such as what they have been playing lately, and listen to the whole answer.
+
+**Worth keeping:** a calm answer today makes it more likely a child tells you next time.
 
 ## Where this goes next
 

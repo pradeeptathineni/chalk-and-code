@@ -25,6 +25,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. A friend does a very good imitation of a famous singer. Is the singer now in the room?
+
+<details><summary>Answer</summary>
+
+No. You already know this one. A computer program can imitate a voice too.
+
+</details>
+
 The phone rings. It is your brother's voice, shaking: "I've had an accident. I need money sent in the next hour. Please don't tell Mom."
 
 It sounds exactly like him. What would you need to hear to be sure it is him?
@@ -171,14 +179,16 @@ No payment on one person's say-so. The manager checks with a second person by a 
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** agree a code word with one person in your family, out loud.
+
+**Worth keeping:** check the request, by a way they didn't choose.
+
 ## Where this goes next
 
 - [Is it true? Checking a picture or a claim](./06-is-it-true.md)
 - [Accounts and passwords](../02-accounts-and-passwords/index.md)
-
-**Do today:** agree a code word with one person in your family, out loud.
-
-**Worth keeping:** check the request, by a way they didn't choose.
 
 ## Sources and credits
 

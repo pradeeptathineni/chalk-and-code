@@ -21,6 +21,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+First, one from daily life. A rolling toy car bumps into one that is standing still. What usually happens to the one that was still?
+
+<details><summary>Answer</summary>
+
+It starts to move. You already know this one.
+
+</details>
+
 This lesson starts with an experiment, and you are not told what to look for.
 
 [![Collision track simulation](../../../sims/collision-track/preview.png)](../../../sims/collision-track/index.html)
@@ -161,6 +169,10 @@ Throw the wrench directly away from the ship. The astronaut gets an equal and op
 ## Try it outside the lesson
 
 **Keep this:** Keep your table of eight collisions in your notebook, with your claim written under it in your own words. It is a discovery, and it is the same one Newton's generation made with pendulums and clay balls.
+
+**One thing to do today:** on a table, slide one coin into another that is sitting still and watch what each one does afterward.
+
+**Worth keeping:** in a collision, what one thing loses in momentum the other gains.
 
 ## Where this goes next
 

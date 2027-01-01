@@ -40,7 +40,7 @@ Scams work on ordinary good habits: helping, trusting a familiar voice, obeying 
 
 **Social engineering** means getting information or access by working on a person instead of breaking a machine. Phishing is one kind. A phone call, a chat in a game, or a knock at the door can be others.
 
-| Lever | The line | The rule that beats it |
+| Lever (what the trick pushes on) | The line | The rule that beats it |
 |---|---|---|
 | Authority | "I'm from IT, I need your password" | Real support doesn't need your password. |
 | Urgency | "Do it now or it's gone" | A real deadline survives a five-minute check. |
@@ -50,7 +50,7 @@ Scams work on ordinary good habits: helping, trusting a familiar voice, obeying 
 
 Voices, photos and video can be faked. If a call sounds like someone you love asking for money or secrets, hang up and call them back on a number you already had. Some families also agree on a code word.
 
-**If it already happened:** tell a trusted adult straight away. Being fooled isn't a crime, and speed helps. Change the password, contact the bank or card company if money is involved, and report it. In the US: [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/), and [ic3.gov](https://www.ic3.gov/) for internet crime.
+**If it already happened:** it happens to anyone, and speed helps. A child tells a trusted adult straight away. An adult can ask someone they trust to help. Change the password, contact the bank or card company if money is involved, and report it. In the US: [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/), and [ic3.gov](https://www.ic3.gov/) for internet crime.
 
 ## Play with it
 
@@ -68,7 +68,7 @@ Message in a game: "I'm a moderator. Your account is being banned in 10 minutes.
 1. **Lever:** authority plus urgency.
 2. **What is asked:** a sign-in code. A code proves you are you, so handing it over hands over the account.
 3. **Rule:** never read a code to anyone.
-4. **Action:** don't reply, use the game's report button, and tell an adult.
+4. **Action:** don't reply, use the game's report button. A child also tells a grown-up.
 
 ## Your turn (faded example)
 
@@ -114,7 +114,7 @@ Don't log in. The account may have been taken over. Ask your friend in person or
 
 <details><summary>Answer</summary>
 
-One good rule: 1) No money, codes or passwords because of a call or message. 2) Hang up and contact the person on a saved number or the school on its usual number. 3) Anyone can pause and ask an adult, and nobody gets in trouble for asking.
+One good rule: 1) No money, codes or passwords because of a call or message. 2) Hang up and contact the person on a saved number or the school on its usual number. 3) Anyone can pause and ask for help, and nobody gets in trouble for asking.
 
 </details>
 
@@ -127,10 +127,16 @@ One good rule: 1) No money, codes or passwords because of a call or message. 2) 
 <details><summary>Answer</summary>
 
 1. Getting information or access by persuading or tricking a person.
-2. Tell a trusted adult.
+2. Tell someone you trust. For a child, that is a trusted adult.
 3. Anyone, including someone who says they are support or a moderator.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** agree with one person you trust how you will check an urgent request, such as calling back on a saved number.
+
+**Worth keeping:** pause, then check by a way you already had.
 
 ## Where this goes next
 

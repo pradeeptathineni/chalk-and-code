@@ -21,6 +21,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+First, one from daily life. To balance a ruler flat on one finger, do you put your finger near one end or near the middle?
+
+<details><summary>Answer</summary>
+
+Near the middle. You already know this one.
+
+</details>
+
 A broom balances on one finger, but not at its middle. Slide your finger toward the brush end and it settles. If you sawed the broom in two at that spot, would the two pieces weigh the same?
 
 ## The common wrong idea
@@ -133,6 +141,12 @@ Somewhere on the line straight down from the pin. Hanging it from a second point
 3. Balance needs equal turning effects, and turning effect is force × distance. Less weight farther out matches more weight close in.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** over a table, balance a wooden spoon on one finger and notice which end the balance point is closer to.
+
+**Worth keeping:** things balance when the support is under the center of mass, even if the two sides weigh different amounts.
 
 ## Where this goes next
 

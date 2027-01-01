@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. A friend has to guess your favorite color. Will they try red and blue first, or a color they have to stop and think of?
+
+<details><summary>Answer</summary>
+
+Red and blue, the common ones. You already know this one. Password guessers start the same way.
+
+</details>
+
 Two locks have number wheels. One has 3 wheels, the other 4. How many more settings would you have to try on the second one? Guess before you count.
 
 ## The common wrong idea
@@ -54,6 +62,8 @@ This counting only works for **random** choices. `iloveyou` is 8 letters, but it
 **Sites help too.** A well-run site slows or blocks repeated wrong guesses, rejects passwords known to be stolen or common, and stores passwords scrambled. You can't see how well a site does this, so don't count on it.
 
 **Reuse** is the quiet danger. If a small forum leaks your email and password, a program can try the same pair on your email, games and shops. One leak becomes many.
+
+**If a password of yours has already leaked:** it happens to anyone. Change it on your email first, then everywhere else you used it. If money is involved, call the bank on the number on your card. A child asks a grown-up to help.
 
 ## Play with it
 
@@ -136,6 +146,12 @@ No. The thief already knows it and needs only one try. Limits slow guessing. A u
 3. Use a different password for every account.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** think of your email password, and if you use it anywhere else, change it on the email account to one used nowhere else.
+
+**Worth keeping:** a different password for each account stops one leak from opening the rest.
 
 ## Where this goes next
 

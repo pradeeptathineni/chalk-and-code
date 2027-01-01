@@ -21,6 +21,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You flick one end of a rope whose other end is tied to a post. Does a bump travel along the rope?
+
+<details><summary>Answer</summary>
+
+Yes. You already know this one.
+
+</details>
+
 Open the simulation before reading any further.
 
 [![String lab simulation](../../../sims/string-lab/preview.png)](../../../sims/string-lab/index.html)
@@ -165,6 +173,10 @@ The microwaves reflect off the metal walls and form standing waves, with antinod
 ## Try it outside the lesson
 
 **Keep this:** Write in your notebook the three rates you found for the string held at both ends, and the rule that connects them. Sketch the two-loop pattern with its nodes marked.
+
+**One thing to do today:** tie a bathrobe belt or cord to a chair leg, shake the free end slowly and then a little faster, watch the shape change, and put the cord away after.
+
+**Worth keeping:** a string held at both ends swings wide only at certain rates.
 
 ## Where this goes next
 

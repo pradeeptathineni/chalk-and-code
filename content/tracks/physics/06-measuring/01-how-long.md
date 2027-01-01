@@ -21,6 +21,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+First, one from daily life. You lay a pencil along a ruler with one end at 0 and the other at 10 cm. How long is the pencil?
+
+<details><summary>Answer</summary>
+
+10 cm. You already know this one.
+
+</details>
+
 Put a coin on a ruler and ask three people how wide it is. One says 24 mm. One says 23 and a half. One squints and says "23.8, maybe?"
 
 Same coin, same ruler. The edge of the coin falls *between* two marks, and everything after the 23 is a guess.
@@ -155,6 +163,10 @@ Each division is $19 / 20 = 0.95$ mm, which is 0.05 mm short. They read to a twe
 ## Try it outside the lesson
 
 **Keep this:** Measure one coin both ways, with a ruler and with a caliper or the simulation, and write both readings in your notebook. Next to each, write how far off you think it could be.
+
+**One thing to do today:** measure the width of a spoon handle with a ruler or tape measure, looking straight down, and say the last half millimeter you judged.
+
+**Worth keeping:** the last digit of a measurement is a judgment, so say how fine you could read.
 
 ## Where this goes next
 

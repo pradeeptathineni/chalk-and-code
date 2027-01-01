@@ -23,6 +23,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You walk toward a porch light in the dark, and it is off to your right. Which way do you turn?
+
+<details><summary>Answer</summary>
+
+Right, toward the light. You already know this one.
+
+</details>
+
 A moth heads for a lamp without a map. What is the least it needs to know to get there?
 
 ## The common wrong idea
@@ -50,7 +58,7 @@ stop()
 - `timeRemaining(40)` is true until 40 seconds have passed.
 - `C < 300` means very bright straight ahead: we have arrived. These numbers fit the yard.
 - `L < R - 200` means the left is **clearly** brighter. Small means bright.
-- The 200 is a **dead band**. Without it, tiny differences make the robot twitch left and right and never go forward.
+- The 200 is a **dead band**, a gap too small to act on. Without it, tiny differences make the robot twitch left and right and never go forward.
 
 Because it keeps checking, the robot corrects its own drifting. The square in the driving unit had no way to do that.
 
@@ -143,6 +151,12 @@ The three readings are about equal, so neither side wins and it drives forward. 
 3. False, so the loop ends.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** cross a room toward a lamp in small steps, saying left, right or straight before each one.
+
+**Worth keeping:** sense, decide, move a little, and sense again.
 
 ## Where this goes next
 

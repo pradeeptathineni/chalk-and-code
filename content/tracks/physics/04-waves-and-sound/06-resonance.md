@@ -21,6 +21,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. When you push someone on a swing, does it go higher if your pushes match its rhythm, or if you push at random moments?
+
+<details><summary>Answer</summary>
+
+When they match its rhythm. You already know this one.
+
+</details>
+
 A mass on a spring has its own rate: left alone, it bounces once a second. Now a hand holds the top of the spring and moves it 1 cm up and 1 cm down, steadily.
 
 How far will the mass swing if the hand moves once a second? Twice a second? Once every two seconds?
@@ -155,6 +163,10 @@ A glass rings for a long time when tapped, so it has very little friction and a 
 ## Try it outside the lesson
 
 **Keep this:** Write in your notebook the peak sizes you found for light and heavy friction, and sketch the two curves on one set of axes.
+
+**One thing to do today:** dangle a sock from your fingers and move your hand side to side slowly, then fast, then in time with the sock's own swing, and see which makes it swing widest.
+
+**Worth keeping:** pushes in step with a thing's own rate build up a big swing.
 
 ## Where this goes next
 

@@ -24,6 +24,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+First, one from daily life. You count 12 coins into a jar. Later you count 11. Has something changed?
+
+<details><summary>Answer</summary>
+
+Yes. You already know this one. A hash is a check like that count, though far harder to fool.
+
+</details>
+
 You download a large file. How could you check that not a single letter changed, without comparing the whole thing?
 
 ## The common wrong idea
@@ -38,7 +46,7 @@ A hash has no key and no way back. It is made to check, not to hide and recover.
 
 A **hash function** turns any input into a short output of fixed length. The same input always gives the same output.
 
-A toy one: give a=1, b=2 and so on, add the letters, keep the last digit. `cat` is $3+1+20 = 24$, so its hash is 4. But `act` also gives 4. That is a **collision**, and here it is easy to find.
+A toy one: give a=1, b=2 and so on, add the letters, keep the last digit. `cat` is $3+1+20 = 24$, so its hash is 4. But `act` also gives 4. That is a **collision**, and here you can find one by hand.
 
 A real one such as **SHA-256** gives 256 bits, written as 64 characters. A tiny change gives a completely different result, and nobody has a practical way to find two inputs that match.
 
@@ -143,6 +151,12 @@ It shows your copy is the same as the file that value was made from. It doesn't 
 3. Two different inputs with the same output.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** work out the toy hash of a short word you like.
+
+**Worth keeping:** a hash is for checking a match, and it has no way back.
 
 ## Where this goes next
 

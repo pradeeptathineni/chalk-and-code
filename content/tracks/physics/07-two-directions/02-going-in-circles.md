@@ -21,6 +21,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. A horse on a carousel goes around. Does it face the same direction the whole time, or does its direction keep changing?
+
+<details><summary>Answer</summary>
+
+It keeps changing. You already know this one.
+
+</details>
+
 Whirl a ball around on a string, in a level circle. Now the string breaks.
 
 Which way does the ball go?
@@ -173,6 +181,12 @@ The drum wall pushes the clothes inward and keeps them on the circle. At a hole 
 3. It goes straight on along the tangent, at the speed it had.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** roll a small ball around the inside of a large bowl and point to which way the wall is pushing it.
+
+**Worth keeping:** to move in a circle, something has to keep pulling or pushing toward the center.
 
 ## Where this goes next
 

@@ -22,6 +22,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+First, one from daily life. A friend asks where the shop is. You say it is 100 meters from the bus stop. What else do they need to know to find it?
+
+<details><summary>Answer</summary>
+
+Which way to go. You already know this one.
+
+</details>
+
 You walk 4 m to the fridge, then 4 m back to your desk. How far did you go?
 
 There are two honest answers. You covered 8 m of floor. But you ended up exactly where you started, so in another sense you went nowhere. Physics keeps both answers and gives them different names.
@@ -122,6 +130,12 @@ No. The straight line from start to end is the shortest possible path, so the si
 3. Displacement can be negative. Distance is the length of the path and cannot be negative.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** tell someone where a thing is by naming a starting point, a direction, and a distance, such as three steps from the door toward the window.
+
+**Worth keeping:** distance counts the whole path; displacement counts only the change from start to end.
 
 ## Where this goes next
 

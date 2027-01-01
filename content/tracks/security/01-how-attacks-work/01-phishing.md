@@ -24,6 +24,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. A stranger at the door says, "Quick, give me your house key, there's no time to explain." Do you hand it over?
+
+<details><summary>Answer</summary>
+
+No. You already know this one. A hurry plus a request for something private is what to watch for.
+
+</details>
+
 A text arrives:
 
 > "PARCEL HELD. Pay a small fee in the next 2 hours or it goes back. Tap here: parcel-help.example"
@@ -55,7 +63,9 @@ Then use **stop, check, report**:
 
 1. **Stop.** Don't tap, reply, or open anything.
 2. **Check another way.** Open the app or type the address you already know. Call a number you already had.
-3. **Report and delete.** Tell an adult. Use the report button. In the US, forward a phishing text to 7726 (SPAM), a phishing email to reportphishing@apwg.org, and report scams at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/).
+3. **Report and delete.** A child tells a grown-up. An adult can tell family or, at work, the IT help desk. Use the report button. In the US, forward a phishing text to 7726 (SPAM), a phishing email to reportphishing@apwg.org, and report scams at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/).
+
+**If you already tapped, typed or paid:** it happens to anyone. If you typed a password, change it from the real app or site, and anywhere else you used it. If you gave card or bank details, call the bank on the number on your card. A child tells a grown-up right away.
 
 A web address is read from the right-hand end of the name. In `school.example.login-check.example`, the site is `login-check.example`. The word "school" at the front is only decoration. (Names ending in `.example` are made up for lessons.)
 
@@ -75,7 +85,7 @@ Try this:
 1. **What does it want?** For you to tap and type your password.
 2. **How does it push?** Fear that someone is in your account.
 3. **Check another way.** Don't use the link. Open the game the way you normally do and look at the account's security page.
-4. **Then what?** If nothing is there, report the message and delete it. If there is a real sign-in you don't recognize, change the password from inside the game and tell an adult.
+4. **Then what?** If nothing is there, report the message and delete it. If there is a real sign-in you don't recognize, change the password from inside the game. A child also tells a grown-up.
 
 ## Your turn (faded example)
 
@@ -113,7 +123,7 @@ The unexpected one. You can't connect it to anything you did, and it is pushing 
 
 <details><summary>Answer</summary>
 
-Don't reply. Replying tells the sender the number is live and starts a conversation. Show an adult, check the real shop or bank account directly if you're worried, then report and delete.
+Don't reply. Replying tells the sender the number is live and starts a conversation. Check the real shop or bank account directly if you're worried, then report and delete. A child shows a grown-up first.
 
 </details>
 
@@ -138,6 +148,12 @@ Treat it as phishing. A QR code is a link you can't read just by looking, the fr
 3. Reach the person or company by a route you already had, never by the link or number in the message.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** pick one account you use and find its real app or a saved address, so you can check there when a message arrives.
+
+**Worth keeping:** stop, then check by a way you already had.
 
 ## Where this goes next
 

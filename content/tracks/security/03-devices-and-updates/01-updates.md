@@ -11,6 +11,7 @@ sims: []
 sources:
   - { title: "CISA Secure Our World, Update Software (archived page)", url: "https://www.cisa.gov/secure-our-world/update-software", license: "public domain (US government work)", use: reference }
   - { title: "CISA, Cybersecurity Awareness Month (four core steps)", url: "https://www.cisa.gov/cybersecurity-awareness-month", license: "public domain (US government work)", use: reference }
+  - { title: "FTC, Malware: How To Protect Against, Detect, and Remove It (checked 2027-01-01)", url: "https://consumer.ftc.gov/articles/malware-how-protect-against-detect-and-remove-it", license: "public domain (US government work)", use: reference }
 audience: ["grades 5\u20138 and up"]
 defaultView: learn
 estimatedMinutes: 25
@@ -42,6 +43,8 @@ Software has mistakes. Some let an attacker in: these are **vulnerabilities**. A
 - Remove apps you don't use. Less software means fewer flaws.
 
 **Fake updates.** A web page shouting "Your computer is infected, click to update" is not an update. Update from the device's own settings or its official app store.
+
+**If you already installed something from a pop-up,** it happens to careful people too. Stop signing in to accounts on that device. With help from someone you trust, update your security software, run a scan and remove what it finds. A child tells an adult. Then change your passwords, starting with email, and turn on a second sign-in step. If you paid, call your bank or card company. In the US, report it at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/).
 
 ## Play with it
 
@@ -122,6 +125,12 @@ Turn on automatic updates, keep them charged and connected overnight on a set da
 3. A router, TV, console or watch.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** open the update screen on one device you use and check that automatic updates are on.
+
+**Worth keeping:** a fix protects only the devices that install it.
 
 ## Where this goes next
 

@@ -23,7 +23,15 @@ estimatedMinutes: 45
 
 ## Start here
 
-Step on a bathroom scale three times and you may see three slightly different numbers. Which one is your weight? Now suppose that once in a while the scale flashes 0 while you are standing on it. What would you do with that one?
+First, one from daily life. You are standing on a bathroom scale and it flashes 0. Do you weigh nothing?
+
+<details><summary>Answer</summary>
+
+No, that reading is wrong. You already know this one.
+
+</details>
+
+Step on a bathroom scale three times and you may see three slightly different numbers. Which one is your weight? And what would you do with a reading you know is wrong, like that 0?
 
 ## The common wrong idea
 
@@ -222,6 +230,12 @@ The more readings, the more likely a 0 is among them. With 21 it is there more o
 3. Time. Each reading takes a moment, and the answer is older by the time you have it.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** write down the numbers 12, 11, 0, 13, 12, put them in order, and circle the middle one.
+
+**Worth keeping:** the middle value of several readings is hard for one wild reading to drag away.
 
 ## Where this goes next
 

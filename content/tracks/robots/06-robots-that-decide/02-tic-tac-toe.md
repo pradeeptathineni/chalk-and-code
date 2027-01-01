@@ -24,6 +24,14 @@ estimatedMinutes: 60
 
 ## Start here
 
+First, one from daily life. In tic-tac-toe you have two marks in a row and the third square is empty. It is your turn. Where do you play?
+
+<details><summary>Answer</summary>
+
+In the third square, to win. You already know this one.
+
+</details>
+
 Play three games of tic-tac-toe on paper. Each time you are about to move, say out loud why you chose that square. Which reasons keep coming up?
 
 ## The common wrong idea
@@ -156,6 +164,12 @@ You hold 1, 7 and 8. Square 4 would finish the left column and square 9 the bott
 3. The first rule that fits chooses the move, so winning must be checked before blocking.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** play one game on paper and name the rule behind each of your moves.
+
+**Worth keeping:** the program follows your rules in your order, and the first one that fits picks the move.
 
 ## Where this goes next
 
