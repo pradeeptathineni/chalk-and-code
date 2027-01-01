@@ -185,13 +185,15 @@ A counter can do everything a register can: hold a value and take a new one. Its
 
 </details>
 
-## Where this goes next
+## Try it outside the lesson
 
-One thing to do today: build the machine again from empty without reading the table of places, and get all three programs to run.
+**One thing to do today:** build the machine again from empty without reading the table of places, and get all three programs to run.
+
+**Worth keeping:** a computer is parts you already know, joined by a bus for the bytes and a control line for every order.
 
 Keep it: when all three programs run, press Keep this machine under the simulation. In bright it goes into your notebook with every part, every wire and your control table, and it comes back built whenever you open it. From the notebook, one press puts it in your portfolio, with a line of your own such as "I built a working computer and wired every line of it".
 
-One sentence to keep: a computer is parts you already know, joined by a bus for the bytes and a control line for every order.
+## Where this goes next
 
 The machine is built and it runs other people's programs. In the next lesson, [Your first program in binary](./07-your-first-program-in-binary.md), it runs yours.
 

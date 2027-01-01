@@ -5,7 +5,7 @@ summary: "Run a program one line at a time, watch every name change, follow a ca
 level: 2
 tags: [coding, python, debugging, functions]
 track: coding
-unit: functions-and-your-own-tools
+unit: functions-and-tools
 prerequisites: [coding.functions-and-tools.inputs-and-outputs]
 sims: [code-pad]
 sources:

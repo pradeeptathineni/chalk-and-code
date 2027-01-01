@@ -193,7 +193,7 @@ The coil and the tuning capacitor. They ring at one frequency, so only the stati
 
 **Where this is used:** AM radios do this job too, and most then use a battery to make the sound louder. The same two steps, one-way and then smooth, turn the alternating current from a wall socket into the steady current a phone charger gives out. A diode and a capacitor are in nearly every power supply you own.
 
-**Stay safe:** a crystal radio is safe to build: its only power is the radio wave. Follow the antenna safety rules in [Antennas and the ground](../03-waves/07-antennas-and-the-ground.md). Use only a crystal earpiece or high-resistance headphones made for the job, and never connect any part of the set to a wall socket.
+**Stay safe:** a crystal radio needs no battery, but its antenna can be dangerous: one that touches a power line can electrocute you ([US safety standard for CB base station antennas, on power-line electrocution](https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1204), checked January 1, 2027). Follow the antenna safety rules in [Antennas and the ground](../03-waves/07-antennas-and-the-ground.md), and never connect any part of the set to a wall socket, which can kill ([OSHA electrical safety](https://www.osha.gov/sites/default/files/publications/OSHA3294.pdf), checked January 1, 2027).
 
 **One thing to do today:** look at the plug-in charger for a phone. Its label says something like "input 100 to 240 V AC, output 5 V DC". Inside, diodes and capacitors are doing to the wall's current what your radio does to the wave.
 

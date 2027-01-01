@@ -26,6 +26,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+A washing machine hands its load to a dryer. A blue shirt comes out of the washer. What color shirt goes into the dryer?
+
+<details><summary>Answer</summary>
+
+Blue. You already know this one: what comes out of one step goes into the next. Gates pass values along the same way.
+
+</details>
+
 Logisim has an XOR gate built in. But suppose it didn't. You only have AND, OR, and NOT.
 
 XOR is 1 when the inputs differ. In words: "A or B, but not both." You already have the two pieces. OR says "at least one." AND says "both."
@@ -169,6 +177,12 @@ It uses three gates. NAND replaces the first AND and the NOT because it gives NO
 3. Fill in the first-level outputs first. You need those values to work out the final output. Remember to include any input wired straight to the last gate, like C in the worked example.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** on paper, draw the four-gate XOR from memory and fill in one column for each gate.
+
+**Worth keeping:** fill in one column per gate, in the order the gates feed each other.
 
 ## Where this goes next
 

@@ -154,7 +154,7 @@ Facing the field, with the most flux through it. At that instant the flux has st
 
 **Where this is used:** Most of the world's electricity is made as AC, by coils and magnets turning past each other (solar panels are the exception: they make DC), and sent out as AC because its voltage is easy to change. A phone charger's first job is to turn AC back into DC. Sound in a wire is AC at the frequency of the note. And a radio signal is AC at a very high frequency: the current in the antenna of the radio you will build swings about a million times a second.
 
-**Stay safe:** wall-socket AC can kill. Everything in this course is built with batteries and small parts. Never open or probe anything that plugs into the wall.
+**Stay safe:** wall-socket electricity can kill. Everything in this course is built with batteries and small parts. Never open or repair anything that plugs into the wall unless you are qualified to ([OSHA electrical safety](https://www.osha.gov/sites/default/files/publications/OSHA3294.pdf), checked January 1, 2027).
 
 **One thing to do today:** find the label on a plug-in charger and read its input line. It gives a frequency in Hz. Is it 50, 60, or both?
 

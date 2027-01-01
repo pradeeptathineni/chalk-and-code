@@ -24,6 +24,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+On the phone, you ask a friend to draw a square with a dot in the middle. Can words alone get it drawn?
+
+<details><summary>Answer</summary>
+
+Yes. You already know this one: words can describe a picture well enough to make it. This lesson does that with circuits.
+
+</details>
+
 You built a multiplexer on the gate bench: four gates and eight wires. A friend is on the phone and wants to build the same one. You can't send the picture. What do you say?
 
 Something like: "Out is A and not Select, or B and Select."
@@ -32,7 +40,7 @@ That one sentence holds the whole circuit. Your friend could build it from the s
 
 ## The common wrong idea
 
-"Verilog looks like a program, so its lines run one after another, top to bottom."
+"Verilog, a way of writing a circuit as text, looks like a program, so its lines run one after another, top to bottom."
 
 The machine you built runs its instructions in order, and this text has lines and semicolons, so it looks like the same kind of thing.
 
@@ -185,13 +193,15 @@ It refuses the second line, because y already has a sender. If a were 1 and b we
 
 </details>
 
-## Where this goes next
+## Try it outside the lesson
 
-One thing to do today: pick any gate circuit from an earlier unit, such as the half adder, and write it as a module on paper. Count its marks and check the count against the gates in the drawing.
+**One thing to do today:** pick any gate circuit from an earlier unit, such as the half adder, and write it as a module on paper. Count its marks and check the count against the gates in the drawing.
 
-One sentence to keep: a line of Verilog is a wire and the gates that feed it, written down.
+**Worth keeping:** a line of Verilog is a wire and the gates that feed it, written down.
 
 Keep it: Keep my Verilog, under the box, puts every part you wrote in your bright notebook, and they are back in the box the next time you open this lesson.
+
+## Where this goes next
 
 - [A flip-flop in one line](./04-a-flip-flop-in-one-line.md)
 

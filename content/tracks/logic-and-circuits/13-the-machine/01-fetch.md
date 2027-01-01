@@ -148,11 +148,13 @@ Sixteen bytes, because four bits make $2^4 = 16$ addresses, 0 through 15. A wide
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** open the simulation, cover the program counter with your thumb, and say its value before each tick.
+
+**Worth keeping:** a computer keeps its place with a counter.
+
 ## Where this goes next
-
-One thing to do today: open the simulation, cover the program counter with your thumb, and say its value before each tick.
-
-One sentence to keep: a computer keeps its place with a counter.
 
 The byte is now sitting in the instruction register. The next lesson, [Instructions are numbers](./02-instructions-are-numbers.md), shows how the machine reads it.
 

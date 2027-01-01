@@ -344,6 +344,7 @@
     if (!framed) try { await navigator.clipboard.writeText(text); copied = true; } catch { code.select(); try { copied = document.execCommand("copy"); } catch { copied = false; } }
     if (framed && text.length <= 8000) { asked = true; sent = code.value; ask({ text: code.value, download: true }); }
     else if (!framed) give(new Blob([text], { type: "text/x-python" }), name);
+    else { status.textContent = `This program is too long to save here. Select all of it, copy it, and paste it into a new file named ${name}.`; return; }
     status.textContent = copied ? `Copied. If no file named ${name} was saved, paste the program into a new file with that name. It runs with: python3 ${name}` : `Look for ${name} in your downloads. It runs with: python3 ${name}`;
   });
   $("picture").addEventListener("click", () => {

@@ -47,6 +47,8 @@ Inside, a computer holds bits and nothing else. Hexadecimal is for people. It is
 
 **One hexadecimal digit stands for four bits.**
 
+You already use one short name for a group: you say "a dozen" instead of counting out twelve eggs one by one.
+
 Four bits make 16 patterns, from 0000 to 1111. To give each pattern a digit of its own you need sixteen digits. The usual ten cover 0 to 9, and the letters A to F cover 10 to 15:
 
 | Bits | Digit | Value | | Bits | Digit | Value |
@@ -183,11 +185,13 @@ Sixteen bits, four for each digit. The largest is $FFFF_{16}$, with all sixteen 
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** write your age in bits, then in hex. Then find a hex code somewhere around you. Wi-Fi boxes, error messages, and color pickers are good places to look.
+
+**Worth keeping:** split the bits into fours, and write one digit for each four.
+
 ## Where this goes next
-
-One thing to do today: write your age in bits, then in hex. Then find a hex code somewhere around you. Wi-Fi boxes, error messages, and color pickers are good places to look.
-
-One sentence to keep: split the bits into fours, and write one digit for each four.
 
 Hex is everywhere people need to read bits. In the next lesson you use it the way web pages and drawing programs do, to name a color. Later in this course, the machine you build stores its program as bytes, and each one fits in two hex digits.
 

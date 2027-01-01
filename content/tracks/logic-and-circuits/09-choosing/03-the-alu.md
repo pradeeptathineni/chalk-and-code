@@ -170,11 +170,13 @@ The answer is 44 and C is 1. 200 + 100 is 300, which is 256 + 44. Eight bits hol
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** set any A and B in the simulation, cover the answer with your hand, say the answer and both flags for subtract, and then look.
+
+**Worth keeping:** the ALU is always answering, and a control wire chooses the question.
+
 ## Where this goes next
-
-One thing to do today: set any A and B in the simulation, cover the answer with your hand, say the answer and both flags for subtract, and then look.
-
-One sentence to keep: the ALU is always answering, and a control wire chooses the question.
 
 You have now met three parts as drawings. In the next lesson you build all three from gates on a bench, and the bench tests them.
 

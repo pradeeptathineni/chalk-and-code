@@ -26,6 +26,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+To reach the street you go through a door and then a gate. The door is open and the gate is shut. Can you get out?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: two things in a row both have to be open. Two switches in series work the same way.
+
+</details>
+
 Build a gate with two inputs, A and B, where Q is 0 only when A and B are both 1. Use n-types for the path from Q to ground.
 
 Sketch the pull-down first. Then sketch the pull-up, so Q is never left floating. Which transistors do you use there, and how do you wire them?
@@ -162,6 +170,12 @@ Q = 1 needs a path up for A = 0 and B = 0 together, so two p-types in series. Q 
 3. If B is 0, its p-type stays ON and its n-type stays OFF. Q stays at 1. If B is 1, raising A closes the path to ground and turns off the last p-type. Q goes from 1 to 0.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** draw the pull-down for NAND on paper, then draw the pull-up by turning series into parallel.
+
+**Worth keeping:** in CMOS a NAND takes four transistors and an AND takes six.
 
 ## Where this goes next
 

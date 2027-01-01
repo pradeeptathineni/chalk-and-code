@@ -169,11 +169,13 @@ First the address of the number goes to the memory address register. Then memory
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** write the three ticks of a swap as a small table of out and in signals, then run your table in the simulation.
+
+**Worth keeping:** one out, one in, one tick.
+
 ## Where this goes next
-
-One thing to do today: write the three ticks of a swap as a small table of out and in signals, then run your table in the simulation.
-
-One sentence to keep: one out, one in, one tick.
 
 You have built every part and you can move bytes between them by hand. The last unit, [The machine](../13-the-machine/01-fetch.md), joins them on one bus and lets a program in memory choose the signals.
 

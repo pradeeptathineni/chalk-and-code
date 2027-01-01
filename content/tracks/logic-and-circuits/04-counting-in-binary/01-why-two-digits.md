@@ -25,6 +25,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+A porch light has one switch. How many ways can you leave it?
+
+<details><summary>Answer</summary>
+
+Two: on or off. You already know this one: a switch has two states, and this lesson counts with them.
+
+</details>
+
 You have three lamps in a row. Each one is on or off. You can't use anything else to send a message.
 
 1. How many different patterns can the row make? List them in order so you don't miss any.
@@ -168,6 +176,12 @@ Seven. Six lamps give $2^6 = 64$ patterns, which is not enough. Seven lamps give
 3. Seven. In the counting table, 111 comes right before 1000, which is eight.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** put three coins in a row and make every pattern of heads and tails. Count them.
+
+**Worth keeping:** each extra bit doubles the number of patterns.
 
 ## Where this goes next
 

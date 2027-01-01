@@ -175,11 +175,13 @@ Four XOR gates, one for each bit of B, and one wire from the switch to the carry
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** pick two numbers from 0 to 7, subtract the smaller from the larger on paper the adder's way, and check the answer against ordinary subtraction.
+
+**Worth keeping:** to subtract, flip B and carry in a 1.
+
 ## Where this goes next
-
-One thing to do today: pick two numbers from 0 to 7, subtract the smaller from the larger on paper the adder's way, and check the answer against ordinary subtraction.
-
-One sentence to keep: to subtract, flip B and carry in a 1.
 
 The carry out was left out of the answer. It is still worth reading. The next lesson, [Two flags: zero and carry](./03-two-flags-zero-and-carry.md), shows what it says.
 

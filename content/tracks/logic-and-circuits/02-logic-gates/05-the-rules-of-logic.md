@@ -24,6 +24,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+A sign says, "Do not bring both food and drink in." You bring food and no drink. Are you following the sign?
+
+<details><summary>Answer</summary>
+
+Yes. You already know this one: the sign rules out only having both. The logic for that is NOT (food AND drink).
+
+</details>
+
 Two students write a rule for a shop's back door. A is 1 when the door is locked. B is 1 when the alarm is set. A warning light should be off only when both are done.
 
 Maya writes: NOT (A AND B).
@@ -183,6 +191,12 @@ Sixteen to prove it, because four inputs make 16 rows and every one has to match
 3. Either way: A with B, or A without B, is A.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** take the sentence "I do not want both rain and wind" and say it again without the word "both." Check your answer on the row with rain and no wind.
+
+**Worth keeping:** break the bar, change the gate.
 
 ## Where this goes next
 

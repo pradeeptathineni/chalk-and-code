@@ -190,13 +190,15 @@ A starts at 0. Each time around, 3 is added and the result is shown. The countin
 
 </details>
 
-## Where this goes next
+## Try it outside the lesson
 
-One thing to do today: take the program you wrote in the last lesson and write it again in assembly language, with a label for every address it uses. Check that the bytes match.
+**One thing to do today:** take the program you wrote in the last lesson and write it again in assembly language, with a label for every address it uses. Check that the bytes match.
 
-One sentence to keep: an assembler changes how a program is written, never what it is.
+**Worth keeping:** an assembler changes how a program is written, never what it is.
 
 Keep it: Keep this program, under the simulation, puts your words in your bright notebook, and they are back in the box the next time you open this lesson.
+
+## Where this goes next
 
 You started this course with true and false. You have now built gates from switches, an adder from gates, memory from latches, a computer from all of them, and a program for that computer in its own language. Every computer you will ever use works on this plan, with more bits, more memory, and a faster clock.
 

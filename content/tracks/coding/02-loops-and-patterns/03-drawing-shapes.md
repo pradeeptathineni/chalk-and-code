@@ -71,7 +71,7 @@ In Scratch, add the Pen extension. Put pen up, move the sprite (the character or
 
 ## Worked example
 
-Start at (-40, 40) facing east. Use coordinates with x increasing to the right and y increasing upward. Each move is 40 units.
+Start at (-40, 40) facing east. The two numbers that name a place are called coordinates. The first is x, which grows to the right. The second is y, which grows upward. Each move is 40 units.
 
 | Point | Position | Facing |
 |---|---|---|

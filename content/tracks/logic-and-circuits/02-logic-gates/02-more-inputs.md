@@ -25,6 +25,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+A shed has two locks, and each of two friends holds one key. Only one friend turns up. Can the shed be opened?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: when every key is needed, one missing key is enough to keep it shut.
+
+</details>
+
 A bank vault has three locks. It opens only when all three keys are turned. A second vault has three window sensors, and its alarm sounds if any one window opens.
 
 You want to test each vault on every combination of keys or windows, with none missed or repeated. Write them all out for two keys, then for three. How many are there, and what pattern did you use?
@@ -180,6 +188,12 @@ Q is 1 only when A = 1, B = 1, and C = 0. That's row 110. In order from 000 to 1
 3. Only when all three inputs are 0. In parallel, any one closed switch completes the loop.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** write the eight rows for A, B, and C on paper without looking. Check that the C column switches every row, B every two rows, and A every four.
+
+**Worth keeping:** each new input doubles the number of rows.
 
 ## Where this goes next
 

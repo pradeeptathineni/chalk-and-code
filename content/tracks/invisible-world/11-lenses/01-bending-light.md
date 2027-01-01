@@ -128,7 +128,7 @@ Light slows much more in diamond, so the angle past which it can't escape is sma
 
 ## Try it outside the lesson
 
-**One thing to do today:** stand a pencil or spoon in a clear glass of water and look from the side and from above. Keep the glass out of direct sunlight, which glass can focus enough to start a fire ([Cheshire Fire and Rescue](https://www.cheshirefire.gov.uk/your-safety/home-safety/fire-safety-in-the-home/-mirror/), checked January 1, 2027).
+**One thing to do today:** stand a pencil or spoon in a clear glass of water and look from the side and from above. Keep the glass out of direct sunlight, which glass can focus enough to start a fire ([Cheshire Fire and Rescue](https://www.cheshirefire.gov.uk/your-safety/home-safety/stay-safe-at-home/-mirror/), checked January 1, 2027).
 
 **Worth keeping:** light can turn where it crosses from one clear material into another.
 

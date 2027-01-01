@@ -109,7 +109,7 @@ Keep asking until the person types a whole number from 1 to 10.
 ```python
 def ask_number(low, high):
     while True:
-        text = input("A number from " + str(low) + " to " + str(high) + ": ")
+        text = input(f"A number from {low} to {high}: ")
         try:
             number = int(text)
         except ValueError:

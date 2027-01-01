@@ -177,7 +177,7 @@ Everyday objects hold equal amounts of positive and negative charge, so the push
 
 **Where this is used:** A photocopier and a laser printer place toner with charge. Paint sprayers charge the paint so it wraps around a car body. Dust sticks to a screen because of it. And the same falling-off with distance shapes how planets orbit, how bright a lamp looks across a room, and how loud a shout is across a field.
 
-**Stay safe:** rubbing balloons and cloth is safe. The charges in this lesson are tiny.
+**Stay safe:** young children can suffocate on uninflated balloons and pieces of broken ones, so keep those away from them ([CPSC on balloons](https://www.cpsc.gov/safety-education/safety-guides/toys/balloons-can-be-suffocation-danger-kids), checked January 1, 2027).
 
 **One thing to do today:** rub a balloon on your hair and bring it slowly toward a thin stream of water from a faucet. Find the distance at which the stream first bends. Then halve the distance and watch how much more it bends. It grows even faster than this lesson's rule says, and here is why: the water has no charge of its own. The balloon pulls the water's two kinds of charge slightly apart, and then pulls the near kind a little harder than it pushes the far kind. That leftover pull dies away with distance much faster than the push between two charged things.
 

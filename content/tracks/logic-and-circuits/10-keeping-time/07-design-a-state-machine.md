@@ -24,6 +24,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+A door code is 1 then 2. You have just pressed 1. Which key comes next?
+
+<details><summary>Answer</summary>
+
+2. You already know this one: you only had to know how far along you were. That is what a machine's state holds.
+
+</details>
+
 A lock has two buttons, Left and Right. It opens when the last three presses were Left, Right, Right.
 
 Someone presses Left, then Left again, then Right, then Right. Should the lock open?
@@ -187,11 +195,13 @@ Five states: nothing right, one, two and three right, and open. Five states need
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** pick something at home that works in states, such as a washing machine, a microwave, or a pen that clicks, and write its state table on paper.
+
+**Worth keeping:** choose what to remember, fill in every box, and test the awkward cases.
+
 ## Where this goes next
-
-One thing to do today: pick something at home that works in states, such as a washing machine, a microwave, or a pen that clicks, and write its state table on paper.
-
-One sentence to keep: choose what to remember, fill in every box, and test the awkward cases.
 
 The machine at the end of this course is run by a state machine. Its control unit steps through the same few states for every instruction, and at each step its gates look at the state and the instruction and switch on the right wires. The next unit, Memory, gives that machine somewhere to keep its program.
 

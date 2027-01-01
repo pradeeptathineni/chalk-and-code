@@ -174,6 +174,12 @@ Yes. In order (true-true, true-false, false-true, false-false), both columns rea
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** find a sign, a rule, or a menu line with "and" or "or" in it. Say which cases it lets through, and whether its "or" allows both.
+
+**Worth keeping:** AND needs both, OR needs at least one, and NOT only flips true and false.
+
 ## Where this goes next
 
 Next, [Logic puzzles](./03-logic-puzzles.md) uses AND, OR, and NOT to solve puzzles where someone is lying.
