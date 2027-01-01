@@ -181,6 +181,12 @@ Q is 1 only when A = 1, B = 1, and C = 0. That's row 110. In order from 000 to 1
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** write the eight rows for A, B, and C on paper without looking. Check that the C column switches every row, B every two rows, and A every four.
+
+**Worth keeping:** each new input doubles the number of rows.
+
 ## Where this goes next
 
 AND and OR can take more than two inputs. NOT flips a single input. Next, try [NAND, NOR, and XOR](./03-nand-nor-xor.md).

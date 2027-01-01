@@ -185,13 +185,15 @@ It refuses the second line, because y already has a sender. If a were 1 and b we
 
 </details>
 
-## Where this goes next
+## Try it outside the lesson
 
-One thing to do today: pick any gate circuit from an earlier unit, such as the half adder, and write it as a module on paper. Count its marks and check the count against the gates in the drawing.
+**One thing to do today:** pick any gate circuit from an earlier unit, such as the half adder, and write it as a module on paper. Count its marks and check the count against the gates in the drawing.
 
-One sentence to keep: a line of Verilog is a wire and the gates that feed it, written down.
+**Worth keeping:** a line of Verilog is a wire and the gates that feed it, written down.
 
 Keep it: Keep my Verilog, under the box, puts every part you wrote in your bright notebook, and they are back in the box the next time you open this lesson.
+
+## Where this goes next
 
 - [A flip-flop in one line](./04-a-flip-flop-in-one-line.md)
 

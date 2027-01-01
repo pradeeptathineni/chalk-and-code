@@ -191,6 +191,12 @@ Each AND fits exactly one row. The inputs are in only one row at a time.
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** make a two-input table for a rule of your own. Write one AND for each row that is 1, and join them with OR.
+
+**Worth keeping:** one AND for each 1 row, then one OR, matches any table.
+
 ## Where this goes next
 
 - [The rules of logic](./05-the-rules-of-logic.md), for telling when two different circuits do the same job

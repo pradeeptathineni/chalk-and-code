@@ -170,6 +170,12 @@ It uses three gates. NAND replaces the first AND and the NOT because it gives NO
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** on paper, draw the four-gate XOR from memory and fill in one column for each gate.
+
+**Worth keeping:** fill in one column per gate, in the order the gates feed each other.
+
 ## Where this goes next
 
 In [Why two digits?](../04-counting-in-binary/01-why-two-digits.md), you'll see how computers write numbers using only 0s and 1s. In unit 5, you'll come back to Logisim and build a circuit that adds.

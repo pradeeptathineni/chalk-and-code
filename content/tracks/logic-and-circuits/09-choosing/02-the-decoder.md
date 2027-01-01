@@ -165,11 +165,13 @@ A sixteen-line decoder. The four bits 1001 go in, and line 9 turns on. That line
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** write the AND gate for line 9 on paper, then set 1001 in the simulation and compare.
+
+**Worth keeping:** a decoder turns a number into one live wire.
+
 ## Where this goes next
-
-One thing to do today: write the AND gate for line 9 on paper, then set 1001 in the simulation and compare.
-
-One sentence to keep: a decoder turns a number into one live wire.
 
 You can now choose an input with a multiplexer and choose an output with a decoder. The next lesson, [The ALU](./03-the-alu.md), uses one control wire to choose what the adder does.
 

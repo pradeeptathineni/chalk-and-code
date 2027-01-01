@@ -183,11 +183,13 @@ Sixteen bits, four for each digit. The largest is $FFFF_{16}$, with all sixteen 
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** write your age in bits, then in hex. Then find a hex code somewhere around you. Wi-Fi boxes, error messages, and color pickers are good places to look.
+
+**Worth keeping:** split the bits into fours, and write one digit for each four.
+
 ## Where this goes next
-
-One thing to do today: write your age in bits, then in hex. Then find a hex code somewhere around you. Wi-Fi boxes, error messages, and color pickers are good places to look.
-
-One sentence to keep: split the bits into fours, and write one digit for each four.
 
 Hex is everywhere people need to read bits. In the next lesson you use it the way web pages and drawing programs do, to name a color. Later in this course, the machine you build stores its program as bytes, and each one fits in two hex digits.
 

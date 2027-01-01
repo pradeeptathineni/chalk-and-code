@@ -169,6 +169,12 @@ Seven. Six lamps give $2^6 = 64$ patterns, which is not enough. Seven lamps give
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** put three coins in a row and make every pattern of heads and tails. Count them.
+
+**Worth keeping:** each extra bit doubles the number of patterns.
+
 ## Where this goes next
 
 Next you will learn to convert any number between decimal and binary, using the place values. Go on to [Converting numbers](./02-converting-numbers.md).

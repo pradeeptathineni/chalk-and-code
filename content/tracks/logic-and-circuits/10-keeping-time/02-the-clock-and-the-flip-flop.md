@@ -160,11 +160,13 @@ Two flip-flops, one for each flag. Each takes its flag wire from the ALU at a ti
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** in the simulation, draw a timing diagram with six ticks and predict the Q row on paper before you press anything.
+
+**Worth keeping:** a flip-flop looks at D only on the tick.
+
 ## Where this goes next
-
-One thing to do today: in the simulation, draw a timing diagram with six ticks and predict the Q row on paper before you press anything.
-
-One sentence to keep: a flip-flop looks at D only on the tick.
 
 One flip-flop holds one bit. The next lesson, [The register](./03-the-register.md), puts eight side by side to hold a whole number.
 

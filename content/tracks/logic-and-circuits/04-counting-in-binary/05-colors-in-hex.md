@@ -172,11 +172,13 @@ A light blue-green called cyan. Green and blue are full, and red is off.
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** find a color picker, in a drawing program or by searching for "color picker", and type in a code of your own. Then pick a color you like and read its code before you look at the numbers.
+
+**Worth keeping:** a color code is red, green, and blue, one byte each, written in hex.
+
 ## Where this goes next
-
-One thing to do today: find a color picker, in a drawing program or by searching for "color picker", and type in a code of your own. Then pick a color you like and read its code before you look at the numbers.
-
-One sentence to keep: a color code is red, green, and blue, one byte each, written in hex.
 
 You can now count and convert in binary and read it in hex. In the next unit you will build a machine out of gates that adds two binary numbers. Go on to [Adding two bits](../05-a-machine-that-adds/01-adding-two-bits.md).
 

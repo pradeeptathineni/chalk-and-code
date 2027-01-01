@@ -180,6 +180,12 @@ If it's true, then what it says is right, so it's false. If it's false, then wha
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** listen for three sentences people say at home. Say for each whether it is a statement, a question, a command, or an opinion.
+
+**Worth keeping:** a statement is true or false, even when you don't know which.
+
 ## Where this goes next
 
 Next, [AND, OR, and NOT in words](./02-and-or-not-in-words.md) joins two statements into one and works out when the result is true. That's the same job a logic gate does later in this track.

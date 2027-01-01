@@ -161,6 +161,12 @@ The rows are 001, 010, 100, and 111. Each has an odd number of 1s: one or three.
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** pick three coins, count heads as 1, and write the total as carry and sum. Try it with no heads, one, two, and three.
+
+**Worth keeping:** a full adder counts three bits and writes the count in binary.
+
 ## Where this goes next
 
 One full adder does one column. Line up four of them, feed each carry out into the next carry in, and you can add two four-bit numbers. That's the next lesson: [Adding four bits](./03-adding-four-bits.md).

@@ -174,6 +174,12 @@ Current has to pass through C and at least one of the two parallel switches. In 
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** find one thing at home that only works when two things are both true, such as a microwave that needs its door shut and its start button pressed. Say which is A and which is B. Only look and use it the usual way.
+
+**Worth keeping:** AND needs every input, OR needs at least one, and NOT flips.
+
 ## Where this goes next
 
 You can build any truth table with AND, OR, and NOT. In the stretch problem, the output of OR feeds one input of AND. Unit 3 of the [Logic and circuits track](../index.md), Building in Logisim, has you wire gates on screen and test every row of a table.

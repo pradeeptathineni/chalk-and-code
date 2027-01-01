@@ -169,6 +169,12 @@ AND gives 0 on row 10, so this circuit gives 1 there. For rows 00, 01, 10, and 1
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** pick a switch or button you use every day and write down each setting it can be in. Check that you have listed every one before you test any.
+
+**Worth keeping:** a circuit is tested when every row is tested.
+
 ## Where this goes next
 
 You can test a circuit this way as long as its output depends only on the current inputs. In [Gates feeding gates](./03-gates-feeding-gates.md), you'll join two levels of gates, send one input to two places, and test the result row by row.

@@ -189,9 +189,11 @@ Yes. They are in the top and bottom rows of the same column, and the top wraps t
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
-Draw the map for a rule from your own life with three inputs, such as when you may play outside. Circle it, write the circuit, and keep the page in your notebook. In unit 5 the adder's carry turns out to be the judges' light.
+**One thing to do today:** draw the map for a rule from your own life with three inputs, such as when you may go outside. Circle it, write the circuit, and keep the page. In unit 5 the adder's carry turns out to be the judges' light.
+
+**Worth keeping:** two 1s that touch differ in one input, so that input drops out.
 
 ## Where this goes next
 

@@ -163,6 +163,12 @@ Left ring (256) fits in 365, leaving 109. Left middle (128) doesn't fit. Left in
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** count from 0 to 7 in binary on three fingers of one hand.
+
+**Worth keeping:** on your fingers, which ones are up matters as much as how many.
+
 ## Where this goes next
 
 You can now count and convert in binary. Long rows of bits are hard to read, so the next lesson shows the short way people write them down. Go on to [Hexadecimal](./04-hexadecimal.md).

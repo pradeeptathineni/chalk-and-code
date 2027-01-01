@@ -167,6 +167,12 @@ Two. Try A = 0. Then B = 1, C = 0, D = 1, and NOT D = 0 agrees with A. Try A = 1
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** find something at home that stays as you left it after you let go, such as a wall light switch. Say what it is remembering.
+
+**Worth keeping:** a loop lets a circuit's output depend on what happened before.
+
 ## Where this goes next
 
 A ring of two NOT gates is the idea inside a common memory cell called SRAM. It keeps its bit in two inverters wired in a ring, with a few extra transistors to read and write it.

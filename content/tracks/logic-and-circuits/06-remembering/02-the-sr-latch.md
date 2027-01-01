@@ -157,6 +157,12 @@ Holding is S' = 1 and R' = 1, because NAND(1, x) = NOT x, so each gate acts like
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** write the four rows of the latch table from memory and say which row means "keep what you had."
+
+**Worth keeping:** with S and R both 0, the latch holds its bit.
+
 ## Where this goes next
 
 Many memory circuits add one more step, so you don't need two buttons. A bit of data and a signal that says "store now" are turned into the right S and R pulses. Chips pack huge numbers of memory cells together, though not all are latches. A computer's main memory stores each bit as electric charge instead.

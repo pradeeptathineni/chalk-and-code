@@ -165,11 +165,13 @@ The in signal, with 3 waiting at the input. At the next tick the counter holds 3
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** in the simulation, make the counter show 9, 10, 11, 3, 4 on five ticks in a row.
+
+**Worth keeping:** a counter counts by itself and jumps when it is given a number.
+
 ## Where this goes next
-
-One thing to do today: in the simulation, make the counter show 9, 10, 11, 3, 4 on five ticks in a row.
-
-One sentence to keep: a counter counts by itself and jumps when it is given a number.
 
 You can now hold a byte and keep a place. In the next lesson you build these parts yourself, each one from the part before it.
 

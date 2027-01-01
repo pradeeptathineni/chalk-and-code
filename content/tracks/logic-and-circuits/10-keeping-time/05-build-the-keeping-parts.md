@@ -167,11 +167,13 @@ It flips only when Twos and Ones are both 1, which is the tick from 011 to 100 a
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** build the flip-flop again from an empty bench, and say out loud which latch is open before and after you flip Clock.
+
+**Worth keeping:** build it once, test it, then use it as a block.
+
 ## Where this goes next
-
-One thing to do today: build the flip-flop again from an empty bench, and say out loud which latch is open before and after you flip Clock.
-
-One sentence to keep: build it once, test it, then use it as a block.
 
 The register in this course's machine is eight of your register bits side by side, sharing one In wire and one Clock. The next lesson, [Machines with states](./06-machines-with-states.md), puts gates around two flip-flops and gets a traffic light. After that the unit Memory lines up sixteen registers and uses a decoder to pick one of them.
 

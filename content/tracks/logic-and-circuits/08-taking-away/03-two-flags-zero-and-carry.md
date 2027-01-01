@@ -173,11 +173,13 @@ The reverse. OR gives 1 when any answer bit is 1, so this flag is 1 for every an
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** pick two numbers from 0 to 15 and say both flags for A − B before you set them in the simulation.
+
+**Worth keeping:** after a subtraction, a carry of 1 means nothing was borrowed.
+
 ## Where this goes next
-
-One thing to do today: pick two numbers from 0 to 15 and say both flags for A − B before you set them in the simulation.
-
-One sentence to keep: after a subtraction, a carry of 1 means nothing was borrowed.
 
 The adder can now add, subtract and report. The next unit, Choosing, gives a circuit the power to pick one input out of several, and ends by packing this adder and its flags into one part.
 

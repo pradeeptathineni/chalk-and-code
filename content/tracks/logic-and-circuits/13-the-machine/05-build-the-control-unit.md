@@ -170,13 +170,15 @@ Step 3: IR out and B in, so the low four bits go straight to B. Step 4: ALU out,
 
 </details>
 
-## Where this goes next
+## Try it outside the lesson
 
-One thing to do today: clear the ADD row and fill it in again from memory, then check it.
+**One thing to do today:** clear the ADD row and fill it in again from memory, then check it.
+
+**Worth keeping:** the control unit is a counter, a decoder and a table, and the table is the part you wrote.
 
 Keep it: when the whole table passes, press Keep this control unit under the simulation. In bright it goes into your notebook, and it is waiting for you in the next lesson.
 
-One sentence to keep: the control unit is a counter, a decoder and a table, and the table is the part you wrote.
+## Where this goes next
 
 You now have every part. In the next lesson, [Put the machine together](./06-put-the-machine-together.md), the places are empty, and this control unit is the first thing that goes in.
 

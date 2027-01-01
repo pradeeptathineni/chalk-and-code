@@ -159,6 +159,12 @@ With A = 0 the p-type is ON. With B = 1 the n-type is ON. Both are closed, so th
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** draw the two-transistor NOT gate on paper and mark which switch is ON when A is 0, then when A is 1.
+
+**Worth keeping:** one transistor pulls Q to the supply or to ground while the other breaks the opposite path.
+
 ## Where this goes next
 
 In [Making AND](./03-making-and.md), you'll see why NAND takes fewer transistors than AND.

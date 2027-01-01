@@ -153,6 +153,12 @@ The adder would add one extra, because the 1s column has one more 1 to count. Th
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** add 0101 and 0011 on paper, writing each carry above its column. Check the answer in decimal.
+
+**Worth keeping:** each column waits for the carry from its right.
+
 ## Where this goes next
 
 You've built a machine that adds. It takes inputs and gives an answer, but it can't hold on to the answer. Turn the power off and it's gone, and a change on the inputs changes the output at once. To keep a number, a circuit needs something new: a loop of gates that remembers. That's the next unit, starting with [A loop that remembers](../06-remembering/01-a-loop-that-remembers.md).

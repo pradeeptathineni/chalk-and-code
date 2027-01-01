@@ -153,6 +153,12 @@ The AND gate gives 0, 0, 0, 1. The NOT gate flips each one, so Q is 1, 1, 1, 0. 
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** draw your AND circuit on paper from memory, with two input pins, the gate, the output pin, and all three wires.
+
+**Worth keeping:** parts that sit side by side are not connected until a wire joins them.
+
 ## Where this goes next
 
 Two inputs give you four rows, no matter how many gates you use. Add a third input and you have eight rows to check. In [Testing every row](./02-testing-every-row.md), you'll see how to keep track of them and catch a gate that only looks right.

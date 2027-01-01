@@ -170,11 +170,13 @@ It would work, and it would cost extra gates for no gain. A row that is not writ
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** with your memory built, write your own pattern into the two rows and read it back in the other order.
+
+**Worth keeping:** the address steers the in signal on the way in and the choice on the way out.
+
 ## Where this goes next
-
-One thing to do today: with your memory built, write your own pattern into the two rows and read it back in the other order.
-
-One sentence to keep: the address steers the in signal on the way in and the choice on the way out.
 
 You now have an ALU, registers, a counter and a memory, and you have built one of each from gates. So far nothing joins them. The next unit, The bus, gives them one shared road.
 

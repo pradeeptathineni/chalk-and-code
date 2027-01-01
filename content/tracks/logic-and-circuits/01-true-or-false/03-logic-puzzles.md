@@ -168,6 +168,12 @@ If Hal is a knight, Ivy is a knave. If Hal is a knave, Ivy is a knight. Either w
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** tell someone at home the puzzle about the person who says "I am a knave." Have them try both cases, knight and knave.
+
+**Worth keeping:** try every case and keep the ones that fit every rule.
+
 ## Where this goes next
 
 You used 0 for false and 1 for true. [Why two digits](../04-counting-in-binary/01-why-two-digits.md) shows how computers use those same two digits to count.

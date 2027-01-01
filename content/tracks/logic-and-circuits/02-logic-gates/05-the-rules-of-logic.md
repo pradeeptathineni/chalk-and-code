@@ -184,6 +184,12 @@ Sixteen to prove it, because four inputs make 16 rows and every one has to match
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** take the sentence "I do not want both rain and wind" and say it again without the word "both." Check your answer on the row with rain and no wind.
+
+**Worth keeping:** break the bar, change the gate.
+
 ## Where this goes next
 
 - [The map that shrinks circuits](./06-the-map-that-shrinks-circuits.md), which finds every use of Either way by looking

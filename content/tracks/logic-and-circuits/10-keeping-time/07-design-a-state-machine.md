@@ -187,11 +187,13 @@ Five states: nothing right, one, two and three right, and open. Five states need
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** pick something at home that works in states, such as a washing machine, a microwave, or a pen that clicks, and write its state table on paper.
+
+**Worth keeping:** choose what to remember, fill in every box, and test the awkward cases.
+
 ## Where this goes next
-
-One thing to do today: pick something at home that works in states, such as a washing machine, a microwave, or a pen that clicks, and write its state table on paper.
-
-One sentence to keep: choose what to remember, fill in every box, and test the awkward cases.
 
 The machine at the end of this course is run by a state machine. Its control unit steps through the same few states for every instruction, and at each step its gates look at the state and the instruction and switch on the right wires. The next unit, Memory, gives that machine somewhere to keep its program.
 

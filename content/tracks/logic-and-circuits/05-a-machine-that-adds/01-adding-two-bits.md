@@ -165,6 +165,12 @@ The right column is 1 + 1, which is sum 0, carry 1. A half adder handles this. T
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** write the four rows of the half adder from memory, then check the carry and sum columns against the gates.
+
+**Worth keeping:** the sum is XOR and the carry is AND.
+
 ## Where this goes next
 
 A half adder works for the rightmost column. Each column to its left needs a third input for the carry. You'll wire that input in [The full adder](./02-the-full-adder.md).

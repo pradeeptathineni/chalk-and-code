@@ -163,6 +163,12 @@ Q = 1 needs a path up for A = 0 and B = 0 together, so two p-types in series. Q 
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** draw the pull-down for NAND on paper, then draw the pull-up by turning series into parallel.
+
+**Worth keeping:** in CMOS a NAND takes four transistors and an AND takes six.
+
 ## Where this goes next
 
 You can build the adder and the latch from earlier lessons using NAND gates alone. Next, [Taking away](../08-taking-away/index.md) makes the adder subtract, the first step toward a whole machine. Or visit [Electricity and electronics](../../electricity/index.md) to see how a transistor amplifies a signal.

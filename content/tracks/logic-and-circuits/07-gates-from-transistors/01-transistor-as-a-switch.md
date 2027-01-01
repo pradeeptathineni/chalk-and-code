@@ -159,6 +159,12 @@ No. At 0, the n-type is OFF. At 1, the p-type is OFF. Either way, one open switc
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** turn a tap on and off and say which part is like the gate and which is like the path from source to drain. A switch stays on or off, so only think about those two positions.
+
+**Worth keeping:** the voltage on the gate opens or closes a separate path.
+
 ## Where this goes next
 
 You can now make a switch that a voltage controls. Next, [Making NOT](./02-making-not.md) pairs an n-type and a p-type to build the first real gate.

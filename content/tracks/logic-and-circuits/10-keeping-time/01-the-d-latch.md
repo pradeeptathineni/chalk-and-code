@@ -161,11 +161,13 @@ Q wobbles with it: 0, 1, 0, 1. While store is 1 the latch is an open door and re
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** in the simulation, store a 1, then store a 0, and say out loud which wire you moved and when.
+
+**Worth keeping:** D says what, store says when.
+
 ## Where this goes next
-
-One thing to do today: in the simulation, store a 1, then store a 0, and say out loud which wire you moved and when.
-
-One sentence to keep: D says what, store says when.
 
 While store is 1 the latch follows every wobble of D. The next lesson, [The clock and the flip-flop](./02-the-clock-and-the-flip-flop.md), shrinks "when" to a single moment.
 
