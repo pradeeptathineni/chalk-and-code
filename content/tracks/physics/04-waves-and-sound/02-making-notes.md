@@ -147,7 +147,7 @@ Higher: shorten or tighten the band. Louder: pluck with a bigger pull, or use a 
 
 ## Try it outside the lesson
 
-**One thing to do today:** stretch a rubber band, pluck it, stretch it more, and pluck again. Say which way the note went.
+**One thing to do today:** stretch a band around an open box, pluck it, then pinch it halfway and pluck one side. Say which way the note went. Keep the band away from your eyes.
 
 **Worth keeping:** what vibrates sets the note: shorter, lighter, or tighter usually means higher.
 
