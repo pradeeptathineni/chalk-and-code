@@ -21,6 +21,8 @@ defaultView: learn
 
 ## Start here
 
+You take one step toward a door, then another, then another. Is the door closer than when you started? You already know this one: yes.
+
 Draw a ball in the corner of each page of a notepad, a little further along on each page. Flick the pages. The ball moves.
 
 Nothing on any page moved. You saw twenty still pictures in a second, each slightly different, and your eyes joined them up. Every film, every cartoon, and every game works this way. A game draws a still picture, changes the numbers a little, and draws again, 30 or 60 times a second.
@@ -202,6 +204,12 @@ x and y are handled separately. A wall on the left or right only changes `dx`. T
 3. Flip the sign of its step in that direction.
 
 </details>
+
+## Try it outside the lesson
+
+Today, work out on paper where a ball that starts at 0 and moves 4 each frame is after each of five frames.
+
+**Worth keeping:** movement on a screen is one small step, drawn again and again.
 
 ## Where this goes next
 

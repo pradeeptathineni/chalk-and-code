@@ -21,7 +21,9 @@ defaultView: learn
 
 ## Start here
 
-Stand up. Walk forward three steps. Turn left a quarter turn. Do that four times.
+You face a door and turn all the way around, one full turn. What are you facing now? You already know this one: the door.
+
+Now walk it, or picture it. Walk forward three steps. Turn left a quarter turn. Do that four times.
 
 You are back where you started, facing the way you began, and you have walked a square. You didn't need to know where the corners were. You only needed two instructions and a count. That is how the turtle draws.
 
@@ -215,6 +217,12 @@ for side in range(3):
 3. Before and after the commands that draw the shape.
 
 </details>
+
+## Try it outside the lesson
+
+Today, trace a triangle on a table with your finger and notice how far you swing round at each corner.
+
+**Worth keeping:** the turtle turns by how far it swings from straight ahead, and once round a shape adds up to 360.
 
 ## Where this goes next
 

@@ -23,6 +23,8 @@ estimatedMinutes: 40
 
 ## Start here
 
+You copy a phone number onto five slips of paper. Then the number changes. How many slips are now wrong? You already know this one: all five.
+
 You wrote `area` last week and need it again today. Copying it works. What goes wrong if you find a mistake in it after making five copies?
 
 ## The common wrong idea
@@ -221,6 +223,12 @@ print(result)
 3. The program stops with an `AssertionError`.
 
 </details>
+
+## Try it outside the lesson
+
+Today, find something that is written down in two places, and choose the one copy to keep up to date.
+
+**Worth keeping:** keep one copy of a function, and import it where you need it.
 
 ## Where this goes next
 

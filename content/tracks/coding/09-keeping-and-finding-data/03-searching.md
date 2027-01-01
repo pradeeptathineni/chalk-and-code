@@ -21,7 +21,9 @@ defaultView: learn
 
 ## Start here
 
-Think of a number from 1 to 100. A friend guesses, and you only say "too low", "too high", or "yes".
+A friend is thinking of a number from 1 to 10. You guess 5, and your friend says "too high". Could the number be 8? You already know this one: no, because 8 is higher than 5.
+
+Now think of a number from 1 to 100. A friend guesses, and you only say "too low", "too high", or "yes".
 
 A friend who guesses 1, 2, 3, … might need 100 guesses. A friend who guesses 50 first throws away half the numbers with one guess, whichever way you answer. Guess the middle of what is left each time and no number from 1 to 100 survives more than 7 guesses. Try it on someone.
 
@@ -248,6 +250,12 @@ It prints:
 3. A value that can't be a position, such as -1, or `False`.
 
 </details>
+
+## Try it outside the lesson
+
+Today, ask a friend to think of a number from 1 to 100, guess the middle of what is left each time, and count your guesses.
+
+**Worth keeping:** halving works only when the items are in order.
 
 ## Where this goes next
 

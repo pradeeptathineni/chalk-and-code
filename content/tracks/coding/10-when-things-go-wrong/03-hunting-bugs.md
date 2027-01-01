@@ -21,6 +21,8 @@ defaultView: learn
 
 ## Start here
 
+You count 2 socks, then 3 more, and say you have 6. How many should there be? You already know this one: 5. Knowing what should happen is how you notice that something went wrong.
+
 This function should add up the numbers from 1 to n. It runs without any error and says the total from 1 to 4 is 6. It should be 10.
 
 ```python
@@ -245,6 +247,12 @@ True False
 3. Explaining your program out loud, line by line, to find the place where what you say and what the code does don't match.
 
 </details>
+
+## Try it outside the lesson
+
+Today, explain a set of steps you know, such as making a sandwich, out loud and one at a time, and notice any step you left out.
+
+**Worth keeping:** say what should happen, then look for the first place where it does not.
 
 ## Where this goes next
 

@@ -21,6 +21,8 @@ defaultView: learn
 
 ## Start here
 
+A waiter asks, "How many at your table?" You are there with two friends. What do you answer? You already know this one: 3. A question was asked, you answered, and the answer gets used to pick a table.
+
 In Variables you asked one question with `input`. Most useful programs ask several, work something out from all the answers, and reply. A tip sharer asks for the bill and how many people are paying. A quiz asks ten questions and keeps count. A game asks for a move, again and again.
 
 This lesson is about holding that conversation: asking clearly, turning each answer into the right kind of number, and answering in one tidy line.
@@ -124,7 +126,7 @@ Each person pays 12.2
 
 1. The bill can have a decimal point, so it is a `float`. People come in whole numbers, so `int`.
 2. Ask first, then work out, then answer: three steps, in that order.
-3. `round(each, 2)` keeps two decimal places. It shows `12.2` because Python doesn't print a zero on the end of a number.
+3. `round(each, 2)` keeps two decimal places. It shows `12.2`, not `12.20`, because Python does not add extra zeros to fill two places.
 
 ## Your turn (faded example)
 
@@ -206,6 +208,12 @@ print("Lift off!")
 3. `float`
 
 </details>
+
+## Try it outside the lesson
+
+Today, write down two questions a program could ask you, and whether each answer should be text, a whole number, or a number with a decimal point.
+
+**Worth keeping:** `input` always gives back text, so turn it into a number before you do sums with it.
 
 ## Where this goes next
 

@@ -21,6 +21,8 @@ defaultView: learn
 
 ## Start here
 
+Three children are 12, 9, and 15 years old, and they line up youngest first. How old is the first one in the line? You already know this one: 9.
+
 Deal yourself seven playing cards face up in a row and put them in order. Watch your own hands.
 
 Most people do one of two things. They scan for the lowest card and move it to the left end, then the lowest of the rest, and so on. Or they take cards one at a time and slide each into its place among those already in order. Each is a real sorting method with a name: selection sort and insertion sort. This lesson builds the first.
@@ -268,6 +270,12 @@ That is the unit check in small: split, count, sort.
 3. It is correct and far faster on long lists than a simple hand-written sort.
 
 </details>
+
+## Try it outside the lesson
+
+Today, put five things in order of size by picking out the smallest, then the smallest of the rest, until none are left.
+
+**Worth keeping:** `sorted` gives back a new list, but `.sort()` changes the list you have and gives back `None`.
 
 ## Where this goes next
 
