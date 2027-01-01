@@ -240,6 +240,41 @@
   "err": "TypeError: f() takes from 1 to 2 positional arguments but 3 were given"
  },
  {
+  "src": "score = 0\nlives = 3\ndef add():\n    global score\n    score += 1\ndef lose():\n    return lives - 1\ndef grow(items):\n    items.append(score)\nadd(); add()\nlog = []\ngrow(log)\nprint(score, lose(), lives, log)\ngame = {\"score\": 0}\ndef point():\n    game[\"score\"] += 1\npoint()\nprint(game[\"score\"])\ndef plus(score):\n    return score + 1\nscore = plus(score)\nprint(score)\n",
+  "out": "2 2 3 [2]\n1\n3\n",
+  "err": ""
+ },
+ {
+  "src": "score = 0\ndef add():\n    score = score + 1\nadd()\n",
+  "out": "",
+  "err": "UnboundLocalError: cannot access local variable 'score' where it is not associated with a value"
+ },
+ {
+  "src": "score = 0\ndef add():\n    score += 1\nadd()\n",
+  "out": "",
+  "err": "UnboundLocalError: cannot access local variable 'score' where it is not associated with a value"
+ },
+ {
+  "src": "n = 5\ndef f():\n    print(n)\n    n = 1\nf()\n",
+  "out": "",
+  "err": "UnboundLocalError: cannot access local variable 'n' where it is not associated with a value"
+ },
+ {
+  "src": "def f():\n    print(x)\n    global x\nf()\n",
+  "out": "",
+  "err": "SyntaxError: name 'x' is used prior to global declaration"
+ },
+ {
+  "src": "def f():\n    x = 1\n    global x\nf()\n",
+  "out": "",
+  "err": "SyntaxError: name 'x' is assigned to before global declaration"
+ },
+ {
+  "src": "def f(x):\n    global x\nf(1)\n",
+  "out": "",
+  "err": "SyntaxError: name 'x' is parameter and global"
+ },
+ {
   "src": "print(scor)\n",
   "out": "",
   "err": "NameError: name 'scor' is not defined"

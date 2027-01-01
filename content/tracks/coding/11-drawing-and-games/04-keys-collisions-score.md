@@ -99,6 +99,8 @@ game["score"] += 1
 show_score()
 ```
 
+Why a dictionary, and not a plain `score = 0`? `game["score"] += 1` changes what is inside the dictionary. Inside a function, `score += 1` on a plain outside name stops with `UnboundLocalError`, as in [Inputs and outputs](../06-functions-and-your-own-tools/02-inputs-and-outputs.md).
+
 `pen.clear()` wipes what this pen wrote before, so the old score doesn't show through the new one.
 
 **Putting it together.** The frame function from the last lesson gains a check: if the player is touching the star, add to the score, move the star somewhere new, and show the score.

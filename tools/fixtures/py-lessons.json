@@ -361,6 +361,24 @@
  {
   "file": "content/tracks/coding/06-functions-and-your-own-tools/02-inputs-and-outputs.md",
   "n": 1,
+  "src": "score = 0\n\ndef add_point():\n    score = score + 1\n\nadd_point()\n",
+  "typed": [],
+  "out": "",
+  "err": "UnboundLocalError: cannot access local variable 'score' where it is not associated with a value",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/02-inputs-and-outputs.md",
+  "n": 2,
+  "src": "score = 0\n\ndef add_point(points):\n    return points + 1\n\nscore = add_point(score)\nprint(score)\n",
+  "typed": [],
+  "out": "1\n",
+  "err": "",
+  "random": false
+ },
+ {
+  "file": "content/tracks/coding/06-functions-and-your-own-tools/02-inputs-and-outputs.md",
+  "n": 3,
   "src": "def price(tickets):\n    total = 8 * tickets\n    if tickets >= 4:\n        total -= 5\n    return total\n\nprint(price(3))\nprint(price(4))\n",
   "typed": [],
   "out": "24\n27\n",
@@ -369,7 +387,7 @@
  },
  {
   "file": "content/tracks/coding/06-functions-and-your-own-tools/02-inputs-and-outputs.md",
-  "n": 2,
+  "n": 4,
   "src": "def bigger(a, b):\n    if a > b:\n        return a\n    return b\n\nprint(bigger(3, 9), bigger(7, 2))\n",
   "typed": [],
   "out": "9 7\n",
@@ -378,7 +396,7 @@
  },
  {
   "file": "content/tracks/coding/06-functions-and-your-own-tools/02-inputs-and-outputs.md",
-  "n": 3,
+  "n": 5,
   "src": "def half(n):\n    print(\"halving\", n)\n    return n / 2\n\nx = half(10)\nprint(x)\n",
   "typed": [],
   "out": "halving 10\n5.0\n",
@@ -387,7 +405,7 @@
  },
  {
   "file": "content/tracks/coding/06-functions-and-your-own-tools/02-inputs-and-outputs.md",
-  "n": 4,
+  "n": 6,
   "src": "def is_even(n):\n    return n % 2 == 0\n\nprint(is_even(6), is_even(7))\n",
   "typed": [],
   "out": "True False\n",
@@ -396,7 +414,7 @@
  },
  {
   "file": "content/tracks/coding/06-functions-and-your-own-tools/02-inputs-and-outputs.md",
-  "n": 5,
+  "n": 7,
   "src": "def to_fahrenheit(c):\n    return c * 9 / 5 + 32\n\nfor c in [0, 100, -40]:\n    print(c, to_fahrenheit(c))\n",
   "typed": [],
   "out": "0 32.0\n100 212.0\n-40 -40.0\n",
@@ -405,7 +423,7 @@
  },
  {
   "file": "content/tracks/coding/06-functions-and-your-own-tools/02-inputs-and-outputs.md",
-  "n": 6,
+  "n": 8,
   "src": "def stars(n):\n    return \"*\" * n\n\nfor row in range(1, 5):\n    print(stars(row))\n",
   "typed": [],
   "out": "*\n**\n***\n****\n",
@@ -426,7 +444,7 @@
   "n": 1,
   "src": "import random\n\nprint(random.randint(1, 6))\n",
   "typed": [],
-  "out": "3\n",
+  "out": "4\n",
   "err": "",
   "random": true
  },

@@ -601,10 +601,63 @@ def f(a, b=2):
     return a + b
 print(f(1), f(1, 5))
 f(1, 2, 3)
+====
+score = 0
+lives = 3
+def add():
+    global score
+    score += 1
+def lose():
+    return lives - 1
+def grow(items):
+    items.append(score)
+add(); add()
+log = []
+grow(log)
+print(score, lose(), lives, log)
+game = {"score": 0}
+def point():
+    game["score"] += 1
+point()
+print(game["score"])
+def plus(score):
+    return score + 1
+score = plus(score)
+print(score)
 '''
 
 # Common beginner mistakes. Each stops with an error; the pad must stop with the same kind, and for most the same words.
 ERRORS = r"""
+score = 0
+def add():
+    score = score + 1
+add()
+----
+score = 0
+def add():
+    score += 1
+add()
+----
+n = 5
+def f():
+    print(n)
+    n = 1
+f()
+----
+def f():
+    print(x)
+    global x
+f()
+----
+def f():
+    x = 1
+    global x
+f()
+----
+def f(x):
+    global x
+f(1)
+----
 print(scor)
 ----
 print("Total: " + 5)

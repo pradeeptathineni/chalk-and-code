@@ -171,6 +171,7 @@
             this.need("op", ")");
             if (this.take("op", "->")) this.expr();
             const body = this.block("def");
+            this.globalsFirst(body, params);
             return [{ t: "Def", name, params, body, line }];
           }
           case "try": {
@@ -215,6 +216,29 @@
         }
       }
       return this.simpleLine();
+    }
+
+    // `global x` must come before the function touches x. Real Python refuses the whole program, so the pad does too
+    globalsFirst(body, params) {
+      const used = new Set(), stored = new Set();
+      const walk = (node, store) => {
+        if (Array.isArray(node)) return node.forEach((n) => walk(n, store));
+        if (!node || typeof node !== "object") return;
+        if (node.t === "Global") {
+          for (const name of node.names) {
+            const how = params.some((p) => p.name === name) ? "is parameter and global" : used.has(name) ? "is used prior to global declaration" : stored.has(name) ? "is assigned to before global declaration" : "";
+            if (how) this.fail(`name '${name}' ${how}`, node.line);
+          }
+        } else if (node.t === "Def" || node.t === "Class") stored.add(node.name);
+        else if (node.t === "Lambda") return;
+        else if (node.t === "Name") (store ? stored : used).add(node.id);
+        else if (node.t === "Assign") { walk(node.value); walk(node.targets, true); }
+        else if (node.t === "Aug") { walk(node.value); walk(node.target, true); }
+        else if (node.t === "For") { walk(node.target, true); walk([node.iter, node.body, node.orelse]); }
+        // Only a plain name, or names in a tuple, are stored into: d[k] = v and a.b = v use d and a
+        else Object.values(node).forEach((v) => walk(v, store && (node.t === "Tuple" || node.t === "List")));
+      };
+      walk(body);
     }
 
     // if and while conditions: catch the classic single = before it becomes a confusing error

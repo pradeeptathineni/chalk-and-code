@@ -60,6 +60,47 @@ A function with no `return` gives back `None`, Python's word for "nothing here".
 
 Names made inside a function belong to that call. The rest of the program can't see `width` or `height`.
 
+### A function can't change an outside name
+
+A function may **read** a name made outside it. It can't give that name a new value:
+
+```python
+score = 0
+
+def add_point():
+    score = score + 1
+
+add_point()
+```
+
+Python stops with:
+
+```text
+UnboundLocalError: cannot access local variable 'score' where it is not associated with a value
+```
+
+Because the function stores into `score`, Python treats `score` as the function's own name all through the function. The `score` on the right of `=` is that new, empty one. Nothing has been put in it yet.
+
+The usual fix is the one you already know: pass the value in, and return the new one.
+
+```python
+score = 0
+
+def add_point(points):
+    return points + 1
+
+score = add_point(score)
+print(score)
+```
+
+It prints:
+
+```text
+1
+```
+
+You may also meet `global score` as the first line inside a function. It tells Python that `score` means the outside one. It works, but then any function might change the value, and a wrong value gets harder to trace. Use `return` when you can.
+
 ## Play with it
 
 [![Code pad simulation, inputs and outputs](../../../sims/code-pad/preview.png)](../../../sims/code-pad/index.html?mode=inputs)
@@ -72,6 +113,7 @@ Try this:
 1. Change `return` to `print` inside `area`. Read the error on the last line. What was in `room`?
 2. Call `area(3, 4)` and `area(4, 3)`. Same result? Would that be true for `width - height`?
 3. Print `width` below the function. What does Python say?
+4. At the bottom, add `total = 0`, then a function `more()` whose only line is `total = total + 1`, then call `more()`. Read the error. Now fix it by passing `total` in and returning the new one.
 
 The program in the code pad ends with a task in its comments. Do it there, then press **Check my work** to see what is done and what is still missing. **Start over** brings the first program back.
 
@@ -227,12 +269,14 @@ It prints:
 1. What is a parameter?
 2. What happens to lines after a `return` that has run?
 3. What does a function give back if it has no `return`?
+4. `lives = 3` is outside a function. Inside, the line `lives = lives - 1` runs. What happens?
 
 <details><summary>Answer</summary>
 
 1. A name in the `def` line that receives a value at each call.
 2. They are skipped for that call.
 3. `None`.
+4. Python stops with `UnboundLocalError`, because the function stores into `lives` and so treats it as its own empty name.
 
 </details>
 
