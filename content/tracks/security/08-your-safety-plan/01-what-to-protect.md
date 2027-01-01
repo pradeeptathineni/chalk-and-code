@@ -135,13 +135,15 @@ Invoices, supplier accounts that reset through it, and the trust of everyone who
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** tick what you really have, and choose what each would cost to lose.
+
+**Worth keeping:** ask what a thing opens, not only what it is worth.
+
 ## Where this goes next
 
 - [Write your plan](./02-write-your-plan.md)
-
-**Do today:** tick what you really have, and choose what each would cost to lose.
-
-**Worth keeping:** ask what a thing opens, not only what it is worth.
 
 ## Sources and credits
 

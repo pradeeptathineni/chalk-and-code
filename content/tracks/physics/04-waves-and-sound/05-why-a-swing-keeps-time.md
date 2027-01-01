@@ -21,6 +21,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You stretch a rubber band a little, then gently stretch it farther. When does it pull back harder?
+
+<details><summary>Answer</summary>
+
+When it is stretched farther. You already know this one.
+
+</details>
+
 In [Vibrations](./01-vibrations.md) you found that a heavy pendulum and a light one of the same length swing in the same time.
 
 Now hang a mass on a spring, pull it down, and let go. It bounces. Swap it for a mass four times as heavy on the same spring. Does it bounce in the same time, a longer time, or a shorter time?
@@ -160,6 +168,12 @@ Fix the astronaut to a spring of known stiffness and time the bounce. The period
 3. Gravity pulls harder on a heavier bob by exactly as much as the bob is harder to move, so the two cancel. A spring pulls the same whatever is hung on it.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** let a sock with a second sock stuffed in its toe dangle from your fingers, and count whether ten small swings and ten wider swings take about the same time.
+
+**Worth keeping:** for a mass on a spring, more mass means a slower bounce and a stiffer spring means a faster one.
 
 ## Where this goes next
 

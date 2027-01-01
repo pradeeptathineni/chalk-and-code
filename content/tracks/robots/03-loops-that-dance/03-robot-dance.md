@@ -23,6 +23,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You clap on each beat of a song, and the song speeds up. Do your claps come closer together or farther apart?
+
+<details><summary>Answer</summary>
+
+Closer together. You already know this one.
+
+</details>
+
 Clap a steady beat: one clap every half second. Can you do one small move on each clap? What goes wrong if a move takes longer than the gap?
 
 ## The common wrong idea

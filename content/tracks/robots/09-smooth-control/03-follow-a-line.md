@@ -23,6 +23,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You are walking along a painted line and see that it is now to your left. Which way do you step to get back onto it?
+
+<details><summary>Answer</summary>
+
+To the left. You already know this one.
+
+</details>
+
 Ride a bike along a painted line in a parking lot. You do not yank the handlebars fully left, then fully right. You look at how far the wheel is from the paint and lean by about that much. On a bend you hold a steady lean the whole way around.
 
 Factory carts, warehouse robots and most contest robots find their way the same way: a dark line on a light floor, and a row of small light sensors under the nose.
@@ -168,6 +176,12 @@ It has no "go straight" command. It is always turning left or right at full stre
 3. The gain.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** draw a curvy line on paper, trace it slowly with a pencil and then quickly, and compare how far you stray.
+
+**Worth keeping:** steer by how far off the line you are, and expect to need more gain at more speed.
 
 ## Where this goes next
 

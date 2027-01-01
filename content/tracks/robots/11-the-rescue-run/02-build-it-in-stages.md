@@ -23,6 +23,14 @@ estimatedMinutes: 60
 
 ## Start here
 
+First, one from daily life. You add one new ingredient to a soup you have made before, and now it tastes odd. What do you suspect first?
+
+<details><summary>Answer</summary>
+
+The new ingredient. You already know this one.
+
+</details>
+
 You type seventy lines for the whole rescue, press Run, and the robot spins in a circle by the start. Which of the seventy lines is wrong? Now suppose you had typed ten lines, tested them, and then added ten more before the spinning began. Where would you look?
 
 ## The common wrong idea
@@ -238,6 +246,12 @@ No. The check `light[1] < 150` is only read in the state `home`. A state decides
 3. Test, and keep the version if it is better.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** split one job, such as making a sandwich, into stages, and name the event that ends each one.
+
+**Worth keeping:** add one piece, test it, and only then add the next.
 
 ## Where this goes next
 

@@ -23,6 +23,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You turn on a tap to fill a glass and then look away. Does the water stop by itself when the glass is full?
+
+<details><summary>Answer</summary>
+
+No, it keeps running. You already know this one.
+
+</details>
+
 Your robot's program says "drive until the front sensor sees the wall". Overnight, the sensor's wire has worked loose. You press Run. What does the robot do when it reaches the wall? And how long does it keep doing it?
 
 ## The common wrong idea
@@ -177,6 +185,12 @@ A stall means the motors are pushing on something and no other behavior noticed.
 3. When something is wrong or unsure, go to the state that can do no harm. For a robot that is stopped, with the motors off.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** pick one task you wait on, such as filling a bottle, and say what will make you stop if the thing you are waiting for never happens.
+
+**Worth keeping:** every loop that waits for something needs another way to end.
 
 ## Where this goes next
 

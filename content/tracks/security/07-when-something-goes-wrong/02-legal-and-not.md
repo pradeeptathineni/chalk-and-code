@@ -25,6 +25,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. A friend leaves a bike unlocked. May you ride off on it without asking?
+
+<details><summary>Answer</summary>
+
+No. You already know this one. Phones and accounts follow the same rule.
+
+</details>
+
 Your friend leaves their phone unlocked on the table and goes to get a drink. You know they wouldn't mind much. You pick it up and read their messages "as a joke".
 
 Was anything broken? Was anything stolen? Was it allowed?
@@ -172,13 +180,15 @@ Tell whoever runs the food bank's files, privately, and say how she found it. Sh
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** find your school's or workplace's rules for using its computers, and read the part about other people's accounts.
+
+**Worth keeping:** mine, or with permission. Otherwise, don't.
+
 ## Where this goes next
 
 - [What to protect, and from whom](../08-your-safety-plan/01-what-to-protect.md)
-
-**Do today:** find your school's or workplace's rules for using its computers, and read the part about other people's accounts.
-
-**Worth keeping:** mine, or with permission. Otherwise, don't.
 
 ## Sources and credits
 

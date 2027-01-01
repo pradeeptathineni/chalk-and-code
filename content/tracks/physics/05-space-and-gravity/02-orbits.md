@@ -135,6 +135,12 @@ No. Air would slow it down within moments, so it would fall. Satellites orbit ab
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** tell someone why astronauts float, using the word falling.
+
+**Worth keeping:** an orbit is falling while moving sideways fast enough to keep missing the ground.
+
 ## Where this goes next
 
 - [The Moon's phases](./03-moon-phases.md)

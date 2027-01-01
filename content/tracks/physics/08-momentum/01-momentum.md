@@ -157,6 +157,10 @@ Safer for whom, and stopped by what? More momentum means more to remove in a cra
 
 **Keep this:** Write in your notebook what happened when the two equal carts met head-on with sticky pads, and what the arrow for Both had already told you. You'll build on that in the next lesson.
 
+**One thing to do today:** toss a rolled-up sock from one hand to the other, drawing the catching hand back as it lands, and notice how the catch feels.
+
+**Worth keeping:** momentum is mass times velocity, and stopping it over a longer time takes less force.
+
 ## Where this goes next
 
 - [Collisions: what is kept](./02-collisions.md)

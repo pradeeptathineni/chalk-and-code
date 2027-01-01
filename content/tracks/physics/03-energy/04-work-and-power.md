@@ -21,6 +21,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. Which tires you more: carrying a bag of groceries up one flight of stairs, or up four flights?
+
+<details><summary>Answer</summary>
+
+Four flights. You already know this one.
+
+</details>
+
 A 20 kg crate has to go onto a loading dock 1 m up. You can lift it straight up, or you can pull it up a smooth ramp 4 m long.
 
 Everybody picks the ramp. So the ramp must save something.
@@ -180,6 +188,12 @@ $\tfrac{1}{2} \times 8 \times 0.10 = 0.4$ J.
 3. One joule of work done each second.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** lift a full one liter bottle from the floor to a table and say the work out loud: about 10 newtons times the height in meters, in joules.
+
+**Worth keeping:** a ramp lowers the force by making the distance longer.
 
 ## Where this goes next
 

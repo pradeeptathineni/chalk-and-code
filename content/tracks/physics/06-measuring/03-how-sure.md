@@ -21,6 +21,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+First, one from daily life. A friend says they will arrive at 3:00, give or take 10 minutes. They arrive at 3:05. Is that inside what they said?
+
+<details><summary>Answer</summary>
+
+Yes. You already know this one.
+
+</details>
+
 Three students each measure how hard gravity pulls, using a pendulum. The accepted value where they live is 9.81 meters per second, each second.
 
 - Ana reports **9.6**.
@@ -175,6 +183,10 @@ The ruler. The length is the weaker measurement, so improving the timing further
 ## Try it outside the lesson
 
 **Keep this:** Write in your notebook: your time for one swing of the 1 m pendulum, with its doubt, and one sentence on what happened at 30°. Every measurement you write from here on gets a doubt.
+
+**One thing to do today:** guess how many steps it is across a room as a number give or take a few, then walk it and see whether the count lands inside your range.
+
+**Worth keeping:** a measurement says how much when it also says how far off it could be.
 
 ## Where this goes next
 

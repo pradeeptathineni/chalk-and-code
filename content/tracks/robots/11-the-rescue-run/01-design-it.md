@@ -23,6 +23,14 @@ estimatedMinutes: 50
 
 ## Start here
 
+First, one from daily life. You can go somewhere by a short muddy path or a longer dry one. Is the shorter path always the quicker one?
+
+<details><summary>Answer</summary>
+
+No, mud can slow you down. You already know this one.
+
+</details>
+
 A robot is sent into a building to find someone and come back out. Three people are arguing about how to build it. One wants the fastest motors. One wants the strongest. One says it doesn't matter, the program will sort it out. How could they settle it without building all three?
 
 ## The common wrong idea
@@ -211,6 +219,12 @@ The cost is not the time. Each timed turn ends a few degrees off when the motors
 3. Gearing changes how fast the robot turns, so the same number of seconds turns it through a different angle.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** turn one wish, such as being ready on time, into a requirement someone could check with a number or a yes or no.
+
+**Worth keeping:** write down what must be true before you choose a design.
 
 ## Where this goes next
 

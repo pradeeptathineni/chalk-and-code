@@ -21,6 +21,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You roll a ball off a table slowly, then again faster. Which time does it land farther from the table?
+
+<details><summary>Answer</summary>
+
+The faster time. You already know this one.
+
+</details>
+
 You know the ball's speed as it leaves: 1.65 m/s, give or take 0.02. The table is 80 cm high.
 
 You settled one thing in [Projectile motion](../01-motion/04-projectile-motion.md): a ball that rolls off a table and a ball dropped from its edge hit the floor together. Gravity pulls down, and only down, so the fall is a clock. It runs for the same time whatever the ball's speed, and that time is how long the ball has to travel sideways.
@@ -156,6 +164,10 @@ $1.60 / 1.62 \approx 0.988$, and the square root is about 0.994 s. Reach $= 1.65
 ## Try it outside the lesson
 
 **Keep this:** Write in your notebook, as one sentence with numbers in it: "I predict the ball lands ___ cm from the foot of the table, give or take ___ cm." Sign it. In the next lesson the catch comes off.
+
+**One thing to do today:** before you roll a ball off a low table, point to where you think it will land, then roll it, compare, and pick it up.
+
+**Worth keeping:** the height sets how long the fall lasts, and the speed sets how far the ball gets in that time.
 
 ## Where this goes next
 

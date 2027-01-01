@@ -22,6 +22,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+First, one from daily life. Someone says it is pouring outside, and you are next to a window. How do you find out?
+
+<details><summary>Answer</summary>
+
+Look out the window. You already know this one. With a post, you also look somewhere other than the post.
+
+</details>
+
 A photo of your street under water appears in a neighborhood group, posted twelve minutes ago: "Stay home and share so everyone sees this!" Your street looked fine an hour ago.
 
 What would you do in the next minute? What would most people do?
@@ -166,11 +174,15 @@ It's the link lesson: don't use the link, and go to the carrier's site by the ad
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** the next time a post makes you angry or alarmed, run one check before you do anything else with it.
+
+**Worth keeping:** the post can't vouch for itself, so check it somewhere else.
+
 ## Where this goes next
 
 - [Accounts and passwords](../02-accounts-and-passwords/index.md)
-
-**Do today:** the next time a post makes you angry or alarmed, run one check before you do anything else with it.
 
 ## Sources and credits
 

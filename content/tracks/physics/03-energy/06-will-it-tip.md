@@ -21,7 +21,15 @@ estimatedMinutes: 35
 
 ## Start here
 
-Stand with your heels and your back against a wall. Now try to touch your toes without bending your knees. Why can't you, when you can do it easily in the middle of the room?
+First, one from daily life. You bump the table. Which is more likely to fall over: a tall bottle standing up, or a book lying flat?
+
+<details><summary>Answer</summary>
+
+The tall bottle. You already know this one.
+
+</details>
+
+Stand with your heels and your back against a wall, with a clear floor in front of you. Now try to touch your toes without bending your knees, and stop as soon as you feel yourself tipping. Why can't you, when you can do it easily in the middle of the room?
 
 ## The common wrong idea
 
@@ -152,6 +160,12 @@ Open drawers move weight forward, and full top drawers put it high. Both carry t
 3. A wider base, and a lower center of mass.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** on a table, stand a paperback on its narrow end and then on a wider side, nudge it gently each time, and see which position tips sooner.
+
+**Worth keeping:** a thing tips when its center of mass passes outside its base.
 
 ## Where this goes next
 

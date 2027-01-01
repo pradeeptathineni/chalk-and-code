@@ -23,6 +23,14 @@ estimatedMinutes: 50
 
 ## Start here
 
+First, one from daily life. You are tying your shoe on a path and hear a bike bell close behind you. Which comes first, finishing the knot or moving aside?
+
+<details><summary>Answer</summary>
+
+Moving aside. You already know this one.
+
+</details>
+
 You are walking to the kitchen for a snack and you step on something sharp. For a moment the snack does not matter at all. Nobody planned that. Getting your foot off the sharp thing simply outranks everything else. What would a robot need so that "don't hit the post" outranks "go to the light"?
 
 ## The common wrong idea
@@ -197,6 +205,12 @@ Back away from stairs, turn at walls, return to the charger, clean in rows. Fall
 3. Remember a decision from one pass to the next, such as "I am going around this wall".
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** write three things you might need to do this evening in order of urgency, with anything about safety at the top.
+
+**Worth keeping:** the order of the rules is the design: safety first, the goal next, the fallback last.
 
 ## Where this goes next
 

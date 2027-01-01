@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You are facing a door, and you turn until your back is to it. Was that a whole turn or half of one?
+
+<details><summary>Answer</summary>
+
+Half of one. You already know this one.
+
+</details>
+
 Walk a square on the floor. At each corner, how much do you turn? Is it the same every time? Now try a triangle and notice how your turn changes.
 
 ## The common wrong idea

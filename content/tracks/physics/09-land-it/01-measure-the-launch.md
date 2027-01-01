@@ -21,6 +21,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. Two balls roll across the same table. One takes 1 second and the other takes 3 seconds. Which is faster?
+
+<details><summary>Answer</summary>
+
+The one that takes 1 second. You already know this one.
+
+</details>
+
 A ball is going to roll off a table, and you have to put a cup where it lands. You get one rule: the ball may not fall until the cup is down.
 
 So what can you find out about the ball while it is still on the table?
@@ -143,6 +151,10 @@ They were readings of a different experiment. Averaging times from two release h
 ## Try it outside the lesson
 
 **Keep this:** Write in your notebook: the release height, the table height, your five gate times, their average, and the speed with its doubt. You'll need that speed in the next lesson, and the simulation will not give it back to you.
+
+**One thing to do today:** roll a ball the same way along a marked stretch of floor five times, count or time each run, and notice how much the five differ.
+
+**Worth keeping:** one reading cannot tell you how far off it is; several can.
 
 ## Where this goes next
 

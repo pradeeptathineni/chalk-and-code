@@ -24,6 +24,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. Should everyone who walks past your home have a key to your front door?
+
+<details><summary>Answer</summary>
+
+No. You already know this one. A home's Wi-Fi has a lock of its own.
+
+</details>
+
 Count everything in your home that uses the Wi-Fi. Phones and laptops first. Then the TV, a games console, a printer, a doorbell, a speaker, a light bulb.
 
 Every one of them talks through the same small box. Who set that box up, and when did anyone last look at it?
@@ -167,13 +175,15 @@ A guest network for the parents, so their phones can't reach the cash register o
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** find the sticker under your home's Wi-Fi box and see whether the sign-in printed there was ever changed. Ask whoever owns the box before touching a setting.
+
+**Worth keeping:** two sign-ins, three switches off, gadgets on the guest side.
+
 ## Where this goes next
 
 - [Privacy](../04-privacy/index.md)
-
-**Do today:** find the sticker under your home's Wi-Fi box and see whether the sign-in printed there was ever changed. Ask whoever owns the box before touching a setting.
-
-**Worth keeping:** two sign-ins, three switches off, gadgets on the guest side.
 
 ## Sources and credits
 

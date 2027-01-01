@@ -21,6 +21,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You walk 3 steps east and then 4 steps north. Are you now east of where you began, north of it, or both?
+
+<details><summary>Answer</summary>
+
+Both. You already know this one.
+
+</details>
+
 Velocities and forces are arrows: each has a size and a direction. Up to now every arrow in this course pointed along one line, left or right, up or down. Real ones point anywhere.
 
 You walk 5 m across a field in a direction halfway between east and north, at 45° to each.
@@ -170,6 +178,12 @@ Across: $6 + (-6) = 0$. Up: $0 + (-2) = -2$. Together they are 2 N downward.
 3. Add their across parts, add their up parts, and build the arrow with those two sums as its parts.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** cross a clear room on a slant, counting your steps, then go between the same two corners along the walls and compare the counts.
+
+**Worth keeping:** an arrow's two parts add up through their squares, not as plain lengths.
 
 ## Where this goes next
 

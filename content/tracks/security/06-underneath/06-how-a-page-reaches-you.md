@@ -22,6 +22,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. When you mail a letter to a friend, does it jump straight into their hand, or do other people carry it on the way?
+
+<details><summary>Answer</summary>
+
+Other people carry it. You already know this one. A web page travels in a chain too.
+
+</details>
+
 You're at a cafe, on its Wi-Fi. You tap a link and your school's page appears a second later. Whose equipment did your request pass through to get there? Make a list before reading on.
 
 ## The common wrong idea
@@ -171,13 +179,17 @@ It tells you nobody on the way can read what you send. It doesn't tell you the s
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** open a site you use often and find `https` or the lock in the address bar. Tap it and read what your browser says about the connection.
+
+**Worth keeping:** a locked connection protects what you send on the way; it does not show who is at the other end.
+
 ## Where this goes next
 
 - [Your home network](../03-devices-and-updates/05-your-home-network.md), to look again at your own Wi-Fi box knowing what passes through it
 - [When something goes wrong](../07-when-something-goes-wrong/index.md)
 - [Security track](../index.md)
-
-**Do today:** open a site you use often and find `https` or the lock in the address bar. Tap it and read what your browser says about the connection.
 
 ## Sources and credits
 
