@@ -3165,8 +3165,19 @@
       "levelName": "Orbit",
       "track": "logic-and-circuits",
       "unit": "the-machine",
-      "summary": "Write programs that loop and decide, test them, and fix them by finding the first thing that went wrong.",
+      "summary": "Write programs that loop and stop, by planning in words first and then turning the plan into bytes.",
       "href": "tracks/logic-and-circuits/13-the-machine/08-write-your-own-program"
+    },
+    {
+      "id": "logic-and-circuits.the-machine.find-the-bug",
+      "type": "lesson",
+      "label": "Find the bug in your program",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Fix a program by saying what you wanted, finding the first wrong value, and changing one thing.",
+      "href": "tracks/logic-and-circuits/13-the-machine/08b-find-the-bug"
     },
     {
       "id": "logic-and-circuits.the-machine.assembler",
@@ -9960,6 +9971,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "logic-and-circuits.the-machine.find-the-bug",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.write-your-own-program",
+      "target": "logic-and-circuits.the-machine.find-the-bug",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.find-the-bug",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
       "source": "logic-and-circuits.the-machine.assembler",
       "target": "unit.logic-and-circuits.the-machine",
       "type": "part-of"
@@ -10005,7 +10031,7 @@
       "type": "part-of"
     },
     {
-      "source": "logic-and-circuits.the-machine.write-your-own-program",
+      "source": "logic-and-circuits.the-machine.find-the-bug",
       "target": "logic-and-circuits.real-tools.logic-analyzer",
       "type": "prerequisite"
     },

@@ -57,7 +57,7 @@ This lesson's assembler understands five things.
 | `again:` | a name for the address of the line it stands on; a name makes no byte either |
 | `; a note` | words for people; the assembler skips them |
 
-Names are the part that saves the most trouble. In your loop from the last lesson you wrote JUMP 1, because the loop began at address 1. Add one line at the top and the loop begins at address 2, and every jump has to be found and fixed. With a name you write `JUMP again`, and the assembler works out the address each time it runs. A name like that is called a **label**.
+Names are the part that saves the most trouble. In your doubling loop you wrote JUMP 1, because the loop began at address 1. Add one line at the top and the loop begins at address 2, and every jump has to be found and fixed. With a name you write `JUMP again`, and the assembler works out the address each time it runs. A name like that is called a **label**.
 
 The assembler adds no new power. Anything it produces you could have entered bit by bit. What it removes is the lookup, the counting, and the slips that come with them. Every program for every real processor is turned into bytes by a tool like this one, or by tools stacked on top of it.
 
@@ -192,7 +192,7 @@ A starts at 0. Each time around, 3 is added and the result is shown. The countin
 
 ## Try it outside the lesson
 
-**One thing to do today:** take the program you wrote in the last lesson and write it again in assembly language, with a label for every address it uses. Check that the bytes match.
+**One thing to do today:** take a program you wrote yourself and write it again in assembly language, with a label for every address it uses. Check that the bytes match.
 
 **Worth keeping:** an assembler changes how a program is written, never what it is.
 
