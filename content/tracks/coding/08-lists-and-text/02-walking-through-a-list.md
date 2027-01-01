@@ -325,7 +325,7 @@ True False
 
 1. 0.
 2. The first item. 0 might beat every item without being in the list.
-3. After the loop, at the function's own indentation.
+3. After the loop, indented the same as the `for` line.
 
 </details>
 

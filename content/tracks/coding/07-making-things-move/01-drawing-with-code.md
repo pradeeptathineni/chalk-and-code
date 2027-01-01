@@ -27,7 +27,7 @@ Your seat is in row 3, and it is the fourth one from the left. How many numbers 
 
 A computer screen finds a spot with two numbers too.
 
-On a math graph, which way is up as y gets bigger? Guess whether a computer screen agrees, then test it below.
+On a math graph, which way do you move as y gets bigger? Guess whether a computer screen agrees, then test it below.
 
 ## The common wrong idea
 
