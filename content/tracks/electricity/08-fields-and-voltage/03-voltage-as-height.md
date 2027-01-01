@@ -151,13 +151,13 @@ The same: each gives 1.5 joules to every coulomb that passes through. Different:
 
 </details>
 
-## Where this is used
-
-A **voltmeter** has two leads for exactly this reason: it reads the difference in height between the two spots its leads touch. Put both leads on the same wire and it reads zero, however "live" the wire is. You will use one later in this course.
+## Try it outside the lesson
 
 **One thing to do today:** read the labels on three things that plug in or take batteries: a phone charger, a remote, a laptop supply. Each number in volts is a height. Which one lifts charge highest?
 
 **Worth keeping:** voltage is height for charge, and charge only moves when there is a difference.
+
+**Where this is used:** A **voltmeter** has two leads for exactly this reason: it reads the difference in height between the two spots its leads touch. Put both leads on the same wire and it reads zero, however "live" the wire is. You will use one later in this course.
 
 ## Where this goes next
 

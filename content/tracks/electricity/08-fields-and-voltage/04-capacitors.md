@@ -144,15 +144,15 @@ The voltage rises. The plates carry opposite charges that attract, so pulling th
 
 </details>
 
-## Where this is used
-
-A camera flash fills a capacitor slowly from a small battery, then empties it through the lamp in a thousandth of a second. A phone's touch screen is a grid of tiny capacitors, and your finger changes how much they hold. The tuning knob of an old radio turns one set of plates in and out of another, changing the area that overlaps. You will turn one at the end of this course.
-
-**Stay safe:** a capacitor can stay charged long after the power is off. Never open a camera flash, a microwave oven, or a power supply. The capacitors in this course's projects are small ones run from batteries.
+## Try it outside the lesson
 
 **One thing to do today:** look at the plug-in charger for a phone or laptop. Unplug it from the wall and watch its light. If it fades over a second or two instead of going out at once, you are watching a capacitor empty.
 
+**Stay safe:** a capacitor can stay charged long after the power is off. Never open a camera flash, a microwave oven, or a power supply. The capacitors in this course's projects are small ones run from batteries.
+
 **Worth keeping:** a capacitor holds charge apart, and charge = capacitance × voltage.
+
+**Where this is used:** A camera flash fills a capacitor slowly from a small battery, then empties it through the lamp in a thousandth of a second. A phone's touch screen is a grid of tiny capacitors, and your finger changes how much they hold. The tuning knob of an old radio turns one set of plates in and out of another, changing the area that overlaps. You will turn one at the end of this course.
 
 ## Where this goes next
 

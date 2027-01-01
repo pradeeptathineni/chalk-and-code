@@ -146,13 +146,13 @@ Zero: equal arrows in opposite directions cancel. Neither charge has stopped. Ta
 
 </details>
 
-## Where this is used
-
-An antenna works because a radio wave's field pushes the charges in the wire, first one way and then the other. Weather stations and rocket launch sites measure the field in the air with an instrument called a field mill: a quiet day reads about 100 N/C near the ground, and a thundercloud overhead can push it past 10,000.
+## Try it outside the lesson
 
 **One thing to do today:** rub a balloon on your sleeve and bring it slowly toward a thin stream of water from a tap. The stream bends before the balloon touches it. You are watching a field push.
 
 **Worth keeping:** every charge gives its full push everywhere, and what happens at a spot is all the arrows there, added.
+
+**Where this is used:** An antenna works because a radio wave's field pushes the charges in the wire, first one way and then the other. Weather stations and rocket launch sites measure the field in the air with an instrument called a field mill: a quiet day reads about 100 N/C near the ground, and a thundercloud overhead can push it past 10,000.
 
 ## Where this goes next
 

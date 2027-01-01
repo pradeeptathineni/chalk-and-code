@@ -153,15 +153,15 @@ The airliner's metal skin is a shell. The charge runs along the outside of the m
 
 </details>
 
-## Where this is used
-
-Cars and aircraft carry people through lightning. The cable that brings a signal to a television has a woven metal tube around its inner wire, to keep outside signals from leaking in. Sensitive chips are shipped in metal-coated bags. A hospital's scanner sits in a room lined with copper. And an elevator or a steel-framed building often weakens your phone's signal for the same reason.
-
-**Stay safe:** in a thunderstorm a closed, metal-bodied car is a good place to be. Keep the windows shut and don't touch the metal frame. A convertible, a car with a plastic or fiberglass body, a tent, or a spot under a tree is no protection.
+## Try it outside the lesson
 
 **One thing to do today:** put a small radio, playing, inside a metal cooking pot and put the lid on. Then try a plastic box. Which one quiets it? If the pot doesn't silence it completely, look for the gap: a loose lid leaves one. Press the lid down, or seal it with foil, and listen again.
 
+**Stay safe:** in a thunderstorm a closed, metal-bodied car is a good place to be. Keep the windows shut and don't touch the metal frame. A convertible, a car with a plastic or fiberglass body, a tent, or a spot under a tree is no protection.
+
 **Worth keeping:** crowded lines, strong push. Inside hollow metal, no push at all, because the metal's own charges cancel it.
+
+**Where this is used:** Cars and aircraft carry people through lightning. The cable that brings a signal to a television has a woven metal tube around its inner wire, to keep outside signals from leaking in. Sensitive chips are shipped in metal-coated bags. A hospital's scanner sits in a room lined with copper. And an elevator or a steel-framed building often weakens your phone's signal for the same reason.
 
 ## Where this goes next
 

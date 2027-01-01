@@ -147,15 +147,15 @@ It becomes four times as large: 3 W on 6 V, 12 W on 12 V. Twice the voltage also
 
 </details>
 
-## Where this is used
-
-Every plug-in device has a label with its watts on it. An electricity meter counts kilowatt-hours, and the bill is that count times a price. Phone batteries are sized by the energy they hold. And at the end of this course you will build a radio with no battery at all: it runs on the few billionths of a watt that its wire catches from a passing radio wave, which is why it can only whisper into an earpiece.
-
-**Stay safe:** the wall-socket numbers in this lesson are for working out on paper. Build only with batteries. A resistor using more than about a quarter of a watt gets hot enough to burn, so if a part feels warm, disconnect it.
+## Try it outside the lesson
 
 **One thing to do today:** find the label on a phone charger, a lamp, or a kettle, and read its watts. If it gives only volts and amps, multiply them.
 
+**Stay safe:** the wall-socket numbers in this lesson are for working out on paper. Build only with batteries. A resistor using more than about a quarter of a watt gets hot enough to burn, so if a part feels warm, disconnect it.
+
 **Worth keeping:** power = voltage × current, and energy = power × time.
+
+**Where this is used:** Every plug-in device has a label with its watts on it. An electricity meter counts kilowatt-hours, and the bill is that count times a price. Phone batteries are sized by the energy they hold. And at the end of this course you will build a radio with no battery at all: it runs on the few billionths of a watt that its wire catches from a passing radio wave, which is why it can only whisper into an earpiece.
 
 ## Where this goes next
 

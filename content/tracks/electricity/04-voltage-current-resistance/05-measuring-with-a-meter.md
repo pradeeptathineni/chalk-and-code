@@ -163,15 +163,15 @@ The meter measures resistance with a small current of its own. With the circuit'
 
 </details>
 
-## Where this is used
-
-Electricians, car mechanics, and anyone who repairs things reach for a multimeter first. The same idea runs through all measuring: a tire gauge lets out a little air, a thermometer warms or cools what it touches, and a good instrument is one that takes so little that it doesn't matter.
-
-**Stay safe:** use a multimeter only on batteries and low-voltage circuits. Never put the leads into a wall outlet or anything plugged into one. Check the dial and the red lead's socket before the leads touch anything. Never connect a meter across a battery or a power supply while the dial is on amps or the red lead is in the amps socket.
+## Try it outside the lesson
 
 **One thing to do today:** if there is a multimeter at home, set it to volts and measure a fresh AA cell and an old one. A fresh one reads a little over 1.5 V. Then find the amps socket for the red lead, look at it, and leave it empty.
 
+**Stay safe:** use a multimeter only on batteries and low-voltage circuits. Never put the leads into a wall outlet or anything plugged into one. Check the dial and the red lead's socket before the leads touch anything. Never connect a meter across a battery or a power supply while the dial is on amps or the red lead is in the amps socket.
+
 **Worth keeping:** volts across, amps in the loop, ohms with the power off. The meter is part of the circuit.
+
+**Where this is used:** Electricians, car mechanics, and anyone who repairs things reach for a multimeter first. The same idea runs through all measuring: a tire gauge lets out a little air, a thermometer warms or cools what it touches, and a good instrument is one that takes so little that it doesn't matter.
 
 ## Where this goes next
 
