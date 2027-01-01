@@ -23,6 +23,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+One person pushes a loaded cart, then two people push it together. With which does it get moving faster?
+
+<details><summary>Answer</summary>
+
+With two. You already know this one: more push, more movement. Volts are the push in this lesson.
+
+</details>
+
 A resistor passes 10 mA on 2 V, 20 mA on 4 V, and 30 mA on 6 V. Predict the current at 9 V. What number stays the same in every pair?
 
 ## The common wrong idea
@@ -35,7 +43,9 @@ The battery sets the voltage. The current depends on what you connect to it. The
 
 ## The idea
 
-For a resistor at a steady temperature, current is proportional to voltage. This is **Ohm's law**:
+**For a resistor, the current grows in step with the voltage across it: voltage = current × resistance.**
+
+For a resistor at a steady temperature, current is proportional to voltage: double one and the other doubles. This is **Ohm's law**:
 
 $$V = I \times R$$
 
@@ -135,6 +145,12 @@ Each has 6 V, so each draws 0.06 A, and the battery supplies 0.12 A. One resisto
 3. It halves.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** read the volts printed on one battery, and say what current it would push through 100 Ω.
+
+**Worth keeping:** voltage = current × resistance, using volts, amps and ohms together.
 
 ## Where this goes next
 
