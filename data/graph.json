@@ -6437,6 +6437,17 @@
       "href": "tracks/study-skills/02-habits-that-carry-it/05-sleep-on-it"
     },
     {
+      "id": "study-skills.habits-that-carry-it.studying-with-a-chatbot",
+      "type": "lesson",
+      "label": "Study with a chatbot, keep the learning",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "study-skills",
+      "unit": "habits-that-carry-it",
+      "summary": "Use an AI chatbot for hints, explanations and quizzing while you do the thinking, and check what you learned with it closed.",
+      "href": "tracks/study-skills/02-habits-that-carry-it/06-studying-with-a-chatbot"
+    },
+    {
       "id": "unit.study-skills.your-study-plan",
       "type": "unit",
       "label": "your-study-plan"
@@ -13900,6 +13911,11 @@
       "source": "study-skills.learning-that-sticks.space-it-out",
       "target": "study-skills.habits-that-carry-it.sleep-on-it",
       "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.habits-that-carry-it.studying-with-a-chatbot",
+      "target": "unit.study-skills.habits-that-carry-it",
+      "type": "part-of"
     },
     {
       "source": "unit.study-skills.your-study-plan",

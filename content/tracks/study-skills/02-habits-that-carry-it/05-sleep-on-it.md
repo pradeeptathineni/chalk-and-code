@@ -173,7 +173,7 @@ Leo is 10 and gets up at 7:00 AM. Plan his evening.
 
 ## Where this goes next
 
-[Your study plan](../03-your-study-plan/index.md) puts the whole course to work: two weeks, one hard thing, and then you teach it.
+- [Study with a chatbot, keep the learning](./06-studying-with-a-chatbot.md)
 
 ## Sources and credits
 
