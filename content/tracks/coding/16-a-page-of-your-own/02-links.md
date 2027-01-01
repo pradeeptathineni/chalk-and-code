@@ -11,6 +11,7 @@ sims: [page-pad]
 sources:
   - { title: "MDN Web Docs, Creating links", url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_links", license: "CC BY-SA 2.5, reference only", use: reference }
   - { title: "W3C, Understanding Success Criterion 2.4.4, Link Purpose", url: "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html", license: "W3C Document License, reference only", use: reference }
+  - { title: "FTC, How To Recognize and Avoid Phishing Scams", url: "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams", license: "Public domain (US government work)", use: reference }
 audience: ["grades 6–8"]
 defaultView: learn
 ---
@@ -61,7 +62,7 @@ Try this:
 
 Links don't open from the pad, so you can try any address safely.
 
-On a real page, the words can say one thing and the address another. Before you follow a link someone sends you, check where it goes. If you already followed one and typed a password there, change that password now, and tell an adult if you are under 18. It happens to careful people too.
+On a real page, the words can say one thing and the address another. Before you follow a link someone sends you, check where it goes. If you already followed one and typed a password there, change that password now. Under 18, tell an adult. As an adult, contact the company the account is with through an address or phone number you already know. It happens to careful people too.
 
 ## Worked example
 
@@ -123,4 +124,4 @@ Today, on a computer, rest the pointer on a link without clicking, and read the 
 
 ## Sources and credits
 
-The explanations and the exercises are original. The tags follow MDN's page on links, and the advice on link words follows the W3C's guidance. Listed in the front matter and in [Credits](../../../credits.md).
+The explanations and the exercises are original. The tags follow MDN's page on links, and the advice on link words follows the W3C's guidance. The advice on links people send you follows the FTC's page on phishing (checked January 1, 2027). Listed in the front matter and in [Credits](../../../credits.md).

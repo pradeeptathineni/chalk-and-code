@@ -42,8 +42,8 @@ A **rule** says how one kind of tag should look. Rules are written in a second l
 ```
 
 - `h1` picks which tags the rule is for.
-- `{` and `}` hold the changes.
-- `color: green;` is one change: a **property**, a colon, the value, and a semicolon.
+- The braces, `{` and `}`, hold the changes.
+- `color: green;` is one change. `color` is the **property**, the thing to change, and `green` is the **value**, what to change it to. A colon goes between them and a semicolon ends the change.
 
 It is like a rule for a team: "everyone in defense wears green". You say it once, and it covers each player.
 
@@ -56,7 +56,7 @@ Open the sim: [Page pad: style rules](../../../sims/page-pad/index.html?mode=sty
 Try this:
 1. Change `black` to `green`, then try `tomato` and `rebeccapurple`.
 2. Add a second rule for `p` that sets `font-size: 20px;`.
-3. Delete a semicolon between two changes. Read what the pad says, then put it back.
+3. In the `h1` rule, add `font-size: 40px;` on a new line under the color. Delete the semicolon after the color, read what the pad says, then put it back.
 4. Press **Check my work**.
 
 ## Worked example
@@ -89,7 +89,7 @@ Fill in the blanks.
 
 ## Practice
 
-1. Write a rule that gives the whole page a yellow background. The tag for the whole page is `body`.
+1. Write a rule that gives the whole page a yellow background. The tag for the whole page is `body`, and the property is `background-color`.
 2. A page has three paragraphs and one rule for `p`. How many paragraphs change?
 3. What is missing in `h1 { color green; }`?
 
