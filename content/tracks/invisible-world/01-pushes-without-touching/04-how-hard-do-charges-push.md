@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. A lamp is on. You carry your book from right beside it to the far side of the room. Does more light fall on the page, or less?
+
+<details><summary>Answer</summary>
+
+Less. You already know this one: what spreads out from something gets weaker farther away. Here you'll find how fast a push does.
+
+</details>
+
 Rub two balloons on your hair and hang them side by side on threads. They push each other apart and hang at an angle. Now hold the threads twice as far apart. Is the push half as strong?
 
 It is weaker than that. Much weaker. This lesson finds out by how much.
@@ -66,7 +74,7 @@ Charles Coulomb measured this in 1785 with charged balls on a thread fine enough
 
 > force = 9,000,000,000 × first charge × second charge ÷ (distance × distance)
 
-Force is in newtons, charge in **coulombs** (C), distance in meters. The 9 billion in front is huge, which means a whole coulomb is an enormous charge. A rubbed balloon carries about a millionth of a coulomb. Small charges are counted in billionths of a coulomb, written **nC**.
+Force is in **newtons** (N), the unit of force (one newton is about the weight of a small apple), charge in **coulombs** (C), distance in meters. The 9 billion in front is huge, which means a whole coulomb is an enormous charge. A rubbed balloon carries about a millionth of a coulomb. Small charges are counted in billionths of a coulomb, written **nC**.
 
 ### The same rule, again
 

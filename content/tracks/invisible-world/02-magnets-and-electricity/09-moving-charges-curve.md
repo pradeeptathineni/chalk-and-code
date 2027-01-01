@@ -22,6 +22,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You are walking straight ahead and someone nudges you from the side. Do you carry on in the same line, or does your path bend?
+
+<details><summary>Answer</summary>
+
+It bends. You already know this one: a push from the side turns you. Here a magnet's field gives the push.
+
+</details>
+
 The northern lights shimmer over Alaska, Canada, and Norway, and the southern lights over Antarctica. The particles that cause them stream out from the Sun in every direction and reach the whole Earth. So why do the lights appear in rings near the two poles, and almost never over Mexico?
 
 ## The common wrong idea
