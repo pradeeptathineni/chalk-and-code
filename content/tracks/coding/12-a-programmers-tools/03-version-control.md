@@ -23,6 +23,8 @@ defaultView: learn
 
 ## Start here
 
+On Monday you take a photo of a drawing. On Tuesday you change the drawing. Which one still shows how it looked on Monday? You already know this one: the photo.
+
 You have a program that works. You have an idea to make it better. An hour later it is in pieces, and you can't remember what it looked like when it worked.
 
 One answer is to keep copies: `game.py`, `game_new.py`, `game_new2.py`, `game_final.py`, `game_final_REAL.py`. Everyone tries this once. Within a week nobody, including you, knows which is which.
@@ -37,7 +39,7 @@ It feels right because the famous use of git is thousands of people working on o
 
 ## The idea
 
-A **repository** is a project folder that git is watching. A **commit** is one snapshot of every file in it, with a message saying what changed. The history is the list of commits, newest first.
+A **repository** is a project folder that git is watching. A **commit** is one snapshot of the project's files as you have added them, with a message saying what changed. The history is the list of commits, newest first.
 
 Making a commit takes two steps, and the gap between them is on purpose:
 
@@ -75,7 +77,7 @@ nothing added to commit but untracked files present (use "git add" to track)
 
 **Untracked** means git sees the file and has never been asked to record it. The odd-looking `3f9a2c1` is the commit's name. Git makes it from the contents, and no two commits share one.
 
-Git keeps its records in a hidden folder called `.git` inside the project. `ls -a` shows it. Leave it alone and it looks after itself.
+Git keeps its records in a hidden folder called `.git` inside the project. `ls -a` shows it (in PowerShell, `ls -Force`). Leave it alone and it looks after itself.
 
 **A good message** says what changed, as a short instruction: "Add the guessing game", "Fix rating for exactly 3 guesses", "Count only valid guesses". In six months "stuff" and "fixed it" tell you nothing. Commit small and often: after each step that works, which is the same rhythm as the build loop in [Your own program](../15-your-own-program/index.md).
 
@@ -93,7 +95,7 @@ git config --global user.email "sky@example.com"
 
 Both are written into every commit and travel with the project if it is ever shared. Use a nickname, not your full name, and ask a parent which email address to use.
 
-An older git may say `master` where this lesson's output says `main`. It is only the name of the first line of history, and everything works the same.
+Your git may say `master` where this lesson's output says `main`. It is only the name of the first line of history, and everything works the same.
 
 The output shown in this lesson is shortened. Real git also prints counts of lines added and removed, and `git diff` prints lines starting with `@@` that say where in the file each change is.
 
@@ -194,6 +196,12 @@ $ git commit -m "Accept answers with capital letters"
 3. It says what changed, briefly, so the history can be read later.
 
 </details>
+
+## Try it outside the lesson
+
+Today, think of three small changes you made to anything this week, and write one short message for each that says what changed.
+
+**Worth keeping:** commit small and often, because what you never committed may be gone for good.
 
 ## Where this goes next
 

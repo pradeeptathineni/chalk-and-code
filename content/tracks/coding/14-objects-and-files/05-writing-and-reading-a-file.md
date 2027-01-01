@@ -22,6 +22,8 @@ defaultView: learn
 
 ## Start here
 
+You write a phone number on paper and go to bed. In the morning, is it still on the paper? You already know this one: yes.
+
 Every program you have written so far forgets. A game counts your high score, the program ends, and the score is gone. Run it again and it starts from nothing.
 
 That is because variables live in the computer's working memory, which is cleared when the program stops. To keep something, the program has to put it somewhere that stays: a **file**. A file is information stored under a name, outside the program. Your essays, your photos, and the `.py` file of the program itself are all files. This unit uses text files, which hold letters, digits, punctuation, spaces, and new lines.
@@ -354,6 +356,12 @@ Saw a heron
 3. A text file holds only text. Write `str(42)`.
 
 </details>
+
+## Try it outside the lesson
+
+Today, name one thing you would want a program to keep after it stops, and say whether each save should replace it or add to it.
+
+**Worth keeping:** `"w"` empties a file the moment it opens, and `"a"` adds to the end.
 
 ## Where this goes next
 

@@ -21,6 +21,8 @@ defaultView: learn
 
 ## Start here
 
+You leave a bookmark at page 12 and close the book. Which page do you open to tomorrow? You already know this one: page 12.
+
 Here is the smallest program that remembers anything. It counts how many times it has been run.
 
 ```python
@@ -421,6 +423,12 @@ That is most of the unit check. Add the three steps around it and you have it.
 3. Turn it into a dictionary and save that. After loading, build the object again from the dictionary.
 
 </details>
+
+## Try it outside the lesson
+
+Today, think of an app you use and name one thing it still knows when you open it again.
+
+**Worth keeping:** a program that remembers loads, changes, and saves.
 
 ## Where this goes next
 

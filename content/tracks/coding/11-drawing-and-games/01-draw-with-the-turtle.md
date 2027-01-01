@@ -23,7 +23,7 @@ defaultView: learn
 
 You face a door and turn all the way around, one full turn. What are you facing now? You already know this one: the door.
 
-Now walk it, or picture it. Walk forward three steps. Turn left a quarter turn. Do that four times.
+Now try it on your feet, or picture it. Walk forward three steps. Turn left a quarter turn. Do that four times.
 
 You are back where you started, facing the way you began, and you have walked a square. You didn't need to know where the corners were. You only needed two instructions and a count. That is how the turtle draws.
 

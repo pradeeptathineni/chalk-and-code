@@ -21,6 +21,8 @@ defaultView: learn
 
 ## Start here
 
+You use one cookie cutter three times. How many cookies do you have? You already know this one: 3. There is one cutter and three cookies.
+
 Here is a pet kept the way Unit 9 taught, as a dictionary.
 
 ```python
@@ -314,6 +316,12 @@ It prints:
 3. Every time an object is made from the class, such as `Pet("Rex", 3)`. Python calls it for you.
 
 </details>
+
+## Try it outside the lesson
+
+Today, pick a kind of thing near you, such as a book, and write two or three facts that every one of them has.
+
+**Worth keeping:** a class is the plan, and each object made from it holds its own values.
 
 ## Where this goes next
 

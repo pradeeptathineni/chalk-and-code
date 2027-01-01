@@ -22,6 +22,8 @@ defaultView: learn
 
 ## Start here
 
+A jar holds 5 coins, and you drop in 2 more. How many are in it now? You already know this one: 7.
+
 A pet has a birthday. With what you know, that is a function that takes a pet.
 
 ```python
@@ -386,6 +388,12 @@ It prints:
 3. Give back a string that describes the object. `print` and `str` then use it.
 
 </details>
+
+## Try it outside the lesson
+
+Today, pick a thing near you, then name one action that changes it and one question you could ask about it.
+
+**Worth keeping:** a method is something an object can do, and the object arrives as `self`.
 
 ## Where this goes next
 

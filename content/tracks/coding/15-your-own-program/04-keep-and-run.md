@@ -24,6 +24,8 @@ defaultView: learn
 
 ## Start here
 
+You write a letter on paper and carry it to a friend's house. Can your friend read it there? You already know this one: yes.
+
 Your Python so far ran in the code pad on these pages. The pad runs a small Python that was made for these lessons. It is honest Python: every example in this course was checked against the real thing. But it lives in a web page.
 
 Your program doesn't have to. A Python program is a plain text file whose name ends in `.py`. Any computer with Python installed can run it: yours, a friend's, a school's, a server on the other side of the world. In this lesson your program leaves the page.
@@ -107,7 +109,7 @@ The program runs here.
 | Where output goes | the Output box | the terminal |
 | Step and "What the names hold" | built in | a debugger, in an editor or with `python3 -m pdb` |
 | Turtle drawings | the drawing board | a window that opens on screen |
-| Files | none | `open` reads and writes real files |
+| Files | pretend files that last while the page is open | `open` reads and writes real files |
 | What is included | the parts these lessons use | everything: hundreds of modules, and many thousands more to install |
 | A feature that is missing | stops and says "not in the code pad" | it is there |
 
@@ -166,7 +168,7 @@ $ python3 guess.py
 $ python3 -m pytest guess.py
 ```
 
-On Windows each `python3` is `py`.
+On Windows, use `py guess.py` to run it and `.venv\Scripts\python -m pytest guess.py` to test it.
 
 </details>
 
@@ -205,6 +207,12 @@ Each of those is an error message. You know what to do with one: read the last l
 3. It runs `main()` only when the file is run directly, so a tool such as pytest can open the file and test its functions without starting the program.
 
 </details>
+
+## Try it outside the lesson
+
+Today, save a copy of your program in a folder of its own, with a name you will recognize.
+
+**Worth keeping:** your program is an ordinary `.py` file, and Python on a computer can run it.
 
 ## Where this goes next
 

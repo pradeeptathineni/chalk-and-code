@@ -22,6 +22,8 @@ defaultView: learn
 
 ## Start here
 
+A shopping list has milk on the first line and bread on the second. What is on the second line? You already know this one: bread.
+
 In Unit 9 you read a table that lived in a string inside the program. Real tables live in files: a line for each row, with commas between the values.
 
 ```text
@@ -368,6 +370,12 @@ It prints:
 3. Then the rest of the program works with names and numbers, and only one small part knows what the file looks like.
 
 </details>
+
+## Try it outside the lesson
+
+Today, write three lines on paper, each a name, a comma, and a number, and split each one by hand.
+
+**Worth keeping:** strip each line before you compare or split it.
 
 ## Where this goes next
 
