@@ -63,8 +63,8 @@ A **relative frequency** is a count written as a share of a total, usually a per
 
 For the school, compare shares of each row:
 
-- Ate breakfast: $9 \div 60$, or 15% tired.
-- Skipped: $12 \div 40$, or 30% tired.
+- Ate breakfast: $9 \div 60$ gives 15% tired.
+- Skipped: $12 \div 40$ gives 30% tired.
 
 The shares differ a lot, so the two appear to go together. If they had been about equal, knowing whether a student ate would tell you nothing about tiredness.
 
@@ -90,8 +90,8 @@ Try this:
 
 1. Lay out the table. Rows are the homes, columns the pets. Row totals are 45 and 55.
 2. Choose the share that answers the question. Homes are the groups being compared, so take shares of each row.
-3. Flats: $27 \div 45$, or 60% have a cat.
-4. Houses: $22 \div 55$, or 40% have a cat.
+3. Flats: $27 \div 45$ gives 60% have a cat.
+4. Houses: $22 \div 55$ gives 40% have a cat.
 5. The shares are far apart, so the two appear to go together: cats are more common in the flats.
 
 ## Your turn (faded example)
@@ -104,7 +104,7 @@ At a club, 40 members came by bus and 8 of them were late. 25 came on foot and 2
 
 <details><summary>Answer</summary>
 
-$8 \div 40$, or 20% and $2 \div 25$, or 8%. The shares differ, so they appear to go together in this club.
+$8 \div 40$ gives 20%, and $2 \div 25$ gives 8%. The shares differ, so they appear to go together in this club.
 
 </details>
 
@@ -114,7 +114,7 @@ $8 \div 40$, or 20% and $2 \div 25$, or 8%. The shares differ, so they appear to
 
 <details><summary>Answer</summary>
 
-$14 \div 20$, or 70%.
+$14 \div 20$ gives 70%.
 
 </details>
 
@@ -122,7 +122,7 @@ $14 \div 20$, or 70%.
 
 <details><summary>Answer</summary>
 
-$3 \div 12$, or 25%.
+$3 \div 12$ gives 25%.
 
 </details>
 
@@ -130,7 +130,7 @@ $3 \div 12$, or 25%.
 
 <details><summary>Answer</summary>
 
-$30 \div 200$, or 15%.
+$30 \div 200$ gives 15%.
 
 </details>
 
