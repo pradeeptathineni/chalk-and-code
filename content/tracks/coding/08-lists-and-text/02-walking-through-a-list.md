@@ -135,6 +135,21 @@ It prints:
 2 Bo
 ```
 
+To get only the positions, use `range(len(names))`. With 2 names, `len(names)` is 2, so it gives 0 and 1.
+
+```python
+names = ["Ana", "Bo"]
+for i in range(len(names)):
+    print(i, names[i])
+```
+
+It prints:
+
+```text
+0 Ana
+1 Bo
+```
+
 ## Play with it
 
 [![Code pad simulation, walking through a list](../../../sims/code-pad/preview.png)](../../../sims/code-pad/index.html?mode=list-loops)

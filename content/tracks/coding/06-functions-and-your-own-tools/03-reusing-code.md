@@ -56,7 +56,9 @@ wall = area(5, 3)
 print(wall, paint_tins(wall, 6))
 ```
 
-Running `main.py` shows `15 3`. One tin covers 6, so 15 needs 2.5 tins, and you must buy 3. Adding `covers - 1` before `//` rounds up for positive whole numbers.
+Running `main.py` shows `15 3`. Importing a file runs its lines from top to bottom, so a `print` that is not inside a function shows at the moment of the import. `from tools import area` brings in the name `area` only. To write `tools.area`, use `import tools` instead.
+
+One tin covers 6, so 15 needs 2.5 tins, and you must buy 3. Adding `covers - 1` before `//` rounds up for positive whole numbers.
 
 Python comes with modules too:
 
@@ -111,7 +113,7 @@ It prints:
 all checks passed
 ```
 
-1. `assert` does nothing when its condition is true, and stops the program when it is false.
+1. `assert` does nothing when its condition is true, and stops the program with an `AssertionError` when it is false.
 2. The checks cover inside, below, above, and on an edge.
 3. `heal` is built from `clamp`, so the limit rule is written only once. 90 + 30 is 120, and `clamp` brings it down to 100.
 4. After any change to `clamp`, run the checks again.

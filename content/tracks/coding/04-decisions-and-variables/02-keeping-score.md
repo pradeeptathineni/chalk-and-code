@@ -55,7 +55,7 @@ Add the two scripts above to the Cat in your catch game.
 Try this:
 1. Delete `set score to 0`. Play twice. What does the second game start with?
 2. Swap `change` for `set` and catch three apples. Explain the number you see.
-3. If you built the rock, make it cost 2 points.
+3. Make a miss cost a point: where the apple reaches the bottom, add `change [score] by -1`.
 
 On paper: draw a box labeled `score`. Keep one number in it. For each instruction, cross out the old number and write the new one.
 

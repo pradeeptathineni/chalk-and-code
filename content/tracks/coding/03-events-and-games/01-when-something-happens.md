@@ -30,7 +30,7 @@ Name one more thing at home that waits for you to do something first.
 
 "Scratch runs all my blocks, from the top of the screen to the bottom."
 
-It feels right because we read pages that way. Scratch does not care where a stack sits. A stack runs when **its own** top block's event happens. A stack with no event block on top waits until you click it yourself.
+It feels right because we read pages that way. Scratch does not care where a stack (a column of blocks snapped together) sits. A stack runs when **its own** top block's event happens. A stack with no event block on top waits until you click it yourself.
 
 ## The idea
 
@@ -43,7 +43,7 @@ when green flag clicked          when [space] key pressed
                                      change y by -50
 ```
 
-The stage is a grid. The middle is x 0, y 0. x grows to the right and y grows upward. The stage runs from x −240 to 240 and y −180 to 180.
+The **stage** is the area of the screen where sprites appear. It is a grid. The middle is x 0, y 0. x grows to the right and y grows upward. The stage runs from x −240 to 240 and y −180 to 180.
 
 The same event can start several scripts. They all run at the same time.
 

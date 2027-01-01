@@ -94,6 +94,21 @@ It prints:
 True False
 ```
 
+`b = a` does not make a second list. Both names then mean the same list, so a change made through one name shows through the other. This differs from giving a name a new number, which leaves other names alone.
+
+```python
+a = [1, 2]
+b = a
+b.append(3)
+print(a)
+```
+
+It prints:
+
+```text
+[1, 2, 3]
+```
+
 ## Play with it
 
 [![Code pad simulation, lists](../../../sims/code-pad/preview.png)](../../../sims/code-pad/index.html?mode=lists)

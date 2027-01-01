@@ -57,6 +57,10 @@ It prints:
 score is 7
 ```
 
+`-=` takes away the same way `+=` adds: `score -= 1` means `score = score - 1`.
+
+Two more signs help with sharing. `//` divides and keeps only the whole number, so `17 // 5` is 3. `%` gives the remainder, what is left over, so `17 % 5` is 2.
+
 `input` always gives back a **string**, even when you type digits. `int(...)` turns it into a whole number.
 
 ```text
