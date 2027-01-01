@@ -10,7 +10,7 @@ prerequisites: []
 sims: []
 sources:
   - { title: "CISA, Limit Your Digital Footprint", url: "https://www.cisa.gov/resources-tools/training/limit-your-digital-footprint", license: "public domain (US government work)", use: reference }
-  - { title: "FTC (2024), A Look Behind the Screens: data practices of social media and video streaming services", url: "https://www.ftc.gov/system/files/ftc_gov/pdf/Social-Media-6b-Report-9-11-2024.pdf", license: "public domain (US government work)", use: reference }
+  - { title: "FTC (2024), A Look Behind the Screens: data practices of social media and video streaming services", url: "https://search.ftc.gov/system/files/ftc_gov/pdf/Social-Media-6b-Report-9-11-2024.pdf", license: "public domain (US government work)", use: reference }
   - { title: "Data Protection Commission (Ireland), guidance on online risks and apps", url: "https://www.dataprotection.ie/sites/default/files/uploads/2019-10/Online%20risks%20guidance%20.pdf", license: "reference only", use: reference }
   - { title: "OpenAI Help Center, How OpenAI handles data in consumer services", url: "https://help.openai.com/en/articles/7039943-how-openai-handles-data-in-consumer-services", license: "reference only", use: reference }
   - { title: "Google, Gemini Apps Privacy Hub", url: "https://support.google.com/gemini/answer/13594961", license: "reference only", use: reference }
