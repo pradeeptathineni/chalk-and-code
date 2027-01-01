@@ -2,6 +2,7 @@
   "_note": "Frame height in pixels for each embedded sim, by folder name. 'map' is the topic map. Read by the SimEmbed transformer and tools/build-indexes.mjs.",
   "heights": {
     "abacus": 820,
+    "warming-blanket": 940,
     "adder-lab": 760,
     "air-pressure": 860,
     "alternating-current": 1200,
@@ -17,6 +18,7 @@
     "bracket-area": 780,
     "card-box": 900,
     "card-robot": 980,
+    "cold-glass": 1000,
     "chain-reaction": 1040,
     "chance-bag": 1000,
     "charge-curve": 1150,

@@ -10,6 +10,8 @@ prerequisites: []
 sims: [hearing-range]
 sources:
   - { title: "OpenStax College Physics 2e, chapter 17 (Physics of Hearing)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
+  - { title: "NIDCD, How Loud is Too Loud? (checked January 1, 2027)", url: "https://www.nidcd.nih.gov/health/how-loud-too-loud", license: "public domain (US government work)", use: reference }
+  - { title: "NIDCD, Noise-Induced Hearing Loss (checked January 1, 2027)", url: "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss", license: "public domain (US government work)", use: reference }
 audience: ["grades 4–8"]
 defaultView: learn
 estimatedMinutes: 25
@@ -52,6 +54,10 @@ Two measurements describe it. The **frequency** is how many squeezes arrive each
 - **Loudness is amplitude**, the size of each squeeze. Bigger squeezes carry more energy and sound louder.
 
 People hear from about **20 Hz** (20 vibrations a second, a deep rumble) to about **20,000 Hz** (a thin, piercing whine). Below that is **infrasound**. Above that is **ultrasound**. Plenty of animals live in those ranges, holding whole conversations you will never hear.
+
+**Loud sound can harm your hearing for good.** How loud a sound is gets counted in **decibels** (dB). Sounds of 70 decibels or less are unlikely to do harm, even for a long time. At 85 and above, hours of listening can damage the inner ear. The louder it is, the less time it takes: at 100, about 14 minutes; at 110, about 2 minutes. Headphones and earbuds at full volume can reach that. The damage can be permanent, so turn the volume down, move away from loud speakers, or wear earplugs ([NIDCD, How Loud is Too Loud?](https://www.nidcd.nih.gov/health/how-loud-too-loud), checked January 1, 2027).
+
+If your ears ring or sounds seem dull after something loud, that is a warning: it was too loud, and some damage can remain even if the feeling passes. Get somewhere quiet. If you think your hearing has changed, ask a doctor for a hearing test ([NIDCD on noise and hearing](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss), checked January 1, 2027). If you are a child, tell a parent or another adult who looks after you.
 
 ## Play with it
 
