@@ -104,6 +104,7 @@ new p5((p) => {
     p.arc(CX, CY, 476, 476, p.PI, p.TWO_PI);
     p.line(CX - 238, CY, CX + 238, CY);
     for (let d = 0; d <= 180; d += 5) p.line(...spot(d, 238), ...spot(d, d % 10 ? 231 : 224));
+    p.noStroke();
     p.fill(Chalk.yellow);
     p.textAlign(p.LEFT, p.TOP);
     p.text("outer scale", 14, CY + 12);
