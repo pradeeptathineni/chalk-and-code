@@ -166,7 +166,7 @@ One method could be fooled by a mistake in its own reasoning. Methods that share
 
 ## Try it outside the lesson
 
-**One thing to do today:** toss a coin 10 times and count the heads and tails. Do that three times. The two sides seldom come out exactly even, just as the hits on the two sides of a speck don't at any one instant.
+**One thing to do today:** toss a coin 10 times and count the heads and tails. Do that three times. The two sides usually don't come out exactly even, just as the hits on the two sides of a speck don't at any one instant.
 
 **Worth keeping:** a speck that never stops jiggling is being hit by molecules too small to see.
 

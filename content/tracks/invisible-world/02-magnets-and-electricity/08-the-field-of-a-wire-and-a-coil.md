@@ -178,7 +178,7 @@ It falls to a third. Three times the distance, a third of the field.
 
 **Where this is used:** An electrician's clamp meter closes a ring around one wire and reads the current from the field circling it, without cutting anything. A hospital scanner is a coil big enough to lie in, wound from wire that carries hundreds of amps with no resistance at all. And the wires to a ship's compass light are twisted together in pairs, so that the two opposite currents make fields that cancel and leave the needle alone.
 
-**Stay safe:** use an ordinary alkaline AA cell for the compass test below, never a rechargeable or lithium one: those can push far more current and get dangerously hot. Touch the wire to the cell for one second, then let go. Never try it with a car battery or anything plugged into the wall.
+**Stay safe:** for the compass test below, use an ordinary alkaline AA cell, never a rechargeable or lithium one, and never a car battery or anything plugged into the wall. A wire across a battery is a short circuit: the wire can get very hot, and the battery can overheat or catch fire ([PHMSA battery guide](https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/docs/PHMSA_battery_guide.pdf) and [HSE on battery safety](https://www.hse.gov.uk/PUBNS/indg139.pdf), both checked January 1, 2027). Touch the wire to the cell for one second, then let go.
 
 **One thing to do today:** lay a compass on a table and let it settle. Hold a wire just above it, along the needle, north to south. Touch the wire's ends to an alkaline AA cell for one second, then let go. Which way does the needle kick? Swap the cell's ends and try again.
 

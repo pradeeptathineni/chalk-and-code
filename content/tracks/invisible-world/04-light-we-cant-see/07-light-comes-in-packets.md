@@ -56,7 +56,7 @@ And there's no delay. A wave would need time to build up enough energy in one sp
 
 ### Einstein's answer
 
-In 1905 Albert Einstein proposed that light delivers its energy in separate packets. Each packet gives all of its energy to one electron, or none. Packets don't add up: an electron that gets a packet too small to free it loses that energy to the metal as a trace of heat long before another one arrives.
+In 1905 Albert Einstein proposed that light delivers its energy in separate packets. Each packet gives all of its energy to one electron, or none. Packets don't add up: an electron that gets a packet too small to free it loses that energy to the metal as a trace of heat long before another one arrives. Think of a fairground coconut on its post. Table tennis balls thrown one at a time never knock it off, however many you throw, because it has settled again before the next one lands. One hard wooden ball can.
 
 A packet of light is called a **photon**. You met the word in [The electromagnetic spectrum](./02-the-spectrum.md). This is the experiment behind it.
 
