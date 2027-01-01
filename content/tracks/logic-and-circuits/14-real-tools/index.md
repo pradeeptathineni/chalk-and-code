@@ -11,9 +11,10 @@ The course ended with Unit 13: you built a processor and it ran a program you wr
 | # | Lesson | Level | Sim |
 |---|---|---|---|
 | 1 | [Reading a datasheet](./01-reading-a-datasheet.md) | 4 | datasheet |
-| 2 | [A logic analyzer: every wire, every tick](./02-a-logic-analyzer.md) | 4 | logic analyzer |
-| 3 | [Describe a circuit in text](./03-describe-a-circuit-in-text.md) | 4 | Verilog bench |
-| 4 | [A flip-flop in one line](./04-a-flip-flop-in-one-line.md) | 4 | Verilog bench |
+| 2 | [Timing on a datasheet](./01b-datasheet-timing.md) | 4 | datasheet |
+| 3 | [A logic analyzer: every wire, every tick](./02-a-logic-analyzer.md) | 4 | logic analyzer |
+| 4 | [Describe a circuit in text](./03-describe-a-circuit-in-text.md) | 4 | Verilog bench |
+| 5 | [A flip-flop in one line](./04-a-flip-flop-in-one-line.md) | 4 | Verilog bench |
 
 **Before you start:** finish the course, through Unit 13. You need the register and the counter, the bus and its one-sender rule, the control lines, and the steps of an instruction.
 

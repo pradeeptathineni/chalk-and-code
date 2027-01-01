@@ -3209,7 +3209,7 @@
       "levelName": "Orbit",
       "track": "logic-and-circuits",
       "unit": "real-tools",
-      "summary": "Find a chip's pins, what it does, its limits and its timing on a datasheet, and use two of its numbers to work out how fast a clock can tick.",
+      "summary": "Find a chip's pins, what it does and its limits on a datasheet.",
       "href": "tracks/logic-and-circuits/14-real-tools/01-reading-a-datasheet"
     },
     {
@@ -3217,6 +3217,17 @@
       "type": "sim",
       "label": "datasheet",
       "href": "sims/datasheet/index.html"
+    },
+    {
+      "id": "logic-and-circuits.real-tools.datasheet-timing",
+      "type": "lesson",
+      "label": "Timing on a datasheet",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "logic-and-circuits",
+      "unit": "real-tools",
+      "summary": "Use a chip's setup, hold and delay times to work out whether a bit is caught and how fast a clock can tick.",
+      "href": "tracks/logic-and-circuits/14-real-tools/01b-datasheet-timing"
     },
     {
       "id": "logic-and-circuits.real-tools.logic-analyzer",
@@ -10022,6 +10033,21 @@
     },
     {
       "source": "logic-and-circuits.real-tools.reading-a-datasheet",
+      "target": "sim.datasheet",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.real-tools.datasheet-timing",
+      "target": "unit.logic-and-circuits.real-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.real-tools.reading-a-datasheet",
+      "target": "logic-and-circuits.real-tools.datasheet-timing",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.real-tools.datasheet-timing",
       "target": "sim.datasheet",
       "type": "uses-sim"
     },
