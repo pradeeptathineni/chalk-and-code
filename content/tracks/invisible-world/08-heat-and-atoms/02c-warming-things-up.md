@@ -76,7 +76,7 @@ You will measure how much heat water takes. Hot iron is the heater, and **Crosse
 2. Change one thing: set **Mass of block B** to 2 kg. Predict whether the water will rise more or less than before. Run it and fill in a row.
 3. For each row, divide the heat crossed by the water's mass and then by its rise. Use joules. What do you notice about the two answers?
 4. Change a different thing: put the mass of block B back to 1 kg and set **Block B is** to aluminum. Run it. Do the same two divisions. Which row of the table above does your answer match?
-5. Do the same two divisions for block A, the iron, using how far it **fell**. The heat it gave up is the heat block B took in.
+5. Do the same two divisions for block A, the iron, using how far it fell. The heat it gave up is the heat block B took in.
 6. Now plan your own test: does copper or aluminum need more heat for each degree? Write down what you will change, what you will keep the same, and what you will read. Then run it.
 
 ## Worked example
