@@ -9,6 +9,7 @@ unit: underneath
 prerequisites: [security.underneath.public-keys, security.underneath.hashing]
 sims: []
 sources:
+  - { title: "FTC, What To Do if You Were Scammed", url: "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed", license: "public domain (US government work)", use: reference }
   - { title: "MDN, Transport Layer Security", url: "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security", license: "CC-BY-SA-2.5", use: reference }
   - { title: "Let's Encrypt, How It Works", url: "https://letsencrypt.org/how-it-works/", license: "free to read; see its terms", use: reference }
   - { title: "FTC, How To Recognize and Avoid Phishing Scams", url: "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams", license: "public domain (US government work)", use: reference }
@@ -23,6 +24,14 @@ estimatedMinutes: 35
 > - judge a site by its address, not only its padlock
 
 ## Start here
+
+First, one from daily life. A stranger at the door says they are from your bank. Do you believe them only because they say so?
+
+<details><summary>Answer</summary>
+
+No. You already know this one.
+
+</details>
 
 A stranger hands you an open padlock and says, "It's your bank's. Lock your note with it." Why should you believe them?
 
@@ -52,7 +61,9 @@ The browser checks each signature, the dates and that the name matches the addre
 
 **HTTPS** then gives you three things: others on the way can't read the traffic, they can't change it unnoticed, and you reached the holder of that name.
 
-**Warnings.** If your browser says a connection isn't private, stop. Don't click through, especially before signing in or paying. Check the device's clock, try a different network, or tell an adult.
+**Warnings.** If your browser says a connection isn't private, stop. Don't click through, especially before signing in or paying. Check the device's clock, try a different network, or ask for help: a child asks a grown-up, and an adult asks whoever looks after the device.
+
+**If you already typed a password** on a page you now doubt, go to the real site yourself, change that password and turn on a second sign-in step. If you gave card or bank details, call the number on your card. It happens to anyone.
 
 Browsers change their icons, so some show a settings symbol instead of a padlock. Read the **address**.
 
@@ -137,6 +148,12 @@ For example: "It puts your messages in a locked box on the way to a website. It 
 3. The address.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** read the address of one site you sign in to, letter by letter, and save a bookmark to it.
+
+**Worth keeping:** the padlock covers the connection; the address tells you who is on the other end.
 
 ## Where this goes next
 

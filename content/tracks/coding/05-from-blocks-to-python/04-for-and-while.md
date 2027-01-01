@@ -24,6 +24,8 @@ estimatedMinutes: 40
 
 ## Start here
 
+You are asked to clap three times, and you have clapped twice. How many claps are left? You already know this one: one.
+
 "Stir 20 times." "Stir until the sugar is gone." Both repeat. What is different about knowing when to stop?
 
 ## The common wrong idea
@@ -264,6 +266,12 @@ Guessing 50, 25, 37 shows `lower`, `higher`, `Got it in 3`. For a surprise secre
 3. Its condition never becomes false.
 
 </details>
+
+## Try it outside the lesson
+
+Today, do one job by count, such as 10 claps, and one until something is true, such as tidying until a table is clear.
+
+**Worth keeping:** use `for` when you know the number of passes, and `while` when you only know when to stop.
 
 ## Where this goes next
 

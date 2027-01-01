@@ -24,6 +24,12 @@ estimatedMinutes: 25
 
 A rubber duck floats in a pond. You drop a stone in the middle and ripples spread out to the duck. Does the duck get carried to the edge of the pond? What does it do instead?
 
+<details><summary>Answer</summary>
+
+No. It bobs up and down and stays about where it was. You already know this one. Here you'll find out what does travel.
+
+</details>
+
 ## The common wrong idea
 
 "A wave carries water (or rope, or air) along with it."
@@ -109,6 +115,12 @@ Longitudinal. The air is pushed and pulled back and forth in the same direction 
 3. A rope wave is transverse, and sound in air is longitudinal. The rope moves sideways while air particles vibrate along the sound’s path.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** put a little water in a bowl, float a bit of paper on it, and tap the water near one side. Watch whether the paper travels with the ripples or mostly bobs where it is.
+
+**Worth keeping:** a wave carries energy from place to place, while the material mostly stays where it was.
 
 ## Where this goes next
 

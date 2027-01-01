@@ -25,6 +25,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+First, one from daily life. A letter has your home address on it, and a famous shop's name is scribbled in one corner. Where does the mail carrier take it?
+
+<details><summary>Answer</summary>
+
+To your home, because the address decides. You already know this one. A link also has one part that decides.
+
+</details>
+
 Two links arrive on the same day. Both are made up, like every address in this lesson.
 
 > `https://lakebank.example.sign-in-check.example/secure`
@@ -188,13 +196,15 @@ Don't open it. A shortened link hides where it goes, and a sticker can be put ov
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** open a message you know is real, from your school or your bank. Press and hold its link without opening it, and find the name and its ending.
+
+**Worth keeping:** first single slash, go left, name and ending.
+
 ## Where this goes next
 
 - [Guessing and reuse: how passwords fall](./03-guessing-and-reuse.md)
-
-**Do today:** open a message you know is real, from your school or your bank. Press and hold its link without opening it, and find the name and its ending.
-
-**Worth keeping:** first single slash, go left, name and ending.
 
 ## Sources and credits
 

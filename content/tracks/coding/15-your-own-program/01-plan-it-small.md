@@ -21,6 +21,8 @@ defaultView: learn
 
 ## Start here
 
+Which is quicker to finish, a drawing of one cat or a drawing of a whole city? You already know this one: the cat.
+
 Open the finished example below and run it before reading on. It is a flash-card quiz: about sixty lines, one `main`, four small functions, four tests.
 
 [![Code pad simulation, a finished example](../../../sims/code-pad/preview.png)](../../../sims/code-pad/index.html?mode=project-quiz)
@@ -168,6 +170,12 @@ Yours may differ. What matters is that the must list is short enough to finish, 
 3. One that takes inputs and returns a value, without printing or asking.
 
 </details>
+
+## Try it outside the lesson
+
+Today, write one line that says what your program will do.
+
+**Worth keeping:** a small finished program teaches more than a big one left halfway.
 
 ## Where this goes next
 

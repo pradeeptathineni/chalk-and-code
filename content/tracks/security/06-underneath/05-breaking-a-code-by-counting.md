@@ -22,6 +22,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. In English words, which letter do you see more often, E or Z?
+
+<details><summary>Answer</summary>
+
+E. You already know this one. A code breaker puts that difference to work.
+
+</details>
+
 A shift code has 25 useful keys, so you can try them all. Now picture a code where each letter is swapped for some other letter, in any order: A might become T, B might become W, and so on. The number of ways to do that has 27 digits.
 
 Nobody can try them all. Is the note safe?
@@ -172,6 +180,12 @@ A pattern is coming through: the same input always gives the same output. Someon
 3. Flat. Every value turns up about as often as every other, so counting finds nothing.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** count the letter E and the letter Z in a few lines of any book or sign, and compare the two counts.
+
+**Worth keeping:** when a code lets a pattern through, a huge number of keys does not protect it.
 
 ## Where this goes next
 

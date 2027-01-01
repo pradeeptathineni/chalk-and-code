@@ -22,6 +22,8 @@ defaultView: learn
 
 ## Start here
 
+A shopping list says milk, eggs, bread, from top to bottom. Which one is written first? You already know this one: milk.
+
 You want to keep the scores of five rounds of a game. With what you know, that takes five names: `score1`, `score2`, and so on. What would you do for 500 rounds?
 
 ## The common wrong idea
@@ -215,6 +217,12 @@ print(a)
 3. `IndexError`.
 
 </details>
+
+## Try it outside the lesson
+
+Today, write a short list on paper and number its places, starting at 0.
+
+**Worth keeping:** the first item in a list is at position 0.
 
 ## Where this goes next
 

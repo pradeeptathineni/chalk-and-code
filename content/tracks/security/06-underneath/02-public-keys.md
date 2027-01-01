@@ -23,6 +23,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. An open padlock is lying on a table. Do you need its key to snap it shut?
+
+<details><summary>Answer</summary>
+
+No. You already know this one.
+
+</details>
+
 Ben wants anyone to be able to send him a locked box that only he can open. He has never met the senders. What could he hand out?
 
 ## The common wrong idea
@@ -130,6 +138,12 @@ He can make a signature with his private key that anyone can check with his publ
 3. Public-key solves sharing and identity; symmetric is fast for data.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** tell someone the open-padlock story: who can snap it shut, and who can open it.
+
+**Worth keeping:** the public key locks, and only the private key opens.
 
 ## Where this goes next
 

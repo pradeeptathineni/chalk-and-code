@@ -23,7 +23,11 @@ estimatedMinutes: 40
 
 ## Start here
 
-On a math graph, which way is up as y gets bigger? Guess whether a computer screen agrees, then test it below.
+Your seat is in row 3, and it is the fourth one from the left. How many numbers do you need to find it? You already know this one: two, one for the row and one for the place in the row.
+
+A computer screen finds a spot with two numbers too.
+
+On a math graph, which way do you move as y gets bigger? Guess whether a computer screen agrees, then test it below.
 
 ## The common wrong idea
 
@@ -157,6 +161,12 @@ Each step is one square plus one gap, 50 + 10 = 60. The tops are 20, 80, 140, an
 3. `setup`.
 
 </details>
+
+## Try it outside the lesson
+
+Today, on squared paper, put 0, 0 at the top left and mark three points, counting across first and then down.
+
+**Worth keeping:** x counts to the right and y counts down, both from the top left corner.
 
 ## Where this goes next
 

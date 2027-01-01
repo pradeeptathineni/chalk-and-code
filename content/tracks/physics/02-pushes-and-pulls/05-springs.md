@@ -21,6 +21,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+First, one from daily life. You hang one bag of apples from a stretchy cord, then hang a second bag with it. Does the cord stretch more or less?
+
+<details><summary>Answer</summary>
+
+More. You already know this one.
+
+</details>
+
 So far a force has been an arrow with a number of newtons beside it. Where does the number come from? Somebody has to measure it.
 
 A spring is 12 cm long with nothing on it. You hang a 2 N weight on it and it becomes 16 cm long.
@@ -160,9 +168,13 @@ Only that it weighs more than 5 N. Past its limit the spring no longer follows t
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
-Draw your graph for spring A in your notebook, with your value of $k$ beside it and the weight you found for the stone. You have made a measuring tool and checked it.
+**Keep this:** Draw your graph for spring A in your notebook, with your value of $k$ beside it and the weight you found for the stone. You have made a measuring tool and checked it.
+
+**One thing to do today:** find something with a spring in it, such as a clicking pen, press it gently and then a bit harder, and notice how far it moves each time.
+
+**Worth keeping:** a spring's stretch or squeeze grows with the force, until it is pushed too far.
 
 ## Where this goes next
 

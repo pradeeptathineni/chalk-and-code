@@ -3377,6 +3377,17 @@
       "href": "tracks/math/02-fractions/09-finding-the-whole"
     },
     {
+      "id": "math.fractions.multiplying-mixed-numbers",
+      "type": "lesson",
+      "label": "Multiplying mixed numbers",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "fractions",
+      "summary": "Write each mixed number as one fraction, multiply, and check the size with a rectangle and an estimate.",
+      "href": "tracks/math/02-fractions/10-multiplying-mixed-numbers"
+    },
+    {
       "id": "unit.math.decimals-and-percents",
       "type": "unit",
       "label": "decimals-and-percents"
@@ -4176,7 +4187,7 @@
       "levelName": "Rolling",
       "track": "math",
       "unit": "division-and-factors",
-      "summary": "Divide a three-digit number by taking away easy chunks of groups, then shorten it to the standard method.",
+      "summary": "Divide a three-digit number by taking away big chunks of groups, then shorten it to the standard method.",
       "href": "tracks/math/10-division-and-factors/03-long-division"
     },
     {
@@ -4223,6 +4234,17 @@
       "unit": "division-and-factors",
       "summary": "Break any number into primes, and use the pieces to find the greatest common factor and the least common multiple.",
       "href": "tracks/math/10-division-and-factors/06-prime-factors"
+    },
+    {
+      "id": "math.division-and-factors.dividing-by-two-digits",
+      "type": "lesson",
+      "label": "Dividing by a two-digit number",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "division-and-factors",
+      "summary": "Take away chunks of a two-digit number: round it to guess each chunk, then multiply to test the guess.",
+      "href": "tracks/math/10-division-and-factors/07-dividing-by-two-digits"
     },
     {
       "id": "unit.math.powers-and-roots",
@@ -9997,6 +10019,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.fractions.multiplying-mixed-numbers",
+      "target": "unit.math.fractions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.fractions.fractions-greater-than-one",
+      "target": "math.fractions.multiplying-mixed-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.multiplying-fractions",
+      "target": "math.fractions.multiplying-mixed-numbers",
+      "type": "prerequisite"
+    },
+    {
       "source": "unit.math.decimals-and-percents",
       "target": "track.math",
       "type": "part-of"
@@ -10979,6 +11016,26 @@
     {
       "source": "math.division-and-factors.prime-factors",
       "target": "sim.prime-sieve",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.division-and-factors.dividing-by-two-digits",
+      "target": "unit.math.division-and-factors",
+      "type": "part-of"
+    },
+    {
+      "source": "math.division-and-factors.long-division",
+      "target": "math.division-and-factors.dividing-by-two-digits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.estimating",
+      "target": "math.division-and-factors.dividing-by-two-digits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.dividing-by-two-digits",
+      "target": "sim.sharing-and-grouping",
       "type": "uses-sim"
     },
     {

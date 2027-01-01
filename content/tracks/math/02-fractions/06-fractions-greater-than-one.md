@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You have two whole sandwiches and one half sandwich. How many sandwiches is that?
+
+<details><summary>Answer</summary>
+
+Two and a half. You already know this one: you count the wholes and then the part.
+
+</details>
+
 A recipe asks for flour, and the only scoop you can find is the quarter cup. You put in 7 scoops.
 
 Is that more than one cup? More than two? Write your guess, with how much is left over after the full cups.
@@ -35,6 +43,8 @@ It feels right because every fraction so far was a piece of one pizza or one str
 A second one to watch for: "$2\frac{1}{3}$ means 2 times $\frac{1}{3}$." It means 2 **and** $\frac{1}{3}$: two wholes, then a third more.
 
 ## The idea
+
+Fractions keep counting past 1, and the same amount can be written as wholes and parts or as one fraction.
 
 **Keep counting.** Cut every whole into quarters and count along the number line. After 4 quarters you reach 1, and the count goes on.
 
@@ -175,6 +185,12 @@ $\frac{31}{2}$ is 31 halves, which is more than 15. The 3 is three wholes, and e
 3. When the bottom divides the top with nothing left over.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Measure something longer than one inch or one centimeter and write its length as a whole number and a part.
+
+**Worth keeping:** When the top is bigger than the bottom, there is more than one whole.
 
 ## Where this goes next
 

@@ -24,7 +24,15 @@ estimatedMinutes: 35
 
 ## Start here
 
-Think of the last big piece of work you handed in. When did you plan to finish it? When did you finish?
+A walk to the bus stop usually takes 10 minutes, and the bus leaves at 8:00. Do you leave home at exactly 7:50, or a few minutes earlier?
+
+<details><summary>Answer</summary>
+
+A few minutes earlier. You already know this one: things often take longer than usual, so you leave some spare time.
+
+</details>
+
+Now think of the last big piece of work you handed in. When did you plan to finish it? When did you finish?
 
 If the second date was later, you're in good company. Hold that thought.
 
@@ -36,11 +44,11 @@ The weekend looks empty from Monday. By Saturday it has filled up, and now one d
 
 ## The idea
 
-**Plan with blocks, on real days, with room to slip.**
+**Plan in blocks (short sittings on one subject), on real days, with room to slip.**
 
 **1. Count real free time.** For each day, take out school, travel, meals, practice, and chores. What is left is often 40 minutes, not three hours. Plan with that number.
 
-**2. Use small blocks.** A block here is 20 minutes on one subject. Small blocks fit real days, and they're [easy to start](./03-starting-and-staying-with-it.md).
+**2. Use small blocks.** A block here is 20 minutes on one subject. Small blocks fit real days, and they're [quick to start](./03-starting-and-staying-with-it.md).
 
 **3. Spread each subject.** Three blocks of math on Monday, Wednesday, and Friday are remembered longer than the same three on Saturday. That is [spacing](../01-learning-that-sticks/02-space-it-out.md). Two subjects on one day are fine, and even good: it is [mixed practice](../01-learning-that-sticks/03-mix-your-practice.md).
 
@@ -152,6 +160,12 @@ Three separate hours. Skills practiced on separate days hold better than one lon
 3. At least two blocks with nothing planned in them.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Write down the free minutes you really have tomorrow, and put one 20-minute block in them.
+
+**Worth keeping:** Plan with the time you really have, and leave some of it empty.
 
 ## Where this goes next
 

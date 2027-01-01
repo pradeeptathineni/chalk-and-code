@@ -23,6 +23,14 @@ estimatedMinutes: 60
 
 ## Start here
 
+First, one from daily life. In a hallway there is a wall right in front of you and an open doorway to your left. Which way do you go?
+
+<details><summary>Answer</summary>
+
+Left, where there is room. You already know this one.
+
+</details>
+
 Draw a maze with right-angle turns on squared paper and hide it from a friend. They move a counter through it, and they can only ask "what is in front of me, to my left and to my right?" What rule would you give them?
 
 ## The common wrong idea
@@ -148,6 +156,12 @@ One version: if there is room on the right, turn right and drive forward a littl
 3. It doesn't. The yard notices and stops the run.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** walk from one room to another and say what you check before each turn.
+
+**Worth keeping:** a rule that passed one maze has been tested on one maze.
 
 ## Where this goes next
 

@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+You put on socks and then shoes. Would it work the other way round?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: some steps only work in one order.
+
+</details>
+
 Find two calculators: a cheap pocket one and the one on a phone turned sideways (or any scientific one). On each, press
 
 $$3 + 4 \times 2 =$$
@@ -36,7 +44,7 @@ Another trap comes from the memory word some people learn (PEMDAS or BODMAS): th
 
 ## The idea
 
-People agreed on an order so that a written expression means the same thing to everyone:
+People agreed on one order for working out a calculation, so that it means the same thing to everyone:
 
 1. **Parentheses (also called brackets)** first, innermost first.
 2. **Powers** next: $3^2$ means $3 \times 3$.
@@ -160,6 +168,12 @@ It multiplied first: $6 \div 6 = 1$. By the agreed order, dividing and multiplyi
 3. To say "do this part first", overriding the usual order.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Type 2 + 3 × 4 into a calculator you own. Check whether it follows the agreed order.
+
+**Worth keeping:** Parentheses first, then powers, then multiply and divide, then add and subtract.
 
 ## Where this goes next
 

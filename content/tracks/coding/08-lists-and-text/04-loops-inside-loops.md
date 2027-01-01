@@ -22,6 +22,8 @@ defaultView: learn
 
 ## Start here
 
+You brush your teeth twice a day. In 7 days, is that 9 times or 14? You already know this one: 14, because each of the 7 days has its own two.
+
 A clock's second hand goes around 60 times for every one turn of the minute hand. How many seconds does the clock count in an hour? Which hand is the "inside" loop?
 
 ## The common wrong idea
@@ -279,6 +281,12 @@ It prints:
 3. It stops `print` from starting a new line afterward.
 
 </details>
+
+## Try it outside the lesson
+
+Today, write a small times table by hand, finishing one row before you start the next.
+
+**Worth keeping:** the inner loop runs all the way through for each step of the outer loop.
 
 ## Where this goes next
 

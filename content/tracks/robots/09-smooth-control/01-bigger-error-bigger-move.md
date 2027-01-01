@@ -173,6 +173,12 @@ Each reading is a little off, so the error is never exactly zero, and the robot 
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** slide a cup across a table to a mark, and notice how you slow your hand as the cup gets close.
+
+**Worth keeping:** the smaller the distance left to go, the smaller the move.
+
 ## Where this goes next
 
 - [Follow a wall](./02-follow-a-wall.md) uses the same idea to steer.

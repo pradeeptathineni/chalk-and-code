@@ -22,6 +22,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+First, one from daily life. A glass is nearly full and you are still pouring. Do you pour faster or slower as the water nears the top?
+
+<details><summary>Answer</summary>
+
+Slower. You already know this one.
+
+</details>
+
 You are filling a bath and want it at a comfortable warmth. If it is far too cold you open the hot tap a lot. That is the rule you know: bigger error, bigger move.
 
 Now two things you also do without thinking. If the bath has been a little too cool for a long time, you get impatient and open the tap further, even though the error is small. And if the water is warming up fast, you start closing the tap **before** it is right, because you can tell it is about to overshoot.
@@ -191,6 +199,12 @@ A little: the biggest error goes from 4.1 to 3.2 cm, and the swings from 2 to 3.
 3. D. Too much makes the robot sluggish, and on a real robot it magnifies sensor noise.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** the next time you adjust a tap, notice whether you are reacting to how far off the water is, how long it has been off, or how fast it is changing.
+
+**Worth keeping:** P looks at the error now, I at the error added up, and D at how fast it is changing.
 
 ## Where this goes next
 

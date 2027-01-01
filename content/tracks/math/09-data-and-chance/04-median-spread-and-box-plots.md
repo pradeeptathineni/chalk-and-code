@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+Five people stand in a line from shortest to tallest. Which place in the line is the middle one?
+
+<details><summary>Answer</summary>
+
+The third, with two people on each side. You already know this one: put things in order, then find the middle.
+
+</details>
+
 A small shop has nine workers. A job ad says: "Average weekly pay here is USD 592."
 
 Here is what the nine are paid each week, in dollars:
@@ -36,6 +44,8 @@ One number can't describe a set. Two sets can share a mean and be nothing alike:
 
 ## The idea
 
+To describe a set of numbers, say where its middle is and how spread out it is.
+
 Put the numbers in order first. Everything here depends on that.
 
 **Median.** The middle value. Half the values are below it, half above. For the shop: 430.
@@ -49,7 +59,7 @@ Put the numbers in order first. Everything here depends on that.
 
 **Middle half.** The distance between the quartiles, $470 - 405 = 65$. Half of all the values sit in a band that wide. It's also called the interquartile range. A small number means the values crowd together.
 
-**Range.** Biggest minus smallest: $1{,}900 - 380 = 1{,}520$. Easy, but one odd value decides it.
+**Range.** Biggest minus smallest: $1{,}900 - 380 = 1{,}520$. It's quick to find, but one odd value can decide it.
 
 **Box plot.** Five numbers drawn on a number line: smallest, lower quartile, median, upper quartile, biggest. A box covers the middle half, a line marks the median, and two whiskers reach out to the ends.
 
@@ -158,6 +168,12 @@ Median stays 430. Upper quartile becomes $(460 + 480) \div 2 = 470$, unchanged. 
 3. A few very high earners pull the mean up, but the median stays at the person in the middle.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Write down the prices of five things you bought lately, put them in order, and find the middle price and the range.
+
+**Worth keeping:** Ask where the middle is and how spread out the values are.
 
 ## Where this goes next
 

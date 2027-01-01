@@ -25,7 +25,15 @@ estimatedMinutes: 30
 
 ## Start here
 
-You have one hour in total to learn twenty spellings for next Friday. Would you use the whole hour on Thursday night, or twenty minutes on three different days? Why?
+Someone tells you a door code on Monday. You don't use it or look at it again until Friday. Is it harder to remember on Friday than it was a minute after you heard it?
+
+<details><summary>Answer</summary>
+
+Yes. You already know this one: what you leave alone starts to slip. This lesson is about when to go back to it.
+
+</details>
+
+Now think about this one. You have one hour in total to learn twenty spellings for next Friday. Would you use the whole hour on Thursday night, or twenty minutes on three different days? Why?
 
 ## The common wrong idea
 
@@ -149,6 +157,12 @@ The last review is on day 7. Day 3 or day 4 works well for the middle one, becau
 3. You have to work to bring it back, and that effort strengthens the memory.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Choose one thing you want to remember next week. Quiz yourself on it today, and write down the day you'll do it again.
+
+**Worth keeping:** Go back after a gap, and quiz yourself when you do.
 
 ## Where this goes next
 

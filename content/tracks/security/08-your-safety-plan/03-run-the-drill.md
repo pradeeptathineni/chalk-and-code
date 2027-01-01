@@ -132,14 +132,16 @@ Whether a spare copy exists, where it is, who can reach it, and whether anyone h
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** run one drill, fix one row for real, and run it again.
+
+**Worth keeping:** a plan is a guess until it has been tried.
+
 ## Where this goes next
 
 - Put your plan in your portfolio, and choose a month to run the drills again.
 - [How security works underneath](../06-underneath/index.md)
-
-**Do today:** run one drill, fix one row for real, and run it again.
-
-**Worth keeping:** a plan is a guess until it has been tried.
 
 ## Sources and credits
 

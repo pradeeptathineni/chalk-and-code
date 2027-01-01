@@ -21,6 +21,8 @@ defaultView: learn
 
 ## Start here
 
+You follow a recipe and the soup ends up far too salty. Would tasting after each step help you find where it went wrong? You already know this one: yes. The first salty taste points at the step you just did.
+
 When you press Run, the whole program happens faster than you can see. If the answer at the end is wrong, all you have is the wrong answer.
 
 Now imagine a slow-motion replay with the score on screen: one line at a time, with every variable's value shown beside it. You would see the exact moment the program went wrong. The **Step** button in the code pad is that replay. Programmers call the tool a **debugger**, and every serious editor has one.
@@ -163,7 +165,7 @@ It prints:
 1. Line 5, the first line that isn't inside the `def`.
 2. They belong to that one call of the function. When it returns, they are thrown away.
 3. 1, 3, 6, 10, 15.
-4. Once for each trip round the loop, and once more for the test that ends it.
+4. In a `for` loop, once for each trip round the loop. In a `while` loop, once more than that, for the test that ends it.
 5. Step through it, saying what each line should do, and find the first line where the value is not what they expected.
 
 </details>
@@ -181,6 +183,12 @@ It prints:
 3. The first line where a value isn't what you expected.
 
 </details>
+
+## Try it outside the lesson
+
+Today, follow a short set of steps one at a time, and say what you expect before you do each one.
+
+**Worth keeping:** look for the first line where a value is not what you expected.
 
 ## Where this goes next
 

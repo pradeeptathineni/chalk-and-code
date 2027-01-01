@@ -17,9 +17,17 @@ estimatedMinutes: 30
 > **After this lesson you can:**
 > - open brackets such as $3(x + 4)$ and $4(x - 3)$
 > - explain with a rectangle why every part inside gets multiplied
-> - split a hard multiplication into two easy ones
+> - split a hard multiplication into two smaller ones
 
 ## Start here
+
+3 friends each buy a USD 5 sandwich and a USD 2 drink. How much do they spend in all?
+
+<details><summary>Answer</summary>
+
+USD 21. You already know this one: you can add 5 and 2 and take that 3 times, or add 15 for sandwiches and 6 for drinks.
+
+</details>
 
 Work out $7 \times 98$ in your head. If you started with $7 \times 100$, what did you have to take away afterwards, and why that much?
 
@@ -32,6 +40,8 @@ It feels right because the 3 sits next to the $x$, so it looks as if it belongs 
 The 3 multiplies everything inside the brackets. Try $x = 1$: the brackets hold 5, and three lots of 5 is 15. But $3 \times 1 + 4$ is only 7. The 4 was left out of the multiplying.
 
 ## The idea
+
+A number outside brackets multiplies every part inside them.
 
 Draw a rectangle 3 high. Make its width $x + 4$: a stretch of length $x$, then 4 more.
 
@@ -47,7 +57,7 @@ $$4(x - 3) = 4x - 12$$
 
 The picture needs $x$ to be more than 3, but the rule holds for every number. With $x = 2$ the brackets hold $-1$, and four lots of that is $-4$. And $8 - 12$ is $-4$ too.
 
-**You already do this with numbers.** $7 \times 98$ is $7 \times (100 - 2)$. Open it: $7 \times 100 - 7 \times 2 = 686$. And $6 \times 14$ is $6 \times 10 + 6 \times 4 = 84$. Splitting a rectangle into easy parts is the same move.
+**You already do this with numbers.** $7 \times 98$ is $7 \times (100 - 2)$. Open it: $7 \times 100 - 7 \times 2 = 686$. And $6 \times 14$ is $6 \times 10 + 6 \times 4 = 84$. Splitting a rectangle into parts you can work out is the same move.
 
 **More inside.** If the brackets hold several $x$, they are multiplied too: five lots of $2x$ is $10x$, so $5(2x + 3) = 10x + 15$.
 
@@ -148,9 +158,15 @@ $10x + 15$. When $x = 4$ that is $40 + 15 = 55$. Check: the brackets hold 11, an
 
 1. The 3 is the height. $x + 4$ is the width, in two parts.
 2. The 3 multiplies both parts of the width. The part 3 by 4 has area 12, not 4.
-3. $9 \times 50 + 9 \times 2$ is two easy products: $450 + 18 = 468$.
+3. $9 \times 50 + 9 \times 2$ splits it into two smaller products: $450 + 18 = 468$.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Work out the price of 4 things at USD 19 each by taking 4 lots of 20, then taking away 4.
+
+**Worth keeping:** The number outside multiplies each part inside.
 
 ## Where this goes next
 

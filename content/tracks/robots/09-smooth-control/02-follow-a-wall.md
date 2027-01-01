@@ -23,7 +23,15 @@ estimatedMinutes: 45
 
 ## Start here
 
-Walk down a dark hallway with one hand held out toward the wall, not touching it. How do you keep the same gap? You do not walk in a zigzag of sharp turns. When the wall drifts a little closer you lean a little away, and when it drifts a lot closer you lean a lot.
+First, one from daily life. You are walking beside a wall and drift too close to it. Do you step toward the wall or away from it?
+
+<details><summary>Answer</summary>
+
+Away from it. You already know this one.
+
+</details>
+
+Walk down a clear hallway with one hand held out toward the wall, not touching it. How do you keep the same gap? You do not walk in a zigzag of sharp turns. When the wall drifts a little closer you lean a little away, and when it drifts a lot closer you lean a lot.
 
 ## The common wrong idea
 
@@ -173,6 +181,12 @@ The error is $-3000$, so the robot turns right as hard as the limit allows, look
 3. The error takes a long time to shrink, or never gets small.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** run one finger along a table next to its edge, keeping the same small gap, and notice which way you correct each time you drift.
+
+**Worth keeping:** measure, correct, and measure again, with a bigger correction for a bigger error.
 
 ## Where this goes next
 

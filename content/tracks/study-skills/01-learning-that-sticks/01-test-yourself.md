@@ -24,7 +24,15 @@ estimatedMinutes: 30
 
 ## Start here
 
-Two students get the same page and the same time. One reads it, then reads it again. The other reads it once, closes it, and writes down everything they can remember.
+You want to find out whether you know a friend's phone number by heart. Which tells you: reading it in your contacts, or saying it with the phone put away?
+
+<details><summary>Answer</summary>
+
+Saying it with the phone put away. You already know this one: you only find out what you remember when you can't see it.
+
+</details>
+
+Now a harder one. Two students get the same page and the same time. One reads it, then reads it again. The other reads it once, closes it, and writes down everything they can remember.
 
 Who remembers more five minutes later? Who remembers more next week? Make a guess for each before reading on.
 
@@ -145,6 +153,12 @@ A second question could be "What does a plant make, and what gas does it give of
 3. Check the right answer, fix yours, and try that one again later.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Pick one page or message you read today. Close it, say its main points, then open it and check what you missed.
+
+**Worth keeping:** Close it, recall it, check it.
 
 ## Where this goes next
 

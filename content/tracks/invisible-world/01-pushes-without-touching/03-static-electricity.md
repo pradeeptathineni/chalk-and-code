@@ -23,6 +23,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+First, one from daily life. You pull a wool sweater off over your head on a dry day. What often happens to your hair?
+
+<details><summary>Answer</summary>
+
+Some of it stands up or clings to the sweater. You already know this one. Here you'll find out why.
+
+</details>
+
 Rub a balloon on your hair, then hold it near a wall. It sticks. Hold it near a thin stream of water from a tap and the water bends towards it. What changed about the balloon when you rubbed it?
 
 ## The common wrong idea
@@ -31,7 +39,7 @@ Rub a balloon on your hair, then hold it near a wall. It sticks. Hold it near a 
 
 It feels right because nothing seems charged until you rub.
 
-Rubbing doesn't create anything. Everything is already full of electric charges: **protons** with a positive charge and **electrons** with a negative charge, in equal numbers, so they cancel out. Rubbing just **moves some electrons** from one thing to another. Now one thing has extra electrons (negative) and the other is missing some (positive).
+Rubbing doesn't create anything. Everything is already full of **charge**, the thing that lets a rubbed balloon pull on your hair. It comes in two kinds, positive and negative. **Protons** are tiny bits that carry the positive kind, and **electrons** are tiny bits that carry the negative kind. Usually a thing has equal numbers of each, so they cancel out. Rubbing just **moves some electrons** from one thing to another. Now one thing has extra electrons (negative) and the other is missing some (positive).
 
 ## The idea
 
@@ -125,6 +133,12 @@ Mainly the amount of charge and the distance it jumps. A doorknob spark jumps a 
 3. Lightning is a large electrical discharge between charged regions. The charge imbalance becomes strong enough to cross the air.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** run a plastic comb through dry hair, then hold it near tiny bits of torn paper and watch what they do.
+
+**Worth keeping:** rubbing does not make charge; it moves electrons from one thing to another.
 
 ## Where this goes next
 

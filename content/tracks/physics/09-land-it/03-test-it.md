@@ -21,6 +21,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+First, one from daily life. You toss a rolled-up sock at the same basket ten times. Does it land in exactly the same spot each time?
+
+<details><summary>Answer</summary>
+
+No. You already know this one.
+
+</details>
+
 The cup is down. Your notebook says where the ball will land and how far off you might be.
 
 Before you let go: if the ball lands 0.4 cm from your number, were you right? What about 2 cm? What about 2 cm on the first run and 0.3 cm on the second?
@@ -151,7 +159,9 @@ The gates measured the speed the ball really had, spin, heat, and all. The short
 
 </details>
 
-## Finish the project
+## Try it outside the lesson
+
+**Finish the project:**
 
 Write one page in your notebook that someone who wasn't there could check:
 
@@ -163,6 +173,10 @@ Write one page in your notebook that someone who wasn't there could check:
 - one thing that surprised you
 
 Press **Keep this experiment** once more, then add the kept entry to your portfolio. It opens with your setup in it, ready to run again.
+
+**One thing to do today:** toss a rolled-up sock at the same spot on the floor ten times and look at how the landings scatter.
+
+**Worth keeping:** decide what counts as right before you test, and judge your prediction against the scatter.
 
 ## Where this goes next
 

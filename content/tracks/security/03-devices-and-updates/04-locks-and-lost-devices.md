@@ -36,22 +36,22 @@ It probably holds your email, and email can reset other accounts. It holds photo
 
 ## The idea
 
-**Lock it.** Use at least a 6-digit PIN, or a longer passcode. NIST requires at least four characters for a secret that unlocks a device, and recommends six or more. Avoid `123456`, `000000`, birthdays and patterns. A fingerprint or face unlock is handy, with the PIN behind it. Set the screen to lock itself after a short wait, and don't share the PIN with friends.
+**Lock it.** Use at least a 6-digit PIN, or a longer passcode. NIST, a US standards agency, requires at least four characters for a secret that unlocks a device, and recommends six or more. Avoid `123456`, `000000`, birthdays and patterns. A fingerprint or face unlock is handy, with the PIN behind it. Set the screen to lock itself after a short wait, and don't share the PIN with friends.
 
-**Prepare.** Turn on the find-my-device feature, and backups. Note the device's model. Add a lock-screen message with a way to return it, using an adult's contact, not your home address.
+**Prepare.** Turn on the find-my-device feature, and backups. Note the device's model. Add a lock-screen message with a way to return it, with a number or email that reaches you (a child uses an adult's), not your home address.
 
-**If it goes missing:**
+**If it goes missing:** it happens to anyone, so take the steps one at a time.
 
-1. Tell an adult or teacher straight away.
+1. Under 18, tell an adult or teacher straight away. An adult goes on to step 2, and tells work or school if the device is theirs.
 2. From another device, use find-my-device to locate, ring or lock it.
 3. Don't go to collect it from a stranger or an unfamiliar place. Give the location to police.
 4. Change the passwords of your email and other key accounts, and sign the device out from their security pages.
 5. Phone: contact the carrier to suspend service. Payment cards on it: tell the bank.
 6. If it won't come back, erase it remotely.
 
-Watch out afterwards: a text saying "Your phone has been found, sign in here" may be phishing. Open the official site yourself.
+Watch out afterwards: a text saying "Your phone has been found, sign in here" may be phishing, a message that tricks you into giving away a sign-in. Open the official site yourself.
 
-Before you sell or give away a phone, back up what you want, sign out and remove the phone from your accounts, then do a factory reset.
+Before you sell or give away a phone, back up what you want, sign out and remove the phone from your accounts, then do a factory reset, which erases it back to how it was when new.
 
 ## Play with it
 
@@ -116,7 +116,7 @@ Change the PIN now. Check which fingerprints and faces are enrolled and remove a
 
 <details><summary>Answer</summary>
 
-Back up what you want, move sign-in apps and passkeys, sign out of accounts and remove the phone from them, then use the factory reset and remove the SIM and any memory card.
+Back up what you want, move sign-in apps and passkeys (sign-ins saved on the device that replace passwords), sign out of accounts and remove the phone from them, then use the factory reset and remove the SIM and any memory card.
 
 </details>
 
@@ -128,11 +128,17 @@ Back up what you want, move sign-in apps and passkeys, sign out of accounts and 
 
 <details><summary>Answer</summary>
 
-1. Tell an adult.
+1. A child tells an adult. An adult locates or locks it from another device.
 2. Email.
 3. Find-my-device, screen lock or backup.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** check that your screen lock and find-my-device are both on.
+
+**Worth keeping:** set up the lock and the finder before you need them.
 
 ## Where this goes next
 

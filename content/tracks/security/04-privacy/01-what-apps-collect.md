@@ -37,7 +37,7 @@ Data comes from three places.
 | Source | Examples |
 |---|---|
 | You give it | name, birthday, photos, messages, searches |
-| Your device gives it | location, contacts, camera, microphone, device ID, internet address |
+| Your device gives it | location, contacts, camera, microphone, device ID (a number that tells your device apart), internet address |
 | Someone works it out | your age group, interests, friends, daily routine |
 
 Single facts look harmless. Together they can say a lot: a school uniform in one photo, a practice time in another, and a street sign in a third tell a stranger where you'll be.
@@ -129,6 +129,12 @@ What it collects from students, whether accounts or real names are needed, how t
 3. A parent.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** open the permissions for one app and turn off one it does not need for its job.
+
+**Worth keeping:** ask what the app needs to do its job; the rest is a choice.
 
 ## Where this goes next
 

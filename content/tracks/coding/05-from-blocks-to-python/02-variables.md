@@ -23,6 +23,8 @@ estimatedMinutes: 35
 
 ## Start here
 
+A sign by a door says how many people are inside: 4. One more walks in. What should the sign say now? You already know this one: 5. You took the old number, added one, and put the new number back.
+
 In math, can $x = x + 1$ ever be true? In Python, `x = x + 1` is a normal, useful line. What could it mean?
 
 ## The common wrong idea
@@ -212,6 +214,12 @@ For 135 it shows `2 hours and 15 minutes`, since 2 × 60 + 15 = 135.
 3. 1, the remainder after 7 is split into twos.
 
 </details>
+
+## Try it outside the lesson
+
+Today, keep one count on paper, and each time it changes, cross out the old value and write the new one.
+
+**Worth keeping:** `=` works out the right side first, and then stores it under the name on the left.
 
 ## Where this goes next
 

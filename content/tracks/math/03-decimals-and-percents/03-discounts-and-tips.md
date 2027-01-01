@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+A toy costs 10 dollars and the shop takes 1 dollar off. What do you pay?
+
+<details><summary>Answer</summary>
+
+9 dollars. You already know this one: money off comes out of the price.
+
+</details>
+
 A shirt costs USD 40. The shop raises the price by 50%, then puts up a "50% off" sign. Are you back at USD 40?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ A shirt costs USD 40. The shop raises the price by 50%, then puts up a "50% off"
 The numbers match, but they are percents of **different** wholes. The rise is half of 40. The fall is half of the new, larger price.
 
 ## The idea
+
+A percent off or a percent added is always a percent of one particular amount.
 
 A **discount** is a percent taken off the price. A **tip** is a percent of the bill added on. Tipping customs differ from place to place; here it is just the arithmetic.
 
@@ -136,6 +146,12 @@ No. $100 \times 0.8 = 80$, then $80 \times 0.8 = 64$. That is 36% off, because t
 3. It is a percent of a smaller price.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Find a sale that says a percent off. Work out what percent you would pay, write it as a decimal, and multiply the old price by it.
+
+**Worth keeping:** Ask: a percent of what?
 
 ## Where this goes next
 

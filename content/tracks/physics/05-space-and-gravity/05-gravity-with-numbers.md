@@ -21,6 +21,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You toss a ball straight up. What does it do next?
+
+<details><summary>Answer</summary>
+
+It comes back down. You already know this one.
+
+</details>
+
 Here are two facts that don't seem to fit together.
 
 The Moon has about one eighty-first of the Earth's mass. So you might expect to weigh one eighty-first as much there. But astronauts on the Moon weighed about one *sixth* of their Earth weight. Much more than expected.
@@ -166,9 +174,13 @@ A scale reads how hard the floor pushes up on you, not how hard gravity pulls. T
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
-Keep your table of pull against distance in your notebook, with the sketch. You'll meet the same curve again whenever something spreads out from a point.
+**Keep this:** Keep your table of pull against distance in your notebook, with the sketch. You'll meet the same curve again whenever something spreads out from a point.
+
+**One thing to do today:** in a darkened room, hold a flashlight or phone light near a wall and then farther back, and watch the patch spread and dim, the way gravity's pull thins with distance.
+
+**Worth keeping:** twice as far from a planet's center, its pull is a quarter.
 
 ## Where this goes next
 

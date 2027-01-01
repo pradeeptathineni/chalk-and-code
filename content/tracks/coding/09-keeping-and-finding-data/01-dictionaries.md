@@ -21,6 +21,8 @@ defaultView: learn
 
 ## Start here
 
+A price board says tea 2, juice 3, soup 5. What does juice cost? You already know this one: 3. You went to the name and read the number beside it.
+
 You have two lists: `names = ["Ana", "Bo", "Cy"]` and `scores = [7, 3, 8]`. What is Bo's score? Notice the two steps you took: first find Bo's position, then read the same position in the other list. What goes wrong if someone sorts one list and not the other?
 
 ## The common wrong idea
@@ -237,6 +239,12 @@ a
 3. 0.
 
 </details>
+
+## Try it outside the lesson
+
+Today, write three things and their prices as pairs, name first, and then find one price by its name.
+
+**Worth keeping:** a dictionary finds a value by its key, not by its position.
 
 ## Where this goes next
 

@@ -21,6 +21,8 @@ defaultView: learn
 
 ## Start here
 
+Three friends each shake hands once with each of the others. How many handshakes is that? You already know this one: 3.
+
 A class of 30 shakes hands, everyone with everyone. How many handshakes?
 
 Each of the 30 shakes 29 hands. That is 30 × 29 = 870, but it counts each handshake twice, once from each side, so 435. Now the whole school does it: 600 people. That is 600 × 599 ÷ 2 = 179,700. Twenty times the people, and about four hundred times the handshakes.
@@ -204,6 +206,12 @@ That is the handshake count for 5 people: 5 × 4 ÷ 2.
 3. Make it right, with tests to prove it stays right while you change it.
 
 </details>
+
+## Try it outside the lesson
+
+Today, count the handshakes for 4 people and then for 5, and see how the number grows.
+
+**Worth keeping:** what matters is how the work grows when the data grows.
 
 ## Where this goes next
 

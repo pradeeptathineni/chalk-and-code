@@ -21,6 +21,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You have 6 apples and 9 pears. Can you fill 3 bags that are all the same, with nothing left over? What goes in each?
+
+<details><summary>Answer</summary>
+
+Yes: 2 apples and 3 pears in each bag. You already know this one: you shared each pile into 3 equal parts.
+
+</details>
+
 A rectangle has two parts. One has area $6x$ and the other has area 9. The rectangle is 3 high. How wide is each part? How wide is the whole rectangle?
 
 ## The common wrong idea
@@ -148,6 +156,12 @@ $3x + 12 = 3(x + 4)$, so each friend pays $x + 4$ dollars: a ticket at $x$ and a
 3. Open the brackets again. You should get the expression you started with.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Count out 16 of one small thing and 24 of another. Find the most identical groups you can make with nothing left over.
+
+**Worth keeping:** Take out the greatest common factor, then open the brackets to check.
 
 ## Where this goes next
 

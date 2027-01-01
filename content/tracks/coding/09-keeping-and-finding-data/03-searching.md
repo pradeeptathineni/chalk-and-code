@@ -21,7 +21,9 @@ defaultView: learn
 
 ## Start here
 
-Think of a number from 1 to 100. A friend guesses, and you only say "too low", "too high", or "yes".
+A friend is thinking of a number from 1 to 10. You guess 5, and your friend says "too high". Could the number be 8? You already know this one: no, because 8 is higher than 5.
+
+Now think of a number from 1 to 100. A friend guesses, and you only say "too low", "too high", or "yes".
 
 A friend who guesses 1, 2, 3, … might need 100 guesses. A friend who guesses 50 first throws away half the numbers with one guess, whichever way you answer. Guess the middle of what is left each time and no number from 1 to 100 survives more than 7 guesses. Try it on someone.
 
@@ -88,7 +90,7 @@ It prints:
 
 Follow the search for 26: `low` 0 and `high` 9 give middle 4, which holds 19, too small. `low` becomes 5 and the middle is 7, which holds 47, too big. `high` becomes 6 and the middle is 5, which holds 26. Three looks, where one by one would take six.
 
-Each look halves what is left, so the number of looks is how many times you can halve the list before one item remains:
+Each look halves what is left. So count how many times you can halve the list, dropping any remainder, before one item remains, then add one last look at that item:
 
 | Items | One by one, at worst | By halves, at worst |
 |---|---|---|
@@ -248,6 +250,12 @@ It prints:
 3. A value that can't be a position, such as -1, or `False`.
 
 </details>
+
+## Try it outside the lesson
+
+Today, ask a friend to think of a number from 1 to 100, guess the middle of what is left each time, and count your guesses.
+
+**Worth keeping:** halving works only when the items are in order.
 
 ## Where this goes next
 

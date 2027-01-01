@@ -23,6 +23,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+First, one from daily life. A table stands between you and a door. Do you walk through the table or around it?
+
+<details><summary>Answer</summary>
+
+Around it. You already know this one. A robot with a map has to do the same.
+
+</details>
+
 Drop a pebble in a pond. The ripple reaches the near bank first and the far bank last. If a log lies in the water, the ripple bends around its ends and still arrives behind it, a little later. The time the ripple takes to reach a spot tells you how far that spot is from the pebble by the shortest way around everything.
 
 A robot with a map can do the same thing with numbers.
@@ -177,6 +185,12 @@ In Yard 2 the wall rule gets there, by 49 steps where 11 would do. In Yard 3 the
 3. No way exists from the robot to the goal.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** draw a grid of 3 by 3 squares, write 0 in one corner, and number the other squares outward, one step at a time, moving only across shared sides.
+
+**Worth keeping:** number outward from the goal, then step to smaller numbers to take a shortest way.
 
 ## Where this goes next
 

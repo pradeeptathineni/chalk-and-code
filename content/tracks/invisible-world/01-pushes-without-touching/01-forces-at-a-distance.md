@@ -22,7 +22,15 @@ estimatedMinutes: 25
 
 ## Start here
 
-Hold a fridge magnet a finger's width from the fridge door. Let go. It jumps the gap. Nothing touched it. So what pushed it?
+First, one from daily life. You let go of a sock you are holding in the air. Which way does it go?
+
+<details><summary>Answer</summary>
+
+Down, with nothing pushing it from above. You already know this one: it is gravity.
+
+</details>
+
+Hold a small, solid magnet (not a flat, bendy one) very close to the fridge door, not touching it. Let go. It jumps the gap. Nothing touched it. So what pushed it?
 
 ## The common wrong idea
 
@@ -36,13 +44,15 @@ Most pushes and pulls you feel *are* touching: kicking a ball, pushing a door. B
 
 Scientists explain these forces with the idea of a **field**. A magnet fills the space around it with an invisible magnetic field. Anything magnetic that sits in that field feels a push or a pull. You can't see the field, but you can map it: a compass needle turns to line up with it, wherever you put it.
 
+Two words in the table: **mass** is how much stuff a thing is made of, and **charge** is what a rubbed balloon picks up that lets it pull on your hair.
+
 | Force | What makes the field | What feels it | Pulls, pushes, or both? |
 |---|---|---|---|
 | Gravity | anything with mass | anything with mass | only pulls |
 | Magnetism | magnets, and electric currents | magnets, electric currents, iron, steel, nickel | both |
 | Electric force | electric charges | electric charges | both |
 
-All three fields get **weaker with distance**, and fast. Move a magnet twice as far away and its pull drops to well under half. That's why the fridge magnet only jumps when it's close.
+All three fields get **weaker with distance**, and fast. Move a magnet twice as far away and its pull drops to well under half. That's why the magnet only jumps when it's very close.
 
 ## Play with it
 
@@ -128,6 +138,12 @@ The Moon has an enormous mass, so the total pull is huge. It also moves sideways
 3. The field usually gets weaker as you move away. The influence spreads over a larger area.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** drop a sock, then hold a solid magnet (not a flat, bendy one) very close to the fridge door, not touching, and let go. Name the force that moved each one. Use one magnet that is small but still too big to swallow, never tiny loose ones: swallowed magnets can badly injure you, and a swallowed magnet needs a doctor right away ([CPSC on magnets](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Magnets), checked January 1, 2027).
+
+**Worth keeping:** some pushes and pulls work without touching, and they get weaker with distance.
 
 ## Where this goes next
 

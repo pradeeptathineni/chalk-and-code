@@ -22,6 +22,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+First, one from daily life. You hold an open umbrella on a windy day. What do you feel?
+
+<details><summary>Answer</summary>
+
+The air pushing on it. You already know this one: air can push. Here you'll find out that it pushes even when it is still.
+
+</details>
+
 Hold your hand flat, palm up. The air is pressing down on it with about the weight of a large adult. Why can't you feel it?
 
 ## The common wrong idea
@@ -105,6 +113,12 @@ With no air inside, nothing pushed the halves apart, while the outside air pushe
 3. Pressure pushes from every direction, including inside your body. The forces balance, so you do not feel a net push.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** drop a flat sheet of paper, then crumple it into a ball and drop it again. Watch how much longer the air holds up the flat one.
+
+**Worth keeping:** air is made of moving particles, and their hits push on everything from every side.
 
 ## Where this goes next
 

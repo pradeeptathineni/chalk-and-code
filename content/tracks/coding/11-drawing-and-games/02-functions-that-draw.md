@@ -21,6 +21,8 @@ defaultView: learn
 
 ## Start here
 
+You draw a small square and then a large one. What changed, the number of sides or their length? You already know this one: the length.
+
 You can draw a square, a triangle, and a hexagon. Each took its own loop with its own numbers. Look at the three loops side by side: only two numbers change, how many sides and how long. When only the numbers change, the loop wants to be a function, and the numbers want to be its inputs.
 
 ## The common wrong idea
@@ -224,6 +226,12 @@ for n in range(20):
 3. It can then be repeated and combined with other functions, and each copy lands where you expect.
 
 </details>
+
+## Try it outside the lesson
+
+Today, write the steps for drawing a house on paper, with its size left as a blank, and follow them twice with two sizes.
+
+**Worth keeping:** a drawing function that ends where it began is safe to use again.
 
 ## Where this goes next
 

@@ -21,6 +21,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. Two people leave the same door at the same time. A minute later one is much farther down the street. Who walked faster?
+
+<details><summary>Answer</summary>
+
+The one who is farther down the street. You already know this one. Here the same idea reads a photograph.
+
+</details>
+
 A camera's shutter is held open in a dark room. A lamp flashes four times a second while something moves across the picture. You get one photograph with the thing in it many times over.
 
 In one such picture the images are crowded together on the left and spread far apart on the right.
@@ -162,9 +170,13 @@ Slope: $(2.3 - 0.3) \div 4 = 0.5$ m/s. The 0.3 m is where the thing was when the
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
-Copy one of your tables into your notebook, with the slope you read from it and one sentence on what the motion was. In the final unit you will measure a real launch speed, and this is the method.
+**Keep this:** Copy one of your tables into your notebook, with the slope you read from it and one sentence on what the motion was. In the final unit you will measure a real launch speed, and this is the method.
+
+**One thing to do today:** clear a path, then walk it while someone claps a steady beat, one step per clap, first with short steps and then with long ones, and say which was faster.
+
+**Worth keeping:** with a steady beat, a wider gap between positions means a higher speed.
 
 ## Where this goes next
 

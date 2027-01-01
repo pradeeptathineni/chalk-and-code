@@ -23,6 +23,8 @@ estimatedMinutes: 45
 
 ## Start here
 
+Three people stand in a line, and you are last. The one at the front is number 1, and the next is number 2. What number are you? You already know this one: 3.
+
 You're in a long line for a concert and you can't see the front. You want to know your place in the line, and you can't step out to count.
 
 You could tap the person in front and ask, "What number are you?" They don't know either. What should they do? And what does the person at the very front say?
@@ -297,6 +299,12 @@ It prints:
 3. No. Each call has its own copy of the function's names.
 
 </details>
+
+## Try it outside the lesson
+
+Today, write down what each of four people in a line says to pass their places back, starting with the person at the front.
+
+**Worth keeping:** a function that calls itself needs a stopping case and a step toward it.
 
 ## Where this goes next
 

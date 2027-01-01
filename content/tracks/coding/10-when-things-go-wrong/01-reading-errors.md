@@ -21,6 +21,8 @@ defaultView: learn
 
 ## Start here
 
+A friend asks you to meet at number 12 on your street. Which house do you go to? You already know this one: number 12. A message that names a place tells you where to look.
+
 This program stops with an error. Before reading on, find three facts in the message: the kind of error, the line, and what Python says is wrong.
 
 ```text
@@ -54,7 +56,7 @@ Six kinds cover most of what you will meet:
 
 | Error | Python couldn't… | Usual cause |
 |---|---|---|
-| `SyntaxError` | read the program at all | a missing `:`, bracket, or quote, often on the line **before** the one named |
+| `SyntaxError` | read the program at all | a missing `:`, bracket, or quote. If the line named looks right, check the one before it |
 | `NameError` | find a name | a spelling slip, or using a name before giving it a value |
 | `TypeError` | do that with those kinds of value | text where a number is needed, or the wrong number of inputs to a function |
 | `ValueError` | use that particular value | `int("twelve")` |
@@ -203,7 +205,7 @@ except:
 <details><summary>Answer</summary>
 
 1. `NameError`, `TypeError`, `IndexError`, `ValueError`.
-2. The line before, for a bracket or quote that was never closed, or a missing colon.
+2. The lines before it, for where the trouble started: a name given the wrong value, or a bracket or quote that was never closed.
 3. The error jumps past `"after"`:
 
 ```text
@@ -245,6 +247,12 @@ It prints:
 3. Nothing. It is skipped.
 
 </details>
+
+## Try it outside the lesson
+
+Today, take one error name from this lesson and write a line of code that would cause it.
+
+**Worth keeping:** read an error from the last line up.
 
 ## Where this goes next
 

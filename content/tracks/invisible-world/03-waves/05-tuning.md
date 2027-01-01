@@ -150,9 +150,9 @@ Its hill is too wide: too much energy is being taken out of the circuit, which a
 
 </details>
 
-## Where this is used
+## Try it outside the lesson
 
-Every radio, television, phone, and wifi device tunes this way, with many tuned circuits where a simple radio has one. A singer who holds the right note can set a wine glass ringing. Engineers check that a bridge's own frequencies don't match the rhythm of footsteps or wind. And a hospital scanner tunes to the frequency at which the hydrogen in your body answers.
+**Where this is used:** Every radio, television, phone, and wifi device tunes this way, with many tuned circuits where a simple radio has one. A singer who holds the right note can set a wine glass ringing. Engineers check that a bridge's own frequencies don't match the rhythm of footsteps or wind. And a hospital scanner tunes to the frequency at which the hydrogen in your body answers.
 
 **Stay safe:** nothing to build here. When you do build the radio, its tuned circuit runs on the tiny power of the radio wave alone.
 

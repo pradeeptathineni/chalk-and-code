@@ -24,6 +24,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. Which is harder to remember, one phone number or twenty different ones?
+
+<details><summary>Answer</summary>
+
+Twenty. You already know this one. Passwords pile up the same way.
+
+</details>
+
 Count the accounts you have: school, email, games, shops, video. Write the number down.
 
 The lesson on passwords said each one should be long, random, and used once. Could you remember that many? Could anyone?
@@ -164,13 +172,15 @@ The login lives in one shared place, with a made password nobody needs to know. 
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** find the password manager already on your phone or browser, and look at how many logins it holds. If you're under 13, do it with a parent.
+
+**Worth keeping:** no fill means stop.
+
 ## Where this goes next
 
 - [Passkeys and getting back in](./04-passkeys.md)
-
-**Do today:** find the password manager already on your phone or browser, and look at how many logins it holds. If you're under 13, do it with a parent.
-
-**Worth keeping:** no fill means stop.
 
 ## Sources and credits
 

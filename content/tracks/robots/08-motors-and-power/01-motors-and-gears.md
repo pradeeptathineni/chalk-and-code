@@ -21,6 +21,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+First, one from daily life. Which takes more push from your legs, walking up a steep hill or along flat ground?
+
+<details><summary>Answer</summary>
+
+Up the steep hill. You already know this one.
+
+</details>
+
 On a bicycle, the low gear makes a hill easy, but your feet spin fast and the bike moves slowly. The high gear is hard to push, and the bike flies on flat road. Your legs are the same in both. So what does changing gear change?
 
 ## The common wrong idea
@@ -186,9 +194,13 @@ About twice the drag: 1.0 N. That is 1.0 ÷ 0.2 = 5 to 1, the Strong gearing, fo
 
 </details>
 
-## Away from the screen
+## Try it outside the lesson
 
-Turn a bicycle upside down, with an adult nearby, and keep fingers, hair, and sleeves away from the chain and the spokes. Count the teeth on the front ring and on one back sprocket. Mark the tire with tape, turn the pedals once by hand, and count the wheel's turns. A bicycle is geared the other way from a robot: the big ring drives the small one, so the wheel turns more times than the pedals. Check your count against front teeth ÷ back teeth.
+**Away from the screen:** Turn a bicycle upside down, with an adult nearby, and keep fingers, hair, and sleeves away from the chain and the spokes. Count the teeth on the front ring and on one back sprocket. Mark the tire with tape, turn the pedals once by hand, and count the wheel's turns. A bicycle is geared the other way from a robot: the big ring drives the small one, so the wheel turns more times than the pedals. Check your count against front teeth ÷ back teeth.
+
+**One thing to do today:** a gear on a motor has 10 teeth and it turns a wheel's gear with 30. Work out how many times the motor's gear turns for one turn of the wheel.
+
+**Worth keeping:** gears trade speed for push: what you gain in one you pay for in the other.
 
 ## Where this goes next
 

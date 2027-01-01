@@ -22,13 +22,21 @@ estimatedMinutes: 40
 
 ## Start here
 
+A big jar holds marbles, nearly all of them blue. You shake it and take out a handful. Which color do you expect to see most?
+
+<details><summary>Answer</summary>
+
+Blue. You already know this one: a mixed handful tends to look like the jar it came from.
+
+</details>
+
 A school has 800 students. The cook wants to know how many would buy a vegetable curry on Fridays. Asking all 800 would take a week.
 
 Could she ask 40 and trust the answer? Would it matter which 40? Decide what you think before you read on.
 
 ## The common wrong idea
 
-"A sample only counts if it's most of the group."
+"A sample only counts if it's most of the group." A **sample** is the part of a group that you ask or look at.
 
 People say this about polls: "They only asked a thousand people, and there are millions of us." It sounds careful. It's also not how samples work.
 
@@ -36,7 +44,9 @@ Stir a pot of soup well and one spoonful tells you whether it needs salt, howeve
 
 ## The idea
 
-**The words.** The whole group you want to know about is the **population**. The part you look at is the **sample**. The sample's share is your **estimate** of the population's share.
+A fairly picked part of a group tells you about the whole group, give or take, and a bigger part narrows the give or take.
+
+**The words.** The whole group you want to know about is the **population**. The part you look at is the sample. The sample's share is your **estimate** of the population's share.
 
 **Handfuls differ.** Take a handful of 20 counters from a bag that is 35% red. You might get 7 red, which is 35%. You might just as easily get 5 or 9. No handful is wrong. Each is one honest look at the bag.
 
@@ -166,6 +176,12 @@ No. $44 \div 80 = 0.55$, which is 55%. Give or take 10 points, that's from 45% t
 3. About four times as big.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Find a poll or a star rating, and ask who answered, how they were picked and how many there were.
+
+**Worth keeping:** A big lopsided sample is still lopsided.
 
 ## Where this goes next
 

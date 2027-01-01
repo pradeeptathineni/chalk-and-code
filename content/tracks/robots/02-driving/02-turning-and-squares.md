@@ -23,11 +23,19 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You are facing a door, and you turn until your back is to it. Was that a whole turn or half of one?
+
+<details><summary>Answer</summary>
+
+Half of one. You already know this one.
+
+</details>
+
 Walk a square on the floor. At each corner, how much do you turn? Is it the same every time? Now try a triangle and notice how your turn changes.
 
 ## The common wrong idea
 
-"`turnLeft(1, 90)` turns 90 degrees." It feels right because 90 is the number of degrees in a square's corner. The second number is **seconds**, not degrees. That command would spin the robot for a minute and a half. The robot has no command for an angle, only a speed and a time.
+"`turnLeft(1, 90)` turns 90 degrees." It feels right because 90 is the number of degrees in a square's corner. The second number is **seconds**, not degrees. That command asks for 90 seconds of spinning, a minute and a half (the yard stops at 60 seconds). The robot has no command for an angle, only a speed and a time.
 
 ## The idea
 
@@ -79,7 +87,7 @@ Make each side of the square 30 cm, using speed 0.5 for the turns (yard values).
 
 ## Your turn (faded example)
 
-An equilateral triangle. Fill in the turn, at speed 1 in the yard.
+An equilateral triangle (all three sides the same length). Fill in the turn, at speed 1 in the yard.
 
 ```text
 forward(1, 2)
@@ -134,7 +142,7 @@ Turn right a quarter turn to face down: `turnRight(1, 0.3)`. Drive 60 cm: `forwa
 
 1. What does the second number in `turnLeft` mean?
 2. How many degrees do you turn in total around a square?
-3. What is each corner turn of a regular pentagon?
+3. What is each corner turn of a regular pentagon (5 equal sides and corners)?
 
 <details><summary>Answer</summary>
 
@@ -143,6 +151,12 @@ Turn right a quarter turn to face down: `turnRight(1, 0.3)`. Drive 60 cm: `forwa
 3. $360 \div 5 = 72$ degrees.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** walk around a table or a rug and count your quarter turns until you face the way you started.
+
+**Worth keeping:** the second number in a turn is seconds, not degrees.
 
 ## Where this goes next
 

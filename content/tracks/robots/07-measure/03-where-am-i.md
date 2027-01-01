@@ -23,7 +23,15 @@ estimatedMinutes: 50
 
 ## Start here
 
-Close your eyes in the middle of a room. Take four steps forward, turn left, four steps, turn left, and so on around a square. Before you open your eyes, point to where you started. How sure are you? What would make you surer?
+First, one from daily life. You ride in a car with your eyes closed. Is it easier to guess where you are after one turn or after twenty?
+
+<details><summary>Answer</summary>
+
+After one turn. You already know this one.
+
+</details>
+
+Clear a space in the middle of a room, ask someone to watch out for you, and close your eyes. Take four steps forward, turn left, four steps, turn left, and so on around a square. Before you open your eyes, point to where you started. How sure are you? What would make you surer?
 
 ## The common wrong idea
 
@@ -216,6 +224,12 @@ The error grows with the distance, so over 60 m it could be off by meters. Marke
 3. Replace a guessed position with a measured one.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** on paper, start at a dot, draw 3 squares east, 2 north and 3 west, then say where you are compared with the start.
+
+**Worth keeping:** adding up your moves gives a guess, and a landmark lets you check it.
 
 ## Where this goes next
 

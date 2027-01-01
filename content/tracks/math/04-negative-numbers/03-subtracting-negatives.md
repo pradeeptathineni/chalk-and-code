@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You owe 4 dollars. Your friend says you don't have to pay any of it. How much do you owe now?
+
+<details><summary>Answer</summary>
+
+Nothing. You already know this one: once your friend cancels a debt, you don't owe it.
+
+</details>
+
 You owe USD 5 for a snack. Your friend says, "Forget USD 3 of it." Did you gain or lose? Which calculation describes it?
 
 ## The common wrong idea
@@ -33,11 +41,11 @@ The slogan drops the question of **which** minuses. $-5 - 3$ starts in debt and 
 
 ## The idea
 
+Subtracting a number does the same as adding its opposite.
+
 Taking away a debt leaves you better off. Removing $-3$ does the same as adding 3.
 
 $$-5 - (-3) = -5 + 3 = -2$$
-
-In general, **subtracting a number is the same as adding its opposite**.
 
 A pattern shows why. Each time the number taken away drops by 1, the answer rises by 1.
 
@@ -143,6 +151,12 @@ $5 - (-2) = 7$ up. $-1 - 5 = -6$, so 6 down. Net change $7 + (-6) = 1$, which ma
 3. Add the answer to the number subtracted. You should get the starting number.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Mark zero on a clear floor with nothing behind you. Walk $-5 - (-3)$: start 5 steps left of zero, face left, step 3 backwards, and check that you are at $-2$.
+
+**Worth keeping:** Subtracting a number is adding its opposite.
 
 ## Where this goes next
 

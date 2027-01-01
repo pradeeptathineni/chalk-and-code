@@ -23,6 +23,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+First, one from daily life. You let a swing go from one side without pushing. Does it come up higher on the other side than where you started?
+
+<details><summary>Answer</summary>
+
+No. You already know this one. A coaster cart follows the same rule.
+
+</details>
+
 A coaster with no motor after the first hill has to get over every later hill. Which should be the tallest hill, and why?
 
 ## The common wrong idea
@@ -129,6 +137,12 @@ No. Without a push it has only the energy of the 1 m start, and air and the pivo
 3. It turns some into heat. The total is unchanged, but less is left for height and motion.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** on stairs, notice that you could give back only the height you have climbed. That stored height is what a coaster spends.
+
+**Worth keeping:** without a motor or a push, nothing climbs higher than where it started from rest.
 
 ## Where this goes next
 

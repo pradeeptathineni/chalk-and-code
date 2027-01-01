@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. A small bird chirps and a big truck honks. Which of the two sounds is higher?
+
+<details><summary>Answer</summary>
+
+The bird's chirp. You already know this one. Here you'll choose how high with a number.
+
+</details>
+
 In `beep(0.5, 880)` there are two numbers. One is about time and one is about how high the sound is. Which is which? Guess, then change one at a time and listen.
 
 ## The common wrong idea
@@ -136,6 +144,12 @@ Split 1.2 seconds into three equal parts of 0.4. For example `beep(0.4, 660)` th
 3. It goes up one octave: the same note, higher.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** listen for two beeps or chimes at home, and say which one is higher and which one lasts longer.
+
+**Worth keeping:** in beep, the first number is how long and the second is how high.
 
 ## Where this goes next
 

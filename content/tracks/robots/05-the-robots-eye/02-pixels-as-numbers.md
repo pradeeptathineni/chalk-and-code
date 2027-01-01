@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. A phone screen is switched off, so it gives no light at all. What color does it look?
+
+<details><summary>Answer</summary>
+
+Black, or very dark. You already know this one.
+
+</details>
+
 A screen has no yellow lights in it, yet it shows yellow. What could it be using?
 
 ## The common wrong idea
@@ -70,7 +78,7 @@ Add the lines above to the program in the yard.
 Try this:
 1. Print the three numbers of the middle pixel. Turn the robot and print again.
 2. Paint every red pixel yellow.
-3. Make a negative: for every pixel, use `makeColor(255 - getRed(pixel), 255 - getGreen(pixel), 255 - getBlue(pixel))`.
+3. Make a negative, a picture with every color number flipped: for every pixel, use `makeColor(255 - getRed(pixel), 255 - getGreen(pixel), 255 - getBlue(pixel))`.
 
 ## Worked example
 
@@ -143,6 +151,12 @@ White (255, 255, 255) and yellow (255, 255, 0) also have a lot of red. Asking fo
 3. Black.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** pick a color you can see and guess its red, green and blue numbers, each from 0 to 255.
+
+**Worth keeping:** each color pixel is three numbers: red, green and blue.
 
 ## Where this goes next
 

@@ -34,6 +34,8 @@ It feels right because a small sound goes in and a big sound comes out. But ener
 
 **A transistor lets a tiny current control a large one. Feed it the crystal set's signal, and a battery drives the earpiece with a bigger copy of the same shape.**
 
+The earpiece in this circuit is not the crystal one from your radio. It is a 2,000-ohm earpiece with a coil of wire and a magnet inside, which lets the battery's steady current flow through it, as a crystal earpiece would not.
+
 ### Why the crystal set is quiet
 
 A crystal set has only one supply of energy: the radio wave that its antenna catches. From a middling station, that is a few billionths of a watt by the time it reaches the earpiece. Close to a big transmitter it can be thousands of times more, but for most stations it is a sound for one ear in a quiet room. Nothing in the set can add to it, because nothing in the set has any energy of its own.
@@ -160,9 +162,9 @@ Lower the resting current, or make the signal going in smaller. (A battery with 
 
 </details>
 
-## Where this is used
+## Try it outside the lesson
 
-An early hearing aid was this lesson in a small case: a microphone, a few transistors, a tiny cell, and an earpiece. Today's do the same job with a chip. A phone's microphone signal passes through amplifier after amplifier before it reaches the antenna. And an electric guitar player often clips on purpose: the growl of a rock guitar is the sound of waves with their tops cut off.
+**Where this is used:** An early transistor hearing aid was this lesson in a small case: a microphone, a few transistors, a tiny cell, and an earpiece. Today's do the same job with a chip. A phone's microphone signal passes through amplifier after amplifier before it reaches the antenna. And an electric guitar player often clips on purpose: the growl of a rock guitar is the sound of waves with their tops cut off.
 
 **One thing to do today:** play a song on a small, cheap speaker, or a phone's own speaker, and turn it up to the top. Listen for the point where it stops getting louder and starts getting rougher. That is clipping. (Many phones hold the sound back before it clips, so a cheap speaker shows it better.)
 

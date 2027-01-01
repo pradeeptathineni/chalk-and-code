@@ -22,6 +22,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+First, one from daily life. You tap a table gently, and then hard. Which tap makes the louder sound?
+
+<details><summary>Answer</summary>
+
+The hard one. You already know this one. Here you'll find out what sound is, and what makes it loud or high.
+
+</details>
+
 Some shops once played a very high-pitched buzz outside their doors to keep teenagers from hanging around. Adults walking past heard nothing at all. How can a sound be loud for one person and silent for another?
 
 ## The common wrong idea
@@ -41,7 +49,7 @@ That is a **wave**: a disturbance that travels while the stuff it travels throug
 Two measurements describe it. The **frequency** is how many squeezes arrive each second, counted in **hertz** (Hz). The **wavelength** is the distance from one squeeze to the next.
 
 - **Pitch is frequency.** Fast vibrations (many per second) sound high. Slow vibrations sound low.
-- **Loudness is amplitude.** Bigger squeezes carry more energy and sound louder.
+- **Loudness is amplitude**, the size of each squeeze. Bigger squeezes carry more energy and sound louder.
 
 People hear from about **20 Hz** (20 vibrations a second, a deep rumble) to about **20,000 Hz** (a thin, piercing whine). Below that is **infrasound**. Above that is **ultrasound**. Plenty of animals live in those ranges, holding whole conversations you will never hear.
 
@@ -108,6 +116,12 @@ Sound is squeezed and stretched air (or water, or rock). Space is almost empty, 
 3. Infrasound is below human hearing, while ultrasound is above it. Both are sound outside our usual frequency range.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** rest your fingertips gently on the front of your throat and hum, first low and then high. Feel the buzz that makes the sound.
+
+**Worth keeping:** sound is a squeeze passed along through air; more squeezes each second sound higher, and bigger squeezes sound louder.
 
 ## Where this goes next
 

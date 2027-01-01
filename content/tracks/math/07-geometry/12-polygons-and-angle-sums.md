@@ -21,6 +21,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+Four straight sticks are joined end to end into a closed shape. How many corners does it have?
+
+<details><summary>Answer</summary>
+
+Four. You already know this one: a closed shape with straight sides has as many corners as sides.
+
+</details>
+
 Draw any four-sided shape with a ruler. Tear off its four corners and put them point to point. Do they overlap, leave a gap, or fit exactly? Try a very lopsided one.
 
 ## The common wrong idea
@@ -78,8 +86,6 @@ Try this:
 Each angle creeps toward 180° and never gets there, because a corner of 180° would be flat.
 
 </details>
-
-At home, find polygons on signs, tiles, nuts, and bolts. Name each and say what its angles add to.
 
 ## Worked example
 
@@ -160,6 +166,12 @@ A trapezoid.
 3. No. Two angles above 90° would already be more than 180°.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Find a polygon on a sign, a tile or a nut. Name it and say what its angles add to.
+
+**Worth keeping:** Each extra side adds another 180° to the angle sum.
 
 ## Where this goes next
 

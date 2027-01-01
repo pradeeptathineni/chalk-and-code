@@ -20,6 +20,14 @@ defaultView: learn
 
 ## Start here
 
+You have 8 crackers and give away half. How many are left?
+
+<details><summary>Answer</summary>
+
+4. You already know this one: halving is dividing by 2, and it is the step this lesson repeats.
+
+</details>
+
 You know $2^3$ means three 2s multiplied. So what could $2^0$ mean? No 2s at all, multiplied?
 
 Write down a guess. Most people say 0. Then read this row from left to right, and watch what each step does:
@@ -37,6 +45,8 @@ But an exponent isn't the number itself. It counts multiplications. Counting dow
 One more to watch for: saying $2^0 = 0$ because "no 2s means nothing". Nothing multiplied leaves you where multiplying starts, and multiplying starts at 1, the way adding starts at 0.
 
 ## The idea
+
+Each step down in the exponent, the small raised number, divides by the base, so any base except 0, to the power 0, gives 1, and a negative exponent keeps dividing.
 
 **Follow the pattern down.** Each step to the right divides by 2:
 
@@ -151,6 +161,12 @@ No. $(-2)^4$ has a negative **base**: $(-2) \times (-2) \times (-2) \times (-2) 
 3. It divides it by 10.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Take a sheet of paper and fold it in half three times. After each fold, write the fraction of the sheet showing as a power of 2.
+
+**Worth keeping:** A negative exponent divides. It does not make a number negative.
 
 ## Where this goes next
 

@@ -137,13 +137,15 @@ Its own long password in a shared manager, a second step that doesn't depend on 
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** close the top gap for real, on the real account, then change the answer on the plan.
+
+**Worth keeping:** weakest first, then look again.
+
 ## Where this goes next
 
 - [Run the drill](./03-run-the-drill.md)
-
-**Do today:** close the top gap for real, on the real account, then change the answer on the plan.
-
-**Worth keeping:** weakest first, then look again.
 
 ## Sources and credits
 

@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. A coach says "warm up" and the team knows to jog, stretch and jump. Does the coach need to list all three every time?
+
+<details><summary>Answer</summary>
+
+No. You already know this one. Here you'll give a robot a name for a set of moves.
+
+</details>
+
 A dance teacher says "spin" and everyone knows the whole movement behind that one word. How could you teach your robot a new word?
 
 ## The common wrong idea
@@ -155,6 +163,12 @@ $3 \times 2 = 6$ times.
 3. A name in the brackets that takes a value at each call.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** give one routine of yours a short name, and list the steps that name stands for.
+
+**Worth keeping:** def teaches the word; calling it does the moves.
 
 ## Where this goes next
 

@@ -23,6 +23,14 @@ estimatedMinutes: 50
 
 ## Start here
 
+First, one from daily life. A note says a table is 2 long. Can you tell how long the table is?
+
+<details><summary>Answer</summary>
+
+No, it does not say 2 of what. You already know this one.
+
+</details>
+
 A kitchen scale says 250. Is that grams or ounces? And how would you check that the scale is right, with only a bag of sugar that says "1 kg" on it? The obstacle sensor says 3383. What is that in centimeters, and how would you find out?
 
 ## The common wrong idea
@@ -222,6 +230,12 @@ Drive slower, so it moves less while the readings are taken. Or aim for a slight
 3. It takes time to collect, and the robot keeps moving during that time.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** pick something that changes, such as the temperature outside or the number of people in a room, and write down the time and the number twice today.
+
+**Worth keeping:** a log keeps what happened, so you can look at all of it afterward.
 
 ## Where this goes next
 

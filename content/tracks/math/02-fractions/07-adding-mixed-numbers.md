@@ -22,6 +22,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+You have one and a half apples and someone gives you one more. How many apples do you have?
+
+<details><summary>Answer</summary>
+
+Two and a half. You already know this one: the new apple joins the whole one, and the half stays.
+
+</details>
+
 A ribbon is $3\frac{1}{4}$ meters long. You cut off $1\frac{3}{4}$ meters.
 
 Is the piece that's left longer or shorter than 2 meters? Write your guess before you read on.
@@ -35,6 +43,8 @@ For the ribbon that gives $3 - 1 = 2$ and $\frac{3}{4} - \frac{1}{4} = \frac{2}{
 Check it by adding back. $1\frac{3}{4} + 2\frac{1}{2}$ is $4\frac{1}{4}$, a meter longer than the ribbon you started with. The $\frac{3}{4}$ belongs to the piece you cut off. You can't take it the other way around.
 
 ## The idea
+
+Work with the wholes and the parts separately, and trade between them when you need to.
 
 **Adding: wholes with wholes, parts with parts.** Take $2\frac{3}{4} + 1\frac{2}{4}$.
 
@@ -177,6 +187,12 @@ Sam took the first number's part away from the second's. Open a whole instead: $
 3. Estimate with round numbers before you start, and add the answer back to what you took away. Doing the sum again with single fractions is a third.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Measure two pieces of string in whole and half inches or centimeters, and work out the total before you lay them end to end.
+
+**Worth keeping:** One whole can always be opened into equal parts.
 
 ## Where this goes next
 

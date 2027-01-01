@@ -23,6 +23,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+First, one from daily life. The sun comes out while it is still raining, and a curved band appears in the sky. What is it made of: many colors, or only one?
+
+<details><summary>Answer</summary>
+
+Many colors: it is a rainbow. You already know this one. Here you'll find out what makes one color differ from another, and from radio.
+
+</details>
+
 A car radio, a TV remote and a rainbow. One of them is not like the others... or is it? Make a guess before you read on: what could those three things possibly have in common?
 
 ## The common wrong idea
@@ -111,6 +119,12 @@ $300{,}000{,}000 \div 3 = 100{,}000{,}000$ Hz, which is 100 million hertz or 100
 3. Neither. All light travels at the same speed in empty space. The shorter wave just has a higher frequency.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** find the number of an FM radio station and say it as a frequency. A station at 100.3 sends 100.3 million waves each second.
+
+**Worth keeping:** radio and visible light are the same kind of wave, with different wavelengths and the same speed in empty space.
 
 ## Where this goes next
 

@@ -25,6 +25,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. Someone you don't know offers you a free game, but asks for the key to your home first. Do you hand it over?
+
+<details><summary>Answer</summary>
+
+No. You already know this one. A free game can ask for too much in the same way.
+
+</details>
+
 A free game from a site you've never heard of asks, before it starts: "Allow this app to make changes to your device?"
 
 What is it asking for, exactly? And what would a game need that for?
@@ -175,13 +183,15 @@ Unplug the network cable, keep the backup drive away from the laptop, then call.
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** open the list of apps on your phone. For one you don't remember installing, look at what it is allowed to do. If you're under 13, do it with a parent.
+
+**Worth keeping:** it gets in by a door you can shut.
+
 ## Where this goes next
 
 - [Backups you can get back](./03-backups.md)
-
-**Do today:** open the list of apps on your phone. For one you don't remember installing, look at what it is allowed to do. If you're under 13, do it with a parent.
-
-**Worth keeping:** it gets in by a door you can shut.
 
 ## Sources and credits
 

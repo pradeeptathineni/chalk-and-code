@@ -21,6 +21,14 @@ estimatedMinutes: 50
 
 ## Start here
 
+First, one from daily life. A flashlight has grown dim after many nights of use. What would you try first, new batteries or a new switch?
+
+<details><summary>Answer</summary>
+
+New batteries. You already know this one.
+
+</details>
+
 A robot worked this morning. Now it does nothing when you switch it on. The program has not changed. Before you take anything apart, what are the possible causes, and how could you tell them apart without guessing?
 
 ## The common wrong idea
@@ -182,9 +190,13 @@ A tired battery. On the ramp the motors work near a stall and draw much more cur
 
 </details>
 
-## Away from the screen
+## Try it outside the lesson
 
-With an adult and a real multimeter, set the dial to DC volts and read a new AA battery and a used one from a drawer. A new one reads about 1.5 V or a little more. Then set the dial to continuity and test a paper clip, a strip of kitchen foil, and a plastic ruler. Which beep? Last, try a pencil sharpened at both ends. Graphite carries current, but poorly, so some meters beep and some stay silent. Keep the probes away from wall sockets and anything plugged in.
+**Away from the screen:** With an adult and a real multimeter, set the dial to DC volts and read a new AA battery and a used one from a drawer. A new one reads about 1.5 V or a little more. Then set the dial to continuity and test a paper clip, a strip of kitchen foil, and a plastic ruler. Which beep? Last, try a pencil sharpened at both ends. Graphite carries current, but poorly, so some meters beep and some stay silent. Keep the probes away from wall sockets and anything plugged in.
+
+**One thing to do today:** think of something at home that runs on batteries, and say which reading would tell you more about them: one while it is switched off, or one while it is working.
+
+**Worth keeping:** test a battery while it is working, because at rest a tired one can look healthy.
 
 ## Where this goes next
 

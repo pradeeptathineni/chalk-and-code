@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You squeeze an empty plastic bottle with its cap screwed on. Does it go flat with no trouble, or push back?
+
+<details><summary>Answer</summary>
+
+It pushes back. You already know this one: trapped air pushes. Here you'll find out how that same push works a straw.
+
+</details>
+
 When you drink through a straw, do you pull the drink up? Here's a puzzle: no matter how strong your lungs are, you could never drink water through a straw more than about **10 meters** tall. Why would there be a limit?
 
 ## The common wrong idea
@@ -108,6 +116,12 @@ On a rough wall, air leaks in through the gaps under the rubber, so the pressure
 3. Air is pushed from high pressure toward low pressure. The pressure difference drives the motion.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** sip some water through a straw, and as you do, picture the air pressing down on the water in the glass and pushing it up.
+
+**Worth keeping:** suction doesn't pull; air at higher pressure pushes things towards lower pressure.
 
 ## Where this goes next
 

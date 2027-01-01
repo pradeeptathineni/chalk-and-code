@@ -23,6 +23,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+First, one from daily life. Which of these can you see with your eyes: the red of an apple, or the signal that reaches a radio?
+
+<details><summary>Answer</summary>
+
+The red of the apple. You already know this one: some things reach us that our eyes can't see.
+
+</details>
+
 Your eyes can see red, orange, yellow, green, blue and violet. Guess: out of *all* the light there is, how much can your eyes see? Most of it? Half? A tenth?
 
 ## The common wrong idea
@@ -114,6 +122,12 @@ Both are light, and "radiation" just means energy spreading out. But wifi waves 
 3. Energy increases as wavelength gets shorter. Frequency rises, and each photon carries more energy.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** find a radio, a wifi router and a TV remote, or picture them, and name the kind of light each one uses. Look only; don't open any of them.
+
+**Worth keeping:** the shorter the wave, the more energy each packet of light carries.
 
 ## Where this goes next
 

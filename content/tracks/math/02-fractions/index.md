@@ -1,6 +1,6 @@
 ---
 title: "Unit 2: Fractions"
-summary: "What a fraction is, equivalent fractions, fractions greater than 1 and mixed numbers, and adding, multiplying, and dividing them."
+summary: "What a fraction is, equivalent fractions, fractions greater than 1 and mixed numbers, and adding, multiplying, and dividing them, mixed numbers included."
 tags: [math, fractions]
 ---
 
@@ -19,6 +19,7 @@ Fractions make sense when you can see the pieces. Cut a whole into equal parts, 
 | 7 | [Finding the whole: from some parts to all of them](./09-finding-the-whole.md) | 2 | share bar |
 | 8 | [Multiplying fractions](./04-multiplying-fractions.md) | 2 | fraction bars and pizzas |
 | 9 | [Dividing fractions](./05-dividing-fractions.md) | 2 | strips that fit |
+| 10 | [Multiplying mixed numbers](./10-multiplying-mixed-numbers.md) | 2 | none: squared paper |
 
 **Before you start:** know your times tables reasonably well. Bring paper strips, colored pencils, squared paper, and a ruler marked in inches.
 

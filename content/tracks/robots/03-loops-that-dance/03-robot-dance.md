@@ -23,6 +23,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You clap on each beat of a song, and the song speeds up. Do your claps come closer together or farther apart?
+
+<details><summary>Answer</summary>
+
+Closer together. You already know this one.
+
+</details>
+
 Clap a steady beat: one clap every half second. Can you do one small move on each clap? What goes wrong if a move takes longer than the gap?
 
 ## The common wrong idea
@@ -155,6 +163,12 @@ Many answers work. For example, a 2 second move and a 1 second move inside a loo
 3. It lasts 0.5 seconds, because $60 \div 120 = 0.5$.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** clap a steady beat to a song and fit one small move into exactly two claps.
+
+**Worth keeping:** one line finishes before the next, so start the motors with no time if you want sound and motion together.
 
 ## Where this goes next
 

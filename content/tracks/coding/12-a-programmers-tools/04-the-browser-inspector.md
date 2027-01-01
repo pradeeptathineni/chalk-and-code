@@ -23,6 +23,8 @@ defaultView: learn
 
 ## Start here
 
+A friend draws a mustache on a photocopy of your drawing. Does your own drawing have a mustache now? You already know this one: no.
+
 Every web page you have ever looked at arrived as text: instructions your browser read and turned into the page. The browser still has that text, and it will show it to you. Every desktop browser has a set of tools for looking inside any page, built in and free. Web developers have them open all day.
 
 The real tools are in desktop and laptop browsers: Chrome, Edge, Firefox, and Safari. Phone and tablet browsers leave them out. So this lesson comes with a practice inspector that works on any screen, and everything in it can be done again on a real page when you are at a computer.
@@ -63,7 +65,7 @@ It feels right because the page really does change in front of you. What you cha
 
 `document` is the page, as an object your code can ask questions of and change. That last line is what every interactive page does all day: JavaScript changing the page while you look at it. [Making things move in JavaScript](../07-making-things-move/index.md) is written in this language.
 
-**A rule for the console.** Only type what you understand. If a website, a message, or a stranger tells you to paste something into the console, don't. A line pasted there runs with your sign-in on that site, and it is a common way accounts are stolen.
+**A rule for the console.** Only type what you understand. If a website, a message, or a stranger tells you to paste something into the console, don't. A line pasted there runs with your sign-in on that site, and it is a common way accounts are stolen. If you already pasted one, sign out of that site, change your password, and tell an adult you trust.
 
 ## Play with it
 
@@ -151,6 +153,12 @@ Inspect. Elements (or Inspector). Console. Reload. Nobody else.
 3. Only you, until you reload.
 
 </details>
+
+## Try it outside the lesson
+
+Today, open the practice inspector, change one word on the page, reload, and see what is left of your change.
+
+**Worth keeping:** the inspector changes only your browser's copy, and you never paste into the console what you don't understand.
 
 ## Where this goes next
 

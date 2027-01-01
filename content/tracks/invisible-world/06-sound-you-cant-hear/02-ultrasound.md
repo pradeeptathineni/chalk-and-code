@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You shout in a big, empty hall and hear your own voice again a moment later. What do you call that?
+
+<details><summary>Answer</summary>
+
+An echo. You already know this one. Here you'll find out how an animal can use echoes to find its way.
+
+</details>
+
 A bat flies through a pitch-black cave, swerves around rocks and snatches a moth the size of your fingernail out of the air. It isn't using its eyes. What is it using?
 
 ## The common wrong idea
@@ -40,7 +48,7 @@ Bats can see, but at night most kinds rely on something better: **echolocation**
 
 Why such high pitches? A wave bounces back strongly from things about its own size or bigger. Much smaller things send back only a faint echo. A bat call at 50,000 Hz has waves about **7 mm** long, so small that they bounce off a tiny insect. A low sound would wash right past it.
 
-Dolphins do the same underwater, with clicks pitched up to about 150,000 vibrations a second. Ships use it too and call it **sonar**. And doctors use ultrasound at millions of vibrations a second to make pictures of the inside of the body, like a baby before it's born. Sound bounces differently off bone, muscle and fluid, so the echoes draw a picture, without the ionizing radiation that X-rays use.
+Dolphins do the same underwater, with clicks pitched up to about 150,000 vibrations a second. Ships use it too and call it **sonar**. And doctors use ultrasound at millions of vibrations a second to make pictures of the inside of the body, like a baby before it's born. Sound bounces differently off bone, muscle and fluid, so the echoes draw a picture, without ionizing radiation, the high-energy kind that X-rays use, which can damage cells.
 
 ## Play with it
 
@@ -105,6 +113,12 @@ $1{,}500 \times 0.02 = 30$ m there and back, so the fish is **15 m** away.
 3. People use ultrasound for medical scans or to measure distance. High-frequency sound reflects from boundaries inside the body.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** find a large bare wall outdoors, away from roads. Stand about 30 big steps back, clap once and listen for the clap coming back.
+
+**Worth keeping:** the longer an echo takes, the further away the thing it bounced off.
 
 ## Where this goes next
 

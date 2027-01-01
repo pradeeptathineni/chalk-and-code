@@ -23,7 +23,15 @@ estimatedMinutes: 30
 
 ## Start here
 
-When a neighbor plays music loudly, what do you hear through the wall: the singing, the guitar, or the thumping bass? Why that part?
+When a neighbor plays music loudly, what do you hear through the wall: the singing, the guitar, or the thumping bass?
+
+<details><summary>Answer</summary>
+
+Mostly the thumping bass. You already know this one. Here you'll find out why the low part gets through.
+
+</details>
+
+Why that part?
 
 ## The common wrong idea
 
@@ -105,6 +113,12 @@ Low sounds lose less energy as they travel and pass around trees and hills more 
 3. Low sounds are absorbed less by air and obstacles. They also bend around obstacles more readily.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** with a song playing at a comfortable volume, step into the next room and close the door. Notice which parts still reach you.
+
+**Worth keeping:** low sounds lose less energy on their way than high ones, and sound too low for us to hear is called infrasound.
 
 ## Where this goes next
 

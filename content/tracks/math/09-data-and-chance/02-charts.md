@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You stack 6 coins next to a stack of 3 coins. Which stack is taller?
+
+<details><summary>Answer</summary>
+
+The stack of 6. You already know this one: more makes a taller stack, and a bar chart uses the same idea.
+
+</details>
+
 A shop's chart shows last year's sales as a short bar and this year's as a bar three times as tall. The labels say 98 and 102. How can that be?
 
 ## The common wrong idea
@@ -31,15 +39,19 @@ A shop's chart shows last year's sales as a short bar and this year's as a bar t
 
 It feels right because your eye reads the height of a bar as the amount.
 
-Only when the axis starts at **zero**. If it starts at 96, a value of 98 gets a bar 2 high and 102 gets 6 high. The picture triples while the number grew by about 4 in 100.
+Only when the axis (the numbered line up the side) starts at **zero**. If it starts at 96, a value of 98 gets a bar 2 high and 102 gets 6 high. The picture triples while the number grew by about 4 in 100.
 
 ## The idea
+
+Pick the chart that fits the data, and check where its axis starts before you believe the picture.
 
 | Data | Good chart |
 |---|---|
 | Counts in groups (favorite fruit) | bar chart |
 | One number from each person (siblings) | dot plot |
 | Change over time (temperature) | line graph |
+
+A **dot plot** is a number line with one dot above it for each person.
 
 Before reading any chart, read the **title**, both **axes** and their **units**, and check where the axis starts. Bar charts should start at zero, because the bar's length is the message.
 
@@ -148,6 +160,12 @@ The bars are 1 and 3 high, so sales look tripled. In fact they rose by 2 out of 
 3. The title, the axis labels, units and where the axis begins.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Find one chart in the news, on a bill or on a package, and check what number its scale starts at.
+
+**Worth keeping:** Check where the axis starts before you compare the bars.
 
 ## Where this goes next
 

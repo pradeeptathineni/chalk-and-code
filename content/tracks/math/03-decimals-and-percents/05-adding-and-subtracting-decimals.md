@@ -21,6 +21,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You have 2 dollars and 50 cents, and you find 25 cents. How much do you have now?
+
+<details><summary>Answer</summary>
+
+2 dollars and 75 cents. You already know this one: cents add to cents.
+
+</details>
+
 Write $3.2 + 0.45$ the way you would write $32 + 45$, with the last digits under each other. Add it up. Now think of USD 3.20 and USD 0.45. Does your answer look like the money?
 
 ## The common wrong idea
@@ -32,6 +40,8 @@ It feels right because it has always worked. In whole numbers the last digit is 
 In a decimal the last digit can be anything. In 3.2 it is tenths. In 0.45 it is hundredths. Put them under each other and you are adding tenths to hundredths, like adding 2 dimes to 5 pennies and calling it 7 pennies. What always sits in the same place is the **point**. Line up the points and every column holds one size of piece.
 
 ## The idea
+
+Line up the decimal points, so that each column adds pieces of the same size.
 
 **One more column.** Cut a hundredth into 10 equal parts and each part is a **thousandth**, 0.001.
 
@@ -168,6 +178,12 @@ The pieces total $0.75 + 1.125 + 2.3 = 4.175$ m. Left: $5 - 4.175 = 0.825$ m.
 3. As 7.00. The zeros fill the empty places and don't change the number.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Add two prices from a receipt or a shelf in columns, with the points lined up.
+
+**Worth keeping:** Line up the points, not the last digits.
 
 ## Where this goes next
 

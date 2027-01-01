@@ -24,29 +24,39 @@ estimatedMinutes: 35
 
 ## Start here
 
+First, one from daily life. One key opens your home, your bike lock and your locker. You lose it. How many of the three are at risk?
+
+<details><summary>Answer</summary>
+
+All three. You already know this one. A reused password works the same way.
+
+</details>
+
 Which is stronger: `P@ssw0rd!` or four unrelated words drawn from a big list? Which could you remember tomorrow?
 
 ## The common wrong idea
 
 "A strong password needs a capital, a number and a symbol, and I should change it every month."
 
-That was common advice. It led people to make small, predictable changes, such as `Summer1!` then `Summer2!`. Current NIST rules tell services **not** to require mixtures of character types and **not** to force regular changes. Change a password when there is reason to think someone else has it.
+That was common advice. It led people to make small, predictable changes, such as `Summer1!` then `Summer2!`. Current rules from NIST, a US standards agency, tell services **not** to require mixtures of character types and **not** to force regular changes. Change a password when there is reason to think someone else has it.
 
 ## The idea
 
 Three words cover it: **long**, **random**, **unique**.
 
-- **Long.** NIST tells services to require at least 15 characters when a password is the only sign-in step, at least 8 when it is one of two steps, and to allow at least 64. CISA has advised 16 or more. Aim for 16.
+- **Long.** NIST tells services to require at least 15 characters when a password is the only sign-in step, at least 8 when it is one of two steps, and to allow at least 64. CISA, the US cyber safety agency, has advised 16 or more. Aim for 16.
 - **Random.** Let chance or a program choose. A phrase of unrelated words works well. Song lyrics, quotes and family facts don't.
 - **Unique.** One account, one password.
 
 **Don't use the examples from any lesson, this one included.** Printed examples end up on guessers' lists.
 
-A **password manager** is a program that makes, stores and fills in passwords. You remember one long passphrase for the manager and protect it with a second sign-in step. It remembers the rest, and it usually won't fill a password into a look-alike site, which helps against phishing. Phones and browsers have one built in, and there are separate apps.
+A **password manager** is a program that makes, stores and fills in passwords. You remember one long passphrase (a password made of several words) for the manager and protect it with a second sign-in step. It remembers the rest, and it usually won't fill a password into a look-alike site, which helps against phishing. Phones and browsers have one built in, and there are separate apps.
 
-If you can't use one yet, a paper list kept somewhere private at home is better than reusing one password. Don't carry it in a school bag.
+If you can't use one yet, a paper list kept somewhere private at home is better than reusing one password. Don't carry it in a school bag or a wallet.
 
 **Email first.** Your email can reset your other passwords, so give it the strongest protection.
+
+**If someone may already have a password of yours:** it happens to anyone. Open the real app or site yourself and change it, starting with email. If money is involved, call the bank on the number on your card. A child asks a grown-up to help.
 
 ## Play with it
 
@@ -127,6 +137,12 @@ Use a long unique password, share it through a manager's family sharing feature 
 3. It can reset the passwords on other accounts.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** give your email account a long password that you use nowhere else.
+
+**Worth keeping:** long, random, and different for every account.
 
 ## Where this goes next
 

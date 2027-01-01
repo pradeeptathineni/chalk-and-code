@@ -41,9 +41,9 @@ A **backup** is a spare copy you can restore. A good starting rule is **3-2-1**:
 - on **2** different kinds of storage, such as the laptop and an external drive
 - with **1** kept somewhere else, such as a cloud service or a relative's house
 
-It helps against spills, theft, fire, mistakes, and **ransomware**, a harmful program that scrambles files and demands payment. A drive that stays plugged in can be scrambled too, so unplug it when the backup finishes. If ransomware strikes, disconnect the computer from the internet and keep the backup drive away from it until the computer has been wiped and reinstalled.
+It helps against spills, theft, fire, mistakes, and **ransomware**, a harmful program that scrambles files and demands payment. A drive that stays plugged in can be scrambled too, so unplug it when the backup finishes. If ransomware strikes, disconnect the computer from the internet and keep the backup drive away from it until the computer has been wiped and reinstalled. This happens to careful people too. A child tells an adult. An adult calls whoever looks after the computer, and in the US can report it to the FBI at [ic3.gov](https://www.ic3.gov/).
 
-Protect backups like the originals: a lock or encryption on the drive, a strong sign-in on the cloud account.
+Protect backups like the originals: a lock or encryption (scrambling that only your password undoes) on the drive, a strong sign-in on the cloud account.
 
 **Keep older copies too.** Most automatic backups make the drive match the laptop. A backup like that, holding only its newest copy, will copy yesterday's mistake over the good copy tonight. A backup that keeps **versions**, meaning earlier copies of each file, lets you go back to before the mistake.
 
@@ -136,6 +136,12 @@ Keep the cards (1), photograph them into a computer or phone (2), and put a copy
 3. A harmful program that scrambles files and demands payment.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** pick one file that matters to you, restore it from your backup and open it. If you have no backup yet, make one copy somewhere else.
+
+**Worth keeping:** a backup you have not restored from is only a hope.
 
 ## Where this goes next
 

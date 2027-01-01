@@ -22,6 +22,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+A bag holds 3 red counters and 2 blue ones. You take out a red one and keep it. How many counters are left in the bag?
+
+<details><summary>Answer</summary>
+
+4 counters, and 2 of them are red. You already know this one: what you keep in your hand is no longer in the bag.
+
+</details>
+
 A bag holds 3 red counters and 2 blue ones. You pull one out without looking, keep it in your hand, and pull out another.
 
 What is the chance that both are red? More than a half, about a half, or less than a half? Write your guess down. You'll check it in a few minutes.
@@ -35,6 +43,8 @@ Try it on two coins. Heads on the first is one half, heads on the second is one 
 Two heads needs the first coin to land heads, which happens half the time. Then it needs the second to land heads as well, which is half of that half. A half **of** a half is a quarter. "Of" means multiply.
 
 ## The idea
+
+A tree shows every way two steps can go: multiply along one way, and add the ways you want.
 
 **Draw it as a tree.** Start at a point. Draw one branch for each thing the first draw can be, and write its chance on the branch. From the end of each branch, draw branches for the second draw.
 
@@ -52,7 +62,7 @@ start
 
 After a red comes out, 4 counters are left and only 2 are red. That's why the top branch says $\frac{2}{4}$ and not $\frac{3}{5}$.
 
-**Multiply along a path.** The chance of red, then red is
+**Multiply along a path.** A path is one route from the start to an end. The chance of red, then red is
 
 $$\frac{3}{5} \times \frac{2}{4} = \frac{6}{20} = \frac{3}{10}$$
 
@@ -66,7 +76,7 @@ $$\frac{6}{20} + \frac{6}{20} = \frac{12}{20} = \frac{3}{5}$$
 
 **Put back, or kept out.** If the first counter goes back in the bag, the second draw is the same as the first: $\frac{3}{5}$ red every time. Then two reds is $\frac{3}{5} \times \frac{3}{5} = \frac{9}{25}$. Coins and dice always work this way, because a coin can't use up its heads.
 
-**"At least one" is easier backward.** "At least one red" covers three of the four ends. The only end left out is blue, blue. So work out that one and take it from 1:
+**Work "at least one" backward.** "At least one red" covers three of the four ends. The only end left out is blue, blue. So work out that one and take it from 1:
 
 $$1 - \frac{2}{20} = \frac{18}{20} = \frac{9}{10}$$
 
@@ -176,6 +186,12 @@ No. Kept out, it's $\frac{4}{6} \times \frac{3}{5} = \frac{2}{5}$, which is 40%.
 3. Find the chance of none, and take it away from 1.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Draw a tree for two coin flips, write the chance on each branch, and check that the four ends add to 1.
+
+**Worth keeping:** Multiply along a path, then add the paths you want.
 
 ## Where this goes next
 

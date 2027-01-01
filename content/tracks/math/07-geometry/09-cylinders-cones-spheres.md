@@ -20,7 +20,15 @@ defaultView: learn
 
 ## Start here
 
-Find a drinking glass shaped like a cylinder. Roll a sheet of paper into a cone that is as wide as the glass at the top and as tall as the glass, and tape it.
+Two soup cans are the same width, and one is twice as tall. Which holds more soup?
+
+<details><summary>Answer</summary>
+
+The taller one. You already know this one: with the same width, more height means more room inside.
+
+</details>
+
+Find a drinking glass shaped like a cylinder, which is the shape of a soup can. Roll a sheet of paper into a cone that is as wide as the glass at the top and as tall as the glass, and tape it.
 
 Fill the cone with rice or water and tip it into the glass. Before you do: how many cones do you think it takes to fill the glass? Two? Then try it.
 
@@ -31,6 +39,8 @@ Fill the cone with rice or water and tip it into the glass. Before you do: how m
 That is true of the flat side view. But a cone narrows in every direction at once, so it loses more than half. It holds exactly **one third**.
 
 ## The idea
+
+A round solid fills a set share of the smallest can that holds it.
 
 **Cylinder.** A box's volume is its base area times its height, because the base is stacked up layer by layer. A cylinder is the same thing with a circle for a base:
 
@@ -149,6 +159,12 @@ $3.14 \times 1^2 \times 3 = 9.42$ m³, which is 9,420 liters.
 3. Two thirds.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Find a can whose label gives milliliters, such as a drink can. Measure across it and up its side, work out its volume, and compare.
+
+**Worth keeping:** A cone holds one third of its can, and a ball fills two thirds of its can.
 
 ## Where this goes next
 

@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. A song sheet says "sing the chorus 3 times". How many times do you sing it?
+
+<details><summary>Answer</summary>
+
+Three. You already know this one. Here you'll write that kind of instruction for a robot.
+
+</details>
+
 Your square program has the same two lines four times. What would you change to draw a hexagon? What if you want a hundred sides?
 
 ## The common wrong idea
@@ -141,6 +149,12 @@ Each corner is $360 / n$ degrees and the robot turns 300 degrees per second, so 
 3. It is 0, because `range` starts counting at 0.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** find one thing you repeat, such as brushing strokes or stairs, and say it as one instruction with a number.
+
+**Worth keeping:** indented lines repeat; the first line back at the left edge runs once, after the loop.
 
 ## Where this goes next
 

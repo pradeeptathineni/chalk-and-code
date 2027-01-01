@@ -23,19 +23,27 @@ estimatedMinutes: 35
 
 ## Start here
 
+Tickets cost 5 dollars each. What do 2 tickets cost?
+
+<details><summary>Answer</summary>
+
+10 dollars. You already know this one: you put in the number of tickets and got out one price.
+
+</details>
+
 A number machine turns 1 into 5, 2 into 8 and 3 into 11. What would it make of 10? Try to answer without listing every number up to 10.
 
 ## The common wrong idea
 
 "The rule is **add 3**."
 
-It feels right because the +3 is easy to spot going down the table.
+It feels right because the +3 is the first thing you notice along 5, 8, 11.
 
-The outputs go up by 3, but that describes how to get from one **output** to the next. It doesn't take 10 straight to its answer. The machine multiplies by 3 and adds 2: $y = 3x + 2$, so 10 becomes 32.
+The outputs go up by 3, but that describes how to get from one **output**, a number that comes out of the machine, to the next. It doesn't take 10 straight to its answer. The machine multiplies by 3 and adds 2: $y = 3x + 2$, so 10 becomes 32.
 
 ## The idea
 
-A **function** is a rule giving **exactly one** output for each input. The same input can't give two different answers. Two different inputs may give the same output.
+A **function** is a rule giving **exactly one** output for each input, the number you put in. The same input can't give two different answers. Two different inputs may give the same output.
 
 Three views of one function, $y = 3x + 2$:
 
@@ -62,7 +70,7 @@ At home: play "guess my rule". A partner thinks of a rule, you give inputs, they
 
 Draw $y = 2x + 1$.
 
-1. Choose easy inputs: $x = 0, 1, 2$.
+1. Choose small inputs: $x = 0, 1, 2$.
 2. Put each input into the rule, times 2 then add 1. The outputs are $1, 3, 5$.
 3. Plot $(0, 1)$, $(1, 3)$ and $(2, 5)$.
 4. Join them with a straight line and continue it both ways. Check a fourth point: $x = -1$ gives $-1$, on the line.
@@ -136,6 +144,12 @@ $2d + 4 = 20$ gives $d = 8$ km.
 3. When equal steps in $x$ always give equal changes in $y$.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Pick one price you pay by the item. Write a small table of the cost of 1, 2 and 3 of them.
+
+**Worth keeping:** A function gives exactly one output for each input.
 
 ## Where this goes next
 

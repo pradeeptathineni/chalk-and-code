@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. Your rule is: if it is raining, take an umbrella; otherwise, leave it at home. It is raining. What do you do?
+
+<details><summary>Answer</summary>
+
+Take the umbrella. You already know this one.
+
+</details>
+
 "If it is raining, take an umbrella. Otherwise, if it is raining **and** windy, take a raincoat." It is raining and windy. What do you take?
 
 ## The common wrong idea
@@ -144,6 +152,12 @@ Only `big`. The first true branch wins, so `huge` can never print. Put `x > 8` f
 3. The specific one.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** say one of your own routines as if, else if, else, with the most specific case first.
+
+**Worth keeping:** in one chain, only the first true branch runs.
 
 ## Where this goes next
 

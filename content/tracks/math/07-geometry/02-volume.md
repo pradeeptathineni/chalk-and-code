@@ -23,11 +23,19 @@ estimatedMinutes: 30
 
 ## Start here
 
+A box holds one layer of 6 cans. A second layer of 6 goes on top. How many cans are in the box?
+
+<details><summary>Answer</summary>
+
+12 cans. You already know this one: counting by layers is how this lesson measures a box.
+
+</details>
+
 A box is 4 cubes long, 3 wide and 2 high. How many cubes fill it? Now double every side. Do you need twice as many?
 
 ## The common wrong idea
 
-"Double the sides, double the volume."
+"Double the sides, double the volume." Volume is the amount of space a solid takes up.
 
 It feels right because "double" sounds like it should carry straight through.
 
@@ -41,7 +49,7 @@ $$V = l \times w \times h$$
 
 Units are cubic: cm³ or m³. One cm³ holds 1 milliliter, so 1000 cm³ is 1 liter.
 
-A **prism** has the same cross-section all the way along, so its volume is that end area times the length.
+A **prism** has the same cross-section (the shape you see if you slice straight across) all the way along, so its volume is that end area times the length.
 
 **Surface area** is the total area of all the outside faces, in square units. A box has 6 faces, and opposite faces match.
 
@@ -135,6 +143,12 @@ The big one is $4 \times 6 \times 8 = 192$ and the small one 24, so 8 small cart
 3. 250 ml.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** Find a box of food. Count or measure how long, wide and tall it is, and multiply the three numbers.
+
+**Worth keeping:** One layer, times the number of layers.
 
 ## Where this goes next
 

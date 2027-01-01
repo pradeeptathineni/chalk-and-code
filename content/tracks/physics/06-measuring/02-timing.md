@@ -21,6 +21,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+First, one from daily life. Someone claps, and you clap back as soon as you hear it. Is your clap at the same instant as theirs, or a little after?
+
+<details><summary>Answer</summary>
+
+A little after. You already know this one.
+
+</details>
+
 A weight swings on a string, about once every two seconds. Three people time one swing with phone stopwatches. They get 1.93 s, 2.12 s, and 2.04 s.
 
 The phones are fine. Each shows time to a hundredth of a second, and all three agree with each other when left running side by side. So where did the differences come from, and which answer would you trust?
@@ -145,9 +153,13 @@ The first swing hasn't happened yet when you press start. Counting "one" at the 
 
 </details>
 
-## Keep this
+## Try it outside the lesson
 
-Write your reaction time in your notebook, and your best time for one swing of the 1 m pendulum. You'll put a doubt on that swing time in the next lesson.
+**Keep this:** Write your reaction time in your notebook, and your best time for one swing of the 1 m pendulum. You'll put a doubt on that swing time in the next lesson.
+
+**One thing to do today:** with a clock or phone that counts seconds, time ten calm breaths and divide by ten to get the time for one.
+
+**Worth keeping:** timing many repeats and dividing shrinks the error from your thumb.
 
 ## Where this goes next
 

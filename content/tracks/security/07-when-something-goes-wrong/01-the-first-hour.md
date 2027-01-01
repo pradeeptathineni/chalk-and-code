@@ -136,13 +136,15 @@ Call the club's bank on the number printed on its card or statement and ask it t
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** find the number printed on the back of your bank card, so you know where it is.
+
+**Worth keeping:** stop the loss, lock them out, then tell.
+
 ## Where this goes next
 
 - [What is legal and what isn't](./02-legal-and-not.md)
-
-**Do today:** find the number printed on the back of your bank card, so you know where it is.
-
-**Worth keeping:** stop the loss, lock them out, then tell.
 
 ## Sources and credits
 

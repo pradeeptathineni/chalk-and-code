@@ -23,6 +23,8 @@ estimatedMinutes: 30
 
 ## Start here
 
+Someone says "brush your teeth." Do they need to list every step, from picking up the brush to rinsing? You already know this one: no. The short name stands for steps you know.
+
 A recipe says "make the sauce (see page 4)". Why not print the sauce steps again every time?
 
 ## The common wrong idea
@@ -247,6 +249,12 @@ pack bag
 3. Back to just after the call.
 
 </details>
+
+## Try it outside the lesson
+
+Today, pick a routine you repeat, give it a short name, and write its steps under the name.
+
+**Worth keeping:** `def` saves the steps, and a call runs them.
 
 ## Where this goes next
 

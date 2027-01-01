@@ -22,6 +22,8 @@ defaultView: learn
 
 ## Start here
 
+A friend says, very firmly, that 2 plus 2 is 5. Does saying it firmly make it right? You already know this one: no.
+
 An AI assistant wrote this function when asked for "the middle value of a list of numbers". It added a note: "This returns the median of the list." The median is the middle value when the numbers are put in order. When there is an even count of numbers there are two in the middle, and the median is halfway between them.
 
 ```python
@@ -40,7 +42,7 @@ It prints:
 
 It runs. It gives the right answer for `[1, 2, 3]`. The note sounds sure of itself. Is the function right? Before reading on, think of a list that would catch it out.
 
-Try `[3, 1, 2]`. The middle value by size is 2, and the function gives 1, because it takes the middle **position** without putting the numbers in order. It is also wrong for any list with an even number of items. The code was neat, the note was confident, and it was wrong in two ways.
+Try `[3, 1, 2]`. The middle value by size is 2, and the function gives 1, because it takes the middle **position** without putting the numbers in order. It also gets even counts wrong: for `[1, 2, 3, 4]` it gives 3, and the median is 2.5. The code was neat, the note was confident, and it was wrong in two ways.
 
 ## The common wrong idea
 
@@ -80,7 +82,7 @@ If it passes all three, it is yours, and you answer for it. "The AI wrote it" ex
 
 **Good sense with any online service:**
 
-- **Don't paste secrets.** No passwords, no home address, nobody's private details. What you type is sent to a company's computers.
+- **Don't paste secrets.** No passwords, no home address, nobody's private details. What you type is sent to a company's computers. If you already pasted a password, change it and tell a parent or another adult you trust.
 - **Mind the age rules.** Most assistants require users to be at least 13, some 18, and under 18 usually needs a parent's permission. Ask first.
 - **Follow your school's rules,** and say when you used an assistant. Passing off its work as your own is the same as copying from a friend.
 
@@ -227,6 +229,12 @@ The version that started from 0 gives 0 for a list of negative numbers. You met 
 3. You are.
 
 </details>
+
+## Try it outside the lesson
+
+Today, take one function you have written, think of an input that might break it, and try it.
+
+**Worth keeping:** never keep code you haven't read, run, and tested.
 
 ## Where this goes next
 

@@ -23,6 +23,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+First, one from daily life. A traffic light is showing red. Which color does it show when it is time to go?
+
+<details><summary>Answer</summary>
+
+Green. You already know this one.
+
+</details>
+
 A set of traffic lights is never confused about what it is doing. It is green, or yellow, or red, and it knows what makes it change. Now think of your maze runner halfway through a run. Is it looking for a wall, or in the middle of a turn, or finished? Where in the program is that written down?
 
 ## The common wrong idea
@@ -190,6 +198,12 @@ If the lamp is never found, "done" is never reached. The time limit ends the run
 3. Five, one for each arrow.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** pick a daily routine, such as getting ready for bed, and draw three of its states as circles, with an arrow and a reason for each change.
+
+**Worth keeping:** for every state, know what will move you out of it.
 
 ## Where this goes next
 
