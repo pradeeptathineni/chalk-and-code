@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:4903df46029e367bbc519940388b865a315fe35d32e3a0c492ad8ebf7578255d",
+  "version": "sha256:811758baf06592ccdc2c6c65b0a9b3d37e30421c5204c5e390f246c0045c231c",
   "units": [
     {
       "id": "math.number-sense",
@@ -809,6 +809,7 @@
       "title": "What is electricity? (Electricity and electronics)",
       "lessons": [
         "electricity.what-is-electricity.charge",
+        "electricity.what-is-electricity.free-electrons",
         "electricity.what-is-electricity.current",
         "electricity.what-is-electricity.conductors-and-insulators"
       ]

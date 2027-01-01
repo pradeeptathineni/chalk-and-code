@@ -849,25 +849,36 @@
     {
       "id": "electricity.what-is-electricity.charge",
       "type": "lesson",
-      "label": "Charge: what is already in the wire",
+      "label": "Charge: two kinds that balance",
       "level": 1,
       "levelName": "Nudge",
       "track": "electricity",
       "unit": "what-is-electricity",
-      "summary": "Describe the two kinds of charge and explain why a metal wire is full of electrons that are free to move.",
+      "summary": "Name the two kinds of charge, say how they act on each other, and explain what neutral means.",
       "href": "tracks/electricity/01-what-is-electricity/01-charge"
-    },
-    {
-      "id": "sim.charge-flow",
-      "type": "sim",
-      "label": "charge-flow",
-      "href": "sims/charge-flow/index.html"
     },
     {
       "id": "sim.rub-and-spark",
       "type": "sim",
       "label": "rub-and-spark",
       "href": "sims/rub-and-spark/index.html"
+    },
+    {
+      "id": "electricity.what-is-electricity.free-electrons",
+      "type": "lesson",
+      "label": "What is already in the wire",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "electricity",
+      "unit": "what-is-electricity",
+      "summary": "Explain why a metal wire is full of electrons that are free to move, even with no battery.",
+      "href": "tracks/electricity/01-what-is-electricity/02-free-electrons"
+    },
+    {
+      "id": "sim.charge-flow",
+      "type": "sim",
+      "label": "charge-flow",
+      "href": "sims/charge-flow/index.html"
     },
     {
       "id": "electricity.what-is-electricity.current",
@@ -878,7 +889,7 @@
       "track": "electricity",
       "unit": "what-is-electricity",
       "summary": "Describe current as charge passing a point each second, and explain why a bulb lights at once although electrons drift slowly.",
-      "href": "tracks/electricity/01-what-is-electricity/02-current"
+      "href": "tracks/electricity/01-what-is-electricity/03-current"
     },
     {
       "id": "electricity.what-is-electricity.conductors-and-insulators",
@@ -889,7 +900,7 @@
       "track": "electricity",
       "unit": "what-is-electricity",
       "summary": "Test materials with a battery and bulb and explain the results with charges that can or cannot move.",
-      "href": "tracks/electricity/01-what-is-electricity/03-conductors-and-insulators"
+      "href": "tracks/electricity/01-what-is-electricity/04-conductors-and-insulators"
     },
     {
       "id": "unit.electricity.making-a-circuit",
@@ -7225,12 +7236,22 @@
     },
     {
       "source": "electricity.what-is-electricity.charge",
-      "target": "sim.charge-flow",
+      "target": "sim.rub-and-spark",
       "type": "uses-sim"
     },
     {
+      "source": "electricity.what-is-electricity.free-electrons",
+      "target": "unit.electricity.what-is-electricity",
+      "type": "part-of"
+    },
+    {
       "source": "electricity.what-is-electricity.charge",
-      "target": "sim.rub-and-spark",
+      "target": "electricity.what-is-electricity.free-electrons",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.what-is-electricity.free-electrons",
+      "target": "sim.charge-flow",
       "type": "uses-sim"
     },
     {
@@ -7239,7 +7260,7 @@
       "type": "part-of"
     },
     {
-      "source": "electricity.what-is-electricity.charge",
+      "source": "electricity.what-is-electricity.free-electrons",
       "target": "electricity.what-is-electricity.current",
       "type": "prerequisite"
     },

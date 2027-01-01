@@ -6,7 +6,7 @@ level: 1
 tags: [physics, electricity, current]
 track: electricity
 unit: what-is-electricity
-prerequisites: [electricity.what-is-electricity.charge]
+prerequisites: [electricity.what-is-electricity.free-electrons]
 sims: [charge-flow]
 sources:
   - { title: "OpenStax College Physics 2e, 20.1 Current", url: "https://openstax.org/books/college-physics-2e/pages/20-1-current", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -149,7 +149,7 @@ One minute is 60 s, so $I = 30 / 60 = 0.5$ A. Change the time to seconds first.
 
 ## Where this goes next
 
-- [Conductors and insulators](./03-conductors-and-insulators.md)
+- [Conductors and insulators](./04-conductors-and-insulators.md)
 
 ## Sources and credits
 
