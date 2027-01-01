@@ -10,11 +10,12 @@ Before you wire anything, it helps to have a picture of what is inside the wire.
 
 | # | Lesson | Level | Sim |
 |---|---|---|---|
-| 1 | [Charge: what is already in the wire](./01-charge.md) | 1 | charges in a wire |
-| 2 | [Current: charge on the move](./02-current.md) | 1 | charges in a wire |
-| 3 | [Conductors and insulators](./03-conductors-and-insulators.md) | 2 | charges in a wire |
+| 1 | [Charge: two kinds that balance](./01-charge.md) | 1 | rub and spark |
+| 2 | [What is already in the wire](./01b-free-electrons.md) | 1 | charges in a wire |
+| 3 | [Current: charge on the move](./02-current.md) | 1 | charges in a wire |
+| 4 | [Conductors and insulators](./03-conductors-and-insulators.md) | 2 | charges in a wire |
 
-**Hands on:** paper circles or beads for the role plays. Lesson 3 uses two AA cells in a holder, a 3 V flashlight bulb, three wires and household objects.
+**Hands on:** paper circles or beads for the role plays. Lesson 4 uses two AA cells in a holder, a 3 V flashlight bulb, three wires and household objects.
 
 **Safety:** never test anything with a wall socket, and never join the two ends of a battery with metal.
 

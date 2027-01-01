@@ -433,6 +433,7 @@
       "lessons": [
         "logic-and-circuits.true-or-false.statements",
         "logic-and-circuits.true-or-false.and-or-not-in-words",
+        "logic-and-circuits.true-or-false.mixing-and-or-not",
         "logic-and-circuits.true-or-false.logic-puzzles"
       ]
     },
@@ -441,10 +442,13 @@
       "title": "Logic gates (Logic and circuits)",
       "lessons": [
         "logic-and-circuits.logic-gates.and-or-not",
+        "logic-and-circuits.logic-gates.gates-from-switches",
         "logic-and-circuits.logic-gates.more-inputs",
         "logic-and-circuits.logic-gates.nand-nor-xor",
+        "logic-and-circuits.logic-gates.everything-from-nand",
         "logic-and-circuits.logic-gates.a-circuit-from-any-table",
         "logic-and-circuits.logic-gates.the-rules-of-logic",
+        "logic-and-circuits.logic-gates.rules-that-shrink-circuits",
         "logic-and-circuits.logic-gates.the-map-that-shrinks-circuits"
       ]
     },
@@ -554,6 +558,7 @@
         "logic-and-circuits.the-machine.put-the-machine-together",
         "logic-and-circuits.the-machine.your-first-program-in-binary",
         "logic-and-circuits.the-machine.write-your-own-program",
+        "logic-and-circuits.the-machine.find-the-bug",
         "logic-and-circuits.the-machine.assembler"
       ]
     },
@@ -562,6 +567,7 @@
       "title": "Going further: the engineer's tools (Logic and circuits)",
       "lessons": [
         "logic-and-circuits.real-tools.reading-a-datasheet",
+        "logic-and-circuits.real-tools.datasheet-timing",
         "logic-and-circuits.real-tools.logic-analyzer",
         "logic-and-circuits.real-tools.describe-a-circuit-in-text",
         "logic-and-circuits.real-tools.a-flip-flop-in-one-line"
@@ -811,6 +817,7 @@
       "title": "What is electricity? (Electricity and electronics)",
       "lessons": [
         "electricity.what-is-electricity.charge",
+        "electricity.what-is-electricity.free-electrons",
         "electricity.what-is-electricity.current",
         "electricity.what-is-electricity.conductors-and-insulators"
       ]
@@ -830,7 +837,8 @@
       "lessons": [
         "electricity.series-and-parallel.series",
         "electricity.series-and-parallel.parallel",
-        "electricity.series-and-parallel.house-wiring"
+        "electricity.series-and-parallel.house-wiring",
+        "electricity.series-and-parallel.breakers-and-safety"
       ]
     },
     {
@@ -840,9 +848,12 @@
         "electricity.voltage-current-resistance.water-pipe-picture",
         "electricity.voltage-current-resistance.ohms-law",
         "electricity.voltage-current-resistance.led-resistor",
+        "electricity.voltage-current-resistance.resistor-color-codes",
         "electricity.voltage-current-resistance.power-and-energy",
+        "electricity.voltage-current-resistance.energy-and-cost",
         "electricity.voltage-current-resistance.measuring-with-a-meter",
-        "electricity.voltage-current-resistance.any-circuit"
+        "electricity.voltage-current-resistance.any-circuit",
+        "electricity.voltage-current-resistance.loop-rule"
       ]
     },
     {
@@ -851,7 +862,9 @@
       "lessons": [
         "electricity.parts-with-personality.leds",
         "electricity.parts-with-personality.motors-and-buzzers",
+        "electricity.parts-with-personality.buzzers",
         "electricity.parts-with-personality.sensors",
+        "electricity.parts-with-personality.voltage-divider",
         "electricity.parts-with-personality.inside-a-diode"
       ]
     },

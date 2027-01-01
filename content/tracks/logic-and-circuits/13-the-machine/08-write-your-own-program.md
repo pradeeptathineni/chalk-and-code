@@ -1,7 +1,7 @@
 ---
 id: logic-and-circuits.the-machine.write-your-own-program
 title: "Write your own program"
-summary: "Write programs that loop and decide, test them, and fix them by finding the first thing that went wrong."
+summary: "Write programs that loop and stop, by planning in words first and then turning the plan into bytes."
 level: 4
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
@@ -9,49 +9,42 @@ unit: the-machine
 prerequisites: [logic-and-circuits.the-machine.your-first-program-in-binary]
 sims: [the-machine]
 sources:
-  - { title: "Wikipedia, Debugging", url: "https://en.wikipedia.org/wiki/Debugging", license: "CC-BY-SA-4.0", use: reference }
   - { title: "Wikipedia, Control flow", url: "https://en.wikipedia.org/wiki/Control_flow", license: "CC-BY-SA-4.0", use: reference }
 audience: ["grades 7–8"]
 defaultView: learn
-estimatedMinutes: 30
+estimatedMinutes: 20
 ---
 
 > **After this lesson you can:**
 > - write a program with a loop that ends by itself
 > - keep a value in memory so a loop can come back to it
-> - find a fault by comparing what the machine showed with what you wanted
-> - write, test and fix a program of your own design
+> - write and test a program of your own design
 
 ## Start here
 
-You bake a cake from a new recipe and it comes out flat. Do you throw the recipe away, or look for the step that went wrong?
+You clap until you have clapped five times. Do you need five separate instructions to clap?
 
-You look for the step. When something made from steps fails, the fault is in one of the steps, and the job is to find which.
+<details><summary>Answer</summary>
 
-A program is made from steps. When yours shows the wrong numbers, how do you find the one at fault?
+No. You already know this one: "clap, count, and stop at five" is enough. A program can repeat the same way.
+
+</details>
+
+To show 1, 2, 3, 4, 5 your machine could use LOADI and OUT five times. Memory has only 16 rows. How would you count to 100?
 
 ## The common wrong idea
 
-"Good programmers write programs that work the first time."
+"A longer job needs a longer program."
 
-Finished programs look as if they were always correct.
+Straight-line programs do grow with the job, one pair of bytes for each number.
 
-Almost none were. Every program of any size was wrong before it was right. What a practiced programmer has is a calm way of finding the fault: run it, compare what happened with what was wanted, and fix the first difference.
+A loop does not. It runs the same few bytes again and again, and only a number in memory says when to stop.
 
 ## The idea
 
-**Plan the program in words, turn it into bytes, test it, and fix the first thing that goes wrong.**
+**A loop runs the same bytes again and again until a check says to leave.**
 
-A fault in a program is called a **bug**, and finding and fixing it is **debugging**. Debugging is part of writing a program, the way tasting is part of cooking.
-
-The first three moves are the ones from the last lesson. The fourth is new, and it has a method.
-
-1. **Say what you wanted.** Write the numbers the display should show.
-2. **Run it and find the first difference.** If the display should show 1, 2, 3 and shows 1, 1, 1, the first wrong value is the second one.
-3. **Tick up to that point and watch.** Go one step at a time until a register holds something you did not expect. The instruction that just ran, or the byte it read, is the bug.
-4. **Fix that one thing and run it again.** One fix at a time, so you know what each fix did.
-
-Programs worth writing usually repeat something, so most of yours will have a loop. A loop on this machine needs three things:
+A loop on this machine needs three things:
 
 - **something that changes** on every pass, such as a count
 - **a check** that sets a flag: a SUB or an ADD
@@ -65,15 +58,12 @@ One more thing to know. A has to do everything: hold the count, do the check, an
 
 Open the sim: [The machine](../../../sims/the-machine/index.html?mode=challenge)
 
-Pick a goal at the top. Enter your program with the bit buttons, and press **Check my program**. The check names the first value that was wrong. **Tick the clock** runs your program one step at a time, and **Clear memory** starts the goal again.
+Pick a goal at the top. Enter your program with the bit buttons, and press **Check my program**. **Tick the clock** runs your program one step at a time, and **Clear memory** starts the goal again.
 
 Try this:
 1. Pick **Three times a number**. Plan it in words first, then enter it. It needs no loop.
 2. Pick **Count up to 5** and enter the worked example below, including the three numbers at addresses 13, 14 and 15. Check it.
-3. Change the byte at address 2 from 0100 1101 to 0000 1101 and check again. What does the check say was the first wrong value?
-4. Start over and tick until that wrong value reaches the display. Which register held something you did not expect, and which instruction should have prevented it?
-5. Fix the byte and check again.
-6. Pick **My own idea**. Decide what your program should show, type those numbers in the box, write the program, and check it.
+3. Pick **My own idea**. Decide what your program should show, type those numbers in the box, write the program, and check it.
 
 ## Worked example
 
@@ -110,15 +100,7 @@ Write a program that shows 1, 2, 3, 4, 5 and stops.
 | 14 | the number 1 | 0000 0001 | how much to add each time |
 | 15 | the number 5 | 0000 0101 | where to stop |
 
-**Test**
-
-The display shows 1, 2, 3, 4, 5 and the clock stops after 131 ticks.
-
-**A bug, found and fixed**
-
-Suppose the byte at address 2 was entered as 0000 1101, with one bit missed. The check says: it showed 1, 1, 1, 1 and more, and value number 2 was 1 when 2 was wanted.
-
-So the first pass was right and the second was wrong. Tick to the second pass and watch LOAD 13: it puts 0 into A, when the count should have been 1 by then. The count was never saved. Address 2 should have saved it, and decoding the byte there shows 0000 is NOP, not STORE. Fix the one bit, and the program passes.
+**Test.** The display shows 1, 2, 3, 4, 5 and the clock stops after 131 ticks.
 
 ## Your turn (faded example)
 
@@ -162,19 +144,11 @@ LOAD 15, ADD 15, ADD 15, OUT, HALT, which is 0001 1111, 0010 1111, 0010 1111, 11
 
 <details><summary>Answer</summary>
 
-Counting to 5 takes 11 bytes: two for each number and one for HALT. Counting to 9 would take 19, and memory has 16, so it does not fit. The loop from the worked example counts to 9 with the same 11 bytes it used for 5. Only the number at address 15 changes. A loop's size does not grow with the amount of work it does.
+Counting to 5 takes 11 bytes: two for each number and one for HALT. Counting to 9 would take 19, and memory has 16, so it does not fit. The loop from the worked example counts to 9 with the same 11 bytes it used for 5. Only the number at address 15 changes.
 
 </details>
 
-3. In the counting loop, a learner puts JUMP 1 at address 6 where JUMP 0 should be. What does the display show?
-
-<details><summary>Answer</summary>
-
-1, 253, 249, 245 and on down in fours, 64 values in all, until it shows 5 and stops. The first pass is right. Then the jump goes back to ADD 14 and skips LOAD 13, so A still holds what the check left there: 1 − 5, which wraps around to 252. One is added, and 253 is saved and shown. Each pass now takes away 5 and adds 1. The check does come out as zero in the end, but only by luck. The first wrong value is the second one, which points at whatever starts the second pass.
-
-</details>
-
-4. Write a program for **The larger of two numbers**. Remember from Two flags: after SUB, the carry flag is 1 when the number in A was at least as big as the number taken away, and 0 when it was smaller.
+3. Write a program for **The larger of two numbers**. After SUB, the carry flag is 1 when the number in A was at least as big as the number taken away, and 0 when it was smaller.
 
 <details><summary>Answer</summary>
 
@@ -192,29 +166,27 @@ One way:
 | 7 | OUT | 1110 0000 |
 | 8 | HALT | 1111 0000 |
 
-The subtraction is only there to set the flag. If the carry is 1, the number at 14 is at least as big, so the program jumps to the part that shows it. If not, it carries straight on and shows the number at 15. This program has no loop. It uses a jump to choose between two endings.
+The subtraction is only there to set the flag. This program has no loop. It uses a jump to choose between two endings.
 
 </details>
 
-5. Stretch. Change the counting loop so it shows the three times table: 3, 6, 9, and on up to 30. How many bytes do you have to change?
+4. Stretch. Change the counting loop so it shows the three times table: 3, 6, 9, and on up to 30. How many bytes do you have to change?
 
 <details><summary>Answer</summary>
 
-Two, and both are numbers. Put 3 at address 14 (0000 0011) so the loop adds 3 each time, and 30 at address 15 (0001 1110) so it stops at 30. The eight instructions stay exactly as they were. Check it under **My own idea** with 3, 6, 9, 12, 15, 18, 21, 24, 27, 30. A program that keeps its numbers in memory can be given a new job without being rewritten.
+Two, and both are numbers. Put 3 at address 14 (0000 0011) so the loop adds 3 each time, and 30 at address 15 (0001 1110) so it stops at 30. The eight instructions stay exactly as they were.
 
 </details>
 
 ## Check yourself
 
 1. What three things does a loop need?
-2. Your program shows 2, 4, 7 and you wanted 2, 4, 6. Where do you start looking?
-3. Why does a loop often keep its count in memory and not in A?
+2. Why does a loop often keep its count in memory and not in A?
 
 <details><summary>Answer</summary>
 
 1. Something that changes on each pass, a check that sets a flag, and jumps: one out and one back.
-2. At the third value, the first one that is wrong. Tick until just before it is shown and watch for a register holding something you did not expect.
-3. A is needed for the check and the display as well, and a check with SUB writes over it. Saving the count with STORE keeps it safe.
+2. A is needed for the check and the display as well, and a check with SUB writes over it. Saving the count with STORE keeps it safe.
 
 </details>
 
@@ -222,13 +194,13 @@ Two, and both are numbers. Put 3 at address 14 (0000 0011) so the loop adds 3 ea
 
 **One thing to do today:** write a program nobody asked for. Decide what it should show, and get it to pass under My own idea.
 
-**Worth keeping:** plan it, turn it into bytes, test it, and fix the first thing that goes wrong.
+**Worth keeping:** a loop needs something that changes, a check, and a way out.
 
 Keep it: when your program passes, press Keep this program. It goes into your bright notebook as sixteen bytes that open and run again here, and from the notebook one press puts it in your portfolio. Write the line that goes with it yourself: "I can write a program in binary that ..."
 
 ## Where this goes next
 
-You have been the assembler for two lessons: looking up each code, counting addresses, and pressing every bit. In the last lesson of this unit, [An assembler: words in, bytes out](./09-an-assembler.md), the machine's own kind does that job for you.
+Programs rarely work the first time. Next, [Find the bug in your program](./08b-find-the-bug.md).
 
 ## Sources and credits
 

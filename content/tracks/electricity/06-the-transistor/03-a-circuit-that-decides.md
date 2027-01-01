@@ -6,7 +6,7 @@ level: 4
 tags: [physics, electricity, transistor, sensors]
 track: electricity
 unit: the-transistor
-prerequisites: [electricity.the-transistor.small-controls-big]
+prerequisites: [electricity.the-transistor.small-controls-big, electricity.parts-with-personality.voltage-divider]
 sims: [transistor-control]
 sources:
   - { title: "Wikipedia, Voltage divider", url: "https://en.wikipedia.org/wiki/Voltage_divider", license: "CC-BY-SA-4.0", use: reference }

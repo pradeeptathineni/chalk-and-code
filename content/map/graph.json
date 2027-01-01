@@ -844,25 +844,36 @@
     {
       "id": "electricity.what-is-electricity.charge",
       "type": "lesson",
-      "label": "Charge: what is already in the wire",
+      "label": "Charge: two kinds that balance",
       "level": 1,
       "levelName": "Nudge",
       "track": "electricity",
       "unit": "what-is-electricity",
-      "summary": "Describe the two kinds of charge and explain why a metal wire is full of electrons that are free to move.",
+      "summary": "Name the two kinds of charge, say how they act on each other, and explain what neutral means.",
       "href": "tracks/electricity/01-what-is-electricity/01-charge"
-    },
-    {
-      "id": "sim.charge-flow",
-      "type": "sim",
-      "label": "charge-flow",
-      "href": "sims/charge-flow/index.html"
     },
     {
       "id": "sim.rub-and-spark",
       "type": "sim",
       "label": "rub-and-spark",
       "href": "sims/rub-and-spark/index.html"
+    },
+    {
+      "id": "electricity.what-is-electricity.free-electrons",
+      "type": "lesson",
+      "label": "What is already in the wire",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "electricity",
+      "unit": "what-is-electricity",
+      "summary": "Explain why a metal wire is full of electrons that are free to move, even with no battery.",
+      "href": "tracks/electricity/01-what-is-electricity/01b-free-electrons"
+    },
+    {
+      "id": "sim.charge-flow",
+      "type": "sim",
+      "label": "charge-flow",
+      "href": "sims/charge-flow/index.html"
     },
     {
       "id": "electricity.what-is-electricity.current",
@@ -977,8 +988,19 @@
       "levelName": "Accelerating",
       "track": "electricity",
       "unit": "series-and-parallel",
-      "summary": "Explain why home circuits are wired in parallel, what a fuse or circuit breaker does, and how to stay safe.",
+      "summary": "Explain why the lights and sockets in a home are wired in parallel, and where a wall switch sits.",
       "href": "tracks/electricity/03-series-and-parallel/03-house-wiring"
+    },
+    {
+      "id": "electricity.series-and-parallel.breakers-and-safety",
+      "type": "lesson",
+      "label": "Breakers, fuses and staying safe",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "series-and-parallel",
+      "summary": "Explain what a fuse or circuit breaker protects, and what to do about the dangers of mains electricity.",
+      "href": "tracks/electricity/03-series-and-parallel/03b-breakers-and-safety"
     },
     {
       "id": "unit.electricity.voltage-current-resistance",
@@ -1021,18 +1043,29 @@
       "levelName": "Accelerating",
       "track": "electricity",
       "unit": "voltage-current-resistance",
-      "summary": "Work out a safe series resistor for an LED, round to a real value and read its color bands.",
+      "summary": "Work out a safe series resistor for an LED and round to a real value in the safe direction.",
       "href": "tracks/electricity/04-voltage-current-resistance/03-led-resistor"
     },
     {
-      "id": "electricity.voltage-current-resistance.power-and-energy",
+      "id": "electricity.voltage-current-resistance.resistor-color-codes",
       "type": "lesson",
-      "label": "Power and energy: watts and kilowatt-hours",
+      "label": "Reading a resistor's color bands",
       "level": 3,
       "levelName": "Accelerating",
       "track": "electricity",
       "unit": "voltage-current-resistance",
-      "summary": "Work out how fast a circuit uses energy, how much it uses over time, and what that costs on a bill.",
+      "summary": "Read the color bands on a resistor to find its value.",
+      "href": "tracks/electricity/04-voltage-current-resistance/03b-resistor-color-codes"
+    },
+    {
+      "id": "electricity.voltage-current-resistance.power-and-energy",
+      "type": "lesson",
+      "label": "Power: how fast energy is used",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "voltage-current-resistance",
+      "summary": "Work out how fast a circuit uses energy from its voltage and current, in watts.",
       "href": "tracks/electricity/04-voltage-current-resistance/04-power-and-energy"
     },
     {
@@ -1040,6 +1073,17 @@
       "type": "sim",
       "label": "power-meter",
       "href": "sims/power-meter/index.html"
+    },
+    {
+      "id": "electricity.voltage-current-resistance.energy-and-cost",
+      "type": "lesson",
+      "label": "Energy and cost: kilowatt-hours",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "voltage-current-resistance",
+      "summary": "Turn power and time into energy, and work out what running something costs.",
+      "href": "tracks/electricity/04-voltage-current-resistance/04b-energy-and-cost"
     },
     {
       "id": "electricity.voltage-current-resistance.measuring-with-a-meter",
@@ -1061,12 +1105,12 @@
     {
       "id": "electricity.voltage-current-resistance.any-circuit",
       "type": "lesson",
-      "label": "Any circuit: what goes in comes out, and every loop adds to zero",
+      "label": "Any circuit: what goes in comes out",
       "level": 4,
       "levelName": "Orbit",
       "track": "electricity",
       "unit": "voltage-current-resistance",
-      "summary": "Two rules that hold in every circuit ever built: current into a junction equals current out, and the voltage rises and drops around any loop add to zero.",
+      "summary": "The current flowing into a junction equals the current flowing out, in every circuit.",
       "href": "tracks/electricity/04-voltage-current-resistance/06-any-circuit"
     },
     {
@@ -1074,6 +1118,17 @@
       "type": "sim",
       "label": "loop-walk",
       "href": "sims/loop-walk/index.html"
+    },
+    {
+      "id": "electricity.voltage-current-resistance.loop-rule",
+      "type": "lesson",
+      "label": "The loop rule: every loop adds to zero",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "electricity",
+      "unit": "voltage-current-resistance",
+      "summary": "Walk around any closed loop in a circuit: the voltage rises and drops add to zero.",
+      "href": "tracks/electricity/04-voltage-current-resistance/06b-loop-rule"
     },
     {
       "id": "unit.electricity.parts-with-personality",
@@ -1100,13 +1155,24 @@
     {
       "id": "electricity.parts-with-personality.motors-and-buzzers",
       "type": "lesson",
-      "label": "Motors and buzzers",
+      "label": "Motors",
       "level": 2,
       "levelName": "Rolling",
       "track": "electricity",
       "unit": "parts-with-personality",
-      "summary": "Connect a small motor and a buzzer within their ratings and predict what reversing them does.",
+      "summary": "Connect a small motor within its rating and predict what reversing or stalling it does.",
       "href": "tracks/electricity/05-parts-with-personality/02-motors-and-buzzers"
+    },
+    {
+      "id": "electricity.parts-with-personality.buzzers",
+      "type": "lesson",
+      "label": "Buzzers",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "electricity",
+      "unit": "parts-with-personality",
+      "summary": "Connect a buzzer the right way round and within its rating, and join it in parallel with a motor.",
+      "href": "tracks/electricity/05-parts-with-personality/02b-buzzers"
     },
     {
       "id": "electricity.parts-with-personality.sensors",
@@ -1116,8 +1182,19 @@
       "levelName": "Accelerating",
       "track": "electricity",
       "unit": "parts-with-personality",
-      "summary": "Turn a change in light into a change in voltage with a light sensor and a resistor.",
+      "summary": "See that a light sensor and a temperature sensor change their resistance, and what that does to the current.",
       "href": "tracks/electricity/05-parts-with-personality/03-sensors"
+    },
+    {
+      "id": "electricity.parts-with-personality.voltage-divider",
+      "type": "lesson",
+      "label": "Two resistors sharing a voltage",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "parts-with-personality",
+      "summary": "Work out the voltage between two series resistors, and turn a sensor's change into a changing voltage.",
+      "href": "tracks/electricity/05-parts-with-personality/03b-voltage-divider"
     },
     {
       "id": "electricity.parts-with-personality.inside-a-diode",
@@ -2420,8 +2497,19 @@
       "levelName": "At rest",
       "track": "logic-and-circuits",
       "unit": "true-or-false",
-      "summary": "Join two statements with AND or OR, flip one with NOT, and work out when the result is true.",
+      "summary": "Join two statements with AND or OR, flip one with NOT, and fill in a table that shows every case.",
       "href": "tracks/logic-and-circuits/01-true-or-false/02-and-or-not-in-words"
+    },
+    {
+      "id": "logic-and-circuits.true-or-false.mixing-and-or-not",
+      "type": "lesson",
+      "label": "Mixing AND, OR, and NOT",
+      "level": 0,
+      "levelName": "At rest",
+      "track": "logic-and-circuits",
+      "unit": "true-or-false",
+      "summary": "Work out a rule that mixes AND, OR and NOT, using parentheses and one column of a table at a time.",
+      "href": "tracks/logic-and-circuits/01-true-or-false/02b-mixing-and-or-not"
     },
     {
       "id": "logic-and-circuits.true-or-false.logic-puzzles",
@@ -2442,12 +2530,12 @@
     {
       "id": "logic-and-circuits.logic-gates.and-or-not",
       "type": "lesson",
-      "label": "AND, OR, and NOT: gates as switches and bulbs",
+      "label": "AND, OR, and NOT gates",
       "level": 1,
       "levelName": "Nudge",
       "track": "logic-and-circuits",
       "unit": "logic-gates",
-      "summary": "Read the symbols for AND, OR, and NOT, fill in their truth tables, and wire each one with switches and a light bulb.",
+      "summary": "Read the symbols for AND, OR and NOT and fill in the truth table for each gate.",
       "href": "tracks/logic-and-circuits/02-logic-gates/01-and-or-not"
     },
     {
@@ -2455,6 +2543,17 @@
       "type": "sim",
       "label": "logic-gates",
       "href": "sims/logic-gates/index.html"
+    },
+    {
+      "id": "logic-and-circuits.logic-gates.gates-from-switches",
+      "type": "lesson",
+      "label": "Gates made from switches",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "logic-and-circuits",
+      "unit": "logic-gates",
+      "summary": "Wire switches and a bulb so the bulb behaves like AND, OR or NOT.",
+      "href": "tracks/logic-and-circuits/02-logic-gates/01b-gates-from-switches"
     },
     {
       "id": "logic-and-circuits.logic-gates.more-inputs",
@@ -2481,8 +2580,19 @@
       "levelName": "Rolling",
       "track": "logic-and-circuits",
       "unit": "logic-gates",
-      "summary": "Learn three more gates, fill in their truth tables, and see how to build NOT and AND using only NAND gates.",
+      "summary": "Learn three more gates and fill in their truth tables.",
       "href": "tracks/logic-and-circuits/02-logic-gates/03-nand-nor-xor"
+    },
+    {
+      "id": "logic-and-circuits.logic-gates.everything-from-nand",
+      "type": "lesson",
+      "label": "Everything from NAND",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "logic-and-circuits",
+      "unit": "logic-gates",
+      "summary": "Build NOT, AND and OR using only NAND gates.",
+      "href": "tracks/logic-and-circuits/02-logic-gates/03b-everything-from-nand"
     },
     {
       "id": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
@@ -2504,13 +2614,24 @@
     {
       "id": "logic-and-circuits.logic-gates.the-rules-of-logic",
       "type": "lesson",
-      "label": "The rules of logic",
+      "label": "Same circuit, and De Morgan's rules",
       "level": 2,
       "levelName": "Rolling",
       "track": "logic-and-circuits",
       "unit": "logic-gates",
-      "summary": "Prove that two circuits are the same by testing every row, use De Morgan's rules to move a NOT, and trade one circuit for a smaller one.",
+      "summary": "Prove that two circuits are the same by testing every row, and use De Morgan's rules to move a NOT.",
       "href": "tracks/logic-and-circuits/02-logic-gates/05-the-rules-of-logic"
+    },
+    {
+      "id": "logic-and-circuits.logic-gates.rules-that-shrink-circuits",
+      "type": "lesson",
+      "label": "Rules that shrink a circuit",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "logic-and-circuits",
+      "unit": "logic-gates",
+      "summary": "Use a few rules to trade one circuit for a smaller one with the same table.",
+      "href": "tracks/logic-and-circuits/02-logic-gates/05b-rules-that-shrink-circuits"
     },
     {
       "id": "logic-and-circuits.logic-gates.the-map-that-shrinks-circuits",
@@ -3073,8 +3194,19 @@
       "levelName": "Orbit",
       "track": "logic-and-circuits",
       "unit": "the-machine",
-      "summary": "Write programs that loop and decide, test them, and fix them by finding the first thing that went wrong.",
+      "summary": "Write programs that loop and stop, by planning in words first and then turning the plan into bytes.",
       "href": "tracks/logic-and-circuits/13-the-machine/08-write-your-own-program"
+    },
+    {
+      "id": "logic-and-circuits.the-machine.find-the-bug",
+      "type": "lesson",
+      "label": "Find the bug in your program",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "logic-and-circuits",
+      "unit": "the-machine",
+      "summary": "Fix a program by saying what you wanted, finding the first wrong value, and changing one thing.",
+      "href": "tracks/logic-and-circuits/13-the-machine/08b-find-the-bug"
     },
     {
       "id": "logic-and-circuits.the-machine.assembler",
@@ -3106,7 +3238,7 @@
       "levelName": "Orbit",
       "track": "logic-and-circuits",
       "unit": "real-tools",
-      "summary": "Find a chip's pins, what it does, its limits and its timing on a datasheet, and use two of its numbers to work out how fast a clock can tick.",
+      "summary": "Find a chip's pins, what it does and its limits on a datasheet.",
       "href": "tracks/logic-and-circuits/14-real-tools/01-reading-a-datasheet"
     },
     {
@@ -3114,6 +3246,17 @@
       "type": "sim",
       "label": "datasheet",
       "href": "sims/datasheet/index.html"
+    },
+    {
+      "id": "logic-and-circuits.real-tools.datasheet-timing",
+      "type": "lesson",
+      "label": "Timing on a datasheet",
+      "level": 4,
+      "levelName": "Orbit",
+      "track": "logic-and-circuits",
+      "unit": "real-tools",
+      "summary": "Use a chip's setup, hold and delay times to work out whether a bit is caught and how fast a clock can tick.",
+      "href": "tracks/logic-and-circuits/14-real-tools/01b-datasheet-timing"
     },
     {
       "id": "logic-and-circuits.real-tools.logic-analyzer",
@@ -7249,12 +7392,22 @@
     },
     {
       "source": "electricity.what-is-electricity.charge",
-      "target": "sim.charge-flow",
+      "target": "sim.rub-and-spark",
       "type": "uses-sim"
     },
     {
+      "source": "electricity.what-is-electricity.free-electrons",
+      "target": "unit.electricity.what-is-electricity",
+      "type": "part-of"
+    },
+    {
       "source": "electricity.what-is-electricity.charge",
-      "target": "sim.rub-and-spark",
+      "target": "electricity.what-is-electricity.free-electrons",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.what-is-electricity.free-electrons",
+      "target": "sim.charge-flow",
       "type": "uses-sim"
     },
     {
@@ -7263,7 +7416,7 @@
       "type": "part-of"
     },
     {
-      "source": "electricity.what-is-electricity.charge",
+      "source": "electricity.what-is-electricity.free-electrons",
       "target": "electricity.what-is-electricity.current",
       "type": "prerequisite"
     },
@@ -7398,6 +7551,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "electricity.series-and-parallel.breakers-and-safety",
+      "target": "unit.electricity.series-and-parallel",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.series-and-parallel.house-wiring",
+      "target": "electricity.series-and-parallel.breakers-and-safety",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.series-and-parallel.breakers-and-safety",
+      "target": "sim.series-parallel",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.electricity.voltage-current-resistance",
       "target": "track.electricity",
       "type": "part-of"
@@ -7448,6 +7616,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "electricity.voltage-current-resistance.resistor-color-codes",
+      "target": "unit.electricity.voltage-current-resistance",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.led-resistor",
+      "target": "electricity.voltage-current-resistance.resistor-color-codes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.resistor-color-codes",
+      "target": "sim.ohms-law",
+      "type": "uses-sim"
+    },
+    {
       "source": "electricity.voltage-current-resistance.power-and-energy",
       "target": "unit.electricity.voltage-current-resistance",
       "type": "part-of"
@@ -7459,6 +7642,21 @@
     },
     {
       "source": "electricity.voltage-current-resistance.power-and-energy",
+      "target": "sim.power-meter",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.energy-and-cost",
+      "target": "unit.electricity.voltage-current-resistance",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.power-and-energy",
+      "target": "electricity.voltage-current-resistance.energy-and-cost",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.energy-and-cost",
       "target": "sim.power-meter",
       "type": "uses-sim"
     },
@@ -7488,11 +7686,6 @@
       "type": "part-of"
     },
     {
-      "source": "electricity.voltage-current-resistance.ohms-law",
-      "target": "electricity.voltage-current-resistance.any-circuit",
-      "type": "prerequisite"
-    },
-    {
       "source": "electricity.series-and-parallel.series",
       "target": "electricity.voltage-current-resistance.any-circuit",
       "type": "prerequisite"
@@ -7504,6 +7697,26 @@
     },
     {
       "source": "electricity.voltage-current-resistance.any-circuit",
+      "target": "sim.loop-walk",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.loop-rule",
+      "target": "unit.electricity.voltage-current-resistance",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.any-circuit",
+      "target": "electricity.voltage-current-resistance.loop-rule",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.voltage-current-resistance.loop-rule",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.loop-rule",
       "target": "sim.loop-walk",
       "type": "uses-sim"
     },
@@ -7543,6 +7756,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "electricity.parts-with-personality.buzzers",
+      "target": "unit.electricity.parts-with-personality",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.parts-with-personality.motors-and-buzzers",
+      "target": "electricity.parts-with-personality.buzzers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.parts-with-personality.buzzers",
+      "target": "sim.parts-bench",
+      "type": "uses-sim"
+    },
+    {
       "source": "electricity.parts-with-personality.sensors",
       "target": "unit.electricity.parts-with-personality",
       "type": "part-of"
@@ -7554,6 +7782,21 @@
     },
     {
       "source": "electricity.parts-with-personality.sensors",
+      "target": "sim.parts-bench",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.parts-with-personality.voltage-divider",
+      "target": "unit.electricity.parts-with-personality",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.parts-with-personality.sensors",
+      "target": "electricity.parts-with-personality.voltage-divider",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.parts-with-personality.voltage-divider",
       "target": "sim.parts-bench",
       "type": "uses-sim"
     },
@@ -7614,6 +7857,11 @@
     },
     {
       "source": "electricity.the-transistor.small-controls-big",
+      "target": "electricity.the-transistor.a-circuit-that-decides",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.parts-with-personality.voltage-divider",
       "target": "electricity.the-transistor.a-circuit-that-decides",
       "type": "prerequisite"
     },
@@ -8943,12 +9191,22 @@
       "type": "prerequisite"
     },
     {
-      "source": "logic-and-circuits.true-or-false.logic-puzzles",
+      "source": "logic-and-circuits.true-or-false.mixing-and-or-not",
       "target": "unit.logic-and-circuits.true-or-false",
       "type": "part-of"
     },
     {
       "source": "logic-and-circuits.true-or-false.and-or-not-in-words",
+      "target": "logic-and-circuits.true-or-false.mixing-and-or-not",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.true-or-false.logic-puzzles",
+      "target": "unit.logic-and-circuits.true-or-false",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.true-or-false.mixing-and-or-not",
       "target": "logic-and-circuits.true-or-false.logic-puzzles",
       "type": "prerequisite"
     },
@@ -8973,12 +9231,27 @@
       "type": "uses-sim"
     },
     {
-      "source": "logic-and-circuits.logic-gates.more-inputs",
+      "source": "logic-and-circuits.logic-gates.gates-from-switches",
       "target": "unit.logic-and-circuits.logic-gates",
       "type": "part-of"
     },
     {
       "source": "logic-and-circuits.logic-gates.and-or-not",
+      "target": "logic-and-circuits.logic-gates.gates-from-switches",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.gates-from-switches",
+      "target": "sim.logic-gates",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.more-inputs",
+      "target": "unit.logic-and-circuits.logic-gates",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.gates-from-switches",
       "target": "logic-and-circuits.logic-gates.more-inputs",
       "type": "prerequisite"
     },
@@ -9001,6 +9274,16 @@
       "source": "logic-and-circuits.logic-gates.nand-nor-xor",
       "target": "sim.truth-table-explorer",
       "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.everything-from-nand",
+      "target": "unit.logic-and-circuits.logic-gates",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.nand-nor-xor",
+      "target": "logic-and-circuits.logic-gates.everything-from-nand",
+      "type": "prerequisite"
     },
     {
       "source": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
@@ -9033,12 +9316,32 @@
       "type": "uses-sim"
     },
     {
-      "source": "logic-and-circuits.logic-gates.the-map-that-shrinks-circuits",
+      "source": "logic-and-circuits.logic-gates.rules-that-shrink-circuits",
       "target": "unit.logic-and-circuits.logic-gates",
       "type": "part-of"
     },
     {
       "source": "logic-and-circuits.logic-gates.the-rules-of-logic",
+      "target": "logic-and-circuits.logic-gates.rules-that-shrink-circuits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.everything-from-nand",
+      "target": "logic-and-circuits.logic-gates.rules-that-shrink-circuits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.rules-that-shrink-circuits",
+      "target": "sim.logic-map",
+      "type": "uses-sim"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.the-map-that-shrinks-circuits",
+      "target": "unit.logic-and-circuits.logic-gates",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.rules-that-shrink-circuits",
       "target": "logic-and-circuits.logic-gates.the-map-that-shrinks-circuits",
       "type": "prerequisite"
     },
@@ -9743,6 +10046,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "logic-and-circuits.the-machine.find-the-bug",
+      "target": "unit.logic-and-circuits.the-machine",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.write-your-own-program",
+      "target": "logic-and-circuits.the-machine.find-the-bug",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.find-the-bug",
+      "target": "sim.the-machine",
+      "type": "uses-sim"
+    },
+    {
       "source": "logic-and-circuits.the-machine.assembler",
       "target": "unit.logic-and-circuits.the-machine",
       "type": "part-of"
@@ -9783,12 +10101,27 @@
       "type": "uses-sim"
     },
     {
+      "source": "logic-and-circuits.real-tools.datasheet-timing",
+      "target": "unit.logic-and-circuits.real-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "logic-and-circuits.real-tools.reading-a-datasheet",
+      "target": "logic-and-circuits.real-tools.datasheet-timing",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.real-tools.datasheet-timing",
+      "target": "sim.datasheet",
+      "type": "uses-sim"
+    },
+    {
       "source": "logic-and-circuits.real-tools.logic-analyzer",
       "target": "unit.logic-and-circuits.real-tools",
       "type": "part-of"
     },
     {
-      "source": "logic-and-circuits.the-machine.write-your-own-program",
+      "source": "logic-and-circuits.the-machine.find-the-bug",
       "target": "logic-and-circuits.real-tools.logic-analyzer",
       "type": "prerequisite"
     },

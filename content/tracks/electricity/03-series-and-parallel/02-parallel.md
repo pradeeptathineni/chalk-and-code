@@ -148,7 +148,7 @@ Removing B leaves A and C in series, so everything left still lights. The path i
 ## Where this goes next
 
 - [How your house is wired](./03-house-wiring.md)
-- [AND, OR and NOT](../../logic-and-circuits/02-logic-gates/01-and-or-not.md), where series and parallel switches become logic
+- [Gates made from switches](../../logic-and-circuits/02-logic-gates/01b-gates-from-switches.md), where series and parallel switches become logic
 
 ## Sources and credits
 

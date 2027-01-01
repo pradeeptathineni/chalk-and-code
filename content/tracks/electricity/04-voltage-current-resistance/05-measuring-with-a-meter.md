@@ -183,7 +183,7 @@ The meter measures resistance with a small current of its own. With the circuit'
 ## Where this goes next
 
 - [Ohm's law](./02-ohms-law.md) is how the meter's own resistance changes the numbers.
-- [Power and energy](./04-power-and-energy.md) uses the volts and amps you can now measure.
+- [Power: how fast energy is used](./04-power-and-energy.md) uses the volts and amps you can now measure.
 
 ## Sources and credits
 

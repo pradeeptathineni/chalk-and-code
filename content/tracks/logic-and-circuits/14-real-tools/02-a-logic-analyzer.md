@@ -6,7 +6,7 @@ level: 4
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: real-tools
-prerequisites: [logic-and-circuits.the-machine.write-your-own-program]
+prerequisites: [logic-and-circuits.the-machine.find-the-bug]
 sims: [logic-analyzer]
 sources:
   - { title: "Wikipedia, Logic analyzer", url: "https://en.wikipedia.org/wiki/Logic_analyzer", license: "CC-BY-SA-4.0", use: reference }

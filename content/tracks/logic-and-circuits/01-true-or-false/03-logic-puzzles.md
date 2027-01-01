@@ -6,7 +6,7 @@ level: 1
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: true-or-false
-prerequisites: [logic-and-circuits.true-or-false.and-or-not-in-words]
+prerequisites: [logic-and-circuits.true-or-false.mixing-and-or-not]
 sims: []
 sources:
   - { title: "Wikipedia, Knights and Knaves", url: "https://en.wikipedia.org/wiki/Knights_and_Knaves", license: "CC-BY-SA-4.0", use: reference }
