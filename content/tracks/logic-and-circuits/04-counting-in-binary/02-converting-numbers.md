@@ -174,6 +174,12 @@ $11010_2$ is 26. A 0 added on the right moves every 1 up one place, which double
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** write your age in binary, then add up the places to check it.
+
+**Worth keeping:** each place is worth twice the one to its right.
+
 ## Where this goes next
 
 Use these same place values to count in [Binary on your fingers](./03-binary-on-your-fingers.md).

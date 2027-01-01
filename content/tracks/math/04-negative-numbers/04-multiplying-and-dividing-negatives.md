@@ -1,7 +1,7 @@
 ---
 id: math.negative-numbers.multiplying-and-dividing-negatives
 title: "Multiplying and dividing negatives"
-summary: "Work out the sign of a product or quotient, and see why two negatives make a positive."
+summary: "Work out the sign when you multiply or divide, and see why two negatives make a positive."
 level: 2
 tags: [math, negative-numbers, multiplication, division]
 track: math
@@ -104,7 +104,7 @@ Try this:
 2. $-24 \div (-3)$: same signs, so positive. $24 \div 3 = 8$.
 3. The answer is 8.
 
-Check by counting: two negative signs in the sum, an even count, so positive. ✓
+Check by counting: two negative signs in the calculation, an even count, so positive. ✓
 
 ## Your turn (faded example)
 

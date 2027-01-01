@@ -182,11 +182,13 @@ A holds 44, the carry flag is 1, and the next instruction comes from address 9. 
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** find a "repeat until" in your day, such as brushing until the timer ends, and say which part is the jump back and which part is the check.
+
+**Worth keeping:** a jump puts a new address in the program counter, and a flag decides whether it happens.
+
 ## Where this goes next
-
-One thing to do today: find a "repeat until" in your day, such as brushing until the timer ends, and say which part is the jump back and which part is the check.
-
-One sentence to keep: a jump puts a new address in the program counter, and a flag decides whether it happens.
 
 You have now seen every instruction this machine has. One part is still a mystery: the one that has been switching the signals on for you. In the next lesson, [Build the control unit](./05-build-the-control-unit.md), you make it.
 

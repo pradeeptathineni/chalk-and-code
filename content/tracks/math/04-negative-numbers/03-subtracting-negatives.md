@@ -1,7 +1,7 @@
 ---
 id: math.negative-numbers.subtracting-negatives
 title: "Subtracting negative numbers"
-summary: "Subtract integers by adding the opposite, and explain why it works."
+summary: "Subtract positive and negative numbers by adding the opposite, and explain why it works."
 level: 3
 tags: [math, negative-numbers, subtraction]
 track: math
@@ -19,7 +19,7 @@ estimatedMinutes: 30
 > **After this lesson you can:**
 > - turn a subtraction into adding the opposite
 > - explain why subtracting a negative gives more
-> - find the change and the distance between two integers
+> - find the change and the distance between two positive or negative numbers
 
 ## Start here
 
@@ -130,7 +130,7 @@ Change is end minus start: $3 - (-6) = 9$. It rose 9 degrees.
 
 </details>
 
-5. A lift goes from floor −2 to floor 5, then down to floor −1. Find each change and the net change.
+5. A lift goes from floor −2 to floor 5, then down to floor −1. Find each change and the net change (the change from start to finish).
 
 <details><summary>Answer</summary>
 

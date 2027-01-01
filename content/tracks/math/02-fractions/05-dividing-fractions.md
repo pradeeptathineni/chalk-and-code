@@ -40,7 +40,7 @@ $$6 \div 2 = 3 \quad \text{three 2s fit in 6}$$
 
 $$3 \div \tfrac{1}{2} = 6 \quad \text{six halves fit in 3}$$
 
-**Dividing by a unit fraction.** Each whole holds 4 quarters, so 3 wholes hold $3 \times 4 = 12$ quarters:
+**Dividing by a unit fraction,** which is a fraction with 1 on top. Each whole holds 4 quarters, so 3 wholes hold $3 \times 4 = 12$ quarters:
 
 $$3 \div \tfrac{1}{4} = 3 \times 4 = 12$$
 
@@ -53,6 +53,8 @@ Look at what happened: multiply by the bottom (cut into quarters), divide by the
 **The rule.** To divide by a fraction, multiply by its flip. The flip is called the **reciprocal**.
 
 $$\frac{a}{b} \div \frac{c}{d} = \frac{a}{b} \times \frac{d}{c}$$
+
+Each letter stands for a number in one of the two fractions. The numbers $b$, $c$, and $d$ can't be 0.
 
 **Check by multiplying back.** If $3 \div \frac{3}{4} = 4$, then $4 \times \frac{3}{4}$ should be 3. It is.
 

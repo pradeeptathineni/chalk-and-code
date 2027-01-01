@@ -26,9 +26,17 @@ estimatedMinutes: 45
 
 ## Start here
 
+A lamp's plug lies on the floor next to the socket. You press the lamp's switch. Will it light?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: close to the socket is not connected. Parts on a screen are the same.
+
+</details>
+
 You know the four rows of the AND table. Let's build the circuit in Logisim and check each one.
 
-Where would you put the two input pins? What would you connect to the output pin?
+Where would you put the two input pins (the parts where you set a 1 or a 0)? What would you connect to the output pin, the part that shows the answer?
 
 
 ## The common wrong idea
@@ -42,6 +50,8 @@ Place two input pins near an AND gate. Flip one pin. Its value changes, but the 
 Even if both inputs are 1, the output pin can't show the gate's 1 if you leave them unconnected. Try it below.
 
 ## The idea
+
+**A circuit works only when wires join its parts, so you place the parts, wire them, and then test them.**
 
 **Logisim-evolution** is a free program that lets you build logic circuits and test them. It runs on Windows, macOS, and Linux. Download it from the project's releases page. There's an installer for each system, and a `.jar` file that needs Java. If you can't install programs on your computer, [CircuitVerse](https://circuitverse.org) runs in a browser and does the same job. The ideas below carry over, but the button names differ.
 
@@ -152,6 +162,12 @@ The AND gate gives 0, 0, 0, 1. The NOT gate flips each one, so Q is 1, 1, 1, 0. 
 3. Blue means the value is unknown. Check the wire from the gate first. If it stops short of the pin, the signal can't reach it.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** draw your AND circuit on paper from memory, with two input pins, the gate, the output pin, and all three wires.
+
+**Worth keeping:** parts that sit side by side are not connected until a wire joins them.
 
 ## Where this goes next
 

@@ -75,7 +75,7 @@ Try this:
 3. Start the step for real. Each time your attention leaves, press the big button and come back.
 4. When the time is up, say how far you got.
 5. Now choose 10 or 15 minutes, move your phone out of reach, and run a real block.
-6. After three blocks, read your list. When were the drifts fewest?
+6. After each block, jot down the time of day. After three blocks, compare those times with the drift counts in your list. When were the drifts fewest?
 
 ## Worked example
 

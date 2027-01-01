@@ -67,7 +67,7 @@ Archimedes found this about 2,250 years ago. He is said to have asked for a ball
 Open the sim: [Round solids](../../../sims/round-solids/index.html)
 
 Try this:
-1. In **Cylinder**, note the volume. Double the height. Then put it back and double the radius instead. Which change did more, and by how much?
+1. In **Cylinder**, set **Radius** to 2 and **Height** to 4, and note the volume. Double the height to 8. Then put it back to 4 and double the radius to 4 instead. Which change did more, and by how much?
 2. In **Cone**, pour the cones in one at a time. How full is the can after each?
 3. In **Ball**, change the radius and compare the two readouts for the ball's volume. Do "two thirds of the can" and the formula always agree?
 

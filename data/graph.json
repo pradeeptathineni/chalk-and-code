@@ -3600,7 +3600,7 @@
       "levelName": "Accelerating",
       "track": "math",
       "unit": "negative-numbers",
-      "summary": "Subtract integers by adding the opposite, and explain why it works.",
+      "summary": "Subtract positive and negative numbers by adding the opposite, and explain why it works.",
       "href": "tracks/math/04-negative-numbers/03-subtracting-negatives"
     },
     {
@@ -3611,7 +3611,7 @@
       "levelName": "Rolling",
       "track": "math",
       "unit": "negative-numbers",
-      "summary": "Work out the sign of a product or quotient, and see why two negatives make a positive.",
+      "summary": "Work out the sign when you multiply or divide, and see why two negatives make a positive.",
       "href": "tracks/math/04-negative-numbers/04-multiplying-and-dividing-negatives"
     },
     {

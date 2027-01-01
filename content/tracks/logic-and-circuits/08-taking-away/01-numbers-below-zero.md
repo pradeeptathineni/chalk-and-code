@@ -175,11 +175,13 @@ The left bit counts as −128, where it used to count as 128. 1111 1111 is −12
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** pick a number from 1 to 7, write it in four bits on paper, and make its opposite. Then make the opposite of that, and check you are back where you started.
+
+**Worth keeping:** flip every bit and add 1, and you have the opposite.
+
 ## Where this goes next
-
-One thing to do today: pick a number from 1 to 7, write it in four bits on paper, and make its opposite. Then make the opposite of that, and check you are back where you started.
-
-One sentence to keep: flip every bit and add 1, and you have the opposite.
 
 Now that a number has an opposite, taking away can be done by adding. The next lesson, [Subtracting with an adder](./02-subtracting-with-an-adder.md), does it with the adder you built.
 

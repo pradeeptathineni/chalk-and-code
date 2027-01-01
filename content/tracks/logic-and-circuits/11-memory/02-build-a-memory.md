@@ -22,6 +22,14 @@ estimatedMinutes: 20
 
 ## Start here
 
+Two mailboxes are numbered 0 and 1. A note says "box 1". Which box do you open?
+
+<details><summary>Answer</summary>
+
+Box 1. You already know this one: a number picks one place. In a memory, that number is called the address.
+
+</details>
+
 Two lockers stand side by side, numbered 0 and 1. Each can hold one thing. You have one key, and a slip of paper with a locker number on it.
 
 To put something away, you look at the slip and open that locker only. To see what is stored, you look at the slip and peer into that locker only. The slip does the same job both times.
@@ -170,11 +178,13 @@ It would work, and it would cost extra gates for no gain. A row that is not writ
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** with your memory built, write your own pattern into the two rows and read it back in the other order.
+
+**Worth keeping:** the address steers the in signal on the way in and the choice on the way out.
+
 ## Where this goes next
-
-One thing to do today: with your memory built, write your own pattern into the two rows and read it back in the other order.
-
-One sentence to keep: the address steers the in signal on the way in and the choice on the way out.
 
 You now have an ALU, registers, a counter and a memory, and you have built one of each from gates. So far nothing joins them. The next unit, The bus, gives them one shared road.
 

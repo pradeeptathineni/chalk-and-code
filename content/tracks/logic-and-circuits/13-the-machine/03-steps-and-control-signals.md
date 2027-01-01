@@ -167,11 +167,13 @@ Step 3: IR out and MAR in. Step 4: memory out and display in. No new parts are n
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** open the simulation and carry out the whole adding program as the control unit without pressing Show me this step.
+
+**Worth keeping:** every instruction is a short list of steps, and each step is a few wires switched on.
+
 ## Where this goes next
-
-One thing to do today: open the simulation and carry out the whole adding program as the control unit without pressing Show me this step.
-
-One sentence to keep: every instruction is a short list of steps, and each step is a few wires switched on.
 
 So far the machine always runs straight down the list. The next lesson, [Jumps and flags](./04-jumps-and-flags.md), lets it go back and choose.
 

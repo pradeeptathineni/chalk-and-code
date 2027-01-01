@@ -25,6 +25,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+A remote has an On button and an Off button. You press On and let go. Does the TV stay on?
+
+<details><summary>Answer</summary>
+
+Yes. You already know this one: each button gives a command, and the TV keeps the last one. The circuit here does the same.
+
+</details>
+
 A ring of two NOT gates holds a bit, but you can't change it. You'd like two buttons: one that makes the bit 1, and one that makes it 0.
 
 Here's the puzzle. Replace each NOT gate with a two-input gate. When the spare input is 0, the gate must act exactly like NOT on its other input. When the spare input is 1, it must force the output to a fixed value. Which gate has that behavior? Test AND, OR, NAND, and NOR against their truth tables before you read on.
@@ -38,6 +46,8 @@ It feels right because that's how the gates in earlier units behaved. Inputs off
 A latch breaks that. S and R are not the stored value. They're two commands: **set** and **reset**. When neither is pressed, the latch holds whatever it had, 0 or 1. Q is the memory, and the inputs only change it.
 
 ## The idea
+
+**A latch is a ring of two gates with two commands, one that stores a 1 and one that stores a 0.**
 
 NOR is the gate from the puzzle. Check its table: A NOR 0 = NOT A. A spare input of 0 makes NOR act like NOT. A spare input of 1 forces the output to 0.
 
@@ -156,6 +166,12 @@ Holding is S' = 1 and R' = 1, because NAND(1, x) = NOT x, so each gate acts like
 3. One bit. Q is the stored 0 or 1.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** write the four rows of the latch table from memory and say which row means "keep what you had."
+
+**Worth keeping:** with S and R both 0, the latch holds its bit.
 
 ## Where this goes next
 

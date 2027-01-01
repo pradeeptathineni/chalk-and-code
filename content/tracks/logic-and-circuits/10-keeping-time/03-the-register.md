@@ -158,11 +158,13 @@ Wire the ALU's answer to the register's input, turn the in signal on, and tick o
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** write your age as a byte, store it in the simulation, and check the number it shows.
+
+**Worth keeping:** a register holds its byte until a tick finds its in signal on.
+
 ## Where this goes next
-
-One thing to do today: write your age as a byte, store it in the simulation, and check the number it shows.
-
-One sentence to keep: a register holds its byte until a tick finds its in signal on.
 
 A register only keeps what it is given. The next lesson, [The counter](./04-the-counter.md), is a register that can also change its own number.
 

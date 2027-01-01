@@ -26,6 +26,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+You have one coin and someone hands you one more. How many coins do you have?
+
+<details><summary>Answer</summary>
+
+Two. You already know this one: one and one make two. What is new is writing two with only the digits 0 and 1.
+
+</details>
+
 Add these in binary, one bit each:
 
 - 0 + 0
@@ -164,6 +172,12 @@ The right column is 1 + 1, which is sum 0, carry 1. A half adder handles this. T
 3. The answer is binary 10. That's two digits, and each wire holds one digit.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** write the four rows of the half adder from memory, then check the carry and sum columns against the gates.
+
+**Worth keeping:** the sum is XOR and the carry is AND.
 
 ## Where this goes next
 

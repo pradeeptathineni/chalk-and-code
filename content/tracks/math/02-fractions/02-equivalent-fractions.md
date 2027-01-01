@@ -43,13 +43,13 @@ It feels fair to do the same thing to both. But $\frac{1}{2}$ with 1 added to ea
 
 One amount has many fraction names, and multiplying or dividing top and bottom by the same number (not zero) moves between them.
 
-Cut every part of $\frac{1}{2}$ into 3. Now there are $2 \times 3 = 6$ parts, and you have $1 \times 3 = 3$ of them. The colored amount never moved.
+Cut every part of $\frac{1}{2}$ into 3. Now there are $2 \times 3 = 6$ parts, and you have $1 \times 3 = 3$ of them. The colored amount never moved. Fractions that name the same amount are called **equivalent** fractions.
 
 $$\frac{1}{2} = \frac{3}{6}$$
 
 So you may multiply, or divide, the top and bottom by the same number (not zero). Dividing groups small parts into bigger ones: $\frac{6}{8} = \frac{3}{4}$. When no number bigger than 1 divides both, the fraction is in **simplest form**.
 
-To compare, give both fractions the same size of part. $\frac{2}{3}$ and $\frac{3}{4}$ can both be written in twelfths: $\frac{8}{12}$ and $\frac{9}{12}$. So $\frac{3}{4}$ is bigger.
+To compare, give both fractions the same size of part, which means the same bottom number. A shared bottom number is called a **common denominator**. $\frac{2}{3}$ and $\frac{3}{4}$ can both be written in twelfths: $\frac{8}{12}$ and $\frac{9}{12}$. So $\frac{3}{4}$ is bigger.
 
 ## Play with it
 
@@ -135,7 +135,7 @@ $\frac{9}{12} = \frac{3}{4} = \frac{15}{20}$, which beats $\frac{14}{20}$. The f
 <details><summary>Answer</summary>
 
 1. Multiply or divide both by the same nonzero number.
-2. Top and bottom share no divisor bigger than 1.
+2. No number bigger than 1 divides both the top and the bottom.
 3. The parts are the same size, so you only compare how many.
 
 </details>

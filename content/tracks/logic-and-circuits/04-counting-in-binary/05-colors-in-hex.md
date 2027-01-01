@@ -24,6 +24,14 @@ estimatedMinutes: 25
 
 ## Start here
 
+A room has a red lamp, a green lamp, and a blue lamp. Only the blue one is on. What color is the light in the room?
+
+<details><summary>Answer</summary>
+
+Blue. You already know this one: the color depends on which lamps are on. A color code says how bright each of three lights is.
+
+</details>
+
 Open a drawing program or a web page's settings and pick a color. Somewhere near the color you will see something like #3366CC.
 
 It looks like a serial number. It is a recipe.
@@ -172,11 +180,13 @@ A light blue-green called cyan. Green and blue are full, and red is off.
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** find a color picker, in a drawing program or by searching for "color picker", and type in a code of your own. Then pick a color you like and read its code before you look at the numbers.
+
+**Worth keeping:** a color code is red, green, and blue, one byte each, written in hex.
+
 ## Where this goes next
-
-One thing to do today: find a color picker, in a drawing program or by searching for "color picker", and type in a code of your own. Then pick a color you like and read its code before you look at the numbers.
-
-One sentence to keep: a color code is red, green, and blue, one byte each, written in hex.
 
 You can now count and convert in binary and read it in hex. In the next unit you will build a machine out of gates that adds two binary numbers. Go on to [Adding two bits](../05-a-machine-that-adds/01-adding-two-bits.md).
 

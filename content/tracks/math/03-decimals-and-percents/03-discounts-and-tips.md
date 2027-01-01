@@ -48,6 +48,8 @@ A **discount** is a percent taken off the price. A **tip** is a percent of the b
 - 20% off means you pay 80%: multiply by 0.8.
 - A 15% tip means you pay 115%: multiply by 1.15.
 
+When you don't know the price yet, a letter can stand for it. With 30% off, a price of $n$ dollars becomes $0.7 \times n$ dollars.
+
 For the shirt: up 50% gives $40 \times 1.5 = 60$. Then half off gives $60 \times 0.5 = 30$. You end at USD 30.
 
 Always ask: percent of **what**?

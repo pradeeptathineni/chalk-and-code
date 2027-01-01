@@ -163,11 +163,13 @@ The address has to stay put while memory is being read or written. The part that
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** store your age at address 7 in the simulation, go to another address, come back, and read it.
+
+**Worth keeping:** the address says where, and the byte is what is there.
+
 ## Where this goes next
-
-One thing to do today: store your age at address 7 in the simulation, go to another address, come back, and read it.
-
-One sentence to keep: the address says where, and the byte is what is there.
 
 In the next lesson you build a small memory on the bench, from the register bit and the multiplexer you made.
 

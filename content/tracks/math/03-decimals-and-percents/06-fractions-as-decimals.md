@@ -65,7 +65,7 @@ The leftover is 1 again, so the next step is the same step, and the one after. T
 
 **Which ones end.** A decimal that ends is a count of tenths, hundredths, thousandths, and so on. So the fraction must be able to change its bottom into 10, 100, 1000 and so on. Those numbers are built only from 2s and 5s, because $10 = 2 \times 5$. So:
 
-> Put the fraction in lowest terms. If the bottom is built only from 2s and 5s, the decimal ends. If any other prime is in there, it repeats.
+> Put the fraction in lowest terms, which is another name for its simplest form. If the bottom is built only from 2s and 5s, the decimal ends. If any other prime is in there, it repeats.
 
 $\frac{3}{8}$ ends because $8 = 2 \times 2 \times 2$. In fact $8 \times 125 = 1000$, so $\frac{3}{8} = \frac{375}{1000}$. $\frac{1}{6}$ repeats because $6 = 2 \times 3$, and no 10, 100 or 1000 is a multiple of 3. Lowest terms matter: $\frac{9}{12}$ has a 3 in its bottom, but it is $\frac{3}{4}$, and that ends.
 

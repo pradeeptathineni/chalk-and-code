@@ -189,11 +189,13 @@ Five more. Four bits make $2^4 = 16$ codes and eleven are used. For 32 addresses
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** write your age as a byte, then decode that byte as an instruction for this machine.
+
+**Worth keeping:** the left four bits say what to do, and the right four bits say where.
+
 ## Where this goes next
-
-One thing to do today: write your age as a byte, then decode that byte as an instruction for this machine.
-
-One sentence to keep: the left four bits say what to do, and the right four bits say where.
 
 The machine now knows what the byte asks for. The next lesson, [Steps and control signals](./03-steps-and-control-signals.md), shows how it gets done.
 

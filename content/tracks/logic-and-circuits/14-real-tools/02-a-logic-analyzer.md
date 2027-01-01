@@ -159,11 +159,13 @@ A byte on the bus does nothing unless some part's "in" line is on to take it. "B
 
 </details>
 
+## Try it outside the lesson
+
+**One thing to do today:** open the machine from Unit 13, load your own program, and before you run it, write down what the bus should carry on its first six ticks. Then step the clock and check yourself against it. That list is a capture you predicted.
+
+**Worth keeping:** the display tells you that something went wrong, and the capture tells you when.
+
 ## Where this goes next
-
-One thing to do today: open the machine from Unit 13, load your own program, and before you run it, write down what the bus should carry on its first six ticks. Then step the clock and check yourself against it. That list is a capture you predicted.
-
-One sentence to keep: the display tells you that something went wrong, and the capture tells you when.
 
 - [Describe a circuit in text](./03-describe-a-circuit-in-text.md)
 

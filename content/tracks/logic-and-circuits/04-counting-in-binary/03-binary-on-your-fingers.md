@@ -24,6 +24,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You hold a 5-dollar bill and a 1-dollar bill. How much money is that?
+
+<details><summary>Answer</summary>
+
+Six dollars. You already know this one: you added what each bill is worth, not how many bills you hold. Fingers can work the same way.
+
+</details>
+
 Hold up your hands. What is the biggest number you can show on your fingers?
 
 Raise your right thumb. Now lower it and raise your index finger instead.
@@ -162,6 +170,12 @@ Left ring (256) fits in 365, leaving 109. Left middle (128) doesn't fit. Left in
 3. Each finger is a bit with its own place value. The number depends on which fingers are up, not only how many.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** count from 0 to 7 in binary on three fingers of one hand.
+
+**Worth keeping:** on your fingers, which ones are up matters as much as how many.
 
 ## Where this goes next
 

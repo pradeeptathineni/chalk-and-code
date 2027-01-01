@@ -24,6 +24,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+A timetable says math at 9 and lunch at 12. It is 12. What happens now?
+
+<details><summary>Answer</summary>
+
+Lunch. You already know this one: you looked up the time and did what the table said. A control unit looks up each step the same way.
+
+</details>
+
 Open a music box and turn the handle. A drum with small pins on it goes around, and each pin plucks one note as it passes.
 
 Who decides which note comes next?
@@ -170,13 +178,15 @@ Step 3: IR out and B in, so the low four bits go straight to B. Step 4: ALU out,
 
 </details>
 
-## Where this goes next
+## Try it outside the lesson
 
-One thing to do today: clear the ADD row and fill it in again from memory, then check it.
+**One thing to do today:** clear the ADD row and fill it in again from memory, then check it.
+
+**Worth keeping:** the control unit is a counter, a decoder and a table, and the table is the part you wrote.
 
 Keep it: when the whole table passes, press Keep this control unit under the simulation. In bright it goes into your notebook, and it is waiting for you in the next lesson.
 
-One sentence to keep: the control unit is a counter, a decoder and a table, and the table is the part you wrote.
+## Where this goes next
 
 You now have every part. In the next lesson, [Put the machine together](./06-put-the-machine-together.md), the places are empty, and this control unit is the first thing that goes in.
 

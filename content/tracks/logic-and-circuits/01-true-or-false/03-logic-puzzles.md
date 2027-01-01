@@ -25,6 +25,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+A friend says, "It is raining." You look out of the window and see dry ground and a clear sky. Was that true?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: you checked the words against what you could see. Puzzles in this lesson work the same way.
+
+</details>
+
 On an island, every person is either a **knight** or a **knave**. Knights always tell the truth. Knaves always lie.
 
 Ann says: "I am a knight."
@@ -45,7 +53,7 @@ Ben can't say "I am a knave." If he's a knight, he'd be lying. If he's a knave, 
 
 ## The idea
 
-For a puzzle like this, you don't have to guess. You can **try every case** and keep only the ones that work.
+For a puzzle like this, you don't have to guess. You can **try every case** and keep only the ones that work. You do this when you hunt for lost keys: you think of each place they could be, and drop each place that turns out wrong.
 
 1. **List the cases.** Each person is a knight or a knave. One person gives 2 cases. Two people give $2 \times 2 = 4$. Three people give $2^3 = 8$.
 2. **Test each case.** Is each statement true or false in that case?
@@ -167,6 +175,12 @@ If Hal is a knight, Ivy is a knave. If Hal is a knave, Ivy is a knight. Either w
 3. Cross it out. A knight's statement must be true, so that case can't be the answer.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** tell someone at home the puzzle about the person who says "I am a knave." Have them try both cases, knight and knave.
+
+**Worth keeping:** try every case and keep the ones that fit every rule.
 
 ## Where this goes next
 

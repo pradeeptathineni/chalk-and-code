@@ -13,6 +13,7 @@ sources:
   - { title: "OpenStax College Physics 2e, 21.1 Resistors in Series and Parallel", url: "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "CircuitVerse (browser circuit simulator)", url: "https://circuitverse.org", license: "MIT", use: reference }
   - { title: "Logisim-evolution (circuit simulator used in unit 3)", url: "https://github.com/logisim-evolution/logisim-evolution", license: "GPL-3.0", use: reference }
+  - { title: "MedlinePlus, Burns", url: "https://medlineplus.gov/ency/article/000030.htm", license: "reference only", use: reference }
 audience: ["grades 5–8"]
 defaultView: learn
 estimatedMinutes: 40
@@ -25,6 +26,14 @@ estimatedMinutes: 40
 > - wire a battery, switches, and a bulb so the bulb behaves like each gate
 
 ## Start here
+
+A door opens only if you turn the key and also press the handle down. You turn the key but leave the handle. Does the door open?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: when both are needed, one is not enough. This lesson gives that rule a name.
+
+</details>
 
 You have a battery, a bulb, and two push switches. Wire them one way so the bulb lights only when you press both switches. Wire them another way so it lights when you press either one.
 
@@ -54,7 +63,7 @@ A **logic gate** takes one or more inputs and gives one output. Every input and 
 
 A **truth table** lists the output for every combination of inputs. Two inputs make four rows. Three inputs make eight. In general, $n$ inputs make $2^n$ rows. List the rows in counting order (00, 01, 10, 11) and you can't skip one.
 
-**AND** gives 1 only when both inputs are 1. Wire two switches **in series**, one after the other in the same loop. The current has to get through both, so both must be closed.
+**AND** gives 1 only when both inputs are 1. Wire two switches **in series**, one after the other in the same loop. The current, which is the flow of electricity, has to get through both, so both must be closed.
 
 **OR** gives 1 when at least one input is 1. Wire the switches **in parallel**, on separate paths between the same two points. Current can take either path, so one closed switch is enough.
 
@@ -72,9 +81,11 @@ A **truth table** lists the output for every combination of inputs. Two inputs m
 | 0 | 1 |
 | 1 | 0 |
 
-In the sim's **NOT** circuit, the switch is wired across the bulb. A resistor sits in series with the battery. When the switch is open, current flows through the bulb and it lights. Close the switch and almost all the current goes through the switch. That leaves too little voltage across the bulb to light it.
+In the sim's **NOT** circuit, the switch is wired across the bulb. A **resistor**, a part that holds current back, sits in series with the battery. When the switch is open, current flows through the bulb and it lights. Close the switch and almost all the current goes through the switch. That leaves too little voltage across the bulb to light it.
 
-The resistor limits the current. Without it, closing the switch would short the battery. The wires and battery could overheat. Never connect a switch directly across a battery.
+The resistor limits the current. Without it, closing the switch would short the battery, which means joining its two ends by a path that hardly holds current back. The wires and battery could overheat. Never connect a switch directly across a battery.
+
+**If a wire or battery has already got hot:** stop, and break the loop: open the switch, or lift a battery cell out of its holder, using a dry cloth if the part is hot. If a battery smokes or swells, don't touch it; move away and get help. This happens to people who build circuits, and a child should get an adult straight away. Hold a burn under cool running water. For a deep burn, or a blistered one wider than 2 to 3 inches (5 to 8 cm), call 911 or your local emergency number (MedlinePlus, Burns, checked January 1, 2027).
 
 You can also wire a normally closed push button in series with the bulb. Here, 1 means you press the button. That opens the circuit and turns the bulb off.
 
@@ -173,6 +184,12 @@ Current has to pass through C and at least one of the two parallel switches. In 
 3. The circle flips the signal. On a NOT gate, 0 becomes 1, and 1 becomes 0.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** find one thing at home that only works when two things are both true, such as a microwave that needs its door shut and its start button pressed. Say which is A and which is B. Only look and use it the usual way.
+
+**Worth keeping:** AND needs every input, OR needs at least one, and NOT flips.
 
 ## Where this goes next
 
