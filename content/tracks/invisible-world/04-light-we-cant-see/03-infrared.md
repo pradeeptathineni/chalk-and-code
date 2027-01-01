@@ -117,7 +117,7 @@ The signal is light, and your hand blocks it, just as it would block a flashligh
 
 ## Try it outside the lesson
 
-**One thing to do today:** cover the small light on the front of a TV remote with your finger and press a button, then uncover it and press again. Notice when the TV answers.
+**One thing to do today:** cover the small light on the front of a TV remote with your finger and press a button, then uncover it and press again. Notice when the TV answers. If it still answers with the light covered, your remote is probably using radio for that button, as many newer remotes do.
 
 **Worth keeping:** warm things give off infrared, a light just past red that our eyes can't see.
 

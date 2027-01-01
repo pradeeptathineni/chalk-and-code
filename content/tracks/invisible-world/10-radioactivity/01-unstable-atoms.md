@@ -23,7 +23,15 @@ estimatedMinutes: 30
 
 ## Start here
 
-In 1896, the scientist Henri Becquerel wrapped some photographic plates in thick black paper, put them in a drawer with some uranium salt crystals on top, and left them there for a few days. When he developed them, they were fogged, as if light had got in. But no light could have. What got through?
+First, one from daily life. A doctor's X-ray picture shows the bones inside a hand. Can ordinary room light show you those bones?
+
+<details><summary>Answer</summary>
+
+No. You already know this one: some things get through where ordinary light can't. Here you'll find out about invisible rays that come from atoms.
+
+</details>
+
+In 1896, the scientist Henri Becquerel wrapped some photographic plates (glass sheets used before camera film) in thick black paper, put them in a drawer with some uranium salt crystals on top, and left them there for a few days. When he developed them, they were fogged, as if light had got in. But no light could have. What got through?
 
 ## The common wrong idea
 
@@ -31,13 +39,13 @@ In 1896, the scientist Henri Becquerel wrapped some photographic plates in thick
 
 It feels right because the things around you don't seem to turn into anything else.
 
-Most atoms do stay the same forever. But some atoms are **unstable**. Sooner or later they fall apart into a different kind of atom, firing out a tiny burst of energy or particles as they go. That's **radioactivity**, and it's what fogged Becquerel's plates through the paper.
+Most atoms, the tiny building blocks of everything, do stay the same forever. But some atoms are **unstable**. Sooner or later they fall apart into a different kind of atom, firing out a tiny burst of energy or particles as they go. That's **radioactivity**, and it's what fogged Becquerel's plates through the paper.
 
 ## The idea
 
-**Inside an atom.** Every atom has a tiny, heavy center called the **nucleus**, made of **protons** and **neutrons**, with **electrons** whizzing around far outside it. The nucleus is astonishingly small: if an atom were the size of a football stadium, the nucleus would be a pea on the center spot.
+**Inside an atom.** Every atom has a tiny, heavy center called the **nucleus**, made of small particles called **protons** and **neutrons**. Much lighter particles called **electrons** move around far outside it. The nucleus is astonishingly small: if an atom were the size of a football stadium, the nucleus would be a pea on the center spot.
 
-**Unstable nuclei.** In some nuclei, the protons and neutrons aren't in a comfortable balance. At some random moment, the nucleus changes to become more stable, and throws out **radiation**:
+**Unstable nuclei.** In some nuclei, the protons and neutrons aren't in a comfortable balance. At some random moment, the nucleus changes to become more stable, and throws out **radiation**, which means particles or energy traveling outward. The three main kinds are named after Greek letters:
 
 | Radiation | What it is | Stopped by |
 |---|---|---|
@@ -111,6 +119,12 @@ Outside, your dead outer layer of skin stops it. Breathed in, there's nothing to
 3. Paper stops alpha radiation, while thick lead can shield gamma rays. Gamma rays penetrate much farther.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** hold a sheet of thin paper, then a closed book, between a lamp and a wall, well away from the bulb. Notice which lets light through. Kinds of radiation also differ in what stops them.
+
+**Worth keeping:** an unstable atom can change and give off radiation, and different kinds of radiation are stopped by different things.
 
 ## Where this goes next
 

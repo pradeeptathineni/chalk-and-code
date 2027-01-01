@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You break a chocolate bar in half, then break one of those halves in half. How much of the whole bar is one of the small pieces?
+
+<details><summary>Answer</summary>
+
+A quarter. You already know this one. Here you'll find out how some atoms disappear by halves in the same way.
+
+</details>
+
 Toss 100 coins. Take out every coin that lands heads. Toss the rest again, and take out the heads again. Before you try it: how many tosses until you're down to about 6 coins?
 
 ## The common wrong idea
@@ -110,6 +118,12 @@ Nobody can say. It has a 50% chance. Half-lives only become predictable when the
 3. Carbon dating compares the carbon-14 left in once-living material with the expected starting amount. The decay rate estimates elapsed time.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** toss 20 coins, take out the heads, and toss the rest again. Write down how many are left each time until none are.
+
+**Worth keeping:** each half-life halves what is left, though no one can say which atom will go next.
 
 ## Where this goes next
 

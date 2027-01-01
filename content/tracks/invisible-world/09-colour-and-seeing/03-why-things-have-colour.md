@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. A black T-shirt and a white one lie side by side in the sun. Which one gets hotter?
+
+<details><summary>Answer</summary>
+
+The black one. You already know this one. Here you'll find out what light has to do with it, and with the colors you see.
+
+</details>
+
 Is a red apple red in the dark? Is it red under a blue lamp? What does "red" even mean if it depends on the light?
 
 ## The common wrong idea
@@ -109,6 +117,12 @@ Red. A banana reflects red and green; only red is arriving, so it reflects red.
 3. Air scatters shorter blue wavelengths more than red wavelengths. Sunlight scattered across the sky makes it look blue.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** look at a colorful package indoors under a lamp, then near a window in daylight. Notice whether any color looks different. Don't look at the Sun.
+
+**Worth keeping:** a thing's color is the light it sends to your eyes, so it depends on the light that falls on it.
 
 ## Where this goes next
 

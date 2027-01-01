@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You stand close to a campfire, then take two steps back. Do you feel more of its warmth or less?
+
+<details><summary>Answer</summary>
+
+Less. You already know this one: distance helps. Here you'll find out where radiation comes from and how the same idea keeps people safe.
+
+</details>
+
 You are slightly radioactive. So is your lunch, especially if it has a banana in it. So are the bricks in your house and the air you breathe. Is that something to worry about?
 
 ## The common wrong idea
@@ -36,17 +44,17 @@ Radiation has been all around us since before life began. It comes from rocks, f
 ## The idea
 
 **Where natural radiation comes from:**
-- **Rocks and soil**, which contain small amounts of uranium and other radioactive atoms. Some give off radon gas, which can collect in basements.
+- **Rocks and soil**, which contain small amounts of uranium and other radioactive atoms. Some give off radon gas, which can collect in homes, often in basements, and raises the risk of lung cancer. The US Environmental Protection Agency (EPA) says to test every home, and to fix one measuring 4 picocuries per liter of air or more ([EPA radon levels](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean), [EPA radon](https://www.epa.gov/radon), checked January 1, 2027).
 - **Space**: fast particles called cosmic rays rain down all the time. On a long plane flight, higher up with less air above you to block them, you get a little more.
 - **Food and your body**: bananas contain potassium, and a tiny part of all potassium is radioactive. Your body has some too.
 
 **Radioactivity put to work:**
-- **Smoke alarms**: many have a speck of a radioactive element called americium inside. Its alpha radiation lets a tiny current flow through the air; smoke blocks it and sets off the alarm.
+- **Smoke alarms**: many have a speck of a radioactive element called americium inside. They are safe to use, but never open or tamper with one ([EPA](https://www.epa.gov/radtown/americium-ionization-smoke-detectors), checked January 1, 2027). Its alpha radiation lets a tiny current flow through the air; smoke blocks it and sets off the alarm.
 - **Medicine**: doctors aim gamma rays at tumors to destroy cancer cells, and inject short-half-life "tracers" that show how organs are working.
 - **Power**: nuclear power stations use the heat from splitting uranium atoms to boil water and spin generators, the same way as in [Motors, speakers and generators](../02-magnets-and-electricity/03-motors-and-generators.md).
 - **Dating**: carbon-14 tells us the age of ancient bones and wood. Uranium tells us the age of the Earth's oldest rocks.
 
-**The three rules for staying safe**, used by everyone who works with radiation:
+**The three rules for staying safe**, used by everyone who works with radiation ([EPA](https://www.epa.gov/radiation/protecting-yourself-radiation), checked January 1, 2027):
 1. **Time**: spend as little time near it as you can.
 2. **Distance**: stay as far away as you can. Radiation spreads out, so moving twice as far from a small source cuts it to a quarter. This pattern is called the **inverse-square law**: divide by the distance multiplier times itself.
 3. **Shielding**: put something in the way: paper for alpha, metal for beta, lead or concrete for gamma.
@@ -115,6 +123,12 @@ Radon is a radioactive gas from rocks and soil that can collect in low, closed s
 3. Limit time near a source, increase distance, and use shielding. These reduce exposure.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** find out whether your home has been tested for radon (if you're a child, ask a grown-up at home). Any home can have it, and a high level can be fixed. If it hasn't been tested, ask your state or local radon office about a test kit; in the US, 1-800-557-2366 answers radon questions ([EPA radon hotlines](https://www.epa.gov/radon/radon-hotlines-and-information-resources), checked January 1, 2027).
+
+**Worth keeping:** radiation is all around us; how much and how long matter, and a home can be tested for radon.
 
 ## Where this goes next
 

@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. In a dim room you switch on one lamp, and then a second. Does the room get brighter or darker?
+
+<details><summary>Answer</summary>
+
+Brighter. You already know this one: each light adds more light. Paint works the other way, and here you'll find out why.
+
+</details>
+
 In art class, you learn that mixing all your paints together makes a muddy brown-black. But mix all the colors of light together and you get white. How can mixing colors make opposite results?
 
 ## The common wrong idea
@@ -114,6 +122,12 @@ Ink works by taking away. Red ink soaks up green and blue, so mixing red and gre
 3. Paint absorbs some colors each time you mix it. More mixing leaves less light to reflect back.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** hold a magnifying glass, if you have one, to a white part of a phone or computer screen, or zoom in on it with a second phone's camera. Look for the red, green and blue dots.
+
+**Worth keeping:** adding colored lights heads toward white, and mixing paints or inks heads toward dark.
 
 ## Where this goes next
 
