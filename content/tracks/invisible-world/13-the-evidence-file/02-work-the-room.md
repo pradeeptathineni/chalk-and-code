@@ -21,6 +21,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You want to know how heavy a bag of apples is. Do you use a clock, a ruler, or a kitchen scale?
+
+<details><summary>Answer</summary>
+
+The kitchen scale. You already know this one: each tool measures its own kind of thing. Here you'll pick tools for things your senses miss.
+
+</details>
+
 A room looks empty and ordinary: a shelf of rocks, a glowing tube on the desk, three wall sockets, three chairs, three jars of water, three sealed cans.
 
 Six things in it you would never notice. One rock is radioactive. The tube holds a gas you could name. A gadget in one socket is shrieking. Someone just left one chair. One jar is full of living things. One can was sealed on a mountain.
@@ -130,6 +138,12 @@ Sodium. Helium also has a yellow line close by, but it has five more lines that 
 3. What the control is, what reading would mean something is there, and what reading would mean nothing is there.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** think of one thing to check at home, such as whether it is colder by the window, and write down your control, what reading would mean yes, and what would mean no.
+
+**Worth keeping:** an instrument gives a reading, and the answer comes from comparing it with a control.
 
 ## Where this goes next
 

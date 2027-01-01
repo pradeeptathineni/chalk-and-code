@@ -29,6 +29,12 @@ Two people worked the same room. Here is what each wrote about the chairs.
 
 Both are right. Which one would you believe if you had not been there? Why?
 
+<details><summary>Answer</summary>
+
+File B. It says what was read and compared, so you can check it. You already know this one: a claim is easier to trust when you are shown why.
+
+</details>
+
 ## The common wrong idea
 
 "If the answer is right, the work is done."
@@ -123,6 +129,12 @@ Glowing red is not a comparison. Hydrogen's strongest line is red too. The reaso
 3. It tells the reader the truth about what the evidence shows. A claim with nothing behind it would make them doubt the rest of the file.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** write one finding about something you can check safely, such as whether two clocks at home agree: the claim, what each one read, and why that settles it.
+
+**Worth keeping:** a finding is a claim, the readings behind it, and the reason they count.
 
 ## Where this goes next
 

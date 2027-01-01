@@ -22,6 +22,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. Dominoes stand in a row, close together, and you tip over the first one. What happens to the next ones?
+
+<details><summary>Answer</summary>
+
+They fall, one after another. You already know this one: one event can set off the next. Here one splitting atom can set off others.
+
+</details>
+
 A kilogram of coal, burned, gives enough heat to bring about ten buckets of water to the boil.
 
 A kilogram of uranium, with every atom split, gives as much heat as about two and a half thousand tonnes of coal.
@@ -141,6 +149,12 @@ The rods are drawn out slightly, so each split leads to a little more than one m
 4. Joining hydrogen nuclei into helium. Nuclei repel each other, so it takes temperatures over 100 million degrees to make them meet.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** draw one dot at the top of a page, then two dots under each dot, row by row, until there are five rows under the first. Count the bottom row.
+
+**Worth keeping:** a chain reaction dies, holds, or runs away according to whether each split leads to fewer than one more, exactly one, or more.
 
 ## Where this goes next
 

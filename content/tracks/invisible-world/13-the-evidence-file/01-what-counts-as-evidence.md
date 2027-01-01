@@ -21,6 +21,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. A child says they have grown. Which helps you check: looking at them today, or comparing with last year's mark on the wall?
+
+<details><summary>Answer</summary>
+
+Comparing with the mark. You already know this one: to see a change you need something to compare with. Here that comparison gets a name.
+
+</details>
+
 A Geiger counter clicks once each time a bit of radiation passes through its tube. You hold one next to a gray rock for 30 seconds and it clicks 17 times.
 
 Is the rock radioactive? Decide before you read on. Then ask yourself what you would need to know to be sure.
@@ -115,6 +123,12 @@ Not that anyone can show. The open-air readings scatter from 101.1 to 101.4 kPa,
 3. The gap is far bigger than the scatter, it was seen more than once, and the other suspects were measured and read like the control.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** read the same page aloud three times, timing each with a clock or phone, and see how much the three times differ. That difference is scatter.
+
+**Worth keeping:** a reading means something only when it stands clear of a control.
 
 ## Where this goes next
 
