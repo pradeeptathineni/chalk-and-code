@@ -4176,7 +4176,7 @@
       "levelName": "Rolling",
       "track": "math",
       "unit": "division-and-factors",
-      "summary": "Divide a three-digit number by taking away easy chunks of groups, then shorten it to the standard method.",
+      "summary": "Divide a three-digit number by taking away big chunks of groups, then shorten it to the standard method.",
       "href": "tracks/math/10-division-and-factors/03-long-division"
     },
     {
