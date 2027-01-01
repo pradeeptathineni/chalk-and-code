@@ -161,9 +161,9 @@ Resistance in the wire turns a little energy into heat on every pass of current.
 
 </details>
 
-## Where this is used
+## Try it outside the lesson
 
-Every radio, phone, and wifi router has circuits like this, each ringing at one chosen frequency. A quartz watch counts the swings of a crystal that behaves the same way. In the radio you will build, a coil wound on a tube and a capacitor with moving plates ring about a million times a second, and turning the capacitor changes which frequency that is.
+**Where this is used:** Every radio, phone, and wifi router has circuits like this, each ringing at one chosen frequency. A quartz watch counts the swings of a crystal that behaves the same way. In the radio you will build, a coil wound on a tube and a capacitor with moving plates ring about a million times a second, and turning the capacitor changes which frequency that is.
 
 **Stay safe:** the coil and capacitor in a radio are tiny and run on no battery at all. Don't try the big, slow version from the simulation: a coil of many henries can give a painful kick when its circuit is broken.
 

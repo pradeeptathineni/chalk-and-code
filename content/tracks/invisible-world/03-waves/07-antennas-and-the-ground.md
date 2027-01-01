@@ -148,9 +148,9 @@ It more than doubles. The voltage doubles, and the longer wire is also a bigger 
 
 </details>
 
-## Where this is used
+## Try it outside the lesson
 
-Every radio, phone, router, and car key has an antenna sized to its wave. A phone's waves are 10 to 40 centimeters long, so its antennas are a few centimeters and fit inside the case. A broadcast tower for 1,000 kHz stands 75 meters tall, and has wires buried in the soil all around its foot for a ground.
+**Where this is used:** Every radio, phone, router, and car key has an antenna sized to its wave. A phone's waves are 10 to 40 centimeters long, so its antennas are a few centimeters and fit inside the case. A broadcast tower for 1,000 kHz stands 75 meters tall, and has wires buried in the soil all around its foot for a ground.
 
 **Stay safe:** never put up an antenna wire anywhere near a power line, or where it could fall on one. People are killed this way. Take an outdoor wire down, or disconnect it, before a storm arrives. Once you hear thunder, leave it alone and stay indoors. Clamp a ground wire only to a metal cold-water pipe or a ground rod (a plastic pipe is no ground at all), never to a gas pipe or to anything in a wall socket.
 

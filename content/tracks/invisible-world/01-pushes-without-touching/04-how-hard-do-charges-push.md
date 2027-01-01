@@ -165,9 +165,9 @@ Everyday objects hold equal amounts of positive and negative charge, so the push
 
 </details>
 
-## Where this is used
+## Try it outside the lesson
 
-A photocopier and a laser printer place toner with charge. Paint sprayers charge the paint so it wraps around a car body. Dust sticks to a screen because of it. And the same falling-off with distance shapes how planets orbit, how bright a lamp looks across a room, and how loud a shout is across a field.
+**Where this is used:** A photocopier and a laser printer place toner with charge. Paint sprayers charge the paint so it wraps around a car body. Dust sticks to a screen because of it. And the same falling-off with distance shapes how planets orbit, how bright a lamp looks across a room, and how loud a shout is across a field.
 
 **Stay safe:** rubbing balloons and cloth is safe. The charges in this lesson are tiny.
 

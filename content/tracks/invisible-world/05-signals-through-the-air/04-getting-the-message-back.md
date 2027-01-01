@@ -181,9 +181,9 @@ The coil and the tuning capacitor. They ring at one frequency, so only the stati
 
 </details>
 
-## Where this is used
+## Try it outside the lesson
 
-Every AM radio does this, with a battery to make it louder afterward. The same two steps, one-way and then smooth, turn the alternating current from a wall socket into the steady current a phone charger gives out. A diode and a capacitor are in nearly every power supply you own.
+**Where this is used:** Every AM radio does this, with a battery to make it louder afterward. The same two steps, one-way and then smooth, turn the alternating current from a wall socket into the steady current a phone charger gives out. A diode and a capacitor are in nearly every power supply you own.
 
 **Stay safe:** a crystal radio is safe to build: its only power is the radio wave. Follow the antenna rules from the last lesson. Use only a crystal earpiece or high-resistance headphones made for the job, and never connect any part of the set to a wall socket.
 

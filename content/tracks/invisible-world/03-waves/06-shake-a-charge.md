@@ -152,9 +152,9 @@ Shaking them back and forth at the wave's frequency, which makes a tiny alternat
 
 </details>
 
-## Where this is used
+## Try it outside the lesson
 
-Radio, television, wifi, phone signals, radar, microwaves, heat lamps, light, and X-rays are all this one kind of wave at different frequencies. A radio tower shakes charges about a million times a second. The glowing wire in a lamp shakes them about 500 million million times a second. Your eye is a receiving antenna for that.
+**Where this is used:** Radio, television, wifi, phone signals, radar, microwaves, heat lamps, light, and X-rays are all this one kind of wave at different frequencies. A radio tower shakes charges about a million times a second. The glowing wire in a lamp shakes them about 500 million million times a second. Your eye is a receiving antenna for that.
 
 **Stay safe:** nothing to build here. Never go near or touch a transmitting antenna: the same currents that make the wave can burn.
 

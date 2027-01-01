@@ -160,9 +160,9 @@ Into the currents in the pipe, which warmed the copper.
 
 </details>
 
-## Where this is used
+## Try it outside the lesson
 
-Roller coasters brake by sweeping a metal fin on the car between strong magnets on the track. Nothing touches, so nothing wears out, and the brake needs no power to work. Some fast trains brake the same way, with electromagnets held just above the rail. An induction cooktop does the reverse on purpose: a coil under the glass makes a rapidly changing field, eddy currents swirl in the bottom of the pan, and the pan heats itself. And a generator is harder to turn the more current you draw from it, which is Lenz's law again: an electric car slows down by letting its motor run as a generator and charge the battery.
+**Where this is used:** Roller coasters brake by sweeping a metal fin on the car between strong magnets on the track. Nothing touches, so nothing wears out, and the brake needs no power to work. Some fast trains brake the same way, with electromagnets held just above the rail. An induction cooktop does the reverse on purpose: a coil under the glass makes a rapidly changing field, eddy currents swirl in the bottom of the pan, and the pan heats itself. And a generator is harder to turn the more current you draw from it, which is Lenz's law again: an electric car slows down by letting its motor run as a generator and charge the battery.
 
 **Stay safe:** strong magnets snap together hard enough to pinch skin and chip. Keep them away from small children, who may swallow them, and from anyone with a pacemaker.
 
