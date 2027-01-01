@@ -62,10 +62,10 @@ Open the sim: [Grid triangle](../../../sims/grid-triangle/index.html?mode=distan
 
 Try this:
 1. The board opens with A at $(1, 2)$ and B at $(5, 5)$. Count the level side and the upright side, work out the distance, then untick **Hide the answer**.
-2. Move **Point B, across** to 9. Between which two whole numbers will the distance fall? Read it.
+2. Tick **Hide the answer** and move **Point B, across** to 9. Decide which two whole numbers the distance falls between, then untick.
 3. Tick **Hide the answer**. Set B to 5 across and 9 up. Work out the squares added, then untick.
 4. Set B to 1 across and 8 up. What has happened to the level side, and how is the distance found now?
-5. Find a place for B, off the row and the column of A, that is exactly 5 from A.
+5. Besides $(5, 5)$, find a place for B, off the row and the column of A, that is exactly 5 from A.
 
 ## Worked example
 
@@ -103,11 +103,11 @@ $81 + 144 = 225$, so 15.
 
 </details>
 
-2. How far is $(-2, -1)$ from $(4, 7)$?
+2. How far is $(-6, -1)$ from $(5, 59)$?
 
 <details><summary>Answer</summary>
 
-Level side $4 - (-2) = 6$, upright side $7 - (-1) = 8$, so the distance is 10.
+Level side $5 - (-6) = 11$, upright side $59 - (-1) = 60$. Then $121 + 3600 = 3721$, and $61^2 = 3721$, so the distance is 61.
 
 </details>
 

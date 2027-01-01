@@ -67,7 +67,7 @@ Now look at the outline:
 
 The waiting times are skewed right: most waits are short, and a few are long.
 
-A long tail pulls the mean toward it more than it pulls the median.
+A long tail usually pulls the mean toward it more than it pulls the median.
 
 Unlike a bar chart of favorite fruits, a histogram's bars can't be put in another order. The number line along the bottom fixes where each one goes.
 
