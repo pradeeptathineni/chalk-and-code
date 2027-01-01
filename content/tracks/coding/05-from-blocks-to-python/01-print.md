@@ -23,6 +23,10 @@ estimatedMinutes: 30
 
 ## Start here
 
+A friend says, "Write the words *two plus three*." Then the friend asks, "What is two plus three?" Do you write the same thing both times? You already know this one: no. The first time you copy the words, and the second time you work out 5.
+
+Python needs to be told which of those you mean.
+
 What will each line show?
 
 ```python
@@ -181,6 +185,12 @@ It prints:
 3. The last line, which names the problem, and the line number.
 
 </details>
+
+## Try it outside the lesson
+
+Today, write two `print` lines on paper, one with a sum inside quotes and one without, and say what each would show.
+
+**Worth keeping:** text in quotes is shown as it is, and a sum without quotes is worked out first.
 
 ## Where this goes next
 

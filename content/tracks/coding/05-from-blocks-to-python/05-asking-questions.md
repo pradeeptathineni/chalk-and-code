@@ -21,6 +21,8 @@ defaultView: learn
 
 ## Start here
 
+A waiter asks, "How many at your table?" You are there with two friends. What do you answer? You already know this one: 3. A question was asked, you answered, and the answer gets used to pick a table.
+
 In Variables you asked one question with `input`. Most useful programs ask several, work something out from all the answers, and reply. A tip sharer asks for the bill and how many people are paying. A quiz asks ten questions and keeps count. A game asks for a move, again and again.
 
 This lesson is about holding that conversation: asking clearly, turning each answer into the right kind of number, and answering in one tidy line.
@@ -206,6 +208,12 @@ print("Lift off!")
 3. `float`
 
 </details>
+
+## Try it outside the lesson
+
+Today, write down two questions a program could ask you, and whether each answer should be text, a whole number, or a number with a decimal point.
+
+**Worth keeping:** `input` always gives back text, so turn it into a number before you do sums with it.
 
 ## Where this goes next
 

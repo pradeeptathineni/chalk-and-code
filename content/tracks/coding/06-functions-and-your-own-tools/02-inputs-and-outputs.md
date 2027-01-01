@@ -23,6 +23,8 @@ estimatedMinutes: 40
 
 ## Start here
 
+A juice press turns oranges into orange juice. You put in apples instead. What comes out? You already know this one: apple juice, because what comes out depends on what goes in.
+
 A juice press takes in oranges and gives out juice. What goes into `int("42")`, and what comes out?
 
 ## The common wrong idea
@@ -231,6 +233,12 @@ It prints:
 3. `None`.
 
 </details>
+
+## Try it outside the lesson
+
+Today, describe one machine at home by what goes into it and what comes back out.
+
+**Worth keeping:** `return` hands a value back to the program, and `print` only shows it.
 
 ## Where this goes next
 
