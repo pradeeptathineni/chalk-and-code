@@ -6166,6 +6166,17 @@
       "href": "tracks/security/07-when-something-goes-wrong/02-legal-and-not"
     },
     {
+      "id": "security.when-something-goes-wrong.cruelty-online",
+      "type": "lesson",
+      "label": "When people are cruel online",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "security",
+      "unit": "when-something-goes-wrong",
+      "summary": "Know the first steps when cruel messages or posts pile up, whether they are aimed at you or you only see them, and who to call.",
+      "href": "tracks/security/07-when-something-goes-wrong/03-cruelty-online"
+    },
+    {
       "id": "unit.security.your-safety-plan",
       "type": "unit",
       "label": "your-safety-plan"
@@ -13608,6 +13619,11 @@
       "source": "security.how-attacks-work.guessing-and-reuse",
       "target": "security.when-something-goes-wrong.legal-and-not",
       "type": "prerequisite"
+    },
+    {
+      "source": "security.when-something-goes-wrong.cruelty-online",
+      "target": "unit.security.when-something-goes-wrong",
+      "type": "part-of"
     },
     {
       "source": "unit.security.your-safety-plan",

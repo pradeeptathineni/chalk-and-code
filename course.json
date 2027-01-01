@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:adb4a17a639bcf69e6d111f6f13fcd69413b39aca83cb7e8346b94f985e2c00d",
+  "version": "sha256:489fdbdba2df7ab9deae9cb4803305530d4aedf4db548acd6ae4b3c56183fac4",
   "units": [
     {
       "id": "math.number-sense",
@@ -972,7 +972,8 @@
       "title": "When something goes wrong (Security)",
       "lessons": [
         "security.when-something-goes-wrong.the-first-hour",
-        "security.when-something-goes-wrong.legal-and-not"
+        "security.when-something-goes-wrong.legal-and-not",
+        "security.when-something-goes-wrong.cruelty-online"
       ]
     },
     {

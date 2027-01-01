@@ -14,7 +14,7 @@ These are the security lessons and workshops I teach, written for learners rathe
 | 4 | [Privacy](./04-privacy/index.md) | what apps collect, settings that matter, sharing with care | Ready |
 | 5 | [Security for families and classrooms](./05-families-and-classrooms/index.md) | talking about it with kids, school accounts, a household plan | Ready |
 | 6 | [How security works underneath](./06-underneath/index.md) | encryption with a padlock analogy, then the real idea; hashing; certificates; breaking a code by counting letters; how a page reaches you | Ready |
-| 7 | [When something goes wrong](./07-when-something-goes-wrong/index.md) | the first hour after a takeover or a scam | Ready |
+| 7 | [When something goes wrong](./07-when-something-goes-wrong/index.md) | the first hour after a takeover or a scam; cruelty online | Ready |
 | 8 | [Your safety plan](./08-your-safety-plan/index.md) | the final project: your own plan, tested in a drill | Ready |
 
 **Where to start:** learners take units 1 to 4 in order. Parents and teachers can begin with unit 5 and dip into the others. Unit 6 is for anyone who wants to know why it works. Units 7 and 8 end the course: what to do on a bad day, then your own plan, tested in a drill.
