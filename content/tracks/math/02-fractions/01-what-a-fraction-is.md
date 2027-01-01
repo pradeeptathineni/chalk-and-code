@@ -27,7 +27,7 @@ A sandwich is cut into one big piece and one small piece. You are hungry. Which 
 
 <details><summary>Answer</summary>
 
-The big one. You already know this one: two pieces of one sandwich need not be the same size.
+The big one. You already know this one: you can see which piece is more food.
 
 </details>
 
@@ -41,7 +41,7 @@ It feels right because you can count 4 pieces. But a quarter means one of 4 **eq
 
 ## The idea
 
-A fraction counts equal parts of one whole.
+A fraction counts equal parts, and each part is a share of one whole.
 
 In $\frac{3}{4}$:
 
