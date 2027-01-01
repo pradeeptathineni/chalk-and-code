@@ -27,7 +27,7 @@ Walk a square on the floor. At each corner, how much do you turn? Is it the same
 
 ## The common wrong idea
 
-"`turnLeft(1, 90)` turns 90 degrees." It feels right because 90 is the number of degrees in a square's corner. The second number is **seconds**, not degrees. That command would spin the robot for a minute and a half. The robot has no command for an angle, only a speed and a time.
+"`turnLeft(1, 90)` turns 90 degrees." It feels right because 90 is the number of degrees in a square's corner. The second number is **seconds**, not degrees. That command asks for 90 seconds of spinning, a minute and a half (the yard stops at 60 seconds). The robot has no command for an angle, only a speed and a time.
 
 ## The idea
 

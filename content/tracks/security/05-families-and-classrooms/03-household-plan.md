@@ -26,7 +26,7 @@ estimatedMinutes: 45
 
 ## Start here
 
-First, one from daily life. A house has one spare key, and only one person knows where it is. That person is away. Can the others get in?
+First, one from daily life. A house has only one key, and only one person knows where it is hidden. That person is away. Can the others get in?
 
 <details><summary>Answer</summary>
 
