@@ -137,7 +137,7 @@ Point to the first sentence you lose, and say what you do understand up to there
 
 ## Where this goes next
 
-- [Your study plan](../03-your-study-plan/index.md)
+- [Test nerves](./08-test-nerves.md)
 
 ## Sources and credits
 

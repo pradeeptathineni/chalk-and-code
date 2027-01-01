@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:2a9ce92b6cc7247fa56796d3df1c310445fed5255e88832f48c7e71b55829a4a",
+  "version": "sha256:f684736da645f56838ae1569ab6e9201f1e49053b6ab18d888679b0ee76e0981",
   "units": [
     {
       "id": "math.number-sense",
@@ -1011,7 +1011,8 @@
         "study-skills.habits-that-carry-it.planning-a-week",
         "study-skills.habits-that-carry-it.sleep-on-it",
         "study-skills.habits-that-carry-it.studying-with-a-chatbot",
-        "study-skills.habits-that-carry-it.learning-from-a-hard-page"
+        "study-skills.habits-that-carry-it.learning-from-a-hard-page",
+        "study-skills.habits-that-carry-it.test-nerves"
       ]
     },
     {

@@ -6459,6 +6459,17 @@
       "href": "tracks/study-skills/02-habits-that-carry-it/07-learning-from-a-hard-page"
     },
     {
+      "id": "study-skills.habits-that-carry-it.test-nerves",
+      "type": "lesson",
+      "label": "Test nerves",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "study-skills",
+      "unit": "habits-that-carry-it",
+      "summary": "Steady yourself before and during a test, and know when worry is more than nerves and who to tell.",
+      "href": "tracks/study-skills/02-habits-that-carry-it/08-test-nerves"
+    },
+    {
       "id": "unit.study-skills.your-study-plan",
       "type": "unit",
       "label": "your-study-plan"
@@ -13930,6 +13941,11 @@
     },
     {
       "source": "study-skills.habits-that-carry-it.learning-from-a-hard-page",
+      "target": "unit.study-skills.habits-that-carry-it",
+      "type": "part-of"
+    },
+    {
+      "source": "study-skills.habits-that-carry-it.test-nerves",
       "target": "unit.study-skills.habits-that-carry-it",
       "type": "part-of"
     },
