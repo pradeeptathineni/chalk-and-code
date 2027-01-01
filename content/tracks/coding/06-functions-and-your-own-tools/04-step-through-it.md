@@ -165,7 +165,7 @@ It prints:
 1. Line 5, the first line that isn't inside the `def`.
 2. They belong to that one call of the function. When it returns, they are thrown away.
 3. 1, 3, 6, 10, 15.
-4. Once for each trip round the loop, and once more for the test that ends it.
+4. In a `for` loop, once for each trip round the loop. In a `while` loop, once more than that, for the test that ends it.
 5. Step through it, saying what each line should do, and find the first line where the value is not what they expected.
 
 </details>

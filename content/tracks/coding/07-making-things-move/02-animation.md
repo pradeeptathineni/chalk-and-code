@@ -22,7 +22,9 @@ estimatedMinutes: 40
 
 ## Start here
 
-Draw a dot in the corner of each page of a small notepad, each a little farther along. Flip the pages. What moves?
+A flip book has a ball on each page, drawn a little higher than on the page before. You flip through it. Which way does the ball seem to go? You already know this one: up.
+
+To make your own, draw a dot in the corner of each page of a small notepad, each a little farther along. Flip the pages. What moves?
 
 ## The common wrong idea
 
@@ -143,6 +145,12 @@ After n frames, y = 100 + 2n. It turns when y > 180, so n > 40. That is frame 41
 3. It reverses the direction.
 
 </details>
+
+## Try it outside the lesson
+
+Today, draw a dot on five pages of a small notepad, moved by the same step each time, and flip them.
+
+**Worth keeping:** an animation is a row of still pictures, each drawn a little differently.
 
 ## Where this goes next
 

@@ -22,7 +22,9 @@ defaultView: learn
 
 ## Start here
 
-Someone reads you 30 numbers, one at a time, and asks for the largest. You can't see them all at once. What do you keep in your head while they read?
+Three price tags say 4, 9, and 2. Which price is the largest? You already know this one: 9.
+
+Now someone reads you 30 numbers, one at a time, and asks for the largest. You can't see them all at once. What do you keep in your head while they read?
 
 ## The common wrong idea
 
@@ -326,6 +328,12 @@ True False
 3. After the loop, at the function's own indentation.
 
 </details>
+
+## Try it outside the lesson
+
+Today, read down a receipt or a price list and find the largest number, keeping only the largest so far in your head.
+
+**Worth keeping:** start a best-so-far with the first item, not with 0.
 
 ## Where this goes next
 

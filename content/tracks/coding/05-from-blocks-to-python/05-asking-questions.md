@@ -126,7 +126,7 @@ Each person pays 12.2
 
 1. The bill can have a decimal point, so it is a `float`. People come in whole numbers, so `int`.
 2. Ask first, then work out, then answer: three steps, in that order.
-3. `round(each, 2)` keeps two decimal places. It shows `12.2` because Python doesn't print a zero on the end of a number.
+3. `round(each, 2)` keeps two decimal places. It shows `12.2`, not `12.20`, because Python does not add extra zeros to fill two places.
 
 ## Your turn (faded example)
 

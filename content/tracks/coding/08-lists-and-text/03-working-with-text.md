@@ -22,7 +22,9 @@ defaultView: learn
 
 ## Start here
 
-A quiz asks "What is the capital of France?" One person types `Paris`, another `paris`, a third ` Paris ` with spaces. All three are right. To a computer these are three different pieces of text. What would you do to each answer before comparing it?
+A friend's quiz asks for the capital of France, and your friend writes `paris` with a small p. Is the city right? You already know this one: yes.
+
+Now a program asks the same question. One person types `Paris`, another `paris`, a third ` Paris ` with spaces. All three are right. To a computer these are three different pieces of text. What would you do to each answer before comparing it?
 
 ## The common wrong idea
 
@@ -295,6 +297,12 @@ jumped
 3. `split`.
 
 </details>
+
+## Try it outside the lesson
+
+Today, write one word three ways, with different capitals and spaces, and say what you would change to make them match.
+
+**Worth keeping:** a string method hands back new text, so store it if you want to keep it.
 
 ## Where this goes next
 

@@ -25,7 +25,7 @@ estimatedMinutes: 40
 
 A juice press turns oranges into orange juice. You put in apples instead. What comes out? You already know this one: apple juice, because what comes out depends on what goes in.
 
-A juice press takes in oranges and gives out juice. What goes into `int("42")`, and what comes out?
+A function is like that press: something goes in, and something comes out. What goes into `int("42")`, and what comes out?
 
 ## The common wrong idea
 

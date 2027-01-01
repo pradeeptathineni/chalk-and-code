@@ -23,6 +23,8 @@ estimatedMinutes: 45
 
 ## Start here
 
+You hold a ball out and let go. Which way does it go? You already know this one: down.
+
 Drop a ball from shoulder height. Is it moving at the same speed near your shoulder and near the floor? Does it come back to your hand?
 
 ## The common wrong idea
@@ -158,6 +160,12 @@ Gravity does not touch `vx`. It pulls only down.
 3. The ball leaves with 80 percent of the speed it arrived with.
 
 </details>
+
+## Try it outside the lesson
+
+Today, drop a ball and watch how high it comes after each bounce.
+
+**Worth keeping:** gravity changes the speed, and the speed changes the position.
 
 ## Where this goes next
 
