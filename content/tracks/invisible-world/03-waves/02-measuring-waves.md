@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. In a bath, you make a small splash and then a big one. Which makes the taller waves?
+
+<details><summary>Answer</summary>
+
+The big splash. You already know this one. Here you'll learn to measure how tall a wave is, how long it is and how often it comes.
+
+</details>
+
 You shake a rope faster and faster. Do the waves get longer or shorter? Make a guess, then try it in the sim.
 
 ## The common wrong idea
@@ -37,7 +45,7 @@ On the same rope, pulled just as tight, waves always travel at the **same speed*
 Four numbers describe a steady wave:
 
 - **Amplitude**: how far the rope moves from its resting line. Bigger amplitude means more energy: taller water waves, louder sounds, brighter light.
-- **Wavelength**: the length of one whole wave, crest to crest.
+- **Wavelength**: the length of one whole wave, from one crest (the top of a wave) to the next.
 - **Frequency**: how many waves pass by each second, in **hertz** (Hz). It's also how many times per second your hand shakes.
 - **Speed**: how far a crest travels each second.
 
@@ -113,6 +121,12 @@ It halves. The speed stays the same, so if frequency doubles, wavelength must ha
 3. Speed equals wavelength times frequency, or $v = f\lambda$. The units multiply to distance per second.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** lay a scarf or a piece of string along a table, hold one end and slide it side to side, slowly and then faster. Watch whether the bends get shorter.
+
+**Worth keeping:** when the speed stays the same, more waves each second means shorter waves.
 
 ## Where this goes next
 

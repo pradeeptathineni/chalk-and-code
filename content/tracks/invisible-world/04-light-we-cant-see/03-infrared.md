@@ -23,6 +23,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You hold your hand beside a mug of hot cocoa without touching it. What do you feel?
+
+<details><summary>Answer</summary>
+
+Warmth. You already know this one. Some of what reaches your hand is a light you can't see, and this lesson is about it.
+
+</details>
+
 Point a TV remote at your phone's camera, look at the screen, and press a button. (If nothing shows, try the other camera: some phones filter infrared out.) What do you see, and why can the phone see it when you can't?
 
 ## The common wrong idea
@@ -106,6 +114,12 @@ The signal is light, and your hand blocks it, just as it would block a flashligh
 3. A black surface absorbs much of the infrared instead of reflecting it to the sensor. Less reflected light returns.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** cover the small light on the front of a TV remote with your finger and press a button, then uncover it and press again. Notice when the TV answers.
+
+**Worth keeping:** warm things give off infrared, a light just past red that our eyes can't see.
 
 ## Where this goes next
 

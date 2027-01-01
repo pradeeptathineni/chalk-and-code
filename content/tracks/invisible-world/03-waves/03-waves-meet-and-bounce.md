@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+First, one from daily life. You shout "hello" toward a big wall or cliff some way off. What might you hear a moment later?
+
+<details><summary>Answer</summary>
+
+Your own voice coming back: an echo. You already know this one. Here you'll find out what waves do when they bounce and when they meet.
+
+</details>
+
 Two pulses race towards each other along a rope, one from each end. When they meet, will they bounce off each other like two balls, or something else?
 
 ## The common wrong idea
@@ -36,7 +44,7 @@ Waves **pass straight through** each other. While they overlap they **add up**, 
 
 **Reflection.** When a wave hits a wall or the end of a rope, it bounces back. A sound that bounces off a cliff and comes back to you is an **echo**. Light bouncing off a mirror is reflection too.
 
-**Adding up (superposition).** Where two waves overlap, their heights add together:
+**Adding up (superposition).** Where two waves overlap, their heights add together. A **crest** is the top of a wave and a **trough** is the bottom.
 
 - **Crest meets crest**: they add up to a bigger crest. Louder sound, taller water wave.
 - **Crest meets trough** (up meets down): they **cancel out**, for a moment leaving the rope flat.
@@ -115,6 +123,12 @@ To cancel a sound, the headphones must play its exact upside-down copy at the sa
 3. They pass through each other, then continue on. Their displacements combine only while they overlap.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** put a little water in a wide pan, touch it once near one side, and watch the ripple bounce off the other side.
+
+**Worth keeping:** waves pass through each other: they add where they overlap, then carry on.
 
 ## Where this goes next
 
