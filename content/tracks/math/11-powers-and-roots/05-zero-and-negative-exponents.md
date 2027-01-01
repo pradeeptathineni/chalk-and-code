@@ -46,7 +46,7 @@ One more to watch for: saying $2^0 = 0$ because "no 2s means nothing". Nothing m
 
 ## The idea
 
-Each step down in the exponent, the small raised number, divides by the base, so a power of 0 gives 1 and a negative exponent keeps dividing.
+Each step down in the exponent, the small raised number, divides by the base, so any base except 0, to the power 0, gives 1, and a negative exponent keeps dividing.
 
 **Follow the pattern down.** Each step to the right divides by 2:
 

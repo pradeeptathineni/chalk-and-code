@@ -29,7 +29,7 @@ Yes, as near as the eye can tell. You already know this one: the two wings are m
 
 </details>
 
-Cut a rectangle from paper that is clearly longer than it is wide. Fold it corner to opposite corner. Do the two halves cover each other?
+Cut a rectangle from paper that is clearly longer than it is wide. Fold it along the line from one corner to the opposite corner. Do the two halves cover each other?
 
 ## The common wrong idea
 

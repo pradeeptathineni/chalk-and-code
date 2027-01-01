@@ -178,7 +178,7 @@ The first multiplies by 2 each week: 80, 160, then 320 in week 7. The second add
 
 **One thing to do today:** Pick something that grows, such as savings or a stack of chairs. Write three steps of it and check whether the same amount is added each time.
 
-**Worth keeping:** Equal steps make a straight line.
+**Worth keeping:** Adding the same amount at each step makes a straight line.
 
 ## Where this goes next
 

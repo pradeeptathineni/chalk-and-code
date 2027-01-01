@@ -134,7 +134,7 @@ About 2 minutes. Colder means down: $-3 - 5 = -8$ degrees. On a number line, sta
 
 ## Try it outside the lesson
 
-**One thing to do today:** Take any task list you have today. Give each item a number of minutes before you start, and move on when a task's time is up if others are waiting.
+**One thing to do today:** Write down two or three things you have to do today. Give each a number of minutes before you start, and move on when its time is up if others are waiting.
 
 **Worth keeping:** Share your time by what each question is worth.
 

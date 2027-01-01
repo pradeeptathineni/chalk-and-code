@@ -149,7 +149,7 @@ Take two apples off both sides. One apple is left against 150 g, so each apple w
 
 ## Try it outside the lesson
 
-**One thing to do today:** Take an amount you know, such as the USD 2 that turns a price into USD 9. Write it as $x + 2 = 9$, solve it, and check.
+**One thing to do today:** Take a total you know and one part of it, such as a bill and a fee inside it. Write $x$ + that part = the total, solve for $x$, and check.
 
 **Worth keeping:** Do the same thing to both sides.
 

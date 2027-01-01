@@ -20,7 +20,7 @@ defaultView: learn
 
 ## Start here
 
-You make a bigger print of a photo of a friend, without stretching it either way. Does the face keep the same shape?
+You make a bigger print of a photo of a friend, without squashing it or pulling it out of shape. Does the face keep the same shape?
 
 <details><summary>Answer</summary>
 
@@ -169,7 +169,7 @@ The sun's rays make similar triangles. Height to shadow is $2 : 3$ for the pole,
 
 **One thing to do today:** Pick a small rectangle, such as a postcard. Measure its sides, double both, and work out how many times the area grows.
 
-**Worth keeping:** Lengths go up by the scale factor, and areas go up by the scale factor squared.
+**Worth keeping:** Lengths are multiplied by the scale factor, and areas by the scale factor squared.
 
 ## Where this goes next
 

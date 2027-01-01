@@ -173,7 +173,7 @@ Write the steps in your own short words, with a small drawing where it helps. Af
 
 ## Try it outside the lesson
 
-**One thing to do today:** Take one page of notes you already have and write three questions beside its ideas.
+**One thing to do today:** Take one page of notes you already have, or jot down a few lines about something you read today, and write three questions beside the ideas.
 
 **Worth keeping:** Write notes you can cover and answer.
 

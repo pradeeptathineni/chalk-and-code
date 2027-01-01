@@ -64,13 +64,13 @@ So an all-nighter costs you twice. You take in less of what you study while tire
 | 13 to 18 | 8 to 10 |
 | Adults | 7 or more |
 
-The rows for children, teens, and adults come from statements by sleep medicine groups. CDC's page gives the same hours, and for older adults gives 7 to 9 from age 61 to 64, and 7 to 8 from age 65 ([CDC, About Sleep](https://www.cdc.gov/sleep/about/index.html), checked January 1, 2027).
+The rows for children, teens, and adults come from statements by sleep medicine groups. CDC's page gives the same hours (except that it counts 18-year-olds as adults), and for older adults gives 7 to 9 from age 61 to 64, and 7 to 8 from age 65 ([CDC, About Sleep](https://www.cdc.gov/sleep/about/index.html), checked January 1, 2027).
 
 People differ within those ranges. If you wake without an alarm and stay alert through a dull afternoon, you're probably getting enough.
 
 **What gets in the way.**
 
-- **Caffeine, later than you'd think.** Adults in one experiment took 400 milligrams of caffeine, roughly what is in four small cups of coffee, six hours before bed. They slept more than an hour less, as measured by a monitor. In their own sleep diaries they didn't notice the loss. That is a large dose, and a smaller one may cost less, but it shows that you can't judge the loss by how you feel. Coffee, tea, cola, energy drinks, and chocolate all have caffeine.
+- **Caffeine, later than you'd think.** Adults in one experiment took 400 milligrams of caffeine, roughly what is in four small cups of coffee, six hours before bed. They slept more than an hour less, as measured by a monitor. Their own sleep diaries didn't clearly show the loss. That is a large dose, and a smaller one may cost less, but it suggests you can't always judge the loss by how you feel. Coffee, tea, cola, energy drinks, and chocolate all have caffeine.
 - **Bright screens in the last hour.** Young adults who read on a bright screen in the hours before bed took about ten minutes longer to fall asleep, and were sleepier the next morning, than on nights when they read a printed book.
 - **A bedtime that moves.** Public health advice is to go to bed and get up at about the same time every day, weekends too. A steady time is easier to fall asleep at.
 
@@ -144,7 +144,7 @@ Leo is 10 and gets up at 7:00 AM. Plan his evening.
 <details><summary>Answer</summary>
 
 1. 10:15 PM. Seven and a half hours before 5:45 AM is 10:15 PM.
-2. In the experiment, caffeine six hours before bed cut sleep by more than an hour, and the people didn't notice it themselves. Feeling that you sleep fine doesn't show that you do. Try a week without it after lunch and see how the afternoons feel.
+2. In the experiment, caffeine six hours before bed cut sleep by more than an hour, and the people's own diaries didn't clearly show it. Feeling that you sleep fine doesn't show that you do. Try a week without it after lunch and see how the afternoons feel.
 3. One hour on each of four evenings, Monday to Thursday, with a short self-quiz each morning. Each session then has a night's sleep after it, and none of them costs any sleep.
 4. What was studied during the night gets no sleep after it, so less of it is kept. And the new topic the next morning is taken in by a tired brain, so less of that goes in too.
 5. In the experiment, students who missed the first night's sleep still remembered less two days later, after they had caught up. The sleep that helps most is the sleep that comes soon after the learning.

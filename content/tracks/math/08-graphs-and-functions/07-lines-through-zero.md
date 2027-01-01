@@ -162,7 +162,7 @@ No. Up divided by across gives 2, 4 and 6, so the points bend upward. The rule i
 
 ## Try it outside the lesson
 
-**One thing to do today:** Find something sold by weight or by the item. Check that none of it costs nothing and that twice as much costs twice as much.
+**One thing to do today:** Find something sold by weight or by the item. Check whether buying none of it costs nothing, and whether twice as much costs twice as much.
 
 **Worth keeping:** Proportional means a straight line through zero.
 

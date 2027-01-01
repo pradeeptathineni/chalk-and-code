@@ -159,7 +159,7 @@ $3x + 12 = 3(x + 4)$, so each friend pays $x + 4$ dollars: a ticket at $x$ and a
 
 ## Try it outside the lesson
 
-**One thing to do today:** Count out 8 of one small thing and 12 of another. Find the most identical groups you can make with nothing left over.
+**One thing to do today:** Count out 16 of one small thing and 24 of another. Find the most identical groups you can make with nothing left over.
 
 **Worth keeping:** Take out the greatest common factor, then open the brackets to check.
 

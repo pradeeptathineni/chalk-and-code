@@ -188,6 +188,7 @@ Between 100 and 200. After 100 groups, 175 is left. Take 30 groups (150), leavin
 
 ## Where this goes next
 
+- [Dividing by a two-digit number](./07-dividing-by-two-digits.md): the same chunks with bigger groups.
 - [Factors, multiples, and primes](./04-factors-and-primes.md): the numbers that divide with nothing left over.
 - [Unit rates and speed](../05-ratios-and-rates/02-unit-rates-and-speed.md) uses division all the time.
 

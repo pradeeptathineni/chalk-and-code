@@ -44,7 +44,7 @@ A second wrong idea, and a more dangerous one: "If two things rise together, one
 
 ## The idea
 
-When two measurements move together, a straight line through the dots can help you guess one from the other.
+When two measurements move together, a straight line through the middle of the dots can help you guess one from the other.
 
 **Scatter plot.** Each thing you measured twice becomes one dot: one measurement along, the other up. Don't join the dots.
 

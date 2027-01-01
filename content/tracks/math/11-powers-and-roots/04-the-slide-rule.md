@@ -176,7 +176,7 @@ $320 = 3.2 \times 10^2$ and $0.015 = 1.5 \times 10^{-2}$. The powers of ten make
 
 ## Try it outside the lesson
 
-**One thing to do today:** Cut two paper strips, mark them like two rulers from 0 to 10, and use them to add 3 and 4.
+**One thing to do today:** Cut two paper strips, mark them like two rulers from 0 to 10, and use them to add 2 and 5.
 
 **Worth keeping:** Put lengths end to end, and a scale spaced by exponents multiplies.
 

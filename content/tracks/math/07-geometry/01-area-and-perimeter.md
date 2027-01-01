@@ -152,7 +152,7 @@ If each of the two sides coming out from the wall is $w$, the third side is $24 
 
 ## Try it outside the lesson
 
-**One thing to do today:** Pick a table or a book. Measure two sides, then work out the distance around it and the space on top.
+**One thing to do today:** Pick a table or a book. Measure two sides that meet at a corner, then work out the distance around it and the space on top.
 
 **Worth keeping:** Perimeter goes around the edge, and area covers the inside.
 

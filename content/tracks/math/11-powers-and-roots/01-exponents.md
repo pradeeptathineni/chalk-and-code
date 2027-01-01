@@ -159,7 +159,7 @@ $2^{10} = 1{,}024$ is larger than $10^2 = 100$. And $3^4 = 81$ is larger than $4
 
 **One thing to do today:** Fold a napkin or a towel in half three times, count the layers, and write that count as a power of 2.
 
-**Worth keeping:** An exponent counts how many times the base is multiplied.
+**Worth keeping:** An exponent counts how many copies of the base are multiplied together.
 
 ## Where this goes next
 

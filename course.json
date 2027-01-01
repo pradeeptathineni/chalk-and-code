@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:79e13bc4c0e5c42ca2d93e4fd9e783221213075d05cedb7732bc46509a192c33",
+  "version": "sha256:2dd91a633cc29e8cd74503c645dd16d1a142f927beefb6256b9c5e6eebd37ec0",
   "units": [
     {
       "id": "math.number-sense",
@@ -33,6 +33,7 @@
         "math.division-and-factors.what-division-means",
         "math.division-and-factors.remainders",
         "math.division-and-factors.long-division",
+        "math.division-and-factors.dividing-by-two-digits",
         "math.division-and-factors.factors-and-primes",
         "math.division-and-factors.prime-factors",
         "math.division-and-factors.order-of-operations"
@@ -50,7 +51,8 @@
         "math.fractions.fraction-of-an-amount",
         "math.fractions.finding-the-whole",
         "math.fractions.multiplying-fractions",
-        "math.fractions.dividing-fractions"
+        "math.fractions.dividing-fractions",
+        "math.fractions.multiplying-mixed-numbers"
       ]
     },
     {

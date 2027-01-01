@@ -147,7 +147,7 @@ Across the floor: $9 + 16 = 25$, so 5. That floor diagonal and the height 12 mak
 
 ## Try it outside the lesson
 
-**One thing to do today:** Measure the two sides of a book that meet at a corner. Work out the distance between the far corners, then measure it to check.
+**One thing to do today:** Measure the two sides of a book that meet at a corner. Use them and a calculator's square root key to work out the distance from one corner to the opposite corner, then measure it to check.
 
 **Worth keeping:** In a right triangle, the squares add up, not the sides.
 

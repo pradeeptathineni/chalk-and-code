@@ -162,7 +162,7 @@ $3.14 \times 1^2 \times 3 = 9.42$ m³, which is 9,420 liters.
 
 ## Try it outside the lesson
 
-**One thing to do today:** Measure across a food can and up its side, then work out its volume. Compare your answer with the amount on the label.
+**One thing to do today:** Find a can whose label gives milliliters, such as a drink can. Measure across it and up its side, work out its volume, and compare.
 
 **Worth keeping:** A cone holds one third of its can, and a ball fills two thirds of its can.
 
