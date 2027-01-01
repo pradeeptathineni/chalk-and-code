@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:a34368206d2fdd982415ca96ef305c6e4a8eaf510ebfe5a4f6d72a2ccf1f6c1f",
+  "version": "sha256:982864ef205666c2206008eb1d48a7b9d558ddc07d720b93ed7cd8c4470cd76b",
   "units": [
     {
       "id": "math.number-sense",
@@ -284,7 +284,9 @@
         "coding.a-programmers-tools.editor-and-tests",
         "coding.a-programmers-tools.version-control",
         "coding.a-programmers-tools.the-browser-inspector",
-        "coding.a-programmers-tools.ai-assistants"
+        "coding.a-programmers-tools.ai-assistants",
+        "coding.a-programmers-tools.learning-from-examples",
+        "coding.a-programmers-tools.bad-examples"
       ]
     },
     {

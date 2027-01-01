@@ -624,6 +624,34 @@
       "href": "tracks/coding/12-a-programmers-tools/05-ai-assistants"
     },
     {
+      "id": "coding.a-programmers-tools.learning-from-examples",
+      "type": "lesson",
+      "label": "How a machine learns from examples",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "a-programmers-tools",
+      "summary": "Label a new thing by the examples nearest to it, by hand, the way one kind of learning program does.",
+      "href": "tracks/coding/12-a-programmers-tools/06-learning-from-examples"
+    },
+    {
+      "id": "sim.learn-from-examples",
+      "type": "sim",
+      "label": "learn-from-examples",
+      "href": "sims/learn-from-examples/index.html"
+    },
+    {
+      "id": "coding.a-programmers-tools.bad-examples",
+      "type": "lesson",
+      "label": "Bad examples, bad answers",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "coding",
+      "unit": "a-programmers-tools",
+      "summary": "Teach the same program with different examples, test it on new ones, and see how gaps and wrong labels turn into wrong answers.",
+      "href": "tracks/coding/12-a-programmers-tools/07-bad-examples"
+    },
+    {
       "id": "unit.coding.under-the-hood",
       "type": "unit",
       "label": "under-the-hood"
@@ -7225,6 +7253,36 @@
     {
       "source": "coding.a-programmers-tools.ai-assistants",
       "target": "sim.code-pad",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.a-programmers-tools.learning-from-examples",
+      "target": "unit.coding.a-programmers-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-programmers-tools.ai-assistants",
+      "target": "coding.a-programmers-tools.learning-from-examples",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-programmers-tools.learning-from-examples",
+      "target": "sim.learn-from-examples",
+      "type": "uses-sim"
+    },
+    {
+      "source": "coding.a-programmers-tools.bad-examples",
+      "target": "unit.coding.a-programmers-tools",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.a-programmers-tools.learning-from-examples",
+      "target": "coding.a-programmers-tools.bad-examples",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-programmers-tools.bad-examples",
+      "target": "sim.learn-from-examples",
       "type": "uses-sim"
     },
     {

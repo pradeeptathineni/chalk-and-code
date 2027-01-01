@@ -1,6 +1,6 @@
 ---
 title: "Unit 12: A programmer's tools"
-summary: "The terminal, an editor, tests from the command line, version control, the browser's inspector, and AI assistants used with judgment."
+summary: "The terminal, an editor, tests from the command line, version control, the browser's inspector, AI assistants used with judgment, and how a program learns from examples."
 tags: [coding, tools, terminal, git, editor, ai]
 ---
 
@@ -15,6 +15,8 @@ Three of these lessons use a practice terminal inside the page: a made-up comput
 | 3 | [Version control: never lose working code](./03-version-control.md) | 3 |
 | 4 | [The browser's inspector](./04-the-browser-inspector.md) | 3 |
 | 5 | [AI assistants: a tool to check, not to trust](./05-ai-assistants.md) | 3 |
+| 6 | [How a machine learns from examples](./06-learning-from-examples.md) | 2 |
+| 7 | [Bad examples, bad answers](./07-bad-examples.md) | 3 |
 
 **Before you start:** finish [Unit 10](../10-when-things-go-wrong/index.md).
 
