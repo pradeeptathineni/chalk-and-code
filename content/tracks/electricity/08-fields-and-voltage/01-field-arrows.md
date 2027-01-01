@@ -24,7 +24,11 @@ estimatedMinutes: 25
 
 Two people push a stalled car, one behind each rear corner. Both push straight ahead. Which way does the car go?
 
+<details><summary>Answer</summary>
+
 Straight ahead. You already know this one: two pushes on one thing combine into a single push. This lesson is that, drawn carefully.
+
+</details>
 
 ## The common wrong idea
 

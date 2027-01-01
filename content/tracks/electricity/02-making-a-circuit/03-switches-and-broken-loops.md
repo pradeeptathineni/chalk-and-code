@@ -92,7 +92,7 @@ Nine posts, and loose parts to put between them. Choose a gap, then choose a par
 
 A short circuit is the fault that is the opposite of a gap: the loop is complete, but the current has a way around the bulb that hardly holds it back. With a real battery, the wire and the battery get hot. Never join the two ends of a battery with a bare wire.
 
-**If a wire or battery has already got hot:** stop, and open the loop by lifting a cell out of the holder, with a dry cloth if it is too hot to touch. It happens to nearly everyone who builds circuits. Hold a burn under cool running water, and for a burn as big as your palm or larger call 911 or your local emergency number (MedlinePlus, Burns, checked January 1, 2027).
+**If a wire or battery has already got hot:** stop, and open the loop by lifting a cell out of the holder, with a dry cloth if it is too hot to touch. This can happen to anyone who builds circuits. A child also tells an adult right away. Hold a burn under cool running water, and for a burn as big as your palm or larger call 911 or your local emergency number (MedlinePlus, Burns, checked January 1, 2027).
 
 **Make a switch.** Push two brass paper fasteners through cardboard, a paper clip's length apart. Put the clip under the head of one. Fold the legs flat underneath and clip a circuit wire to each fastener's legs. Swing the clip to touch the second head, and the loop closes. Unhook the battery while you build.
 

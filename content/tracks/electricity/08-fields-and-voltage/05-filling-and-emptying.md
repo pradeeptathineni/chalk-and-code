@@ -25,7 +25,11 @@ estimatedMinutes: 30
 
 You pump up a bike tire by hand. Which stroke is harder: the first or the last?
 
+<details><summary>Answer</summary>
+
 The last, and you have felt it. The air already in the tire pushes back. A capacitor fills the same way: the charge already on it pushes back against the battery.
+
+</details>
 
 ## The common wrong idea
 

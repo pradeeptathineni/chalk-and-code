@@ -148,7 +148,7 @@ Each has 6 V, so each draws 0.06 A, and the battery supplies 0.12 A. One resisto
 
 ## Try it outside the lesson
 
-**One thing to do today:** read the volts printed on one battery, and say what current it would push through 100 Ω.
+**One thing to do today:** read the volts printed on one battery, and say what current it would push through 100 Ω. Work it out on paper, without connecting anything.
 
 **Worth keeping:** voltage = current × resistance, using volts, amps and ohms together.
 

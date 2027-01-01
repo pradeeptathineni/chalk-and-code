@@ -25,7 +25,11 @@ estimatedMinutes: 30
 
 A phone charger and an electric kettle are plugged into the same wall socket. Which one gets hotter?
 
+<details><summary>Answer</summary>
+
 The kettle, and you knew that. Same socket, same voltage, very different heat. So voltage alone can't be the whole story. This lesson finds the missing piece.
+
+</details>
 
 ## The common wrong idea
 

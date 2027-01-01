@@ -24,7 +24,11 @@ estimatedMinutes: 40
 
 You set off on a hike from your tent, climb a ridge, drop into a valley, and wander back to the tent by another path. Add up every climb and every descent. What do you get?
 
+<details><summary>Answer</summary>
+
 Zero. You are back at the height you started from, whichever path you took. Think of voltage as height: a battery lifts charges, and a resistor lets them down. Then the same thing is true of any trip around a circuit.
+
+</details>
 
 ## The common wrong idea
 

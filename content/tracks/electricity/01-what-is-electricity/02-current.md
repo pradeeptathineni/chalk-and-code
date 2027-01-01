@@ -27,7 +27,7 @@ Which has more people passing through: a door where 2 people go by each second, 
 
 <details><summary>Answer</summary>
 
-The door with 10. You already know this one: you counted how many pass in each second. This lesson counts charge the same way.
+The door with 10. You already know this one: you compared how many pass in each second. This lesson counts charge the same way.
 
 </details>
 

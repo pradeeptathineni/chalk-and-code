@@ -25,7 +25,11 @@ estimatedMinutes: 35
 
 A thermometer dropped into a cup of tea tells you how hot the tea is. Now drop the same thermometer, cold from the drawer, into a thimble of tea. Is the reading still the temperature the tea had?
 
+<details><summary>Answer</summary>
+
 No. You already know this one: something cold cools what it touches. The cold thermometer cooled the thimble. The reading is right for the tea as it is now, and wrong for the tea you wanted to know about. A meter does the same thing to a circuit.
+
+</details>
 
 ## The common wrong idea
 

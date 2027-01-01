@@ -157,7 +157,7 @@ The wire's electrons belong to the metal and stay in it. A battery does not supp
 
 **One thing to do today:** On paper, draw 10 circles in a row and mark each with +. Put a coin on each circle as its free electron. Slide every coin one circle to the right, moving the last one round to the start. Each circle still has one coin. Charge moved, and the line stayed neutral.
 
-Small coins are a swallowing risk, so keep them away from little children. If a child swallows one, call Poison Control at 1-800-222-1222 (in the US) or your local emergency number. It can happen in any home (National Capital Poison Center, checked January 1, 2027).
+Small coins are a swallowing risk, so keep them away from little children. If a child swallows one, call Poison Control at 1-800-222-1222 (in the US) or your local emergency number. If they are choking or struggling to breathe, call 911. It can happen in any home (National Capital Poison Center, checked January 1, 2027).
 
 **Worth keeping:** a wire is already full of charge, and neutral does not mean empty.
 

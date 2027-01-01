@@ -24,7 +24,11 @@ estimatedMinutes: 25
 
 You put a ball down on a hillside and let go. Which way does it roll?
 
+<details><summary>Answer</summary>
+
 Downhill. You already know this one, and you knew it without asking how heavy the ball is. The hill decides the direction. This lesson gives charge a hill.
+
+</details>
 
 ## The common wrong idea
 

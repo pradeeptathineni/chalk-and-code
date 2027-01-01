@@ -199,7 +199,7 @@ The charged atoms in the empty layer push loose electrons to the N side and hole
 
 ## Try it outside the lesson
 
-**One thing to do today:** look at one LED light near you and name its color, then say whether it needs more or less voltage than a red one.
+**One thing to do today:** look at one LED light near you and name its color, then say how the voltage it needs compares with a red one's.
 
 **Worth keeping:** a diode has no moving parts: the empty layer at its junction closes one way round and widens the other.
 
