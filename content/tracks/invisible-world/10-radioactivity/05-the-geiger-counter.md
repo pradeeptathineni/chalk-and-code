@@ -22,6 +22,14 @@ estimatedMinutes: 45
 
 ## Start here
 
+First, one from daily life. A radio is playing and you walk from right beside it to the far end of the room. Does it sound louder or quieter?
+
+<details><summary>Answer</summary>
+
+Quieter. You already know this one: what spreads out from a source is weaker farther away. Here you'll use the same idea on something you can only count.
+
+</details>
+
 Switch on a Geiger counter in an ordinary room, nowhere near anything radioactive. It clicks. Not steadily: two clicks close together, a pause, another click.
 
 Is it broken? And if it clicks with nothing there, how can it tell you anything about a rock?
@@ -138,6 +146,12 @@ Beta only. Paper removed nothing, so there is no alpha. Aluminum removed everyth
 4. About half of what reached the tube was alpha, which paper stops. The rest is beta, gamma, or both.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** shine a flashlight at a wall from close up, then from twice as far, and watch the lit patch grow wider and dimmer. Don't shine it in anyone's eyes.
+
+**Worth keeping:** a count tells you about a source only when you compare it with the background count.
 
 ## Where this goes next
 

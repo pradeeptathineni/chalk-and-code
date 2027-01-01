@@ -22,6 +22,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You are pushing a child on a swing. To make the swing go higher, do you push at any moment you like, or in time with it?
+
+<details><summary>Answer</summary>
+
+In time with it. You already know this one: a swing builds up when the pushes match its own timing. Here you'll find something in your own body that does the same.
+
+</details>
+
 An X-ray shows a skull beautifully and the brain inside it hardly at all. Brain, fluid, and a swelling that shouldn't be there all stop X-rays about equally.
 
 They do differ in one thing: how much water they hold, and how freely that water moves.
@@ -58,7 +66,7 @@ They have nothing in common. An MRI scanner sends no X-rays and nothing ionizing
 
 **Why soft parts show up.** After being tipped, water in different tissues settles back at different speeds: quickly in fat, slowly in fluid. By choosing when to listen, the scanner can make fluid bright, or fat bright. That is how it tells brain from fluid from swelling, which X-rays can't. Bone holds little free water and shows dark.
 
-**The biggest danger is the magnet.** It is never switched off. A steel chair, a pair of scissors, or an oxygen cylinder brought into the room is pulled toward the scanner hard enough to fly. This is why you are asked about every piece of metal on you or in you before you go in. There are two smaller risks. The radio pulse can warm the body, and metal or wires touching the skin can get hot enough to burn, so you change your clothes first. And the knocking during a scan, which is the extra coils being switched on and off, is loud enough to need ear protection.
+**The biggest danger is the magnet.** It is never switched off. A steel chair, a pair of scissors, or an oxygen cylinder brought into the room is pulled toward the scanner hard enough to fly. This is why you are asked about every piece of metal on you or in you before you go in. There are two smaller risks. The radio pulse can warm the body, and metal or wires touching the skin can get hot enough to burn, so you change your clothes first. And the knocking during a scan, which is the extra coils being switched on and off, is loud enough to need ear protection ([FDA on MRI risks](https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks), checked January 1, 2027).
 
 ## Play with it
 
@@ -75,7 +83,7 @@ Try this:
 6. Choose the line through a head and listen at every pitch. Where is the answer strongest? Where the skull is, the answer is weak. Why?
 7. Choose the hidden row. Listen, decide how many tubes there are and where, then tick **Show the water**.
 
-**Feel it with a compass.** Use one solid bar magnet or one ceramic disc magnet for this, bigger than a coin, and not small loose magnets: those are dangerous if swallowed, so keep them away from young children. Keep any magnet away from bank cards. Lay a compass on a table and let the needle settle. Nudge it and it swings back and forth before settling again. Now slide the magnet toward the compass until the needle turns to point at it, let the needle settle, and nudge again. The needle swings faster. Move the magnet closer and it swings faster still. (The bendy flat kind of fridge magnet won't do: its pull fades within a centimeter or two.) A stronger field makes a quicker swing, and that one fact is what an MRI scanner is built on.
+**Feel it with a compass.** Use one solid bar magnet or one ceramic disc magnet for this, bigger than a coin, and not small loose magnets: those are dangerous if swallowed ([CPSC on magnets](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Magnets), checked January 1, 2027), so keep them away from young children. Keep any magnet away from bank cards, and well away from anyone with a pacemaker or other implant: the FDA advises at least 6 inches (15 cm) even for the magnets in phones ([FDA](https://www.fda.gov/radiation-emitting-products/cell-phones/magnets-cell-phones-and-smart-watches-may-affect-pacemakers-and-other-implanted-medical-devices), checked January 1, 2027). Lay a compass on a table and let the needle settle. Nudge it and it swings back and forth before settling again. Now slide the magnet toward the compass until the needle turns to point at it, let the needle settle, and nudge again. The needle swings faster. Move the magnet closer and it swings faster still. (The bendy flat kind of fridge magnet won't do: its pull fades within a centimeter or two.) A stronger field makes a quicker swing, and that one fact is what an MRI scanner is built on.
 
 **Use the whiteboard:** draw a row of five boxes, three with water, under a field that grows from left to right, and under it the chart of answers you would expect.
 
@@ -135,6 +143,12 @@ $42.58 \times 2 = 85.16$ MHz.
 4. The magnet is very strong and always on, and it pulls steel toward it hard enough to hurt someone. The radio pulse can also heat metal on the skin, and the knocking is loud enough to need ear protection.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** tie a spoon to a string, hold the other end, and move your hand a little in time with the swing, then out of time, and see which builds it up. Do this clear of people and breakable things, and put the string away from young children after.
+
+**Worth keeping:** MRI uses a magnet and a radio to pick up signals from the water in your body, with no X-rays.
 
 ## Where this goes next
 

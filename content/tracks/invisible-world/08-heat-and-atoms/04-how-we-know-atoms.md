@@ -22,6 +22,14 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. Someone starts frying onions in the next room, with the door open. Can you tell before you see them?
+
+<details><summary>Answer</summary>
+
+Yes, by the smell. You already know this one: you can know something is there without seeing it. Here you'll find out how that was done for atoms.
+
+</details>
+
 In 1900 you could find famous scientists who did not believe in atoms. They agreed atoms were a handy way to do the sums in chemistry. They did not agree atoms were really there, because nobody had seen one and, they said, nobody ever would.
 
 By 1910 almost all of them had changed their minds. Nobody had seen an atom in those ten years. What could change a doubter's mind about a thing that can't be seen?
@@ -155,6 +163,12 @@ One method could be fooled by a mistake in its own reasoning. Methods that share
 4. Each go is a matter of luck and they differ a lot. The average of many is steady enough to compare.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** toss a coin 10 times and count the heads and tails. Do that three times. The two sides seldom come out exactly even, just as the hits on the two sides of a speck don't at any one instant.
+
+**Worth keeping:** a speck that never stops jiggling is being hit by molecules too small to see.
 
 ## Where this goes next
 

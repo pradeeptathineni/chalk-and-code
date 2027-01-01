@@ -22,6 +22,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+First, one from daily life. You step outside and see footprints across fresh snow. Do you need to have seen the walker to know where they went?
+
+<details><summary>Answer</summary>
+
+No. The prints show the path. You already know this one: a thing can leave a trail after it has gone. Here the trail is a line of mist.
+
+</details>
+
 A single alpha particle is far smaller than an atom. It flies a few centimeters through the air in a few billionths of a second and is gone.
 
 How could you show somebody exactly where one went?
@@ -133,6 +141,12 @@ Tracks form on the charged atoms a particle leaves behind, and a gamma ray has n
 4. Which sign of charge a particle has, from the way it curves, and how light or slow it is, from how tightly it curls.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** draw an alpha track, a beta track, and a track from space from memory, then check your drawing against the table in this lesson.
+
+**Worth keeping:** you don't see the particle itself, only the line of mist that marks where it went.
 
 ## Where this goes next
 

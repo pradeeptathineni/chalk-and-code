@@ -22,13 +22,21 @@ estimatedMinutes: 40
 
 ## Start here
 
+First, one from daily life. You hold your hand between a flashlight and a wall. What shows on the wall?
+
+<details><summary>Answer</summary>
+
+A shadow. You already know this one: a thing in the way of light leaves a dark shape. An X-ray picture is a kind of shadow too.
+
+</details>
+
 A child has swallowed a coin. The doctor needs to know where it is.
 
 One X-ray picture, taken from the front, shows the coin clearly in the middle of the chest. Is it in the windpipe, where it is an emergency, or in the food pipe just behind, where it is less urgent?
 
 The picture can't say. Why not, and what would you do about it?
 
-(If a child really does swallow a coin or a small battery, get medical help at once. A button battery is about the size of a coin and can do severe damage within two hours. In the US, Poison Control is 1-800-222-1222.)
+(If a child really does swallow a coin or a small battery, get medical help at once. A button battery is about the size of a coin and can burn through a child's food pipe in as little as two hours. In the US, Poison Control is 1-800-222-1222 ([CPSC on button batteries](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Button-Cell-Coin-Battery-Information-Center), checked January 1, 2027).)
 
 ## The common wrong idea
 
@@ -138,6 +146,12 @@ Gold stops far more X-rays than bone does, so almost no rays reach the film behi
 4. It is built from hundreds of shadows, and every one of them takes X-rays.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** shine a flashlight at a wall with a spoon held in front of a cup, so they make one joined shadow. Move the flashlight well to one side and watch the two shadows come apart. Don't shine it in anyone's eyes.
+
+**Worth keeping:** one shadow can't say how deep a thing is; a second view from the side can.
 
 ## Where this goes next
 
