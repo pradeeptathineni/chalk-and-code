@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You kick a soccer ball and then, just as hard, a heavy rock you would never really kick. Which would move off faster?
+
+<details><summary>Answer</summary>
+
+The ball. You already know this one: the heavier thing is harder to get moving.
+
+</details>
+
 You give the same hard shove to an empty shopping cart and a full one. Which speeds up more? If the full one has twice the mass, guess how much more.
 
 ## The common wrong idea
@@ -58,7 +66,7 @@ Try this:
 2. Keep 20 N and change the mass to 10 kg. Predict first.
 3. Find three pairs of push and mass that give $5 \text{ m/s}^2$. What do they share?
 
-At home, flick a small coin and a stack of three coins with the same gentle flick. Which leaves your finger faster?
+At home, tape three coins into a stack. Flick it, then a single coin, with the same gentle flick. Which leaves your finger faster?
 
 ## Worked example
 
@@ -131,6 +139,12 @@ Mostly friction on the dragged brake, plus a little air resistance. The velocity
 3. Mass is the amount of matter, in kilograms. Weight is gravity's pull on it, in newtons.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** push a light chair and a heavy one with about the same effort and compare how quickly each gets going.
+
+**Worth keeping:** net force = mass × acceleration, so more mass needs more force to change speed just as quickly.
 
 ## Where this goes next
 

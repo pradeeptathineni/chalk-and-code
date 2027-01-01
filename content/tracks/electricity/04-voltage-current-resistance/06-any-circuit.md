@@ -148,13 +148,13 @@ It rises by 3 V. Current flows from high to low, so walking against it takes you
 
 </details>
 
-## Where this is used
-
-Every circuit simulator is built on these two rules. So is the way power companies work out how current will share itself across a grid, and the way an electrician finds a fault: if the current going out along one wire doesn't match the current coming back on the other, some of it is leaking somewhere it shouldn't. The safety switch in a bathroom outlet, called a GFCI, watches for exactly that, and cuts the power in a fraction of a second.
+## Try it outside the lesson
 
 **One thing to do today:** find an outlet at home with TEST and RESET buttons, usually in a bathroom or kitchen. That is a GFCI outlet. It compares the current going out with the current coming back.
 
 **Worth keeping:** in equals out at every junction. Up equals down around every loop.
+
+**Where this is used:** Every circuit simulator is built on these two rules. So is the way power companies work out how current will share itself across a grid, and the way an electrician finds a fault: if the current going out along one wire doesn't match the current coming back on the other, some of it is leaking somewhere it shouldn't. The safety switch in a bathroom outlet, called a GFCI, watches for exactly that, and cuts the power in a fraction of a second.
 
 ## Where this goes next
 

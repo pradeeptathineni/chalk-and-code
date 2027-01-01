@@ -22,6 +22,14 @@ estimatedMinutes: 35
 
 ## Start here
 
+A bus pulls away from a stop and you feel pressed back into your seat. Is the bus's speed staying the same or changing?
+
+<details><summary>Answer</summary>
+
+Changing. It was stopped and now it is getting faster. You already know this one: you can feel it.
+
+</details>
+
 A ball thrown straight up stops for an instant at the top. At that instant, is its acceleration zero?
 
 Hold that thought. Most people say yes. The sim below is going to argue with them.
@@ -131,6 +139,12 @@ Slope: $(14-2)/6 = 2\text{ m/s}^2$. Area (a trapezoid): $\tfrac12(2+14)(6) = 48\
 3. It represents displacement. The signed area adds velocity over each time interval.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** on your next ride as a passenger, notice when you are pushed back, pushed forward, or not at all, and say whether the speed is rising, falling, or steady.
+
+**Worth keeping:** acceleration is how fast velocity changes, not how fast something is going.
 
 ## Where this goes next
 

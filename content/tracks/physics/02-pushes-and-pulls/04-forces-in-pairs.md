@@ -22,6 +22,14 @@ estimatedMinutes: 30
 
 ## Start here
 
+You lean your hand hard against a wall. Do you feel anything pressing on your hand?
+
+<details><summary>Answer</summary>
+
+Yes. You can see your skin flatten. You already know this one: the wall is pushing on your hand.
+
+</details>
+
 You sit in a rolling chair and push hard against the wall. The wall doesn't move. You do. Who pushed you?
 
 ## The common wrong idea
@@ -55,7 +63,7 @@ You need a balloon, a straw, tape, and a long piece of string.
 2. Blow up the balloon, hold the neck closed, and tape the balloon under the straw.
 3. Before letting go, say which way it will go, and name both forces.
 
-Let go. Try a fuller balloon. Ask a grown-up first if anyone nearby has a latex allergy, and throw away burst pieces, which are a choking risk for small children.
+Let go. Try a fuller balloon. Check first that nobody nearby has a latex allergy, and throw away burst pieces, which are a choking risk for small children.
 
 Then a pair you can't feel: the Earth and the Moon.
 
@@ -135,6 +143,12 @@ Your foot pushes the boat backward as the boat pushes you forward. A small boat 
 3. Neither. The forces are equal. The ball speeds up far more because it has less mass.
 
 </details>
+
+## Try it outside the lesson
+
+**One thing to do today:** push off from a wall or a counter and say out loud both forces: what you push on, and what pushes on you.
+
+**Worth keeping:** forces come in pairs that are equal and opposite and act on two different things.
 
 ## Where this goes next
 
