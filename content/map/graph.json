@@ -1231,6 +1231,23 @@
       "href": "sims/diode-lab/index.html"
     },
     {
+      "id": "electricity.parts-with-personality.inside-a-battery",
+      "type": "lesson",
+      "label": "Inside a battery: why it pushes, runs flat and recharges",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "electricity",
+      "unit": "parts-with-personality",
+      "summary": "See what makes a battery's voltage, why it goes flat, what recharging undoes, and how to handle lithium batteries.",
+      "href": "tracks/electricity/05-parts-with-personality/05-inside-a-battery"
+    },
+    {
+      "id": "sim.inside-a-battery",
+      "type": "sim",
+      "label": "inside-a-battery",
+      "href": "sims/inside-a-battery/index.html"
+    },
+    {
       "id": "unit.electricity.the-transistor",
       "type": "unit",
       "label": "the-transistor"
@@ -7972,6 +7989,21 @@
     {
       "source": "electricity.parts-with-personality.inside-a-diode",
       "target": "sim.diode-lab",
+      "type": "uses-sim"
+    },
+    {
+      "source": "electricity.parts-with-personality.inside-a-battery",
+      "target": "unit.electricity.parts-with-personality",
+      "type": "part-of"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.parts-with-personality.inside-a-battery",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.parts-with-personality.inside-a-battery",
+      "target": "sim.inside-a-battery",
       "type": "uses-sim"
     },
     {

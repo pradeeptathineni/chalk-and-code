@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:94a8a9e44a67186ffd059e0dbf8ba9e0622fa4b154929c88a95599dcee3d92bc",
+  "version": "sha256:2fc61b73c96a0894ec9aeb19764ac401dd21131f636cff5ac9e51f1ffce388e3",
   "units": [
     {
       "id": "math.number-sense",
@@ -877,7 +877,8 @@
         "electricity.parts-with-personality.buzzers",
         "electricity.parts-with-personality.sensors",
         "electricity.parts-with-personality.voltage-divider",
-        "electricity.parts-with-personality.inside-a-diode"
+        "electricity.parts-with-personality.inside-a-diode",
+        "electricity.parts-with-personality.inside-a-battery"
       ]
     },
     {
