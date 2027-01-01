@@ -55,7 +55,7 @@ Open the sim: [Page pad: links](../../../sims/page-pad/index.html?mode=links)
 
 Try this:
 1. Add a link to a site you know, inside a new paragraph.
-2. Read the list **Links on your page**. It shows each link's words and address.
+2. Look at the list of links under the page. It shows each link's words and address.
 3. Change the words and leave the address. What changed on the page?
 4. Press **Check my work**.
 
