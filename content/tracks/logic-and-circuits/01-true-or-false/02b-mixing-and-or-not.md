@@ -74,11 +74,11 @@ Compare the fourth and sixth columns. They differ in rows 2 and 4. Two rules are
 
 ## Play with it
 
+A **gate** is a part that does the job of one of these words in a circuit: AND, OR, or NOT. Unit 2 looks at gates closely. Here each one does just what its word says.
+
 [![Gate bench simulation](../../../sims/gate-bench/preview.png)](../../../sims/gate-bench/index.html?mode=mixed)
 
 Open the sim: [Gate bench](../../../sims/gate-bench/index.html?mode=mixed)
-
-A **gate** is a part that does the job of one of these words in a circuit: AND, OR, or NOT. Unit 2 looks at gates closely. Here each one does just what its word says.
 
 Build both circuits on the bench.
 
