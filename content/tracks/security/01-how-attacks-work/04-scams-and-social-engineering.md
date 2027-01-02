@@ -54,13 +54,13 @@ Scams work on ordinary good habits: helping, trusting a familiar voice, obeying 
 
 A scammer controls what comes to you: the story, the name, the voice, the clock, and the mood. They don't control a route you choose, or a second person you ask. **Each rule below works because it moves the decision somewhere the scammer can't reach.**
 
-| Lever (what the trick pushes on) | The line | The rule | Why it works |
-|---|---|---|---|
-| Authority | "I'm from IT, I need your password" | Never give a password to anyone who asks. | Real support can reset an account without knowing your password, so the request itself gives the trick away. |
-| Urgency | "Do it now or it's gone" | Take five minutes to check. | The deadline is the scammer's own. A real one survives a check. |
-| Kindness | "Hold the door, my hands are full" | Offer to fetch someone who can check. | You still help, and the decision goes to someone who knows who belongs. |
-| Secrecy | "Don't tell your parents" | Tell someone. | The trick fails when a second person looks, which is why it asks you not to. |
-| Reward | "Free skins if you log in here" | Don't trade a secret for a prize. | The prize is only words. The secret is real. |
+| The trick, and what it pushes on | The rule | Why it works |
+|---|---|---|
+| **Authority:** "I'm from IT, I need your password" | Never give a password to anyone who asks. | Real support can reset an account without knowing your password, so the request itself gives the trick away. |
+| **Urgency:** "Do it now or it's gone" | Take five minutes to check. | The deadline is the scammer's own. A real one survives a check. |
+| **Kindness:** "Hold the door, my hands are full" | Offer to fetch someone who can check. | You still help, and the decision goes to someone who knows who belongs. |
+| **Secrecy:** "Don't tell your parents" | Tell someone. | The trick fails when a second person looks, which is why it asks you not to. |
+| **Reward:** "Free skins if you log in here" | Don't trade a secret for a prize. | The prize is only words. The secret is real. |
 
 **Back to the school office.** The caller has Ana's name and a good story, and both came from the caller. Names are easy to find. So the office doesn't give the room. It says, "I'll call Ana's parent on the number we have." If the uncle is real, he waits a few minutes. If not, the call is over.
 
