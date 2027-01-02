@@ -37,6 +37,8 @@ new p5((p) => {
   const words = (text, x, y, size, color = Chalk.dim, align = p.LEFT) => { p.noStroke(); p.fill(color); p.textSize(size); p.textAlign(align, p.BASELINE); p.text(text, x, y); };
 
   p.setup = () => {
+
+    SimKit.calm(p);
     stage = $("stage");
     const canvas = p.createCanvas(W, H);
     canvas.parent(stage);

@@ -126,6 +126,8 @@ new p5((p) => {
   let free = 0;
 
   p.setup = () => {
+
+    SimKit.calm(p);
     stage = document.getElementById("stage");
     p.createCanvas(W, H).parent(stage);
     p.windowResized();

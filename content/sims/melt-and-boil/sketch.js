@@ -40,6 +40,8 @@ new p5((p) => {
   const spots = Array.from({ length: 36 }, (_, i) => ({ a: (i * 2.399) % 6.283, b: (i * 1.618) % 1, c: (i * 0.731) % 1 }));
 
   p.setup = () => {
+
+    SimKit.calm(p);
     stage = $("stage");
     const canvas = p.createCanvas(W, H);
     canvas.parent(stage);

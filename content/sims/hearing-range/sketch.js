@@ -84,6 +84,8 @@ new p5((p) => {
   const xOf = (f) => X0 + ((Math.log10(f) - LOG_MIN) / (LOG_MAX - LOG_MIN)) * (X1 - X0);
 
   p.setup = () => {
+
+    SimKit.calm(p);
     stage = document.getElementById("stage");
     p.createCanvas(W, H).parent(stage);
     p.textFont("Helvetica");

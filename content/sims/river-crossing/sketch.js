@@ -16,6 +16,8 @@ new p5((p) => {
   let scale;
 
   p.setup = () => {
+
+    SimKit.calm(p);
     stage = document.getElementById("stage");
     p.createCanvas(960, 560).parent(stage);
     SimKit.fit(p, stage, 12 / 7);

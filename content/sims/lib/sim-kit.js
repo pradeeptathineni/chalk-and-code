@@ -190,6 +190,24 @@ const SimKit = {
     };
   },
 
+  // With reduced motion asked for, a sim that moves on its own starts still. A touch or a control draws it afresh, and
+  // the learner can set it moving
+  calm(p) {
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let playing = false;
+    p.noLoop();
+    const again = () => { if (!playing) requestAnimationFrame(() => p.redraw()); };
+    for (const type of ["click", "input", "change", "keydown", "pointerdown", "pointerup"]) window.addEventListener(type, again, true);
+    window.addEventListener("pointermove", (e) => e.buttons && again(), true);
+    setTimeout(() => {
+      const button = SimKit.button(document.querySelector("#buttons, .buttons") || document.querySelector("main"), { label: "Play the motion", onClick: () => {
+        playing = !playing;
+        button.textContent = playing ? "Stop the motion" : "Play the motion";
+        if (playing) p.loop(); else p.noLoop();
+      } });
+    }, 0);
+  },
+
   // Fit the canvas to its container width, keeping an aspect ratio.
   fit(p, stage, aspect) {
     if (!p.wordsFloor) SimKit.keepWords(p);
