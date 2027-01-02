@@ -5,6 +5,9 @@
 // Breaking one hundred into ten tens (or one ten into ten ones) changes the
 // counts but never the value. Bundling does the same thing backwards.
 //
+// Dragging ten ones into the tens, or ten tens into the hundreds, bundles them. The targets ask for a number made from a
+// set count of blocks, which can only be done by trading.
+//
 // Area view:
 //     a × b = (a tens + a ones) × (b tens + b ones)
 // so the rectangle splits into four smaller rectangles, the partial products.
@@ -12,6 +15,9 @@
 
 let mode = new URLSearchParams(location.search).get("mode") === "area" ? "area" : "blocks";
 let h = 2, t = 4, o = 3;
+// [number, how many blocks]: none can be shown in its usual hundreds, tens, and ones
+const TARGETS = [[32, 14], [45, 18], [120, 12], [203, 14], [60, 15], [111, 21]];
+let target = -1;
 let readouts, rows, cols, message = "Tap a flat or a rod to break it.";
 
 new p5((p) => {
@@ -48,13 +54,18 @@ new p5((p) => {
     SimKit.button(buttons, { label: "Bundle 10 ones", onClick: () => bundle("o") });
     SimKit.button(buttons, { label: "Bundle 10 tens", onClick: () => bundle("t") });
     SimKit.button(buttons, { label: "Clear", onClick: () => { h = t = o = 0; message = "Empty board. Build a number."; } });
+    SimKit.button(buttons, { label: "Give me a target", onClick: () => {
+      target = (target + 1) % TARGETS.length;
+      h = t = o = 0;
+      message = "Empty board. Build the target.";
+    } });
 
     readouts = SimKit.readouts(document.getElementById("readouts"), { a: "Blocks", b: "Value" });
     setMode(mode);
   };
 
   function fit() {
-    const narrow = (stage.clientWidth || 800) < 600;
+    const narrow = (stage.clientWidth || 800) < 560;
     SimKit.fit(p, stage, narrow ? (mode === "area" ? 0.9 : 0.7) : 1.7);
   }
   p.windowResized = fit;
@@ -100,14 +111,33 @@ new p5((p) => {
     }
   }
 
+  // A tap on a flat or a rod breaks it. A drag from the ones to the tens, or from the tens to the hundreds, bundles ten
+  let held = null;
+  const inside = (b, x, y) => x >= b.x && x <= b.x + b.w && y >= b.y && y <= b.y + b.h;
+  let columns = [];
+  const column = (x, y) => columns.find((c) => inside(c, x, y))?.kind;
   p.mousePressed = () => {
     if (mode !== "blocks") return;
-    for (const b of hitBoxes) {
-      if (p.mouseX >= b.x && p.mouseX <= b.x + b.w && p.mouseY >= b.y && p.mouseY <= b.y + b.h) {
-        breakOne(b.kind);
-        return;
-      }
+    const from = column(p.mouseX, p.mouseY);
+    if (!from) return;
+    const block = hitBoxes.find((b) => inside(b, p.mouseX, p.mouseY))?.kind;
+    held = { from, block, x: p.mouseX, y: p.mouseY };
+    if (block || from !== "h") return false;
+  };
+  p.mouseDragged = () => {
+    if (held) return false;
+  };
+  p.mouseReleased = () => {
+    if (!held) return;
+    const { from, block, x, y } = held;
+    held = null;
+    if (Math.hypot(p.mouseX - x, p.mouseY - y) < 12) {
+      if (block && block !== "o") breakOne(block);
+      return;
     }
+    const to = column(p.mouseX, p.mouseY);
+    if (from === "o" && to === "t") bundle("o");
+    else if (from === "t" && to === "h") bundle("t");
   };
 
   function drawBlocks() {
@@ -115,7 +145,7 @@ new p5((p) => {
     const W = p.width, H = p.height;
     // Wide screens: hundreds, tens and ones side by side. Phones: hundreds on
     // top, tens and ones underneath, so the small squares stay big enough to see.
-    const narrow = W < 600;
+    const narrow = W < 560;
     const perRow = narrow ? 4 : 3; // flats in a row
     // Width of each place-value column, and where tens and ones begin
     const hw = narrow ? W : W * 0.54, tw = narrow ? W * 0.72 : W * 0.29, ow = W - tw - (narrow ? 0 : hw);
@@ -126,6 +156,12 @@ new p5((p) => {
       ? Math.min((W - 16) / 44, (H - 110) / 55)
       : Math.min((hw - 20) / 33, (H - top - 50) / 33, (tw - 8) / 23);
     const ty = narrow ? top + 33 * u + 30 : top; // top of the tens and ones
+
+    columns = [
+      { kind: "h", x: 0, y: 0, w: hw, h: narrow ? ty - 34 : H },
+      { kind: "t", x: tx, y: narrow ? ty - 34 : 0, w: tw, h: H },
+      { kind: "o", x: ox, y: narrow ? ty - 34 : 0, w: ow, h: H },
+    ];
 
     p.textSize(14);
     p.textAlign(p.CENTER, p.TOP);
@@ -150,6 +186,11 @@ new p5((p) => {
       hitBoxes.push({ x: x - gap * 0.15, y, w: gap, h: 10 * u, kind: "t" });
     }
     const s = Math.max(u * 1.4, 8);
+    // What is being dragged follows the finger
+    if (held && Math.hypot(p.mouseX - held.x, p.mouseY - held.y) >= 12 && held.from !== "h") {
+      p.fill(held.from === "o" ? Chalk.yellow : Chalk.green);
+      p.rect(p.mouseX - s / 2, p.mouseY - s / 2, s * (held.from === "o" ? 1.6 : 1), s * (held.from === "o" ? 1.6 : 5));
+    }
     for (let i = 0; i < o; i++) { // ones, in columns of ten
       p.fill(Chalk.yellow);
       p.rect(ox + 8 + Math.floor(i / 10) * s * 1.6, ty + (i % 10) * s * 1.2, s, s);
@@ -159,18 +200,31 @@ new p5((p) => {
     p.fill(Chalk.dim);
     p.textAlign(p.CENTER, p.BOTTOM);
     p.text(message, W / 2, H - 8);
+    const now = words(), line = document.getElementById("say");
+    if (line.textContent !== now) line.textContent = now;
 
     const count = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
     readouts.set("a", `${count(h, "hundred")}, ${count(t, "ten")}, ${count(o, "one")}`);
     readouts.set("b", `${100 * h} + ${10 * t} + ${o} = ${100 * h + 10 * t + o}`);
   }
 
+  function words() {
+    if (mode !== "blocks") return "";
+    if (target < 0) return "Drag the ones onto the tens to bundle ten of them, or ask for a target.";
+    const [number, blocks] = TARGETS[target];
+    const value = 100 * h + 10 * t + o, count = h + t + o;
+    if (value === number && count === blocks) return `Done: ${number} with ${blocks} blocks. You traded, and the number stayed the same.`;
+    return `Target: make ${number} using exactly ${blocks} blocks. Now: ${value} with ${count}.`;
+  }
+
   function drawArea() {
+    const line = document.getElementById("say");
+    if (line.textContent) line.textContent = "";
     const a = rows.value(), b = cols.value();
     const aT = a - (a % 10), aO = a % 10, bT = b - (b % 10), bO = b % 10;
     const u = Math.min((p.width - 70) / b, (p.height - 70) / a);
     const x0 = (p.width - b * u) / 2 + 12, y0 = 40;
-    // The four partial rectangles: [row start, row count, column start, column count, colour]
+    // The four partial rectangles: [row start, row count, column start, column count, color]
     const parts = [
       [0, aT, 0, bT, Chalk.blue],
       [0, aT, bT, bO, Chalk.green],
@@ -178,12 +232,12 @@ new p5((p) => {
       [aT, aO, bT, bO, Chalk.yellow],
     ];
     const terms = [];
-    for (const [r0, rn, c0, cn, colour] of parts) {
+    for (const [r0, rn, c0, cn, color] of parts) {
       if (rn === 0 || cn === 0) continue;
       terms.push(`${rn} × ${cn} = ${rn * cn}`);
       p.stroke(Chalk.board);
       p.strokeWeight(1);
-      p.fill(colour);
+      p.fill(color);
       for (let r = 0; r < rn; r++)
         for (let c = 0; c < cn; c++) p.rect(x0 + (c0 + c) * u, y0 + (r0 + r) * u, u, u);
       p.noStroke();
