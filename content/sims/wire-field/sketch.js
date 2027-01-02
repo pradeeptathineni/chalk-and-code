@@ -3,14 +3,19 @@
 
 const M = WireModel;
 const set = { mode: "wire", amps: 5, centimeters: 5, earth: true, turns: 10 };
+const spot = { x: 0, y: null }; // the measuring compass, in meters from the wire; y null means due north at the slider's distance
+let off = false, guess = ""; // the current switched off, waiting for a guess
+const at = () => (spot.y === null ? { x: 0, y: set.centimeters / 100 } : spot);
+const flowing = () => (off ? 0 : set.amps);
 let readouts;
 
 function describe() {
   if (set.mode === "wire") {
-    const here = M.wire(set.amps, set.centimeters / 100);
-    readouts.set("f", M.tidy(here));
+    const { x, y } = at(), far = Math.hypot(x, y), field = M.at(flowing(), x, y, set.earth);
+    readouts.set("f", M.tidy(M.wire(flowing(), far)));
     readouts.set("e", set.earth ? M.tidy(M.EARTH) : "left out");
-    readouts.set("n", set.earth ? `${Math.abs(M.needle(set.amps, set.centimeters / 100)).toFixed(0)}° from north` : set.amps === 0 ? "nowhere: no field" : "along the wire's field");
+    const turn = Math.abs((Math.atan2(field.x, field.y) * 180) / Math.PI);
+    readouts.set("n", set.earth ? `${turn.toFixed(0)}° from north` : flowing() === 0 ? "nowhere: no field" : "along the wire's field");
   } else {
     const here = M.coil(set.turns * 100, set.amps);
     readouts.set("f", M.tidy(here));
@@ -19,7 +24,8 @@ function describe() {
   }
   const say = document.getElementById("say");
   const text = M.say(set);
-  if (say.textContent !== text) say.textContent = text;
+  const words = off ? (guess ? "" : "The current is off and the needle points north. Which way will it swing when you switch on?") : text;
+  if (say.textContent !== words && words) say.textContent = words;
 }
 
 new p5((p) => {
@@ -63,10 +69,31 @@ new p5((p) => {
     canvas.elt.setAttribute("aria-label", "Either a wire seen from above, with rings showing its field and compasses around it, one of them marked for measuring. Or a long coil cut in half along its length, with arrows showing the even field inside it and a compass in the middle. The numbers below say the same.");
     readouts = SimKit.readouts(document.getElementById("readouts"), { f: "The current's field at the compass", e: "Earth's field along the ground", n: "The needle points" });
     for (const [name, label] of [["wire", "A straight wire"], ["coil", "Inside a coil"]]) buttons.push([name, SimKit.button(document.getElementById("modes"), { label, onClick: () => { set.mode = name; changed(); } })]);
+    const predict = document.getElementById("predict");
+    const ask = () => {
+      off = true;
+      guess = "";
+      predict.replaceChildren();
+      for (const label of ["Toward east", "Toward west", "Stays north", "Swings past to south"]) SimKit.button(predict, { label, onClick: () => tell(label) });
+      changed();
+    };
+    const tell = (label) => {
+      const { x, y } = at();
+      off = false;
+      const field = M.at(set.amps, x, y, set.earth), turn = (Math.atan2(field.x, field.y) * 180) / Math.PI;
+      const truth = Math.abs(turn) < 10 ? "Stays north" : Math.abs(turn) > 135 ? "Swings past to south" : turn > 0 ? "Toward east" : "Toward west";
+      changed();
+      predict.replaceChildren();
+      SimKit.button(predict, { label: "Switch off and guess again", onClick: ask });
+      document.getElementById("say").textContent = `You said "${label}". It turned ${Math.abs(turn).toFixed(0)}° ${Math.abs(turn) < 1 ? "" : turn > 0 ? "toward east" : "toward west"}: ${truth === label ? "right." : `that counts as "${truth}".`}`;
+    };
+    SimKit.button(predict, { label: "Switch off and guess", onClick: ask });
+    only.wire.push(predict);
+    carry(canvas.elt);
     const controls = document.getElementById("controls");
     const grab = (make) => { const before = controls.children.length; make(); return [...controls.children].slice(before); };
     SimKit.slider(controls, { label: "Current", min: -10, max: 10, step: 0.5, value: set.amps, unit: "A", digits: 1, onChange: (v) => { set.amps = v; changed(); } });
-    only.wire.push(...grab(() => SimKit.slider(controls, { label: "Compass to the wire", min: 2, max: 10, step: 0.5, value: set.centimeters, unit: "cm", digits: 1, onChange: (v) => { set.centimeters = v; changed(); } })));
+    only.wire.push(...grab(() => SimKit.slider(controls, { label: "Compass to the wire", min: 2, max: 10, step: 0.5, value: set.centimeters, unit: "cm", digits: 1, onChange: (v) => { set.centimeters = v; spot.y = null; changed(); } })));
     only.wire.push(...grab(() => SimKit.checkbox(controls, { label: "Earth's field is there too", checked: true, onChange: (on) => { set.earth = on; changed(); } })));
     only.coil.push(...grab(() => SimKit.slider(controls, { label: "Turns in each centimeter", min: 1, max: 20, step: 1, value: set.turns, unit: "", digits: 0, onChange: (v) => { set.turns = v; changed(); } })));
     window.addEventListener("chalk-theme-change", () => p.redraw());
@@ -81,6 +108,29 @@ new p5((p) => {
     SimKit.fit(p, stage, W / H);
     changed();
   };
+
+  // The wire's place on the drawing and its scale, shared by the picture and the finger
+  const centre = () => [W / 2, narrow ? 300 : 245];
+  const pixels = () => (narrow ? 215 : 190) / 0.1;
+
+  // Carry the ringed compass anywhere on the table
+  function carry(canvas) {
+    let held = null;
+    const where = (e) => {
+      const box = canvas.getBoundingClientRect(), [cx, cy] = centre();
+      return { x: (((e.clientX - box.left) * W) / box.width - cx) / pixels(), y: (cy - ((e.clientY - box.top) * H) / box.height) / pixels() };
+    };
+    const takes = (e) => { const p0 = where(e), c = at(); return set.mode === "wire" && Math.hypot(p0.x - c.x, p0.y - c.y) * pixels() < 44; };
+    canvas.addEventListener("touchstart", (e) => { if (e.touches.length === 1 && takes(e.touches[0])) e.preventDefault(); }, { passive: false });
+    canvas.addEventListener("pointerdown", (e) => { if (e.button > 0 || !takes(e)) return; held = e.pointerId; canvas.setPointerCapture(held); });
+    canvas.addEventListener("pointermove", (e) => {
+      if (e.pointerId !== held) return;
+      const to = where(e), far = Math.hypot(to.x, to.y), keep = Math.max(0.012, Math.min(0.1, far)) / (far || 1);
+      Object.assign(spot, { x: to.x * keep, y: to.y * keep });
+      changed();
+    });
+    for (const end of ["pointerup", "pointercancel"]) canvas.addEventListener(end, () => (held = null));
+  }
 
   // A compass needle at a spot, pointing along a field: pink for its north end
   function compass(x, y, field, size, ring) {
@@ -118,9 +168,8 @@ new p5((p) => {
   }
 
   function wireView() {
-    const cx = W / 2;
-    const cy = narrow ? 300 : 245;
-    const scale = (narrow ? 215 : 190) / 0.1; // pixels for each meter: 10 cm reaches the outer ring
+    const [cx, cy] = centre();
+    const scale = pixels(); // 10 cm reaches the outer ring
     // Rings: the wire's own field lines, with a head showing which way they go
     p.noFill();
     for (const cm of [1.5, 2.1, 3, 4.2, 6, 8.5]) { // crowded toward the wire, where the field is stronger
@@ -150,14 +199,14 @@ new p5((p) => {
         const x = Math.cos(a) * cm * 0.01;
         const y = Math.sin(a) * cm * 0.01;
         if (Math.abs(x) < 0.012 && y > 0) continue; // leave the line north of the wire for the measuring compass
-        compass(cx + x * scale, cy - y * scale, M.at(set.amps, x, y, set.earth), narrow ? 13 : 12, false);
+        compass(cx + x * scale, cy - y * scale, M.at(flowing(), x, y, set.earth), narrow ? 13 : 12, false);
       }
     }
     endOn(cx, cy, set.amps >= 0, narrow ? 12 : 10);
     words(set.amps === 0 ? "the wire in the middle carries no current" : set.amps > 0 ? "the wire's current comes up toward you (a dot)" : "the wire's current goes down away from you (a cross)", cx, H - (narrow ? 20 : 12), Chalk.chalk, 12);
     // The measuring compass, due north of the wire
-    const d = set.centimeters / 100;
-    compass(cx, cy - d * scale, M.at(set.amps, 0, d, set.earth), narrow ? 20 : 18, true);
+    const here = at();
+    compass(cx + here.x * scale, cy - here.y * scale, M.at(flowing(), here.x, here.y, set.earth), narrow ? 20 : 18, true);
     // Which way is north
     const nx = narrow ? 40 : 70;
     const ny = narrow ? 70 : 90;
