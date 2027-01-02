@@ -3,9 +3,27 @@
 const P = PowerModel;
 const CENTS = 17; // an example price for one kilowatt-hour, in US cents
 const set = { volts: 6, ohms: 12, hours: 1 };
+// Typical powers of things at home, in watts
+const THINGS = [["Phone charger", 5], ["LED bulb", 9], ["Laptop", 50], ["Television", 100], ["Fridge, averaged", 40], ["Space heater", 1500], ["Kettle", 2000]];
+const plugged = new Set();
 let readouts;
 
+// A bar for each thing plugged in, and one for the heater on the board, all left on for the same time
+function race() {
+  const box = document.getElementById("race");
+  const rows = [["Your circuit", P.power(set.volts, set.ohms)], ...THINGS.filter(([name]) => plugged.has(name))];
+  const most = Math.max(...rows.map(([, watts]) => watts));
+  box.replaceChildren(...(plugged.size ? rows.sort((a, b) => b[1] - a[1]).map(([name, watts]) => {
+    const row = document.createElement("div"), label = document.createElement("span"), bar = document.createElement("i");
+    label.textContent = `${name}, ${P.say(watts, "W")}: ${P.kilowattHours(watts, set.hours).toFixed(3)} kWh, ${P.cost(watts, set.hours, CENTS).toFixed(2)}¢`;
+    bar.style.width = `${Math.max(1, (100 * watts) / most)}%`;
+    row.append(label, bar);
+    return row;
+  }) : []));
+}
+
 function describe() {
+  race();
   const watts = P.power(set.volts, set.ohms);
   readouts.set("i", P.say(P.current(set.volts, set.ohms), "A"));
   readouts.set("p", P.say(watts, "W"));
@@ -47,6 +65,15 @@ new p5((p) => {
     SimKit.slider(controls, { label: "Battery", min: 1, max: 12, step: 0.5, value: set.volts, unit: "V", digits: 1, onChange: (v) => { set.volts = v; changed(); } });
     SimKit.slider(controls, { label: "Heater's resistance", min: 2, max: 100, step: 1, value: set.ohms, unit: "Ω", digits: 0, onChange: (v) => { set.ohms = v; changed(); } });
     SimKit.slider(controls, { label: "Left on for", min: 0.5, max: 24, step: 0.5, value: set.hours, unit: "h", digits: 1, onChange: (v) => { set.hours = v; changed(); } });
+    const parts = document.getElementById("parts");
+    for (const [name] of THINGS) {
+      const button = SimKit.button(parts, { label: name, onClick: () => {
+        if (!plugged.delete(name)) plugged.add(name);
+        button.setAttribute("aria-pressed", String(plugged.has(name)));
+        race();
+      } });
+      button.setAttribute("aria-pressed", "false");
+    }
     window.addEventListener("chalk-theme-change", () => p.redraw());
     p.noLoop();
     p.windowResized();

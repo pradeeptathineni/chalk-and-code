@@ -7,6 +7,8 @@
 //   NOR:  the opposite of OR.
 //   XOR:  1 when an odd number of inputs are 1 (for two inputs: exactly one).
 //
+// "Mystery gate" hides which gate is on the board. The gate buttons then guess it, and the page counts the flips used.
+//
 // Nothing here needs dragging: click or tap a switch or a table row, press a button, or press a key.
 
 // Canvas size and the gate names, in the order of keys 1 to 5
@@ -38,6 +40,7 @@ let gate = "AND";
 let n = 2; // number of inputs, 2 or 3
 let bits = [0, 0, 0];
 let visited = new Set();
+let mystery = false, flips = 0, mysteryBtn;
 let auto = false;
 let autoStart = 0;
 // Page controls, filled in by setup
@@ -49,7 +52,30 @@ const rowCount = () => 1 << n;
 const currentRow = () => bits.slice(0, n).reduce((s, v) => s * 2 + v, 0);
 
 // Choosing a gate or input count starts the table over, so every row has to be found again
+const say = (text) => {
+  const line = document.getElementById("say");
+  if (line) line.textContent = text;
+};
+function startMystery() {
+  mystery = true;
+  flips = 0;
+  gate = GATES[Math.floor(Math.random() * GATES.length)];
+  visited = new Set();
+  bits = [0, 0, 0];
+  stopAuto();
+  say("Which gate is it? Flip as few switches as you can, then press its name.");
+  refresh();
+}
 function setGate(g) {
+  if (mystery) {
+    if (g !== gate) return say(`Not ${g}. Check it against the rows you have found.`);
+    mystery = false;
+    // A right name can still be a lucky one: say which other gates would have fitted the rows seen
+    const fits = GATES.filter((other) => other !== g && [...visited].every((i) => out(other, rowBits(i)) === out(g, rowBits(i))));
+    say(`Yes, ${g}: named after ${flips} flip${flips === 1 ? "" : "s"}.${fits.length ? ` Lucky, though: ${fits.join(" and ")} fitted the rows you had seen too.` : " Your rows ruled out every other gate."}`);
+    return refresh();
+  }
+  say("");
   gate = g;
   visited = new Set();
   stopAuto();
@@ -65,12 +91,15 @@ function setN(k) {
 function flip(k) {
   if (k >= n) return;
   stopAuto();
+  if (mystery) flips++;
   bits[k] = 1 - bits[k];
   refresh();
 }
 // Sets all switches to match table row i
 function setRow(i) {
   stopAuto();
+  // In the mystery a row costs as many flips as the switches it changes
+  if (mystery) flips += rowBits(i).filter((v, k) => v !== bits[k]).length;
   rowBits(i).forEach((v, k) => (bits[k] = v));
   refresh();
 }
@@ -83,14 +112,19 @@ function stopAuto() {
 function refresh() {
   if (!nBtn) return;
   gateBtns.forEach((b, i) => {
-    b.className = GATES[i] === gate ? "primary" : "";
-    b.setAttribute("aria-pressed", GATES[i] === gate ? "true" : "false");
+    const on = !mystery && GATES[i] === gate;
+    b.className = on ? "primary" : "";
+    b.setAttribute("aria-pressed", String(on));
   });
   inBtns.forEach((b, k) => {
     b.textContent = `Input ${"ABC"[k]}: ${bits[k] ? "on (1)" : "off (0)"}`;
     b.style.display = k < n ? "" : "none";
   });
   nBtn.textContent = n === 2 ? "Use three inputs" : "Use two inputs";
+  // The tour and the whole table would give the answer away
+  autoBtn.disabled = mystery;
+  revealAll.input.disabled = mystery;
+  mysteryBtn.setAttribute("aria-pressed", String(mystery));
 }
 
 // The p5 sketch
@@ -119,6 +153,7 @@ new p5((p) => {
         autoBtn.textContent = auto ? "Stop" : "Try every row";
       },
     });
+    mysteryBtn = SimKit.button(buttons, { label: "Mystery gate", onClick: startMystery });
     revealAll = SimKit.checkbox(document.getElementById("controls"), { label: "Show the whole truth table now" });
     readouts = SimKit.readouts(document.getElementById("readouts"), { g: "Gate", s: "Inputs", q: "Output Q", r: "Rows found" });
     refresh();
@@ -176,7 +211,7 @@ new p5((p) => {
     drawTable();
 
     // Readouts under the drawing
-    readouts.set("g", gate);
+    readouts.set("g", mystery ? `hidden, ${flips} flips` : gate);
     readouts.set("s", bits.slice(0, n).map((v, k) => `${"ABC"[k]} = ${v}`).join(", "));
     readouts.set("q", q ? "lit (1)" : "dark (0)");
     readouts.set("r", `${visited.size} of ${rowCount()}`);
@@ -210,17 +245,32 @@ new p5((p) => {
       p.fill(on ? Chalk.green : Chalk.pink);
       p.textSize(20);
       p.textAlign(p.CENTER, p.CENTER);
-      p.text(`${"ABC"[k]} = ${on}`, sx, sy + 44);
+      // Beside the switch on a phone, above its wire: below it, a third input leaves no room
+      if (SimKit.small(p)) p.text(`${"ABC"[k]} = ${on}`, sx + 100, sy - 22);
+      else p.text(`${"ABC"[k]} = ${on}`, sx, sy + 44);
       // Wire is yellow when the input is 1
       p.stroke(on ? Chalk.yellow : Chalk.chalk);
       p.strokeWeight(4);
-      p.line(sx + 30, sy, gx + (gate === "XOR" ? 8 : 0), sy);
+      p.line(sx + 30, sy, gx + (gate === "XOR" && !mystery ? 8 : 0), sy);
     }
   }
 
   // Draws the gate shape, its output bubble and wire, and its name and rule
   function drawGate(q) {
     const mid = gy + gh / 2;
+    if (mystery) {
+      p.stroke(Chalk.chalk);
+      p.strokeWeight(4);
+      p.fill(q ? Chalk.yellow : Chalk.board);
+      p.rect(gx, gy, gw, gh, 16);
+      p.line(gx + gw, mid, 585, mid);
+      p.noStroke();
+      p.fill(q ? Chalk.board : Chalk.chalk);
+      p.textSize(64);
+      p.textAlign(p.CENTER, p.CENTER);
+      p.text("?", gx + gw / 2, mid);
+      return;
+    }
     const orLike = gate === "OR" || gate === "NOR" || gate === "XOR";
     const bubble = gate === "NAND" || gate === "NOR";
     // AND and NAND share a round-front shape; OR, NOR and XOR share a pointed one
@@ -270,7 +320,11 @@ new p5((p) => {
     p.textAlign(p.CENTER, p.TOP);
     p.text(`${gate} gate`, gx + gw / 2, gy + gh + 14);
     p.textSize(14);
-    p.text(WORDS[gate], gx - 60, gy + gh + 14 + p.lineOf(26), 280, 110);
+    // Across the top on a phone, clear of the bulb
+    if (SimKit.small(p)) {
+      p.textAlign(p.LEFT, p.TOP);
+      p.text(WORDS[gate], 20, 12);
+    } else p.text(WORDS[gate], gx - 60, gy + gh + 40, 280, 50);
   }
 
   // Draws the output bulb, lit when Q is 1
@@ -324,7 +378,7 @@ new p5((p) => {
       }
       const r = rowBits(i);
       const q = out(gate, r);
-      const show = revealAll.value() || visited.has(i);
+      const show = (!mystery && revealAll.value()) || visited.has(i);
       p.noStroke();
       p.textSize(n === 3 ? 22 : 26);
       p.fill(Chalk.chalk);
@@ -332,11 +386,5 @@ new p5((p) => {
       p.fill(show ? (q ? Chalk.yellow : Chalk.dim) : Chalk.pink);
       p.text(show ? q : "?", cols[cols.length - 1], y);
     }
-    // Tip under the table
-    p.noStroke();
-    p.fill(Chalk.dim);
-    p.textSize(14);
-    p.textAlign(p.LEFT, p.TOP);
-    p.text("Click a row to set the switches.", x0, y0 + 22 + rowCount() * rh + 12);
   }
 });
