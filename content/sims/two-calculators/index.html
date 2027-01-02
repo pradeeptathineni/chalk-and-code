@@ -16,6 +16,8 @@
       .calc ol { margin: 0; padding-left: 1.3rem; font-variant-numeric: tabular-nums; font-size: 0.95rem; }
       .keys { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; max-width: 420px; }
       .keys button { border-radius: 8px; padding: 10px 0; font-size: 1.1rem; }
+      .own { align-items: center; font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+      .own button { min-width: 2.75rem; }
       .verdict { font-size: 1rem; margin: 0; }
     </style>
   </head>
@@ -41,6 +43,12 @@
         </section>
       </div>
       <p class="verdict" id="verdict" role="status"></p>
+      <section class="calc">
+        <h2>Your order</h2>
+        <div class="buttons own" id="own"></div>
+        <p id="own-said" role="status"></p>
+        <div class="buttons"><button type="button" id="own-again">Start this one again</button></div>
+      </section>
     </main>
     <script src="../lib/sim-kit.js"></script>
     <script src="model.js"></script>
