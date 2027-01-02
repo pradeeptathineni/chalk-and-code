@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="../lib/sim.css" />
     <style>
       .parts { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+      #race { display: grid; gap: 6px; } #race span { font-size: 0.9rem; } #race i { display: block; height: 10px; border-radius: 4px; background: var(--chalk-yellow); }
       .check input { accent-color: var(--chalk-yellow); }
     </style>
   </head>
@@ -18,7 +19,9 @@
       <div class="stage" id="stage"></div>
       <div class="readouts" id="readouts" aria-live="polite"></div>
       <div class="controls" id="controls"></div>
-      <div class="parts" id="parts"></div>
+      <p class="hint">Plug things in and they race over the same hours. Which one thing costs more than all the rest together?</p>
+      <div class="parts buttons" id="parts"></div>
+      <div id="race" role="status"></div>
     </main>
     <script src="../lib/p5.min.js"></script>
     <script src="../lib/sim-kit.js"></script>
