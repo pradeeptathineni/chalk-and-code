@@ -6,6 +6,10 @@ const ask = new URLSearchParams(location.search);
 const set = { source: Object.keys(C.sources).includes(ask.get("in")) ? ask.get("in") : "none", magnet: ask.get("magnet") === "on", running: true };
 const lasts = 2.6; // seconds a track stays before the mist falls
 let tracks = [], tally, watched, readouts, pauseButton;
+let cover = "nothing"; // what is wrapped round the source
+// What each wrapping lets through from the source itself. Gamma passes through both
+const passes = { nothing: () => true, paper: (kind) => kind !== "alpha", aluminum: () => false };
+const wraps = { nothing: "", paper: " The paper round the source stops its alpha particles and lets beta through.", aluminum: " The aluminum round the source stops both alpha and beta. Gamma goes straight through it." };
 const about = {
   none: "Nothing is in the chamber, and still tracks come. Most are long and straight: particles from space, passing through the box, the room, and you, all the time.",
   alpha: "Short, fat tracks burst from the source, all about the same length. Alpha particles are heavy and tear through the air, so they leave a thick trail and are spent within a few centimeters.",
@@ -17,7 +21,7 @@ function fresh() { tally = { alpha: 0, beta: 0, muon: 0 }; watched = 0; tracks =
 function tell() {
   readouts.set("alpha", String(tally.alpha)); readouts.set("beta", String(tally.beta)); readouts.set("muon", String(tally.muon));
   readouts.set("time", `${Math.floor(watched)} s`);
-  $("say").textContent = set.magnet ? `${about[set.source]} With the magnet on, the thin tracks curl one way. The fat ones hardly bend, and what little they do is the other way: the opposite charge, and far more weight.` : about[set.source];
+  $("say").textContent = (set.magnet ? `${about[set.source]} With the magnet on, the thin tracks curl one way. The fat ones hardly bend, and what little they do is the other way: the opposite charge, and far more weight.` : about[set.source]) + (set.source !== "none" ? wraps[cover] : "");
 }
 
 new p5((p) => {
@@ -39,6 +43,29 @@ new p5((p) => {
     readouts = SimKit.readouts($("readouts"), { alpha: "Short, fat tracks", beta: "Thin, wandering tracks", muon: "Long, straight tracks", time: "Watching for" });
     const controls = $("controls");
     SimKit.checkbox(controls, { label: "Magnet under the chamber", checked: set.magnet, onChange: (on) => { set.magnet = on; fresh(); } });
+    const around = document.createElement("label"), pick = document.createElement("select");
+    around.append("Wrapped round the source", pick);
+    for (const name of Object.keys(passes)) { const option = document.createElement("option"); option.value = name; option.textContent = name[0].toUpperCase() + name.slice(1); pick.append(option); }
+    pick.addEventListener("change", () => { cover = pick.value; fresh(); });
+    $("pick").append(around);
+    // The source can be carried round the chamber
+    const el = canvas.elt;
+    let held = null;
+    const at_ = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    const grabbed = (e) => {
+      const [x, y] = at_(e), S = W / C.box.wide;
+      return set.source !== "none" && Math.hypot(x - C.holder.x * S, y - C.holder.y * S) < (narrow ? 60 : 40) ? "source" : null;
+    };
+    const move = (e) => {
+      const [x, y] = at_(e), S = W / C.box.wide;
+      C.holder.x = Math.max(1, Math.min(C.box.wide - 1, x / S));
+      C.holder.y = Math.max(1, Math.min(C.box.tall - 2, y / S));
+    };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { held = null; });
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
     const buttons = document.createElement("div");
     buttons.className = "buttons";
     controls.append(buttons);
@@ -55,7 +82,9 @@ new p5((p) => {
     const dt = 1 / 60;
     if (set.running) {
       watched += dt;
-      for (const t of C.arrivals(set.source, dt, Math.random, set.magnet)) { tracks.push({ ...t, age: 0 }); tally[t.kind] += 1; }
+      for (const t of C.arrivals(set.source, dt, Math.random, set.magnet)) {
+        const fromSource = t.points[0][0] === C.holder.x && t.points[0][1] === C.holder.y;
+        if (fromSource && !passes[cover](t.kind)) continue; tracks.push({ ...t, age: 0 }); tally[t.kind] += 1; }
       for (const t of tracks) t.age += dt;
       tracks = tracks.filter((t) => t.age < lasts);
       if (p.frameCount % 10 === 0) tell();

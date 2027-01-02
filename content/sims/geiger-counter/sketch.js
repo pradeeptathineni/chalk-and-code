@@ -7,6 +7,7 @@ const set = { source: "none", shield: "none", cm: 5, seconds: 30, sound: false, 
 const source = () => (set.source === "mystery" ? set.hidden : G.sources[set.source]);
 // A count in progress: the clicks still to come, each at its moment between 0 and 1
 let run = null, flashes = [], readouts, rows = [], audio;
+let listening = false; // clicks at the present rate, without counting them
 
 function click() {
   if (!set.sound) return;
@@ -74,9 +75,30 @@ new p5((p) => {
     choose("In the way", G.shields, "shield");
     readouts = SimKit.readouts($("readouts"), { count: "Count", minute: "That is", luck: "Luck in a count this size" });
     const controls = $("controls");
-    SimKit.slider(controls, { label: "Distance to the tube", min: 2, max: 40, step: 1, value: set.cm, unit: "cm", digits: 0, onChange: (v) => (set.cm = v) });
+    const distance = SimKit.slider(controls, { label: "Distance to the tube", min: 2, max: 40, step: 1, value: set.cm, unit: "cm", digits: 0, onChange: (v) => (set.cm = v) });
     SimKit.slider(controls, { label: "Count for", min: 10, max: 100, step: 10, value: set.seconds, unit: "s", digits: 0, onChange: (v) => (set.seconds = v) });
     SimKit.checkbox(controls, { label: "Clicks you can hear", onChange: (on) => (set.sound = on) });
+    SimKit.checkbox(controls, { label: "Keep listening as things move", onChange: (on) => (listening = on) });
+    // Carry the tube along the bench
+    const el = canvas.elt;
+    let held = null;
+    const at_ = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    const bench = () => { const base = H - (narrow ? 58 : 62), left = narrow ? 44 : 90; return { base, left, S: (W - left - (narrow ? 130 : 220)) / 40 }; };
+    const grabbed = (e) => {
+      const [x, y] = at_(e), b = bench(), tube = b.left + set.cm * b.S;
+      return x > tube - 12 && x < tube + (narrow ? 96 : 132) && y > b.base - 70 && y < b.base + 20 ? x - tube : null;
+    };
+    const move = (e) => {
+      const b = bench(), cm = Math.max(2, Math.min(40, Math.round((at_(e)[0] - held - b.left) / b.S)));
+      distance.set(cm);
+      set.cm = cm;
+    };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { held = null; });
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
+
     const buttons = document.createElement("div");
     buttons.className = "buttons";
     controls.append(buttons);
@@ -104,6 +126,9 @@ new p5((p) => {
       while (run.shown < run.total && run.moments[run.shown] <= done) { run.shown += 1; fresh += 1; }
       if (fresh) { flashes.push({ born: p.frameCount, y: Math.random() }); if (flashes.length > 40) flashes.shift(); click(); }
       if (done >= 1) finish(); else tell();
+    } else if (listening) {
+      // One frame's share of a second's counts, with the luck left in
+      if (Math.random() < G.count(source(), set.cm, set.shield, 10) / 600) { flashes.push({ born: p.frameCount, y: Math.random() }); if (flashes.length > 40) flashes.shift(); click(); }
     }
     p.scale(p.width / W);
     p.background(Chalk.board);

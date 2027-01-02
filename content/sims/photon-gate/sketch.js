@@ -12,6 +12,8 @@ const HIT = [400, 250];
 
 let set = { ...M.START };
 let readouts, metalBtns;
+let single = null; // a lone packet on its way: 0 at the lamp, 1 at the plate
+let spent = ""; // what became of it
 const sliders = {};
 const two = (n) => n.toFixed(2);
 
@@ -21,6 +23,7 @@ function refresh() {
     metalBtns[k].className = metal === set.metal ? "primary" : "";
     metalBtns[k].setAttribute("aria-pressed", metal === set.metal ? "true" : "false");
   });
+  spent = "";
   readouts.set("light", `${set.nm} nm, ${M.band(set.nm)}`);
   readouts.set("packet", `${two(M.energy(set.nm))} eV`);
   readouts.set("needs", `${two(M.METALS[set.metal].needs)} eV`);
@@ -69,6 +72,8 @@ new p5((p) => {
         },
       }),
     );
+    SimKit.button(buttons, { label: "Fire one packet", primary: true, onClick: () => { spent = ""; single = 0; } });
+    SimKit.button(buttons, { label: "Lamp on again", onClick: () => { spent = ""; single = null; } });
     const asked = new URLSearchParams(window.location.search);
     if (M.METALS[asked.get("metal")]) set.metal = asked.get("metal");
     if (asked.has("nm")) set.nm = Number(asked.get("nm"));
@@ -89,6 +94,8 @@ new p5((p) => {
   };
 
   // One packet: a short wiggle along the beam. Shorter wavelengths wiggle more tightly.
+  // The color of the light, or a pale violet for light too short to see
+  const tint = () => (set.nm < 400 ? "#b79cf0" : `hsl(${Math.round(Math.max(0, Math.min(270, (650 - set.nm) * 1.08)))}, 85%, 62%)`);
   function packet(along) {
     const [dx, dy] = [HIT[0] - LAMP[0] - 30, HIT[1] - LAMP[1] - 20];
     const length = Math.hypot(dx, dy);
@@ -96,8 +103,8 @@ new p5((p) => {
     const [cx, cy] = [LAMP[0] + 30 + dx * along, LAMP[1] + 20 + dy * along];
     const waves = 700 / set.nm + 1;
     p.noFill();
-    p.stroke(Chalk.yellow);
-    p.strokeWeight(2);
+    p.stroke(tint());
+    p.strokeWeight(2.5);
     p.beginShape();
     for (let s = -9; s <= 9; s += 1) {
       const side = 5 * Math.sin((s / 18) * waves * 2 * Math.PI);
@@ -126,9 +133,17 @@ new p5((p) => {
     p.fill(SimKit.fade(p, Chalk.dim, 90));
     p.rect(290, HIT[1], 220, 20, 3);
     words(`${M.METALS[set.metal].name} plate`, 400, HIT[1] + 38, 19, Chalk.chalk, p.CENTER);
-    for (let k = 0; k < set.bright; k++) packet(((k / set.bright + tick / 40) % 1) * 0.92 + 0.04);
+    if (single === null && !spent) for (let k = 0; k < set.bright; k++) packet(((k / set.bright + tick / 40) % 1) * 0.92 + 0.04);
+    else if (single !== null) {
+      packet(single * 0.92 + 0.04);
+      single += 0.04;
+      if (single >= 1) {
+        single = null;
+        spent = M.left(set.metal, set.nm) > 0 ? `One packet, one electron|${two(M.energy(set.nm))} − ${two(M.METALS[set.metal].needs)} = ${two(M.left(set.metal, set.nm))} eV to spare` : `${two(M.energy(set.nm))} eV is not enough.|It is spent as heat`;
+      }
+    } else spent.split("|").forEach((line, i) => words(line, W - 14, 100 + i * 24, 19, Chalk.chalk, p.RIGHT));
     // Electrons leave upward, faster when the packet had more to spare
-    if (flying) {
+    if (flying && single === null && !spent) {
       const speed = 2 + 5 * Math.sqrt(spare);
       for (let k = 0; k < flying; k++) {
         const along = ((tick * speed) / 120 + k / flying) % 1;
