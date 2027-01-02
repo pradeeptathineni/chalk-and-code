@@ -32,6 +32,8 @@ window.SimSteps = (sim) => {
     calm: matchMedia("(prefers-reduced-motion: reduce)").matches,
     // Is the piece a step brings in the picture now?
     has: (n) => ui.step >= n && ui.step <= everything,
+    // For a sim whose drawing grows or shrinks with what the learner adds
+    resize: () => p && size(),
     say: (text) => { if (said.textContent !== text) said.textContent = text; },
     // This step's task is met: the next step asks to be pressed
     done: () => { if (ui.step < everything) row.children[ui.step + 1]?.classList.add("ready"); },

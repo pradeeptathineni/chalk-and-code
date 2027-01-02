@@ -7,7 +7,7 @@ tags: [math, number-sense, mental-math, addition, subtraction]
 track: math
 unit: number-sense
 prerequisites: [math.number-sense.place-value]
-sims: []
+sims: [number-jumps]
 sources:
   - { title: "Illustrative Mathematics, Grade 3 Unit 3: Wrapping Up Addition and Subtraction Within 1,000", url: "https://im.kendallhunt.com/k5/teachers/grade-3/unit-3/lessons.html", license: "CC-BY-4.0", use: reference }
   - { title: "OpenStax Prealgebra 2e, 1.2 Add Whole Numbers", url: "https://openstax.org/books/prealgebra-2e/pages/1-2-add-whole-numbers", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -57,6 +57,26 @@ Draw the jumps on a line when it gets hard to hold them.
 ```
 
 ## Play with it
+
+[![Jumps on a number line simulation](../../../sims/number-jumps/preview.png)](../../../sims/number-jumps/index.html)
+
+Open the sim: [Jumps on a number line](../../../sims/number-jumps/index.html)
+
+Draw your jumps here before you hold them in your head.
+
+1. Do each sum in as few jumps as you can.
+2. In step 2, jump past the target and come back.
+3. Say each answer aloud before the line shows it.
+
+[![Jumps on a number line simulation](../../../sims/number-jumps/preview.png)](../../../sims/number-jumps/index.html)
+
+Open the sim: [Jumps on a number line](../../../sims/number-jumps/index.html)
+
+Draw your jumps here before you hold them in your head.
+
+1. Do each sum in as few jumps as you can.
+2. In step 2, jump past the target and come back.
+3. Say each answer aloud before the line shows it.
 
 **Ten's partner.** Use a pack of cards with only 1 to 9 (aces count as 1). Turn up one card. The first player to say the number that makes 10 keeps it.
 

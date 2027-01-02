@@ -7,7 +7,7 @@ tags: [math, number-sense, estimating, rounding]
 track: math
 unit: number-sense
 prerequisites: [math.number-sense.place-value, math.number-sense.mental-math]
-sims: []
+sims: [dot-guess]
 sources:
   - { title: "Illustrative Mathematics, Grade 3 Unit 3: Wrapping Up Addition and Subtraction Within 1,000", url: "https://im.kendallhunt.com/k5/teachers/grade-3/unit-3/lessons.html", license: "CC-BY-4.0", use: reference }
   - { title: "OpenStax Prealgebra 2e, 1.1 Introduction to Whole Numbers", url: "https://openstax.org/books/prealgebra-2e/pages/1-1-introduction-to-whole-numbers", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -52,6 +52,24 @@ The sign $\approx$ means "is about": $48 + 33 \approx 80$.
 Sometimes you want to be sure you have enough. With money at a shop, round every price **up**. If your total still fits, the real one fits too.
 
 ## Play with it
+
+[![Guess, then count simulation](../../../sims/dot-guess/preview.png)](../../../sims/dot-guess/index.html)
+
+Open the sim: [Guess, then count](../../../sims/dot-guess/index.html)
+
+Practice a rough number, then check it.
+
+1. Flash the dots and guess. Then group them in tens and guess again.
+2. In step 3, round the basket three ways. Pay after each and see which estimate you could trust.
+
+[![Guess, then count simulation](../../../sims/dot-guess/preview.png)](../../../sims/dot-guess/index.html)
+
+Open the sim: [Guess, then count](../../../sims/dot-guess/index.html)
+
+Practice a rough number, then check it.
+
+1. Flash the dots and guess. Then group them in tens and guess again.
+2. In step 3, round the basket three ways. Pay after each and see which estimate you could trust.
 
 **Jar guess.** Fill a clear jar with dry pasta. Count how many pieces make one layer you can see, or one small scoop. Count the layers or scoops. Estimate the total, then count to check. Say how far off you were.
 

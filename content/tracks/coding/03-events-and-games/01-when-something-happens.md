@@ -7,7 +7,7 @@ tags: [coding, scratch, events]
 track: coding
 unit: events-and-games
 prerequisites: [coding.loops-and-patterns.drawing-shapes]
-sims: []
+sims: [event-scripts]
 sources:
   - { title: "Scratch Wiki, Events blocks", url: "https://en.scratch-wiki.info/wiki/Events_Blocks", license: "CC-BY-SA-4.0", use: reference }
 audience: ["grades 3–6"]
@@ -50,6 +50,26 @@ The **stage** is the area of the screen where sprites appear. It is a grid. The 
 The same event can start several scripts. They all run at the same time.
 
 ## Play with it
+
+[![Events and scripts simulation](../../../sims/event-scripts/preview.png)](../../../sims/event-scripts/index.html)
+
+Open the sim: [Events and scripts](../../../sims/event-scripts/index.html)
+
+Make things happen and watch which stacks wake up.
+
+1. Before each press, say which stacks will light.
+2. In step 3, press space. Do the jump and the sound take turns?
+3. In step 4, try to run the stack with no event block.
+
+[![Events and scripts simulation](../../../sims/event-scripts/preview.png)](../../../sims/event-scripts/index.html)
+
+Open the sim: [Events and scripts](../../../sims/event-scripts/index.html)
+
+Make things happen and watch which stacks wake up.
+
+1. Before each press, say which stacks will light.
+2. In step 3, press space. Do the jump and the sound take turns?
+3. In step 4, try to run the stack with no event block.
 
 Build the two scripts above on the cat.
 

@@ -7,7 +7,7 @@ tags: [coding, javascript, p5js, coordinates]
 track: coding
 unit: making-things-move
 prerequisites: [coding.functions-and-tools.inputs-and-outputs]
-sims: []
+sims: [canvas-shapes]
 sources:
   - { title: "p5.js reference, circle()", url: "https://p5js.org/reference/p5/circle/", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "p5.js reference, createCanvas()", url: "https://p5js.org/reference/p5/createCanvas/", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -72,6 +72,26 @@ function draw() {
 Later shapes cover earlier ones, like paint.
 
 ## Play with it
+
+[![Shapes on the canvas simulation](../../../sims/canvas-shapes/preview.png)](../../../sims/canvas-shapes/index.html)
+
+Open the sim: [Shapes on the canvas](../../../sims/canvas-shapes/index.html)
+
+Move the shapes and watch the code follow.
+
+1. Drag the circle to the bottom. Which number grew?
+2. Drag the rectangle so its first two numbers read 0, 0. Where is it?
+3. Overlap the shapes, then swap the order of the lines.
+
+[![Shapes on the canvas simulation](../../../sims/canvas-shapes/preview.png)](../../../sims/canvas-shapes/index.html)
+
+Open the sim: [Shapes on the canvas](../../../sims/canvas-shapes/index.html)
+
+Move the shapes and watch the code follow.
+
+1. Drag the circle to the bottom. Which number grew?
+2. Drag the rectangle so its first two numbers read 0, 0. Where is it?
+3. Overlap the shapes, then swap the order of the lines.
 
 This code is JavaScript with the p5.js library. Open the [p5.js editor](https://editor.p5js.org), replace the code there with the sketch above, and press the play button.
 
