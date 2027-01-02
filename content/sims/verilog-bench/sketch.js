@@ -41,9 +41,77 @@ const ROW = 28;
 const WAVE = 52;
 const heightOf = (key) => (V.TASKS[key].want ? 44 + 2 ** V.TASKS[key].inputs.length * ROW + 10 : 16 + (V.TASKS[key].inputs.length + V.TASKS[key].outputs.length) * WAVE + 34);
 
+// The gates the text describes, drawn as it is typed. Each line is a tree: names on the left, gates, then what they drive
+const SVG = "http://www.w3.org/2000/svg";
+const mark = (parent, tag, attrs, words) => {
+  const el = document.createElementNS(SVG, tag);
+  for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+  if (words !== undefined) el.textContent = words;
+  parent.append(el);
+  return el;
+};
+const inputsOf = (e) => (e.op === "not" ? [e.a] : e.op === "pick" ? [e.test, e.yes, e.no] : e.a ? [e.a, e.b] : []);
+// What a clocked block gives a reg at the next tick, as one expression. A reg no branch sets keeps what it had
+function nextOf(statement, name) {
+  if (!statement) return null;
+  if (statement.kind === "set") return statement.name === name ? statement.expr : null;
+  if (statement.kind === "group") return statement.list.reduce((found, s) => nextOf(s, name) || found, null);
+  const yes = nextOf(statement.yes, name), no = nextOf(statement.no, name), hold = { op: "name", name };
+  return yes || no ? { op: "pick", test: statement.test, yes: yes || hold, no: no || hold } : null;
+}
+const depthOf = (e) => (inputsOf(e).length ? 1 + Math.max(...inputsOf(e).map(depthOf)) : 0);
+function drawGates(mod, errors) {
+  const holder = document.getElementById("gates");
+  holder.textContent = "";
+  if (errors.length) return;
+  const lines = mod.assigns.map((a) => ({ name: a.name, expr: a.expr }));
+  for (const block of mod.blocks) for (const name of mod.regs) { const expr = nextOf(block.body, name); if (expr) lines.push({ name, expr, held: true }); }
+  if (!lines.length) return;
+  const deep = Math.max(...lines.map((l) => depthOf(l.expr) + (l.held ? 1 : 0)), 1);
+  const step = Math.min(110, 400 / deep), ROWH = 40;
+  const svg = mark(holder, "svg", { role: "img", "aria-label": "The gates your text describes. The count of gates is also written above." });
+  let row = 0;
+  const xOf = (d) => 40 + d * step;
+  const wire = (x1, y1, x2, y2) => mark(svg, "path", { d: `M${x1} ${y1} H${(x1 + x2) / 2} V${y2} H${x2}`, fill: "none", stroke: "var(--chalk-dim)", "stroke-width": 2 });
+  const box = (x, y, words, color) => {
+    mark(svg, "rect", { x: x - 24, y: y - 14, width: 48, height: 28, rx: 7, fill: "var(--board)", stroke: color, "stroke-width": 2 });
+    mark(svg, "text", { x, y: y + 5, "text-anchor": "middle", "font-size": 13, fill: color }, words);
+  };
+  // Places a tree and returns where its output leaves
+  const place = (e, d) => {
+    const parts = inputsOf(e);
+    if (!parts.length) {
+      const y = 20 + row++ * ROWH;
+      mark(svg, "text", { x: xOf(d), y: y + 5, "text-anchor": "middle", "font-size": 16, fill: "var(--chalk-yellow)" }, e.op === "value" ? e.value : e.name);
+      return { x: xOf(d) + 14, y };
+    }
+    const from = parts.map((part) => place(part, d - 1));
+    const y = (from[0].y + from[from.length - 1].y) / 2, x = xOf(d);
+    from.forEach((f, i) => wire(f.x, f.y, x - 24, y + (i - (from.length - 1) / 2) * 8));
+    box(x, y, e.op === "pick" ? "pick" : e.op.toUpperCase(), "var(--chalk)");
+    return { x: x + 24, y };
+  };
+  for (const line of lines) {
+    const d = depthOf(line.expr);
+    let out = place(line.expr, d);
+    if (line.held) {
+      const x = xOf(d + 1);
+      wire(out.x, out.y, x - 24, out.y);
+      box(x, out.y, "flip", "var(--chalk-blue)");
+      out = { x: x + 24, y: out.y };
+    }
+    wire(out.x, out.y, out.x + 20, out.y);
+    mark(svg, "text", { x: out.x + 26, y: out.y + 5, "font-size": 16, fill: "var(--chalk-green)" }, line.name);
+    row += 0.4;
+  }
+  svg.setAttribute("viewBox", `0 0 540 ${20 + row * ROWH}`);
+  svg.setAttribute("style", "display:block;width:100%;max-width:620px");
+}
+
 function refresh() {
   if (!readouts) return;
-  const { errors } = V.read(box.value);
+  const { errors, mod } = V.read(box.value);
+  drawGates(mod, errors);
   const result = results[task];
   const count = V.parts(box.value);
   readouts.set("check", note || (errors.length ? `Line ${errors[0].line}: ${errors[0].message}` : result ? result.words : `Not checked yet${passed[task] ? " since you changed it" : ""}. Press Check my part.`));
