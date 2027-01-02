@@ -80,17 +80,6 @@ Try this:
 
 ### Without a screen
 
-[![Time, distance, and shielding](../../../sims/stand-back/preview.png)](../../../sims/stand-back/index.html)
-
-Open the sim: [Time, distance, and shielding](../../../sims/stand-back/index.html)
-
-Try this:
-1. Drag the person from 1 m to 2 m. Before you look: half the dose?
-2. Find which shield stops alpha, beta, and gamma.
-3. A job needs 20 minutes. Keep the dose at 30 or under.
-
-### Without a screen
-
 You can watch the distance rule with light, which spreads out the same way. You need a flashlight, a sheet of squared paper, and a ruler.
 
 Try this:

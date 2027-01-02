@@ -83,17 +83,6 @@ Try this:
 
 ### Without a screen
 
-[![How long to guess it?](../../../sims/guess-time/preview.png)](../../../sims/guess-time/index.html)
-
-Open the sim: [How long to guess it?](../../../sims/guess-time/index.html)
-
-Try this:
-1. Roll four words from the 36-word list, then from the 7,776-word list. Compare the times.
-2. Which helps more here: one more word, or a bigger list?
-3. Never use a phrase the sim printed. Say why.
-
-### Without a screen
-
 Roll a die to build a practice word list. Write 36 words in a 6 by 6 grid. Roll twice (row, column) to pick each word.
 
 Try this:
