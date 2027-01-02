@@ -277,7 +277,7 @@ function operate(op, a, b, line) {
 
 // A running program. It is a generator, so the yard can pause it while the robot moves.
 // It yields {sleep: seconds}, {tick: true} or {ask: question, options}
-function* runProgram(tree, builtins) {
+function* runProgram(tree, builtins, trace) {
   const globals = new Map();
   let work = 0;
   let calls = 0;
@@ -288,6 +288,7 @@ function* runProgram(tree, builtins) {
         work = 0;
         yield { tick: true };
       }
+      trace?.(s.line);
       const signal = yield* step(s, scope);
       if (signal) return signal;
     }
@@ -833,7 +834,7 @@ function makeBuiltins(world, out) {
 
 // Runs one program against one world, a little at a time
 function makeRunner(source, world, out) {
-  const program = runProgram(parse(source), makeBuiltins(world, out));
+  const program = runProgram(parse(source), makeBuiltins(world, out), out.line);
   const runner = { done: false, asking: null, sleep: 0, answer: undefined };
   runner.advance = (dt) => {
     let guard = 0;
@@ -1478,6 +1479,8 @@ if (typeof window !== "undefined") {
     const chart = document.getElementById("chart");
     const design = document.getElementById("design");
     const status = document.getElementById("status");
+    const now = document.getElementById("now");
+    let source = "", pauseButton, slowButton;
     const table = document.getElementById("tests");
     const options = (seed) => ({ seed, shuffle: true, ...designFor(scene, gear && gear.value, side && Number(side.value)) });
     const code = document.getElementById("code");
@@ -1513,6 +1516,17 @@ if (typeof window !== "undefined") {
       picture(pic) {
         picture = pic;
       },
+      line(number) {
+        at = number;
+      },
+    };
+
+    // The line being carried out, shown under the yard, and in words why a run ended
+    let at = 0, paused = false, slow = false, stalled = false;
+    const STALL = "Stalled: the wheels are told to turn but the robot cannot move. Look at the wall or the ground in front of it.";
+    const running = () => {
+      const text = at ? `Line ${at}: ${(source.split("\n")[at - 1] ?? "").trim()}` : "";
+      if (now.textContent !== text) now.textContent = text;
     };
 
     function halt() {
@@ -1534,6 +1548,9 @@ if (typeof window !== "undefined") {
       picture = null;
       bubble = null;
       output.textContent = "";
+      at = 0;
+      running();
+      status.textContent = "";
     }
 
     function load(key) {
@@ -1561,6 +1578,13 @@ if (typeof window !== "undefined") {
       if (!error.python) console.error(error);
       out.print(error.python ? error.message : "The yard could not run that line.");
       halt();
+      status.textContent = "Stopped: the program hit a line it could not run. The message below says which.";
+    }
+
+    function hold(on) {
+      paused = on;
+      pauseButton.textContent = on ? "Go on" : "Pause";
+      pauseButton.setAttribute("aria-pressed", String(on));
     }
 
     function run() {
@@ -1580,8 +1604,13 @@ if (typeof window !== "undefined") {
       output.textContent = "";
       if (sound.value() && !audio && window.AudioContext) audio = new AudioContext();
       if (audio) audio.resume();
+      source = code.value;
+      at = 0;
+      stalled = false;
+      status.textContent = "";
+      hold(false);
       try {
-        runner = makeRunner(code.value, world, out);
+        runner = makeRunner(source, world, out);
       } catch (error) {
         report(error);
       }
@@ -1600,6 +1629,7 @@ if (typeof window !== "undefined") {
     function finish() {
       if (told) return;
       told = true;
+      status.textContent = world.stall ? STALL : "The program ended: there are no more lines to run.";
       if (world.score) out.print(scoreLine(world.score));
       if (world.mark) out.print(`The robot is really at ${Math.round(world.x - world.start[0])}, ${Math.round(world.y - world.start[1])} from the start.`);
     }
@@ -1813,7 +1843,9 @@ if (typeof window !== "undefined") {
 
       const buttons = document.getElementById("buttons");
       SimKit.button(buttons, { label: "Run", primary: true, onClick: run });
-      SimKit.button(buttons, { label: "Stop", onClick: halt });
+      pauseButton = SimKit.button(buttons, { label: "Pause", onClick: () => hold(!paused) });
+      slowButton = SimKit.button(buttons, { label: "Slow motion", onClick: () => { slow = !slow; slowButton.setAttribute("aria-pressed", String(slow)); } });
+      SimKit.button(buttons, { label: "Stop", onClick: () => { if (runner) status.textContent = "You pressed Stop. The wheels are off."; halt(); } });
       SimKit.button(buttons, { label: "Reset yard", onClick: () => { dragged = false; reset(); } });
       SimKit.button(buttons, { label: "Turn robot 45°", onClick: () => { world.heading += Math.PI / 4; dragged = true; } });
       testButton = SimKit.button(buttons, { label: "Test 10 runs", onClick: testRuns });
@@ -1880,29 +1912,34 @@ if (typeof window !== "undefined") {
     p.windowResized = () => SimKit.fit(p, stage, W / H);
 
     p.draw = () => {
+      const dt = paused ? 0 : Math.min(p.deltaTime / 1000, 0.05) * (slow ? 0.25 : 1);
       if (runner) {
         try {
           if (runner.asking && !answers.childElementCount) ask(runner.asking);
-          runner.advance(Math.min(p.deltaTime / 1000, 0.05));
+          runner.advance(dt);
           if (runner && runner.done && !world.left && !world.right && !coasting(world)) {
             runner = null;
             finish();
-          }
+          } else if (runner && runner.done && !world.stall) status.textContent = "The program has ended, but the wheels are still turning: no line told them to stop.";
+          if (runner && world.stall && (!stalled || runner.done)) status.textContent = STALL;
+          stalled = world.stall;
         } catch (error) {
           report(error);
         }
       }
-      if (!runner && coasting(world)) move(world, Math.min(p.deltaTime / 1000, 0.05));
+      if (!runner && coasting(world)) move(world, dt);
       if (world.flag && !world.found && Math.hypot(world.x - world.flag[0], world.y - world.flag[1]) < 14) {
         world.found = true;
         out.print(`Reached the flag after ${world.time.toFixed(1)} s`);
         halt();
+        status.textContent = "Reached the flag.";
       }
 
       if (world.score && world.score.time !== null && runner) {
         halt();
         finish();
       }
+      running();
 
       SimKit.grid(p, (20 * S * p.width) / W); // one square is 20 cm
       p.scale(p.width / W);
