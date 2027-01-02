@@ -195,8 +195,35 @@
   }
   $("files-reset").addEventListener("click", () => { stop(""); m = null; store = new Map(Object.entries(starter.files ?? {})); files(); status.textContent = starter.files ? "The files are back to how the lesson began." : "The files are gone."; });
   const typing = $("typing"), typed = $("typed");
+
+  // Stepping on a phone puts the output and the names far below the code, so the newest of each is repeated beside it
+  function glance() {
+    const last = output.textContent.replace(/\n$/, "").split("\n").pop();
+    const changed = [...$("names-body").querySelectorAll("tr.changed")].slice(-3).map((row) => `${row.cells[0].textContent} = ${row.cells[1].textContent}`);
+    $("glance").textContent = `Next: line ${m.line}. ${changed.length ? `Changed: ${changed.join(", ")}. ` : ""}${output.textContent ? `Last printed: ${last}` : "Nothing printed yet."}`;
+    $("glance").hidden = false;
+  }
+
+  // Guessing is there for whoever asks for it, and never holds Run back
+  let guessing = false;
+  $("guess-first").addEventListener("click", () => {
+    guessing = !guessing;
+    $("guess-first").setAttribute("aria-pressed", String(guessing));
+    $("guess-row").hidden = !guessing;
+    if (guessing) $("guess").focus();
+  });
+  const plain = (text) => text.split("\n").map((line) => line.trim()).join("\n").trim();
+  function verdict() {
+    const said = plain($("guess").value);
+    if (!guessing || !said) return "";
+    if (said === plain(output.textContent)) return " Your guess matched what it printed.";
+    const guessed = said.split("\n"), got = plain(output.textContent).split("\n");
+    const at = got.findIndex((line, i) => line !== guessed[i]);
+    return at < 0 ? " It printed less than you guessed." : ` Line ${at + 1} of the output differs from your guess.`;
+  }
   function set(next, note = "") {
     mode = next;
+    if (mode !== "paused") $("glance").hidden = true;
     files();
     $("stop").disabled = mode === "idle";
     $("run").textContent = mode === "paused" ? "Run on" : "Run";
@@ -227,7 +254,7 @@
       lastTick = performance.now();
       if (scene.listening && document.activeElement !== code) canvas.focus({ preventScroll: true });
       timer = requestAnimationFrame(events);
-    } else { set("idle", "Finished."); mark(0); names($("names").hidden === false || resume === "paused"); }
+    } else { set("idle", `Finished.${verdict()}`); mark(0); names($("names").hidden === false || resume === "paused"); }
   }
   // Run for a few milliseconds, then let the page breathe, so Stop always works and a drawing shows as it grows
   function pump(sent) {
@@ -235,7 +262,7 @@
     for (;;) {
       const r = m.advance(sent); sent = undefined;
       if (r.state === "line") {
-        if (mode === "paused") { mark(m.line); names(true); files(); draw(); return; }
+        if (mode === "paused") { mark(m.line); names(true); files(); draw(); glance(); return; }
         if (++sinceWait > 3000000) { draw(); set("idle", ""); showError(new Py.PyError("StepLimit", "this program has run three million lines without stopping to wait for anything. Look for a loop whose condition never becomes False", m.line)); return; }
         if (performance.now() > until) { draw(); timer = setTimeout(pump, 0); return; }
       } else if (r.state === "sleep") {
