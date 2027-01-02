@@ -3,7 +3,7 @@
 // Two views:
 //   ?mode=measure  read the size of an angle, then show it (default)
 //   ?mode=draw     move the second side until the angle has the asked size, then check it
-// Every number comes from model.js. Nothing needs dragging, and nothing is kept or sent anywhere.
+// Every number comes from model.js. The second side can also be dragged, and nothing is kept or sent anywhere.
 
 const W = 540;
 const H = 330;
@@ -16,9 +16,10 @@ let fromLeft = false;
 let shown = false;
 let at = { measure: 0, draw: 0 };
 let drawn = 0;
+let random = null; // an angle of any size, in place of the next one from the list
 let readouts, viewBtns, slider, showBtn, checkBtn;
 
-const target = () => (view === "measure" ? M.MEASURE[at.measure] : M.DRAW[at.draw]);
+const target = () => random ?? (view === "measure" ? M.MEASURE[at.measure] : M.DRAW[at.draw]);
 const turn = () => (view === "measure" ? target() : drawn);
 
 function refresh() {
@@ -34,7 +35,7 @@ function refresh() {
   checkBtn.style.display = measure ? "none" : "";
   document.getElementById("hint").textContent = measure
     ? "The protractor's center is on the corner, and one side lies along a zero. Read where the other side crosses."
-    : "One side lies along a zero. Move the other side until the angle is the size asked for.";
+    : "One side lies along a zero. Drag the pink side, or use the slider, until the angle is the size asked for.";
   readouts.set("task", measure ? "measure this angle" : `draw an angle of ${target()}°`);
   readouts.set("size", !shown ? "hidden" : `${turn()}°`);
   readouts.set("kind", !shown ? "hidden" : turn() < 90 ? "narrower" : turn() === 90 ? "the same" : "wider");
@@ -71,9 +72,37 @@ new p5((p) => {
     checkBtn = SimKit.button(buttons, { label: "Check my angle", primary: true, onClick: show });
     SimKit.button(buttons, { label: "Next angle", onClick: () => {
       at[view] = (at[view] + 1) % (view === "measure" ? M.MEASURE : M.DRAW).length;
+      random = null;
       drawn = 0; slider.set(0); shown = false; refresh();
     } });
 
+    SimKit.button(buttons, { label: "Any angle at all", onClick: () => { random = 5 * (1 + Math.floor(Math.random() * 35)); drawn = 0; slider.set(0); shown = false; refresh(); } });
+    // In the drawing view, take hold of the pink side and swing it
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at_ = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    const angle = (e) => {
+      const [x, y] = at_(e), deg = (Math.atan2(CY - y, x - CX) * 180) / Math.PI;
+      return Math.max(0, Math.min(180, deg < -90 ? 180 : deg));
+    };
+    const grabbed = (e) => {
+      if (view !== "draw") return null;
+      const [x, y] = at_(e), r = Math.hypot(x - CX, y - CY), off = Math.abs(angle(e) - M.direction(drawn, fromLeft));
+      return r > 40 && r < 275 && off < 14 ? "side" : null;
+    };
+    const move = (e) => {
+      const to = 5 * Math.round((fromLeft ? 180 - angle(e) : angle(e)) / 5);
+      if (to === drawn) return;
+      drawn = to;
+      slider.set(drawn);
+      shown = false;
+      refresh();
+    };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { held = null; });
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
     const asked = new URLSearchParams(window.location.search);
     view = asked.get("mode") === "draw" ? "draw" : "measure";
     fromLeft = asked.get("left") === "1";
