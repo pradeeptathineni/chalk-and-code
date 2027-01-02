@@ -62,6 +62,8 @@ Each place in a binary number is worth twice the place to its right. From the ri
 |---|---|---|---|---|---|---|---|---|
 | Value | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
 
+Why twice? A place can hold only 0 or 1. With the 1, 2, and 4 places all on, you have 7, and no bigger digit is left to use. So the next place has to be worth 8.
+
 A 1 means "use this value." A 0 means "skip it."
 
 **Binary to decimal.** Write the place values over the bits. Add up the values that sit over a 1.

@@ -24,7 +24,7 @@ estimatedMinutes: 20
 
 - From [Your first program in binary](./07-your-first-program-in-binary.md), unit 13: a program is a list of instructions, written as bytes, placed in memory from address 0.
 - From [Jumps and flags](./04-jumps-and-flags.md), unit 13: a jump puts a new address in the program counter, and a flag decides whether it happens.
-- From [Instructions are numbers](./02-instructions-are-numbers.md), unit 13: the left four bits say what to do, and the right four bits say where.
+- From [Instructions are numbers](./02-instructions-are-numbers.md), unit 13: the right four bits say where, and A is the register that holds the running answer.
 - From [Two flags: zero and carry](../08-taking-away/03-two-flags-zero-and-carry.md), unit 8: after a subtraction, a carry of 1 means nothing was borrowed.
 
 Which instruction half says which address to use?
