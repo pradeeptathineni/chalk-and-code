@@ -69,7 +69,7 @@ They work in opposite directions. **Light adds:** each new light adds more light
 - magenta soaks up green
 - yellow soaks up blue
 
-Mix cyan and yellow and between them they soak up red and blue, leaving only green. Mix all three and they soak up nearly everything: dark. (Printers add a separate black ink, because mixing all three makes a muddy brown rather than a true black.)
+A red ink soaks up two of the three, green and blue. Mix cyan and yellow and between them they soak up red and blue, leaving only green. Mix all three and they soak up nearly everything: dark. (Printers add a separate black ink, because mixing all three makes a muddy brown rather than a true black.)
 
 ## Play with it
 

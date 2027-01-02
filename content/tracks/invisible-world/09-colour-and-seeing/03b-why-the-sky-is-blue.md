@@ -59,7 +59,7 @@ The sky is blue far inland too, with no sea for hundreds of miles. The blue come
 
 **Air scatters blue light (bounces it off in all directions) much more than red light.**
 
-**Why is the sky blue?** Sunlight is white, a mix of all colors. On its way through the air, it bumps into air molecules (the tiny particles air is made of), and these scatter **blue** light (short waves) all over the sky much more than red light (long waves): the shorter the wave, the more tiny molecules scatter it. Look anywhere in the sky and you see that scattered blue.
+**Why is the sky blue?** Sunlight is white, a mix of all colors. On its way through the air, it bumps into air molecules (the tiny particles air is made of), and these scatter **blue** light (short waves) all over the sky much more than red light (long waves). The reason: light shakes the charges inside each molecule, and shaking charges send out light. Shorter waves shake them faster, and faster shaking sends out much more. Look anywhere in the sky and you see that scattered blue. (Violet scatters even more, but sunlight holds less of it and our eyes respond to it weakly.)
 
 **Why are sunsets red and orange?** At sunset, sunlight travels through much more air to reach you. By the time it arrives, most of the blue has been scattered away sideways, leaving the reds and oranges.
 
