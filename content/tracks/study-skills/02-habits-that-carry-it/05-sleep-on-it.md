@@ -7,7 +7,7 @@ tags: [study-skills, habits, sleep, memory]
 track: study-skills
 unit: habits-that-carry-it
 prerequisites: [study-skills.learning-that-sticks.space-it-out]
-sims: []
+sims: [sleep-planner]
 sources:
   - { title: "Gais, Lucas, and Born (2006), Sleep after learning aids memory recall, Learning & Memory", url: "https://doi.org/10.1101/lm.132106", license: "all rights reserved", use: reference }
   - { title: "Yoo and others (2007), A deficit in the ability to form new human memories without sleep, Nature Neuroscience", url: "https://doi.org/10.1038/nn1851", license: "all rights reserved", use: reference }
@@ -84,6 +84,17 @@ People differ within those ranges. If you wake without an alarm and stay alert t
 Trouble with sleep happens to many people. If you regularly can't fall asleep, or you get enough hours and are still sleepy all day, that is a health question, not a study habit. The first step is to ask for help. If you're under 18, tell a parent and ask to see a doctor. If you're an adult, call your doctor or another healthcare provider. A week of the sleep log below is useful to bring.
 
 ## Play with it
+
+[![Plan back from morning](../../../sims/sleep-planner/preview.png)](../../../sims/sleep-planner/index.html)
+
+Open the sim: [Plan back from morning](../../../sims/sleep-planner/index.html)
+
+Try this:
+1. Set your wake-up time. Where does bedtime land?
+2. Drag bedtime later until there is not enough sleep.
+3. Fix an evening with late caffeine, screens, and review.
+
+### Without a screen
 
 Keep a sleep log for one week. You need paper by your bed and a pencil.
 

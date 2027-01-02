@@ -7,7 +7,7 @@ tags: [study-skills, exams, checking]
 track: study-skills
 unit: learning-that-sticks
 prerequisites: [study-skills.learning-that-sticks.getting-unstuck]
-sims: []
+sims: [exam-clock]
 sources:
   - { title: "OpenStax College Success, 6.3 Test Taking", url: "https://openstax.org/books/college-success/pages/6-3-test-taking", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "Kruger, Wirtz, and Miller (2005), Counterfactual thinking and the first instinct fallacy", url: "https://pubmed.ncbi.nlm.nih.gov/15898871/", license: "all rights reserved", use: reference }
@@ -69,6 +69,17 @@ The best preparation happens before the day: [quiz yourself](./01-test-yourself.
 Follow your test's own rules. If wrong answers lose marks, guessing changes. If you have extra time or other support arranged, use it. If tests worry you a lot, tell someone who can help. At school that can be a parent or teacher. As an adult, it can be your instructor or a doctor. [Test nerves](../02-habits-that-carry-it/08-test-nerves.md) has more.
 
 ## Play with it
+
+[![Spend the exam clock](../../../sims/exam-clock/preview.png)](../../../sims/exam-clock/index.html)
+
+Open the sim: [Spend the exam clock](../../../sims/exam-clock/index.html)
+
+Try this:
+1. Work the questions in order. Which one eats the time?
+2. Skip at the yellow mark and come back.
+3. Beat both plans with your own.
+
+### Without a screen
 
 Write six short questions on paper, give each some marks, and set a timer. A partner can write them for you.
 
