@@ -61,7 +61,7 @@ new p5((p) => {
     readouts.set("c", `${num(area(original))} → ${num(area(shape))} squares`);
     readouts.set("d", !moves.length ? "not moved yet" : Math.abs(factor - 1) < 1e-9 ? "congruent: same shape and size" : `similar: same shape, every length × ${num(factor)}`);
     const narrow = (stage.clientWidth || 800) < 600;
-    span = narrow ? 9 : 13;
+    span = Math.max(narrow ? 9 : 13, ...shape.flatMap((q) => [Math.ceil(Math.abs(q.x)) + 1, Math.ceil(Math.abs(q.y)) + 1]));
     SimKit.fit(p, stage, narrow ? 1 : 13 / 8.6);
     p.redraw();
   }

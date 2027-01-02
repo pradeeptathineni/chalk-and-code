@@ -191,7 +191,8 @@ new p5((p) => {
         const x = Math.round((px - x0) / u);
         sliders.height.set(clamp(Math.round((y0 - py) / u), 1, 8));
         if (shape === "triangle") sliders.slant.set(clamp(x, 0, 6));
-        else sliders.base.set(clamp(x - slant, 1, 12));
+        else if (shape === "parallelogram") sliders.slant.set(clamp(x - base, 0, 6));
+        else sliders.base.set(clamp(x, 1, 12));
       },
     };
 

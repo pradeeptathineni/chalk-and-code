@@ -264,8 +264,8 @@ new p5((p) => {
 
     canvas.addEventListener("pointerdown", press);
     canvas.addEventListener("pointermove", move);
-    canvas.addEventListener("pointerup", () => (drag = null));
-    canvas.addEventListener("pointercancel", () => (drag = null));
+    canvas.addEventListener("pointerup", (e) => { corner(e); drag = null; });
+    canvas.addEventListener("pointercancel", () => (drag = tap = null));
     // A finger that lands on a part moves the part, not the page
     canvas.addEventListener("touchstart", (e) => { if (state.mode !== "test" && grab(at(e.touches[0]))) e.preventDefault(); }, { passive: false });
     canvas.addEventListener("touchmove", (e) => drag && e.preventDefault(), { passive: false });
@@ -372,17 +372,26 @@ new p5((p) => {
     return item ? { item, dx: q.x - item.x, dy: q.y - item.y } : null;
   }
 
+  let tap = null; // where a finger came down on the Test plot
+  function corner(e) {
+    const from = tap;
+    tap = null;
+    if (!from || state.mode !== "test" || Math.hypot(e.clientX - from.x, e.clientY - from.y) > 10) return;
+    const q = at(e), point = { x: Math.round(q.x), y: Math.round(q.y) };
+    if (point.x < 0 || point.y < 0 || point.x > M.COLS || point.y > M.ROWS) return;
+    const last = state.route[state.route.length - 1];
+    if (last && last.x === point.x && last.y === point.y) return;
+    state.route.push(point);
+    clearWalk();
+    refresh();
+  }
+
   function press(e) {
-    const q = at(e);
     if (state.mode === "test") {
-      const point = { x: Math.round(q.x), y: Math.round(q.y) };
-      if (point.x < 0 || point.y < 0 || point.x > M.COLS || point.y > M.ROWS) return;
-      const last = state.route[state.route.length - 1];
-      if (last && last.x === point.x && last.y === point.y) return;
-      state.route.push(point);
-      clearWalk();
-      return refresh();
+      tap = { x: e.clientX, y: e.clientY };
+      return;
     }
+    const q = at(e);
     drag = grab(q);
     state.chosen = drag ? drag.item : null;
     state.blocked = false;

@@ -280,7 +280,7 @@ new p5((p) => {
     p.text("carry out", 8, ROWS.sum + 46);
 
     const signed = !flags && subtract && a < b;
-    bitRow(ROWS.sum, w.sum, Chalk.green, signed ? `Answer = ${T.show(T.signedOf(w.sum))}, read as a signed number` : `Answer = ${w.sum}`, true);
+    bitRow(ROWS.sum, w.sum, Chalk.green, signed && b - a > 8 ? "Too far below 0 for four bits" : signed ? `Answer = ${T.show(T.signedOf(w.sum))}, read as a signed number` : `Answer = ${w.sum}`, true);
 
     p.noStroke();
     if (flags) {

@@ -52,7 +52,9 @@ new p5((p) => {
   p.windowResized = fit;
 
   p.mousePressed = () => {
-    const col = Math.floor((p.mouseX - x0) / cell);
+    // In Tip mode the right-hand grid holds the tip
+    const from = mode === "tip" && p.mouseX > x0 + 10.5 * cell ? x0 + 11 * cell : x0;
+    const col = Math.floor((p.mouseX - from) / cell);
     const row = Math.floor((p.mouseY - y0) / cell);
     if (col < 0 || col > 9 || row < 0 || row > 9) return;
     // Shade column by column, so one full column is one tenth.
@@ -63,8 +65,9 @@ new p5((p) => {
     SimKit.grid(p, 40);
     for (const key in modeButtons) modeButtons[key].className = key === mode ? "primary" : "";
     const n = count.value(), cost = price.value();
-    cell = Math.floor((Math.min(p.width, p.height) - 40) / 10);
-    x0 = Math.round((p.width - 10 * cell) / 2);
+    const wide = mode === "tip" ? 21 : 10; // two grids side by side, one square apart
+    cell = Math.floor(Math.min((p.width - (mode === "tip" ? 16 : 40)) / wide, (p.height - 40) / 10));
+    x0 = Math.round((p.width - wide * cell) / 2);
     y0 = Math.round((p.height - 10 * cell) / 2);
 
     for (let i = 0; i < 100; i++) {
@@ -75,9 +78,13 @@ new p5((p) => {
       let colour = Chalk.board;
       if (mode === "shade" && shaded) colour = Chalk.yellow;
       if (mode === "discount") colour = shaded ? Chalk.pink : Chalk.blue;
-      if (mode === "tip") colour = shaded ? Chalk.green : Chalk.blue;
+      if (mode === "tip") colour = Chalk.blue;
       p.fill(colour);
       p.rect(x0 + col * cell, y0 + row * cell, cell, cell);
+      if (mode === "tip") {
+        p.fill(shaded ? Chalk.green : Chalk.board);
+        p.rect(x0 + (11 + col) * cell, y0 + row * cell, cell, cell);
+      }
     }
 
     p.noStroke();
@@ -86,7 +93,7 @@ new p5((p) => {
     p.textAlign(p.CENTER, p.CENTER);
     const note = mode === "shade" ? "One column is one tenth."
       : mode === "discount" ? "Pink: taken off. Blue: you pay."
-      : "Blue: the bill. Green: the tip, added on top.";
+      : "Blue: the bill. Green: the tip, extra.";
     p.text(note, p.width / 2, y0 / 2);
     p.text(mode === "shade" ? `${n} of 100` : `1 square = ${usd(cost)}`, p.width / 2, y0 + 10 * cell + y0 / 2);
 
