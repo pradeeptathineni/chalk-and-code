@@ -6,7 +6,7 @@ level: 2
 tags: [robots, python, physics, measurement]
 track: robots
 unit: driving
-prerequisites: [robots.driving.turning-and-squares]
+prerequisites: [robots.driving.turning-and-squares, math.data-and-chance.averages, physics.measuring.how-sure]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 30
 > - name reasons two identical motors do not behave identically
 > - measure speed and turning with repeated trials
 > - show how small errors add up
+
+## From earlier lessons
+
+- From [Turning, and drawing a square](./02-turning-and-squares.md), unit 2: the second number in a turn is seconds, not degrees.
+- From [Averages: mean, median and mode](../../math/09-data-and-chance/01-averages.md), unit 11 of Math: before you trust an average, ask which kind it is.
+- From [How sure are you?](../../physics/06-measuring/03-how-sure.md), unit 1 of Physics: a measurement says how much when it also says how far off it could be.
+
+Does turning for 2 seconds tell you how many degrees the robot turned?
+
+<details><summary>Answer</summary>
+
+No. You have to measure it.
+
+</details>
 
 ## Start here
 
@@ -94,6 +108,17 @@ quarter turn time  = 90 / ____ = ____
 <details><summary>Answer</summary>
 
 $360 \div 1.5 = 240$ degrees per second, and $90 \div 240 = 0.375$ seconds. Short turns lose more to starting up, so test it and adjust.
+
+</details>
+
+## Say why
+
+Why do small errors grow into a crooked square? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The code only commands the motors and never checks.
+- Each move starts from where the last one really ended.
 
 </details>
 

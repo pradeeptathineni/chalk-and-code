@@ -6,7 +6,7 @@ level: 3
 tags: [robots, python, decisions, states]
 track: robots
 unit: behaviors
-prerequisites: [robots.decide.maze-runner]
+prerequisites: [robots.decide.maze-runner, robots.decide.if-and-else]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 45
 > - name the states a robot's job needs
 > - draw a state diagram with an arrow for each change
 > - write the diagram as one loop with a `state` variable
+
+## From earlier lessons
+
+- From [A maze runner](../06-robots-that-decide/03-maze-runner.md), unit 6: a rule decides only from what the robot senses now.
+- From [If, elif and else](../06-robots-that-decide/01-if-and-else.md), unit 6: in one chain, only the first true branch runs.
+
+In one if and elif chain, can two branches run in a pass?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
 
 ## Start here
 
@@ -140,6 +153,17 @@ arrow out of it: to ____
 <details><summary>Answer</summary>
 
 The arrow into "back" comes from "search", when a wall is ahead. It replaces the old arrow from "search" to "turn". The arrow out goes to "turn", and "turn" still goes back to "search". In code, "search" sets `state = "back"`, and a new branch runs `backward(0.5, 0.4)` and then sets `state = "turn"`.
+
+</details>
+
+## Say why
+
+Why does a robot need to remember a state? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The same reading can call for different moves at different times.
+- The state says what it is in the middle of doing.
 
 </details>
 

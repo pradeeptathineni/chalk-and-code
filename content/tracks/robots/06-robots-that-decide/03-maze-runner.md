@@ -6,7 +6,7 @@ level: 3
 tags: [robots, python, decisions]
 track: robots
 unit: decide
-prerequisites: [robots.decide.if-and-else, robots.sensing-the-world.follow-the-light]
+prerequisites: [robots.decide.if-and-else, robots.sensing-the-world.follow-the-light, robots.sensing-the-world.stop-before-the-wall, robots.driving.turning-and-squares]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 60
 > - describe a maze strategy in plain steps
 > - turn it into a loop with decisions
 > - test, find where it fails and improve it
+
+## From earlier lessons
+
+- From [If, elif and else](./01-if-and-else.md), unit 6: in one chain, only the first true branch runs.
+- From [Follow the light](../04-sensing-the-world/03-follow-the-light.md), unit 4: sense, decide, move a little, and sense again.
+- From [Stop before the wall](../04-sensing-the-world/02-stop-before-the-wall.md), unit 4: the robot reads its front sensor to tell that a wall is near.
+- From [Turning, and drawing a square](../02-driving/02-turning-and-squares.md), unit 2: the second number in a turn is seconds.
+
+How long does a rule wait before it looks again?
+
+<details><summary>Answer</summary>
+
+One pass of the loop, with its move.
+
+</details>
 
 ## Start here
 
@@ -106,6 +121,17 @@ so the robot runs ____
 <details><summary>Answer</summary>
 
 The left. Yes, 0 is less than 3900. It runs `turnLeft(0.5, 1.2)`, a half turn from facing right to facing left.
+
+</details>
+
+## Say why
+
+Why can a rule that solves one maze fail in another? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It decides only from what it senses.
+- Where the answer depends on something it never looks at, it goes wrong.
 
 </details>
 

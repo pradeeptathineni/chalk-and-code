@@ -6,7 +6,7 @@ level: 1
 tags: [robots, python, loops]
 track: robots
 unit: loops-that-dance
-prerequisites: [robots.driving.turning-and-squares]
+prerequisites: [robots.driving.turning-and-squares, coding.from-blocks-to-python.for-and-while, coding.loops-and-patterns.repeat-blocks]
 sims: [robot-yard]
 sources:
   - { title: "Python tutorial, control flow", url: "https://docs.python.org/3/tutorial/controlflow.html", license: "PSF-2.0", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 30
 > - write `for i in range(n):` with an indented body
 > - count how many times each command runs
 > - use the loop number to change each pass
+
+## From earlier lessons
+
+- From [Turning, and drawing a square](../02-driving/02-turning-and-squares.md), unit 2: to turn once round a shape, share 360 degrees among its corners.
+- From [for and while](../../coding/05-from-blocks-to-python/04-for-and-while.md), unit 5 of Coding: use `for` when you know the number of passes.
+- From [Repeat blocks](../../coding/02-loops-and-patterns/01-repeat-blocks.md), unit 2 of Coding: what is inside the repeat happens on every pass; what is after it happens once.
+
+How far do you turn at each corner of a square?
+
+<details><summary>Answer</summary>
+
+90 degrees.
+
+</details>
 
 ## Start here
 
@@ -99,6 +113,17 @@ for i in range(3):
 <details><summary>Answer</summary>
 
 `300 + 300 * i`, which gives 300, 600 and 900 for `i` = 0, 1, 2. `300 * (i + 1)` works too.
+
+</details>
+
+## Say why
+
+Why is a line at the left edge after the loop run only once? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Only the indented lines belong to the loop.
+- The loop finishes all its passes before going on.
 
 </details>
 

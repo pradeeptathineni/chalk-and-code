@@ -6,7 +6,7 @@ level: 1
 tags: [robots, python]
 track: robots
 unit: hello-robot
-prerequisites: [robots.hello-robot.beeps]
+prerequisites: [robots.hello-robot.beeps, coding.from-blocks-to-python.variables, coding.from-blocks-to-python.print, robots.hello-robot.wake-it-up]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 30
 > - put text in quotes and store it in a variable
 > - join pieces of text into a sentence
 > - say the difference between `speak`, `beep` and `print`
+
+## From earlier lessons
+
+- From [Beep: time and pitch](./02-beeps.md), unit 1: in beep, the first number is how long and the second is how high.
+- From [Variables and input](../../coding/05-from-blocks-to-python/02-variables.md), unit 5 of Coding: `=` stores what is on the right under the name on the left.
+- From [Your first Python program](../../coding/05-from-blocks-to-python/01-print.md), unit 5 of Coding: text in quotes is shown as it is.
+- From [Wake the robot up](./01-wake-it-up.md), unit 1: a program runs one command at a time, from top to bottom.
+
+What does print("pet") show?
+
+<details><summary>Answer</summary>
+
+pet
+
+</details>
 
 ## Start here
 
@@ -96,6 +111,17 @@ print(name + " is " + ____ + " years old")
 <details><summary>Answer</summary>
 
 `str(age)`. `age` holds a number, and `+` cannot join a number to text. `str(age)` makes the string `12`.
+
+</details>
+
+## Say why
+
+Why do "name" and name give different results? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Quotes mean the characters themselves.
+- Without quotes the name is looked up, and you get what it holds.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 2
 tags: [robots, python, loops]
 track: robots
 unit: loops-that-dance
-prerequisites: [robots.loops-that-dance.build-your-moves]
+prerequisites: [robots.loops-that-dance.build-your-moves, coding.lists-and-text.lists, coding.lists-and-text.walking-through-a-list, robots.driving.forward-and-stop]
 sims: [robot-yard]
 sources:
   - { title: "Python tutorial, control flow", url: "https://docs.python.org/3/tutorial/controlflow.html", license: "PSF-2.0", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 40
 > - loop over a list of notes
 > - time moves and beeps so they fit a beat
 > - plan a routine before coding it
+
+## From earlier lessons
+
+- From [Build your own moves](./02-build-your-moves.md), unit 3: def teaches the word; calling it does the moves.
+- From [Lists: many values, one name](../../coding/08-lists-and-text/01-lists.md), unit 8 of Coding: the first item in a list is at position 0.
+- From [Walking through a list](../../coding/08-lists-and-text/02-walking-through-a-list.md), unit 8 of Coding: a `for` loop can take a list's items one at a time.
+- From [Forward, backward and stop](../02-driving/01-forward-and-stop.md), unit 2: wheels that are set turning keep turning until told otherwise.
+
+What does a def do before it is called?
+
+<details><summary>Answer</summary>
+
+It only saves the steps.
+
+</details>
 
 ## Start here
 
@@ -113,6 +128,17 @@ ____()
 <details><summary>Answer</summary>
 
 Three beats are $3 \times 0.5 = 1.5$ seconds: `beep(1.5, 550)`, then `stop()`.
+
+</details>
+
+## Say why
+
+Why start the motors with no time to beep while dancing? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- One line finishes before the next.
+- Motors started without a time stay on, so the beep plays as the robot moves.
 
 </details>
 
