@@ -75,7 +75,7 @@ Letters and digits run in order: C is 67, and the digit 1 is 49. A small letter 
 
 Unicode's numbers run far past 255, the most that one byte of eight bits can hold. **UTF-8** is a common way to store them: one byte for each ASCII character, and two to four bytes for the others ([Unicode Consortium](https://www.unicode.org/faq/utf_bom.html), checked January 1, 2027).
 
-Both sides must use the same rules. Read with the wrong one, an é can show as two odd characters.
+Both sides must use the same rules. Read with the wrong one, an é can show as two odd characters. UTF-8 stores é as two bytes, and the wrong rule reads each byte as a character of its own.
 
 ## Play with it
 

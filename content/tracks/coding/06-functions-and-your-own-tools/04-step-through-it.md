@@ -81,7 +81,7 @@ While Python is inside `area`, the names panel shows `width`, `height`, and `res
 2. Step, and compare.
 3. The **first** line where the value isn't what you said is where the bug is.
 
-Don't fix anything until you have seen that line with your own eyes.
+Don't fix anything until you have seen that line with your own eyes. A change made on a guess can leave the real bug in place and add a new one.
 
 ## Play with it
 

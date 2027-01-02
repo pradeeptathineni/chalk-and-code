@@ -88,9 +88,9 @@ Commands that make and change things:
 | `mv a.txt b.txt` | move, or rename: to the computer they are the same thing |
 | `rm a.txt` | delete. **There is no trash.** The file is gone |
 
-Before `rm`, run `ls` and check the name. A removed file comes back only from a copy made earlier. On Mac and Linux, `cp` and `mv` onto an existing name replace that file without asking.
+Deleting by clicking usually moves a file to the trash first. `rm` skips that step and removes it. Before `rm`, run `ls` and check the name. A removed file comes back only from a copy made earlier. On Mac and Linux, `cp` and `mv` onto an existing name replace that file without asking.
 
-A command is a word, then a space, then what it should act on. `cd projects` works. `cdprojects` is an unknown word. Capital letters matter on Linux and in the practice terminal, where `Notes.txt` and `notes.txt` are different names. Windows and most Macs treat them as the same name, so type names as they are shown.
+A command is a word, then a space, then what it should act on. `cd projects` works. `cdprojects` is an unknown word, because the space is how the terminal tells where the command ends. Capital letters matter on Linux and in the practice terminal, where `Notes.txt` and `notes.txt` are different names. Windows and most Macs treat them as the same name, so type names as they are shown.
 
 Two keys make typing far quicker. **Tab** finishes a name for you: type `cd pro`, press Tab, and it becomes `cd projects/`. The **up arrow** brings back the last command so you can run it again or fix a slip.
 

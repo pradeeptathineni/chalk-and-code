@@ -65,7 +65,7 @@ Changing the unit changes the count but not the amount.
 1. Is the new unit smaller or bigger than the old one?
 2. So should the count grow or shrink?
 
-Then use the number in the fact. To make the count grow, multiply by that number. To make the count shrink, divide by it.
+Then use the number in the fact. To make the count grow, multiply by that number. To make the count shrink, divide by it. The number in the fact is how many of the smaller unit fit in one of the bigger unit.
 
 - 3 meters in centimeters: centimeters are smaller, so the count grows. $3 \times 100 = 300$ centimeters.
 - 450 centimeters in meters: meters are bigger, so the count shrinks. $450 \div 100 = 4.5$ meters.

@@ -26,7 +26,7 @@ estimatedMinutes: 35
 
 ## From earlier lessons
 
-- From [Only a few things at once](./08-only-a-few-things-at-once.md), unit 1: let the page hold, so your head can think.
+- From [Only a few things at once](./08-only-a-few-things-at-once.md), unit 1: a chunk is several pieces you already know as one unit, so it takes one place in mind.
 - From [Test yourself, don't reread](./01-test-yourself.md), unit 1: close it, recall it, check it.
 - From [Explain it to yourself](./07-explain-it-to-yourself.md), unit 1: if you can say why, you're starting to understand it.
 
@@ -62,11 +62,11 @@ A **memory hook** joins something new and plain to something you already know we
 
 Four kinds are worth having.
 
-**1. A picture for a word.** To learn that a foreign word means something, find a word in your own language that sounds like part of it. Then picture that thing and the meaning doing something together. In one experiment, students learned Russian words this way or in any way they liked. On the main test, the picture group got 72% right and the other group 46%.
+**1. A picture for a word.** To learn that a foreign word means something, find a word in your own language that sounds like part of it. Then picture that thing and the meaning doing something together. The two then make one picture, so thinking of one brings back the other. In one experiment, students learned Russian words this way or in any way they liked. On the main test, the picture group got 72% right and the other group 46%.
 
-**2. A walk for a list in order.** Pick a route you know without thinking: through your home, or the way to school. Put a picture of each thing at one stop along the way, in order. To get the list back, take the walk in your head and look. This is called a **memory palace**. It is more than two thousand years old, and people who win memory contests still use it. In one study, young men who practiced it for half an hour a day for six weeks more than doubled the number of words they could recall from a long list.
+**2. A walk for a list in order.** Pick a route you know without thinking: through your home, or the way to school. Put a picture of each thing at one stop along the way, in order. You already know the order of the stops, so the order comes free. To get the list back, take the walk in your head and look. This is called a **memory palace**. It is more than two thousand years old, and people who win memory contests still use it. In one study, young men who practiced it for half an hour a day for six weeks more than doubled the number of words they could recall from a long list.
 
-**3. A story for a list.** Make the things on the list take part in one short story, in order. Students in one experiment learned twelve lists of ten words. Those who made a story for each list later recalled 93% of the words. Those who just studied the lists recalled 13%.
+**3. A story for a list.** Make the things on the list take part in one short story, in order. Each part leads to the next, so one thing reminds you of the next. Students in one experiment learned twelve lists of ten words. Those who made a story for each list later recalled 93% of the words. Those who just studied the lists recalled 13%.
 
 **4. First letters.** Take the first letter of each thing and make a word or a sentence. The made-up name ROY G. BIV holds red, orange, yellow, green, blue, indigo, violet. This kind only reminds you of things you already half know. The letter R is no help if you never learned "red".
 

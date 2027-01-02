@@ -25,7 +25,7 @@ estimatedMinutes: 30
 ## From earlier lessons
 
 - From [Describe a circuit in text](./03-describe-a-circuit-in-text.md), unit 14: a line of Verilog is a wire and the gates that feed it, written down.
-- From [Build it: a latch, a flip-flop, a register bit and a counter](../10-keeping-time/05-build-the-keeping-parts.md), unit 10: a flip-flop looks at D only on the tick.
+- From [Build it: a latch, a flip-flop, a register bit and a counter](../10-keeping-time/05-build-the-keeping-parts.md), unit 10: a flip-flop looks at D only on the tick, and in a counter the twos bit flips only when the ones bit is 1.
 
 Does the order of assign lines change the circuit?
 
@@ -113,6 +113,8 @@ Write the counter's two lines from the counting rule.
 | 3 | Write that with the XOR mark | `twos <= twos ^ ones;` |
 | 4 | Try it from 01: read both right sides first | `~ones` is 0, and `twos ^ ones` is 0 ^ 1, which is 1 |
 | 5 | Then both change together | twos is 1 and ones is 0: the count is 10 |
+
+The twos bit waits for ones to be 1 because adding 1 to a 1 carries into the twos place.
 
 Step 4 is the clap. The line for twos used ones as it was before the tick, which was 1. If it had seen the new ones, 0, the twos bit would have stayed put, and the count would have gone from 01 to 00.
 

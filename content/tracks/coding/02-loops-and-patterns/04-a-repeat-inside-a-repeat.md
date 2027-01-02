@@ -22,7 +22,7 @@ estimatedMinutes: 30
 
 ## From earlier lessons
 
-- From [Drawing shapes with loops](./03-drawing-shapes.md), unit 2: a turn is measured from the way you already face.
+- From [Drawing shapes with loops](./03-drawing-shapes.md), unit 2: a turn is measured from the way you already face, and the equal turns around a closed shape add up to 360 degrees.
 - From [Repeat blocks](./01-repeat-blocks.md), unit 2: what is inside the repeat happens on every pass.
 
 How far do you turn at each corner of a square?

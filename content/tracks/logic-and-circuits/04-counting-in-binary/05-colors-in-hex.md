@@ -6,7 +6,7 @@ level: 1
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: counting-in-binary
-prerequisites: [logic-and-circuits.counting-in-binary.hexadecimal]
+prerequisites: [logic-and-circuits.counting-in-binary.hexadecimal, invisible-world.colour-and-seeing.how-we-see]
 sims: [hex-digits]
 sources:
   - { title: "Wikipedia, Web colors", url: "https://en.wikipedia.org/wiki/Web_colors", license: "CC-BY-SA-4.0", use: reference }
@@ -25,6 +25,7 @@ estimatedMinutes: 25
 ## From earlier lessons
 
 - From [Hexadecimal: four bits in one digit](./04-hexadecimal.md), unit 4: split the bits into fours, and write one digit for each four.
+- From [How we see: light, eyes and three color sensors](../../invisible-world/09-colour-and-seeing/01-how-we-see.md), unit 4 of The invisible world: red and green light mixed together look yellow, because of how your eye's three kinds of color sensor respond.
 
 What is hex F in ordinary numbers?
 
@@ -84,7 +85,7 @@ A few codes are worth knowing by sight:
 | #FFFF00 | yellow | red and green light together |
 | #808080 | gray | all three at the same middle level |
 
-These are lights, not paints. Adding more light makes a color lighter, so red light and green light together make yellow, and all three together make white.
+These are lights, not paints. Adding more light makes a color lighter, so red light and green light together make yellow, and all three together make white. Red and green look yellow because your eye has only three kinds of color sensor, and the two lights together set them off much as yellow light does.
 
 In each pair, the first digit does most of the work. It counts sixteens, so one step of it moves the light by 16. The second digit moves it by 1, which your eye can hardly see.
 

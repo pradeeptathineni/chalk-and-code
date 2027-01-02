@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, project, usability]
 track: coding
 unit: your-own-program
-prerequisites: [coding.your-own-program.build-in-steps, coding.when-things-go-wrong.reading-errors]
+prerequisites: [coding.your-own-program.build-in-steps, coding.when-things-go-wrong.reading-errors, coding.lists-and-text.working-with-text]
 sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, Errors and Exceptions", url: "https://docs.python.org/3/tutorial/errors.html", license: "PSF-2.0", use: reference }
@@ -23,6 +23,7 @@ defaultView: learn
 
 - From [Build it one tested step at a time](./02-build-in-steps.md), unit 16: keep the program working at the end of every step.
 - From [Errors are messages, not verdicts](../10-when-things-go-wrong/01-reading-errors.md), unit 10: check what was typed, and ask again.
+- From [Working with text](../08-lists-and-text/03-working-with-text.md), unit 8: `strip` and `lower` give back a cleaned-up copy of typed text.
 
 A new step breaks the program. Where do you look first?
 
@@ -57,7 +58,7 @@ It feels right because explaining is kind and quick. You won't be there next tim
    - what they **typed** that you didn't expect
    - anything that **stopped** the program or gave a wrong answer
 4. When they finish, ask two questions: "What was confusing?" and "What did you expect to happen that didn't?"
-5. Say thank you. Don't defend the program.
+5. Say thank you. Don't defend the program. If you argue, they stop telling you what went wrong.
 
 What people **do** is better evidence than what they **say**. Someone who says "it's good" after pausing for ten seconds at the first prompt has told you about the first prompt.
 

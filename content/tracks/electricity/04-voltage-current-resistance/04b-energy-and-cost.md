@@ -58,7 +58,7 @@ Power is a rate, like speed. Energy is the total, like distance.
 
 > energy = power × time
 
-Run a 1.5 W bulb for 60 seconds and it uses 1.5 × 60 = 90 joules, with time in seconds.
+A watt is one joule each second, so every extra second adds the same number of joules again. Run a 1.5 W bulb for 60 seconds and it uses 1.5 × 60 = 90 joules, with time in seconds.
 
 A joule is small, so an electricity bill uses a bigger unit. A **kilowatt-hour** (kWh) is the energy used by 1000 watts running for one hour. To find kilowatt-hours, put the power in kilowatts (thousands of watts) and the time in hours:
 

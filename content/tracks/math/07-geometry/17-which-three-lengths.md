@@ -67,7 +67,7 @@ To test a set, you only need one sum: add the two smallest and compare with the 
 
 When two sides are known, say 5 and 9, the third side has to pass the same test. It must be more than $9 - 5 = 4$, or the 5 and the third can't reach across 9. It must be less than $9 + 5 = 14$, or the 5 and 9 can't reach across it.
 
-When three lengths do work, there is only one triangle shape they can make. Flipping or turning it gives the same triangle.
+When three lengths do work, there is only one triangle shape they can make. Flipping or turning it gives the same triangle. With the longest side laid flat, the two swinging ends meet at only one point above it, and at its mirror point below.
 
 ## Play with it
 

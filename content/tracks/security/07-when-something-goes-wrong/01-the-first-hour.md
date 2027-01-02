@@ -58,7 +58,7 @@ In order:
 
 1. **Money first.** If money or a card is involved, call the bank on the number printed on the card. Nothing else is as urgent.
 2. **Get in by your own door.** Type the service's address yourself, or open its app. Never use a link or a number from a message that says something is wrong: the warning may be the trap.
-3. **Lock them out.** Change the password to a new one, then sign out every other device, and turn on two-step sign-in if it's off. Do the email first, because it resets the rest. If a harmful program may be on the device, update it and run a security scan before you type the new password, because such a program would see it too.
+3. **Lock them out.** Change the password to a new one, then sign out every other device (one already signed in can stay signed in), and turn on two-step sign-in if it's off. Do the email first, because it resets the rest. If a harmful program may be on the device, update it and run a security scan before you type the new password, because such a program would see it too.
 4. **Look for what they left.** Check for a forwarding rule, which is a setting that sends a copy of your mail to another address, and for a changed recovery address or phone number. Either one lets them back in.
 5. **Tell.** Tell the people who might get messages from "you", and report it.
 

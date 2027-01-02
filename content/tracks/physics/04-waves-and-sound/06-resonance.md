@@ -65,12 +65,12 @@ At twice a second the mass barely moves: about a third of a centimeter, less tha
 
 **Pushes out of step cancel.** At any other rate the pushes drift against the motion. Some speed the mass up, and others arrive while it is coming back and slow it down.
 
-- Pushed **much slower** than its own rate, the mass just follows the hand: about 1 cm.
-- Pushed **much faster**, the mass can't keep up, and moves less than the hand.
+- Pushed **much slower** than its own rate, the mass just follows the hand: about 1 cm. It has plenty of time to keep up, so the spring hardly stretches any extra.
+- Pushed **much faster**, the mass can't keep up, and moves less than the hand. A mass takes time to speed up, and the hand turns back before it gets far.
 
 **The resonance curve.** Plot swing size against push rate and you get a hill with a sharp peak at the swing's own rate.
 
-**Friction sets the height.** The swing stops growing when friction takes out as much energy on each swing as the pushes put in. With light friction that takes a big swing, so the peak is tall and narrow. With heavy friction the peak is low and wide. Away from the peak, friction hardly matters.
+**Friction sets the height.** The swing stops growing when friction takes out as much energy on each swing as the pushes put in. A bigger swing moves farther and faster, so friction takes more from it. With light friction that takes a big swing, so the peak is tall and narrow. With heavy friction the peak is low and wide. Away from the peak, friction hardly matters.
 
 It also takes time. A swing with light friction needs many pushes to build up, so the size creeps up for a long while before it settles.
 

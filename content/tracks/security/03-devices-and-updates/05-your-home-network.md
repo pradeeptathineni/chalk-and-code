@@ -87,7 +87,7 @@ Laptops, phones, and the printer stay on the main network. Then a bad gadget rea
 
 One catch: a phone on the main network usually can't cast to a TV on the guest one. A family that casts has two fair choices. Keep the TV on the main network and make sure it updates itself, or join the phone to the guest network when casting. Some boxes also keep guest devices apart from each other, which is better still.
 
-**Away from home.** A café's or an airport's Wi-Fi is someone else's network, shared with strangers. Sites with `https` keep what you send private on the way. Still, save banking for home or for your phone's own connection, and when the phone asks whether to trust a network, say it is a public one.
+**Away from home.** A café's or an airport's Wi-Fi is someone else's network, shared with strangers. Sites with `https` lock what you send between your device and the site, so others on that Wi-Fi can't read it. Still, save banking for home or for your phone's own connection, because anyone can set up a network with a familiar name. When a device asks whether to trust a network, say it is a public one, so it shares less with the others on it.
 
 **Whose box is it?** Changing these settings is a job for whoever owns the box. If that isn't you, show them the list. Never sign in to a box, a network, or a device that isn't yours to manage.
 

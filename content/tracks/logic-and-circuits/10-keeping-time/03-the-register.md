@@ -25,7 +25,7 @@ estimatedMinutes: 15
 
 - From [The clock and the flip-flop](./02-the-clock-and-the-flip-flop.md), unit 10: a flip-flop looks at D only on the tick.
 - From [The multiplexer: picking one input](../09-choosing/01-the-multiplexer.md), unit 9: a multiplexer passes the input its select line names.
-- From [Converting numbers](../04-counting-in-binary/02-converting-numbers.md), unit 4: a byte is eight places, each worth twice the one to its right.
+- From [Converting numbers](../04-counting-in-binary/02-converting-numbers.md), unit 4: each place is worth twice the one to its right.
 
 When does a flip-flop take in D?
 

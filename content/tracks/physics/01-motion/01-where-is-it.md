@@ -6,7 +6,7 @@ level: 1
 tags: [physics, kinematics, vectors]
 track: physics
 unit: motion
-prerequisites: []
+prerequisites: [math.negative-numbers.below-zero, math.negative-numbers.subtracting-negatives]
 sims: [motion-graphs]
 sources:
   - { title: "OpenStax College Physics 2e, 2.1 Displacement", url: "https://openstax.org/books/college-physics-2e/pages/2-1-displacement", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 25
 > - say where something is using a number line, a zero point and a positive direction
 > - work out displacement as "final minus initial"
 > - explain why distance and displacement can be different numbers for the same trip
+
+## From earlier lessons
+
+- From [Below zero: temperature, debt and the number line](../../math/04-negative-numbers/01-below-zero.md), unit 5 of Math: zero is a chosen point, the sign says which side you are on, and $|-3| = 3$ is the distance from zero.
+- From [Subtracting negative numbers](../../math/04-negative-numbers/03-subtracting-negatives.md), unit 5 of Math: subtracting a number does the same as adding its opposite.
+
+What is 3 − (−1)?
+
+<details><summary>Answer</summary>
+
+4. Subtracting −1 is the same as adding 1.
+
+</details>
 
 ## Start here
 
@@ -74,7 +87,7 @@ For the fridge trip, taking the desk as $x=0$ and the fridge direction as positi
 Open the sim: [Motion graphs](../../../sims/motion-graphs/index.html)
 
 Try this:
-1. Press **Numbers**. Set $x_0 = -6$, $v_0 = 2$, $a = 0$ and press Go. Pause at about 3 s. What is the displacement so far?
+1. Press **Numbers**. Set $x_0 = -6$, $v_0 = 2$, $a = 0$ and press Go. Pause at about 3 s. What is the displacement so far? Here $x_0$ is the starting position, $v_0$ is the starting velocity (meters each second, with a sign for direction), and $a$ is acceleration, how fast the velocity changes. The next two lessons teach the last two.
 2. Press **Try: turn around**, then **Go**. The cart goes forward, stops, and comes back. Watch the position graph: where is the cart furthest in the positive direction?
 3. In that same run, find a moment when the displacement is zero but the distance is not.
 
@@ -83,7 +96,7 @@ Try this:
 A runner starts at $x = 2\text{ m}$, runs to $x = 10\text{ m}$, then jogs back to $x = 6\text{ m}$.
 
 1. Displacement only cares about start and end: $\Delta x = 6 - 2 = +4\text{ m}$.
-2. Distance adds up each leg: $|10 - 2| + |6 - 10| = 8 + 4 = 12\text{ m}$.
+2. Distance adds up each leg: $|10 - 2| + |6 - 10| = 8 + 4 = 12\text{ m}$. The bars mean the size without the sign, so every leg counts as positive.
 3. Sanity check: distance is bigger than the size of the displacement, which always happens when you turn around.
 
 ## Your turn (faded example)

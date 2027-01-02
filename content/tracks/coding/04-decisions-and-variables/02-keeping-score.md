@@ -6,7 +6,7 @@ level: 1
 tags: [coding, scratch, variables]
 track: coding
 unit: decisions-and-variables
-prerequisites: [coding.decisions-and-variables.if-and-else, coding.events-and-games.first-game]
+prerequisites: [coding.decisions-and-variables.if-and-else, coding.events-and-games.first-game, coding.events-and-games.sprites-that-talk]
 sims: [catch-game]
 sources:
   - { title: "Scratch Wiki, Variable", url: "https://en.scratch-wiki.info/wiki/Variable", license: "CC-BY-SA-4.0", use: reference }
@@ -24,6 +24,7 @@ estimatedMinutes: 30
 
 - From [If and else](./01-if-and-else.md), unit 4: an if checks once, when the program reaches it, and runs one branch.
 - From [Your first game](../03-events-and-games/03-first-game.md), unit 3: give each sprite a short job, and test each one before adding the next.
+- From [Sprites that talk](../03-events-and-games/02-sprites-that-talk.md), unit 3: a broadcast is a message that runs every script waiting for its name.
 
 In an if with an else, how many of the two branches run?
 

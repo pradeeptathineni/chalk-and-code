@@ -6,7 +6,7 @@ level: 2
 tags: [security, backups]
 track: security
 unit: devices-and-updates
-prerequisites: []
+prerequisites: [security.devices-and-updates.harmful-software]
 sims: [restore-test]
 sources:
   - { title: "US-CERT, Data Backup Options (Carnegie Mellon University)", url: "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf", license: "(c) 2012 Carnegie Mellon University; see the document", use: reference }
@@ -20,6 +20,18 @@ estimatedMinutes: 30
 > - explain the 3-2-1 rule
 > - tell a backup from syncing
 > - test that a file can be restored
+
+## From earlier lessons
+
+- From [Harmful software and how it gets in](./02-harmful-software.md), unit 3: ransomware scrambles your files and demands money to unscramble them.
+
+What can ransomware do to a photo you have only one copy of?
+
+<details><summary>Answer</summary>
+
+Scramble it, so you can't open it.
+
+</details>
 
 ## Start here
 
@@ -41,9 +53,11 @@ A **backup** is a spare copy you can restore. A good starting rule is **3-2-1**:
 - on **2** different kinds of storage, such as the laptop and an external drive
 - with **1** kept somewhere else, such as a cloud service or a relative's house
 
-It helps against spills, theft, fire, mistakes, and **ransomware**, a harmful program that scrambles files and demands payment. A drive that stays plugged in can be scrambled too, so unplug it when the backup finishes. If ransomware strikes, disconnect the computer from the internet and keep the backup drive away from it until the computer has been wiped and reinstalled. This happens to careful people too. A child tells an adult. An adult calls whoever looks after the computer, and in the US can report it to the FBI at [ic3.gov](https://www.ic3.gov/).
+The extra copies cover one that fails. Two kinds of storage make it less likely that one fault takes both. A copy somewhere else survives a fire or a theft at home.
 
-Protect backups like the originals: a lock or encryption (scrambling that only your password undoes) on the drive, a strong sign-in on the cloud account.
+It helps against spills, theft, fire, mistakes, and **ransomware**, a harmful program that scrambles files and demands payment. A drive that stays plugged in can be scrambled too, so unplug it when the backup finishes. If ransomware strikes, disconnect the computer from the internet, so the program can't send or receive anything, and keep the backup drive away from it until the computer has been wiped and reinstalled. This happens to careful people too. A child tells an adult. An adult calls whoever looks after the computer, and in the US can report it to the FBI at [ic3.gov](https://www.ic3.gov/).
+
+Protect backups like the originals, because they hold the same files: a lock or encryption (scrambling that only your password undoes) on the drive, a strong sign-in on the cloud account.
 
 **Keep older copies too.** Most automatic backups make the drive match the laptop. A backup like that, holding only its newest copy, will copy yesterday's mistake over the good copy tonight. A backup that keeps **versions**, meaning earlier copies of each file, lets you go back to before the mistake.
 
@@ -86,6 +100,17 @@ Kai's essay is on a laptop and on a USB stick kept in the same bag.
 <details><summary>Answer</summary>
 
 Two copies. Losing the bag destroys both. Add a copy somewhere else, such as a school cloud drive with version history, which also makes a third copy.
+
+</details>
+
+## Say why
+
+Why is a synced folder alone not a backup? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Syncing keeps the copies the same, so a deletion or damage can copy everywhere.
+- A backup keeps an older copy that you can go back to.
 
 </details>
 

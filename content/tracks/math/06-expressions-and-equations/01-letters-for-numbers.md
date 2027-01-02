@@ -6,7 +6,7 @@ level: 1
 tags: [math, algebra, variables]
 track: math
 unit: expressions-and-equations
-prerequisites: []
+prerequisites: [math.number-sense.multiplication-as-area, math.division-and-factors.order-of-operations]
 sims: [expression-tiles]
 sources:
   - { title: "Illustrative Mathematics, Grade 6 Unit 6: Expressions and Equations", url: "https://im.kendallhunt.com/MS/teachers/1/6/index.html", license: "CC-BY-4.0", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 30
 > - say what a variable stands for
 > - write an expression from words and find its value
 > - combine like terms
+
+## From earlier lessons
+
+- From [Multiplication as area](../01-number-sense/04-multiplication-as-area.md), unit 1: you can cut a rectangle into parts, multiply each part, and add them.
+- From [Order of operations and the calculator](../10-division-and-factors/05-order-of-operations.md), unit 2: parentheses first, then powers, then multiply and divide, then add and subtract.
+
+What is 3 × 4 + 2?
+
+<details><summary>Answer</summary>
+
+14. Multiply first: 3 × 4 is 12, then add 2.
+
+</details>
 
 ## Start here
 
@@ -59,9 +72,9 @@ The start-here trick with cups:
 
 The answer is 5 for **every** $n$. That's what a letter lets you show.
 
-A **term** is one piece of an expression, such as $3n$ or 2. **Like terms** are the same kind of thing: $3n + 2n = 5n$, but $3n + 2$ can't be joined, because cups and loose coins are different.
+A **term** is one piece of an expression, such as $3n$ or 2. **Like terms** are the same kind of thing: $3n + 2n = 5n$, because 3 cups and 2 more cups are 5 cups. But $3n + 2$ can't be joined, because cups and loose coins are different.
 
-**Parentheses** group terms. $2(x + 3)$ means two lots of $x + 3$, so it equals $2x + 6$.
+**Parentheses** group terms. $2(x + 3)$ means two lots of $x + 3$. That is $x + 3 + x + 3$, so it equals $2x + 6$.
 
 ## Play with it
 

@@ -68,7 +68,7 @@ Work out one of each, double it, and add. For a box 4 by 3 by 2: $2 \times 12 + 
 
 **A cube** is a box whose faces all match, so its surface area is 6 × edge × edge.
 
-**A square pyramid** has a square base and four triangles that meet at a tip. On the flat net, each triangle stands on one side of the square. Its height there is called the **slant height**, because on the folded pyramid it runs up a leaning face. Each triangle is half of side × slant height.
+**A square pyramid** has a square base and four triangles that meet at a tip. On the flat net, each triangle stands on one side of the square. Its height there is called the **slant height**, because on the folded pyramid it runs up a leaning face. Each triangle is half of side × slant height. That is because a triangle's area is half its base times its height.
 
 For a base 4 on a side and a slant height of 5: the square is 16, each triangle is half of $4 \times 5$, which is 10, and the total is $16 + 4 \times 10 = 56$ squares.
 

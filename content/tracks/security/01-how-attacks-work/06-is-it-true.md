@@ -6,7 +6,7 @@ level: 2
 tags: [security, scams, misinformation]
 track: security
 unit: how-attacks-work
-prerequisites: [security.how-attacks-work.faked-voices-and-faces, math.data-and-chance.charts]
+prerequisites: [security.how-attacks-work.faked-voices-and-faces, math.data-and-chance.charts, security.how-attacks-work.reading-a-link-and-a-sender]
 sims: [claim-check]
 sources: []
 audience: ["grades 6\u201312", "adults", "small teams"]
@@ -24,6 +24,7 @@ estimatedMinutes: 35
 
 - From [Voices and faces that are faked](./05-faked-voices-and-faces.md), unit 1: check the request, by a way they didn't choose.
 - From [Charts that tell the truth](../../math/09-data-and-chance/02-charts.md), unit 11 of Math: check where the axis starts before you compare the bars.
+- From [Reading a link and a sender](./02-reading-a-link-and-a-sender.md), unit 1: if the piece that decides where a link goes isn't the site you saved, don't use the link.
 
 Who should pick the way you check a claim, you or the sender?
 

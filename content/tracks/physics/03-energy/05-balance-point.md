@@ -6,7 +6,7 @@ level: 2
 tags: [physics, turning, balance, center-of-mass]
 track: physics
 unit: energy
-prerequisites: [physics.energy.levers]
+prerequisites: [physics.energy.levers, physics.pushes-and-pulls.force-mass-acceleration]
 sims: [balance-point]
 sources: []
 audience: ["grades 5–8"]
@@ -22,6 +22,7 @@ estimatedMinutes: 35
 ## From earlier lessons
 
 - From [Levers and simple machines](./03-levers.md), unit 6: force times distance from the pivot decides it.
+- From [Force, mass and acceleration](../02-pushes-and-pulls/03-force-mass-acceleration.md), unit 3: weight is the force of gravity on a mass, and on Earth weight = mass × 9.8, in newtons.
 
 10 N sits 3 m from a pivot. What force 1 m out on the other side balances it?
 
@@ -58,13 +59,15 @@ Every bit of an object has weight. Together those weights turn the object exactl
 - Hold the object up under its center of mass and it balances.
 - Hold it up anywhere else and it turns, with the center of mass going down.
 
+The reason is the lever rule. Held right under that point, the weight on one side has the same turning effect as the weight on the other. Held anywhere else, the weight acts at a distance from your support, so it has a turning effect.
+
 For things in a row, the center of mass is an average of where they sit, with each one counted as many times as its kilograms:
 
 $$\text{center of mass} = \frac{m_1 x_1 + m_2 x_2 + \dots}{m_1 + m_2 + \dots}$$
 
-Each $x$ is a mark on a ruler laid along the row. An even plank counts as one thing sitting at its own middle.
+Each $x$ is a mark on a ruler laid along the row. An even plank counts as one thing sitting at its own middle. The average works because it is the one mark where the turning effects on both sides cancel.
 
-The center of mass doesn't have to be inside the material. A ring's is in the hole.
+The center of mass doesn't have to be inside the material. A ring's is in the hole. Its material is spread evenly all around that point.
 
 ## Play with it
 
@@ -79,7 +82,7 @@ Try this:
 4. Press the button again to hide the balance point. Take block B off (0 kg) and set block A to 6 kg at 60 cm. Work out the balance point on paper first, then check.
 5. Set block A to 2 kg at 0 cm and block B to 6 kg at 200 cm. Predict, then check.
 
-At home, cut an odd shape from stiff card. Pin it loosely near one edge so it swings freely, and hang a string with a washer on it from the same pin. Draw along the string. Do it again from another spot on the edge. The center of mass is where the lines cross: try balancing the shape there on a pencil's flat end. It works because a hanging object always settles with its center of mass straight under the pin.
+At home, cut an odd shape from stiff card. Pin it loosely near one edge so it swings freely, and hang a string with a washer on it from the same pin. Draw along the string. Do it again from another spot on the edge. The center of mass is where the lines cross: try balancing the shape there on a pencil's flat end. It works because a hanging object always settles with its center of mass straight under the pin. There the weight pulls straight through the line to the pin, so it has no turning effect.
 
 ## Worked example
 

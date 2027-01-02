@@ -55,12 +55,12 @@ Earth is closest to the Sun in early January, in the middle of the northern wint
 
 ## The idea
 
-Earth spins on an axis **tilted** about 23.4 degrees, and the tilt keeps pointing the same way as Earth goes around the Sun. So for part of the year the north leans toward the Sun, and half a year later it leans away.
+Earth spins on an axis **tilted** about 23.4 degrees, and the tilt keeps pointing the same way as Earth goes around the Sun, because a spinning body keeps its axis pointing the same way unless something twists it. So for part of the year the north leans toward the Sun, and half a year later it leans away.
 
 The half leaning toward the Sun gets:
 
 - **more direct sunlight**: each patch of ground receives more energy
-- **longer days**: more hours to warm up
+- **longer days**: more of that half's daily turn is in sunlight, so it has more hours to warm up
 
 Together they make summer. The other half has winter.
 

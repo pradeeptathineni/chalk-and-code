@@ -74,16 +74,6 @@ Make things happen and watch which stacks wake up.
 2. In step 3, press space. Do the jump and the sound take turns?
 3. In step 4, try to run the stack with no event block.
 
-[![Events and scripts simulation](../../../sims/event-scripts/preview.png)](../../../sims/event-scripts/index.html)
-
-Open the sim: [Events and scripts](../../../sims/event-scripts/index.html)
-
-Make things happen and watch which stacks wake up.
-
-1. Before each press, say which stacks will light.
-2. In step 3, press space. Do the jump and the sound take turns?
-3. In step 4, try to run the stack with no event block.
-
 Build the two scripts above on the cat.
 
 Try this:

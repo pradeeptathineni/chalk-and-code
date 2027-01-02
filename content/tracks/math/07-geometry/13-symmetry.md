@@ -61,9 +61,9 @@ A shape has **rotational symmetry** when a turn about its center, of less than a
 | rectangle that is not a square | 2 | 2 |
 | equilateral triangle | 3 | 3 |
 
-**Regular polygons** have as many lines of symmetry as sides, and match themselves that many times in a turn.
+**Regular polygons** have as many lines of symmetry as sides, and match themselves that many times in a turn. Their sides and angles are all equal, so each corner can take the place of any other.
 
-**A circle** has a line of symmetry through its center in every direction.
+**A circle** has a line of symmetry through its center in every direction. Every point on its edge is the same distance from the center, so the two halves always match.
 
 **The two ideas are separate.** A shape can turn onto itself and still have no fold line, and a shape can have a fold line and no rotational symmetry. The simulation has examples of both.
 

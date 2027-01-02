@@ -6,7 +6,7 @@ level: 2
 tags: [math, spreadsheets, formulas, functions, tools]
 track: math
 unit: graphs-and-functions
-prerequisites: [math.graphs-and-functions.rules-tables-graphs, math.division-and-factors.order-of-operations, math.graphs-and-functions.the-coordinate-plane]
+prerequisites: [math.graphs-and-functions.rules-tables-graphs, math.division-and-factors.order-of-operations, math.graphs-and-functions.the-coordinate-plane, math.graphs-and-functions.slope-and-lines]
 sims: [sheet]
 sources: []
 audience: ["grades 6-8"]
@@ -23,6 +23,7 @@ defaultView: learn
 - From [Functions: rules, tables and graphs](./02-rules-tables-graphs.md), unit 8: a function gives exactly one output for each input.
 - From [Order of operations and the calculator](../10-division-and-factors/05-order-of-operations.md), unit 2: parentheses first, then powers, then multiply and divide, then add and subtract.
 - From [The coordinate plane](./01-the-coordinate-plane.md), unit 8: a point is named across first, then up.
+- From [Slope and straight lines](./03-slope-and-lines.md), unit 8: slope is how much a line goes up or down for each step across.
 
 What is 2 + 3 × 4?
 
@@ -74,7 +75,7 @@ A cell can hold a formula, a rule that works out its number from other cells.
 
 Multiplying is `*` and dividing is `/`, because keyboards have no × or ÷.
 
-**Fill down copies the pattern, not the letters.** If B2 holds `=3*A2+2` and you fill it down, B3 gets `=3*A3+2`, B4 gets `=3*A4+2`, and so on. Each copy points at the cell to its own left. That's what makes a whole table from one formula.
+**Fill down copies the pattern, not the letters.** If B2 holds `=3*A2+2` and you fill it down, B3 gets `=3*A3+2`, B4 gets `=3*A4+2`, and so on. Each copy points at the cell to its own left. This happens because the sheet reads `A2` inside B2 as "the cell one to my left". That's what makes a whole table from one formula.
 
 **This is a function.** Column A is the input, the formula is the rule, column B is the output. A sheet is a function machine you can see inside.
 

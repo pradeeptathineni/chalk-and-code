@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, files, json, objects]
 track: coding
 unit: objects-and-files
-prerequisites: [coding.objects-and-files.a-file-line-by-line, coding.objects-and-files.methods, coding.when-things-go-wrong.reading-errors]
+prerequisites: [coding.objects-and-files.a-file-line-by-line, coding.objects-and-files.methods, coding.when-things-go-wrong.reading-errors, coding.keeping-and-finding-data.sorting]
 sims: [code-pad]
 sources:
   - { title: "Python documentation, json, JSON encoder and decoder", url: "https://docs.python.org/3/library/json.html", license: "PSF-2.0", use: reference }
@@ -24,6 +24,7 @@ defaultView: learn
 - From [A file, line by line](./06-a-file-line-by-line.md), unit 15: strip each line before you compare or split it.
 - From [Methods: what an object can do](./02-methods.md), unit 15: a method is something an object can do.
 - From [Errors are messages, not verdicts](../10-when-things-go-wrong/01-reading-errors.md), unit 10: try and except catch a failure you expect.
+- From [Sorting: putting things in order](../09-keeping-and-finding-data/04-sorting.md), unit 9: `sorted` with `key=` orders items by what a function gives back, and `reverse=True` puts the largest first.
 
 Where do a program's variables go when it ends?
 

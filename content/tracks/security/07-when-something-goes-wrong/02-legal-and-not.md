@@ -85,7 +85,7 @@ The consequences are real: suspension or expulsion, a police record, and seized 
 
 **If you find a weakness by accident.** It happens: a web address that shows someone else's report card, a shared folder open to everyone.
 
-1. **Stop.** Don't look further "to see how bad it is", and don't copy or keep anything.
+1. **Stop.** Don't look further "to see how bad it is", and don't copy or keep anything. Looking further would be getting in on purpose, and copies spread someone's private information.
 2. **Tell the owner privately:** a teacher or the school's IT staff, or the company through its contact page. Many sites list a security contact.
 3. **Say what you saw and how you got there.** Then leave it with them.
 4. **Don't post it** or show friends first. That gives others the way in before it is fixed.

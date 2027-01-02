@@ -92,6 +92,8 @@ You may change two things about the robot's body.
 | Balanced | 20 cm/s | 300° a second | 25% of its speed |
 | Strong | 12 cm/s | 180° a second | all of its speed |
 
+Gravel drags hard on the wheels. Fast gearing has the least push, so the drag takes most of its speed.
+
 **Where the side sensors point.** They can look 20°, 40° or 70° out from straight ahead. A narrow angle sees further forward. A wide angle sees what is beside the robot.
 
 Every choice here has a cost. That is what makes it a design choice. If one option were best at everything, there would be nothing to decide.

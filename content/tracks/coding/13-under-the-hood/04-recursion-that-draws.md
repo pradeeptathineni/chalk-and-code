@@ -78,7 +78,7 @@ def tree(size, depth):
 tree(80, 5)
 ```
 
-`depth` counts how many more levels of branches there are to draw. When it reaches 0 the function returns without drawing: that's the stopping case.
+The turtle starts out facing right, so `pen.left(90)` points it up before the trunk is drawn. `depth` counts how many more levels of branches there are to draw. When it reaches 0 the function returns without drawing: that's the stopping case.
 
 **Leave the pen as you found it.** Follow one call. It goes forward, turns 25 left, then 50 right, then 25 left, and comes back. The turns cancel and the steps cancel. So when a call finishes, the pen is on the same spot, facing the same way, as when the call began.
 
@@ -95,7 +95,7 @@ Every call keeps this promise, and every call relies on it. After the left-hand 
 | 5 | 63 | 31 |
 | 10 | 2,047 | 1,023 |
 
-Each extra level doubles the calls and adds 1. This is faster growth than anything in [Counting steps](./02-counting-steps.md). At depth 20 there are over two million calls.
+Each extra level doubles the calls and adds 1, because the new first call runs the whole smaller tree twice, and is one call itself. This is faster growth than anything in [Counting steps](./02-counting-steps.md). At depth 20 there are over two million calls.
 
 **Many calls, but not deep.** The calls don't all wait at once. With `tree(80, 5)` there are 63 calls in all, but never more than 6 unfinished at one moment: one for each level. The pen finishes the whole left side before it starts the right. So a tree can make thousands of calls and stay far from `RecursionError`.
 

@@ -72,7 +72,7 @@ Simple interest would give $500 + 3 \times 50 = 650$. The extra USD 15.50 is **i
 
 **It works against a borrower too.** If nothing is paid back, a debt can grow in the same way.
 
-**Cents.** Banks work to the cent. The simulation rounds to the nearest cent at the end of each year. Many real accounts add interest every month or every day, which at the same yearly rate gives a little more than adding it once a year.
+**Cents.** Banks work to the cent. The simulation rounds to the nearest cent at the end of each year. Many real accounts add interest every month or every day, which at the same yearly rate gives a little more than adding it once a year. The interest starts earning sooner.
 
 ## Play with it
 

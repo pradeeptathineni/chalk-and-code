@@ -6,7 +6,7 @@ level: 1
 tags: [coding, functions, patterns]
 track: coding
 unit: loops-and-patterns
-prerequisites: [coding.loops-and-patterns.repeat-inside-repeat, coding.loops-and-patterns.repeat-blocks]
+prerequisites: [coding.loops-and-patterns.repeat-inside-repeat, coding.loops-and-patterns.repeat-blocks, coding.loops-and-patterns.drawing-shapes]
 sims: [card-robot]
 sources:
   - { title: "Scratch VM, custom blocks", url: "https://github.com/scratchfoundation/scratch-vm/blob/develop/src/blocks/scratch3_procedures.js", license: "BSD-3-Clause", use: reference }
@@ -25,6 +25,7 @@ estimatedMinutes: 30
 
 - From [A repeat inside a repeat](./04-a-repeat-inside-a-repeat.md), unit 2: the inside repeat does all its passes on every outside pass.
 - From [Repeat blocks](./01-repeat-blocks.md), unit 2: what is inside the repeat happens on every pass.
+- From [Drawing shapes with loops](./03-drawing-shapes.md), unit 2: a square is four passes of a move and a 90 degree turn.
 
 Repeat 2 times: repeat 3 times: hop. How many hops?
 

@@ -64,7 +64,7 @@ Multiply the resistance by the capacitance:
 
 > time constant = resistance × capacitance
 
-Ohms times farads comes out in seconds. A 5000 Ω resistor and a 0.0004 F capacitor (that is 5 kΩ and 400 µF) give 5000 × 0.0004 = 2 seconds.
+Ohms times farads comes out in seconds. An ohm is a volt for each amp, a farad is a coulomb for each volt, and an amp is a coulomb each second, so only seconds are left. A 5000 Ω resistor and a 0.0004 F capacitor (that is 5 kΩ and 400 µF) give 5000 × 0.0004 = 2 seconds.
 
 A shortcut that saves the zeros: kilohms × microfarads gives milliseconds. 5 × 400 = 2000 ms, which is 2 s.
 
@@ -74,7 +74,7 @@ The time constant is the pace of the whole curve:
 - after each further time constant, it covers 63% of what was left
 - after **five**, it is within 1% and you can call it done
 
-It works the same going down. After one time constant an emptying capacitor has lost 63% and has 37% left.
+It works the same going down. After one time constant an emptying capacitor has lost 63% and has 37% left. The share stays the same each time because the current depends on the voltage still to go: half as far to go means half as fast.
 
 More resistance means less current, so it takes longer. More capacitance means more charge to move, so it takes longer. Double either and the time doubles.
 

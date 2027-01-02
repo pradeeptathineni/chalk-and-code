@@ -66,7 +66,7 @@ An **insulator** holds its charges tightly. Plastic, rubber, glass, dry wood and
 
 A wire uses both. The metal core carries the current. The plastic coat keeps it from touching things it should not.
 
-Water is a special case. Very pure water conducts poorly. Tap water and salt water carry **ions**, charged atoms or groups of atoms, which can move. That is why water and electricity are a dangerous mix. Your body is mostly salty water, so it conducts too.
+Water is a special case. Very pure water has very few ions, so it conducts poorly. Tap water and salt water carry **ions**, charged atoms or groups of atoms, which can move. That is why water and electricity are a dangerous mix. Your body is mostly salty water, so it conducts too.
 
 ## Play with it
 
@@ -87,7 +87,7 @@ Try this:
 4. Touch the two free ends together. The bulb should light. If it does not, check each clip.
 5. Now touch the free ends to two places on one object. A lit bulb means it conducts.
 
-**Safety:** use only AA or AAA cells. Never test a wall socket, a plug or anything that plugs in. Always keep the bulb in the loop: wires straight from one end of a battery to the other get hot.
+**Safety:** use only AA or AAA cells. Never test a wall socket, a plug or anything that plugs in. Always keep the bulb in the loop: wires straight from one end of a battery to the other get hot. Nothing there holds the flow back, so a very large current runs.
 
 **If someone is getting a shock** from something plugged into the wall: don't touch them. Switch off the power at the breaker, or unplug the cord, only if you can do it safely, and call 911 or your local emergency number. Anyone hurt by electricity needs to be checked. This can happen to careful people too (MedlinePlus, Electrical injury, checked January 1, 2027).
 

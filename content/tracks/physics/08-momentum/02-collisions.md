@@ -74,7 +74,7 @@ This is called the **conservation of momentum**, and you just found it yourself.
 
 **Why it must be so.** While the carts touch, A pushes B and B pushes A. You know from [Forces come in pairs](../02-pushes-and-pulls/04-forces-in-pairs.md) that those two forces are equal and opposite, and they last exactly as long as each other. Force times time is change in momentum. So B gains exactly what A loses. Nothing about the bumpers enters that argument, which is why the bumpers don't matter.
 
-**Energy is another story.** Motion energy is kept only when the bumpers are perfectly springy. Sticky pads keep the least of it. The lost part hasn't vanished: it has become heat, sound, and dents.
+**Energy is another story.** Motion energy is kept only when the bumpers are perfectly springy. Sticky pads keep the least of it. The lost part hasn't vanished: it has become heat, sound, and dents. A springy bumper squashes and then pushes all the way back out, returning the energy it took. A sticky pad doesn't spring back. Even so, stuck carts must keep moving if the total momentum isn't zero, so some motion energy remains.
 
 | | Total momentum | Total motion energy |
 |---|---|---|

@@ -63,7 +63,7 @@ It feels right because we read addresses the way we read sentences: from the lef
 
 ## The idea
 
-**Find the first single slash after the `//`. Go left from it to the name and its ending. That piece decides where the link goes, and nothing else does.** If there is no single slash, start from the end of the address.
+**Find the first single slash after the `//`. Go left from it to the name and its ending. That piece decides where the link goes, and nothing else does.** If there is no single slash, start from the end of the address. It decides because one owner registers a name with its ending, and that owner alone controls where it leads, whatever words sit around it.
 
 Here is an address with every piece it can have:
 
@@ -71,8 +71,8 @@ Here is an address with every piece it can have:
 
 | Piece | Here | What it is |
 |---|---|---|
-| How it's fetched | `https://` | Says the line is private. It says nothing about who is at the other end. A fake site can have it too. |
-| Before an @ | `lakebank.example@` | Set aside by the browser. It is almost never used honestly, so treat any @ in a link as a warning. |
+| How it's fetched | `https://` | Says the line is private. It says nothing about who is at the other end. A fake site can have it too, because whoever owns a name can set it up. |
+| Before an @ | `lakebank.example@` | Set aside by the browser, because that spot is meant for a sign-in name, not a site. It is almost never used honestly, so treat any @ in a link as a warning. |
 | Words in front | `news.` | A room inside the site. Whoever owns the site makes these up and can write anything. Some sites rent rooms to anyone, such as free page and form builders. There the site is real and a stranger wrote the page. |
 | **The site** | **`mapleschool.example`** | **The name and its ending. This is who you reach.** |
 | The page | `/january?page=2` | Everything from the first single slash on. Named by the site's owner, so it can say anything. |
@@ -102,7 +102,7 @@ On a phone, pressing and holding a link shows its address, but set this up first
 Two more things about senders:
 
 - The name in bold at the top of a message ("Lake Bank Security") is typed in by whoever sent it. It proves nothing.
-- When the sender's site isn't the one you saved, you can't tell who sent the message, so don't use it. A right one is not proof either, because a sender line can be forged, and a real account can be taken over. The sender is one clue. The link is another.
+- When the sender's site isn't the one you saved, you can't tell who sent the message, so don't use it. A right one is not proof either, because a sender line can be forged, and a real account can be taken over. Forging works because the sender writes that line, and mail services don't catch every fake. The sender is one clue. The link is another.
 
 **A mismatch means "can't tell", and that is enough.** Some real newsletters send their links through a mail service that counts clicks, so honest mail can show one site and go to another. You don't need to work out which kind you have. If the piece that decides isn't the site you saved, don't use the link.
 

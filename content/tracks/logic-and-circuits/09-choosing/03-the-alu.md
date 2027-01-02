@@ -67,7 +67,7 @@ The adder you built never waits. Its gates give an answer for whatever is on the
 
 A and B are data. The subtract wire is different. It doesn't carry a number to work on. It tells the part what to do. A wire like that is called a **control wire**.
 
-Inside, the control wire does two jobs you met in the last unit. It flips every bit of B on the way to the adder, and it sets the carry in to 1. With the wire at 0, B goes through as it is and the carry in is 0.
+Inside, the control wire does two jobs you met in the last unit. It flips every bit of B on the way to the adder, and it sets the carry in to 1. Flipping B and adding 1 makes the opposite of B, so the adder works out A + (−B), which is A − B. With the wire at 0, B goes through as it is and the carry in is 0.
 
 Three things to hold on to:
 

@@ -116,7 +116,7 @@ total([4, 7, 2])
 
 No call ever adds up a whole list. Each one does a single addition and trusts a smaller call with the rest.
 
-**When the stopping case is missing.** The calls pile up, each waiting on the next, until Python refuses to go deeper and stops with `RecursionError`. Python on a computer allows about 1,000 calls deep. The code pad allows 200.
+**When the stopping case is missing.** The calls pile up, each waiting on the next, until Python refuses to go deeper and stops with `RecursionError`. Each waiting call takes up memory, so Python sets a limit. Python on a computer allows about 1,000 calls deep. The code pad allows 200.
 
 **When to use it.** For a plain list, a `for` loop is shorter and just as clear. Recursion earns its place when the thing itself is made of smaller things of the same kind: a folder that holds folders, a list that holds lists, a tree whose branches are small trees. The next lesson draws one.
 
