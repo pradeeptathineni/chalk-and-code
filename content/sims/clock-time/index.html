@@ -6,12 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Clock and time: reading a clock with two hands, and the time between two moments</title>
     <link rel="stylesheet" href="../lib/sim.css" />
+    <style>#ask[hidden] { display: none; }</style>
   </head>
   <body>
     <main class="sim">
       <h1 id="title">Clock and time</h1>
       <p class="hint" id="hint"></p>
       <div class="buttons" id="views"></div>
+      <p class="said" id="goal" role="status"></p>
       <div class="stage" id="stage" role="img" aria-label="A round clock face with a short hand for the hour and a long hand for the minutes, or a line from one time of day to a later one, crossed in hops. The times are repeated below."></div>
       <div class="readouts" id="readouts" aria-live="polite"></div>
       <div class="controls" id="controls"></div>

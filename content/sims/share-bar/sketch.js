@@ -15,6 +15,8 @@ const fwd = { ...M.START };
 const back = { ...M.START_WHOLE };
 let readouts, viewBtns;
 const sliders = {};
+let guessing = false, checked = false; // Guess first: the numbers stay covered until the guess is checked
+const covered = () => guessing && !checked;
 
 function refresh() {
   if (!readouts) return;
@@ -29,10 +31,13 @@ function refresh() {
   document.getElementById("hint").textContent = forwards
     ? "The whole bar is the amount. The bottom number cuts it into equal parts, and the top number says how many parts to take. The top number can't pass the bottom number here."
     : "This time only the ticked parts are known. Share that amount among the ticked parts to find one part, then count every part of the bar. The top number can't pass the bottom number here.";
-  readouts.set("share", now.share);
+  // A changed bar is a new question
+  const asked = JSON.stringify([view, now.top, now.bottom, forwards ? now.amount : now.known]);
+  if (asked !== refresh.asked) { refresh.asked = asked; checked = false; const line = document.getElementById("say"); if (line) line.textContent = ""; }
+  readouts.set("share", covered() ? "guess first" : now.share);
   readouts.label("count", forwards ? (now.top === 1 ? "The part" : `The ${M.parts(now.top)}`) : `All ${M.parts(now.bottom)}`);
-  readouts.set("count", now.count);
-  readouts.set("say", now.say);
+  readouts.set("count", covered() ? "guess first" : now.count);
+  readouts.set("say", covered() ? "?" : now.say);
 }
 
 function setView(next) {
@@ -93,10 +98,42 @@ new p5((p) => {
       for (const target of targets) target[name] = v;
       sliders[name].set(v);
     }
+    const buttons = document.getElementById("buttons");
+    SimKit.checkbox(controls, { label: "Guess first", onChange: (on) => { guessing = on; checked = false; buttons.hidden = !on; refresh(); } });
+    const field = Object.assign(document.createElement("input"), { id: "guess", type: "number", min: "0", step: "any", inputMode: "decimal" });
+    field.setAttribute("aria-label", "Your guess");
+    buttons.append(field);
+    SimKit.button(buttons, { label: "Check my guess", primary: true, onClick: () => {
+      if (field.value === "") return (document.getElementById("say").textContent = "Type a number first.");
+      const forwards = view === "of";
+      const truth = forwards ? (fwd.amount * fwd.top) / fwd.bottom : (back.known * back.bottom) / back.top;
+      checked = true;
+      refresh();
+      document.getElementById("say").textContent = Math.abs(Number(field.value) - truth) < 0.05 ? `Yes, ${field.value}.` : `You said ${field.value}. The bar shows ${forwards ? M.of(fwd).taken : M.whole(back).whole}.`;
+    } });
+    buttons.hidden = true;
+    hands(stage.querySelector("canvas"));
     setView(asked.get("mode"));
     fit();
   };
   p.windowResized = fit;
+
+  // Tap or drag along the bar to tick parts; drag the first cut sideways to make more or fewer parts
+  function hands(canvas) {
+    let holding = null;
+    const at = (e) => { const box = canvas.getBoundingClientRect(); return { x: ((e.clientX - box.left) * W) / box.width, y: ((e.clientY - box.top) * H) / box.height }; };
+    const now = () => (view === "of" ? M.of(fwd) : M.whole(back));
+    const what = ({ x, y }) => (x < 30 || x > 510 || y < 100 || y > 190 ? null : Math.abs(x - (40 + 460 / now().bottom)) < 16 && y > 150 ? "cut" : "tick");
+    const act = (pt) => {
+      if (holding === "cut") sliders.bottom.set(Math.max(2, Math.min(8, Math.round(460 / Math.max(pt.x - 40, 1)))));
+      else sliders.top.set(Math.max(1, Math.min(now().bottom, Math.floor((pt.x - 40) / (460 / now().bottom)) + 1)));
+      sliders[holding === "cut" ? "bottom" : "top"].input.dispatchEvent(new Event("input"));
+    };
+    canvas.addEventListener("touchstart", (e) => { if (e.touches.length === 1 && what(at(e.touches[0]))) e.preventDefault(); }, { passive: false });
+    canvas.addEventListener("pointerdown", (e) => { const pt = at(e); if (e.button > 0 || !what(pt)) return; holding = what(pt); canvas.setPointerCapture(e.pointerId); if (holding === "tick") act(pt); });
+    canvas.addEventListener("pointermove", (e) => { if (holding) act(at(e)); });
+    for (const end of ["pointerup", "pointercancel"]) canvas.addEventListener(end, () => (holding = null));
+  }
 
   const words = (text, x, y, size, tint, alignX = p.CENTER) => {
     p.noStroke();
@@ -135,15 +172,19 @@ new p5((p) => {
     // Over the ticked parts: what they come to. Under the first part: one part. Under the whole bar: all of it.
     const shaded = now.top * each;
     bracket(bar.left, bar.left + shaded, bar.top - 14, 8, Chalk.yellow);
-    words(`${M.parts(now.top)}: ${now.taken}`, bar.left, bar.top - 34, 20, Chalk.yellow, p.LEFT);
+    words(`${M.parts(now.top)}: ${covered() && forwards ? "?" : now.taken}`, bar.left, bar.top - 34, 20, Chalk.yellow, p.LEFT);
     // With one part ticked, the bracket over it already says what one part is
     if (now.top > 1) {
       bracket(bar.left, bar.left + each, bar.top + bar.tall + 12, -8, Chalk.green);
-      words(`1 part: ${now.one}`, bar.left, bar.top + bar.tall + 30, 20, Chalk.green, p.LEFT);
+      words(`1 part: ${covered() ? "?" : now.one}`, bar.left, bar.top + bar.tall + 30, 20, Chalk.green, p.LEFT);
     }
     bracket(bar.left, bar.left + bar.wide, bar.top + bar.tall + 58, -8, Chalk.chalk);
-    words(`the whole bar: ${now.whole}`, bar.left + bar.wide, bar.top + bar.tall + 76, 20, Chalk.chalk, p.RIGHT);
+    words(`the whole bar: ${covered() && !forwards ? "?" : now.whole}`, bar.left + bar.wide, bar.top + bar.tall + 76, 20, Chalk.chalk, p.RIGHT);
     words(`${now.top}/${now.bottom}`, W / 2, 26, 24, Chalk.chalk);
+    // The handle on the first cut
+    p.noStroke();
+    p.fill(Chalk.pink);
+    p.circle(bar.left + each, bar.top + bar.tall, 14);
     p.pop();
   };
 });

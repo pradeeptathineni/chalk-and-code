@@ -7,6 +7,7 @@ const WINDOW = 3; // seconds across the chart
 const set = { turns: 200, flipped: false, goal: -0.12 };
 const run = { x: -0.12, speed: 0, volts: 0, clock: 0, passing: null };
 let trace = [];
+let ghost = null, record = null; // the last push, kept faint, and the one being recorded
 let readouts;
 let place;
 
@@ -59,6 +60,9 @@ new p5((p) => {
       return;
     }
     run.x = from;
+    trace = [];
+    if (record?.points.length > 20) ghost = record.points;
+    record = { start: run.clock, points: [] };
     run.passing = { to, speed: Math.sign(to - from) * speed, name, top: 0 };
     say(`${name}, at ${(speed * 100).toFixed(0)} cm each second.`);
   }
@@ -88,6 +92,7 @@ new p5((p) => {
     } });
     SimKit.slider(controls, { label: "Turns on the coil", min: 50, max: 500, step: 50, value: set.turns, unit: "turns", digits: 0, onChange: (v) => { set.turns = v; changed(); } });
     SimKit.checkbox(document.getElementById("parts"), { label: "Turn the magnet around", checked: false, onChange: (on) => { set.flipped = on; changed(); } });
+    hands(canvas.elt);
     window.addEventListener("chalk-theme-change", () => p.redraw());
     say("The magnet is at rest outside the coil. The meter reads zero.");
     if (still) p.noLoop();
@@ -124,8 +129,36 @@ new p5((p) => {
     if (run.passing) run.passing.top = Math.max(run.passing.top, Math.abs(run.volts));
     run.clock += dt;
     trace.push({ t: run.clock, flux: F.flux(run.x, moment()), volts: run.volts });
+    if (record && run.clock - record.start < WINDOW) record.points.push({ t: run.clock - record.start, volts: run.volts });
     while (trace.length && trace[0].t < run.clock - WINDOW) trace.shift();
     if (p.frameCount % 6 === 0) describe();
+  }
+
+  // Take hold of the magnet in the drawing
+  function hands(canvas) {
+    let held = false;
+    const at = (e) => { const box = canvas.getBoundingClientRect(); return { x: ((e.clientX - box.left) * W) / box.width, y: ((e.clientY - box.top) * H) / box.height }; };
+    const across = () => (narrow ? W : 620);
+    const scale = () => (across() - 60) / (2 * REACH + 0.06);
+    const takes = (e) => Math.abs(at(e).x - (across() / 2 + run.x * scale())) < 70 && Math.abs(at(e).y - ((narrow ? 240 : 230) / 2 + 6)) < 70;
+    const move = (e) => {
+      const to = Math.max(-REACH, Math.min(REACH, (at(e).x - across() / 2) / scale()));
+      set.goal = to;
+      place.set(Math.round(to * 200) / 2);
+      if (still) run.x = to;
+      changed();
+    };
+    canvas.addEventListener("touchstart", (e) => { if (e.touches.length === 1 && takes(e.touches[0])) e.preventDefault(); }, { passive: false });
+    canvas.addEventListener("pointerdown", (e) => {
+      if (e.button > 0 || !takes(e)) return;
+      held = true;
+      run.passing = null;
+      if (record?.points.length > 20) ghost = record.points;
+      record = { start: run.clock, points: [] };
+      canvas.setPointerCapture(e.pointerId);
+    });
+    canvas.addEventListener("pointermove", (e) => { if (held) move(e); });
+    for (const end of ["pointerup", "pointercancel"]) canvas.addEventListener(end, () => (held = false));
   }
 
   function scene(x, y, w, h) {
@@ -206,6 +239,16 @@ new p5((p) => {
       for (const point of trace) p.vertex(tx(point.t), mid - Math.max(-1.05, Math.min(1.05, point[key] / full)) * (mid - top));
       p.endShape();
     };
+    // The push before this one, lined up with it, on the same fixed scale
+    if (ghost && record && !still) {
+      p.noFill();
+      p.stroke(SimKit.fade(p, Chalk.chalk, 110));
+      p.strokeWeight(2);
+      p.beginShape();
+      for (const point of ghost) { const t = record.start + point.t; if (t >= start && t <= run.clock) p.vertex(tx(t), mid - Math.max(-1.05, Math.min(1.05, point.volts / full())) * (mid - top)); }
+      p.endShape();
+      words("faint: the push before", right, bottom, Chalk.dim, 11, p.RIGHT);
+    }
     draw("flux", F.flux(0) * 1.05, Chalk.blue);
     draw("volts", full(), Chalk.yellow);
     if (narrow) {

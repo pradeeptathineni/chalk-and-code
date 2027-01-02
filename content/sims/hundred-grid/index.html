@@ -2,15 +2,19 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Hundred grid</title>
     <link rel="stylesheet" href="../lib/sim.css" />
+    <style>#guess { font: inherit; width: 5em; min-height: 44px; padding: 8px 10px; border-radius: 8px; background: var(--board, #1f2f28); color: var(--chalk, #f4f1e8); border: 1px solid var(--chalk-dim, #aab8b0); }</style>
   </head>
   <body>
     <main class="sim">
       <h1>Hundred grid</h1>
       <p class="hint">One square is one hundredth. Shade squares to see a decimal, a fraction and a percent, then switch to a discount or a tip and see what each square is worth.</p>
       <div class="buttons" id="modes"></div>
+      <p class="said" id="goal" role="status"></p>
+      <div class="buttons" id="puzzle"></div>
       <div class="stage" id="stage"></div>
       <div class="readouts" id="readouts" aria-live="polite"></div>
       <div class="controls" id="controls"></div>
