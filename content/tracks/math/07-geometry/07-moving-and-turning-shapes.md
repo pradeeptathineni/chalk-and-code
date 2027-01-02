@@ -22,7 +22,7 @@ defaultView: learn
 
 
 - From [The coordinate plane](../08-graphs-and-functions/01-the-coordinate-plane.md), unit 8: a point (x, y) is x across from the origin, then y up.
-- From [Below zero](../04-negative-numbers/01-below-zero.md), unit 5: on a grid, a negative across means go left, and a negative up means go down.
+- From [Below zero: temperature, debt and the number line](../04-negative-numbers/01-below-zero.md), unit 5: on a grid, a negative across means go left, and a negative up means go down.
 - From [Angles](./03-angles.md), unit 9: a quarter turn is 90°, and half a turn is 180°.
 
 Before you go on: where do you end up if you start at the origin and walk to (−3, 2)?

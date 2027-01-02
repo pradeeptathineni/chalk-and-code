@@ -24,8 +24,8 @@ estimatedMinutes: 30
 ## From earlier lessons
 
 
-- From [Averages](./01-averages.md), unit 11: the mode is the value that turns up most often.
-- From [A fraction of an amount](../02-fractions/08-a-fraction-of-an-amount.md), unit 3: to take a fraction of an amount, the bottom number shares and the top number counts.
+- From [Averages: mean, median and mode](./01-averages.md), unit 11: the mode is the value that turns up most often.
+- From [A fraction of an amount: share, then count](../02-fractions/08-a-fraction-of-an-amount.md), unit 3: to take a fraction of an amount, the bottom number shares and the top number counts.
 - From [Percent: out of 100](../03-decimals-and-percents/02-percent.md), unit 4: a percent is so many out of every 100.
 - From [Angles](../07-geometry/03-angles.md), unit 9: a full turn is 360°.
 

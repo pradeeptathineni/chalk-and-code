@@ -22,9 +22,9 @@ estimatedMinutes: 30
 ## From earlier lessons
 
 
-- From [Exponents](./01-exponents.md), unit 10: an exponent counts how many copies of the base are multiplied together.
+- From [Exponents: multiplying again and again](./01-exponents.md), unit 10: an exponent counts how many copies of the base are multiplied together.
 - From [Percent: out of 100](../03-decimals-and-percents/02-percent.md), unit 4: 40% means 40 out of every 100.
-- From [A fraction of an amount](../02-fractions/08-a-fraction-of-an-amount.md), unit 3: to take a fraction of an amount, the bottom number shares and the top number counts.
+- From [A fraction of an amount: share, then count](../02-fractions/08-a-fraction-of-an-amount.md), unit 3: to take a fraction of an amount, the bottom number shares and the top number counts.
 
 Before you go on: what is half of 4, and what is 40% of 100?
 
