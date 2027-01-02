@@ -4,7 +4,10 @@ const A = AntennaModel;
 const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const set = { meters: 8, kilohertz: 1000, grounded: true };
 let clock = 0;
-let readouts;
+let readouts, lengthSlider;
+const AIM = 20; // microamps to reach with as little wire as possible
+let shortest = 0;
+let wireAt = null; // where the wire stands and how many drawing units a meter takes
 
 const hertz = () => set.kilohertz * 1000;
 const microamps = () => A.current(set.meters, hertz(), set.grounded) * 1e6;
@@ -14,6 +17,11 @@ function describe() {
   readouts.set("w", `${Math.round(A.wavelength(hertz()))} m long`);
   readouts.set("v", `${tidy(A.pickup(set.meters) * 1000)} mV`);
   readouts.set("i", `${tidy(microamps())} µA`);
+  const met = microamps() >= AIM;
+  if (met && (!shortest || set.meters < shortest)) shortest = set.meters;
+  const aim = `Goal: get ${AIM} µA into the set with the shortest wire you can.${met ? ` ${set.meters} m does it.` : ""}${shortest ? ` Shortest so far: ${shortest} m.` : ""}`;
+  const goal = document.getElementById("goal");
+  if (goal.textContent !== aim) goal.textContent = aim;
   const say = document.getElementById("say");
   const text = A.say(set.meters, hertz(), set.grounded);
   if (say.textContent !== text) say.textContent = text;
@@ -47,9 +55,26 @@ new p5((p) => {
     canvas.elt.setAttribute("aria-label", "A radio wave from a far station passing an upright wire. The wire runs down through a radio set to the ground. Bars show the push along the wire, the current through the set, and the wire's length beside a quarter of the wave. The numbers below say the same.");
     readouts = SimKit.readouts(document.getElementById("readouts"), { w: "The wave is", v: "Push along the wire", i: "Current through the set" });
     const controls = document.getElementById("controls");
-    SimKit.slider(controls, { label: "Length of the wire", min: 1, max: 30, step: 1, value: set.meters, unit: "m", digits: 0, onChange: (v) => { set.meters = v; changed(); } });
+    lengthSlider = SimKit.slider(controls, { label: "Length of the wire", min: 1, max: 30, step: 1, value: set.meters, unit: "m", digits: 0, onChange: (v) => { set.meters = v; changed(); } });
     SimKit.slider(controls, { label: "Station", min: 540, max: 1600, step: 10, value: set.kilohertz, unit: "kHz", digits: 0, onChange: (v) => { set.kilohertz = v; changed(); } });
     SimKit.checkbox(controls, { label: "Ground wire connected", checked: true, onChange: (on) => { set.grounded = on; changed(); } });
+    // Pull the top of the wire up or down
+    const el = canvas.elt;
+    let held = false;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    const onTip = (e) => { if (!wireAt) return false; const [x, y] = at(e); return Math.abs(x - wireAt.x) < 40 && Math.abs(y - (wireAt.foot - set.meters * wireAt.each)) < 40; };
+    const move = (e) => {
+      const meters = Math.max(1, Math.min(30, Math.round((wireAt.foot - at(e)[1]) / wireAt.each)));
+      if (meters === set.meters) return;
+      set.meters = meters;
+      lengthSlider.set(meters);
+      changed();
+    };
+    el.addEventListener("pointerdown", (e) => { if (!onTip(e)) return; held = true; el.setPointerCapture(e.pointerId); });
+    el.addEventListener("pointermove", (e) => held && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => (held = false));
+    el.addEventListener("touchstart", (e) => onTip(e.touches[0]) && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held && e.preventDefault(), { passive: false });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     if (still) p.noLoop();
     p.windowResized();
@@ -71,6 +96,7 @@ new p5((p) => {
     const boxBottom = earth - 38;
     const perMeter = (boxTop - (y + (narrow ? 60 : 44))) / 30;
     const tip = boxTop - set.meters * perMeter;
+    wireAt = { x: wireX, foot: boxTop, each: perMeter };
     const swing = still ? 1 : Math.sin(clock * Math.PI); // one slow swing every two seconds
 
     // The earth
@@ -105,6 +131,8 @@ new p5((p) => {
     p.fill(Chalk.pink);
     const dots = Math.max(2, Math.round(set.meters / 3));
     for (let k = 0; k < dots; k++) p.circle(wireX, tip + ((k + 0.5) / dots) * (boxTop - tip) - swing * reach * 0.5, narrow ? 9 : 7);
+    p.fill(Chalk.yellow);
+    p.circle(wireX, tip, narrow ? 20 : 16);
     words(`${set.meters} m`, wireX + (narrow ? 44 : 34), (tip + boxTop) / 2, Chalk.yellow, 13);
 
     // The set

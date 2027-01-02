@@ -42,8 +42,26 @@ new p5((p) => {
     p.createCanvas(W, H).parent(stage);
     if (SimKit.keepWords) SimKit.keepWords(p, 13);
     p.textFont("Helvetica");
-    p.frameRate(12);
-    document.getElementById("hint").textContent = "One amount, measured two ways. The smaller the unit, the more of them it takes. Decide whether the count should grow or shrink before you multiply or divide.";
+    p.frameRate(30);
+    // Drag the end of the bar: both counts follow it
+    const el = stage.querySelector("canvas");
+    let held = false;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    const onEnd = (e) => { const [px, y] = at(e); return Math.abs(px - x(set.amount)) < 30 && y > RULER.top - 10 && y < RULER.bottom + 10; };
+    const move = (e) => {
+      const raw = ((at(e)[0] - RULER.from) / (RULER.to - RULER.from)) * M.MAX;
+      const amount = Math.max(0, Math.min(M.MAX, Math.round(raw / M.STEP) * M.STEP));
+      if (amount === set.amount) return;
+      set.amount = amount;
+      controls.amount.set(amount);
+      refresh();
+    };
+    el.addEventListener("pointerdown", (e) => { if (!onEnd(e)) return; held = true; el.setPointerCapture(e.pointerId); });
+    el.addEventListener("pointermove", (e) => held && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => (held = false));
+    el.addEventListener("touchstart", (e) => onEnd(e.touches[0]) && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held && e.preventDefault(), { passive: false });
+    document.getElementById("hint").textContent = "One amount, measured two ways. The smaller the unit, the more of them it takes. Drag the end of the bar, and decide whether the count should grow or shrink before you multiply or divide.";
     const views = document.getElementById("views");
     pairBtns = M.PAIRS.map((pair) =>
       SimKit.button(views, {
@@ -146,6 +164,8 @@ new p5((p) => {
     p.stroke(Chalk.green);
     p.strokeWeight(3);
     p.line(x(set.amount), RULER.top - 14, x(set.amount), RULER.bottom + 14);
+    p.fill(Chalk.green);
+    p.circle(x(set.amount), (RULER.top + RULER.bottom) / 2, 18);
     words(hidden ? `${w.start} = ? ${w.endUnit}` : `${w.start} = ${w.end}`, W / 2, 284, 21, hidden ? Chalk.yellow : Chalk.green);
     words(hidden ? "More of them, or fewer? Decide first" : w.why, W / 2, 316, 20, Chalk.chalk);
     p.pop();
