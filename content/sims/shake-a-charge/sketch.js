@@ -9,6 +9,7 @@ const run = { clock: 0, phase: 0, jerkAt: null, since: null };
 let past = []; // what the charge was doing at each recent moment: { t, place, acceleration }
 let readouts;
 let shakeButton;
+const hand = { on: false, want: 0, place: 0, speed: 0 }; // the learner's own finger on the charge
 
 const say = (text) => (document.getElementById("say").textContent = text);
 
@@ -77,11 +78,45 @@ new p5((p) => {
       say(set.shaking ? (still ? "Steady shaking, shown 6 seconds in: the wave has filled the board." : "Steady shaking. Wave after wave leaves the charge, each one a copy of its motion.") : "Stopped. The waves already sent keep going. Nothing can call them back.");
       changed();
     } });
+    // Grab the charge and move it: every wiggle of the hand goes out as a wave
+    if (!still) {
+      const el = canvas.elt;
+      const at = (e) => {
+        const box = el.getBoundingClientRect();
+        return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width];
+      };
+      const onCharge = (e) => {
+        const [x, y] = at(e);
+        return Math.hypot(x - (narrow ? 34 : 60), y - (H / 2 - (narrow ? 14 : 6) - then(0).place * squareSize())) < 44;
+      };
+      const move = (e) => {
+        const [, y] = at(e);
+        hand.want = Math.max(-1.5, Math.min(1.5, (H / 2 - (narrow ? 14 : 6) - y) / squareSize()));
+      };
+      el.addEventListener("pointerdown", (e) => {
+        if (!onCharge(e)) return;
+        hand.on = true;
+        hand.place = then(0).place;
+        hand.speed = 0;
+        set.shaking = false;
+        run.jerkAt = null;
+        shakeButton.textContent = "Keep shaking it";
+        move(e);
+        el.setPointerCapture(e.pointerId);
+        say("Your hand is shaking it. Each move travels outward, and the far charge copies it later.");
+        changed();
+      });
+      el.addEventListener("pointermove", (e) => hand.on && move(e));
+      for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { if (hand.on) { hand.on = false; hand.want = 0; } });
+      el.addEventListener("touchstart", (e) => onCharge(e.touches[0]) && e.preventDefault(), { passive: false });
+      el.addEventListener("touchmove", (e) => hand.on && e.preventDefault(), { passive: false });
+    }
+
     const controls = document.getElementById("controls");
     SimKit.slider(controls, { label: "How fast to shake", min: 0.25, max: 1, step: 0.25, value: set.hertz, unit: "Hz", digits: 2, onChange: (v) => { set.hertz = v; changed(); } });
     SimKit.slider(controls, { label: "How far to shake", min: 0.5, max: 1.5, step: 0.5, value: set.size, unit: "squares", digits: 1, onChange: (v) => { set.size = v; changed(); } });
     window.addEventListener("chalk-theme-change", () => p.redraw());
-    say("The charge is at rest. Its push on the far charge is steady, so nothing out there is changing.");
+    say(still ? "The charge is at rest. Its push on the far charge is steady, so nothing out there is changing." : "The charge is at rest. Drag it up and down yourself, or use the buttons.");
     if (still) p.noLoop();
     p.windowResized();
   };
@@ -95,17 +130,29 @@ new p5((p) => {
     p.redraw();
   };
 
+  const squareSize = () => (W - (narrow ? 70 : 120)) / REACH;
+
   function tick() {
     const dt = Math.min(p.deltaTime, 100) / 1000;
     run.clock += dt;
     let now = { place: 0, acceleration: 0 };
-    if (set.shaking) {
+    // A hand, or the charge settling back after the hand lets go: smoothed, so a jittery finger stays readable
+    const held = hand.on || Math.abs(hand.place) > 0.01 || Math.abs(hand.speed) > 0.05;
+    if (held && !set.shaking && run.jerkAt === null && dt > 0) {
+      const step = Math.min(dt, 1 / 30);
+      const pull = 120 * (hand.want - hand.place) - 22 * hand.speed;
+      hand.speed += pull * step;
+      hand.place += hand.speed * step;
+      now = { place: hand.place, acceleration: Math.max(-60, Math.min(60, pull)) };
+    } else if (set.shaking) {
+      hand.place = hand.speed = 0;
       // The shake keeps its place in the swing when the speed changes, so the charge never jumps
       const w = 2 * Math.PI * set.hertz;
       run.phase += w * dt;
       now = { place: set.size * Math.sin(run.phase), acceleration: -set.size * w * w * Math.sin(run.phase) };
     } else {
       run.phase = 0;
+      hand.place = hand.speed = 0;
       if (run.jerkAt !== null) now = S.jerked(set.size, run.clock - run.jerkAt);
     }
     past.push({ t: run.clock, place: now.place, acceleration: now.acceleration });
@@ -117,7 +164,7 @@ new p5((p) => {
     if (!still) tick();
     p.scale(p.width / W);
     p.background(Chalk.board);
-    const square = (W - (narrow ? 70 : 120)) / REACH;
+    const square = squareSize();
     const x0 = narrow ? 34 : 60;
     const cy = H / 2 - (narrow ? 14 : 6);
     const tall = square * (narrow ? 4.2 : 3);

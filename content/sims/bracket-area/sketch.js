@@ -9,6 +9,10 @@
 
 const W = 540;
 const H = 340;
+// The rectangle's corner and the size of one square in the opened view
+const TOP = 86;
+const LEFT = 56;
+const UNIT = 16;
 const M = BracketArea;
 
 let view = "open";
@@ -30,7 +34,7 @@ function refresh() {
   for (const key of ["brackets", "opened", "check"]) readouts.row(key).style.display = opening ? "" : "none";
   for (const key of ["expression", "factored", "note"]) readouts.row(key).style.display = opening ? "none" : "";
   document.getElementById("hint").textContent = opening
-    ? "The number outside the brackets is the rectangle's height. What is inside the brackets is its width, in two parts. The area can be written two ways."
+    ? "The number outside the brackets is the rectangle's height. What is inside the brackets is its width, in two parts. The area can be written two ways. Drag the yellow dot to stretch x."
     : "Going backwards: the two parts are given. Try a height. If it divides both parts evenly, that number comes out in front of the brackets. The boxes are a sketch, not to scale.";
   if (opening) {
     readouts.set("brackets", M.withBrackets(open));
@@ -63,7 +67,35 @@ new p5((p) => {
     p.createCanvas(W, H).parent(stage);
     if (SimKit.keepWords) SimKit.keepWords(p, 13);
     p.textFont("Helvetica");
-    p.frameRate(12);
+    p.frameRate(30);
+    // Drag the yellow dot to stretch x: the two ways of writing the area stay equal at every length
+    const el = stage.querySelector("canvas");
+    let dragging = false;
+    const at = (e) => {
+      const box = el.getBoundingClientRect();
+      return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width];
+    };
+    const onDot = (e) => {
+      if (view !== "open" || !M.drawable(open)) return false;
+      const [x, y] = at(e);
+      return Math.hypot(x - (LEFT + open.x * UNIT), y - (TOP + open.outside * UNIT)) < 36;
+    };
+    el.addEventListener("pointerdown", (e) => {
+      if (!onDot(e)) return;
+      dragging = true;
+      el.setPointerCapture(e.pointerId);
+    });
+    el.addEventListener("pointermove", (e) => {
+      if (!dragging) return;
+      const x = Math.max(open.takeAway ? open.inside + 1 : 1, Math.min(10, Math.round((at(e)[0] - LEFT) / UNIT)));
+      if (x === open.x) return;
+      open.x = x;
+      sliders.x.set(x);
+      refresh();
+    });
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => (dragging = false));
+    el.addEventListener("touchstart", (e) => onDot(e.touches[0]) && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => dragging && e.preventDefault(), { passive: false });
     const views = document.getElementById("views");
     viewBtns = [SimKit.button(views, { label: "Open the brackets", onClick: () => setView("open") }), SimKit.button(views, { label: "Put the brackets back", onClick: () => setView("factor") })];
     const box = document.getElementById("readouts");
@@ -113,10 +145,10 @@ new p5((p) => {
 
   // The opened view, to scale: one small square is 1 by 1. The x part has no squares across, because x could be any length
   function drawOpen() {
-    const top = 86;
+    const top = TOP;
     // Small enough that the widest rectangle, 19 across, still leaves room for the three areas beside it
-    const unit = 16;
-    const left = 56;
+    const unit = UNIT;
+    const left = LEFT;
     const tall = open.outside * unit;
     const a = M.areas(open);
     words(`${M.withBrackets(open)} = ${M.opened(open)}`, W / 2, 24, 22, Chalk.green);
@@ -144,6 +176,10 @@ new p5((p) => {
       p.line(numberLeft, top, numberLeft + inWide, top + tall);
       p.line(numberLeft, top + tall, numberLeft + inWide, top);
     }
+    p.stroke(Chalk.board);
+    p.strokeWeight(2);
+    p.fill(Chalk.yellow);
+    p.circle(left + xWide, top + tall, 16);
     // The height on the left; above, the two lengths that make the width
     words(String(open.outside), left - 22, top + tall / 2, 20, Chalk.chalk);
     if (open.takeAway) {
