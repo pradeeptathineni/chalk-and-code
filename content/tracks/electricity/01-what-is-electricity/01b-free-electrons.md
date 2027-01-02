@@ -56,9 +56,9 @@ In plastic, each atom holds on to its electrons. The charges are there, but they
 Open the sim: [Charges in a wire](../../../sims/charge-flow/index.html)
 
 Try this:
-1. Leave the battery at **0 cells** and pick **Metal wire**. Which charges move? Which never do?
-2. Count the + signs and the − signs you can see in a few columns. Is one kind missing from the wire?
-3. Press **Plastic**. The charges are still there. What changed about the electrons?
+1. Press **1**, where there is no battery. Which charges move? Which never do?
+2. Count the + signs and the electrons along the top of the wire. Is one kind missing?
+3. Press **Everything**, then **Plastic**. The charges are still there. What changed about the electrons?
 
 ## Worked example
 

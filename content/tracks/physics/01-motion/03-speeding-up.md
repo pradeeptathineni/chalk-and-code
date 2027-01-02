@@ -83,9 +83,10 @@ On the position graph, steepness is velocity. With constant, non-zero accelerati
 Open the sim: [Motion graphs](../../../sims/motion-graphs/index.html)
 
 Try this:
-1. Press **Try: turn around** ($v_0 = 5$, $a = -2$), then **Go**. Pause when the velocity graph crosses zero. Look at the acceleration graph at that moment. Is it zero?
+1. Press **Numbers**, then **Try: turn around** ($v_0 = 5$, $a = -2$), then **Go**. Pause when the velocity graph crosses zero. Look at the acceleration graph at that moment. Is it zero?
 2. Set $v_0 = -4$ and $a = +1.5$. Is the cart speeding up or slowing down at first? Does the sign of $a$ alone tell you?
 3. Watch the position graph curve. Where is it steepest? Check that against the velocity graph at the same time.
+4. Press **3** and use the push buttons. Can you turn the cart around without letting go of one button?
 
 ## Worked example
 

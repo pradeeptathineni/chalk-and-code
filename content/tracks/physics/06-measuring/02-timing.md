@@ -70,12 +70,12 @@ A **light gate** takes the person out altogether. The swinging weight cuts a bea
 
 Open the sim: [Pendulum](../../../sims/pendulum/index.html)
 
-Leave **Light gate at the bottom** off for now. This part is you against the stopwatch.
+The light gate stays off for now. This part is you against the stopwatch.
 
-1. Press **Let go**. Time *one* full swing, over and back, with **Start the stopwatch**. Do it three times. Do your three times agree?
+1. Press **3**, then **Let go**. Time *one* full swing, over and back, with **Start the stopwatch**. Do it three times. Do your three times agree?
 2. Now time *ten* swings in one go, counting them yourself. Do that three times, and divide each by ten.
 3. Which set of three agrees better?
-4. Tick **Light gate at the bottom**. How close was your ten-swing answer?
+4. Press **Everything** and tick **Light gate at the bottom**. How close was your ten-swing answer?
 5. Tick **Count the swings for me** and time ten again. Did you lose count the first time? Most people do, once.
 
 Then find your reaction time with a real ruler, five drops, and the table above. Was it the same each time?

@@ -62,9 +62,9 @@ Water is a special case. Very pure water conducts poorly. Tap water and salt wat
 Open the sim: [Charges in a wire](../../../sims/charge-flow/index.html)
 
 Try this:
-1. Pick **Metal wire** with 2 cells. What moves, and which way?
-2. Switch to **Plastic** and turn the cells to 4. Does a bigger push get a flow going here?
-3. Pick **Salt water**. How is what moves different from a metal?
+1. Press **Everything** and slide **Battery** to 2 cells. With **Metal** chosen, what moves, and which way?
+2. Press **Plastic** and slide the battery to 4. Does a bigger push get a flow going here?
+3. Press **Salt water**. How is what moves different from a metal?
 
 **Build a tester.** You need two AA cells in a holder, a 3 V flashlight bulb in a holder, and three wires with clips.
 

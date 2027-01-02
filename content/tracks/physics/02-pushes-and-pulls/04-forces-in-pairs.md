@@ -71,7 +71,7 @@ Then a pair you can't feel: the Earth and the Moon.
 
 Open the sim: [Two pulls](../../../sims/two-pulls/index.html)
 
-4. Before you touch anything: the Earth is 81 times as massive as the Moon. Which pulls harder on the other? Read **Pull on A** and **Pull on B**.
+4. Press **Numbers**. Before you change anything: the Earth is 81 times as massive as the Moon. Which pulls harder on the other? Read **Pull on A** and **Pull on B**.
 5. Slide **Mass of B, in Moons** up to 10. Did one arrow grow, or both?
 6. Tick **Show what the pull does to each**. The forces are equal. Why isn't the result?
 
