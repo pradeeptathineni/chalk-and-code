@@ -95,7 +95,7 @@ The sim opens with Ben's 4 blocks and one copy for Ana.
 2. Move the slider **Ben's blocks**. Ana's copies change with it. Why?
 3. Press **Compare with "more"**. Now the same slider number is added as extra blocks. Which bar is longer?
 4. Find a setting where "more" and "times" give the same total.
-5. Press **Hide Ana's total**. Work it out, then press **Show Ana's total** to check.
+5. Press **Hide Ana's total**. Work the total out, then press the same button again to check.
 6. Last, choose your own. Use both sliders to make Ana's total 24 in as many ways as you can.
 
 ## Worked example
