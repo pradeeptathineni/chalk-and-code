@@ -23,6 +23,18 @@ estimatedMinutes: 30
 > - plan review days back from a test date
 > - sort cards so the hard ones come back more often
 
+## From earlier lessons
+
+- From [Test yourself, don't reread](./01-test-yourself.md), unit 1: recalling from memory teaches more than rereading.
+
+Which teaches more, reading a page again or closing it and recalling it?
+
+<details><summary>Answer</summary>
+
+Closing it and recalling it.
+
+</details>
+
 ## Start here
 
 Someone tells you a door code on Monday. You don't use it or look at it again until Friday. Is it harder to remember on Friday than it was a minute after you heard it?
@@ -125,6 +137,17 @@ The test is on day 8, and you learned the material on day 0. You have three sess
 <details><summary>Answer</summary>
 
 The last review is on day 7. Day 3 or day 4 works well for the middle one, because it gives a real gap on both sides. Gaps of 2 and 4 days (days 1, 3, 7) or 3 and 3 days (days 1, 4, 7) are both reasonable.
+
+</details>
+
+## Say why
+
+Why does a gap before going back help? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Some of it slips away in the gap.
+- Getting it back takes effort, and that effort makes it last.
 
 </details>
 

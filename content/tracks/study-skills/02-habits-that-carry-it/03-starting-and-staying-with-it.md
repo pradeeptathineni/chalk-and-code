@@ -6,7 +6,7 @@ level: 2
 tags: [study-skills, attention, procrastination]
 track: study-skills
 unit: habits-that-carry-it
-prerequisites: [study-skills.learning-that-sticks.space-it-out]
+prerequisites: [study-skills.learning-that-sticks.space-it-out, study-skills.learning-that-sticks.only-a-few-things-at-once]
 sims: [focus-block]
 sources:
   - { title: "Steel (2007), The nature of procrastination, Psychological Bulletin", url: "https://doi.org/10.1037/0033-2909.133.1.65", license: "all rights reserved", use: reference }
@@ -21,6 +21,19 @@ estimatedMinutes: 30
 > - turn a task you're avoiding into a first step you can start in two minutes
 > - write a "when and where" plan for starting
 > - work in a timed block and count how often your attention leaves
+
+## From earlier lessons
+
+- From [Space it out](../01-learning-that-sticks/02-space-it-out.md), unit 1: go back after a gap.
+- From [Only a few things at once](../01-learning-that-sticks/08-only-a-few-things-at-once.md), unit 1: only a few things fit in mind at once.
+
+Which is easier to keep to, one long night or several short sessions with gaps?
+
+<details><summary>Answer</summary>
+
+Several short ones.
+
+</details>
 
 ## Start here
 
@@ -102,6 +115,17 @@ The task: "Revise for the science test."
 <details><summary>Answer</summary>
 
 Many answers work. For example: "When I sit down after dinner, I will write five questions from my notes on forces." 15 minutes. The phone goes in another room. A good plan names something that will certainly happen as the signal, and an action small enough to begin at once.
+
+</details>
+
+## Say why
+
+Why does a tiny first step help you start? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It is clear and takes little effort to begin.
+- Once started, going on is easier.
 
 </details>
 

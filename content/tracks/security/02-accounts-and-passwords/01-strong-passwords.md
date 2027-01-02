@@ -22,6 +22,18 @@ estimatedMinutes: 35
 > - say what a password manager does
 > - judge password advice against current guidance
 
+## From earlier lessons
+
+- From [Guessing and reuse: how passwords fall](../01-how-attacks-work/03-guessing-and-reuse.md), unit 1: common passwords are guessed first, and a different password for each account stops one leak from opening the rest.
+
+One site leaks a password you used in three places. How many accounts are at risk?
+
+<details><summary>Answer</summary>
+
+All three.
+
+</details>
+
 ## Start here
 
 First, one from daily life. One key opens your home, your bike lock and your locker. You lose it. How many of the three are at risk?
@@ -109,6 +121,17 @@ From your 6 by 6 grid:
 <details><summary>Answer</summary>
 
 36 choices per word. Three words give $36^3 = 46{,}656$. A fourth word multiplies by 36. That is still small, which is why real lists have thousands of words.
+
+</details>
+
+## Say why
+
+Why does a password picked by chance resist guessing? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It comes from a huge number of possibilities.
+- No habit of yours narrows them down.
 
 </details>
 

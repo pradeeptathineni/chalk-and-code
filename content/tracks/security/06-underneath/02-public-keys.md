@@ -6,7 +6,7 @@ level: 3
 tags: [security, encryption, public-key]
 track: security
 unit: underneath
-prerequisites: [security.underneath.padlocks-and-codes]
+prerequisites: [security.underneath.padlocks-and-codes, math.division-and-factors.remainders, math.powers-and-roots.exponents]
 sims: [key-pair]
 sources:
   - { title: "Wikipedia, Public-key cryptography", url: "https://en.wikipedia.org/wiki/Public-key_cryptography", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 40
 > - explain the open-padlock idea
 > - calculate a remainder
 > - say what public and private keys each do
+
+## From earlier lessons
+
+- From [Padlocks and secret codes](./01-padlocks-and-codes.md), unit 6: the method can be public; the key is what stays secret.
+- From [Remainders: when it doesn't come out even](../../math/10-division-and-factors/02-remainders.md), unit 2 of Math: the remainder is always smaller than the number you divide by.
+- From [Exponents: multiplying again and again](../../math/11-powers-and-roots/01-exponents.md), unit 10 of Math: an exponent counts how many copies of the base are multiplied together.
+
+What is the remainder when 17 is divided by 5?
+
+<details><summary>Answer</summary>
+
+2.
+
+</details>
 
 ## Start here
 
@@ -99,6 +113,17 @@ Send the number 2 with the same keys.
 <details><summary>Answer</summary>
 
 $2^3 = 8$, and 8 is already less than 33, so 8 is sent. $8^7 = 2{,}097{,}152$. Dividing by 33 leaves 2, the original number.
+
+</details>
+
+## Say why
+
+Why does no secret have to travel with public keys? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Anyone can lock with the public key.
+- Only the private key opens, and it never leaves its owner.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 2
 tags: [study-skills, practice, interleaving]
 track: study-skills
 unit: learning-that-sticks
-prerequisites: [study-skills.learning-that-sticks.space-it-out]
+prerequisites: [study-skills.learning-that-sticks.space-it-out, study-skills.learning-that-sticks.test-yourself]
 sims: [name-the-method]
 sources:
   - { title: "Rohrer and others (2020), A randomized controlled trial of interleaved mathematics practice", url: "https://files.eric.ed.gov/fulltext/ED595322.pdf", license: "all rights reserved", use: reference }
@@ -21,6 +21,19 @@ estimatedMinutes: 30
 > - tell blocked practice from mixed practice
 > - name the method a problem needs before solving it
 > - build a mixed set from things you already know
+
+## From earlier lessons
+
+- From [Space it out](./02-space-it-out.md), unit 1: go back after a gap, and quiz yourself when you do.
+- From [Test yourself, don't reread](./01-test-yourself.md), unit 1: a smooth feeling can mislead, so check by recalling.
+
+Does a page feeling easy show you know it?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
 
 ## Start here
 
@@ -111,6 +124,17 @@ A square table is 2 m on each side.
 
 1. Perimeter: $2 \times 4 = 8$ m.
 2. Area: $2 \times 2 = 4$ square meters.
+
+</details>
+
+## Say why
+
+Why mix kinds of problem instead of doing one kind in a block? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Mixed, you have to choose the method each time.
+- A test asks for that, and a block never practices it.
 
 </details>
 

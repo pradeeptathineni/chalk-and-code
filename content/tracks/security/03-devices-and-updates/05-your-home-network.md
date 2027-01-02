@@ -22,6 +22,19 @@ estimatedMinutes: 40
 > - name the settings that keep strangers out and the ones that let them in
 > - put visitors and smart gadgets on a guest network, and say what that protects
 
+## From earlier lessons
+
+- From [Why updates matter](./01-updates.md), unit 3: a fix protects only the devices that install it.
+- From [Long, unique passwords and password managers](../02-accounts-and-passwords/01-strong-passwords.md), unit 2: long, random, and different for every account.
+
+A fix is out but not installed. Is the device protected?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
 ## Start here
 
 First, one from daily life. Should everyone who walks past your home have a key to your front door?
@@ -116,6 +129,17 @@ An apartment shared by four students has one network, a box whose settings sign-
 1. Changing the settings sign-in to a long one.
 2. Turning on the guest network and moving the speaker to it.
 3. Whoever owns the box or pays for the connection, with the others agreeing. If the landlord owns it, ask the landlord.
+
+</details>
+
+## Say why
+
+Why put gadgets on the guest network? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The box decides what each device can reach.
+- A gadget that is taken over then can't reach your main devices.
 
 </details>
 
