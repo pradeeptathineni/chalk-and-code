@@ -5,6 +5,7 @@ const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const set = { made: "alkaline", left: 1, mode: "off" };
 let readouts;
 let note = "";
+let bet = null; // which end the learner says electrons will go to
 
 const cell = () => C.cells[set.made];
 
@@ -22,6 +23,7 @@ function describe() {
     else if (set.mode === "charge") words = "Charging. The charger pushes electrons the other way, and the ions go back where they came from.";
     else words = "The switch is open, so electrons have no path. The middle lets ions through but not electrons.";
   }
+  if (bet && set.mode === "on" && f.electrons) words = `You said the ${bet} end. ${bet === f.electrons ? "Right" : "Not so"}: electrons go to the ${f.electrons} end. ${words}`;
   const say = document.getElementById("say");
   if (say.textContent !== words) say.textContent = words;
 }
@@ -106,7 +108,13 @@ new p5((p) => {
     SimKit.button(go, { label: "Switch on", primary: true, onClick: () => press("on") });
     SimKit.button(go, { label: "Switch off", onClick: () => press("off") });
     SimKit.button(go, { label: "Charge", onClick: () => press("charge") });
-    SimKit.button(go, { label: "Fresh cell", onClick: () => { Object.assign(set, { left: 1, mode: "off" }); note = ""; changed(); } });
+    SimKit.button(go, { label: "Fresh cell", onClick: () => { Object.assign(set, { left: 1, mode: "off" }); note = ""; bet = null; changed(); } });
+    for (const side of ["minus", "plus"]) SimKit.button(go, { label: `I bet electrons go to ${side}`, onClick: () => { bet = side; note = `Your bet: the ${side} end. Now tap the switch.`; set.mode = "off"; changed(); } });
+    // The switch in the wire can be tapped
+    canvas.elt.addEventListener("click", (e) => {
+      const box = canvas.elt.getBoundingClientRect(), x = ((e.clientX - box.left) * W) / box.width, y = ((e.clientY - box.top) * W) / box.width;
+      if (set.mode !== "charge" && Math.hypot(x - 120, y - 60) < 40) press(set.mode === "on" ? "off" : "on");
+    });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     p.noLoop();
     describe();
@@ -150,7 +158,19 @@ new p5((p) => {
       p.circle(240, 60, 50);
       words(lit ? "lamp on" : "lamp off", 240, 102, lit ? Chalk.yellow : Chalk.dim);
     }
-    if (set.mode === "off") words("switch open", 120, 40, Chalk.pink);
+    if (set.mode !== "charge") {
+      // The switch: a gap in the wire with an arm that lifts when it is open
+      p.noStroke();
+      p.fill(Chalk.board);
+      p.rect(98, 52, 44, 16);
+      p.stroke(set.mode === "off" ? Chalk.pink : Chalk.chalk);
+      p.strokeWeight(4);
+      p.line(98, 60, set.mode === "off" ? 134 : 142, set.mode === "off" ? 34 : 60);
+      p.fill(Chalk.chalk);
+      p.circle(98, 60, 8);
+      p.circle(142, 60, 8);
+      words(set.mode === "off" ? "switch open: tap" : "switch closed", 120, 92, set.mode === "off" ? Chalk.pink : Chalk.dim, 14);
+    }
     if (f.electrons) {
       for (let i = 0; i < 8; i++) {
         const t = (i / 8 + phase / 2) % 1;

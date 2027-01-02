@@ -33,7 +33,7 @@ let bag = 0; // which big bag
 let open = false; // whether the big bag has been opened
 let marks = []; // percent red in each handful so far
 let hand = null; // the latest handful: { red, size }
-let readouts, viewBtns, bagBtns, btns, sliders;
+let readouts, viewBtns, bagBtns, btns, sliders, guess;
 
 const goes = () => KEYS.reduce((sum, key) => sum + tally[key], 0);
 const clearTally = () => {
@@ -82,6 +82,7 @@ function take(times) {
 function refresh() {
   if (!btns) return;
   document.getElementById("hint").textContent = HINTS[view];
+  document.getElementById("ask").style.display = view === "tree" ? "" : "none";
   document.getElementById("title").textContent = TITLES[view];
   viewBtns.forEach((btn, i) => {
     const on = VIEWS[i] === view;
@@ -107,7 +108,8 @@ function refresh() {
     const n = goes();
     const hit = picked.reduce((sum, key) => sum + tally[key], 0);
     readouts.set("one", picked.length ? picked.map((k) => NAMES[k]).join(", or ") : "nothing yet: tap a result");
-    readouts.set("two", picked.length ? `${C.show(f)}, which is ${pct(f.value)}` : "–");
+    guess.sync();
+    readouts.set("two", !picked.length ? "–" : guess.covered() ? "guess it first, in percent" : `${C.show(f)}, which is ${pct(f.value)}`);
     readouts.set("three", String(n));
     readouts.set("what", n ? `${hit} of ${n}, which is ${C.percent(hit, n)}%` : "none yet: draw some");
     return;
@@ -208,6 +210,15 @@ new p5((p) => {
         },
       }),
     };
+    const chance = () => C.chance(C.tree(sliders.red.value(), sliders.blue.value(), back), picked);
+    guess = SimGuess({
+      parent: document.getElementById("guessing"),
+      truth: () => Math.round(chance().value * 100),
+      answer: () => `${pct(chance().value)}`,
+      question: () => `${sliders.red.value()} ${sliders.blue.value()} ${back} ${picked.join()}`,
+      change: () => refresh(),
+      near: 3,
+    });
     const asked = new URLSearchParams(window.location.search);
     const wanted = asked.get("mode");
     // A lesson opens one view, so the buttons that change view show only when no view was asked for
