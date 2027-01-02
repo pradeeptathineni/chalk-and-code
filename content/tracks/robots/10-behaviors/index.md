@@ -11,6 +11,7 @@ One rule is easy. A robot with a real job has several, and sooner or later two o
 | 1 | [States](./01-states.md) | 3 |
 | 2 | [Which behavior wins](./02-which-behavior-wins.md) | 3 |
 | 3 | [Safe stops](./03-safe-stops.md) | 3 |
+| 4 | [Flashing together](./04-flashing-together.md) | 3 |
 
 **Before you start:** functions that return a value, the maze runner, and the wall follower from Smooth control.
 

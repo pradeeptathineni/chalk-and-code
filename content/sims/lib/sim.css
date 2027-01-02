@@ -109,3 +109,5 @@ html, body {
 /* Six steps in one row on a phone, and as many controls to a row as fit */
 .sim.steps .buttons button { font-size: 0.875rem; padding: 4px 6px; }
 .sim.steps .step-row button { min-width: 32px; }
+.sim.steps .control:has(select) { flex-direction: column; align-items: stretch; gap: 2px; }
+.sim.steps .control select { width: 100%; min-width: 0; min-height: 40px; font: inherit; color: inherit; background: var(--board); border: 1px solid var(--board-line); border-radius: 8px; }

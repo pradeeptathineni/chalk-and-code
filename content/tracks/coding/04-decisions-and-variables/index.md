@@ -12,6 +12,7 @@ The catch game can move, but it can't count or end. These four lessons give it c
 | 2 | [Keeping score](./02-keeping-score.md) | 1 |
 | 3 | [A timer](./03-a-timer.md) | 2 |
 | 4 | [Random numbers](./04-random-numbers.md) | 2 |
+| 5 | [Rules that remember](./05-rules-that-remember.md) | 2 |
 
 **Before you start:** keep your catch game from [Unit 3](../03-events-and-games/index.md) open. Bring paper, a pencil, and a die if you have one.
 
