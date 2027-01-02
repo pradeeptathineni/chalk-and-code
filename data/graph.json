@@ -16937,6 +16937,11 @@
       "type": "part-of"
     },
     {
+      "source": "math.powers-and-roots.exponents",
+      "target": "security.how-attacks-work.guessing-and-reuse",
+      "type": "prerequisite"
+    },
+    {
       "source": "security.how-attacks-work.guessing-and-reuse",
       "target": "sim.guess-time",
       "type": "uses-sim"
@@ -17022,7 +17027,17 @@
       "type": "part-of"
     },
     {
-      "source": "security.accounts-and-passwords.strong-passwords",
+      "source": "security.how-attacks-work.phishing",
+      "target": "security.accounts-and-passwords.two-factor",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.how-attacks-work.reading-a-link-and-a-sender",
+      "target": "security.accounts-and-passwords.two-factor",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.how-attacks-work.guessing-and-reuse",
       "target": "security.accounts-and-passwords.two-factor",
       "type": "prerequisite"
     },
@@ -17125,6 +17140,16 @@
       "source": "security.devices-and-updates.locks-and-lost-devices",
       "target": "unit.security.devices-and-updates",
       "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.guessing-and-reuse",
+      "target": "security.devices-and-updates.locks-and-lost-devices",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.devices-and-updates.backups",
+      "target": "security.devices-and-updates.locks-and-lost-devices",
+      "type": "prerequisite"
     },
     {
       "source": "security.devices-and-updates.locks-and-lost-devices",
@@ -17247,6 +17272,16 @@
       "type": "part-of"
     },
     {
+      "source": "security.how-attacks-work.phishing",
+      "target": "security.families-and-classrooms.school-accounts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.how-attacks-work.guessing-and-reuse",
+      "target": "security.families-and-classrooms.school-accounts",
+      "type": "prerequisite"
+    },
+    {
       "source": "security.accounts-and-passwords.two-factor",
       "target": "security.families-and-classrooms.school-accounts",
       "type": "prerequisite"
@@ -17255,6 +17290,11 @@
       "source": "security.families-and-classrooms.household-plan",
       "target": "unit.security.families-and-classrooms",
       "type": "part-of"
+    },
+    {
+      "source": "security.accounts-and-passwords.strong-passwords",
+      "target": "security.families-and-classrooms.household-plan",
+      "type": "prerequisite"
     },
     {
       "source": "security.accounts-and-passwords.passkeys",
@@ -17612,7 +17652,17 @@
       "type": "part-of"
     },
     {
-      "source": "study-skills.learning-that-sticks.getting-unstuck",
+      "source": "study-skills.learning-that-sticks.test-yourself",
+      "target": "study-skills.learning-that-sticks.exam-strategy",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.space-it-out",
+      "target": "study-skills.learning-that-sticks.exam-strategy",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.mix-your-practice",
       "target": "study-skills.learning-that-sticks.exam-strategy",
       "type": "prerequisite"
     },
@@ -17792,14 +17842,54 @@
       "type": "part-of"
     },
     {
+      "source": "study-skills.learning-that-sticks.test-yourself",
+      "target": "study-skills.habits-that-carry-it.studying-with-a-chatbot",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.habits-that-carry-it.know-what-you-know",
+      "target": "study-skills.habits-that-carry-it.studying-with-a-chatbot",
+      "type": "prerequisite"
+    },
+    {
       "source": "study-skills.habits-that-carry-it.learning-from-a-hard-page",
       "target": "unit.study-skills.habits-that-carry-it",
       "type": "part-of"
     },
     {
+      "source": "study-skills.learning-that-sticks.test-yourself",
+      "target": "study-skills.habits-that-carry-it.learning-from-a-hard-page",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.only-a-few-things-at-once",
+      "target": "study-skills.habits-that-carry-it.learning-from-a-hard-page",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.habits-that-carry-it.know-what-you-know",
+      "target": "study-skills.habits-that-carry-it.learning-from-a-hard-page",
+      "type": "prerequisite"
+    },
+    {
       "source": "study-skills.habits-that-carry-it.test-nerves",
       "target": "unit.study-skills.habits-that-carry-it",
       "type": "part-of"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.only-a-few-things-at-once",
+      "target": "study-skills.habits-that-carry-it.test-nerves",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.test-yourself",
+      "target": "study-skills.habits-that-carry-it.test-nerves",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.habits-that-carry-it.sleep-on-it",
+      "target": "study-skills.habits-that-carry-it.test-nerves",
+      "type": "prerequisite"
     },
     {
       "source": "unit.study-skills.your-study-plan",
