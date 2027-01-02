@@ -58,11 +58,13 @@ So out of the people one case meets, that share catch it:
 
 **new cases per case = meetings × chance**
 
+The number is an **average**: one case might pass it to three people and the next to none, but over many cases it comes out near this. That is why it can be a number like one half.
+
 With 4 meetings and a chance of one half, that is half of 4, which is 2, so the rounds grow like 1, 2, 4, 8. With a chance of one eighth, it is an eighth of 4, which is one half, so the rounds shrink like 1, 0.5, 0.25.
 
-The number is an **average**: one case might pass it to three people and the next to none, but over many cases it comes out near this. At about 1, it can go either way. Above 1 it can take over, and below 1 it dies out. Even above 1, a start can fizzle by bad luck in the first few rounds.
+At about 1, it can go either way. Above 1 each round tends to be bigger than the last, so it can take over. Below 1 each round tends to be smaller, so it dies out. Even above 1, a start can fizzle by bad luck in the first few rounds.
 
-Who meets whom matters too. If you only meet your neighbors, many of them have had it already, so it needs a higher chance than when you can meet anyone.
+A **protected** person is one who cannot catch it, so a meeting with them adds no new case. Who meets whom matters too. If you only meet your neighbors, many of them have had it already, so it needs a higher chance than when you can meet anyone.
 
 This is a model. Real illnesses and real rumors have many more parts.
 
@@ -111,7 +113,7 @@ Why does a small change, from 0.9 new cases per case to 1.1, change the whole en
 
 - Each round is the round before, times the new cases per case.
 - Below 1, every round is smaller than the last, so it fades away.
-- Above 1, every round is bigger than the last, and the growth is multiplied again each time.
+- Above 1, every round is bigger than the last, so the rounds keep climbing.
 
 A new case: a video is sent to people who each show it to 10 others, and 1 in 20 of those pass it on the same way. Each person who passes it on leads to how many new ones who pass it on? Will it spread? Decide, then open the next answer.
 

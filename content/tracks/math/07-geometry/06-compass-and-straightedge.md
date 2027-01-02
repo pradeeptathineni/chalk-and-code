@@ -78,11 +78,11 @@ Why it works: C is on the first circle, so AC equals AB. C is on the second circ
 
 **Construction 2: the middle of AB.**
 
-Draw the same two circles. They cross at two points, C above and D below. Draw the line CD. It crosses AB at its exact middle, at a right angle.
+Draw the same two circles. They cross at two points, C above and D below. Draw the line CD. Look where it crosses AB.
 
-Predict first: why should CD cross AB at the middle and not a little to one side?
+Predict first: is the crossing at the middle of AB, or a little to one side? Why?
 
-Why it works: both circles have radius AB, so AC, BC, AD and BD are all that length. Look at triangles CAD and CBD. CA equals CB, AD equals BD, and CD belongs to both. Three equal sides mean they are the same triangle, one flipped over. So fold the paper along CD and A lands on B. Call the point where CD meets AB M. The fold lays AM onto BM, so they are equal. It also lays the two angles at M onto each other, and together they make a straight line, so each is 180° ÷ 2 = 90°.
+Why it works: both circles have radius AB, so AC, BC, AD and BD are all that length. Look at triangles CAD and CBD. CA equals CB, AD equals BD, and CD belongs to both. Three equal sides mean they are the same triangle, one flipped over, with the shared side CD staying where it is. So fold the paper along CD and A lands on B. Call the point where CD meets AB M. The fold lays AM onto BM, so they are equal. It also lays the two angles at M onto each other, and together they make a straight line, so each is 180° ÷ 2 = 90°.
 
 The name for M is the **midpoint** of AB, and the line CD is its **perpendicular bisector**: a line that cuts it in half at a right angle.
 

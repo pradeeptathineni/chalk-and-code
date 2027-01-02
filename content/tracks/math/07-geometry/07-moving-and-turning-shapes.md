@@ -75,13 +75,13 @@ The shape you start with is the **original**, and where it ends up is the **imag
 - **Quarter turn counterclockwise.** Turn the whole walk a quarter turn about O. "3 right" now points up, and "1 up" now points left. So you end 1 left and 3 up: (−1, 3). The two numbers have traded places, and the one that came from "up" changed sign. That is (x, y) → (−y, x).
 
 ```text
-before: 3 right, 1 up        after: 3 up, 1 left
+before: 3 right, 1 up        after: 1 left, 3 up
 
-                                 •(−1, 3)
-                                 |
-                                 |
-           •(3, 1)               |
-    O──────┘                     O
+                        (−1, 3) •──┐
+                                   │
+                                   │
+                                   │       • (3, 1)
+                                   O───────┘
 ```
 
 **What rigid moves keep.** Every side length, every angle, and the area. Parallel sides stay parallel. That is why they are called rigid: the shape is carried, never stretched.
@@ -101,7 +101,7 @@ Try this:
 
    Before each of the next two, say where A will land and why, using "right becomes up" or "up becomes down".
 2. Press **Start over**, then **Quarter turn about O** four times, predicting A each time. What happens after the fourth?
-3. Flip over the x-axis, then over the y-axis. Which single move would have done the same job? (Try two quarter turns.)
+3. Flip over the x-axis, then over the y-axis. Which single move would have done the same job?
 
 ## Worked example
 

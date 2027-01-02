@@ -135,7 +135,7 @@ Why does cutting the axis make a small difference look big, when every number on
 
 - Your eye compares the lengths of the bars.
 - Each length is the value minus the start, so the same amount has been cut from both.
-- Cutting the same amount from both leaves a much bigger share of difference, unless nothing is cut.
+- Cutting the same amount from both leaves the gap between them as it was, but the bars are now short, so the same gap is a much bigger part of each bar.
 
 A new case: two phones last 20 hours and 22 hours. An advert wants the second bar to look twice as tall. Where must the axis start? Work it out, then open the next answer.
 
