@@ -6,7 +6,7 @@ level: 2
 tags: [study-skills, ai, habits]
 track: study-skills
 unit: habits-that-carry-it
-prerequisites: []
+prerequisites: [study-skills.learning-that-sticks.test-yourself, study-skills.habits-that-carry-it.know-what-you-know]
 sims: []
 sources:
   - { title: "Bastani and others (2025), Generative AI without guardrails can harm learning: Evidence from high school mathematics, PNAS", url: "https://www.pnas.org/doi/10.1073/pnas.2422633122", license: "all rights reserved", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 12
 > - try a problem yourself before asking a chatbot
 > - ask for a hint or a question instead of the answer
 > - check what you learned with the chatbot closed
+
+## From earlier lessons
+
+- From [Test yourself, don't reread](../01-learning-that-sticks/01-test-yourself.md), unit 1: close it, recall it, check it. Pulling something from memory is what makes it easier to pull out again.
+- From [Know what you know](./02-know-what-you-know.md), unit 2: ask a test, not the feeling.
+
+Before you go on: a page feels familiar. Does that show you could explain it with the page closed?
+
+<details><summary>Answer</summary>
+
+No. Only trying it with the page closed shows that. If that was new, open the lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -41,6 +54,8 @@ A study of about 1,000 high school math students in Turkey tried this. Students 
 ## The idea
 
 **You try first, the chatbot helps second, and you prove it with the chatbot closed.**
+
+**Why that order?** What gets practiced is what you pull out of your own head. That is retrieval, from [Test yourself](../01-learning-that-sticks/01-test-yourself.md). When the chatbot produces the steps, it gets the practice and you get the feeling of having followed them. Trying first means your head does the pulling. Closing it afterward is a test, which the feeling can't pass for you.
 
 A **chatbot** is an app you type to that writes answers back. Use it in three steps:
 
@@ -66,6 +81,7 @@ Try this:
 1. Sort the cards.
 2. Rewrite one "does it for you" request so you still do the thinking.
 3. Next time you're stuck, write your attempt before you open any app.
+4. Then test yourself. Get help on one kind of problem, from a chatbot, a solved example, or a person. Close it. Guess whether you can do a new one, then try. If your guess was wrong, say what you had only followed. You don't need a chatbot for this.
 
 ## Worked example
 
@@ -87,6 +103,18 @@ Marco (made up), an adult learning Spanish, wants to write three sentences about
 <details><summary>Answer</summary>
 
 Many answers work. He writes the three sentences himself. He asks, "Point to the mistakes and give a hint for each, but don't rewrite them." Later, with the app closed, he writes three new sentences using the same verb forms.
+
+</details>
+
+## Say why
+
+Nia got every homework problem right with a chatbot and failed the quiz. Why can both be true? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The homework shows what Nia and the chatbot could do together.
+- Nia practiced reading correct steps, not producing them.
+- The quiz asks Nia to produce them, which was never practiced.
 
 </details>
 

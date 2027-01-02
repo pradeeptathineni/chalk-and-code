@@ -20,6 +20,18 @@ estimatedMinutes: 30
 > - limit who can see and contact you
 > - make a routine for checking settings
 
+## From earlier lessons
+
+- From [What apps collect](./01-what-apps-collect.md), unit 4: ask what the app needs to do its job; the rest is a choice. Single facts put together say a lot.
+
+Before you go on: a drawing app asks for your location. Does its job need it?
+
+<details><summary>Answer</summary>
+
+No. Drawing works without knowing where you are. If that was new, open the lesson above, then come back.
+
+</details>
+
 ## Start here
 
 First, one from daily life. A stranger at the door asks who else is home. Do you have to tell them?
@@ -42,20 +54,24 @@ Some are. Others are chosen to help the service grow, such as letting anyone fin
 
 ## The idea
 
+Every setting answers one question: **who can reach you, or see something about you, and what could they do with it?** Ask that, and you can judge settings nobody listed for you.
+
 You don't need every setting. Check these, with a parent if the account is yours and you're under 13.
 
-| Setting | Safer choice |
-|---|---|
-| Who can see your profile and posts | friends or private |
-| Who can message, call or add you | people you know |
-| Location | off, or only while using; no live sharing except with family you choose |
-| Camera and microphone | off until a feature needs it |
-| Contacts and photos | none, or selected items |
-| Ad tracking and personalization | off |
-| Who can find you by phone or email | no one, or friends |
-| Purchases | ask a parent first |
+| Setting | Safer choice | What it stops |
+|---|---|---|
+| Who can see your profile and posts | friends or private | a stranger piecing together your school and routine |
+| Who can message, call or add you | people you know | a scam or an unwanted stranger reaching you at all |
+| Location | off, or only while using | a record of where you sleep, study, and when you're out |
+| Camera and microphone | off until a feature needs it | the app seeing or hearing when you didn't mean it to |
+| Contacts and photos | none, or selected items | the app copying other people's details, or pictures you never meant to share |
+| Ad tracking | off | one record of you built across many apps |
+| Who can find you by phone or email | no one, or friends | someone with your number finding your account |
+| Purchases | ask a parent first | money spent by a tap |
 
-Also: sign out other devices you don't recognize, and delete accounts and apps you no longer use. Deleting an app doesn't always delete the account.
+**Ad tracking** means apps and sites note what you do, tie it to a number that stands for you or your device, and join the notes together to choose what ads you see. The joined record can say far more than any one app knows.
+
+Also: sign out devices you don't recognize, since each one is someone who can still get in. Delete accounts you no longer use. Deleting an app doesn't always delete the account.
 
 Settings lower risk but don't make a post secret. Anyone who can see it can screenshot it.
 
@@ -100,6 +116,18 @@ A game has open voice chat with strangers.
 <details><summary>Answer</summary>
 
 Strangers can talk to you and try to learn personal things. Set voice chat to friends only or off. Mute, block and report. This happens to many people. A child also tells a trusted adult. An adult can tell someone they trust, and call the police if there is a threat.
+
+</details>
+
+## Say why
+
+A game has a setting called "show when I'm online". It isn't in the table. Would you turn it off? Why? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It lets other people see when you are playing, and so when you're home or awake.
+- Someone could use that to time a message, or learn your routine.
+- Friends only or off is the safer choice, unless a person you know needs it.
 
 </details>
 

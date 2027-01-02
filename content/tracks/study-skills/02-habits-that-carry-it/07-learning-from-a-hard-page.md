@@ -6,9 +6,10 @@ level: 2
 tags: [study-skills, reading, habits]
 track: study-skills
 unit: habits-that-carry-it
-prerequisites: []
+prerequisites: [study-skills.learning-that-sticks.test-yourself, study-skills.learning-that-sticks.only-a-few-things-at-once, study-skills.habits-that-carry-it.know-what-you-know]
 sims: []
 sources:
+  - { title: "Richland, Kornell, and Kao (2009), The pretesting effect", url: "https://doi.org/10.1037/a0016496", license: "all rights reserved", use: reference }
   - { title: "OpenStax College Success, 5.2 Effective Reading Strategies", url: "https://openstax.org/books/college-success/pages/5-2-effective-reading-strategies", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["grades 5 and up", "adults"]
 defaultView: learn
@@ -19,6 +20,20 @@ estimatedMinutes: 12
 > - look over a chapter before reading it
 > - turn headings into questions and read to answer them
 > - find the exact place where you got lost and do something about it
+
+## From earlier lessons
+
+- From [Test yourself, don't reread](../01-learning-that-sticks/01-test-yourself.md), unit 1: close it, recall it, check it. Pulling something from memory is what makes it easier to pull out again.
+- From [Only a few things at once](../01-learning-that-sticks/08-only-a-few-things-at-once.md), unit 1: let the page hold, so your head can think.
+- From [Know what you know](./02-know-what-you-know.md), unit 2: ask a test, not the feeling.
+
+Before you go on: you reach the bottom of a page and it all felt clear. What would show whether it stayed?
+
+<details><summary>Answer</summary>
+
+Closing the book and saying or writing what it said. If that was new, open the lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -38,21 +53,21 @@ It feels right because stories often read that way. Textbooks and instructions a
 
 ## The idea
 
-**Look over, ask, read a small piece, then say it back with the page closed.**
+**Look over, ask, read a small piece, then say it back with the page closed.** Each step answers a different way a hard page goes wrong.
 
-1. **Look over** for a few minutes: the title, headings, pictures, bold words, and any summary at the end.
-2. **Ask.** Turn a heading into a question. "Causes of erosion" becomes "What causes erosion?"
-3. **Read one small piece,** such as a section or a paragraph, looking for the answer.
-4. **Say it back.** Close the book and say or write the answer in your own words. Then look and fix it.
+| Step | Why it helps |
+|---|---|
+| **Look over** for a few minutes: title, headings, pictures, bold words, summary. | A new sentence is easier to keep when you know where it belongs. The headings give you the places to put things. |
+| **Ask.** Turn a heading into a question. "Causes of erosion" becomes "What causes erosion?" | You now know what to look for. Trying to answer before you read can help you remember the answer, even when your guess is wrong. |
+| **Read one small piece,** such as a section or a paragraph. | A whole chapter is far more than you can hold at once. A small piece fits. |
+| **Say it back.** Close the book, answer in your own words, then look and fix it. | Saying it back is retrieval: it builds the memory, and it shows the gap while you can still fix it. |
 
-**When you get lost,** find the first sentence you don't follow and mark it. Then try one of these:
+**When you get lost,** find the first sentence you don't follow and mark it. Everything after may depend on it. Then try one of these:
 
 - Look up a word you don't know.
 - Read the example, or draw what the sentence says.
 - Read on a few lines, then come back.
 - Ask someone, and point to that sentence.
-
-"I don't get any of it" is hard to help with. "I lose it at this sentence" can be answered.
 
 **If you're far behind,** it happens to anyone. Start with the next section, not the whole book. A child can show a parent or teacher the marked sentence. An adult can take it to an instructor, a study group, or a tutoring service.
 
@@ -64,6 +79,7 @@ Try this:
 1. Sort the cards.
 2. Open a book you're using, and turn three headings into questions.
 3. Read one of those sections, close the book, and answer your question.
+4. Compare. Read one section straight through and another with the four steps. Guess which you'll remember better. Tomorrow, write what you can from both without looking, then say why they differ, or why they didn't. One pair proves little.
 
 ## Worked example
 
@@ -86,6 +102,18 @@ A heading says "How a bill becomes a law".
 <details><summary>Answer</summary>
 
 Many answers work. "What steps does a bill go through?" Close the page and say the step you just read. Mark that sentence, look up its hard word, read the example, or ask about that sentence.
+
+</details>
+
+## Say why
+
+Why is saying a section back with the book closed worth more than reading it a second time? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Rereading makes the words familiar, and familiar feels like known.
+- Saying it back makes you pull it from memory, which makes it easier to pull again.
+- What you can't say shows you which part to read again.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 2
 tags: [study-skills, exams, checking]
 track: study-skills
 unit: learning-that-sticks
-prerequisites: [study-skills.learning-that-sticks.getting-unstuck]
+prerequisites: [study-skills.learning-that-sticks.test-yourself, study-skills.learning-that-sticks.space-it-out, study-skills.learning-that-sticks.mix-your-practice]
 sims: [exam-clock]
 sources:
   - { title: "OpenStax College Success, 6.3 Test Taking", url: "https://openstax.org/books/college-success/pages/6-3-test-taking", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -21,6 +21,20 @@ estimatedMinutes: 35
 > - share out your time by marks
 > - check units, signs, and size before handing in
 
+## From earlier lessons
+
+- From [Test yourself, don't reread](./01-test-yourself.md), unit 1: close it, recall it, check it. Pulling something from memory is what makes it easier to pull out again.
+- From [Space it out](./02-space-it-out.md), unit 1: go back after a gap, and quiz yourself when you do.
+- From [Mix your practice](./03-mix-your-practice.md), unit 1: practice choosing the method, as well as using it.
+
+Before you go on: your test is in two weeks. Which prepares you better: one long reread the night before, or short quizzes on several days?
+
+<details><summary>Answer</summary>
+
+Short quizzes on several days. If that was new, open the lesson above, then come back.
+
+</details>
+
 ## Start here
 
 You have one hour for three chores. The first one goes slowly and you stay on it for 55 minutes. What happens to the other two?
@@ -33,6 +47,12 @@ They get 5 minutes between them, so they may not get done. You already know this
 
 Now the same thing on a test. A test has 40 marks and lasts 45 minutes. You spend 20 minutes on one question worth 4 marks. What did that cost you?
 
+<details><summary>Answer</summary>
+
+At about 1 minute a mark, that question was worth about 4 minutes. You spent 16 extra, time enough for about 16 other marks.
+
+</details>
+
 ## The common wrong idea
 
 "Never change an answer. Your first instinct is usually right."
@@ -41,7 +61,9 @@ Studies of multiple-choice tests have mostly found that changes go from wrong to
 
 ## The idea
 
-The best preparation happens before the day: [quiz yourself](./01-test-yourself.md), [spread it out](./02-space-it-out.md), and [mix it up](./03-mix-your-practice.md). In the room, have a routine.
+The best preparation happens before the day: [quiz yourself](./01-test-yourself.md), [spread it out](./02-space-it-out.md), and [mix it up](./03-mix-your-practice.md).
+
+**Why have a routine in the room?** While you work on a question, your attention is on the method. A small word like "not", the unit asked for, and the clock are easy to miss because you aren't looking at them. **A routine gives each of those its own moment, so they don't have to compete with solving.**
 
 **Start**
 
@@ -50,11 +72,11 @@ The best preparation happens before the day: [quiz yourself](./01-test-yourself.
 
 **Budget**
 
-- Save a few minutes for checking.
-- Share the rest by marks.
-- Start with questions you can do. Mark the hard ones and come back.
+- Save a few minutes for checking. Checking is a second look with your attention on slips.
+- Share the rest by marks, because marks are what the time buys.
+- Start with questions you can do, and mark the hard ones. Easy marks are then safe before a hard question can eat the time.
 
-**Read each question twice**
+**Read each question twice.** Once for what it is about, once for what it asks.
 
 - Underline the task word, such as "explain", "compare", or "find".
 - Box the units asked for, and words such as "not", "each", or "total".
@@ -76,7 +98,7 @@ Open the sim: [Spend the exam clock](../../../sims/exam-clock/index.html)
 
 Try this:
 1. Work the questions in order. Which one eats the time?
-2. Skip at the yellow mark and come back.
+2. Skip when the clock shows yellow, and come back.
 3. Beat both plans with your own.
 
 ### Without a screen
@@ -87,6 +109,7 @@ Try this:
 1. Before starting, write the minute when you should be halfway.
 2. Circle any question you skip, then return to it.
 3. Keep the last few minutes for checking. Note each error you catch, and its kind.
+4. Write two short sets of about equal difficulty. Do one any way you like. Before the other, guess which slips the routine will prevent, then use it. Sort the slips from both: misread, unit, sign, ran out of time. One pair of sets proves little, so keep the list going.
 
 ## Worked example
 
@@ -110,6 +133,18 @@ Try this:
 <details><summary>Answer</summary>
 
 About 2 minutes. Colder means down: $-3 - 5 = -8$ degrees. On a number line, start at $-3$ and step 5 to the left to reach $-8$.
+
+</details>
+
+## Say why
+
+A student knows how to do every question but loses marks on units and the word "not". Why does marking them before solving help? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- While solving, attention is on the method, so small words slip past.
+- Marking them first gives them a moment of their own.
+- The mark on the page then holds the instruction, so it doesn't have to be kept in mind.
 
 </details>
 
@@ -153,7 +188,7 @@ About 2 minutes. Colder means down: $-3 - 5 = -8$ degrees. On a number line, sta
 
 Go back to [Test yourself](./01-test-yourself.md) after your next test. Turn each thing you missed into a card, and [space](./02-space-it-out.md) the reviews.
 
-[Explain it to yourself](./07-explain-it-to-yourself.md) is the last habit in this unit.
+[Explain it to yourself](./07-explain-it-to-yourself.md) comes next.
 
 ## Sources and credits
 
