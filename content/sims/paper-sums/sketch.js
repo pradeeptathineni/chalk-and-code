@@ -19,10 +19,60 @@ const sum = { ...M.START };
 const rounding = { ...M.START_ROUND };
 let hidden = false;
 let readouts, viewBtns, placeBtns;
+// Doing it yourself: a box for each column's digit, and a tick for each carry or opened piece
+let mine = false, columnsFor = "";
+function columns() {
+  const box = document.getElementById("mine");
+  if (!box) return;
+  const show = mine && view === "sum";
+  box.hidden = !show;
+  const w = M.work(sum);
+  const key = show ? `${w.first}${w.sign}${w.second}` : "";
+  if (key === columnsFor) return;
+  columnsFor = key;
+  box.replaceChildren();
+  if (!show || !w.done) return;
+  const widest = Math.max(w.first, w.second, w.done.total);
+  const row = document.createElement("div");
+  row.className = "cols";
+  const cells = M.COLUMNS.flatMap((head, i) => {
+    if (widest < 10 ** (4 - i)) return [];
+    const cell = document.createElement("div");
+    cell.innerHTML = `<b>${head}</b><label><input type="checkbox" aria-label="${sum.takeAway ? "Gave one of its own" : "Got a carried 1"}, ${M.NAMES[i]}" /> ${sum.takeAway ? "gave" : "+1"}</label><input type="text" inputmode="numeric" maxlength="1" aria-label="Answer digit, ${M.NAMES[i]}" />`;
+    row.append(cell);
+    const [tick, digit] = cell.querySelectorAll("input");
+    return [{ i, tick, digit }];
+  });
+  const say = document.createElement("p");
+  say.className = "hint";
+  say.setAttribute("role", "status");
+  say.textContent = sum.takeAway ? "Start at the right. Write each digit, and tick each column that gave one of its own." : "Start at the right. Write each digit, and tick each column a 1 was carried into.";
+  const check = document.createElement("button");
+  check.type = "button";
+  check.className = "primary";
+  check.textContent = "Check my columns";
+  check.addEventListener("click", () => {
+    // The first wrong column from the right is the one to look at: mistakes spread leftward from it
+    const digits = M.digits(w.done.total);
+    const wrong = [...cells].reverse().find(({ i, tick, digit }) => tick.checked !== w.done.marks[i] || Number(digit.value || (digits[i] === 0 && w.done.total < 10 ** (4 - i) ? 0 : -1)) !== digits[i]);
+    for (const { tick } of cells) tick.closest("div").classList.remove("wrong");
+    if (!wrong) {
+      say.textContent = `All correct: ${M.name(w.done.total)}.`;
+      return;
+    }
+    wrong.tick.closest("div").classList.add("wrong");
+    say.textContent = wrong.tick.checked !== w.done.marks[wrong.i] ? `Look at the ${M.NAMES[wrong.i]}: check the ${sum.takeAway ? "tick for giving one away" : "carried 1"}. The columns to the right of it are fine.` : `Look at the ${M.NAMES[wrong.i]}: that digit is not right yet. The columns to the right of it are fine.`;
+  });
+  const bar = document.createElement("div");
+  bar.className = "buttons";
+  bar.append(check);
+  box.append(row, bar, say);
+}
 const sliders = {};
 
 function refresh() {
   if (!readouts) return;
+  columns();
   const adding = view === "sum";
   viewBtns.forEach((b, i) => {
     b.setAttribute("aria-pressed", String((i === 0) === adding));
@@ -36,6 +86,7 @@ function refresh() {
   });
   for (const key of ["firstHundreds", "firstRest", "secondHundreds", "secondRest"]) sliders[key].input.closest(".control").style.display = adding ? "" : "none";
   sliders.take.input.closest(".check").style.display = adding ? "" : "none";
+  for (const label of document.querySelectorAll("#controls .check")) if (label.textContent.includes("columns")) label.style.display = adding ? "" : "none";
   for (const key of ["hundreds", "rest"]) sliders[key].input.closest(".control").style.display = adding ? "none" : "";
   for (const key of ["sum", "estimate", "answer", "check"]) readouts.row(key).style.display = adding ? "" : "none";
   for (const key of ["number", "between", "look", "rounds"]) readouts.row(key).style.display = adding ? "none" : "";
@@ -44,10 +95,11 @@ function refresh() {
     : "A number sits between two round numbers, unless it is round already. Rounding picks the nearer one. A number exactly halfway goes up.";
   if (adding) {
     const w = M.work(sum);
+    const covered = hidden || mine;
     readouts.set("sum", `${M.name(w.first)} ${w.sign} ${M.name(w.second)}`);
     readouts.set("estimate", M.estimate(sum));
-    readouts.set("answer", !w.done ? "the second number is bigger, so there is not enough to take it from" : hidden ? "hidden" : M.name(w.done.total));
-    readouts.set("check", hidden && w.done ? "hidden" : M.check(sum));
+    readouts.set("answer", !w.done ? "the second number is bigger, so there is not enough to take it from" : covered ? "hidden" : M.name(w.done.total));
+    readouts.set("check", covered && w.done ? "hidden" : M.check(sum));
   } else {
     const n = M.amount(rounding.hundreds, rounding.rest);
     const r = M.round(n, rounding.place);
@@ -98,6 +150,7 @@ new p5((p) => {
     sliders.hundreds = whole("The number: how many hundreds", rounding, "hundreds");
     sliders.rest = whole("The number: tens and ones", rounding, "rest");
     sliders.take = SimKit.checkbox(controls, { label: "Take the second number away", checked: false, onChange: change(sum, "takeAway") });
+    SimKit.checkbox(controls, { label: "Let me do the columns", checked: false, onChange: (v) => { mine = v; refresh(); } });
     sliders.hide = SimKit.checkbox(controls, {
       label: "Hide the answer",
       checked: false,
@@ -175,9 +228,9 @@ new p5((p) => {
       words("The second number is bigger", W / 2, ROWS.note, 19, Chalk.pink);
       return;
     }
-    if (hidden) {
+    if (hidden || mine) {
       words("?", COLS[4], ROWS.answer, 30, Chalk.yellow);
-      words("Work it out on paper first", W / 2, ROWS.note, 19, Chalk.chalk);
+      words(mine ? "Fill in the columns below" : "Work it out on paper first", W / 2, ROWS.note, 19, Chalk.chalk);
       return;
     }
     const any = w.done.marks.some(Boolean);
