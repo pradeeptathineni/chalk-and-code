@@ -19,6 +19,7 @@ const STRIP = 280; // height of the side view under the board, when voltage is s
 const TOP = 250; // volts at the top of the side view; nearer a charge the hill runs off the top
 let flag = null; // a spot to measure voltage from
 let readouts;
+let hunting = false; // looking for the spot where the two pushes cancel
 let redraw = () => {};
 
 const meters = (t) => ({ x: (t.gx / 2) * SQUARE, y: (t.gy / 2) * SQUARE });
@@ -57,7 +58,7 @@ function describe() {
     readouts.set("volts", "tick Show voltage");
     readouts.set("change", "–");
   }
-  readouts.set("sum", total < 0.05 ? "0 N/C: the pushes cancel" : `${newtons(total)}, pointing ${way.words} (${way.degrees}°)`);
+  readouts.set("sum", total < 0.05 ? `0 N/C: the pushes cancel${hunting && !things.b.off && things.a.nc ? ". You found the still spot" : ""}` : `${newtons(total)}, pointing ${way.words} (${way.degrees}°)`);
 }
 
 new p5((p) => {
@@ -66,6 +67,7 @@ new p5((p) => {
   let H = 520;
   let narrow = false;
   let held = null;
+  const sliders = {};
   let tooLong = false; // some arrow was drawn shorter than it is
   let placed = false;
   const handles = {};
@@ -158,10 +160,10 @@ new p5((p) => {
       handles[key] = el;
     }
     const controls = document.getElementById("controls");
-    SimKit.slider(controls, { label: "Charge A", min: -3, max: 3, step: 1, value: things.a.nc, unit: "nC", digits: 0, onChange: (v) => { things.a.nc = v; changed(); } });
-    SimKit.slider(controls, { label: "Charge B", min: -3, max: 3, step: 1, value: things.b.nc, unit: "nC", digits: 0, onChange: (v) => { things.b.nc = v; changed(); } });
+    sliders.a = SimKit.slider(controls, { label: "Charge A", min: -3, max: 3, step: 1, value: things.a.nc, unit: "nC", digits: 0, onChange: (v) => { things.a.nc = v; changed(); } });
+    sliders.b = SimKit.slider(controls, { label: "Charge B", min: -3, max: 3, step: 1, value: things.b.nc, unit: "nC", digits: 0, onChange: (v) => { things.b.nc = v; changed(); } });
     const parts = document.getElementById("parts");
-    SimKit.checkbox(parts, { label: "Put charge B on the board", checked: false, onChange: (on) => {
+    const onBoard = SimKit.checkbox(parts, { label: "Put charge B on the board", checked: false, onChange: (on) => {
       things.b.off = !on;
       // If the test point is sitting where B lands, step B aside
       while (on && Math.hypot(things.b.gx - things.probe.gx, things.b.gy - things.probe.gy) < 2) things.b.gx -= 2;
@@ -170,6 +172,15 @@ new p5((p) => {
     SimKit.checkbox(parts, { label: "Add the arrows tip to tail", checked: true, onChange: (on) => { show.tipToTail = on; changed(); } });
     SimKit.checkbox(parts, { label: "Show the push everywhere", checked: false, onChange: (on) => { show.everywhere = on; changed(); } });
     SimKit.checkbox(parts, { label: "Show voltage", checked: false, onChange: (on) => { show.voltage = on; p.windowResized(); } });
+    SimKit.button(document.getElementById("buttons"), { label: "Hunt for a still spot", onClick: () => {
+      hunting = true;
+      for (const [c, slider] of [[things.a, sliders.a], [things.b, sliders.b]]) { c.nc = 2; slider.set(2); }
+      things.b.off = false;
+      onBoard.input.checked = true;
+      // Start the test point away from the answer
+      move("probe", things.probe.gx, Math.min(rows() * 2 - 2, things.a.gy + 6), cols(), rows());
+      changed();
+    } });
     SimKit.button(document.getElementById("buttons"), { label: "Plant a flag at the ring", onClick: () => { flag = { ...meters(things.probe), gx: things.probe.gx, gy: things.probe.gy }; changed(); } });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     p.noLoop();

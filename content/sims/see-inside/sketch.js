@@ -7,9 +7,9 @@ const ask = new URLSearchParams(location.search);
 const mode = ["xray", "echo", "radio"].includes(ask.get("mode")) ? ask.get("mode") : "xray";
 const titles = { xray: "X-ray shadows", echo: "A picture from echoes", radio: "Listening to water" };
 const hints = {
-  xray: "A slice through a body, seen from above. X-rays go in on one side and a strip of film sits on the other. Thick or dense parts stop more of the rays and leave a paler shadow. Turn the tube, take shadows from many sides, and watch them add up to a picture of the slice.",
-  echo: "A probe on the skin sends a short pulse of ultrasound straight down. Each surface it meets sends a little back. The later an echo returns, the deeper the surface. Times are in millionths of a second, written µs. Slide the probe across and the echoes draw a picture.",
-  radio: "A row of things lies in a strong magnet. Water in the row answers a radio pulse, but only at one pitch, and that pitch is set by the strength of the magnetic field where the water is. Tune the radio and listen for an answer.",
+  xray: "A slice through a body, seen from above. X-rays go in on one side and a strip of film sits on the other. Thick or dense parts stop more of the rays and leave a paler shadow. Drag around the slice to turn the tube, take shadows from many sides, and watch them add up to a picture of the slice.",
+  echo: "A probe on the skin sends a short pulse of ultrasound straight down. Each surface it meets sends a little back. The later an echo returns, the deeper the surface. Times are in millionths of a second, written µs. Drag the probe across and the echoes draw a picture.",
+  radio: "A row of things lies in a strong magnet. Water in the row answers a radio pulse, but only at one pitch, and that pitch is set by the strength of the magnetic field where the water is. Drag along the chart to tune the radio and listen for an answer.",
 };
 const set = {
   xray: { kind: "leg", degrees: 0, show: true, shadows: [], seed: 1 + Math.floor(Math.random() * 9000) },
@@ -109,13 +109,48 @@ new p5((p) => {
       : mode === "echo" ? "A probe on the skin, the picture drawn so far from echoes, and a chart of the echoes that came back from the spot under the probe. The numbers are in the readings below."
       : "A row of fifteen places in a magnet, and a chart of how strongly water answered at each radio pitch tried so far. The numbers are in the readings below.");
     document.title = titles[mode]; $("title").textContent = titles[mode]; $("hint").textContent = hints[mode];
+    // Each view has one thing a finger can move, by dragging across its picture
+    let holding = null, turned;
+    const where = (e) => {
+      const box = canvas.elt.getBoundingClientRect(), k = W / box.width;
+      return { x: (e.clientX - box.left) * k, y: (e.clientY - box.top) * k };
+    };
+    const takes = (q) => {
+      if (mode === "xray") { const side = narrow ? 210 : 280, ax = narrow ? 20 : 30, ay = narrow ? 44 : 70; return q.x >= ax && q.x <= ax + side && q.y >= ay && q.y <= ay + side; }
+      if (mode === "echo") return q.y < (narrow ? 290 : 350) && q.x < (narrow ? W : 480);
+      return q.y > (narrow ? 250 : 200);
+    };
+    const carry = (e) => {
+      const q = where(e);
+      if (mode === "xray") {
+        const side = narrow ? 210 : 280, cx = (narrow ? 20 : 30) + side / 2, cy = (narrow ? 44 : 70) + side / 2;
+        // The tube follows the finger round the slice; half a turn shows every shadow there is
+        const deg = (Math.atan2(q.x - cx, cy - q.y) * 180) / Math.PI;
+        turned.set((Math.round(((deg + 360) % 180) / 5) * 5) % 180);
+        set.degrees = turned.value();
+      } else if (mode === "echo") {
+        const ax = narrow ? 50 : 60, aw = narrow ? W - 80 : 400;
+        turned.set(Math.max(0.25, Math.min(11.75, Math.round(((q.x - ax) / aw) * S.wide * 4) / 4)));
+        set.at = turned.value(); set.sweeping = false; set.seen.add(Math.floor((set.at / S.wide) * S.columns));
+      } else {
+        const gx = narrow ? 24 : 60;
+        turned.set(Math.max(-70, Math.min(70, Math.round((((q.x - gx) / (W - 2 * gx)) * 140 - 70) / 2) * 2)));
+        set.khz = turned.value(); set.sweeping = false;
+      }
+      describe();
+    };
+    canvas.elt.addEventListener("pointerdown", (e) => { if (!takes(where(e))) return; holding = true; canvas.elt.setPointerCapture(e.pointerId); carry(e); });
+    canvas.elt.addEventListener("pointermove", (e) => holding && carry(e));
+    for (const name of ["pointerup", "pointercancel"]) canvas.elt.addEventListener(name, () => (holding = null));
+    canvas.elt.addEventListener("touchstart", (e) => takes(where(e.touches[0])) && e.preventDefault(), { passive: false });
+    canvas.elt.addEventListener("touchmove", (e) => holding && e.preventDefault(), { passive: false });
     const controls = $("controls"), buttons = document.createElement("div");
     buttons.className = "buttons";
     if (mode === "xray") {
       readouts = SimKit.readouts($("readouts"), { angle: "Tube turned to", least: "Through the thickest part", taken: "Shadows taken" });
       let tick;
       select(controls, "Look inside", [["leg", "A lower leg"], ["chest", "A chest"], ["parcel", "A sealed parcel"]], set.kind, (v) => { set.kind = v; set.show = v !== "parcel"; tick.input.checked = set.show; fresh(); });
-      SimKit.slider(controls, { label: "Turn the X-ray tube", min: 0, max: 175, step: 5, value: 0, unit: "°", digits: 0, onChange: (v) => { set.degrees = v; describe(); } });
+      turned = SimKit.slider(controls, { label: "Turn the X-ray tube", min: 0, max: 175, step: 5, value: 0, unit: "°", digits: 0, onChange: (v) => { set.degrees = v; describe(); } });
       tick = SimKit.checkbox(controls, { label: "Show what is inside", checked: true, onChange: (on) => { set.show = on; redo = true; } });
       controls.append(buttons);
       SimKit.button(buttons, { label: "Take this shadow", primary: true, onClick: () => { if (!set.shadows.some((s) => s.degrees === set.degrees)) set.shadows.push({ degrees: set.degrees, sums }); describe(); } });
@@ -124,7 +159,7 @@ new p5((p) => {
     } else if (mode === "echo") {
       readouts = SimKit.readouts($("readouts"), { first: "First echo back after", deep: "So that surface is", count: "Echoes from this spot", reach: "This pitch reaches", split: "It can split surfaces" });
       select(controls, "Under the skin", [["layers", "Flat layers"], ["organ", "An organ with a stone in it"], ["mystery", "A hidden lump"]], set.kind, (v) => { set.kind = v; fresh(); });
-      SimKit.slider(controls, { label: "Probe is", min: 0.25, max: 11.75, step: 0.25, value: set.at, unit: "cm along", digits: 2, onChange: (v) => { set.at = v; set.sweeping = false; set.seen.add(Math.floor((v / S.wide) * S.columns)); describe(); } });
+      turned = SimKit.slider(controls, { label: "Probe is", min: 0.25, max: 11.75, step: 0.25, value: set.at, unit: "cm along", digits: 2, onChange: (v) => { set.at = v; set.sweeping = false; set.seen.add(Math.floor((v / S.wide) * S.columns)); describe(); } });
       SimKit.slider(controls, { label: "Pitch of the pulse", min: 2, max: 12, step: 1, value: set.mhz, unit: "MHz", digits: 0, onChange: (v) => { set.mhz = v; set.seen = new Set(); set.sweeping = false; describe(); } });
       controls.append(buttons);
       SimKit.button(buttons, { label: "Sweep the probe across", primary: true, onClick: () => { set.seen = new Set(); set.sweeping = 0; describe(); } });
@@ -133,7 +168,7 @@ new p5((p) => {
       readouts = SimKit.readouts($("readouts"), { base: "Water in the middle answers at", tuned: "Radio tuned to", place: "The field matches that pitch", loud: "Strength of the answer" });
       let tick;
       select(controls, "In the scanner", [["tubes", "Three tubes of water"], ["head", "A line through a head"], ["mystery", "A hidden row"]], set.kind, (v) => { set.kind = v; set.show = v !== "mystery"; tick.input.checked = set.show; fresh(); });
-      SimKit.slider(controls, { label: "Radio pitch, from the middle pitch", min: -70, max: 70, step: 2, value: 0, unit: "kHz", digits: 0, onChange: (v) => { set.khz = v; set.sweeping = false; describe(); } });
+      turned = SimKit.slider(controls, { label: "Radio pitch, from the middle pitch", min: -70, max: 70, step: 2, value: 0, unit: "kHz", digits: 0, onChange: (v) => { set.khz = v; set.sweeping = false; describe(); } });
       SimKit.slider(controls, { label: "Strength of the main magnet", min: 0.5, max: 3, step: 0.5, value: 1.5, unit: "tesla", digits: 1, onChange: (v) => { set.tesla = v; describe(); } });
       SimKit.checkbox(controls, { label: "Field grows from left to right", checked: true, onChange: (on) => { set.sloped = on; set.heard = new Map(); set.sweeping = false; describe(); } });
       tick = SimKit.checkbox(controls, { label: "Show the water", checked: true, onChange: (on) => { set.show = on; } });

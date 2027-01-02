@@ -7,6 +7,7 @@ const set = { v1: 12, v2: 6, r1: 100, r2: 200, r3: 100 };
 let loop = "left";
 const NAMES = { left: "The left loop", right: "The right loop", outer: "The outer loop" };
 let readouts;
+let walked = 0; // how many parts of the walk have been taken
 
 function describe() {
   const { into, out } = M.junction(set);
@@ -15,7 +16,8 @@ function describe() {
   readouts.set("o", M.tidy(out, "A"));
   readouts.set("s", steps.map((step) => `${step.change < 0 ? "−" : "+"}${M.tidy(step.change, "V")}`).join("  ") + "  = 0");
   const say = document.getElementById("say");
-  const text = M.say(set, loop);
+  const at = walked ? steps[walked - 1] : null;
+  const text = !at ? M.say(set, loop) : `Step ${walked} of ${steps.length}: across ${at.part} you go ${at.change < 0 ? "down" : "up"} ${M.tidy(at.change, "V")}, and you are now ${M.tidy(at.height, "V")} ${at.height < -0.005 ? "below" : "above"} where you started.${walked === steps.length ? " Back at the start, and back to zero." : ""}`;
   if (say.textContent !== text) say.textContent = text;
 }
 
@@ -48,7 +50,8 @@ new p5((p) => {
     canvas.elt.setAttribute("role", "img");
     canvas.elt.setAttribute("aria-label", "A circuit with three branches between a top junction and a bottom one: battery 1 and resistor 1 on the left, resistor 2 in the middle, battery 2 and resistor 3 on the right. Arrows show each branch's current. A chart of steps shows the voltage rising and falling around the chosen loop and ending where it began. The numbers below say the same.");
     readouts = SimKit.readouts(document.getElementById("readouts"), { i: "Into the top junction", o: "Out of it", s: "Around the loop" });
-    for (const name of M.LOOPS) buttons.push([name, SimKit.button(document.getElementById("loops"), { label: NAMES[name], onClick: () => { loop = name; changed(); } })]);
+    for (const name of M.LOOPS) buttons.push([name, SimKit.button(document.getElementById("loops"), { label: NAMES[name], onClick: () => { loop = name; walked = 0; changed(); } })]);
+    SimKit.button(document.getElementById("loops"), { label: "Walk it one step at a time", onClick: () => { walked = (walked % M.walk(set, loop).length) + 1; changed(); } });
     const controls = document.getElementById("controls");
     SimKit.slider(controls, { label: "Battery 1", min: 1, max: 12, step: 0.5, value: set.v1, unit: "V", digits: 1, onChange: (v) => { set.v1 = v; changed(); } });
     SimKit.slider(controls, { label: "Battery 2", min: 0, max: 12, step: 0.5, value: set.v2, unit: "V", digits: 1, onChange: (v) => { set.v2 = v; changed(); } });
