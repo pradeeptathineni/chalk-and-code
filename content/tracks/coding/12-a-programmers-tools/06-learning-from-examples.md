@@ -6,7 +6,7 @@ level: 2
 tags: [coding, ai, data]
 track: coding
 unit: a-programmers-tools
-prerequisites: [math.graphs-and-functions.coordinate-plane]
+prerequisites: [math.graphs-and-functions.the-coordinate-plane]
 sims: [learn-from-examples]
 sources:
   - { title: "scikit-learn user guide, Nearest Neighbors", url: "https://scikit-learn.org/stable/modules/neighbors.html", license: "BSD-3-Clause", use: reference }
