@@ -35,13 +35,13 @@ Now picture a pyramid with a square bottom and four triangle sides. You cut it l
 
 "A pyramid has triangle sides, so a cut through it makes a triangle."
 
-Let's try it. The pyramid has a square bottom and a point on top. Every side you can see is a triangle. We cut it level, halfway up. The answer is a triangle, with three corners.
+Let's try it. The pyramid has a square bottom and a point on top. Each of its four sides is a triangle. We cut it **level**, halfway up. Level means flat like a table top, the same way as the bottom. The sides are triangles, so the cut must be a triangle, with three edges.
 
-Stop here. Something about that looks wrong. What is it?
+Stop here. Think for a few seconds. Something is wrong with that. What is it?
 
 <details><summary>A hint</summary>
 
-Picture the knife going all the way through. Count the flat sides of the pyramid that the blade has to pass through on its way.
+Picture the knife going all the way through. How many flat sides of the pyramid does the blade pass through?
 
 </details>
 
@@ -49,11 +49,11 @@ Picture the knife going all the way through. Count the flat sides of the pyramid
 
 A **face** is one flat side of a solid. Each time the knife goes through a face, it leaves one straight edge on the cut.
 
-A level cut goes through all four triangle faces. Four faces give four edges. A triangle has only three, so it cannot be right.
+A level cut goes through all four triangle faces. Four faces give four edges. A triangle has only three, so it cannot be a triangle.
 
-The knife stays level, like the square bottom. So the cut is a smaller square.
+Which shape with four edges is it? The knife stays level, like the square bottom. The pyramid is the same on all four sides. So the four edges are the same length, with square corners. The cut is a smaller square.
 
-Check it the same way. The cut passes through four faces, and a square has four edges. It fits.
+Now check it the same way, by counting faces. The knife passes through four faces. A square has four edges. It fits.
 
 </details>
 
@@ -61,7 +61,7 @@ Check it the same way. The cut passes through four faces, and a square has four 
 
 The flat shape a cut makes is called a **cross-section**, and each face the knife goes through gives it one edge.
 
-A **level** cut runs the same way as the bottom. A **straight down** cut stands upright, like a wall.
+A **level** cut runs the same way as the bottom. A **straight down** cut goes from the top toward the bottom, standing like a wall.
 
 **A box.** Opposite faces of a box match.
 
@@ -94,11 +94,11 @@ Open the sim: [Slice a solid](../../../sims/slicer/index.html)
 The sim opens on a box with a level cut. The solid is on the left and the cut face is on the right.
 
 1. Move the slider **Where the cut is**. Does the cross-section change?
-2. Press **Straight down, across**. Guess the shape first, then look.
+2. Guess the shape of a straight down cut across the box. Then press **Straight down, across** and check.
 3. Press **Straight down, along**. Which face of the box does this cut match?
 4. Press **Square pyramid**, then **Level**. Move the slider up. What changes and what stays?
 5. Press **Straight down, across**. Start the slider in the middle, then move it one step at a time. When is the cut a triangle?
-6. Last, choose your own. Pick a solid, a cut and a place. Say the shape, count the faces, then look.
+6. Last, choose your own. Pick a solid, a cut and a place. Before you press or slide, say the shape and count the faces. Then check.
 
 ## Worked example
 
@@ -173,7 +173,7 @@ A triangle. Its bottom is as wide as the pyramid, and it is as tall as the pyram
 
 ## Where this goes next
 
-- [Volume: filling a box](./02-volume.md) uses cross-sections to count cubes.
+- [Volume: filling a box](./02-volume.md) fills a box with cubes, one level layer at a time.
 
 ## Sources and credits
 

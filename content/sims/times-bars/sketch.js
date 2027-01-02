@@ -11,6 +11,7 @@ let hidden = false;
 let readouts;
 let moreBtn;
 let hideBtn;
+let count;
 const press = (b, on) => { b.setAttribute("aria-pressed", String(on)); b.className = on ? "primary" : ""; };
 const total = () => (adding ? M.more(ben, n) : M.times(ben, n));
 const sum = () => (adding ? `${ben} + ${n}` : `${n} × ${ben}`);
@@ -19,6 +20,8 @@ function refresh() {
   if (!readouts) return;
   press(moreBtn, adding);
   press(hideBtn, hidden);
+  // The one number means copies or extra blocks, and its name says which
+  count.input.closest("label").querySelector(".row span").textContent = adding ? "Extra blocks" : "Times";
   hideBtn.textContent = hidden ? "Show Ana's total" : "Hide Ana's total";
   readouts.set("said", adding ? `${n} more than ${ben}` : `${n} times as many as ${ben}`);
   readouts.set("total", hidden ? "hidden" : `${sum()} = ${total()}`);
@@ -55,7 +58,7 @@ new p5((p) => {
     hideBtn = SimKit.button(buttons, { label: "Hide Ana's total", onClick: () => { hidden = !hidden; refresh(); } });
     readouts = SimKit.readouts(readoutBox, { said: "Ana has", total: "Ana's total" });
     SimKit.slider(controls, { label: "Ben's blocks", min: 1, max: 8, step: 1, value: ben, digits: 0, onChange: (v) => { ben = Math.round(v); refresh(); } });
-    SimKit.slider(controls, { label: "Times", min: 1, max: 6, step: 1, value: n, digits: 0, onChange: (v) => { n = Math.round(v); refresh(); } });
+    count = SimKit.slider(controls, { label: "Times", min: 1, max: 6, step: 1, value: n, digits: 0, onChange: (v) => { n = Math.round(v); refresh(); } });
     fit();
     refresh();
   };

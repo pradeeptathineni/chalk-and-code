@@ -35,9 +35,9 @@ Ben has 4 shells. Ana has 3 times as many shells as Ben. How many does Ana have?
 
 "3 times as many means 3 more."
 
-Let's try it. Ben has 4 shells. Ana has 3 times as many. So add 3 to 4. Ana has 7 shells.
+Let's try it. Ben has 4 shells. Ana has 3 times as many. So add 3 to 4: 4 + 3 = 7. Ana has 7 shells.
 
-Stop here. Something about 7 looks wrong. What is it?
+Stop here. Think for a few seconds. Something is wrong with 7. What is it?
 
 <details><summary>A hint</summary>
 
@@ -56,7 +56,7 @@ So make 3 groups of Ben's 4 shells.
 
 Ana has 3 × 4 = 12 shells.
 
-Check it the same way. Sort 12 shells into groups of 4. You get 3 full groups and nothing left over. It fits.
+Now check it the same way. Sort 12 shells into groups of 4. You get 3 full groups and nothing left over. It fits.
 
 The answer 7 is right for a different sentence: "Ana has 3 **more** shells than Ben."
 
@@ -79,7 +79,7 @@ The same kind of sentence can leave out a different number.
 - **The small amount is missing.** Ana has 12, which is 3 times as many as Ben. Split Ana's amount into 3 equal groups. 12 ÷ 3 = 4.
 - **The number of times is missing.** Ana has 12 and Ben has 4. Count how many of Ben's groups fit in Ana's. 12 ÷ 4 = 3.
 
-Ask one question first: which amount is the group being copied? It is the one named after "as".
+Ask one question first: which amount is the group being copied? It is the amount you compare with. In "3 times as many as Ben", it comes after the second "as".
 
 "Times as much" and "times as long" work the same way.
 
@@ -93,16 +93,16 @@ The sim opens with Ben's 4 blocks and one copy for Ana.
 
 1. Move the slider **Times** to 2, and then to 3. What is added each time?
 2. Move the slider **Ben's blocks**. Ana's copies change with it. Why?
-3. Press **Compare with "more"**. Now the same slider number is added as extra blocks. Which bar is longer?
+3. Set **Times** to 3 and count Ana's pink blocks. Press **Compare with "more"**. Now the slider's number is added as extra blocks. Does Ana have more blocks now, or fewer?
 4. Find a setting where "more" and "times" give the same total.
 5. Press **Hide Ana's total**. Work the total out, then press the same button again to check.
-6. Last, choose your own. Use both sliders to make Ana's total 24 in as many ways as you can.
+6. Last, press **Compare with "more"** again to go back to copies. Use both sliders to make Ana's total 24 in as many ways as you can.
 
 ## Worked example
 
 **A red ribbon is 18 cm long. That is 3 times as long as a blue ribbon. How long is the blue one?**
 
-1. The group being copied is the blue ribbon, named after "as".
+1. The group being copied is the blue ribbon. It is what the red one is compared with.
 2. Three copies of the blue ribbon make 18 cm.
 3. Split the red length into 3 equal parts. 18 ÷ 3 = 6.
 4. The blue ribbon is 6 cm.
@@ -165,7 +165,7 @@ Sam's 5 pages are the group. Priya has 4 copies of it. 4 × 5 = 20 pages.
 
 ## Try it outside the lesson
 
-**One thing to do today:** Lay out 3 spoons. Then lay out 2 times as many forks, and next to them 2 more forks. Count both rows.
+**One thing to do today:** Lay out 3 spoons. In a second row, lay out 2 times as many forks as spoons. In a third row, lay out 2 more forks than spoons. Count each row.
 
 **Worth keeping:** "More" adds extra. "Times" makes copies.
 

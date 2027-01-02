@@ -35,15 +35,15 @@ Mia walks to school. Here is how long it took on four days.
 |---|---|---|---|---|
 | Minutes | 6 | 9 | 11 | 14 |
 
-The times are not all the same. How different are they, on a usual day?
+The times are not all the same. How spread out are they?
 
 ## The common wrong idea
 
 "To see how spread out numbers are, take each one minus the mean, and add up what you get."
 
-Let's try it and see where it goes. The **mean** is the total shared out equally. Mia's four times add to 40 minutes. Shared over 4 days, the mean is 10 minutes.
+Let's try it. The **mean** is the total shared out equally. Add Mia's four times: 6 + 9 + 11 + 14 = 40 minutes. Share that over 4 days: 40 ÷ 4 = 10. The mean is 10 minutes.
 
-Now take each time minus the mean.
+Now take the mean away from each time.
 
 | Time | Time minus 10 |
 |---|---|
@@ -52,13 +52,13 @@ Now take each time minus the mean.
 | 11 | +1 |
 | 14 | +4 |
 
-Add the right-hand column. The total is 0. So the spread is 0 minutes, and Mia's times are not spread out at all.
+Add the right-hand column: −4 − 1 + 1 + 4 = 0. So the spread is 0 minutes. Mia's times are not spread out at all.
 
-Stop here. Something about that answer looks wrong. What is it?
+Stop here. Think for a few seconds. Something is wrong with that answer. What is it?
 
 <details><summary>A hint</summary>
 
-Look at the column of times, then at what an answer of nothing would say about them. Then look at the signs in the right-hand column.
+Look at the four times. Did every day take the same number of minutes? Then look at the signs in the right-hand column. What do they do when you add?
 
 </details>
 
@@ -66,7 +66,7 @@ Look at the column of times, then at what an answer of nothing would say about t
 
 A spread of 0 would mean every day took the same time. The table shows four different times. The minus numbers cancelled the plus numbers.
 
-A day that is 4 minutes early is just as far from the mean as a day that is 4 minutes late. So write each gap as a distance, with no sign.
+A day 4 minutes under the mean is as far from it as a day 4 minutes over. So write each gap as a distance, with no sign.
 
 | Time | Distance from 10 |
 |---|---|
@@ -75,9 +75,9 @@ A day that is 4 minutes early is just as far from the mean as a day that is 4 mi
 | 11 | 1 |
 | 14 | 4 |
 
-The distances add to 10 minutes. Shared over 4 days, that is 2.5 minutes.
+Add the distances: 4 + 1 + 1 + 4 = 10. Share that over 4 days: 10 ÷ 4 = 2.5 minutes.
 
-Check it the same way we checked the 0. Do the times differ? Yes, and 2.5 says they do. An average also has to sit between the smallest distance and the largest. The smallest is 1 and the largest is 4, so 2.5 fits.
+Now check it. The times differ, and 2.5 is not 0. An average also sits between the smallest distance and the largest. The smallest is 1 and the largest is 4, so 2.5 fits.
 
 </details>
 
@@ -109,9 +109,9 @@ Open the sim: [Gaps from the mean](../../../sims/mean-gaps/index.html)
 The sim opens on Mia's four times as four dots. Take the controls one at a time.
 
 1. Press **Show the mean**. A line appears. Is it in the middle of the dots?
-2. Press **Show the gaps**. Each dot gets a bar back to the line. Find the longest bar.
+2. Press **Show the gaps**. Each dot gets a bar back to the line. Which two bars are longest?
 3. Move the slider **Fourth number** to the right, one step at a time. Watch the mean line move, and watch the average gap.
-4. Move the slider **First number** until it matches the fourth. What happened to the average gap?
+4. Now you will set **First number** to 9 and **Fourth number** to 11. Will the average gap grow or shrink? Say it, then move the sliders.
 5. Now use all four sliders. Make the average gap 0. Where are the dots?
 6. Last, choose your own. Make two different pictures that have the same mean, one with a small average gap and one with a large one.
 
@@ -123,13 +123,13 @@ The sim opens on Mia's four times as four dots. Take the controls one at a time.
 |---|---|---|---|---|
 | Height in cm | 12 | 15 | 15 | 18 |
 
-1. Add the heights. The total is 60 cm.
-2. Divide by 4 plants. The mean is 15 cm.
+1. Add the heights: 12 + 15 + 15 + 18 = 60 cm.
+2. Divide by 4 plants: 60 ÷ 4 = 15. The mean is 15 cm.
 3. Find each gap from 15. Plants 1 and 4 are 3 cm away. Plants 2 and 3 are right on the mean, so their gap is 0.
-4. Add the gaps. The total is 6 cm.
-5. Divide by 4 plants. The average gap is 1.5 cm.
+4. Add the gaps: 3 + 0 + 0 + 3 = 6 cm.
+5. Divide by 4 plants: 6 ÷ 4 = 1.5. The average gap is 1.5 cm.
 
-So a plant in this group is usually about 1.5 cm from the mean.
+So on average, a plant in this group is 1.5 cm from the mean.
 
 ## Your turn (faded example)
 

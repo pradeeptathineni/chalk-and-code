@@ -33,34 +33,34 @@ The decimal 0.272727… never stops. The digits 27 come round again and again. W
 
 ## The common wrong idea
 
-"Write the digits you see over 100."
+"To turn a repeating decimal into a fraction, write the digits you see over 100."
 
-Let's try it on 0.272727…. We see the digits 27. There are two of them, so put 27 over 100. The fraction is $\frac{27}{100}$.
+Let's try it on 0.272727…. The digits we see are 27. Put 27 over 100. The fraction is $\frac{27}{100}$.
 
-Stop here. Check that answer before you trust it. Something is off. What is it?
+Stop here. Think for a few seconds. Check that answer before you trust it. What is off?
 
 <details><summary>A hint</summary>
 
-Turn the fraction back into a decimal. Lay it under the decimal you started with, digit by digit, and keep looking to the right.
+Turn your fraction back into a decimal. Write it under the decimal you started with. Compare them digit by digit, and keep looking to the right.
 
 </details>
 
 <details><summary>What went wrong, and the right way</summary>
 
-$\frac{27}{100}$ is 0.27 and then it stops. The decimal we started with goes on: 0.272727…. The fraction threw away everything after the first pair.
+$\frac{27}{100}$ is 0.27, and then it stops. The decimal we started with goes on: 0.272727…. The fraction threw away everything after the first pair.
 
-We need a way to deal with the endless tail. Give the number a name, $x$.
+We need a way to handle the digits that never stop. We will call them the **tail**. Give the number a name, $x$.
 
 $x = 0.272727…$
 
-The repeating block has two digits. So take 100 of them. That moves every digit two places to the left.
+Two digits repeat. So take 100 of them. Multiplying by 100 moves every digit two places to the left.
 
 $100x = 27.272727…$
 
-Both lines now have the same tail after the point. Subtract the first line from the second. The tails cancel.
+Both lines now have the same tail after the point. Subtract the first line from the second.
 
 - On the left, 100 of $x$ take away 1 of $x$ leaves $99x$.
-- On the right, 27.272727… take away 0.272727… leaves exactly 27.
+- On the right, 27.272727… take away 0.272727… leaves exactly 27. The tails cancel.
 
 So $99x = 27$.
 
@@ -68,9 +68,9 @@ Divide both sides by 99.
 
 $x = \frac{27}{99}$
 
-In lowest terms, that is $\frac{3}{11}$.
+Both 27 and 99 divide by 9. So $\frac{27}{99} = \frac{3}{11}$.
 
-Check it the same way. Divide 3 by 11. The digits are 0.272727…, and they go on repeating. It matches.
+Now check it the same way. Turn the fraction back into a decimal: 3 ÷ 11 = 0.272727…. It matches, all the way along.
 
 </details>
 

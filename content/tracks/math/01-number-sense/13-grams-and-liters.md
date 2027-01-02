@@ -35,13 +35,13 @@ How heavy is an apple? How much does your cup hold? You can make a good guess wi
 
 "The bigger thing is the heavier thing."
 
-Let's try it. On the table are a blown-up beach ball and a full bottle of water. The ball is much bigger than the bottle. So the ball is heavier.
+Let's try it. On the table are a blown-up beach ball and a full bottle of water. The bottle holds 1 liter. The ball is much bigger than the bottle. So the ball is heavier.
 
-Stop here. Something about that may be wrong. What is it?
+Stop here. Think for a few seconds. That answer is wrong. Why?
 
 <details><summary>A hint</summary>
 
-Imagine one in each hand. Then think about what is inside each of them.
+Imagine one in each hand. What is inside the ball? What is inside the bottle?
 
 </details>
 
@@ -49,9 +49,11 @@ Imagine one in each hand. Then think about what is inside each of them.
 
 The ball is big, but it is full of air. The bottle is small, but it is full of water. Size alone does not tell you how heavy a thing is.
 
-The right way is to weigh them, or to compare them with something you know. A liter bottle of water is about 1 kilogram. A beach ball is about 100 grams. A kilogram is 1,000 grams, so the bottle is about 10 times as heavy.
+The right way is to weigh both. We count how heavy a thing is in **grams** and **kilograms**. A gram is very small. A kilogram is 1,000 grams.
 
-Check it the same way, hand to hand. The small bottle pulls your hand down. The big ball barely does.
+The ball is about 100 grams. The bottle of water is about 1 kilogram, which is 1,000 grams. Since 1,000 ÷ 100 = 10, the bottle is about 10 times as heavy.
+
+Now check it the same way, one in each hand. The small bottle pulls your hand down. The big ball barely does.
 
 </details>
 
@@ -94,9 +96,9 @@ A number with no unit says little. "5" could be 5 grams or 5 kilograms.
 
 Open the sim: [Grams and liters](../../../sims/heft/index.html)
 
-The sim opens on a large apple. There are two tall boxes, one for your guess and one for the scale.
+The sim opens on a loaf of bread. There are two tall boxes, one for your guess and one for the scale.
 
-1. Move the slider **Your guess**. Choose how many grams you think the apple is.
+1. Move the slider **Your guess**. Choose how many grams you think the loaf is.
 2. Press **Check**. The scale shows the mass. Was your guess more or less?
 3. Press **Next thing**. Guess before you check, every time.
 4. Press **Liquids**. Now the slider guesses liters, and a jug does the measuring.
@@ -123,7 +125,7 @@ The sim opens on a large apple. There are two tall boxes, one for your guess and
 
 <details><summary>Answer</summary>
 
-10 − 2 = 8. The can holds that many liters.
+10 − 2 = 8. The can holds 8 liters.
 
 </details>
 
@@ -137,11 +139,11 @@ Kilograms. A grown-up is a big thing.
 
 </details>
 
-2. Four bottles each hold 2 liters. How much is that altogether?
+2. Five jugs each hold 2 liters. How much is that altogether?
 
 <details><summary>Answer</summary>
 
-4 × 2 = 8 liters.
+5 × 2 = 10 liters.
 
 </details>
 

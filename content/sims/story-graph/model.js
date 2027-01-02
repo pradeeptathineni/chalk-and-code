@@ -6,7 +6,7 @@ function storyGraphModel() {
   const STORIES = [
     { key: "bath", name: "Bath", up: "water in the bath", points: [[0, 0], [3, 8], [9, 8], [12, 0]], parts: ["The tap is running. The water rises.", "The tap is off and someone soaks. The water stays level.", "The plug is out. The water falls."] },
     { key: "walk", name: "Walk", up: "distance from home", points: [[0, 0], [4, 8], [7, 8], [12, 0]], parts: ["Walking away from home.", "Stopped. Still the same distance from home.", "Coming back, more slowly than going out."] },
-    { key: "phone", name: "Phone battery", up: "charge in the battery", points: [[0, 9], [6, 6], [8, 1], [12, 10]], parts: ["Light use. The charge falls slowly.", "Playing a game. The charge falls fast.", "Plugged in. The charge rises."] },
+    { key: "phone", name: "Phone battery", up: "charge in the battery", points: [[0, 9], [6, 6], [8, 1], [12, 7]], parts: ["Light use. The charge falls slowly.", "Playing a game. The charge falls fast.", "Plugged in. The charge rises."] },
   ];
   const STEPS = { rises: 3, flat: 0, falls: -3 };
   // A graph of three equal parts, starting in the middle so that two rises or two falls stay on the page

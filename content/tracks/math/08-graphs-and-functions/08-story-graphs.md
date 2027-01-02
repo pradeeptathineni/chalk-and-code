@@ -35,29 +35,31 @@ Leo left home, was out for a while, and came back. A graph of the trip goes up, 
 
 "The graph is a picture of the path, so a line going up means walking uphill."
 
-Let's try it. Leo's graph goes up, runs flat, then comes down. It looks like a hill with a flat top. So Leo walked up a hill, crossed the top, and walked down the other side.
+Let's try it. Here is Leo's graph in words. The line goes up for 5 minutes. It runs flat for 10 minutes. Then it comes down for 5 minutes, all the way to the bottom.
 
-The graph's labels are these. Along the bottom is **time in minutes**. Up the side is **distance from home in meters**.
+It looks like a hill with a flat top. So Leo walked up a hill, crossed the top, and walked down the other side. Leo finished far from home, past the hill.
 
-Stop here. Something about the hill story is wrong. What is it?
+The graph has two labels. Along the bottom is **time in minutes**. Up the side is **distance from home in meters**.
+
+Stop here. Think for a few seconds. Something is wrong with the hill story. What is it?
 
 <details><summary>A hint</summary>
 
-Read the words written up the side of the graph. Then ask what a point higher on the page stands for.
+Read the words written up the side. What does a point higher on the page stand for? Then ask what the end of the line says.
 
 </details>
 
 <details><summary>What went wrong, and the right way</summary>
 
-The side of the graph does not measure height above the ground. It measures how far Leo is from home. A higher point means farther from home, on ground that may be perfectly flat.
+The side of the graph does not measure height above the ground. It measures how far Leo is from home. A higher point means farther from home. The ground may be perfectly flat.
 
-So read each part again, left to right.
+So read each part again, from left to right.
 
 1. The line rises. Leo's distance from home grows, so Leo is walking away.
 2. The line is flat. The distance stays the same while time goes on, so Leo has stopped.
 3. The line falls. The distance shrinks, so Leo is coming back.
 
-Check it the same way, with the label. Does each part say something about distance from home? It does. No hill is needed.
+Now check the end of the line against the label. It is at the bottom, so the distance from home is 0. Leo is home again. The hill story put Leo far away, so it was wrong.
 
 </details>
 
@@ -94,10 +96,10 @@ The sim opens on a bath. The picture is on the left and the graph is on the righ
 
 1. Move the slider **Time** slowly from the start. Watch the water and the line grow together.
 2. Find the flat part. What is the bath doing then?
-3. Press **Walk**. Before you move **Time**, read the graph and tell the story aloud. Then play it.
+3. Press **Walk**. Before you move **Time**, read the graph and tell the story aloud. Then move **Time** to check.
 4. Press **Phone battery**. Which part is steepest? What was happening?
-5. Press **Make your own**. Change **First part** and watch the graph.
-6. Change **Middle part** and **Last part**. Now all three are yours. Tell the story of your graph to someone.
+5. Press **Make your own**. Press **First part** and watch the graph change.
+6. Press **Middle part** and **Last part**. Now all three are yours. Tell the story of your graph to someone.
 
 ## Worked example
 
@@ -111,16 +113,16 @@ The sim opens on a bath. The picture is on the left and the graph is on the righ
 
 ## Your turn (faded example)
 
-**A kettle is full. Someone pours out some tea. Then the kettle stands still.**
+**A kettle is full. Someone pours some of the water into a teapot. Then the kettle stands still.**
 
-1. Up the side is the $\square$ in the kettle.
+1. Up the side is the amount of $\square$ in the kettle.
 2. The line starts $\square$.
-3. While the tea is poured, the line $\square$.
+3. While the water is poured, the line $\square$.
 4. While the kettle stands, the line is $\square$.
 
 <details><summary>Answer</summary>
 
-Up the side is the water. The line starts high, falls while the tea is poured, and then is flat.
+Up the side is the amount of water. The line starts high, falls while the water is poured, and then is flat.
 
 </details>
 

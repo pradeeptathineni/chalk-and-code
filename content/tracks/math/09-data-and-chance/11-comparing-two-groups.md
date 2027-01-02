@@ -33,9 +33,9 @@ Now think of the heights of people born in June and people born in July. Could a
 
 ## The common wrong idea
 
-"If the means are the same distance apart, the difference is just as big."
+"If two tests both show a difference of 3 cm, they show it just as clearly."
 
-Let's try it. Here are bean plants, with heights in centimeters. There are two tests, and each test has a group in shade and a group in sun.
+Let's try it. Here are bean plants, with heights in centimeters. There are two tests. Each test has a group grown in shade and a group grown in sun.
 
 | Test | Group | Heights | Mean |
 |---|---|---|---|
@@ -44,21 +44,21 @@ Let's try it. Here are bean plants, with heights in centimeters. There are two t
 | Second | Shade | 4, 4, 16, 16 | 10 |
 | Second | Sun | 7, 7, 19, 19 | 13 |
 
-In the first test, the means are 3 cm apart. In the second test, the means are 3 cm apart too. So sun made an equally clear difference in both tests.
+In the first test, the means are 13 − 10 = 3 cm apart. In the second test, they are 13 − 10 = 3 cm apart too. So both tests show the difference just as clearly.
 
-Stop here. Something about that looks wrong. What is it?
+Stop here. Think for a few seconds. Something is wrong with that. What is it?
 
 <details><summary>A hint</summary>
 
-Pick up one plant with its label lost. Read down the list of heights in each test. Ask whether the height alone tells you where it grew.
+Pick up one plant that has lost its label. In each test, read down the list of heights. Can you tell from its height where it grew?
 
 </details>
 
 <details><summary>What went wrong, and the right way</summary>
 
-In the first test, every sun plant is taller than every shade plant. In the second test, some shade plants are taller than some sun plants. A plant 12 cm tall could easily be from either group. The difference of 3 cm is easy to see in one test and buried in the other.
+In the first test, every sun plant is taller than every shade plant. In the second test, some shade plants are taller than some sun plants. A 16 cm shade plant is taller than a 7 cm sun plant. The 3 cm is easy to see in one test and hidden in the other.
 
-So compare the 3 cm with how much plants in one group differ among themselves. That is the [average gap](./10-average-gap.md).
+So compare the 3 cm with how much the plants in one group differ among themselves. That is the [average gap](./10-average-gap.md).
 
 In the first test, every plant is 1 cm from its group's mean. The average gap is 1 cm. In the second test, every plant is 6 cm from its group's mean. The average gap is 6 cm.
 
@@ -67,7 +67,7 @@ Now ask how many average gaps fit into the difference.
 - First test: 3 ÷ 1 = 3. The means are 3 average gaps apart.
 - Second test: 3 ÷ 6 = 0.5. The means are half an average gap apart.
 
-Check it the same way, against the list of plants. Are the sun plants all taller than the shade plants? With 3 gaps apart, yes. With half a gap, no. The count agrees with the list.
+Now check it against the list. Is every sun plant taller than every shade plant? In the first test, yes. In the second test, no. A bigger count goes with the clearer difference.
 
 </details>
 
@@ -82,7 +82,7 @@ To judge a difference between two groups, measure it in average gaps.
 
 This works when the two groups have about the same average gap. All the groups in this lesson do.
 
-When the groups share many of the same values, we say they **overlap**. The more average gaps apart the means are, the less the groups overlap. There is no magic number where "small" turns into "big". The count tells you how much.
+When some numbers from one group fall among the numbers of the other, we say the groups **overlap**. The more average gaps apart the means are, the less the groups overlap. There is no magic number where "small" turns into "big". The count tells you how much.
 
 A clear difference between two small groups can still be luck. A fair test needs enough plants, chosen fairly, as in [Samples](./07-samples.md).
 
@@ -103,9 +103,9 @@ The sim opens on the first test. Blue dots grew in shade and pink dots in sun.
 
 ## Worked example
 
-**Two teams count the baskets they score. Blue has a mean of 20. Red has a mean of 26. Each has an average gap of 3. How far apart are they?**
+**Two teams count the baskets they score. Blue has a mean of 20. Red has a mean of 26. Each has an average gap of 3. How many average gaps apart are they?**
 
-1. The bigger mean minus the smaller mean is 26 minus 20.
+1. Take the smaller mean from the bigger one: 26 − 20.
 2. The difference is 6 baskets.
 3. The average gap is 3 baskets.
 4. Divide the difference by the average gap. 6 ÷ 3 = 2.

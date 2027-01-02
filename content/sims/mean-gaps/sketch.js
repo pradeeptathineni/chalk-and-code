@@ -74,7 +74,7 @@ new p5((p) => {
       p.stroke(Chalk.yellow);
       p.strokeWeight(2);
       p.line(x(mean), 30, x(mean), 210);
-      words(`mean ${M.say(mean)}`, x(mean), 16, Chalk.yellow);
+      words(`mean ${M.say(mean)}`, p.constrain(x(mean), 40, W - 40), 16, Chalk.yellow);
     }
     values.forEach((v, i) => {
       const y = 55 + i * 42;

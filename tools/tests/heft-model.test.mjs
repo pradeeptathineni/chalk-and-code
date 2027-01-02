@@ -13,6 +13,6 @@ test("every amount fits its slider and is one of its steps", () => {
 
 test("the verdict", () => {
   assert.equal(M.verdict(200, 200), "the same")
-  assert.equal(M.verdict(300, 200), "your guess was more")
-  assert.equal(M.verdict(0.5, 1), "your guess was less")
+  assert.equal(M.verdict(300, 200), "more than that")
+  assert.equal(M.verdict(0.5, 1), "less than that")
 })
