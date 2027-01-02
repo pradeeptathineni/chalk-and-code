@@ -105,7 +105,7 @@ Open the sim: [Fireflies in step](../../../sims/fireflies/index.html)
 Try this:
 1. Guess whether they will ever flash together. Then switch the rule on and watch the dial.
 2. **Hurry** is the size of the jump. Find a small one that still gets them in step.
-3. Make **How far it sees** small. What happens?
+3. Choose **Everything**, then make **How far it sees** small. What happens?
 4. Once they are in step, drag a lamp across them.
 
 ## Worked example
