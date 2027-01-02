@@ -6,7 +6,7 @@ level: 1
 tags: [atoms, molecules, particles]
 track: invisible-world
 unit: heat-and-atoms
-prerequisites: []
+prerequisites: [invisible-world.air-and-pressure.air-pushes]
 sims: [states-of-matter]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 13 (Temperature, Kinetic Theory, and the Gas Laws) and 14 (Heat and Heat Transfer Methods)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -16,13 +16,25 @@ estimatedMinutes: 25
 ---
 
 > **After this lesson you can:**
-> - explain that everything is made of tiny particles called atoms and molecules
-> - describe how small and how many they are
-> - give evidence that the particles are always moving
+> - explain that everything is made of tiny particles that never stop moving
+> - explain why things spread on their own, and why they spread faster when warm
+> - say what the zigzag of a tiny speck tells us
+
+## From earlier lessons
+
+- From [Air is stuff, and it pushes: the ocean of air we live at the bottom of](../07-air-and-pressure/01-air-pushes.md), unit 2: air is made of particles far too small to see, moving fast, and each hit is a tiny push.
+
+Before you go on: an empty-looking glass stands on a table. Is anything hitting its sides?
+
+<details><summary>Answer</summary>
+
+Yes. Air particles hit it from inside and out, all the time. If that was new, open the lesson above, then come back.
+
+</details>
 
 ## Start here
 
-First, one from daily life. You stir a spoonful of sugar into a cup of water until you can't see it. If you take a sip, can you tell the sugar is there?
+First, one from daily life. You stir sugar into water until you can't see it. If you take a sip, can you tell the sugar is there?
 
 <details><summary>Answer</summary>
 
@@ -30,25 +42,27 @@ Yes, the water tastes sweet. You already know this one: the sugar is still there
 
 </details>
 
-Drop a little food coloring into a glass of still water and don't stir. Come back in ten minutes. The color has spread all through the glass. Nobody touched it. What moved it?
+Put a drop of food coloring into still water and don't stir. Later the color has spread. Nobody touched it. What moved it?
 
 ## The common wrong idea
 
-"Solid things are solid all the way through, and things that look still are still."
+"Things that look still are still."
 
-It feels right because your desk looks smooth and stays where you put it.
+It feels right because your desk and a glass of water look as if nothing is happening.
 
-Everything, your desk, the air, your hand, is made of **particles** far too small to see: **atoms**, often joined into groups called **molecules**. And they are **never still**. In a solid they jiggle on the spot. In a liquid they slide past each other. In a gas they fly about freely. The food coloring spreads because slow swirls in the water carry it, and the water molecules keep bumping it around.
+Their parts are moving all the time, too small for you to see.
 
 ## The idea
 
-**How small?** Line up water molecules side by side and you'd need about **three and a half million** of them to make a row one millimeter long, a little more than the thickness of a credit card.
+**Everything is made of particles that never stop moving.** The particles are **atoms**, often joined into groups called **molecules**. In a solid they jiggle on the spot. In a liquid they slide past each other. In a gas they fly about freely.
 
-**How many?** There are more water molecules in one glass of water than there are glasses of water in all the oceans on Earth.
+**How small?** About three and a half million water molecules side by side make a row one millimeter long. There are more molecules in one glass of water than there are glasses of water in all the oceans.
 
-**How do we know they're moving?** In 1827 a scientist called Robert Brown looked through a microscope at tiny specks from inside pollen grains, floating in water. They were dancing about in little zigzags, never stopping. Nobody could explain it until 1905, when Albert Einstein worked out that the specks were being bombarded by water molecules too small to see, unevenly, from all sides. That was some of the strongest evidence that atoms are real.
+**So things spread on their own.** A molecule of coloring is bumped by water molecules from all sides, many times over. Each bump moves it a little, in a new direction. Bit by bit, the color wanders into the whole glass. In a real glass, slow swirls in the water (left from pouring, or from warm and cool patches rising and sinking) carry it too, and do much of the early spreading. The bumping goes on even when the swirls have died away.
 
-The particles also **pull on each other** a little when they're close. How strongly they pull, and how hard they jiggle, decides whether something is a solid, a liquid or a gas.
+**Warmer means faster.** In warm water the molecules move faster on average. The bumps come harder and more often, so the coloring gets around sooner.
+
+**How can we tell, if we can't see them?** In 1827 Robert Brown watched tiny specks from inside pollen grains, floating in water. They zigzagged without stopping. A speck is small enough that the hits on one side and the other don't quite even out, so it is shoved this way and that. Something much larger, like a pebble, takes so many hits that they very nearly cancel. In 1905 Albert Einstein worked out how far a speck should wander if molecules were doing this, and measurements then agreed. [How we know atoms](./04-how-we-know-atoms.md) follows that proof.
 
 ## Play with it
 
@@ -57,69 +71,81 @@ The particles also **pull on each other** a little when they're close. How stron
 Open the sim: [Solid, liquid, gas](../../../sims/states-of-matter/index.html)
 
 Try this:
-1. Press **Start again** and look closely at the solid. Are the particles perfectly still?
-2. Follow the pink particle as you warm things up. How does its movement change?
-3. Look at the colors: blue particles are moving slowly, yellow ones fast. Even at one temperature, are they all moving at the same speed?
+1. Press **Start again** and look closely at the solid. Are the particles still?
+2. Before you warm it, guess: will the pink particle wander further, or only shake harder where it is? Warm it slowly and watch when that changes.
+3. At one temperature, do all the particles move at the same speed? What does "on average" have to mean here?
 
 ## Worked example
 
-Why does food coloring spread faster in hot water than in cold water?
+Why does food coloring spread sooner in hot water than in cold?
 
-1. In hot water, the water molecules jiggle and move faster.
-2. They bump the coloring molecules harder and more often.
-3. So the coloring spreads **faster**. (Try it with two glasses side by side!)
+1. In hot water the molecules move faster on average.
+2. So they bump the coloring harder and more often.
+3. Each bit of coloring wanders further in each minute, so it spreads **sooner**. The swirls are stronger in hot water too, which helps.
 
 ## Your turn (faded example)
 
-You open a bottle of perfume at one end of a room, and a minute later someone at the other end smells it.
+Someone opens a bottle of perfume at one end of a still room, and later you smell it at the other.
 
-1. Perfume is made of molecules, and they ___ through the air.
-2. Air molecules keep ___ into them, spreading them out.
-3. So the smell ___.
+1. Perfume molecules leave the liquid and move into the ___.
+2. Air molecules ___ them again and again, each time in a new direction.
+3. On a colder day the smell would take ___ (more / less) time.
 
 <details><summary>Answer</summary>
 
-The perfume molecules fly off into the air, get carried by moving air and bumped around by air molecules, and spread out until some reach the other person's nose.
+Air, bump, more. Drifts of air carry the smell as well, as swirls do in water.
+
+</details>
+
+## Say why
+
+Why does coloring spread through water that nobody stirs, and why sooner when the water is warm? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Water molecules never stop moving, and they bump the coloring from all sides.
+- Each bump shifts it in a new direction, so over time it wanders everywhere.
+- Warmer water means faster molecules, so harder and more frequent bumps.
 
 </details>
 
 ## Practice
 
-1. Can you see a single atom with an ordinary microscope?
+1. Why don't you notice the particles in your desk moving?
 
 <details><summary>Answer</summary>
 
-No. Atoms are hundreds to thousands of times smaller than the smallest thing light microscopes can show. Scientists use special microscopes that "feel" the surface with an incredibly sharp tip to make pictures of atoms.
+Each jiggles a tiny distance around its own place, all in different directions, so the desk as a whole stays put.
 
 </details>
 
-2. Why don't you notice the particles in your desk moving?
+2. A speck of smoke zigzags under a microscope. A marble beside it doesn't. Why?
 
 <details><summary>Answer</summary>
 
-They only jiggle on the spot, over tiny distances, and they all jiggle in different directions, so on average the desk stays put.
+Both are hit from all sides. On the speck the hits don't quite even out. The marble takes so many more that they very nearly do, and it is far heavier as well.
 
 </details>
 
 ## Check yourself
 
-1. What is everything made of?
-2. You don't stir. Why does food coloring still spread through water?
-3. Do the particles in a solid move?
+1. What is everything made of, and what are those things doing?
+2. Why is a tiny speck in water evidence of molecules we can't see?
+3. New case: you drop one sugar cube into a glass of iced tea and another into hot tea, and don't stir. Which tea is sweet at the top sooner? Why?
 
 <details><summary>Answer</summary>
 
-1. Everything is made of tiny particles, such as atoms and molecules. Their arrangement and motion make different materials.
-2. The water is never still. Slow swirls carry the color, and water molecules keep bumping it around.
-3. Yes. Solid particles vibrate around fixed places. They cannot travel freely through the solid.
+1. Particles (atoms and molecules), which are always moving.
+2. It zigzags with nothing you can see pushing it. Uneven hits from molecules explain it.
+3. The hot tea. Its molecules move faster, so they knock sugar molecules off the cube and about the glass sooner.
 
 </details>
 
 ## Try it outside the lesson
 
-**One thing to do today:** add one drop of food coloring to a clear glass of cool water, don't stir, and look every few minutes.
+**One thing to do today:** put one drop of food coloring into a glass of cold water and one into a glass of warm tap water, without stirring. Guess which spreads first, then watch.
 
-**Worth keeping:** everything is made of tiny particles that never stop moving.
+**Worth keeping:** everything is made of particles that never stop moving, and they move faster when warmer.
 
 ## Where this goes next
 

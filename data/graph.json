@@ -2460,10 +2460,10 @@
       "href": "tracks/invisible-world/10-radioactivity/01-unstable-atoms"
     },
     {
-      "id": "sim.half-life",
+      "id": "sim.geiger-counter",
       "type": "sim",
-      "label": "half-life",
-      "href": "sims/half-life/index.html"
+      "label": "geiger-counter",
+      "href": "sims/geiger-counter/index.html"
     },
     {
       "id": "invisible-world.radioactivity.half-life",
@@ -2475,6 +2475,12 @@
       "unit": "radioactivity",
       "summary": "Discover that you can't predict when one atom will decay, yet a crowd of them halves like clockwork, and how that lets us date ancient bones.",
       "href": "tracks/invisible-world/10-radioactivity/02-half-life"
+    },
+    {
+      "id": "sim.half-life",
+      "type": "sim",
+      "label": "half-life",
+      "href": "sims/half-life/index.html"
     },
     {
       "id": "invisible-world.radioactivity.living-with-radiation",
@@ -2531,12 +2537,6 @@
       "unit": "radioactivity",
       "summary": "Use a count and a background count to say what a source adds, and say how far to trust a count.",
       "href": "tracks/invisible-world/10-radioactivity/05-the-geiger-counter"
-    },
-    {
-      "id": "sim.geiger-counter",
-      "type": "sim",
-      "label": "geiger-counter",
-      "href": "sims/geiger-counter/index.html"
     },
     {
       "id": "invisible-world.radioactivity.distance-and-shields",
@@ -10682,6 +10682,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "invisible-world.sound-you-cant-hear.infrasound",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.sound-you-cant-hear.infrasound",
       "target": "sim.hearing-range",
       "type": "uses-sim"
@@ -10737,7 +10742,17 @@
       "type": "part-of"
     },
     {
+      "source": "invisible-world.air-and-pressure.air-pushes",
+      "target": "invisible-world.air-and-pressure.pressure-and-weather",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.air-and-pressure.suck-or-push",
+      "target": "invisible-world.air-and-pressure.pressure-and-weather",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.air-and-pressure.why-things-float",
       "target": "invisible-world.air-and-pressure.pressure-and-weather",
       "type": "prerequisite"
     },
@@ -10787,6 +10802,11 @@
       "type": "part-of"
     },
     {
+      "source": "invisible-world.air-and-pressure.air-pushes",
+      "target": "invisible-world.heat-and-atoms.jiggling-particles",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.heat-and-atoms.jiggling-particles",
       "target": "sim.states-of-matter",
       "type": "uses-sim"
@@ -10798,6 +10818,11 @@
     },
     {
       "source": "invisible-world.heat-and-atoms.jiggling-particles",
+      "target": "invisible-world.heat-and-atoms.temperature-and-heat",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.kinds-and-changes",
       "target": "invisible-world.heat-and-atoms.temperature-and-heat",
       "type": "prerequisite"
     },
@@ -11112,13 +11137,18 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.pushes-without-touching.static-electricity",
+      "target": "invisible-world.radioactivity.unstable-atoms",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.light-we-cant-see.x-rays-and-gamma-rays",
       "target": "invisible-world.radioactivity.unstable-atoms",
       "type": "prerequisite"
     },
     {
       "source": "invisible-world.radioactivity.unstable-atoms",
-      "target": "sim.half-life",
+      "target": "sim.geiger-counter",
       "type": "uses-sim"
     },
     {
@@ -11148,6 +11178,11 @@
     },
     {
       "source": "invisible-world.radioactivity.half-life",
+      "target": "invisible-world.radioactivity.living-with-radiation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.radioactivity.unstable-atoms",
       "target": "invisible-world.radioactivity.living-with-radiation",
       "type": "prerequisite"
     },
