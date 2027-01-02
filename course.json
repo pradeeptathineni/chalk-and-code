@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:893ba09e72c53cc6139ef44a5b195cdd883361ac1654bbb3237a847eeaed7172",
+  "version": "sha256:9b6003a6d46fae0031d6de2cd077f09b05a842a49d99564449ea55ce142a6817",
   "units": [
     {
       "id": "math.number-sense",
@@ -151,7 +151,8 @@
         "math.powers-and-roots.zero-and-negative-exponents",
         "math.powers-and-roots.scientific-notation",
         "math.powers-and-roots.square-roots",
-        "math.powers-and-roots.the-slide-rule"
+        "math.powers-and-roots.the-slide-rule",
+        "math.powers-and-roots.how-things-spread"
       ]
     },
     {
@@ -216,7 +217,8 @@
         "coding.decisions-and-variables.if-and-else",
         "coding.decisions-and-variables.keeping-score",
         "coding.decisions-and-variables.a-timer",
-        "coding.decisions-and-variables.random-numbers"
+        "coding.decisions-and-variables.random-numbers",
+        "coding.decisions-and-variables.rules-that-remember"
       ]
     },
     {
@@ -434,7 +436,8 @@
       "lessons": [
         "robots.behaviors.states",
         "robots.behaviors.which-behavior-wins",
-        "robots.behaviors.safe-stops"
+        "robots.behaviors.safe-stops",
+        "robots.behaviors.flashing-together"
       ]
     },
     {
