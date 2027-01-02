@@ -54,7 +54,8 @@ window.SimSteps = (sim) => {
       const held = document.activeElement?.dataset?.key;
       buttons.textContent = controls.textContent = "";
       sim.controls(ui);
-      if (held) [...buttons.children].find((b) => b.dataset.key === held)?.focus();
+      // A button that went away leaves the keyboard on the first one, not nowhere
+      if (held) ([...buttons.children].find((b) => b.dataset.key === held) ?? buttons.firstElementChild)?.focus();
     },
   };
 
