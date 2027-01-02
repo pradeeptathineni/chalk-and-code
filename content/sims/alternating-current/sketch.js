@@ -1,4 +1,5 @@
 // Turning coil: a coil turning in a magnet, and the alternating voltage it makes. The physics is in model.js.
+// A finger can take the coil and spin it at any speed, either way; the chart then traces the voltage as it is made.
 
 const A = AcModel;
 const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -6,17 +7,25 @@ const WINDOW = 4; // seconds across the chart
 const set = { hertz: 0.75, turns: 300, swap: false, hand: 0 };
 let clock = 0;
 let readouts;
+// Spinning by hand: where the coil is, how fast it has been going (radians a second), and the last few seconds of volts
+let hand = null;
+const live = () => {
+  const volts = A.peak(set.turns, hand.speed / (2 * Math.PI)) * Math.cos(hand.angle);
+  return set.swap ? volts * Math.sign(Math.cos(hand.angle) || 1) : volts;
+};
 
 // With reduced motion the coil is turned by hand: the slider's angle stands in for the time
 const now = () => (still ? set.hand / 360 / set.hertz : clock);
+const angleNow = () => (hand ? hand.angle : A.angleAt(set.hertz, now()));
+const voltsNow = () => (hand ? live() : A.voltage(set.turns, set.hertz, now(), set.swap));
 const millivolts = (v) => `${(v * 1000).toFixed(0)} mV`;
 
 function describe() {
-  const top = A.peak(set.turns, set.hertz);
-  readouts.set("f", `${set.hertz.toFixed(2)} Hz`);
-  readouts.set("t", `${A.period(set.hertz).toFixed(2)} s`);
-  readouts.set("p", millivolts(top));
-  readouts.set("v", millivolts(A.voltage(set.turns, set.hertz, now(), set.swap)));
+  const hertz = hand ? Math.abs(hand.speed) / (2 * Math.PI) : set.hertz;
+  readouts.set("f", `${hertz.toFixed(2)} Hz`);
+  readouts.set("t", hertz > 0.02 ? `${A.period(hertz).toFixed(2)} s` : "not turning");
+  readouts.set("p", millivolts(A.peak(set.turns, hertz)));
+  readouts.set("v", millivolts(voltsNow()));
 }
 
 new p5((p) => {
@@ -63,6 +72,40 @@ new p5((p) => {
       changed();
     } });
     document.getElementById("say").textContent = still ? "Motion is reduced, so turn the coil with the slider. The chart shows the whole pattern." : "The voltage swings one way and then the other, once each turn.";
+    const parts = document.getElementById("parts");
+    const motor = SimKit.button(parts, { label: "Let the motor turn it", onClick: () => {
+      hand = null;
+      motor.hidden = true;
+      if (still) p.noLoop();
+      changed();
+      p.redraw();
+    } });
+    motor.hidden = true;
+    const at = (e) => { const r = canvas.elt.getBoundingClientRect(); return { x: ((e.clientX - r.left) / r.width) * W, y: ((e.clientY - r.top) / r.height) * H }; };
+    const middle = () => (narrow ? { x: W / 2, y: 150 } : { x: 280, y: 120 });
+    const onCoil = (point) => Math.hypot(point.x - middle().x, point.y - middle().y) < 110;
+    const pointed = (point) => Math.atan2(-(point.y - middle().y), point.x - middle().x);
+    let held = null;
+    canvas.elt.addEventListener("touchstart", (e) => { if (onCoil(at(e.touches[0]))) e.preventDefault(); }, { passive: false });
+    canvas.elt.addEventListener("pointerdown", (e) => {
+      const point = at(e);
+      if (!onCoil(point)) return;
+      canvas.elt.setPointerCapture(e.pointerId);
+      // The arm follows the finger from wherever it was, by either of its two ends
+      const angle = angleNow();
+      hand ??= { angle, past: [], speed: 0, clock: 0, trace: [] };
+      held = pointed(point);
+      motor.hidden = false;
+      document.getElementById("say").textContent = "You are turning it. Faster makes more voltage, and stopping makes none.";
+      p.loop();
+    });
+    canvas.elt.addEventListener("pointermove", (e) => {
+      if (held === null || !hand) return;
+      const next = pointed(at(e));
+      hand.angle += ((next - held + 3 * Math.PI) % (2 * Math.PI)) - Math.PI;
+      held = next;
+    });
+    for (const type of ["pointerup", "pointercancel"]) canvas.elt.addEventListener(type, () => (held = null));
     window.addEventListener("chalk-theme-change", () => p.redraw());
     if (still) p.noLoop();
     p.windowResized();
@@ -102,7 +145,7 @@ new p5((p) => {
       p.line(ax, ly, ax - 8, ly + 5);
     }
     // The coil seen end on: an arm with a wire end on each side
-    const angle = A.angleAt(set.hertz, now());
+    const angle = angleNow();
     const reach = Math.min(gap / 2 - 30, tall / 2 - 14);
     const ax = Math.cos(angle) * reach;
     const ay = -Math.sin(angle) * reach;
@@ -123,7 +166,7 @@ new p5((p) => {
   function lamp(x, y, w, h) {
     const cx = x + w / 2;
     const cy = y + h / 2 - 6;
-    const volts = A.voltage(set.turns, set.hertz, now(), set.swap);
+    const volts = voltsNow();
     const part = volts / A.peak(500, 1.5);
     // The glow follows the power, which goes as the voltage squared, so it is bright twice in each turn
     const glow = p.color(Chalk.yellow);
@@ -174,6 +217,17 @@ new p5((p) => {
       p.line(tx(t), mid - 4, tx(t), mid + 4);
       words(`${t} s`, tx(t), bottom + (narrow ? 18 : 14), Chalk.dim, 12);
     }
+    if (hand) {
+      // What your own turning has made, the newest at the right
+      p.noFill();
+      p.stroke(Chalk.yellow);
+      p.strokeWeight(2.5);
+      p.beginShape();
+      for (const [when, volts] of hand.trace) p.vertex(tx(when - hand.clock + WINDOW), vy(Math.max(-full, Math.min(full, volts))));
+      p.endShape();
+      words("voltage you are making", right, y + (narrow ? 14 : 10), Chalk.yellow, 13, p.RIGHT);
+      return;
+    }
     p.noFill();
     p.stroke(Chalk.yellow);
     p.strokeWeight(2.5);
@@ -201,7 +255,19 @@ new p5((p) => {
   }
 
   p.draw = () => {
-    if (!still) {
+    if (hand) {
+      const dt = Math.max(0.001, Math.min(p.deltaTime, 100) / 1000);
+      hand.clock += dt;
+      // Fingers report in jumps, so the speed is how far it went over the last sixth of a second
+      hand.past.push([hand.clock, hand.angle]);
+      while (hand.past.length > 2 && hand.past[0][0] < hand.clock - 0.17) hand.past.shift();
+      const [since, from] = hand.past[0];
+      hand.speed = hand.clock - since > 0.05 ? (hand.angle - from) / (hand.clock - since) : 0;
+      if (Math.abs(hand.speed) < 0.05) hand.speed = 0;
+      hand.trace.push([hand.clock, live()]);
+      while (hand.trace[0][0] < hand.clock - WINDOW) hand.trace.shift();
+      if (p.frameCount % 6 === 0) describe();
+    } else if (!still) {
       clock += Math.min(p.deltaTime, 100) / 1000;
       if (p.frameCount % 6 === 0) describe();
     }

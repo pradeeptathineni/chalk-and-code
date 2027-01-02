@@ -6,6 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Sums on paper: adding and taking away in columns, and rounding to a place</title>
     <link rel="stylesheet" href="../lib/sim.css" />
+    <style>
+      #mine .cols { display: flex; justify-content: flex-end; gap: 6px; margin-bottom: 8px; }
+      #mine .cols div { display: grid; justify-items: center; gap: 4px; flex: 1; max-width: 72px; padding: 4px; border-radius: 8px; border: 2px solid transparent; }
+      #mine .cols div.wrong { border-color: var(--chalk-pink); }
+      #mine .cols b { font-size: 0.8rem; color: var(--chalk-dim); }
+      #mine label { display: flex; align-items: center; gap: 4px; min-height: 32px; font-size: 0.85rem; }
+      #mine input[type="text"] { width: 100%; min-height: 44px; text-align: center; font-size: 22px; border-radius: 8px; border: 1px solid var(--board-line); background: var(--board); color: var(--chalk); }
+    </style>
   </head>
   <body>
     <main class="sim">
@@ -13,6 +21,7 @@
       <p class="hint" id="hint"></p>
       <div class="buttons" id="views"></div>
       <div class="stage" id="stage" role="img" aria-label="Two whole numbers written in place-value columns and added or taken away, or one number on a stretch of number line between the two round numbers nearest to it. The numbers are repeated below."></div>
+      <div id="mine" hidden></div>
       <div class="readouts" id="readouts" aria-live="polite"></div>
       <div class="controls" id="controls"></div>
       <div class="buttons" id="buttons"></div>

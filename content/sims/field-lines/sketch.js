@@ -8,6 +8,9 @@
 //
 // Add up the field from every pole and you get the field anywhere on the board.
 // A compass needle lines up with it. Like poles push apart; unlike poles pull together.
+//
+// A finger carries anything by its middle, turns a magnet by either end, and a tap on a charge changes its sign. The
+// arrow shows the push or pull on the one last touched, from everything else together.
 
 const W = 960;
 const H = 560;
@@ -16,6 +19,9 @@ const MAGNET_T = 34; // thickness
 
 let things = []; // magnets: {kind:"magnet", x, y, angle}; charges: {kind:"charge", x, y, q}
 let dragging = null;
+let picked = null;
+const MOST = 6;
+const SPOTS = [[480, 120], [480, 440], [150, 130], [810, 430], [810, 130], [150, 430]];
 let showLines, showCompass, readouts;
 
 function setup2Magnets() {
@@ -70,7 +76,7 @@ function fieldAt(x, y, list, skipOwner) {
 function forceOnSecond() {
   if (things.length < 2) return null;
   const list = poles();
-  const b = things[1];
+  const b = things.includes(picked) ? picked : things[1];
   let fx = 0;
   let fy = 0;
   for (const p of list.filter((p) => p.owner === b)) {
@@ -78,12 +84,13 @@ function forceOnSecond() {
     fx += p.q * f.fx;
     fy += p.q * f.fy;
   }
-  // Positive "towards" means the second object is pulled towards the first.
-  const a = things[0];
+  // Positive "towards" means it is pulled towards its nearest neighbor.
+  const others = things.filter((t) => t !== b);
+  const a = others.reduce((best, t) => (Math.hypot(t.x - b.x, t.y - b.y) < Math.hypot(best.x - b.x, best.y - b.y) ? t : best), others[0]);
   const dx = a.x - b.x;
   const dy = a.y - b.y;
   const d = Math.hypot(dx, dy) || 1;
-  return { fx, fy, towards: (fx * dx + fy * dy) / d, size: Math.hypot(fx, fy) };
+  return { fx, fy, on: b, towards: (fx * dx + fy * dy) / d, size: Math.hypot(fx, fy) };
 }
 
 new p5((p) => {
@@ -107,18 +114,49 @@ new p5((p) => {
     const presets = [["Two magnets", setup2Magnets], ["One magnet", setup1Magnet], ["Two charges", setupCharges]].map(([label, setup], i) =>
       SimKit.button(buttons, { label, onClick: () => { setup(); pick(i); } }));
     const pick = (on) => presets.forEach((b, i) => { b.className = i === on ? "primary" : ""; b.setAttribute("aria-pressed", i === on); });
-    pick(0);
-    SimKit.button(buttons, { label: "Flip the right one", onClick: flip });
+    const asked = new URLSearchParams(location.search).get("mode") === "charges" ? 2 : 0;
+    pick(asked);
+    SimKit.button(buttons, { label: "Flip the picked one", onClick: () => flip(things.includes(picked) ? picked : things[things.length - 1]) });
+    SimKit.button(buttons, { label: "Add a magnet", onClick: () => add({ kind: "magnet", angle: 0 }) });
+    SimKit.button(buttons, { label: "Add a charge", onClick: () => add({ kind: "charge", q: 1 }) });
+    SimKit.button(buttons, { label: "Take one away", onClick: () => {
+      things = things.filter((t) => t !== (things.includes(picked) ? picked : things[things.length - 1]));
+      picked = null;
+    } });
+    stage.tabIndex = 0;
+    stage.setAttribute("role", "application");
+    stage.setAttribute("aria-label", "Magnets and charges. The arrow keys move the picked one, the letter T turns a magnet, F flips it, and N picks the next.");
+    stage.addEventListener("keydown", (event) => {
+      if (!things.length) return;
+      const one = things.includes(picked) ? picked : (picked = things[0]);
+      const step = { ArrowLeft: [-20, 0], ArrowRight: [20, 0], ArrowUp: [0, -20], ArrowDown: [0, 20] }[event.key];
+      const key = event.key.toLowerCase();
+      if (step) move(one, one.x + step[0], one.y + step[1]);
+      else if (key === "t" && one.kind === "magnet") one.angle += Math.PI / 8;
+      else if (key === "f") flip(one);
+      else if (key === "n") picked = things[(things.indexOf(one) + 1) % things.length];
+      else return;
+      event.preventDefault();
+    });
 
     readouts = SimKit.readouts(document.getElementById("readouts"), { what: "The two are", how: "How strongly" });
-    setup2Magnets();
-    if (new URLSearchParams(location.search).get("mode") === "charges") { setupCharges(); pick(2); }
+    (asked === 2 ? setupCharges : setup2Magnets)();
   };
 
   p.windowResized = () => SimKit.fit(p, stage, W / H);
 
-  function flip() {
-    const t = things[things.length - 1];
+  function add(thing) {
+    if (things.length >= MOST) return;
+    const [x, y] = SPOTS.find(([sx, sy]) => things.every((t) => Math.hypot(t.x - sx, t.y - sy) > 120)) ?? SPOTS[0];
+    picked = Object.assign(thing, { x, y });
+    things.push(picked);
+  }
+  const move = (thing, x, y) => {
+    thing.x = Math.min(W - 40, Math.max(40, x));
+    thing.y = Math.min(H - 40, Math.max(40, y));
+  };
+  function flip(t) {
+    if (!t) return;
     if (t.kind === "magnet") t.angle += Math.PI;
     else t.q = -t.q;
   }
@@ -136,17 +174,34 @@ new p5((p) => {
         bestD = d;
       }
     }
+    // An end of a magnet is further from its middle than the finger's reach to the middle
+    for (const t of things) {
+      if (t.kind !== "magnet") continue;
+      const along = (mx() - t.x) * Math.cos(t.angle) + (my() - t.y) * Math.sin(t.angle);
+      const aside = Math.abs((my() - t.y) * Math.cos(t.angle) - (mx() - t.x) * Math.sin(t.angle));
+      if (Math.abs(along) > MAGNET_L / 4 && Math.abs(along) < MAGNET_L / 2 + 40 && aside < 40) {
+        dragging = picked = t;
+        turning = along > 0 ? 0 : Math.PI;
+        return false;
+      }
+    }
     dragging = best;
-    if (best) return false;
+    turning = null;
+    if (!best) return;
+    picked = best;
+    pressed = { x: mx(), y: my() };
+    return false;
   };
+  let turning = null, pressed = null;
   p.mouseDragged = () => {
     if (!dragging) return;
-    dragging.x = Math.min(W - 40, Math.max(40, mx()));
-    dragging.y = Math.min(H - 40, Math.max(40, my()));
+    if (turning !== null) dragging.angle = Math.atan2(my() - dragging.y, mx() - dragging.x) + turning;
+    else move(dragging, mx(), my());
     return false;
   };
   p.mouseReleased = () => {
-    dragging = null;
+    if (dragging?.kind === "charge" && pressed && Math.hypot(mx() - pressed.x, my() - pressed.y) < 10) flip(dragging);
+    dragging = pressed = null;
   };
 
   p.draw = () => {
@@ -246,11 +301,11 @@ new p5((p) => {
       return;
     }
     const pulling = f.towards > 0;
-    readouts.set("what", pulling ? "pulling together (attracting)" : "pushing apart (repelling)");
+    readouts.set("what", things.length > 2 ? `the arrowed one is ${pulling ? "pulled towards" : "pushed from"} its nearest neighbor` : pulling ? "pulling together (attracting)" : "pushing apart (repelling)");
     const s = f.size * 1e7;
     readouts.set("how", s > 150 ? "very strongly" : s > 40 ? "strongly" : s > 10 ? "a little" : "hardly at all");
     // Arrow on the second object showing the push or pull it feels.
-    const b = things[1];
+    const b = f.on;
     const scale = Math.min(110, 15 + 6 * Math.sqrt(s));
     SimKit.arrow(p, b.x, b.y - 40, (scale * f.fx) / f.size, (scale * f.fy) / f.size, Chalk.yellow);
     // A rim of the board's color keeps the word clear of the needles behind it
