@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:e1523aab8d28d80525fa4074551d242026c43c446ec3d3abe4ba029594b16532",
+  "version": "sha256:78f697f65dbeb7267e0a748623d03fe16a1ee09cd659c31f67b7f57ed005c695",
   "units": [
     {
       "id": "math.number-sense",
@@ -896,11 +896,11 @@
       "title": "Parts with personality (Electricity and electronics)",
       "lessons": [
         "electricity.parts-with-personality.leds",
+        "electricity.parts-with-personality.inside-a-diode",
         "electricity.parts-with-personality.motors-and-buzzers",
         "electricity.parts-with-personality.buzzers",
         "electricity.parts-with-personality.sensors",
         "electricity.parts-with-personality.voltage-divider",
-        "electricity.parts-with-personality.inside-a-diode",
         "electricity.parts-with-personality.inside-a-battery"
       ]
     },
