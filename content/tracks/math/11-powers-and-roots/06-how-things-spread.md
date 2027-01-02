@@ -80,7 +80,7 @@ Try this:
 1. Find the smallest chance that still lets it take over.
 2. Let each one meet 8, then let them meet anyone.
 3. Give some of the field protection. How much is enough?
-4. Press **Try it 100 times**. The same settings can end in different ways.
+4. Press **Everything**, then **Try it 100 times**. The same settings can end in different ways.
 
 ## Worked example
 
