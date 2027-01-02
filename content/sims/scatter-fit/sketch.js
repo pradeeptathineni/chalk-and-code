@@ -56,7 +56,7 @@ new p5((p) => {
     if (SimKit.keepWords && !p.wordsFloor) SimKit.keepWords(p);
     p.textFont("Helvetica");
     p.noLoop();
-    document.getElementById("hint").textContent = "Each dot is one thing measured twice. Steer the yellow line through the middle of the cloud, then use it to predict.";
+    document.getElementById("hint").textContent = "Each dot is one thing measured twice. Drag the ends of the yellow line through the middle of the cloud. Drag a dot, or tap to add one, and see what one odd dot does.";
     for (const [k, set] of Object.entries(SETS)) setButtons[k] = SimKit.button(document.getElementById("modes"), { label: set.label, onClick: () => load(k) });
     const controls = document.getElementById("controls");
     slope = SimKit.slider(controls, { label: "Your line: slope", min: -3, max: 3, step: 0.01, value: 0, digits: 2, onChange: refresh });
@@ -64,6 +64,54 @@ new p5((p) => {
     guess = SimKit.slider(controls, { label: "Predict for", min: 0, max: 100, step: 1, value: 50, digits: 1, onChange: refresh });
     SimKit.checkbox(controls, { label: "Show the misses", onChange: (on) => { misses = on; refresh(); } });
     SimKit.checkbox(controls, { label: "Show the best-fit line", onChange: (on) => { best = on; refresh(); } });
+    const put = (slider, value) => slider.set(Math.max(Number(slider.input.min), Math.min(Number(slider.input.max), value)));
+    const frame = () => ({ x: 48, y: 14, w: p.width - 62, h: p.height - 58 });
+    const spot = (x, y) => { const s = SETS[key], g = frame(); return [g.x + ((x - s.lo[0]) / (s.hi[0] - s.lo[0])) * g.w, g.y + g.h - ((y - s.lo[1]) / (s.hi[1] - s.lo[1])) * g.h]; };
+    const value = (px, py) => { const s = SETS[key], g = frame(); return [s.lo[0] + ((px - g.x) / g.w) * (s.hi[0] - s.lo[0]), s.lo[1] + ((g.y + g.h - py) / g.h) * (s.hi[1] - s.lo[1])]; };
+    const within = ([x, y]) => { const s = SETS[key]; return [Math.max(s.lo[0], Math.min(s.hi[0], x)), Math.max(s.lo[1], Math.min(s.hi[1], y))]; };
+    let moved = false;
+    // Drag on the picture; elsewhere a finger still scrolls the page
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * p.width) / box.width, ((e.clientY - box.top) * p.height) / box.height]; };
+    // A dot, or else one of the two ends of your line
+    const grabbed = (e) => {
+      const [px, py] = at(e), s = SETS[key], { m, b } = line();
+      let best = null, far = 16;
+      points.forEach((q, i) => { const [x, y] = spot(q[0], q[1]); const d = Math.hypot(px - x, py - y); if (d < far) { far = d; best = i; } });
+      if (best !== null) return best;
+      for (const [name, x] of [["left", s.lo[0]], ["right", s.hi[0]]]) {
+        const [ex, ey] = spot(x, m * x + b);
+        if (Math.abs(px - ex) < 44 && Math.abs(py - ey) < 30) return name;
+      }
+      return null;
+    };
+    const move = (e) => {
+      moved = true;
+      const to = value(...at(e)), s = SETS[key], { m, b } = line();
+      if (typeof held === "number") points[held] = within(to);
+      else {
+        const y1 = held === "left" ? to[1] : m * s.lo[0] + b, y2 = held === "right" ? to[1] : m * s.hi[0] + b;
+        put(slope, (y2 - y1) / (s.hi[0] - s.lo[0]));
+        put(start, (y1 + y2) / 2);
+      }
+      refresh();
+    };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => (held = null));
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("pointerdown", () => (moved = false));
+    // A tap on bare board adds a dot: try one far from the others
+    el.addEventListener("click", (e) => {
+      if (moved || grabbed(e) !== null || points.length >= 60) return;
+      const [px, py] = at(e), g = frame();
+      if (px < g.x || px > g.x + g.w || py < g.y || py > g.y + g.h) return;
+      points.push(value(px, py));
+      refresh();
+    });
+    SimKit.button(document.getElementById("buttons"), { label: "Put the dots back", onClick: () => load(key) });
     readouts = SimKit.readouts(document.getElementById("readouts"), { a: "Your line", b: "Typical miss", c: "Your prediction", d: "Best fit's typical miss" });
     load(key);
   };
@@ -102,6 +150,9 @@ new p5((p) => {
     const draw = (mm, bb, color, weight) => { p.stroke(color); p.strokeWeight(weight); p.line(X(set.lo[0]), Y(mm * set.lo[0] + bb), X(set.hi[0]), Y(mm * set.hi[0] + bb)); };
     if (best) { const f = fit(); draw(f.m, f.b, Chalk.green, 2); }
     draw(m, b, Chalk.yellow, 2.5);
+    // Handles at the ends of your line
+    p.noStroke(); p.fill(Chalk.yellow);
+    for (const x of [set.lo[0], set.hi[0]]) p.circle(Math.max(g.x + 8, Math.min(g.x + g.w - 8, X(x))), Y(m * x + b), 16);
     p.noStroke(); p.fill(Chalk.blue); for (const [x, y] of points) p.circle(X(x), Y(y), 8);
     const gx = guess.value(), gy = m * gx + b;
     p.stroke(Chalk.yellow); p.strokeWeight(1); p.drawingContext.setLineDash([4, 4]);
