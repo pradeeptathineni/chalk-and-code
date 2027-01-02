@@ -104,7 +104,7 @@ This motor has the 5 Ω coil from the table.
 
 Try this:
 1. Press **Everything**. Pick **Motor**, and set 3 V. Read the current and the back voltage. Check them with the rule.
-2. You are about to hold the shaft. Will the current rise, fall, or stay the same? Work out the number, then tick **Hold the shaft**.
+2. You are about to hold the shaft. Will the current rise, fall, or stay the same? Work out the number, then tick the box named "Hold the shaft".
 3. Let go, and set 2 V. Predict the current with the shaft held, then check.
 4. Swap the leads. What turns around, and why?
 5. Raise the voltage above 4.5 V. What does the sim warn you about?
