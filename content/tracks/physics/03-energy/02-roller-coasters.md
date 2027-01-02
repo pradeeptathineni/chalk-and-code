@@ -97,9 +97,9 @@ Read what that says.
 
 [![Roller coaster energy simulation](../../../sims/energy-coaster/preview.png)](../../../sims/energy-coaster/index.html)
 
-Open the sim: [Roller coaster energy](../../../sims/energy-coaster/index.html) and press **Everything**.
+Open the sim: [Roller coaster energy](../../../sims/energy-coaster/index.html)
 
-1. Release from 6 m with a 4 m hill and no friction. Where is the bar for motion energy tallest? Say why from the drop.
+1. Press **Everything**. Release from 6 m with a 4 m hill and no friction. Where is the bar for motion energy tallest? Say why from the drop.
 2. Use $v^2 = 2gh$ to predict the speed at the lowest point, 0.5 m up. Then release, pause it there, and read **Speed**.
 3. Predict first: with **Mass of the car and riders** at 400 kg in place of 100, will it be faster, slower, or the same? Release again. Which readings did change?
 4. Raise the middle hill to 7 m. Predict where the cart turns back, then release.
