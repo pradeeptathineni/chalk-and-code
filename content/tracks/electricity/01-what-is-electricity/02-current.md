@@ -66,10 +66,10 @@ One more thing to know. Long ago, scientists chose to draw current from the **+*
 Open the sim: [Charges in a wire](../../../sims/charge-flow/index.html)
 
 Try this:
-1. Set the battery push to 1 cell, press **Restart the count**, and wait until **Time** shows 10 s. How many charges passed the line?
-2. Predict the count for 2 cells in the same 10 s. Then check.
+1. Press **3**, leave the battery at 1 cell, and press **Count 5 s**. How many charges passed each counter?
+2. Predict the counts for 2 cells in the same 5 s. Then check.
 3. Watch one blue electron. Then watch the whole crowd. Which tells you sooner that something is flowing?
-4. Compare the yellow arrow with the way the electrons drift.
+4. Press **Everything**. Compare the yellow arrow with the way the electrons drift.
 
 ## Worked example
 

@@ -62,9 +62,10 @@ On a position–time graph, $\frac{\Delta x}{\Delta t}$ is rise over run. So:
 Open the sim: [Motion graphs](../../../sims/motion-graphs/index.html)
 
 Try this:
-1. Keep $a = 0$. Run with $v_0 = 1$, then $v_0 = 4$. Compare the slopes on the position graph.
+1. Press **Numbers** and keep $a = 0$. Run with $v_0 = 1$, then $v_0 = 4$. Compare the slopes on the position graph.
 2. Set $v_0 = -3$. Before pressing Go, predict which way the position line will tilt.
 3. With $a = 0$, the velocity graph is always a flat line. Why?
+4. Press **1** and drag the cart yourself. Make a flat part, then a steep part.
 
 ## Worked example
 

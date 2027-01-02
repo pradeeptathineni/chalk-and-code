@@ -85,3 +85,27 @@ html, body {
   font-size: 0.95rem;
 }
 .readouts span b { color: var(--chalk-yellow); font-weight: 600; }
+
+/* A sim built up in steps (lib/sim-steps.js): the task, the picture, and the controls on one phone screen */
+.sim.steps { gap: 6px; padding: 8px; }
+.sim.steps h1 { font-size: var(--sim-text, 1rem); }
+.sim.steps .buttons { gap: 4px; }
+.sim.steps .buttons button { flex: 1 0 auto; min-width: 40px; padding: 4px 7px; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.sim.steps .step-row button.ready { border: 2px solid var(--sim-accent, var(--chalk-yellow)); }
+.task { margin: 0; min-height: 2.9em; font-weight: 600; font-size: var(--sim-label, 0.9375rem); }
+.said { margin: 0; min-height: 2.9em; color: var(--chalk-dim); font-size: var(--sim-label, 0.9375rem); }
+.sim.steps .stage canvas { touch-action: manipulation; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.sim.steps .stage canvas:focus-visible { outline: 2px solid var(--chalk-blue); outline-offset: 2px; }
+.sim.steps .controls { display: flex; flex-direction: column; gap: 2px; border: 0; padding: 0; }
+.sim.steps .control { flex-direction: row; align-items: center; gap: 10px; }
+.sim.steps .control .row { display: contents; }
+.sim.steps .control input[type="range"] { order: 1; flex: 1; min-width: 0; }
+.sim.steps .control output { order: 2; min-width: 4.2em; text-align: right; }
+.sim.steps .readouts:empty, .sim.steps .buttons:empty { display: none; }
+/* On a phone the lesson around it already names it, and the room goes to the picture */
+@media (max-width: 599px) {
+  .sim.steps h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+/* Six steps in one row on a phone, and as many controls to a row as fit */
+.sim.steps .buttons button { font-size: 0.875rem; padding: 4px 6px; }
+.sim.steps .step-row button { min-width: 32px; }

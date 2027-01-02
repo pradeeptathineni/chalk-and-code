@@ -76,7 +76,7 @@ with $M$ the world's mass and $R$ its radius. So $g$ isn't a number to memorize.
 
 Open the sim: [Two pulls](../../../sims/two-pulls/index.html)
 
-1. Press **Earth and Moon** and write down the pull.
+1. Press **Numbers**, then **Earth and Moon**, and write down the pull.
 2. Halve **Centers apart, in thousand km** to 192. Predict the new pull first. Then halve it again.
 3. Put the distance back. Double **Mass of A, in Earths**. Then double **Mass of B, in Moons** as well. What is the pull now, as a multiple of where you started?
 4. Find two different settings that give exactly the same pull as the real Earth and Moon.
