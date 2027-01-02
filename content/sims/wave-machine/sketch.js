@@ -94,9 +94,8 @@
         ui.button("Upside-down pulse from the right", () => send(ui, -1, -1));
       }
       if (ui.has(3)) for (const [key, label] of Object.entries(FAR)) ui.button(label, () => {
+        // The wave on the rope stays: only what the far end is tied to changes
         set.far = key;
-        steady = false;
-        still();
         ui.rebuild();
         words(ui);
         ui.say(key === "wall" ? "The far end is tied to a wall and can't move. Send a pulse." : key === "ring" ? "The far end is a ring, free to slide up and down a pole. Send a pulse." : "A wave runs off the far end.");

@@ -161,11 +161,17 @@
       } });
       if (!ui.has(2)) return;
       ui.button(free ? "Hold them" : "Let go", () => {
-        const going = !free;
-        place(ui);
-        free = going;
+        // They are let go, or stopped, where the learner has them. Only a pair that has flown out of the picture is put back
+        const gone = [planet, moon].some((o) => o.x < 0 || o.y < 0 || o.x > ui.W || o.y > ui.H);
+        free = !free;
+        if (gone) { const going = free; place(ui); free = going; }
+        planet.vx = planet.vy = moon.vx = moon.vy = 0;
+        ended = false;
+        turn = 0;
+        angle = null;
+        trails = [[], []];
         ui.rebuild();
-        ui.say(going ? "Both move. The lighter one moves more, with the same pull." : "The two arrows are the two pulls.");
+        ui.say(free ? "Both move. The lighter one moves more, with the same pull." : "The two arrows are the two pulls.");
       }, { key: "free" });
       if (ui.has(3)) ui.button("Circle it", () => {
         P.circle(planet, moon);
@@ -293,8 +299,8 @@
         dot(g, ...back, 6 / z, "#fff");
       }
       const dx = moon.x - planet.x, dy = moon.y - planet.y, r = Math.hypot(dx, dy);
-      // Fourteen dots long for the real moon at the starting distance, on any screen, and never past halfway
-      const long = Math.min(r * 0.48, 14 * moon.m * ((W * 0.44) / r) ** 2), ux = dx / r, uy = dy / r;
+      // Each arrow starts at its body's edge, 24 long for the real moon at the starting distance, and stops short of the middle
+      const long = Math.max(0, Math.min((r - planet.r - moon.r) / 2 - 1, 24 * moon.m * ((W * 0.44) / r) ** 2)), ux = dx / r, uy = dy / r;
       for (const o of [planet, moon]) {
         const shine = g.createRadialGradient(o.x - o.r * 0.4, o.y - o.r * 0.4, 1, o.x, o.y, o.r);
         shine.addColorStop(0, "#fff");
@@ -302,8 +308,8 @@
         shine.addColorStop(1, o === moon ? "#6b675d" : "#174a86");
         dot(g, o.x, o.y, o.r, shine);
       }
-      arrow(g, planet.x, planet.y, planet.x + ux * long, planet.y + uy * long, "#ffd45c", 4 / z);
-      arrow(g, moon.x, moon.y, moon.x - ux * long, moon.y - uy * long, "#ffd45c", 4 / z);
+      arrow(g, planet.x + ux * planet.r, planet.y + uy * planet.r, planet.x + ux * (planet.r + long), planet.y + uy * (planet.r + long), "#ffd45c", 4 / z);
+      arrow(g, moon.x - ux * moon.r, moon.y - uy * moon.r, moon.x - ux * (moon.r + long), moon.y - uy * (moon.r + long), "#ffd45c", 4 / z);
       // Each name sits on the side away from the other body, clear of the arrows
       for (const [o, other] of [[planet, moon], [moon, planet]]) text(g, o.name, o.x, other.y < o.y ? o.y + o.r + 16 : o.y - o.r - 8, "#dfe6ee");
       g.restore();
