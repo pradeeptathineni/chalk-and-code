@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:0916d86dc21024c5e5ebb4defa9c61a7af0936e43e27b59725926ded9149a3e5",
+  "version": "sha256:32e87e22b6df70139a062b71a625a2e457cb5ab4b78b8ada25c6d321882571b5",
   "units": [
     {
       "id": "math.number-sense",
@@ -770,8 +770,8 @@
       "lessons": [
         "invisible-world.air-and-pressure.air-pushes",
         "invisible-world.air-and-pressure.suck-or-push",
-        "invisible-world.air-and-pressure.pressure-and-weather",
-        "invisible-world.air-and-pressure.why-things-float"
+        "invisible-world.air-and-pressure.why-things-float",
+        "invisible-world.air-and-pressure.pressure-and-weather"
       ]
     },
     {

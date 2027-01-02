@@ -125,7 +125,7 @@ On a rough wall, air leaks in through the gaps under the rubber, so the pressure
 
 ## Where this goes next
 
-- [Pressure, heat and the weather](./03-pressure-and-weather.md)
+- [Why things float: the push from below](./04-why-things-float.md)
 
 ## Sources and credits
 
