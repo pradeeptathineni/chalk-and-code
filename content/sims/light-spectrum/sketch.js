@@ -120,6 +120,8 @@ new p5((p) => {
   const xOf = (m) => BAR.x + ((LOG_LONG - Math.log10(m)) / (LOG_LONG - LOG_SHORT)) * BAR.w;
 
   p.setup = () => {
+
+    SimKit.calm(p);
     stage = document.getElementById("stage");
     p.createCanvas(W, H).parent(stage);
     fit();

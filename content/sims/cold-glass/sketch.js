@@ -35,6 +35,8 @@ new p5((p) => {
   let clock = 0;
 
   p.setup = () => {
+
+    SimKit.calm(p);
     stage = $("stage");
     const canvas = p.createCanvas(W, H);
     canvas.parent(stage);

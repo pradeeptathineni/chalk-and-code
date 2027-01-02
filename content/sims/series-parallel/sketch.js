@@ -150,6 +150,8 @@
     ],
     view: (ui, css) => (ui.step === BUILD ? [340, 262] : css < 600 ? [340, 250] : [560, 250]),
     reset(ui) {
+      // With reduced motion the dots start still, and Play sets them moving
+      ui.paused = ui.calm;
       if (ui.step === BUILD) {
         // What the learner built stays until they clear it
         ui.out = SimKit.readouts(ui.readouts, { total: "Battery current", each: "Current in each bulb" });

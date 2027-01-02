@@ -36,6 +36,8 @@ new p5((p) => {
   let turnsCtl, currentCtl, coreCtl, switchBtn, reverseBtn, autoBtn, emBtn, genBtn;
 
   p.setup = () => {
+
+    SimKit.calm(p);
     stage = document.getElementById("stage");
     p.createCanvas(W, H).parent(stage);
     SimKit.fit(p, stage, W / H);

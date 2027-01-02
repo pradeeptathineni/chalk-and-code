@@ -32,6 +32,8 @@ new p5((p) => {
   const dots = Array.from({ length: 60 }, (_, i) => ({ x: (i * 0.618) % 1, y: (i * 0.4142) % 1 }));
 
   p.setup = () => {
+
+    SimKit.calm(p);
     stage = $("stage");
     const canvas = p.createCanvas(W, H);
     canvas.parent(stage);
