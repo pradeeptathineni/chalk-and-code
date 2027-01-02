@@ -23,7 +23,7 @@ defaultView: learn
 ## From earlier lessons
 
 - From [Lists: many values, one name](./01-lists.md), unit 8: the first item in a list is at position 0, and `.append(x)` adds `x` to the end.
-- From [for and while](../05-from-blocks-to-python/04-for-and-while.md), unit 5: `for` runs once for each thing it is given.
+- From [for and while](../05-from-blocks-to-python/04-for-and-while.md), unit 5: `for i in range(n)` runs once for each number.
 - From [Inputs and outputs](../06-functions-and-your-own-tools/02-inputs-and-outputs.md), unit 6: `return` hands a value back and ends the function.
 
 In nums = [4, 9, 2], what is nums[1]?
@@ -203,7 +203,7 @@ It prints:
 
 ## Your turn (faded example)
 
-Finish `short_words` so it returns the words with fewer than 5 letters.
+Finish `short_words` so it returns the words with fewer than 5 letters. `len` also counts the letters in a word.
 
 ```text
 def short_words(words):

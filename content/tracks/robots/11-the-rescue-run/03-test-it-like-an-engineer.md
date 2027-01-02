@@ -73,7 +73,7 @@ A friend shows you a video of their robot finishing the rescue. It is a great ru
 
 Ten rows are too many to hold in your head, so they are boiled down to three numbers.
 
-- **The count.** Home in 10 of 10. This is the one requirement R6 asks about.
+- **The count.** R6 counts the runs that did all of R1 to R5: found the far room, signaled, raised no false alarm, and got home within 180 seconds. Here that is 10 of 10.
 - **The mean.** Add the ten times and divide by ten: 42.3 seconds.
 - **The range.** The quickest and the slowest: 33.6 to 56.4 seconds.
 
@@ -161,7 +161,7 @@ Something close on the right: curve left. Something close on the left: curve rig
 
 **Decide.** With the sensors at 70° the worst test of thirty had 6 bumps. The unchanged robot never did better than 12. The two do not overlap at all, so the rule with that angle helped, and one test is enough to see it.
 
-At 40° a usual test falls from 34 bumps to 9. The ranges touch only at their ends, 18 against 12, so two or three tests settle it.
+At 40° a usual test falls from 34 bumps to 9. The ranges overlap only near their ends, from 12 to 18, so two or three tests settle it.
 
 At 20° the same rule makes the robot worse: a usual test has 57 bumps against 34. Sensors that point almost forward mostly see what the front sensor already sees, and the rule fires in the wrong places. But look at the ranges. They overlap from 27 to 56, so a single test of each could easily show the worse robot ahead. A difference this size needs several tests before you can call it.
 
@@ -178,9 +178,9 @@ Now the times. The mean times of the four robots overlap almost completely, apar
 | C | 8 of 10 | 73.1 s |
 | D | 6 of 10 | 116.8 s |
 
-R6 asks for 8 of 10. This robot passed twice and failed twice, with no change between tests. Over all forty runs it came home 28 times, which is 7 in 10. A robot that sits near the line needs more runs before you can call it. A robot that scores 10 of 10 six times in a row does not.
+R6 asks for 8 of 10 runs that do everything. A run that didn't get home can't count, so tests A and D fail. B and C can pass only if their runs home also did R1 to R3 and R5. Nothing changed between the tests. Over all forty runs it came home 28 times, which is 7 in 10. A robot that sits near the line needs more runs before you can call it. A robot that scores 10 of 10 six times in a row does not.
 
-The design that looked close on paper is the worst of the three in the yard. Paper told you where to start. The test told you what was true.
+The design that looked close on paper came home 7 times in 10, while the balanced robot came home every time. Paper told you where to start. The test told you what was true.
 
 **With a real robot:** ten runs take an afternoon, so plan them. Put the robot down at the same mark each time, charge the battery first, and fill in the table as you go. A different start, or a tired battery that slows the motors, would mix a second change into your runs. Do not leave out the bad runs. They are the ones you learn from.
 
@@ -196,7 +196,7 @@ A robot nobody can check is a story. Finish with one page in your notebook that 
 
 ## Your turn (faded example)
 
-Ten runs of a robot gave these times home, in seconds: 50, 62, 48, 55, 51, 70, 49, 53, 52. One run did not come home.
+Ten runs of a robot gave these times home, in seconds: 50, 62, 48, 55, 51, 70, 49, 53, 52. One run did not come home. The runs that came home did everything else R6 asks.
 
 ```text
 count: home in ____ of 10

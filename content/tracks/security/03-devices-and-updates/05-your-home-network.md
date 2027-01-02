@@ -83,7 +83,7 @@ If the maker has stopped updating a box, no setting fixes that. Plan to replace 
 - **Visitors.** You can't know what is on a friend's phone, and neither can they.
 - **Smart gadgets:** TVs, cameras, plugs, speakers. Many are rarely updated, and one that is taken over can see everything beside it.
 
-Laptops, phones, and the printer stay on the main network. Then a bad gadget reaches only other gadgets.
+Laptops, phones, and the printer stay on the main network. Then a bad gadget can't reach your main devices.
 
 One catch: a phone on the main network usually can't cast to a TV on the guest one. A family that casts has two fair choices. Keep the TV on the main network and make sure it updates itself, or join the phone to the guest network when casting. Some boxes also keep guest devices apart from each other, which is better still.
 

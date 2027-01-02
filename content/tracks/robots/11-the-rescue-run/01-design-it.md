@@ -156,7 +156,7 @@ This is a **decision table**. Each row is a design, each column is something the
 |---|---|---|---|---|
 | Fast, short way | 22.3 s | no, it reads as stalled | 1 | may never get home |
 | Fast, long way | 15.8 s | not needed | 5 | more turns to go wrong, a harder program |
-| Balanced, short way | 13.4 s | yes, slowly | 1 | 5 seconds lost on each gravel crossing |
+| Balanced, short way | 13.4 s | yes, slowly | 1 | 5 seconds spent on each gravel crossing |
 | Strong, short way | 16.1 s | yes, at full speed | 1 | slow everywhere else |
 
 On this evidence balanced by the short way is the first design to try, with strong as the safe second choice. That is a prediction too. Only R6, the ten runs, can confirm it, and that is the last lesson of this unit.

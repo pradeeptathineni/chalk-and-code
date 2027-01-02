@@ -131,7 +131,7 @@ Every part you have met is here, with its real size. Three stations are in the a
 
 ## Worked example
 
-A crystal set has a 47,000 ohm resistor and a capacitor of 0.0000000047 farads (4.7 nF) across its earpiece. How long does the capacitor take to empty, and does that fit between the carrier and the sound?
+A crystal set has a 47,000 ohm resistor and a capacitor of 0.0000000047 farads (4.7 nF) across its earpiece. What is the capacitor's time constant, and does that fit between the carrier and the sound?
 
 1. **The rule:** time = resistance × capacitance.
 2. **Work it out:** 47,000 × 0.0000000047 = 0.00022 seconds, about a fifth of a thousandth of a second.

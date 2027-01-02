@@ -45,7 +45,7 @@ People believed that for thousands of years. It's the other way round: light com
 Light enters your eye through the dark hole in the middle, the **pupil**. A lens focuses it onto the back of the eye, the **retina**, which is covered in millions of tiny light sensors. A lens is a curved, clear part that bends light to make a sharp picture.
 
 - **Rods** work in dim light. They can't tell colors apart, because there is only one kind of rod and your brain has nothing to compare. That is why everything looks gray by moonlight.
-- **Cones** work in brighter light and see color. There are only **three kinds**: one most sensitive to red light, one to green, one to blue.
+- **Cones** work in brighter light and see color. There are only **three kinds**: one that responds most toward the red end, one to green, one to blue.
 
 So how do you see yellow, pink, brown and millions of other colors with only three sensors? Your brain compares how strongly each kind of cone is responding. Yellow light makes your red and green cones respond about equally, and your brain says "yellow". That's also why **red and green light mixed together look yellow** to you, even though no yellow light is there at all.
 

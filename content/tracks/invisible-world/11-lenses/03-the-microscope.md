@@ -6,7 +6,7 @@ level: 3
 tags: [light, lenses, microscope, cells]
 track: invisible-world
 unit: lenses
-prerequisites: [invisible-world.lenses.lenses-and-the-magnifier, invisible-world.light-we-cant-see.light-is-a-wave, math.number-sense.multiplication-as-area]
+prerequisites: [invisible-world.lenses.lenses-and-the-magnifier, invisible-world.light-we-cant-see.measure-light-with-a-ruler, math.number-sense.multiplication-as-area]
 sims: [light-bench]
 sources: []
 audience: ["grades 6–10"]
@@ -22,7 +22,7 @@ estimatedMinutes: 35
 ## From earlier lessons
 
 - From [Lenses and the magnifier](./02-lenses-and-the-magnifier.md), unit 5: what you see through a lens depends on how far the thing is from it.
-- From [Light is a wave: wavelength, frequency and one speed for all](../04-light-we-cant-see/01-light-is-a-wave.md), unit 12 of Electromagnetism: visible light is a wave with a very short wavelength.
+- From [Measure light with a ruler](../04-light-we-cant-see/06-measure-light-with-a-ruler.md), unit 12 of Electromagnetism: visible light has wavelengths from about 400 to 700 nanometers.
 - From [Multiplication as area](../../math/01-number-sense/04-multiplication-as-area.md), unit 1 of Math: multiplying counts equal rows.
 
 A thing is much closer to a magnifying glass than its focal length. Does it look bigger or smaller?
@@ -69,7 +69,7 @@ The image is upside down. Slide the glass to the left and the view moves right. 
 
 **Where it stops.** Light is a wave, and a wave can't show detail much finer than its own wavelength: it washes around anything smaller, the way sea waves pass a thin post without leaving a shadow. Visible light has wavelengths around half a thousandth of a millimeter. Bacteria are a bit bigger than that, so they show up as dots and rods. A virus is smaller, and an atom is thousands of times smaller. More magnification doesn't help: you only get a bigger blur.
 
-To see smaller things you need something with a shorter wavelength than light. An electron microscope uses a beam of electrons, which also travel as waves, far shorter ones than light, and can show a virus, and in the best machines, single atoms.
+To see smaller things you need something with a shorter wavelength than light. An electron microscope uses a beam of electrons, tiny charged particles from inside atoms. They also travel as waves, far shorter ones than light, so it can show a virus, and in the best machines, single atoms.
 
 ## Play with it
 
