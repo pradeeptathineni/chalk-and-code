@@ -21,6 +21,18 @@ estimatedMinutes: 25
 > - subtract by counting up
 > - pick a method that suits the numbers, and explain it
 
+## From earlier lessons
+
+- From [Place value: what each digit is worth](./01-place-value.md), unit 1: where a digit sits says how much it counts, so the 4 in 47 means four tens.
+
+How many tens and how many ones are in 58?
+
+<details><summary>Answer</summary>
+
+5 tens and 8 ones.
+
+</details>
+
 ## Start here
 
 You have 9 dollars and someone gives you 1 more. How much is that? Then they give you 5 more. How much now?
@@ -99,6 +111,17 @@ Find $356 + 297$.
 <details><summary>Answer</summary>
 
 297 is 3 short of 300. $356 + 300 = 656$, then $656 - 3 = 653$.
+
+</details>
+
+## Say why
+
+Why can you take 2 from one number and give it to the other in 48 + 25? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The total is everything in both numbers together.
+- Moving 2 across changes neither the count nor the total, so 48 + 25 equals 50 + 23.
 
 </details>
 

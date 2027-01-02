@@ -19,6 +19,18 @@ defaultView: learn
 > - tell which kind of bad examples caused a mistake
 > - ask what a program was taught with before trusting its answer
 
+## From earlier lessons
+
+- From [How a machine learns from examples](./06-learning-from-examples.md), unit 12: a program like this knows only its examples.
+
+A program was shown only cats and dogs. What can it say about a rabbit?
+
+<details><summary>Answer</summary>
+
+Only cat or dog.
+
+</details>
+
 ## Start here
 
 Someone has only ever seen red apples. You hand them a green one and ask what it is. They may well say it isn't an apple. You already know why: they never saw one like it.
@@ -68,6 +80,17 @@ A program that reads handwriting was taught only with adults' writing. It fails 
 <details><summary>Answer</summary>
 
 A kind is missing. Add labelled examples of children's writing, and test on children whose writing was not used to teach it.
+
+</details>
+
+## Say why
+
+Why do rare or wrongly labeled examples matter so much? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The program copies what is in its examples.
+- What is missing or mislabeled comes out as a wrong answer on new things.
 
 </details>
 

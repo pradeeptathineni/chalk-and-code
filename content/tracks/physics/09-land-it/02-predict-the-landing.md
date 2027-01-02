@@ -6,7 +6,7 @@ level: 3
 tags: [physics, project, projectiles, falling, prediction]
 track: physics
 unit: land-it
-prerequisites: [physics.land-it.measure-the-launch, physics.motion.projectile-motion]
+prerequisites: [physics.motion.speeding-up, physics.motion.projectile-motion, physics.space-and-gravity.why-things-fall, physics.land-it.measure-the-launch]
 sims: [table-launch]
 sources: []
 audience: ["grades 6–8 and up"]
@@ -18,6 +18,21 @@ estimatedMinutes: 40
 > - find how long a fall from a known height takes
 > - predict where a ball leaving a table sideways will land
 > - say how far off the prediction could be, before testing it
+
+## From earlier lessons
+
+- From [Speeding up: acceleration and the constant-acceleration equations](../01-motion/03-speeding-up.md), unit 2: at a steady acceleration, the speed grows by the same amount each second.
+- From [Projectile motion: two motions at once](../01-motion/04-projectile-motion.md), unit 4: the sideways motion and the falling happen at the same time, and neither changes the other.
+- From [Why things fall](../05-space-and-gravity/01-why-things-fall.md), unit 3: without air, all things speed up alike as they fall.
+- From [Measure the launch](./01-measure-the-launch.md), unit 9: one reading can't tell you how far off it is; several can.
+
+One ball is dropped as another rolls off the same table. Which lands first?
+
+<details><summary>Answer</summary>
+
+They land together.
+
+</details>
 
 ## Start here
 
@@ -102,6 +117,17 @@ Speed 1.17 m/s, from the 10 cm release. Table 0.80 m, so the fall time is the sa
 <details><summary>Answer</summary>
 
 $1.17 \times 0.404 \approx 0.473$ m, which is 47.3 cm.
+
+</details>
+
+## Say why
+
+Why do you need only the height and the launch speed to predict the landing? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The height and gravity set how long the fall lasts.
+- The sideways speed stays the same, so distance is that speed times the fall time.
 
 </details>
 

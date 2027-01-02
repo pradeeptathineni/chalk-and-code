@@ -6,7 +6,7 @@ level: 4
 tags: [physics, electricity, circuits, kirchhoff, loop-rule]
 track: electricity
 unit: voltage-current-resistance
-prerequisites: [electricity.voltage-current-resistance.any-circuit, electricity.voltage-current-resistance.ohms-law]
+prerequisites: [electricity.voltage-current-resistance.any-circuit, electricity.voltage-current-resistance.ohms-law, electricity.voltage-current-resistance.water-pipe-picture]
 sims: [loop-walk]
 sources:
   - { title: "OpenStax College Physics 2e, 21.3 Kirchhoff's Rules", url: "https://openstax.org/books/college-physics-2e/pages/21-3-kirchhoffs-rules", license: "CC-BY-4.0", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 22
 > - find a missing voltage by walking around a loop
 > - say whether a step on the walk is a rise or a drop
 > - use the loop rule with the junction rule
+
+## From earlier lessons
+
+- From [Any circuit: what goes in comes out](./06-any-circuit.md), unit 5: in equals out at every junction.
+- From [Ohm's law](./02-ohms-law.md), unit 5: the drop across a resistor is current × resistance.
+- From [The water-pipe picture](./01-water-pipe-picture.md), unit 5: voltage is the push on each bit of charge.
+
+0.5 A flows through 10 ohms. What is the drop across it?
+
+<details><summary>Answer</summary>
+
+5 V.
+
+</details>
 
 ## Start here
 
@@ -83,6 +97,17 @@ A 12 V battery drives 20 mA through a 250 Ω resistor and then through a lamp, i
 1. 5 V.
 2. Down 5 V, so the lamp drops 7 V.
 3. 12 − 5 − 7 = 0.
+
+</details>
+
+## Say why
+
+Why do the rises and drops round a loop add to zero? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each spot has one voltage.
+- A walk that comes back to its start ends at the same voltage, so what went up came down.
 
 </details>
 

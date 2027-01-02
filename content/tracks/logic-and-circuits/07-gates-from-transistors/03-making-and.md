@@ -6,7 +6,7 @@ level: 4
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: gates-from-transistors
-prerequisites: [logic-and-circuits.gates-from-transistors.making-not]
+prerequisites: [logic-and-circuits.gates-from-transistors.making-not, logic-and-circuits.logic-gates.gates-from-switches, logic-and-circuits.logic-gates.everything-from-nand]
 sims: [transistor-switch]
 sources:
   - { title: "Wikipedia, NAND gate (CMOS construction and universality)", url: "https://en.wikipedia.org/wiki/NAND_gate", license: "CC-BY-SA-4.0", use: reference }
@@ -23,6 +23,20 @@ estimatedMinutes: 45
 > - explain why the pull-up and pull-down paths are opposites
 > - build AND from a NAND and a NOT, and count its transistors
 > - say why AND costs more than NAND
+
+## From earlier lessons
+
+- From [Making NOT from two transistors](./02-making-not.md), unit 7: one transistor pulls Q to the supply or to ground while the other breaks the opposite path.
+- From [Gates made from switches](../02-logic-gates/01b-gates-from-switches.md), unit 2: series makes AND, and parallel makes OR.
+- From [Everything from NAND](../02-logic-gates/03b-everything-from-nand.md), unit 2: one kind of gate, wired different ways, can make all the others.
+
+Two switches in series: when is the path closed?
+
+<details><summary>Answer</summary>
+
+Only when both are closed.
+
+</details>
 
 ## Start here
 
@@ -120,6 +134,17 @@ Finish the AND. The NAND stage gives X. The NOT stage has a p-type and an n-type
 <details><summary>Answer</summary>
 
 X is 1, 1, 1, 0 for the rows 00, 01, 10, 11. In the first three rows X is 1, so the n-type is ON and pulls Q down to 0. In row 11 X is 0, so the p-type is ON and pulls Q up to 1. So Q is 0, 0, 0, 1. That's AND. The NAND stage has 4 transistors and the NOT stage has 2, so the AND has 6.
+
+</details>
+
+## Say why
+
+Why does an AND take more transistors than a NAND? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The natural CMOS circuit gives NAND.
+- AND needs a NOT added after it.
 
 </details>
 

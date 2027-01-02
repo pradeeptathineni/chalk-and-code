@@ -6,7 +6,7 @@ level: 3
 tags: [math, project, scale, area, perimeter]
 track: math
 unit: build-a-park
-prerequisites: [math.geometry.similar-shapes-and-scale, math.geometry.area-and-perimeter]
+prerequisites: [math.geometry.similar-shapes-and-scale, math.geometry.area-and-perimeter, math.ratios-and-rates.recipes-and-maps]
 sims: [park-planner]
 sources: []
 audience: ["grades 6-8"]
@@ -17,6 +17,20 @@ defaultView: learn
 > - choose a scale and say what one square of a plan stands for
 > - turn lengths and areas on a plan into real ones
 > - lay out a plan that meets a written brief
+
+## From earlier lessons
+
+- From [Similar shapes and scale drawings](../07-geometry/08-similar-shapes-and-scale.md), unit 9: lengths multiply by the scale factor, and areas by the scale factor squared.
+- From [Area and perimeter](../07-geometry/01-area-and-perimeter.md), unit 9: perimeter goes around the edge, and area covers the inside.
+- From [Scaling recipes and maps](../05-ratios-and-rates/03-recipes-and-maps.md), unit 6: new divided by old is the scale factor, and every length gets multiplied by it.
+
+A plan is doubled in every length. How many times bigger is its area?
+
+<details><summary>Answer</summary>
+
+4 times.
+
+</details>
 
 ## Start here
 
@@ -104,6 +118,17 @@ Open the sim: [Park planner](../../../sims/park-planner/index.html)
 <details><summary>Answer</summary>
 
 10 m by 15 m. Area 150 m². Distance around 50 m. Each square is 25 m².
+
+</details>
+
+## Say why
+
+Why does area multiply by the scale twice? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Area is a length times a width.
+- Both of them are multiplied by the scale.
 
 </details>
 

@@ -21,6 +21,19 @@ estimatedMinutes: 30
 > - work out a time constant from a resistance and a capacitance
 > - say why a capacitor's voltage can't jump, and what that is good for
 
+## From earlier lessons
+
+- From [Capacitors: holding charge apart](./04-capacitors.md), unit 6: a capacitor holds charge apart, and charge = capacitance × voltage.
+- From [Ohm's law](../04-voltage-current-resistance/02-ohms-law.md), unit 5: current = voltage ÷ resistance.
+
+A 100 microfarad capacitor is at 5 V. How much charge is on each plate?
+
+<details><summary>Answer</summary>
+
+500 microcoulombs.
+
+</details>
+
 ## Start here
 
 You pump up a bike tire by hand. Which stroke is harder: the first or the last?
@@ -108,6 +121,17 @@ A 2 kΩ resistor empties a 500 µF capacitor that starts at 6 V.
 1. 2 × 500 = 1000 ms = 1 s.
 2. 37% left: 0.37 × 6 = 2.2 V.
 3. 5 s, which is five time constants.
+
+</details>
+
+## Say why
+
+Why does a capacitor fill quickly at first and then slow down? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Its own voltage grows as it fills and works against the battery.
+- Less voltage is left across the resistor, so less current flows.
 
 </details>
 

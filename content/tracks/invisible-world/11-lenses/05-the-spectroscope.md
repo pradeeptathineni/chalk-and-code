@@ -6,7 +6,7 @@ level: 3
 tags: [light, colour, spectroscope, atoms, astronomy]
 track: invisible-world
 unit: lenses
-prerequisites: [invisible-world.lenses.bending-light, invisible-world.colour-and-seeing.mixing-colours]
+prerequisites: [invisible-world.lenses.bending-light, invisible-world.colour-and-seeing.mixing-colours, invisible-world.light-we-cant-see.light-is-a-wave]
 sims: [spectroscope]
 sources: []
 audience: ["grades 6–10"]
@@ -19,6 +19,20 @@ estimatedMinutes: 45
 > - tell an unbroken rainbow, bright lines, and dark lines apart, and say what makes each
 > - name the gas in a lamp by matching every one of its lines
 > - explain how anyone knows what the Sun is made of
+
+## From earlier lessons
+
+- From [Bending light: why a straw looks broken](./01-bending-light.md), unit 5: light can turn where it crosses from one clear material into another.
+- From [Mixing light and mixing paint: why screens and printers use different colors](../09-colour-and-seeing/02-mixing-colours.md), unit 4: your eye can't tell a mixture of red and green light from yellow.
+- From [Light is a wave: wavelength, frequency and one speed for all](../04-light-we-cant-see/01-light-is-a-wave.md), unit 12 of Electromagnetism: each color of light has its own wavelength.
+
+Can your eye alone tell whether a yellow patch is a mix of red and green light?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
 
 ## Start here
 
@@ -132,6 +146,17 @@ Another lamp has lines at 405, 436, 546, 578, and 640 nm. Neon has many lines. T
 1. Yes, all four: mercury is in the lamp.
 2. Only one, 640. A neon lamp would show all seven, so neon is not in the lamp.
 3. 640 nm. Something else is in there that is not on your list of known lamps. An honest report says so.
+
+</details>
+
+## Say why
+
+Why can spreading out light tell you which gas made it? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each gas gives out or takes in its own exact colors.
+- Spreading the light shows them as lines you can match.
 
 </details>
 

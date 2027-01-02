@@ -6,7 +6,7 @@ level: 2
 tags: [light, lenses, magnifier, optics]
 track: invisible-world
 unit: lenses
-prerequisites: [invisible-world.lenses.bending-light]
+prerequisites: [invisible-world.lenses.bending-light, invisible-world.colour-and-seeing.flat-mirrors, math.decimals-and-percents.multiplying-and-dividing-decimals]
 sims: [light-bench]
 sources: []
 audience: ["grades 6–10"]
@@ -18,6 +18,20 @@ estimatedMinutes: 35
 > - say what a lens's focal length is
 > - predict whether a lens gives an upside-down image or a magnified upright one
 > - work out how many times a magnifier magnifies
+
+## From earlier lessons
+
+- From [Bending light: why a straw looks broken](./01-bending-light.md), unit 5: light can turn where it crosses from one clear material into another.
+- From [Behind the glass: where your mirror image is](../09-colour-and-seeing/01b-flat-mirrors.md), unit 4: your eye traces light straight back along the way it came in.
+- From [Multiplying and dividing decimals](../../math/03-decimals-and-percents/04-multiplying-and-dividing-decimals.md), unit 4 of Math: estimate first, so you know where the point goes.
+
+Where does light turn as it goes through a glass block?
+
+<details><summary>Answer</summary>
+
+At the surfaces, where it crosses between air and glass.
+
+</details>
 
 ## Start here
 
@@ -91,6 +105,17 @@ A reading glass has a focal length of 12.5 cm.
 1. 2 times.
 2. Farther: 30 cm is more than 12.5 cm.
 3. An upside-down image on paper, on the far side of the lens.
+
+</details>
+
+## Say why
+
+Why does the same lens magnify a near thing and turn a far one upside down? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The lens turns light inward by a set amount.
+- From far enough away the rays can cross again on the other side, and from close up they can't.
 
 </details>
 

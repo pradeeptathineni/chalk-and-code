@@ -6,7 +6,7 @@ level: 2
 tags: [robots, python, loops]
 track: robots
 unit: loops-that-dance
-prerequisites: [robots.loops-that-dance.say-it-once]
+prerequisites: [robots.loops-that-dance.say-it-once, coding.functions-and-tools.naming-steps, coding.functions-and-tools.inputs-and-outputs]
 sims: [robot-yard]
 sources:
   - { title: "Python tutorial, control flow", url: "https://docs.python.org/3/tutorial/controlflow.html", license: "PSF-2.0", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 30
 > - define a function with `def` and call it
 > - give a function a parameter
 > - break a routine into named moves
+
+## From earlier lessons
+
+- From [Say it once with a loop](./01-say-it-once.md), unit 3: indented lines repeat; the first line back at the left edge runs once, after the loop.
+- From [Naming a set of steps](../../coding/06-functions-and-your-own-tools/01-naming-steps.md), unit 6 of Coding: `def` saves the steps, and a call runs them.
+- From [Inputs and outputs](../../coding/06-functions-and-your-own-tools/02-inputs-and-outputs.md), unit 6 of Coding: a function gets values through its parameters.
+
+Where does a loop's body end?
+
+<details><summary>Answer</summary>
+
+At the first line back at the left edge.
+
+</details>
 
 ## Start here
 
@@ -113,6 +127,17 @@ spin(500)
 <details><summary>Answer</summary>
 
 `turnLeft(1, 1.2)`, since $360 \div 300 = 1.2$ seconds in the yard, and `beep(0.3, pitch)`.
+
+</details>
+
+## Say why
+
+Why can one def make moves of different sizes? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The parameter is filled in afresh at each call.
+- The same steps then use the new number.
 
 </details>
 

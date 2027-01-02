@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electromagnetism, waves, radio, light, maxwell]
 track: invisible-world
 unit: waves
-prerequisites: [invisible-world.waves.measuring-waves, electricity.fields-and-voltage.field-arrows, invisible-world.magnets-and-electricity.faradays-law]
+prerequisites: [invisible-world.waves.measuring-waves, electricity.fields-and-voltage.field-arrows, invisible-world.magnets-and-electricity.faradays-law, invisible-world.pushes-without-touching.how-hard-do-charges-push]
 sims: [shake-a-charge]
 sources:
   - { title: "OpenStax College Physics 2e, 24.2 Production of Electromagnetic Waves", url: "https://openstax.org/books/college-physics-2e/pages/24-2-production-of-electromagnetic-waves", license: "CC-BY-4.0", use: reference }
@@ -19,6 +19,21 @@ estimatedMinutes: 30
 > - explain why a charge has to be shaken to send out a wave
 > - work out a wavelength from a frequency and the speed of light
 > - say what a transmitting antenna and a receiving antenna are each doing
+
+## From earlier lessons
+
+- From [Measuring waves: amplitude, wavelength, frequency and speed](./02-measuring-waves.md), unit 11: speed = wavelength × frequency.
+- From [Drawing the push: field arrows](../../electricity/08-fields-and-voltage/01-field-arrows.md), unit 6: a charge gives its push everywhere, shown by field arrows.
+- From [Faraday's law: a changing field makes a voltage](../02-magnets-and-electricity/05-faradays-law.md), unit 7: a changing magnetic field makes a voltage.
+- From [How hard do charges push?](../01-pushes-without-touching/04-how-hard-do-charges-push.md), unit 1: charges push each other across a gap.
+
+A wave goes 300 m each second and repeats 100 times a second. What is its wavelength?
+
+<details><summary>Answer</summary>
+
+3 m.
+
+</details>
 
 ## Start here
 
@@ -101,6 +116,17 @@ A wifi router uses 2,400,000,000 Hz (2.4 GHz).
 1. 300,000,000 ÷ 2,400,000,000 = 0.125 m.
 2. 12.5 cm.
 3. 24 times shorter, because the frequency is 24 times higher.
+
+</details>
+
+## Say why
+
+Why does only a charge that speeds up or slows down send out a wave? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A change in a charge's push travels outward at a fixed speed.
+- A charge that never changes its motion sends out no such change.
 
 </details>
 

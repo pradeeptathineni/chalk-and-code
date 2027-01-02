@@ -6,7 +6,7 @@ level: 2
 tags: [radio, signals, modulation]
 track: invisible-world
 unit: signals-through-the-air
-prerequisites: [invisible-world.waves.measuring-waves, invisible-world.light-we-cant-see.the-spectrum]
+prerequisites: [invisible-world.waves.measuring-waves, invisible-world.light-we-cant-see.the-spectrum, invisible-world.waves.shake-a-charge, logic-and-circuits.counting-in-binary.text-as-numbers]
 sims: [signal-on-a-wave]
 sources:
   - { title: "OpenStax College Physics 2e, chapter 24 (Electromagnetic Waves)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,21 @@ estimatedMinutes: 30
 > - explain how a steady wave can be changed to carry a message
 > - tell the difference between AM and FM
 > - explain why FM radio sounds clearer than AM
+
+## From earlier lessons
+
+- From [Measuring waves: amplitude, wavelength, frequency and speed](../03-waves/02-measuring-waves.md), unit 11: a wave has an amplitude and a frequency.
+- From [The electromagnetic spectrum: from radio to gamma rays](../04-light-we-cant-see/02-the-spectrum.md), unit 12: radio is a kind of light with very long waves.
+- From [Shake a charge, make a wave](../03-waves/06-shake-a-charge.md), unit 11: shaking a charge sends out a wave.
+- From [Text is numbers too: ASCII and Unicode](../../logic-and-circuits/04-counting-in-binary/06-text-as-numbers.md), unit 4 of Logic and circuits: letters are stored as numbers both sides agree on.
+
+Name two things about a wave that you could change.
+
+<details><summary>Answer</summary>
+
+Its size (amplitude) and how often it repeats (frequency).
+
+</details>
 
 ## Start here
 
@@ -80,6 +95,17 @@ With FM, a 1 is fast wiggles and a 0 is slow wiggles. You receive: slow, fast, s
 <details><summary>Answer</summary>
 
 0 1 0 0 1 0 0 1, the code for "I". So far you've received "HI".
+
+</details>
+
+## Say why
+
+Why does noise spoil AM more than FM? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Noise mostly adds to a wave's size.
+- AM keeps the message in the size, and FM keeps it in the frequency.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 4
 tags: [physics, electricity, circuits, kirchhoff, junction-rule]
 track: electricity
 unit: voltage-current-resistance
-prerequisites: [electricity.series-and-parallel.series, electricity.series-and-parallel.parallel]
+prerequisites: [electricity.series-and-parallel.series, electricity.series-and-parallel.parallel, electricity.what-is-electricity.current]
 sims: [loop-walk]
 sources:
   - { title: "OpenStax College Physics 2e, 21.3 Kirchhoff's Rules", url: "https://openstax.org/books/college-physics-2e/pages/21-3-kirchhoffs-rules", license: "CC-BY-4.0", use: reference }
@@ -18,6 +18,20 @@ estimatedMinutes: 18
 > **After this lesson you can:**
 > - find a missing current at a junction
 > - explain why current is never used up on its way around a circuit
+
+## From earlier lessons
+
+- From [Bulbs in series](../03-series-and-parallel/01-series.md), unit 4: one path has one current.
+- From [Bulbs in parallel](../03-series-and-parallel/02-parallel.md), unit 4: the battery supplies the sum of the branch currents.
+- From [Current: charge on the move](../01-what-is-electricity/02-current.md), unit 2: current isn't used up in a part; what goes in comes out.
+
+5 A reaches a fork and 2 A takes one branch. What takes the other?
+
+<details><summary>Answer</summary>
+
+3 A.
+
+</details>
 
 ## Start here
 
@@ -80,6 +94,17 @@ Four wires meet at a junction. Two carry 30 mA and 45 mA into it. A third carrie
 1. 75 mA.
 2. 75 mA.
 3. 15 mA, out of the junction.
+
+</details>
+
+## Say why
+
+Why must the current into a junction equal the current out? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Charge can't pile up at a junction.
+- It can't appear there from nowhere either.
 
 </details>
 

@@ -20,6 +20,18 @@ defaultView: learn
 > - say which tag opens a piece and which closes it
 > - find a tag that was left open
 
+## From earlier lessons
+
+- From [The browser's inspector](../12-a-programmers-tools/04-the-browser-inspector.md), unit 12: the inspector shows each piece of a page with its tags.
+
+Where can you see what a page is made of?
+
+<details><summary>Answer</summary>
+
+In the browser's inspector.
+
+</details>
+
 ## Start here
 
 A page of a newspaper has big words at the top and small words under them. Which is the headline? You already know this one: the big words at the top.
@@ -77,6 +89,17 @@ Fill in the blanks.
 <details><summary>Answer</summary>
 
 `</h1>` on the first line and `</p>` on the second.
+
+</details>
+
+## Say why
+
+Why does a piece of text need a tag on both sides? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The browser can't guess what the text is.
+- The pair says where it starts, what it is, and where it ends.
 
 </details>
 

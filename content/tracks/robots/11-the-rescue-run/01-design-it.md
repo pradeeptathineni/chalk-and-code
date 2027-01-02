@@ -6,7 +6,7 @@ level: 3
 tags: [robots, python, engineering, design]
 track: robots
 unit: rescue-run
-prerequisites: [robots.behaviors.safe-stops, robots.driving.never-quite-square, robots.motors-and-power.motors-and-gears]
+prerequisites: [robots.behaviors.safe-stops, robots.driving.never-quite-square, robots.motors-and-power.motors-and-gears, robots.driving.forward-and-stop]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 50
 > - write requirements that a test can pass or fail
 > - predict a trip time from speeds and distances before running anything
 > - choose between designs with a table, and say what your choice costs
+
+## From earlier lessons
+
+- From [Safe stops](../10-behaviors/03-safe-stops.md), unit 10: every loop that waits for something needs another way to end.
+- From [Why the square never comes out square](../02-driving/03-never-quite-square.md), unit 2: timed moves drift, so measure.
+- From [Motors and gears](../08-motors-and-power/01-motors-and-gears.md), unit 8: gears trade speed for push.
+- From [Forward, backward and stop](../02-driving/01-forward-and-stop.md), unit 2: at a steady speed, distance is speed times time.
+
+120 cm at 20 cm each second takes how long?
+
+<details><summary>Answer</summary>
+
+6 seconds.
+
+</details>
 
 ## Start here
 
@@ -161,6 +176,17 @@ total: ____ s
 <details><summary>Answer</summary>
 
 Floor: 160 cm at 16 cm/s takes 10 s. Gravel: 40 cm at 4 cm/s takes 10 s. Total: 20 s. The gravel is a fifth of the distance and half of the time.
+
+</details>
+
+## Say why
+
+Why can the fastest motor lose the run? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Speed depends on the floor as well as the motor.
+- On gravel a motor with little push slows badly.
 
 </details>
 

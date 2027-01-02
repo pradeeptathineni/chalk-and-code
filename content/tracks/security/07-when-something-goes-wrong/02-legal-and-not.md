@@ -23,6 +23,18 @@ estimatedMinutes: 30
 > - sort everyday actions into allowed and not allowed, and explain why
 > - report a weakness you come across without making things worse
 
+## From earlier lessons
+
+- From [Guessing and reuse: how passwords fall](../01-how-attacks-work/03-guessing-and-reuse.md), unit 1: a guessed or reused password can open an account that isn't yours to open.
+
+Does being able to guess a password make the account yours?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
 ## Start here
 
 First, one from daily life. A friend leaves a bike unlocked. May you ride off on it without asking?
@@ -121,6 +133,17 @@ Eli finds that his friend's old gaming password still works. He wants to "teach 
 1. No, and no.
 2. No. A good reason is not permission.
 3. Tell his friend, without signing in, that the old password is known and should be changed everywhere it was used.
+
+</details>
+
+## Say why
+
+Why doesn't a good reason make it allowed? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- What decides is whether the owner gave permission.
+- Not how easy it was, or why you did it.
 
 </details>
 

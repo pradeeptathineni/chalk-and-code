@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, machine-language, processor, interpreter]
 track: coding
 unit: under-the-hood
-prerequisites: [coding.keeping-and-finding-data.sorting]
+prerequisites: [coding.keeping-and-finding-data.sorting, coding.from-blocks-to-python.for-and-while, logic-and-circuits.the-machine.instructions-are-numbers, logic-and-circuits.the-machine.jumps-and-flags]
 sims: [the-machine]
 sources:
   - { title: "Python documentation, dis: Disassembler for Python bytecode", url: "https://docs.python.org/3/library/dis.html", license: "PSF-2.0", use: reference }
@@ -19,6 +19,21 @@ defaultView: learn
 > - say what machine language is and why nobody writes much of it by hand
 > - translate a short Python program into a processor's instructions
 > - explain what an interpreter does, and name the two you have used in this course
+
+## From earlier lessons
+
+- From [Sorting: putting things in order](../09-keeping-and-finding-data/04-sorting.md), unit 9: sorting by hand looks through what is left again and again.
+- From [for and while](../05-from-blocks-to-python/04-for-and-while.md), unit 5: `while` repeats as long as its condition is true.
+- From [Instructions are numbers](../../logic-and-circuits/13-the-machine/02-instructions-are-numbers.md), unit 13 of Logic and circuits: the left four bits say what to do, and the right four bits say where.
+- From [Jumps and flags](../../logic-and-circuits/13-the-machine/04-jumps-and-flags.md), unit 13 of Logic and circuits: a jump puts a new address in the program counter, and a flag decides whether it happens.
+
+What in a Python program makes lines run again?
+
+<details><summary>Answer</summary>
+
+A loop.
+
+</details>
 
 ## Start here
 
@@ -178,6 +193,17 @@ Address 4:  HALT
 ```
 
 Load the first number, fold each of the others into A, show A.
+
+</details>
+
+## Say why
+
+Why does a Python loop turn into jumps? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A processor follows only its own few instructions, in order.
+- To repeat, one of them has to send it back.
 
 </details>
 

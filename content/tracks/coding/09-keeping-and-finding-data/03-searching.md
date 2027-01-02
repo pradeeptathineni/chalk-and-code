@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, algorithms, searching]
 track: coding
 unit: keeping-and-finding-data
-prerequisites: [coding.keeping-and-finding-data.reading-a-table]
+prerequisites: [coding.keeping-and-finding-data.reading-a-table, coding.lists-and-text.lists, coding.from-blocks-to-python.for-and-while, coding.lists-and-text.walking-through-a-list]
 sims: [code-pad]
 sources:
   - { title: "Python Standard Library, bisect", url: "https://docs.python.org/3/library/bisect.html", license: "PSF-2.0", use: reference }
@@ -18,6 +18,21 @@ defaultView: learn
 > - search a list one item at a time and say how many looks it can take
 > - search a sorted list by halving it, and explain why that needs the list sorted
 > - say roughly how many looks each way needs for a list of any size
+
+## From earlier lessons
+
+- From [Reading a table of data](./02-reading-a-table.md), unit 9: a value read from a text table is text.
+- From [Lists: many values, one name](../08-lists-and-text/01-lists.md), unit 8: a list finds an item by its position.
+- From [for and while](../05-from-blocks-to-python/04-for-and-while.md), unit 5: use `while` when you only know when to stop.
+- From [Walking through a list](../08-lists-and-text/02-walking-through-a-list.md), unit 8: a single pass can carry a best-so-far along.
+
+How many looks can it take to find an item in a list of 100, checking one by one?
+
+<details><summary>Answer</summary>
+
+Up to 100.
+
+</details>
 
 ## Start here
 
@@ -199,6 +214,17 @@ True False
 ```
 
 `middle + 1` and `middle - 1` matter. The middle has just been checked, so it is left out of what remains. Without the 1, the loop can stay on the same two items forever.
+
+</details>
+
+## Say why
+
+Why does halving need the list to be in order? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- One look at the middle rules out a half only if everything on that side is smaller, or bigger.
+- In a jumbled list the item could be on either side.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 2
 tags: [coding, python, lists, loops]
 track: coding
 unit: lists-and-text
-prerequisites: [coding.lists-and-text.lists, coding.from-blocks-to-python.for-and-while]
+prerequisites: [coding.lists-and-text.lists, coding.from-blocks-to-python.for-and-while, coding.functions-and-tools.inputs-and-outputs]
 sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, 4.2 for Statements", url: "https://docs.python.org/3/tutorial/controlflow.html#for-statements", license: "PSF-2.0", use: reference }
@@ -19,6 +19,20 @@ defaultView: learn
 > - visit every item of a list with `for`
 > - keep a running total, a count, or a best-so-far while you go
 > - build a new list from an old one
+
+## From earlier lessons
+
+- From [Lists: many values, one name](./01-lists.md), unit 8: the first item in a list is at position 0.
+- From [for and while](../05-from-blocks-to-python/04-for-and-while.md), unit 5: `for` runs once for each thing it is given.
+- From [Inputs and outputs](../06-functions-and-your-own-tools/02-inputs-and-outputs.md), unit 6: `return` hands a value back and ends the function.
+
+In nums = [4, 9, 2], what is nums[1]?
+
+<details><summary>Answer</summary>
+
+9.
+
+</details>
 
 ## Start here
 
@@ -222,6 +236,17 @@ It prints:
 ```
 
 This is the build pattern with a test. `return` sits after the loop, not inside it, or the function would leave after the first word.
+
+</details>
+
+## Say why
+
+Why start a best-so-far with the first item and not with 0? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- 0 may be bigger than everything in the list.
+- The first item is a real value from the list.
 
 </details>
 

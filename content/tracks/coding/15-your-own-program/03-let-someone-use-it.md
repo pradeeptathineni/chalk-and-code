@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, project, usability]
 track: coding
 unit: your-own-program
-prerequisites: [coding.your-own-program.build-in-steps]
+prerequisites: [coding.your-own-program.build-in-steps, coding.when-things-go-wrong.reading-errors]
 sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, Errors and Exceptions", url: "https://docs.python.org/3/tutorial/errors.html", license: "PSF-2.0", use: reference }
@@ -18,6 +18,19 @@ defaultView: learn
 > - run a five-minute test of your program with another person
 > - tell apart what they said from what they did
 > - make the program handle whatever a person types
+
+## From earlier lessons
+
+- From [Build it one tested step at a time](./02-build-in-steps.md), unit 16: keep the program working at the end of every step.
+- From [Errors are messages, not verdicts](../10-when-things-go-wrong/01-reading-errors.md), unit 10: check what was typed, and ask again.
+
+A new step breaks the program. Where do you look first?
+
+<details><summary>Answer</summary>
+
+At what that step changed.
+
+</details>
 
 ## Start here
 
@@ -162,6 +175,17 @@ True True False False
 ```
 
 The empty answer counts as no. That is a decision, and a test should record it.
+
+</details>
+
+## Say why
+
+Why watch someone else use your program? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- You already know what to type.
+- Their stumbles show where the program fails to explain itself.
 
 </details>
 

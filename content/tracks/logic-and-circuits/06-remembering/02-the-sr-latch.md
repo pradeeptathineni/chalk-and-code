@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: remembering
-prerequisites: [logic-and-circuits.remembering.loop-that-remembers]
+prerequisites: [logic-and-circuits.remembering.loop-that-remembers, logic-and-circuits.logic-gates.nand-nor-xor, logic-and-circuits.counting-in-binary.why-two-digits]
 sims: [latch-lab]
 sources:
   - { title: "Wikipedia, Flip-flop (electronics) (SR latch, NOR and NAND forms)", url: "https://en.wikipedia.org/wiki/Flip-flop_(electronics)", license: "CC-BY-SA-4.0", use: reference }
@@ -22,6 +22,20 @@ estimatedMinutes: 45
 > - trace Q through a run of set and reset pulses
 > - explain why S and R both at 1 is the pair to avoid
 > - say how many bits a latch stores and how many patterns several latches hold
+
+## From earlier lessons
+
+- From [A loop that remembers](./01-a-loop-that-remembers.md), unit 6: a loop lets a circuit's output depend on what happened before.
+- From [NAND, NOR, and XOR](../02-logic-gates/03-nand-nor-xor.md), unit 2: NOR gives 1 only when both inputs are 0.
+- From [Why two digits are enough](../04-counting-in-binary/01-why-two-digits.md), unit 4: two bits make four patterns.
+
+What is NOR of 0 and 0?
+
+<details><summary>Answer</summary>
+
+1.
+
+</details>
 
 ## Start here
 
@@ -116,6 +130,17 @@ Q starts at 0 and Q-bar at 1. Fill in Q after each step.
 <details><summary>Answer</summary>
 
 Q is 1, 1, 0, 0. Steps 2 and 4 are holds, so Q keeps its last value. For step 5, after R is released, S is still 1, so Q-bar = NOR(1, 0) = 0, and Q = NOR(0, 0) = 1. Letting go of S then changes nothing. Q ends at 1. The input held longest wins.
+
+</details>
+
+## Say why
+
+Why does the latch keep its bit when S and R are both 0? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A NOR with a 0 on its spare input acts as NOT.
+- The two NOTs in a ring keep each other as they are.
 
 </details>
 

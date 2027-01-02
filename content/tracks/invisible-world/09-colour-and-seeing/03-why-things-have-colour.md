@@ -6,7 +6,7 @@ level: 2
 tags: [color, light, reflection]
 track: invisible-world
 unit: colour-and-seeing
-prerequisites: [invisible-world.colour-and-seeing.mixing-colours]
+prerequisites: [invisible-world.colour-and-seeing.mixing-colours, physics.energy.kinds-and-changes]
 sims: [colour-mixing]
 sources:
   - { title: "OpenStax College Physics 2e, chapter 26 (Vision and Optical Instruments)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 20
 > - explain why a thing looks the color it does
 > - predict what color a thing looks under colored light
 > - explain why black things get hot in the sun
+
+## From earlier lessons
+
+- From [Mixing light and mixing paint: why screens and printers use different colors](./02-mixing-colours.md), unit 4: adding colored lights heads toward white, and mixing paints or inks heads toward dark.
+- From [Energy changing form](../../physics/03-energy/01-kinds-and-changes.md), unit 6 of Physics: energy is never used up; it moves or changes form.
+
+Red light and green light land on the same white spot. What color do you see?
+
+<details><summary>Answer</summary>
+
+Yellow.
+
+</details>
 
 ## Start here
 
@@ -78,6 +91,17 @@ What does a white T-shirt look like under green light?
 <details><summary>Answer</summary>
 
 White reflects all colors, but only green is arriving, so it reflects green and looks green.
+
+</details>
+
+## Say why
+
+Why can a red apple look nearly black under green light? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A thing can only send back light that fell on it.
+- The apple sends back mostly red, and there is no red to send.
 
 </details>
 

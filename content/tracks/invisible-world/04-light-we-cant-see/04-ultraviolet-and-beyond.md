@@ -6,7 +6,7 @@ level: 2
 tags: [light, ultraviolet, safety]
 track: invisible-world
 unit: light-we-cant-see
-prerequisites: [invisible-world.light-we-cant-see.the-spectrum]
+prerequisites: [invisible-world.light-we-cant-see.the-spectrum, invisible-world.waves.shake-a-charge, invisible-world.waves.waves-bounce]
 sims: [light-spectrum]
 sources:
   - { title: "NASA Science, Ultraviolet Waves", url: "https://science.nasa.gov/ems/10_ultravioletwaves/", license: "public domain (US government work)", use: reference }
@@ -24,6 +24,20 @@ estimatedMinutes: 20
 > - explain why ultraviolet causes sunburn but visible light doesn't
 > - choose ways to keep ultraviolet off your skin
 > - decide when "radiation" is something to worry about
+
+## From earlier lessons
+
+- From [The electromagnetic spectrum: from radio to gamma rays](./02-the-spectrum.md), unit 12: the shorter the wave, the more energy each packet of light carries.
+- From [Shake a charge, make a wave](../03-waves/06-shake-a-charge.md), unit 11: a shaken charge sends out a wave.
+- From [Waves bounce: echoes and bending](../03-waves/03b-waves-bounce.md), unit 11: a wave that meets a new material can bounce back, bend, or be stopped.
+
+Which packet carries more energy, one of red light or one of blue?
+
+<details><summary>Answer</summary>
+
+The blue one.
+
+</details>
 
 ## Start here
 
@@ -93,6 +107,17 @@ A white T-shirt glows in a dark room under a black light.
 <details><summary>Answer</summary>
 
 Ultraviolet, visible, glow.
+
+</details>
+
+## Say why
+
+Why can ultraviolet burn you when much brighter visible light doesn't? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- What matters is whether one packet has enough energy to break something in a cell.
+- More visible packets don't add up into one big one.
 
 </details>
 

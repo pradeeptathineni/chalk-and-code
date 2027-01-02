@@ -6,7 +6,7 @@ level: 2
 tags: [coding, python, loops]
 track: coding
 unit: from-blocks-to-python
-prerequisites: [coding.from-blocks-to-python.if]
+prerequisites: [coding.from-blocks-to-python.if, coding.loops-and-patterns.repeat-blocks, coding.decisions-and-variables.a-timer, coding.from-blocks-to-python.variables]
 sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, More Control Flow Tools", url: "https://docs.python.org/3/tutorial/controlflow.html", license: "PSF-2.0", use: reference }
@@ -21,6 +21,21 @@ estimatedMinutes: 40
 > - predict the numbers that `range` gives
 > - choose `for` or `while` for a job
 > - spot a loop that never ends
+
+## From earlier lessons
+
+- From [Decisions in Python](./03-if.md), unit 5: Python runs the first branch that is true and skips the rest.
+- From [Repeat blocks](../02-loops-and-patterns/01-repeat-blocks.md), unit 2: what is inside the repeat happens on every pass.
+- From [A timer](../04-decisions-and-variables/03-a-timer.md), unit 4: a repeat until loop checks its question before each pass.
+- From [Variables and input](./02-variables.md), unit 5: a name keeps its value until you store another.
+
+Repeat 4 times: add 2 to a total that starts at 0. What is the total?
+
+<details><summary>Answer</summary>
+
+8.
+
+</details>
 
 ## Start here
 
@@ -171,6 +186,17 @@ It prints:
 ```
 
 The values are 2, 4, 8, 16, 32, 64, 128. At 64 the condition is still true, so it doubles once more.
+
+</details>
+
+## Say why
+
+Why must something inside a while loop change what its condition looks at? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The loop goes on as long as the condition is true.
+- If nothing changes it, it never stops.
 
 </details>
 

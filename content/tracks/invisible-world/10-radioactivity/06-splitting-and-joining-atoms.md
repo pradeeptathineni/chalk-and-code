@@ -6,7 +6,7 @@ level: 3
 tags: [radioactivity, fission, fusion, energy]
 track: invisible-world
 unit: radioactivity
-prerequisites: [invisible-world.radioactivity.half-life]
+prerequisites: [invisible-world.radioactivity.unstable-atoms, invisible-world.radioactivity.half-life, electricity.what-is-electricity.charge]
 sims: [chain-reaction]
 sources: []
 audience: ["grades 7–10"]
@@ -19,6 +19,20 @@ estimatedMinutes: 40
 > - explain what decides whether a chain reaction dies out, holds steady, or runs away
 > - say how a reactor is kept steady
 > - explain what powers the Sun, and why it is hard to copy on Earth
+
+## From earlier lessons
+
+- From [Unstable atoms: the accidental discovery of radioactivity](./01-unstable-atoms.md), unit 6: the middle of an atom can be unstable.
+- From [Half-life: random atoms, predictable crowds](./02-half-life.md), unit 6: each half-life halves what is left.
+- From [Charge: two kinds that balance](../../electricity/01-what-is-electricity/01-charge.md), unit 2 of Electromagnetism: like charges push apart.
+
+What share of a sample is left after two half-lives?
+
+<details><summary>Answer</summary>
+
+A quarter.
+
+</details>
 
 ## Start here
 
@@ -113,6 +127,17 @@ Now suppose control rods soak up so many neutrons that, on average, every 2 spli
 1. 32.
 2. 16.
 3. 6 generations: 32, 16, 8, 4, 2, 1.
+
+</details>
+
+## Say why
+
+Why does one size of lump fizzle and a bigger one run away? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- What matters is how many new splits each split causes.
+- In a bigger lump fewer neutrons escape, so more cause another split.
 
 </details>
 

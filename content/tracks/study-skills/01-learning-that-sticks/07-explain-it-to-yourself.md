@@ -6,7 +6,7 @@ level: 2
 tags: [study-skills, understanding, self-explanation]
 track: study-skills
 unit: learning-that-sticks
-prerequisites: [study-skills.learning-that-sticks.worked-examples-first]
+prerequisites: [study-skills.learning-that-sticks.worked-examples-first, study-skills.learning-that-sticks.test-yourself]
 sims: []
 sources:
   - { title: "Chi and others (1994), Eliciting self-explanations improves understanding, Cognitive Science", url: "https://doi.org/10.1207/s15516709cog1803_3", license: "all rights reserved", use: reference }
@@ -21,6 +21,19 @@ estimatedMinutes: 30
 > - turn a fact into a "why" question and answer it
 > - say what each step of a solved problem does, and why it is allowed
 > - spot the step you can't explain, which is the one to study
+
+## From earlier lessons
+
+- From [Worked examples first](./04-worked-examples-first.md), unit 1: study one, finish one, then do one alone.
+- From [Test yourself, don't reread](./01-test-yourself.md), unit 1: close it, recall it, check it.
+
+After studying a worked example and finishing one, what comes next?
+
+<details><summary>Answer</summary>
+
+Do one alone.
+
+</details>
 
 ## Start here
 
@@ -98,6 +111,17 @@ A solved problem: a shirt costs 20 dollars and is 25% off. Find the new price.
 <details><summary>Answer</summary>
 
 Second line: "A quarter of 20 is 5, so 5 dollars comes off." Third line: "The discount is taken away from the price, **because** 'off' means you pay that much less. The new price is 15 dollars." Your words can differ. Each line should say what happened and why.
+
+</details>
+
+## Say why
+
+Why does saying why help? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It makes you connect the step to what you already know.
+- Where you can't, you have found the gap.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [physics, kinematics, vectors, two-dimensions]
 track: physics
 unit: motion
-prerequisites: [physics.motion.projectile-motion]
+prerequisites: [physics.motion.where-is-it, physics.motion.how-fast, physics.motion.projectile-motion]
 sims: [river-crossing]
 sources:
   - { title: "OpenStax College Physics 2e, 3.5 Addition of Velocities", url: "https://openstax.org/books/college-physics-2e/pages/3-5-addition-of-velocities", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 40
 > - write a velocity "relative to" something, and add velocities as vectors (a vector is an arrow: a size with a direction)
 > - find the fastest way across a river and the way that lands straight opposite
 > - explain why those two are different headings
+
+## From earlier lessons
+
+- From [Where is it? Position, distance and displacement](./01-where-is-it.md), unit 2: the zero point is a choice you make.
+- From [How fast? Speed, velocity and the slope of a position graph](./02-how-fast.md), unit 2: velocity is the change in position divided by the time it took, and its sign says which way.
+- From [Projectile motion: two motions at once](./04-projectile-motion.md), unit 4: the sideways motion and the falling happen at the same time, and neither changes the other.
+
+You walk 30 m east and then 10 m west. How far are you from where you started?
+
+<details><summary>Answer</summary>
+
+20 m east.
+
+</details>
 
 ## Start here
 
@@ -42,7 +56,15 @@ The water moves you whether you like it or not. Aiming straight across gives you
 
 ## The idea
 
-Every velocity is measured relative to something. Name both ends:
+**Every motion is measured relative to something.** "Relative to" and "with respect to" mean the same: measured from. Someone sitting on a train is still relative to the seat, and moving at 100 km/h relative to the ground. Both are true. Neither is the real one.
+
+The thing you measure from is called a **reference frame**: a place you treat as standing still, with directions marked on it. The riverbank is one frame. A raft drifting with the current is another. Pick one, say which, and keep to it.
+
+Directions need a frame too. Up means away from Earth's center, for the person standing there. That is why up in Spain and up in New Zealand are nearly opposite, as you saw in [Why things fall](../05-space-and-gravity/01-why-things-fall.md).
+
+**Why velocities add.** Watch the boat for one second. Seen from the raft, it moves 4 m across the water. In the same second the water, and the raft with it, moves 3 m downstream past the bank. So seen from the bank the boat did both: 4 m across and 3 m down. Changes in position add, and a velocity is a change in position each second, so velocities add the same way.
+
+Name both ends of each velocity, the thing that moves and the frame it is measured from:
 
 $$\vec v_\text{boat, ground} = \vec v_\text{boat, water} + \vec v_\text{water, ground}$$
 
@@ -88,6 +110,17 @@ Same boat and river, but now the current is $4\text{ m/s}$. The boat wants to la
 <details><summary>Answer</summary>
 
 $\theta \approx -53.1°$ (53.1° upstream), so the across speed is $3\text{ m/s}$ (a 3-4-5 triangle). The time is $60 / 3 = 20\text{ s}$.
+
+</details>
+
+## Say why
+
+Why does a boat's speed need the words "relative to" something? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Its velocity through the water and its velocity over the ground are different.
+- The water's own velocity over the ground is the difference between them.
 
 </details>
 

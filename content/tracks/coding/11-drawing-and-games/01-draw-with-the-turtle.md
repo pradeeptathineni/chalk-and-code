@@ -6,7 +6,7 @@ level: 2
 tags: [coding, python, turtle, drawing, loops]
 track: coding
 unit: drawing-and-games
-prerequisites: [coding.when-things-go-wrong.hunting-bugs]
+prerequisites: [coding.loops-and-patterns.drawing-shapes, coding.from-blocks-to-python.for-and-while, coding.when-things-go-wrong.hunting-bugs]
 sims: [code-pad]
 sources:
   - { title: "Python Standard Library, turtle", url: "https://docs.python.org/3/library/turtle.html", license: "PSF-2.0", use: reference }
@@ -18,6 +18,20 @@ defaultView: learn
 > - draw lines and turns with `forward`, `left`, and `right`
 > - draw a closed shape with a loop
 > - set pen color and width, and fill a shape
+
+## From earlier lessons
+
+- From [Drawing shapes with loops](../02-loops-and-patterns/03-drawing-shapes.md), unit 2: a turn is measured from the way you already face.
+- From [for and while](../05-from-blocks-to-python/04-for-and-while.md), unit 5: `for i in range(n)` runs n times.
+- From [Hunting bugs](../10-when-things-go-wrong/03-hunting-bugs.md), unit 10: say what should happen, then look for the first place where it does not.
+
+To draw a square, how many degrees do you turn at each corner?
+
+<details><summary>Answer</summary>
+
+90.
+
+</details>
 
 ## Start here
 
@@ -132,6 +146,17 @@ for side in range(3):
 ```
 
 Three sides, and three turns of 120 make 360.
+
+</details>
+
+## Say why
+
+Why does the turtle turn 120 degrees, not 60, to draw a triangle? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It turns by how far it swings from straight ahead, the outside angle.
+- Three equal turns must add to 360.
 
 </details>
 

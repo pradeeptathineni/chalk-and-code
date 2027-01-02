@@ -6,7 +6,7 @@ level: 4
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: the-machine
-prerequisites: [logic-and-circuits.the-machine.write-your-own-program]
+prerequisites: [logic-and-circuits.the-machine.write-your-own-program, logic-and-circuits.the-machine.instructions-are-numbers, logic-and-circuits.the-machine.your-first-program-in-binary]
 sims: [the-machine]
 sources:
   - { title: "Wikipedia, Debugging", url: "https://en.wikipedia.org/wiki/Debugging", license: "CC-BY-SA-4.0", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 20
 > - find a fault by comparing what the machine showed with what you wanted
 > - tick through a program to the instruction that went wrong
 > - fix one thing at a time and test again
+
+## From earlier lessons
+
+- From [Write your own program](./08-write-your-own-program.md), unit 13: a loop needs something that changes, a check, and a way out.
+- From [Instructions are numbers](./02-instructions-are-numbers.md), unit 13: the left four bits say what to do, and the right four bits say where.
+- From [Your first program in binary](./07-your-first-program-in-binary.md), unit 13: the machine runs from address 0, one instruction at a time.
+
+What three things does a loop need?
+
+<details><summary>Answer</summary>
+
+Something that changes, a check, and a way out.
+
+</details>
 
 ## Start here
 
@@ -87,6 +101,17 @@ Another copy of the loop shows 1, 2, 3, 4 and stops.
 1. Value number 5.
 2. 4.
 3. Address 15, the number the loop stops at. It should hold 5, which is 0000 0101.
+
+</details>
+
+## Say why
+
+Why look for the first wrong value? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Later values are built from earlier ones.
+- The first wrong one is closest to the fault.
 
 </details>
 

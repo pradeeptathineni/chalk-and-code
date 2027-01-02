@@ -6,7 +6,7 @@ level: 4
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: the-machine
-prerequisites: [logic-and-circuits.the-machine.your-first-program-in-binary]
+prerequisites: [logic-and-circuits.the-machine.your-first-program-in-binary, logic-and-circuits.the-machine.jumps-and-flags, logic-and-circuits.the-machine.instructions-are-numbers, logic-and-circuits.taking-away.two-flags-zero-and-carry]
 sims: [the-machine]
 sources:
   - { title: "Wikipedia, Control flow", url: "https://en.wikipedia.org/wiki/Control_flow", license: "CC-BY-SA-4.0", use: reference }
@@ -19,6 +19,21 @@ estimatedMinutes: 20
 > - write a program with a loop that ends by itself
 > - keep a value in memory so a loop can come back to it
 > - write and test a program of your own design
+
+## From earlier lessons
+
+- From [Your first program in binary](./07-your-first-program-in-binary.md), unit 13: a program is a list of instructions, written as bytes, placed in memory from address 0.
+- From [Jumps and flags](./04-jumps-and-flags.md), unit 13: a jump puts a new address in the program counter, and a flag decides whether it happens.
+- From [Instructions are numbers](./02-instructions-are-numbers.md), unit 13: the left four bits say what to do, and the right four bits say where.
+- From [Two flags: zero and carry](../08-taking-away/03-two-flags-zero-and-carry.md), unit 8: after a subtraction, a carry of 1 means nothing was borrowed.
+
+Which instruction half says which address to use?
+
+<details><summary>Answer</summary>
+
+The right four bits.
+
+</details>
 
 ## Start here
 
@@ -127,6 +142,17 @@ Pick **Keep doubling**. The goal is to show 1, 2, 4, 8, 16, 32, 64, 128 and stop
 2. Address 1, the OUT, so the byte is 0110 0001. Going back to address 0 would put 1 in A again and show 1 forever.
 3. A, which doubles each time.
 4. The sum does not fit in eight bits. 128 + 128 is 256, one more than a byte can hold, so the adder carries out and JUMPC leaves the loop. No count is needed, because the numbers themselves say when to stop.
+
+</details>
+
+## Say why
+
+Why does a loop need something that changes? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It leaves only when a check sets the flag.
+- If nothing changes, the check always gives the same answer.
 
 </details>
 

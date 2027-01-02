@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: a-machine-that-adds
-prerequisites: [logic-and-circuits.a-machine-that-adds.adding-two-bits]
+prerequisites: [logic-and-circuits.a-machine-that-adds.adding-two-bits, logic-and-circuits.logic-gates.a-circuit-from-any-table, logic-and-circuits.logic-gates.the-map-that-shrinks-circuits, logic-and-circuits.logic-gates.and-or-not]
 sims: [adder-lab]
 sources:
   - { title: "Wikipedia, Adder (electronics) (full adder section)", url: "https://en.wikipedia.org/wiki/Adder_(electronics)", license: "CC-BY-SA-4.0", use: reference }
@@ -22,6 +22,21 @@ estimatedMinutes: 45
 > - build a full adder from two half adders and an OR gate
 > - fill in the eight-row table and check it against counting the 1s
 > - add two three-bit numbers one column at a time
+
+## From earlier lessons
+
+- From [Adding two bits: the half adder](./01-adding-two-bits.md), unit 5: the sum is XOR and the carry is AND.
+- From [A circuit from any table](../02-logic-gates/04-a-circuit-from-any-table.md), unit 2: one AND for each 1 row, then one OR.
+- From [The map that shrinks circuits](../02-logic-gates/06-the-map-that-shrinks-circuits.md), unit 2: two 1s that touch differ in one input, so that input drops out.
+- From [AND, OR, and NOT gates](../02-logic-gates/01-and-or-not.md), unit 2: OR needs at least one input.
+
+What are the sum and carry of 1 + 1?
+
+<details><summary>Answer</summary>
+
+Sum 0, carry 1.
+
+</details>
 
 ## Start here
 
@@ -118,6 +133,17 @@ Add 101 (5) and 011 (3). The right column is done for you.
 <details><summary>Answer</summary>
 
 Middle column: Cin is 1, so there are two 1s. The sum is 0 and Cout is 1. Left column: Cin is 1, so there are two 1s. The sum is 0 and Cout is 1. The last Cout of 1 is a new digit on the left. The answer is 1000, which is 8, and 5 + 3 is 8.
+
+</details>
+
+## Say why
+
+Why can a full adder's two carries be joined by an OR? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It adds two bits, then adds the third to that.
+- At most one of those two steps can carry.
 
 </details>
 

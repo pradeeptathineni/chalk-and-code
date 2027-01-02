@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, classes, objects, methods]
 track: coding
 unit: objects-and-files
-prerequisites: [coding.objects-and-files.a-class-of-your-own]
+prerequisites: [coding.objects-and-files.a-class-of-your-own, coding.functions-and-tools.inputs-and-outputs, coding.lists-and-text.working-with-text]
 sims: [code-pad]
 sources:
   - { title: "Python documentation, The Python Tutorial, Classes", url: "https://docs.python.org/3/tutorial/classes.html", license: "PSF-2.0", use: reference }
@@ -19,6 +19,20 @@ defaultView: learn
 > - write methods that read an object's attributes and methods that change them
 > - call a method with a dot, and say where `self` comes from
 > - write `__str__` so that `print` shows an object in words
+
+## From earlier lessons
+
+- From [A class: your own kind of thing](./01-a-class-of-your-own.md), unit 15: a class is the plan, and each object made from it holds its own values.
+- From [Inputs and outputs](../06-functions-and-your-own-tools/02-inputs-and-outputs.md), unit 6: `return` hands a value back, and `print` only shows it.
+- From [Working with text](../08-lists-and-text/03-working-with-text.md), unit 8: an f-string puts a value inside text.
+
+Two Dog objects are made from one class. Can their names differ?
+
+<details><summary>Answer</summary>
+
+Yes.
+
+</details>
 
 ## Start here
 
@@ -275,6 +289,17 @@ It prints:
 7
 Score: 7
 ```
+
+</details>
+
+## Say why
+
+Why does a method take `self`? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- One method serves every object of the class.
+- `self` is the object that was before the dot.
 
 </details>
 

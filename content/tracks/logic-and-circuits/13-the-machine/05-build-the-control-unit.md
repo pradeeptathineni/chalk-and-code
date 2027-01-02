@@ -6,7 +6,7 @@ level: 4
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: the-machine
-prerequisites: [logic-and-circuits.the-machine.jumps-and-flags]
+prerequisites: [logic-and-circuits.the-machine.jumps-and-flags, logic-and-circuits.keeping-time.counter, logic-and-circuits.choosing.decoder, logic-and-circuits.the-machine.steps-and-control-signals]
 sims: [the-machine]
 sources:
   - { title: "Wikipedia, Control unit", url: "https://en.wikipedia.org/wiki/Control_unit", license: "CC-BY-SA-4.0", use: reference }
@@ -21,6 +21,21 @@ estimatedMinutes: 30
 > - fill in the control table for every instruction this machine has
 > - write the gates for one control line by reading down the table
 > - find the row at fault from what the machine does wrong
+
+## From earlier lessons
+
+- From [Jumps and flags](./04-jumps-and-flags.md), unit 13: a jump puts a new address in the program counter, and a flag decides whether it happens.
+- From [The counter: a register that counts](../10-keeping-time/04-the-counter.md), unit 10: a counter counts by itself and jumps when it is given a number.
+- From [The decoder: one line out of many](../09-choosing/02-the-decoder.md), unit 9: a decoder turns a number into one live wire.
+- From [Steps and control signals](./03-steps-and-control-signals.md), unit 13: each step is a few wires switched on.
+
+What does a decoder do with an instruction's four action bits?
+
+<details><summary>Answer</summary>
+
+It turns on the one line for that instruction.
+
+</details>
 
 ## Start here
 
@@ -119,6 +134,17 @@ Write the gates for "memory out".
 3. ADD and SUB.
 4. ADD and SUB.
 5. Three. The step 2 line goes straight into the OR gate.
+
+</details>
+
+## Say why
+
+Why can gates do the job the person was doing? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A control line is on for certain pairs of instruction and step.
+- AND and OR gates can say exactly that.
 
 </details>
 

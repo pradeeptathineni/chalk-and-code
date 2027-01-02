@@ -6,7 +6,7 @@ level: 4
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: real-tools
-prerequisites: [logic-and-circuits.real-tools.reading-a-datasheet]
+prerequisites: [logic-and-circuits.real-tools.reading-a-datasheet, logic-and-circuits.keeping-time.clock-and-flip-flop, logic-and-circuits.keeping-time.register]
 sims: [datasheet]
 sources:
   - { title: "Wikipedia, Datasheet", url: "https://en.wikipedia.org/wiki/Datasheet", license: "CC-BY-SA-4.0", use: reference }
@@ -22,6 +22,20 @@ estimatedMinutes: 20
 > - say what setup time, hold time and delay are
 > - decide whether a sheet promises that a bit is caught
 > - work out the fastest clock two parts can share
+
+## From earlier lessons
+
+- From [Reading a datasheet](./01-reading-a-datasheet.md), unit 14: a chip keeps its promises only inside the conditions on its datasheet.
+- From [The clock and the flip-flop](../10-keeping-time/02-the-clock-and-the-flip-flop.md), unit 10: a flip-flop looks at D only on the tick.
+- From [The register: holding a byte](../10-keeping-time/03-the-register.md), unit 10: a register takes its byte on a tick.
+
+When must D be ready?
+
+<details><summary>Answer</summary>
+
+Before the tick.
+
+</details>
 
 ## Start here
 
@@ -98,6 +112,17 @@ Two counters in a row share a clock, on a 6 V supply.
 2. 14.
 3. 46, because 32 + 14 = 46.
 4. About 22 MHz.
+
+</details>
+
+## Say why
+
+Why is there a fastest speed for a clock? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The first part takes time to change its output.
+- The second needs it ready a while before the tick.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [evidence, measurement, instruments, project]
 track: invisible-world
 unit: the-evidence-file
-prerequisites: [invisible-world.the-evidence-file.what-counts-as-evidence]
+prerequisites: [invisible-world.the-evidence-file.what-counts-as-evidence, invisible-world.light-we-cant-see.infrared, invisible-world.lenses.the-spectroscope, invisible-world.air-and-pressure.pressure-and-weather]
 sims: [field-kit]
 sources: []
 audience: ["grades 6–10"]
@@ -18,6 +18,21 @@ estimatedMinutes: 40
 > - match an unseen thing to the instrument that can detect it
 > - name the control for a measurement before making it
 > - collect a logbook of readings that someone else could check
+
+## From earlier lessons
+
+- From [What counts as evidence: controls, scatter, and repeats](./01-what-counts-as-evidence.md), unit 8: a reading means something only when it stands clear of a control.
+- From [Infrared all around you: remotes, warm bodies and robot eyes](../04-light-we-cant-see/03-infrared.md), unit 12 of Electromagnetism: warm things give off infrared, a light our eyes can't see.
+- From [The spectroscope: light as a fingerprint](../11-lenses/05-the-spectroscope.md), unit 5: spread out light, and its lines can tell you which gas is there.
+- From [Pressure, heat and the weather: popping ears, puffy chip bags and storms](../07-air-and-pressure/03-pressure-and-weather.md), unit 2: air pressure drops as you go up.
+
+What control would you use to show that a warm spot on a thermal camera matters?
+
+<details><summary>Answer</summary>
+
+The same kind of surface nearby that nothing is warming.
+
+</details>
 
 ## Start here
 
@@ -105,6 +120,17 @@ The pressure gauge reads the open air at 101.3 and 101.1 kPa. Can 1 reads 101.2 
 
 1. Can 2. It is about 26 kPa below the open air, and the control readings differ by only 0.2 kPa.
 2. Measure can 2 again, and measure can 3 so that it is ruled out. (Air is thinner high up, so a can sealed on a mountain holds air at lower pressure.)
+
+</details>
+
+## Say why
+
+Why is a reading alone not yet an answer? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- An instrument turns something unseen into a number or picture.
+- It means something only when it differs from a control.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electromagnetism, induction, lenz-law, eddy-currents, energy]
 track: invisible-world
 unit: magnets-and-electricity
-prerequisites: [invisible-world.magnets-and-electricity.faradays-law, invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil]
+prerequisites: [invisible-world.magnets-and-electricity.faradays-law, invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil, invisible-world.pushes-without-touching.magnets]
 sims: [pipe-drop]
 sources:
   - { title: "OpenStax College Physics 2e, 23.2 Faraday's Law of Induction: Lenz's Law, and 23.4 Eddy Currents and Magnetic Damping", url: "https://openstax.org/books/college-physics-2e/pages/23-4-eddy-currents-and-magnetic-damping", license: "CC-BY-4.0", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 40
 > - say which way an induced current flows, using Lenz's law
 > - explain why a magnet falls slowly through a metal pipe, and never stops
 > - say where the falling magnet's energy goes
+
+## From earlier lessons
+
+- From [Faraday's law: a changing field makes a voltage](./05-faradays-law.md), unit 7: only a changing field makes a voltage.
+- From [How strong, and which way? The field of a wire and a coil](./08-the-field-of-a-wire-and-a-coil.md), unit 7: point your thumb along the current and your fingers show which way the field goes.
+- From [Magnets and their fields: poles, compasses and the Earth](../01-pushes-without-touching/02-magnets.md), unit 1: like poles push apart and unlike poles pull together.
+
+A magnet sits still in a coil. Is there a voltage?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
 
 ## Start here
 
@@ -117,6 +131,17 @@ You pull a magnet's S pole away from the end of a coil.
 1. Leaving.
 2. Pull back on it, or attract it.
 3. An N pole. Opposite poles attract, so the coil holds the magnet back.
+
+</details>
+
+## Say why
+
+Why must the induced current oppose the change, and not help it? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- If it helped, the magnet would speed up and make still more current.
+- That would give energy from nothing.
 
 </details>
 

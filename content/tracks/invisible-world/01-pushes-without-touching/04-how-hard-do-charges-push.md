@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electromagnetism, charge, force, coulomb, gravity]
 track: invisible-world
 unit: pushes-without-touching
-prerequisites: [invisible-world.pushes-without-touching.static-electricity]
+prerequisites: [invisible-world.pushes-without-touching.static-electricity, invisible-world.pushes-without-touching.forces-at-a-distance]
 sims: [inverse-square]
 sources:
   - { title: "OpenStax College Physics 2e, 18.3 Coulomb's Law", url: "https://openstax.org/books/college-physics-2e/pages/18-3-coulombs-law", license: "CC-BY-4.0", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 30
 > - say what happens to the push between two charges when the distance or a charge changes
 > - work out the push between two charges from the rule
 > - explain why you feel the Earth's pull and not the pull of the person next to you
+
+## From earlier lessons
+
+- From [Static electricity: balloons, sparks and lightning](./03-static-electricity.md), unit 1: rubbing moves electrons, and unlike charges pull while like charges push.
+- From [Forces at a distance: gravity, magnetism and static](./01-forces-at-a-distance.md), unit 1: pushes without touching get weaker with distance.
+
+Two balloons are rubbed the same way. Do they push or pull each other?
+
+<details><summary>Answer</summary>
+
+They push apart, because their charges are the same kind.
+
+</details>
 
 ## Start here
 
@@ -124,6 +137,17 @@ The same two charges are moved to 3 meters apart.
 1. 3 times.
 2. 3 × 3 = 9.
 3. 0.009 ÷ 9 = 0.001 newtons.
+
+</details>
+
+## Say why
+
+Why does twice the distance give a quarter of the push, not half? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The push spreads out over an area.
+- That area grows both ways with distance, so it is four times as big.
 
 </details>
 

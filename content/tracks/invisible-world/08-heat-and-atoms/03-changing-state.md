@@ -6,7 +6,7 @@ level: 2
 tags: [states-of-matter, melting, boiling]
 track: invisible-world
 unit: heat-and-atoms
-prerequisites: [invisible-world.heat-and-atoms.temperature-and-heat]
+prerequisites: [invisible-world.heat-and-atoms.jiggling-particles, invisible-world.heat-and-atoms.temperature-and-heat, invisible-world.heat-and-atoms.warming-things-up, invisible-world.air-and-pressure.why-things-float]
 sims: [melt-and-boil]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 13 (Temperature, Kinetic Theory, and the Gas Laws) and 14 (Heat and Heat Transfer Methods)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,21 @@ estimatedMinutes: 20
 > - describe the particles in a solid, a liquid and a gas
 > - say what happens to the temperature while something melts or boils
 > - explain why ice floats
+
+## From earlier lessons
+
+- From [Everything is jiggling: the tiny particles that make up the world](./01-jiggling-particles.md), unit 3: everything is made of tiny particles that never stop moving.
+- From [Hot and cold: what temperature really is](./02-temperature-and-heat.md), unit 3: a higher temperature means faster particles.
+- From [How much heat does it take to warm something?](./02c-warming-things-up.md), unit 3: warming a thing takes energy.
+- From [Why things float: the push from below](../07-air-and-pressure/04-why-things-float.md), unit 2: a thing floats when it is less dense than the liquid.
+
+Which weighs less, a cup full of ice or the same cup full of water?
+
+<details><summary>Answer</summary>
+
+The ice.
+
+</details>
 
 ## Start here
 
@@ -92,6 +107,17 @@ A pan of water is boiling at sea level. You turn the burner up.
 <details><summary>Answer</summary>
 
 Stays at 100 °C. Apart. Faster.
+
+</details>
+
+## Say why
+
+Why does the temperature stay put while ice melts, even with the heat on? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The heat is breaking particles apart from each other.
+- It is not speeding them up, and speed is what temperature shows.
 
 </details>
 

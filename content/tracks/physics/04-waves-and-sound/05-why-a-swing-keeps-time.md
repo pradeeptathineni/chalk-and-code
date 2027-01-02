@@ -6,9 +6,10 @@ level: 3
 tags: [physics, vibrations, period, springs, pendulum]
 track: physics
 unit: waves-and-sound
-prerequisites: [physics.waves-and-sound.vibrations, physics.pushes-and-pulls.springs]
+prerequisites: [physics.waves-and-sound.vibrations, physics.pushes-and-pulls.springs, physics.pushes-and-pulls.force-mass-acceleration]
 sims: [spring-swing, pendulum]
-sources: []
+sources:
+  - { title: "OpenStax College Physics 2e, 16.4 The Simple Pendulum", url: "https://openstax.org/books/college-physics-2e/pages/16-4-the-simple-pendulum", license: "CC-BY-NC-SA-4.0", use: reference }
 audience: ["grades 6–8 and up"]
 defaultView: learn
 estimatedMinutes: 40
@@ -18,6 +19,20 @@ estimatedMinutes: 40
 > - say what makes a bouncing mass or a swinging pendulum come back, again and again
 > - predict how the period of a mass on a spring changes with its mass and the spring's stiffness
 > - work out the period of a pendulum from its length
+
+## From earlier lessons
+
+- From [Vibrations: back and forth, on time](./01-vibrations.md), unit 7: a pull back to the middle plus overshooting makes a vibration, and a heavy pendulum swings in the same time as a light one.
+- From [Springs and the spring scale](../02-pushes-and-pulls/05-springs.md), unit 3: a spring's force = stiffness × stretch.
+- From [Force, mass and acceleration](../02-pushes-and-pulls/03-force-mass-acceleration.md), unit 3: net force = mass × acceleration, so $a = F \div m$.
+
+Before you go on: a spring is stretched twice as far. What happens to its pull, and to the acceleration of the mass it pulls?
+
+<details><summary>Answer</summary>
+
+Both double. Twice the stretch is twice the force, and the same mass under twice the force has twice the acceleration. If that was new, open the second and third lessons above, then come back.
+
+</details>
 
 ## Start here
 
@@ -29,9 +44,7 @@ When it is stretched farther. You already know this one.
 
 </details>
 
-In [Vibrations](./01-vibrations.md) you found that a heavy pendulum and a light one of the same length swing in the same time.
-
-Now hang a mass on a spring, pull it down, and let go. It bounces. Swap it for a mass four times as heavy on the same spring. Does it bounce in the same time, a longer time, or a shorter time?
+Hang a mass on a spring, pull it down, and let go. It bounces. Swap it for a mass four times as heavy on the same spring. Does it bounce in the same time, a longer time, or a shorter time?
 
 Write down your guess, and one sentence saying why.
 
@@ -41,7 +54,7 @@ Write down your guess, and one sentence saying why.
 
 It feels right because the pendulum result is so surprising that it sticks.
 
-But it is a fact about pendulums, not about everything that swings. On a spring, four times the mass takes twice as long for each bounce. The reason the pendulum escapes is worth knowing, and it comes below.
+But it is a fact about pendulums. It does not hold for everything that swings. On a spring, four times the mass takes twice as long for each bounce. The reason the pendulum escapes is worth knowing, and it comes below.
 
 ## The idea
 
@@ -49,22 +62,22 @@ But it is a fact about pendulums, not about everything that swings. On a spring,
 
 **It overshoots.** Let go, and the pull speeds the mass up toward the rest place. When it gets there the pull is zero, but the mass is moving fast, so it carries on through. Now the pull points the other way and slows it, stops it, and brings it back. Nothing rubs much, so it repeats.
 
-**Why the size of the bounce doesn't matter.** Pull the mass twice as far and the spring pulls back twice as hard everywhere along the way. It has twice as far to go and moves twice as fast, so the time is the same. That is what makes a spring a timekeeper: big bounces and small ones take the same time.
+**Why the size of the bounce doesn't matter.** Pull the mass twice as far and the spring pulls back twice as hard at every matching point along the way. By $a = F \div m$ the acceleration doubles too. So it has twice as far to go and moves twice as fast, and the time is the same. That is what makes a spring a timekeeper: big bounces and small ones take the same time.
 
 **What does matter.** Two things set the period $T$:
 
-- More **mass** is harder to speed up, so the bounce is slower.
-- A **stiffer** spring pulls harder, so the bounce is quicker.
+- More **mass** under the same force has less acceleration, by $a = F \div m$, so the bounce is slower.
+- A **stiffer** spring gives more force on the same mass, so more acceleration and a quicker bounce.
 
 $$T = 2\pi\sqrt{\frac{m}{k}}$$
 
-Here $m$ is the mass in kilograms and $k$ is the stiffness in newtons for each meter of stretch. (A spring of 0.2 N/cm is 20 N/m.) The square root means four times the mass doubles the period, and four times the stiffness halves it.
+Here $m$ is the mass in kilograms and $k$ is the stiffness in newtons for each meter of stretch. (A spring of 0.2 N/cm is 20 N/m.) Why a square root? Four times the mass means a quarter of the acceleration. From rest, distance = ½ × acceleration × time², so to cover the same distance with a quarter of the acceleration takes **twice** the time. Four times the mass doubles the period, and four times the stiffness halves it. (The $2\pi$ comes from the exact shape of the motion, and it takes more mathematics than this to show it.)
 
-**The pendulum.** A pendulum's pull back comes from gravity, not a spring. Gravity pulls harder on a heavier bob, exactly as much harder as the bob is harder to speed up. The two cancel, and the mass drops out:
+**The pendulum.** A pendulum's pull back comes from gravity, not a spring. Twice the mass means twice the pull, and $F \div m$ comes out the same. So the mass drops out:
 
 $$T = 2\pi\sqrt{\frac{L}{g}}$$
 
-$L$ is the length in meters and $g$ is 9.8 N/kg on Earth. A spring doesn't know how heavy its load is, so nothing cancels, and the mass stays in its rule.
+$L$ is the length in meters and $g$ is 9.8 N/kg on Earth. The longer the string, the farther there is to go at the same acceleration, which is why $L$ is on top. A spring's pull doesn't grow with the mass hung on it, so nothing cancels, and the mass stays in its rule.
 
 The pendulum rule holds for small swings. In [Timing](../06-measuring/02-timing.md) you saw that wide swings run a little slow.
 
@@ -110,6 +123,26 @@ The mass is now 2 kg, on the same 20 N/m spring.
 <details><summary>Answer</summary>
 
 $2 / 20 = 0.1$, and $\sqrt{0.1} \approx 0.316$, so $T \approx 1.99$ s. Four times the mass, twice the period.
+
+</details>
+
+## Say why
+
+Four times the mass doubles the period of a spring but leaves a pendulum's alone. Explain the difference. Then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A spring pulls with the same force whatever mass is on it, so four times the mass has a quarter of the acceleration and takes twice as long.
+- Gravity is what pulls a pendulum back, and it pulls four times as hard on four times the mass.
+- So the pendulum's acceleration, and its period, stay the same.
+
+</details>
+
+Now a new case. You take a pendulum clock and a clock run by a mass on a spring to the Moon. Which still keeps good time, and why?
+
+<details><summary>Answer</summary>
+
+The spring clock. Its period depends on the mass and the stiffness, and neither changes on the Moon. The pendulum's pull back comes from gravity, which is about a sixth as strong there, so it swings more slowly and the clock runs slow.
 
 </details>
 
@@ -177,8 +210,9 @@ Fix the astronaut to a spring of known stiffness and time the bounce. The period
 
 ## Where this goes next
 
+- [Making notes](./02-making-notes.md), where strings and bottles turn out to be springs too
 - [Resonance: pushing in time](./06-resonance.md), where small pushes at the right rate build a big swing
 
 ## Sources and credits
 
-The simulation, the numbers and the problems are original. The spring in the simulation has no mass of its own and nothing rubs, so its bounce never dies away. See [Credits](../../../credits.md).
+The simulation, the numbers and the problems are original. The listed source is a good place to read more. The spring in the simulation has no mass of its own and nothing rubs, so its bounce never dies away. See [Credits](../../../credits.md).

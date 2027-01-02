@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electricity, multimeter, measurement, voltage, current, tools]
 track: electricity
 unit: voltage-current-resistance
-prerequisites: [electricity.voltage-current-resistance.ohms-law, electricity.series-and-parallel.parallel]
+prerequisites: [electricity.voltage-current-resistance.ohms-law, electricity.series-and-parallel.series, electricity.series-and-parallel.parallel]
 sims: [meter-bench]
 sources:
   - { title: "OpenStax College Physics 2e, 21.4 DC Voltmeters and Ammeters", url: "https://openstax.org/books/college-physics-2e/pages/21-4-dc-voltmeters-and-ammeters", license: "CC-BY-4.0", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 35
 > - connect a multimeter the right way to measure volts, amps, and ohms
 > - say why a meter set to amps must never go across a battery
 > - tell when a meter's reading can be trusted, and when the meter has changed the answer
+
+## From earlier lessons
+
+- From [Ohm's law](./02-ohms-law.md), unit 5: voltage = current × resistance.
+- From [Bulbs in series](../03-series-and-parallel/01-series.md), unit 4: parts in one loop carry one current and share the voltage.
+- From [Bulbs in parallel](../03-series-and-parallel/02-parallel.md), unit 4: another path beside a part adds current.
+
+You add a second path beside a resistor. Does the total resistance go up or down?
+
+<details><summary>Answer</summary>
+
+Down, because there is more room for current.
+
+</details>
 
 ## Start here
 
@@ -117,6 +131,17 @@ The same meter measures across the lower of two 10 kΩ resistors on the same bat
 1. 1,000 times.
 2. One part in 1,000.
 3. 4.5 V. It is good to about a thousandth.
+
+</details>
+
+## Say why
+
+Why must a voltmeter have a very large resistance? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It sits beside the part, as one more path.
+- A large resistance takes almost no current, so the circuit it reads hardly changes.
 
 </details>
 

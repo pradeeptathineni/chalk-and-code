@@ -6,7 +6,7 @@ level: 4
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: real-tools
-prerequisites: [logic-and-circuits.keeping-time.build-the-keeping-parts, logic-and-circuits.the-bus.one-sender]
+prerequisites: [logic-and-circuits.keeping-time.build-the-keeping-parts, logic-and-circuits.the-bus.one-sender, logic-and-circuits.gates-from-transistors.transistor-as-a-switch, logic-and-circuits.logic-gates.and-or-not]
 sims: [datasheet]
 sources:
   - { title: "Wikipedia, Datasheet", url: "https://en.wikipedia.org/wiki/Datasheet", license: "CC-BY-SA-4.0", use: reference }
@@ -21,6 +21,21 @@ estimatedMinutes: 15
 > - find a pin, a row of the function table and a limit on a datasheet
 > - say what a bar over a pin's name means
 > - tell a working range from a never-exceed line
+
+## From earlier lessons
+
+- From [Build it: a latch, a flip-flop, a register bit and a counter](../10-keeping-time/05-build-the-keeping-parts.md), unit 10: build it once, test it, then use it as a block.
+- From [The bus: one sender at a time](../12-the-bus/01-one-sender-at-a-time.md), unit 12: one part at a time may speak on a shared wire.
+- From [The transistor as a switch](../07-gates-from-transistors/01-transistor-as-a-switch.md), unit 7: a transistor is a switch that a voltage opens or closes.
+- From [AND, OR, and NOT gates](../02-logic-gates/01-and-or-not.md), unit 2: a truth table lists the output for every input.
+
+What are gates made of?
+
+<details><summary>Answer</summary>
+
+Transistors.
+
+</details>
 
 ## Start here
 
@@ -92,6 +107,17 @@ The counter shows 0011. Its reset pin MR and its load pin PE both have bars, and
 <details><summary>Answer</summary>
 
 It counts up by one, so Q shows 0100.
+
+</details>
+
+## Say why
+
+Why does a datasheet state conditions with its promises? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The transistors inside behave only within them.
+- Outside them nothing is promised.
 
 </details>
 

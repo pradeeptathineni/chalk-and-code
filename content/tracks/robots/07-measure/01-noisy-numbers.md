@@ -6,7 +6,7 @@ level: 3
 tags: [robots, python, sensors, data, lists]
 track: robots
 unit: measure
-prerequisites: [robots.sensing-the-world.stop-before-the-wall, robots.loops-that-dance.build-your-moves]
+prerequisites: [robots.sensing-the-world.stop-before-the-wall, robots.loops-that-dance.build-your-moves, math.data-and-chance.averages, coding.lists-and-text.lists]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 45
 > - collect readings in a list with `append`
 > - find the mean and the middle value of a list, and say when each misleads
 > - write a function that hands back one steady reading
+
+## From earlier lessons
+
+- From [Stop before the wall](../04-sensing-the-world/02-stop-before-the-wall.md), unit 4: a sensor reading is a number the program can test.
+- From [Build your own moves](../03-loops-that-dance/02-build-your-moves.md), unit 3: def teaches the word; calling it does the work.
+- From [Averages: mean, median and mode](../../math/09-data-and-chance/01-averages.md), unit 11 of Math: the mean shares the total, and the median is the middle value.
+- From [Lists: many values, one name](../../coding/08-lists-and-text/01-lists.md), unit 8 of Coding: a list holds several values in order.
+
+What is the median of 3, 9, 4?
+
+<details><summary>Answer</summary>
+
+4.
+
+</details>
 
 ## Start here
 
@@ -164,6 +179,17 @@ Which is the better answer, and why? ____
 <details><summary>Answer</summary>
 
 In order: 0, 2210, 2260, 2290, 2350. The middle value is 2260. The five add up to 9110, so the mean is 1822. The middle value is better: the four good readings are all between 2210 and 2350, and 1822 is far below every one of them.
+
+</details>
+
+## Say why
+
+Why does one wild reading move the mean more than the median? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The mean takes in its whole size.
+- The median moves by only one place in the order.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 2
 tags: [security, passwords, password-manager]
 track: security
 unit: accounts-and-passwords
-prerequisites: [security.accounts-and-passwords.strong-passwords, security.accounts-and-passwords.two-factor]
+prerequisites: [security.accounts-and-passwords.strong-passwords, security.accounts-and-passwords.two-factor, security.how-attacks-work.reading-a-link-and-a-sender]
 sims: [vault]
 sources:
   - { title: "CISA Secure Our World, Use Strong Passwords", url: "https://www.cisa.gov/secure-our-world/use-strong-passwords", license: "public domain (US government work)", use: reference }
@@ -21,6 +21,20 @@ estimatedMinutes: 40
 > - say the three jobs a password manager does
 > - explain why a manager refusing to fill is a warning, and what to do then
 > - choose how the manager itself is locked and how you'd get back in
+
+## From earlier lessons
+
+- From [Long, unique passwords and password managers](./01-strong-passwords.md), unit 2: long, random, and different for every account.
+- From [Two-factor sign-in](./02-two-factor.md), unit 2: never read out a code, and never approve a sign-in you didn't start.
+- From [Reading a link and a sender](../01-how-attacks-work/02-reading-a-link-and-a-sender.md), unit 1: first single slash, go left, name and ending.
+
+In shop.example.com/login, what is the site's name and ending?
+
+<details><summary>Answer</summary>
+
+example.com
+
+</details>
 
 ## Start here
 
@@ -113,6 +127,17 @@ Lena's manager has a login saved for `mapleschool.example`. Like most managers, 
 1. Yes. The name and ending are `mapleschool.example`; "portal." is a room inside the same site.
 2. No. The name and ending are `portal-desk.example`.
 3. No. A hyphen and an extra word make a different site.
+
+</details>
+
+## Say why
+
+Why is it a warning when the manager won't fill? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It compares the site's name letter for letter.
+- It never judges how the page looks.
 
 </details>
 

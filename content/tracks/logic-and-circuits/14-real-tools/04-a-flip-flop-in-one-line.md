@@ -22,6 +22,19 @@ estimatedMinutes: 30
 > - say what `always @(posedge clk)` and `<=` mean
 > - explain why the lines in a clocked block can be written in any order
 
+## From earlier lessons
+
+- From [Describe a circuit in text](./03-describe-a-circuit-in-text.md), unit 14: a line of Verilog is a wire and the gates that feed it, written down.
+- From [Build it: a latch, a flip-flop, a register bit and a counter](../10-keeping-time/05-build-the-keeping-parts.md), unit 10: a flip-flop looks at D only on the tick.
+
+Does the order of assign lines change the circuit?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
 ## Start here
 
 Five people sit in a circle, each holding one card. On the clap, everyone passes their card to the right. After the clap, does anyone hold two cards, or none?
@@ -125,6 +138,17 @@ end
 2. 1, because it uses x as it was before the tick.
 3. x is 0 and y is 1. They swapped.
 4. The same. Both right sides are read before either reg changes.
+
+</details>
+
+## Say why
+
+Why can two flip-flops swap their values in one tick? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Both read before either changes.
+- So each takes the other's old value.
 
 </details>
 

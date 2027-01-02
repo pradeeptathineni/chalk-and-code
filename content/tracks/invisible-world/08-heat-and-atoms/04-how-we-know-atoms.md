@@ -6,7 +6,7 @@ level: 3
 tags: [atoms, molecules, evidence, microscope]
 track: invisible-world
 unit: heat-and-atoms
-prerequisites: [invisible-world.heat-and-atoms.jiggling-particles]
+prerequisites: [invisible-world.heat-and-atoms.jiggling-particles, math.data-and-chance.averages, math.powers-and-roots.square-roots, invisible-world.light-we-cant-see.light-is-a-wave]
 sims: [jiggle-watch]
 sources: []
 audience: ["grades 6–10"]
@@ -19,6 +19,21 @@ estimatedMinutes: 40
 > - give three explanations that were tried and say what ruled each one out
 > - say what the molecule explanation predicts, and check two predictions yourself
 > - explain why an average of many goes is the measurement, not one go
+
+## From earlier lessons
+
+- From [Everything is jiggling: the tiny particles that make up the world](./01-jiggling-particles.md), unit 3: tiny particles never stop moving, and move faster when hot.
+- From [Averages: mean, median and mode](../../math/09-data-and-chance/01-averages.md), unit 11 of Math: before you trust an average, ask which kind it is.
+- From [Square roots, cube roots, and irrational numbers](../../math/11-powers-and-roots/03-square-roots.md), unit 10 of Math: a square root is the side of a square with that area.
+- From [Light is a wave: wavelength, frequency and one speed for all](../04-light-we-cant-see/01-light-is-a-wave.md), unit 12 of Electromagnetism: visible light has a wavelength, far bigger than a molecule.
+
+What is the square root of 16?
+
+<details><summary>Answer</summary>
+
+4.
+
+</details>
 
 ## Start here
 
@@ -127,6 +142,17 @@ Four goes of 5 seconds each give 2.0, 4.5, 1.5, and 4.0 µm.
 2. $12.0 \div 4 = 3.0$ µm.
 3. 3 times as far, because the square root of 9 is 3.
 4. $3.0 \times 3 = 9.0$ µm.
+
+</details>
+
+## Say why
+
+Why does a speck in water keep jiggling and never stop? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Molecules too small to see hit it from all sides.
+- At each moment the hits are a little unequal.
 
 </details>
 

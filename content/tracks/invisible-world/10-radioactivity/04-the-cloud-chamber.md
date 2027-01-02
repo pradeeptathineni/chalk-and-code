@@ -6,7 +6,7 @@ level: 3
 tags: [radioactivity, detectors, cloud-chamber, evidence]
 track: invisible-world
 unit: radioactivity
-prerequisites: [invisible-world.radioactivity.unstable-atoms]
+prerequisites: [invisible-world.radioactivity.unstable-atoms, electricity.what-is-electricity.charge, invisible-world.heat-and-atoms.condensation, invisible-world.magnets-and-electricity.moving-charges-curve]
 sims: [cloud-chamber]
 sources: []
 audience: ["grades 6–10"]
@@ -19,6 +19,21 @@ estimatedMinutes: 35
 > - tell alpha, beta, and particles from space apart by the look of their tracks
 > - say why gamma rays leave almost no tracks
 > - use an empty chamber as the control for a source
+
+## From earlier lessons
+
+- From [Unstable atoms: the accidental discovery of radioactivity](./01-unstable-atoms.md), unit 6: an unstable atom can change and give off radiation.
+- From [Charge: two kinds that balance](../../electricity/01-what-is-electricity/01-charge.md), unit 2 of Electromagnetism: neutral means the two kinds of charge balance.
+- From [Water out of the air: why a cold glass gets wet](../08-heat-and-atoms/05-condensation.md), unit 3: water you can't see is in the air, and it comes back out on anything cold enough.
+- From [Moving charges curve: auroras and old televisions](../02-magnets-and-electricity/09-moving-charges-curve.md), unit 7 of Electromagnetism: a magnetic field pushes a moving charge sideways and turns it.
+
+Why does a cold glass get wet on the outside?
+
+<details><summary>Answer</summary>
+
+Vapor in the air turns to drops on the cold surface.
+
+</details>
 
 ## Start here
 
@@ -105,6 +120,17 @@ An empty chamber shows 9 thin, wandering tracks in 60 seconds. With a beta sourc
 
 1. 150.
 2. $150 \div 60 = 2.5$ beta particles a second.
+
+</details>
+
+## Say why
+
+Why does a particle you can't see leave a line you can see? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It knocks charges off atoms all along its path.
+- Vapor in the cold air turns to drops on those charged spots.
 
 </details>
 

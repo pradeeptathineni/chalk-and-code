@@ -6,7 +6,7 @@ level: 2
 tags: [logic, circuits, computer-science, design, proof]
 track: logic-and-circuits
 unit: logic-gates
-prerequisites: [logic-and-circuits.logic-gates.a-circuit-from-any-table]
+prerequisites: [logic-and-circuits.logic-gates.a-circuit-from-any-table, logic-and-circuits.true-or-false.mixing-and-or-not, logic-and-circuits.true-or-false.and-or-not-in-words]
 sims: [logic-map]
 sources:
   - { title: "Wikipedia, De Morgan's laws", url: "https://en.wikipedia.org/wiki/De_Morgan%27s_laws", license: "CC-BY-SA-4.0", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 15
 > **After this lesson you can:**
 > - prove that two circuits are the same, or show that they aren't
 > - move a NOT through an AND or an OR with De Morgan's rules
+
+## From earlier lessons
+
+- From [A circuit from any table](./04-a-circuit-from-any-table.md), unit 2: one AND for each 1 row, then one OR, matches any table.
+- From [Mixing AND, OR, and NOT](../01-true-or-false/02b-mixing-and-or-not.md), unit 1: inside the parentheses first, one column at a time.
+- From [AND, OR, and NOT in words](../01-true-or-false/02-and-or-not-in-words.md), unit 1: NOT only flips true and false.
+
+What is NOT (true AND false)?
+
+<details><summary>Answer</summary>
+
+True.
+
+</details>
 
 ## Start here
 
@@ -99,6 +113,17 @@ Move the NOT in NOT (C AND D).
 <details><summary>Answer</summary>
 
 NOT C and NOT D, joined by OR: NOT C OR NOT D. In row 11 both give 0.
+
+</details>
+
+## Say why
+
+Why is NOT (A AND B) the same as (NOT A) OR (NOT B)? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Not both being on means at least one is off.
+- So the NOT moves in and the AND becomes OR.
 
 </details>
 

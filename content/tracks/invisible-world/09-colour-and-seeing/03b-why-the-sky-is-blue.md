@@ -6,7 +6,7 @@ level: 2
 tags: [color, light, scattering, sky]
 track: invisible-world
 unit: colour-and-seeing
-prerequisites: [invisible-world.colour-and-seeing.why-things-have-colour]
+prerequisites: [invisible-world.colour-and-seeing.why-things-have-colour, invisible-world.light-we-cant-see.light-is-a-wave, invisible-world.air-and-pressure.air-pushes]
 sims: [sky-colour]
 sources:
   - { title: "NASA Space Place, Why Is the Sky Blue?", url: "https://spaceplace.nasa.gov/blue-sky/en/", license: "public domain (US government work)", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 15
 > - explain why the daytime sky looks blue
 > - explain why sunsets look red and orange
 > - say why the sky is black on the Moon
+
+## From earlier lessons
+
+- From [Why things have color: red apples and black T-shirts](./03-why-things-have-colour.md), unit 4: a thing's color is the light it sends to your eyes.
+- From [Light is a wave: wavelength, frequency and one speed for all](../04-light-we-cant-see/01-light-is-a-wave.md), unit 12 of Electromagnetism: visible light is a wave, and each color has its own wavelength.
+- From [Air is stuff, and it pushes: the ocean of air we live at the bottom of](../07-air-and-pressure/01-air-pushes.md), unit 2: air is made of moving particles.
+
+Which has the longer wavelength, red light or blue?
+
+<details><summary>Answer</summary>
+
+Red.
+
+</details>
 
 ## Start here
 
@@ -103,6 +117,17 @@ An astronaut on the Moon looks up in daylight.
 <details><summary>Answer</summary>
 
 Air, scattered, black.
+
+</details>
+
+## Say why
+
+Why is a sunset red when the daytime sky is blue? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Air scatters blue light more than red, which fills the sky with blue.
+- At sunset the light crosses much more air, so the blue is scattered away and red gets through.
 
 </details>
 

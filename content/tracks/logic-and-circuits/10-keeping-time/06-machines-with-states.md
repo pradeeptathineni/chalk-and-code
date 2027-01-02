@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science, design]
 track: logic-and-circuits
 unit: keeping-time
-prerequisites: [logic-and-circuits.keeping-time.build-the-keeping-parts]
+prerequisites: [logic-and-circuits.keeping-time.build-the-keeping-parts, logic-and-circuits.keeping-time.clock-and-flip-flop, logic-and-circuits.logic-gates.a-circuit-from-any-table, logic-and-circuits.choosing.decoder]
 sims: [state-machine]
 sources:
   - { title: "Wikipedia, Finite-state machine", url: "https://en.wikipedia.org/wiki/Finite-state_machine", license: "CC-BY-SA-4.0", use: reference }
@@ -21,6 +21,21 @@ estimatedMinutes: 25
 > - read a state table to find where a machine goes at the next tick
 > - follow a machine through a list of ticks when its input changes
 > - say which part of the machine holds the state and which part works out the next one
+
+## From earlier lessons
+
+- From [Build it: a latch, a flip-flop, a register bit and a counter](./05-build-the-keeping-parts.md), unit 10: build it once, test it, then use it as a block.
+- From [The clock and the flip-flop](./02-the-clock-and-the-flip-flop.md), unit 10: a flip-flop looks at D only on the tick.
+- From [A circuit from any table](../02-logic-gates/04-a-circuit-from-any-table.md), unit 2: a truth table can always be built from gates.
+- From [The decoder: one line out of many](../09-choosing/02-the-decoder.md), unit 9: a decoder turns a number into one live wire.
+
+What holds a bit between ticks?
+
+<details><summary>Answer</summary>
+
+A flip-flop.
+
+</details>
 
 ## Start here
 
@@ -150,6 +165,17 @@ The light is in Main green. A car waits before the first tick, then drives off, 
 3. Side yellow.
 4. Main green.
 5. Main green, because no car is waiting.
+
+</details>
+
+## Say why
+
+Why do the flip-flops and gates have different jobs in a state machine? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The flip-flops remember the state now.
+- The gates only work out the next one, and the tick makes the move.
 
 </details>
 

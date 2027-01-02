@@ -6,7 +6,7 @@ level: 3
 tags: [robots, python, sensors]
 track: robots
 unit: sensing-the-world
-prerequisites: [robots.sensing-the-world.stop-before-the-wall]
+prerequisites: [robots.sensing-the-world.stop-before-the-wall, coding.from-blocks-to-python.if, robots.driving.turning-and-squares, robots.sensing-the-world.light-numbers]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 40
 > - steer by comparing left and right readings
 > - explain the sense, decide, act loop
 > - fix a robot that wobbles from side to side
+
+## From earlier lessons
+
+- From [Stop before the wall](./02-stop-before-the-wall.md), unit 4: a while loop checks its test before every pass.
+- From [Decisions in Python](../../coding/05-from-blocks-to-python/03-if.md), unit 5 of Coding: Python runs the first branch that is true and skips the rest.
+- From [Turning, and drawing a square](../02-driving/02-turning-and-squares.md), unit 2: the second number in a turn is seconds.
+- From [Light as numbers](./01-light-numbers.md), unit 4: on the Scribbler's light sensors, a small number means bright.
+
+Left reads 100 and right reads 400. Which side is brighter?
+
+<details><summary>Answer</summary>
+
+The left.
+
+</details>
 
 ## Start here
 
@@ -102,6 +117,17 @@ so the robot runs: ____
 <details><summary>Answer</summary>
 
 No. No, since $R - 200 = 1700$ and 2000 is not less. No, since $L - 200 = 1800$ and 1900 is not less. So the `else` runs: `forward(0.6, 0.2)`.
+
+</details>
+
+## Say why
+
+Why take small moves and read again? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A wrong move is then only a small one.
+- The next reading corrects it.
 
 </details>
 

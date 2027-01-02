@@ -6,7 +6,7 @@ level: 3
 tags: [math, exponents, scientific-notation, place-value]
 track: math
 unit: powers-and-roots
-prerequisites: [math.powers-and-roots.zero-and-negative-exponents, math.decimals-and-percents.tenths-and-hundredths]
+prerequisites: [math.powers-and-roots.zero-and-negative-exponents, math.powers-and-roots.exponents, math.decimals-and-percents.multiplying-and-dividing-decimals]
 sims: [size-ruler]
 sources: []
 audience: ["grade 8"]
@@ -17,6 +17,20 @@ defaultView: learn
 > - write a number in scientific notation and turn it back into an ordinary number
 > - compare two numbers in scientific notation and say about how many times larger one is
 > - multiply and divide numbers in scientific notation
+
+## From earlier lessons
+
+- From [Zero and negative exponents](./05-zero-and-negative-exponents.md), unit 10: a negative exponent divides, and does not make a number negative.
+- From [Exponents: multiplying again and again](./01-exponents.md), unit 10: multiplying powers of one base adds the exponents.
+- From [Multiplying and dividing decimals](../03-decimals-and-percents/04-multiplying-and-dividing-decimals.md), unit 4: multiplying by 10 shifts the digits one place.
+
+What is 10 to the power −2 as a decimal?
+
+<details><summary>Answer</summary>
+
+0.01.
+
+</details>
 
 ## Start here
 
@@ -101,6 +115,17 @@ Write 0.00042 in scientific notation, then multiply it by $2 \times 10^7$.
 <details><summary>Answer</summary>
 
 The point moved 4 places, so $0.00042 = 4.2 \times 10^{-4}$. Then $8.4 \times 10^{-4+7} = 8.4 \times 10^3$, which is 8,400.
+
+</details>
+
+## Say why
+
+Why do you compare the powers of ten before the front numbers? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each step in the power is ten times bigger or smaller.
+- The front number is between 1 and 10, so it can't make up a whole step.
 
 </details>
 

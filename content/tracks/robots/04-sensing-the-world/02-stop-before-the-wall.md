@@ -6,7 +6,7 @@ level: 2
 tags: [robots, python, sensors, infrared]
 track: robots
 unit: sensing-the-world
-prerequisites: [robots.sensing-the-world.light-numbers]
+prerequisites: [robots.sensing-the-world.light-numbers, invisible-world.light-we-cant-see.infrared, coding.from-blocks-to-python.for-and-while, robots.driving.forward-and-stop]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -21,6 +21,21 @@ estimatedMinutes: 30
 > - explain how an infrared sensor notices an object
 > - use `while` to keep going until a reading changes
 > - tell `getIR` and `getObstacle` apart
+
+## From earlier lessons
+
+- From [Light as numbers](./01-light-numbers.md), unit 4: measure the two cases, then choose a number between them.
+- From [Infrared all around you: remotes, warm bodies and robot eyes](../../invisible-world/04-light-we-cant-see/03-infrared.md), unit 12 of Electromagnetism: infrared is a light just past red that our eyes can't see.
+- From [for and while](../../coding/05-from-blocks-to-python/04-for-and-while.md), unit 5 of Coding: use `while` when you only know when to stop.
+- From [Forward, backward and stop](../02-driving/01-forward-and-stop.md), unit 2: at a steady speed, distance is speed times time.
+
+At 10 cm each second, how far does the robot go in half a second?
+
+<details><summary>Answer</summary>
+
+5 cm.
+
+</details>
 
 ## Start here
 
@@ -109,6 +124,17 @@ ____()
 <details><summary>Answer</summary>
 
 `>` and `stop`. While the reading is big the hand is close, so keep backing. When it drops to 2000 or less, the loop ends.
+
+</details>
+
+## Say why
+
+Why must the robot stop while the wall still seems some way off? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It only knows what it last read.
+- Between checks it keeps moving, speed times the delay.
 
 </details>
 

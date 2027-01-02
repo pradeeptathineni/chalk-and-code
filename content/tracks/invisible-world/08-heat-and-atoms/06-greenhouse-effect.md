@@ -6,7 +6,7 @@ level: 3
 tags: [infrared, radiation, atmosphere, energy-balance]
 track: invisible-world
 unit: heat-and-atoms
-prerequisites: [invisible-world.light-we-cant-see.infrared, invisible-world.heat-and-atoms.how-heat-moves]
+prerequisites: [invisible-world.light-we-cant-see.infrared, invisible-world.heat-and-atoms.how-heat-moves, physics.energy.kinds-and-changes, math.decimals-and-percents.percent]
 sims: [warming-blanket]
 sources:
   - { title: "NASA Science, What is the greenhouse effect? (checked January 1, 2027)", url: "https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/", license: "public domain (US government work)", use: reference }
@@ -22,6 +22,21 @@ estimatedMinutes: 25
 > - follow the energy from sunlight to the ground and back to space
 > - explain why gases that catch infrared make the ground warmer
 > - say what a simple model of this leaves out
+
+## From earlier lessons
+
+- From [Infrared all around you: remotes, warm bodies and robot eyes](../04-light-we-cant-see/03-infrared.md), unit 12 of Electromagnetism: warm things give off infrared, a light our eyes can't see.
+- From [How heat moves: touching, flowing and glowing](./02b-how-heat-moves.md), unit 3: glowing carries heat through empty space.
+- From [Energy changing form](../../physics/03-energy/01-kinds-and-changes.md), unit 6 of Physics: energy is never used up; it moves or changes form.
+- From [Percent: out of 100](../../math/03-decimals-and-percents/02-percent.md), unit 4 of Math: a percent means that many out of every 100.
+
+Earth can't touch or flow heat into empty space. How does it lose heat?
+
+<details><summary>Answer</summary>
+
+By glowing, mostly in infrared.
+
+</details>
 
 ## Start here
 
@@ -103,6 +118,17 @@ Now the gas catches less, and the ground has settled sending up 125 parts. The g
 <details><summary>Answer</summary>
 
 75; 25; $75 + 25 = 100$. Cooler: it sends up 125 parts instead of 160, and the less a ground shines, the cooler it must be.
+
+</details>
+
+## Say why
+
+Why does the ground settle warmer with those gases in the air? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- They send part of the ground's infrared back down.
+- The ground must get warmer before as much leaves as arrives.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 4
 tags: [robots, python, control]
 track: robots
 unit: smooth-control
-prerequisites: [robots.smooth-control.follow-a-line]
+prerequisites: [robots.smooth-control.follow-a-line, physics.pushes-and-pulls.force-mass-acceleration, physics.motion.how-fast, robots.measure.noisy-numbers]
 sims: [line-track]
 sources:
   - { title: "Wikipedia, Proportional–integral–derivative controller", url: "https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller", license: "CC-BY-SA-4.0", use: reference }
@@ -19,6 +19,21 @@ estimatedMinutes: 45
 > - say what each of the three terms looks at: the error now, the error added up, and how fast the error is changing
 > - explain why the first term alone leaves a steady error when something keeps pushing
 > - tune the three gains in a sensible order, and name what too much of each one does
+
+## From earlier lessons
+
+- From [Follow a line](./03-follow-a-line.md), unit 9: steer by how far off the line you are, and expect to need more gain at more speed.
+- From [Force, mass and acceleration](../../physics/02-pushes-and-pulls/03-force-mass-acceleration.md), unit 3 of Physics: a mass takes time to change its motion.
+- From [How fast? Speed, velocity and the slope of a position graph](../../physics/01-motion/02-how-fast.md), unit 2 of Physics: a rate is the change divided by the time it took.
+- From [Noisy numbers](../07-measure/01-noisy-numbers.md), unit 7: a single reading can be wild.
+
+An error goes from 10 to 4 in 2 seconds. How fast is it changing?
+
+<details><summary>Answer</summary>
+
+Down by 3 each second.
+
+</details>
 
 ## Start here
 
@@ -141,6 +156,18 @@ turn = ____ degrees a second, a swing to the ____
 <details><summary>Answer</summary>
 
 P: $10 \times (-2) = -20$. I: $5 \times (-1.2) = -6$. D: $2 \times (-3) = -6$. The turn is −32 degrees a second, a swing to the right. All three agree here: the line is to the right, it has been for a while, and it is getting further away.
+
+</details>
+
+## Say why
+
+Why does each of the three terms exist? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- P answers the error now.
+- I builds up the push that a steady disturbance needs.
+- D eases off while the error is closing fast.
 
 </details>
 

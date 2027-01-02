@@ -6,7 +6,7 @@ level: 2
 tags: [logic, circuits, computer-science, design]
 track: logic-and-circuits
 unit: logic-gates
-prerequisites: [logic-and-circuits.logic-gates.nand-nor-xor]
+prerequisites: [logic-and-circuits.logic-gates.nand-nor-xor, logic-and-circuits.logic-gates.more-inputs, logic-and-circuits.logic-gates.and-or-not]
 sims: [logic-map]
 sources:
   - { title: "Wikipedia, Canonical normal form (sum of products)", url: "https://en.wikipedia.org/wiki/Canonical_normal_form", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 40
 > - turn any truth table into a circuit of NOT, AND, and OR gates
 > - count the gates that circuit needs before you build it
 > - say why the method can never give a wrong circuit
+
+## From earlier lessons
+
+- From [NAND, NOR, and XOR](./03-nand-nor-xor.md), unit 2: XOR gives 1 when two inputs differ.
+- From [More inputs: three-input gates and eight-row tables](./02-more-inputs.md), unit 2: a table for three inputs has eight rows.
+- From [AND, OR, and NOT gates](./01-and-or-not.md), unit 2: AND needs every input, OR needs at least one, and NOT flips.
+
+Which single gate makes a 0 into a 1?
+
+<details><summary>Answer</summary>
+
+NOT.
+
+</details>
 
 ## Start here
 
@@ -134,6 +148,17 @@ A table with three inputs has Q as 1 in rows 001 and 110 only.
 <details><summary>Answer</summary>
 
 Row 001 gives NOT A AND NOT B AND C. Row 110 gives A AND B AND NOT C. Q = (NOT A AND NOT B AND C) OR (A AND B AND NOT C). Every input is used flipped somewhere, so there are 3 NOT gates, with 2 AND gates and 1 OR gate: 6 gates.
+
+</details>
+
+## Say why
+
+Why does "one AND for each 1 row, then an OR" match any table? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each AND is 1 for exactly its own row.
+- The OR is 1 when any of them is.
 
 </details>
 

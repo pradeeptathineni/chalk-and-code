@@ -19,6 +19,19 @@ estimatedMinutes: 35
 > - convert between metric units, between US units, and between hours, minutes and seconds
 > - convert in two steps when no single fact links the units
 
+## From earlier lessons
+
+- From [Unit rates and speed](./02-unit-rates-and-speed.md), unit 6: a unit rate is the amount for 1, so find that first.
+- From [Multiplying and dividing decimals](../03-decimals-and-percents/04-multiplying-and-dividing-decimals.md), unit 4: multiplying by 10, 100, or 1000 shifts the digits one, two, or three places.
+
+What is 2.5 × 100?
+
+<details><summary>Answer</summary>
+
+250.
+
+</details>
+
 ## Start here
 
 How many days are there in 2 weeks?
@@ -131,6 +144,17 @@ A plank is 10 feet long. You cut it into pieces 15 inches long. How many pieces 
 <details><summary>Answer</summary>
 
 Inches are smaller than feet, so the count grows. $10 \times 12 = 120$ inches. $120 \div 15 = 8$ pieces.
+
+</details>
+
+## Say why
+
+Why does changing to a smaller unit give a bigger number? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The amount itself doesn't change.
+- Each unit covers less of it, so you need more of them.
 
 </details>
 
