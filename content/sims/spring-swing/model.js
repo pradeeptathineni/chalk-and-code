@@ -31,7 +31,7 @@ function springSwingModel() {
     return (HAND * own * own) / Math.hypot(own * own - push * push, rub * push);
   }
   // The pull on the mass for each kilogram: the spring pulls it toward the hand, and rubbing slows it
-  const pullOn = (set, x, v, seconds) => -((TURN * set.own) ** 2) * (x - hand(set, seconds)) - FRICTION[set.friction] * v;
+  const pullOn = (set, x, v, seconds) => -((TURN * set.own) ** 2) * (x - (set.held ?? hand(set, seconds))) - FRICTION[set.friction] * v;
   // Move the swing on by a small time (Runge-Kutta, four looks at the pull for each step)
   function step(set, state, dt) {
     const { x, v, t } = state;

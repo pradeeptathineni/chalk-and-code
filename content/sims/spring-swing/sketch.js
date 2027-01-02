@@ -11,8 +11,8 @@ const M = SpringSwing;
 const VIEWS = ["spring", "push"];
 const TITLES = { spring: "A mass on a spring", push: "Pushing in time" };
 const HINTS = {
-  spring: "A mass hangs on a spring, pulled down and held. Let it go and time the bounce. What changes how long one bounce takes?",
-  push: "A hand moves the top of the spring 1 cm up and 1 cm down, over and over. Try different rates. Each one leaves a mark on the chart.",
+  spring: "A mass hangs on a spring, pulled down and held. Drag it to where you like and let go, then time the bounce. What changes how long one bounce takes?",
+  push: "A hand moves the top of the spring 1 cm up and 1 cm down, over and over. Try different rates, or take the top of the spring and pump it yourself. Each rate leaves a mark on the chart.",
 };
 const HEIGHTS = { spring: 340, push: 404 };
 const KEYS = { spring: ["mass", "stiffness", "pull"], push: ["rate", "own"] };
@@ -179,6 +179,38 @@ new p5((p) => {
       },
     });
 
+    // Pull the mass down and let go; in the pushing view, take the top of the spring in your own hand
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+    const grabbed = (e) => {
+      const [x, y] = at(e);
+      if (view === "spring") return !going && Math.abs(x - SV.x) < 45 && Math.abs(y - (SV.rest - M.height(set, 0) * SV.scale)) < 45 ? "mass" : null;
+      return Math.abs(x - PV.x) < 60 && Math.abs(y - PV.hand) < 40 ? "hand" : null;
+    };
+    const move = (e) => {
+      const y = at(e)[1];
+      if (held === "mass") {
+        const pull = Math.round(clamp((y - SV.rest) / SV.scale, 2, 20));
+        if (pull === set.pull) return;
+        set.pull = pull;
+        sliders.pull.set(pull);
+        refresh();
+      } else set.held = clamp((PV.hand - y) / PV.scale, -4, 4);
+    };
+    const release = (was) => {
+      if (was === "mass") {
+        going = true;
+        clock = 0;
+        refresh();
+      } else delete set.held;
+    };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { if (held === null) return; const was = held; held = null; release(was); });
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
     const asked = new URLSearchParams(window.location.search);
     setView(asked.get("mode") || "spring");
     for (const k of KEYS[view]) if (asked.has(k)) set[k] = Number(asked.get(k));
@@ -275,7 +307,7 @@ new p5((p) => {
     else p.triangle(x, y - 10, x - 9, y + 7, x + 9, y + 7);
   }
   function drawPush() {
-    const top = PV.hand - M.hand(set, swing.t) * PV.scale;
+    const top = PV.hand - (set.held ?? M.hand(set, swing.t)) * PV.scale;
     const y = PV.rest - swing.x * PV.scale;
     // The hand, as a bar with an arrowhead each way, then the spring and the mass
     p.stroke(Chalk.pink);

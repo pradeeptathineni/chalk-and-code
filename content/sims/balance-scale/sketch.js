@@ -50,11 +50,12 @@ new p5((p) => {
   let state, start;
   let history = [];
   let tilt = 0;
+  let pieces = []; // where each box and weight was last drawn
   const levelButtons = {};
   const moves = {};
 
   function fit() {
-    const narrow = stage.clientWidth < 600;
+    const narrow = stage.clientWidth < 560;
     W = narrow ? 420 : 960;
     H = narrow ? 340 : 440;
     SimKit.fit(p, stage, W / H);
@@ -84,7 +85,7 @@ new p5((p) => {
     refresh();
   }
 
-  // Grey out moves that are not possible, and update the words under the picture.
+  // Gray out moves that are not possible, and update the words under the picture.
   function refresh() {
     moves.unit.disabled = !(state.b > 0 && state.d > 0);
     moves.box.disabled = !(state.a > 0 && state.c > 0);
@@ -118,6 +119,14 @@ new p5((p) => {
     levelButtons.two = SimKit.button(buttons, { label: "New: two steps", onClick: () => newPuzzle("two") });
     levelButtons.both = SimKit.button(buttons, { label: "New: boxes on both sides", onClick: () => newPuzzle("both") });
 
+    // Tap a box or a weight to lift it off that pan alone, and watch the beam
+    const el = stage.querySelector("canvas");
+    el.addEventListener("click", (e) => {
+      const box = el.getBoundingClientRect();
+      const x = ((e.clientX - box.left) * W) / box.width, y = ((e.clientY - box.top) * W) / box.width;
+      const hit = pieces.find((q) => x >= q.x - 3 && x <= q.x + q.s + 3 && y >= q.y - 3 && y <= q.y + q.s + 3);
+      if (hit) change((s) => s[hit.key]--);
+    });
     const wanted = new URLSearchParams(location.search).get("mode");
     newPuzzle(["one", "two", "both"].includes(wanted) ? wanted : "two");
     fit();
@@ -126,8 +135,8 @@ new p5((p) => {
   p.windowResized = fit;
 
   // Boxes sit on the pan and unit weights are stacked above them.
-  function drawPan(cx, y, boxes, units) {
-    const narrow = W < 600;
+  function drawPan(cx, y, boxes, units, keys) {
+    const narrow = W < 560;
     const half = narrow ? 92 : 190;
     const boxSize = narrow ? 34 : 52;
     const unit = narrow ? 14 : 22;
@@ -146,6 +155,7 @@ new p5((p) => {
       p.strokeWeight(1);
       p.fill(Chalk.yellow);
       p.rect(x, y - boxSize - 3, boxSize, boxSize, 5);
+      pieces.push({ x, y: y - boxSize - 3, s: boxSize, key: keys[0] });
       p.noStroke();
       p.fill(Chalk.board);
       p.textSize(narrow ? 17 : 22);
@@ -158,14 +168,16 @@ new p5((p) => {
     for (let i = 0; i < units; i++) {
       p.noStroke();
       p.fill(Chalk.blue);
-      p.rect(unitLeft + (i % perRow) * (unit + 3), base - (Math.floor(i / perRow) + 1) * (unit + 3), unit, unit, 3);
+      const ux = unitLeft + (i % perRow) * (unit + 3), uy = base - (Math.floor(i / perRow) + 1) * (unit + 3);
+      p.rect(ux, uy, unit, unit, 3);
+      pieces.push({ x: ux, y: uy, s: unit, key: keys[1] });
     }
   }
 
   p.draw = () => {
     p.scale(p.width / W);
     SimKit.grid(p, 40);
-    const narrow = W < 600;
+    const narrow = W < 560;
     const target = Math.sign(leftWeight() - rightWeight()) * Math.min(Math.abs(leftWeight() - rightWeight()), 3) * 0.035;
     tilt += (target - tilt) * 0.15; // ease towards the new position
 
@@ -187,14 +199,15 @@ new p5((p) => {
     p.strokeWeight(6);
     p.line(cx - dx, pivot + dy, cx + dx, pivot - dy);
 
-    for (const [ex, ey, boxes, units] of [
-      [cx - dx, pivot + dy, state.a, state.b],
-      [cx + dx, pivot - dy, state.c, state.d],
+    pieces = [];
+    for (const [ex, ey, boxes, units, keys] of [
+      [cx - dx, pivot + dy, state.a, state.b, ["a", "b"]],
+      [cx + dx, pivot - dy, state.c, state.d, ["c", "d"]],
     ]) {
       p.stroke(Chalk.dim);
       p.strokeWeight(2);
       p.line(ex, ey, ex, ey + hang);
-      drawPan(ex, ey + hang, boxes, units);
+      drawPan(ex, ey + hang, boxes, units, keys);
     }
 
     p.noStroke();
