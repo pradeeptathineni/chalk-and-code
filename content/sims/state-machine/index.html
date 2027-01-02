@@ -6,6 +6,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Machines with states: a traffic light and a lock</title>
     <link rel="stylesheet" href="../lib/sim.css" />
+  <style>
+      #diagram { display: block; width: 100%; max-width: 420px; margin: 8px auto; }
+      #diagram[hidden] { display: none; }
+      #diagram path { fill: none; stroke-width: 2; }
+      #diagram path.left { stroke: var(--chalk-blue); }
+      #diagram path.right { stroke: var(--chalk-pink); }
+      #diagram path.head { fill: var(--chalk); }
+      #diagram circle { fill: var(--board); stroke: var(--chalk); stroke-width: 2; }
+      #diagram circle.now { stroke: var(--chalk-yellow); stroke-width: 5; }
+      #diagram text { fill: var(--chalk); font: 600 14px system-ui, sans-serif; text-anchor: middle; }
+      #diagram text { paint-order: stroke; stroke: var(--board); stroke-width: 6px; }
+      #diagram text.left { fill: var(--chalk-blue); }
+      #diagram text.right { fill: var(--chalk-pink); }
+    </style>
   </head>
   <body>
     <main class="sim">
@@ -14,6 +28,7 @@
       <div class="buttons" id="views"></div>
       <div class="buttons" id="codes" role="group" aria-label="The code"></div>
       <div class="stage" id="stage" tabindex="0" role="application" aria-label="The drawing. In the lock view, arrow keys move the box and Enter changes it."></div>
+      <svg id="diagram" viewBox="0 0 320 300" role="img" hidden></svg>
       <div class="readouts" id="readouts" aria-live="polite"></div>
       <div class="controls" id="controls"></div>
       <div class="buttons" id="buttons"></div>
