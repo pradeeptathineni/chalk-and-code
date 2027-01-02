@@ -105,6 +105,17 @@ Many answers work. She should not join, share, or argue in a way that spreads th
 
 </details>
 
+## Say why
+
+Why does keeping a record help, even before you decide what to do next? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Posts and messages can be deleted, and then they are hard to show.
+- A dated record lets an adult, the app, or the police see what happened. Someone you trust can keep it for you.
+
+</details>
+
 ## Practice
 
 1. Name the two things to keep with a screenshot.
