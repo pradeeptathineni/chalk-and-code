@@ -10,6 +10,9 @@ let state = { volts: 0, amps: 0 };
 let clock = 0;
 let trace = [];
 let readouts;
+let startVolts = START; // what the capacitor was last charged to
+let paused = false;
+let pace = 1;
 
 const farads = () => set.millifarads / 1000;
 const say = (text) => (document.getElementById("say").textContent = text);
@@ -24,7 +27,7 @@ function describe() {
 
 // With reduced motion the whole ring is drawn at once, and the picture holds at the moment of letting go
 function drawWhole() {
-  let s = { volts: START, amps: 0 };
+  let s = { volts: startVolts, amps: 0 };
   trace = [{ t: 0, volts: s.volts, amps: 0 }];
   for (let k = 1; k <= 480; k++) {
     s = R.step(s, set.henries, farads(), set.ohms, SPAN / 480);
@@ -53,12 +56,13 @@ new p5((p) => {
     p.redraw();
   }
 
-  function letGo() {
+  function letGo(volts = START) {
     started = true;
-    state = { volts: START, amps: 0 };
+    startVolts = volts;
+    state = { volts, amps: 0 };
     clock = 0;
     trace = [];
-    say(`The capacitor starts at ${START} V and is joined to the coil. It rings at ${R.frequency(set.henries, farads()).toFixed(2)} Hz${set.ohms === 0 ? ", and with no resistance it never dies away." : "."}`);
+    say(`The capacitor starts at ${volts.toFixed(1)} V and is joined to the coil. It rings at ${R.frequency(set.henries, farads()).toFixed(2)} Hz${set.ohms === 0 ? ", and with no resistance it never dies away." : "."}`);
     changed();
   }
 
@@ -72,14 +76,43 @@ new p5((p) => {
     canvas.elt.setAttribute("role", "img");
     canvas.elt.setAttribute("aria-label", "A capacitor, a resistor, and a coil in one loop, two bars for the energy in the capacitor and in the coil, and a chart of the capacitor's voltage and the coil's current against time. The numbers below say the same.");
     readouts = SimKit.readouts(document.getElementById("readouts"), { f: "Rings at", t: "One swing takes", v: "Capacitor voltage", i: "Coil current", e: "Energy left" });
-    SimKit.button(document.getElementById("parts"), { label: "Charge the capacitor and let go", primary: true, onClick: letGo });
+    SimKit.button(document.getElementById("parts"), { label: "Charge the capacitor and let go", primary: true, onClick: () => letGo() });
+    if (!still) {
+      const hold = SimKit.button(document.getElementById("parts"), { label: "Pause", onClick: () => { paused = !paused; hold.textContent = paused ? "Carry on" : "Pause"; } });
+      const slow = SimKit.button(document.getElementById("parts"), { label: "Slow motion", onClick: () => { pace = pace === 1 ? 0.25 : 1; slow.setAttribute("aria-pressed", String(pace !== 1)); slow.textContent = pace === 1 ? "Slow motion" : "Full speed"; } });
+    }
+    // Drag up or down on the capacitor to choose how much charge, either way round, and let go to start
+    const el = canvas.elt;
+    let grab = null;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    const middle = () => (56 + (narrow ? 270 : 240) - 30) / 2;
+    const onCapacitor = (e) => { const [x, y] = at(e); return Math.abs(x - 70) < 50 && Math.abs(y - middle()) < 60; };
+    const charge = (e) => {
+      grab = Math.round(Math.max(-START, Math.min(START, (middle() - at(e)[1]) / 6)) * 2) / 2;
+      started = false;
+      trace = [];
+      state = { volts: grab, amps: 0 };
+      say(`Charged to ${grab.toFixed(1)} V. Let go.`);
+      describe();
+      p.redraw();
+    };
+    el.addEventListener("pointerdown", (e) => { if (!onCapacitor(e)) return; el.setPointerCapture(e.pointerId); charge(e); });
+    el.addEventListener("pointermove", (e) => grab !== null && charge(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => {
+      if (grab === null) return;
+      const volts = grab;
+      grab = null;
+      letGo(volts);
+    });
+    el.addEventListener("touchstart", (e) => onCapacitor(e.touches[0]) && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => grab !== null && e.preventDefault(), { passive: false });
     const controls = document.getElementById("controls");
     SimKit.slider(controls, { label: "Coil", min: 5, max: 50, step: 5, value: set.henries, unit: "H", digits: 0, onChange: (v) => { set.henries = v; changed(); } });
     SimKit.slider(controls, { label: "Capacitor", min: 2, max: 20, step: 1, value: set.millifarads, unit: "mF", digits: 0, onChange: (v) => { set.millifarads = v; changed(); } });
     SimKit.slider(controls, { label: "Resistance in the loop", min: 0, max: 10, step: 1, value: set.ohms, unit: "Ω", digits: 0, onChange: (v) => { set.ohms = v; changed(); } });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     if (still) p.noLoop();
-    say("The capacitor is empty. Nothing is moving.");
+    say("The capacitor is empty. Drag up or down on it to charge it, or use the button.");
     p.windowResized();
   };
 
@@ -92,8 +125,8 @@ new p5((p) => {
   };
 
   function tick() {
-    if (!started) return;
-    const dt = Math.min(p.deltaTime, 100) / 1000;
+    if (!started || paused) return;
+    const dt = (Math.min(p.deltaTime, 100) / 1000) * pace;
     state = R.step(state, set.henries, farads(), set.ohms, dt);
     clock += dt;
     trace.push({ t: clock, volts: state.volts, amps: state.amps });
@@ -107,7 +140,7 @@ new p5((p) => {
     const top = y + 56;
     const bottom = y + h - 30;
     const mid = (top + bottom) / 2;
-    const s = still && started ? { volts: START, amps: 0 } : state;
+    const s = still && started ? { volts: startVolts, amps: 0 } : state;
     p.stroke(Chalk.chalk);
     p.strokeWeight(2.5);
     p.noFill();
@@ -144,7 +177,7 @@ new p5((p) => {
 
   // Two bars: where the energy is right now
   function bars(x, y, w, h) {
-    const s = still && started ? { volts: START, amps: 0 } : state;
+    const s = still && started ? { volts: startVolts, amps: 0 } : state;
     const full = 0.5 * farads() * START * START;
     const tall = h - (narrow ? 96 : 70);
     const base = y + h - (narrow ? 56 : 42);
