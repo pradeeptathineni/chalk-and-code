@@ -75,14 +75,51 @@ new p5((p) => {
     const rows = [...box.children];
     readouts.row = (k) => rows[Object.keys(labels).indexOf(k)];
     const controls = document.getElementById("controls");
+    const sliders = new Map();
     const points = view === "distance" ? [["A", A], ["B", B]] : [["C", C]];
     for (const [name, point] of points) {
       ["across", "up"].forEach((way, i) =>
-        SimKit.slider(controls, { label: `Point ${name}, ${way}`, min: 0, max: 10, step: 1, value: point[i], digits: 0, onChange: (v) => { point[i] = Math.round(v); refresh(); } }),
+        (sliders.get(point) ?? sliders.set(point, []).get(point)).push(SimKit.slider(controls, { label: `Point ${name}, ${way}`, min: 0, max: 10, step: 1, value: point[i], digits: 0, onChange: (v) => { point[i] = Math.round(v); refresh(); } })),
       );
     }
     const hide = SimKit.checkbox(controls, { label: "Hide the answer", checked: hidden, onChange: (v) => { hidden = v; refresh(); } });
     hide.input.checked = hidden;
+    // In the corner view, say what you see before the squares are shown
+    if (view === "corner") {
+      const row = document.createElement("div"), said = document.createElement("p");
+      row.className = "buttons";
+      said.className = "hint";
+      said.setAttribute("role", "status");
+      controls.after(row, said);
+      for (const [kind, words] of [["right", "A square corner"], ["acute", "All under 90°"], ["obtuse", "One over 90°"]]) {
+        SimKit.button(row, { label: words, onClick: () => {
+          const real = M.test(A, B, C).kind;
+          hidden = false;
+          hide.input.checked = false;
+          refresh();
+          said.textContent = real === "none" ? "These three are in one straight line, so there is no triangle." : real === kind ? "Yes. The squares agree." : "Not this one. Compare the longest square with the other two added.";
+        } });
+      }
+    }
+    // Drag a point to another crossing
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at_ = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * p.width) / box.width, ((e.clientY - box.top) * p.width) / box.width]; };
+    const grabbed = (e) => {
+      const [x, y] = at_(e), k = p.width / W;
+      return points.map(([, point]) => point).find((point) => Math.hypot(at(point)[0] * k - x, at(point)[1] * k - y) < 24) ?? null;
+    };
+    const move = (e) => {
+      const [x, y] = at_(e), k = p.width / W;
+      const to = [(x / k - LEFT) / CELL, (BOTTOM - y / k) / CELL].map((v) => Math.max(0, Math.min(10, Math.round(v))));
+      to.forEach((v, i) => { held[i] = v; sliders.get(held)[i].set(v); });
+      refresh();
+    };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { held = null; });
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
     fit();
     refresh();
   };

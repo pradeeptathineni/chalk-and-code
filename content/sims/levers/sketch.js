@@ -8,13 +8,13 @@
 
 const W = 960;
 const H = 500;
-const LEN = 4; // plank length, metres
-const PX = 200; // pixels per metre
+const LEN = 4; // plank length, meters
+const PX = 200; // pixels per meter
 const X0 = 80; // left end of the plank
 const PY = 310; // pivot height on screen
 const G = 9.8;
 
-let pivot, load, push, readouts;
+let pivot, load, push, readouts, guess;
 let tilt = 0; // radians, + means the right end is down
 
 new p5((p) => {
@@ -33,6 +33,36 @@ new p5((p) => {
     push = SimKit.slider(c, { label: "Your push down", min: 0, max: 500, step: 2, value: 100, unit: "N", digits: 0 });
 
     readouts = SimKit.readouts(document.getElementById("readouts"), { l: "Load side", r: "Your side", need: "Push needed to balance", what: "Result" });
+    const needed = () => Math.round((load.value() * G * pivot.value()) / (LEN - pivot.value()));
+    guess = SimGuess({
+      parent: document.getElementById("readouts"),
+      truth: needed,
+      answer: () => `${needed()} N`,
+      question: () => `${pivot.value()} ${load.value()}`,
+      change: () => {},
+      near: 10,
+    });
+    // Slide the pivot along the floor, or pull the right end down to push harder
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at_ = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    const snap = (slider, v) => { const s = slider.input, step = Number(s.step); slider.set(Math.max(Number(s.min), Math.min(Number(s.max), Math.round(v / step) * step))); };
+    const grabbed = (e) => {
+      const [x, y] = at_(e), fx = X0 + pivot.value() * PX;
+      if (y > PY + 20 && Math.abs(x - fx) < 60) return "pivot";
+      return x > X0 + LEN * PX - 90 && y > PY - 150 && y < PY + 110 ? { y, push: push.value() } : null;
+    };
+    const move = (e) => {
+      const [x, y] = at_(e);
+      if (held === "pivot") snap(pivot, (x - X0) / PX);
+      else snap(push, held.push + (y - held.y) * 2.5);
+    };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { held = null; });
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
+
   };
 
   p.windowResized = () => SimKit.fit(p, stage, W / H);
@@ -100,7 +130,8 @@ new p5((p) => {
 
     readouts.set("l", `${W_load.toFixed(0)} N × ${a.toFixed(1)} m = ${leftTurn.toFixed(0)} N m`);
     readouts.set("r", `${push.value()} N × ${b.toFixed(1)} m = ${rightTurn.toFixed(0)} N m`);
-    readouts.set("need", `${need.toFixed(0)} N`);
+    guess.sync();
+    readouts.set("need", guess.covered() ? "guess it first" : `${need.toFixed(0)} N`);
     readouts.set("what", balanced ? "balanced" : diff > 0 ? "load goes up" : "load stays down");
   };
 });

@@ -17,7 +17,7 @@ new p5((p) => {
     p.createCanvas(600, 300).parent(stage);
     if (SimKit.keepWords && !p.wordsFloor) SimKit.keepWords(p);
     p.textFont("Helvetica");
-    document.getElementById("hint").textContent = "Guess where the water will settle, then open the pipes.";
+    document.getElementById("hint").textContent = "Drag the water in any cup. Guess where it will settle, drag the dashed line there, then open the pipes.";
     const controls = document.getElementById("controls");
     pick = SimKit.slider(controls, { label: "Cup", min: 1, max: cups.length, step: 1, value: 5, digits: 0, onChange: () => { amount.set(cups[pick.value() - 1]); refresh(); } });
     amount = SimKit.slider(controls, { label: "Water in it", min: 0, max: 12, step: 1, value: 8, digits: 0, onChange: (v) => { cups[pick.value() - 1] = v; refresh(); } });
@@ -29,6 +29,39 @@ new p5((p) => {
     SimKit.button(buttons, { label: "Add a cup", onClick: () => { if (cups.length < 7) { cups.push(3); pick.input.max = cups.length; pick.set(cups.length); } resize(); } });
     SimKit.button(buttons, { label: "Take a cup away", onClick: () => { if (cups.length > 2) cups.pop(); resize(); } });
     readouts = SimKit.readouts(document.getElementById("readouts"), { total: "All the water", mean: "Mean", median: "Median", guess: "My guess" });
+    // Drag inside a cup to set its water; drag beside the cups to move the guess line
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at_ = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * p.width) / box.width, ((e.clientY - box.top) * p.width) / box.width]; };
+    const units = (y) => (p.height - 40 - y) / ((p.height - 66) / 12);
+    const cupAt = (x) => {
+      const m = 16, slot = (p.width - 2 * m) / cups.length, w = Math.min(64, slot * 0.62), k = Math.floor((x - m) / slot);
+      if (k < 0 || k >= cups.length || Math.abs(x - (m + slot * k + slot / 2)) > w / 2 + 2) return -1;
+      const order = cups.map((c, i) => ({ c, i }));
+      if (sorted) order.sort((a, b) => a.c - b.c);
+      return order[k].i;
+    };
+    const grabbed = (e) => {
+      const [x, y] = at_(e);
+      if (Math.abs(units(y) - guess.value()) < 0.7 && cupAt(x) < 0) return "guess";
+      const i = cupAt(x);
+      return i < 0 || open || y > p.height - 30 ? null : i;
+    };
+    const move = (e) => {
+      const v = Math.max(0, Math.min(12, units(at_(e)[1])));
+      if (held === "guess") guess.set(Math.round(v * 2) / 2);
+      else {
+        cups[held] = Math.round(v);
+        pick.set(held + 1);
+        amount.set(cups[held]);
+      }
+      refresh();
+    };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { held = null; });
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
     refresh();
   };
 

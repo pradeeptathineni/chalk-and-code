@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Levers</title>
     <link rel="stylesheet" href="../lib/sim.css" />
@@ -9,7 +10,7 @@
   <body>
     <main class="sim">
       <h1>Levers</h1>
-      <p class="hint">A heavy load, a plank and a pivot. Move the pivot and change your push until a small force lifts a big one.</p>
+      <p class="hint">A heavy load, a plank and a pivot. Drag the pivot along the floor and pull the right end down, until a small force lifts a big one.</p>
       <div class="stage" id="stage"></div>
       <div class="readouts" id="readouts" aria-live="off"></div>
       <div class="controls" id="controls"></div>
@@ -17,6 +18,7 @@
     </main>
     <script src="../lib/p5.min.js"></script>
     <script src="../lib/sim-kit.js"></script>
+    <script src="../lib/sim-guess.js"></script>
     <script src="sketch.js"></script>
   </body>
 </html>

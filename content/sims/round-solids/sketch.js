@@ -14,7 +14,9 @@ const HINTS = {
 };
 const asked = new URLSearchParams(location.search).get("mode");
 let mode = MODES[asked] ? asked : "cylinder";
-let radius, height, pour, readouts;
+let radius, height, pour, readouts, guess;
+let shown = 0; // cones of water as drawn, which creeps toward the number poured
+let drawn = { cx: 300, floor: 300, u: 20 }; // where the can was last drawn
 
 new p5((p) => {
   window.addEventListener("chalk-theme-change", () => p.redraw());
@@ -29,17 +31,61 @@ new p5((p) => {
     p.textFont("Helvetica");
     p.noLoop();
     for (const [key, label] of Object.entries(MODES)) {
-      modeButtons[key] = SimKit.button(document.getElementById("modes"), { label, onClick: () => { mode = key; refresh(); } });
+      modeButtons[key] = SimKit.button(document.getElementById("modes"), { label, onClick: () => { mode = key; shown = 0; pour.set(0); refresh(); } });
     }
     const controls = document.getElementById("controls");
     radius = SimKit.slider(controls, { label: "Radius", min: 1, max: 5, step: 0.5, value: 3, unit: "cm", digits: 1, onChange: refresh });
     height = SimKit.slider(controls, { label: "Height", min: 1, max: 10, step: 0.5, value: 6, unit: "cm", digits: 1, onChange: refresh });
     pour = SimKit.slider(controls, { label: "Cones of water poured in", min: 0, max: 3, step: 1, value: 0, digits: 0, onChange: refresh });
     readouts = SimKit.readouts(document.getElementById("readouts"), { a: "Base circle", b: "Can", c: "", d: "" });
+    guess = SimGuess({
+      parent: document.getElementById("ask"),
+      truth: () => Number(volume().toFixed(1)),
+      answer: () => `${volume().toFixed(1)} cm³`,
+      question: () => `${mode} ${radius.value()} ${height.value()}`,
+      change: () => refresh(),
+      near: volume() * 0.15,
+    });
+    // Drag the side of the can to change the radius, or its rim to change the height
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * p.width) / box.width, ((e.clientY - box.top) * p.width) / box.width]; };
+    const grabbed = (e) => {
+      const [x, y] = at(e), r = radius.value(), h = mode === "ball" ? 2 * r : height.value(), top = drawn.floor - h * drawn.u;
+      if (Math.abs(Math.abs(x - drawn.cx) - r * drawn.u) < 22 && y > top && y < drawn.floor + 8) return "side";
+      return mode !== "ball" && Math.abs(x - drawn.cx) < r * drawn.u && Math.abs(y - top) < 22 ? "rim" : null;
+    };
+    const set = (slider, v) => { const step = Number(slider.input.step); slider.set(Math.max(Number(slider.input.min), Math.min(Number(slider.input.max), Math.round(v / step) * step))); refresh(); };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held) el.setPointerCapture(e.pointerId); });
+    el.addEventListener("pointermove", (e) => {
+      if (!held) return;
+      const [x, y] = at(e);
+      if (held === "side") set(radius, Math.abs(x - drawn.cx) / drawn.u);
+      else set(height, (drawn.floor - y) / drawn.u);
+    });
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => (held = null));
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held && e.preventDefault(), { passive: false });
     refresh();
+  };
+  const volume = () => {
+    const r = radius.value(), can = Math.PI * r * r * (mode === "ball" ? 2 * r : height.value());
+    return mode === "cone" ? can / 3 : mode === "ball" ? (2 * can) / 3 : can;
+  };
+  let flowing = 0;
+  const flow = () => {
+    clearInterval(flowing);
+    flowing = setInterval(() => {
+      const gap = pour.value() - shown;
+      if (Math.abs(gap) < 0.04) { shown = pour.value(); clearInterval(flowing); } else shown += Math.sign(gap) * 0.04;
+      p.redraw();
+    }, 30);
   };
 
   function refresh() {
+    if (!guess) return;
+    if (shown !== pour.value()) flow();
+    guess.sync();
     for (const key in modeButtons) modeButtons[key].className = key === mode ? "primary" : "";
     document.getElementById("hint").textContent = HINTS[mode];
     row(height).hidden = mode === "ball";
@@ -57,6 +103,10 @@ new p5((p) => {
       labels[2].firstChild.textContent = "Ball: "; readouts.set("c", `⅔ of the can = ${((2 * can) / 3).toFixed(1)} cm³`);
       labels[3].firstChild.textContent = "By the formula: "; readouts.set("d", `4⁄3 × π × ${r}³ = ${((4 / 3) * Math.PI * r ** 3).toFixed(1)} cm³`);
     }
+    if (guess.covered()) {
+      if (mode === "cylinder") readouts.set("b", "guess it first");
+      else for (const [key, words] of [["b", "–"], ["c", "guess it first"], ["d", "–"]]) readouts.set(key, words);
+    }
     SimKit.fit(p, stage, (stage.clientWidth || 800) < 600 ? 1.1 : 2.2);
     p.redraw();
   }
@@ -65,7 +115,7 @@ new p5((p) => {
   p.draw = () => {
     p.background(Chalk.board);
     const r = radius.value(), h = mode === "ball" ? 2 * r : height.value();
-    const u = Math.min((p.height - 80) / 10.6, p.width / (mode === "cone" ? 23 : 15)); // pixels for one centimeter
+    const u = Math.min((p.height - 80) / 10.6, p.width / (mode === "cone" ? 27 : 15)); // pixels for one centimeter
     const squash = 0.3; // how flat a circle looks seen from the side
     const floor = p.height - 20 - 5 * u * squash - 18;
 
@@ -95,6 +145,7 @@ new p5((p) => {
     };
 
     if (mode === "cylinder") {
+      drawn = { cx: p.width / 2, floor, u };
       can(p.width / 2, 1);
       measure(p.width / 2);
     } else if (mode === "cone") {
@@ -108,10 +159,14 @@ new p5((p) => {
       if (pour.value() < 3) { p.noStroke(); p.fill(SimKit.fade(p, Chalk.blue, 110)); p.triangle(left - r * u, top, left + r * u, top, left, floor); }
       p.noStroke(); p.fill(Chalk.chalk); p.textSize(13); p.textAlign(p.CENTER, p.TOP);
       p.text(pour.value() < 3 ? "a cone, full" : "all poured", left, floor + r * u * squash + 6);
-      can(right, pour.value() / 3);
+      drawn = { cx: right, floor, u };
+      can(right, shown / 3);
       measure(right);
+      // While water is on its way, a stream falls from the cone into the can
+      if (shown !== pour.value()) { p.stroke(SimKit.fade(p, Chalk.blue, 220)); p.strokeWeight(5); p.line(left + r * u * 0.8, top, right - r * u * 0.5, floor - h * u - 14); p.line(right - r * u * 0.5, floor - h * u - 14, right - r * u * 0.5, floor - (h * u * shown) / 3); }
     } else {
       const cx = p.width / 2;
+      drawn = { cx, floor, u };
       p.noStroke(); p.fill(SimKit.fade(p, Chalk.pink, 120));
       p.circle(cx, floor - r * u, 2 * r * u);
       p.noFill(); p.stroke(Chalk.pink); p.strokeWeight(2);

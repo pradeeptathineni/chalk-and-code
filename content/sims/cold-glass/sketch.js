@@ -4,14 +4,16 @@
 const M = ColdGlassModel;
 const $ = (id) => document.getElementById(id);
 const set = { damp: 50, glass: M.room, dew: false, running: true };
-let water = 0, readouts, glassSlider, pauseButton, last = null;
+let water = 0, readouts, glassSlider, pauseButton, last = null, guess;
+let chill = null; // the glass's temperature, to a fraction, while ice is warming back up
 
 function tell() {
   const land = M.landing(set.damp), can = M.leaving(set.glass), gap = land - can;
   readouts.set("land", `${Math.round(land)}`);
   readouts.set("leave", `${Math.round(can)}`);
   readouts.set("water", water === 0 ? "none, dry glass" : gap > 0.5 ? "drops growing" : gap < -0.5 ? "drops drying" : "holding steady");
-  readouts.set("dew", set.dew ? `${M.dewPoint(set.damp).toFixed(0)} °C` : "not shown");
+  guess.sync();
+  readouts.set("dew", guess.covered() ? "guess it first" : set.dew ? `${M.dewPoint(set.damp).toFixed(0)} °C` : "not shown");
   const say = gap > 0.5 ? "More land than leave, so water is collecting on the glass. It came out of the air."
     : gap < -0.5 ? water > 0 ? "More leave than land, so the drops are drying up: evaporation."
       : "The glass stays dry. A molecule that lands here soon leaves again, before drops can build up."
@@ -43,13 +45,22 @@ new p5((p) => {
     readouts = SimKit.readouts($("readouts"), { land: "Landing each moment", leave: "Able to leave each moment", water: "On the glass", dew: "Dew point" });
     const controls = $("controls");
     SimKit.slider(controls, { label: "Dampness of the room", min: 10, max: 100, step: 5, value: set.damp, unit: "%", digits: 0, onChange: (v) => { set.damp = v; tell(); } });
-    glassSlider = SimKit.slider(controls, { label: "Temperature of the glass", min: 0, max: M.room, step: 1, value: set.glass, unit: "°C", digits: 0, onChange: (v) => { set.glass = v; tell(); } });
+    glassSlider = SimKit.slider(controls, { label: "Temperature of the glass", min: 0, max: M.room, step: 1, value: set.glass, unit: "°C", digits: 0, onChange: (v) => { set.glass = v; chill = null; tell(); } });
     SimKit.checkbox(controls, { label: "Show the dew point", onChange: (on) => { set.dew = on; tell(); } });
     const buttons = document.createElement("div");
     buttons.className = "buttons";
     controls.append(buttons);
     SimKit.button(buttons, { label: "Add ice", primary: true, onClick: () => glassTo(2) });
-    SimKit.button(buttons, { label: "Room temperature", onClick: () => glassTo(M.room) });
+    SimKit.button(buttons, { label: "Room temperature", onClick: () => { chill = null; glassTo(M.room); } });
+    SimKit.button(buttons, { label: "One ice cube", onClick: () => { chill = Math.max(0, (chill ?? set.glass) - 8); glassTo(Math.round(chill)); } });
+    guess = SimGuess({
+      parent: $("readouts"),
+      truth: () => Math.round(M.dewPoint(set.damp)),
+      answer: () => `${M.dewPoint(set.damp).toFixed(0)} °C`,
+      question: () => `${set.damp}`,
+      change: () => tell(),
+      near: 2,
+    });
     pauseButton = SimKit.button(buttons, { label: "Pause", onClick: () => { set.running = !set.running; pauseButton.textContent = set.running ? "Pause" : "Carry on"; } });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     tell();
@@ -68,6 +79,12 @@ new p5((p) => {
     const now = p.millis(), dt = last === null ? 0 : Math.min(0.25, (now - last) / 1000);
     last = now;
     if (set.running) { water = M.step(water, set.damp, set.glass, dt); clock += dt; }
+    // A chilled glass takes up heat from the room
+    if (set.running && chill !== null) {
+      chill = Math.min(M.room, chill + 0.02 * (M.room - chill) * dt + 0.15 * dt);
+      if (Math.round(chill) !== set.glass) { set.glass = Math.round(chill); glassSlider.set(set.glass); tell(); }
+      if (chill >= M.room) chill = null;
+    }
     if (p.frameCount % 5 === 0) tell();
     const land = M.landing(set.damp), can = M.leaving(set.glass);
     // Off a dry glass, no more can leave than land
@@ -108,6 +125,6 @@ new p5((p) => {
       p.noStroke(); p.fill(color); p.rect(bx, at, (n / 100) * full, 24, 4);
       words(`${Math.round(n)}`, bx + (n / 100) * full + 8, at + 18, Chalk.chalk);
     }
-    if (set.dew) words(`Drops start below ${M.dewPoint(set.damp).toFixed(0)} °C`, bx, y + 88, Chalk.chalk);
+    if (set.dew && !guess.covered()) words(`Drops start below ${M.dewPoint(set.damp).toFixed(0)} °C`, bx, y + 88, Chalk.chalk);
   };
 });

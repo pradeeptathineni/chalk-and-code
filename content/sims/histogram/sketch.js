@@ -14,11 +14,15 @@ let middle = false;
 let readouts, setBtns;
 const sliders = {};
 
+// The learner's own copy of each data set, which they can add to
+const mine = {};
+const dataOf = (k) => ({ ...M.set(k), values: (mine[k] ??= [...M.set(k).values]) });
+let span = [0, 1]; // the values at the two ends of the axis as drawn
 const one = (v) => (Math.round(v * 10) / 10).toLocaleString("en-US");
 
 function refresh() {
   if (!readouts) return;
-  const data = M.set(key);
+  const data = dataOf(key);
   const list = M.bins(data.values, width);
   const top = M.tallest(list);
   setBtns.forEach((b, i) => {
@@ -56,6 +60,34 @@ new p5((p) => {
     sliders.middle = SimKit.checkbox(controls, { label: "Show the mean and the median", onChange: (v) => { middle = v; refresh(); } });
     setBtns = M.SETS.map((s) => SimKit.button(document.getElementById("buttons"), { label: s.name, onClick: () => { key = s.key; refresh(); } }));
 
+    SimKit.button(controls, { label: "Put the data back", onClick: () => { delete mine[key]; refresh(); } });
+    // Tap under the axis to add a value; drag sideways to move it
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at_ = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * p.width) / box.width, ((e.clientY - box.top) * p.width) / box.width]; };
+    const valueAt = (x) => {
+      const k = p.width / W, [lo, hi] = span;
+      return Math.max(0, Math.round(lo + ((x / k - 30) / (W - 54)) * (hi - lo)));
+    };
+    const grabbed = (e) => {
+      const [x, y] = at_(e), k = p.width / W;
+      if (y / k < 266 || y / k > H - 20) return null;
+      const values = dataOf(key).values, v = valueAt(x);
+      const near = values.findIndex((w) => Math.abs(w - v) <= 1);
+      if (near >= 0) return { at: near, fresh: false };
+      return { at: values.length, fresh: true };
+    };
+    const move = (e) => {
+      const values = dataOf(key).values;
+      if (values.length >= 60 && held.at >= values.length) return;
+      values[held.at] = valueAt(at_(e)[0]);
+      refresh();
+    };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { held = null; });
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
     const asked = new URLSearchParams(window.location.search);
     key = M.set(asked.get("set")).key;
     const w = Number(asked.get("width"));
@@ -75,7 +107,7 @@ new p5((p) => {
     const s = p.width / W;
     p.background(Chalk.board);
     p.scale(s);
-    const data = M.set(key);
+    const data = dataOf(key);
     const list = M.bins(data.values, width);
     const lo = list[0].from;
     const hi = list[list.length - 1].to;
@@ -83,6 +115,7 @@ new p5((p) => {
     const right = W - 24;
     const axis = 262;
     const X = (v) => left + ((v - lo) / (hi - lo)) * (right - left);
+    span = [lo, hi];
     const most = M.tallest(list).n;
     // The tallest bar and its count stay under the words "mean" and "median"
     const unit = Math.min(30, 180 / most);

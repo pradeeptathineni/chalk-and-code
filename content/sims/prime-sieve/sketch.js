@@ -18,6 +18,8 @@ const LAST = 100;
 let crossed = {}; // number → the number whose multiples crossed it out
 let used = []; // numbers whose multiples have been crossed out
 let count, readouts;
+let hop = null; // the crossing being drawn: { n, at }
+let timer = 0;
 
 new p5((p) => {
   window.addEventListener("chalk-theme-change", () => p.redraw());
@@ -34,14 +36,26 @@ new p5((p) => {
     if (n < 2) return say("1 is left out: it has only one factor, so it is neither prime nor made from primes.");
     if (crossed[n]) return say(`${n} is already crossed out: it is a multiple of ${crossed[n]}.`);
     if (used.includes(n)) return say(`The multiples of ${n} are already crossed out.`);
+    finish();
     let fresh = 0, first = 0;
     for (let m = 2 * n; m <= LAST; m += n) if (!crossed[m]) { crossed[m] = n; fresh++; first ||= m; }
     used.push(n);
+    // Jump from multiple to multiple, unless motion is turned off
+    if (n * 2 <= LAST && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      hop = { n, at: n };
+      timer = setInterval(() => {
+        hop.at += n;
+        if (hop.at > LAST) finish();
+        p.redraw();
+      }, Math.max(40, 1200 / Math.floor(LAST / n)));
+    }
     say(fresh ? `Multiples of ${n}: ${fresh} more crossed out. The first new one was ${n} × ${first / n} = ${first}.`
       : n * n > LAST ? `Multiples of ${n}: nothing new. ${n} × ${n} = ${n * n} is past ${LAST}, and every smaller multiple was already gone.`
       : `Multiples of ${n}: nothing new. They were all crossed out already.`);
     refresh();
   }
+
+  function finish() { clearInterval(timer); hop = null; }
 
   p.setup = () => {
     stage = document.getElementById("stage");
@@ -56,7 +70,7 @@ new p5((p) => {
     const sieve = document.createElement("div");
     sieve.className = "buttons"; sieve.id = "sieve"; buttons.before(sieve);
     SimKit.button(sieve, { label: "Cross out the next number's multiples", primary: true, onClick: () => { const n = next(); if (n) cross(n); else say("Done. Every number still standing is prime."); } });
-    SimKit.button(sieve, { label: "Start over", onClick: () => { crossed = {}; used = []; say(""); refresh(); } });
+    SimKit.button(sieve, { label: "Start over", onClick: () => { finish(); crossed = {}; used = []; say(""); refresh(); } });
     count = SimKit.slider(document.getElementById("controls"), { label: "Counters", min: 1, max: 60, step: 1, value: 12, digits: 0, onChange: refresh });
     readouts = SimKit.readouts(document.getElementById("readouts"), { a: "Still standing", b: "Crossed out" });
     canvas.addEventListener("click", (e) => {
@@ -99,7 +113,8 @@ new p5((p) => {
     p.textAlign(p.CENTER, p.CENTER);
     for (let n = 1; n <= LAST; n++) {
       const x = ((n - 1) % 10) * w, y = Math.floor((n - 1) / 10) * h;
-      const by = crossed[n], prime = n > 1 && !by;
+      // A number the jumps have not reached yet still looks untouched
+      const by = hop && crossed[n] === hop.n && n > hop.at ? 0 : crossed[n], prime = n > 1 && !by;
       p.stroke(Chalk.grid); p.strokeWeight(1);
       p.fill(by ? SimKit.fade(p, tint[by] ?? Chalk.dim, 70) : used.includes(n) ? SimKit.fade(p, tint[n] ?? Chalk.chalk, 150) : Chalk.board);
       p.rect(x, y, w, h);
@@ -110,6 +125,7 @@ new p5((p) => {
       if (by) { p.stroke(Chalk.dim); p.strokeWeight(1.5); p.line(x + w * 0.25, y + h * 0.72, x + w * 0.75, y + h * 0.28); }
     }
     p.textStyle(p.NORMAL);
+    if (hop) { p.noFill(); p.stroke(Chalk.chalk); p.strokeWeight(3); p.circle((((hop.at - 1) % 10) + 0.5) * w, (Math.floor((hop.at - 1) / 10) + 0.5) * h, Math.min(w, h) * 0.9); }
   }
 
   function drawRectangles() {

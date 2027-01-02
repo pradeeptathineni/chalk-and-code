@@ -10,6 +10,7 @@ let n, readouts, rootButtons;
 let power = 2; // 2 hunts for a square root, 3 for a cube root
 const kind = () => (power === 2 ? "square" : "cube");
 const done = () => (power === 2 ? "squared" : "cubed");
+let mark = null; // where the learner tapped on the line
 let lo = 1, hi = 2, depth = 0; // the root lies from lo to hi; depth counts the zooms
 
 new p5((p) => {
@@ -33,7 +34,7 @@ new p5((p) => {
 
   function restart() {
     const root = whole(n.value());
-    lo = root; hi = root + 1; depth = 0;
+    lo = root; hi = root + 1; depth = 0; mark = null;
     say(root ** power === n.value() ? `${n.value()} is a perfect ${kind()}: ${times(root)} = ${n.value()} exactly.` : "");
     refresh();
   }
@@ -42,6 +43,7 @@ new p5((p) => {
     const target = n.value();
     if (Math.round(lo) ** power === target && depth === 0) return say(`Nothing to hunt for: ${times(lo)} is exactly ${target}.`);
     if (depth >= (power === 2 ? 7 : 3)) return say("That is as far as this ruler goes. The digits never end and never fall into a repeating pattern.");
+    mark = null;
     const step = (hi - lo) / 10;
     let k = 0;
     while (k < 9 && (lo + (k + 1) * step) ** power <= target + 1e-9) k++;
@@ -56,7 +58,7 @@ new p5((p) => {
     if (SimKit.keepWords && !p.wordsFloor) SimKit.keepWords(p);
     p.textFont("Helvetica");
     p.noLoop();
-    const hint = () => (document.getElementById("hint").textContent = `Which number, ${power === 2 ? "times itself" : "used three times in a multiplication"}, makes the target? Blue marks ${kind()} to less than the target and pink marks to more. Zoom into the gap between them.`);
+    const hint = () => (document.getElementById("hint").textContent = `Which number, ${power === 2 ? "times itself" : "used three times in a multiplication"}, makes the target? Blue marks ${kind()} to less than the target and pink marks to more. Tap the line to try a number of your own, or zoom into the gap between them.`);
     const choose = (next) => {
       power = next;
       rootButtons.forEach((button, i) => {
@@ -73,6 +75,15 @@ new p5((p) => {
     SimKit.button(document.getElementById("buttons"), { label: "Zoom into the gap", primary: true, onClick: zoom });
     SimKit.button(document.getElementById("buttons"), { label: "Zoom back out", onClick: restart });
     readouts = SimKit.readouts(document.getElementById("readouts"), { a: "The root is between", b: "Multiplied out" });
+    const el = stage.querySelector("canvas");
+    el.addEventListener("click", (e) => {
+      const box = el.getBoundingClientRect(), x = ((e.clientX - box.left) * p.width) / box.width;
+      if (x < 30 || x > p.width - 30) return;
+      mark = Number((lo + ((x - 30) / (p.width - 60)) * (hi - lo)).toFixed(depth + 2));
+      const made = mark ** power;
+      say(`${mark.toFixed(depth + 2)} ${done()} is ${made.toFixed(Math.min(2 * depth + 3, 8))}: ${Math.abs(made - n.value()) < 1e-9 ? "exactly the target" : made < n.value() ? "under the target, so the root is further right" : "over the target, so the root is further left"}.`);
+      p.redraw();
+    });
     choose(new URLSearchParams(window.location.search).get("mode") === "cube" ? 3 : 2);
   };
 
@@ -101,6 +112,10 @@ new p5((p) => {
       p.fill(Chalk.dim); p.textSize(11); p.textAlign(p.CENTER, p.TOP);
       if (!narrow || k % 10 === 0) p.text(`${done()}:`, X(v), y + 18);
       p.fill(color); p.text(raise(v, depth + 1).replace(/(\.\d*?)0+$/, "$1").replace(/\.$/, ""), X(v), y + 18 + p.lineOf(14));
+    }
+    if (mark !== null) {
+      p.stroke(Chalk.green); p.strokeWeight(3); p.line(X(mark), y - 10, X(mark), y + 10);
+      p.noStroke(); p.fill(Chalk.green); p.circle(X(mark), y, 9);
     }
     // Where the root really is
     const root = power === 2 ? Math.sqrt(target) : Math.cbrt(target);

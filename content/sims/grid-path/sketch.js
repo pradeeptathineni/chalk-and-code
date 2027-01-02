@@ -17,7 +17,7 @@ let spread = 0; // how many steps of the wave are drawn
 let walk = false; // the downhill way is drawn
 let hand = false; // the wall rule's way is drawn
 let focus = [0, 0];
-let readouts, mapBtns, btns;
+let readouts, mapBtns, btns, guess;
 
 function pick(n) {
   name = n;
@@ -51,9 +51,11 @@ function refresh() {
   btns.hand.textContent = hand ? "Hide the wall rule" : "Wall rule";
   readouts.set("wave", spread === 0 ? "not started" : `step ${Math.min(spread, full())}${all ? ", finished" : ""}`);
   readouts.set("count", String(w.steps.size));
-  readouts.set("robot", mine !== undefined ? String(mine) : all ? "none: the wave can't reach it" : "none yet");
+  guess.sync();
+  const found = M.wave(map, full()).steps.get(M.key(...map.start));
+  readouts.set("robot", guess.covered() && found !== undefined ? "guess it first" : mine !== undefined ? String(mine) : all ? "none: the wave can't reach it" : "none yet");
   const best = M.shortest(map);
-  readouts.set("best", !walk ? "press Walk downhill" : best === null ? "no way through" : `${best} steps`);
+  readouts.set("best", !walk || guess.covered() ? "press Walk downhill" : best === null ? "no way through" : `${best} steps`);
   const rule = M.handOnWall(map);
   readouts.set("hand", !hand ? "press Wall rule" : rule ? `${rule.length - 1} steps` : "never arrives");
 }
@@ -111,6 +113,37 @@ new p5((p) => {
       reset: SimKit.button(buttons, { label: "Put the walls back", onClick: () => pick(name) }),
     };
 
+    guess = SimGuess({
+      parent: document.getElementById("readouts"),
+      truth: () => M.wave(map, full()).steps.get(M.key(...map.start)) ?? 0,
+      answer: () => { const n = M.wave(map, full()).steps.get(M.key(...map.start)); return n === undefined ? "no way through" : `${n} steps`; },
+      question: () => `${map.start} ${map.goal} ${[...map.walls].sort((a, b) => a - b)}`,
+      change: () => {
+        if (!guess.covered()) spread = full();
+        refresh();
+      },
+      near: 2,
+    });
+    // Take hold of the robot or the goal and put it on another open square
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const cellAt = (e) => {
+      const box = el.getBoundingClientRect(), k = W / box.width;
+      return [Math.floor(((e.clientX - box.left) * k - LEFT) / CELL), Math.floor(((e.clientY - box.top) * k - TOP) / CELL)];
+    };
+    const same = (a, b) => a[0] === b[0] && a[1] === b[1];
+    const grabbed = (e) => { const c = cellAt(e); return same(c, map.start) ? "start" : same(c, map.goal) ? "goal" : null; };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held) el.setPointerCapture(e.pointerId); });
+    el.addEventListener("pointermove", (e) => {
+      if (!held) return;
+      const [x, y] = cellAt(e);
+      if (x < 0 || y < 0 || x >= M.COLS || y >= M.ROWS || map.walls.has(M.key(x, y)) || same([x, y], map.start) || same([x, y], map.goal)) return;
+      map[held] = [x, y];
+      wipe();
+    });
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => (held = null));
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held && e.preventDefault(), { passive: false });
     const asked = new URLSearchParams(window.location.search);
     if (asked.has("map")) pick(NAMES[Number(asked.get("map")) - 1] || NAMES[0]);
     if (asked.has("spread")) spread = asked.get("spread") === "all" ? full() : Math.min(full(), Number(asked.get("spread")));

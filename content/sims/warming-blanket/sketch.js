@@ -4,14 +4,16 @@
 const M = WarmingBlanketModel;
 const $ = (id) => document.getElementById(id);
 const set = { share: M.today, running: true };
-let temp = M.settled(M.today), readouts, slider, pauseButton, last = null;
+let temp = M.settled(M.today), readouts, slider, pauseButton, last = null, guess;
+const trace = []; // the thermometer over the last while
 
 function tell() {
   const f = M.flows(temp, set.share), gap = f.sun - f.out;
   readouts.set("temp", `${Math.round(temp)} °C`);
   readouts.set("sun", "100 parts");
   readouts.set("out", `${Math.round(f.out)} parts`);
-  const say = gap > 0.5 ? "Less is leaving than coming in, so the ground is warming. Watch the energy leaving grow."
+  guess.sync();
+  const say = guess.covered() ? "Where will the thermometer settle? Type your guess." : gap > 0.5 ? "Less is leaving than coming in, so the ground is warming. Watch the energy leaving grow."
     : gap < -0.5 ? "More is leaving than coming in, so the ground is cooling. Watch the energy leaving shrink."
     : set.share === 0 ? "Balanced. With nothing catching the infrared, the ground only has to send out what the Sun gives it, and it settles far below freezing."
     : "Balanced: as much leaves for space as comes in, so the thermometer holds still.";
@@ -46,6 +48,14 @@ new p5((p) => {
     SimKit.button(buttons, { label: "No gas", onClick: () => choose(0) });
     SimKit.button(buttons, { label: "Today", primary: true, onClick: () => choose(M.today) });
     pauseButton = SimKit.button(buttons, { label: "Pause", onClick: () => { set.running = !set.running; pauseButton.textContent = set.running ? "Pause" : "Carry on"; } });
+    guess = SimGuess({
+      parent: $("readouts"),
+      truth: () => Math.round(M.settled(set.share)),
+      answer: () => `${Math.round(M.settled(set.share))} °C`,
+      question: () => `${set.share}`,
+      change: () => tell(),
+      near: 3,
+    });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     tell();
     p.windowResized();
@@ -72,9 +82,11 @@ new p5((p) => {
   p.draw = () => {
     const now = p.millis(), dt = last === null ? 0 : Math.min(0.25, (now - last) / 1000);
     last = now;
-    if (set.running) temp = M.step(temp, set.share, dt);
+    // Nothing moves while a guess is awaited, so the answer can't be read off the thermometer
+    if (set.running && !guess.covered()) temp = M.step(temp, set.share, dt);
     const end = M.settled(set.share);
-    if (Math.abs(end - temp) < 0.05) temp = end;
+    if (Math.abs(end - temp) < 0.05 && !guess.covered()) temp = end;
+    if (set.running && !guess.covered() && p.frameCount % 6 === 0) { trace.push(temp); if (trace.length > 90) trace.shift(); }
     if (p.frameCount % 5 === 0) tell();
 
     const f = M.flows(temp, set.share);
@@ -122,6 +134,17 @@ new p5((p) => {
     p.noStroke(); p.fill(Chalk.pink); p.rect(tx - 4, at(temp), 8, ty + th - at(temp) + 4, 4);
     for (const t of [-18, 0, 15, 30]) { p.stroke(Chalk.dim); p.line(tx + 8, at(t), tx + 14, at(t)); words(`${t}°`, tx + 18, at(t) + 6, Chalk.dim); }
     words("°C", tx, ty - 16, Chalk.dim, p.CENTER);
+
+    // The thermometer over time, in a small box under the Sun
+    if (trace.length > 1) {
+      const gx = narrow ? 58 : 170, gy = 300, gw = narrow ? 74 : 100, gh = 80;
+      p.noStroke(); p.fill(Chalk.board); p.rect(gx, gy, gw, gh, 6);
+      p.noFill(); p.stroke(Chalk.dim); p.strokeWeight(1); p.rect(gx, gy, gw, gh, 6);
+      p.stroke(Chalk.pink); p.strokeWeight(2.5); p.beginShape();
+      trace.forEach((t, i) => p.vertex(gx + 4 + (i / 89) * (gw - 8), gy + gh - 4 - ((Math.max(-40, Math.min(40, t)) + 40) / 80) * (gh - 8)));
+      p.endShape();
+      words("over time", gx + 4, gy + gh + size + 2, Chalk.dim);
+    }
 
     // In and out, side by side
     const bx = 130, full = W - bx - 70, scale = full / 180, y = H - 66;
