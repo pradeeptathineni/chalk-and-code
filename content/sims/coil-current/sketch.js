@@ -9,6 +9,8 @@ const set = { ohms: 10, henries: 20, on: false };
 const run = { amps: 0, clock: 0, from: 0, flipped: 0, settled: true };
 let trace = [{ t: 0, i: 0 }];
 let flips = [];
+let ghosts = []; // curves kept to compare with, each starting at its first flip
+let waiting = false; // the chart holds still until the next flip, so that curves start together
 let readouts;
 let flipButton;
 
@@ -58,6 +60,7 @@ new p5((p) => {
 
   function flip() {
     set.on = !set.on;
+    waiting = false;
     run.from = run.amps;
     run.settled = false;
     if (still) {
@@ -90,9 +93,33 @@ new p5((p) => {
       run.flipped = 0;
       run.from = run.amps;
       flips = [];
+      ghosts = [];
       trace = [{ t: 0, i: run.amps }];
       changed();
     } });
+    SimKit.button(document.getElementById("parts"), { label: "Keep this curve and start again", onClick: () => {
+      if (!flips.length) return say("Flip the switch first, so there is a curve to keep.");
+      const from = flips[0];
+      const points = trace.filter((point) => point.t >= from || still).map((point) => ({ t: still ? point.t : point.t - from, i: point.i }));
+      ghosts = [...ghosts, { points, name: `${set.henries} H, ${set.ohms} Ω` }].slice(-3);
+      set.on = false;
+      Object.assign(run, { amps: 0, clock: 0, from: 0, flipped: 0, settled: true });
+      waiting = true;
+      flips = [];
+      trace = [{ t: 0, i: 0 }];
+      flipButton.textContent = "Flip the switch to Battery";
+      say("Kept, faintly. Change the coil or the resistor, then flip the switch to race it against the old curve.");
+      describe();
+      p.redraw();
+    } });
+    // The switch in the drawing works too
+    canvas.elt.addEventListener("click", (e) => {
+      const box = canvas.elt.getBoundingClientRect();
+      const x = ((e.clientX - box.left) / box.width) * W;
+      const y = ((e.clientY - box.top) / box.height) * H;
+      const [sx, sy] = switchAt();
+      if (Math.abs(x - sx) < 70 && Math.abs(y - sy) < 55) flip();
+    });
     const controls = document.getElementById("controls");
     // The line about the last flip goes stale when a part changes, so say where things stand now
     const retell = () => say(`One time constant is now ${seconds(constant())}, and the current is heading for ${target().toFixed(2)} A.`);
@@ -112,7 +139,10 @@ new p5((p) => {
     changed();
   };
 
+  const switchAt = () => [(narrow ? 480 : 470) * 0.46 - 27, (narrow ? 0 : 20) + 70];
+
   function tick() {
+    if (waiting) return;
     const dt = Math.min(p.deltaTime, 100) / 1000;
     run.amps = L.step(run.amps, target(), set.henries, set.ohms, dt);
     run.clock += dt;
@@ -173,6 +203,7 @@ new p5((p) => {
       p.pop();
     }
 
+    words("tap the switch", contact + 27, top + 52, Chalk.dim, 11);
     words(`${BATTERY} V`, battery - (narrow ? 34 : 30), mid, Chalk.yellow, 14);
     words("Battery", contact - (narrow ? 24 : 16), top - 38, set.on ? Chalk.chalk : Chalk.dim, 13);
     words("Loop", contact - (narrow ? 40 : 30), top + 20, set.on ? Chalk.dim : Chalk.chalk, 13);
@@ -210,6 +241,16 @@ new p5((p) => {
     for (const t of flips) p.line(tx(t), top, tx(t), bottom);
     p.drawingContext.setLineDash([]);
 
+    const shades = [Chalk.blue, Chalk.green, Chalk.pink];
+    ghosts.forEach((ghost, k) => {
+      p.noFill();
+      p.stroke(SimKit.fade(p, shades[k], 140));
+      p.strokeWeight(2);
+      p.beginShape();
+      for (const point of ghost.points) p.vertex(tx(point.t), iy(point.i));
+      p.endShape();
+      words(ghost.name, right - 4, top + 12 + k * (narrow ? 24 : 16), shades[k], 11, p.RIGHT);
+    });
     p.noFill();
     p.stroke(Chalk.yellow);
     p.strokeWeight(3);

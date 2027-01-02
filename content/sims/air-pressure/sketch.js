@@ -8,7 +8,7 @@
 //   - the gas is hotter (particles move faster, so they hit more often and harder).
 
 const W = 960;
-const H = 560;
+const H = 900;
 const BOX = { x: 60, y: 60, h: 400 };
 const R = 4; // particle radius in pixels
 
@@ -18,6 +18,10 @@ let impulse = 0; // pushes on the walls since the last measurement
 let pressure = 1; // smoothed, compared with normal
 let hitRate = 0;
 let flashes = []; // little marks where particles hit the walls
+let dots = []; // settled readings of pressure against box size
+let still = 0; // frames since anything was changed
+let pending = null; // a guess waiting to be checked
+const PLOT = { x: 120, y: 540, w: 780, h: 300 };
 
 // Particle speed grows with the square root of the absolute temperature.
 const speedFor = (celsius) => 2.2 * Math.sqrt((celsius + 273) / 293);
@@ -40,21 +44,67 @@ new p5((p) => {
     p.textFont("Helvetica");
 
     const controls = document.getElementById("controls");
-    count = SimKit.slider(controls, { label: "Amount of air (particles)", min: 10, max: 300, step: 10, value: 100, digits: 0, onChange: setCount });
-    width = SimKit.slider(controls, { label: "Size of the box (push the piston)", min: 150, max: 640, step: 5, value: 500, unit: "px", digits: 0 });
-    temp = SimKit.slider(controls, { label: "Temperature", min: -100, max: 300, step: 5, value: 20, unit: "°C", digits: 0, onChange: setTemp });
+    count = SimKit.slider(controls, { label: "Amount of air (particles)", min: 10, max: 300, step: 10, value: 100, digits: 0, onChange: () => { setCount(); fresh(); } });
+    width = SimKit.slider(controls, { label: "Size of the box (push the piston)", min: 150, max: 640, step: 5, value: 500, unit: "px", digits: 0, onChange: () => { still = 0; pending = null; } });
+    temp = SimKit.slider(controls, { label: "Temperature", min: -100, max: 300, step: 5, value: 20, unit: "°C", digits: 0, onChange: (v) => { setTemp(v); fresh(); } });
 
     const buttons = document.getElementById("buttons");
-    SimKit.button(buttons, { label: "Back to normal", primary: true, onClick: () => { count.set(100); width.set(500); temp.set(20); setTemp(20); setCount(); } });
-    SimKit.button(buttons, { label: "Squeeze to half", onClick: () => width.set(250) });
-    SimKit.button(buttons, { label: "Pump in double", onClick: () => { count.set(200); setCount(); } });
-    SimKit.button(buttons, { label: "Suck out most of the air", onClick: () => { count.set(10); setCount(); } });
+    SimKit.button(buttons, { label: "Back to normal", primary: true, onClick: () => { count.set(100); width.set(500); temp.set(20); setTemp(20); setCount(); fresh(); dots = []; say(""); } });
+    SimKit.button(buttons, { label: "Squeeze to half", onClick: () => ask("Squeeze the box to half the size", () => { width.set(Math.max(150, width.value() / 2)); still = 0; }) });
+    SimKit.button(buttons, { label: "Pump in double", onClick: () => ask("Pump in twice the air", () => { count.set(Math.min(300, count.value() * 2)); setCount(); fresh(); }) });
+    SimKit.button(buttons, { label: "Suck out most of the air", onClick: () => { count.set(10); setCount(); fresh(); } });
+    handle(stage.querySelector("canvas"));
 
     readouts = SimKit.readouts(document.getElementById("readouts"), { p: "Pressure", hits: "Hits on each bit of wall", speed: "Particle speed" });
     setCount();
   };
 
   p.windowResized = () => SimKit.fit(p, stage, W / H);
+
+  const say = (text) => (document.getElementById("say").textContent = text);
+  // A change of air or heat starts a new family of readings, so the old dots go faint
+  const fresh = () => { still = 0; for (const d of dots) d.old = true; };
+
+  // Ask for a guess before doubling something, then let the gauge answer
+  function ask(what, act) {
+    const box = document.getElementById("guess");
+    const was = pressure;
+    box.replaceChildren(Object.assign(document.createElement("span"), { textContent: `${what}. The pressure will become about:` }));
+    for (const [label, times] of [["the same", 1], ["1½ times", 1.5], ["2 times", 2], ["4 times", 4]]) {
+      SimKit.button(box, { label, onClick: () => {
+        box.replaceChildren();
+        act();
+        pending = { was, times, label, wait: 150 };
+        say("Watch the gauge settle.");
+      } });
+    }
+  }
+
+  // Drag the piston, or tap inside the box to let in ten more particles there
+  function handle(canvas) {
+    let held = null;
+    const at = (e) => {
+      const box = canvas.getBoundingClientRect();
+      return { x: ((e.clientX - box.left) * W) / box.width, y: ((e.clientY - box.top) * H) / box.height };
+    };
+    const onPiston = ({ x, y }) => Math.abs(x - (BOX.x + width.value() + 7)) < 60 && y > BOX.y - 30 && y < BOX.y + BOX.h + 30;
+    const move = (x) => { width.set(Math.round((x - BOX.x - 7) / 5) * 5); still = 0; pending = null; };
+    canvas.addEventListener("touchstart", (e) => { if (e.touches.length === 1 && onPiston(at(e.touches[0]))) e.preventDefault(); }, { passive: false });
+    canvas.addEventListener("pointerdown", (e) => { if (e.button > 0 || !onPiston(at(e))) return; held = e.pointerId; canvas.setPointerCapture(held); });
+    canvas.addEventListener("pointermove", (e) => { if (e.pointerId === held) move(at(e).x); });
+    for (const end of ["pointerup", "pointercancel"]) canvas.addEventListener(end, () => (held = null));
+    canvas.addEventListener("click", (e) => {
+      const pt = at(e);
+      if (onPiston(pt) || pt.x < BOX.x || pt.x > BOX.x + width.value() || pt.y < BOX.y || pt.y > BOX.y + BOX.h || count.value() >= 300) return;
+      const add = Math.min(10, 300 - count.value());
+      for (let i = 0; i < add; i++) {
+        const q = makeParticle(width.value());
+        particles.push(Object.assign(q, { x: Math.max(BOX.x + R, pt.x + (Math.random() - 0.5) * 30), y: Math.max(BOX.y + R, pt.y + (Math.random() - 0.5) * 30) }));
+      }
+      count.set(count.value() + add);
+      fresh();
+    });
+  }
 
   function setCount() {
     const n = count.value();
@@ -70,6 +120,34 @@ new p5((p) => {
       q.vy *= k;
     }
     lastTemp = c;
+  }
+
+  // Pressure against box size: each dot is a reading the learner made by leaving the piston somewhere
+  function plot(boxW, rel) {
+    const px = (w) => PLOT.x + ((w - 150) / 490) * PLOT.w;
+    const py = (v) => PLOT.y + PLOT.h - (Math.min(v, 4) / 4) * PLOT.h;
+    p.stroke(Chalk.dim);
+    p.strokeWeight(2);
+    p.line(PLOT.x, PLOT.y, PLOT.x, PLOT.y + PLOT.h);
+    p.line(PLOT.x, PLOT.y + PLOT.h, PLOT.x + PLOT.w, PLOT.y + PLOT.h);
+    p.noStroke();
+    p.fill(Chalk.dim);
+    p.textSize(30);
+    p.textAlign(p.RIGHT, p.CENTER);
+    for (const v of [1, 2, 3, 4]) p.text(`${v}×`, PLOT.x - 10, py(v));
+    p.textAlign(p.CENTER, p.CENTER);
+    p.text("size of the box →", PLOT.x + PLOT.w / 2, PLOT.y + PLOT.h + 32);
+    p.text("pressure", PLOT.x, PLOT.y - 22);
+    for (const d of dots) {
+      p.fill(d.old ? SimKit.fade(p, Chalk.blue, 90) : Chalk.blue);
+      p.circle(px(d.w), py(d.p), 16);
+    }
+    p.fill(Chalk.yellow);
+    p.circle(px(boxW), py(rel), 20);
+    if (dots.filter((d) => !d.old).length < 3) {
+      p.fill(Chalk.dim);
+      p.text("Leave the piston still at a few sizes to mark dots", PLOT.x + PLOT.w / 2, PLOT.y + 30);
+    }
   }
 
   p.draw = () => {
@@ -104,6 +182,15 @@ new p5((p) => {
     impulse = 0;
     const rel = pressure;
 
+    // Once things have been left alone for a moment, drop a dot on the plot
+    still++;
+    if (still === 90 && !dots.some((d) => !d.old && Math.abs(d.w - boxW) < 20)) dots = [...dots, { w: boxW, p: rel }].slice(-30);
+    if (pending && --pending.wait === 0) {
+      const got = rel / pending.was;
+      say(`You said ${pending.label}. It became ${got.toFixed(1)} times.`);
+      pending = null;
+    }
+
     // Box and piston
     p.noFill();
     p.stroke(Chalk.chalk);
@@ -119,7 +206,9 @@ new p5((p) => {
     p.fill(Chalk.dim);
     p.textSize(13);
     p.textAlign(p.CENTER, p.BOTTOM);
-    p.text("piston", right + 7, BOX.y - 14);
+    p.textSize(30);
+    p.text("drag the piston", Math.min(right, W - 120), BOX.y - 14);
+    plot(boxW, rel);
 
     // Flashes where particles hit
     for (const f of flashes) {
@@ -145,7 +234,7 @@ new p5((p) => {
     p.circle(gx, gy, 170);
     p.noStroke();
     p.fill(Chalk.dim);
-    p.textSize(12);
+    p.textSize(30);
     p.textAlign(p.CENTER, p.CENTER);
     for (let k = 0; k <= 4; k++) {
       const a = Math.PI * (0.75 + (1.5 * k) / 4);
@@ -158,7 +247,7 @@ new p5((p) => {
     p.strokeWeight(1);
     p.noStroke();
     p.fill(Chalk.chalk);
-    p.textSize(14);
+    p.textSize(26);
     p.text("pressure", gx, gy + 100);
 
     readouts.set("p", `${rel.toFixed(2)} × normal`);
