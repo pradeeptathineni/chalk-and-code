@@ -1,25 +1,40 @@
 ---
 id: physics.space-and-gravity.why-things-fall
 title: "Why things fall"
-summary: "Explain which way gravity pulls, why heavy and light things fall together without air, and how weight differs from mass."
-level: 1
+summary: "Use force, mass, and acceleration to explain why everything falls alike without air, what air changes, and which way is down."
+level: 2
 tags: [physics, gravity, space]
 track: physics
 unit: space-and-gravity
-prerequisites: []
+prerequisites: [physics.pushes-and-pulls.forces-and-balance, physics.motion.speeding-up, physics.pushes-and-pulls.force-mass-acceleration]
 sims: [falling]
 sources:
+  - { title: "OpenStax College Physics 2e, 4.3 Newton's Second Law of Motion: Concept of a System", url: "https://openstax.org/books/college-physics-2e/pages/4-3-newtons-second-law-of-motion-concept-of-a-system", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "OpenStax College Physics 2e, 6.5 Newton's Universal Law of Gravitation", url: "https://openstax.org/books/college-physics-2e/pages/6-5-newtons-universal-law-of-gravitation", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "NASA Space Place, What Is Gravity?", url: "https://spaceplace.nasa.gov/what-is-gravity/en/", license: "public-domain", use: reference }
-audience: ["grades 3–8"]
+audience: ["grades 6–8"]
 defaultView: learn
-estimatedMinutes: 25
+estimatedMinutes: 30
 ---
 
 > **After this lesson you can:**
-> - say which way "down" is, anywhere on Earth
-> - predict how heavy and light things fall
-> - tell weight from mass
+> - explain, with force and mass, why heavy and light things fall alike without air
+> - work out how quickly something falls, here or on another world
+> - say what "down" means, and what it is measured from
+
+## From earlier lessons
+
+- From [Pushes, pulls and balance](../02-pushes-and-pulls/01-forces-and-balance.md), unit 3: the net force is what is left when all the forces on a thing are added. If it is zero, the motion doesn't change.
+- From [Speeding up: acceleration and the constant-acceleration equations](../01-motion/03-speeding-up.md), unit 2: acceleration is how much the velocity changes each second, in m/s².
+- From [Force, mass and acceleration](../02-pushes-and-pulls/03-force-mass-acceleration.md), unit 3: net force = mass × acceleration, so $a = F \div m$. Mass is how much stuff there is, in kilograms, and how hard it is to change its motion. Weight is gravity's pull on it: 9.8 newtons for each kilogram on Earth.
+
+Before you go on: what does a 5 kg bag of rice weigh on Earth?
+
+<details><summary>Answer</summary>
+
+49 N, because each of its 5 kilograms is pulled with 9.8 N. If that was new, open the third lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -27,27 +42,46 @@ First, one from daily life. You let go of a spoon. Which way does it go?
 
 <details><summary>Answer</summary>
 
-Down. You already know this one. The question here is what "down" means on a round Earth.
+Down. You already know this one. By the end you'll be able to say what "down" means on a round Earth.
 
 </details>
 
-Drop a flat sheet of paper and a coin at the same moment. Then crumple the paper into a tight ball and try again. The paper weighs the same both times. What changed?
+Now a harder one. A 5 kg ball and a 1 kg ball are dropped together from a roof. Gravity pulls five times as hard on the 5 kg ball. Does it land first? Choose an answer, and one reason for it, before you read on.
 
 ## The common wrong idea
 
-"Heavy things fall faster."
+"Heavy things fall faster, because gravity pulls them harder."
 
-We often see it, because air holds back light, spread-out things more. Take the air away and a feather and a hammer fall side by side. An Apollo 15 astronaut showed this on the Moon.
+Half of this is true. Gravity does pull harder on the heavier thing. And we often see a stone beat a leaf to the ground, so the rest seems to follow.
+
+But force alone doesn't tell you the acceleration. You also have to ask how much mass that force has to move.
 
 ## The idea
 
-**Gravity** is a pull between any two things that have mass. It is very weak unless one of them is huge, like a planet. It gets weaker with distance.
+**What pulls.** **Gravity** is a pull between any two things that have mass. It is far too weak to notice unless one of them is huge, like a planet. Earth's gravity pulls on everything around you, toward Earth's center.
 
-Earth pulls everything toward its **center**. That is what "down" means, so people on the other side of the world don't fall off.
+**How hard it pulls.** Each kilogram is pulled with 9.8 N. That pull is the thing's weight. Five kilograms get five times the pull of one.
 
-Without air, falling things speed up at the same rate. Near Earth's surface their speed grows by about 9.8 m/s every second. A heavier thing is pulled harder, but it is also harder to get moving, and the two balance out.
+**How quickly that speeds it up.** Let go of a ball with no air around. Gravity is now the only force on it, so the net force is its weight. This is called **free fall**. Use $a = F \div m$:
 
-**Mass** is how much stuff you have. **Weight** is how hard gravity pulls it. On the Moon your mass is the same, and your weight is about one sixth.
+| Mass | Net force (its weight) | Acceleration, $F \div m$ |
+|---|---|---|
+| 1 kg | 9.8 N | $9.8 \div 1 = 9.8$ m/s² |
+| 5 kg | 49 N | $49 \div 5 = 9.8$ m/s² |
+
+The 5 kg ball has five times the force. It also has five times the mass for that force to move. Picture it as five 1 kg balls side by side, each pulled with its own 9.8 N. Tying them together doesn't make any of them fall faster.
+
+So in free fall everything near the ground gains 9.8 m/s of speed each second, whatever its mass. We write that number as $g$.
+
+The force and the acceleration both point down, but they are two different things. The force is 9.8 N on **each kilogram**. The acceleration is 9.8 m/s **each second**. The numbers match because a newton is defined as the force that gives 1 kg an acceleration of 1 m/s².
+
+**What air changes.** **Air resistance** is a push from the air against the motion. A falling thing then has two forces on it, so the net force is smaller:
+
+$$\text{net force} = \text{weight} - \text{push of the air}$$
+
+Take a sheet of paper with a mass of 0.005 kg. It weighs about 0.05 N. Partway down, suppose the air pushes up on it with 0.04 N. Only 0.01 N is left, so its acceleration is $0.01 \div 0.005 = 2$ m/s². For a 1 kg steel ball the same 0.04 N is a tiny part of its 9.8 N, and its acceleration is still almost 9.8. That is why the stone beats the leaf. Light, spread-out things lose most of their net force to the air.
+
+**Which way is down?** Down means toward Earth's center, for the person standing there. In New Zealand a ball falls toward the ground, as it does in Spain, and the two balls move in nearly opposite directions through space. Up means away from the center. So up and down are directions **with respect to Earth**. Far from every planet and star, with nothing to pull you, there would be no up or down at all.
 
 ## Play with it
 
@@ -55,50 +89,64 @@ Without air, falling things speed up at the same rate. Near Earth's surface thei
 
 Open the sim: [Drop two things](../../../sims/falling/index.html)
 
-Try this:
-1. Drop the steel ball and the feather. Guess first.
-2. Take the air away and drop them again.
-3. Drop flat paper and crumpled paper. They weigh the same, so what differs?
+Before each drop, say what the net force on each thing is made of. Then guess, then drop.
 
-### Without a screen
-
-[![Drop two things](../../../sims/falling/preview.png)](../../../sims/falling/index.html)
-
-Open the sim: [Drop two things](../../../sims/falling/index.html)
-
-Try this:
-1. Drop the steel ball and the feather. Guess first.
-2. Take the air away and drop them again.
-3. Drop flat paper and crumpled paper. They weigh the same, so what differs?
+1. Drop the steel ball and the feather in air. Which one loses more of its weight to the air's push?
+2. Take the air away. The ball is 1000 times as heavy as the feather. Work out $F \div m$ for 1 kg and for 0.001 kg, then drop them.
+3. Drop flat paper and crumpled paper. Their weights are the same. Which force is different?
+4. In **Everything**, hang both things over the **Moon**. Each kilogram is pulled with 1.6 N there. Predict the acceleration, and whether mass matters now. Then drop them.
 
 ### Without a screen
 
 1. Drop two things of different weight from shoulder height, such as a coin and a set of keys. Listen for one click or two.
-2. Put a small piece of paper flat on top of a large book, with no edge sticking out. Drop the book. What does the paper do?
+2. Put a small piece of paper flat on top of a large book, with no edge sticking out. Drop the book. What does the paper do, and what is the book doing to the air?
 3. Draw a circle for Earth and four stick people around it. Draw which way each one's dropped ball goes.
 
 Drop things over a clear floor, and keep toes out of the way.
 
 ## Worked example
 
-A child has a mass of 30 kg. What is their weight on Earth and on the Moon?
+A 2 kg hammer and a 0.001 kg feather are dropped on the Moon. There is no air there, and gravity pulls each kilogram with 1.6 N. What is the acceleration of each?
 
-1. Weight $=$ mass $\times$ the strength of gravity.
-2. On Earth: $30 \times 9.8 = 294$ N.
-3. On the Moon, gravity is about 1.6 N for each kilogram: $30 \times 1.6 = 48$ N.
-4. The mass is still 30 kg in both places.
+1. Find the forces. With no air, the only force is weight, so the net force is the weight.
+2. The hammer: $2 \times 1.6 = 3.2$ N. The feather: $0.001 \times 1.6 = 0.0016$ N.
+3. Share each force over its own mass. The hammer: $3.2 \div 2 = 1.6$ m/s². The feather: $0.0016 \div 0.001 = 1.6$ m/s².
+4. They match, so the two land together. An Apollo 15 astronaut did this on the Moon in 1971, and they did.
+
+The hammer's mass is 2 kg on Earth and on the Moon. Only its weight changed, from 19.6 N to 3.2 N.
 
 ## Your turn (faded example)
 
-A 2 kg bag of rice goes to the Moon.
+On Mars, gravity pulls each kilogram with 3.7 N. A 10 kg toolbox and a 2 kg wrench fall off a ladder together. Ignore the thin air.
 
-1. Weight on Earth $= 2 \times 9.8 = \square$ N
-2. Weight on the Moon $= 2 \times 1.6 = \square$ N
-3. Mass on the Moon $= \square$ kg
+1. Weight of the toolbox $= 10 \times 3.7 = \square$ N
+2. Weight of the wrench $= 2 \times 3.7 = \square$ N
+3. Acceleration of the toolbox $= \square \div 10 = \square$ m/s²
+4. Acceleration of the wrench $= \square \div \square = \square$ m/s²
 
 <details><summary>Answer</summary>
 
-19.6 N on Earth, 3.2 N on the Moon, and still 2 kg. You would get the same number of meals.
+The weights are 37 N and 7.4 N. The accelerations are $37 \div 10 = 3.7$ m/s² and $7.4 \div 2 = 3.7$ m/s². They land together, more gently than on Earth.
+
+</details>
+
+## Say why
+
+A friend says, "Gravity pulls a bowling ball much harder than a marble, so the bowling ball must fall faster." There is no air. Explain what your friend got right and what they left out. Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Right: the bowling ball's weight, the force on it, is much greater.
+- Left out: its mass is greater by exactly the same number of times, and $a = F \div m$.
+- So the acceleration is the same for both, 9.8 m/s² on Earth, and they land together.
+
+</details>
+
+Now a new case. A skydiver with a mass of 80 kg weighs 784 N. At one moment the air pushes up with 784 N. What is the net force, what is the acceleration, and is the skydiver still moving?
+
+<details><summary>Answer</summary>
+
+The net force is $784 - 784 = 0$ N, so the acceleration is $0 \div 80 = 0$. The velocity stops changing, but it isn't zero: the skydiver keeps falling at a steady speed. Zero acceleration means no change in motion. It doesn't mean no motion.
 
 </details>
 
@@ -116,7 +164,7 @@ Toward the center of Earth, which is down for the person there.
 
 <details><summary>Answer</summary>
 
-It catches a lot of air, and the air pushes up on it.
+It catches a lot of air, and the air pushes up on it. That takes away from the weight, so the net force is smaller, and so is the acceleration.
 
 </details>
 
@@ -140,13 +188,13 @@ $4.9 \times 2^2 = 19.6$ m. This ignores air and the short time the sound takes t
 
 1. Which way does Earth's gravity pull?
 2. Without air, which lands first: a hammer or a feather?
-3. Does your mass change on the Moon?
+3. A heavier stone is pulled harder. Why doesn't it fall faster?
 
 <details><summary>Answer</summary>
 
 1. Toward the center of Earth.
 2. Neither. They land together.
-3. No. Only your weight changes.
+3. It has more mass to move, by the same number of times, so force ÷ mass comes out the same.
 
 </details>
 
@@ -154,12 +202,12 @@ $4.9 \times 2^2 = 19.6$ m. This ignores air and the short time the sound takes t
 
 **One thing to do today:** drop a flat sheet and a crumpled one together, and say what the air did.
 
-**Worth keeping:** down means toward Earth's center, and without air all things speed up alike.
+**Worth keeping:** without air, everything falls with the same acceleration, because more mass means more pull and more to move.
 
 ## Where this goes next
 
-- [Gravity with numbers](./05-gravity-with-numbers.md)
-- [Orbits](./02-orbits.md)
+- [Springs and the spring scale](../02-pushes-and-pulls/05-springs.md), which measures weight
+- [Gravity with numbers](./05-gravity-with-numbers.md), for how the pull fades with distance
 - [Forces at a distance](../../invisible-world/01-pushes-without-touching/01-forces-at-a-distance.md)
 
 ## Sources and credits

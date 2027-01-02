@@ -59,7 +59,11 @@ For a box-shaped object on a slope, the line reaches the edge when
 
 $$\tan(\text{tilt}) = \frac{\text{half the base width}}{\text{height of the center of mass}}$$
 
-You don't need the tangent to use the idea: draw the object to scale, tilt the paper, and see where a line straight down lands.
+Here is where that comes from. In a right triangle, the **tangent** of an angle is the side across from the angle divided by the side next to it. Now draw a triangle inside the box. Start at the tipping edge, go along the base to the middle, then straight up to the center of mass. The first side is half the base. The second is the height.
+
+Look at the angle at the center of mass, between the line going down to the base and the line going to the edge. That is how far you can tilt the box. Tilt it by exactly that much and the line to the edge points straight down, toward Earth's center, so the center of mass stands right above the edge. The side across from that angle is half the base, and the side next to it is the height. A calculator's **tan⁻¹** key turns the tangent back into the angle.
+
+You don't need a calculator to use the idea: draw the object to scale, tilt the paper, and see where a line straight down lands.
 
 At the wall, your hips can't move back, so when you bend, your center of mass moves forward past your toes.
 

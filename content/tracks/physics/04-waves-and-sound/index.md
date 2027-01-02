@@ -6,15 +6,15 @@ tags: [physics, waves, sound]
 
 This unit is about **making** vibrations and **measuring** them. The ideas of wave, wavelength, and pitch are taught in The invisible world, so start there if they are new: [Waves](../../invisible-world/03-waves/index.md) and [Sound you can't hear](../../invisible-world/06-sound-you-cant-hear/index.md).
 
-**Who it's for:** lessons 1 and 2 work from grade 4. Lessons 3 and 4 use division with units and suit grades 5–8. Lessons 5 to 7 use square roots and fractions with units and suit grades 6–8 and up.
+**Who it's for:** grades 6–8 and up. Lessons 2, 5, 6, and 7 use square roots or fractions with units. Each lesson leans on force, mass, and acceleration from [unit 3](../02-pushes-and-pulls/index.md).
 
 | # | Lesson | Level | Sim |
 |---|---|---|---|
-| 1 | [Vibrations: back and forth, on time](./01-vibrations.md) | 1 | wave machine, pendulum |
-| 2 | [Making notes: strings, rulers, and bottles](./02-making-notes.md) | 2 | string lab |
-| 3 | [Echoes: timing sound](./03-echoes.md) | 2 | string lab |
-| 4 | [Standing waves: when a string picks its notes](./04-standing-waves.md) | 3 | string lab |
-| 5 | [Why a swing keeps time: springs and pendulums](./05-why-a-swing-keeps-time.md) | 3 | spring swing, pendulum |
+| 1 | [Vibrations: back and forth, on time](./01-vibrations.md) | 2 | pendulum |
+| 2 | [Why a swing keeps time: springs and pendulums](./05-why-a-swing-keeps-time.md) | 3 | spring swing, pendulum |
+| 3 | [Making notes: strings, rulers, and bottles](./02-making-notes.md) | 2 | string lab |
+| 4 | [Echoes: timing sound](./03-echoes.md) | 2 | string lab |
+| 5 | [Standing waves: when a string picks its notes](./04-standing-waves.md) | 3 | string lab |
 | 6 | [Resonance: pushing in time](./06-resonance.md) | 3 | spring swing |
 | 7 | [The Doppler effect: why a siren drops as it passes](./07-doppler.md) | 3 | doppler |
 

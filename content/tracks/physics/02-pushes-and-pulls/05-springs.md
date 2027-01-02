@@ -59,7 +59,7 @@ After that the spring is a measuring tool. Read a stretch, multiply by $k$, and 
 
 **Why the load hangs still.** Two forces act on it. Gravity pulls it down with its weight. The spring pulls it up. It hangs still, so they balance, as in [Pushes, pulls and balance](./01-forces-and-balance.md). The spring's pull equals the weight, which is why reading the spring tells you the weight.
 
-**Weights for testing.** On Earth, each 100 g of mass weighs 0.98 N, a little under 1 N. So a 200 g brass mass pulls with 1.96 N.
+**Weights for testing.** Weight = mass × 9.8 N for each kilogram, so each 100 g, which is 0.1 kg, weighs 0.98 N. So a 200 g brass mass pulls with 1.96 N.
 
 **A spring scale reads weight.** It answers to the pull, wherever it is. Take the same brass to the Moon, where gravity pulls about a sixth as hard, and the spring stretches about a sixth as far. The brass hasn't changed. Its weight has.
 
