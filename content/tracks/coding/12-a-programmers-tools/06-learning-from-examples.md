@@ -6,7 +6,7 @@ level: 2
 tags: [coding, ai, data]
 track: coding
 unit: a-programmers-tools
-prerequisites: [coding.a-programmers-tools.ai-assistants]
+prerequisites: [math.graphs-and-functions.coordinate-plane]
 sims: [learn-from-examples]
 sources:
   - { title: "scikit-learn user guide, Nearest Neighbors", url: "https://scikit-learn.org/stable/modules/neighbors.html", license: "BSD-3-Clause", use: reference }
@@ -18,6 +18,18 @@ defaultView: learn
 > - say what an example and its label are
 > - label a new thing by its nearest example, or by a vote of the three nearest
 > - say what the program knows and what it does not
+
+## From earlier lessons
+
+- From [The coordinate plane](../../math/08-graphs-and-functions/01-the-coordinate-plane.md), unit 8 of Math: across first, then up.
+
+Before you go on: where is the point (7, 2), starting from the corner (0, 0)?
+
+<details><summary>Answer</summary>
+
+7 steps across, then 2 steps up. If that was new, open the lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -35,13 +47,35 @@ It feels right because it answers "ripe" or "not ripe" as a person would. It has
 
 A program that **learns from examples** is not told a rule. It is given **examples**, each with a **label** that a person wrote, and it uses them to label something new.
 
-Each tomato here has two measurements from 0 to 10: redness and softness. One way to label a new one:
+Each tomato here has two measurements from 0 to 10: redness and softness.
+
+Predict: you plot many tomatoes, redness across and softness up. Where on the chart do you expect the ripe ones?
+
+<details><summary>Answer</summary>
+
+Toward the red and soft corner, in a bunch, because ripening makes a tomato both redder and softer.
+
+</details>
+
+That bunching is the reason the method can work. The two measurements are tied to ripeness, so tomatoes that measure alike tend to be alike in ripeness too. **Near on the chart** then means **likely the same label**.
+
+One way to label a new one:
 
 1. Measure how far it is from every example: steps across in redness, plus steps up in softness.
 2. Find the nearest example.
 3. Copy its label.
 
-This is called **nearest neighbor**. A second way asks the three nearest examples to vote.
+This is called **nearest neighbor**. A second way asks the three nearest examples to vote. Why three? One example may be odd, or labelled by mistake. Nearest neighbor copies that mistake. With three, the other two outvote it.
+
+Nearness only stands for likeness when the measurements have something to do with the label.
+
+Predict: someone measures each tomato's distance from the kitchen window and the day of the month it was bought. Will nearest neighbor still find ripe ones?
+
+<details><summary>Answer</summary>
+
+Not reliably. Ripe and unripe would be mixed all over that chart, so the nearest example says little. The program still answers, with the same confidence.
+
+</details>
 
 Programs that sort mail, spot faces in a photo, or suggest the next word also depend on examples, though most are built in other ways and use far more of them.
 
@@ -78,6 +112,26 @@ Use the same three examples. A new tomato has redness 3 and softness 4. Steps to
 <details><summary>Answer</summary>
 
 A is 1 + 1 = 2 steps away, B is 4 + 2 = 6, and C is 1 + 4 = 5. A is nearest, so the label is not ripe.
+
+</details>
+
+A case you haven't seen: a new tomato at (7, 5) has three neighbors. The nearest, 1 step away, is labelled not ripe. The next two, 2 and 3 steps away, are ripe. What does each method say, and which would you trust?
+
+<details><summary>Answer</summary>
+
+Nearest neighbor says not ripe. The vote says ripe, two to one. The vote is the safer one here, since a single odd example decides the first answer. Neither is proof.
+
+</details>
+
+## Say why
+
+Why does copying the nearest example's label give a good guess for tomatoes, and when would it not? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Redness and softness change as a tomato ripens, so tomatoes close on the chart are likely close in ripeness.
+- If the measurements have nothing to do with ripeness, closeness means nothing.
+- It also goes wrong when the nearest example is mislabelled, or when no example is anywhere near. A vote of three helps with the first, not the second.
 
 </details>
 

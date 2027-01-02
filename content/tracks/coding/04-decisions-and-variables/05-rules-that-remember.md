@@ -6,7 +6,7 @@ level: 2
 tags: [coding, variables, decisions, strategy]
 track: coding
 unit: decisions-and-variables
-prerequisites: [coding.decisions-and-variables.keeping-score]
+prerequisites: [coding.decisions-and-variables.keeping-score, coding.decisions-and-variables.if-and-else]
 sims: [sharing-game]
 sources:
   - { title: "Stanford Encyclopedia of Philosophy, Prisoner's Dilemma", url: "https://plato.stanford.edu/entries/prisoner-dilemma/", license: "all rights reserved", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 30
 > - keep what happened last time in a variable
 > - write an if that decides from that variable
 > - explain why the best rule depends on the other players and on how often you meet
+
+## From earlier lessons
+
+- From [If and else](./01-if-and-else.md), unit 4: an if checks once, when the program reaches it, and runs one branch.
+- From [Keeping score](./02-keeping-score.md), unit 4: a variable holds a value; set replaces it.
+
+Before you go on: a variable `mood` is set to "sun", then set to "rain". What does `if mood = "sun"` do now?
+
+<details><summary>Answer</summary>
+
+The test is no, so the blocks inside don't run. The second set replaced the value.
+
+</details>
 
 ## Start here
 
@@ -52,7 +65,44 @@ repeat 10
 
 This rule is called **copy**: start by sharing, then do what they did last. It shares with sharers and stops sharing with keepers.
 
-When both share, each round gives each player 3 and costs 1, so each gains 2. When both keep, neither gains anything.
+One round can go three ways:
+
+| You | Them | You get | They get |
+|---|---|---|---|
+| share | share | 2 | 2 |
+| keep | share | 3 | -1 |
+| keep | keep | 0 | 0 |
+
+Two more rules to compare with: **always share** and **always keep**. Neither one remembers anything.
+
+### What is best against a rule that forgets?
+
+Predict: you will play 10 rounds against **always share**. Which earns you more, sharing or keeping?
+
+<details><summary>Answer</summary>
+
+Keeping: 30 coins against 20. In every round keeping gets you 1 more, and nothing you do changes what they do next. Against **always keep** it is the same story: keeping gets 0, sharing loses 10.
+
+</details>
+
+### What is best against a rule that remembers?
+
+Now play against **copy**, once for 1 round and once for 10.
+
+| Rounds | You keep every time | You share every time |
+|---|---|---|
+| 1 | 3 | 2 |
+| 10 | 3 | 20 |
+
+Why is the keeper stuck at 3 after 10 rounds?
+
+<details><summary>Answer</summary>
+
+Keeping takes 3 from copy in round 1. Copy remembers, and keeps from then on, so the other nine rounds pay 0 each. Keeping won 1 extra coin once and lost 2 coins in each later round.
+
+</details>
+
+So no rule is best everywhere. It depends on two things: whether the other player's next move depends on yours, and how many rounds are still to come.
 
 ## Play with it
 
@@ -85,6 +135,26 @@ Copy loses only once. A rule that always shares would lose 10 coins.
 <details><summary>Answer</summary>
 
 Both share every round, and each ends with 20 coins.
+
+</details>
+
+A case you haven't seen: you play **copy** for 5 rounds and you know the fifth is the last. You share four times. What do you do in round 5, and what do you end with?
+
+<details><summary>Answer</summary>
+
+Keep. The four shared rounds give 8. In round 5 copy still shares, so keeping gets 3, for 11 in all, against 10 for sharing. There is no next round for copy to answer in. It works only because you know which round is last.
+
+</details>
+
+## Say why
+
+Why is keeping best when you meet once, but not when you meet ten times against copy? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- In one round your choice can't change theirs, and keeping saves the 1 coin that sharing costs.
+- Over many rounds copy remembers your move and gives it back next round.
+- Keeping then costs you the shared rounds that would have followed, which are worth more than the 1 coin you saved.
 
 </details>
 

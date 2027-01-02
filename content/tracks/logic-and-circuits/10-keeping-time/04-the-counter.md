@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: keeping-time
-prerequisites: [logic-and-circuits.keeping-time.register]
+prerequisites: [logic-and-circuits.keeping-time.register, logic-and-circuits.choosing.multiplexer, logic-and-circuits.a-machine-that-adds.four-bit-adder]
 sims: [logic-parts]
 sources:
   - { title: "Wikipedia, Counter (digital)", url: "https://en.wikipedia.org/wiki/Counter_(digital)", license: "CC-BY-SA-4.0", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 15
 > - say what a counter holds after any number of ticks
 > - say what its count signal and its in signal do, and which wins
 > - say what happens when a counter passes its largest value
+
+## From earlier lessons
+
+- From [The register](./03-the-register.md), unit 10: a register holds its byte until a tick finds its in signal on.
+- From [The multiplexer](../09-choosing/01-the-multiplexer.md), unit 9: a multiplexer chooses and never changes what it chooses.
+- From [Adding four bits](../05-a-machine-that-adds/03-adding-four-bits.md), unit 5: each column waits for the carry from its right.
+
+Before you go on: a multiplexer's select is 1. Which of its two inputs comes out?
+
+<details><summary>Answer</summary>
+
+The one wired for select 1, unchanged. The other has no effect. If that was new, open the second lesson above.
+
+</details>
 
 ## Start here
 
@@ -46,6 +60,29 @@ A **counter** holds a number, like a register. It has two control wires:
 - The in signal. A tick with in on: the counter takes the number waiting at its input, as a register does.
 
 If both are on at the same tick, in wins. If both are off, the counter keeps its number.
+
+### The loop, drawn
+
+```text
+  Q (what it holds) ──────┬──────────────► first chooser, "0" side
+                          └─► adder (+1) ─► first chooser, "1" side
+
+  count ─► selects the first chooser
+  first chooser's output ─► second chooser, "0" side
+  input ─────────────────► second chooser, "1" side
+  in ─► selects the second chooser
+  second chooser's output ─► the register's input
+```
+
+A register takes whatever is at its input when the clock ticks. So the two multiplexers decide what is waiting there: its own number, its own number plus one, or a new number.
+
+Predict from the drawing: count and in are both on. Which number reaches the register?
+
+<details><summary>Answer</summary>
+
+The input. The first chooser passes Q + 1, but the second chooser is last, and with in on it passes the input and ignores what came from the first.
+
+</details>
 
 | Count | In | At the tick the counter |
 |---|---|---|
@@ -106,6 +143,26 @@ A counter holds 14. The input shows 4. Count is on and in is off.
 3. 4. In wins over count, and the counter takes the input.
 4. 6. It counts on from 4: 5, then 6.
 5. 6. With both signals off, ticks change nothing.
+
+</details>
+
+A case you haven't seen: someone builds the counter with the adder adding 2 in place of 1. It holds 13, with count on and in off. What does it hold after two ticks?
+
+<details><summary>Answer</summary>
+
+1. 13 + 2 is 15, then 15 + 2 is 17, which is 16 + 1, so the four bits keep 1.
+
+</details>
+
+## Say why
+
+Why does in win over count, and what would you change to make count win? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The two choosers are in a row, and the register sees only what the second one passes on.
+- In selects the second one, so with in on, the first chooser's answer is thrown away.
+- To make count win, swap their places: let count select the chooser nearest the register.
 
 </details>
 

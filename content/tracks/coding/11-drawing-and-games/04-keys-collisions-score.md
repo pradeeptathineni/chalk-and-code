@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, turtle, games, events]
 track: coding
 unit: drawing-and-games
-prerequisites: [coding.drawing-and-games.make-it-move]
+prerequisites: [coding.drawing-and-games.make-it-move, coding.functions-and-tools.inputs-and-outputs, math.geometry.pythagorean-theorem]
 sims: [code-pad]
 sources:
   - { title: "Python Standard Library, turtle", url: "https://docs.python.org/3/library/turtle.html", license: "PSF-2.0", use: reference }
@@ -19,6 +19,20 @@ defaultView: learn
 > - tell when two things on screen are touching
 > - keep a score and show it
 > - read a complete game and say what each function is for
+
+## From earlier lessons
+
+- From [Make it move](./03-make-it-move.md), unit 11: movement on a screen is one small step, drawn again and again.
+- From [Inputs and outputs](../06-functions-and-your-own-tools/02-inputs-and-outputs.md), unit 6: `return` hands a value back to the program, and `print` only shows it.
+- From [The Pythagorean theorem](../../math/07-geometry/04-pythagorean-theorem.md), unit 9 of Math: in a right triangle, the squares add up, not the sides.
+
+Before you go on: a right triangle has short sides 6 and 8. How long is the long side?
+
+<details><summary>Answer</summary>
+
+10, because 36 + 64 = 100. If that was new, open the third lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -62,7 +76,32 @@ Key names are `"Left"`, `"Right"`, `"Up"`, `"Down"`, `"space"`, and single lette
 
 In the code pad, click the drawing board first so it hears the keys. On a phone, the pad shows a button for each key your program listens for.
 
-**Collisions.** Two things touch when the distance between their middles is less than some amount. The distance between (x1, y1) and (x2, y2) comes from Pythagoras' rule about right-angled triangles: square the difference in x, square the difference in y, add them, and take the square root.
+**Collisions.** Picture two round things, and a straight line from one middle to the other. Its length is the **distance** between them.
+
+To find it, go across, then up. Across is the difference in x. Up is the difference in y. Those two and the straight line make a right triangle, so by the Pythagorean theorem:
+
+distance² = (difference in x)² + (difference in y)²
+
+```text
+                  (x2, y2)
+                 /|
+       distance / | difference in y
+               /  |
+       (x1, y1)---+
+       difference in x
+```
+
+**When do two circles touch?** From its middle, each circle reaches out by its radius. They meet when the two reaches together cover the gap: **distance = radius + radius**. Closer than that, they overlap.
+
+The turtle shapes here are about 20 across, so each reaches about 10. That is where the limit of 20 comes from: 10 + 10.
+
+Predict: circles of radius 10, with middles at (0, 0) and (16, 12). Touching, overlapping, or apart?
+
+<details><summary>Answer</summary>
+
+The distance is the square root of 256 + 144 = 400, which is 20. That is 10 + 10, so they just touch. The test `distance < 20` says `False` there; `<=` would count it.
+
+</details>
 
 ```python
 def touching(x1, y1, x2, y2):
@@ -181,6 +220,26 @@ It prints:
 ```
 
 The game writes the same thing in one line with `max(low, min(high, x))`.
+
+</details>
+
+A case you haven't seen: a ball with radius 15 and a coin with radius 5 have middles at (0, 0) and (18, 24). What limit do you test against, and do they touch?
+
+<details><summary>Answer</summary>
+
+The limit is 15 + 5 = 20. The distance is the square root of 324 + 576 = 900, which is 30. They are apart, by 10.
+
+</details>
+
+## Say why
+
+Why is the touching limit the two radii added, and why do you square the differences to find the distance? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each circle reaches one radius from its middle toward the other, so they meet when the distance between middles equals the two radii together.
+- The difference in x and the difference in y are the short sides of a right triangle, and the distance is its long side.
+- In a right triangle the squares of the short sides add up to the square of the long side.
 
 </details>
 
