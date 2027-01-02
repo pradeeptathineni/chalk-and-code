@@ -7,7 +7,7 @@ tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: true-or-false
 prerequisites: [logic-and-circuits.true-or-false.mixing-and-or-not]
-sims: []
+sims: [knights]
 sources:
   - { title: "Wikipedia, Knights and Knaves", url: "https://en.wikipedia.org/wiki/Knights_and_Knaves", license: "CC-BY-SA-4.0", use: reference }
   - { title: "OpenStax Contemporary Mathematics, Chapter 3 (Logic)", url: "https://openstax.org/books/contemporary-mathematics/pages/3-introduction", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -67,6 +67,16 @@ The tools are the ones from the last lesson. "We are both knaves" is (NOT A) AND
 The same method works on other puzzles. If three kids each make a claim and exactly one claim is true, try each possible culprit and count the true claims.
 
 ## Play with it
+
+[![Knights and knaves simulation](../../../sims/knights/preview.png)](../../../sims/knights/index.html)
+
+Open the sim: [Knights and knaves](../../../sims/knights/index.html)
+
+Try every case here first, then build the checker.
+
+1. Work through steps 1 to 4. At each one, tap rows of the table until none says "not tried".
+2. In step 2, why does neither case fit?
+3. In **Everything**, write a puzzle of your own with exactly one answer.
 
 You'll build a puzzle checker in [CircuitVerse](https://circuitverse.org) (simulator, no account needed). The puzzle:
 

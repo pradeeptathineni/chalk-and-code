@@ -7,7 +7,7 @@ tags: [coding, scratch, variables]
 track: coding
 unit: decisions-and-variables
 prerequisites: [coding.decisions-and-variables.if-and-else]
-sims: []
+sims: [catch-game]
 sources:
   - { title: "Scratch Wiki, Variable", url: "https://en.scratch-wiki.info/wiki/Variable", license: "CC-BY-SA-4.0", use: reference }
 audience: ["grades 3–6"]
@@ -49,6 +49,16 @@ when I receive [caught]
 Set it at the start, or last game's score is still there. To take a point away, `change [score] by -1`.
 
 ## Play with it
+
+[![Catch game simulation](../../../sims/catch-game/preview.png)](../../../sims/catch-game/index.html?step=3)
+
+Open the sim: [Catch game](../../../sims/catch-game/index.html?step=3)
+
+See what each score block does before you add it.
+
+1. Catch three apples with **change score by 1**, then press the green flag.
+2. Catch three with **set score to 1**. Explain the number you see.
+3. Take out **set score to 0**, catch some, and press the green flag again.
 
 Add the two scripts above to the Cat in your catch game.
 

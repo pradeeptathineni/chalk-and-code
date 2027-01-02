@@ -7,7 +7,7 @@ tags: [coding, scratch, games]
 track: coding
 unit: events-and-games
 prerequisites: [coding.events-and-games.sprites-that-talk]
-sims: []
+sims: [catch-game]
 sources:
   - { title: "Scratch Wiki, Events blocks", url: "https://en.scratch-wiki.info/wiki/Events_Blocks", license: "CC-BY-SA-4.0", use: reference }
 audience: ["grades 3–6"]
@@ -78,6 +78,16 @@ when I receive [caught]
 ```
 
 ## Play with it
+
+[![Catch game simulation](../../../sims/catch-game/preview.png)](../../../sims/catch-game/index.html)
+
+Open the sim: [Catch game](../../../sims/catch-game/index.html)
+
+Play the game and pull it apart before you build it.
+
+1. In step 1, hold an arrow both ways. Which one starts without a pause?
+2. In step 2, change how fast the apple falls and how far the bowl steps.
+3. In step 3, take out the touch check and catch an apple.
 
 Build the bowl first and test it. Then add the apple. Add the cat last.
 
