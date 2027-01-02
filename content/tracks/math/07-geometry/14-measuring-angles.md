@@ -93,6 +93,17 @@ More than 90°, counting from the zero on the left, so the angle is 145°. It is
 
 </details>
 
+## Say why
+
+A mark on your protractor reads 40 on one scale and 140 on the other. Your angle is narrower than the corner of a sheet of paper. Which number is it, and why? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It is 40°. The paper corner is 90°, so a narrower angle must be less than 90.
+- The other number counts from the zero at the far end, which is not the side you started on.
+
+</details>
+
 ## Practice
 
 1. An angle narrower than a paper corner reads "20 or 160". Which is it?

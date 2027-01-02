@@ -91,6 +91,17 @@ $340 \div 3{,}400 = 0.1$ m, which is 10 cm. Higher pitch, shorter wave.
 
 </details>
 
+## Say why
+
+You pluck the same guitar string gently, then hard. Why does it get louder but keep the same pitch? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A harder pluck makes the string swing farther, so each squeeze of air is bigger. Bigger squeezes sound louder.
+- The string still swings about as many times each second, so the frequency, and the pitch, stay about the same.
+
+</details>
+
 ## Practice
 
 1. You pluck a guitar string harder. Does the pitch change, the loudness, or both?

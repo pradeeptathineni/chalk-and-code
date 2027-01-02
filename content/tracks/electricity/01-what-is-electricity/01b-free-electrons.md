@@ -55,7 +55,7 @@ It feels right because a hose is empty until you turn on the faucet. A wire is d
 
 **A wire is already full of charge that can move, before any battery is joined to it.**
 
-In [the last lesson](./01-charge.md) every atom held + and −. In a metal such as copper, each atom lets go of one or more of its outer electrons. The outer ones are held only weakly, and the atoms sit close together. These **free electrons** wander through the whole wire. The atoms left behind are now positive, and they stay locked in place, because that is what holds the metal solid.
+In [the last lesson](./01-charge.md) every atom held + and −. In a metal such as copper, each atom lets go of one or more of its outer electrons. The outer ones are held only weakly, and the atoms sit close together. These **free electrons** wander through the whole wire. The atoms left behind are now positive, and they stay locked in place, held by their pull on the free electrons around them.
 
 So a metal is a fixed frame of + with a crowd of − drifting around inside it. Nothing left the wire and nothing arrived, so the whole wire is still neutral.
 

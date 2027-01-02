@@ -124,6 +124,17 @@ The turn keeps the robot at (1, 0) and points it north. The last move reaches (1
 
 </details>
 
+## Say why
+
+Why can swapping FORWARD and RIGHT make the robot end on a different square? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each card acts from the square and direction the card before it left.
+- If the robot turns first, the move goes the new way.
+
+</details>
+
 ## Practice
 
 1. Start at (1, 1) facing north. Trace RIGHT, FORWARD, FORWARD. Where do you finish?
