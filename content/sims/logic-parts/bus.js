@@ -60,6 +60,7 @@
     };
     Parts.add("bus", {
       short: "The bus",
+      goal: { say: () => "have only the memory sending.", met: () => parts[2].out && !parts[0].out && !parts[1].out },
       title: "The bus: one set of wires for every part",
       hint: "Three parts share eight wires. A part puts its byte on the bus only while its out signal is on. Tap an out lamp, or use the buttons, and watch what the bus carries.",
       H: 430,
@@ -101,6 +102,7 @@
     };
     Parts.add("move", {
       short: "Move a byte",
+      goal: { say: () => (parts[0].value === 28 && parts[1].value === 5 ? `A and B are swapped, in ${ticks} ticks. Three is the fewest.` : "swap the bytes in A and B. C can hold one while you do."), met: () => parts[0].value === 28 && parts[1].value === 5 },
       title: "Moving a byte from one register to another",
       hint: "Turn on one register's out signal and another's in signal, then tick the clock. <b>T</b> ticks. Tap a lamp or use the buttons to set the signals.",
       H: 460,

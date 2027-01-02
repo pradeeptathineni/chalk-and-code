@@ -9,6 +9,7 @@
 //   start()          puts the view back to its starting state
 //   draw(d)          draws it with the helpers below
 //   tell()           { key: text } for the readouts
+//   goal             { say(), met() } one thing to try. It stays marked done once met
 // The page address picks the view: ?mode=mux. A lesson opens one view, so the view buttons show only without it.
 // Nothing needs dragging: every change is a button, and the same change can be made by tapping the drawing or a key.
 
@@ -30,6 +31,7 @@ const Parts = {
     let view, readouts, p, stage;
     let controls = [];
     let hits = [];
+    let reached = false;
 
     // Brings the buttons and the readouts in line with the view's state
     const refresh = () => {
@@ -38,6 +40,8 @@ const Parts = {
         if (spec.pressed) el.setAttribute("aria-pressed", spec.pressed() ? "true" : "false");
         el.style.display = spec.show && !spec.show() ? "none" : "";
       }
+      reached ||= view.goal.met();
+      $("goal").textContent = `${reached ? "Done" : "Try this"}: ${view.goal.say()}`;
       const told = view.tell();
       for (const key of Object.keys(told)) readouts.set(key, told[key]);
     };
@@ -68,6 +72,7 @@ const Parts = {
         for (const spec of group.items) controls.push({ spec, el: SimKit.button(row, { label: "", onClick: () => act(spec.on) }) });
       }
       view.start();
+      reached = false;
       if (p) fit();
       refresh();
     };

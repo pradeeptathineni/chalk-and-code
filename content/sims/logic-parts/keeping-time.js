@@ -21,6 +21,7 @@
     };
     Parts.add("latch", {
       short: "D latch",
+      goal: { say: () => "store a 1, then keep it while D is 0.", met: () => q === 1 && d === 0 && store === 0 },
       title: "The D latch: one wire to say what, one to say when",
       hint: "D is the bit to remember. Store says when to take it. While store is 1 the output Q follows D. When store drops to 0, Q stays as it was. Tap D or store to flip it.",
       H: 440,
@@ -97,6 +98,7 @@
     };
     Parts.add("flipflop", {
       short: "Flip-flop",
+      goal: { say: () => "get Q to 1, then turn D to 0 without losing it.", met: () => q === 1 && d === 0 },
       title: "The flip-flop: remembering on the tick",
       hint: "A clock is a wire that goes 0, 1, 0, 1. The flip-flop takes D only at the moment the clock goes from 0 to 1. <b>T</b> ticks the clock once, up and back down.",
       H: 520,
@@ -188,6 +190,7 @@
     };
     Parts.add("register", {
       short: "Register",
+      goal: { say: () => "make the register hold 255.", met: () => value === 255 },
       title: "The register: holding one byte",
       hint: "Eight flip-flops share one clock. On a tick they take the eight bits waiting at the input, but only if the in signal is on. <b>T</b> ticks the clock, <b>I</b> flips the in signal. Tap an input bit to flip it.",
       H: 470,
@@ -250,6 +253,7 @@
     };
     Parts.add("counter", {
       short: "Counter",
+      goal: { say: () => "bring the counter to 0 by counting, without loading a 0.", met: () => last === "round" },
       title: "The counter: a register that counts",
       hint: "On each tick the counter goes up by one while its count signal is on. With the in signal on, it takes the number waiting at its input instead. <b>T</b> ticks, <b>C</b> flips count, <b>I</b> flips in.",
       H: 470,

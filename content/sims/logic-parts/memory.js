@@ -29,6 +29,7 @@
 
   Parts.add("memory", {
     short: "Memory",
+    goal: { say: () => "store the number 42 at address 3.", met: () => rows[3] === 42 },
     title: "Memory: sixteen bytes and an address",
     hint: "Memory is sixteen rows of one byte each. The four address bits pick one row. Tap an address bit to flip it. <b>N</b> goes to the next address, <b>I</b> flips the in signal, <b>T</b> ticks the clock.",
     H: 650,

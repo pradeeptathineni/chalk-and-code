@@ -22,6 +22,7 @@
 
     Parts.add("mux", {
       short: "Multiplexer",
+      goal: { say: () => (four ? "get input 3 to the output." : "make the output 1 while A is 0."), met: () => (four ? select === 3 : !a && Boolean(s ? b : a)) },
       title: "The multiplexer: one input gets through",
       hint: "A multiplexer passes one of its inputs to its output. The select bits say which one. Tap any bit to flip it, or use the buttons.",
       H: 470,
@@ -132,6 +133,7 @@
     let width, n;
     Parts.add("decoder", {
       short: "Decoder",
+      goal: { say: () => "turn on the last line of all.", met: () => n === (1 << width) - 1 },
       title: "The decoder: one line out of many",
       hint: "The input bits are read as a number, and the output line with that number turns on. Every other line stays off. Tap an input bit to flip it, or use the buttons.",
       H: 592,
@@ -208,6 +210,7 @@
     };
     Parts.add("alu", {
       short: "ALU",
+      goal: { say: () => "light the Z flag while neither A nor B is zero. There are two ways.", met: () => Boolean(a && b && R.alu(a, b, subtract).zero) },
       title: "The ALU: one part that adds, subtracts and reports",
       hint: "Two numbers go in and an answer comes out, with two flags. One control wire says whether to add or subtract. Tap any bit of A or B to flip it, or use the buttons. <b>M</b> flips the subtract switch.",
       H: 590,
