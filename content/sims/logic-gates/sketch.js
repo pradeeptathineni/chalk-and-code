@@ -9,8 +9,10 @@
 // Nothing here needs dragging: click or tap a switch, press a button, or press a key.
 
 // Drawing size in pixels (the canvas scales to fit the page)
-const W = 960;
-const H = 560;
+// A phone gets an upright drawing, with the symbol and the table under the circuit
+let W = 960;
+let H = 560;
+let narrow = false;
 const GATES = ["AND", "OR", "NOT"];
 
 // The gate's rule: returns 1 (bulb lit) or 0 (dark); NOT ignores b
@@ -31,7 +33,8 @@ let visited = new Set();
 let auto = false;
 let autoStart = 0;
 // Page controls, filled in by setup
-let readouts, revealAll, gateBtns, abtn, bbtn, autoBtn;
+let readouts, revealAll, gateBtns, abtn, bbtn, autoBtn, ask, sayLit, sayDark;
+let told = "";
 
 // Every input row for a gate, in truth-table order
 function inputsOf(g) {
@@ -44,12 +47,14 @@ const rowKey = () => (gate === "NOT" ? `${A}` : `${A}${B}`);
 function setGate(g) {
   gate = g;
   visited = new Set();
+  told = "";
   stopAuto();
   refresh();
 }
 // Toggles switch A or B (B does nothing for NOT) and stops any auto-run
 function flip(which) {
   stopAuto();
+  told = "";
   if (which === "A") A = 1 - A;
   else if (gate !== "NOT") B = 1 - B;
   refresh();
@@ -81,7 +86,7 @@ new p5((p) => {
     stage = document.getElementById("stage");
     const c = p.createCanvas(W, H);
     c.parent(stage);
-    SimKit.fit(p, stage, W / H);
+    p.windowResized();
     p.textFont("Helvetica");
 
     const buttons = document.getElementById("buttons");
@@ -96,12 +101,21 @@ new p5((p) => {
         autoBtn.textContent = auto ? "Stop" : "Try every row";
       },
     });
+    const answer = (said) => {
+      const lit = OUT(gate, A, B);
+      told = `You said ${said ? "lit" : "dark"}. ${said === lit ? "Right." : `It is ${lit ? "lit" : "dark"}.`}`;
+      visited.add(rowKey());
+    };
+    sayLit = SimKit.button(buttons, { label: "I say lit", onClick: () => answer(1) });
+    sayDark = SimKit.button(buttons, { label: "I say dark", onClick: () => answer(0) });
+    ask = SimKit.checkbox(document.getElementById("controls"), { label: "Let me guess the bulb first" });
     revealAll = SimKit.checkbox(document.getElementById("controls"), { label: "Show the whole truth table now" });
     readouts = SimKit.readouts(document.getElementById("readouts"), { g: "Gate", s: "Switches", l: "Bulb", r: "Rows found" });
     refresh();
 
     // Click or tap near a switch flips it; one pointer listener covers mouse, touch and pen so a tap never fires twice
-    stage.addEventListener("pointerdown", (e) => {
+    // A click, not a press, so that a finger starting to scroll flips nothing
+    stage.addEventListener("click", (e) => {
       const r = stage.getBoundingClientRect();
       const x = ((e.clientX - r.left) * W) / r.width;
       const y = ((e.clientY - r.top) * W) / r.width;
@@ -122,7 +136,12 @@ new p5((p) => {
   };
 
   // Refits the canvas when the window changes size
-  p.windowResized = () => SimKit.fit(p, stage, W / H);
+  p.windowResized = () => {
+    narrow = (stage.clientWidth || 800) < 560;
+    W = narrow ? 650 : 960;
+    H = narrow ? 860 : 560;
+    SimKit.fit(p, stage, W / H);
+  };
 
   // Runs every frame: step the auto-run, then draw the circuit, symbol, table and readouts
   p.draw = () => {
@@ -141,16 +160,32 @@ new p5((p) => {
     SimKit.grid(p, 40);
 
     // Work out the bulb, note this row as seen, then draw it all
-    const lit = OUT(gate, A, B);
-    visited.add(rowKey());
+    // With guessing on, a row not yet tried keeps its bulb covered until the learner calls it
+    const covered = ask.value() && !visited.has(rowKey()) && !auto;
+    const lit = covered ? 0 : OUT(gate, A, B);
+    if (!covered) visited.add(rowKey());
+    sayLit.style.display = sayDark.style.display = covered ? "" : "none";
     drawCircuit(lit);
+    p.push();
+    if (narrow) p.translate(-570, 540);
     drawSymbol(lit);
+    p.pop();
+    p.push();
+    if (narrow) p.translate(-340, 370);
     drawTable();
+    p.pop();
+    if (covered || told) {
+      p.noStroke();
+      p.fill(Chalk.yellow);
+      p.textSize(24);
+      p.textAlign(p.CENTER, p.CENTER);
+      p.text(covered ? "Lit or dark?" : told, 300, 430);
+    }
 
     // Text readouts under the picture
     readouts.set("g", gate);
     readouts.set("s", gate === "NOT" ? `A = ${A}` : `A = ${A}, B = ${B}`);
-    readouts.set("l", lit ? "lit (1)" : "dark (0)");
+    readouts.set("l", covered ? "?" : lit ? "lit (1)" : "dark (0)");
     readouts.set("r", `${visited.size} of ${inputsOf(gate).length}`);
   };
 
@@ -203,13 +238,13 @@ new p5((p) => {
     p.fill(Chalk.dim);
     p.textSize(14);
     p.textAlign(p.LEFT, p.CENTER);
-    p.text(lit ? "bulb: lit" : "bulb: dark", cx + 42, cy);
+    p.text(ask.value() && !visited.has(rowKey()) && !auto ? "?" : lit ? "lit" : "dark", cx + 42, cy);
   }
 
   // A switch between two pivots 70 px apart, green and flat when closed, pink and tilted when open; vertical turns it a quarter turn
   function sw(cx, cy, on, name, vertical) {
     p.push();
-    // Draw around the switch centre so rotating is simple
+    // Draw around the switch center so rotating is simple
     p.translate(cx, cy);
     if (vertical) p.rotate(p.HALF_PI);
     p.strokeWeight(5);
@@ -435,6 +470,6 @@ new p5((p) => {
     p.fill(Chalk.dim);
     p.textSize(14);
     p.textAlign(p.LEFT, p.TOP);
-    p.text("Q is the bulb. Try each row to fill the gaps.", x0, y0 + 22 + rows.length * rh + 14);
+    p.text(SimKit.small(p) ? "Fill in each ?" : "Q is the bulb. Try each row to fill in the ?", x0, y0 + 22 + rows.length * rh + 14);
   }
 });

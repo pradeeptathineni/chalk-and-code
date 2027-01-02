@@ -11,6 +11,7 @@
 let op = new URLSearchParams(location.search).get("mode") === "subtract" ? -1 : 1;
 let start, change, readouts;
 let progress = 0, walking = false;
+let guess = null; // where the learner says the walker will stop
 
 const MIN = -20, MAX = 20; // start and change are each within ±10
 const signed = (n) => (n < 0 ? `(${n})` : `${n}`).replace("-", "−");
@@ -21,7 +22,7 @@ new p5((p) => {
   let stage;
   const opButtons = {};
 
-  const reset = () => { progress = 0; walking = false; };
+  const reset = () => { progress = 0; walking = false; guess = null; };
 
   p.setup = () => {
     stage = document.getElementById("stage");
@@ -41,11 +42,35 @@ new p5((p) => {
     SimKit.button(buttons, { label: "Walk", primary: true, onClick: () => { progress = 0; walking = true; } });
     SimKit.button(buttons, { label: "Back to the start", onClick: reset });
 
-    readouts = SimKit.readouts(document.getElementById("readouts"), { a: "Sum", b: "Walker faces", c: "Steps" });
+    readouts = SimKit.readouts(document.getElementById("readouts"), { a: "Calculation", b: "Walker faces", c: "Steps" });
+
+    // Drag the walker to the start; tap anywhere else on the line to say where it will stop
+    const el = stage.querySelector("canvas");
+    let held = false;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * p.width) / box.width, ((e.clientY - box.top) * p.height) / box.height]; };
+    const number = (x) => Math.max(MIN, Math.min(MAX, Math.round(MIN + ((x - 24) / (p.width - 48)) * (MAX - MIN))));
+    const spot = () => 24 + ((start.value() - MIN) / (MAX - MIN)) * (p.width - 48);
+    const onWalker = (e) => { const [x, y] = at(e); return progress === 0 && Math.abs(x - spot()) < 28 && y > p.height * 0.66 - 70 && y < p.height * 0.66 - 4; };
+    el.addEventListener("pointerdown", (e) => { if (!onWalker(e)) return; held = true; el.setPointerCapture(e.pointerId); });
+    el.addEventListener("pointermove", (e) => {
+      if (!held) return;
+      start.set(Math.max(-10, Math.min(10, number(at(e)[0]))));
+      reset();
+    });
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => (held = false));
+    el.addEventListener("touchstart", (e) => onWalker(e.touches[0]) && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held && e.preventDefault(), { passive: false });
+    el.addEventListener("click", (e) => {
+      const [x, y] = at(e);
+      if (Math.abs(y - p.height * 0.66) > 34) return;
+      guess = number(x);
+      progress = 0;
+      walking = false;
+    });
   };
 
   function fit() {
-    const narrow = (stage.clientWidth || 800) < 600;
+    const narrow = (stage.clientWidth || 800) < 560;
     SimKit.fit(p, stage, narrow ? 1.15 : 2.2);
   }
   p.windowResized = fit;
@@ -91,6 +116,20 @@ new p5((p) => {
     p.fill(Chalk.blue);
     p.circle(X(a), y, 11);
     if (progress > 0) SimKit.arrow(p, X(a), y - 16, X(pos) - X(a), 0, travel > 0 ? Chalk.green : Chalk.pink);
+
+    if (guess !== null) {
+      p.noFill();
+      p.stroke(Chalk.pink);
+      p.strokeWeight(3);
+      p.circle(X(guess), y, 18);
+      const judged = done && progress > 0;
+      const said = judged ? (guess === end ? `You said ${show(guess)}. Right.` : `You said ${show(guess)}. It stops at ${show(end)}.`) : `Your guess: ${show(guess)}. Press Walk.`;
+      p.noStroke();
+      p.fill(judged && guess === end ? Chalk.green : Chalk.pink);
+      p.textSize(16);
+      p.textAlign(p.CENTER, p.CENTER);
+      p.text(said, p.width / 2, p.height * 0.3);
+    }
 
     // The walker: a head, a body and a nose that shows which way it faces.
     const wx = X(pos), wy = y - 46;

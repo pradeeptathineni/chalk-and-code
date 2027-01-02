@@ -4,6 +4,7 @@ const Wr = WireModel;
 const set = { made: "copper", length: 5, area: 0.5 };
 let readouts;
 let book = [];
+let wanted = null; // a resistance to build
 
 const now = () => Wr.resistance(set.made, set.length, set.area);
 
@@ -14,6 +15,13 @@ function describe() {
   readouts.set("a", `${set.area.toFixed(1)} mm²`);
   readouts.set("e", Wr.ohms(each));
   document.getElementById("say").textContent = `${set.length} m of ${Wr.materials[set.made].name.toLowerCase()} wire, ${set.area.toFixed(1)} mm² across: ${Wr.ohms(now())}. Predict before you move a slider.`;
+  const goal = document.getElementById("goal");
+  if (wanted === null) goal.textContent = "";
+  else {
+    const off = now() / wanted - 1;
+    goal.textContent = Math.abs(off) < 0.03 ? `Built: ${Wr.ohms(now())}, made of ${Wr.materials[set.made].name.toLowerCase()}. Can another metal do it too?` : `Build a wire of ${Wr.ohms(wanted)}. Yours is ${off > 0 ? "too high" : "too low"}.`;
+  }
+  goal.style.display = wanted === null ? "none" : "";
   const el = document.getElementById("book");
   el.innerHTML = "";
   if (!book.length) return;
@@ -69,6 +77,12 @@ new p5((p) => {
     SimKit.slider(controls, { label: "Length", min: 1, max: 20, step: 1, value: set.length, unit: "m", digits: 0, onChange: (v) => { set.length = v; changed(); } });
     SimKit.slider(controls, { label: "Cross-section area", min: 0.1, max: 2, step: 0.1, value: set.area, unit: "mm²", digits: 1, onChange: (v) => { set.area = Math.round(v * 10) / 10; changed(); } });
     const go = document.getElementById("go");
+    SimKit.button(go, { label: "Give me a resistance to build", onClick: () => {
+      const names = Object.keys(Wr.materials);
+      do wanted = Wr.resistance(names[Math.floor(Math.random() * names.length)], 1 + Math.floor(Math.random() * 20), (1 + Math.floor(Math.random() * 20)) / 10);
+      while (Math.abs(now() / wanted - 1) < 0.2);
+      describe();
+    } });
     SimKit.button(go, { label: "Write this down", primary: true, onClick: () => {
       const row = [Wr.materials[set.made].name, String(set.length), set.area.toFixed(1), Wr.ohms(now())];
       if (!book.some((r) => r.join() === row.join())) book.push(row);
