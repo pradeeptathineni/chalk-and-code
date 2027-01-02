@@ -11,7 +11,7 @@ const VIEWS = ["light", "lock"];
 const TITLES = { light: "A traffic light with states", lock: "Design a lock" };
 const HINTS = {
   light: "Two flip-flops hold the state. The gates work out the next state all the time, and the flip-flops take it at a tick. Keys: T ticks, C puts a car on the side road.",
-  lock: "Tap a box to change where that press leads. Keys: arrows move the box, Enter changes it, L and R press the lock's buttons.",
+  lock: "Drag an L or R in the diagram onto a state to say where that press leads, or tap a box in the table. Keys: arrows move the box, Enter changes it, L and R press the lock's buttons.",
 };
 // Light view: where the four states sit in their ring, and the table under them
 const RING = [
@@ -96,11 +96,52 @@ function checkTable() {
   refresh();
 }
 
+// Dragging an arrow's letter onto a state fills that box of the table. The table itself stays the keyboard's way
+const SPOTS = [[80, 80], [240, 80], [240, 220], [80, 220]];
+function dragArrows() {
+  const svg = document.getElementById("diagram");
+  let held = null, line = null;
+  const at = (e) => { const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(svg.getScreenCTM().inverse()); return [p.x, p.y]; };
+  const drop = () => { line?.remove(); held = line = null; };
+  svg.addEventListener("touchstart", (e) => { if (e.target.closest(".grip")) e.preventDefault(); }, { passive: false });
+  svg.addEventListener("pointerdown", (e) => {
+    const g = e.target.closest(".grip");
+    if (!g || held) return;
+    held = { from: Number(g.dataset.from), which: g.dataset.which, id: e.pointerId };
+    const [x, y] = SPOTS[held.from];
+    line = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    line.setAttribute("class", held.which === "L" ? "left" : "right");
+    line.setAttribute("d", `M${x} ${y} L${at(e).join(" ")}`);
+    line.setAttribute("stroke-dasharray", "6 5");
+    svg.append(line);
+    svg.setPointerCapture(e.pointerId);
+  });
+  svg.addEventListener("pointermove", (e) => {
+    if (e.pointerId !== held?.id) return;
+    const [x, y] = SPOTS[held.from];
+    line.setAttribute("d", `M${x} ${y} L${at(e).join(" ")}`);
+  });
+  svg.addEventListener("pointerup", (e) => {
+    if (e.pointerId !== held?.id) return;
+    const [x, y] = at(e), to = SPOTS.findIndex(([sx, sy]) => Math.hypot(x - sx, y - sy) <= 38);
+    const { from, which } = held;
+    drop();
+    if (to >= 0) setCell(from, which === "R" ? 1 : 0, to);
+  });
+  svg.addEventListener("pointercancel", drop);
+}
+
 // The table as a picture: a circle for each state and an arrow for each filled box
 function diagram() {
   const NS = "http://www.w3.org/2000/svg", svg = document.getElementById("diagram");
   const s = (tag, attrs, text) => { const n = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v); if (text !== undefined) n.textContent = text; return n; };
-  const spots = [[80, 80], [240, 80], [240, 220], [80, 220]], R = 30;
+  const spots = SPOTS, R = 30;
+  const grips = [];
+  const grip = (x, y, from, which, kind, filled) => {
+    const g = s("g", { class: "grip", "data-from": from, "data-which": which });
+    g.append(s("circle", { cx: x, cy: y, r: 13, class: `hold ${kind}${filled ? "" : " empty"}` }), s("text", { x, y: y + 5, class: kind }, which));
+    return g;
+  };
   const parts = [s("defs", {})];
   parts[0].append(s("marker", { id: "head", viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 7, markerHeight: 7, orient: "auto" }));
   parts[0].firstChild.append(s("path", { d: "M0 0 L10 5 L0 10 z", class: "head" }));
@@ -123,12 +164,21 @@ function diagram() {
         d = `M${x1 + ((cx - x1) / a) * R} ${y1 + ((cy - y1) / a) * R} Q${cx} ${cy} ${x2 + ((cx - x2) / b) * R} ${y2 + ((cy - y2) / b) * R}`;
         [lx, ly] = [(x1 + 2 * cx + x2) / 4, (y1 + 2 * cy + y2) / 4];
       }
-      parts.push(s("path", { d, class: side > 0 ? "left" : "right", "marker-end": "url(#head)" }), s("text", { x: lx, y: ly + 5, class: side > 0 ? "left" : "right" }, which));
+      const kind = side > 0 ? "left" : "right";
+      grips.push(grip(lx, ly, from, which, kind, true));
+      parts.push(s("path", { d, class: kind, "marker-end": "url(#head)" }));
     }
   });
+  // A press with nowhere to go yet waits beside its state, dashed, to be dragged
+  table.forEach((row, from) => {
+    const [x, y] = spots[from];
+    ["L", "R"].forEach((which) => {
+      if (row[which] === null) grips.push(grip(x + (which === "L" ? -22 : 22), y + (y < 150 ? -50 : 50), from, which, which === "L" ? "left" : "right", false));
+    });
+  });
   spots.forEach(([x, y], i) => parts.push(s("circle", { cx: x, cy: y, r: R, class: i === at && !stuck ? "now" : "" }), s("text", { x, y: y + 5 }, ["none", "one", "two", "open"][i])));
-  svg.replaceChildren(...parts);
-  svg.setAttribute("aria-label", `The lock's table as a diagram: ${table.map((row, i) => `from ${M.lockStates[i]}, Left goes to ${row.L === null ? "nowhere yet" : M.lockStates[row.L]} and Right to ${row.R === null ? "nowhere yet" : M.lockStates[row.R]}`).join("; ")}.`);
+  svg.replaceChildren(...parts, ...grips);
+  svg.setAttribute("aria-label", `Drag an L or R onto a state to change the table. The lock's table as a diagram: ${table.map((row, i) => `from ${M.lockStates[i]}, Left goes to ${row.L === null ? "nowhere yet" : M.lockStates[row.L]} and Right to ${row.R === null ? "nowhere yet" : M.lockStates[row.R]}`).join("; ")}.`);
 }
 
 function setView(v) {
@@ -312,6 +362,7 @@ new p5((p) => {
         cycle(focus[0], focus[1]);
       } else if (/^[0-3]$/.test(e.key)) setCell(focus[0], focus[1], Number(e.key));
     });
+    dragArrows();
     new ResizeObserver(fit).observe(stage);
   };
 

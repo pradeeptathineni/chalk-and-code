@@ -13,7 +13,7 @@
 
   const BUILD = 3;
   let board = M.slots.map(() => null), tool = "wire", puzzle = 0, cursor = 0, laying = false, last = -1, solved = M.solve(board);
-  const TOOLS = { wire: "Wire", bulb: "Bulb", switch: "Switch", erase: "Erase" };
+  const TOOLS = { wire: "Wire", bulb: "Bulb", resistor: "Resistor", switch: "Switch", erase: "Erase" };
   const dotAt = (n) => ({ x: 40 + (n % M.COLS) * 87, y: 34 + Math.floor(n / M.COLS) * 96 });
   const middle = (i) => { const a = dotAt(M.slots[i].a), b = dotAt(M.slots[i].b); return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }; };
   const nearest = (at) => {
@@ -80,6 +80,13 @@
       if (Math.abs(amps) > M.LIT) {
         const long = Math.hypot(b.x - a.x, b.y - a.y);
         for (let d = (((moved * amps * 70) % 22) + 22) % 22; d < long; d += 22) dot(g, a.x + ((b.x - a.x) * d) / long, a.y + ((b.y - a.y) * d) / long, 3.5, Chalk.yellow);
+      }
+      if (piece.kind === "resistor") {
+        g.fillStyle = Chalk.board;
+        g.strokeStyle = Chalk.blue;
+        g.lineWidth = 2.5;
+        g.beginPath(); g.roundRect(m.x - 22, m.y - 11, 44, 22, 4); g.fill(); g.stroke();
+        text(g, `${M.RESISTOR} Ω`, m.x, m.y + 4, Chalk.blue, 12);
       }
       if (piece.kind === "switch") { const end = (f) => dot(g, a.x + (b.x - a.x) * f, a.y + (b.y - a.y) * f, 5, Chalk.chalk); end(0.3); end(0.7); }
       if (piece.kind === "bulb") {

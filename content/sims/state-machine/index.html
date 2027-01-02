@@ -19,6 +19,11 @@
       #diagram text { paint-order: stroke; stroke: var(--board); stroke-width: 6px; }
       #diagram text.left { fill: var(--chalk-blue); }
       #diagram text.right { fill: var(--chalk-pink); }
+      #diagram .grip { cursor: grab; }
+      #diagram circle.hold { fill: var(--board); stroke-width: 2; }
+      #diagram circle.hold.left { stroke: var(--chalk-blue); }
+      #diagram circle.hold.right { stroke: var(--chalk-pink); }
+      #diagram circle.hold.empty { stroke-dasharray: 4 3; }
     </style>
   </head>
   <body>

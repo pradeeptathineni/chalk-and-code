@@ -60,19 +60,45 @@ function nextOf(statement, name) {
   return yes || no ? { op: "pick", test: statement.test, yes: yes || hold, no: no || hold } : null;
 }
 const depthOf = (e) => (inputsOf(e).length ? 1 + Math.max(...inputsOf(e).map(depthOf)) : 0);
+// Signals flow through the drawing: the learner flips inputs and ticks the clock, and every wire carrying a 1 lights up
+const tryIn = {};
+let held = {};
+const clocksOf = (mod) => mod.blocks.map((block) => block.clock);
+function flip(name) { tryIn[name] = tryIn[name] ? 0 : 1; drawTried(); }
+function tick(mod) {
+  const values = V.now(mod, tryIn, held);
+  const next = {};
+  for (const block of mod.blocks) for (const name of mod.regs) { const expr = nextOf(block.body, name); if (expr) next[name] = V.valueOf(expr, values); }
+  held = { ...held, ...next };
+  drawTried();
+}
+function drawTried() { const { errors, mod } = V.read(box.value); drawGates(mod, errors); }
+function tryButtons(mod, errors, lines) {
+  const row = document.getElementById("tries");
+  const focused = document.activeElement?.dataset?.try;
+  row.textContent = "";
+  if (errors.length || !lines.length) return;
+  const button = (key, label, onClick) => { const b = SimKit.button(row, { label, onClick }); b.dataset.try = key; if (key === focused) b.focus(); return b; };
+  for (const name of mod.inputs.filter((n) => !clocksOf(mod).includes(n))) button(name, `${name} is ${tryIn[name] || 0}`, () => flip(name)).setAttribute("aria-pressed", String(Boolean(tryIn[name])));
+  if (mod.blocks.length) button("tick", "Tick the clock", () => tick(mod));
+}
+
 function drawGates(mod, errors) {
   const holder = document.getElementById("gates");
   holder.textContent = "";
+  tryButtons(mod, [...errors, ...(mod.blocks.length || mod.assigns.length ? [] : [1])], [...mod.assigns, ...mod.blocks]);
   if (errors.length) return;
   const lines = mod.assigns.map((a) => ({ name: a.name, expr: a.expr }));
   for (const block of mod.blocks) for (const name of mod.regs) { const expr = nextOf(block.body, name); if (expr) lines.push({ name, expr, held: true }); }
   if (!lines.length) return;
   const deep = Math.max(...lines.map((l) => depthOf(l.expr) + (l.held ? 1 : 0)), 1);
   const step = Math.min(110, 400 / deep), ROWH = 40;
-  const svg = mark(holder, "svg", { role: "img", "aria-label": "The gates your text describes. The count of gates is also written above." });
+  const values = V.now(mod, tryIn, held);
+  const carried = mod.outputs.map((name) => `${name} is ${values[name] || 0}`).join(", ");
+  const svg = mark(holder, "svg", { role: "img", "aria-label": `The gates your text describes, with signals flowing through them: ${carried}. The count of gates is also written above.` });
   let row = 0;
   const xOf = (d) => 40 + d * step;
-  const wire = (x1, y1, x2, y2) => mark(svg, "path", { d: `M${x1} ${y1} H${(x1 + x2) / 2} V${y2} H${x2}`, fill: "none", stroke: "var(--chalk-dim)", "stroke-width": 2 });
+  const wire = (x1, y1, x2, y2, on) => mark(svg, "path", { d: `M${x1} ${y1} H${(x1 + x2) / 2} V${y2} H${x2}`, fill: "none", stroke: on ? "var(--chalk-yellow)" : "var(--chalk-dim)", "stroke-width": on ? 4 : 2 });
   const box = (x, y, words, color) => {
     mark(svg, "rect", { x: x - 24, y: y - 14, width: 48, height: 28, rx: 7, fill: "var(--board)", stroke: color, "stroke-width": 2 });
     mark(svg, "text", { x, y: y + 5, "text-anchor": "middle", "font-size": 13, fill: color }, words);
@@ -82,30 +108,38 @@ function drawGates(mod, errors) {
     const parts = inputsOf(e);
     if (!parts.length) {
       const y = 20 + row++ * ROWH;
-      mark(svg, "text", { x: xOf(d), y: y + 5, "text-anchor": "middle", "font-size": 16, fill: "var(--chalk-yellow)" }, e.op === "value" ? e.value : e.name);
-      return { x: xOf(d) + 14, y };
+      const on = V.valueOf(e, values);
+      const words = e.op === "value" ? e.value : `${e.name}=${on}`;
+      const label = mark(svg, "text", { x: xOf(d), y: y + 5, "text-anchor": "middle", "font-size": 16, fill: on ? "var(--chalk-yellow)" : "var(--chalk)" }, words);
+      // A tap on an input flips it; its button below does the same from a keyboard
+      if (e.op === "name" && mod.inputs.includes(e.name) && !clocksOf(mod).includes(e.name)) { label.style.cursor = "pointer"; label.addEventListener("click", () => flip(e.name)); }
+      return { x: xOf(d) + 18, y, on };
     }
     const from = parts.map((part) => place(part, d - 1));
     const y = (from[0].y + from[from.length - 1].y) / 2, x = xOf(d);
-    from.forEach((f, i) => wire(f.x, f.y, x - 24, y + (i - (from.length - 1) / 2) * 8));
-    box(x, y, e.op === "pick" ? "pick" : e.op.toUpperCase(), "var(--chalk)");
-    return { x: x + 24, y };
+    from.forEach((f, i) => wire(f.x, f.y, x - 24, y + (i - (from.length - 1) / 2) * 8, f.on));
+    const on = V.valueOf(e, values);
+    box(x, y, e.op === "pick" ? "pick" : e.op.toUpperCase(), on ? "var(--chalk-yellow)" : "var(--chalk)");
+    return { x: x + 24, y, on };
   };
   for (const line of lines) {
     const d = depthOf(line.expr);
     let out = place(line.expr, d);
     if (line.held) {
+      // The flip-flop shows what it holds now; the wire into it shows what it will take at the next tick
       const x = xOf(d + 1);
-      wire(out.x, out.y, x - 24, out.y);
+      wire(out.x, out.y, x - 24, out.y, out.on);
       box(x, out.y, "flip", "var(--chalk-blue)");
-      out = { x: x + 24, y: out.y };
+      out = { x: x + 24, y: out.y, on: values[line.name] };
     }
-    wire(out.x, out.y, out.x + 20, out.y);
-    mark(svg, "text", { x: out.x + 26, y: out.y + 5, "font-size": 16, fill: "var(--chalk-green)" }, line.name);
+    wire(out.x, out.y, out.x + 20, out.y, out.on);
+    mark(svg, "text", { x: out.x + 26, y: out.y + 5, "font-size": 16, fill: "var(--chalk-green)" }, `${line.name}=${line.held ? out.on || 0 : values[line.name] || 0}`);
     row += 0.4;
   }
-  svg.setAttribute("viewBox", `0 0 540 ${20 + row * ROWH}`);
-  svg.setAttribute("style", "display:block;width:100%;max-width:620px");
+  // As narrow as the gates need, so the words stay readable on a phone
+  const wide = Math.max(260, xOf(deep) + 100);
+  svg.setAttribute("viewBox", `0 0 ${wide} ${20 + row * ROWH}`);
+  svg.setAttribute("style", `display:block;width:100%;max-width:${Math.min(620, Math.round(wide * 1.3))}px`);
 }
 
 function refresh() {
@@ -126,6 +160,8 @@ function refresh() {
 }
 function open(key) {
   task = key;
+  held = {};
+  for (const name of Object.keys(tryIn)) delete tryIn[name];
   box.value = texts[key];
   box.rows = Math.max(7, box.value.split("\n").length + 2);
   document.getElementById("goal").textContent = `${spec().title}. ${spec().goal}`;

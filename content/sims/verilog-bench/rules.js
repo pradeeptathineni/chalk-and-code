@@ -234,6 +234,14 @@ function faults(mod) {
   return found;
 }
 
+// What every name carries right now, given the inputs and what the regs hold. Assign lines pass their values
+// along until nothing changes; a tick gives the regs what their blocks say, all at once
+function now(mod, inputs, held = {}) {
+  const values = { ...inputs, ...Object.fromEntries(mod.regs.map((name) => [name, held[name] || 0])) };
+  for (let pass = 0; pass <= mod.assigns.length; pass++) for (const a of mod.assigns) values[a.name] = valueOf(a.expr, values);
+  return values;
+}
+
 // Outputs that nothing drives yet, and regs no block sets. Legal Verilog, but an unfinished part: said in words when checked.
 function idle(mod) {
   const driven = new Set([...mod.assigns.map((a) => a.name), ...mod.blocks.flatMap((block) => sets(block.body).map((s) => s.name))]);
@@ -450,7 +458,7 @@ function parts(source) {
   return { count, words: named.length ? list(named) : "no gates at all: only wires" };
 }
 
-const VerilogBench = { TASKS, GROUPS, read, start, set, check, parts };
+const VerilogBench = { TASKS, GROUPS, read, start, set, check, parts, now, valueOf };
 
 // Lets a test load this file with Node; in a page it is a plain script and `VerilogBench` is a global
 if (typeof module !== "undefined") module.exports = VerilogBench;

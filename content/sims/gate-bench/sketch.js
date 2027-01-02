@@ -20,9 +20,9 @@ const asked = new URLSearchParams(location.search);
 const group = tasksIn(asked.get("mode")).length ? asked.get("mode") : "choosing";
 const keys = tasksIn(group);
 const HINTS = {
-  choosing: "Each slot takes one gate. Choose a slot, put a gate in, then choose each of its pins and say where its wire comes from, or pull a wire onto it from an input or another gate. <b>Check my circuit</b> tries every combination of inputs.",
-  keeping: "These parts remember. Some slots take a block you have already built. Choose a slot, put a part in, and wire each pin. Flip the inputs by hand to watch it work, then press <b>Check my circuit</b>.",
-  memory: "Build a memory from register bits, a multiplexer and a few gates. Choose a slot, put a part in, and wire each pin. Flip the inputs by hand to watch it work, then press <b>Check my circuit</b>.",
+  choosing: "Each slot takes one gate. Drag a gate onto a slot, or choose the slot and put one in. Then choose each of its pins and say where its wire comes from, or pull a wire onto it from an input or another gate. <b>Check my circuit</b> tries every combination of inputs.",
+  keeping: "These parts remember. Some slots take a block you have already built. Drag a part onto a slot, or choose the slot and put one in, then wire each pin. Flip the inputs by hand to watch it work, then press <b>Check my circuit</b>.",
+  memory: "Build a memory from register bits, a multiplexer and a few gates. Drag a part onto a slot, or choose the slot and put one in, then wire each pin. Flip the inputs by hand to watch it work, then press <b>Check my circuit</b>.",
 };
 
 // State shared by the buttons and the drawing
@@ -195,7 +195,11 @@ new p5((p) => {
     places.setAttribute("aria-label", "Slots and parts");
     SimKit.button(places, { label: "Previous slot", onClick: () => movePlace(-1) });
     SimKit.button(places, { label: "Next slot", onClick: () => movePlace(1) });
-    for (const kind of Object.keys(KINDS)) kindBtns[kind] = SimKit.button(places, { label: `Put in: ${KINDS[kind].name}`, onClick: () => putIn(kind) });
+    for (const kind of Object.keys(KINDS)) {
+      const b = SimKit.button(places, { label: `Put in: ${KINDS[kind].name}`, onClick: () => { if (!dragged) putIn(kind); } });
+      kindBtns[kind] = b;
+      draggable(b, kind);
+    }
     const out = SimKit.button(places, { label: "Take it out", onClick: takeOut });
     kindBtns.out = out;
     for (let i = 0; i < 3; i++) pinBtns.push(toggle(places, "", () => { pin = pin === i ? null : i; }));
@@ -218,12 +222,6 @@ new p5((p) => {
     said = "The bench is empty. Slot 1 is chosen: put a part in it.";
     fit();
 
-    const under = (e) => {
-      const r = c.elt.getBoundingClientRect();
-      const x = ((e.clientX - r.left) * W) / r.width;
-      const y = ((e.clientY - r.top) * W) / r.width;
-      return hits.findLast((h) => Math.abs(x - h.x) <= h.w / 2 && Math.abs(y - h.y) <= h.h / 2);
-    };
     // A tap does what it did before. Pulled from an input or a part onto another place, it runs a wire there
     let from = null;
     stage.addEventListener("pointerdown", (e) => { from = under(e); });
@@ -243,6 +241,37 @@ new p5((p) => {
     stage.addEventListener("touchstart", (e) => under(e.touches[0])?.src && e.preventDefault(), { passive: false });
   };
   p.windowResized = fit;
+
+  // A part's button can also be dragged straight onto a slot in the drawing
+  let dragged = false;
+  function draggable(button, kind) {
+    let start = null, ghost = null;
+    button.style.touchAction = "none";
+    const end = () => { ghost?.remove(); start = ghost = null; };
+    button.addEventListener("pointerdown", (e) => { start = { x: e.clientX, y: e.clientY }; dragged = false; button.setPointerCapture(e.pointerId); });
+    button.addEventListener("pointermove", (e) => {
+      if (!start || (!ghost && Math.hypot(e.clientX - start.x, e.clientY - start.y) < 8)) return;
+      dragged = true;
+      ghost ??= document.body.appendChild(Object.assign(document.createElement("div"), { className: "ghost", textContent: KINDS[kind].name }));
+      ghost.style.left = `${e.pageX}px`;
+      ghost.style.top = `${e.pageY}px`;
+    });
+    button.addEventListener("pointerup", (e) => {
+      const slot = ghost && under(e);
+      end();
+      if (!slot || slot.at === undefined || slot.at >= slots()) return;
+      place = slot.at;
+      putIn(kind);
+    });
+    button.addEventListener("pointercancel", end);
+  }
+  // What in the drawing is under the pointer
+  function under(e) {
+    const r = stage.querySelector("canvas").getBoundingClientRect();
+    const x = ((e.clientX - r.left) * W) / r.width;
+    const y = ((e.clientY - r.top) * W) / r.width;
+    return hits.findLast((h) => Math.abs(x - h.x) <= h.w / 2 && Math.abs(y - h.y) <= h.h / 2);
+  }
 
   const words = (text, x, y, size, color, align = p.CENTER) => {
     p.noStroke();

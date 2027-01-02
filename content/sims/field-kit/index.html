@@ -7,6 +7,7 @@
     <title>The field kit</title>
     <link rel="stylesheet" href="../lib/sim.css" />
     <style>
+      .pick[hidden] { display: none; }
       #say, #verdict { margin: 6px 0 0; min-height: 2.8em; }
       .pick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
       .buttons button[aria-pressed="true"] { border-color: var(--chalk-yellow); box-shadow: inset 0 -3px 0 var(--chalk-yellow); }
@@ -33,6 +34,7 @@
       <div class="stage" id="stage"></div>
       <p class="hint" id="say" aria-live="polite"></p>
       <div class="pick buttons" id="targets" role="group" aria-label="Point the instrument at"></div>
+      <div class="pick buttons" id="distance" role="group" aria-label="How close you hold it"></div>
       <div id="book"></div>
       <div class="claim">
         <label>The readings say it is <select id="claim" aria-label="What the readings say it is"></select></label>

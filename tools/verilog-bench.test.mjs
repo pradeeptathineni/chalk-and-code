@@ -128,3 +128,9 @@ test("Icarus Verilog agrees with this bench on every answer and starter", { skip
     }
   }
 })
+
+test("signals flow: a NAND gives its output for the inputs set, and assign lines pass values along", () => {
+  const { mod } = V.read("module m(input a, input b, output y); wire w; assign y = ~w; assign w = a & b; endmodule")
+  assert.equal(V.now(mod, { a: 1, b: 1 }).y, 0)
+  assert.equal(V.now(mod, { a: 1, b: 0 }).y, 1)
+})
