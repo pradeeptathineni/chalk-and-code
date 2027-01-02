@@ -7,14 +7,17 @@
 //
 // Coin mode: flip a coin for every atom. Heads, it decays. Each flip is one half-life.
 
-const W = 960;
-const H = 560;
+let W = 960;
+let H = 560;
+let guess = null; // { half, n }: where the learner thinks the count will be
+let told = "";
 const COLS = 20;
 const ROWS = 20;
 const N = COLS * ROWS;
 const CELL = 22;
 const GRID = { x: 40, y: 60 };
-const GRAPH = { x: 540, y: 80, w: 380, h: 330 };
+const GRAPH = { x: 560, y: 80, w: 360, h: 330 };
+const sizes = { wide: [960, 560, 560, 80], narrow: [520, 960, 100, 580] }; // W, H, graph x and y
 
 let atoms = []; // true = still undecayed
 let flashes = [];
@@ -30,6 +33,8 @@ function reset() {
   t = 0;
   running = false;
   history = [{ t: 0, n: N }];
+  guess = null;
+  told = "";
   if (startBtn) startBtn.textContent = "Start";
 }
 
@@ -42,8 +47,18 @@ new p5((p) => {
   p.setup = () => {
     stage = document.getElementById("stage");
     p.createCanvas(W, H).parent(stage);
-    SimKit.fit(p, stage, W / H);
     p.textFont("Helvetica");
+    p.windowResized();
+    // Tap the graph at the next half-life to say how many atoms will be left there
+    stage.addEventListener("click", (e) => {
+      if (!halfLife) return;
+      const box = stage.querySelector("canvas").getBoundingClientRect();
+      const x = ((e.clientX - box.left) * W) / box.width, y = ((e.clientY - box.top) * W) / box.width;
+      if (x < GRAPH.x - 10 || x > GRAPH.x + GRAPH.w + 10 || y < GRAPH.y - 10 || y > GRAPH.y + GRAPH.h + 10) return;
+      const half = Math.min(5, Math.floor(t / halfLife.value() + 1e-6) + 1);
+      guess = { half, n: Math.round(Math.max(0, Math.min(N, ((GRAPH.y + GRAPH.h - y) / GRAPH.h) * N))) };
+      told = `You expect ${guess.n} left after ${half} half-li${half === 1 ? "fe" : "ves"}. Now flip or press Start.`;
+    });
 
     const controls = document.getElementById("controls");
     halfLife = SimKit.slider(controls, { label: "Half-life", min: 1, max: 10, step: 0.5, value: 3, unit: "s", onChange: reset });
@@ -57,7 +72,10 @@ new p5((p) => {
     reset();
   };
 
-  p.windowResized = () => SimKit.fit(p, stage, W / H);
+  p.windowResized = () => {
+    [W, H, GRAPH.x, GRAPH.y] = sizes[(stage.clientWidth || 800) < 560 ? "narrow" : "wide"];
+    SimKit.fit(p, stage, W / H);
+  };
 
   function decay(i) {
     atoms[i] = false;
@@ -115,10 +133,18 @@ new p5((p) => {
     p.fill(Chalk.yellow);
     p.text("● not yet decayed", GRID.x, GRID.y + ROWS * CELL + 10);
     p.fill(Chalk.dim);
-    p.text("● decayed", GRID.x + Math.max(140, p.textWidth("● not yet decayed") + 16), GRID.y + ROWS * CELL + 10);
+    p.text("● decayed", GRID.x + (SimKit.small(p) ? 296 : 200), GRID.y + ROWS * CELL + 10);
 
     // Graph: atoms left against time, with the formula's smooth curve
     const hl = halfLife.value();
+    // Judge a guess once its half-life has come
+    if (guess && !guess.done && t / hl >= guess.half - 1e-6) {
+      guess.done = true;
+      const off = Math.abs(left() - guess.n);
+      told = `You expected ${guess.n}; there are ${left()}. ${off <= 15 ? "Very close: chance alone moves it that much." : "About half of what was there goes in each half-life."}`;
+      running = false;
+      startBtn.textContent = "Start";
+    }
     const tMax = 5 * hl;
     const gx = (tt) => GRAPH.x + (Math.min(tt, tMax) / tMax) * GRAPH.w;
     const gy = (n) => GRAPH.y + GRAPH.h - (n / N) * GRAPH.h;
@@ -142,7 +168,7 @@ new p5((p) => {
     p.text(`${N}`, GRAPH.x - 6, gy(N));
     p.textAlign(p.CENTER, p.TOP);
     p.textSize(13);
-    p.text("half-lives passed", GRAPH.x + GRAPH.w / 2, GRAPH.y + GRAPH.h + 6 + p.lineOf(18));
+    p.text("half-lives passed", GRAPH.x + GRAPH.w / 2, GRAPH.y + GRAPH.h + 24);
     p.textAlign(p.LEFT, p.BOTTOM);
     p.text("atoms left", GRAPH.x, GRAPH.y - 8);
 
@@ -170,7 +196,18 @@ new p5((p) => {
     p.textAlign(p.RIGHT, p.TOP);
     p.text("— what happened", GRAPH.x + GRAPH.w, GRAPH.y);
     p.fill(Chalk.blue);
-    p.text("- - formula", GRAPH.x + GRAPH.w, GRAPH.y + p.lineOf(16));
+    p.text("- - formula", GRAPH.x + GRAPH.w, GRAPH.y + 16);
+
+    if (guess) {
+      p.noFill();
+      p.stroke(Chalk.pink);
+      p.strokeWeight(3);
+      p.circle(gx(guess.half * hl), gy(guess.n), 14);
+      p.strokeWeight(1);
+    }
+    const say = document.getElementById("say");
+    const line = told || "Tap the graph to mark how many you expect at the next half-life.";
+    if (say.textContent !== line) say.textContent = line;
 
     readouts.set("n", `${left()} of ${N}`);
     readouts.set("time", `${t.toFixed(1)} s`);
