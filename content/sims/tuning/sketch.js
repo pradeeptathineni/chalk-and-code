@@ -11,6 +11,26 @@ let readouts;
 
 const farads = () => set.millifarads / 1000;
 
+let audio = null;
+// The loop's current played about 500 times faster, so the three signals are three notes
+function hear() {
+  try {
+    audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+    const rate = audio.sampleRate, count = Math.floor(rate * 1.5);
+    const buffer = audio.createBuffer(1, count, rate), data = buffer.getChannelData(0);
+    for (let n = 0; n < count; n++) {
+      const edge = Math.min(1, n / (rate * 0.03), (count - n) / (rate * 0.03));
+      data[n] = Math.max(-1, Math.min(1, (T.loopCurrent((n / rate) * 500, farads(), set.ohms) * set.ohms) / 1.6)) * 0.6 * edge;
+    }
+    const source = audio.createBufferSource();
+    source.buffer = buffer;
+    source.connect(audio.destination);
+    source.start();
+  } catch (e) {
+    /* no sound available: the chart still shows it */
+  }
+}
+
 function describe() {
   const best = T.strongest(farads(), set.ohms);
   readouts.set("f", `${T.ringsAt(farads()).toFixed(2)} Hz`);
@@ -53,6 +73,10 @@ new p5((p) => {
     const controls = document.getElementById("controls");
     SimKit.slider(controls, { label: "Tuning capacitor", min: 1, max: 10, step: 0.05, value: set.millifarads, unit: "mF", digits: 2, onChange: (v) => { set.millifarads = v; changed(); } });
     SimKit.slider(controls, { label: "Resistance in the loop", min: 1, max: 20, step: 1, value: set.ohms, unit: "Ω", digits: 0, onChange: (v) => { set.ohms = v; changed(); } });
+    const row = document.createElement("div");
+    row.className = "buttons";
+    controls.after(row);
+    SimKit.button(row, { label: "Hear what gets through", onClick: hear });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     if (still) p.noLoop();
     p.windowResized();

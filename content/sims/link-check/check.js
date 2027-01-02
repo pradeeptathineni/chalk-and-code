@@ -3,7 +3,7 @@
 (() => {
   const { h, keeper } = SafeKit, L = LinkModel;
   const $ = (id) => document.getElementById(id);
-  const TABS = [{ id: "inbox", name: "Inbox" }, { id: "practice", name: "Quick practice" }];
+  const TABS = [{ id: "inbox", name: "Inbox" }, { id: "practice", name: "Quick practice" }, { id: "make", name: "Make a fake" }];
   const asked = new URLSearchParams(location.search).get("step");
   let tab = TABS.some((t) => t.id === asked) ? asked : "inbox";
   let kept = L.blank();
@@ -109,9 +109,28 @@
     ];
   }
 
+  // ---- Make a fake: choose the pieces of an address aimed at Lake Bank and see what it counts as
+  const PIECES = [
+    ["front", "In front", [["", "nothing"], ["secure.", "secure."], ["lakebank.example.", "lakebank.example."], ["lakebank.example@", "lakebank.example@"]]],
+    ["name", "Name", [["lakebank", "lakebank"], ["1akebank", "1akebank"], ["lakebannk", "lakebannk"], ["lakebank-help", "lakebank-help"], ["sign-in-check", "sign-in-check"], ["short", "short"]]],
+    ["ending", "Ending", [[".example", ".example"], [".test", ".test"]]],
+    ["path", "After the slash", [["", "nothing"], ["/sign-in", "/sign-in"], ["/lakebank.example", "/lakebank.example"]]],
+  ];
+  const chosen = { front: "", name: "lakebank", ending: ".example", path: "" };
+  function make() {
+    const address = `https://${chosen.front}${chosen.name}${chosen.ending}${chosen.path}`, read = L.classify(address, L.byId.bank.site);
+    return [
+      h("p", {}, "You are the faker. Build an address that looks like ", h("b", {}, L.byId.bank.name), "'s, ", h("b", {}, L.byId.bank.site), ", and see what gives it away."),
+      h("div", { class: "card" }, PIECES.map(([key, name, options]) => h("label", { class: "row" }, h("span", {}, name),
+        h("select", { id: `piece-${key}`, onchange: (e) => { chosen[key] = e.target.value; draw(); $(`piece-${key}`).focus(); } }, options.map(([value, say]) => h("option", { value, selected: value === chosen[key] ? "" : null }, say)))))),
+      h("div", { class: "screen" }, h("p", { id: "made", style: "overflow-wrap:anywhere" }, h("b", {}, address))),
+      h("div", { class: "card", role: "status" }, h("p", {}, h("b", {}, `${L.TRICKS[read.trick].name}. `), read.say)),
+    ];
+  }
+
   function draw() {
     $("tabs").replaceChildren(...TABS.map((t) => h("button", { type: "button", "aria-pressed": String(tab === t.id), onclick: () => { tab = t.id; open = null; draw(); } }, t.name)));
-    $("stage").replaceChildren(...(tab === "practice" ? practice() : open ? message() : inbox()).flat(Infinity).filter(Boolean));
+    $("stage").replaceChildren(...(tab === "practice" ? practice() : tab === "make" ? make() : open ? message() : inbox()).flat(Infinity).filter(Boolean));
   }
   draw();
 })();

@@ -8,6 +8,9 @@ const set = { kilohms: 5, microfarads: 400, filling: false };
 const run = { volts: 0, clock: 0, from: 0, flipped: 0, settled: true };
 let trace = [{ t: 0, v: 0 }];
 let flips = [];
+let before = []; // the curve that was cleared, kept faint to compare
+let guess = []; // what the learner drew on the chart
+let area = null; // where the chart was last drawn
 let readouts;
 let flipButton;
 
@@ -99,6 +102,8 @@ new p5((p) => {
     readouts = SimKit.readouts(document.getElementById("readouts"), { tc: "One time constant", v: "Capacitor voltage", i: "Current in the resistor" });
     flipButton = SimKit.button(document.getElementById("parts"), { label: "Flip the switch to Fill", primary: true, onClick: flip });
     SimKit.button(document.getElementById("parts"), { label: "Clear the chart", onClick: () => {
+      before = trace.slice();
+      guess = [];
       run.clock = 0;
       run.flipped = 0;
       run.from = run.volts;
@@ -109,6 +114,25 @@ new p5((p) => {
     const controls = document.getElementById("controls");
     SimKit.slider(controls, { label: "Resistor", min: 1, max: 20, step: 1, value: set.kilohms, unit: "kΩ", digits: 0, onChange: (v) => { set.kilohms = v; anew(); } });
     SimKit.slider(controls, { label: "Capacitor", min: 100, max: 1000, step: 100, value: set.microfarads, unit: "µF", digits: 0, onChange: (v) => { set.microfarads = v; anew(); } });
+    // A finger drawn across the chart leaves a guess to hold the real curve against
+    const where = (e) => {
+      const box = canvas.elt.getBoundingClientRect(), k = W / box.width;
+      return { x: (e.clientX - box.left) * k, y: (e.clientY - box.top) * k };
+    };
+    const onChart = (q) => area && q.x >= area.left && q.x <= area.right && q.y >= area.top && q.y <= area.bottom;
+    let drawing = false;
+    const add = (e) => {
+      const q = where(e);
+      const t = Math.max(0, Math.min(SPAN, ((q.x - area.left) / (area.right - area.left)) * SPAN));
+      const v = Math.max(0, Math.min(BATTERY, ((area.bottom - q.y) / (area.bottom - area.top)) * BATTERY * 1.08));
+      if (!guess.length || t > guess[guess.length - 1].t) guess.push({ t, v });
+      p.redraw();
+    };
+    canvas.elt.addEventListener("pointerdown", (e) => { if (!onChart(where(e))) return; drawing = true; guess = []; canvas.elt.setPointerCapture(e.pointerId); add(e); });
+    canvas.elt.addEventListener("pointermove", (e) => drawing && add(e));
+    for (const name of ["pointerup", "pointercancel"]) canvas.elt.addEventListener(name, () => (drawing = false));
+    canvas.elt.addEventListener("touchstart", (e) => onChart(where(e.touches[0])) && e.preventDefault(), { passive: false });
+    canvas.elt.addEventListener("touchmove", (e) => drawing && e.preventDefault(), { passive: false });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     if (still) p.noLoop();
     say("The capacitor is empty and the switch is on Empty.");
@@ -238,7 +262,17 @@ new p5((p) => {
     for (const t of flips) p.line(tx(t), top, tx(t), bottom);
     p.drawingContext.setLineDash([]);
 
+    area = { left, right, top, bottom };
     p.noFill();
+    for (const [curve, color, weight, dash] of [[before, Chalk.dim, 2, []], [guess, Chalk.green, 2.5, [4, 6]]]) {
+      p.stroke(color);
+      p.strokeWeight(weight);
+      p.drawingContext.setLineDash(dash);
+      p.beginShape();
+      for (const point of curve) p.vertex(tx(point.t), vy(point.v));
+      p.endShape();
+    }
+    p.drawingContext.setLineDash([]);
     p.stroke(Chalk.yellow);
     p.strokeWeight(3);
     p.beginShape();

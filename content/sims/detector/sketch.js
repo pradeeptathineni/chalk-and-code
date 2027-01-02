@@ -7,6 +7,30 @@ const CHOICES = [["germanium", "Germanium diode"], ["silicon", "Silicon diode"],
 const FULL = 3.3; // volts from the middle of a chart to its edge
 let readouts;
 let out = [];
+let audio = null;
+
+// The earpiece line played as sound. Time is squeezed about 600 times, so the message becomes a note you can hear
+// and the fast swings left over become a hiss far above it
+function hear() {
+  try {
+    audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+    const rate = audio.sampleRate, count = Math.floor(rate * 1.2);
+    const buffer = audio.createBuffer(1, count, rate), data = buffer.getChannelData(0);
+    const steady = out.slice(Math.round(2 / D.STEP), Math.round(4 / D.STEP));
+    const mean = steady.reduce((a, b) => a + b, 0) / steady.length;
+    for (let n = 0; n < count; n++) {
+      const t = 2 + (((n / rate) * 300) % 2); // the message repeats every 2 seconds
+      const edge = Math.min(1, n / (rate * 0.03), (count - n) / (rate * 0.03));
+      data[n] = Math.max(-1, Math.min(1, ((out[Math.round(t / D.STEP)] ?? 0) - mean) / FULL)) * 0.6 * edge;
+    }
+    const source = audio.createBufferSource();
+    source.buffer = buffer;
+    source.connect(audio.destination);
+    source.start();
+  } catch (e) {
+    /* no sound available: the chart still shows it */
+  }
+}
 
 function describe() {
   out = D.trace(set);
@@ -52,6 +76,10 @@ new p5((p) => {
     const controls = document.getElementById("controls");
     SimKit.slider(controls, { label: "Middle size of the swings", min: 0.1, max: 2, step: 0.1, value: set.volts, unit: "V", digits: 1, onChange: (v) => { set.volts = v; changed(); } });
     SimKit.slider(controls, { label: "Smoothing time", min: 0.02, max: 2, step: 0.02, value: set.smooth, unit: "s", digits: 2, onChange: (v) => { set.smooth = v; changed(); } });
+    const row = document.createElement("div");
+    row.className = "buttons";
+    stage.after(row);
+    SimKit.button(row, { label: "Hear the earpiece", onClick: hear });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     p.noLoop();
     p.windowResized();
