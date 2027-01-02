@@ -7,7 +7,7 @@ tags: [security, family, planning]
 track: security
 unit: families-and-classrooms
 prerequisites: [security.accounts-and-passwords.passkeys, security.devices-and-updates.backups]
-sims: []
+sims: [safety-plan]
 sources:
   - { title: "FTC, What To Do if You Were Scammed", url: "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed", license: "public domain (US government work)", use: reference }
   - { title: "CISA, Cybersecurity Awareness Month (four core steps)", url: "https://www.cisa.gov/cybersecurity-awareness-month", license: "public domain (US government work)", use: reference }
@@ -62,6 +62,16 @@ Work in this order. The first items protect the most.
 For schools, clubs and small organizations that want levels and checklists, see [Ready, Secure, Go](https://github.com/neon1llc/ready-secure-go).
 
 ## Play with it
+
+[![Safety plan](../../../sims/safety-plan/preview.png)](../../../sims/safety-plan/index.html)
+
+Open the sim: [Safety plan](../../../sims/safety-plan/index.html)
+
+Try this:
+1. Pick what your home needs to protect and who does what.
+2. Keep a copy of the page, with no passwords or codes on it.
+
+### Without a screen
 
 Make a table on one page: **thing**, **how protected**, **who looks after it**, **last checked**.
 

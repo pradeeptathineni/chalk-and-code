@@ -7,7 +7,7 @@ tags: [security, encryption, public-key]
 track: security
 unit: underneath
 prerequisites: [security.underneath.padlocks-and-codes]
-sims: []
+sims: [key-pair]
 sources:
   - { title: "Wikipedia, Public-key cryptography", url: "https://en.wikipedia.org/wiki/Public-key_cryptography", license: "CC-BY-SA-4.0", use: reference }
   - { title: "MDN, Transport Layer Security", url: "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security", license: "CC-BY-SA-2.5", use: reference }
@@ -60,6 +60,17 @@ With numbers this small, anyone can factor 33 as $3 \times 11$ and work out the 
 The keys can also prove who sent something. Ben marks a notice with his private key, and anyone can check the mark with his public key. This is a **digital signature**. So whoever holds a private key can pass as its owner.
 
 ## Play with it
+
+[![Two keys](../../../sims/key-pair/preview.png)](../../../sims/key-pair/index.html)
+
+Open the sim: [Two keys](../../../sims/key-pair/index.html)
+
+Try this:
+1. Lock a number and send it. Try to open it with the public key.
+2. Break the tiny key by trying numbers, then pick a bigger one.
+3. Let Eve swap the padlock. Does Ben notice anything?
+
+### Without a screen
 
 Use a box and a paper "padlock" (a clip). Hand several open clips to classmates.
 

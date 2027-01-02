@@ -7,7 +7,7 @@ tags: [security, encryption]
 track: security
 unit: underneath
 prerequisites: []
-sims: []
+sims: [code-wheel]
 sources:
   - { title: "Wikipedia, Caesar cipher", url: "https://en.wikipedia.org/wiki/Caesar_cipher", license: "CC-BY-SA-4.0", use: reference }
   - { title: "NIST FIPS 197, Advanced Encryption Standard", url: "https://csrc.nist.gov/pubs/fips/197/final", license: "public domain (US government work)", use: reference }
@@ -63,6 +63,17 @@ Its puzzle: how do two people agree on the key if others are listening? The next
 If every pair of friends needs its own key, $n$ friends need $n \times (n - 1) \div 2$ keys: 3 friends need 3, and 4 need 6. Two shifts in a row add up, so 3 then 5 is the same as one shift of 8.
 
 ## Play with it
+
+[![Code wheel](../../../sims/code-wheel/preview.png)](../../../sims/code-wheel/index.html)
+
+Open the sim: [Code wheel](../../../sims/code-wheel/index.html)
+
+Try this:
+1. Turn the wheel and read your locked note.
+2. Open the note you were not given the key for. How many tries did it take?
+3. Lock a note twice. Is it any harder to open?
+
+### Without a screen
 
 Cut two paper strips with the alphabet, and tape one into a loop around the other to make a code wheel.
 
