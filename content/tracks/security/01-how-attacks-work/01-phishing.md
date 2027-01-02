@@ -7,7 +7,7 @@ tags: [security, phishing]
 track: security
 unit: how-attacks-work
 prerequisites: []
-sims: []
+sims: [message-check]
 sources:
   - { title: "FTC, How To Recognize and Avoid Phishing Scams", url: "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams", license: "public domain (US government work)", use: reference }
   - { title: "CISA Secure Our World, Recognize and Report Phishing (archived page)", url: "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing", license: "public domain (US government work)", use: reference }
@@ -70,6 +70,17 @@ Then use **stop, check, report**:
 A web address is read from the right-hand end of the name. In `school.example.login-check.example`, the site is `login-check.example`. The word "school" at the front is only decoration. (Names ending in `.example` are made up for lessons.)
 
 ## Play with it
+
+[![Stop or tap?](../../../sims/message-check/preview.png)](../../../sims/message-check/index.html)
+
+Open the sim: [Stop or tap?](../../../sims/message-check/index.html)
+
+Try this:
+1. Try every choice on the bank text. Where does each lead?
+2. Find every push on you in the game chat.
+3. In the full set, find the one choice that is never a loss.
+
+### Without a screen
 
 Make five cards. On each, write a short message, some honest ("Practice moved to 4 pm") and some fishy ("Verify your password now"). Shuffle them.
 

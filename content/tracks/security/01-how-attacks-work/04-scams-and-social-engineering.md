@@ -7,7 +7,7 @@ tags: [security, scams, social-engineering]
 track: security
 unit: how-attacks-work
 prerequisites: [security.how-attacks-work.phishing]
-sims: []
+sims: [message-check]
 sources:
   - { title: "CISA, Avoiding Social Engineering and Phishing Attacks (2021, archived page)", url: "https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks", license: "public domain (US government work)", use: reference }
   - { title: "FTC, Scammers Use Fake Emergencies To Steal Your Money", url: "https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money", license: "public domain (US government work)", use: reference }
@@ -53,6 +53,17 @@ Voices, photos and video can be faked. If a call sounds like someone you love as
 **If it already happened:** it happens to anyone, and speed helps. A child tells a trusted adult straight away. An adult can ask someone they trust to help. Change the password, contact the bank or card company if money is involved, and report it. In the US: [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/), and [ic3.gov](https://www.ic3.gov/) for internet crime.
 
 ## Play with it
+
+[![Stop or tap?](../../../sims/message-check/preview.png)](../../../sims/message-check/index.html)
+
+Open the sim: [Stop or tap?](../../../sims/message-check/index.html)
+
+Try this:
+1. Take the call from “IT support”. What does replying get you?
+2. Find the pushes in the call that sounds like family.
+3. Tap the steps in order for someone who already typed a password.
+
+### Without a screen
 
 Role-play with a partner. One is the caller, one answers. Use made-up names only.
 

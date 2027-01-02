@@ -20,6 +20,7 @@ const KINDS = {
   AND: { name: "AND", letter: "A", pins: ["top", "bottom"], out: ([a, b]) => a & b },
   OR: { name: "OR", letter: "O", pins: ["top", "bottom"], out: ([a, b]) => a | b },
   XOR: { name: "XOR", letter: "X", pins: ["top", "bottom"], out: ([a, b]) => a ^ b },
+  NAND: { name: "NAND", letter: "D", pins: ["top", "bottom"], out: ([a, b]) => (a & b ? 0 : 1) },
   // Passes A when select is 0 and B when select is 1
   MUX: { name: "Multiplexer", letter: "M", block: true, pins: ["select", "A", "B"], out: ([s, a, b]) => (s ? b : a) },
   // The latch from "Remembering": set makes Q 1, reset makes it 0, neither leaves it alone
@@ -150,6 +151,55 @@ const TASKS = {
       { set: { Address: 1 }, want: { Out: 1 }, say: "row 1 should still hold its 1: writing row 0 must not touch it" },
       ...tickOf("Clock", { Out: 1 }, "a tick with In at 0: nothing should be written anywhere"),
     ],
+  },
+  first: {
+    group: "first", title: "One AND gate", made: "your first circuit",
+    goal: "Q is 1 only when A and B are both 1.",
+    inputs: ["A", "B"], outputs: ["Q"], offer: ["AND", "OR", "NOT"],
+    H: 300, ins: [90, 210], outs: [150], at: [[268, 150]],
+    want: ({ A, B }) => ({ Q: A & B }),
+  },
+  feeding: {
+    group: "feeding", title: "XOR from OR, AND and NOT", made: "XOR from simpler gates",
+    goal: "Q is 1 when A or B is 1, but not both.",
+    inputs: ["A", "B"], outputs: ["Q"], offer: ["AND", "OR", "NOT"],
+    H: 400, ins: [100, 300], outs: [200], at: [[148, 100], [148, 300], [268, 300], [388, 200]],
+    want: ({ A, B }) => ({ Q: A ^ B }),
+  },
+  nandnot: {
+    group: "nand", title: "NOT from NAND", made: "NOT from one NAND",
+    goal: "Q is the opposite of A.",
+    inputs: ["A"], outputs: ["Q"], offer: ["NAND"],
+    H: 300, ins: [150], outs: [150], at: [[268, 150]],
+    want: ({ A }) => ({ Q: A ? 0 : 1 }),
+  },
+  nandand: {
+    group: "nand", title: "AND from NAND", made: "AND from NAND gates",
+    goal: "Q is 1 only when A and B are both 1.",
+    inputs: ["A", "B"], outputs: ["Q"], offer: ["NAND"],
+    H: 300, ins: [90, 210], outs: [150], at: [[178, 150], [348, 150]],
+    want: ({ A, B }) => ({ Q: A & B }),
+  },
+  nandor: {
+    group: "nand", title: "OR from NAND", made: "OR from NAND gates",
+    goal: "Q is 1 when A or B is 1, or both.",
+    inputs: ["A", "B"], outputs: ["Q"], offer: ["NAND"],
+    H: 360, ins: [90, 270], outs: [180], at: [[178, 90], [178, 270], [348, 180]],
+    want: ({ A, B }) => ({ Q: A | B }),
+  },
+  andnot: {
+    group: "mixed", title: "Only A, not B", made: "A AND (NOT B)",
+    goal: "Q is 1 only when A is 1 and B is 0.",
+    inputs: ["A", "B"], outputs: ["Q"], offer: ["AND", "OR", "NOT"],
+    H: 340, ins: [90, 260], outs: [150], at: [[208, 260], [368, 150]],
+    want: ({ A, B }) => ({ Q: A & (B ? 0 : 1) }),
+  },
+  notand: {
+    group: "mixed", title: "Not both", made: "NOT (A AND B)",
+    goal: "Q is 0 only when A and B are both 1.",
+    inputs: ["A", "B"], outputs: ["Q"], offer: ["AND", "OR", "NOT"],
+    H: 300, ins: [90, 210], outs: [150], at: [[208, 150], [368, 150]],
+    want: ({ A, B }) => ({ Q: A & B ? 0 : 1 }),
   },
 };
 

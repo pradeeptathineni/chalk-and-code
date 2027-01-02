@@ -5,6 +5,10 @@
 //   ?mode=choosing   a multiplexer, a decoder for two bits, one bit of the ALU
 //   ?mode=keeping    a D latch, a flip-flop, one bit of a register, a counter for two bits
 //   ?mode=memory     a memory with two rows
+//   ?mode=first      one AND gate
+//   ?mode=feeding    XOR from OR, AND and NOT
+//   ?mode=nand       NOT, AND and OR from NAND gates
+//   ?mode=mixed      A AND (NOT B), then NOT (A AND B)
 // and &task=decoder opens one of the group's tasks first.
 //
 // Reading the picture:
@@ -20,6 +24,10 @@ const asked = new URLSearchParams(location.search);
 const group = tasksIn(asked.get("mode")).length ? asked.get("mode") : "choosing";
 const keys = tasksIn(group);
 const HINTS = {
+  first: "Put a gate in the slot and join it to both inputs and to Q. A gate with a loose wire is not a circuit. Drag a gate onto a slot, or choose the slot and put one in. Then choose each of its pins and say where its wire comes from, or pull a wire onto it. <b>Check my circuit</b> tries every combination of inputs.",
+  feeding: "Here one gate feeds another, and one input can feed two gates. Drag a gate onto a slot, or choose the slot and put one in. Then choose each of its pins and say where its wire comes from, or pull a wire onto it. <b>Check my circuit</b> tries every combination of inputs.",
+  nand: "Only NAND gates this time. One wire can go to both pins of a gate. Drag a gate onto a slot, or choose the slot and put one in. Then choose each of its pins and say where its wire comes from, or pull a wire onto it. <b>Check my circuit</b> tries every combination of inputs.",
+  mixed: "Where the NOT sits changes the answer. Build both and compare. Drag a gate onto a slot, or choose the slot and put one in. Then choose each of its pins and say where its wire comes from, or pull a wire onto it. <b>Check my circuit</b> tries every combination of inputs.",
   choosing: "Each slot takes one gate. Drag a gate onto a slot, or choose the slot and put one in. Then choose each of its pins and say where its wire comes from, or pull a wire onto it from an input or another gate. <b>Check my circuit</b> tries every combination of inputs.",
   keeping: "These parts remember. Some slots take a block you have already built. Drag a part onto a slot, or choose the slot and put one in, then wire each pin. Flip the inputs by hand to watch it work, then press <b>Check my circuit</b>.",
   memory: "Build a memory from register bits, a multiplexer and a few gates. Drag a part onto a slot, or choose the slot and put one in, then wire each pin. Flip the inputs by hand to watch it work, then press <b>Check my circuit</b>.",
@@ -381,7 +389,7 @@ new p5((p) => {
   function page() {
     const made = circuit();
     const here = pinsHere();
-    $("title").textContent = `Gate bench: ${spec().title.charAt(0).toLowerCase()}${spec().title.slice(1)}`;
+    $("title").textContent = `Gate bench: ${/^[A-Z]{2}/.test(spec().title) ? spec().title : spec().title.charAt(0).toLowerCase() + spec().title.slice(1)}`;
     for (const [key, b] of Object.entries(taskBtns)) {
       b.setAttribute("aria-pressed", String(key === task));
       b.textContent = `${TASKS[key].title}${passed[key] ? ": built" : ""}`;

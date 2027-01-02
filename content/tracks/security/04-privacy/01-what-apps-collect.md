@@ -7,7 +7,7 @@ tags: [security, privacy, apps]
 track: security
 unit: privacy
 prerequisites: []
-sims: []
+sims: [app-permissions]
 sources:
   - { title: "FTC, Protecting Your Child's Privacy Online", url: "https://consumer.ftc.gov/articles/protecting-your-childs-privacy-online", license: "public domain (US government work)", use: reference }
 audience: ["grades 5\u20138 and up"]
@@ -51,6 +51,17 @@ The test to use: **what does this app need to do its job?** Anything more is a c
 Facts such as a pet's name or first school are also common answers to account security questions.
 
 ## Play with it
+
+[![What can it work out?](../../../sims/app-permissions/preview.png)](../../../sims/app-permissions/index.html)
+
+Open the sim: [What can it work out?](../../../sims/app-permissions/index.html)
+
+Try this:
+1. Give the map only what it needs. What can it still work out?
+2. Switch on contacts and photos too. What is new?
+3. Which things does it know with every switch off?
+
+### Without a screen
 
 Draw a table with the three rows above. Pick a familiar kind of app, such as a map or a game.
 

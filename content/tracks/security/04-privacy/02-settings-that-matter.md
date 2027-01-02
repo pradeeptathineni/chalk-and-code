@@ -7,7 +7,7 @@ tags: [security, privacy, settings]
 track: security
 unit: privacy
 prerequisites: [security.privacy.what-apps-collect]
-sims: []
+sims: [app-permissions]
 sources:
   - { title: "FTC, Protecting Your Child's Privacy Online", url: "https://consumer.ftc.gov/articles/protecting-your-childs-privacy-online", license: "public domain (US government work)", use: reference }
 audience: ["grades 5\u20138 and up"]
@@ -60,6 +60,17 @@ Also: sign out other devices you don't recognize, and delete accounts and apps y
 Settings lower risk but don't make a post secret. Anyone who can see it can screenshot it.
 
 ## Play with it
+
+[![What can it work out?](../../../sims/app-permissions/preview.png)](../../../sims/app-permissions/index.html)
+
+Open the sim: [What can it work out?](../../../sims/app-permissions/index.html)
+
+Try this:
+1. Look at the opening settings. What can a stranger do?
+2. Change one setting at a time and watch the list.
+3. Shut strangers out. Who can still copy your posts?
+
+### Without a screen
 
 With permission, open one app and its permission screen on the device.
 

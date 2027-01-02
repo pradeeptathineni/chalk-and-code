@@ -7,7 +7,7 @@ tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: logic-gates
 prerequisites: [logic-and-circuits.logic-gates.nand-nor-xor]
-sims: []
+sims: [gate-bench]
 sources:
   - { title: "Wikipedia, NAND gate", url: "https://en.wikipedia.org/wiki/NAND_gate", license: "CC-BY-SA-4.0", use: reference }
   - { title: "Wikipedia, Functional completeness (why NAND alone is enough)", url: "https://en.wikipedia.org/wiki/Functional_completeness", license: "CC-BY-SA-4.0", use: reference }
@@ -62,6 +62,30 @@ A gate is only its table. Any wiring that gives the AND table, 0, 0, 0, 1, is an
 Every circuit can be made from NOT, AND and OR, so every circuit can be made from NAND alone. That lets a maker stock one kind of gate. [Unit 7](../07-gates-from-transistors/03-making-and.md) builds NAND from transistors.
 
 ## Play with it
+
+[![Gate bench simulation](../../../sims/gate-bench/preview.png)](../../../sims/gate-bench/index.html?mode=nand)
+
+Open the sim: [Gate bench](../../../sims/gate-bench/index.html?mode=nand)
+
+You get NAND and nothing else. Build NOT, then AND, then OR.
+
+1. NOT: one gate. Where can both of its pins come from?
+2. AND: two gates. NAND is AND flipped, so flip it back.
+3. OR: three gates. Flip each input before it goes in.
+
+You can also build them in CircuitVerse.
+
+[![Gate bench simulation](../../../sims/gate-bench/preview.png)](../../../sims/gate-bench/index.html?mode=nand)
+
+Open the sim: [Gate bench](../../../sims/gate-bench/index.html?mode=nand)
+
+You get NAND and nothing else. Build NOT, then AND, then OR.
+
+1. NOT: one gate. Where can both of its pins come from?
+2. AND: two gates. NAND is AND flipped, so flip it back.
+3. OR: three gates. Flip each input before it goes in.
+
+You can also build them in CircuitVerse.
 
 Open [CircuitVerse](https://circuitverse.org) in a browser.
 

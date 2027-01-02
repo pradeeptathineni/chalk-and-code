@@ -7,7 +7,7 @@ tags: [study-skills, memory, mnemonics]
 track: study-skills
 unit: learning-that-sticks
 prerequisites: [study-skills.learning-that-sticks.only-a-few-things-at-once]
-sims: []
+sims: [memory-hooks]
 sources:
   - { title: "Bower and Clark (1969), Narrative stories as mediators for serial learning", url: "https://doi.org/10.3758/BF03332778", license: "all rights reserved", use: reference }
   - { title: "Atkinson and Raugh (1975), An application of the mnemonic keyword method to the acquisition of a Russian vocabulary", url: "https://doi.org/10.1037/0278-7393.1.2.126", license: "all rights reserved", use: reference }
@@ -68,6 +68,17 @@ Four kinds are worth having.
 2. A hook is a start. [Test yourself](./01-test-yourself.md) on later days, as with anything else. After enough tests the answer comes without the hook, and that is the goal.
 
 ## Play with it
+
+[![Make it stick](../../../sims/memory-hooks/preview.png)](../../../sims/memory-hooks/index.html)
+
+Open the sim: [Make it stick](../../../sims/memory-hooks/index.html)
+
+Try this:
+1. Read a list once and tap it back.
+2. Take a new list on a walk through the house. Change any picture that feels flat.
+3. Make the list longer. Where does each way break?
+
+### Without a screen
 
 Build a memory palace now. You need a list and a place. Here is the list, the path food takes through the body, in order: mouth, food pipe, stomach, small intestine, large intestine.
 
