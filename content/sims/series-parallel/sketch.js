@@ -1,5 +1,6 @@
-// Series and parallel: the same bulbs, wired two ways. Tap a bulb to unscrew it, add bulbs, and lay a bare wire across
-// the battery to see what a fuse is for. The sums are in model.js. Open with ?mode=parallel to start that way.
+// Series and parallel: the same bulbs, wired two ways, and a board to build any circuit on. Tap a bulb to unscrew it,
+// add bulbs, lay wires, bulbs, and switches, solve the puzzles, and lay a bare wire across the battery to see what a
+// fuse is for. The sums are in model.js. Open with ?mode=parallel to start that way.
 
 (() => {
   const M = WiringModel;
@@ -9,6 +10,98 @@
 
   const list = () => M.currents(parallel, count, out, blown);
   const total = () => M.battery(parallel, list());
+
+  const BUILD = 3;
+  let board = M.slots.map(() => null), tool = "wire", puzzle = 0, cursor = 0, laying = false, last = -1, solved = M.solve(board);
+  const TOOLS = { wire: "Wire", bulb: "Bulb", switch: "Switch", erase: "Erase" };
+  const dotAt = (n) => ({ x: 40 + (n % M.COLS) * 87, y: 34 + Math.floor(n / M.COLS) * 96 });
+  const middle = (i) => { const a = dotAt(M.slots[i].a), b = dotAt(M.slots[i].b); return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }; };
+  const nearest = (at) => {
+    let best = -1, least = 32;
+    M.slots.forEach((_, i) => { const m = middle(i), d = Math.hypot(at.x - m.x, at.y - m.y); if (i !== M.BATTERY && d < least) { best = i; least = d; } });
+    return best;
+  };
+
+  function settle(ui, note) {
+    solved = M.solve(board);
+    ui.out.set("total", `${solved.battery.toFixed(2)} A`);
+    const lamps = board.flatMap((piece, i) => (piece?.kind === "bulb" ? [Math.abs(solved.through[i])] : []));
+    ui.out.set("each", lamps.length ? lamps.map((a) => `${a.toFixed(2)} A`).join(", ") : "no bulbs yet");
+    if (solved.blown) ui.say("A path with no bulb in it joins the battery's two ends: a huge current, and the fuse blew. Take that path apart.");
+    else if (M.puzzles[puzzle].done(board)) {
+      ui.say(`Solved: ${M.puzzles[puzzle].ask} Press Next puzzle.`);
+      ui.done();
+    } else ui.say(note ?? `Puzzle ${puzzle + 1} of ${M.puzzles.length}: ${M.puzzles[puzzle].ask}`);
+  }
+
+  // The tool in hand, used on one place. A finger drawn across places only lays or erases
+  function use(ui, i, drawn) {
+    if (i < 0 || i === last) return;
+    last = i;
+    const piece = board[i];
+    if (tool === "erase") board[i] = null;
+    else if (!piece || (piece.kind !== tool && !drawn)) board[i] = { kind: tool };
+    else if (!drawn && piece.kind === "bulb") board[i] = { ...piece, out: !piece.out };
+    else if (!drawn && piece.kind === "switch") board[i] = { ...piece, open: !piece.open };
+    else if (!drawn) board[i] = null;
+    settle(ui);
+  }
+
+  function buildControls(ui) {
+    for (const [key, label] of Object.entries(TOOLS)) ui.button(label, () => { tool = key; ui.rebuild(); }, { on: tool === key, key });
+    ui.button("Next puzzle", () => { puzzle = (puzzle + 1) % M.puzzles.length; settle(ui); });
+    ui.button("Clear", () => { board = M.slots.map(() => null); settle(ui); });
+  }
+
+  function drawBoard(ui, g) {
+    const { W, H } = ui;
+    g.fillStyle = Chalk.board;
+    g.fillRect(0, 0, W, H);
+    const line = (a, b, color, width) => { g.strokeStyle = color; g.lineWidth = width; g.beginPath(); g.moveTo(a.x, a.y); g.lineTo(b.x, b.y); g.stroke(); };
+    M.slots.forEach((slot, i) => {
+      const a = dotAt(slot.a), b = dotAt(slot.b), m = middle(i), piece = board[i], amps = solved.through[i];
+      if (i === M.BATTERY) {
+        line(a, b, Chalk.chalk, 3);
+        g.fillStyle = Chalk.green;
+        g.beginPath(); g.roundRect(m.x - 22, m.y - 32, 44, 64, 6); g.fill();
+        const ink = SimKit.on(Chalk.green);
+        text(g, "+", m.x, m.y - 14, ink, 18);
+        text(g, "3 V", m.x, m.y + 5, ink, 13);
+        text(g, "−", m.x, m.y + 24, ink, 18);
+        return;
+      }
+      if (!piece) { g.setLineDash([3, 7]); line(a, b, Chalk.grid, 2); g.setLineDash([]); return; }
+      if (piece.kind === "switch" && piece.open) {
+        const part = (f) => ({ x: a.x + (b.x - a.x) * f, y: a.y + (b.y - a.y) * f });
+        line(a, part(0.3), Chalk.chalk, 3);
+        line(part(0.7), b, Chalk.chalk, 3);
+        line(part(0.3), { x: part(0.65).x + (a.y === b.y ? 0 : 16), y: part(0.65).y - (a.y === b.y ? 16 : 0) }, Chalk.pink, 3);
+      } else line(a, b, Chalk.chalk, 3);
+      if (Math.abs(amps) > M.LIT) {
+        const long = Math.hypot(b.x - a.x, b.y - a.y);
+        for (let d = (((moved * amps * 70) % 22) + 22) % 22; d < long; d += 22) dot(g, a.x + ((b.x - a.x) * d) / long, a.y + ((b.y - a.y) * d) / long, 3.5, Chalk.yellow);
+      }
+      if (piece.kind === "switch") { const end = (f) => dot(g, a.x + (b.x - a.x) * f, a.y + (b.y - a.y) * f, 5, Chalk.chalk); end(0.3); end(0.7); }
+      if (piece.kind === "bulb") {
+        const glow = piece.out ? 0 : Math.min(1, Math.abs(amps) / (M.VOLTS / M.OHMS));
+        if (glow > 0.1) { g.globalAlpha = 0.3 * glow; dot(g, m.x, m.y, 20 + 12 * glow, Chalk.yellow); g.globalAlpha = 1; }
+        dot(g, m.x, m.y, 17, Chalk.board);
+        if (glow > 0.1) { g.globalAlpha = glow; dot(g, m.x, m.y, 17, Chalk.yellow); g.globalAlpha = 1; }
+        g.strokeStyle = piece.out ? Chalk.pink : Chalk.chalk;
+        g.lineWidth = 2.5;
+        g.beginPath(); g.arc(m.x, m.y, 17, 0, 7); g.stroke();
+        if (piece.out) text(g, "out", m.x, m.y + 4, Chalk.pink, 12);
+        else { g.beginPath(); g.moveTo(m.x - 10, m.y - 10); g.lineTo(m.x + 10, m.y + 10); g.moveTo(m.x - 10, m.y + 10); g.lineTo(m.x + 10, m.y - 10); g.stroke(); }
+      }
+    });
+    for (let n = 0; n < M.COLS * M.ROWS; n++) { const p = dotAt(n); dot(g, p.x, p.y, 5, Chalk.dim); }
+    if (document.activeElement === document.querySelector("canvas")) {
+      const m = middle(cursor);
+      g.strokeStyle = Chalk.blue;
+      g.lineWidth = 2;
+      g.strokeRect(m.x - 22, m.y - 22, 44, 44);
+    }
+  }
 
   function words(ui) {
     const each = list();
@@ -45,12 +138,18 @@
       { task: "Two bulbs in one loop. Tap one to unscrew it. What happens to the other?" },
       { task: "Now each bulb has its own path. Unscrew one again. What changed?" },
       { task: "Add bulbs, one way and the other. What happens to the battery's current?" },
-      { task: "Lay a bare wire across. Where did the current go, and what saved the battery?" },
-      { task: "Everything together.", name: "Everything", all: true },
+      { task: "Build your own. Pick a piece, then tap or draw between the dots. Tap a bulb or switch again to work it.", name: "Build" },
+      { task: "The ready-made circuits, with everything: both wirings, up to three bulbs, and a bare wire to try.", name: "Everything", all: true },
     ],
-    view: (ui, css) => (css < 600 ? [340, 250] : [560, 250]),
+    view: (ui, css) => (ui.step === BUILD ? [340, 262] : css < 600 ? [340, 250] : [560, 250]),
     reset(ui) {
-      if (ui.step < 4) { parallel = ui.step === 1 || ui.step === 3; count = 2; }
+      if (ui.step === BUILD) {
+        // What the learner built stays until they clear it
+        ui.out = SimKit.readouts(ui.readouts, { total: "Battery current", each: "Current in each bulb" });
+        settle(ui);
+        return;
+      }
+      if (ui.step < 4) { parallel = ui.step === 1; count = 2; }
       out = [false, false, false];
       short = blown = false;
       moved = 0;
@@ -59,19 +158,19 @@
       ui.say(parallel ? "Parallel: each bulb has its own path." : "Series: one path through every bulb.");
     },
     controls(ui) {
+      if (ui.step === BUILD) return buildControls(ui);
       if (ui.has(2)) {
         ui.button("Series", () => wiring(ui, false), { on: !parallel });
         ui.button("Parallel", () => wiring(ui, true), { on: parallel });
       }
       for (let i = 0; i < count; i++) ui.button(out[i] ? `Screw ${i + 1} back` : `Unscrew ${i + 1}`, () => unscrew(ui, i), { key: `bulb${i}` });
-      if (ui.has(3)) {
+      if (ui.has(4)) {
         if (blown) ui.button("New fuse", () => { short = blown = false; ui.rebuild(); words(ui); ui.say("Bare wire taken away, and a new fuse in."); }, { key: "short" }).classList.add("primary");
         else ui.button("Lay a bare wire", () => {
           short = blown = true;
           ui.rebuild();
           words(ui);
           ui.say("A bare wire is an easy path, so a huge current rushed through it, and the fuse blew.");
-          if (ui.step === 3) ui.done();
         }, { key: "short" });
       }
       ui.time();
@@ -87,20 +186,53 @@
     tick(ui, dt) {
       moved += dt;
     },
+    move(ui, at) {
+      if (laying) use(ui, nearest(at), true);
+    },
+    up() {
+      laying = false;
+    },
     hit(ui, at) {
+      // With a wire or the eraser in hand a finger draws; otherwise the board only takes a finger on a place
+      if (ui.step === BUILD) return nearest(at) >= 0;
       return Array.from({ length: count }, (_, i) => spot(ui, i)).some((s) => Math.hypot(at.x - s.x, at.y - s.y) < 34);
     },
     down(ui, at) {
+      if (ui.step === BUILD) {
+        last = -1;
+        cursor = nearest(at);
+        use(ui, cursor, false);
+        laying = tool === "wire" || tool === "erase";
+        return;
+      }
       const i = Array.from({ length: count }, (_, k) => spot(ui, k)).findIndex((s) => Math.hypot(at.x - s.x, at.y - s.y) < 34);
       if (i >= 0) unscrew(ui, i);
     },
     key(ui, key) {
+      if (ui.step === BUILD) {
+        const way = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[key];
+        if (way) {
+          // On to the nearest place in that direction
+          const here = middle(cursor);
+          let best = cursor, least = Infinity;
+          M.slots.forEach((_, k) => {
+            const m = middle(k), along = (m.x - here.x) * way[0] + (m.y - here.y) * way[1], aside = Math.abs((m.x - here.x) * way[1]) + Math.abs((m.y - here.y) * way[0]);
+            if (k !== M.BATTERY && along > 1 && along + 2 * aside < least) { best = k; least = along + 2 * aside; }
+          });
+          cursor = best;
+        } else if (key === "Enter" || key === " ") {
+          last = -1;
+          use(ui, cursor, false);
+        } else return false;
+        return true;
+      }
       const i = Number(key) - 1;
       if (!(i >= 0 && i < count)) return false;
       unscrew(ui, i);
       return true;
     },
     draw(ui, g) {
+      if (ui.step === BUILD) return drawBoard(ui, g);
       const { W, H } = ui, TOP = parallel ? 44 : 56, BOT = 210, LEFT = 46, RIGHT = W - 28;
       g.fillStyle = Chalk.board;
       g.fillRect(0, 0, W, H);
@@ -163,7 +295,7 @@
       text(g, "+", LEFT, 118, ink, 18);
       text(g, "3 V", LEFT, 139, ink, 14);
       text(g, "−", LEFT, 162, ink, 18);
-      if (ui.has(3)) {
+      if (ui.has(4)) {
         g.fillStyle = Chalk.board;
         g.fillRect(LEFT - 9, 66, 18, 24);
         g.strokeStyle = blown ? Chalk.pink : Chalk.chalk;

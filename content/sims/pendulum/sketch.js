@@ -92,7 +92,8 @@
   function frame(ui) {
     const narrow = ui.W < 600;
     const w = narrow ? ui.W : ui.W / 2, h = narrow ? ui.H - 108 : ui.H;
-    const scale = Math.min((h - 70) / 2, (w / 2 - 24) / (2 * Math.sin(deg(Math.max(set.start, 30)))));
+    // True to scale up to 1.2 m; a longer string shrinks the picture to fit
+    const scale = Math.min((h - 70) / Math.max(set.length, 1.2), (w / 2 - 24) / (2 * Math.sin(deg(Math.max(set.start, 30)))));
     const px = w / 2, py = 28, len = set.length * scale;
     return { narrow, w, h, scale, px, py, len, bx: px + len * Math.sin(bob.angle), by: py + len * Math.cos(bob.angle) };
   }
