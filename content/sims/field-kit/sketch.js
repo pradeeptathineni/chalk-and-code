@@ -14,6 +14,7 @@ let books = Object.fromEntries(K.order.map((s) => [s, { log: [], claim: null, wo
 let last = null; // the newest reading, for the picture: { station, target, value, ..., born }
 let restored = window.parent === window;
 let touched = false;
+let allOut = K.order.includes(ask.get("tool"));
 let sketch;
 
 const label = (station, target) => (target === -1 ? K.stations[station].control : target === 99 ? "The glowing tube" : K.stations[station].suspects[target]);
@@ -68,7 +69,13 @@ const grade = (v) => (!v ? "not filed" : v.grade === "strong" ? "holds, and stro
 function render() {
   const s = K.stations[at];
   const book = books[at];
-  for (const b of $("stations").children) b.setAttribute("aria-pressed", String(b.dataset.key === at));
+  // The instruments come out of the case one at a time: the next arrives once the one before has taken a reading
+  for (const b of $("stations").children) {
+    const i = K.order.indexOf(b.dataset.key);
+    if (i < 0) { b.style.display = allOut ? "none" : ""; continue; }
+    b.setAttribute("aria-pressed", String(b.dataset.key === at));
+    b.style.display = allOut || i === 0 || b.dataset.key === at || books[K.order[i - 1]].log.length || books[b.dataset.key].log.length ? "" : "none";
+  }
   $("ask").textContent = s.ask;
   // Targets: the control first, then the tube (spectroscope only), then the suspects
   const targets = $("targets");
@@ -143,6 +150,8 @@ function keeping() {
       }
       last = null;
       render();
+      allOut = true;
+      render();
       say("Your evidence file is back, in the same room. Carry on where you stopped.");
       if (sketch) sketch.redraw();
     }
@@ -183,6 +192,15 @@ new p5((p) => {
       const b = SimKit.button($("stations"), { label: K.stations[key].name, onClick: () => { at = key; last = null; say(`${K.stations[key].name}. Start with the control: ${K.stations[key].control.toLowerCase()}.`); render(); p.redraw(); } });
       b.dataset.key = key;
     }
+    SimKit.button($("stations"), { label: "Open the whole case", onClick: () => { allOut = true; render(); } });
+    // Where the picture shows the things themselves, a tap on one points the instrument at it
+    const thingAt = (e) => {
+      const box = canvas.elt.getBoundingClientRect();
+      const x = ((e.clientX - box.left) / box.width) * W;
+      const xs = at === "geiger" || at === "heat" ? spots(3) : at === "gauge" ? [0, 1, 2].map((i) => W * (narrow ? 0.66 : 0.58) + i * (narrow ? 52 : 110)) : [];
+      return xs.findIndex((cx) => Math.abs(x - cx) < (at === "gauge" ? 26 : 55));
+    };
+    canvas.elt.addEventListener("click", (e) => { const i = thingAt(e); if (i >= 0) measure(i); });
     $("fileIt").addEventListener("click", fileIt);
     $("clear").addEventListener("click", () => { books[at] = { log: [], claim: null, words: "", verdict: null }; last = null; touched = true; say("This logbook is empty again."); render(); p.redraw(); });
     $("words").addEventListener("input", () => { books[at].words = $("words").value.slice(0, 160); touched = true; });

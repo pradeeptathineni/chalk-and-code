@@ -35,10 +35,11 @@ let mystery = null; // the color to match, or null
 let nextMystery = 0;
 let shown = false; // whether the mystery's code is showing
 let readouts, viewBtns, btns;
+let groups = 1; // how many groups of four bits are on show: the second arrives when asked for, or when a count passes F
 
 function setView(v) {
   view = VIEWS.includes(v) ? v : "byte";
-  focus = 0;
+  focus = v === "color" || groups > 1 ? 0 : 4;
   const box = document.getElementById("readouts");
   box.textContent = "";
   readouts = SimKit.readouts(box, view === "byte" ? { one: "Bits", two: "Hex", three: "Decimal", four: "Target" } : { one: "Code", two: "Red, green, blue", three: "Mystery color" });
@@ -65,6 +66,8 @@ function refresh() {
   if (!btns) return;
   document.getElementById("hint").textContent = HINTS[view];
   document.getElementById("title").textContent = TITLES[view];
+  if (byte > 15 || (target !== null && target > 15)) groups = 2;
+  btns.more.style.display = view === "byte" && groups === 1 ? "" : "none";
   viewBtns.forEach((btn, i) => {
     const on = VIEWS[i] === view;
     btn.className = on ? "primary" : "";
@@ -107,6 +110,14 @@ new p5((p) => {
     viewBtns = [SimKit.button(views, { label: "A byte", onClick: () => setView("byte") }), SimKit.button(views, { label: "A color", onClick: () => setView("color") })];
     const row = document.getElementById("buttons");
     btns = {
+      more: SimKit.button(row, {
+        label: "Add four more bits",
+        onClick: () => {
+          groups = 2;
+          refresh();
+          document.getElementById("stage").focus();
+        },
+      }),
       up: SimKit.button(row, {
         label: "Add 1",
         primary: true,
@@ -178,7 +189,7 @@ new p5((p) => {
       if (view === "byte") {
         if (y < BIT.y - 8 || y > BIT.y + BIT.h + 8) return;
         BIT.xs.forEach((bx, i) => {
-          if (x >= bx - 2 && x <= bx + BIT.w + 2) {
+          if ((groups > 1 || i > 3) && x >= bx - 2 && x <= bx + BIT.w + 2) {
             focus = i;
             flipBit(i);
           }
@@ -197,7 +208,8 @@ new p5((p) => {
       const count = view === "byte" ? 8 : 6;
       if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
         e.preventDefault();
-        focus = (focus + (e.key === "ArrowLeft" ? count - 1 : 1)) % count;
+        const first = view === "byte" && groups === 1 ? 4 : 0;
+        focus = first + ((focus - first + (e.key === "ArrowLeft" ? count - first - 1 : 1)) % (count - first));
       } else if (view === "byte" && (e.key === "Enter" || e.key === " ")) {
         e.preventDefault();
         flipBit(focus);
@@ -223,6 +235,7 @@ new p5((p) => {
     const { high, low } = H.halves(byte);
     // The bits, in two groups of four, each under its place value
     BIT.xs.forEach((x, i) => {
+      if (groups === 1 && i < 4) return;
       const on = all[i] === "1";
       words(String([8, 4, 2, 1][i % 4]), x + BIT.w / 2, BIT.y - 16, 19, Chalk.dim, p.CENTER);
       p.stroke(on ? Chalk.yellow : Chalk.dim);
@@ -240,6 +253,12 @@ new p5((p) => {
     // Each group's digit under it
     [high, low].forEach((n, g) => {
       const left = BIT.xs[g * 4];
+      if (groups === 1 && g === 0) {
+        words("Four bits make", left + 107, 150, 20, Chalk.dim, p.CENTER);
+        words("one hex digit.", left + 107, 176, 20, Chalk.dim, p.CENTER);
+        words("Count past F to see more.", left + 107, 214, 18, Chalk.dim, p.CENTER);
+        return;
+      }
       const mid = left + 107;
       p.stroke(Chalk.dim);
       p.strokeWeight(2);
@@ -252,7 +271,7 @@ new p5((p) => {
       words(n > 9 ? `${H.digit(n)} stands for ${n}` : `worth ${n}`, mid, 214, 19, Chalk.chalk, p.CENTER);
       words(g === 0 ? "the sixteens digit" : "the ones digit", mid, 238, 18, Chalk.dim, p.CENTER);
     });
-    words(`Hex ${H.hex(byte)} is ${H.sum(byte)}`, W / 2, 276, 21, Chalk.chalk, p.CENTER);
+    words(groups === 1 ? `${all.slice(4)} is the digit ${H.digit(low)}` : `Hex ${H.hex(byte)} is ${H.sum(byte)}`, W / 2, 276, 21, Chalk.chalk, p.CENTER);
     if (target !== null) {
       const done = byte === target;
       words(done ? `You made ${H.hex(target)}. Press New target for another.` : `Target: make ${H.hex(target)}`, W / 2, 308, 20, done ? Chalk.green : Chalk.yellow, p.CENTER);
@@ -261,7 +280,7 @@ new p5((p) => {
     H.table.forEach((row, n) => {
       const x = GRID.left + (n % 4) * GRID.w;
       const y = GRID.top + Math.floor(n / 4) * GRID.h;
-      const on = n === high || n === low;
+      const on = n === low || (groups > 1 && n === high);
       if (on) {
         p.noFill();
         p.stroke(Chalk.yellow);

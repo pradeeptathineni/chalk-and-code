@@ -74,6 +74,15 @@ new p5((p) => {
     p.textFont("Helvetica");
     p.noLoop();
     caseButtons = keys.map((k) => SimKit.button(document.getElementById("cases"), { label: Analyzer.CASES[k].title, onClick: () => open(k) }));
+    const breaker = document.getElementById("cut");
+    breaker.append(new Option("none", ""));
+    for (const name of Analyzer.LINES) breaker.append(new Option(Machine.SIGNALS[name].name, name));
+    breaker.addEventListener("change", () => {
+      if (!breaker.value) return open("healthy");
+      Analyzer.cut(breaker.value);
+      delete found.yours;
+      open("yours");
+    });
     const moves = document.getElementById("moves");
     SimKit.button(moves, { label: "First tick", onClick: () => move(1) });
     SimKit.button(moves, { label: "Previous tick", onClick: () => move(marker - 1) });

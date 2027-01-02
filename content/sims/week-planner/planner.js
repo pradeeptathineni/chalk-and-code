@@ -17,6 +17,7 @@
   let timer = 0;
   // Words typed into a box change the checks and the page in place, so the box keeps its cursor. Anything else draws the step again.
   function changed(redraw = true) {
+    played = [];
     clearTimeout(timer);
     timer = setTimeout(() => { if (!W.empty(s)) keep.keep(W.pack(s), W.words(s)); }, 1500);
     if (redraw) draw(); else { $("checks")?.replaceWith(checks()); $("words") && ($("words").textContent = W.words(s) || "Nothing written yet."); }
@@ -42,6 +43,25 @@
     h("pre", { class: "page", id: "words" }, W.words(s) || "Nothing written yet."),
     h("button", { type: "button", id: "copy", onclick: () => { if (keep.framed) keep.keep(W.pack(s), W.words(s), true); else { const a = h("a", { href: URL.createObjectURL(new Blob([W.words(s)], { type: "text/plain" })), download: "study-plan.txt" }); a.click(); } } }, "Keep a copy")]);
 
+  // ---- Playing the week: the plan itself is not changed
+  let played = [];
+  function play() {
+    const w = s.week, d = played.length, last = played[d - 1];
+    const roll = () => {
+      const surprise = Math.floor(Math.random() * W.SURPRISES.length);
+      played.push({ surprise, ...W.playDay(w, d, last ? last.carry : 0, surprise) });
+      draw();
+      $("play-next")?.focus();
+    };
+    const total = played.reduce((t, x) => t + x.done, 0), left = last ? last.carry : 0;
+    return [
+      h("p", { class: "small" }, "Live the week one day at a time. Blocks that don't fit slide to the next day. Your plan stays as you made it."),
+      h("ul", { class: "plain", id: "played" }, played.map((x, i) => h("li", {}, h("b", {}, W.DAY_NAMES[i]), `: ${W.SURPRISES[x.surprise].say} ${x.due ? `Done ${x.done} of ${x.due} block${x.due === 1 ? "" : "s"}.` : "Nothing was due."}`, x.carry ? h("span", { class: "bad" }, ` ${x.carry} slide${x.carry === 1 ? "s" : ""} on.`) : null))),
+      d < 7 ? h("button", { type: "button", class: "primary", id: "play-next", onclick: roll }, `Live ${W.DAY_NAMES[d]}`)
+        : h("p", { id: "play-end", role: "status" }, h("b", {}, `${total} block${total === 1 ? "" : "s"} done. `), left ? h("span", { class: "bad" }, `${left} never found a day. More spare time, or an earlier start, might have saved them.`) : h("span", { class: "good" }, "Nothing was left over.")),
+      d ? h("button", { type: "button", id: "play-again", onclick: () => { played = []; draw(); $("play-next")?.focus(); } }, "Start the week again") : null];
+  }
+
   // ---- A week
   function weekStep() {
     const w = s.week, mine = W.named(w);
@@ -64,6 +84,7 @@
         h("div", { class: "grid", id: "sums", "aria-label": "Minutes planned of minutes free" }, W.DAYS.map((_, d) => { const used = W.dayMinutes(w, d), free = W.FREE[w.free[d]]; return h("span", { class: `sum ${used > free ? "bad" : ""}` }, `${used}/${free}`); })),
         h("p", { class: "small" }, "Under each day: minutes planned / minutes free.")) : null,
       checks(),
+      mine.length ? fold("play", "Play the week", "with surprises", play) : null,
       mine.length ? fold("lose", "Lose a day", "does the week still hold?", () => [
         pick("The day that goes wrong", "lost-day", lostDay, [["", "Choose\u2026"], ...W.DAY_NAMES.map((n, d) => [d, n])], (v) => { lostDay = v; draw(); $("lost-day")?.focus(); }),
         lost ? h("p", { id: "lost" }, lost.need === 0 ? "Nothing was planned that day, so nothing is lost." : h("span", {}, h("b", {}, `${lost.need} block${lost.need > 1 ? "s" : ""} lost`), ` (${lost.lost.map((x) => `${x.name} ${x.blocks}`).join(", ")}). `,

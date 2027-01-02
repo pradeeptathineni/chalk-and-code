@@ -59,6 +59,14 @@ const CASES = {
   },
 };
 
+// The learner's own fault: one control line pulled off its pin in the machine that adds. It becomes the case "yours"
+function cut(line) {
+  const build = withBuild((b) => {
+    for (const part of Object.values(b)) for (const [pin, wired] of Object.entries(part.pins)) if (wired === line) part.pins[pin] = null;
+  });
+  CASES.yours = { title: "Your broken wire", meant: ADD, bytes: ADD, build, kind: "wire", story: `You pulled the wire for "${Machine.SIGNALS[line].name}" off its pin, and the capture has run. Find the first tick that differs from a healthy machine, if one does.` };
+}
+
 const record = (key) => capture(CASES[key].bytes, CASES[key].build);
 const meantRecord = (key) => capture(CASES[key].meant, null);
 const same = (x, y) => x && y && x.bus === y.bus && x.fight === y.fight && x.on.length === y.on.length && x.on.every((line) => y.on.includes(line));
@@ -138,7 +146,7 @@ function listing(key) {
   return lines;
 }
 
-return { LINES, DEPTH, CASES, capture, record, meantRecord, firstWrong, sayTick, sayFault, judge, nextOn, sampled, listing };
+return { LINES, DEPTH, CASES, cut, capture, record, meantRecord, firstWrong, sayTick, sayFault, judge, nextOn, sampled, listing };
 })();
 
 // Lets a test load this file with Node; in a page it is a plain script and `Analyzer` is a global

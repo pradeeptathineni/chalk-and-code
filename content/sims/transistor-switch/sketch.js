@@ -10,8 +10,11 @@ const W = 960;
 const H = 560;
 
 // Keep button labels and short readout names in the same order as keys 1 through 4
-const MODES = ["One transistor", "NOT", "NAND", "AND"];
-const NAMES = ["ONE", "NOT", "NAND", "AND"];
+const MODES = ["One transistor", "NOT", "NAND", "AND", "Build it"];
+const NAMES = ["ONE", "NOT", "NAND", "AND", "YOURS"];
+// Build it: what the learner has put in the upper and lower places between the supply and ground
+const PLACES = ["", "p", "n"];
+let built = ["", ""];
 
 // Shared state: chosen circuit, the two inputs, and which truth table rows were tried
 let mode = 1;
@@ -26,10 +29,13 @@ let autoStart = 0;
 // Keep the controls and switch positions handy for input changes
 let readouts, modeBtns, abtn, bbtn, autoBtn;
 let hits = []; // click targets, rebuilt every frame
+let placeBtns = [];
 
 
 // NAND and AND have two inputs; ONE and NOT have one
-const twoInputs = () => mode >= 2;
+const twoInputs = () => mode === 2 || mode === 3;
+// Whether the part in a place of the built circuit conducts
+const closed = (kind, a) => (kind === "n" ? a === 1 : kind === "p" ? a === 0 : false);
 
 
 // Key for the current input row, matching the keys of the truth table rows
@@ -45,6 +51,10 @@ function rowsOf() {
 // Use the same output for the diagram, readouts, and truth table
 function outFor(a, b) {
   if (mode === 0) return a;
+  if (mode === 4) {
+    const up = closed(built[0], a), down = closed(built[1], a);
+    return up && down ? "short" : up ? 1 : down ? 0 : "float";
+  }
   if (mode === 1) return 1 - a;
 
   // Only two high inputs make NAND low, and AND reverses that result
@@ -72,6 +82,14 @@ function flip(which) {
 }
 
 
+// Puts the next kind of part in a place of the built circuit
+function swap(i) {
+  built[i] = PLACES[(PLACES.indexOf(built[i]) + 1) % PLACES.length];
+  visited = new Set();
+  stopAuto();
+  refresh();
+}
+
 // Ends the "Try every row" tour so a manual change is not overwritten
 function stopAuto() {
   auto = false;
@@ -82,6 +100,10 @@ function stopAuto() {
 // Updates button labels and highlights to match the current state
 function refresh() {
   if (!abtn) return;
+  placeBtns.forEach((b, i) => {
+    b.style.display = mode === 4 ? "" : "none";
+    b.textContent = `${i ? "Lower" : "Upper"} place: ${built[i] ? `${built[i]}-type` : "empty"}`;
+  });
 
   // Give keyboard and screen reader users the same selection as the highlighted button
   modeBtns.forEach((b, i) => {
@@ -118,6 +140,7 @@ new p5((p) => {
     modeBtns = MODES.map((m, i) => SimKit.button(buttons, { label: m, onClick: () => setMode(i) }));
     abtn = SimKit.button(buttons, { label: "", onClick: () => flip("A") });
     bbtn = SimKit.button(buttons, { label: "", onClick: () => flip("B") });
+    placeBtns = [0, 1].map((i) => SimKit.button(buttons, { label: "", onClick: () => swap(i) }));
 
     // Start each tour at the first row or stop on the current one
     autoBtn = SimKit.button(buttons, {
@@ -140,19 +163,22 @@ new p5((p) => {
       const x = ((e.clientX - r.left) * W) / r.width;
       const y = ((e.clientY - r.top) * H) / r.height;
 
+      const near = (h) => Math.abs(x - h.x) < 50 && Math.abs(y - h.y) < 50;
+      const empty = hits.find((h) => h.place !== undefined && near(h));
+      if (empty) return swap(empty.place);
       // Allow a little space around each switch for fingertips
       for (const h of hits) {
         if (Math.abs(x - h.x) < 50 && Math.abs(y - h.y) < 50) return flip(h.input);
       }
     });
 
-    // A and B flip the inputs; 1 to 4 pick the circuit
+    // A and B flip the inputs; 1 to 5 pick the circuit
     document.addEventListener("keydown", (e) => {
       if (e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
       const k = e.key.toLowerCase();
       if (k === "a") flip("A");
       else if (k === "b") flip("B");
-      else if (k >= "1" && k <= "4") setMode(Number(k) - 1);
+      else if (k >= "1" && k <= "5") setMode(Number(k) - 1);
     });
   };
 
@@ -186,7 +212,8 @@ new p5((p) => {
     if (mode === 0) drawOne();
     else if (mode === 1) drawNot(q);
     else if (mode === 2) drawNand(q);
-    else drawAnd(q);
+    else if (mode === 3) drawAnd(q);
+    else drawBuild(q);
     rails();
     drawTable();
 
@@ -235,10 +262,15 @@ new p5((p) => {
     p.textAlign(p.LEFT, p.BOTTOM);
     p.fill(Chalk.yellow);
     p.text("supply (1)", 44, 54);
-    p.textAlign(p.LEFT, p.TOP);
     p.fill(Chalk.blue);
-    // Above the line on a phone, where the note below needs the room
-    p.text("ground (0)", 44, p.lineOf(16) > 20 ? 484 : 518);
+    // Above its line on a phone, where the note below needs the room
+    if (SimKit.small(p)) {
+      p.textAlign(p.RIGHT, p.BOTTOM);
+      p.text("ground (0)", 700, 504);
+    } else {
+      p.textAlign(p.LEFT, p.TOP);
+      p.text("ground (0)", 44, 515);
+    }
   }
 
 
@@ -276,20 +308,21 @@ new p5((p) => {
     p.fill(on ? Chalk.green : Chalk.pink);
     p.textSize(13);
     p.textAlign(p.LEFT, p.CENTER);
-    p.text(`${kind}-type`, cx + 44, cy + 2 - p.lineOf(16));
-    p.text(p.lineOf(16) > 20 ? `${name} = ${gv}` : `gate ${name} = ${gv}`, cx + 44, cy + 2); // short where two stand close on a phone
-    p.text(on ? "ON" : "OFF", cx + 44, cy + 2 + p.lineOf(16));
+    const small = SimKit.small(p), line = small ? 34 : 16;
+    p.text(`${kind}-type`, cx + 44, cy + 2 - line);
+    p.text(small ? `${name} = ${gv}` : `gate ${name} = ${gv}`, cx + 44, cy + 2);
+    p.text(on ? "ON" : "OFF", cx + 44, cy + 2 + line);
     return on;
   }
 
 
-  // Draws the one-line explanation at the bottom of the canvas
-  function note(text) {
+  // Draws the one-line explanation at the bottom of the canvas, in fewer words on a phone
+  function note(text, short = text) {
     p.noStroke();
     p.fill(Chalk.dim);
     p.textSize(14);
     p.textAlign(p.LEFT, p.CENTER);
-    p.text(text, 44, 540);
+    p.text(SimKit.small(p) ? short : text, 44, 540);
   }
 
 
@@ -345,7 +378,8 @@ new p5((p) => {
     wire(300, 230, 300, 340, lit ? 0 : 1);
     const on = tr(300, 380, "n", "A", A);
     wire(300, 420, 300, 510, 0);
-    note(on ? "A = 1: the n-type is a closed switch, so current flows through the lamp to ground." : "A = 0: the n-type is an open switch, so no current flows.");
+    if (on) note("A = 1: the n-type is a closed switch, so current flows through the lamp to ground.", "A = 1: the n-type is closed, so current flows.");
+    else note("A = 0: the n-type is an open switch, so no current flows.");
   }
 
 
@@ -404,16 +438,17 @@ new p5((p) => {
     // Show the NAND result directly because there is no second stage
     wire(400, 285, 558, 285, q);
     qBulb(580, 285, q);
-    note(q ? "A path up to the supply is closed, so Q = 1. The series n-types are not both ON." : "Both n-types are ON, so Q is joined to ground. Both p-types are OFF.");
+    if (q) note("A path up to the supply is closed, so Q = 1. The series n-types are not both ON.", "A path up to the supply is closed, so Q = 1.");
+    else note("Both n-types are ON, so Q is joined to ground. Both p-types are OFF.", "Both n-types are ON, so Q is joined to ground.");
   }
 
 
   // AND gate: a NAND stage makes X, then a NOT stage flips X into Q
   function drawAnd(q) {
-    const x = nandBlock(100, 270, 190);
+    const small = SimKit.small(p), x = small ? nandBlock(76, 264, 170) : nandBlock(100, 270, 190);
 
     // The wire carrying X from stage 1 to stage 2, with its label
-    wire(270, 285, 450, 285, x);
+    wire(small ? 264 : 270, 285, 450, 285, x);
     wire(450, 170, 450, 400, x);
     wire(450, 170, 484, 170, x);
     wire(450, 400, 484, 400, x);
@@ -427,7 +462,8 @@ new p5((p) => {
     p.text(`X = ${x}`, 334, 270);
     p.fill(Chalk.dim);
     p.textSize(13);
-    if (p.lineOf(16) < 20) {
+    // The note below says it on a phone
+    if (!small) {
       p.text("X goes to both gates", 318, 300);
       p.text("of the NOT stage", 334, 316);
     }
@@ -445,7 +481,49 @@ new p5((p) => {
     wire(nx, 285, 628, 285, q);
     dot(nx, 285);
     qBulb(650, 285, q);
-    note("Stage 1 is NAND and makes X. Stage 2 is NOT and flips X into Q.");
+    note("Stage 1 (left) is NAND and makes X. Stage 2 (right) is NOT and flips X into Q.", "Left: NAND makes X. Right: NOT flips X into Q.");
+  }
+
+  // Two empty places. A tap puts a p-type, an n-type, or nothing in each, and Q shows what that does
+  function drawBuild(q) {
+    const x = 300;
+    const level = q === 1 || q === 0 ? q : null;
+    [170, 400].forEach((cy, i) => {
+      if (built[i]) tr(x, cy, built[i], "A", A);
+      else {
+        p.noFill();
+        p.stroke(Chalk.dim);
+        p.strokeWeight(2);
+        p.rect(x - 36, cy - 40, 72, 80, 10);
+        p.noStroke();
+        p.fill(Chalk.dim);
+        p.textSize(15);
+        p.textAlign(p.CENTER, p.CENTER);
+        p.text("tap", x, cy);
+      }
+      hits.push({ x, y: cy, place: i });
+    });
+    wire(x, 60, x, 130, 1);
+    wire(x, 210, x, 360, level);
+    wire(x, 440, x, 510, 0);
+    wire(x, 285, 558, 285, level);
+    dot(x, 285);
+    if (level === null) {
+      p.noFill();
+      p.stroke(q === "short" ? Chalk.pink : Chalk.dim);
+      p.strokeWeight(3);
+      p.circle(580, 285, 44);
+      p.noStroke();
+      p.fill(q === "short" ? Chalk.pink : Chalk.dim);
+      p.textSize(18);
+      p.textAlign(p.CENTER, p.CENTER);
+      p.text(q === "short" ? "!" : "?", 580, 285);
+    } else qBulb(580, 285, q);
+    const inverts = outFor(0, 0) === 1 && outFor(1, 0) === 0;
+    if (inverts) note("You built a NOT gate: Q is the opposite of A for both inputs.", "You built a NOT gate.");
+    else if (q === "short") note("Both are ON: the supply is joined straight to ground. That is a short circuit.", "Both ON: a short circuit.");
+    else if (q === "float") note("Nothing joins Q to either rail. It floats, and could read as anything.", "Q floats: joined to nothing.");
+    else note("Make Q the opposite of A. Tap a place to change its part, then try A.", "Make Q the opposite of A.");
   }
 
   // ---------- The truth table ----------
@@ -491,7 +569,7 @@ new p5((p) => {
       p.textSize(23);
       p.fill(Chalk.chalk);
       r.forEach((val, k) => p.text(val, cols[k], y));
-      p.fill(show ? (v ? Chalk.yellow : Chalk.blue) : Chalk.pink);
+      p.fill(show && typeof v === "number" ? (v ? Chalk.yellow : Chalk.blue) : Chalk.pink);
       p.text(show ? v : "?", cols[cols.length - 1], y);
     });
 
@@ -500,6 +578,6 @@ new p5((p) => {
     p.fill(Chalk.dim);
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
-    p.text("Try each row to fill the gaps.", x0, y0 + 22 + rows.length * rh + 14);
+    p.text(SimKit.small(p) ? "Fill in each ?" : "Try each row to fill in the ?", x0, y0 + 22 + rows.length * rh + 14);
   }
 });

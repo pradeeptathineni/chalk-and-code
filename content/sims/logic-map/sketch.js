@@ -88,6 +88,7 @@ function setView(v) {
   clearWork();
 }
 function setRow(r) {
+  used.add("input");
   row = r;
   if (view === "rules") tested.add(r);
   refresh();
@@ -97,6 +98,7 @@ function flipInput(i) {
   setRow(row ^ (1 << (count - 1 - i)));
 }
 function flipOutput(r) {
+  used.add("table");
   outputs[r] = outputs[r] ? 0 : 1;
   tableName = "";
   picked = new Set();
@@ -120,6 +122,7 @@ function pick(r) {
   refresh();
 }
 function circle() {
+  used.add("map");
   const verdict = M.judgeBlock([...picked], outputs, n);
   if (!verdict.ok) said = verdict.why;
   else if (circles.some((t) => t.join() === verdict.term.join())) said = "That circle is already drawn.";
@@ -131,6 +134,7 @@ function circle() {
   refresh();
 }
 function undo() {
+  used.add("map");
   circles.pop();
   said = "";
   refresh();
@@ -146,6 +150,8 @@ function testAll() {
   refresh();
 }
 
+// Each view opens with its one action. The other buttons arrive once it has been used
+const used = new Set();
 // Brings the buttons, the hint and the readouts in line with the state
 function refresh() {
   if (!btns) return;
@@ -172,14 +178,17 @@ function refresh() {
     btn.setAttribute("aria-pressed", key === tableName ? "true" : "false");
   });
   pairPick.parentElement.style.display = rules ? "" : "none";
-  btns.all.style.display = rules ? "" : "none";
-  btns.flip.style.display = view === "table" ? "" : "none";
-  btns.size.style.display = rules ? "none" : "";
+  btns.all.style.display = rules && tested.size ? "" : "none";
+  btns.flip.style.display = view === "table" && used.has("input") ? "" : "none";
+  const more = used.has(view === "map" ? "map" : "table");
+  btns.size.style.display = !rules && more ? "" : "none";
+  if (!more && view === "table") document.getElementById("starts").style.display = "none";
   btns.size.textContent = view === "table" ? `Inputs: ${n} (change to ${n === 2 ? 3 : 2})` : `Inputs: ${n} (change to ${n === 3 ? 4 : 3})`;
-  for (const key of ["circle", "undo", "edit"]) btns[key].style.display = view === "map" ? "" : "none";
+  btns.circle.style.display = view === "map" ? "" : "none";
+  for (const key of ["undo", "edit"]) btns[key].style.display = view === "map" && more ? "" : "none";
   btns.edit.textContent = `Change the table: ${editing ? "on" : "off"}`;
   btns.edit.setAttribute("aria-pressed", editing ? "true" : "false");
-  btns.again.style.display = rules ? "none" : "";
+  btns.again.style.display = !rules && more ? "" : "none";
 
   if (view === "table") {
     const terms = M.termsOfTable(outputs, n);

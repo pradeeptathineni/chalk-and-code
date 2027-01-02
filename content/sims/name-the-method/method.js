@@ -24,6 +24,34 @@
     draw();
   }
 
+  // Set a problem from lists: a thing, what is wanted of it, and the method. Every thing takes every question, so only the
+  // question settles the method. Nothing is typed
+  const THINGS = { pool: "A pool is 4 m by 3 m and 1 m deep.", box: "A sand box is 2 m by 2 m and half a meter deep.", tank: "A fish tank is 1 m by half a meter and half a meter high." };
+  const ASKS = {
+    lid: { say: "How big a sheet covers its top?", method: "area", why: "A sheet lies over a surface." },
+    rim: { say: "How much rubber edging goes round its rim?", method: "perimeter", why: "Edging follows an edge." },
+    fill: { say: "How much does it take to fill it?", method: "volume", why: "Filling takes up a space." },
+  };
+  const mine = { thing: "", ask: "", method: "" };
+  function yours() {
+    const problem = h("p", { class: "ask", id: "mine-problem" }), answer = h("p", { id: "mine-said", role: "status" });
+    const judge = () => {
+      const q = ASKS[mine.ask];
+      problem.textContent = THINGS[mine.thing] && q ? `${THINGS[mine.thing]} ${q.say}` : "Your problem appears here.";
+      answer.textContent = !mine.thing || !q || !mine.method ? "" : mine.method === q.method ? `Yes. ${q.why} Change only the question and see the method change.` : `No: ${q.method}. ${q.why}`;
+    };
+    const pick = (label, key, options) => h("label", { class: "field" }, label, h("select", { id: `mine-${key}`, onchange: (e) => { mine[key] = e.target.value; judge(); } }, [["", "Choose\u2026"], ...options].map(([v, say]) => h("option", { value: v, selected: mine[key] === v }, say))));
+    const card = h("section", { class: "card", "aria-label": "Your own problem" }, h("h2", {}, "Now set one yourself"),
+      h("p", { class: "small" }, "The same thing can need any of the three methods. Pick one and see."),
+      pick("The thing", "thing", Object.entries(THINGS).map(([v, say]) => [v, say.replace(/ is .*/, "")])),
+      pick("What you want to know", "ask", Object.entries(ASKS).map(([v, q]) => [v, q.say])),
+      problem,
+      pick("The method it needs", "method", M.METHODS.map((m) => [m.id, m.name])),
+      answer);
+    judge();
+    return card;
+  }
+
   function draw() {
     const stageEl = $("stage");
     const put = (...kids) => stageEl.replaceChildren(...kids.flat().filter(Boolean)); // a missing part is left out, never printed as "null"
@@ -50,7 +78,8 @@
           h("tr", {}, h("th", {}, "Seconds a problem"), h("td", { id: "b-sec" }, String(b.seconds)), h("td", { id: "m-sec" }, String(m.seconds))))),
       h("p", { id: "verdict" }, M.verdict(b, m)),
       h("p", { class: "small" }, "In the blocks, the problem before told you the method. After the first of each four you didn't have to choose at all."),
-      h("button", { type: "button", id: "again", onclick: again }, "Two new rounds"));
+      h("button", { type: "button", id: "again", onclick: again }, "Two new rounds"),
+      yours());
   }
   draw();
 })();
