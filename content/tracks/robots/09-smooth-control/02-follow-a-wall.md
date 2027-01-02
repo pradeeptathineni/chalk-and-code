@@ -6,7 +6,7 @@ level: 3
 tags: [robots, python, control, sensors]
 track: robots
 unit: smooth-control
-prerequisites: [robots.smooth-control.bigger-error-bigger-move]
+prerequisites: [robots.smooth-control.bigger-error-bigger-move, physics.pushes-and-pulls.force-mass-acceleration, robots.driving.never-quite-square, math.negative-numbers.multiplying-and-dividing-negatives]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 45
 > - turn a side sensor's error into a steering command
 > - explain which way the robot must turn for a positive and a negative error
 > - tune a wall follower and say what it still cannot handle
+
+## From earlier lessons
+
+- From [Bigger error, bigger move](./01-bigger-error-bigger-move.md), unit 9: the smaller the distance left to go, the smaller the move.
+- From [Force, mass and acceleration](../../physics/02-pushes-and-pulls/03-force-mass-acceleration.md), unit 3 of Physics: net force = mass × acceleration, so a mass can't change its motion at once.
+- From [Why the square never comes out square](../02-driving/03-never-quite-square.md), unit 2: code says what to ask of the motors, not what they did.
+- From [Multiplying and dividing negatives](../../math/04-negative-numbers/04-multiplying-and-dividing-negatives.md), unit 5 of Math: when you multiply, same signs give plus and different signs give minus.
+
+What is -3 times 2?
+
+<details><summary>Answer</summary>
+
+-6.
+
+</details>
 
 ## Start here
 
@@ -123,6 +138,17 @@ the robot swings to its ____, ____ the wall
 <details><summary>Answer</summary>
 
 The error is $2400 - 3000 = -600$. The turn is $-600 \times 0.0005 = -0.3$. The robot swings to its right, toward the wall, because it was too far away.
+
+</details>
+
+## Say why
+
+Why steer in proportion to the error? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Near the right gap the turn is gentle, so it doesn't overshoot much.
+- Far off it is hard, so it gets back quickly.
 
 </details>
 

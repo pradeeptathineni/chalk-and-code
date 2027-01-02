@@ -6,7 +6,7 @@ level: 3
 tags: [robots, python, lists, games]
 track: robots
 unit: decide
-prerequisites: [robots.decide.if-and-else, robots.loops-that-dance.build-your-moves]
+prerequisites: [robots.decide.if-and-else, robots.loops-that-dance.build-your-moves, coding.lists-and-text.lists, coding.functions-and-tools.inputs-and-outputs]
 sims: [robot-yard]
 sources:
   - { title: "Python tutorial, lists", url: "https://docs.python.org/3/tutorial/introduction.html#lists", license: "PSF-2.0", use: reference }
@@ -21,6 +21,21 @@ estimatedMinutes: 60
 > - keep a game board in a list
 > - find a winning or blocking move
 > - explain your player's rules in order
+
+## From earlier lessons
+
+- From [If, elif and else](./01-if-and-else.md), unit 6: in one chain, only the first true branch runs.
+- From [Build your own moves](../03-loops-that-dance/02-build-your-moves.md), unit 3: def teaches the word; calling it does the work.
+- From [Lists: many values, one name](../../coding/08-lists-and-text/01-lists.md), unit 8 of Coding: the first item in a list is at position 0.
+- From [Inputs and outputs](../../coding/06-functions-and-your-own-tools/02-inputs-and-outputs.md), unit 6 of Coding: `return` hands a value back.
+
+In a board list, what position is the first square?
+
+<details><summary>Answer</summary>
+
+0.
+
+</details>
 
 ## Start here
 
@@ -114,6 +129,17 @@ X X 9
 <details><summary>Answer</summary>
 
 O holds squares 1 and 5, so square 9 finishes the diagonal. Rule 1 fires: O plays square 9 and wins. In the list that is `board[8] = "O"`.
+
+</details>
+
+## Say why
+
+Why does the rule for winning come before the rule for blocking? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The first rule that fits picks the move.
+- A winning move ends the game, so there is nothing left to block.
 
 </details>
 

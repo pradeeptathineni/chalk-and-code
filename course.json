@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:ad2d2d8e3551e2848be610f77c02ce4a4ad74a4f1be028d3ca7bc00ca0556082",
+  "version": "sha256:dfa828e1ab2ef00cc2b705a235079ebede6fe2188fe6cac52abe5c206a49ae65",
   "units": [
     {
       "id": "math.number-sense",
@@ -617,9 +617,10 @@
       "title": "Pushes and pulls (Physics)",
       "lessons": [
         "physics.pushes-and-pulls.forces-and-balance",
-        "physics.pushes-and-pulls.springs",
         "physics.pushes-and-pulls.friction",
         "physics.pushes-and-pulls.force-mass-acceleration",
+        "physics.space-and-gravity.why-things-fall",
+        "physics.pushes-and-pulls.springs",
         "physics.pushes-and-pulls.forces-in-pairs"
       ]
     },
@@ -660,10 +661,10 @@
       "title": "Waves and sound (Physics)",
       "lessons": [
         "physics.waves-and-sound.vibrations",
+        "physics.waves-and-sound.why-a-swing-keeps-time",
         "physics.waves-and-sound.making-notes",
         "physics.waves-and-sound.echoes",
         "physics.waves-and-sound.standing-waves",
-        "physics.waves-and-sound.why-a-swing-keeps-time",
         "physics.waves-and-sound.resonance",
         "physics.waves-and-sound.doppler"
       ]
@@ -672,7 +673,6 @@
       "id": "physics.space-and-gravity",
       "title": "Space and gravity (Physics)",
       "lessons": [
-        "physics.space-and-gravity.why-things-fall",
         "physics.space-and-gravity.gravity-with-numbers",
         "physics.space-and-gravity.orbits",
         "physics.space-and-gravity.moon-phases",
@@ -893,11 +893,11 @@
       "title": "Parts with personality (Electricity and electronics)",
       "lessons": [
         "electricity.parts-with-personality.leds",
-        "electricity.parts-with-personality.inside-a-diode",
         "electricity.parts-with-personality.motors-and-buzzers",
         "electricity.parts-with-personality.buzzers",
         "electricity.parts-with-personality.sensors",
         "electricity.parts-with-personality.voltage-divider",
+        "electricity.parts-with-personality.inside-a-diode",
         "electricity.parts-with-personality.inside-a-battery"
       ]
     },

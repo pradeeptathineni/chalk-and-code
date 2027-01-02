@@ -19,6 +19,19 @@ estimatedMinutes: 45
 > - say what is kept in every collision and what is kept only in some
 > - explain a rocket, a recoil, and a push-off with the same idea
 
+## From earlier lessons
+
+- From [Momentum: hard to stop](./01-momentum.md), unit 5: momentum is mass times velocity, and force × time is the change in momentum.
+- From [Pushing back: forces come in pairs](../02-pushes-and-pulls/04-forces-in-pairs.md), unit 3: forces come in pairs that are equal and opposite and act on two different things.
+
+A 3 kg cart moves at 2 m/s. What is its momentum?
+
+<details><summary>Answer</summary>
+
+6 kg m/s, in the direction it moves.
+
+</details>
+
 ## Start here
 
 First, one from daily life. A rolling toy car bumps into one that is standing still. What usually happens to the one that was still?
@@ -107,6 +120,17 @@ A 3 kg cart at 1 m/s runs into a 1 kg cart at rest. They stick.
 <details><summary>Answer</summary>
 
 The momentum is 3 kg·m/s and the mass after is 4 kg, so $v = 3 / 4 = 0.75$ m/s.
+
+</details>
+
+## Say why
+
+Why does one cart gain exactly what the other loses? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The two push each other equally hard, in opposite directions.
+- The pushes last the same time, so force times time is the same size for both.
 
 </details>
 

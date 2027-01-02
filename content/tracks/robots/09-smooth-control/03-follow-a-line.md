@@ -6,7 +6,7 @@ level: 3
 tags: [robots, python, control, sensors]
 track: robots
 unit: smooth-control
-prerequisites: [robots.smooth-control.follow-a-wall]
+prerequisites: [robots.smooth-control.follow-a-wall, math.geometry.circles-and-pi, math.ratios-and-rates.unit-rates-and-speed]
 sims: [line-track]
 sources:
   - { title: "Wikipedia, Proportional control", url: "https://en.wikipedia.org/wiki/Proportional_control", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 40
 > - turn a line sensor's reading into an error and a steering command
 > - explain why steering by "left or right" weaves and steering by "how far" does not
 > - work out the turn a bend needs, and predict whether a gain can hold it
+
+## From earlier lessons
+
+- From [Follow a wall](./02-follow-a-wall.md), unit 9: measure, correct, and measure again, with a bigger correction for a bigger error.
+- From [Circles and pi](../../math/07-geometry/05-circles-and-pi.md), unit 9 of Math: the distance around a circle is a little more than three times the distance across.
+- From [Unit rates and speed](../../math/05-ratios-and-rates/02-unit-rates-and-speed.md), unit 6 of Math: speed is the distance for each second.
+
+The error doubles. What does proportional steering do to the correction?
+
+<details><summary>Answer</summary>
+
+It doubles it.
+
+</details>
 
 ## Start here
 
@@ -118,6 +132,17 @@ the robot swings to its ____
 <details><summary>Answer</summary>
 
 A line to the right is a negative error: −2.5 cm. The turn is $-2.5 \times 20 = -50$ degrees a second. Negative is a swing to the right, toward the line.
+
+</details>
+
+## Say why
+
+Why does the robot ride a little off the line in a bend? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A bend needs a steady turn.
+- Proportional steering gives a turn only when there is an error.
 
 </details>
 

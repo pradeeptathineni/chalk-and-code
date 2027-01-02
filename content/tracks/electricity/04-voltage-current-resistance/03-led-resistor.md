@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electricity, led, resistance]
 track: electricity
 unit: voltage-current-resistance
-prerequisites: [electricity.voltage-current-resistance.ohms-law]
+prerequisites: [electricity.voltage-current-resistance.ohms-law, electricity.series-and-parallel.series]
 sims: [ohms-law]
 sources:
   - { title: "Wikipedia, LED circuit (series resistor calculation)", url: "https://en.wikipedia.org/wiki/LED_circuit", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 25
 > - explain why an LED needs a resistor
 > - calculate the resistor from the supply, the LED's voltage and a chosen current
 > - round to a standard value in the safe direction
+
+## From earlier lessons
+
+- From [Ohm's law](./02-ohms-law.md), unit 5: voltage = current × resistance, using volts, amps, and ohms together.
+- From [Bulbs in series](../03-series-and-parallel/01-series.md), unit 4: parts in one loop share the battery's voltage and carry one current.
+
+6 V sits across a 300 ohm resistor. What current flows?
+
+<details><summary>Answer</summary>
+
+0.02 A, or 20 mA.
+
+</details>
 
 ## Start here
 
@@ -102,6 +115,17 @@ A green LED ($V_f = 2.2$ V) on 6 V, aiming for 10 mA.
 <details><summary>Answer</summary>
 
 The share is $6 - 2.2 = 3.8$ V. $R = 3.8 / 0.01 = 380$ Ω. Round up to 390 Ω. The current is $3.8 / 390 \approx 0.0097$ A, about 9.7 mA.
+
+</details>
+
+## Say why
+
+Why does the resistor, and not the LED, set the current? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The LED holds a nearly fixed voltage.
+- The resistor gets what is left, and that leftover divided by its resistance is the current.
 
 </details>
 

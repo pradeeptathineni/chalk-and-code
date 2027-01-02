@@ -6,7 +6,7 @@ level: 4
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: real-tools
-prerequisites: [logic-and-circuits.choosing.build-the-choosing-parts]
+prerequisites: [logic-and-circuits.choosing.build-the-choosing-parts, logic-and-circuits.a-machine-that-adds.full-adder, logic-and-circuits.logic-gates.nand-nor-xor, logic-and-circuits.the-bus.one-sender]
 sims: [verilog-bench]
 sources:
   - { title: "Wikipedia, Hardware description language", url: "https://en.wikipedia.org/wiki/Hardware_description_language", license: "CC-BY-SA-4.0", use: reference }
@@ -21,6 +21,21 @@ estimatedMinutes: 30
 > - read and write a small part as a Verilog module with assign lines
 > - say why the order of assign lines does not matter
 > - turn a line of Verilog into the gates it stands for, and back
+
+## From earlier lessons
+
+- From [Build it: a multiplexer, a decoder and one bit of the ALU](../09-choosing/04-build-the-choosing-parts.md), unit 9: a part is built when every input has been tried.
+- From [The full adder: adding a carry](../05-a-machine-that-adds/02-the-full-adder.md), unit 5: a full adder counts three bits and writes the count in binary.
+- From [NAND, NOR, and XOR](../02-logic-gates/03-nand-nor-xor.md), unit 2: XOR gives 1 when two inputs differ.
+- From [The bus: one sender at a time](../12-the-bus/01-one-sender-at-a-time.md), unit 12: one part at a time may speak on a shared wire.
+
+Which gate gives the sum bit of two bits?
+
+<details><summary>Answer</summary>
+
+XOR.
+
+</details>
 
 ## Start here
 
@@ -129,6 +144,17 @@ Write the full adder's two outputs. The sum is 1 when an odd number of a, b and 
 3. `a & b`.
 4. `cin & (a ^ b)`.
 5. `|`, giving `assign cout = (a & b) | (cin & (a ^ b));`
+
+</details>
+
+## Say why
+
+Why doesn't the order of assign lines matter? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each line names a wire and what always feeds it.
+- It is a description of wiring, not steps to run.
 
 </details>
 

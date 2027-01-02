@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electromagnetism, field, field-lines, shielding, faraday-cage]
 track: electricity
 unit: fields-and-voltage
-prerequisites: [electricity.fields-and-voltage.field-arrows]
+prerequisites: [electricity.fields-and-voltage.field-arrows, electricity.what-is-electricity.conductors-and-insulators, invisible-world.pushes-without-touching.magnets]
 sims: [shield]
 sources:
   - { title: "OpenStax College Physics 2e, 18.5 Electric Field Lines, and 18.7 Conductors and Electric Fields in Static Equilibrium", url: "https://openstax.org/books/college-physics-2e/pages/18-5-electric-field-lines-multiple-charges", license: "CC-BY-4.0", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 30
 > - read a picture of field lines: where the push is strong, and which way it points
 > - explain why the push inside a hollow piece of metal is zero
 > - name things that use a metal shell as a shield
+
+## From earlier lessons
+
+- From [Drawing the push: field arrows](./01-field-arrows.md), unit 6: what happens at a spot is all the arrows there, added.
+- From [Conductors and insulators](../01-what-is-electricity/03-conductors-and-insulators.md), unit 2: charge travels through conductors and is held in insulators.
+- From [Magnets and their fields: poles, compasses and the Earth](../../invisible-world/01-pushes-without-touching/02-magnets.md), unit 1: field lines are drawn to show which way a push acts around a magnet.
+
+Two equal pushes act on one spot in opposite directions. What is the total?
+
+<details><summary>Answer</summary>
+
+No push.
+
+</details>
 
 ## Start here
 
@@ -111,6 +125,17 @@ A phone is wrapped completely in aluminum foil, and someone calls it.
 1. Metal.
 2. Charges.
 3. Probably does not. Try it. Near a strong signal it may still ring, and any gap in the foil lets some of the wave in. Finding the gap is part of the experiment.
+
+</details>
+
+## Say why
+
+Why is there no push inside a hollow metal box? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The metal's free charges move while any push is left on them.
+- They stop only when their own field cancels the outside one.
 
 </details>
 

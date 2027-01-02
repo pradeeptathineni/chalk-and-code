@@ -6,7 +6,7 @@ level: 4
 tags: [physics, electricity, circuits, kirchhoff, loop-rule]
 track: electricity
 unit: voltage-current-resistance
-prerequisites: [electricity.voltage-current-resistance.any-circuit, electricity.voltage-current-resistance.ohms-law]
+prerequisites: [electricity.voltage-current-resistance.any-circuit, electricity.voltage-current-resistance.ohms-law, electricity.voltage-current-resistance.water-pipe-picture]
 sims: [loop-walk]
 sources:
   - { title: "OpenStax College Physics 2e, 21.3 Kirchhoff's Rules", url: "https://openstax.org/books/college-physics-2e/pages/21-3-kirchhoffs-rules", license: "CC-BY-4.0", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 22
 > - find a missing voltage by walking around a loop
 > - say whether a step on the walk is a rise or a drop
 > - use the loop rule with the junction rule
+
+## From earlier lessons
+
+- From [Any circuit: what goes in comes out](./06-any-circuit.md), unit 5: in equals out at every junction.
+- From [Ohm's law](./02-ohms-law.md), unit 5: the drop across a resistor is current × resistance.
+- From [The water-pipe picture](./01-water-pipe-picture.md), unit 5: voltage is the energy each unit of charge gives up between two points, and 1 V is 1 joule per coulomb.
+
+0.5 A flows through 10 ohms. What is the drop across it?
+
+<details><summary>Answer</summary>
+
+5 V.
+
+</details>
 
 ## Start here
 
@@ -40,12 +54,16 @@ It feels right because the voltage does drop across a resistor in the direction 
 
 **Around any loop, the voltage rises and drops add to zero.**
 
-Think of voltage as height. Pick any closed path in a circuit and walk around it, back to where you began. Keep a running total:
+Start from what voltage is. A battery gives each coulomb of charge some energy: 9 V means 9 joules. The charge gives that energy up on its way around, as heat in a resistor or as light and heat in a lamp.
+
+Pick any closed path in a circuit and walk around it, back to where you began. Keep a running total of the energy each coulomb has:
 
 - Cross a battery from its negative end to its positive end: the voltage **rises** by the battery's voltage. Cross it the other way and it drops.
 - Cross a resistor the way the current flows: the voltage **drops** by current times resistance. Cross it against the current and it rises.
 
-Back at the start, the total is zero. It has to be: you are at the same spot, and a spot has only one height.
+Back at the start, the total is zero. It has to be. At one spot in a steady circuit, each coulomb has the same energy every time it passes. So on a full lap it gives up exactly as much as it gained. If it came back with more each time, you would be getting energy from nowhere.
+
+A picture that helps is height: a battery is a climb, and a resistor is a descent. [Voltage as height](../08-fields-and-voltage/03-voltage-as-height.md), later in the course, builds that picture.
 
 This is Kirchhoff's second rule. With [the junction rule](./06-any-circuit.md) it is enough to find every current in a tangled circuit, by writing one sum for each junction and each loop.
 
@@ -86,6 +104,18 @@ A 12 V battery drives 20 mA through a 250 Ω resistor and then through a lamp, i
 
 </details>
 
+## Say why
+
+Why do the rises and drops round a loop add to zero? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Voltage counts the energy each coulomb of charge gains or gives up.
+- Back at the starting spot, a coulomb has the same energy as before, so on the lap it gave up exactly what it gained.
+- So the rises and the drops add to zero.
+
+</details>
+
 ## Practice
 
 1. You walk around a loop: up 6 V at a battery, down 2.5 V at one resistor, and then across a second resistor. What is the change across the second resistor?
@@ -116,7 +146,7 @@ A drop of 9 V.
 
 <details><summary>Answer</summary>
 
-It rises by 3 V. Current flows from high to low, so walking against it takes you uphill.
+It rises by 3 V. The current gives up energy as it goes through a resistor, so walking against it goes back to where each coulomb had more.
 
 </details>
 
@@ -130,7 +160,7 @@ It rises by 3 V. Current flows from high to low, so walking against it takes you
 
 1. The voltage rises and drops around any closed loop add to zero.
 2. When you cross it from its negative end to its positive end.
-3. You end where you started, and one spot has one height.
+3. You end where you started, so each coulomb has given up as much energy as it gained.
 
 </details>
 
@@ -144,7 +174,7 @@ It rises by 3 V. Current flows from high to low, so walking against it takes you
 
 ## Where this goes next
 
-- [Voltage as height](../08-fields-and-voltage/03-voltage-as-height.md) is the picture behind the loop rule.
+- [Voltage as height](../08-fields-and-voltage/03-voltage-as-height.md) turns the loop rule into a picture.
 
 ## Sources and credits
 

@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science, design]
 track: logic-and-circuits
 unit: keeping-time
-prerequisites: [logic-and-circuits.keeping-time.machines-with-states]
+prerequisites: [logic-and-circuits.keeping-time.machines-with-states, logic-and-circuits.logic-gates.a-circuit-from-any-table]
 sims: [state-machine]
 sources:
   - { title: "Wikipedia, Finite-state machine", url: "https://en.wikipedia.org/wiki/Finite-state_machine", license: "CC-BY-SA-4.0", use: reference }
@@ -21,6 +21,19 @@ estimatedMinutes: 35
 > - fill in a state table, one box for each state and each input
 > - find the box that is wrong from a list of presses that goes wrong
 > - turn a finished state table into truth tables for gates
+
+## From earlier lessons
+
+- From [Machines with states: a traffic light](./06-machines-with-states.md), unit 10: flip-flops hold the state, gates pick the next one, and a tick makes the move.
+- From [A circuit from any table](../02-logic-gates/04-a-circuit-from-any-table.md), unit 2: a truth table can always be built from gates.
+
+What decides the next state?
+
+<details><summary>Answer</summary>
+
+The state now and the inputs.
+
+</details>
 
 ## Start here
 
@@ -136,6 +149,17 @@ A new lock opens when the last three presses were Right, Right, Left. Its states
 3. Open.
 4. Two right, because the presses now end in Right, Right, Right, and the last two of those are still Right, Right.
 5. One right, and None right.
+
+</details>
+
+## Say why
+
+Why is a state "what must be remembered"? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The machine can't look back at old inputs.
+- Whatever matters about them has to be held in the state.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electromagnetism, radio, diode, signals, crystal-radio]
 track: invisible-world
 unit: signals-through-the-air
-prerequisites: [invisible-world.waves.tuning, invisible-world.waves.antennas-and-the-ground, electricity.fields-and-voltage.filling-and-emptying]
+prerequisites: [invisible-world.waves.tuning, invisible-world.waves.antennas-and-the-ground, electricity.fields-and-voltage.filling-and-emptying, electricity.parts-with-personality.inside-a-diode]
 sims: [detector, radio-bench]
 sources:
   - { title: "OpenStax College Physics 2e, 24.2 Production of Electromagnetic Waves", url: "https://openstax.org/books/college-physics-2e/pages/24-2-production-of-electromagnetic-waves", license: "CC-BY-4.0", use: reference }
@@ -19,6 +19,21 @@ estimatedMinutes: 40
 > - explain why a tuned-in station makes no sound without a diode
 > - say what the diode does and what the capacitor does
 > - name the job of every part of a radio that needs no battery, and build one on the bench
+
+## From earlier lessons
+
+- From [Tuning: picking one station out of many](../03-waves/05-tuning.md), unit 11: a tuned circuit picks out one station.
+- From [Antennas and the ground](../03-waves/07-antennas-and-the-ground.md), unit 11: antenna and ground are two halves of one path.
+- From [Filling and emptying a capacitor](../../electricity/08-fields-and-voltage/05-filling-and-emptying.md), unit 6: a capacitor's voltage can't jump.
+- From [Inside a diode: what a semiconductor is](../../electricity/05-parts-with-personality/04-inside-a-diode.md), unit 8: a diode passes current one way only.
+
+What does a diode do to a current that keeps reversing?
+
+<details><summary>Answer</summary>
+
+It lets one direction through and blocks the other.
+
+</details>
 
 ## Start here
 
@@ -138,6 +153,17 @@ A signal's swings reach 0.5 volts at their biggest. Treat each diode's step as a
 1. 0.5 − 0.2 = 0.3 V.
 2. Nothing, with the step as a wall. In a real silicon diode a trace leaks through, far too little to hear.
 3. Germanium.
+
+</details>
+
+## Say why
+
+Why can't you hear the radio wave straight from the tuned circuit? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Its swings are equal both ways, so they average to nothing.
+- A diode removes one side and a capacitor follows the tops.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 1
 tags: [coding, scratch, conditionals]
 track: coding
 unit: decisions-and-variables
-prerequisites: [coding.events-and-games.first-game]
+prerequisites: [coding.events-and-games.first-game, coding.events-and-games.when-something-happens]
 sims: []
 sources:
   - { title: "Scratch Wiki, If () Then, Else (block)", url: "https://en.scratch-wiki.info/wiki/If_()_Then,_Else_(block)", license: "CC-BY-SA-4.0", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 30
 > - write a question that is true or false
 > - predict which branch (group of blocks) of `if / else` runs
 > - tell when a program checks its question
+
+## From earlier lessons
+
+- From [Your first game](../03-events-and-games/03-first-game.md), unit 3: give each sprite a short job, and test each one before adding the next.
+- From [When something happens](../03-events-and-games/01-when-something-happens.md), unit 3: a script starts only when the event on its top block happens.
+
+If the flag is never clicked, does a "when flag clicked" script run?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
 
 ## Start here
 
@@ -95,6 +108,17 @@ A door opens for people **taller than 120 cm**. Write the condition and fill in 
 <details><summary>Answer</summary>
 
 The condition is `height > 120`. It is false for 119, false for 120, and true for 121. If 120 should get in, use `height > 119` for whole centimeters, or `not height < 120`.
+
+</details>
+
+## Say why
+
+Why do you put an if inside a loop to keep watching something? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- An if checks once, at the moment the program reaches it.
+- The loop brings the program back to it again and again.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [light, waves, interference, evidence]
 track: invisible-world
 unit: light-we-cant-see
-prerequisites: [invisible-world.light-we-cant-see.light-is-a-wave, invisible-world.waves.waves-meet-and-bounce]
+prerequisites: [invisible-world.light-we-cant-see.light-is-a-wave, invisible-world.waves.waves-meet-and-bounce, invisible-world.waves.measuring-waves]
 sims: [two-slits]
 sources:
   - { title: "Wikipedia, Young's interference experiment", url: "https://en.wikipedia.org/wiki/Young%27s_interference_experiment", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 40
 > - compare two paths in wavelengths and say what the water does at their end
 > - explain why dark bands on a screen show that light is a wave
 > - say what covering one slit does to the bands, and why
+
+## From earlier lessons
+
+- From [Light is a wave: wavelength, frequency and one speed for all](./01-light-is-a-wave.md), unit 12: radio and visible light are the same kind of wave, with different wavelengths.
+- From [Waves meet: adding up and canceling out](../03-waves/03-waves-meet-and-bounce.md), unit 11: waves add where they overlap, so two can add up or cancel.
+- From [Measuring waves: amplitude, wavelength, frequency and speed](../03-waves/02-measuring-waves.md), unit 11: wavelength is the length of one whole wave.
+
+A crest meets an equal trough. What is the result?
+
+<details><summary>Answer</summary>
+
+They cancel.
+
+</details>
 
 ## Start here
 
@@ -105,6 +119,17 @@ Same tank: waves 2 cm long. A second cork is 12 cm from one opening and 16 cm fr
 <details><summary>Answer</summary>
 
 The paths differ by 4 cm, which is 2 wavelengths. That is a whole number, so the waves arrive crest with crest and the cork bobs twice as high as it would with one opening.
+
+</details>
+
+## Say why
+
+Why are there dark bands where light from two slits lands? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The two paths to that spot differ by half a wavelength.
+- A crest from one arrives with a trough from the other.
 
 </details>
 

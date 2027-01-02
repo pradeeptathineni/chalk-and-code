@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: choosing
-prerequisites: [logic-and-circuits.taking-away.two-flags-zero-and-carry]
+prerequisites: [logic-and-circuits.taking-away.two-flags-zero-and-carry, logic-and-circuits.logic-gates.and-or-not, logic-and-circuits.counting-in-binary.converting-numbers]
 sims: [logic-parts]
 sources:
   - { title: "Wikipedia, Multiplexer", url: "https://en.wikipedia.org/wiki/Multiplexer", license: "CC-BY-SA-4.0", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 15
 > - say what a multiplexer does and what its select bits are for
 > - build a two-input multiplexer from two AND gates, an OR gate and a NOT gate
 > - say which input a four-input multiplexer passes for any two select bits
+
+## From earlier lessons
+
+- From [Two flags: zero and carry](../08-taking-away/03-two-flags-zero-and-carry.md), unit 8: after a subtraction, a carry of 1 means nothing was borrowed.
+- From [AND, OR, and NOT gates](../02-logic-gates/01-and-or-not.md), unit 2: AND needs every input, OR needs at least one, and NOT flips.
+- From [Converting numbers](../04-counting-in-binary/02-converting-numbers.md), unit 4: each place is worth twice the one to its right.
+
+What is x AND 0?
+
+<details><summary>Answer</summary>
+
+0, whatever x is.
+
+</details>
 
 ## Start here
 
@@ -107,6 +121,17 @@ A is 1, B is 0 and select is 1.
 3. 0. The door is open and B, a 0, comes through.
 4. 0.
 5. B. The output is 0 because B is 0.
+
+</details>
+
+## Say why
+
+Why does only one input get through? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each input goes through an AND that the select lines open or shut.
+- Only one AND is open at a time, and the OR passes it on.
 
 </details>
 

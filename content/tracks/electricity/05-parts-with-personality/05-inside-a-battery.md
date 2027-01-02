@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electricity, batteries, chemistry, safety]
 track: electricity
 unit: parts-with-personality
-prerequisites: [electricity.voltage-current-resistance.ohms-law]
+prerequisites: [electricity.what-is-electricity.free-electrons, electricity.what-is-electricity.charge, electricity.making-a-circuit.a-complete-loop, electricity.making-a-circuit.batteries-and-bulbs]
 sims: [inside-a-battery]
 sources:
   - { title: "OpenStax Chemistry 2e, 17.5 Batteries and Fuel Cells", url: "https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells", license: "CC-BY-4.0", use: reference }
@@ -22,6 +22,21 @@ estimatedMinutes: 30
 > - explain what makes a battery's voltage
 > - say why a battery goes flat and what recharging does
 > - handle and get rid of lithium batteries safely
+
+## From earlier lessons
+
+- From [What is already in the wire](../01-what-is-electricity/01b-free-electrons.md), unit 2: a wire is already full of charge, and its own electrons are free to move.
+- From [Charge: two kinds that balance](../01-what-is-electricity/01-charge.md), unit 2: an atom that loses or gains electrons is left charged.
+- From [A complete loop](../02-making-a-circuit/01-a-complete-loop.md), unit 3: current needs a complete loop.
+- From [Batteries and bulbs](../02-making-a-circuit/02-batteries-and-bulbs.md), unit 3: cells facing the same way add their volts.
+
+With no wire between the ends of a battery, does current flow outside it?
+
+<details><summary>Answer</summary>
+
+No. There is no complete loop.
+
+</details>
 
 ## Start here
 
@@ -107,6 +122,17 @@ A drill has three lithium-ion cells joined end to end.
 <details><summary>Answer</summary>
 
 Each gives about 3.7 V, so together $3 \times 3.7 = 11.1$ V.
+
+</details>
+
+## Say why
+
+Why does a battery go flat although the electrons come back round to it? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- One material gives electrons up and the other takes them.
+- When the material that can react is used up, the push stops.
 
 </details>
 

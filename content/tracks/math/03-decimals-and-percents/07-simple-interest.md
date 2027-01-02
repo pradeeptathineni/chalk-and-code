@@ -19,6 +19,19 @@ estimatedMinutes: 30
 > - find the simple interest and the total over several years
 > - work backward from the interest to the number of years or the yearly percent
 
+## From earlier lessons
+
+- From [Percent: out of 100](./02-percent.md), unit 4: a percent means that many out of every 100.
+- From [Multiplying and dividing decimals](./04-multiplying-and-dividing-decimals.md), unit 4: estimate first, so you know where the point goes.
+
+What is 5% of 200?
+
+<details><summary>Answer</summary>
+
+10, because 5 out of every 100, taken twice.
+
+</details>
+
 ## Start here
 
 You save 5 dollars every week. How much have you saved after 3 weeks?
@@ -99,6 +112,17 @@ USD 800 earns simple interest at 3% a year for 4 years.
 <details><summary>Answer</summary>
 
 One year is $800 \times 0.03 = 24$. Four years make 96. The total is USD 896.
+
+</details>
+
+## Say why
+
+Why does simple interest add the same amount every year? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The percent is always taken of the money you started with.
+- That starting amount never changes, so each year's interest is the same.
 
 </details>
 

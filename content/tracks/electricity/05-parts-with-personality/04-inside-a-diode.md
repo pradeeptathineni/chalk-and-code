@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electricity, diode, semiconductor]
 track: electricity
 unit: parts-with-personality
-prerequisites: [electricity.parts-with-personality.leds]
+prerequisites: [electricity.parts-with-personality.leds, electricity.what-is-electricity.charge, electricity.what-is-electricity.free-electrons, electricity.voltage-current-resistance.loop-rule]
 sims: [diode-lab]
 sources: []
 audience: ["grades 6\u20138 and up"]
@@ -19,6 +19,21 @@ estimatedMinutes: 40
 > - explain why a diode conducts one way and blocks the other
 > - read a diode's curve and find its knee
 > - say why a blue LED needs more voltage than a red one
+
+## From earlier lessons
+
+- From [LEDs: one way, and not too much](./01-leds.md), unit 8: an LED is a one-way part: longer leg to +.
+- From [Charge: two kinds that balance](../01-what-is-electricity/01-charge.md), unit 2: like charges push apart and unlike charges pull together.
+- From [What is already in the wire](../01-what-is-electricity/01b-free-electrons.md), unit 2: a metal's own electrons are free to move.
+- From [The loop rule: every loop adds to zero](../04-voltage-current-resistance/06b-loop-rule.md), unit 5: up equals down around every loop.
+
+A 9 V battery feeds a part that holds 0.7 V and a resistor. What is across the resistor?
+
+<details><summary>Answer</summary>
+
+8.3 V.
+
+</details>
 
 ## Start here
 
@@ -138,6 +153,17 @@ A red LED keeps 2 V when it's lit. It's in a row with a 100 Ω resistor across a
 <details><summary>Answer</summary>
 
 The resistor gets 6 − 2 = 4 V. The current is 4 ÷ 100 = 0.04 A, which is 40 mA. Turned around, the LED blocks, and the current is about zero. (40 mA is too much for a small LED, which is why real circuits use a bigger resistor.)
+
+</details>
+
+## Say why
+
+Why does a diode pass current only one way? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- At the junction there is a layer with no free carriers.
+- A battery one way narrows that layer, and the other way widens it.
 
 </details>
 

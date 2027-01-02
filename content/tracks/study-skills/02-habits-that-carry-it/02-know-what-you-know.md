@@ -22,6 +22,18 @@ estimatedMinutes: 30
 > - measure how often you're right when you feel sure
 > - decide when to stop studying from a test, not from a feeling
 
+## From earlier lessons
+
+- From [Test yourself, don't reread](../01-learning-that-sticks/01-test-yourself.md), unit 1: recognizing something is not the same as recalling it.
+
+You nod as you reread a page. Does that show you could write it out?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
 ## Start here
 
 Which is larger, one third or one half? How sure are you: a guess, fairly sure, or certain?
@@ -105,6 +117,17 @@ Ana's round: "A guess" 4 times with 2 right, "Fairly sure" 4 times with 2 right,
 <details><summary>Answer</summary>
 
 "Fairly sure" is too hopeful: 2 of 4 is half, and it should be about 3 of 4. She got $2 + 2 + 4 = 8$ right, which is about 67%. She felt 75% sure, so she was a little more sure than right.
+
+</details>
+
+## Say why
+
+Why trust a test over the feeling of knowing? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- With the answer in view, it all looks obvious.
+- Only hiding it shows what you can produce.
 
 </details>
 

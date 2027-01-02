@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: taking-away
-prerequisites: [logic-and-circuits.taking-away.subtracting-with-an-adder]
+prerequisites: [logic-and-circuits.taking-away.subtracting-with-an-adder, logic-and-circuits.logic-gates.nand-nor-xor, logic-and-circuits.taking-away.numbers-below-zero]
 sims: [take-away]
 sources:
   - { title: "Wikipedia, Status register", url: "https://en.wikipedia.org/wiki/Status_register", license: "CC-BY-SA-4.0", use: reference }
@@ -21,6 +21,20 @@ estimatedMinutes: 15
 > - say what the carry flag means after a subtraction
 > - compare two numbers by subtracting and reading the flags
 > - build the zero flag from gates you know
+
+## From earlier lessons
+
+- From [Subtracting with an adder](./02-subtracting-with-an-adder.md), unit 8: to subtract, flip B and carry in a 1.
+- From [NAND, NOR, and XOR](../02-logic-gates/03-nand-nor-xor.md), unit 2: NOR gives 1 only when every input is 0.
+- From [Numbers below zero](./01-numbers-below-zero.md), unit 8: with a fixed number of bits, counting wraps round.
+
+In 4 bits, what comes after 1111?
+
+<details><summary>Answer</summary>
+
+0000.
+
+</details>
 
 ## Start here
 
@@ -114,6 +128,17 @@ Compare 4 and 9 by working out 4 − 9. A is 0100 and B is 1001.
 3. 0, so C is 0. No column at the left end had a carry to send out.
 4. 0, because the answer bits are not all 0.
 5. Smaller. C is 0, so a borrow was needed. As a plain count the answer row shows 11, which is 4 − 9 gone around past zero.
+
+</details>
+
+## Say why
+
+Why does a carry of 1 after A minus B mean nothing was borrowed? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The adder counts forward by 16 minus B.
+- It passes 0000 exactly when A is at least B.
 
 </details>
 

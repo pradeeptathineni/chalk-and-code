@@ -23,6 +23,18 @@ estimatedMinutes: 35
 > - point to the piece that decides where a link goes
 > - read a sender's address the same way, and say why a right-looking sender still isn't proof
 
+## From earlier lessons
+
+- From [Phishing: messages that want you to hurry](./01-phishing.md), unit 1: a phishing message wants you to use its link, so stop and check by a way you already had.
+
+A message says your account is locked and gives a link. What do you do?
+
+<details><summary>Answer</summary>
+
+Don't use the link. Check by a way you already had.
+
+</details>
+
 ## Start here
 
 First, one from daily life. A letter has your home address on it, and a famous shop's name is scribbled in one corner. Where does the mail carrier take it?
@@ -137,6 +149,17 @@ Take this one apart: `https://parcelpost.example@track-desk.example/parcelpost/p
 2. Yes. The browser sets aside `parcelpost.example@`.
 3. `track-desk.example`
 4. No. The real name appears twice, before the @ and after the slash, and neither place counts.
+
+</details>
+
+## Say why
+
+Why do only the site's name and ending decide where a link goes? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- That part is what an owner has to register.
+- The owner can write anything around it.
 
 </details>
 

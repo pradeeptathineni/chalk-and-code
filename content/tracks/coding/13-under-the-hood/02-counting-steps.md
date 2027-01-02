@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, algorithms, efficiency]
 track: coding
 unit: under-the-hood
-prerequisites: [coding.under-the-hood.python-to-machine]
+prerequisites: [coding.under-the-hood.python-to-machine, coding.keeping-and-finding-data.searching, coding.keeping-and-finding-data.sorting, coding.lists-and-text.loops-inside-loops]
 sims: [code-pad]
 sources:
   - { title: "Python Wiki, TimeComplexity", url: "https://wiki.python.org/moin/TimeComplexity", license: "reference only", use: reference }
@@ -18,6 +18,21 @@ defaultView: learn
 > - count the steps a loop, and a loop inside a loop, takes for n items
 > - say how the work grows when the data doubles
 > - spot a loop inside a loop that doesn't need to be there, and remove it
+
+## From earlier lessons
+
+- From [From a line of Python to the machine](./01-python-to-machine.md), unit 14: a processor follows only its own few instructions.
+- From [Searching: one by one, or by halves](../09-keeping-and-finding-data/03-searching.md), unit 9: halving a sorted list rules out half at each look.
+- From [Sorting: putting things in order](../09-keeping-and-finding-data/04-sorting.md), unit 9: sorting by hand looks through what is left again and again.
+- From [Loops inside loops](../08-lists-and-text/04-loops-inside-loops.md), unit 8: the inner loop runs all the way through for each step of the outer loop.
+
+A loop of 10 inside a loop of 10 runs its line how many times?
+
+<details><summary>Answer</summary>
+
+100.
+
+</details>
 
 ## Start here
 
@@ -156,6 +171,17 @@ D.  looks += 1                   ______
 <details><summary>Answer</summary>
 
 A. n. B. n × n. C. n + n, which is 2n and still grows in step with n. D. 1, whatever n is.
+
+</details>
+
+## Say why
+
+Why does a loop inside a loop change how the work grows? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The counts multiply.
+- Twice the data then means about four times the work.
 
 </details>
 

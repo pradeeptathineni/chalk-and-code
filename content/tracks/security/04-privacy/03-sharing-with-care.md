@@ -6,7 +6,7 @@ level: 1
 tags: [security, privacy, sharing]
 track: security
 unit: privacy
-prerequisites: []
+prerequisites: [security.privacy.what-apps-collect, security.privacy.settings-that-matter, security.how-attacks-work.faked-voices-and-faces]
 sims: [copies]
 sources:
   - { title: "FTC, Protecting Your Child's Privacy Online", url: "https://consumer.ftc.gov/articles/protecting-your-childs-privacy-online", license: "public domain (US government work)", use: reference }
@@ -21,6 +21,20 @@ estimatedMinutes: 30
 > - check a post for clues about where and who
 > - ask before sharing something about another person
 > - say what to do if a picture or message is misused
+
+## From earlier lessons
+
+- From [What apps collect](./01-what-apps-collect.md), unit 4: small clues combine into a picture of you.
+- From [Settings that matter](./02-settings-that-matter.md), unit 4: settings decide who can reach you, but they cannot stop a screenshot.
+- From [Voices and faces that are faked](../01-how-attacks-work/05-faked-voices-and-faces.md), unit 1: paying a threat brings more demands.
+
+Can a privacy setting stop someone taking a screenshot?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
 
 ## Start here
 
@@ -88,6 +102,17 @@ A classmate asks you to forward an embarrassing video of another student.
 <details><summary>Answer</summary>
 
 It isn't yours. Forwarding spreads harm and you become part of it. Don't send it on. A student tells a trusted adult, asks the school whether to keep or delete your copy, and checks in kindly with the other student. An adult who is sent one doesn't pass it on, and tells the person in it or reports it.
+
+</details>
+
+## Say why
+
+Why must you decide before you send? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Once it reaches another device you can't control it.
+- Copies can be kept and passed on.
 
 </details>
 

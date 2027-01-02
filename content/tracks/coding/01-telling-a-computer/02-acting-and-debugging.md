@@ -6,7 +6,7 @@ level: 1
 tags: ["coding", "algorithms", "debugging"]
 track: "coding"
 unit: "telling-a-computer"
-prerequisites: ["coding.telling-a-computer.instructions-in-order"]
+prerequisites: [coding.telling-a-computer.instructions-in-order]
 sims: ["card-robot"]
 sources: []
 audience: ["grades K–3"]
@@ -47,6 +47,18 @@ notebookPrompts:
 > **After this lesson you can:**
 > - find the first step where a program differs from a plan
 > - change a card and trace the program again
+
+## From earlier lessons
+
+- From [Telling a computer: instructions in order](./01-instructions-in-order.md), unit 1: a computer follows the steps in the order they are given.
+
+The cards say FORWARD, then RIGHT. What does RIGHT change, the square or the way you face?
+
+<details><summary>Answer</summary>
+
+Only the way you face.
+
+</details>
 
 ## Start here
 
@@ -114,6 +126,17 @@ Start at (2, 1) facing north. The goal is (1, 2) facing west. The cards say FORW
 <details><summary>Answer</summary>
 
 RIGHT faces east, so the last move reaches (3, 2). Replace RIGHT with LEFT. The robot then faces west and moves to (1, 2).
+
+</details>
+
+## Say why
+
+Why fix the first step that goes wrong, not the last? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Every later step starts from where the one before left off.
+- So one early slip makes the later ones land wrong too.
 
 </details>
 

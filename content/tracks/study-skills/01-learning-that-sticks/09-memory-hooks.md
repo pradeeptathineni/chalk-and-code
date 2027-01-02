@@ -6,7 +6,7 @@ level: 2
 tags: [study-skills, memory, mnemonics]
 track: study-skills
 unit: learning-that-sticks
-prerequisites: [study-skills.learning-that-sticks.only-a-few-things-at-once]
+prerequisites: [study-skills.learning-that-sticks.only-a-few-things-at-once, study-skills.learning-that-sticks.test-yourself, study-skills.learning-that-sticks.explain-it-to-yourself]
 sims: [memory-hooks]
 sources:
   - { title: "Bower and Clark (1969), Narrative stories as mediators for serial learning", url: "https://doi.org/10.3758/BF03332778", license: "all rights reserved", use: reference }
@@ -23,6 +23,20 @@ estimatedMinutes: 35
 > - make a picture that ties a new word to its meaning
 > - store a list in order along a walk you know well
 > - tell which things are worth a hook and which need understanding
+
+## From earlier lessons
+
+- From [Only a few things at once](./08-only-a-few-things-at-once.md), unit 1: let the page hold, so your head can think.
+- From [Test yourself, don't reread](./01-test-yourself.md), unit 1: close it, recall it, check it.
+- From [Explain it to yourself](./07-explain-it-to-yourself.md), unit 1: if you can say why, you're starting to understand it.
+
+Why can a phone number in groups be easier to hold?
+
+<details><summary>Answer</summary>
+
+There are fewer pieces to hold.
+
+</details>
 
 ## Start here
 
@@ -126,6 +140,17 @@ You need this shopping list in order, with no paper: candles, rice, soap, a kite
 Any story works if each thing leads to the next. One: "The candles were lit, and by their light I saw rice pouring out of a split bag. I slipped on the rice and landed on a bar of soap, which shot out the window and stuck to a passing kite."
 
 A list with "and" between the things, such as "candles and rice and soap and a kite", is not a story. Nothing in it leads to the next thing.
+
+</details>
+
+## Say why
+
+Why isn't a memory hook the same as understanding? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A hook gives a route back to something arbitrary.
+- It doesn't say why anything is so.
 
 </details>
 

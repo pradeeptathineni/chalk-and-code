@@ -6,7 +6,7 @@ level: 3
 tags: [robots, python, sensors, data, calibration]
 track: robots
 unit: measure
-prerequisites: [robots.measure.noisy-numbers]
+prerequisites: [robots.measure.noisy-numbers, math.graphs-and-functions.slope-and-lines, robots.driving.forward-and-stop]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 50
 > - log readings while a program runs and read the chart they make
 > - calibrate a sensor: measure at known distances and find the rule
 > - say what a steadier reading costs a robot that is moving
+
+## From earlier lessons
+
+- From [Noisy numbers](./01-noisy-numbers.md), unit 7: the middle value of several readings is hard for one wild reading to drag away.
+- From [Slope and straight lines](../../math/08-graphs-and-functions/03-slope-and-lines.md), unit 8 of Math: slope is the change up or down for each step across.
+- From [Forward, backward and stop](../02-driving/01-forward-and-stop.md), unit 2: at a steady speed, distance is speed times time.
+
+A line rises 20 when it goes 5 across. What is its slope?
+
+<details><summary>Answer</summary>
+
+4.
+
+</details>
 
 ## Start here
 
@@ -172,6 +186,17 @@ the reading at 25 cm should be: ____
 <details><summary>Answer</summary>
 
 Each 10 cm adds 800, so each centimeter adds 80. At 40 cm the reading is 800, which is 10 centimeters' worth, so it reaches 0 at 50 cm. reading = 80 × (50 − gap). At 25 cm that is 80 × 25 = 2000.
+
+</details>
+
+## Say why
+
+Why can a steadier reading be worse for a moving robot? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- More readings take longer to collect.
+- The robot has moved on by speed times that time.
 
 </details>
 

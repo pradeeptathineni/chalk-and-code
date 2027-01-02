@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electronics, radio, transistor, amplifier, energy]
 track: invisible-world
 unit: signals-through-the-air
-prerequisites: [invisible-world.signals-through-the-air.getting-the-message-back, electricity.the-transistor.small-controls-big]
+prerequisites: [invisible-world.signals-through-the-air.getting-the-message-back, electricity.the-transistor.small-controls-big, electricity.voltage-current-resistance.power-and-energy, invisible-world.magnets-and-electricity.motors-and-generators]
 sims: [louder, radio-bench]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 20 (Electric Current, Resistance, and Ohm's Law) and 21 (Circuits and DC Instruments)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-4.0", use: reference }
@@ -19,6 +19,21 @@ estimatedMinutes: 40
 > - say where the energy of a crystal set's sound comes from, and why there is so little
 > - explain how a transistor makes a bigger copy of a signal using a battery
 > - tell from a wave's shape whether an amplifier is set up well
+
+## From earlier lessons
+
+- From [Getting the message back: the diode and the earpiece](./04-getting-the-message-back.md), unit 13: the diode lets one direction through and the capacitor follows the tops.
+- From [A small current controls a big one](../../electricity/06-the-transistor/02-small-controls-big.md), unit 9: a small base current controls a bigger one.
+- From [Power: how fast energy is used](../../electricity/04-voltage-current-resistance/04-power-and-energy.md), unit 5: power is how fast energy is used.
+- From [Motors, speakers and generators: magnets that move, and moves that make electricity](../02-magnets-and-electricity/03-motors-and-generators.md), unit 7: a coil and a magnet turn changing current into movement.
+
+Where does the energy for a transistor's bigger current come from?
+
+<details><summary>Answer</summary>
+
+From the battery.
+
+</details>
 
 ## Start here
 
@@ -119,6 +134,17 @@ A transistor has a gain of 100. Its resting base current is 4 µA, and the signa
 1. −2 µA.
 2. Zero.
 3. Bottom. The resting current is too small for this signal.
+
+</details>
+
+## Say why
+
+Why does an amplifier need a battery? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The weak signal can't supply more energy than it has.
+- It only steers the battery's current into a bigger copy.
 
 </details>
 

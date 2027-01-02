@@ -6,7 +6,7 @@ level: 3
 tags: [physics, light, electromagnetism, polarization]
 track: invisible-world
 unit: light-we-cant-see
-prerequisites: [invisible-world.light-we-cant-see.light-is-a-wave]
+prerequisites: [invisible-world.light-we-cant-see.light-is-a-wave, invisible-world.waves.what-is-a-wave, invisible-world.waves.shake-a-charge, invisible-world.waves.measuring-waves]
 sims: [polarizer]
 sources: []
 audience: ["grades 7\u20138 and up"]
@@ -19,6 +19,21 @@ estimatedMinutes: 35
 > - work out how much light gets through two filters at an angle
 > - explain why a third filter between two crossed ones lets light through
 > - say why polarized sunglasses cut glare, and why some screens go dark through them
+
+## From earlier lessons
+
+- From [Light is a wave: wavelength, frequency and one speed for all](./01-light-is-a-wave.md), unit 12: visible light is a wave.
+- From [What is a wave? Energy on the move](../03-waves/01-what-is-a-wave.md), unit 11: a wave can shake across the direction it travels.
+- From [Shake a charge, make a wave](../03-waves/06-shake-a-charge.md), unit 11: a light wave is a push on charge that shakes back and forth.
+- From [Measuring waves: amplitude, wavelength, frequency and speed](../03-waves/02-measuring-waves.md), unit 11: a bigger amplitude carries more energy.
+
+A wave runs along a rope that you shake up and down. Which way does the rope move?
+
+<details><summary>Answer</summary>
+
+Up and down, across the way the wave goes.
+
+</details>
 
 ## Start here
 
@@ -135,6 +150,17 @@ A lamp shines through three filters. The first is at 0°, the second at 30°, an
 <details><summary>Answer</summary>
 
 After the first: 1/2. The second passes three quarters, leaving 3/8. The third is 60° from the second, so it passes one quarter. 3/8 × 1/4 = 3/32, a little over 9%. That's less than the 12.5% a middle filter at 45° gives.
+
+</details>
+
+## Say why
+
+Why can a third filter between two crossed ones let light through again? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each filter passes the part of the shaking along its own direction.
+- The middle one turns the shaking, so part of it is now along the last filter.
 
 </details>
 

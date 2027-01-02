@@ -6,7 +6,7 @@ level: 2
 tags: [pressure, floating, density, buoyancy]
 track: invisible-world
 unit: air-and-pressure
-prerequisites: [invisible-world.air-and-pressure.air-pushes]
+prerequisites: [invisible-world.air-and-pressure.air-pushes, physics.pushes-and-pulls.forces-and-balance, math.geometry.volume, math.number-sense.grams-and-liters]
 sims: [float-or-sink]
 sources: []
 audience: ["grades 5–9"]
@@ -19,6 +19,21 @@ estimatedMinutes: 35
 > - predict whether a thing will float by comparing its density with the liquid's
 > - work out how much of a floating thing sits under the surface
 > - explain how a steel ship floats and a hot-air balloon rises
+
+## From earlier lessons
+
+- From [Air is stuff, and it pushes: the ocean of air we live at the bottom of](./01-air-pushes.md), unit 2: air presses on things, harder where there is more of it above.
+- From [Pushes, pulls and balance](../../physics/02-pushes-and-pulls/01-forces-and-balance.md), unit 3 of Physics: forces that balance leave a thing's motion as it was.
+- From [Volume: filling a box](../../math/07-geometry/02-volume.md), unit 9 of Math: the volume of a box is one layer times the number of layers.
+- From [How heavy, how much: grams and liters](../../math/01-number-sense/13-grams-and-liters.md), unit 1 of Math: mass is measured in grams, and a liter of water has a mass of about 1,000 grams.
+
+What is the volume of a box 2 by 3 by 4 cm?
+
+<details><summary>Answer</summary>
+
+24 cubic centimeters.
+
+</details>
 
 ## Start here
 
@@ -127,6 +142,17 @@ A block has a mass of 540 g and a size of 600 cm³. It is put in fresh water.
 1. 0.9.
 2. Yes, so it floats.
 3. 90%.
+
+</details>
+
+## Say why
+
+Why does water push a thing upward at all? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Water presses harder the deeper you go.
+- The bottom of the thing is deeper than the top, so the push up is the bigger one.
 
 </details>
 

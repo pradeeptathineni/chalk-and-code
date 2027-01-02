@@ -6,7 +6,7 @@ level: 3
 tags: [physics, project, error, energy, rolling]
 track: physics
 unit: land-it
-prerequisites: [physics.land-it.predict-the-landing, physics.energy.roller-coasters]
+prerequisites: [physics.land-it.predict-the-landing, physics.energy.roller-coasters, physics.energy.kinds-and-changes, physics.measuring.how-sure]
 sims: [table-launch]
 sources: []
 audience: ["grades 6–8 and up"]
@@ -18,6 +18,21 @@ estimatedMinutes: 45
 > - judge a prediction against the scatter of real results
 > - say what "right" means for a claim with a doubt on it
 > - explain why a rolling ball leaves a ramp slower than its height suggests
+
+## From earlier lessons
+
+- From [Predict the landing](./02-predict-the-landing.md), unit 9: the height sets how long the fall lasts, and the speed sets how far the ball gets in that time.
+- From [Roller coasters: height and speed](../03-energy/02-roller-coasters.md), unit 6: without a motor or a push, nothing climbs higher than where it started from rest.
+- From [Energy changing form](../03-energy/01-kinds-and-changes.md), unit 6: energy is never used up; it moves or changes form.
+- From [How sure are you?](../06-measuring/03-how-sure.md), unit 1: a measurement says how much when it also says how far off it could be.
+
+Five landings fall between 52 and 56 cm. Is a guess of 54 cm inside the scatter?
+
+<details><summary>Answer</summary>
+
+Yes.
+
+</details>
 
 ## Start here
 
@@ -108,6 +123,17 @@ Then choose **Hollow ball** and test it.
 <details><summary>Answer</summary>
 
 $\tfrac{3}{5} \times 3.92 \approx 2.35$, and the square root is about 1.53 m/s. Reach $= 1.53 \times 0.404 \approx 0.618$ m, about 62 cm. The simulation's hollow ball lands a little short of that, because the track still takes its share.
+
+</details>
+
+## Say why
+
+Why judge a prediction against the scatter and not against one landing? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Landings differ even when nothing is changed.
+- A miss far outside that spread means a cause was left out.
 
 </details>
 

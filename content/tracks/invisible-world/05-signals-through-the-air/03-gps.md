@@ -6,7 +6,7 @@ level: 2
 tags: [gps, satellites, radio, signals]
 track: invisible-world
 unit: signals-through-the-air
-prerequisites: [invisible-world.signals-through-the-air.a-message-on-a-wave]
+prerequisites: [invisible-world.signals-through-the-air.a-message-on-a-wave, invisible-world.waves.shake-a-charge]
 sims: [gps]
 sources:
   - { title: "OpenStax College Physics 2e, chapter 24 (Electromagnetic Waves)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 30
 > - explain how timing a signal tells you a distance
 > - explain why one or two satellites aren't enough, and three (on a flat map) are
 > - explain why GPS needs incredibly accurate clocks
+
+## From earlier lessons
+
+- From [A message on a wave: on-off, AM and FM](./01-a-message-on-a-wave.md), unit 13: a wave carries a message when something about it is changed.
+- From [Shake a charge, make a wave](../03-waves/06-shake-a-charge.md), unit 11: radio waves travel at the speed of light.
+
+Light goes 300,000 km each second. How far does it go in 2 seconds?
+
+<details><summary>Answer</summary>
+
+600,000 km.
+
+</details>
 
 ## Start here
 
@@ -84,6 +97,17 @@ A signal takes 0.075 seconds.
 <details><summary>Answer</summary>
 
 $300{,}000 \times 0.075 = 22{,}500$ km.
+
+</details>
+
+## Say why
+
+Why does a small error in timing put you in the wrong place? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Distance is the travel time times the speed of light.
+- Light is so fast that a tiny time is a long way.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 2
 tags: [math, geometry, surface-area, nets, solids]
 track: math
 unit: geometry
-prerequisites: [math.geometry.volume]
+prerequisites: [math.geometry.volume, math.geometry.area-and-perimeter]
 sims: [fold-a-net]
 sources: []
 audience: ["grades 6–7"]
@@ -18,6 +18,19 @@ estimatedMinutes: 35
 > - match a box or a square pyramid to its net
 > - find the surface area of a box, a cube and a square pyramid
 > - explain why two boxes that hold the same amount can need different amounts of card
+
+## From earlier lessons
+
+- From [Volume: filling a box](./02-volume.md), unit 9: the volume of a box is one layer times the number of layers.
+- From [Area and perimeter](./01-area-and-perimeter.md), unit 9: perimeter goes around the edge, and area covers the inside.
+
+What is the area of a 3 cm by 4 cm rectangle?
+
+<details><summary>Answer</summary>
+
+12 square centimeters.
+
+</details>
 
 ## Start here
 
@@ -102,6 +115,17 @@ A box is 5 cm long, 2 cm wide and 3 cm high. Find its surface area.
 <details><summary>Answer</summary>
 
 The faces are 10, 15 and 6 cm². Doubled and added: $20 + 30 + 12 = 62$ cm².
+
+</details>
+
+## Say why
+
+Why can two boxes hold the same amount and need different amounts of card? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Volume counts the cubes inside.
+- Surface area adds the faces outside, and a long thin shape has more face for the same inside.
 
 </details>
 

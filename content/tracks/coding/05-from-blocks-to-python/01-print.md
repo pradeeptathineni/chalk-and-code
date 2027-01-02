@@ -6,7 +6,7 @@ level: 1
 tags: [coding, python, print]
 track: coding
 unit: from-blocks-to-python
-prerequisites: [coding.decisions-and-variables.random-numbers]
+prerequisites: [coding.decisions-and-variables.random-numbers, coding.events-and-games.when-something-happens, coding.telling-a-computer.instructions-in-order]
 sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, An Informal Introduction to Python", url: "https://docs.python.org/3/tutorial/introduction.html", license: "PSF-2.0", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 30
 > - print words and the results of sums
 > - tell text apart from a calculation
 > - use an error message to find a typing mistake
+
+## From earlier lessons
+
+- From [Random numbers](../04-decisions-and-variables/04-random-numbers.md), unit 4: each random pick is new, and earlier picks do not change it.
+- From [When something happens](../03-events-and-games/01-when-something-happens.md), unit 3: a script starts only when the event on its top block happens.
+- From [Telling a computer: instructions in order](../01-telling-a-computer/01-instructions-in-order.md), unit 1: a computer follows the steps in the order they are given.
+
+A script says "say hi", then "say bye". Which is shown first?
+
+<details><summary>Answer</summary>
+
+"hi".
+
+</details>
 
 ## Start here
 
@@ -133,6 +147,17 @@ It prints:
 9
 Done
 ```
+
+</details>
+
+## Say why
+
+Why do "3 + 4" in quotes and 3 + 4 without them show different things? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Text in quotes is shown exactly as typed.
+- Without quotes Python works the sum out first.
 
 </details>
 

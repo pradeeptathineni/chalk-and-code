@@ -6,7 +6,7 @@ level: 1
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: building-in-logisim
-prerequisites: [logic-and-circuits.logic-gates.nand-nor-xor]
+prerequisites: [logic-and-circuits.logic-gates.nand-nor-xor, logic-and-circuits.logic-gates.and-or-not, logic-and-circuits.logic-gates.gates-from-switches]
 sims: [gate-bench]
 sources:
   - { title: "Logisim-evolution (circuit simulator)", url: "https://github.com/logisim-evolution/logisim-evolution", license: "GPL-3.0", use: reference }
@@ -23,6 +23,20 @@ estimatedMinutes: 45
 > - place input pins, an output pin, and a gate, and wire them together
 > - flip an input with the Poke tool and read the output from its color
 > - tell a working circuit from one that only looks finished
+
+## From earlier lessons
+
+- From [NAND, NOR, and XOR](../02-logic-gates/03-nand-nor-xor.md), unit 2: XOR gives 1 when two inputs differ.
+- From [AND, OR, and NOT gates](../02-logic-gates/01-and-or-not.md), unit 2: OR needs at least one input, and NOT flips.
+- From [Gates made from switches](../02-logic-gates/01b-gates-from-switches.md), unit 2: current needs an unbroken path.
+
+Do two wires that don't touch pass anything between them?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
 
 ## Start here
 
@@ -134,6 +148,17 @@ Build a NOT gate.
 <details><summary>Answer</summary>
 
 Wire one input pin to the flat side of the NOT gate. Connect the gate's output to Q. NOT flips the signal, so Q is 1 when A is 0 and 0 when A is 1. If A starts at 0, Q shows 1 before you click anything.
+
+</details>
+
+## Say why
+
+Why can a circuit that looks right on screen do nothing? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A gate sees only what a wire brings to it.
+- Parts side by side are not joined until a wire joins them.
 
 </details>
 

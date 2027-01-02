@@ -20,6 +20,18 @@ estimatedMinutes: 30
 > - predict the color you get by mixing paints
 > - explain how a screen makes all its colors from just three
 
+## From earlier lessons
+
+- From [How we see: light, eyes and three color sensors](./01-how-we-see.md), unit 4: you see a thing when light from it enters your eyes, and cones tell colors apart.
+
+What has to reach your eye for you to see red paint?
+
+<details><summary>Answer</summary>
+
+Light from the paint.
+
+</details>
+
 ## Start here
 
 First, one from daily life. In a dim room you switch on one lamp, and then a second. Does the room get brighter or darker?
@@ -88,6 +100,17 @@ What color do you get mixing cyan and magenta paint?
 <details><summary>Answer</summary>
 
 Cyan soaks up red and magenta soaks up green, leaving blue. Check it in the sim.
+
+</details>
+
+## Say why
+
+Why does mixing lights head toward white and mixing paints toward dark? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each added light puts more light into your eye.
+- Each added paint takes away more of the light that falls on it.
 
 </details>
 

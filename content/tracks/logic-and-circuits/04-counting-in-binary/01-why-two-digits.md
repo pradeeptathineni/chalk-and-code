@@ -6,7 +6,7 @@ level: 0
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: counting-in-binary
-prerequisites: [logic-and-circuits.true-or-false.logic-puzzles]
+prerequisites: [logic-and-circuits.true-or-false.logic-puzzles, math.number-sense.place-value, logic-and-circuits.logic-gates.more-inputs, math.powers-and-roots.exponents]
 sims: [binary-counter]
 sources:
   - { title: "Wikipedia, Binary number", url: "https://en.wikipedia.org/wiki/Binary_number", license: "CC-BY-SA-4.0", use: reference }
@@ -22,6 +22,21 @@ estimatedMinutes: 30
 > - say what a bit is
 > - count from 0 to 8 and beyond in binary
 > - work out how many patterns $n$ bits can make
+
+## From earlier lessons
+
+- From [Logic puzzles: knights, knaves, and a missing cookie](../01-true-or-false/03-logic-puzzles.md), unit 1: try every case and keep the ones that fit every rule.
+- From [Place value: what each digit is worth](../../math/01-number-sense/01-place-value.md), unit 1 of Math: where a digit sits says how much it counts.
+- From [More inputs: three-input gates and eight-row tables](../02-logic-gates/02-more-inputs.md), unit 2: each new input doubles the number of rows.
+- From [Exponents: multiplying again and again](../../math/11-powers-and-roots/01-exponents.md), unit 10 of Math: an exponent counts how many copies of the base are multiplied together.
+
+How many ways can two switches be set?
+
+<details><summary>Answer</summary>
+
+4.
+
+</details>
 
 ## Start here
 
@@ -126,6 +141,17 @@ Now use four lamps.
 2. 15, shown as 1111. Sixteen patterns starting at 0 end at 15.
 3. 1000 (8), 1001 (9), 1010 (10), 1011 (11), 1100 (12). Twelve is 1100.
 4. It shows 0000. There's no fifth lamp for the sixteens place, so the count wraps around to 0.
+
+</details>
+
+## Say why
+
+Why does one more bit double the number of patterns? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The new bit can be 0 or 1.
+- Every old pattern appears once with each.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [math, project, budget, area, spreadsheets, inequalities]
 track: math
 unit: build-a-park
-prerequisites: [math.build-a-park.draw-it-to-scale, math.graphs-and-functions.spreadsheets, math.geometry.circles-and-pi]
+prerequisites: [math.build-a-park.draw-it-to-scale, math.graphs-and-functions.spreadsheets, math.geometry.circles-and-pi, math.expressions-and-equations.inequalities]
 sims: [park-planner, sheet]
 sources: []
 audience: ["grades 6-8"]
@@ -17,6 +17,21 @@ defaultView: learn
 > - price each part of a plan by its area, its edge, or its count
 > - find which parts drive a bill and cut it with the least loss
 > - show that a plan meets a budget, written as an inequality
+
+## From earlier lessons
+
+- From [Draw it to scale](./01-draw-it-to-scale.md), unit 12: lengths multiply by the scale once, and areas twice.
+- From [A spreadsheet does the arithmetic](../08-graphs-and-functions/04-spreadsheets.md), unit 8: a formula says where a number comes from.
+- From [Circles and pi](../07-geometry/05-circles-and-pi.md), unit 9: the distance around a circle is a little more than three times the distance across.
+- From [Inequalities](../06-expressions-and-equations/04-inequalities.md), unit 7: an inequality answers with a range of numbers.
+
+About how far is it around a circle 10 m across?
+
+<details><summary>Answer</summary>
+
+About 31 m.
+
+</details>
 
 ## Start here
 
@@ -108,6 +123,17 @@ $20{,}279 > 20{,}000$, so the plan is already USD 279 over, before the fence. A 
 <details><summary>Answer</summary>
 
 Removing the pond saves $5{,}529 + 754 = 6{,}283$. The new total is 18,476, which is at most 20,000. Yes. Halving the lawn would save only 768, nowhere near enough. Removing the playground would save 7,200 and fit too, but the brief requires one, so it stays.
+
+</details>
+
+## Say why
+
+Why does a change of scale raise the cost of grass more than the cost of fence? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each cost is amount times price.
+- Grass is bought by area, which grows by the scale twice, and fence by length, which grows once.
 
 </details>
 

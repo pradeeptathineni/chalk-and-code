@@ -6,7 +6,7 @@ level: 3
 tags: [x-rays, shadows, ct, medicine, evidence]
 track: invisible-world
 unit: seeing-inside
-prerequisites: [invisible-world.radioactivity.distance-and-shields]
+prerequisites: [invisible-world.light-we-cant-see.x-rays-and-gamma-rays, invisible-world.radioactivity.distance-and-shields, invisible-world.light-we-cant-see.light-comes-in-packets, invisible-world.radioactivity.living-with-radiation]
 sims: [see-inside]
 sources: []
 audience: ["grades 6–10"]
@@ -19,6 +19,21 @@ estimatedMinutes: 40
 > - work out how much of a beam gets through a thickness of flesh or bone
 > - say what one shadow can't tell you, and how a second view fixes it
 > - explain how a CT scanner builds a slice from many shadows, and what that costs
+
+## From earlier lessons
+
+- From [X-rays and gamma rays: light that goes through you](../04-light-we-cant-see/04b-x-rays-and-gamma-rays.md), unit 12 of Electromagnetism: an X-ray picture is a shadow, and what stops the rays shows up light.
+- From [What is the source giving out? Distance and shields](../10-radioactivity/05b-distance-and-shields.md), unit 6: a shield removes part of what comes from a source.
+- From [Light comes in packets: the experiment waves can't explain](../04-light-we-cant-see/07-light-comes-in-packets.md), unit 12 of Electromagnetism: light hands over its energy in packets, bigger for bluer light.
+- From [Radiation all around us: bananas, bricks and smoke alarms](../10-radioactivity/03-living-with-radiation.md), unit 6: with radiation, how much you get matters.
+
+On an X-ray picture, why does bone look light?
+
+<details><summary>Answer</summary>
+
+Bone stops more of the rays, so less reaches the detector there.
+
+</details>
 
 ## Start here
 
@@ -110,6 +125,17 @@ About 1.4 cm of bone halves the beam. A ray passes through 4.2 cm of bone.
 
 1. 3.
 2. An eighth of the beam gets through.
+
+</details>
+
+## Say why
+
+Why can't one shadow picture say how deep something is? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each spot records all that was stopped along one line.
+- A view from another angle is needed to tell where on the line it was.
 
 </details>
 

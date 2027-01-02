@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, testing]
 track: coding
 unit: when-things-go-wrong
-prerequisites: [coding.when-things-go-wrong.reading-errors]
+prerequisites: [coding.when-things-go-wrong.reading-errors, coding.functions-and-tools.reusing-code, coding.functions-and-tools.inputs-and-outputs, coding.lists-and-text.working-with-text]
 sims: [code-pad]
 sources:
   - { title: "pytest documentation, Get Started", url: "https://docs.pytest.org/en/stable/getting-started.html", license: "MIT", use: reference }
@@ -19,6 +19,21 @@ defaultView: learn
 > - write a test: a small function that checks another function with `assert`
 > - choose test cases at the edges, where bugs live
 > - use tests to change code without breaking it
+
+## From earlier lessons
+
+- From [Errors are messages, not verdicts](./01-reading-errors.md), unit 10: read an error from the last line up.
+- From [Reusing your code](../06-functions-and-your-own-tools/03-reusing-code.md), unit 6: `assert` stops the program when what it is told is false.
+- From [Inputs and outputs](../06-functions-and-your-own-tools/02-inputs-and-outputs.md), unit 6: `return` hands a value back to the program.
+- From [Working with text](../08-lists-and-text/03-working-with-text.md), unit 8: a string method hands back new text.
+
+Which line of an error report says what failed?
+
+<details><summary>Answer</summary>
+
+The last one.
+
+</details>
 
 ## Start here
 
@@ -176,6 +191,17 @@ all passed
 ```
 
 The empty name works because `"".split()` is an empty list, so the loop never runs. The test proves it, and will tell you if a later change breaks it.
+
+</details>
+
+## Say why
+
+Why doesn't a passing test show a program is right? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It checks only the cases written in it.
+- So choose cases where the behavior changes, and run them after every edit.
 
 </details>
 

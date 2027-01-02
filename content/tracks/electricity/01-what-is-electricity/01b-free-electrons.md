@@ -21,6 +21,18 @@ estimatedMinutes: 12
 > - explain why a wire full of free electrons is still neutral
 > - tell how a metal differs from plastic inside
 
+## From earlier lessons
+
+- From [Charge: two kinds that balance](./01-charge.md), unit 2: neutral does not mean empty; it means the two kinds balance.
+
+Does a neutral spoon contain any charge?
+
+<details><summary>Answer</summary>
+
+Yes, lots of both kinds, in equal amounts.
+
+</details>
+
 ## Start here
 
 A glass of milk sits on the table and nobody is pouring it. Is there still milk in the glass?
@@ -79,6 +91,17 @@ A model wire has 100 atoms. Each lets go of 1 electron.
 <details><summary>Answer</summary>
 
 100 free electrons and 100 positive ions. Each ion is one unit positive and each free electron is one unit negative, so the total is zero. The wire is neutral and still has 100 charges ready to move.
+
+</details>
+
+## Say why
+
+Why can a wire be full of moving charge and still be neutral? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Its free electrons come from its own atoms.
+- Nothing has been added or taken away, so the two kinds still balance.
 
 </details>
 

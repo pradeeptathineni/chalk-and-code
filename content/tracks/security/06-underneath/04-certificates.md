@@ -6,7 +6,7 @@ level: 3
 tags: [security, certificates, https]
 track: security
 unit: underneath
-prerequisites: [security.underneath.public-keys, security.underneath.hashing]
+prerequisites: [security.underneath.public-keys, security.underneath.hashing, security.how-attacks-work.reading-a-link-and-a-sender]
 sims: [cert-chain]
 sources:
   - { title: "FTC, What To Do if You Were Scammed", url: "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed", license: "public domain (US government work)", use: reference }
@@ -22,6 +22,20 @@ estimatedMinutes: 35
 > - explain what a certificate authority does
 > - trace a chain of trust
 > - judge a site by its address, not only its padlock
+
+## From earlier lessons
+
+- From [Two keys: public-key encryption](./02-public-keys.md), unit 6: the public key locks, and only the private key opens.
+- From [Hashing: fingerprints for data](./03-hashing.md), unit 6: a hash changes completely when one letter changes.
+- From [Reading a link and a sender](../01-how-attacks-work/02-reading-a-link-and-a-sender.md), unit 1: first single slash, go left, name and ending.
+
+Which key does only the owner hold?
+
+<details><summary>Answer</summary>
+
+The private key.
+
+</details>
 
 ## Start here
 
@@ -109,6 +123,17 @@ You visit `bank.example.account-help.example` and there is no warning.
 <details><summary>Answer</summary>
 
 Only that the connection is encrypted to the name in the address. The registered name is `account-help.example`, not your bank's. Use a saved bookmark, the bank's app or the number on your card.
+
+</details>
+
+## Say why
+
+Why doesn't a padlock show that a site is honest? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A certificate vouches that a key belongs to a name.
+- It says nothing about what that name's owner does.
 
 </details>
 

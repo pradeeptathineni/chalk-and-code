@@ -6,7 +6,7 @@ level: 2
 tags: [logic, circuits, computer-science, design, proof]
 track: logic-and-circuits
 unit: logic-gates
-prerequisites: [logic-and-circuits.logic-gates.the-rules-of-logic, logic-and-circuits.logic-gates.everything-from-nand]
+prerequisites: [logic-and-circuits.logic-gates.the-rules-of-logic, logic-and-circuits.logic-gates.everything-from-nand, logic-and-circuits.logic-gates.a-circuit-from-any-table]
 sims: [logic-map]
 sources:
   - { title: "Wikipedia, De Morgan's laws", url: "https://en.wikipedia.org/wiki/De_Morgan%27s_laws", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 20
 > - use four rules to make a circuit smaller
 > - check that the smaller circuit has the same table
 > - rebuild an OR of ANDs from NAND gates alone
+
+## From earlier lessons
+
+- From [Same circuit, and De Morgan's rules](./05-the-rules-of-logic.md), unit 2: break the bar, change the gate.
+- From [Everything from NAND](./03b-everything-from-nand.md), unit 2: one kind of gate, wired different ways, can make all the others.
+- From [A circuit from any table](./04-a-circuit-from-any-table.md), unit 2: one AND for each 1 row, then one OR, matches any table.
+
+Two circuits have the same truth table. Do they do the same job?
+
+<details><summary>Answer</summary>
+
+Yes.
+
+</details>
 
 ## Start here
 
@@ -102,6 +116,17 @@ Make this smaller: Q = (A AND B) OR (NOT A AND B).
 <details><summary>Answer</summary>
 
 Both hold B. One has A and the other has NOT A. By Either way, Q = B. Before: 1 NOT, 2 AND, 1 OR, which is 4 gates. After: none, only a wire from B.
+
+</details>
+
+## Say why
+
+Why can an input sometimes be removed from a circuit? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- If changing it never changes the output, the output doesn't depend on it.
+- Only the table matters.
 
 </details>
 

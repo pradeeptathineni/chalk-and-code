@@ -21,6 +21,18 @@ estimatedMinutes: 30
 > - count the actions before and after the block
 > - trace a loop that runs three times
 
+## From earlier lessons
+
+- From [Telling a computer: instructions in order](../01-telling-a-computer/01-instructions-in-order.md), unit 1: a computer follows the steps in the order they are given.
+
+Does CLAP then JUMP give the same thing as JUMP then CLAP?
+
+<details><summary>Answer</summary>
+
+No. The order is different.
+
+</details>
+
 ## Start here
 
 Clap, tap the desk, clap, tap the desk, clap, tap the desk. Now write it down: clap tap clap tap clap tap. Draw a box around each pair. How many boxes are there? You already know this one: you counted repeats.
@@ -95,6 +107,17 @@ After two passes, how many taps and claps have happened? Finish the other two pa
 <details><summary>Answer</summary>
 
 After two passes there are two taps and two claps. Four passes give four taps and four claps. Wave is outside the loop, so it happens once.
+
+</details>
+
+## Say why
+
+Why does it matter whether a step is inside the repeat or after it? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- What is inside happens on every pass.
+- What is after it happens once, when the passes are done.
 
 </details>
 

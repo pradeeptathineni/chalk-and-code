@@ -6,7 +6,7 @@ level: 2
 tags: [math, spreadsheets, formulas, functions, tools]
 track: math
 unit: graphs-and-functions
-prerequisites: [math.graphs-and-functions.rules-tables-graphs, math.division-and-factors.order-of-operations]
+prerequisites: [math.graphs-and-functions.rules-tables-graphs, math.division-and-factors.order-of-operations, math.graphs-and-functions.the-coordinate-plane]
 sims: [sheet]
 sources: []
 audience: ["grades 6-8"]
@@ -17,6 +17,20 @@ defaultView: learn
 > - name any cell in a spreadsheet and write a formula that uses other cells
 > - fill a formula down a column and say what changed in each row
 > - use a sheet to make the table for a rule, or to total a bill
+
+## From earlier lessons
+
+- From [Functions: rules, tables and graphs](./02-rules-tables-graphs.md), unit 8: a function gives exactly one output for each input.
+- From [Order of operations and the calculator](../10-division-and-factors/05-order-of-operations.md), unit 2: parentheses first, then powers, then multiply and divide, then add and subtract.
+- From [The coordinate plane](./01-the-coordinate-plane.md), unit 8: a point is named across first, then up.
+
+What is 2 + 3 × 4?
+
+<details><summary>Answer</summary>
+
+14, because the multiplication is done first.
+
+</details>
 
 ## Start here
 
@@ -108,6 +122,17 @@ Column B goes up 2 each row. That's the slope of the line, showing up in the tab
 <details><summary>Answer</summary>
 
 A3 is `=A2+1`. B2 is `=3*A2`. B6 shows 15, the cost of 5 pens.
+
+</details>
+
+## Say why
+
+Why should a cell hold a formula instead of a number you worked out yourself? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The formula says where the number comes from.
+- When an input changes, everything built on it changes with it.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electricity, electric-field, vectors]
 track: electricity
 unit: fields-and-voltage
-prerequisites: [invisible-world.pushes-without-touching.static-electricity, electricity.what-is-electricity.charge]
+prerequisites: [electricity.what-is-electricity.charge, invisible-world.pushes-without-touching.how-hard-do-charges-push]
 sims: [field-map]
 sources:
   - { title: "OpenStax Physics (high school), 18.3 Electric Field", url: "https://openstax.org/books/physics/pages/18-3-electric-field", license: "CC-BY-4.0", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 25
 > - draw the push on a test charge as an arrow with a direction and a length
 > - say how the arrow changes when you move closer, move away, or swap the charge's sign
 > - add two arrows tip to tail to find the push from two charges together
+
+## From earlier lessons
+
+- From [Charge: two kinds that balance](../01-what-is-electricity/01-charge.md), unit 2: like charges push apart and unlike charges pull together.
+- From [How hard do charges push?](../../invisible-world/01-pushes-without-touching/04-how-hard-do-charges-push.md), unit 1: twice as far, a quarter of the push.
+
+You move three times as far from a charge. What happens to its push?
+
+<details><summary>Answer</summary>
+
+It falls to a ninth.
+
+</details>
 
 ## Start here
 
@@ -99,6 +112,17 @@ Keep everything the same, but make B +2 nC as well.
 1. Away from B: up and to the left.
 2. The across parts cancel and the up parts add.
 3. Each is 230 N/C. Together 460 N/C, pointing straight up. Set it up in the sim and check.
+
+</details>
+
+## Say why
+
+Why can you find the field at a spot by adding arrows? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each charge pushes as if the others weren't there.
+- So what happens at a spot is all their pushes added, direction included.
 
 </details>
 

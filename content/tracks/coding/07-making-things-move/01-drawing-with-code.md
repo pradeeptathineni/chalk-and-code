@@ -6,7 +6,7 @@ level: 2
 tags: [coding, javascript, p5js, coordinates]
 track: coding
 unit: making-things-move
-prerequisites: [coding.functions-and-tools.inputs-and-outputs]
+prerequisites: [coding.functions-and-tools.inputs-and-outputs, coding.from-blocks-to-python.for-and-while, coding.functions-and-tools.naming-steps, math.graphs-and-functions.the-coordinate-plane]
 sims: [canvas-shapes]
 sources:
   - { title: "p5.js reference, circle()", url: "https://p5js.org/reference/p5/circle/", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 40
 > - find a point on the canvas (the drawing area on the screen) from its x and y
 > - draw circles and rectangles and choose their color
 > - use a loop to draw a row of shapes
+
+## From earlier lessons
+
+- From [Inputs and outputs](../06-functions-and-your-own-tools/02-inputs-and-outputs.md), unit 6: a function gets values through its parameters.
+- From [for and while](../05-from-blocks-to-python/04-for-and-while.md), unit 5: `for i in range(n)` counts i from 0.
+- From [Naming a set of steps](../06-functions-and-your-own-tools/01-naming-steps.md), unit 6: `def` saves the steps, and a call runs them.
+- From [The coordinate plane](../../math/08-graphs-and-functions/01-the-coordinate-plane.md), unit 8 of Math: a point is named across first, then up.
+
+What values does i take in range(3)?
+
+<details><summary>Answer</summary>
+
+0, 1, and 2.
+
+</details>
 
 ## Start here
 
@@ -148,6 +163,17 @@ for (let i = 0; i < 4; i++) {
 ```
 
 Each step is one square plus one gap, 50 + 10 = 60. The tops are 20, 80, 140, and 200.
+
+</details>
+
+## Say why
+
+Why does a bigger y put a shape lower on this screen? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- y is counted down from the top left corner.
+- This is the other way up from a math graph.
 
 </details>
 

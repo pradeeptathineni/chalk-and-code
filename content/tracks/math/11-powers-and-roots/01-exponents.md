@@ -6,7 +6,7 @@ level: 2
 tags: [math, exponents, powers]
 track: math
 unit: powers-and-roots
-prerequisites: [math.division-and-factors.order-of-operations]
+prerequisites: [math.division-and-factors.order-of-operations, math.fractions.equivalent-fractions, math.geometry.area-and-perimeter]
 sims: [power-ladder]
 sources: []
 audience: ["grades 6–8"]
@@ -17,6 +17,20 @@ defaultView: learn
 > - read $3^4$ and work it out
 > - multiply and divide powers of the same number by adding or subtracting exponents
 > - find a power of a power, and say when none of these rules apply
+
+## From earlier lessons
+
+- From [Order of operations and the calculator](../10-division-and-factors/05-order-of-operations.md), unit 2: powers are worked before multiplying and dividing.
+- From [Equivalent fractions: same amount, new name](../02-fractions/02-equivalent-fractions.md), unit 3: cutting every part smaller changes the name of a fraction, not the amount.
+- From [Area and perimeter](../07-geometry/01-area-and-perimeter.md), unit 9: area covers the inside, so a square of side 5 covers 5 × 5.
+
+What is 6 ÷ 8 in its simplest form, and what did you divide both by?
+
+<details><summary>Answer</summary>
+
+3 ÷ 4, dividing top and bottom by 2.
+
+</details>
 
 ## Start here
 
@@ -99,6 +113,17 @@ Simplify $\dfrac{5^6}{5^2 \times 5^3}$ and work out its value.
 <details><summary>Answer</summary>
 
 The bottom is $5^5$. Then $5^{6-5} = 5^1 = 5$.
+
+</details>
+
+## Say why
+
+Why do you add exponents when you multiply powers of the same base? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- An exponent counts equal factors.
+- Putting the two groups of factors together counts all of them, so the counts add.
 
 </details>
 

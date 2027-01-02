@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: a-machine-that-adds
-prerequisites: [logic-and-circuits.a-machine-that-adds.full-adder]
+prerequisites: [logic-and-circuits.a-machine-that-adds.full-adder, math.number-sense.adding-on-paper, logic-and-circuits.counting-in-binary.converting-numbers]
 sims: [adder-lab]
 sources:
   - { title: "Wikipedia, Adder (electronics) (ripple-carry adder section)", url: "https://en.wikipedia.org/wiki/Adder_(electronics)", license: "CC-BY-SA-4.0", use: reference }
@@ -23,6 +23,20 @@ estimatedMinutes: 45
 > - add two four-bit numbers and read a five-bit answer
 > - explain why the carries have to go from right to left
 > - spot when an answer needs a fifth bit
+
+## From earlier lessons
+
+- From [The full adder: adding a carry](./02-the-full-adder.md), unit 5: a full adder counts three bits and writes the count in binary.
+- From [Adding on paper: carry the ten](../../math/01-number-sense/07-adding-on-paper.md), unit 1 of Math: ten in one column makes one in the column to its left.
+- From [Converting numbers](../04-counting-in-binary/02-converting-numbers.md), unit 4: each place is worth twice the one to its right.
+
+What does a full adder give for 1, 1, and 1?
+
+<details><summary>Answer</summary>
+
+Sum 1, carry 1.
+
+</details>
 
 ## Start here
 
@@ -110,6 +124,17 @@ Add 1001 (9) and 0101 (5). Column 0 is done for you.
 <details><summary>Answer</summary>
 
 Column 1: Cin is 1, so one 1. The sum is 1 and Cout is 0. Column 2: Cin is 0, so one 1. The sum is 1 and Cout is 0. Column 3: Cin is 0, so one 1. The sum is 1 and Cout is 0. The answer is 01110, which is $8 + 4 + 2 = 14$. And 9 + 5 is 14.
+
+</details>
+
+## Say why
+
+Why can't the left column finish first? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It needs the carry from its right.
+- So carries pass along the row one column at a time.
 
 </details>
 

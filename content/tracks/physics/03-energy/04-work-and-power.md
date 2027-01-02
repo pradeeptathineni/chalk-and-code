@@ -6,7 +6,7 @@ level: 2
 tags: [physics, energy, work, power, ramps, springs, watts]
 track: physics
 unit: energy
-prerequisites: [physics.energy.kinds-and-changes, physics.pushes-and-pulls.force-mass-acceleration, physics.pushes-and-pulls.springs]
+prerequisites: [physics.pushes-and-pulls.force-mass-acceleration, physics.pushes-and-pulls.forces-and-balance, physics.pushes-and-pulls.springs, physics.energy.kinds-and-changes]
 sims: [work-meter, spring-scale]
 sources: []
 audience: ["grades 6–8"]
@@ -18,6 +18,21 @@ estimatedMinutes: 40
 > - work out the work done by a force, in joules
 > - explain what a ramp trades, and what it can't change
 > - work out power in watts, and the energy held by a stretched spring
+
+## From earlier lessons
+
+- From [Force, mass and acceleration](../02-pushes-and-pulls/03-force-mass-acceleration.md), unit 3: weight is the pull of gravity on a mass, and on Earth weight = mass × 9.8, in newtons.
+- From [Pushes, pulls and balance](../02-pushes-and-pulls/01-forces-and-balance.md), unit 3: forces that balance leave the motion as it was, so lifting steadily takes a pull equal to the weight.
+- From [Springs and the spring scale](../02-pushes-and-pulls/05-springs.md), unit 3: a spring's stretch grows with the force on it.
+- From [Energy changing form](./01-kinds-and-changes.md), unit 6: energy is never used up; it moves or changes form.
+
+A bag has a mass of 3 kg. How hard must you pull up to hold it still?
+
+<details><summary>Answer</summary>
+
+29.4 N. Its weight is 3 × 9.8, and holding it still takes an equal pull upward.
+
+</details>
 
 ## Start here
 
@@ -114,6 +129,18 @@ A 4 kg bag weighs 39.2 N. You lift it onto a shelf 1.5 m up in 2 s.
 <details><summary>Answer</summary>
 
 Work: $39.2 \times 1.5 = 58.8$ J. Power: $58.8 \div 2 = 29.4$ W.
+
+</details>
+
+## Say why
+
+A ramp lets you pull with less force. Why doesn't it save any work? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Work is force times distance along the force.
+- The ramp divides the force and multiplies the distance by the same number.
+- So the work, and the energy the load gains, stay the same.
 
 </details>
 

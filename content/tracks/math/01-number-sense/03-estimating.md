@@ -21,6 +21,19 @@ estimatedMinutes: 25
 > - estimate a sum, difference or product
 > - decide whether an exact answer is reasonable
 
+## From earlier lessons
+
+- From [Place value: what each digit is worth](./01-place-value.md), unit 1: where a digit sits says how much it counts, so tens and hundreds weigh more than ones.
+- From [Mental math: make a friendly number](./02-mental-math.md), unit 1: numbers ending in 0 are the friendly ones to work with.
+
+Which is the friendlier number near 49, and how far is it from 49?
+
+<details><summary>Answer</summary>
+
+50, which is 1 away.
+
+</details>
+
 ## Start here
 
 A bag of apples costs about 5 dollars. You have 20 dollars. Can you buy two bags?
@@ -96,6 +109,17 @@ Estimate $578 + 196$ to the nearest hundred.
 <details><summary>Answer</summary>
 
 600 and 200, so the sum is about 800. Yes, 774 fits. It is a bit less than 800, because both numbers were rounded up.
+
+</details>
+
+## Say why
+
+Why can a rounded sum show that an exact answer is wrong? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each rounded number is close to the real one.
+- So the rounded sum is close to the real sum, and an answer far from it can't be right.
 
 </details>
 

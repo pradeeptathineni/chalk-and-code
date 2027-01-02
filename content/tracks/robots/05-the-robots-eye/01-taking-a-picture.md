@@ -6,7 +6,7 @@ level: 1
 tags: [robots, python, images]
 track: robots
 unit: robots-eye
-prerequisites: [robots.sensing-the-world.light-numbers]
+prerequisites: [robots.sensing-the-world.light-numbers, math.graphs-and-functions.the-coordinate-plane, math.number-sense.multiplication-as-area]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 30
 > - use `takePicture` and `show`
 > - find a pixel with x and y
 > - work out how many pixels a picture has
+
+## From earlier lessons
+
+- From [Light as numbers](../04-sensing-the-world/01-light-numbers.md), unit 4: a sensor turns light into a number.
+- From [The coordinate plane](../../math/08-graphs-and-functions/01-the-coordinate-plane.md), unit 8 of Math: a point is named across first, then up.
+- From [Multiplication as area](../../math/01-number-sense/04-multiplication-as-area.md), unit 1 of Math: equal rows are counted by multiplying.
+
+4 rows of 6 squares make how many?
+
+<details><summary>Answer</summary>
+
+24.
+
+</details>
 
 ## Start here
 
@@ -96,6 +110,17 @@ getPixel(pic, ____, ____)
 <details><summary>Answer</summary>
 
 `getPixel(pic, 31, 23)`. Counting starts at 0, so the last address is one less than the size.
+
+</details>
+
+## Say why
+
+Why does a picture take so many numbers? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Every pixel needs its own.
+- There are width times height pixels, and each may need several numbers.
 
 </details>
 

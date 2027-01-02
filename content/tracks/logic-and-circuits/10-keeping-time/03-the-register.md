@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: keeping-time
-prerequisites: [logic-and-circuits.keeping-time.clock-and-flip-flop]
+prerequisites: [logic-and-circuits.keeping-time.clock-and-flip-flop, logic-and-circuits.choosing.multiplexer, logic-and-circuits.counting-in-binary.converting-numbers]
 sims: [logic-parts]
 sources:
   - { title: "Wikipedia, Hardware register", url: "https://en.wikipedia.org/wiki/Hardware_register", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 15
 > - say what a register and a byte are
 > - say what a register holds after any sequence of ticks, with its in signal on or off
 > - read a byte as a number from 0 to 255
+
+## From earlier lessons
+
+- From [The clock and the flip-flop](./02-the-clock-and-the-flip-flop.md), unit 10: a flip-flop looks at D only on the tick.
+- From [The multiplexer: picking one input](../09-choosing/01-the-multiplexer.md), unit 9: a multiplexer passes the input its select line names.
+- From [Converting numbers](../04-counting-in-binary/02-converting-numbers.md), unit 4: a byte is eight places, each worth twice the one to its right.
+
+When does a flip-flop take in D?
+
+<details><summary>Answer</summary>
+
+On the tick.
+
+</details>
 
 ## Start here
 
@@ -99,6 +113,17 @@ A register holds 0000 1001, which is 9. The input shows 0001 0000.
 3. 9. The in signal by itself does nothing. It takes a tick.
 4. 16. In is on at the tick, so the register takes the input.
 5. 16. In is off, so the register keeps its byte.
+
+</details>
+
+## Say why
+
+Why must a register feed itself its own output to keep a value? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A flip-flop loads again on every tick.
+- The multiplexer gives it its own Q until the in signal is on.
 
 </details>
 

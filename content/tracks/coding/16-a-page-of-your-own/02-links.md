@@ -21,6 +21,18 @@ defaultView: learn
 > - tell the words of a link apart from its address
 > - write link words that say where the link goes
 
+## From earlier lessons
+
+- From [Tags: naming the pieces of a page](./01-tags.md), unit 13: a tag opens a piece, and the same tag with a slash closes it.
+
+What closes a <p> tag?
+
+<details><summary>Answer</summary>
+
+</p>
+
+</details>
+
 ## Start here
 
 A sign in a library says "Children's books" and has an arrow. What does the sign give you: the books, or the way to them? You already know this one: the way.
@@ -83,6 +95,17 @@ Fill in the blanks.
 <details><summary>Answer</summary>
 
 `href` and `</a>`.
+
+</details>
+
+## Say why
+
+Why can a link's words mislead you? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The words are only for the reader.
+- The address inside the tag alone decides where it goes.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, turtle, animation, games]
 track: coding
 unit: drawing-and-games
-prerequisites: [coding.drawing-and-games.functions-that-draw]
+prerequisites: [coding.drawing-and-games.functions-that-draw, coding.making-things-move.animation, coding.making-things-move.bouncing-ball, coding.keeping-and-finding-data.dictionaries]
 sims: [code-pad]
 sources:
   - { title: "Python Standard Library, turtle", url: "https://docs.python.org/3/library/turtle.html", license: "PSF-2.0", use: reference }
@@ -18,6 +18,21 @@ defaultView: learn
 > - explain how a still screen shows movement
 > - write a frame function that runs again and again on a timer
 > - move a shape with a step in x and a step in y, and bounce it off the walls
+
+## From earlier lessons
+
+- From [Functions that draw](./02-functions-that-draw.md), unit 11: a drawing function that ends where it began is safe to use again.
+- From [Animation](../07-making-things-move/02-animation.md), unit 7: an animation is a row of still pictures, each drawn a little differently.
+- From [A bouncing ball](../07-making-things-move/03-bouncing-ball.md), unit 7: gravity changes the speed, and the speed changes the position.
+- From [Dictionaries: look it up by name](../09-keeping-and-finding-data/01-dictionaries.md), unit 9: a function can change a value inside a dictionary it is given.
+
+Speed is 3. What is the speed after gravity adds 1 twice?
+
+<details><summary>Answer</summary>
+
+5.
+
+</details>
 
 ## Start here
 
@@ -170,6 +185,17 @@ screen.mainloop()
 ```
 
 x and y are handled separately. A wall on the left or right only changes `dx`. The floor and ceiling only change `dy`.
+
+</details>
+
+## Say why
+
+Why does changing the speed a little each frame look like falling? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The speed changes the position.
+- A growing speed makes each step longer than the last.
 
 </details>
 

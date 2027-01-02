@@ -19,6 +19,18 @@ estimatedMinutes: 30
 > - count the lines of symmetry of a shape
 > - say how many times a shape fits itself in one full turn
 
+## From earlier lessons
+
+- From [Polygons: names and angle sums](./12-polygons-and-angle-sums.md), unit 9: a polygon is named by its number of sides, and each extra side adds another 180° to its angle sum.
+
+How many sides does a hexagon have?
+
+<details><summary>Answer</summary>
+
+6.
+
+</details>
+
 ## Start here
 
 A butterfly rests with its wings spread flat. Picture folding it down the middle. Does one wing land on the other?
@@ -89,6 +101,17 @@ Look at the capital letter **H**, drawn with straight, even strokes and its bar 
 <details><summary>Answer</summary>
 
 Yes, yes, 2 lines, and 2 matches.
+
+</details>
+
+## Say why
+
+Why can a shape turn onto itself and still have no fold line? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A fold line needs two mirror halves.
+- A turn only needs the shape to match after part of a turn, which a pinwheel does without any mirror halves.
 
 </details>
 

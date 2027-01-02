@@ -6,7 +6,7 @@ level: 2
 tags: [coding, python, input, strings]
 track: coding
 unit: from-blocks-to-python
-prerequisites: [coding.from-blocks-to-python.for-and-while]
+prerequisites: [coding.from-blocks-to-python.for-and-while, coding.from-blocks-to-python.variables, coding.from-blocks-to-python.print]
 sims: [code-pad]
 sources:
   - { title: "Python Standard Library, Built-in Functions: input", url: "https://docs.python.org/3/library/functions.html#input", license: "PSF-2.0", use: reference }
@@ -18,6 +18,20 @@ defaultView: learn
 > - ask a question with `input` and keep the answer
 > - turn a typed answer into a number with `int` or `float`
 > - build a line of output from words and numbers
+
+## From earlier lessons
+
+- From [for and while](./04-for-and-while.md), unit 5: use `for` when you know the number of passes, and `while` when you only know when to stop.
+- From [Variables and input](./02-variables.md), unit 5: `=` works out the right side first, and then stores it under the name on the left.
+- From [Your first Python program](./01-print.md), unit 5: text in quotes is shown as it is.
+
+Which loop do you use when you don't know how many tries a player needs?
+
+<details><summary>Answer</summary>
+
+`while`.
+
+</details>
 
 ## Start here
 
@@ -151,6 +165,17 @@ print("Double that is", number * 2)
 ```
 
 With `21` typed, it prints `Double that is 42`.
+
+</details>
+
+## Say why
+
+Why does a typed 5 need int() before you add 1 to it? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- input always gives back text.
+- Text can't be added to a number.
 
 </details>
 

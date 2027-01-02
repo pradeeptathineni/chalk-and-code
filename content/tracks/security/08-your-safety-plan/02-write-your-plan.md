@@ -6,7 +6,7 @@ level: 3
 tags: [security, planning, project]
 track: security
 unit: your-safety-plan
-prerequisites: [security.your-safety-plan.what-to-protect, security.families-and-classrooms.household-plan]
+prerequisites: [security.your-safety-plan.what-to-protect, security.families-and-classrooms.household-plan, security.accounts-and-passwords.two-factor, security.how-attacks-work.faked-voices-and-faces]
 sims: [safety-plan]
 sources:
   - { title: "CISA, Secure Our World", url: "https://www.cisa.gov/secure-our-world", license: "public domain (US government work)", use: reference }
@@ -21,6 +21,21 @@ estimatedMinutes: 40
 > - choose a protection for each thing on your list
 > - find the weakest gap and close it first
 > - write rules and bad-day steps that anyone at home can follow
+
+## From earlier lessons
+
+- From [What to protect, and from whom](./01-what-to-protect.md), unit 8: ask what a thing opens, not only what it is worth.
+- From [A household plan](../05-families-and-classrooms/03-household-plan.md), unit 5: write where the codes are kept, never the codes themselves.
+- From [Two-factor sign-in](../02-accounts-and-passwords/02-two-factor.md), unit 2: keep recovery codes somewhere safe.
+- From [Voices and faces that are faked](../01-how-attacks-work/05-faked-voices-and-faces.md), unit 1: check by a way they didn't choose.
+
+Should the codes themselves go in the family plan?
+
+<details><summary>Answer</summary>
+
+No, only where they are kept.
+
+</details>
 
 ## Start here
 
@@ -86,6 +101,17 @@ On your own plan, set **Bank and money** to "Its own password, plus a code from 
 <details><summary>Answer</summary>
 
 The bank holds: a reset link changes the password, but the code from the app is still asked for. You could still be locked out if the phone with the codes is lost. Recovery codes on paper kept somewhere safe, or a second device or trusted person, closes that gap.
+
+</details>
+
+## Say why
+
+Why fix the weakest and most costly gap first? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Accounts are linked in chains.
+- Closing that one link can break a whole chain.
 
 </details>
 

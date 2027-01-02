@@ -6,7 +6,7 @@ level: 1
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: counting-in-binary
-prerequisites: [logic-and-circuits.counting-in-binary.converting-numbers]
+prerequisites: [logic-and-circuits.counting-in-binary.converting-numbers, math.number-sense.place-value, math.powers-and-roots.exponents]
 sims: [hex-digits]
 sources:
   - { title: "Wikipedia, Hexadecimal", url: "https://en.wikipedia.org/wiki/Hexadecimal", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 30
 > - turn eight bits into two hex digits, and back
 > - turn a two-digit hex number into decimal
 > - count in hex past 9 and past F
+
+## From earlier lessons
+
+- From [Converting numbers](./02-converting-numbers.md), unit 4: each place is worth twice the one to its right.
+- From [Place value: what each digit is worth](../../math/01-number-sense/01-place-value.md), unit 1 of Math: where a digit sits says how much it counts.
+- From [Exponents: multiplying again and again](../../math/11-powers-and-roots/01-exponents.md), unit 10 of Math: 2 to the power 4 is 16.
+
+What is binary 1010?
+
+<details><summary>Answer</summary>
+
+10.
+
+</details>
 
 ## Start here
 
@@ -126,6 +140,17 @@ Write $7C_{16}$ in bits and in decimal.
 2. 12, which is 1100.
 3. 01111100.
 4. 112, and 112 + 12 = 124.
+
+</details>
+
+## Say why
+
+Why does each group of four bits make exactly one hex digit? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Four bits have 16 patterns.
+- Hex has 16 digits, and a place is 16 times the one to its right.
 
 </details>
 

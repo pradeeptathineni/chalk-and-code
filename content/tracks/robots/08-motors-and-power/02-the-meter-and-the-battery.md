@@ -6,7 +6,7 @@ level: 3
 tags: [robots, engineering, electricity, measurement]
 track: robots
 unit: motors-and-power
-prerequisites: [robots.motors-and-power.motors-and-gears]
+prerequisites: [robots.motors-and-power.motors-and-gears, electricity.voltage-current-resistance.measuring-with-a-meter, electricity.parts-with-personality.inside-a-battery, invisible-world.magnets-and-electricity.motors-and-generators]
 sims: [robot-bench]
 sources: []
 audience: ["grades 6–8"]
@@ -18,6 +18,21 @@ estimatedMinutes: 50
 > - choose the right meter setting for a voltage, a current, or a broken path
 > - tell a tired battery from a fresh one by reading it under load
 > - find a broken wire by halving the stretch it could be in
+
+## From earlier lessons
+
+- From [Motors and gears](./01-motors-and-gears.md), unit 8: gears trade speed for push, and a motor held still is stalled.
+- From [Measuring with a meter without fooling yourself](../../electricity/04-voltage-current-resistance/05-measuring-with-a-meter.md), unit 5 of Electromagnetism: volts across, amps in the loop, ohms with the power off.
+- From [Inside a battery: why it pushes, runs flat and recharges](../../electricity/05-parts-with-personality/05-inside-a-battery.md), unit 8 of Electromagnetism: a battery doesn't hold the electrons, it holds the push.
+- From [Motors, speakers and generators: magnets that move, and moves that make electricity](../../invisible-world/02-magnets-and-electricity/03-motors-and-generators.md), unit 7 of Electromagnetism: a spinning motor also makes a voltage of its own.
+
+Where do you put the meter to read a battery's volts?
+
+<details><summary>Answer</summary>
+
+Across its two ends.
+
+</details>
 
 ## Start here
 
@@ -131,6 +146,17 @@ Black on 3, red on M+:   OL      so the broken wire is ____
 <details><summary>Answer</summary>
 
 The first three pieces. The wire 2 to 3 is whole. The broken wire is 3 to M+. If that last reading had beeped instead, the fault would be the only piece left in that half: the motor itself.
+
+</details>
+
+## Say why
+
+Why does a tired battery look healthy at rest? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- With almost no current, little is lost inside it.
+- A stalled motor draws most, and then its voltage sags.
 
 </details>
 

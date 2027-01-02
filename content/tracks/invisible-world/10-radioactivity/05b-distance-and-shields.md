@@ -6,7 +6,7 @@ level: 3
 tags: [radioactivity, geiger-counter, shielding, measurement]
 track: invisible-world
 unit: radioactivity
-prerequisites: [invisible-world.radioactivity.the-geiger-counter]
+prerequisites: [invisible-world.radioactivity.the-geiger-counter, invisible-world.radioactivity.unstable-atoms, invisible-world.radioactivity.half-life, invisible-world.radioactivity.time-distance-and-shielding]
 sims: [geiger-counter]
 sources:
   - { title: "US EPA, Radiation Basics (checked January 1, 2027)", url: "https://www.epa.gov/radiation/radiation-basics", license: "public domain (US government work)", use: reference }
@@ -19,6 +19,21 @@ estimatedMinutes: 25
 > - work out what a source should read from farther away
 > - use paper, aluminum and distance to find which kinds a source gives out
 > - halve a gamma count for each centimeter of lead in this lesson
+
+## From earlier lessons
+
+- From [The Geiger counter: clicks, background and luck](./05-the-geiger-counter.md), unit 6: a count tells you about a source only when you compare it with the background count.
+- From [Unstable atoms: the accidental discovery of radioactivity](./01-unstable-atoms.md), unit 6: different kinds of radiation are stopped by different things.
+- From [Half-life: random atoms, predictable crowds](./02-half-life.md), unit 6: each half-life halves what is left.
+- From [Time, distance and shielding: staying safe near radiation](./03b-time-distance-and-shielding.md), unit 6: more distance and more shielding cut what reaches you.
+
+The background is 20 counts and a source gives 100. How many come from the source?
+
+<details><summary>Answer</summary>
+
+About 80.
+
+</details>
 
 ## Start here
 
@@ -92,6 +107,17 @@ The same source and counter: 24 a minute with no source, 204 a minute at 10 cm. 
 1. 180.
 2. $180 \div 4 = 45$.
 3. $45 + 24 = 69$ a minute.
+
+</details>
+
+## Say why
+
+Why does what a sheet of paper removes tell you something about the source? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each kind of radiation is stopped by different things.
+- What disappears from the count, after taking off background, must be a kind that paper stops.
 
 </details>
 

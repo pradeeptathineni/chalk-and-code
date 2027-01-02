@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, turtle, data]
 track: coding
 unit: drawing-and-games
-prerequisites: [coding.keeping-and-finding-data.reading-a-table, coding.drawing-and-games.functions-that-draw]
+prerequisites: [coding.keeping-and-finding-data.reading-a-table, coding.drawing-and-games.functions-that-draw, coding.lists-and-text.walking-through-a-list]
 sims: [code-pad]
 sources:
   - { title: "Python Standard Library, turtle", url: "https://docs.python.org/3/library/turtle.html", license: "PSF-2.0", use: reference }
@@ -18,6 +18,20 @@ defaultView: learn
 > - turn a column of numbers into bar heights that fit the board
 > - draw one bar for each row of a table and label it
 > - say why the bars stand on the same line, starting at zero
+
+## From earlier lessons
+
+- From [Reading a table of data](../09-keeping-and-finding-data/02-reading-a-table.md), unit 9: a value read from a text table is text, so turn it into a number before you calculate.
+- From [Functions that draw](./02-functions-that-draw.md), unit 11: a function can draw the same shape with different numbers.
+- From [Walking through a list](../08-lists-and-text/02-walking-through-a-list.md), unit 8: start a best-so-far with the first item.
+
+What does int("12") + 3 give?
+
+<details><summary>Answer</summary>
+
+15.
+
+</details>
 
 ## Start here
 
@@ -88,6 +102,17 @@ The largest value is 40 and the tallest bar is 200 steps.
 <details><summary>Answer</summary>
 
 20 is half of 40, so 100 steps. 10 is a quarter of 40, so 50 steps.
+
+</details>
+
+## Say why
+
+Why must every bar use one scale and start at zero? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The heights then stand in the same ratio as the numbers.
+- A shifted start or a second scale breaks that.
 
 </details>
 

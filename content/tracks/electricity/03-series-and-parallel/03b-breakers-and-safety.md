@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electricity, safety]
 track: electricity
 unit: series-and-parallel
-prerequisites: [electricity.series-and-parallel.house-wiring]
+prerequisites: [electricity.series-and-parallel.house-wiring, electricity.series-and-parallel.parallel]
 sims: [series-parallel]
 sources:
   - { title: "Wikipedia, Circuit breaker", url: "https://en.wikipedia.org/wiki/Circuit_breaker", license: "CC-BY-SA-4.0", use: reference }
@@ -22,6 +22,19 @@ estimatedMinutes: 20
 > - explain what a circuit breaker or fuse protects
 > - tell why many appliances on one circuit can be a problem
 > - list safety rules for mains electricity, and say what to do in an emergency
+
+## From earlier lessons
+
+- From [How your house is wired](./03-house-wiring.md), unit 4: homes are wired in parallel, so each thing gets the full voltage and the currents add.
+- From [Bulbs in parallel](./02-parallel.md), unit 4: the supply carries the sum of the branch currents.
+
+You switch on a third heater on the same wiring. What happens to the current in the supply wire?
+
+<details><summary>Answer</summary>
+
+It goes up by that heater's current.
+
+</details>
 
 ## Start here
 
@@ -85,6 +98,17 @@ On the same 15 A circuit: a lamp draws 0.5 A, a laptop charger 1 A and a heater 
 <details><summary>Answer</summary>
 
 $0.5 + 1 + 12.5 = 14$ A, under the limit, so it does not trip. Only 1 A is left, so one more strong appliance would be too much.
+
+</details>
+
+## Say why
+
+Why does the breaker sit in series with everything it guards? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- All the current then has to pass through it.
+- It can open the circuit before the summed current overheats the wall wires.
 
 </details>
 

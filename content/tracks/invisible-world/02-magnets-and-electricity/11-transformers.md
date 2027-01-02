@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electromagnetism, transformer, alternating-current, power-grid, energy]
 track: invisible-world
 unit: magnets-and-electricity
-prerequisites: [invisible-world.magnets-and-electricity.alternating-current, invisible-world.magnets-and-electricity.faradays-law, electricity.voltage-current-resistance.power-and-energy]
+prerequisites: [invisible-world.magnets-and-electricity.alternating-current, invisible-world.magnets-and-electricity.faradays-law, electricity.voltage-current-resistance.power-and-energy, electricity.voltage-current-resistance.ohms-law]
 sims: [power-line]
 sources:
   - { title: "OpenStax College Physics 2e, 23.7 Transformers", url: "https://openstax.org/books/college-physics-2e/pages/23-7-transformers", license: "CC-BY-4.0", use: reference }
@@ -19,6 +19,21 @@ estimatedMinutes: 40
 > - work out the voltage a transformer gives from its turns
 > - explain why a transformer needs alternating current
 > - show why sending power at high voltage wastes far less of it
+
+## From earlier lessons
+
+- From [Alternating current: back and forth](./06-alternating-current.md), unit 7: AC swings both ways.
+- From [Faraday's law: a changing field makes a voltage](./05-faradays-law.md), unit 7: only a changing field makes a voltage, in proportion to the turns.
+- From [Power: how fast energy is used](../../electricity/04-voltage-current-resistance/04-power-and-energy.md), unit 5: power = voltage × current.
+- From [Ohm's law](../../electricity/04-voltage-current-resistance/02-ohms-law.md), unit 5: voltage = current × resistance, so a current through a wire drops voltage along it.
+
+At 100 V and 2 A, what is the power?
+
+<details><summary>Answer</summary>
+
+200 W.
+
+</details>
 
 ## Start here
 
@@ -119,6 +134,17 @@ A toy train's transformer has 600 turns on the coil joined to the 120 V outlet, 
 1. A tenth.
 2. 120 × 0.1 = 12 V.
 3. 0.2 A. The voltage went down 10 times, so the current on the outlet's side is 10 times smaller: 12 × 2 = 24 W on both sides.
+
+</details>
+
+## Say why
+
+Why is power sent across a country at high voltage? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- For the same power, higher voltage means less current.
+- Less current means much less heat wasted in the line.
 
 </details>
 

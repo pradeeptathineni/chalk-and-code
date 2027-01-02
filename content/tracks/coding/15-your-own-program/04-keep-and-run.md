@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, project, terminal, tools]
 track: coding
 unit: your-own-program
-prerequisites: [coding.your-own-program.let-someone-use-it]
+prerequisites: [coding.your-own-program.let-someone-use-it, coding.a-programmers-tools.the-terminal, coding.a-programmers-tools.editor-and-tests, coding.functions-and-tools.reusing-code]
 sims: [code-pad]
 sources:
   - { title: "Python Setup and Usage", url: "https://docs.python.org/3/using/index.html", license: "PSF-2.0", use: reference }
@@ -21,6 +21,21 @@ defaultView: learn
 > - run it with Python from a terminal on a computer
 > - run its tests with pytest
 > - say what the code pad is and what full Python adds
+
+## From earlier lessons
+
+- From [Let someone use it](./03-let-someone-use-it.md), unit 16: fix the program instead of explaining it.
+- From [The terminal: talk to the computer in words](../12-a-programmers-tools/01-the-terminal.md), unit 12: a terminal does what the line says, from the folder you are in.
+- From [An editor, and running your tests](../12-a-programmers-tools/02-editor-and-tests.md), unit 12: the terminal runs the file saved on disk.
+- From [Reusing your code](../06-functions-and-your-own-tools/03-reusing-code.md), unit 6: importing a file runs its lines.
+
+What does the terminal run, the file on screen or the file saved on disk?
+
+<details><summary>Answer</summary>
+
+The one saved on disk.
+
+</details>
 
 ## Start here
 
@@ -171,6 +186,17 @@ $ python3 -m pytest guess.py
 ```
 
 On Windows, use `py guess.py` to run it and `.venv\Scripts\python -m pytest guess.py` to test it.
+
+</details>
+
+## Say why
+
+Why put the start of the program under the main guard? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Importing a file runs its lines.
+- The guard starts the program only when the file itself is run.
 
 </details>
 

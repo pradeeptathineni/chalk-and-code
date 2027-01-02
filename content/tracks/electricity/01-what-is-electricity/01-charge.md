@@ -6,7 +6,7 @@ level: 1
 tags: [physics, electricity, charge]
 track: electricity
 unit: what-is-electricity
-prerequisites: []
+prerequisites: [invisible-world.pushes-without-touching.static-electricity]
 sims: [rub-and-spark]
 sources:
   - { title: "OpenStax College Physics 2e, 18.1 Static Electricity and Charge: Conservation of Charge", url: "https://openstax.org/books/college-physics-2e/pages/18-1-static-electricity-and-charge-conservation-of-charge", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,18 @@ estimatedMinutes: 12
 > - name the two kinds of charge and say how they act on each other
 > - explain why something full of charges can still have no overall charge
 > - say which way electrons moved when two things are rubbed together
+
+## From earlier lessons
+
+- From [Static electricity: balloons, sparks and lightning](../../invisible-world/01-pushes-without-touching/03-static-electricity.md), unit 1: rubbing does not make charge; it moves electrons from one thing to another.
+
+You rub a balloon on your hair. Where did the balloon's extra charge come from?
+
+<details><summary>Answer</summary>
+
+Electrons moved onto it from your hair.
+
+</details>
 
 ## Start here
 
@@ -84,6 +96,17 @@ A model balloon and a model sweater start neutral. Rubbing moves 4 electrons fro
 <details><summary>Answer</summary>
 
 The balloon is 4 units negative and the sweater is 4 units positive. Together they have no overall charge, just as before the rubbing.
+
+</details>
+
+## Say why
+
+Why do rubbing two things together leave them with opposite charges? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Electrons move from one to the other, and none are made.
+- One gains them and the other loses the same number.
 
 </details>
 

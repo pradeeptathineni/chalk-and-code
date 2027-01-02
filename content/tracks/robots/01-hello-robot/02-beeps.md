@@ -6,7 +6,7 @@ level: 1
 tags: [robots, python]
 track: robots
 unit: hello-robot
-prerequisites: [robots.hello-robot.wake-it-up]
+prerequisites: [robots.hello-robot.wake-it-up, invisible-world.sound-you-cant-hear.sound-is-a-wave]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 30
 > - say what each number in `beep(seconds, frequency)` does
 > - make a sound higher or lower on purpose
 > - add up the length of a tune
+
+## From earlier lessons
+
+- From [Wake the robot up](./01-wake-it-up.md), unit 1: a program runs one command at a time, from top to bottom.
+- From [Sound is a wave: pitch, loudness and the edges of hearing](../../invisible-world/06-sound-you-cant-hear/01-sound-is-a-wave.md), unit 1 of The invisible world: sound is a squeeze passed along through air, and more squeezes each second sound higher.
+
+A program has two commands. Which runs first?
+
+<details><summary>Answer</summary>
+
+The one on top.
+
+</details>
 
 ## Start here
 
@@ -94,6 +107,17 @@ beep(____, 700)
 <details><summary>Answer</summary>
 
 The short beeps use $0.3 + 0.3 = 0.6$ seconds. The long one is $2 - 0.6 = 1.4$ seconds: `beep(1.4, 700)`.
+
+</details>
+
+## Say why
+
+Why does the second number change how high the beep is? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It sets how many times a second the air is shaken.
+- We hear more shakes a second as a higher pitch.
 
 </details>
 

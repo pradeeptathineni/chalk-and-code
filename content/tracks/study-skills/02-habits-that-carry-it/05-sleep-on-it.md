@@ -6,7 +6,7 @@ level: 2
 tags: [study-skills, habits, sleep, memory]
 track: study-skills
 unit: habits-that-carry-it
-prerequisites: [study-skills.learning-that-sticks.space-it-out]
+prerequisites: [study-skills.learning-that-sticks.space-it-out, study-skills.learning-that-sticks.test-yourself]
 sims: [sleep-planner]
 sources:
   - { title: "Gais, Lucas, and Born (2006), Sleep after learning aids memory recall, Learning & Memory", url: "https://doi.org/10.1101/lm.132106", license: "all rights reserved", use: reference }
@@ -25,6 +25,19 @@ estimatedMinutes: 30
 > - say what sleep does for the things you learned that day
 > - work out a bedtime from your wake-up time and your age
 > - choose between another hour of study and another hour of sleep
+
+## From earlier lessons
+
+- From [Space it out](../01-learning-that-sticks/02-space-it-out.md), unit 1: go back after a gap, and quiz yourself when you do.
+- From [Test yourself, don't reread](../01-learning-that-sticks/01-test-yourself.md), unit 1: close it, recall it, check it.
+
+How do you check in the morning what stayed overnight?
+
+<details><summary>Answer</summary>
+
+Recall it with the book closed, then check.
+
+</details>
 
 ## Start here
 
@@ -141,6 +154,17 @@ Leo is 10 and gets up at 7:00 AM. Plan his evening.
 1. 9 to 12 hours.
 2. 9:00 PM.
 3. At 8:00 in the evening, so that sleep comes soon after. The next morning he should cover the words and quiz himself once before school.
+
+</details>
+
+## Say why
+
+Why does cutting sleep to study cost twice? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Sleep after learning helps it stay.
+- Sleep before learning lets you take more in.
 
 </details>
 
