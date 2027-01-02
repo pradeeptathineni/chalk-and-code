@@ -111,3 +111,11 @@ test("a run that starts beside the line finds it", () => {
   assert.ok(r.done)
   assert.equal(r1(r.worst), 5)
 })
+
+test("a change made while driving leaves what came before as it was", () => {
+  const plain = M.run({ p: 20, speed: 20 });
+  const changed = M.run({ p: 20, speed: 20, changes: [{ t: 2, nudge: 3 }] });
+  const before = (r) => r.samples.filter((s) => s.t < 2);
+  assert.deepEqual(before(changed), before(plain));
+  assert.ok(changed.worst >= 2.5, "the nudge shows as error");
+});

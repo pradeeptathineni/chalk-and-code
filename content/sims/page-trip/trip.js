@@ -52,6 +52,8 @@
     ];
   }
 
+  const flipDown = (id) => { down = down.includes(id) ? down.filter((d) => d !== id) : [...down, id]; draw(); };
+
   // ---- Spare routes: a map; switching a router off makes the packets find another way, if there is one
   function drawRoutes() {
     const { path, say } = T.report(down), used = path || [];
@@ -64,13 +66,22 @@
       ...T.PLACES.map((p) => {
         const router = T.ROUTERS.includes(p.id), cls = `${down.includes(p.id) ? "off" : used.includes(p.id) ? "used" : ""}`;
         // Routers are circles with a letter; the named places are boxes wide enough for their words
-        return router
+        const tappable = T.SWITCHABLE.includes(p.id);
+        const node = router
           ? s("g", { class: cls }, s("circle", { cx: p.x, cy: p.y, r: 17 }), s("text", { x: p.x, y: p.y + 5, "text-anchor": "middle" }, p.name))
           : s("g", { class: cls }, s("rect", { x: p.x - 66, y: p.y - 15, width: 132, height: 30, rx: 8 }), s("text", { x: p.x, y: p.y + 5, "text-anchor": "middle" }, p.name));
+        // The switches below do the same for a keyboard or a screen reader
+        if (tappable) { node.style.cursor = "pointer"; node.addEventListener("click", () => flipDown(p.id)); }
+        return node;
       }));
-    const toggle = (id, label) => h("button", { type: "button", "aria-pressed": down.includes(id) ? "true" : "false", onclick: () => { down = down.includes(id) ? down.filter((d) => d !== id) : [...down, id]; draw(); } }, `${label}: ${down.includes(id) ? "off" : "on"}`);
+    if (path && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const way = path.map((id, i) => `${i ? "L" : "M"}${at[id].x} ${at[id].y}`).join(" ");
+      // Under the boxes and circles, so it passes behind the names
+      map.insertBefore(s("rect", { class: "packet-dot", x: -7, y: -5, width: 14, height: 10, rx: 2 }, s("animateMotion", { dur: `${(path.length - 1) * 0.6}s`, repeatCount: "indefinite", path: way })), map.querySelector("g"));
+    }
+    const toggle = (id, label) => h("button", { type: "button", "aria-pressed": down.includes(id) ? "true" : "false", onclick: () => flipDown(id) }, `${label}: ${down.includes(id) ? "off" : "on"}`);
     return [
-      h("p", {}, "Circles are routers and lines are the cables between them. The thick line is the way the packets take: the one with the fewest hops."),
+      h("p", {}, "Circles are routers and lines are the cables between them. Tap one to switch it off. The thick line is the way the packets take: the one with the fewest hops."),
       map,
       h("p", { id: "route", class: path ? "" : "warn" }, path ? `The packets go: ${say}` : say),
       h("div", { class: "card" }, h("h2", {}, "Switch one off"),

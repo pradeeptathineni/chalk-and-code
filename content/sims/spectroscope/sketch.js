@@ -10,6 +10,7 @@ const upper = () => (set.look === "mystery" ? { ...S.lights.mystery, bright: S.l
 const lower = () => ({ name: S.gases[set.lamp].name, glow: false, bright: S.gases[set.lamp].lines, dark: [] });
 const seen = { bright: "a bright line", dark: "a dark line", glow: "color, no line", nothing: "darkness" };
 let readouts, sketch, slider;
+let overlay = false; // the lamp's lines drawn across the light being studied
 
 const about = {
   bulb: "A hot wire glows in every color at once: an unbroken rainbow, with no lines. It tells you the wire is hot and nothing about what it is made of.",
@@ -63,6 +64,20 @@ new p5((p) => {
     $("controls").append(jumps);
     SimKit.button(jumps, { label: "Previous line", onClick: () => jump(-1) });
     SimKit.button(jumps, { label: "Next line", onClick: () => jump(1) });
+    SimKit.checkbox($("controls"), { label: "Lay the lamp's lines over the light", onChange: (on) => { overlay = on; p.redraw(); } });
+    // A finger can carry the marker along the strips
+    let held = false;
+    const carry = (e) => {
+      const box = canvas.elt.getBoundingClientRect(), x0 = narrow ? 14 : 30;
+      const x = ((e.clientX - box.left) * W) / box.width;
+      set.marker = Math.min(710, Math.max(400, Math.round(S.range.from + ((x - x0) / (W - 2 * x0)) * (S.range.to - S.range.from))));
+      slider.set(set.marker);
+      describe();
+    };
+    canvas.elt.style.touchAction = "pan-y pinch-zoom";
+    canvas.elt.addEventListener("pointerdown", (e) => { held = true; canvas.elt.setPointerCapture(e.pointerId); carry(e); });
+    canvas.elt.addEventListener("pointermove", (e) => held && carry(e));
+    for (const name of ["pointerup", "pointercancel"]) canvas.elt.addEventListener(name, () => (held = false));
     for (const [key, gas] of Object.entries(S.gases)) SimKit.checkbox($("gases"), { label: gas.name, onChange: (on) => { set.picked = on ? [...set.picked, key] : set.picked.filter((k) => k !== key); } });
     SimKit.button($("judge"), { label: "Check my answer", primary: true, onClick: () => {
       const verdict = S.judge(set.inside, set.picked);
@@ -123,6 +138,12 @@ new p5((p) => {
     strip(a, x0, y1, wide, tall);
     words(`Lamp: ${b.name}`, x0, y2 + tall + size + 6, size, Chalk.chalk);
     strip(b, x0, y2, wide, tall);
+    if (overlay) {
+      p.stroke(Chalk.chalk); p.strokeWeight(1.5);
+      p.drawingContext.setLineDash([5, 5]);
+      for (const nm of b.bright) p.line(X(nm), y1, X(nm), y1 + tall);
+      p.drawingContext.setLineDash([]);
+    }
     // The scale between the strips
     const mid = y1 + tall + gap / 2;
     for (let nm = 400; nm <= 700; nm += 10) {

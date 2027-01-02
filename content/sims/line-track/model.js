@@ -69,7 +69,7 @@ function lineTrackModel() {
 
   // One run. Gains: p in degrees a second for each cm of error, i for each cm held one second, d for each cm a second.
   // onOff swaps the rule for the two-sensor one: full turn toward whichever side the line is on.
-  function run({ p = 10, i = 0, d = 0, speed = 20, weak = false, heavy = false, onOff = false, start = 0, seconds = 60, dt = 0.01 } = {}) {
+  function run({ p = 10, i = 0, d = 0, speed = 20, weak = false, heavy = false, onOff = false, start = 0, seconds = 60, dt = 0.01, changes = [] } = {}) {
     let x = 0;
     let y = start; // cm to the left of the line at the start
     let heading = 0;
@@ -88,7 +88,17 @@ function lineTrackModel() {
     let total = 0;
     let worst = 0;
     const samples = [];
+    let next = 0; // the next change made while driving, in time order
     while (t < seconds) {
+      while (next < changes.length && changes[next].t <= t + 1e-9) {
+        const c = changes[next++];
+        ({ p = p, i = i, d = d, speed = speed, weak = weak, heavy = heavy, onOff = onOff } = c);
+        // A nudge shoves the robot sideways, in cm to its left
+        if (c.nudge) {
+          x -= c.nudge * Math.sin(heading);
+          y += c.nudge * Math.cos(heading);
+        }
+      }
       const found = lineFrom(x + NOSE * Math.cos(heading), y + NOSE * Math.sin(heading), heading, near);
       near = found.index;
       const error = found.error;
