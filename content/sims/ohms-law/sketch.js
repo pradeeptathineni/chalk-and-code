@@ -19,19 +19,23 @@ const LEDS = [
 const BANDS = ["#111111", "#7a4a21", "#d93a2b", "#f08a24", "#f2d21b", "#2f9e44", "#2b6cd9", "#8a4bc0", "#8b8b8b", "#ffffff"];
 
 let ledMode = false;
-let colour = 0;
+let color = 0;
 let volts, ohms, supply, series, readouts, tabs, ledBtns;
 let flow = 0;
 let burnt = false;
+// A second resistor to add in the loop, and an LED that can be put in either way round
+const EXTRA = 220;
+let extra = false, turned = false, extraBtn, turnBtn;
+const total = () => series.value() + (extra ? EXTRA : 0);
 
 const resistorCurrent = () => volts.value() / ohms.value(); // amps
 
 // LED current in mA. With no resistor at all, nothing limits it.
 function ledCurrent() {
-  const spare = supply.value() - LEDS[colour].vf;
-  if (spare <= 0) return 0;
-  if (series.value() === 0) return Infinity;
-  return (spare / series.value()) * 1000;
+  const spare = supply.value() - LEDS[color].vf;
+  if (turned || spare <= 0) return 0;
+  if (total() === 0) return Infinity;
+  return (spare / total()) * 1000;
 }
 
 new p5((p) => {
@@ -53,8 +57,11 @@ new p5((p) => {
 
     const buttons = document.getElementById("buttons");
     tabs = ["Water and wire", "Light an LED"].map((name, i) => SimKit.button(buttons, { label: name, onClick: () => { ledMode = i === 1; burnt = false; update(); } }));
-    ledBtns = LEDS.map((led, i) => SimKit.button(buttons, { label: `${led.name} LED`, onClick: () => { colour = i; burnt = false; update(); } }));
+    ledBtns = LEDS.map((led, i) => SimKit.button(buttons, { label: `${led.name} LED`, onClick: () => { color = i; burnt = false; update(); } }));
     ledBtns.push(SimKit.button(buttons, { label: "New LED", onClick: () => { burnt = false; update(); } }));
+    extraBtn = SimKit.button(buttons, { label: `Add a ${EXTRA} Ω resistor`, onClick: () => { extra = !extra; update(); } });
+    turnBtn = SimKit.button(buttons, { label: "Turn the LED round", onClick: () => { turned = !turned; update(); } });
+    ledBtns.push(extraBtn, turnBtn);
 
     readouts = SimKit.readouts(document.getElementById("readouts"), { i: "Current", calc: "Sum", note: "Result" });
     update();
@@ -71,7 +78,7 @@ new p5((p) => {
     tabs.forEach((b, i) => { b.className = (i === 1) === ledMode ? "primary" : ""; b.setAttribute("aria-pressed", (i === 1) === ledMode); });
     ledBtns.forEach((b, i) => {
       b.hidden = !ledMode;
-      if (i < 3) { b.className = i === colour ? "primary" : ""; b.setAttribute("aria-pressed", i === colour); }
+      if (i < 3) { b.className = i === color ? "primary" : ""; b.setAttribute("aria-pressed", i === color); }
     });
 
     if (!ledMode) {
@@ -81,13 +88,15 @@ new p5((p) => {
       readouts.set("note", mA === 0 ? "no push, no current" : "I = V ÷ R");
       return;
     }
+    extraBtn.setAttribute("aria-pressed", String(extra));
+    turnBtn.setAttribute("aria-pressed", String(turned));
     const mA = ledCurrent();
     if (mA > BURN) burnt = true;
-    const vf = LEDS[colour].vf;
+    const vf = LEDS[color].vf;
     const spare = Math.max(supply.value() - vf, 0);
     readouts.set("i", burnt ? "0 mA" : `${mA.toFixed(1)} mA`);
-    readouts.set("calc", series.value() ? `(${supply.value().toFixed(1)} − ${vf.toFixed(1)}) V ÷ ${series.value()} Ω` : "no resistor");
-    readouts.set("note", burnt ? "burnt out: fix the circuit, then press New LED" : spare === 0 ? "not enough voltage to light it" : mA > SAFE ? "too bright: over 20 mA" : mA < 2 ? "very faint" : "lit and safe");
+    readouts.set("calc", total() ? `(${supply.value().toFixed(1)} − ${vf.toFixed(1)}) V ÷ ${extra && series.value() ? `(${series.value()} + ${EXTRA})` : total()} Ω` : "no resistor");
+    readouts.set("note", burnt ? "burnt out: fix the circuit, then press New LED" : turned ? "in backwards: an LED lets current through one way only" : spare === 0 ? "not enough voltage to light it" : mA > SAFE ? "too bright: over 20 mA" : mA < 2 ? "very faint" : "lit and safe");
   }
 
   // Dots running left to right along y, spaced out, moved by `flow`
@@ -152,7 +161,7 @@ new p5((p) => {
   }
 
   function drawLed() {
-    const led = LEDS[colour];
+    const led = LEDS[color];
     const mA = burnt ? 0 : ledCurrent();
     const R = series.value();
 
@@ -160,7 +169,14 @@ new p5((p) => {
     p.strokeWeight(6);
     p.noFill();
     p.rect(120, 150, 720, 240);
-    dots(120, 840, 390, Chalk.yellow, 16);
+    // Charge goes all the way round: out of the battery's + end, along the top, down, and back along the bottom
+    p.noStroke();
+    p.fill(Chalk.yellow);
+    const round = 2 * (720 + 240);
+    for (let d = flow % 60; d < round; d += 60) {
+      const at = d < 720 ? [120 + d, 150] : d < 960 ? [840, 150 + d - 720] : d < 1680 ? [840 - (d - 960), 390] : [120, 390 - (d - 1680)];
+      p.circle(at[0], at[1], 16);
+    }
 
     p.noStroke();
     p.fill(Chalk.green);
@@ -168,7 +184,16 @@ new p5((p) => {
     p.fill(Chalk.board);
     p.textSize(28);
     p.text(`${supply.value().toFixed(1)} V`, 120, 270);
+    p.textSize(24);
+    p.text("+", 120, 236);
+    p.text("−", 120, 304);
     if (R) bands(380, 150, R);
+    if (extra) {
+      bands(380, 390, EXTRA);
+      p.fill(Chalk.chalk);
+      p.textSize(26);
+      p.text(`${EXTRA} Ω`, 380, 440);
+    }
     p.fill(Chalk.chalk);
     p.textSize(26);
     p.text(R ? `${R} Ω resistor` : "no resistor", 380, 210);
@@ -186,8 +211,13 @@ new p5((p) => {
     p.fill(burnt ? Chalk.dim : glow ? led.color : Chalk.grid);
     p.stroke(Chalk.chalk);
     p.strokeWeight(4);
-    p.triangle(635, 115, 635, 185, 700, 150);
-    p.line(702, 115, 702, 185);
+    if (turned) {
+      p.triangle(702, 115, 702, 185, 637, 150);
+      p.line(635, 115, 635, 185);
+    } else {
+      p.triangle(635, 115, 635, 185, 700, 150);
+      p.line(702, 115, 702, 185);
+    }
     p.noStroke();
     p.fill(Chalk.chalk);
     p.text(`${led.name.toLowerCase()} LED, takes ${led.vf.toFixed(1)} V`, 670, 260);

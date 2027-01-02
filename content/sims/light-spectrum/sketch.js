@@ -1,14 +1,14 @@
-// The light spectrum: every kind of light is a wave travelling at the same speed, c.
+// The light spectrum: every kind of light is a wave traveling at the same speed, c.
 // Only the wavelength changes. Frequency follows from  c = wavelength × frequency.
 //
 // The slider works in powers of ten, because the spectrum covers waves from
-// a kilometre long (10^3 m) down to smaller than an atom (10^-12 m).
+// a kilometer long (10^3 m) down to smaller than an atom (10^-12 m).
 
-const C = 3.0e8; // speed of light in metres per second
+const C = 3.0e8; // speed of light in meters per second
 const LOG_LONG = 3; // left end of the bar: 10^3 m = 1 km
-const LOG_SHORT = -12; // right end of the bar: 10^-12 m = 1 picometre
+const LOG_SHORT = -12; // right end of the bar: 10^-12 m = 1 picometer
 
-// Bands from longest to shortest. `min` is the shortest wavelength in the band, in metres.
+// Bands from longest to shortest. `min` is the shortest wavelength in the band, in meters.
 // Real band edges are fuzzy; these are the usual textbook values.
 const BANDS = [
   { name: "Radio", min: 1, color: "#c9a26b", meet: "AM and FM radio, TV broadcasts, walkie-talkies" },
@@ -20,7 +20,7 @@ const BANDS = [
   { name: "Gamma ray", min: 0, color: "#8ff2d9", meet: "radioactive atoms, exploding stars, some cancer treatments" },
 ];
 
-// "One wave is about as long as ..." (shortest wavelength for each comparison, in metres)
+// "One wave is about as long as ..." (shortest wavelength for each comparison, in meters)
 const SIZES = [
   { min: 100, text: "a sports field, or much longer" },
   { min: 1, text: "somewhere between a person and a house" },
@@ -45,6 +45,11 @@ const PRESETS = [
   { label: "X-ray", m: 1e-10 },
 ];
 
+// Things to place by guesswork: drag the marker to where each one's waves are, then say so
+const PLACE = [["a radio station", 3], ["a microwave oven", 0.12], ["a TV remote", 9.4e-7], ["the light that burns your skin", 3e-7], ["a dentist's X-ray", 5e-11], ["an airport's body scanner", 3e-3], ["the red of a stop light", 6.5e-7]];
+let quiz = -1, asking = false;
+const told = (text) => (document.getElementById("say").textContent = text);
+
 let wave; // the slider: its value is -log10(wavelength), so sliding right means shorter waves
 let readouts;
 let phase = 0;
@@ -53,8 +58,8 @@ const wavelength = () => Math.pow(10, -wave.value());
 const bandOf = (m) => BANDS.find((b) => m >= b.min);
 const sizeOf = (m) => SIZES.find((s) => m >= s.min);
 
-// Turns a visible wavelength (380 to 750 nm) into a colour on screen.
-// This is an approximation: screens can't show every spectral colour exactly.
+// Turns a visible wavelength (380 to 750 nm) into a color on screen.
+// This is an approximation: screens can't show every spectral color exactly.
 function visibleColor(nm) {
   let r = 0, g = 0, b = 0;
   if (nm < 440) { r = (440 - nm) / 60; b = 1; }
@@ -103,18 +108,20 @@ const trim = (x) => {
 new p5((p) => {
   let stage;
   const W = 960;
-  // On a phone the words take more of the drawing, so it is taller and spreads its rows out
-  const small = () => stage.clientWidth < 600;
-  const fit = () => {
-    BAR.y = small() ? 80 : 64;
-    SimKit.fit(p, stage, W / (small() ? 850 : 560));
-  };
   const BAR = { x: 40, y: 64, w: 880, h: 44 };
+  let H = 370, small = false;
+  // Taller on a phone, where the names take two lines above the bar and the wave starts lower
+  const fit = () => {
+    small = stage.clientWidth < 480;
+    H = small ? 470 : 370;
+    BAR.y = small ? 100 : 64;
+    SimKit.fit(p, stage, W / H);
+  };
   const xOf = (m) => BAR.x + ((LOG_LONG - Math.log10(m)) / (LOG_LONG - LOG_SHORT)) * BAR.w;
 
   p.setup = () => {
     stage = document.getElementById("stage");
-    p.createCanvas(W, 560).parent(stage);
+    p.createCanvas(W, H).parent(stage);
     fit();
     p.textFont("Helvetica");
 
@@ -131,19 +138,56 @@ new p5((p) => {
       SimKit.button(buttons, { label: pr.label, onClick: () => { wave.set(-Math.log10(pr.m)); update(); } });
     }
 
+    SimKit.button(document.getElementById("game"), { label: "Guess where something sits", onClick: () => {
+      quiz = (quiz + 1) % PLACE.length;
+      asking = true;
+      told(`Where are the waves of ${PLACE[quiz][0]}? Drag the marker there, then press "That's my guess".`);
+    } });
+    SimKit.button(document.getElementById("game"), { label: "That's my guess", onClick: () => {
+      if (!asking) return told("Press \"Guess where something sits\" first.");
+      asking = false;
+      const [name, m] = PLACE[quiz], guess = wavelength(), powers = Math.log10(guess / m);
+      const near = bandOf(guess) === bandOf(m);
+      told(`${near ? "Right band" : "Not that band"}: ${name} is ${bandOf(m).name.toLowerCase()}, about ${niceLength(m)}. ${Math.abs(powers) < 0.5 ? "Very close." : `Your waves were about ${Math.round(10 ** Math.abs(powers)).toLocaleString("en-US")} times ${powers > 0 ? "longer" : "shorter"}.`}`);
+      wave.set(-Math.log10(m));
+      update();
+    } });
+    // A finger on the bar carries the marker
+    const canvas = document.querySelector("#stage canvas");
+    const at = (e) => { const r = canvas.getBoundingClientRect(); return { x: ((e.clientX - r.left) / r.width) * W, y: ((e.clientY - r.top) / r.height) * H }; };
+    const onBar = (point) => point.y > BAR.y - 30 && point.y < BAR.y + BAR.h + 30;
+    const carry = (point) => {
+      const share = Math.max(0, Math.min(1, (point.x - BAR.x) / BAR.w));
+      wave.set(-(LOG_LONG - share * (LOG_LONG - LOG_SHORT)));
+      update();
+    };
+    let held = false;
+    canvas.addEventListener("touchstart", (e) => { if (onBar(at(e.touches[0]))) e.preventDefault(); }, { passive: false });
+    canvas.addEventListener("pointerdown", (e) => {
+      if (!onBar(at(e))) return;
+      held = true;
+      canvas.setPointerCapture(e.pointerId);
+      carry(at(e));
+    });
+    canvas.addEventListener("pointermove", (e) => held && carry(at(e)));
+    for (const type of ["pointerup", "pointercancel"]) canvas.addEventListener(type, () => (held = false));
     readouts = SimKit.readouts(document.getElementById("readouts"), {
       band: "Kind of light",
       length: "Wavelength",
       freq: "Frequency",
       see: "Can your eyes see it?",
+      meet: "Where you meet it",
+      size: "One wave is about the size of",
+      safe: "Is it safe?",
     });
     update();
   };
 
-  p.windowResized = fit;
+  p.windowResized = () => fit();
 
   function update() {
     const m = wavelength();
+    tellFacts(m);
     const nm = m * 1e9;
     document.getElementById("wavelength-out").textContent = niceLength(m);
     readouts.set("band", bandOf(m).name);
@@ -159,11 +203,10 @@ new p5((p) => {
     const m = wavelength();
     drawBar(m);
     drawWave(m);
-    drawFacts(m);
   };
 
   function drawBar(m) {
-    // Bands as coloured blocks, longest waves on the left.
+    // Bands as colored blocks, longest waves on the left.
     let left = BAR.x;
     p.textAlign(p.CENTER, p.BOTTOM);
     p.textSize(13);
@@ -178,16 +221,25 @@ new p5((p) => {
           p.rect(x, BAR.y, 0.6, BAR.h);
         }
         p.fill(Chalk.chalk);
-        p.text("Visible", (left + right) / 2, BAR.y - 4 - p.lineOf(16));
+        p.text("Visible", (left + right) / 2, BAR.y - (small ? 50 : 20));
         p.stroke(Chalk.dim);
-        p.line((left + right) / 2, BAR.y - 18, (left + right) / 2, BAR.y - 2);
+        p.line((left + right) / 2, BAR.y - (small ? 48 : 18), (left + right) / 2, BAR.y - 2);
       } else {
         const c = p.color(b.color);
         c.setAlpha(110);
         p.fill(c);
         p.rect(left, BAR.y, right - left, BAR.h);
         p.fill(Chalk.chalk);
-        if (right - left > 40) p.text(b.name, (left + right) / 2, BAR.y - 4);
+        if (small && b.name === "Gamma ray") {
+          p.textAlign(p.RIGHT, p.BOTTOM);
+          p.text(b.name, right + 28, BAR.y - 14); // out to the edge, clear of "Ultraviolet"
+          p.textAlign(p.CENTER, p.BOTTOM);
+        } else if (small && b.name === "Ultraviolet") {
+          // Start after the line that runs up to "Visible", so it doesn't cross the word
+          p.textAlign(p.LEFT, p.BOTTOM);
+          p.text(b.name, left + 3, BAR.y - 14);
+          p.textAlign(p.CENTER, p.BOTTOM);
+        } else if (right - left > 40) p.text(b.name, (left + right) / 2, BAR.y - (!small ? 4 : b.name === "X-ray" ? 50 : 14));
       }
       left = right;
     }
@@ -207,9 +259,9 @@ new p5((p) => {
     }
     p.noStroke();
     p.textAlign(p.LEFT, p.TOP);
-    p.text("← longer waves, less energy", BAR.x, BAR.y + BAR.h + 9 + p.lineOf(19));
+    p.text(small ? "← longer, less energy" : "← longer waves, less energy", BAR.x, BAR.y + BAR.h + (small ? 50 : 28));
     p.textAlign(p.RIGHT, p.TOP);
-    p.text("shorter waves, more energy →", BAR.x + BAR.w, BAR.y + BAR.h + 9 + p.lineOf(19));
+    p.text(small ? "shorter, more energy →" : "shorter waves, more energy →", BAR.x + BAR.w, BAR.y + BAR.h + (small ? 50 : 28));
 
     // Where we are now.
     const x = xOf(m);
@@ -223,10 +275,9 @@ new p5((p) => {
   }
 
   function drawWave(m) {
-    const top = small() ? 224 : 192;
-    const mid = small() ? 400 : 285;
+    const mid = small ? 360 : 285;
     const amp = 55;
-    // The wave on screen is not to scale (real ones range from kilometres to smaller than atoms).
+    // The wave on screen is not to scale (real ones range from kilometers to smaller than atoms).
     // Longer real waves get longer screen waves, so you can see the pattern.
     const t = (LOG_LONG - Math.log10(m)) / (LOG_LONG - LOG_SHORT); // 0 = longest, 1 = shortest
     const screenLambda = 420 * Math.pow(10 / 420, t);
@@ -234,11 +285,6 @@ new p5((p) => {
     // Every wave moves at the same speed on screen, just as all light moves at c.
     // Shorter waves therefore pass by more often: a higher frequency.
     phase += 2.2;
-
-    p.fill(Chalk.dim);
-    p.textSize(12);
-    p.textAlign(p.LEFT, p.TOP);
-    p.text("The wave (not to scale). Every kind of light travels at the same speed: about 300,000 km every second.", 40, top - 22 + (small() ? 6 : 0));
 
     p.noFill();
     p.stroke(...[].concat(waveColor(m)));
@@ -278,36 +324,17 @@ new p5((p) => {
     }
   }
 
-  function drawFacts(m) {
+  // The facts are words on the page, not in the drawing, so they stay readable on a phone
+  function tellFacts(m) {
     const b = bandOf(m);
-    const y = small() ? 510 : 380;
-    const line = p.lineOf(20);
-    const safeAt = y + (small() ? 40 + 4 * line : 110);
-    p.noStroke();
-    p.textAlign(p.LEFT, p.TOP);
-    p.fill(Chalk.chalk);
-    p.textSize(22);
-    p.text(b.name, 40, y);
-
-    p.textSize(15);
-    p.fill(Chalk.yellow);
-    p.text("Where you meet it", 40, y + 40);
-    p.fill(Chalk.chalk);
-    p.text(b.meet, 40, y + 40 + line, 420);
-
-    p.fill(Chalk.yellow);
-    p.text("One wave is about the size of", 500, y + 40);
-    p.fill(Chalk.chalk);
-    p.text(sizeOf(m).text, 500, y + 40 + line, 420);
-
-    p.fill(Chalk.yellow);
-    p.text("Safe?", 500, safeAt);
-    p.fill(Chalk.chalk);
+    readouts.set("meet", b.meet);
+    readouts.set("size", sizeOf(m).text);
     let safe = "Yes. This light passes harmlessly around and through us every day.";
+    if (b.name === "Microwave") safe = "Yes, at the everyday strength of wifi and phones. Strong microwaves heat things, so an oven keeps them inside.";
     if (b.name === "Infrared") safe = "Yes. Your skin soaks up everyday infrared as gentle warmth. Very strong infrared can burn.";
     if (b.name === "Ultraviolet") safe = "Too much is harmful: it causes sunburn. Sunscreen and shade block it.";
     if (b.name === "X-ray" || b.name === "Gamma ray") safe = "Enough energy to damage cells, so doctors use them only when needed, and keep the dose small.";
     if (b.name === "Visible") safe = "Yes, but never stare at the Sun or into a laser.";
-    p.text(safe, 500, safeAt + line, 420);
+    readouts.set("safe", safe);
   }
 });

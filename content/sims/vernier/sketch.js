@@ -11,6 +11,10 @@ const chance = () => {
 
 const set = { tool: ask.get("tool") === "caliper" ? "caliper" : "ruler", help: false };
 let thing = V.pick(chance(), chance());
+// The caliper's sliding jaw starts open; the learner closes it onto the thing and the lines move as it goes
+const OPEN = 52;
+let jaw = OPEN;
+const closed = () => Math.abs(jaw - thing.width) < 0.005;
 let tries = { ruler: [], caliper: [] }; // how far off each accepted or refused reading was
 let readouts;
 let redraw = () => {};
@@ -32,6 +36,7 @@ function check() {
   const box = document.getElementById("guess");
   const guess = Number(box.value);
   if (box.value.trim() === "" || !Number.isFinite(guess)) return say("Type your reading in millimeters first, such as 23.5.");
+  if (set.tool === "caliper" && !closed()) return say("The jaws aren't on it yet. Drag the blue jaw until it stops against the side.");
   const result = V.judge(guess, thing.width, set.tool);
   tries[set.tool].push(result);
   const off = Math.abs(result.off);
@@ -76,6 +81,7 @@ new p5((p) => {
     SimKit.button(go, { label: "Check my reading", primary: true, onClick: check });
     SimKit.button(go, { label: "Measure something else", onClick: () => {
       thing = V.pick(chance(), chance());
+      jaw = OPEN;
       document.getElementById("guess").value = "";
       say(`Now ${thing.name}. Read it with one tool, then the other.`);
       describe();
@@ -92,12 +98,41 @@ new p5((p) => {
         document.getElementById("guess").value = "";
         say(key === "ruler"
           ? "The left edge sits on zero. Read where the right edge falls, and judge the last part of a millimeter by eye."
-          : "The jaws are closed on it. Read whole millimeters on the top scale, just left of the sliding scale's zero. Then find the sliding line that matches a line above: that is the tenths.");
+          : "Drag the blue jaw in until it stops against the side. Then read whole millimeters on the top scale, just left of the sliding scale's zero. Then find the sliding line that matches a line above: that is the tenths.");
         p.redraw();
       } });
       made[key].setAttribute("aria-pressed", String(key === set.tool));
     }
     SimKit.checkbox(document.getElementById("controls"), { label: "Point out the matching line", checked: false, onChange: (on) => { set.help = on; p.redraw(); } });
+    // The jaw follows a finger on the small drawing of the whole tool; it cannot pass through the thing
+    const close = (value) => {
+      jaw = Math.max(thing.width, Math.min(OPEN, Math.round(value * 10) / 10));
+      if (jaw - thing.width < 0.4) jaw = thing.width;
+      say(closed() ? "It is against both sides. Read it now." : "Keep closing, and watch which lines below come together.");
+      p.redraw();
+    };
+    const at = (e) => {
+      const r = canvas.elt.getBoundingClientRect(), x = ((e.clientX - r.left) / r.width) * W, y = ((e.clientY - r.top) / r.height) * H;
+      const left = narrow ? 0 : 150, wide = narrow ? W : 660;
+      return { mm: (x - left - 20) / ((wide - 40) / 60), on: set.tool === "caliper" && y < 160 };
+    };
+    let held = null;
+    canvas.elt.addEventListener("touchstart", (e) => { if (at(e.touches[0]).on) e.preventDefault(); }, { passive: false });
+    canvas.elt.addEventListener("pointerdown", (e) => {
+      const point = at(e);
+      if (!point.on) return;
+      canvas.elt.setPointerCapture(e.pointerId);
+      held = jaw - point.mm;
+    });
+    canvas.elt.addEventListener("pointermove", (e) => held !== null && close(at(e).mm + held));
+    for (const type of ["pointerup", "pointercancel"]) canvas.elt.addEventListener(type, () => (held = null));
+    stage.tabIndex = 0;
+    stage.addEventListener("keydown", (e) => {
+      const step = { ArrowLeft: -0.5, ArrowRight: 0.5 }[e.key];
+      if (!step || set.tool !== "caliper") return;
+      e.preventDefault();
+      close(jaw + step);
+    });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     p.noLoop();
     say(set.tool === "ruler" ? `Here is ${thing.name}. Its left edge sits on the ruler's zero.` : `Here is ${thing.name}, held between the caliper's jaws.`);
@@ -141,13 +176,13 @@ new p5((p) => {
       p.stroke(Chalk.chalk);
       p.line(X(0), base, X(0), base - 76);
       p.stroke(Chalk.blue);
-      p.line(X(thing.width), base + 22, X(thing.width), base - 76);
+      p.line(X(jaw), base + 22, X(jaw), base - 76);
       p.strokeWeight(2);
       p.noFill();
-      p.rect(X(thing.width), base + 22, 13 * mm, 14, 2);
+      p.rect(X(jaw), base + 22, Math.min(13, 62 - jaw) * mm, 14, 2);
     }
     // A box around the part that is magnified below
-    const from = Math.floor(thing.width) - (narrow ? 1 : 3);
+    const from = Math.floor(set.tool === "caliper" ? jaw : thing.width) - (narrow ? 1 : 3);
     p.stroke(Chalk.pink);
     p.strokeWeight(1.5);
     p.noFill();
@@ -192,15 +227,15 @@ new p5((p) => {
       return;
     }
     // The vernier: ten divisions that span nine millimeters, sliding under the main scale
-    const p0 = X(V.lineAt(thing.width, 0));
-    const p10 = X(V.lineAt(thing.width, 10));
+    const p0 = X(V.lineAt(jaw, 0));
+    const p10 = X(V.lineAt(jaw, 10));
     p.stroke(Chalk.blue);
     p.strokeWeight(2);
     p.noFill();
     p.rect(p0 - 14, edge, p10 - p0 + 28, narrow ? 84 : 70, 3);
-    const best = V.bestLine(thing.width);
+    const best = V.bestLine(jaw);
     for (let i = 0; i <= 10; i++) {
-      const lx = X(V.lineAt(thing.width, i));
+      const lx = X(V.lineAt(jaw, i));
       const pointed = set.help && i === best;
       p.stroke(pointed ? Chalk.yellow : Chalk.blue);
       p.strokeWeight(pointed ? 3 : i % 5 === 0 ? 2.5 : 1.8);
