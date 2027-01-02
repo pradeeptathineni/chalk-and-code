@@ -1,12 +1,12 @@
 ---
 id: invisible-world.light-we-cant-see.light-is-a-wave
 title: "Light is a wave: wavelength, frequency and one speed for all"
-summary: "See light as a wave, and find out why shorter waves always come more often."
+summary: "Put two earlier ideas together and see why radio, a TV remote, and a rainbow are all the same thing."
 level: 1
 tags: [light, waves, electromagnetism]
 track: invisible-world
 unit: light-we-cant-see
-prerequisites: []
+prerequisites: [invisible-world.waves.measuring-waves, invisible-world.waves.shake-a-charge]
 sims: [light-spectrum]
 sources:
   - { title: "OpenStax College Physics 2e, 24.3 The Electromagnetic Spectrum", url: "https://openstax.org/books/college-physics-2e/pages/24-3-the-electromagnetic-spectrum", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -17,9 +17,22 @@ estimatedMinutes: 25
 ---
 
 > **After this lesson you can:**
-> - point to a wavelength on a picture of a wave
-> - explain what frequency means in your own words
-> - say why a shorter wave must have a higher frequency when the speed stays the same
+> - explain why radio and visible light are the same kind of wave
+> - say what shakes to make each one
+> - work out which of two kinds of light has the higher frequency, and why
+
+## From earlier lessons
+
+- From [Measuring waves: amplitude, wavelength, frequency and speed](../03-waves/02-measuring-waves.md), unit 11: wavelength is the length of one wave, frequency is how many pass each second, and speed = wavelength × frequency.
+- From [Shake a charge, make a wave](../03-waves/06-shake-a-charge.md), unit 11: shake a charge and a wave leaves it, at about 300,000 km each second. Shake faster and the waves are shorter.
+
+Before you go on: two waves travel at the same speed. One has shorter waves. Which one has more waves passing you each second?
+
+<details><summary>Answer</summary>
+
+The shorter one. Picture trains of short and long cars passing at the same speed: more of the short cars go by each second. If that was new, open the first lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -43,18 +56,38 @@ They are not different things. All three are **light**. They are all the same ki
 
 ## The idea
 
-Shake one end of a skipping rope up and down and a wave runs along it. Two words describe that wave:
+**Radio and visible light are the same thing: waves from shaken charges, all at one speed. The only difference is how fast the charge shakes.**
 
-- **Wavelength**: the length of one complete wave, from one crest (top) to the next.
-- **Frequency**: how many waves pass a point every second. We measure it in **hertz** (Hz). 1 Hz means one wave per second.
+### The clue was the speed
 
-Here's the key fact about light: **every kind of light travels at the same speed** through empty space, about 300,000 km every second. That's fast enough to go round the Earth seven and a half times in one second.
+James Clerk Maxwell worked out how fast the wave from a shaken charge must go. He used only measurements made with magnets, charges, and wires. Nothing in them had to do with lamps or the Sun. The answer was about 300,000 km every second.
 
-So if the speed is fixed, long waves and short waves can't pass by equally often. Picture a line of long train carriages and a line of short ones, both moving at the same speed. More short carriages pass you every second. With waves:
+People had already measured the speed of light another way. What would you make of it if the two numbers matched?
+
+<details><summary>Answer</summary>
+
+They did match. Maxwell drew the bold conclusion: light **is** this wave. When Heinrich Hertz later made waves from a spark, they bounced and bent just as light does.
+
+</details>
+
+So there is one kind of wave, with a charge shaking at the start of every one:
+
+| You see or use | What is shaking | Shakes each second |
+|---|---|---|
+| an FM station | charge driven up and down the antenna by a circuit | about 100 million |
+| an old bulb's glowing wire | charges inside the hot wire, jostled by the heat | about 500 million million |
+
+No circuit can push charge up and down a wire as fast as the charges inside hot metal shake. That is why a radio tower doesn't glow.
+
+### One speed, so wavelength and frequency are tied
+
+Every kind of light crosses empty space at the same speed: fast enough to go around Earth seven and a half times in one second. And you know that
 
 $$\text{speed} = \text{wavelength} \times \text{frequency}$$
 
-Shorter wavelength, higher frequency. Longer wavelength, lower frequency. Always.
+The speed can't change. So if the charge shakes twice as often, each wave must be half as long. Higher frequency, shorter wave. Always.
+
+Our eyes notice only one small range of these waves, and in everyday talk we call that range "light". Scientists often use the word for all of it. The rest is there, and we just can't see it.
 
 ## Play with it
 
@@ -63,9 +96,9 @@ Shorter wavelength, higher frequency. Longer wavelength, lower frequency. Always
 Open the sim: [Light spectrum](../../../sims/light-spectrum/index.html)
 
 Try this:
-1. Press **FM radio**, then **Red**. Watch the wave on the screen: which one has more waves squeezed in?
-2. Slide slowly from left to right. What happens to the frequency number as the waves get shorter?
-3. Every wave in the sim moves across the screen at the same speed. Watch the crests go by for **Wifi** and then for **Violet**. Which one has more crests passing each second?
+1. Press **FM radio** and read its frequency: that is how often charge in the antenna shakes. Will red light's be higher or lower? Press **Red**.
+2. Every wave here moves across the screen at the same speed. Before you press them: for **Wifi** and for **Violet**, which will have more crests passing each second? Check.
+3. Slide slowly from left to right, toward shorter waves. What must the frequency do, and why?
 
 ## Worked example
 
@@ -85,6 +118,18 @@ The same rope, still 6 m every second, but now you shake it faster and the waves
 <details><summary>Answer</summary>
 
 12 waves pass every second: 12 Hz. Shorter waves at the same speed means more of them each second.
+
+</details>
+
+## Say why
+
+A friend says, "Radio is a signal and light is light. They have nothing to do with each other." Convince them. Say what is the same, what is different, and what the clue was.
+
+<details><summary>Compare with a model answer</summary>
+
+- Both are waves that leave a shaken charge, and both cross empty space at about 300,000 km each second.
+- The clue: the speed worked out from electricity and magnetism matched the measured speed of light.
+- The difference is how fast the charge shakes. In an antenna a circuit shakes it, slowly, so the waves are long. In a glowing wire the charges shake far faster, so the waves are far shorter.
 
 </details>
 
@@ -108,14 +153,14 @@ $300{,}000{,}000 \div 3 = 100{,}000{,}000$ Hz, which is 100 million hertz or 100
 
 ## Check yourself
 
-1. What is a wavelength?
-2. What does a frequency of 5 Hz mean?
+1. What makes a radio wave, and what makes the light from a glowing wire?
+2. What convinced Maxwell that light is an electromagnetic wave?
 3. In empty space, one kind of light has long waves and another has short waves. Which travels faster?
 
 <details><summary>Answer</summary>
 
-1. A wavelength is the distance from one point on a wave to the matching point on the next wave. Crest to crest is one example.
-2. A frequency of 5 Hz means five waves pass a point each second. Hertz means cycles per second.
+1. Both come from shaking charges: charge driven along an antenna, and charges jostled inside the hot wire.
+2. The speed he worked out for such waves matched the speed of light.
 3. Neither. All light travels at the same speed in empty space. The shorter wave just has a higher frequency.
 
 </details>

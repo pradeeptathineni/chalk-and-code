@@ -2,7 +2,8 @@
 // part's data sheet or label is the thing to trust.
 //
 //   LED           one way only, about 2 V, with a 330 ohm resistor: I = (V − 2) / 330
-//   Motor         made for about 3 V: turns faster with more volts, backwards if swapped
+//   Motor         made for about 3 V: turns faster with more volts, backwards if swapped. Its coil is 5 ohms, and
+//                 spinning makes a back voltage:   I = (V − back) / 5. Spinning freely it needs only 0.15 A
 //   Buzzer        one way only, made for 3 to 5 V
 //   Light sensor  its resistance falls in bright light. In a divider with a fixed
 //                 10 kilohm resistor:   out = V × 10000 / (10000 + sensor)
@@ -15,7 +16,10 @@ function partsModel() {
 
   // What a part is doing. `leads` is "right" or "swapped" for a connected part, anything else for one that isn't.
   // `out` is how strongly it does its thing: 0 to 1, or for the motor its speed and direction
-  function doing(part, { volts, light = 50, leads = "right", burnt = false }) {
+  const COIL = 5, FREE = 0.15;
+  const motorAmps = (volts, held) => (held || volts < 1 ? volts / COIL : FREE);
+
+  function doing(part, { volts, light = 50, leads = "right", burnt = false, held = false }) {
     if (part === "light") {
       const out = dividerOut(volts, light);
       return { out, say: `output ${out.toFixed(1)} V of ${volts.toFixed(1)} V`, current: `${((volts / (10000 + sensorOhms(light))) * 1000).toFixed(2)} mA` };
@@ -29,9 +33,10 @@ function partsModel() {
       return { out: Math.min(mA / 15, 1), say, current: `${mA.toFixed(1)} mA`, strained: mA > 20 };
     }
     if (part === "motor") {
-      const turning = volts >= 1;
-      const say = !turning ? "not enough push to get it turning" : volts > 4.5 ? "far above 3 V: it will overheat and wear out" : back ? "turning the other way" : "turning";
-      return { out: turning ? (back ? -volts : volts) / 3 : 0, say, current: "depends on the load" };
+      const turning = volts >= 1 && !held, amps = motorAmps(volts, held);
+      const spun = `back voltage ${(volts - amps * COIL).toFixed(2)} V`;
+      const say = held ? "held still: no back voltage, and all the energy turns to heat" : !turning ? "not enough push to get it turning" : volts > 4.5 ? "far above 3 V: it will overheat and wear out" : `${back ? "turning the other way" : "turning"}, ${spun}`;
+      return { out: turning ? (back ? -volts : volts) / 3 : 0, say, current: `${Math.round(amps * 1000)} mA` };
     }
     const say = back ? "silent: connected backwards" : volts < 3 ? "too little voltage to sound properly" : volts > 5 ? "above its 5 V rating" : "beeping";
     return { out: !back && volts >= 3 ? 1 : 0, say, current: volts >= 3 && !back ? "a few tens of mA" : "none" };
@@ -49,7 +54,7 @@ function partsModel() {
   // A one-way part passes current only from its "+" leg, once the voltage across it passes `drop`
   const oneWay = { led: { drop: 2, ohms: 10 }, buzzer: { drop: 0, ohms: 150 } };
   const ohmsOf = (piece, light) =>
-    piece.kind === "resistor" ? (piece.big ? 10000 : 330) : piece.kind === "motor" ? 30 : piece.kind === "sensor" ? sensorOhms(light) : piece.kind === "switch" && piece.open ? Infinity : WIRE;
+    piece.kind === "resistor" ? (piece.big ? 10000 : 330) : piece.kind === "motor" ? 20 : piece.kind === "sensor" ? sensorOhms(light) : piece.kind === "switch" && piece.open ? Infinity : WIRE;
 
   // `pieces` holds, for each place, nothing or { kind, turned, burnt, big, open }. Returns the current through each place,
   // from its first dot to its second, the voltage across it, and what the battery gives. A blown fuse gives nothing

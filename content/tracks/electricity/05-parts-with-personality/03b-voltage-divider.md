@@ -1,12 +1,12 @@
 ---
 id: electricity.parts-with-personality.voltage-divider
 title: "Two resistors sharing a voltage"
-summary: "Work out the voltage between two series resistors, and turn a sensor's change into a changing voltage."
+summary: "Work out from Ohm's law how two series resistors share a voltage, and turn a sensor's change into a changing voltage."
 level: 3
 tags: [physics, electricity, voltage-divider, sensors]
 track: electricity
 unit: parts-with-personality
-prerequisites: [electricity.parts-with-personality.sensors]
+prerequisites: [electricity.series-and-parallel.series, electricity.voltage-current-resistance.ohms-law, electricity.voltage-current-resistance.loop-rule, electricity.parts-with-personality.sensors]
 sims: [parts-bench]
 sources:
   - { title: "Wikipedia, Voltage divider", url: "https://en.wikipedia.org/wiki/Voltage_divider", license: "CC-BY-SA-4.0", use: reference }
@@ -16,8 +16,24 @@ estimatedMinutes: 25
 ---
 
 > **After this lesson you can:**
-> - work out the voltage between two series resistors
-> - decide which end to put a sensor for the result you want
+> - explain why two series resistors share a voltage in proportion to their resistances
+> - work out the voltage between them
+> - choose which end to put a sensor for the result you want, and say why
+
+## From earlier lessons
+
+- From [Bulbs in series](../03-series-and-parallel/01-series.md), unit 4: one path, one current. Everything in series carries the same current.
+- From [Ohm's law](../04-voltage-current-resistance/02-ohms-law.md), unit 5: the voltage across a resistor = current × resistance, and in series the resistances add.
+- From [The loop rule: every loop adds to zero](../04-voltage-current-resistance/06b-loop-rule.md), unit 5: up equals down around every loop, so the voltages across the parts add up to the battery's.
+- From [Sensors](./03-sensors.md), unit 8: a light sensor has less resistance in brighter light.
+
+Before you go on: 0.5 mA flows through a 2 kΩ resistor and then through a 10 kΩ resistor. What is the voltage across each? (Milliamps times kilohms gives volts.)
+
+<details><summary>Answer</summary>
+
+1 V and 5 V. The current is the same in both, so the bigger resistance takes the bigger voltage. That is the whole idea of this lesson. If it was new, open the second lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -39,13 +55,33 @@ It feels right because two matching ones do. If one has three times the resistan
 
 ## The idea
 
-**Two resistors in series share the voltage in proportion to their resistances.**
+**Two resistors in series carry the same current, so each takes voltage in proportion to its resistance.**
 
-This pair is a **voltage divider**, with the output taken from the middle:
+You can work the whole thing out from the rules above. Put 2 kΩ on top and 10 kΩ on the bottom, across 6 V:
 
-$$V_\text{out} = V \times \frac{R_\text{bottom}}{R_\text{top} + R_\text{bottom}}$$
+1. **One current.** The total resistance is 2 + 10 = 12 kΩ, so the current is 6 ÷ 12 = 0.5 mA, and it is the same in both.
+2. **Each one's voltage.** The top takes 0.5 × 2 = 1 V. The bottom takes 0.5 × 10 = 5 V.
+3. **Check.** 1 + 5 = 6 V. Up equals down around the loop.
 
-$V_\text{out}$ is measured between the middle point and the − end. Put a light sensor on **top** and a fixed resistor on the **bottom**. More light means a smaller top resistance, so the output **rises**. Swap them and the output falls with light.
+The bottom has 10 of the 12 kΩ, and it gets 5 of the 6 V. That is the same share, because the same current multiplies both resistances.
+
+This pair is a **voltage divider**, and its output, $V_\text{out}$, is measured between the middle point and the − end, so it is the bottom resistor's voltage. Steps 1 and 2 in one line:
+
+$$V_\text{out} = I \times R_\text{bottom} = V \times \frac{R_\text{bottom}}{R_\text{top} + R_\text{bottom}}$$
+
+This counts on nearly all the current going down through the bottom resistor. If the next part of the circuit takes much of it at the middle point, the output sags.
+
+### Put a sensor in it
+
+Put a light sensor on **top** and a fixed resistor on the **bottom**. The room gets brighter. Work out which way the output goes before you open the answer: what happens to the sensor, then to the current, then to the bottom's voltage?
+
+<details><summary>Answer</summary>
+
+It **rises**. The sensor's resistance falls, so the total falls and the current goes up. The bottom resistor hasn't changed, and more current through it means more voltage across it.
+
+</details>
+
+Now swap them, with the sensor on the bottom. The output is the sensor's own voltage. In bright light the sensor has a smaller share of the resistance, so the output **falls**. Where you put the sensor decides what the circuit says.
 
 ## Play with it
 
@@ -53,10 +89,13 @@ $V_\text{out}$ is measured between the middle point and the − end. Put a light
 
 Open the sim: [Parts with personality](../../../sims/parts-bench/index.html)
 
+The sensor is on top here, and a 10 kΩ resistor is on the bottom.
+
 Try this:
-1. Press **Everything**. Pick **Light sensor** with 6 V. Slide the light from 0 to 100. Which way does the output go?
-2. Find the light level where the output is half the battery. What must the sensor's resistance be there?
-3. Change the battery to 9 V without changing the light. Does the output's share of the battery change?
+1. Press **Everything**. Pick **Light sensor** with 6 V. Predict which way the output goes as the light goes from 0 to 100. Slide it.
+2. Find the light level where the output is half the battery. Without a meter, what must the sensor's resistance be there, and how do you know?
+3. Leave the light alone and predict the output on 9 V. Then change the battery. What stayed the same: the output, or its share of the battery?
+4. Read the current and the output at one setting. Multiply the current in mA by 10 kΩ. What do you get, and why?
 
 ## Worked example
 
@@ -79,6 +118,18 @@ Same circuit, at dusk the sensor is 20 kΩ.
 <details><summary>Answer</summary>
 
 Total 30 kΩ, share $10 / 30$, which is one third, so $V_\text{out} = 2$ V.
+
+</details>
+
+## Say why
+
+Design a divider whose output **rises** as a room gets dark, using a light sensor and a 10 kΩ resistor. Say where each part goes and why the output rises.
+
+<details><summary>Compare with a model answer</summary>
+
+- The sensor goes on the bottom and the 10 kΩ resistor on top, with the output across the sensor.
+- In the dark the sensor's resistance rises, so it has a bigger share of the total resistance.
+- Both carry the same current, so a bigger share of the resistance means a bigger share of the voltage, and the output rises.
 
 </details>
 
@@ -118,15 +169,15 @@ Put the thermistor on top, so that less resistance when warm leaves more voltage
 
 ## Check yourself
 
-1. What is a voltage divider?
+1. Why does the bigger of two series resistors take more of the voltage?
 2. What sets the output: the resistances themselves or their shares?
-3. Where is the output measured?
+3. A sensor on top has its resistance fall. Why does the voltage across the fixed bottom resistor rise?
 
 <details><summary>Answer</summary>
 
-1. Two parts in series, with the output taken between them.
+1. Both carry the same current, and voltage is current times resistance.
 2. Their shares of the total.
-3. Between the middle point and the − end.
+3. The total resistance falls, so more current flows, and more current through the same resistor means more voltage across it.
 
 </details>
 
@@ -138,7 +189,7 @@ Put the thermistor on top, so that less resistance when warm leaves more voltage
 
 ## Where this goes next
 
-- [Inside a diode: what a semiconductor is](./04-inside-a-diode.md)
+- [Inside a battery: why it pushes, runs flat and recharges](./05-inside-a-battery.md)
 - [Unit 6: The transistor](../06-the-transistor/index.md), which lets that signal switch a lamp
 - [Sensors on a robot](../../robots/index.md)
 

@@ -7,7 +7,7 @@
   const { dot, text, arrow } = Draw;
   const NAMES = { led: "LED", motor: "Motor", buzzer: "Buzzer", light: "Light sensor" };
   const mode = new URLSearchParams(location.search).get("mode");
-  let part = NAMES[mode] ? mode : "led", volts = 3, light = 50, burnt = false, strain = 0, angle = 0, time = 0;
+  let part = NAMES[mode] ? mode : "led", volts = 3, light = 50, burnt = false, gripped = false, strain = 0, angle = 0, time = 0;
   // Where each clip is: on the part's "+" leg ("p"), on its other leg ("n"), or loose at a point
   let clips, held = null;
 
@@ -145,7 +145,7 @@
   const legs = (ui) => ({ p: { x: ui.W - 135, y: 200 }, n: { x: ui.W - 75, y: 200 } });
   const rest = () => ({ red: { x: 110, y: 60 }, black: { x: 110, y: 235 } });
   const leads = () => (clips.red === "p" && clips.black === "n" ? "right" : clips.red === "n" && clips.black === "p" ? "swapped" : "loose");
-  const doing = () => M.doing(part, { volts, light, leads: leads(), burnt });
+  const doing = () => M.doing(part, { volts, light, leads: leads(), burnt, held: gripped });
   const join = (swapped) => { clips = swapped ? { red: "n", black: "p" } : { red: "p", black: "n" }; };
   const where = (ui, name) => (typeof clips[name] === "string" ? legs(ui)[clips[name]] : clips[name]);
 
@@ -168,6 +168,7 @@
   function pick(ui, name) {
     part = name;
     burnt = false;
+    gripped = false;
     strain = 0;
     if (leads() === "loose") join(false);
     ui.rebuild();
@@ -199,6 +200,7 @@
       volts = ui.step === 3 ? 6 : 3;
       light = 50;
       burnt = false;
+      gripped = false;
       strain = 0;
       held = null;
       if (ui.step === BUILD) {
@@ -224,6 +226,7 @@
       if (ui.has(1)) SimKit.slider(ui.controls, { label: "Battery voltage", min: 0, max: 9, step: 0.5, value: volts, unit: "V", onChange: (v) => { volts = v; strain = 0; told(ui); } });
       if (part === "light") SimKit.slider(ui.controls, { label: "Light on the sensor", min: 0, max: 100, step: 5, value: light, unit: "%", digits: 0, onChange: (v) => { light = v; told(ui); if (ui.step === 3) ui.done(); } });
       else SimKit.checkbox(ui.controls, { label: "Swap the part's two leads", checked: leads() === "swapped", onChange: (on) => { join(on); ui.rebuild(); told(ui); } });
+      if (part === "motor") SimKit.checkbox(ui.controls, { label: "Hold the shaft", checked: gripped, onChange: (on) => { gripped = on; told(ui); } });
     },
     tick(ui, dt) {
       time += dt;
@@ -344,7 +347,7 @@
         text(g, `out ${s.out.toFixed(1)} V`, bar + 20, 258, Chalk.chalk, 13);
         return;
       }
-      text(g, part === "led" ? "LED with a 330 Ω resistor" : NAMES[part], W / 2, 18, Chalk.chalk, 14);
+      text(g, part === "led" ? "LED with a 330 Ω resistor" : gripped ? "Motor, shaft held" : NAMES[part], W / 2, 18, Chalk.chalk, 14);
       const at = legs(ui);
       // The part and its two legs
       line([[at.p.x, at.p.y], [at.p.x, 150]], Chalk.dim, 4);

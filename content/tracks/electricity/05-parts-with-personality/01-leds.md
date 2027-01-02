@@ -185,7 +185,7 @@ Connect a green LED with its resistor one way across the battery leads, and a re
 
 ## Where this goes next
 
-- [Motors](./02-motors-and-buzzers.md)
+- [Inside a diode: what a semiconductor is](./04-inside-a-diode.md)
 
 ## Sources and credits
 

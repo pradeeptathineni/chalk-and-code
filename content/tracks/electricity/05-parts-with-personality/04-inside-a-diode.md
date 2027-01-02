@@ -231,7 +231,7 @@ The charged atoms in the empty layer push loose electrons to the N side and hole
 
 ## Where this goes next
 
-- [Inside a battery](./05-inside-a-battery.md)
+- [Motors](./02-motors-and-buzzers.md)
 - [Unit 6: The transistor](../06-the-transistor/index.md), which is built from the same two kinds of silicon
 - [Light comes in packets](../../invisible-world/04-light-we-cant-see/07-light-comes-in-packets.md), for why an LED's color and its voltage go together
 - [Electricity track](../index.md)
