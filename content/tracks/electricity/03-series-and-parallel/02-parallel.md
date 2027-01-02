@@ -63,7 +63,7 @@ Two matching bulbs side by side are half as hard to get through as one.
 Open the sim: [Series and parallel](../../../sims/series-parallel/index.html?mode=parallel)
 
 Try this:
-1. Pick **Parallel** and add bulbs one at a time. What happens to each bulb's current? To the battery current?
+1. Press **Everything**. Pick **Parallel** and add bulbs one at a time. What happens to each bulb's current? To the battery current?
 2. Watch the dots on the top wire. Why are they faster near the battery than at the far end?
 3. Unscrew one bulb. Compare with what happened in **Series**.
 

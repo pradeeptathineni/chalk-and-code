@@ -62,7 +62,7 @@ Subtracting works the same way: match the parts, then take away.
 Open the sim: [Fraction bars, adding](../../../sims/fraction-bars/index.html?mode=add)
 
 Try this:
-1. You will add 1 out of 2 and 1 out of 5. Before you set the sliders, say how many parts the whole will be cut into.
+1. Press **Everything**. You will add 1 out of 2 and 1 out of 5. Before you set the sliders, say how many parts the whole will be cut into.
 2. Add 3 out of 4 and 1 out of 2. What happens past one whole?
 3. Find two fractions with different denominators that make exactly one whole.
 

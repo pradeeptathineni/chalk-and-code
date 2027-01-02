@@ -61,7 +61,7 @@ Open the sim: [Series and parallel](../../../sims/series-parallel/index.html)
 The sim uses ideal bulbs that behave the same however hot they are, so real bulbs will differ a little.
 
 Try this:
-1. Pick **Series** and set one bulb. Note the current. Predict the current with two bulbs, then check.
+1. Press **Everything**. Pick **Series** and set one bulb. Note the current. Predict the current with two bulbs, then check.
 2. With three bulbs, watch the dots. Do they move faster before the first bulb than after the last?
 3. Unscrew the middle bulb. What happens to the other two, and to the current?
 

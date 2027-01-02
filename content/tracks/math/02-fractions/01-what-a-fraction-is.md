@@ -68,9 +68,9 @@ When the top equals the bottom, as in $\frac{4}{4}$, you have one whole.
 Open the sim: [Fraction bars and pizzas](../../../sims/fraction-bars/index.html)
 
 Try this:
-1. Give pink 4 equal parts, then take 3 of them. What part is left empty?
+1. Press **Everything**. Give pink 4 equal parts, then take 3 of them. What part is left empty?
 2. Keep 1 part taken and raise the number of equal parts. Predict first: do the pieces get bigger or smaller?
-3. Tick **Draw pizzas**. Is it the same fraction?
+3. Tick **Draw pizzas instead of bars**. Is it the same fraction?
 
 On paper, fold a strip in half, then in half again. Color 3 of the parts.
 

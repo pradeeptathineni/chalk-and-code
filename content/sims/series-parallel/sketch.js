@@ -1,172 +1,177 @@
-// Series and parallel: the same bulbs, wired two ways.
-//
-// Ideal model: a 3 V battery, and bulbs that each behave like a 6 ohm resistor.
-// (A real filament's resistance rises as it heats, so real numbers differ a little.)
-//   series   : one path. Resistances add, so current = V / (n × R), the same everywhere.
-//              One bulb out breaks the only path.
-//   parallel : one path per bulb. Each bulb gets the full V, so each carries V / R.
-//              The battery supplies the sum of the branch currents.
+// Series and parallel: the same bulbs, wired two ways. Tap a bulb to unscrew it, add bulbs, and lay a bare wire across
+// the battery to see what a fuse is for. The sums are in model.js. Open with ?mode=parallel to start that way.
 
-const W = 960;
-const H = 560;
-const VOLTS = 3;
-const OHMS = 6;
-const TOP = 130;
-const BOT = 450;
-const LEFT = 90;
+(() => {
+  const M = WiringModel;
+  const { dot, text } = Draw;
+  const opens = new URLSearchParams(location.search).get("mode") === "parallel";
+  let parallel = opens, count = 2, out = [false, false, false], short = false, blown = false, moved = 0;
 
-let parallel = false;
-let count, readouts, modeBtns, bulbBtns;
-let out = [false, false, false];
-let offsets = [];
+  const list = () => M.currents(parallel, count, out, blown);
+  const total = () => M.battery(parallel, list());
 
-// Current in each bulb, in amps
-function currents() {
-  const n = count.value();
-  const list = [];
-  const anyOut = out.slice(0, n).some(Boolean);
-  for (let i = 0; i < n; i++) {
-    if (parallel) list.push(out[i] ? 0 : VOLTS / OHMS);
-    else list.push(anyOut ? 0 : VOLTS / (n * OHMS));
-  }
-  return list;
-}
-
-// Total current drawn from the battery
-function total() {
-  const list = currents();
-  return parallel ? list.reduce((a, b) => a + b, 0) : list[0];
-}
-
-new p5((p) => {
-  window.addEventListener("chalk-theme-change", () => p.redraw());
-  let stage;
-
-  p.setup = () => {
-    stage = document.getElementById("stage");
-    p.createCanvas(W, H).parent(stage);
-    SimKit.fit(p, stage, W / H);
-    p.textFont("Helvetica");
-    p.describe("A battery and up to three bulbs wired in series or in parallel, with moving dots showing the current.");
-
-    const controls = document.getElementById("controls");
-    count = SimKit.slider(controls, { label: "Number of bulbs", min: 1, max: 3, step: 1, value: 2, digits: 0, onChange: update });
-
-    const buttons = document.getElementById("buttons");
-    modeBtns = ["Series", "Parallel"].map((name, i) => SimKit.button(buttons, { label: name, onClick: () => { parallel = i === 1; out = [false, false, false]; update(); } }));
-    bulbBtns = [0, 1, 2].map((i) => SimKit.button(buttons, { label: `Unscrew bulb ${i + 1}`, onClick: () => { out[i] = !out[i]; update(); } }));
-
-    readouts = SimKit.readouts(document.getElementById("readouts"), { total: "Battery current", each: "Current in each bulb", volts: "Voltage on each bulb" });
-    update();
-  };
-
-  p.windowResized = () => SimKit.fit(p, stage, W / H);
-
-  function update() {
-    const n = count.value();
-    modeBtns.forEach((b, i) => { b.className = (i === 1) === parallel ? "primary" : ""; b.setAttribute("aria-pressed", (i === 1) === parallel); });
-    bulbBtns.forEach((b, i) => {
-      b.hidden = i >= n;
-      b.textContent = out[i] ? `Screw bulb ${i + 1} back` : `Unscrew bulb ${i + 1}`;
-    });
-    const list = currents();
-    readouts.set("total", `${total().toFixed(2)} A`);
-    readouts.set("each", list.map((a) => `${a.toFixed(2)} A`).join(", "));
-    readouts.set("volts", list.map((a, i) => (out[i] ? "–" : `${(parallel ? VOLTS : a * OHMS).toFixed(1)} V`)).join(", "));
+  function words(ui) {
+    const each = list();
+    ui.out.set("total", `${total().toFixed(2)} A`);
+    ui.out.set("each", each.map((a) => `${a.toFixed(2)} A`).join(", "));
+    ui.out.set("volts", each.map((a, i) => (out[i] ? "–" : `${(blown ? 0 : parallel ? M.VOLTS : a * M.OHMS).toFixed(1)} V`)).join(", "));
   }
 
-  // A stretch of wire carrying `amps`, with dots that move from (x1,y1) to (x2,y2)
-  function wire(id, x1, y1, x2, y2, amps) {
-    p.stroke(Chalk.chalk);
-    p.strokeWeight(5);
-    p.line(x1, y1, x2, y2);
-    const len = Math.hypot(x2 - x1, y2 - y1);
-    offsets[id] = ((offsets[id] || 0) + amps * 200 * Math.min(p.deltaTime / 1000, 0.05)) % 45;
-    p.noStroke();
-    p.fill(Chalk.yellow);
-    for (let d = offsets[id]; d < len; d += 45) p.circle(x1 + ((x2 - x1) * d) / len, y1 + ((y2 - y1) * d) / len, 13);
+  // Where each bulb sits
+  const spot = (ui, i) => (parallel ? { x: 125 + i * 78, y: 140 } : { x: 46 + ((ui.W - 74) * (i + 1)) / (count + 1), y: 56 });
+
+  function unscrew(ui, i) {
+    out[i] = !out[i];
+    ui.rebuild();
+    words(ui);
+    const others = count > 1 ? (parallel ? "The others stay lit: each has its own path." : "Every bulb goes out: the one path is broken.") : "The only bulb is out.";
+    ui.say(out[i] ? `Bulb ${i + 1} is out. ${others}` : `Bulb ${i + 1} is back.`);
+    if (ui.step < 2 && out[i] && count > 1) ui.done();
   }
 
-  function bulb(x, y, i, amps) {
-    // Brightness follows power (current² × resistance), compared with one bulb alone.
-    // The square root keeps a faint glow visible on screen.
-    const glow = Math.sqrt((amps * amps * OHMS) / ((VOLTS * VOLTS) / OHMS));
-    p.noStroke();
-    p.fill(Chalk.board);
-    p.circle(x, y, 90);
-    if (glow) {
-      p.fill(SimKit.fade(p, Chalk.yellow, 70 * glow));
-      p.circle(x, y, 100 + 80 * glow);
-    }
-    if (out[i]) {
-      p.noFill();
-      p.stroke(Chalk.pink);
-      p.strokeWeight(4);
-      p.circle(x, y, 84);
-      p.noStroke();
-      p.fill(Chalk.pink);
-      p.textSize(24);
-      p.text("out", x, y);
-    } else {
-      p.stroke(Chalk.chalk);
-      p.strokeWeight(4);
-      p.fill(p.lerpColor(p.color(Chalk.grid), p.color(Chalk.yellow), glow));
-      p.circle(x, y, 84);
-      p.line(x - 26, y - 26, x + 26, y + 26);
-      p.line(x - 26, y + 26, x + 26, y - 26);
-    }
-    p.noStroke();
-    p.fill(Chalk.chalk);
-    p.textSize(26);
-    p.text(`bulb ${i + 1}`, x + (parallel ? 90 : 0), y + (parallel ? 0 : 90));
+  function wiring(ui, way) {
+    parallel = way;
+    out = [false, false, false];
+    short = blown = false;
+    ui.rebuild();
+    words(ui);
+    ui.say(way ? "Parallel: each bulb has its own path." : "Series: one path through every bulb.");
   }
 
-  p.draw = () => {
-    p.scale(p.width / W);
-    SimKit.grid(p, 60);
-    p.textAlign(p.CENTER, p.CENTER);
-    const n = count.value();
-    const list = currents();
-
-    if (!parallel) {
-      // One loop: up the left, across the top, down the right, back along the bottom
-      const I = list[0];
-      wire("l", LEFT, BOT, LEFT, TOP, I);
-      wire("t", LEFT, TOP, 840, TOP, I);
-      wire("r", 840, TOP, 840, BOT, I);
-      wire("b", 840, BOT, LEFT, BOT, I);
-      for (let i = 0; i < n; i++) bulb(LEFT + ((840 - LEFT) * (i + 1)) / (n + 1), TOP, i, I);
-    } else {
-      // A ladder: each rail segment carries the current of all the branches beyond it
-      const xs = [320, 540, 760];
-      let from = LEFT;
-      wire("l", LEFT, BOT, LEFT, TOP, total());
-      for (let i = 0; i < n; i++) {
-        const beyond = list.slice(i).reduce((a, b) => a + b, 0);
-        wire("t" + i, from, TOP, xs[i], TOP, beyond);
-        wire("b" + i, xs[i], BOT, from, BOT, beyond);
-        from = xs[i];
+  SimSteps({
+    about: "A 3 volt battery and up to three bulbs, in one loop or each on its own path, with dots showing the current. Tap a bulb to unscrew it. With the keyboard, keys 1 to 3 unscrew bulbs.",
+    start: opens ? 4 : 0,
+    steps: [
+      { task: "Two bulbs in one loop. Tap one to unscrew it. What happens to the other?" },
+      { task: "Now each bulb has its own path. Unscrew one again. What changed?" },
+      { task: "Add bulbs, one way and the other. What happens to the battery's current?" },
+      { task: "Lay a bare wire across. Where did the current go, and what saved the battery?" },
+      { task: "Everything together.", name: "Everything", all: true },
+    ],
+    view: (ui, css) => (css < 600 ? [340, 250] : [560, 250]),
+    reset(ui) {
+      if (ui.step < 4) { parallel = ui.step === 1 || ui.step === 3; count = 2; }
+      out = [false, false, false];
+      short = blown = false;
+      moved = 0;
+      ui.out = SimKit.readouts(ui.readouts, { total: "Battery current", each: "Current in each bulb", volts: "Voltage on each bulb" });
+      words(ui);
+      ui.say(parallel ? "Parallel: each bulb has its own path." : "Series: one path through every bulb.");
+    },
+    controls(ui) {
+      if (ui.has(2)) {
+        ui.button("Series", () => wiring(ui, false), { on: !parallel });
+        ui.button("Parallel", () => wiring(ui, true), { on: parallel });
       }
-      for (let i = 0; i < n; i++) {
-        wire("v" + i, xs[i], TOP, xs[i], BOT, list[i]);
-        bulb(xs[i], (TOP + BOT) / 2, i, list[i]);
+      for (let i = 0; i < count; i++) ui.button(out[i] ? `Screw ${i + 1} back` : `Unscrew ${i + 1}`, () => unscrew(ui, i), { key: `bulb${i}` });
+      if (ui.has(3)) {
+        if (blown) ui.button("New fuse", () => { short = blown = false; ui.rebuild(); words(ui); ui.say("Bare wire taken away, and a new fuse in."); }, { key: "short" }).classList.add("primary");
+        else ui.button("Lay a bare wire", () => {
+          short = blown = true;
+          ui.rebuild();
+          words(ui);
+          ui.say("A bare wire is an easy path, so a huge current rushed through it, and the fuse blew.");
+          if (ui.step === 3) ui.done();
+        }, { key: "short" });
       }
-    }
-
-    // Battery
-    p.noStroke();
-    p.fill(Chalk.green);
-    p.rect(LEFT - 40, 240, 80, 100, 8);
-    p.fill(Chalk.board);
-    p.textSize(28);
-    p.text("+", LEFT, 258);
-    p.text("3 V", LEFT, 290);
-    p.text("−", LEFT, 322);
-
-    p.fill(Chalk.chalk);
-    p.textSize(30);
-    let message = parallel ? "Parallel: each bulb has its own path." : "Series: one path through every bulb.";
-    if (!parallel && out.slice(0, n).some(Boolean)) message = "Series: one gap stops the whole loop.";
-    p.text(message, W / 2, 40);
-  };
-});
+      ui.time();
+      if (ui.has(2)) SimKit.slider(ui.controls, { label: "Number of bulbs", min: 1, max: 3, step: 1, value: count, digits: 0, onChange: (v) => {
+        count = v;
+        ui.rebuild();
+        words(ui);
+        ui.say(`Battery current: ${total().toFixed(2)} A with ${v} in ${parallel ? "parallel" : "series"}.`);
+        ui.controls.querySelector("input")?.focus();
+        if (ui.step === 2) ui.done();
+      } });
+    },
+    tick(ui, dt) {
+      moved += dt;
+    },
+    hit(ui, at) {
+      return Array.from({ length: count }, (_, i) => spot(ui, i)).some((s) => Math.hypot(at.x - s.x, at.y - s.y) < 34);
+    },
+    down(ui, at) {
+      const i = Array.from({ length: count }, (_, k) => spot(ui, k)).findIndex((s) => Math.hypot(at.x - s.x, at.y - s.y) < 34);
+      if (i >= 0) unscrew(ui, i);
+    },
+    key(ui, key) {
+      const i = Number(key) - 1;
+      if (!(i >= 0 && i < count)) return false;
+      unscrew(ui, i);
+      return true;
+    },
+    draw(ui, g) {
+      const { W, H } = ui, TOP = parallel ? 44 : 56, BOT = 210, LEFT = 46, RIGHT = W - 28;
+      g.fillStyle = Chalk.board;
+      g.fillRect(0, 0, W, H);
+      const each = list();
+      // A stretch of wire carrying `amps`, with dots that move from the first end to the second
+      const wire = (x1, y1, x2, y2, amps) => {
+        g.strokeStyle = Chalk.chalk;
+        g.lineWidth = 3;
+        g.beginPath(); g.moveTo(x1, y1); g.lineTo(x2, y2); g.stroke();
+        const long = Math.hypot(x2 - x1, y2 - y1);
+        if (amps) for (let d = (moved * amps * 70) % 24; d < long; d += 24) dot(g, x1 + ((x2 - x1) * d) / long, y1 + ((y2 - y1) * d) / long, 4, Chalk.yellow);
+      };
+      const bulb = (i) => {
+        const { x, y } = spot(ui, i);
+        // Brightness follows power compared with one bulb alone; the square root keeps a faint glow visible
+        const glow = Math.sqrt((each[i] * each[i] * M.OHMS) / ((M.VOLTS * M.VOLTS) / M.OHMS));
+        dot(g, x, y, 27, Chalk.board);
+        if (glow) { g.globalAlpha = 0.27 * glow; dot(g, x, y, 30 + 12 * glow, Chalk.yellow); g.globalAlpha = 1; }
+        g.lineWidth = 3;
+        g.strokeStyle = out[i] ? Chalk.pink : Chalk.chalk;
+        g.fillStyle = Chalk.board;
+        g.beginPath(); g.arc(x, y, 24, 0, 7); g.fill();
+        if (glow) { g.globalAlpha = glow; dot(g, x, y, 24, Chalk.yellow); g.globalAlpha = 1; }
+        g.beginPath(); g.arc(x, y, 24, 0, 7); g.stroke();
+        if (out[i]) text(g, "out", x, y + 5, Chalk.pink, 14);
+        else {
+          g.beginPath(); g.moveTo(x - 15, y - 15); g.lineTo(x + 15, y + 15); g.moveTo(x - 15, y + 15); g.lineTo(x + 15, y - 15); g.stroke();
+        }
+        text(g, `${i + 1}`, x + (parallel ? 34 : 0), parallel ? y + 5 : y + 44, Chalk.dim, 13);
+      };
+      if (!parallel) {
+        const amps = each[0];
+        wire(LEFT, BOT, LEFT, TOP, amps);
+        wire(LEFT, TOP, RIGHT, TOP, amps);
+        wire(RIGHT, TOP, RIGHT, BOT, amps);
+        wire(RIGHT, BOT, LEFT, BOT, amps);
+      } else {
+        // A ladder: each stretch of rail carries the current of all the branches beyond it
+        wire(LEFT, BOT, LEFT, TOP, total());
+        let from = LEFT;
+        for (let i = 0; i < count; i++) {
+          const beyond = each.slice(i).reduce((a, b) => a + b, 0), { x } = spot(ui, i);
+          wire(from, TOP, x, TOP, beyond);
+          wire(x, BOT, from, BOT, beyond);
+          from = x;
+        }
+        for (let i = 0; i < count; i++) wire(spot(ui, i).x, TOP, spot(ui, i).x, BOT, each[i]);
+      }
+      for (let i = 0; i < count; i++) bulb(i);
+      if (short) {
+        g.strokeStyle = Chalk.pink;
+        g.lineWidth = 4;
+        g.beginPath(); g.moveTo(78, TOP); g.lineTo(78, BOT); g.stroke();
+        text(g, "bare wire", 78, BOT + 18, Chalk.pink, 12);
+      }
+      // The battery, and the fuse in its lead
+      g.fillStyle = Chalk.green;
+      g.beginPath(); g.roundRect(LEFT - 30, 98, 60, 72, 8); g.fill();
+      const ink = SimKit.on(Chalk.green);
+      text(g, "+", LEFT, 118, ink, 18);
+      text(g, "3 V", LEFT, 139, ink, 14);
+      text(g, "−", LEFT, 162, ink, 18);
+      if (ui.has(3)) {
+        g.fillStyle = Chalk.board;
+        g.fillRect(LEFT - 9, 66, 18, 24);
+        g.strokeStyle = blown ? Chalk.pink : Chalk.chalk;
+        g.lineWidth = 2;
+        g.strokeRect(LEFT - 9, 66, 18, 24);
+        g.beginPath(); g.moveTo(LEFT, 66); g.lineTo(LEFT, blown ? 73 : 90); g.moveTo(LEFT, 83); g.lineTo(LEFT, 90); g.stroke();
+        text(g, blown ? "blown" : "fuse", LEFT - 14, 82, blown ? Chalk.pink : Chalk.dim, 11, "right");
+      }
+    },
+  });
+})();
