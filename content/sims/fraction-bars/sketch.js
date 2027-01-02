@@ -1,5 +1,5 @@
 // Fraction bars and pizzas: tap a piece to shade up to it, cut the whole into more or fewer pieces, then compare, add,
-// and multiply. The sums are in model.js. Open with ?mode=add or ?mode=multiply to start there.
+// and multiply; then build targets out of pieces of different sizes. The sums are in model.js. Open with ?mode=add or ?mode=multiply to start there.
 
 (() => {
   const F = FractionModel;
@@ -7,6 +7,74 @@
   const asked = new URLSearchParams(location.search).get("mode");
   const opens = asked === "add" || asked === "multiply" ? asked : null;
   let mode = opens ?? "compare", n1 = 1, d1 = 2, n2 = 1, d2 = 3, pizza = false, shown = true;
+
+  const BUILD = 4;
+  let pieces = [], target = 0;
+  // The tray of sizes, three to a row, and where each laid piece sits: two wholes, one under the other
+  const tile = (ui, i) => ({ x: 12 + (i % 3) * ((ui.W - 24) / 3) + 3, y: 158 + Math.floor(i / 3) * 52, w: (ui.W - 24) / 3 - 6, h: 44 });
+  function laid(ui) {
+    const unit = (ui.W - 24) / 24;
+    let at = 0;
+    return pieces.map((d) => {
+      const wide = 24 / d, row = Math.floor(at / 24);
+      const box = { x: 12 + (at % 24) * unit, y: 34 + row * 52, w: wide * unit, h: 44, d };
+      at += wide;
+      return box;
+    });
+  }
+  const within = (b, at) => at.x >= b.x && at.x <= b.x + b.w && at.y >= b.y - 3 && at.y <= b.y + b.h + 3;
+
+  function built(ui) {
+    const sum = F.total(pieces);
+    ui.out.set("a", pieces.length ? pieces.map((d) => `1/${d}`).join(" + ") : "nothing yet");
+    ui.out.set("c", pieces.length ? `${sum}/24${F.alsoSimplest(sum, 24)}` : "0");
+    if (F.targets[target].done(pieces)) {
+      ui.say(`Done: ${F.targets[target].ask} Press Next target, or find another way.`);
+      ui.done();
+    } else ui.say(`Target ${target + 1} of ${F.targets.length}: ${F.targets[target].ask}`);
+  }
+  // A piece may not run past the end of a whole, as a real one could not be split
+  function lay(ui, d) {
+    const sum = F.total(pieces);
+    if (sum + 24 / d > 48) return ui.say("Both wholes are full. Take a piece away.");
+    if (Math.floor(sum / 24) !== Math.floor((sum + 24 / d - 1) / 24)) return ui.say(`A 1/${d} piece is too long for the ${24 - (sum % 24)}/24 left in this whole. Try a smaller one.`);
+    pieces.push(d);
+    built(ui);
+  }
+  function lift(ui, i) {
+    // Later pieces slide back; any that would then straddle the two wholes is taken off with it
+    const rest = pieces.slice(0, i), after = pieces.slice(i + 1);
+    for (const d of after) {
+      const sum = F.total(rest);
+      if (Math.floor(sum / 24) === Math.floor((sum + 24 / d - 1) / 24)) rest.push(d);
+    }
+    pieces = rest;
+    built(ui);
+  }
+
+  function drawBuild(ui, g) {
+    g.fillStyle = Chalk.board;
+    g.fillRect(0, 0, ui.W, ui.H);
+    const colors = { 2: Chalk.pink, 3: Chalk.blue, 4: Chalk.yellow, 6: Chalk.green, 8: Chalk.dim, 12: Chalk.chalk };
+    const block = (b, d) => {
+      g.fillStyle = colors[d];
+      g.fillRect(b.x, b.y, b.w, b.h);
+      g.strokeStyle = Chalk.chalk;
+      g.lineWidth = 1.5;
+      g.strokeRect(b.x, b.y, b.w, b.h);
+      text(g, `1/${d}`, b.x + b.w / 2, b.y + b.h / 2 + 5, SimKit.on(colors[d]), b.w < 34 ? 11 : 14);
+    };
+    g.setLineDash([4, 5]);
+    g.strokeStyle = Chalk.dim;
+    g.lineWidth = 1.5;
+    g.strokeRect(12, 34, ui.W - 24, 44);
+    g.strokeRect(12, 86, ui.W - 24, 44);
+    g.setLineDash([]);
+    text(g, "one whole", 12, 24, Chalk.dim, 12, "left");
+    for (const b of laid(ui)) block(b, b.d);
+    text(g, "Tap a size to lay it. Tap a laid piece to take it off.", ui.W / 2, 148, Chalk.dim, 11);
+    F.SIZES.forEach((d, i) => block(tile(ui, i), d));
+  }
 
   function words(ui) {
     const L = F.add(n1, d1, n2, d2);
@@ -89,33 +157,46 @@
   }
 
   SimSteps({
-    about: "Bars cut into equal parts, some shaded. Tap a part to shade up to it. With the keyboard, the left and right arrows shade one part fewer or more.",
-    start: opens ? 4 : 0,
+    about: "Bars cut into equal parts, some shaded. Tap a part to shade up to it. With the keyboard, the left and right arrows shade one part fewer or more; on the building step, keys 1 to 6 lay a piece and Backspace takes one off.",
+    start: opens ? 5 : 0,
     steps: [
       { task: "Tap the bar to shade it. Then cut it into more parts. Do the parts get bigger or smaller?" },
       { task: "Two fractions. Guess which is bigger, then press Show." },
       { task: "Add them. Can you make the total go past one whole?" },
       { task: "One fraction of another. Count the boxes that are in both." },
+      { task: "Build each target out of pieces. There is often more than one way.", name: "Build" },
       { task: "Everything together. Switch between compare, add, and multiply, as bars or pizzas.", name: "Everything", all: true },
     ],
-    view: (ui, css) => (css < 600 ? [340, 260] : [640, 260]),
+    view: (ui, css) => (css < 600 ? [340, 262] : [640, 262]),
     reset(ui) {
+      if (ui.step === BUILD) {
+        // What is laid stays until it is cleared
+        ui.out = SimKit.readouts(ui.readouts, { a: "Laid", c: "Altogether" });
+        built(ui);
+        return;
+      }
       if (ui.step === 0) [n1, d1] = [1, 2];
-      if (ui.step < 4) pizza = false;
-      mode = ["compare", "compare", "add", "multiply", opens ?? mode][ui.step];
+      if (ui.step < 5) pizza = false;
+      mode = ["compare", "compare", "add", "multiply", "compare", opens ?? mode][ui.step];
       shown = ui.step !== 1;
       ui.out = SimKit.readouts(ui.readouts, ui.step ? { a: "Pink", b: "Blue", c: "Result" } : { a: "Pink", c: "That is" });
       words(ui);
       ui.say(ui.step === 0 ? "One whole, in 2 equal parts." : ui.step === 1 ? "Which is bigger? Decide before you look." : "Tap a bar, or slide, to change a fraction.");
     },
     controls(ui) {
+      if (ui.step === BUILD) {
+        ui.button("Take one off", () => { if (pieces.length) lift(ui, pieces.length - 1); }, { key: "off" });
+        ui.button("Next target", () => { target = (target + 1) % F.targets.length; pieces = []; built(ui); }, { key: "next" });
+        ui.button("Clear", () => { pieces = []; built(ui); }, { key: "clear" });
+        return;
+      }
       if (ui.step === 1) ui.button("Show", () => {
         shown = true;
         words(ui);
         ui.say(`${n1}/${d1} ${F.compare(n1, d1, n2, d2)} ${n2}/${d2}. Change one and guess again.`);
         ui.done();
       }, { key: "show" }).classList.add("primary");
-      if (ui.has(4)) for (const [key, label] of [["compare", "Compare"], ["add", "Add"], ["multiply", "Multiply"]]) {
+      if (ui.has(5)) for (const [key, label] of [["compare", "Compare"], ["add", "Add"], ["multiply", "Multiply"]]) {
         ui.button(label, () => { mode = key; ui.rebuild(); words(ui); }, { on: mode === key, key });
       }
       const slider = (label, min, value, set) => SimKit.slider(ui.controls, { label, min, max: 12, step: 1, value, digits: 0, onChange: (v) => {
@@ -133,11 +214,17 @@
         slider("Blue: parts taken", 0, n2, (v) => { n2 = v; });
         slider("Blue: equal parts", 1, d2, (v) => { d2 = v; });
       }
-      if (ui.has(4)) SimKit.checkbox(ui.controls, { label: "Draw pizzas instead of bars", checked: pizza, onChange: (on) => { pizza = on; } });
+      if (ui.has(5)) SimKit.checkbox(ui.controls, { label: "Draw pizzas instead of bars", checked: pizza, onChange: (on) => { pizza = on; } });
     },
     tick() {},
-    hit: (ui, at) => Boolean(under(ui, at)),
+    hit: (ui, at) => (ui.step === BUILD ? laid(ui).some((b) => within(b, at)) || F.SIZES.some((_, i) => within(tile(ui, i), at)) : Boolean(under(ui, at))),
     down(ui, at) {
+      if (ui.step === BUILD) {
+        const size = F.SIZES.findIndex((_, i) => within(tile(ui, i), at)), piece = laid(ui).findIndex((b) => within(b, at));
+        if (size >= 0) lay(ui, F.SIZES[size]);
+        else if (piece >= 0) lift(ui, piece);
+        return;
+      }
       holding = under(ui, at);
       shade(ui, holding, at, true);
     },
@@ -148,6 +235,13 @@
       holding = null;
     },
     key(ui, key) {
+      if (ui.step === BUILD) {
+        const i = Number(key) - 1;
+        if (i >= 0 && i < F.SIZES.length) lay(ui, F.SIZES[i]);
+        else if (key === "Backspace" && pieces.length) lift(ui, pieces.length - 1);
+        else return false;
+        return true;
+      }
       if (key !== "ArrowLeft" && key !== "ArrowRight") return false;
       n1 = Math.max(0, Math.min(d1, n1 + (key === "ArrowLeft" ? -1 : 1)));
       ui.rebuild();
@@ -155,6 +249,7 @@
       return true;
     },
     draw(ui, g) {
+      if (ui.step === BUILD) return drawBuild(ui, g);
       const { W, H } = ui;
       g.fillStyle = Chalk.board;
       g.fillRect(0, 0, W, H);

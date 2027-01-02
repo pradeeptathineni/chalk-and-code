@@ -37,7 +37,116 @@ function partsModel() {
     return { out: !back && volts >= 3 ? 1 : 0, say, current: volts >= 3 && !back ? "a few tens of mA" : "none" };
   }
 
-  return { sensorOhms, dividerOut, ledMilliamps, doing };
+  // The board: dots in COLS columns and ROWS rows, and a place for one piece between each pair of neighbors
+  const COLS = 4, ROWS = 3, INSIDE = 0.5, WIRE = 0.001, FUSE = 2;
+  const slots = [];
+  for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++) {
+    if (c + 1 < COLS) slots.push({ a: r * COLS + c, b: r * COLS + c + 1 });
+    if (r + 1 < ROWS) slots.push({ a: r * COLS + c, b: (r + 1) * COLS + c });
+  }
+  // The battery fills the upper place on the left side
+  const BATTERY = slots.findIndex((s) => s.a === 0 && s.b === COLS);
+  // A one-way part passes current only from its "+" leg, once the voltage across it passes `drop`
+  const oneWay = { led: { drop: 2, ohms: 10 }, buzzer: { drop: 0, ohms: 150 } };
+  const ohmsOf = (piece, light) =>
+    piece.kind === "resistor" ? (piece.big ? 10000 : 330) : piece.kind === "motor" ? 30 : piece.kind === "sensor" ? sensorOhms(light) : piece.kind === "switch" && piece.open ? Infinity : WIRE;
+
+  // `pieces` holds, for each place, nothing or { kind, turned, burnt, big, open }. Returns the current through each place,
+  // from its first dot to its second, the voltage across it, and what the battery gives. A blown fuse gives nothing
+  function solve(pieces, { volts, light = 50, flipped = false }) {
+    const n = COLS * ROWS, plus = flipped ? slots[BATTERY].b : slots[BATTERY].a, minus = flipped ? slots[BATTERY].a : slots[BATTERY].b;
+    const on = new Set();
+    let at, blown = false;
+    // Guess which one-way parts conduct, solve, and correct the guess until it agrees with itself
+    for (let round = 0; round < 40; round++) {
+      const G = Array.from({ length: n }, () => new Array(n + 1).fill(0));
+      const join = (a, b, g) => { G[a][a] += g; G[b][b] += g; G[a][b] -= g; G[b][a] -= g; };
+      const feed = (from, to, amps) => { G[to][n] += amps; G[from][n] -= amps; };
+      pieces.forEach((piece, i) => {
+        if (!piece || i === BATTERY) return;
+        const { a, b } = slots[i], part = oneWay[piece.kind];
+        if (!part) {
+          const r = ohmsOf(piece, light);
+          if (r < Infinity) join(a, b, 1 / r);
+        } else if (on.has(i) && !piece.burnt) {
+          const [from, to] = piece.turned ? [b, a] : [a, b];
+          join(from, to, 1 / part.ohms);
+          // The drop works against the current
+          feed(to, from, part.drop / part.ohms);
+        }
+      });
+      join(plus, minus, 1 / INSIDE);
+      feed(minus, plus, volts / INSIDE);
+      for (let i = 0; i < n; i++) G[i][i] += 1e-9;
+      G[minus].fill(0);
+      G[minus][minus] = 1;
+      for (let col = 0; col < n; col++) {
+        let best = col;
+        for (let r = col + 1; r < n; r++) if (Math.abs(G[r][col]) > Math.abs(G[best][col])) best = r;
+        [G[col], G[best]] = [G[best], G[col]];
+        for (let r = 0; r < n; r++) if (r !== col && G[r][col]) {
+          const f = G[r][col] / G[col][col];
+          for (let k = col; k <= n; k++) G[r][k] -= f * G[col][k];
+        }
+      }
+      at = G.map((row, i) => row[n] / row[i]);
+      // One part at a time changes its mind, which keeps two side by side from swapping forever
+      const wrong = pieces.findIndex((piece, i) => {
+        const part = piece && oneWay[piece.kind];
+        if (!part || piece.burnt) return false;
+        const forward = (at[slots[i].a] - at[slots[i].b]) * (piece.turned ? -1 : 1);
+        return on.has(i) ? forward < part.drop - 1e-6 : forward > part.drop + 1e-6;
+      });
+      if (wrong < 0) break;
+      if (on.has(wrong)) on.delete(wrong); else on.add(wrong);
+    }
+    const given = (volts - (at[plus] - at[minus])) / INSIDE;
+    blown = given > FUSE;
+    const across = slots.map((s) => (blown ? 0 : at[s.a] - at[s.b]));
+    const through = slots.map((s, i) => {
+      const piece = pieces[i];
+      if (blown || !piece || i === BATTERY) return 0;
+      const part = oneWay[piece.kind];
+      if (!part) return across[i] / ohmsOf(piece, light);
+      if (!on.has(i) || piece.burnt) return 0;
+      const way = piece.turned ? -1 : 1;
+      return (way * (way * across[i] - part.drop)) / part.ohms;
+    });
+    return { through, across, battery: blown ? 0 : given, blown };
+  }
+
+  // What a part on the board is doing
+  const lit = (amps) => Math.abs(amps) > 0.0002;
+  const strained = (amps) => Math.abs(amps) > 0.02;
+  const sounding = (volts) => Math.abs(volts) >= 3;
+  const turning = (volts) => Math.abs(volts) >= 1;
+
+  const working = (pieces, setting) => {
+    const s = solve(pieces, setting);
+    const of = (kind) => pieces.flatMap((piece, i) => (piece?.kind === kind ? [i] : []));
+    return {
+      leds: of("led").filter((i) => lit(s.through[i])),
+      safe: of("led").every((i) => !strained(s.through[i])),
+      motors: of("motor").filter((i) => turning(s.across[i])),
+      buzzers: of("buzzer").filter((i) => sounding(s.across[i]) && Math.abs(s.through[i]) > 0.001),
+    };
+  };
+
+  // The goals, each checked by trying the board out, with the light and the battery moved where the goal says
+  const goals = [
+    { ask: "Light an LED without hurting it, at 9 volts.", done: (p) => { const w = working(p, { volts: 9 }); return w.leds.length > 0 && w.safe; } },
+    { ask: "Run the motor and sound the buzzer at the same time.", done: (p, now) => { const w = working(p, now); return w.motors.length > 0 && w.buzzers.length > 0; } },
+    { ask: "Make one LED light with the battery either way round.", done: (p, now) => {
+      const a = working(p, { ...now, flipped: false }), b = working(p, { ...now, flipped: true });
+      return a.leds.length > 0 && b.leds.length > 0 && a.safe && b.safe;
+    } },
+    { ask: "Make a night light: an LED that is out in bright light and on in the dark.", done: (p, now) => {
+      const day = working(p, { ...now, light: 100 }), night = working(p, { ...now, light: 0 });
+      return night.leds.some((i) => !day.leds.includes(i)) && night.safe && day.safe;
+    } },
+  ];
+
+  return { sensorOhms, dividerOut, ledMilliamps, doing, COLS, ROWS, slots, BATTERY, solve, lit, strained, sounding, turning, goals };
 }
 
 globalThis.PartsModel = partsModel();
