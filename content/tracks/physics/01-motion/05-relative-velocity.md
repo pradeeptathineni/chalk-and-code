@@ -24,7 +24,7 @@ estimatedMinutes: 40
 
 - From [Where is it? Position, distance and displacement](./01-where-is-it.md), unit 2: the zero point is a choice you make.
 - From [How fast? Speed, velocity and the slope of a position graph](./02-how-fast.md), unit 2: velocity is the change in position divided by the time it took, and its sign says which way.
-- From [Projectile motion: two motions at once](./04-projectile-motion.md), unit 2: the sideways motion and the falling happen at the same time, and neither changes the other.
+- From [Projectile motion: two motions at once](./04-projectile-motion.md), unit 4: the sideways motion and the falling happen at the same time, and neither changes the other.
 
 You walk 30 m east and then 10 m west. How far are you from where you started?
 

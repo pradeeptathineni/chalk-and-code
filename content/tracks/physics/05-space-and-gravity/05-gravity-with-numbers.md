@@ -21,7 +21,7 @@ estimatedMinutes: 40
 
 ## From earlier lessons
 
-- From [Why things fall](./01-why-things-fall.md), unit 8: down means toward Earth's center, and without air all things speed up alike.
+- From [Why things fall](./01-why-things-fall.md), unit 3: down means toward Earth's center, and without air all things speed up alike.
 - From [Force, mass and acceleration](../02-pushes-and-pulls/03-force-mass-acceleration.md), unit 3: net force = mass × acceleration, and weight = mass × 9.8 on Earth.
 - From [Pushing back: forces come in pairs](../02-pushes-and-pulls/04-forces-in-pairs.md), unit 3: forces come in pairs that are equal and opposite and act on two different things.
 - From [Scientific notation](../../math/11-powers-and-roots/02-scientific-notation.md), unit 10 of Math: the power of ten carries the size of a number.

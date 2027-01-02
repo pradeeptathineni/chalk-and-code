@@ -22,8 +22,8 @@ estimatedMinutes: 40
 ## From earlier lessons
 
 - From [Speeding up: acceleration and the constant-acceleration equations](../01-motion/03-speeding-up.md), unit 2: at a steady acceleration, the speed grows by the same amount each second.
-- From [Projectile motion: two motions at once](../01-motion/04-projectile-motion.md), unit 2: the sideways motion and the falling happen at the same time, and neither changes the other.
-- From [Why things fall](../05-space-and-gravity/01-why-things-fall.md), unit 8: without air, all things speed up alike as they fall.
+- From [Projectile motion: two motions at once](../01-motion/04-projectile-motion.md), unit 4: the sideways motion and the falling happen at the same time, and neither changes the other.
+- From [Why things fall](../05-space-and-gravity/01-why-things-fall.md), unit 3: without air, all things speed up alike as they fall.
 - From [Measure the launch](./01-measure-the-launch.md), unit 9: one reading can't tell you how far off it is; several can.
 
 One ball is dropped as another rolls off the same table. Which lands first?

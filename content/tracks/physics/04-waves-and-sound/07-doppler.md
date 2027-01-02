@@ -23,7 +23,7 @@ estimatedMinutes: 40
 
 - From [Vibrations: back and forth, on time](./01-vibrations.md), unit 7: frequency is cycles each second.
 - From [Echoes: timing sound](./03-echoes.md), unit 7: sound takes time to travel, at a speed set by the air.
-- From [Relative velocity: crossing a river](../01-motion/05-relative-velocity.md), unit 2: a velocity always means relative to something, so name what.
+- From [Relative velocity: crossing a river](../01-motion/05-relative-velocity.md), unit 4: a velocity always means relative to something, so name what.
 
 500 waves reach you in one second. What frequency do you hear?
 

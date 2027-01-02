@@ -21,7 +21,7 @@ estimatedMinutes: 40
 
 ## From earlier lessons
 
-- From [Why a swing keeps time: springs and pendulums](./05-why-a-swing-keeps-time.md), unit 7: a swinging thing has its own rate, set by what it is made of.
+- From [Why a swing keeps time: springs and pendulums](./05-why-a-swing-keeps-time.md), unit 7: a thing that swings or bounces has its own rate: a pendulum's is set by its length, and a spring's by its stiffness and the mass on it.
 - From [Standing waves: when a string picks its notes](./04-standing-waves.md), unit 7: a string held at both ends swings wide only at certain rates.
 - From [Work and power](../03-energy/04-work-and-power.md), unit 6: a force along the motion gives energy, and one against it takes energy away.
 
