@@ -7,6 +7,7 @@ const kinds = {
   steady: { name: "A rolling ball", told: "A ball rolling along a level track. Mark each image, from the left." },
   pulled: { name: "A cart being pulled", told: "A cart on a level track, pulled by a string that runs over a pulley to a falling weight. Mark each image." },
   sliding: { name: "A sliding block", told: "A block given a shove and left to slide on a rough board. Mark each image." },
+  mine: { name: "Your own push", told: "Drag the block along the track, any way you like, then let go. The camera flashes while you move it and while it slides on." },
 };
 const set = { scene: ask.get("scene") in kinds ? ask.get("scene") : "steady", sensor: false, speeds: false, lines: false };
 let marks = {}; // flash number -> marked position in meters
@@ -16,7 +17,9 @@ let touched = false;
 const boxes = {};
 
 const say = (text) => (document.getElementById("say").textContent = text);
-const shots = () => F.flashes(set.scene);
+let own = []; // the flashes caught from the learner's own push
+let push = null; // the push being made
+const shots = () => (set.scene === "mine" ? own : F.flashes(set.scene));
 // The table: one row for each marked image, in time order
 const rows = () => shots().filter((s) => s.n in marks).map((s) => ({ n: s.n, t: s.t, x: marks[s.n] }));
 // Speeds only between images that are neighbors in the picture, so a skipped image leaves a gap rather than a wrong number
@@ -92,7 +95,7 @@ new p5((p) => {
 
   // A press on the picture marks the nearest image, at the spot pressed. A careless press gives a careless number
   p.mousePressed = () => {
-    if (set.sensor) return;
+    if (set.sensor || push || (set.scene === "mine" && !own.length)) return;
     const k = p.width / W;
     const mx = p.mouseX / k;
     const my = p.mouseY / k;
@@ -103,6 +106,55 @@ new p5((p) => {
     if (!best || Math.abs(best.x - x) > 0.06) return say("Tap closer to the middle of an image.");
     mark(best.n, x);
   };
+
+  // The strobe picture of a push: where the block was at every quarter second, by hand and then sliding on its own
+  function develop(path) {
+    const end = path[path.length - 1];
+    const before = [...path].reverse().find((s) => end.t - s.t > 0.1) ?? path[0];
+    const v = Math.max(-1.4, Math.min(1.4, (end.x - before.x) / Math.max(end.t - before.t, 0.02)));
+    const slide = Math.abs(v) / 0.4;
+    const out = [];
+    for (let n = 0; n * F.FLASH <= Math.min(3.25, end.t + slide) + 1e-9; n++) {
+      const t = n * F.FLASH;
+      let x;
+      if (t <= end.t) {
+        const i = path.findIndex((s) => s.t >= t), b = path[i], a = path[Math.max(0, i - 1)];
+        x = b.t > a.t ? a.x + ((b.x - a.x) * (t - a.t)) / (b.t - a.t) : b.x;
+      } else x = end.x + v * (t - end.t) - 0.2 * Math.sign(v) * (t - end.t) ** 2;
+      if (x < 0.02 || x > F.TRACK - 0.05) break;
+      out.push({ n, t, x });
+    }
+    return out;
+  }
+
+  // Take hold of the block and push it
+  function hands(canvas) {
+    const at = (e) => { const box = canvas.getBoundingClientRect(); return { x: ((e.clientX - box.left) * W) / box.width, y: ((e.clientY - box.top) * H) / box.height }; };
+    const takes = (e) => set.scene === "mine" && !own.length && Math.abs(at(e).x - (strip.x0 + 0.1 * strip.per)) < 60 && Math.abs(at(e).y - strip.rail) < 70;
+    const where = (e) => Math.max(0.02, Math.min(F.TRACK - 0.05, (at(e).x - strip.x0) / strip.per));
+    canvas.addEventListener("touchstart", (e) => { if (e.touches.length === 1 && takes(e.touches[0])) e.preventDefault(); }, { passive: false });
+    canvas.addEventListener("pointerdown", (e) => {
+      if (e.button > 0 || !takes(e)) return;
+      push = { start: e.timeStamp, path: [{ t: 0, x: 0.1 }] };
+      canvas.setPointerCapture(e.pointerId);
+    });
+    canvas.addEventListener("pointermove", (e) => {
+      if (!push) return;
+      push.path.push({ t: (e.timeStamp - push.start) / 1000, x: where(e) });
+      p.redraw();
+    });
+    canvas.addEventListener("pointercancel", () => { push = null; p.redraw(); });
+    canvas.addEventListener("pointerup", (e) => {
+      if (!push) return;
+      push.path.push({ t: Math.max((e.timeStamp - push.start) / 1000, 0.01), x: where(e) });
+      const made = develop(push.path);
+      // The click that follows the lift must not mark an image
+      setTimeout(() => { push = null; });
+      own = made.length >= 3 ? made : [];
+      clear();
+      changed(own.length ? `The camera caught ${own.length} flashes. Now mark them and see what your push did.` : "Too quick for the camera. Push it more slowly, over a second or two.");
+    });
+  }
 
   function keeping() {
     if (window.parent === window) return;
@@ -119,7 +171,7 @@ new p5((p) => {
       if (e.data.sim === "restore") {
         restored = true;
         const st = e.data.state;
-        if (touched || !e.data.found || !st || typeof st !== "object") return;
+        if (touched || !e.data.found || !st || typeof st !== "object" || st.scene === "mine") return;
         if (typeof st.scene === "string" && st.scene in kinds) set.scene = st.scene;
         set.sensor = st.sensor === true;
         marks = {};
@@ -158,6 +210,7 @@ new p5((p) => {
     for (const [key, kind] of Object.entries(kinds)) {
       boxes.scene[key] = SimKit.button(scene, { label: kind.name, onClick: () => {
         set.scene = key;
+        own = [];
         touched = true;
         for (const [k, b] of Object.entries(boxes.scene)) b.setAttribute("aria-pressed", String(k === key));
         clear();
@@ -165,6 +218,13 @@ new p5((p) => {
       } });
       boxes.scene[key].setAttribute("aria-pressed", String(key === set.scene));
     }
+    SimKit.button(go, { label: "Push it again", onClick: () => {
+      if (set.scene !== "mine") return say("Choose Your own push first.");
+      own = [];
+      clear();
+      changed(kinds.mine.told);
+    } });
+    hands(canvas.elt);
     const controls = document.getElementById("controls");
     boxes.speeds = SimKit.checkbox(controls, { label: "Speeds between marks", onChange: (on) => { set.speeds = on; changed(on ? "Each speed is the distance between two neighboring marks divided by the time between flashes, 0.25 s. It is drawn halfway between them." : ""); } });
     boxes.lines = SimKit.checkbox(controls, { label: "Best straight lines", onChange: (on) => { set.lines = on; changed(on ? "A straight line is drawn as close to the points as it can go. Its slope is under the picture. Does a straight line suit the points?" : ""); } });
@@ -271,7 +331,14 @@ new p5((p) => {
       numbered = mx;
       words(String(s.n + 1), mx, rail - 3 * r - (narrow ? 20 : 16), Chalk.yellow, 11);
     }
-    words(set.sensor ? "measured by echo" : "tap the middle of each image", W / 2, narrow ? 22 : 18, Chalk.dim, 12);
+    if (set.scene === "mine" && !all.length) {
+      const cx = x0 + (push ? push.path[push.path.length - 1].x : 0.1) * per;
+      p.stroke(Chalk.yellow);
+      p.strokeWeight(2);
+      p.fill(SimKit.fade(p, Chalk.blue, 180));
+      p.rect(cx - r, rail - 1.4 * r - 1, 2 * r, 1.4 * r, 2);
+    }
+    words(set.scene === "mine" && !all.length ? "drag the block, then let go" : set.sensor ? "measured by echo" : "tap the middle of each image", W / 2, narrow ? 22 : 18, Chalk.dim, 12);
 
     const top = rail + (narrow ? 110 : 100);
     const pos = rows().map((q) => [q.t, q.x]);

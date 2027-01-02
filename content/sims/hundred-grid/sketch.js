@@ -12,6 +12,7 @@
 const asked = new URLSearchParams(location.search).get("mode");
 let mode = asked === "discount" || asked === "tip" ? asked : "shade";
 let count, price, readouts;
+let puzzle = null; // { price, pays, percent }: find the discount that makes the price come to this
 
 const usd = (cents) => `USD ${(cents / 100).toFixed(2)}`;
 
@@ -42,6 +43,19 @@ new p5((p) => {
     }
 
     readouts = SimKit.readouts(document.getElementById("readouts"), { a: "Fraction", b: "Decimal", c: "Percent", d: "Money" });
+
+    const ask = document.getElementById("puzzle");
+    const field = Object.assign(document.createElement("input"), { id: "guess", type: "number", min: "0", max: "100", inputMode: "numeric" });
+    field.setAttribute("aria-label", "Your guess, in percent");
+    SimKit.button(ask, { label: "Give me a price puzzle", onClick: () => {
+      const cost = 20 * (1 + Math.floor(Math.random() * 10)), percent = 5 * (2 + Math.floor(Math.random() * 13));
+      puzzle = { price: cost, pays: (cost * (100 - percent)) / 100, percent };
+      mode = "discount";
+      price.set(cost);
+      count.set(0);
+      field.value = "";
+    } });
+    ask.append(field);
   };
 
   function fit() {
@@ -75,11 +89,11 @@ new p5((p) => {
       const shaded = i < n;
       p.stroke(Chalk.dim);
       p.strokeWeight(1);
-      let colour = Chalk.board;
-      if (mode === "shade" && shaded) colour = Chalk.yellow;
-      if (mode === "discount") colour = shaded ? Chalk.pink : Chalk.blue;
-      if (mode === "tip") colour = Chalk.blue;
-      p.fill(colour);
+      let color = Chalk.board;
+      if (mode === "shade" && shaded) color = Chalk.yellow;
+      if (mode === "discount") color = shaded ? Chalk.pink : Chalk.blue;
+      if (mode === "tip") color = Chalk.blue;
+      p.fill(color);
       p.rect(x0 + col * cell, y0 + row * cell, cell, cell);
       if (mode === "tip") {
         p.fill(shaded ? Chalk.green : Chalk.board);
@@ -98,6 +112,15 @@ new p5((p) => {
     p.text(mode === "shade" ? `${n} of 100` : `1 square = ${usd(cost)}`, p.width / 2, y0 + 10 * cell + y0 / 2);
 
     const g = gcd(n, 100);
+    let line = "";
+    if (puzzle) {
+      const met = mode === "discount" && cost === puzzle.price && n === puzzle.percent;
+      const said = document.getElementById("guess").value;
+      line = `What discount makes ${usd(puzzle.price * 100)} cost ${usd(puzzle.pays * 100)}? ${met ? `${puzzle.percent}% it is.${said === "" ? "" : Number(said) === puzzle.percent ? " Your guess was right." : ` You guessed ${said}%.`}` : "Type a guess, then shade until you pay that much."}`;
+    }
+    const goal = document.getElementById("goal");
+    if (goal.textContent !== line) goal.textContent = line;
+
     readouts.set("a", `${n}/100` + (g > 1 && n > 0 ? (g === 100 ? " = 1" : ` = ${n / g}/${100 / g}`) : ""));
     readouts.set("b", (n / 100).toFixed(2));
     readouts.set("c", `${n}%`);

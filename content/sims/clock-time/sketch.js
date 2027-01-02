@@ -18,6 +18,8 @@ let view = "read";
 const clock = { ...M.START };
 const span = { ...M.START_BETWEEN };
 let hidden = false;
+let wanted = null; // a time to set the clock to
+const met = () => wanted && wanted.hour === clock.hour && wanted.minute === clock.minute;
 let readouts, viewBtns;
 const sliders = {};
 
@@ -35,7 +37,13 @@ function refresh() {
   document.getElementById("hint").textContent = reading
     ? "The short hand shows the hour. The long hand shows the minutes: from one number to the next is 5 minutes, and each small mark is 1. Read the short hand first."
     : "Two times in one day. Hop to the next whole hour, then by whole hours, then the minutes that are left. An hour is 60 minutes, not 100.";
+  const line = document.getElementById("goal");
+  const words = !reading || !wanted ? "" : `Set the clock to ${M.spoken(wanted.hour, wanted.minute)}.${met() ? " Done." : ""}`;
+  if (line && line.textContent !== words) line.textContent = words;
+  const ask = document.getElementById("ask");
+  if (ask) ask.hidden = !reading;
   if (reading) {
+    const hidden = covered();
     readouts.set("short", hidden ? "hidden" : M.hourHand(clock.hour, clock.minute));
     readouts.set("long", hidden ? "hidden" : M.minuteHand(clock.minute));
     readouts.set("time", hidden ? "hidden" : `${M.digital(clock.hour, clock.minute)}, or ${M.spoken(clock.hour, clock.minute)}`);
@@ -47,6 +55,8 @@ function refresh() {
     readouts.set("between", !done ? "the end is not later than the start" : hidden ? "hidden" : M.length(done.total));
   }
 }
+
+const covered = () => hidden || (wanted && !met());
 
 function setView(next) {
   view = next === "between" ? "between" : "read";
@@ -118,10 +128,43 @@ new p5((p) => {
       hidden = true;
       sliders.hide.input.checked = true;
     }
+    const b = SimKit.button(document.getElementById("buttons"), { label: "Give me a time to set", onClick: () => {
+      do { wanted = { hour: 1 + Math.floor(Math.random() * 12), minute: 5 * Math.floor(Math.random() * 12) }; } while (met());
+      refresh();
+    } });
+    b.id = "ask";
+    hands(stage.querySelector("canvas"));
     setView(asked.get("mode"));
     fit();
   };
   p.windowResized = fit;
+
+  // Turn a hand with a finger. The long hand carries the hour round with it, as on a real clock
+  function hands(canvas) {
+    let holding = null;
+    const at = (e) => {
+      const box = canvas.getBoundingClientRect();
+      const dx = ((e.clientX - box.left) * W) / box.width - FACE.x, dy = ((e.clientY - box.top) * H) / box.height - FACE.y;
+      return { far: Math.hypot(dx, dy), turn: ((Math.atan2(dx, -dy) * 180) / Math.PI + 360) % 360 };
+    };
+    const takes = (e) => view === "read" && at(e).far < FACE.r + 12;
+    const put = (key, value) => { clock[key] = value; sliders[key].set(value); };
+    const move = (e) => {
+      const { turn } = at(e);
+      if (holding === "hour") put("hour", Math.floor(turn / 30) || 12);
+      else {
+        const minute = Math.round(turn / 6) % 60, was = clock.minute;
+        if (was > 45 && minute < 15) put("hour", (clock.hour % 12) + 1);
+        if (was < 15 && minute > 45) put("hour", ((clock.hour + 10) % 12) + 1);
+        put("minute", minute);
+      }
+      refresh();
+    };
+    canvas.addEventListener("touchstart", (e) => { if (e.touches.length === 1 && takes(e.touches[0])) e.preventDefault(); }, { passive: false });
+    canvas.addEventListener("pointerdown", (e) => { if (e.button > 0 || !takes(e)) return; holding = at(e).far < FACE.r * 0.5 ? "hour" : "minute"; canvas.setPointerCapture(e.pointerId); move(e); });
+    canvas.addEventListener("pointermove", (e) => { if (holding) move(e); });
+    for (const end of ["pointerup", "pointercancel"]) canvas.addEventListener(end, () => (holding = null));
+  }
 
   const words = (text, x, y, size, tint, alignX = p.CENTER) => {
     p.noStroke();
@@ -168,8 +211,8 @@ new p5((p) => {
     p.line(300, 150, 360, 150);
     words("Long hand", 372, 150, 21, Chalk.chalk, p.LEFT);
     words("shows the minutes", 300, 180, 21, Chalk.dim, p.LEFT);
-    words(hidden ? "?" : M.digital(clock.hour, clock.minute), 400, 245, 44, hidden ? Chalk.yellow : Chalk.green);
-    words(hidden ? "What time is it? Decide first" : M.spoken(clock.hour, clock.minute), W / 2, NOTE, 21, hidden ? Chalk.chalk : Chalk.green);
+    words(covered() ? "?" : M.digital(clock.hour, clock.minute), 400, 245, 44, covered() ? Chalk.yellow : Chalk.green);
+    words(covered() ? (wanted && !hidden ? "Turn the hands with your finger" : "What time is it? Decide first") : M.spoken(clock.hour, clock.minute), W / 2, NOTE, 21, covered() ? Chalk.chalk : Chalk.green);
   }
 
   // A whole hour on the line: 10 a.m., 12 noon, 1 p.m.

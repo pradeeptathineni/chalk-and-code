@@ -14,6 +14,8 @@ const kinds = {
   sprung: { name: "Sprung apart", bounce: 0, told: `Both carts start at rest with a squeezed spring between them, holding ${SPRING} J. Go lets it loose.` },
 };
 const set = { m1: 1, m2: 1, u1: 1.5, u2: 0, kind: ask.get("kind") in kinds ? ask.get("kind") : "springy" };
+const start = { x1: 0.5, x2: 2.4 }; // where the carts are put down
+let paused = false, slow = false;
 let run; // { x1, x2, v1, v2, met, t, going }
 let readouts;
 let sliders = {};
@@ -27,7 +29,7 @@ function reset() {
   const { u1, u2 } = startSpeeds();
   run = sprung()
     ? { x1: TRACK / 2 - CART, x2: TRACK / 2, v1: 0, v2: 0, met: false, t: 0, going: false }
-    : { x1: 0.5, x2: 2.4, v1: u1, v2: u2, met: false, t: 0, going: false };
+    : { x1: start.x1, x2: start.x2, v1: u1, v2: u2, met: false, t: 0, going: false };
 }
 
 function meet() {
@@ -102,6 +104,7 @@ new p5((p) => {
     const go = document.getElementById("go");
     SimKit.button(go, { label: "Go", primary: true, onClick: () => {
       reset();
+      paused = false;
       run.going = true;
       say(sprung() ? "Letting the spring go…" : "Rolling…");
       if (still) {
@@ -111,6 +114,10 @@ new p5((p) => {
       }
     } });
     SimKit.button(go, { label: "Back to the start", onClick: () => { changed(); say("Back at the start."); } });
+    const toggle = (label, flip) => { const b = SimKit.button(go, { label, onClick: () => b.setAttribute("aria-pressed", String(flip())) }); b.setAttribute("aria-pressed", "false"); };
+    toggle("Pause", () => (paused = !paused));
+    toggle("Slow", () => (slow = !slow));
+    hands(canvas.elt);
     const bumpers = document.getElementById("bumpers");
     const made = {};
     for (const [key, kind] of Object.entries(kinds)) {
@@ -142,6 +149,47 @@ new p5((p) => {
     if (!run) changed();
     else p.redraw();
   };
+
+  // Put a cart down anywhere, or flick it to set its speed
+  function hands(canvas) {
+    let held = null;
+    const at = (e) => { const box = canvas.getBoundingClientRect(); return { x: ((e.clientX - box.left) * W) / box.width, y: ((e.clientY - box.top) * H) / box.height }; };
+    const scale = () => (W - (narrow ? 30 : 80)) / TRACK;
+    const meters = (e) => (at(e).x - (narrow ? 15 : 40)) / scale();
+    const rail = () => (narrow ? 170 : 150);
+    const which = (e) => {
+      if (sprung() || Math.abs(at(e).y - (rail() - 30)) > 60) return null;
+      return ["x1", "x2"].find((k) => meters(e) > run[k] - 0.1 && meters(e) < run[k] + CART + 0.1) ?? null;
+    };
+    canvas.addEventListener("touchstart", (e) => { if (e.touches.length === 1 && which(e.touches[0])) e.preventDefault(); }, { passive: false });
+    canvas.addEventListener("pointerdown", (e) => {
+      const key = which(e);
+      if (e.button > 0 || !key) return;
+      changed();
+      held = { key, grip: meters(e) - run[key], path: [{ t: e.timeStamp, x: meters(e) }] };
+      canvas.setPointerCapture(e.pointerId);
+    });
+    canvas.addEventListener("pointermove", (e) => {
+      if (!held) return;
+      const to = meters(e) - held.grip;
+      start[held.key] = held.key === "x1" ? Math.max(0, Math.min(start.x2 - CART - 0.05, to)) : Math.max(start.x1 + CART + 0.05, Math.min(TRACK - CART, to));
+      held.path.push({ t: e.timeStamp, x: meters(e) });
+      changed();
+    });
+    canvas.addEventListener("pointercancel", () => (held = null));
+    canvas.addEventListener("pointerup", (e) => {
+      if (!held) return;
+      const recent = held.path.filter((s) => e.timeStamp - s.t < 120);
+      const v = recent.length > 1 ? (recent[recent.length - 1].x - recent[0].x) / Math.max((recent[recent.length - 1].t - recent[0].t) / 1000, 0.02) : 0;
+      const first = held.key === "x1", key = first ? "u1" : "u2", name = first ? "A" : "B";
+      held = null;
+      if (Math.abs(v) < 0.3) return say(`Cart ${name} is put down. Flick it to give it a speed, then press Go.`);
+      set[key] = Math.round(Math.max(first ? 0 : -2, Math.min(first ? 2 : 1, v)) * 10) / 10;
+      sliders[key].set(set[key]);
+      changed();
+      say(`Cart ${name} will start at ${signed(set[key], "m/s")}. Press Go.`);
+    });
+  }
 
   function cart(x, y, scale, mass, name, color, velocity) {
     const w = CART * scale;
@@ -179,8 +227,8 @@ new p5((p) => {
   }
 
   p.draw = () => {
-    if (!still && run.going) {
-      let left = Math.min(p.deltaTime, 50) / 1000;
+    if (!still && run.going && !paused) {
+      let left = Math.min(p.deltaTime, 50) / 1000 / (slow ? 4 : 1);
       while (left > 0 && run.going) {
         advance(Math.min(left, 0.002));
         left -= 0.002;

@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Share bar: a fraction of an amount</title>
     <link rel="stylesheet" href="../lib/sim.css" />
+    <style>[hidden] { display: none !important; } #guess { font: inherit; width: 5em; min-height: 44px; padding: 8px 10px; border-radius: 8px; background: var(--board, #1f2f28); color: var(--chalk, #f4f1e8); border: 1px solid var(--chalk-dim, #aab8b0); }</style>
   </head>
   <body>
     <main class="sim">
@@ -13,6 +14,8 @@
       <p class="hint" id="hint"></p>
       <div class="buttons" id="views"></div>
       <div class="stage" id="stage" role="img" aria-label="A bar that stands for an amount, cut into equal parts with some of them ticked. The size of one part, of the ticked parts, and of the whole bar are repeated below."></div>
+      <p class="hint">Tap or drag along the bar to tick parts. Drag the round handle to cut more or fewer parts.</p>
+      <p class="hint" id="say" role="status"></p>
       <div class="readouts" id="readouts" aria-live="polite"></div>
       <div class="controls" id="controls"></div>
       <div class="buttons" id="buttons"></div>

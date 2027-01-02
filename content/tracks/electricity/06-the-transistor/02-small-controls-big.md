@@ -66,7 +66,7 @@ Open the sim: [A small current controls a big one](../../../sims/transistor-cont
 The sim's gain is exactly 100 and its lamp takes at most about 11.6 mA.
 
 Try this:
-1. Set the input to 5 V and the base resistor to 100 kΩ. What is **Times bigger**? Is it fully on?
+1. Press **You control it**, then set the input to 5 V and the base resistor to 100 kΩ. What is **Times bigger**? Is it fully on?
 2. Lower the resistor until the transistor reads fully on. Keep going. Does the lamp current keep rising?
 3. Find the input voltage that gives about half of 11.6 mA with 10 kΩ.
 
