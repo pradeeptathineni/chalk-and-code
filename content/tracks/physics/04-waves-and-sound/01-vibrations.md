@@ -86,11 +86,11 @@ A vibrating thing that shakes what is next to it can start a **wave**. That is t
 
 [![Pendulum simulation](../../../sims/pendulum/preview.png)](../../../sims/pendulum/index.html)
 
-Open the sim: [Pendulum](../../../sims/pendulum/index.html). Press **Everything** and tick **Light gate at the bottom**, a beam that times each full cycle for you.
+Open the sim: [Pendulum](../../../sims/pendulum/index.html)
 
 Change one thing at a time. Each time, say what happens to the force, the mass, and the distance. Then predict the period.
 
-1. Set **String length** to 1 m and **Start angle** to 10°, and press **Let go**. Write down the period.
+1. Press **Everything** and tick **Light gate at the bottom**, a beam that times each full cycle for you. Set **String length** to 1 m and **Start angle** to 10°, and press **Let go**. Write down the period.
 2. Change only **Mass of the bob**, from 1 kg to 3 kg. Predict, then look.
 3. Put the mass back. Change only **String length**, from 1 m to 0.25 m. Predict a number, then look.
 4. Put the length back. Change only **Start angle**, from 10° to 20°. Predict, then look.

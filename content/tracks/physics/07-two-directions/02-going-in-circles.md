@@ -130,9 +130,9 @@ A path that gravity bends round a world is called an **orbit**. You will work on
 
 [![Whirl simulation](../../../sims/whirl/preview.png)](../../../sims/whirl/index.html)
 
-Open the sim: [Whirl](../../../sims/whirl/index.html) and press **Everything**.
+Open the sim: [Whirl](../../../sims/whirl/index.html)
 
-1. Beside **I predict it goes**, press your choice from Start here. Then press **Cut the string**. Were you right? After the cut, what is the net force on the ball along the table?
+1. Press **Everything**. Beside **I predict it goes**, press your choice from Start here. Then press **Cut the string**. Were you right? After the cut, what is the net force on the ball along the table?
 2. Tie it again. Watch the two arrows as the ball goes round: the green one is velocity, the pink one is the pull. What angle is always between them? A pull forward would speed the ball up and a pull backward would slow it. This pull does neither, so it only turns it.
 3. Read **Pull in the string** at 2 m/s. Use $mv^2 \div r$ to predict it at 4 m/s, then set **Speed** to 4 and check.
 4. Keep 4 m/s. Predict the pull when **String length** goes from 0.5 m to 1 m, then check.
