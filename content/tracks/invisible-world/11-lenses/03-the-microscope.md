@@ -61,7 +61,7 @@ A microscope uses a trick a single lens can't: it magnifies twice. The first len
 
 **The second lens** is the eyepiece, at the top of the tube. The first image forms just inside the eyepiece's focal length. So the eyepiece works as a magnifier, and your eye sees a bigger image still.
 
-**The magnifications multiply.** If the first lens makes an image 4 times the thing's size, and the eyepiece magnifies that image 5 times, you see the thing $4 \times 5 = 20$ times bigger. A school microscope with a 40 times objective and a 10 times eyepiece gives $40 \times 10 = 400$ times.
+**The magnifications multiply.** The eyepiece enlarges the whole first image, so something already made bigger gets made that many times bigger again. If the first lens makes an image 4 times the thing's size, and the eyepiece magnifies that image 5 times, you see the thing $4 \times 5 = 20$ times bigger. A school microscope with a 40 times objective and a 10 times eyepiece gives $40 \times 10 = 400$ times.
 
 The image is upside down. Slide the glass to the left and the view moves right. Everyone who uses a microscope gets used to it within a day.
 
@@ -69,7 +69,7 @@ The image is upside down. Slide the glass to the left and the view moves right. 
 
 **Where it stops.** Light is a wave, and a wave can't show detail much finer than its own wavelength: it washes around anything smaller, the way sea waves pass a thin post without leaving a shadow. Visible light has wavelengths around half a thousandth of a millimeter. Bacteria are a bit bigger than that, so they show up as dots and rods. A virus is smaller, and an atom is thousands of times smaller. More magnification doesn't help: you only get a bigger blur.
 
-To see smaller things you need something with a shorter wavelength than light. An electron microscope uses a beam of electrons, and can show a virus, and in the best machines, single atoms.
+To see smaller things you need something with a shorter wavelength than light. An electron microscope uses a beam of electrons, which also travel as waves, far shorter ones than light, and can show a virus, and in the best machines, single atoms.
 
 ## Play with it
 

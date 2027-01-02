@@ -6,7 +6,7 @@ level: 2
 tags: [states-of-matter, condensation, water-vapor, weather]
 track: invisible-world
 unit: heat-and-atoms
-prerequisites: [invisible-world.heat-and-atoms.evaporation, invisible-world.heat-and-atoms.temperature-and-heat]
+prerequisites: [invisible-world.heat-and-atoms.evaporation, invisible-world.heat-and-atoms.temperature-and-heat, invisible-world.air-and-pressure.pressure-and-weather]
 sims: [cold-glass]
 sources:
   - { title: "NOAA JetStream, Learning Lesson: Sweatin' to the Coldies (checked January 1, 2027)", url: "https://www.noaa.gov/jetstream/ll-sweatin", license: "public domain (US government work)", use: reference }
@@ -28,6 +28,7 @@ estimatedMinutes: 25
 
 - From [Evaporation: why sweating cools you](./03b-evaporation.md), unit 3: evaporation takes the fastest molecules out of a liquid into the air.
 - From [Hot and cold: what temperature really is](./02-temperature-and-heat.md), unit 3: colder means slower particles.
+- From [Pressure, heat and the weather: popping ears, puffy chip bags and storms](../07-air-and-pressure/03-pressure-and-weather.md), unit 2: as air rises, the pressure around it falls, so it spreads out and cools.
 
 Where does the water in a drying puddle go?
 
@@ -68,13 +69,13 @@ Think of a room with a busy door. While people come in faster than they go out, 
 
 The colder the surface, the more slowly its molecules jiggle, and the fewer of them break away. The air goes on delivering just as many. So on a cold enough surface, more land than leave, and drops appear.
 
-The temperature where the two are equal is called the **dew point**. Anything colder than the dew point collects water. Damper air has a higher dew point, so a glass in damp air gets wet when it is only a little cool.
+The temperature where the two are equal is called the **dew point**. Anything colder than the dew point collects water. Damper air has a higher dew point, so a glass in damp air gets wet when it is only a little cool. That is because damper air delivers more molecules each second, so landing can win on a warmer surface.
 
 The same thing happens in many places:
 
 - **A bathroom mirror** after a hot shower: damp air meets cool glass ([NOAA on humidity](https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-humidity), checked January 1, 2027).
-- **Dew** on grass in the early morning: the grass cooled overnight to below the dew point.
-- **Clouds**: air that rises spreads out and cools. Below its dew point, water collects on tiny specks of dust or sea salt, as droplets so small that they float ([NOAA on clouds](https://www.noaa.gov/jetstream/clouds/how-clouds-form), checked January 1, 2027). Fog is a cloud at ground level.
+- **Dew** on grass in the early morning: the grass cooled overnight to below the dew point, by giving off infrared light to the sky.
+- **Clouds**: air that rises spreads out and cools, because less air presses on it higher up, and spreading out uses some of its particles' motion. Below its dew point, water collects on tiny specks of dust or sea salt, which give it a surface to gather on. The droplets are so small that they fall very slowly, and rising air holds them up ([NOAA on clouds](https://www.noaa.gov/jetstream/clouds/how-clouds-form), checked January 1, 2027). Fog is a cloud at ground level.
 
 ## Play with it
 

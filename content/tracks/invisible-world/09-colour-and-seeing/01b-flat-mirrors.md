@@ -67,9 +67,13 @@ Nothing is really back there. Light never goes behind the mirror. So why does th
 
 Because the two angles are equal, the lines from every eye in the room run back to the same spot: straight behind the glass, and just as far from it as the toy. ([OpenStax](https://openstax.org/books/physics/pages/16-1-reflection) has the same rule in its physics book, checked January 1, 2027.)
 
+**Why that spot?** Picture folding your drawing along the glass. Because the two angles are equal, the line your eye traces behind the glass lands exactly on the path the light took from the toy to the mirror. That is true for every eye. All those paths start at the toy, so all the traced lines meet where the toy lands when you fold: straight behind the glass, as far back as the toy is in front.
+
 **So what does a mirror turn around?** Use the same rule on your whole body. Your nose is nearest the glass, so its image is nearest the glass too. The back of your head is farther in front, so its image is farther behind. Front and back have traded places: you face the mirror, and your image faces you.
 
 Nothing moved sideways or up and down. Raise your right hand, and the hand that goes up is straight across from it, on the same side. We call it the image's *left* hand only because a real person who turned around to face us would have a left hand there.
+
+This is also why writing looks backward. To show a page to a mirror, you turn it to face the glass, and that swaps its left and right sides. The mirror only shows what you turned.
 
 ## Play with it
 

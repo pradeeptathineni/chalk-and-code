@@ -6,7 +6,7 @@ level: 3
 tags: [ultrasound, echoes, medicine, sound, evidence]
 track: invisible-world
 unit: seeing-inside
-prerequisites: [invisible-world.sound-you-cant-hear.ultrasound, math.ratios-and-rates.unit-rates-and-speed]
+prerequisites: [invisible-world.sound-you-cant-hear.ultrasound, math.ratios-and-rates.unit-rates-and-speed, invisible-world.sound-you-cant-hear.sound-is-a-wave]
 sims: [see-inside]
 sources: []
 audience: ["grades 6–10"]
@@ -24,6 +24,7 @@ estimatedMinutes: 35
 
 - From [Too high to hear: bat sonar, dolphins and seeing inside the body](../06-sound-you-cant-hear/02-ultrasound.md), unit 1: the longer an echo takes, the further away the thing it bounced off.
 - From [Unit rates and speed](../../math/05-ratios-and-rates/02-unit-rates-and-speed.md), unit 6 of Math: find the amount for 1, then compare.
+- From [Sound is a wave: pitch, loudness and the edges of hearing](../06-sound-you-cant-hear/01-sound-is-a-wave.md), unit 1: pitch is frequency, and wavelength is the distance from one squeeze to the next.
 
 Sound goes 1,500 m each second in water. How far does it go in 2 seconds?
 
@@ -73,7 +74,7 @@ This is the echo calculation from [Ultrasound](../06-sound-you-cant-hear/02-ultr
 
 **Shadows.** Something like this happens inside the body at bone, at a hard stone, or at a pocket of gas: a strong echo comes back and hardly any sound goes on. Gas turns back nearly all of the pulse. Bone and stones send back a large part and soak up the rest. Behind them the picture is blank. That is why ultrasound can't show the inside of the lungs or see well through the skull. A blank stripe behind a bright spot is also how a stone gives itself away.
 
-**Pitch is a trade.** Two surfaces show as two echoes only if they are farther apart than about one wavelength, and a higher pitch has shorter waves. But flesh soaks up high pitches faster, so they fade before they get deep.
+**Pitch is a trade.** Two surfaces show as two echoes only if they are farther apart than about one wavelength (any closer, and their echoes overlap and arrive as one), and a higher pitch has shorter waves, because the speed is the same and more waves are sent each second. But flesh soaks up high pitches faster, so they fade before they get deep. Each vibration loses a little energy as heat, and a high pitch makes more vibrations over the same distance.
 
 | Pitch | Wavelength in flesh | Reaches about | Used for |
 |---|---|---|---|

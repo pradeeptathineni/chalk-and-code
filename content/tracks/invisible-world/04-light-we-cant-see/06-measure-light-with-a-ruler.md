@@ -6,7 +6,7 @@ level: 3
 tags: [light, waves, interference, measuring]
 track: invisible-world
 unit: light-we-cant-see
-prerequisites: [invisible-world.light-we-cant-see.two-slits]
+prerequisites: [invisible-world.light-we-cant-see.two-slits, invisible-world.light-we-cant-see.light-is-a-wave]
 sims: [two-slits]
 sources:
   - { title: "Wikipedia, Double-slit experiment (fringe spacing)", url: "https://en.wikipedia.org/wiki/Double-slit_experiment", license: "CC-BY-SA-4.0", use: reference }
@@ -25,6 +25,7 @@ estimatedMinutes: 40
 ## From earlier lessons
 
 - From [How we know light is a wave: two slits](./05-two-slits.md), unit 12: two waves can add up or cancel, and light does both.
+- From [Light is a wave: wavelength, frequency and one speed for all](./01-light-is-a-wave.md), unit 12: each color of light has its own wavelength.
 
 What makes a bright band in the two slit pattern?
 
@@ -78,7 +79,7 @@ Keep all three lengths in the same unit. Millimeters work well.
 
 **Nanometers.** Wavelengths of light are written in nanometers (nm). A nanometer is a millionth of a millimeter, so 0.0006 mm is 600 nm. The light we can see runs from about 400 nm (violet) to about 700 nm (red).
 
-**Many slits: the colors on a CD.** A CD has a spiral track with turns 0.0016 mm apart. Light bouncing off neighboring turns acts like light from many slits. Each color is sent strongly in its own direction, because the direction depends on the wavelength. Red, with the longest waves, is turned the most. That fan of colors is a spectrum, and a surface that makes one this way is called a **diffraction grating**.
+**Many slits: the colors on a CD.** A CD has a spiral track with turns 0.0016 mm apart. Light bouncing off neighboring turns acts like light from many slits. Each color is sent strongly in its own direction, because the direction depends on the wavelength. A color adds up where the paths from neighboring turns differ by a whole wavelength, and a longer wave has to leave at a wider angle to get that difference. Red, with the longest waves, is turned the most. That fan of colors is a spectrum, and a surface that makes one this way is called a **diffraction grating**.
 
 ## Play with it
 

@@ -6,7 +6,7 @@ level: 3
 tags: [light, colour, spectroscope, atoms, astronomy]
 track: invisible-world
 unit: lenses
-prerequisites: [invisible-world.lenses.bending-light, invisible-world.colour-and-seeing.mixing-colours, invisible-world.light-we-cant-see.light-is-a-wave]
+prerequisites: [invisible-world.lenses.bending-light, invisible-world.colour-and-seeing.mixing-colours, invisible-world.light-we-cant-see.light-is-a-wave, invisible-world.light-we-cant-see.measure-light-with-a-ruler]
 sims: [spectroscope]
 sources: []
 audience: ["grades 6–10"]
@@ -25,6 +25,7 @@ estimatedMinutes: 45
 - From [Bending light: why a straw looks broken](./01-bending-light.md), unit 5: light can turn where it crosses from one clear material into another.
 - From [Mixing light and mixing paint: why screens and printers use different colors](../09-colour-and-seeing/02-mixing-colours.md), unit 4: your eye can't tell a mixture of red and green light from yellow.
 - From [Light is a wave: wavelength, frequency and one speed for all](../04-light-we-cant-see/01-light-is-a-wave.md), unit 12 of Electromagnetism: each color of light has its own wavelength.
+- From [Measure light with a ruler](../04-light-we-cant-see/06-measure-light-with-a-ruler.md), unit 12 of Electromagnetism: the close turns on a CD send each color strongly in its own direction.
 
 Can your eye alone tell whether a yellow patch is a mix of red and green light?
 
@@ -58,13 +59,13 @@ From [Mixing light and mixing paint](../09-colour-and-seeing/02-mixing-colours.m
 
 ## The idea
 
-**Spreading light out.** From [Bending light](./01-bending-light.md), light turns when it crosses into glass. Each color turns by a slightly different amount, violet most and red least, so a wedge of glass spreads white light into a band: violet, blue, green, yellow, orange, red. A surface ruled with thousands of fine grooves, like the shiny side of a disc, spreads light too. An instrument that lets light in through a narrow slit and spreads it into a band is a spectroscope. The band is called a spectrum.
+**Spreading light out.** From [Bending light](./01-bending-light.md), light turns when it crosses into glass. Each color turns by a slightly different amount, violet most and red least, because violet light slows a little more in glass than red does, so a wedge of glass spreads white light into a band: violet, blue, green, yellow, orange, red. A surface ruled with thousands of fine grooves, like the shiny side of a disc, spreads light too, because light from neighboring grooves adds up in a different direction for each color. An instrument that lets light in through a narrow slit and spreads it into a band is a spectroscope. The band is called a spectrum.
 
 Each place along the band is one wavelength. Wavelengths of light are counted in nanometers (nm), millionths of a millimeter. Violet is near 400 nm and red is near 700 nm.
 
 **Three things a spectroscope can show.**
 
-1. **An unbroken rainbow.** Anything hot and solid, like the wire in a filament bulb, glows in every color with no gaps. This tells you the thing is hot. It tells you nothing about what it is made of.
+1. **An unbroken rainbow.** Anything hot and solid, like the wire in a filament bulb, glows in every color with no gaps. This tells you the thing is hot. It tells you nothing about what it is made of. Why every color? Its atoms are packed so closely that they disturb one another, and their exact colors smear into one full band. Very dense hot gas, as inside the Sun, does the same. In a thin gas each atom is mostly left alone.
 2. **Bright lines on darkness.** A thin glowing gas gives out only a few exact colors. Because the light came in through a slit, each color shows as a thin bright line. Every element has its own set of lines, at the same places every time, in any lamp, anywhere. Sodium has one strong yellow line at 589 nm. Hydrogen has a red line at 656 nm, a blue-green one at 486 nm, and two in the violet.
 3. **Dark lines on a rainbow.** When light from something hot passes through a cooler gas, the gas takes out the same exact colors it would give out if it were glowing. The rainbow comes through with thin dark gaps, at that gas's places.
 

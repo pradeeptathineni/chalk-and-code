@@ -53,7 +53,7 @@ Silence. Why?
 
 "Once you've tuned to the station, the sound is right there. You just have to make it louder."
 
-It feels right because tuning is the part you do by hand. But the swings go up exactly as much as they go down. An earpiece can't move a million times a second. It feels only the average, and the average of equal ups and downs is zero. Making it louder gives a bigger zero.
+It feels right because tuning is the part you do by hand. But the swings go up exactly as much as they go down. An earpiece can't move a million times a second. Its moving part is too heavy to turn around that fast. It feels only the average, and the average of equal ups and downs is zero. Making it louder gives a bigger zero.
 
 ## The idea
 

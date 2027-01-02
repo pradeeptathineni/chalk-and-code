@@ -80,9 +80,9 @@ So the transistor is set half open before any signal arrives. This steady curren
 The copy is true only while the transistor stays between its two limits.
 
 - **Shut.** If the signal swings below the resting current, the transistor closes completely and the bottom of the wave is cut off flat.
-- **Fully on.** The battery can push only so much current through the earpiece. If the signal asks for more, the top of the wave is cut off flat.
+- **Fully on.** The battery can push only so much current through the earpiece. By Ohm's law, the battery's voltage and the earpiece's resistance set the most that can flow: 3 volts across 2,000 ohms is 1.5 mA. If the signal asks for more, the top of the wave is cut off flat.
 
-A wave with flat tops or bottoms is no longer the shape that went in. It sounds harsh and buzzy. This is called **clipping**, and it is what you hear when a small speaker is turned up too far.
+A wave with flat tops or bottoms is no longer the shape that went in. It sounds harsh and buzzy, because the sharp corners add higher tones that weren't in the sound. This is called **clipping**, and it is what you hear when a small speaker is turned up too far.
 
 ### The energy bill
 

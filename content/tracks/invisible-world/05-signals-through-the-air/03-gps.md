@@ -6,7 +6,7 @@ level: 2
 tags: [gps, satellites, radio, signals]
 track: invisible-world
 unit: signals-through-the-air
-prerequisites: [invisible-world.signals-through-the-air.a-message-on-a-wave, invisible-world.waves.shake-a-charge]
+prerequisites: [invisible-world.signals-through-the-air.a-message-on-a-wave, invisible-world.waves.shake-a-charge, math.ratios-and-rates.unit-rates-and-speed]
 sims: [gps]
 sources:
   - { title: "OpenStax College Physics 2e, chapter 24 (Electromagnetic Waves)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -25,6 +25,7 @@ estimatedMinutes: 30
 
 - From [A message on a wave: on-off, AM and FM](./01-a-message-on-a-wave.md), unit 13: a wave carries a message when something about it is changed.
 - From [Shake a charge, make a wave](../03-waves/06-shake-a-charge.md), unit 11: radio waves travel at the speed of light.
+- From [Unit rates and speed](../../math/05-ratios-and-rates/02-unit-rates-and-speed.md), unit 6 of Math: distance is speed times time.
 
 Light goes 300,000 km each second. How far does it go in 2 seconds?
 
@@ -56,7 +57,7 @@ The satellites have no idea where you are. They just keep announcing, over and o
 
 ## The idea
 
-About 30 GPS satellites circle the Earth, roughly **20,000 km up**. Each carries an **atomic clock**, a clock that keeps time by counting the steady vibrations of atoms. It is so accurate it would take hundreds of thousands of years to drift by a single second.
+About 30 GPS satellites circle the Earth, roughly **20,000 km up**. Each carries an **atomic clock**, a clock that keeps time by counting the steady vibrations of atoms. Atoms of one kind all vibrate at the same rate, so the count is very steady. It is so accurate it would take hundreds of thousands of years to drift by a single second.
 
 1. Each satellite sends a radio signal saying where the satellite is and when the signal was sent.
 2. Your phone notes when the signal arrives. The signal travels at the speed of light, so the delay tells your phone the distance: **distance = speed of light × time taken**. A delay of 0.067 seconds means about 20,000 km.
@@ -64,7 +65,7 @@ About 30 GPS satellites circle the Earth, roughly **20,000 km up**. Each carries
 4. Add satellite B: now you're where the two circles cross, which is one of **two** places.
 5. Add satellite C: only **one** place is on all three circles. That's you.
 
-(Real GPS works in three dimensions, so the circles are really spheres. It also uses a **fourth** satellite to correct your phone's clock, which is nowhere near as good as an atomic clock.)
+(Real GPS works in three dimensions, so the circles are really spheres. It also uses a **fourth** satellite to correct your phone's clock, which is nowhere near as good as an atomic clock. Every distance is timed with your phone's clock, so if that clock is wrong, all the distances are off together and the circles miss each other. The fourth signal lets your phone find the one clock correction that makes them all meet.)
 
 Here's the "wait, really?" part: light travels 300 km in a single millisecond. If your phone's timing were off by just **one thousandth of a second**, your position would be off by 300 km. GPS works because it measures time to within a few **billionths** of a second.
 

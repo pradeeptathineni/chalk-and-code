@@ -55,7 +55,7 @@ By 1910 almost all of them had changed their minds. Nobody had seen an atom in t
 
 It feels right because seeing is how we settle most things.
 
-Light is a wave, and it can't show the shape of anything much smaller than its own wavelength. An atom is thousands of times smaller than that, so no microscope that works by light can show what one looks like or pick it out from its neighbors. (The unit on [lenses](../11-lenses/index.md) comes back to this.) Atoms were settled by an argument: from something you can see, a speck that won't keep still, to something you can't. Pictures of single atoms came decades later, from quite different kinds of instrument.
+Light is a wave, and it can't show the shape of anything much smaller than its own wavelength. The wave washes around something that small and carries on almost unchanged, so it brings no picture of the shape to your eye. An atom is thousands of times smaller than that, so no microscope that works by light can show what one looks like or pick it out from its neighbors. (The unit on [lenses](../11-lenses/index.md) comes back to this.) Atoms were settled by an argument: from something you can see, a speck that won't keep still, to something you can't. Pictures of single atoms came decades later, from quite different kinds of instrument.
 
 ## The idea
 

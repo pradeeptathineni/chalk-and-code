@@ -67,7 +67,7 @@ Picture a cart rolling at a slant from pavement into mud. The wheel that reaches
 
 This turning is called **refraction**. The bigger the change in speed, the sharper the turn.
 
-**Trapped light.** A beam leaving water for air bends away from the straight-out line. Tilt it more and it comes out skimming the surface. Tilt it past that, at about 49° for water, and it can't get out at all. Every bit of it bounces back inside, as if the surface were a perfect mirror. Hair-thin glass fibers use this to carry light for miles around bends. That is how most of the internet travels, and how doctors look inside a stomach with a thin, bendy tube.
+**Trapped light.** A beam leaving water for air bends away from the straight-out line. Tilt it more and it comes out skimming the surface. Tilt it past that, at about 49° for water, and it can't get out at all. It has already turned as far as it can while still leaving the water, so there is no way out for a steeper beam. Every bit of it bounces back inside, as if the surface were a perfect mirror. Hair-thin glass fibers use this to carry light for miles around bends. That is how most of the internet travels, and how doctors look inside a stomach with a thin, bendy tube.
 
 **A mirror is the simple case.** Light that bounces off a surface leaves at the same angle it arrived. Some light bounces off every surface, which is why you can see a faint reflection in a window.
 
