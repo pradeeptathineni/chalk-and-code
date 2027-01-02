@@ -43,7 +43,7 @@ A shadow. You already know this one: light travels straight and doesn't go aroun
 
 </details>
 
-Put a straw in a glass of water and look from the side. The straw looks snapped at the surface. Pull it out and it is perfectly straight.
+Put a straw in a glass of water and look down into the water at a slant. The straw looks bent at the surface. Pull it out and it is perfectly straight.
 
 Nothing happened to the straw. So what did the water do, and to what?
 
