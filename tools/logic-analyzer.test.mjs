@@ -79,3 +79,12 @@ test("the listing shows the program as written, not the faulty bytes", () => {
   assert.deepEqual(lines[lines.length - 1], { address: 13, bits: "0001 1011", reads: "the number 27" })
   assert.equal(plain(A.listing("late")).find((line) => line.address === 5).reads, "OUT")
 })
+
+test("pulling a wire off its pin makes a capture that goes wrong", () => {
+  A.cut("bIn")
+  assert.deepEqual(plain(A.record("yours").shown), [38])
+  assert.ok(A.firstWrong("yours") > 0)
+  assert.equal(A.judge("yours", A.firstWrong("yours")).right, true)
+  for (const line of A.LINES) { A.cut(line); assert.ok(A.record("yours").ticks.length > 0) }
+  delete A.CASES.yours
+})
