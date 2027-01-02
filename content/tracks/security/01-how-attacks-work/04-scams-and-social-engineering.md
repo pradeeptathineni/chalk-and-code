@@ -22,6 +22,18 @@ estimatedMinutes: 30
 > - name the feeling a scam is using
 > - use a pause and a call-back to check a request
 
+## From earlier lessons
+
+- From [Phishing: messages that want you to hurry](./01-phishing.md), unit 1: a link or number in a message leads where the sender chose, so check by a way you already had.
+
+Before you go on: a text from "your bank" gives a number to call. What do you call instead?
+
+<details><summary>Answer</summary>
+
+The number on your card, or the one you saved before. If that was new, open the lesson above, then come back.
+
+</details>
+
 ## Start here
 
 Someone calls the school office: "This is Ana's uncle. I'm picking her up today and I've lost the form. Could you just tell me which room she's in?"
@@ -40,15 +52,19 @@ Scams work on ordinary good habits: helping, trusting a familiar voice, obeying 
 
 **Social engineering** means getting information or access by working on a person instead of breaking a machine. Phishing is one kind. A phone call, a chat in a game, or a knock at the door can be others.
 
-| Lever (what the trick pushes on) | The line | The rule that beats it |
-|---|---|---|
-| Authority | "I'm from IT, I need your password" | Real support doesn't need your password. |
-| Urgency | "Do it now or it's gone" | A real deadline survives a five-minute check. |
-| Kindness | "Hold the door, my hands are full" | Offer to fetch someone who can check. |
-| Secrecy | "Don't tell your parents" | A request to hide it is the signal to tell. |
-| Reward | "Free skins if you log in here" | Don't trade a secret for a prize. |
+A scammer controls what comes to you: the story, the name, the voice, the clock, and the mood. They don't control a route you choose, or a second person you ask. **Each rule below works because it moves the decision somewhere the scammer can't reach.**
 
-Voices, photos and video can be faked. If a call sounds like someone you love asking for money or secrets, hang up and call them back on a number you already had. Some families also agree on a code word.
+| Lever (what the trick pushes on) | The line | The rule | Why it works |
+|---|---|---|---|
+| Authority | "I'm from IT, I need your password" | Never give a password to anyone who asks. | Real support can reset an account without knowing your password, so the request itself gives the trick away. |
+| Urgency | "Do it now or it's gone" | Take five minutes to check. | The deadline is the scammer's own. A real one survives a check. |
+| Kindness | "Hold the door, my hands are full" | Offer to fetch someone who can check. | You still help, and the decision goes to someone who knows who belongs. |
+| Secrecy | "Don't tell your parents" | Tell someone. | The trick fails when a second person looks, which is why it asks you not to. |
+| Reward | "Free skins if you log in here" | Don't trade a secret for a prize. | The prize is only words. The secret is real. |
+
+**Back to the school office.** The caller has Ana's name and a good story, and both came from the caller. Names are easy to find. So the office doesn't give the room. It says, "I'll call Ana's parent on the number we have." If the uncle is real, he waits a few minutes. If not, the call is over.
+
+Voices, photos and video can be faked. So don't try to judge a voice. Hang up and call the person on a number you already had. Judging asks you to spot a fake the scammer has worked on. Calling back never gives them the chance. Some families also agree on a code word.
 
 **If it already happened:** it happens to anyone, and speed helps. A child tells a trusted adult straight away. An adult can ask someone they trust to help. Change the password, contact the bank or card company if money is involved, and report it. In the US: [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/), and [ic3.gov](https://www.ic3.gov/) for internet crime.
 
@@ -92,6 +108,18 @@ Caller: "Grandma, it's me. I'm in trouble and need money. Please don't tell Mom.
 <details><summary>Answer</summary>
 
 Urgency, kindness (wanting to help family) and secrecy. Hang up and call the grandchild, or another family member, on a number already saved. A voice can be imitated by software from a short recording, so it proves nothing by itself.
+
+</details>
+
+## Say why
+
+Why is calling someone back safer than listening hard to decide whether the voice is real? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Everything in the incoming call, the voice included, is chosen by whoever called.
+- A number you saved earlier was not chosen by them.
+- So the call-back reaches the real person, however good the fake is.
 
 </details>
 

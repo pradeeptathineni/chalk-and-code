@@ -6,7 +6,7 @@ level: 1
 tags: [security, devices, screen-lock]
 track: security
 unit: devices-and-updates
-prerequisites: []
+prerequisites: [security.how-attacks-work.guessing-and-reuse, security.devices-and-updates.backups]
 sims: [screen-lock]
 sources:
   - { title: "NIST SP 800-63B-4, Authentication and Authenticator Management (Sec. 3, authenticators and passwords)", url: "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/", license: "public domain (US government work)", use: reference }
@@ -22,6 +22,19 @@ estimatedMinutes: 25
 > - turn on the finding and erasing features before they're needed
 > - act in the right order when a device is missing
 
+## From earlier lessons
+
+- From [Guessing and reuse: how passwords fall](../01-how-attacks-work/03-guessing-and-reuse.md), unit 1: each extra digit multiplies the number of PINs by 10.
+- From [Backups you can get back](./03-backups.md), unit 3: a backup you have not restored from is only a hope.
+
+Before you go on: how many 4-digit PINs are there, and how many 6-digit ones?
+
+<details><summary>Answer</summary>
+
+10,000 and 1,000,000, which is 100 times as many. If that was new, open the lesson above, then come back.
+
+</details>
+
 ## Start here
 
 You find an unlocked phone on a bench. Without meaning any harm, what could you see or do with it? What could someone who does mean harm do?
@@ -36,20 +49,28 @@ It probably holds your email, and email can reset other accounts. It holds photo
 
 ## The idea
 
-**Lock it.** Use at least a 6-digit PIN, or a longer passcode. NIST, a US standards agency, requires at least four characters for a secret that unlocks a device, and recommends six or more. Avoid `123456`, `000000`, birthdays and patterns. A fingerprint or face unlock is handy, with the PIN behind it. Set the screen to lock itself after a short wait, and don't share the PIN with friends.
+**Lock it.** Use at least a 6-digit PIN, or a longer passcode.
 
-**Prepare.** Turn on the find-my-device feature, and backups. Note the device's model. Add a lock-screen message with a way to return it, with a number or email that reaches you (a child uses an adult's), not your home address.
+**Why does a short PIN hold at all?** At one try a second, a person could try all 10,000 four-digit PINs in under 3 hours. A phone doesn't allow that: after some wrong tries it makes you wait longer and longer, and it can be set to erase itself. So the finder gets a small number of tries, not all of them. Those few tries go to the popular choices first, so avoid `123456`, `000000`, and birthdays. Six digits leave far less chance that a few guesses hit yours. A website password gets no such protection from a thief with a copy of the list, which is why a PIN is not good enough there.
 
-**If it goes missing:** it happens to anyone, so take the steps one at a time.
+A fingerprint or face unlock is handy, with the PIN behind it. Set the screen to lock itself after a short wait, and don't share the PIN.
 
-1. Under 18, tell an adult or teacher straight away. An adult goes on to step 2, and tells work or school if the device is theirs.
-2. From another device, use find-my-device to locate, ring or lock it.
-3. Don't go to collect it from a stranger or an unfamiliar place. Give the location to police.
-4. Change the passwords of your email and other key accounts, and sign the device out of them from their security pages. Leave it on the account that runs find-my-device: signing it out or removing it there can stop you from locating or erasing it.
-5. Phone: contact the carrier to suspend service. Payment cards on it: tell the bank.
-6. If it won't come back, erase it remotely. Keep an iPhone or iPad in your account even after that, so a thief still can't set it up as new.
+**Prepare.** Turn on the find-my-device feature and backups *now*. Neither can be switched on from somewhere else after the device is gone. Note the model, and add a lock-screen message with a way to reach you (a child uses an adult's), not your home address.
 
-Watch out afterwards: a text saying "Your phone has been found, sign in here" may be phishing, a message that tricks you into giving away a sign-in. Open the official site yourself.
+**If it goes missing,** it happens to anyone. The order follows what a finder could still do:
+
+| Step | Why here |
+|---|---|
+| 1. Under 18, tell an adult or teacher. An adult takes over, and tells work or school if the device is theirs. | Every later step is safer and faster with an adult. |
+| 2. From another device, use find-my-device to locate, ring or lock it. | Locking shuts everything on the phone at once. |
+| 3. Don't collect it from a stranger or an unfamiliar place. Give the location to police. | A device can be replaced. You can't. |
+| 4. Change the passwords of your email and other key accounts, and sign the device out of them from their security pages. | If the lock fails, email could reset your other accounts. |
+| 5. Call the phone carrier to suspend service, and the bank if a card was on it. | A finder could otherwise get your text codes, or pay with the card. |
+| 6. If it won't come back, erase it remotely. | Erasing ends your chance of finding it, so it comes last. Your photos survive only in a backup. |
+
+In step 4, leave the device on the account that runs find-my-device. Removing it there can stop you from locating or erasing it. Keep an iPhone or iPad in your account even after erasing, so a thief still can't set it up as new.
+
+Watch out afterwards: a text saying "Your phone has been found, sign in here" may be phishing. Open the official site yourself.
 
 Before you sell or give away a phone, back up what you want, sign out and remove the phone from your accounts, then do a factory reset, which erases it back to how it was when new.
 
@@ -94,6 +115,18 @@ Your phone's map shows it at a house you don't know.
 <details><summary>Answer</summary>
 
 No. Lock it remotely, show a message, change key passwords and write down the location. An adult passes it to the police. A phone isn't worth your safety.
+
+</details>
+
+## Say why
+
+Your lost phone is switched off, so find-my-device can't reach it. Which steps still protect you, and why? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The screen lock still holds, because the finder gets only a few tries.
+- Changing passwords and signing the device out works from your side, whether or not the phone is on.
+- Calling the carrier stops codes and calls reaching whoever has the SIM card. Send the lock anyway: it acts when the phone next connects. Erase only once you've given up getting it back.
 
 </details>
 

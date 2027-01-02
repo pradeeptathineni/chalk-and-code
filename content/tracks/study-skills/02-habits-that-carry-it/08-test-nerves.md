@@ -6,9 +6,10 @@ level: 1
 tags: [study-skills, exams, wellbeing]
 track: study-skills
 unit: habits-that-carry-it
-prerequisites: []
+prerequisites: [study-skills.learning-that-sticks.only-a-few-things-at-once, study-skills.learning-that-sticks.test-yourself, study-skills.habits-that-carry-it.sleep-on-it]
 sims: []
 sources:
+  - { title: "Theobald, Breitwieser, and Brod (2022), Test anxiety does not predict exam performance when knowledge is controlled for, Psychological Science", url: "https://doi.org/10.1177/09567976221119391", license: "all rights reserved", use: reference }
   - { title: "NHS, Tips on preparing for exams", url: "https://www.nhs.uk/mental-health/children-and-young-adults/help-for-teenagers-young-adults-and-students/tips-on-preparing-for-exams/", license: "reference only", use: reference }
   - { title: "NHS, Breathing exercises for stress", url: "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/", license: "reference only", use: reference }
   - { title: "National Institute of Mental Health, I'm So Stressed Out! Fact Sheet", url: "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet", license: "public domain (US government work)", use: reference }
@@ -21,6 +22,20 @@ estimatedMinutes: 10
 > - use slow breathing and a first easy question to steady yourself
 > - plan the day before a test
 > - tell nerves apart from worry that needs help, and say who to tell
+
+## From earlier lessons
+
+- From [Only a few things at once](../01-learning-that-sticks/08-only-a-few-things-at-once.md), unit 1: you can hold only a few things in mind at once.
+- From [Test yourself, don't reread](../01-learning-that-sticks/01-test-yourself.md), unit 1: close it, recall it, check it. Pulling something from memory is what makes it easier to pull out again.
+- From [Sleep on it](./05-sleep-on-it.md), unit 2: sleep is part of the studying.
+
+Before you go on: why can a hard question feel harder when something else is on your mind?
+
+<details><summary>Answer</summary>
+
+The other thing takes some of the small room you need for the question. If that was new, open the lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -40,21 +55,20 @@ It feels right because the feeling is loud. Nerves are a normal response to a te
 
 ## The idea
 
-**Prepare like the real thing, then use a few plain actions to steady yourself.**
+**What do nerves do?** A racing heart by itself is your body getting ready. The part that can get in the way is **worry**: thoughts such as "What if I fail?" One leading idea is that worry takes some of the few places you have in mind, leaving fewer for the question.
 
-**Before the day**
+Researchers still argue about how much this costs during the test. A 2022 study of 309 medical students found that the anxious ones scored about what their practice tests predicted. Where they lost ground was earlier: they learned less while preparing. **So preparation matters most, and the calming steps are there to help you begin and keep going.**
 
-- Practice with test-like questions and a clock, so the day feels familiar.
-- Pack what you need, and [sleep](./05-sleep-on-it.md).
+| Do this | Why |
+|---|---|
+| Before the day, practice with test-like questions and a clock. | What you have pulled from memory many times comes out with less effort, and the day feels familiar. |
+| If worry makes you put studying off, start with something small. | In that study, worry cost students during preparation. |
+| Pack what you need, and [sleep](./05-sleep-on-it.md). | Nothing new to worry about in the morning, and a rested head. |
+| In the room, put both feet on the floor and breathe slowly: in gently while you count up to 5, then out while you count up to 5. If 5 is too long, count less. | It gives you something plain to do, and many people feel steadier. It isn't shown to raise scores. |
+| Start with a question you can do. | You get marks on the page and stop staring at a hard one. |
+| Stuck? Mark it, move on, and come back. | One question can't take the time for the others. |
 
-**In the room**
-
-- Put both feet on the floor.
-- **Breathe slowly:** in gently while you count up to 5, then out while you count up to 5. Don't force it. If 5 is too long, count less.
-- Read the instructions, then start with a question you can do.
-- Stuck? Mark it, move on, and come back.
-
-**If you go blank,** it happens to many people. Take a few slow breaths and write anything you do know about the topic: a word, a formula, a drawing. Then try the next question.
+**If you go blank,** it happens to many people. Take a few slow breaths and write anything you know about the topic: a word, a formula, a drawing. Each one on paper can remind you of the next.
 
 **When it is more than nerves.** Tell someone if worry doesn't go away after the test, is there most of the time, gets in the way of sleeping, eating, or everyday life, or makes you avoid school, work, or other things. That isn't weakness. Help is there, and many people feel better with it.
 
@@ -71,6 +85,7 @@ Try this:
 1. Sort the cards.
 2. Breathe slowly, as above, for a minute or two while nothing is wrong, so it's familiar later.
 3. Write the first thing you'll do when the test paper arrives.
+4. Give yourself one minute to write from memory all you can about something you studied. Breathe slowly, then do the same for a second topic. Notice how each start felt. This is a rehearsal, not a measurement.
 
 ## Worked example
 
@@ -94,6 +109,18 @@ Theo (made up), 11, feels sick before a spelling test and stares at the first wo
 <details><summary>Answer</summary>
 
 Feet on the floor and slow breaths. Skip to a word he knows and come back. He can tell an adult any time, and should if he feels sick or worried often, sleeps badly, or wants to stay home from school. Feeling ill is also a reason to tell the teacher right then.
+
+</details>
+
+## Say why
+
+Two students feel equally nervous. One practiced with timed questions all week. Why is that one likely to do better? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- What was practiced comes out with less effort, so worry gets in the way less.
+- The test feels like something already done.
+- The knowledge built during the week counts for more than how calm anyone feels on the day.
 
 </details>
 

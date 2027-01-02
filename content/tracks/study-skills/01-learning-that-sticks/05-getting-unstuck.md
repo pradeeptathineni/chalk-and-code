@@ -9,6 +9,8 @@ unit: learning-that-sticks
 prerequisites: [study-skills.learning-that-sticks.worked-examples-first]
 sims: []
 sources:
+  - { title: "Sio and Ormerod (2009), Does incubation enhance problem solving? A meta-analytic review", url: "https://pubmed.ncbi.nlm.nih.gov/19210055/", license: "all rights reserved", use: reference }
+  - { title: "Larkin and Simon (1987), Why a diagram is (sometimes) worth ten thousand words", url: "https://doi.org/10.1111/j.1551-6708.1987.tb00863.x", license: "all rights reserved", use: reference }
   - { title: "IES Practice Guide (2012), Improving Mathematical Problem Solving in Grades 4 Through 8", url: "https://ies.ed.gov/ncee/wwc/PracticeGuide/16", license: "public-domain", use: reference }
   - { title: "Wikipedia, How to Solve It (George Pólya's method)", url: "https://en.wikipedia.org/wiki/How_to_Solve_It", license: "CC-BY-SA-4.0", use: reference }
 audience: ["grades 3 and up"]
@@ -20,6 +22,18 @@ estimatedMinutes: 40
 > - write down what you know and what you want
 > - draw a problem and try a smaller version of it
 > - ask for help in a way that gets useful help
+
+## From earlier lessons
+
+- From [Worked examples first](./04-worked-examples-first.md), unit 1: study one, finish one, then do one alone.
+
+Before you go on: you have a solved example of this kind of problem. What do you ask after each of its steps?
+
+<details><summary>Answer</summary>
+
+What changed, and why? If that was new, open the lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -45,24 +59,22 @@ A problem you can solve at a glance is practice. Being stuck is where problem so
 
 ## The idea
 
-**When you're stuck on a problem, what helps is a next move to try, and you can learn a few.**
+**Why do people get stuck?** You can hold only a few things in mind at once. A problem can have more parts than that, so while you look at one part you lose another. **Each good move either puts part of the problem where you can see it, or makes it small enough to hold.**
 
 The mathematician George Pólya described four stages: understand, plan, do, and look back. You can go back to an earlier one whenever you need to.
 
-When you're stuck, try these in order:
+| Move | Why it helps |
+|---|---|
+| **Say it in your own words.** What are you asked to find? | If you can't say it, you are solving the wrong thing, or nothing yet. |
+| **List** what you know and what you don't. | Paper holds the facts, so your head is free to connect them. |
+| **Draw** it. A rough sketch with labels is enough. | Things that belong together sit together, so you stop searching for them. |
+| **Shrink** it. Try 2 or 3 instead of 10. | A small case can be counted by hand, and a few in a row show a pattern. |
+| Ask whether it's **like** something you've solved. | A method you know comes as one piece, already tested. |
+| **Look back.** Test it on a case you can count. | A wrong method often fails on a small case. |
 
-1. **Say it in your own words.** What are you asked to find?
-2. **List** what you know and what you don't.
-3. **Draw** it. A rough sketch with labels is enough.
-4. **Shrink** it. Try 2 or 3 instead of 10, and look for a pattern.
-5. **Ask** yourself whether it's like something you've solved.
-6. **Look back.** Does the answer make sense? Test it on a case you can count.
+Still stuck after a fair try? A **short break** can help. Studies of breaks from a problem find a benefit on average, bigger when you have worked on it longer first. One likely reason is that a wrong approach loosens its hold. It isn't sure to work.
 
-Teaching pupils to draw problems and to check how their plan is going both have strong support in research on math in grades 4 to 8.
-
-Still stuck after a fair try? Ask for help, and show your work: "I need to find this. I know this. I tried this, and here's where it stopped." That tells a helper exactly where to begin.
-
-A short break can help too. When you come back, you may see the problem in a new way. If you don't, try another move or ask for help.
+Then ask for help, and show your work: "I need to find this. I know this. I tried this, and here's where it stopped." That tells a helper exactly where to begin.
 
 ## Play with it
 
@@ -72,6 +84,7 @@ Try this:
 1. Make 2 people, then 3, then 4. Count the handshakes each time.
 2. Predict the count for 5 before you draw it.
 3. Explain where the new handshakes come from when one more person walks in.
+4. Take a problem that has really stalled you. Pick one move, and say what you expect it to show you. Try it, then say what it did show. If nothing, pick another.
 
 ## Worked example
 
@@ -99,6 +112,18 @@ Eight teams each play every other team once. How many games?
 <details><summary>Answer</summary>
 
 A game is like a handshake. Each team plays 7 others. $8 \times 7 = 56$ counts every game twice, so there are $56 \div 2 = 28$ games.
+
+</details>
+
+## Say why
+
+Why does trying 2, 3, and 4 people help you find the answer for 10? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Ten is too many to keep track of in your head.
+- Small cases can be drawn and counted without mistakes.
+- Lined up, they show what each new person adds, and that rule works for any number.
 
 </details>
 

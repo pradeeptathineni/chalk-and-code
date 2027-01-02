@@ -22,6 +22,18 @@ estimatedMinutes: 30
 > - finish a half-solved problem
 > - decide when to stop looking at examples
 
+## From earlier lessons
+
+- From [Test yourself, don't reread](./01-test-yourself.md), unit 1: close it, recall it, check it. Pulling something from memory is what makes it easier to pull out again.
+
+Before you go on: you have read a solution twice and it makes sense. How do you find out whether you can do it?
+
+<details><summary>Answer</summary>
+
+Cover it and do the steps yourself, then check. If that was new, open the lesson above, then come back.
+
+</details>
+
 ## Start here
 
 You're going to tie a knot you have never tied. Which gets you started sooner: watching someone tie it slowly first, or being handed the rope with nothing to look at?
@@ -44,26 +56,37 @@ When a method is new, you can spend all your effort hunting for where to start a
 
 ## The idea
 
-A **worked example** is a problem with every step shown. Use it as a ladder with three rungs:
+A **worked example** is a problem with every step shown.
+
+**Why start with one?** You can hold only a few things in mind at once. Meeting a new kind of problem cold, you spend that room hunting for a first step: trying things, losing track, starting over. Even if you reach the answer, little room was left to notice *why* the steps worked. With the steps in front of you, the room goes to understanding them.
+
+**Use it as a ladder with three rungs:**
 
 1. **Study** a solved one. Say why each step is there.
 2. **Finish** a half-solved one. This is called a **faded** example, because the help fades away.
 3. **Solve** one with no help.
 
-Swapping between examples and problems helps beginners in subjects like math and science. It helps less as you get better. In a study of trade apprentices, beginners gained most from examples, while those with more experience did better by solving problems.
+**Why must the help fade?** Making a step yourself is practice at making it. Reading it isn't. Once you know the steps, reading them again adds little and takes the place of that practice. In a study of trade apprentices, beginners gained most from examples, while those with more experience did better by solving problems.
 
-So if you can explain the next step before you read it, cover the rest and try.
+So if you can say the next step before you read it, cover the rest and try.
 
 Copying the steps isn't studying them. After each line, ask: what changed, and why?
 
 ## Play with it
 
-Take any solved example from a book or from the one below. Write each step on its own strip of paper.
+Test it on yourself with two new kinds of puzzle.
 
 Try this:
-1. Shuffle the strips and put them in order. Explain why each follows the one before.
-2. Hide the last strip and do that step yourself. Then hide the last two.
-3. Change one number in the puzzle and solve it with no strips.
+1. Cold: "Two numbers add to 20 and one is 4 more than the other. What are they?" Give it three minutes with no help. Then check the answer below.
+2. With an example first: study this one. "I think of a number, take away 5, then triple it, and get 21. Undo the tripling: 21 ÷ 3 = 7. Undo taking away 5: 7 + 5 = 12."
+3. Now solve a fresh one of each. "Two numbers add to 30 and differ by 6." "Take away 2, then multiply by 5, and get 40."
+4. For each fresh one, say how you knew your first step. The two kinds of puzzle differ, so this is a feel for it, not a fair test.
+
+<details><summary>Answers</summary>
+
+12 and 8. Then 18 and 12. Then 10.
+
+</details>
 
 ## Worked example
 
@@ -89,6 +112,18 @@ The method is **undo in reverse order**, like taking off your shoes before your 
 <details><summary>Answer</summary>
 
 $21 \div 3 = 7$, because the number was tripled. Check: $7 \times 3 + 4 = 25$.
+
+</details>
+
+## Say why
+
+Why can a worked example help a beginner and slow down someone who already knows the method? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A beginner has little room to hunt for steps and understand them at once, and the example removes the hunting.
+- Someone who knows the steps learns more by producing them.
+- Reading what you could have made yourself takes the place of that practice.
 
 </details>
 

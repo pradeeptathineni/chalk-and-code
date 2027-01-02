@@ -23,6 +23,19 @@ estimatedMinutes: 30
 > - list the doors harmful software comes in by, and shut each one
 > - say what to do, in order, when a device starts acting strangely
 
+## From earlier lessons
+
+- From [Why updates matter](./01-updates.md), unit 3: a fix protects only the devices that install it.
+- From [Phishing: messages that want you to hurry](../01-how-attacks-work/01-phishing.md), unit 1: a message that picks the route for you, such as an attachment, is a warning sign.
+
+Before you go on: why does an old, never-updated tablet carry more risk than an updated one?
+
+<details><summary>Answer</summary>
+
+Its known faults are still open, and attackers know where to look. If that was new, open the lesson above, then come back.
+
+</details>
+
 ## Start here
 
 First, one from daily life. Someone you don't know offers you a free game, but asks for the key to your home first. Do you hand it over?
@@ -71,6 +84,8 @@ One program often does several of these. Most try hard not to be noticed, so "my
 | A permission you gave | An app asks to change the device, read everything on the screen, or manage it | Say no unless the app's job needs it. A flashlight doesn't need your contacts. |
 | Something plugged in | A found USB stick, a borrowed charger cable at a kiosk | Don't plug in what you don't know. Use your own charger. |
 
+**Why those two doors work.** A found stick may hold a file that is a program dressed as a photo, and opening it runs it. Some gadgets that look like sticks or cables act as a keyboard and type commands the moment they are plugged in. A document that asks you to "enable" something carries a small program inside, and pressing the button is what lets it run. In each case something of theirs runs only because it was let in.
+
 Go back to the free game. "Make changes to your device" means "let me do anything". A game doesn't need that. The honest answer to the box is no.
 
 **Built-in protection is good.** Phones, tablets, and computers come with protection that checks apps and downloads. Leave it on and keep it updated. You don't need to buy extra software for a home device, and you should never install "security" software that a pop-up tells you to.
@@ -79,14 +94,42 @@ Go back to the free game. "Make changes to your device" means "let me do anythin
 
 1. Disconnect it from the internet. That stops it sending and receiving.
 2. Tell an adult, or at work, whoever looks after the computers. Do it early: nobody is in trouble for reporting.
-3. From a different device, change the passwords for anything you signed in to on the strange one, starting with email.
-4. Run a scan with the built-in protection. If the trouble stays, the sure fix is to wipe the device and set it up again, which is why the backup matters.
+3. From a different device, change the passwords for anything you signed in to on the strange one, starting with email, and sign out all other devices. A password stealer on the strange device could read the new password as you type it.
+4. Run a scan with the built-in protection, if your device has one. If not, update it and remove apps you don't know. If the trouble stays, the sure fix is to wipe the device and set it up again, which is why the backup matters.
 
 **If you think someone you know is watching your phone,** don't do those steps yet. Removing a watching app, or changing passwords, can tip that person off, and that can be dangerous. First, use a different device that they can't reach, such as a friend's phone or a library computer. Then talk to a trusted adult who isn't that person, or in the US call the National Domestic Violence Hotline at 1-800-799-7233. They help with a safety plan and with keeping evidence before anything is wiped.
 
 **If files are scrambled and money is demanded:** disconnect, keep backup drives away from the device, and tell an adult. US agencies advise against paying. Paying doesn't promise the files come back, and it pays for the next attack. A tested backup is the answer that works.
 
 ## Play with it
+
+Name the door, and what would shut it. Decide before you open each answer.
+
+1. A classmate sends a "free skins" app by direct message.
+
+<details><summary>Answer</summary>
+
+A download that isn't what it says. Install only from the official store.
+
+</details>
+
+2. An email says "Invoice attached. Press Enable Content to view."
+
+<details><summary>Answer</summary>
+
+An attachment. Don't open what you didn't expect, and never press enable for it.
+
+</details>
+
+3. A laptop that hasn't updated in a year starts showing pop-ups, and nobody installed anything.
+
+<details><summary>Answer</summary>
+
+An old fault. Automatic updates shut it.
+
+</details>
+
+Then see what is left if a door was not shut.
 
 [![Restore test simulation](../../../sims/restore-test/preview.png)](../../../sims/restore-test/index.html?step=day)
 
@@ -95,9 +138,8 @@ Open the sim: [Restore test](../../../sims/restore-test/index.html?step=day)
 The 3-2-1 lines on the tool's first step are explained in the next lesson. Here, only the bad days matter.
 
 Try this:
-1. Press **Files scrambled** and read what comes back. The plan on the page is the one most homes have.
-2. Why did the drive that was left plugged in not help? Why did the synced folder not help?
-3. Press **1. Copies**, add one place that the scrambling program couldn't have reached, and look at **Files scrambled** again.
+1. Before you press "Files scrambled", say which copies you think will survive. Then press it.
+2. Why did the drive that was left plugged in not help?
 
 ## Worked example
 
@@ -124,6 +166,18 @@ Ana's laptop shows a full-screen page: "VIRUS FOUND. Do not turn off your comput
 1. A fake warning. It is a web page, not her device's own protection.
 2. Probably not. The harm starts if she calls the number or installs what they tell her to.
 3. Close the browser. If it won't close, restart the laptop. She never calls a number from a warning.
+
+</details>
+
+## Say why
+
+Why does shutting a few doors protect you from harmful software you have never heard of? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Almost all of it needs to be let in: installed, opened, allowed, or plugged in, or it uses an old fault.
+- The door is the same whatever the program inside is called or does.
+- So a habit that shuts the door stops new programs as well as known ones. It lowers the risk; it doesn't make it zero.
 
 </details>
 

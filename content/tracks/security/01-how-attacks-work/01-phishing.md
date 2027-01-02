@@ -48,26 +48,37 @@ Some do. Many don't: they copy real logos and read perfectly well. Good spelling
 
 ## The idea
 
-**Phishing** is a message that pretends to come from someone you trust so that you hand over something: a password, a code, a payment, or access to your device. It can come by email, text, direct message, or phone call.
+**Phishing** is a message that pretends to come from someone you trust so that you hand over something: a password, a sign-in code (the short number a site sends to check it's you), a payment, or access to your device. It can come by email, text, direct message, or phone call.
+
+**Follow one attack from message to loss.**
+
+1. **The message.** "PARCEL HELD. Pay in 2 hours. Tap here." The sender wrote every word, and chose where the link goes.
+2. **The copy.** The link opens a page the sender built. It looks like the parcel company, because copying a logo is easy.
+3. **The handover.** You type a card number or a password. It goes to whoever built the page.
+4. **The loss.** They use it on the real site, as you.
+
+A phone number works the same way. The number in the message rings whoever the sender picked, and that person will happily say the message is real.
+
+**So here is the reason behind everything else in this lesson: a link or number inside a message leads wherever the sender chose. Checking through it only asks the sender to vouch for themselves.** Your own route, such as the app you already have or the number on your card, was chosen before the message arrived, so the sender can't change it.
 
 Four signs, and one is enough to stop:
 
-| Sign | What it sounds like |
-|---|---|
-| Hurry or fear | "Within 2 hours", "your account will be closed" |
-| A prize or treat | "You won", "free game coins" |
-| It wants something secret | a password, a sign-in code, a card number |
-| It picks the route for you | a link, a QR code, an attachment, a number to call |
+| Sign | What it sounds like | Why a scammer needs it |
+|---|---|---|
+| Hurry or fear | "Within 2 hours", "your account will be closed" | so you act before you check |
+| A prize or treat | "You won", "free game coins" | so you want it to be true |
+| It wants something secret | a password, a sign-in code, a card number | this is what they came for |
+| It picks the route for you | a link, a QR code, an attachment, a number to call | the route leads to them |
 
-Then use **stop, check, report**:
+Then use **stop, check, report**. Each one breaks a step of the attack:
 
-1. **Stop.** Don't tap, reply, or open anything.
-2. **Check another way.** Open the app or type the address you already know. Call a number you already had.
-3. **Report and delete.** A child tells a grown-up. An adult can tell family or, at work, the IT help desk. Use the report button. In the US, forward a phishing text to 7726 (SPAM), a phishing email to reportphishing@apwg.org, and report scams at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/).
+1. **Stop.** Don't tap, reply, or open anything. The chain never starts.
+2. **Check another way.** Open the app or type the address you already know. Call a number you already had. You reach the real company, not the copy.
+3. **Report and delete.** It helps block the same message for other people. A child tells a grown-up. An adult can tell family or, at work, the IT help desk. Use the report button. In the US, forward a phishing text to 7726 (SPAM), a phishing email to reportphishing@apwg.org, and report scams at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/).
 
 **If you already tapped, typed or paid:** it happens to anyone. If you typed a password, change it from the real app or site, and anywhere else you used it. If you gave card or bank details, call the bank on the number on your card. A child tells a grown-up right away.
 
-A web address is read from the right-hand end of the name. In `school.example.login-check.example`, the site is `login-check.example`. The word "school" at the front is only decoration. (Names ending in `.example` are made up for lessons.)
+**One thing about addresses.** A web address is read from the right-hand end of the name. In `school.example.login-check.example`, the site is `login-check.example`, because that is the name someone registered, and its owner can type anything in front of it. The word "school" is only decoration. (Names ending in `.example` are made up for lessons.) The [next lesson](./02-reading-a-link-and-a-sender.md) takes a whole address apart. When unsure, use your own route.
 
 ## Play with it
 
@@ -76,7 +87,7 @@ A web address is read from the right-hand end of the name. In `school.example.lo
 Open the sim: [Stop or tap?](../../../sims/message-check/index.html)
 
 Try this:
-1. Try every choice on the bank text. Where does each lead?
+1. Before you press a choice on the bank text, say where it leads and who chose that. Then press it and see.
 2. Find every push on you in the game chat.
 3. In the full set, find the one choice that is never a loss.
 
@@ -112,6 +123,18 @@ It wants gift card numbers, which work like cash. It pushes with a trusted name,
 
 </details>
 
+## Say why
+
+A friend says, "I called the number in the text and they said it was real, so it's fine." Why hasn't your friend checked anything? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Whoever wrote the text picked that number.
+- So the person who answers may be the sender, or someone working with them.
+- A check has to use a route that was chosen without the message: a saved number, the app, or the back of the card.
+
+</details>
+
 ## Practice
 
 1. Which is riskier to tap: a link you asked for a minute ago, or one that arrives unexpectedly saying you must act today? Why?
@@ -122,11 +145,11 @@ The unexpected one. You can't connect it to anything you did, and it is pushing 
 
 </details>
 
-2. Which site does `library.example.books-free.example` belong to?
+2. A text about your library account gives a number to call. The person who answers says the text is real. Does that settle it?
 
 <details><summary>Answer</summary>
 
-`books-free.example`. Read from the right: `.example` is the ending, `books-free` is the name someone registered. `library.example` in front can be typed by whoever owns `books-free.example`.
+No. The sender chose the number, so the sender chose who answers. Call the library on a number you already had.
 
 </details>
 

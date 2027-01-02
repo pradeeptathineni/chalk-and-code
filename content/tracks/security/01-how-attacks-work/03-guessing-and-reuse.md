@@ -6,7 +6,7 @@ level: 1
 tags: [security, passwords]
 track: security
 unit: how-attacks-work
-prerequisites: []
+prerequisites: [math.powers-and-roots.exponents]
 sims: [guess-time]
 sources:
   - { title: "NIST SP 800-63B-4, Authentication and Authenticator Management (Sec. 3, authenticators and passwords)", url: "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/", license: "public domain (US government work)", use: reference }
@@ -20,6 +20,18 @@ estimatedMinutes: 30
 > - explain why popular passwords are guessed first
 > - count how many choices a PIN or password has
 > - explain why reusing a password spreads one break-in to other accounts
+
+## From earlier lessons
+
+- From [Exponents: multiplying again and again](../../math/11-powers-and-roots/01-exponents.md), unit 10 of Math: an exponent counts how many copies of the base are multiplied together.
+
+Before you go on: what is $10^3$?
+
+<details><summary>Answer</summary>
+
+$10 \times 10 \times 10 = 1{,}000$. If that was new, open the lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -51,17 +63,19 @@ There are three common ways in, and you can block each one.
 | Trying every possibility | length |
 | Reusing a password stolen from another site | a different password for every account |
 
-**Counting choices.** A wheel with 10 digits has 10 settings. Each extra wheel multiplies by 10:
+**Counting choices.** A lock wheel has 10 settings. Add a second wheel, and each of the 10 settings on the first can go with each of the 10 on the second. That is 10 groups of 10, or 100. A third wheel pairs all 100 with 10 more:
 
-$$10 \times 10 \times 10 \times 10 = 10^4 = 10{,}000$$
+$$10 \times 10 \times 10 = 10^3 = 1{,}000$$
 
-With 26 lowercase letters and length 8, there are $26^8 = 208{,}827{,}064{,}576$ choices. That sounds huge, but suppose a thief has a stolen file and can test 10 billion guesses each second. All of them take about 21 seconds. (Speed varies a lot with how the site stored the passwords.) A random 15-letter string has $26^{15}$ choices, billions of times more again.
+So every extra place multiplies the total by the number of things that can go in it. It doesn't just add them.
 
-This counting only works for **random** choices. `iloveyou` is 8 letters, but it is on every guesser's list.
+**"But the site blocks me after a few wrong tries."** On the sign-in page, a well-run site does. Now suppose a thief breaks into the site and copies its list of passwords. Sites store them scrambled, so the thief can't just read them. But the thief can scramble a guess the same way, on their own computer, and see whether it matches. No site is counting the tries there. (How the scrambling works comes in [Passwords stored as fingerprints](../06-underneath/03-hashing.md).)
 
-**Sites help too.** A well-run site slows or blocks repeated wrong guesses, rejects passwords known to be stolen or common, and stores passwords scrambled. You can't see how well a site does this, so don't count on it.
+That is why a fast computer matters. Take 8 random lowercase letters: $26^8 = 208{,}827{,}064{,}576$ choices. At 10 billion guesses each second, all of them take about 21 seconds. (Real speed depends a lot on how the site scrambled them.) Fifteen random letters give $26^{15}$ choices, which is about 8 billion times as many.
 
-**Reuse** is the quiet danger. If a small forum leaks your email and password, a program can try the same pair on your email, games and shops. One leak becomes many.
+This counting only works for **random** choices. `iloveyou` is 8 letters, but guessers try it among their first.
+
+**Reuse skips the guessing.** If a small forum leaks your email and password, a program tries that same pair on your email, games and shops. It needs one try for each, so no limit on wrong guesses helps. One leak becomes many.
 
 **If a password of yours has already leaked:** it happens to anyone. Change it on your email first, then everywhere else you used it. If money is involved, call the bank on the number on your card. A child asks a grown-up to help.
 
@@ -74,18 +88,7 @@ Open the sim: [How long to guess it?](../../../sims/guess-time/index.html)
 Try this:
 1. Pick one of the phrases people choose. Where does the marker land?
 2. Change how fast the guesser can guess.
-3. In Everything, share one passphrase across five accounts. What does one leak open?
-
-### Without a screen
-
-[![How long to guess it?](../../../sims/guess-time/preview.png)](../../../sims/guess-time/index.html)
-
-Open the sim: [How long to guess it?](../../../sims/guess-time/index.html)
-
-Try this:
-1. Pick one of the phrases people choose. Where does the marker land?
-2. Change how fast the guesser can guess.
-3. In Everything, share one passphrase across five accounts. What does one leak open?
+3. In Everything, share one long password made of words across five accounts. What does one leak open?
 
 ### Without a screen
 
@@ -118,6 +121,18 @@ A code uses 4 lowercase letters, chosen at random.
 <details><summary>Answer</summary>
 
 There are 26 choices per place. Four places give $26^4 = 456{,}976$. A fifth letter multiplies the total by 26.
+
+</details>
+
+## Say why
+
+A site allows only 5 wrong guesses an hour. Why can a thief still make billions of guesses at its passwords? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The limit lives on the site's sign-in page.
+- A thief with a copy of the stored list tests guesses on their own computer, which never visits that page.
+- So length and randomness still matter, however strict the site is.
 
 </details>
 
