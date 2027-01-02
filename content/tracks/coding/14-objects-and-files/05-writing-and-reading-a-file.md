@@ -99,7 +99,7 @@ Four things to notice.
 3. `open("notes.txt")` with no letter opens the file for reading. You can also write `"r"`. `f.read()` gives back the whole file as one string.
 4. The text has two new-line characters in it, which is why `print` shows an empty line after it, and why its length is 30 and not 28.
 
-**Why `with`?** A file that is open has to be closed, or the last of what you wrote may never reach it. `with` closes the file for you when the indented lines end, even if an error stops them halfway. After that, `f` is no use. `f.closed` says whether the file has been closed:
+**Why `with`?** A file that is open has to be closed, or the last of what you wrote may never reach it. That is because Python holds written text in memory and sends it to the file in batches, and closing sends what is left. `with` closes the file for you when the indented lines end, even if an error stops them halfway. After that, `f` is no use. `f.closed` says whether the file has been closed:
 
 ```python
 with open("notes.txt", "w") as f:

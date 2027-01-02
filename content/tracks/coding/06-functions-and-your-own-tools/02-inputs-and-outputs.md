@@ -71,7 +71,7 @@ It prints:
 
 A function with no `return` gives back `None`, Python's word for "nothing here".
 
-Names made inside a function belong to that call. The rest of the program can't see `width` or `height`.
+Names made inside a function belong to that call. The rest of the program can't see `width` or `height`. Each call makes these names fresh and throws them away when it ends. So two functions can both use the name `width` without changing each other's values.
 
 ### A function can't change an outside name
 

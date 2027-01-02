@@ -22,7 +22,7 @@ defaultView: learn
 
 ## From earlier lessons
 
-- From [Lists: many values, one name](./01-lists.md), unit 8: the first item in a list is at position 0.
+- From [Lists: many values, one name](./01-lists.md), unit 8: the first item in a list is at position 0, and `.append(x)` adds `x` to the end.
 - From [for and while](../05-from-blocks-to-python/04-for-and-while.md), unit 5: `for` runs once for each thing it is given.
 - From [Inputs and outputs](../06-functions-and-your-own-tools/02-inputs-and-outputs.md), unit 6: `return` hands a value back and ends the function.
 
@@ -66,7 +66,7 @@ It prints:
 
 Most list work is one of four patterns. Each keeps one thing in mind while it walks, the way you did with the 30 numbers.
 
-**Total.** Start at 0 and add each item.
+**Total.** Start at 0, because adding 0 changes nothing, and add each item.
 
 ```python
 scores = [7, 3, 8]

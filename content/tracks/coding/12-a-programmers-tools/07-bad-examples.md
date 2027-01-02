@@ -21,7 +21,7 @@ defaultView: learn
 
 ## From earlier lessons
 
-- From [How a machine learns from examples](./06-learning-from-examples.md), unit 12: a program like this knows only its examples.
+- From [How a machine learns from examples](./06-learning-from-examples.md), unit 12: a program like this knows only its examples, and nearest neighbor gives a new thing the label of the closest one.
 
 A program was shown only cats and dogs. What can it say about a rabbit?
 
@@ -45,7 +45,7 @@ It feels right because a computer does the same steps every time and has no mood
 
 A learning program is **only as good as its examples**. Three ways they go wrong:
 
-- **One kind is rare.** If almost every example is ripe, the answer leans toward ripe.
+- **One kind is rare.** If almost every example is ripe, the answer leans toward ripe, because a new tomato's closest example is more likely to be a ripe one.
 - **Labels are wrong.** A tomato labelled wrongly passes its wrong label to the ones near it.
 - **A kind is missing.** If no firm tomato was ever shown, firm ones are judged by soft ones.
 

@@ -63,7 +63,7 @@ What is your name? Ana
 Hello, Ana
 ```
 
-The words inside `input(...)` are the question, called the **prompt**. End it with a space so the answer doesn't sit right up against it. Whatever is typed goes into the variable on the left.
+The words inside `input(...)` are the question, called the **prompt**. End it with a space so the answer doesn't sit right up against it. Whatever is typed goes into the variable on the left. It arrives as text, even if you type digits, because Python gets the characters you typed and does not guess whether you meant a number.
 
 For a number, wrap the `input` in `int` for whole numbers, or `float` for numbers with a decimal point:
 

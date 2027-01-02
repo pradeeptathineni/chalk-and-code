@@ -188,7 +188,7 @@ Fin says ...
 
 Every dog is a pet. Not every pet is a dog. The loop is the payoff: it calls `speak` on each pet without asking what kind it is, and each object answers in its own way. You can add a `Bird` class next month and the loop won't need to change.
 
-**"Is a" or "has a"?** Build one class on another only when the sentence "a dog **is a** pet" is true. An owner **has a** pet. An owner is not a kind of pet, so `class Owner(Pet)` would be wrong even though it would save typing. Give the owner an attribute that holds a pet.
+**"Is a" or "has a"?** Build one class on another only when the sentence "a dog **is a** pet" is true. The child gets every method of the parent, so each one has to make sense for the child. An owner **has a** pet. An owner is not a kind of pet, so `class Owner(Pet)` would be wrong even though it would save typing. Give the owner an attribute that holds a pet.
 
 ## Play with it
 

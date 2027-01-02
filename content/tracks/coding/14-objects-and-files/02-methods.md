@@ -115,7 +115,7 @@ False
 
 You call a method with the object, a dot, the method's name, and brackets: `rex.birthday()`. The object in front of the dot goes in as `self`. That is why the brackets are empty while the method lists one input.
 
-The two methods show the two jobs a method can have. `birthday` **changes** the object and gives nothing back. `is_grown` **reads** the object and gives back an answer. Try to keep each method to one job. Now and then a method does both: it changes the object and gives back `True` or `False` to say whether the change went through.
+The two methods show the two jobs a method can have. `birthday` **changes** the object and gives nothing back. `is_grown` **reads** the object and gives back an answer. Try to keep each method to one job, because a method with one job is easier to name, test, and use again. Now and then a method does both: it changes the object and gives back `True` or `False` to say whether the change went through.
 
 A method can take more inputs after `self`, like any function.
 
@@ -164,7 +164,7 @@ TypeError: Pet.speak() takes 0 positional arguments but 1 was given
 
 You gave nothing, and Python says 1 was given. The 1 is `rex`, which Python passed in front as always. The method had no place to put it.
 
-**Showing an object.** Some method names with two underscores on each side are special: Python calls them for you at set moments. `__init__` is called when an object is made. `__str__` is called when an object has to become text, which is what `print` needs. It must **give back** a string. It does not print.
+**Showing an object.** Some method names with two underscores on each side are special: Python calls them for you at set moments. `__init__` is called when an object is made. `__str__` is called when an object has to become text, which is what `print` needs. It must **give back** a string. It does not print. That way the caller decides what to do with the text: print it, or join it to other text.
 
 ```python
 class Pet:

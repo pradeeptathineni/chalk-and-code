@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, algorithms, searching]
 track: coding
 unit: keeping-and-finding-data
-prerequisites: [coding.keeping-and-finding-data.reading-a-table, coding.lists-and-text.lists, coding.from-blocks-to-python.for-and-while, coding.lists-and-text.walking-through-a-list]
+prerequisites: [coding.lists-and-text.lists, coding.from-blocks-to-python.for-and-while, coding.lists-and-text.walking-through-a-list, coding.from-blocks-to-python.variables]
 sims: [code-pad]
 sources:
   - { title: "Python Standard Library, bisect", url: "https://docs.python.org/3/library/bisect.html", license: "PSF-2.0", use: reference }
@@ -21,7 +21,7 @@ defaultView: learn
 
 ## From earlier lessons
 
-- From [Reading a table of data](./02-reading-a-table.md), unit 9: a value read from a text table is text.
+- From [Variables and input](../05-from-blocks-to-python/02-variables.md), unit 5: `//` divides and keeps only the whole number, so `17 // 5` is 3.
 - From [Lists: many values, one name](../08-lists-and-text/01-lists.md), unit 8: a list finds an item by its position.
 - From [for and while](../05-from-blocks-to-python/04-for-and-while.md), unit 5: use `while` when you only know when to stop.
 - From [Walking through a list](../08-lists-and-text/02-walking-through-a-list.md), unit 8: a single pass can carry a best-so-far along.
@@ -118,7 +118,7 @@ A list twice as long costs linear search twice the looks. It costs binary search
 
 Why sorted? "Too small, so go right" is only true if everything to the left is smaller still. On an unsorted list, binary search walks straight past the answer.
 
-A dictionary is faster again for "is this key here?": it goes almost straight to the key however many there are. Use a dictionary to look things up by name, and binary search when the data is sorted and you need "the first item at or above this value".
+A dictionary is faster again for "is this key here?": it goes almost straight to the key however many there are, because Python works out from the key itself where to look. Use a dictionary to look things up by name, and binary search when the data is sorted and you need "the first item at or above this value".
 
 ## Play with it
 

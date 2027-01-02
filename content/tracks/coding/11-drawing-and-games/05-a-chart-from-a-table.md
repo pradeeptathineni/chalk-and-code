@@ -22,7 +22,7 @@ defaultView: learn
 ## From earlier lessons
 
 - From [Reading a table of data](../09-keeping-and-finding-data/02-reading-a-table.md), unit 9: a value read from a text table is text, so turn it into a number before you calculate.
-- From [Functions that draw](./02-functions-that-draw.md), unit 11: a function can draw the same shape with different numbers.
+- From [Functions that draw](./02-functions-that-draw.md), unit 11: a function can draw the same shape with different numbers, and `pen.goto(x, y)` moves the pen to a point, where the middle of the board is (0, 0).
 - From [Walking through a list](../08-lists-and-text/02-walking-through-a-list.md), unit 8: start a best-so-far with the first item.
 
 What does int("12") + 3 give?
