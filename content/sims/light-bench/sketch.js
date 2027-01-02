@@ -8,7 +8,9 @@ const say = (text) => ($("say").textContent = text);
 const set = { angle: 40, from: "air", to: "water", f: 10, object: 30, f1: 2, object1: 2.5, f2: 5, gap: 14, front: 60, eye: 5, width: 7 };
 const tilt = 0.02; // how steeply the second star's light slants on the drawing (cm down per cm along)
 const one = (n) => (Math.abs(n) >= 100 ? n.toFixed(0) : n.toFixed(1));
-let readouts, sketch;
+let readouts, sketch, guess, thing;
+let axis = null; // where the one-lens drawing put the lens and how many pixels a centimeter takes
+let held = null; // the same, frozen while a finger drags the thing
 
 const hints = {
   bend: "A thin beam of light meets the flat surface between two clear materials. Change the angle and the materials, and watch which way the beam turns.",
@@ -31,6 +33,13 @@ function describe() {
     readouts.set("looks", img.none || img.real ? "–" : Math.abs(img.distance) < 25 ? "image too close for most eyes to focus" : `about ${one(L.looks(set.object))} times bigger, to an eye at the lens`);
     readouts.set("way", img.none ? "–" : img.upright ? "upright" : "upside down");
     readouts.set("screen", img.none ? "–" : img.real ? "yes" : "no, only by looking through the lens");
+    guess.sync();
+    if (guess.covered()) {
+      for (const key of ["where", "times", "looks", "way", "screen"]) readouts.set(key, "?");
+      say("Where will the image land? Type how far from the lens, then check.");
+      if (sketch) sketch.redraw();
+      return;
+    }
     say(img.none ? "The thing is exactly one focal length away. The rays leave side by side and never meet: no image." : img.real ? "Farther than the focal length: the rays cross behind the lens and make an upside-down image you could catch on paper." : "Closer than the focal length: the rays spread apart. Your eye follows them back to a bigger, upright image. This is a magnifier.");
   } else if (mode === "far") {
     const scope = L.telescope(set.front, set.eye), light = L.bucket(set.width);
@@ -86,8 +95,33 @@ new p5((p) => {
     } else if (mode === "lens") {
       $("title").textContent = "The light bench: one lens";
       readouts = SimKit.readouts($("readouts"), { where: "Image", times: "Image height", looks: "Looks", way: "Which way up", screen: "Catch it on paper?" });
-      slide("object", "Thing's distance from the lens", 2, 40, 0.5, "cm");
+      thing = slide("object", "Thing's distance from the lens", 2, 40, 0.5, "cm");
       slide("f", "Focal length of the lens", 4, 20, 0.5, "cm");
+      hints.lens = "Drag the arrow, or use the sliders, and watch the image the lens makes of it.";
+      $("hint").textContent = hints.lens;
+      guess = SimGuess({
+        parent: $("say"),
+        near: 1,
+        truth: () => { const img = L.lens(set.f, set.object); return img.none ? NaN : Math.abs(img.distance); },
+        answer: () => { const img = L.lens(set.f, set.object); return img.none ? "nowhere: the rays never meet" : `${one(Math.abs(img.distance))} cm from the lens, ${img.real ? "behind it" : "on the thing's side"}`; },
+        question: () => `${set.f} ${set.object}`,
+        change: () => describe(),
+      });
+      const el = stage.querySelector("canvas");
+      const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+      const onThing = (e) => { if (!axis) return false; const [x, y] = at(e); return Math.abs(x - (axis.origin - set.object * axis.S)) < 30 && y > H * 0.2 && y < H * 0.75; };
+      const move = (e) => {
+        const value = Math.max(2, Math.min(40, Math.round(((held.origin - at(e)[0]) / held.S) * 2) / 2));
+        if (value === set.object) return;
+        const input = thing.input;
+        input.value = value;
+        input.dispatchEvent(new Event("input"));
+      };
+      el.addEventListener("pointerdown", (e) => { if (!onThing(e)) return; held = { ...axis }; el.setPointerCapture(e.pointerId); });
+      el.addEventListener("pointermove", (e) => held && move(e));
+      for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { if (held) { held = null; sketch.redraw(); } });
+      el.addEventListener("touchstart", (e) => onThing(e.touches[0]) && e.preventDefault(), { passive: false });
+      el.addEventListener("touchmove", (e) => held && e.preventDefault(), { passive: false });
     } else if (mode === "far") {
       $("title").textContent = "The light bench: far things";
       readouts = SimKit.readouts($("readouts"), { times: "Magnifies", length: "Tube length", light: "Light gathered", apart: "Two stars 0.1° apart look" });
@@ -207,11 +241,22 @@ new p5((p) => {
       const far = made.none ? 0 : made.distance, tall = made.none ? 0 : Math.abs(h * made.times);
       const across = Math.max(0.2, Math.min(1, far > 0 ? (W * 0.58 - 30) / (far * S0) : 1, (W * 0.42 - 30) / (Math.max(set.object, set.f, -far) * S0)));
       const up = Math.max(0.12, Math.min(1, (H / 2 - 30) / (Math.max(h, tall) * VS0)));
-      const S = S0 * across, X = (cm) => W * 0.42 + cm * S, VS = VS0 * up;
-      if (!made.none && (far * S > W * 0.58 || -far * S > W * 0.42 || tall * VS > H / 2)) words("The image is too far or too tall to draw. Its size and place are below.", 12, 20, 13, Chalk.yellow);
+      const S = held ? held.S : S0 * across, X = (cm) => W * 0.42 + cm * S, VS = VS0 * up;
+      axis = { origin: W * 0.42, S };
+      const hidden = guess && guess.covered();
+      if (!hidden && !made.none && (far * S > W * 0.58 || -far * S > W * 0.42 || tall * VS > H / 2)) words("The image is too far or too tall to draw. Its size and place are below.", 12, 20, 13, Chalk.yellow);
       arrow(X, VS, -set.object, h, Chalk.green, false);
+      // While a guess is open the rays and the image stay hidden: only the lens and the thing are drawn
+      if (hidden) p.drawingContext.save(), p.drawingContext.globalAlpha = 0;
       const img = through(X, VS, 0, set.f, -set.object, h, (W - X(0)) / S + 0, "lens");
-      if (img) { arrow(X, VS, img.x, img.h, Chalk.green, !img.real); if (X(img.x) > 0 && X(img.x) < W) words(img.real ? "image" : "image (seen through the lens)", Math.max(100, Math.min(W - 100, X(img.x))), img.real ? base - 10 : Math.max(16, base - img.h * VS - 10), 13, Chalk.green, p.CENTER); }
+      if (hidden) {
+        p.drawingContext.restore();
+        const tall = H * 0.36;
+        p.stroke(Chalk.blue); p.strokeWeight(3); p.line(X(0), base - tall, X(0), base + tall);
+        words("lens", X(0), base - tall - 8, 13, Chalk.blue, p.CENTER);
+        for (const side of [-1, 1]) { p.noStroke(); p.fill(Chalk.blue); p.circle(X(side * set.f), base, 7); }
+      }
+      if (img && !hidden) { arrow(X, VS, img.x, img.h, Chalk.green, !img.real); if (X(img.x) > 0 && X(img.x) < W) words(img.real ? "image" : "image (seen through the lens)", Math.max(100, Math.min(W - 100, X(img.x))), img.real ? base - 10 : Math.max(16, base - img.h * VS - 10), 13, Chalk.green, p.CENTER); }
       words("thing", X(-set.object), base + 20, 13, Chalk.green, p.CENTER);
       words("Dots mark one focal length each side of the lens.", W - 12, H - 12, 13, Chalk.dim, p.RIGHT);
     } else {

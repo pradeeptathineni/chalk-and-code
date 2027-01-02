@@ -6,6 +6,7 @@ const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const set = { mass: 20, length: 1, seconds: 4, rough: false };
 let run = { at: 0, going: false, done: false }; // `at` runs from 0 at the bottom to 1 on the dock
 let book = [];
+const MOST = 250; // the hardest the learner can pull, in newtons
 let readouts;
 
 const say = (text) => (document.getElementById("say").textContent = text);
@@ -69,6 +70,10 @@ new p5((p) => {
     readouts = SimKit.readouts(document.getElementById("readouts"), { f: "Force on the rope", d: "Distance pulled", w: "Work done", p: "Power" });
     const go = document.getElementById("go");
     SimKit.button(go, { label: "Pull it up", primary: true, onClick: () => {
+      if (pull() > MOST) {
+        changed(`The crate does not move. It needs ${pull().toFixed(0)} N and you can pull only ${MOST} N. Find a ramp that gets it up.`);
+        return;
+      }
       run = { at: 0, going: true, done: false };
       say("Pulling…");
       if (still) { finish(); p.redraw(); } else p.loop();

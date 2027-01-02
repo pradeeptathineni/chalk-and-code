@@ -13,7 +13,7 @@ function twoWayModel() {
   const colTotals = (c) => [c[0][0] + c[1][0], c[0][1] + c[1][1]];
   const total = (c) => c[0][0] + c[0][1] + c[1][0] + c[1][1];
   // A share as a percent to one decimal place
-  const percent = (part, whole) => `${Math.round((part * 1000) / whole) / 10}%`;
+  const percent = (part, whole) => (whole ? `${Math.round((part * 1000) / whole) / 10}%` : "–");
   // The text of cell (i, j), where row or column 2 holds the totals. show: counts, row, column, or all
   function cell(counts, i, j, show) {
     const n = i < 2 && j < 2 ? counts[i][j] : i < 2 ? rowTotals(counts)[i] : j < 2 ? colTotals(counts)[j] : total(counts);

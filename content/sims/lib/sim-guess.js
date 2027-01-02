@@ -2,7 +2,7 @@
 // and checked it. A sim asks covered() before it shows the answer, and calls sync() when its numbers may have changed.
 // Loaded after sim-kit.js.
 
-window.SimGuess = ({ parent, truth, answer, question, change }) => {
+window.SimGuess = ({ parent, truth, answer, question, change, near = 0.001 }) => {
   let on = false, checked = false, asked = "";
   const row = Object.assign(document.createElement("div"), { className: "buttons" });
   const said = Object.assign(document.createElement("p"), { className: "hint" });
@@ -17,7 +17,8 @@ window.SimGuess = ({ parent, truth, answer, question, change }) => {
     if (field.value === "") return (said.textContent = "Type a number first.");
     checked = true;
     change();
-    said.textContent = Math.abs(Number(field.value) - truth()) < 0.001 ? `Yes: ${answer()}.` : `You said ${field.value}. It is ${answer()}.`;
+    const off = Math.abs(Number(field.value) - truth());
+    said.textContent = off < 0.001 ? `Yes: ${answer()}.` : off <= near ? `Close. You said ${field.value}; it is ${answer()}.` : `You said ${field.value}. It is ${answer()}.`;
   } });
   field.hidden = check.hidden = true;
   return {

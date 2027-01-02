@@ -23,6 +23,10 @@ function refresh() {
   readouts.row("middle").style.display = set.withMiddle ? "" : "none";
   if (set.withMiddle) readouts.set("middle", percent(steps[1].share));
   readouts.set("last", percent(M.through(set)));
+  const back = set.withMiddle && M.through({ ...set, withMiddle: false }) === 0 && M.through(set) > 0;
+  const why = document.getElementById("why");
+  const text = back ? "Light came back. The middle filter passes part of the light and leaves it shaking the middle filter's way, so some of it can now get through the last one." : "";
+  if (why.textContent !== text) why.textContent = text;
 }
 
 new p5((p) => {
@@ -39,8 +43,32 @@ new p5((p) => {
     p.createCanvas(W, H).parent(stage);
     if (SimKit.keepWords) SimKit.keepWords(p, 13);
     p.textFont("Helvetica");
-    p.frameRate(12);
-    document.getElementById("hint").textContent = "A lamp shines through polarizing filters onto a screen. The lines on each filter show the one direction of shaking it lets through. Turn the last filter, then add one in the middle.";
+    p.frameRate(30);
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    const grabbed = (e) => {
+      const [x, y] = at(e);
+      if (Math.abs(y - Y) > 50) return null;
+      if (Math.abs(x - AT.last) < 44) return "last";
+      return set.withMiddle && Math.abs(x - AT.middle) < 44 ? "middle" : null;
+    };
+    // The finger's direction from the filter's middle, as a turn from straight up
+    const move = (e) => {
+      const [x, y] = at(e), dx = x - AT[held], dy = Y - y;
+      if (Math.hypot(dx, dy) < 12) return;
+      const angle = (Math.round((((Math.atan2(dx, dy) * 180) / Math.PI + 360) % 180) / 5) * 5) % 180;
+      if (angle === set[held]) return;
+      set[held] = angle;
+      sliders[held].set(angle);
+      refresh();
+    };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => (held = null));
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
+    document.getElementById("hint").textContent = "A lamp shines through polarizing filters onto a screen. The lines on each filter show the one direction of shaking it lets through. Drag the edge of the last filter to turn it until the screen goes dark, then add one in the middle.";
     const box = document.getElementById("readouts");
     const labels = { first: "Left after the first filter", middle: "Left after the middle filter", last: "Reaching the screen" };
     readouts = SimKit.readouts(box, labels);

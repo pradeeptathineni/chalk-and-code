@@ -18,6 +18,7 @@ const tri = { ...M.START_TRIANGLE };
 let showLine = true;
 let hideSizes = false;
 let readouts, viewBtns;
+let shape = null; // where the triangle's base corners are drawn
 const pairBtns = {};
 const sliders = {};
 
@@ -40,8 +41,8 @@ function refresh() {
   for (const key of ["top", "bottom", "pair", "verdict"]) readouts.row(key).style.display = crossing ? "" : "none";
   for (const key of ["corners", "along", "outside"]) readouts.row(key).style.display = crossing ? "none" : "";
   document.getElementById("hint").textContent = crossing
-    ? "A line crosses two others and makes eight angles, lettered a to h. Pick a pair to compare. Then turn the bottom line and see what happens to the pair."
-    : "The line through the top corner is parallel to the base. The angles at A and B turn up again beside the angle at C, and the three make a straight line.";
+    ? "A line crosses two others and makes eight angles, lettered a to h. Pick a pair to compare. Then drag the bottom line, or the top of the crossing line, and see what happens."
+    : "Drag the top corner. The line through it is parallel to the base. The angles at A and B turn up again beside the angle at C, and the three make a straight line.";
   if (crossing) {
     const all = M.angles(lines);
     readouts.set("top", hideSizes ? "hidden" : ["a", "b", "c", "d"].map((k) => `${k} ${all[k]}°`).join(", "));
@@ -75,7 +76,38 @@ new p5((p) => {
     p.createCanvas(W, H).parent(stage);
     if (SimKit.keepWords) SimKit.keepWords(p, 13);
     p.textFont("Helvetica");
-    p.frameRate(12);
+    p.frameRate(30);
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    const deg = (dx, dy) => (Math.atan2(dy, dx) * 180) / Math.PI;
+    const step = (v, lo, hi) => Math.max(lo, Math.min(hi, Math.round(v / 5) * 5));
+    const crossing = () => { const gap = 120; return { x: 290 - (gap / Math.sin((lines.cross * Math.PI) / 180)) * Math.cos((lines.cross * Math.PI) / 180), y: 110 + gap }; };
+    const grabbed = (e) => {
+      const [x, y] = at(e);
+      if (view === "triangle") return shape && Math.hypot(x - shape.C[0], y - shape.C[1]) < 40 ? "apex" : null;
+      // The top end of the crossing line, or either half of the bottom line
+      if (y < 80 && Math.abs(x - (290 + (110 - y) / Math.tan((lines.cross * Math.PI) / 180))) < 34) return "cross";
+      const b = crossing();
+      return y > 160 && Math.abs(x - b.x) > 60 && Math.abs(y - (b.y - (x - b.x) * Math.tan((lines.tilt * Math.PI) / 180))) < 30 ? "tilt" : null;
+    };
+    const move = (e) => {
+      const [x, y] = at(e);
+      const change = (target, key, value) => { if (target[key] === value) return; target[key] = value; sliders[key].set(value); refresh(); };
+      if (held === "cross") change(lines, "cross", step(deg(x - 290, 110 - y), 40, 140));
+      else if (held === "tilt") {
+        const b = crossing();
+        change(lines, "tilt", step(deg(Math.abs(x - b.x), (b.y - y) * Math.sign(x - b.x)), -20, 20));
+      } else if (shape) {
+        change(tri, "a", step(deg(x - shape.A[0], shape.A[1] - y), 30, 80));
+        change(tri, "b", step(deg(shape.B[0] - x, shape.B[1] - y), 30, 60));
+      }
+    };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => (held = null));
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
     const views = document.getElementById("views");
     viewBtns = [SimKit.button(views, { label: "Two lines and a crossing line", onClick: () => setView("cross") }), SimKit.button(views, { label: "Inside a triangle", onClick: () => setView("triangle") })];
     const box = document.getElementById("readouts");
@@ -198,6 +230,10 @@ new p5((p) => {
     const A = [left, base];
     const B = [left + scale, base];
     const C = [left + scale * cx, base - scale * tall];
+    shape = { A, B, C };
+    p.noStroke();
+    p.fill(Chalk.yellow);
+    p.circle(C[0], C[1], 16);
     stroke(Chalk.chalk, 3);
     p.line(A[0], A[1], B[0] + 70, B[1]);
     p.line(A[0], A[1], C[0], C[1]);

@@ -7,6 +7,12 @@ const MODES = [["volts", "Volts"], ["amps", "Amps"]];
 const PLACES = [["battery", "Across the battery"], ["resistor", "Across resistor 2"], ["loop", "In the loop"]];
 const SIZES = [100, 10e3, 1e6, 10e6];
 let readouts;
+let judging = false; // "Judge it first" is on
+let called = null; // what the learner said about this setup
+let askedFor = "";
+let calls = [];
+const key = () => `${set.mode} ${set.place} ${set.ohms} ${set.meter}`;
+const covered = () => judging && called === null;
 
 function describe() {
   const result = M.read(set);
@@ -14,8 +20,15 @@ function describe() {
   readouts.set("r", result.fuse ? "nothing: the fuse has blown" : M.tidy(result.reading, result.unit));
   readouts.set("w", result.was === null ? "the wrong place for this setting" : M.tidy(result.was, result.unit));
   readouts.set("o", miss === null ? "–" : miss < 0.0005 ? "less than 1 part in 1,000" : `${(miss * 100).toFixed(miss < 0.1 ? 1 : 0)}%`);
+  if (askedFor !== key()) {
+    askedFor = key();
+    called = null;
+  }
+  const right = !result.fuse && miss !== null && miss < 0.01;
+  for (const b of calls) b.style.display = covered() ? "" : "none";
+  if (covered()) for (const k of ["r", "o"]) readouts.set(k, "?");
   const say = document.getElementById("say");
-  const text = M.say(set);
+  const text = covered() ? "Will the meter read what was there before you connected it?" : (called === null ? "" : `${called === right ? "You called it." : `Not this time: it ${right ? "does" : "does not"}.`} `) + M.say(set);
   if (say.textContent !== text) say.textContent = text;
 }
 
@@ -55,6 +68,18 @@ new p5((p) => {
     group("modes", "mode", MODES);
     group("places", "place", PLACES);
     group("sizes", "ohms", SIZES.map((ohms) => [ohms, M.tidy(ohms, "Ω")]));
+    calls = [[true, "Yes, it will"], [false, "No, it won't"]].map(([said, label]) => SimKit.button(document.getElementById("calls"), { label, onClick: () => { called = said; changed(); } }));
+    SimKit.checkbox(document.getElementById("controls"), { label: "Let me judge the reading first", onChange: (on) => { judging = on; called = null; changed(); } });
+    // A tap on the battery, on resistor 2, or on the bottom wire puts the leads there
+    canvas.elt.addEventListener("click", (e) => {
+      const box = canvas.elt.getBoundingClientRect();
+      const x = ((e.clientX - box.left) * W) / box.width, y = ((e.clientY - box.top) * W) / box.width;
+      const left = narrow ? 70 : 200, right = W - left, bottom = H - (narrow ? 90 : 80);
+      const place = Math.abs(x - left) < 50 ? "battery" : Math.abs(x - right) < 50 ? "resistor" : Math.abs(y - bottom) < 40 ? "loop" : null;
+      if (!place) return;
+      set.place = place;
+      changed();
+    });
     SimKit.checkbox(document.getElementById("controls"), { label: "Use an old needle meter (200 kΩ on volts) instead of a digital one (10 MΩ)", checked: false, onChange: (on) => { set.meter = on ? "needle" : "digital"; changed(); } });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     p.noLoop();
@@ -95,7 +120,7 @@ new p5((p) => {
     words("+", left - (narrow ? 22 : 18), midY - (narrow ? 34 : 30), Chalk.chalk, 13);
     words(`resistor 1: ${M.tidy(set.ohms, "Ω")}`, midX, top - (narrow ? 28 : 22), Chalk.chalk, 13);
     words("resistor 2", right, bottom + (narrow ? 30 : 24), Chalk.chalk, 13);
-    words(`current in the loop now: ${M.tidy(result.loop, "A")}`, midX, H - (narrow ? 22 : 18), Chalk.dim, 13);
+    words(covered() ? "" : `current in the loop now: ${M.tidy(result.loop, "A")}`, midX, H - (narrow ? 22 : 18), Chalk.dim, 13);
 
     // The meter: a box with a screen, and two leads to where they were put
     const mw = narrow ? 190 : 210;
@@ -115,7 +140,7 @@ new p5((p) => {
     p.strokeWeight(2.5);
     p.fill(Chalk.board);
     p.rect(mx, my, mw, mh, 10);
-    words(result.fuse ? "fuse blown" : M.tidy(result.reading, result.unit), midX, my + mh * 0.42, Chalk.yellow, narrow ? 18 : 22);
+    words(covered() ? "?" : result.fuse ? "fuse blown" : M.tidy(result.reading, result.unit), midX, my + mh * 0.42, Chalk.yellow, narrow ? 18 : 22);
     words(`meter set to ${set.mode}`, midX, my + mh - (narrow ? 22 : 18), Chalk.dim, 12);
   };
 });

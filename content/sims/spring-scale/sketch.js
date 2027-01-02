@@ -89,8 +89,28 @@ new p5((p) => {
     SimKit.checkbox(controls, { label: "On the Moon", onChange: (on) => { set.moon = on; changed(on ? "The stand is on the Moon, where each kilogram weighs 1.6 N instead of 9.8 N. The brass is the same brass." : "Back on Earth."); } });
     SimKit.checkbox(controls, { label: "Stored energy", onChange: (on) => { set.energy = on; changed(on ? "The shaded triangle under the line, from no stretch to this stretch, is the energy stored in the spring." : ""); } });
     SimKit.checkbox(controls, { label: "Show the object's weight", onChange: (on) => { set.reveal = on; changed(on ? "The weight and mass of whatever hangs are shown." : "Hidden again. Work it out from the stretch."); } });
+    // Pull the hook down and let go: brass is added or taken off to match where you left the pointer
+    const el = canvas.elt;
+    let held = false;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    const zero = () => (narrow ? 150 : 110), per = () => (narrow ? 5.6 : 6.6);
+    const onHook = (e) => { const [x, y] = at(e); const tip = zero() + Math.min(shown * 100, 56) * per(); return set.load === "brass" && Math.abs(x - (narrow ? 170 : 190)) < 50 && y > tip - 24 && y < tip + 96; };
+    const move = (e, from) => {
+      // The centimeters the hook has moved, turned into the brass that would stretch this spring that far
+      const cm = from.cm + (at(e)[1] - from.y) / per();
+      const grams = Math.max(0, Math.min(500, Math.round((cm / 100) * (S.springs[set.spring].k / S.weight(1, world())) * 20) * 50));
+      if (grams === set.grams) return;
+      set.grams = grams;
+      slider.set(grams);
+      changed(`${grams} g of brass on the hook.`);
+    };
+    el.addEventListener("pointerdown", (e) => { if (!onHook(e)) return; held = { y: at(e)[1], cm: meters() * 100 }; el.setPointerCapture(e.pointerId); });
+    el.addEventListener("pointermove", (e) => held && move(e, held));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => (held = false));
+    el.addEventListener("touchstart", (e) => onHook(e.touches[0]) && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held && e.preventDefault(), { passive: false });
     window.addEventListener("chalk-theme-change", () => p.redraw());
-    say("100 g of brass hangs on spring A. Read the stretch, then add more.");
+    say("100 g of brass hangs on spring A. Read the stretch, then add more, or drag the hook down.");
     describe();
     shown = meters();
     p.windowResized();
