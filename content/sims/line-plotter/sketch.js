@@ -43,7 +43,7 @@ new p5((p) => {
   const modeButtons = {};
 
   function fit() {
-    const narrow = stage.clientWidth < 600;
+    const narrow = stage.clientWidth < 560;
     W = narrow ? 420 : 960;
     H = narrow ? 420 : 540;
     SimKit.fit(p, stage, W / H);
@@ -161,6 +161,8 @@ new p5((p) => {
     p.textSize(15);
     const w = p.textWidth(text) + 12;
     const cx = Math.min(W - w / 2 - 4, Math.max(w / 2 + 4, x));
+    // Under a point at the very top, where there is no room above it
+    if (y < 12) y += 48;
     p.noStroke();
     p.fill(Chalk.board);
     p.rectMode(p.CENTER);
@@ -228,8 +230,20 @@ new p5((p) => {
     let note = "The line crosses the y-axis at b.";
     if (stars) {
       const hits = stars.map(([x, y]) => Math.abs(yOnLine(m, b, x) - y) < 1e-9);
-      stars.forEach(([x, y], i) => star(x, y, hits[i]));
-      note = hits.every(Boolean) ? "You threaded both stars!" : `Thread both stars at (${num(stars[0][0])}, ${num(stars[0][1])}) and (${num(stars[1][0])}, ${num(stars[1][1])}).`;
+      // The miss is straight up or down: how far off the line's y is at the star's x
+      const misses = stars.map(([x, y]) => +(yOnLine(m, b, x) - y).toFixed(2));
+      stars.forEach(([x, y], i) => {
+        const at = yOnLine(m, b, x);
+        if (!secret && !hits[i] && Math.abs(at) <= RANGE) {
+          p.stroke(Chalk.pink);
+          p.strokeWeight(2);
+          p.drawingContext.setLineDash([4, 4]);
+          p.line(sx(x), sy(y), sx(x), sy(at));
+          p.drawingContext.setLineDash([]);
+        }
+        star(x, y, hits[i]);
+      });
+      note = hits.every(Boolean) ? "You threaded both stars!" : `Thread both stars at (${num(stars[0][0])}, ${num(stars[0][1])}) and (${num(stars[1][0])}, ${num(stars[1][1])}).${secret ? "" : ` The line is ${misses.map((d, i) => (d ? `${num(Math.abs(d))} too ${d > 0 ? "high" : "low"} at x = ${num(stars[i][0])}` : `on the star at x = ${num(stars[i][0])}`)).join(", ")}.`}`;
     }
     readouts.set("main", secret ? "Predict the equation" : equation(m, b));
     readouts.set("table", secret ? "?" : [-2, -1, 0, 1, 2].map((x) => `(${num(x)}, ${num(yOnLine(m, b, x))})`).join(" "));
