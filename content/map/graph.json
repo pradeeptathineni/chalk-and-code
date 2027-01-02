@@ -3704,6 +3704,23 @@
       "href": "tracks/math/01-number-sense/12-multiplying-by-two-digits"
     },
     {
+      "id": "math.number-sense.grams-and-liters",
+      "type": "lesson",
+      "label": "How heavy, how much: grams and liters",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "number-sense",
+      "summary": "Get a feel for a gram, a kilogram and a liter, and use things you know to estimate mass and liquid amounts.",
+      "href": "tracks/math/01-number-sense/13-grams-and-liters"
+    },
+    {
+      "id": "sim.heft",
+      "type": "sim",
+      "label": "heft",
+      "href": "sims/heft/index.html"
+    },
+    {
       "id": "unit.math.fractions",
       "type": "unit",
       "label": "fractions"
@@ -3952,6 +3969,23 @@
       "unit": "decimals-and-percents",
       "summary": "Grow an amount by a percent again and again, and see why it pulls away from simple interest.",
       "href": "tracks/math/03-decimals-and-percents/08-compound-interest"
+    },
+    {
+      "id": "math.decimals-and-percents.repeating-decimals-to-fractions",
+      "type": "lesson",
+      "label": "A repeating decimal back to a fraction",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "math",
+      "unit": "decimals-and-percents",
+      "summary": "Turn a decimal that repeats forever into a fraction by moving the digits and subtracting, so the endless part cancels.",
+      "href": "tracks/math/03-decimals-and-percents/09-repeating-decimals-to-fractions"
+    },
+    {
+      "id": "sim.repeat-cancel",
+      "type": "sim",
+      "label": "repeat-cancel",
+      "href": "sims/repeat-cancel/index.html"
     },
     {
       "id": "unit.math.negative-numbers",
@@ -4446,6 +4480,23 @@
       "href": "sims/three-sticks/index.html"
     },
     {
+      "id": "math.geometry.slicing-solids",
+      "type": "lesson",
+      "label": "Slice a solid: what shape is the cut?",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "geometry",
+      "summary": "Find the flat shape you get when you cut straight through a box or a square pyramid.",
+      "href": "tracks/math/07-geometry/18-slicing-solids"
+    },
+    {
+      "id": "sim.slicer",
+      "type": "sim",
+      "label": "slicer",
+      "href": "sims/slicer/index.html"
+    },
+    {
       "id": "unit.math.graphs-and-functions",
       "type": "unit",
       "label": "graphs-and-functions"
@@ -4550,6 +4601,23 @@
       "unit": "graphs-and-functions",
       "summary": "See why a proportional pair draws a straight line through zero, read its constant from the graph, and spot the graphs that are not proportional.",
       "href": "tracks/math/08-graphs-and-functions/07-lines-through-zero"
+    },
+    {
+      "id": "math.graphs-and-functions.story-graphs",
+      "type": "lesson",
+      "label": "Graphs that tell a story",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "graphs-and-functions",
+      "summary": "Read what happened from the shape of a graph, and sketch the shape of a graph from a story.",
+      "href": "tracks/math/08-graphs-and-functions/08-story-graphs"
+    },
+    {
+      "id": "sim.story-graph",
+      "type": "sim",
+      "label": "story-graph",
+      "href": "sims/story-graph/index.html"
     },
     {
       "id": "unit.math.data-and-chance",
@@ -4698,6 +4766,40 @@
       "href": "sims/two-way/index.html"
     },
     {
+      "id": "math.data-and-chance.average-gap",
+      "type": "lesson",
+      "label": "How spread out? Find the average gap",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "data-and-chance",
+      "summary": "Measure how spread out a set of numbers is by finding how far each one sits from the mean, then averaging those distances.",
+      "href": "tracks/math/09-data-and-chance/10-average-gap"
+    },
+    {
+      "id": "sim.mean-gaps",
+      "type": "sim",
+      "label": "mean-gaps",
+      "href": "sims/mean-gaps/index.html"
+    },
+    {
+      "id": "math.data-and-chance.comparing-two-groups",
+      "type": "lesson",
+      "label": "Two groups: is the difference big?",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "data-and-chance",
+      "summary": "Compare two groups by measuring the difference between their means in average gaps, and see how much the groups overlap.",
+      "href": "tracks/math/09-data-and-chance/11-comparing-two-groups"
+    },
+    {
+      "id": "sim.two-groups",
+      "type": "sim",
+      "label": "two-groups",
+      "href": "sims/two-groups/index.html"
+    },
+    {
       "id": "unit.math.division-and-factors",
       "type": "unit",
       "label": "division-and-factors"
@@ -4796,6 +4898,23 @@
       "unit": "division-and-factors",
       "summary": "Take away chunks of a two-digit number: round it to guess each chunk, then multiply to test the guess.",
       "href": "tracks/math/10-division-and-factors/07-dividing-by-two-digits"
+    },
+    {
+      "id": "math.division-and-factors.times-as-many",
+      "type": "lesson",
+      "label": "Times as many",
+      "level": 1,
+      "levelName": "Nudge",
+      "track": "math",
+      "unit": "division-and-factors",
+      "summary": "Tell \"3 times as many\" apart from \"3 more\", and multiply or divide to compare two amounts.",
+      "href": "tracks/math/10-division-and-factors/08-times-as-many"
+    },
+    {
+      "id": "sim.times-bars",
+      "type": "sim",
+      "label": "times-bars",
+      "href": "sims/times-bars/index.html"
     },
     {
       "id": "unit.math.powers-and-roots",
@@ -11037,6 +11156,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.number-sense.grams-and-liters",
+      "target": "unit.math.number-sense",
+      "type": "part-of"
+    },
+    {
+      "source": "math.number-sense.estimating",
+      "target": "math.number-sense.grams-and-liters",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.grams-and-liters",
+      "target": "sim.heft",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.math.fractions",
       "target": "track.math",
       "type": "part-of"
@@ -11369,6 +11503,21 @@
     {
       "source": "math.decimals-and-percents.compound-interest",
       "target": "sim.interest-jar",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.decimals-and-percents.repeating-decimals-to-fractions",
+      "target": "unit.math.decimals-and-percents",
+      "type": "part-of"
+    },
+    {
+      "source": "math.decimals-and-percents.fractions-as-decimals",
+      "target": "math.decimals-and-percents.repeating-decimals-to-fractions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.decimals-and-percents.repeating-decimals-to-fractions",
+      "target": "sim.repeat-cancel",
       "type": "uses-sim"
     },
     {
@@ -11917,6 +12066,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.geometry.slicing-solids",
+      "target": "unit.math.geometry",
+      "type": "part-of"
+    },
+    {
+      "source": "math.geometry.nets-and-surface-area",
+      "target": "math.geometry.slicing-solids",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.slicing-solids",
+      "target": "sim.slicer",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.math.graphs-and-functions",
       "target": "track.math",
       "type": "part-of"
@@ -12039,6 +12203,21 @@
     {
       "source": "math.graphs-and-functions.lines-through-zero",
       "target": "sim.proportional",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.graphs-and-functions.story-graphs",
+      "target": "unit.math.graphs-and-functions",
+      "type": "part-of"
+    },
+    {
+      "source": "math.graphs-and-functions.the-coordinate-plane",
+      "target": "math.graphs-and-functions.story-graphs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.story-graphs",
+      "target": "sim.story-graph",
       "type": "uses-sim"
     },
     {
@@ -12207,6 +12386,36 @@
       "type": "uses-sim"
     },
     {
+      "source": "math.data-and-chance.average-gap",
+      "target": "unit.math.data-and-chance",
+      "type": "part-of"
+    },
+    {
+      "source": "math.data-and-chance.averages",
+      "target": "math.data-and-chance.average-gap",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.average-gap",
+      "target": "sim.mean-gaps",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.data-and-chance.comparing-two-groups",
+      "target": "unit.math.data-and-chance",
+      "type": "part-of"
+    },
+    {
+      "source": "math.data-and-chance.average-gap",
+      "target": "math.data-and-chance.comparing-two-groups",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.comparing-two-groups",
+      "target": "sim.two-groups",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.math.division-and-factors",
       "target": "track.math",
       "type": "part-of"
@@ -12324,6 +12533,21 @@
     {
       "source": "math.division-and-factors.dividing-by-two-digits",
       "target": "sim.sharing-and-grouping",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.division-and-factors.times-as-many",
+      "target": "unit.math.division-and-factors",
+      "type": "part-of"
+    },
+    {
+      "source": "math.division-and-factors.what-division-means",
+      "target": "math.division-and-factors.times-as-many",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.times-as-many",
+      "target": "sim.times-bars",
       "type": "uses-sim"
     },
     {

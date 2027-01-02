@@ -16,8 +16,9 @@ One square split into a hundred small ones explains decimals, fractions and perc
 | 4 | [Discounts and tips](./03-discounts-and-tips.md) | 3 |
 | 5 | [Multiplying and dividing decimals](./04-multiplying-and-dividing-decimals.md) | 2 |
 | 6 | [Fractions as decimals: ending and repeating](./06-fractions-as-decimals.md) | 2 |
-| 7 | [Simple interest: the same every year](./07-simple-interest.md) | 3 |
-| 8 | [Compound interest: interest on interest](./08-compound-interest.md) | 4 |
+| 7 | [A repeating decimal back to a fraction](./09-repeating-decimals-to-fractions.md) | 3 |
+| 8 | [Simple interest: the same every year](./07-simple-interest.md) | 3 |
+| 9 | [Compound interest: interest on interest](./08-compound-interest.md) | 4 |
 
 **Before you start:** know [what a fraction is](../02-fractions/01-what-a-fraction-is.md). Bring squared paper.
 

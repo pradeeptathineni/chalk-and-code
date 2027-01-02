@@ -151,6 +151,13 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Grid triangle](./grid-triangle/index.html) | the straight distance between two grid points, and the squared sides that show whether a corner is square | [Distance between two points](../tracks/math/07-geometry/15-distance-on-a-grid.md), [Is the corner square?](../tracks/math/07-geometry/16-testing-a-right-angle.md) |
 | [Two-way table](./two-way/index.html) | a two-by-two table as counts, or as shares of each row, each column, or everyone | [Two-way tables](../tracks/math/09-data-and-chance/09-two-way-tables.md) |
 | [Three sticks](./three-sticks/index.html) | whether three lengths close into a triangle, with the circles the free ends can reach | [Which three lengths?](../tracks/math/07-geometry/17-which-three-lengths.md) |
+| [Gaps from the mean](./mean-gaps/index.html) | how far each dot sits from the mean, and the average of those gaps | [How spread out?](../tracks/math/09-data-and-chance/10-average-gap.md) |
+| [Two groups](./two-groups/index.html) | two rows of dots, and how many average gaps apart their means are | [Two groups](../tracks/math/09-data-and-chance/11-comparing-two-groups.md) |
+| [Lining up the tails](./repeat-cancel/index.html) | the steps from a repeating decimal to a fraction | [A repeating decimal back to a fraction](../tracks/math/03-decimals-and-percents/09-repeating-decimals-to-fractions.md) |
+| [Slice a solid](./slicer/index.html) | the flat face a cut leaves in a box or a square pyramid | [Slice a solid](../tracks/math/07-geometry/18-slicing-solids.md) |
+| [Times as many](./times-bars/index.html) | copies of an amount beside the same amount with some added | [Times as many](../tracks/math/10-division-and-factors/08-times-as-many.md) |
+| [Story graphs](./story-graph/index.html) | a level that moves in time beside the graph it draws | [Graphs that tell a story](../tracks/math/08-graphs-and-functions/08-story-graphs.md) |
+| [Grams and liters](./heft/index.html) | a guess beside the mass or liquid amount of an everyday thing | [How heavy, how much](../tracks/math/01-number-sense/13-grams-and-liters.md) |
 
 ## How a sim is put together
 
