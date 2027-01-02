@@ -21,7 +21,21 @@ function fractionModel() {
     const parts = lcm(b, d), first = (a * parts) / b, second = (c * parts) / d;
     return { parts, first, second, sum: first + second };
   }
-  return { gcd, lcm, simplest, alsoSimplest, compare, add };
+  // Building with unit pieces: every size on offer fits a whole cut into 24
+  const SIZES = [2, 3, 4, 6, 8, 12];
+  const total = (pieces) => pieces.reduce((sum, d) => sum + 24 / d, 0); // in twenty-fourths
+  const sizes = (pieces) => new Set(pieces).size;
+  const targets = [
+    { ask: "Make one whole using three different sizes.", done: (p) => total(p) === 24 && sizes(p) >= 3 },
+    { ask: "Make 3/4 using two different sizes.", done: (p) => total(p) === 18 && sizes(p) >= 2 },
+    { ask: "Make 1/2 without using a half.", done: (p) => total(p) === 12 && p.length > 0 && !p.includes(2) },
+    { ask: "Make 5/6 with as few pieces as you can.", done: (p) => total(p) === 20 && p.length === 2 },
+    { ask: "Make one and a quarter.", done: (p) => total(p) === 30 },
+    { ask: "Make 2/3 using only pieces smaller than a quarter.", done: (p) => total(p) === 16 && p.every((d) => d > 4) },
+    { ask: "Make 7/8 with three pieces.", done: (p) => total(p) === 21 && p.length === 3 },
+  ];
+
+  return { gcd, lcm, simplest, alsoSimplest, compare, add, SIZES, total, sizes, targets };
 }
 
 globalThis.FractionModel = fractionModel();
