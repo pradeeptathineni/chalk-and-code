@@ -25,7 +25,7 @@ estimatedMinutes: 30
 ## From earlier lessons
 
 - From [Pushes, pulls and balance](../02-pushes-and-pulls/01-forces-and-balance.md), unit 3: the net force is what is left when all the forces on a thing are added. If it is zero, the motion doesn't change.
-- From [Speeding up: acceleration and the constant-acceleration equations](../01-motion/03-speeding-up.md), unit 2: acceleration is how much the velocity changes each second, in m/s².
+- From [Speeding up: acceleration and the constant-acceleration equations](../01-motion/03-speeding-up.md), unit 2: velocity is speed and direction together, and acceleration is how much it changes each second, in m/s².
 - From [Force, mass and acceleration](../02-pushes-and-pulls/03-force-mass-acceleration.md), unit 3: net force = mass × acceleration, so $a = F \div m$. Mass is how much stuff there is, in kilograms, and how hard it is to change its motion. Weight is gravity's pull on it: 9.8 newtons for each kilogram on Earth.
 
 Before you go on: what does a 5 kg bag of rice weigh on Earth?
@@ -46,7 +46,7 @@ Down. You already know this one. By the end you'll be able to say what "down" me
 
 </details>
 
-Now a harder one. A 5 kg ball and a 1 kg ball are dropped together from a roof. Gravity pulls five times as hard on the 5 kg ball. Does it land first? Choose an answer, and one reason for it, before you read on.
+Now a harder one. A 5 kg ball and a 1 kg ball are dropped together from a roof. Leave the air out of it for now. Gravity pulls five times as hard on the 5 kg ball. Does it land first? Choose an answer, and one reason for it, before you read on.
 
 ## The common wrong idea
 
@@ -62,7 +62,7 @@ But force alone doesn't tell you the acceleration. You also have to ask how much
 
 **How hard it pulls.** Each kilogram is pulled with 9.8 N. That pull is the thing's weight. Five kilograms get five times the pull of one.
 
-**How quickly that speeds it up.** Let go of a ball with no air around. Gravity is now the only force on it, so the net force is its weight. This is called **free fall**. Use $a = F \div m$:
+**What acceleration that gives.** Let go of a ball with no air around. Gravity is now the only force on it, so the net force is its weight. This is called **free fall**. Use $a = F \div m$:
 
 | Mass | Net force (its weight) | Acceleration, $F \div m$ |
 |---|---|---|
@@ -71,17 +71,17 @@ But force alone doesn't tell you the acceleration. You also have to ask how much
 
 The 5 kg ball has five times the force. It also has five times the mass for that force to move. Picture it as five 1 kg balls side by side, each pulled with its own 9.8 N. Tying them together doesn't make any of them fall faster.
 
-So in free fall everything near the ground gains 9.8 m/s of speed each second, whatever its mass. We write that number as $g$.
+So in free fall near the ground, everything has the same downward acceleration, 9.8 m/s², whatever its mass. Dropped from rest, it gains 9.8 m/s of speed each second. The two balls start together, speed up alike, and land together. We write that number as $g$.
 
 The force and the acceleration both point down, but they are two different things. The force is 9.8 N on **each kilogram**. The acceleration is 9.8 m/s **each second**. The numbers match because a newton is defined as the force that gives 1 kg an acceleration of 1 m/s².
 
-**What air changes.** **Air resistance** is a push from the air against the motion. A falling thing then has two forces on it, so the net force is smaller:
+**What air changes.** **Air resistance** is a push from the air against the motion. It is bigger for a wider thing, which has more air to shove aside, and bigger at a higher speed. A thing falling down then has two forces on it, in opposite directions, so the net force is smaller:
 
 $$\text{net force} = \text{weight} - \text{push of the air}$$
 
-Take a sheet of paper with a mass of 0.005 kg. It weighs about 0.05 N. Partway down, suppose the air pushes up on it with 0.04 N. Only 0.01 N is left, so its acceleration is $0.01 \div 0.005 = 2$ m/s². For a 1 kg steel ball the same 0.04 N is a tiny part of its 9.8 N, and its acceleration is still almost 9.8. That is why the stone beats the leaf. Light, spread-out things lose most of their net force to the air.
+Take a sheet of paper with a mass of 0.005 kg. It weighs about 0.05 N. Partway down, suppose the air pushes up on it with 0.04 N. Only 0.01 N is left, so its acceleration is $0.01 \div 0.005 = 2$ m/s². Now take a 1 kg steel ball. Even if the air pushed on it just as hard, 0.04 N is a tiny part of its 9.8 N, and its acceleration would still be almost 9.8. That is why the stone beats the leaf. For a light, spread-out thing, the air cancels most of its weight.
 
-**Which way is down?** Down means toward Earth's center, for the person standing there. In New Zealand a ball falls toward the ground, as it does in Spain, and the two balls move in nearly opposite directions through space. Up means away from the center. So up and down are directions **with respect to Earth**. Far from every planet and star, with nothing to pull you, there would be no up or down at all.
+**Which way is down?** On Earth, down means toward Earth's center, for the person standing there. On the Moon it means toward the Moon's center. In New Zealand a ball falls toward the ground, as it does in Spain, and the two balls move in nearly opposite directions through space. Up means away from the center. So up and down are directions **with respect to** the world you stand on. Far from every planet and star, with nothing to pull you, there would be no up or down at all.
 
 ## Play with it
 
@@ -94,7 +94,7 @@ Before each drop, say what the net force on each thing is made of. Then guess, t
 1. Drop the steel ball and the feather in air. Which one loses more of its weight to the air's push?
 2. Take the air away. The ball is 1000 times as heavy as the feather. Work out $F \div m$ for 1 kg and for 0.001 kg, then drop them.
 3. Drop flat paper and crumpled paper. Their weights are the same. Which force is different?
-4. In **Everything**, hang both things over the **Moon**. Each kilogram is pulled with 1.6 N there. Predict the acceleration, and whether mass matters now. Then drop them.
+4. Go to the last step, **Everything**, and choose **Moon**. Each kilogram is pulled with 1.6 N there. Predict the acceleration, and whether mass matters now. Then drop them.
 
 ### Without a screen
 
@@ -111,7 +111,7 @@ A 2 kg hammer and a 0.001 kg feather are dropped on the Moon. There is no air th
 1. Find the forces. With no air, the only force is weight, so the net force is the weight.
 2. The hammer: $2 \times 1.6 = 3.2$ N. The feather: $0.001 \times 1.6 = 0.0016$ N.
 3. Share each force over its own mass. The hammer: $3.2 \div 2 = 1.6$ m/s². The feather: $0.0016 \div 0.001 = 1.6$ m/s².
-4. They match, so the two land together. An Apollo 15 astronaut did this on the Moon in 1971, and they did.
+4. They match. Both start from rest at the same height, so the two land together. An Apollo 15 astronaut did this on the Moon in 1971, and they did.
 
 The hammer's mass is 2 kg on Earth and on the Moon. Only its weight changed, from 19.6 N to 3.2 N.
 
@@ -142,7 +142,7 @@ A friend says, "Gravity pulls a bowling ball much harder than a marble, so the b
 
 </details>
 
-Now a new case. A skydiver with a mass of 80 kg weighs 784 N. At one moment the air pushes up with 784 N. What is the net force, what is the acceleration, and is the skydiver still moving?
+Now a new case. A skydiver with a mass of 80 kg weighs 784 N. The faster they fall, the harder the air pushes, until it pushes up with 784 N. What is the net force, what is the acceleration, and is the skydiver still moving?
 
 <details><summary>Answer</summary>
 

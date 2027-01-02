@@ -58,7 +58,7 @@ You have met this mistake before, in [Why things fall](../05-space-and-gravity/0
 
 ## The idea
 
-**Energy of height.** To haul a cart up, the motor does work: its weight times the height. The weight is $mg$, where $m$ is the mass in kilograms and $g$ is 9.8 N for each kilogram. So at height $h$, in meters, the cart holds
+**Energy of height.** To haul a cart up, the motor does work: its weight times the height. The weight is $mg$, where $m$ is the mass in kilograms and $g$ is 9.8 N for each kilogram. Going up a slope takes a smaller force over a longer distance, and the work comes out the same. So at a height of $h$ meters above the lowest point, the cart holds
 
 $$E_\text{height} = mgh$$
 
@@ -71,9 +71,9 @@ $$E_\text{height} = mgh$$
 
 $$E_\text{motion} = \tfrac12 mv^2$$
 
-Here $v$ is the speed in m/s. The force and the distance have both dropped out. A short hard push and a long gentle one that reach the same speed hand over the same energy. The speed counts twice over, so going twice as fast takes **four** times the energy.
+Here $v$ is the speed in meters per second. The force and the distance have both dropped out. A short hard push and a long gentle one that reach the same speed hand over the same energy. The speed is squared, so going twice as fast takes **four** times the energy.
 
-**Put them together.** On a smooth track two forces act on the cart: its weight, and the push of the track. The track pushes at right angles to the way the cart moves, so it moves no distance along that push and does no work. Only gravity does. So whatever height energy the cart loses becomes motion energy. Starting from rest and dropping a height $h$:
+**Put them together.** Take a track with no friction, and no air. Two forces act on the cart: its weight, and the push of the track. Without friction a surface can only push straight out from itself, at right angles to the way the cart moves. The cart moves no distance along that push, so the track does no work. Nothing takes energy away and nothing adds any. So whatever height energy the cart loses becomes motion energy. Starting from rest, after a drop of $h$:
 
 $$mgh = \tfrac12 mv^2$$
 
@@ -81,15 +81,17 @@ There is an $m$ on both sides. Divide both by it:
 
 $$v^2 = 2gh$$
 
+To get $v$, find the number that gives this when multiplied by itself: its square root, the √ key on a calculator. If $v^2 = 16$, then $v = 4$.
+
 Read what that says.
 
-- **Mass is gone.** A full cart holds more height energy and needs just as many times more to reach each speed. Both carts arrive equally fast. This is the same reason that everything falls alike.
+- **Mass is gone.** A cart with twice the mass holds twice the height energy, and it takes twice the energy to reach any speed. So both carts arrive equally fast. This is the same reason that everything falls alike.
 - **Only the drop counts.** A steep track and a gentle one of the same height give the same speed at the bottom.
 - **Twice the drop isn't twice the speed.** It is twice the **energy**, and so twice $v^2$. The speed is only about 1.4 times as great. Twice the speed needs four times the drop.
 
-**How high can it climb?** At its highest the cart stops for an instant, with all its energy as height. The total hasn't changed, so that is the height it started from and no higher.
+**How high can it climb?** On a slope too tall to cross, the cart slows, stops for an instant, and rolls back. At that instant all its energy is height again. The total hasn't changed, so it is at the height it started from, and it can never be higher.
 
-**Friction** acts backward along the track, so it does take energy from the cart. That energy becomes heat in the wheels, the track, and the air. The total is still the same, but less is left for height and motion, so each hill the cart can manage is lower than the last.
+**Friction** acts backward along the track, so it does take energy from the cart. That energy becomes heat in the wheels, the track, and the air. The total is still the same, but less is left for height and motion, so the cart can't get back to its starting height, and the longer it rolls, the lower the hills it can cross.
 
 ## Play with it
 
@@ -103,7 +105,7 @@ Open the sim: [Roller coaster energy](../../../sims/energy-coaster/index.html) a
 4. Raise the middle hill to 7 m. Predict where the cart turns back, then release.
 5. Set friction to 0.05. Before you release, say which bar must grow. Where does the cart rest, and what do the bars add up to?
 
-At home, curve a strip of card or a length of foam pipe insulation cut in half, and roll a marble. Keep marbles away from small children, who can choke on them.
+At home, curve a strip of card or a length of foam pipe insulation cut in half, and roll a marble. It will be slower than $v^2 = 2gh$ says, because some of its energy goes into spinning. The height rule still holds: it never climbs above its start. Keep marbles away from small children, who can choke on them.
 
 ## Worked example
 
@@ -131,7 +133,7 @@ The same cart reaches the top of the 4 m hill.
 
 ## Say why
 
-Two carts start from rest at the top of the same smooth hill. One is empty and the other is full and has twice the mass. Explain why they reach the bottom at the same speed, even though one has twice the energy. Then compare.
+Two carts start from rest at the top of the same hill, with no friction. One is empty and the other is full and has twice the mass. Explain why they reach the bottom at the same speed, even though one has twice the energy. Then compare.
 
 <details><summary>Compare with a model answer</summary>
 
@@ -141,7 +143,7 @@ Two carts start from rest at the top of the same smooth hill. One is empty and t
 
 </details>
 
-Now a new case. A coaster is built inside a dome on the Moon, where $g$ is 1.6 N for each kilogram. A cart drops 5 m from rest with no friction. How fast is it going? Does it still climb back to its starting height?
+Now a new case. A coaster is built on the Moon, where there is no air and $g$ is 1.6 in place of 9.8. A cart drops 5 m from rest with no friction. How fast is it going? Does it still climb back to its starting height?
 
 <details><summary>Answer</summary>
 

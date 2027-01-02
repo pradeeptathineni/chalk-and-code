@@ -13411,7 +13411,7 @@
       "type": "prerequisite"
     },
     {
-      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "source": "physics.two-directions.splitting-an-arrow",
       "target": "physics.waves-and-sound.vibrations",
       "type": "prerequisite"
     },

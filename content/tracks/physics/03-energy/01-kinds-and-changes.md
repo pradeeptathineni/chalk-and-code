@@ -50,24 +50,24 @@ Now a puzzle. You drop a rubber ball from 2 m. It bounces back to 1.2 m, then lo
 
 "Energy gets used up."
 
-A battery goes flat and a ball stops bouncing, so it looks as if something vanishes. If that were true, it could vanish anywhere, by any amount, and nobody could ever predict how much. You are about to see why careful measuring says otherwise.
+A battery goes flat and a ball stops bouncing, so it looks as if something vanishes. But "used up" is a guess. Nobody has looked for the missing part yet. You are about to, with measurements.
 
 ## The idea
 
-**Start with something you can measure.** To lift an apple that weighs 1 N, you push up with 1 N while it rises. Raise it by 1 m and you have given it one **joule** (J) of energy. Twice the weight takes twice as much. So does twice the height.
+**Start with something you can measure.** **Energy** is an amount that can be stored, passed on, and changed in form. Lifting is a good way to measure it. To lift an apple that weighs 1 N steadily, you push up with 1 N while it rises. Raise it by 1 m and you have given it one **joule** (J) of energy. Two apples are the same job done twice, so they take 2 J. Raising one apple by 2 m is also that job twice, one meter after another, so it takes 2 J too.
 
 $$\text{energy to lift} = \text{weight} \times \text{height}$$
 
 With the weight in newtons and the height in meters, the answer is in joules. The next lesson, [Work and power](./04-work-and-power.md), uses the same rule for any force.
 
-**Energy** is an amount that can be stored, passed on, and changed in form. A joule is always the same size, whatever form it takes: enough to lift 1 N by 1 m.
+A joule is always the same size, whatever form it takes: enough to lift 1 N by 1 m.
 
 **Keep an account of the ball.** The ball weighs 0.5 N.
 
 | Moment | What you can measure | Energy |
 |---|---|---|
 | held at 2 m | $0.5 \times 2$ | 1.0 J, as height |
-| just before the floor | no height left, moving fast | 1.0 J, nearly all as motion |
+| just before the floor | no height left, moving fast | 1.0 J, as motion, apart from a very little lost to the air |
 | squashed, for an instant | no height, no motion | stored in the squashed rubber, and some already as heat |
 | top of the first bounce | $0.5 \times 1.2$ | 0.6 J, as height |
 
@@ -75,7 +75,7 @@ At the top of the bounce, 0.4 J is missing. Either it vanished, or it is somewhe
 
 **So look.** Where the ball hit, the rubber was squashed and sprang back, and rubber that is bent again and again gets warm. Squash players warm a new ball that way before a match. There was also a thud, which is sound. One bounce warms the ball by less than a hundredth of a degree, so nobody would notice. It has to be measured.
 
-**Somebody did measure.** In the 1840s James Joule let falling weights turn paddles in a tub of water. He worked out the energy the weights gave up, and measured how much the water warmed. Again and again the two matched: each time about 4.2 J had gone, one gram of water was one degree Celsius warmer. The missing energy was there, as heat, in the right amount.
+**Somebody did measure heat this way.** In the 1840s James Joule let falling weights turn paddles in a tub of water. He worked out the energy the weights gave up, and measured how much the water warmed. The two kept matching, and better as his methods improved. Today's figure is this: every 4.2 J that the weights give up warms one gram of water by one degree Celsius. The missing energy is there, as heat, in the right amount.
 
 Since then people have checked in every way they can think of: with fuel, light, electricity, living things, and atoms. Each time something seemed missing, it was found in another form or another place. That is why we trust this rule:
 
@@ -95,7 +95,7 @@ Here are the forms you'll meet most:
 | Light and sound | a lamp, a drum |
 | Electrical | current in a circuit |
 
-**Why things still seem to run out.** Heat spreads. The ball's 1 J ends up as a tiny warming of the ball, the floor, and the air. It all still exists, but it is too spread out to lift the ball again.
+**Why things still seem to run out.** A store such as a battery can run down, because its energy has gone elsewhere. And heat spreads. The ball's 1 J ends up as a tiny warming of the ball, the floor, and the air. It all still exists, but it is too spread out to lift the ball again.
 
 ## Play with it
 
@@ -116,7 +116,7 @@ Open the sim: [Energy chain](../../../sims/energy-chain/index.html)
 6. Predict what changes if you swap the lamp for a **Filament bulb**. Then swap it. Where did the missing light go?
 7. Choose **A cyclist** and the **Pedal generator**. How much light does the cyclist get from each kind of lamp?
 8. Keep the cyclist and choose the **Water turbine**. What does the sim say, and why?
-9. Try the **Heater**. Its second heat band is gone. Why doesn't a heater waste any of its electricity?
+9. Try the **Heater**. Its heat isn't shown as waste any more. Why not?
 10. Build any chain you like. Before you read its numbers, say what the amounts going out must add up to, and why.
 
 ## Worked example
@@ -124,8 +124,8 @@ Open the sim: [Energy chain](../../../sims/energy-chain/index.html)
 A 2 N toy is lifted 1.5 m onto a shelf. It falls off and lands on a cushion without bouncing. Follow the energy.
 
 1. Lifting gave it $2 \times 1.5 = 3$ J of height energy. That came from **chemical** energy in the food you ate.
-2. As it falls, height is lost and speed is gained: **height** becomes **motion**. Just before the cushion it has nearly 3 J of motion.
-3. It stops. Height is gone and motion is gone, so at first the account looks empty.
+2. As it falls it loses height and gains speed: **height** becomes **motion**. Just before the cushion it has about 3 J of motion.
+3. It stops. It now has no height and no motion, so at first the account looks empty.
 4. The total can't change, so something else gained about 3 J. What was pushed and squashed? The cushion and the air inside it.
 5. So the 3 J is now **heat** in the cushion, the toy, and the air, with a little sound on the way. A very good thermometer would find the cushion slightly warmer.
 
@@ -149,7 +149,7 @@ You ride a bicycle on a flat road, brake, and stop. Someone says, "The bike's en
 
 <details><summary>Compare with a model answer</summary>
 
-- The bike's motion energy became heat, mostly in the brakes, where the pads rub.
+- The brake pads rub on the wheel, and rubbing makes heat. The bike's motion energy became heat, mostly there.
 - Energy changes form or moves but the total stays the same, so what the bike lost, something else gained.
 - To test it, measure the temperature of the brake before and after a few hard stops. It goes up.
 

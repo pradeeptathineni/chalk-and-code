@@ -24,7 +24,7 @@ estimatedMinutes: 35
 
 ## From earlier lessons
 
-- From [Vibrations: back and forth, on time](./01-vibrations.md), unit 7: a vibration needs a pull back to the middle. Frequency is the number of cycles each second, and amplitude is how far it moves from the middle.
+- From [Vibrations: back and forth, on time](./01-vibrations.md), unit 7: a vibration needs a pull back to the middle. Frequency is the number of cycles each second, in hertz (Hz), and amplitude is how far it moves from the middle.
 - From [Why a swing keeps time: springs and pendulums](./05-why-a-swing-keeps-time.md), unit 7: on a spring, more mass means a slower bounce and a stiffer spring means a faster one.
 - From [Force, mass and acceleration](../02-pushes-and-pulls/03-force-mass-acceleration.md), unit 3: net force = mass × acceleration, so $a = F \div m$.
 
@@ -38,7 +38,7 @@ More. The stiffer spring pulls back harder on the same mass, so the acceleration
 
 ## Start here
 
-First, one from daily life. A ruler hangs far off a table and you flick it. You pull most of it back onto the table and flick again. Does the note go up or down?
+First, one from daily life. How high or low a note sounds is its **pitch**. A ruler hangs far off a table and you flick it. You pull most of it back onto the table and flick again. Does the note go up or down?
 
 <details><summary>Answer</summary>
 
@@ -58,19 +58,19 @@ It depends on **what vibrates**. Tapping shakes the glass and water together, an
 
 ## The idea
 
-A higher frequency is heard as a higher **pitch**, and a bigger amplitude as a louder note. So to raise the pitch, you have to make something go back and forth more times each second.
+A higher frequency is heard as a higher pitch, and a bigger amplitude as a louder sound. So to raise the pitch, you have to make something go back and forth more times each second.
 
-**Two questions settle it.** What pulls it back, and how hard? How much mass has to move? By $a = F \div m$, a harder pull back or less mass gives a greater acceleration. The thing returns sooner, so there are more cycles each second.
+**Two questions settle it.** What pulls it back, and how hard? How much mass has to move? By $a = F \div m$, a harder pull back or less mass gives a greater acceleration. Moved the same distance to one side, the thing returns sooner, so there are more cycles each second.
 
 **A string.** Pluck it and it is pushed to one side. Its tightness, called **tension**, pulls it straight again.
 
 - **Tighter:** the same bend is pulled straight harder. More force on the same mass, so a higher note.
 - **Thinner:** each centimeter has less mass. The same force on less mass, so a higher note.
-- **Shorter:** a bend runs along the string to the end, bounces, and comes back, and one cycle is one trip there and back. The bend travels at the same speed on a short string, because the tension and the mass of each centimeter are the same. Half the length is half the trip, so twice as many trips each second.
+- **Shorter:** plucking makes a bend. The bend runs along the string, bounces off the end, and comes back, and each time it gets back the string has the shape it started with. So one cycle is one trip there and back. The simulation below shows this slowly. The bend travels at the same speed on a short string, because the tension and the mass of each centimeter are the same. Half the length is half the trip, so twice as many trips each second.
 
-<details><summary>Work it out: how much tighter is an octave?</summary>
+<details><summary>Work it out: how much tighter for twice the frequency?</summary>
 
-A bend travels along a string at a speed of $\sqrt{\text{tension} \div \text{mass of each meter}}$. That gives m/s when the tension is in newtons and the mass of each meter is in kilograms.
+A bend travels faster on a tighter string and slower on a heavier one. Measured exactly, its speed is $\sqrt{\text{tension} \div \text{mass of each meter}}$, in m/s when the tension is in newtons and the mass of each meter is in kilograms.
 
 One cycle is a trip of twice the length, so
 
@@ -80,13 +80,13 @@ To double the frequency you need twice the speed. Because of the square root, th
 
 </details>
 
-**A ruler over a table edge.** The bent ruler pulls itself straight. A shorter part is stiffer, so it pulls back harder, and there is less of it to move. Both raise the note.
+**A ruler over a table edge.** The bent ruler pulls itself straight. To move its end 1 cm, you have to bend a short part much more sharply than a long part, so it pulls back harder. There is also less of it to move. Both raise the note.
 
-**Blowing across a bottle.** Now the air vibrates. The plug of air in the neck is the mass. The air trapped below it is the spring: push the plug in and the air below is squeezed and pushes it back out. Add water and there is less air below. The same small push now squeezes it by a larger share, so it pushes back harder. It is a stiffer spring with the same plug to move, and the note is **higher**.
+**Blowing across a bottle.** Now the air vibrates. Your breath slips in and out at the edge of the opening and keeps it going. The plug of air in the neck is the mass. The air trapped below it is the spring: push the plug in and the air below is squeezed and pushes it back out. Add water and there is less air below. Push the plug in by the same small amount, and a small space is squeezed more than a large one: losing 1 spoonful out of 10 is a bigger squeeze than 1 out of 100. So the air pushes back harder. It is a stiffer spring with the same plug to move, and the note is **higher**.
 
 **Tapping the same bottle.** Now the glass vibrates, and it has to drag the water with it. More water means more mass, and the glass is no stiffer. The note is **lower**.
 
-**Loudness** is a separate matter. It depends on the amplitude, and on how much air the thing can push. A thin string on its own moves very little air. Stretch it over a box and the box vibrates too, pushing much more.
+**Loudness** is a separate matter. Pluck harder and the amplitude is bigger, so the sound is louder. The period hardly changes, as with a mass on a spring, so the pitch stays the same. Loudness also depends on how much air the thing can push. A thin string on its own moves very little air. Stretch it over a box and it shakes the top of the box, which is wide and pushes much more air. The box adds no energy of its own. It passes the energy of the pluck to the air faster, so the sound is louder and dies away sooner.
 
 ## Play with it
 
@@ -103,7 +103,7 @@ Then stretch a string on screen, where you can see what a plucked string is too 
 Open the sim: [String lab](../../../sims/string-lab/index.html)
 
 4. Press **Flick the end once** and watch the bend cross and come back. Predict what more **Tension** does to the time it takes, then raise it and flick again.
-5. Press **Shake steadily** and move **Shakes each second** slowly upward from 0.5. At most rates the string only shivers. Find the rate where it swings wide in one loop. That is this string's own note, slowed down so you can see it.
+5. Press **Shake steadily** and move **Shakes each second** slowly upward from 0.5. At most rates the string only shivers. Find the rate where it swings wide in one loop. That is this string's lowest note, slowed down so you can see it.
 6. Raise **Tension**. Will the one-loop rate be higher or lower now? Say why, then find it. That is a guitar's tuning peg.
 
 Pluck gently and away from your eyes. Use a plastic ruler that won't splinter, and don't share a bottle you have blown across without washing it.

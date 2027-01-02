@@ -45,12 +45,12 @@ It keeps changing. You already know this one.
 
 </details>
 
-Whirl a ball around on a string, in a level circle. Now the string breaks.
+A ball on a string slides round and round on a smooth, level table. You look down on it from above. Now the string breaks.
 
 Which way does the ball go?
 
 1. Straight out, directly away from your hand.
-2. Straight on, along the edge of the circle at the point where it was.
+2. Straight on, the way it was moving at that instant.
 3. On around in a curve for a while.
 
 Choose one. You will test it in a moment.
@@ -78,16 +78,16 @@ In the car, your body is trying to go straight on, with respect to the road. The
 | top of the circle | 3 m/s to the left |
 | a quarter turn later, at the left side | 3 m/s down |
 
-What was added to the first arrow to make the second? The leftward 3 had to be cancelled, which takes 3 to the right. And 3 down had to appear. So the change points right and down. Halfway between those two moments the ball was at the upper left, and from there, right and down is toward the **center**. Try any two nearby moments and you get the same answer: the velocity changes toward the center.
+What change turns the first arrow into the second? Take it part by part. The leftward 3 had to become 0, which is a change of 3 to the right. The downward part had to go from 0 to 3, which is a change of 3 down. So the change points right and down. Halfway between those two moments the ball was at the upper left, and from there, right and down is toward the **center**. The circle looks the same from every side, so the same holds wherever you start: the velocity changes toward the center.
 
 An acceleration toward the center is called **centripetal**, which means center-seeking.
 
 **How big is it?** Two things decide how much the arrow changes each second.
 
 - How **long** the arrow is. That is the speed, $v$. Swinging a long arrow round changes it more than swinging a short one by the same angle.
-- How **quickly** the arrow turns. The arrow makes one full turn on every lap. Go faster and laps come quicker. Make the circle bigger and they come slower. So it turns at a rate that goes as $v \div r$, where $r$ is the radius, the distance to the center.
+- How **quickly** the arrow turns. The arrow makes one full turn on every lap. Go faster and laps come quicker. Make the circle bigger and they come slower. So the arrow turns in step with $v \div r$, where $r$ is the radius, the distance to the center.
 
-Multiply the two, and the speed comes in twice:
+An arrow twice as long changes twice as much, and an arrow turning three times as quickly changes three times as much. So the two multiply, and the speed comes in twice:
 
 $$a = v \times \frac{v}{r} = \frac{v^2}{r}$$
 
@@ -95,17 +95,19 @@ $$a = v \times \frac{v}{r} = \frac{v^2}{r}$$
 
 Call the time for one lap $T$.
 
-1. On one lap the ball travels once round a circle of radius $r$. So $v = 2\pi r \div T$.
+1. On one lap the ball travels once round a circle of radius $r$. The distance round a circle is $2\pi$ times its radius, with $\pi \approx 3.14$. So $v = 2\pi r \div T$.
 2. Now draw every velocity arrow from one single point. On one lap the arrow's tip also goes once round a circle, and the radius of that circle is the arrow's length, $v$. How fast the tip moves is how fast the velocity changes, which is the acceleration. So $a = 2\pi v \div T$.
-3. Step 1 says $2\pi \div T = v \div r$. Put that into step 2: $a = v \times v \div r = v^2 \div r$.
+3. Divide both sides of step 1 by $r$: $2\pi \div T = v \div r$. Put that into step 2: $a = v \times v \div r = v^2 \div r$.
 
 </details>
 
-**Now use F = m × a.** That gives the acceleration. The net force that causes it is the mass times that:
+**Now use F = m × a.** You have the acceleration, $v^2 \div r$. The net force that causes it is the mass times that:
 
 $$F = ma = \frac{m v^2}{r}$$
 
 Here $m$ is in kilograms, $v$ in m/s, $r$ in meters, and $F$ comes out in newtons, pointing toward the center.
+
+Change one thing at a time:
 
 - Twice the speed needs **four** times the force: an arrow twice as long, turning twice as quickly.
 - Half the radius needs twice the force. The circle is half as long, so at the same speed the arrow turns twice as quickly.
@@ -122,7 +124,7 @@ Here $m$ is in kilograms, $v$ in m/s, $r$ in meters, and $F$ comes out in newton
 
 A path that gravity bends round a world is called an **orbit**. You will work one out in [Orbits](../05-space-and-gravity/02-orbits.md).
 
-**When the force stops**, so does the turning. The net force is zero, so the ball keeps the velocity it had at that instant and goes straight, along the line that just touches the circle there. That line is called the **tangent**.
+**When the force stops**, so does the turning. Seen from above, nothing pulls the ball sideways any more, so it keeps the velocity it had at that instant and goes straight, along the line that just touches the circle there. That line is called the **tangent**.
 
 ## Play with it
 
@@ -130,22 +132,22 @@ A path that gravity bends round a world is called an **orbit**. You will work on
 
 Open the sim: [Whirl](../../../sims/whirl/index.html) and press **Everything**.
 
-1. Beside **I predict it goes**, press your choice from Start here. Then press **Cut the string**. Were you right? What was the net force on the ball after the cut?
-2. Tie it again. Watch the two arrows as the ball goes round: the green one is velocity, the pink one is the pull. What angle is always between them? Why can a pull at that angle turn the ball without speeding it up?
+1. Beside **I predict it goes**, press your choice from Start here. Then press **Cut the string**. Were you right? After the cut, what is the net force on the ball along the table?
+2. Tie it again. Watch the two arrows as the ball goes round: the green one is velocity, the pink one is the pull. What angle is always between them? A pull forward would speed the ball up and a pull backward would slow it. This pull does neither, so it only turns it.
 3. Read **Pull in the string** at 2 m/s. Use $mv^2 \div r$ to predict it at 4 m/s, then set **Speed** to 4 and check.
 4. Keep 4 m/s. Predict the pull when **String length** goes from 0.5 m to 1 m, then check.
 5. Double **Mass of the ball** from 0.2 kg to 0.4 kg. Which changes, the pull or the acceleration? Say why before you look.
-6. This string breaks at 30 N. Use the 0.5 kg ball on a 0.2 m string. Work out the speed at which it should snap. Then raise the speed step by step and see.
+6. This string breaks at 30 N. Use the 0.5 kg ball on a 0.2 m string. Work out the pull at 3 m/s and at 4 m/s. Between which two speeds should it snap? Raise the speed step by step and see.
 
 ## Worked example
 
-A 1000 kg car takes a bend of radius 50 m at a steady 15 m/s. How much friction do the tires have to supply? What if it takes the same bend at 30 m/s?
+A 1000 kg car takes a level bend of radius 50 m at a steady 15 m/s. How much friction do the tires have to supply? What if it takes the same bend at 30 m/s?
 
 1. Find the acceleration first, from the turning: $a = v^2 \div r = 15^2 \div 50 = 225 \div 50 = 4.5$ m/s², toward the center of the bend.
 2. Then the net force that causes it: $F = ma = 1000 \times 4.5 = 4500$ N, toward the center. The only sideways force on the car is friction, so friction has to be 4500 N.
 3. At 30 m/s: $a = 30^2 \div 50 = 900 \div 50 = 18$ m/s², so $F = 1000 \times 18 = 18{,}000$ N.
 
-Twice the speed, four times the grip needed. An ordinary dry road gives a car this heavy less than 10,000 N, so at 30 m/s the car can't hold the bend. It leaves the curve and slides wide.
+Twice the speed, four times the grip needed. On a level, dry road, ordinary tires can grip with a force about as big as the car's weight at most, here about 9800 N. So at 30 m/s the car can't hold the bend. It leaves the curve and slides wide.
 
 ## Your turn (faded example)
 
