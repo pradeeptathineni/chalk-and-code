@@ -70,7 +70,7 @@ Each step down in the exponent, the small raised number, divides by the base, so
 
 After 2 comes 1, so $2^0 = 1$. Nobody decided that. It is the only value that keeps the pattern going.
 
-**The division rule agrees.** $2^3 \div 2^3$ is a number divided by itself, which is 1. The rule says subtract the exponents: $2^{3-3} = 2^0$. So $2^0$ has to be 1. The same argument works for any base except 0.
+**The division rule agrees.** $2^3 \div 2^3$ is a number divided by itself, which is 1. The rule says subtract the exponents: $2^{3-3} = 2^0$. So $2^0$ has to be 1. The same argument works for any base except 0. Zero is left out because you can't divide by 0.
 
 **Negative exponents.** Keep dividing and the pattern runs on below 1. A negative exponent means "divide by that many":
 

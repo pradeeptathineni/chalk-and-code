@@ -6,7 +6,7 @@ level: 3
 tags: [physics, waves, sound, doppler, pitch, speed]
 track: physics
 unit: waves-and-sound
-prerequisites: [physics.waves-and-sound.vibrations, physics.waves-and-sound.echoes, physics.motion.relative-velocity]
+prerequisites: [physics.waves-and-sound.vibrations, physics.waves-and-sound.echoes, physics.motion.relative-velocity, invisible-world.waves.measuring-waves]
 sims: [doppler]
 sources: []
 audience: ["grades 6–8 and up"]
@@ -24,6 +24,7 @@ estimatedMinutes: 40
 - From [Vibrations: back and forth, on time](./01-vibrations.md), unit 7: frequency is cycles each second.
 - From [Echoes: timing sound](./03-echoes.md), unit 7: sound takes time to travel, at a speed set by the air.
 - From [Relative velocity: crossing a river](../01-motion/05-relative-velocity.md), unit 4: a velocity always means relative to something, so name what.
+- From [Measuring waves: amplitude, wavelength, frequency and speed](../../invisible-world/03-waves/02-measuring-waves.md), unit 11 of Electromagnetism: speed = wavelength × frequency.
 
 500 waves reach you in one second. What frequency do you hear?
 
@@ -68,6 +69,8 @@ Distance changes the loudness, not the pitch. An ambulance driving straight at y
 For a source moving at speed $v$:
 
 $$\text{heard ahead} = \text{sent} \times \frac{340}{340 - v} \qquad \text{heard behind} = \text{sent} \times \frac{340}{340 + v}$$
+
+Here is why. The time between two waves is $1 \div \text{sent}$ seconds. In that time the first wave travels $340 \div \text{sent}$ meters, and the source follows it by $v \div \text{sent}$ meters. So ahead, the wavelength is $(340 - v) \div \text{sent}$, and behind it is $(340 + v) \div \text{sent}$. The waves arrive at 340 m/s, so the frequency heard is 340 divided by the wavelength.
 
 **As it passes.** Standing beside the road, you first have the source coming nearly straight at you, then crossing in front of you, then going nearly straight away. So the pitch slides from the high value, through the true pitch, to the low value. The closer you stand to its path, the more sudden the slide.
 

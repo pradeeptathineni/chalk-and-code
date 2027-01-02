@@ -65,6 +65,8 @@ Let the ball fall many times. The landings have an **average** and a **spread**.
 - About two landings in three fall within one spread of the average.
 - Nearly all fall within two spreads.
 
+This holds when most results bunch near the average and fewer land farther out on either side, as these do.
+
 So here is the rule, set in advance: **the prediction holds if it sits within two spreads of the average landing.** If it sits farther out than that, something in the thinking was wrong, and the interesting work is finding what.
 
 A miss you can explain teaches more than a hit.
@@ -113,7 +115,7 @@ The energy rule wasn't wrong. It was applied to a ball as if it were a block.
 
 ## Your turn (faded example)
 
-A hollow ball keeps even more of its energy in spin: two parts in five, leaving three in five for travel. Release height 20 cm, so $2 g h \approx 3.92$.
+A hollow ball keeps even more of its energy in spin, because its mass is farther from its center and has to move faster as it turns. The share is two parts in five, leaving three in five for travel. Release height 20 cm, so $2 g h \approx 3.92$.
 
 1. $v = \sqrt{\tfrac{3}{5} \times 3.92} = \sqrt{\square} \approx \square$ m/s
 2. Reach $= \square \times 0.404 \approx \square$ m

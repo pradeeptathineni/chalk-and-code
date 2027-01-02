@@ -82,7 +82,7 @@ and the mark sitting at distance 0.778 is 6. Adding lengths multiplied the numbe
 2. Find $b$ on C.
 3. Read D directly underneath: that is $a \times b$.
 
-**How to divide.** Run it backwards. Put $b$ on C over the number on D that you want to divide. Look under C's 1: there is the answer.
+**How to divide.** Run it backwards. Put $b$ on C over the number on D that you want to divide. Look under C's 1: there is the answer. This takes one length away from another, which subtracts the exponents, and that divides.
 
 **What it was for.** William Oughtred put two such scales side by side in the 1620s, a few years after John Napier published the idea of logarithms. For about 350 years, until pocket calculators arrived in the 1970s, engineers, navigators, and scientists did their multiplying this way. It gives about three digits, which was enough to build bridges and aim rockets. The user keeps track of the decimal point with scientific notation: for $230 \times 0.04$, work out $2.3 \times 4 = 9.2$ on the rule and $10^2 \times 10^{-2} = 10^0$ in your head.
 
@@ -96,7 +96,7 @@ Try this:
 1. In **Add**, work out $6 + 7$ with the rulers. Then read it backwards as a subtraction.
 2. In **Multiply**, set C's 1 over 2 and look at 3, 4, and 5 on C. You have the whole two-times table at once, without moving anything. Why?
 3. Work out $2.5 \times 3.2$. Then use the same setting to read $8 \div 3.2$.
-4. Work out $4 \times 5$. The sim's lower scale carries on past 10, so the answer is there to read. On a real rule, and on the paper strips below, both scales stop at 10 and the answer runs off the end. The fix: put C's 10 over the 4 instead of C's 1, and read under C's 5. It shows 2, and your estimate tells you that means 20.
+4. Work out $4 \times 5$. The sim's lower scale carries on past 10, so the answer is there to read. On a real rule, and on the paper strips below, both scales stop at 10 and the answer runs off the end. The fix: put C's 10 over the 4 instead of C's 1, and read under C's 5. It shows 2, and your estimate tells you that means 20. Moving C back by its whole length divides by 10, so only the decimal point changes.
 
 Then make one: print or draw two strips with marks at these fractions of the strip's length for 1 to 10: 0, 0.301, 0.477, 0.602, 0.699, 0.778, 0.845, 0.903, 0.954, 1. Slide one along the other and multiply.
 

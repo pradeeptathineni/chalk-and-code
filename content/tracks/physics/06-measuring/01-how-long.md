@@ -61,7 +61,7 @@ But your eye is poor at judging *how far* between two lines something sits, and 
 
 **Reading a ruler well.** Three habits get all a ruler can give:
 
-- **Look straight down.** View the mark from one side and the edge seems to shift against the scale. This is called parallax. Put your eye directly over what you are reading.
+- **Look straight down.** View the mark from one side and the edge seems to shift against the scale. This is called parallax. It happens because the marks and the edge sit at slightly different heights, so a slanted look lines the edge up with a different mark. Put your eye directly over what you are reading.
 - **Don't trust the end.** The first few millimeters of an old ruler are worn. Line the object up with the 10 mm mark and subtract 10 from what you read.
 - **Judge the last digit, and say so.** Between two marks you can honestly tell "nearer this one," "nearer that one," or "about the middle." That is half a millimeter, and it is as fine as a millimeter ruler goes.
 

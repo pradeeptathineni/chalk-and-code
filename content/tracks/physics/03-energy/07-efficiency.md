@@ -51,7 +51,7 @@ Two lamps are equally bright. One takes 40 joules each second and the other take
 
 It feels right because you can't use it again, and "wasted" sounds like "gone".
 
-It is not gone. It went somewhere you didn't want it, mostly as heat spread thinly into the room and the air.
+It is not gone. It went somewhere you didn't want it, mostly as heat spread thinly into the room and the air. Moving parts rub, and current warms the wires it passes through. That warmth flows into the cooler surroundings, and once it is spread thinly it is very hard to gather and use again.
 
 ## The idea
 

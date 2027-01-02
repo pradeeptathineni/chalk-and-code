@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electricity, multimeter, measurement, voltage, current, tools]
 track: electricity
 unit: voltage-current-resistance
-prerequisites: [electricity.voltage-current-resistance.ohms-law, electricity.series-and-parallel.series, electricity.series-and-parallel.parallel]
+prerequisites: [electricity.voltage-current-resistance.ohms-law, electricity.series-and-parallel.series, electricity.series-and-parallel.parallel, electricity.series-and-parallel.breakers-and-safety]
 sims: [meter-bench]
 sources:
   - { title: "OpenStax College Physics 2e, 21.4 DC Voltmeters and Ammeters", url: "https://openstax.org/books/college-physics-2e/pages/21-4-dc-voltmeters-and-ammeters", license: "CC-BY-4.0", use: reference }
@@ -26,6 +26,7 @@ estimatedMinutes: 35
 - From [Ohm's law](./02-ohms-law.md), unit 5: voltage = current × resistance.
 - From [Bulbs in series](../03-series-and-parallel/01-series.md), unit 4: parts in one loop carry one current and share the voltage.
 - From [Bulbs in parallel](../03-series-and-parallel/02-parallel.md), unit 4: another path beside a part adds current.
+- From [Breakers, fuses and staying safe](../03-series-and-parallel/03b-breakers-and-safety.md), unit 4: a fuse holds a thin strip that melts when the current is too high.
 
 You add a second path beside a resistor. Does the total resistance go up or down?
 
@@ -87,7 +88,7 @@ That is what makes the amps setting dangerous. A meter set to amps is nearly a p
 
 ### Ohms: power off
 
-Set to ohms, the meter pushes a small current of its own through the part and reads the voltage it takes. If the circuit's own battery is still connected, the meter is reading a mixture and the number means nothing. Switch off, and lift one end of the part out of the circuit if other parts are joined to it.
+Set to ohms, the meter pushes a small current of its own through the part and reads the voltage it takes. If the circuit's own battery is still connected, the meter is reading a mixture and the number means nothing. Switch off, and lift one end of the part out of the circuit if other parts are joined to it. Otherwise the meter's current also goes through those parts, and you read them too.
 
 Most meters also have a setting that beeps when the two leads are joined by a good path. It is the fastest way to find a broken wire.
 
@@ -112,7 +113,7 @@ Try this:
 A meter of 10 MΩ measures the voltage across the lower of two 10 MΩ resistors in series on a 9 V battery. What does it read?
 
 1. **Before the meter:** two equal resistors share the voltage equally. 4.5 V across each.
-2. **With the meter:** the meter sits beside the lower resistor. Two equal resistances side by side act as half of one: 5 MΩ.
+2. **With the meter:** the meter sits beside the lower resistor. Two equal resistances side by side act as half of one: 5 MΩ. Two equal paths let through twice the current.
 3. **The share now:** the loop is 10 MΩ and then 5 MΩ, 15 MΩ in all. The lower part has 5 out of 15, a third.
 4. **The reading:** a third of 9 V is 3 V.
 
