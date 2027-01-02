@@ -43,7 +43,7 @@ new p5((p) => {
     if (SimKit.keepWords && !p.wordsFloor) SimKit.keepWords(p);
     p.textFont("Helvetica");
     p.noLoop();
-    document.getElementById("hint").textContent = "Each dot is one value. The box holds the middle half of them. Add a very large or small value: what moves, and what barely does?";
+    document.getElementById("hint").textContent = "Each dot is one value. The box holds the middle half of them. Tap the line to add a value, or drag a dot. What moves, and what barely does?";
     for (const [k, set] of Object.entries(SETS)) setButtons[k] = SimKit.button(document.getElementById("modes"), { label: set.label, onClick: () => load(k) });
     extra = SimKit.slider(document.getElementById("controls"), { label: "A new value", min: 0, max: 20, step: 1, value: 18, digits: 0, onChange: () => {} });
     const buttons = document.getElementById("buttons");
@@ -57,6 +57,39 @@ new p5((p) => {
     } });
     SimKit.button(buttons, { label: "Take away the last one added", onClick: () => { if (values.length > SETS[key].values.length) values.pop(); else say("Only the values you added can be taken away."); refresh(); } });
     SimKit.button(buttons, { label: "Start over", onClick: () => load(key) });
+    // Tap the line to add a value there; drag any dot to move it and watch the box follow
+    const el = stage.querySelector("canvas");
+    let grab = null, moved = false;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * p.width) / box.width, ((e.clientY - box.top) * p.height) / box.height]; };
+    const value = (x) => Math.round(Math.max(SETS[key].lo, Math.min(SETS[key].hi, SETS[key].lo + ((x - 28) / (p.width - 56)) * (SETS[key].hi - SETS[key].lo))));
+    const spot = (v) => 28 + ((v - SETS[key].lo) / (SETS[key].hi - SETS[key].lo)) * (p.width - 56);
+    const nearest = (e) => {
+      const [x, y] = at(e);
+      if (y < p.height - 130 || y > p.height - 44) return null;
+      let best = null;
+      values.forEach((v, i) => { const d = Math.abs(spot(v) - x); if (d < 14 && (best === null || d < Math.abs(spot(values[best]) - x))) best = i; });
+      return best;
+    };
+    el.addEventListener("pointerdown", (e) => { moved = false; grab = nearest(e); if (grab !== null) el.setPointerCapture(e.pointerId); });
+    el.addEventListener("pointermove", (e) => {
+      if (grab === null) return;
+      const v = value(at(e)[0]);
+      if (v === values[grab]) return;
+      moved = true;
+      values[grab] = v;
+      say(`You moved a value to ${show(v)}. The median is ${show(five()[2])} and the mean ${show(values.reduce((a, b) => a + b, 0) / values.length)}.`);
+      refresh();
+    });
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => (grab = null));
+    el.addEventListener("touchstart", (e) => nearest(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => grab !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("click", (e) => {
+      const [x, y] = at(e);
+      if (moved || nearest(e) !== null || y < p.height - 130 || y > p.height - 20 || values.length >= 30) return;
+      values.push(value(x));
+      say(`Added ${show(values[values.length - 1])}.`);
+      refresh();
+    });
     readouts = SimKit.readouts(document.getElementById("readouts"), { a: "Median", b: "Quartiles", c: "Middle half is", d: "Range", e: "Mean" });
     load(key);
   };

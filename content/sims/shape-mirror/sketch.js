@@ -46,7 +46,7 @@ function refresh() {
   for (const k of ["shape", "fits", "lines", "turns"]) readouts.row(k).style.display = fold ? "" : "none";
   for (const k of ["polygon", "triangles", "sum", "each"]) readouts.row(k).style.display = fold ? "none" : "";
   document.getElementById("hint").textContent = fold
-    ? "Fold the shape along the dashed line. If every corner lands on a corner, the line is a line of symmetry."
+    ? "Drag the dashed line round, and fold the shape along it. If every corner lands on a corner, the line is a line of symmetry."
     : "Lines from one corner cut a polygon into triangles. Each triangle's angles add to 180°.";
   if (fold) {
     readouts.set("shape", M.shape(key).name);
@@ -76,6 +76,29 @@ new p5((p) => {
     if (SimKit.keepWords) SimKit.keepWords(p, 13);
     p.textFont("Helvetica");
     p.frameRate(12);
+    // Grab the dashed line anywhere away from its middle and swing it round
+    const el = stage.querySelector("canvas");
+    let held = false;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width - CX, CY - ((e.clientY - box.top) * W) / box.width]; };
+    const angle = (e) => { const [x, y] = at(e); return Math.round(((Math.atan2(y, x) * 180) / Math.PI + 360) % 180) % 180; };
+    const onLine = (e) => {
+      if (view !== "fold") return false;
+      const [x, y] = at(e), apart = Math.abs(((angle(e) - tilt + 270) % 180) - 90);
+      return Math.hypot(x, y) > 40 && apart < 14;
+    };
+    const move = (e) => {
+      let deg = angle(e);
+      // Settle onto a line of symmetry when the finger comes close to one
+      for (const line of M.lines(key)) if (Math.abs(((line - deg + 270) % 180) - 90) <= 3) deg = line;
+      tilt = deg;
+      sliders.tilt.set(deg);
+      refresh();
+    };
+    el.addEventListener("pointerdown", (e) => { if (!onLine(e)) return; held = true; el.setPointerCapture(e.pointerId); });
+    el.addEventListener("pointermove", (e) => held && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => (held = false));
+    el.addEventListener("touchstart", (e) => onLine(e.touches[0]) && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held && e.preventDefault(), { passive: false });
     const views = document.getElementById("views");
     viewBtns = [["fold", "Fold lines"], ["angles", "Angle sums"]].map(([name, label]) =>
       SimKit.button(views, {

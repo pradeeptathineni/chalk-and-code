@@ -16,6 +16,7 @@ let shape = START.map(([x, y]) => ({ x, y }));
 let moves = [];
 let factor = 1; // every length in the image is this many times the original
 let dx, dy, grow, readouts;
+let target = null; // corners to move the shape onto
 
 new p5((p) => {
   window.addEventListener("chalk-theme-change", () => p.redraw());
@@ -28,7 +29,8 @@ new p5((p) => {
     const next = shape.map(rule);
     if (next.some((q) => Math.abs(q.x) > 12 || Math.abs(q.y) > 8)) return say("That would leave the grid. Try a smaller move, or start over.");
     shape = next; factor *= k; moves.push(name);
-    say(`Moves so far: ${moves.join(", then ")}.`);
+    const there = target && shape.every((q, i) => Math.abs(q.x - target[i].x) < 1e-9 && Math.abs(q.y - target[i].y) < 1e-9);
+    say(there ? `On the target in ${moves.length} move${moves.length === 1 ? "" : "s"}: ${moves.join(", then ")}.` : `Moves so far: ${moves.join(", then ")}.`);
     refresh();
   }
 
@@ -38,7 +40,7 @@ new p5((p) => {
     if (SimKit.keepWords && !p.wordsFloor) SimKit.keepWords(p);
     p.textFont("Helvetica");
     p.noLoop();
-    document.getElementById("hint").textContent = "The blue shape is the original. Each button moves the pink image. Watch what happens to corner A, the side lengths, and the area.";
+    document.getElementById("hint").textContent = "The blue shape is the original. Each button moves the pink image, and you can drag it to slide it. Watch what happens to corner A, the side lengths, and the area.";
     const controls = document.getElementById("controls"), buttons = document.getElementById("buttons");
     dx = SimKit.slider(controls, { label: "Slide across", min: -6, max: 6, step: 1, value: 3, digits: 0 });
     dy = SimKit.slider(controls, { label: "Slide up", min: -6, max: 6, step: 1, value: -2, digits: 0 });
@@ -49,6 +51,43 @@ new p5((p) => {
     SimKit.button(buttons, { label: "Quarter turn about O", onClick: () => move("quarter turn about O", (q) => ({ x: -q.y, y: q.x })) });
     SimKit.button(buttons, { label: "Enlarge about O", onClick: () => move(`enlarge by ${num(grow.value())}`, (q) => ({ x: q.x * grow.value(), y: q.y * grow.value() }), grow.value()) });
     SimKit.button(buttons, { label: "Start over", onClick: () => { shape = START.map(([x, y]) => ({ x, y })); moves = []; factor = 1; say(""); refresh(); } });
+    SimKit.button(buttons, { label: "Give me a target", onClick: () => {
+      // A flip or a turn followed by a slide, so the target can always be reached
+      const turns = [(q) => q, (q) => ({ x: q.x, y: -q.y }), (q) => ({ x: -q.x, y: q.y }), (q) => ({ x: -q.y, y: q.x })];
+      let next;
+      do {
+        const turn = turns[Math.floor(Math.random() * turns.length)], ax = Math.floor(Math.random() * 13) - 6, ay = Math.floor(Math.random() * 13) - 6;
+        next = START.map(([x, y]) => turn({ x, y })).map((q) => ({ x: q.x + ax, y: q.y + ay }));
+      } while (next.some((q) => Math.abs(q.x) > 8 || Math.abs(q.y) > 7) || next.every((q, i) => q.x === START[i][0] && q.y === START[i][1]));
+      target = next;
+      shape = START.map(([x, y]) => ({ x, y })); moves = []; factor = 1;
+      say("Move the shape onto the dashed target, corner A to corner A.");
+      refresh();
+    } });
+    // Drag the image to slide it by whole squares
+    const el = stage.querySelector("canvas");
+    let grab = null;
+    const at = (e) => { const box = el.getBoundingClientRect(); const u = p.width / (2 * span + 1); return [(((e.clientX - box.left) * p.width) / box.width - p.width / 2) / u, (p.height / 2 - ((e.clientY - box.top) * p.height) / box.height) / u]; };
+    const onShape = (e) => { const [x, y] = at(e); const xs = shape.map((q) => q.x), ys = shape.map((q) => q.y); return x > Math.min(...xs) - 0.6 && x < Math.max(...xs) + 0.6 && y > Math.min(...ys) - 0.6 && y < Math.max(...ys) + 0.6; };
+    el.addEventListener("pointerdown", (e) => { if (!onShape(e)) return; grab = { from: at(e), was: shape, by: [0, 0] }; el.setPointerCapture(e.pointerId); });
+    el.addEventListener("pointermove", (e) => {
+      if (!grab) return;
+      const [x, y] = at(e), by = [Math.round(x - grab.from[0]), Math.round(y - grab.from[1])];
+      const next = grab.was.map((q) => ({ x: q.x + by[0], y: q.y + by[1] }));
+      if (next.some((q) => Math.abs(q.x) > 12 || Math.abs(q.y) > 8)) return;
+      grab.by = by;
+      shape = next;
+      p.redraw();
+    });
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => {
+      if (!grab) return;
+      const { was, by } = grab;
+      grab = null;
+      shape = was;
+      if (by[0] || by[1]) move(`slide by (${num(by[0])}, ${num(by[1])})`, (q) => ({ x: q.x + by[0], y: q.y + by[1] }));
+    });
+    el.addEventListener("touchstart", (e) => onShape(e.touches[0]) && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => grab && e.preventDefault(), { passive: false });
     readouts = SimKit.readouts(document.getElementById("readouts"), { a: "Corner A", b: "Side AB", c: "Area", d: "The image is" });
     if (new URLSearchParams(location.search).get("mode") === "enlarge") controls.prepend(grow.input.closest("label"));
     refresh();
@@ -90,7 +129,14 @@ new p5((p) => {
       p.beginShape(); pts.forEach((q) => p.vertex(X(q.x), Y(q.y))); p.endShape(p.CLOSE);
     };
     draw(START.map(([x, y]) => ({ x, y })), Chalk.blue, 50, 1.5);
-    if (moves.length) draw(shape, Chalk.pink, 90, 2.5);
+    if (target) {
+      p.drawingContext.setLineDash([5, 5]);
+      draw(target, Chalk.green, 20, 2);
+      p.drawingContext.setLineDash([]);
+      p.noStroke(); p.fill(Chalk.green); p.textSize(13); p.textAlign(p.CENTER, p.CENTER);
+      p.text("target A", X(target[0].x), Y(target[0].y) - 10);
+    }
+    if (moves.length || shape.some((q, i) => q.x !== START[i][0] || q.y !== START[i][1])) draw(shape, Chalk.pink, 90, 2.5);
     // Letters on the image's corners, pushed away from the middle of the shape
     p.textSize(13); p.textAlign(p.CENTER, p.CENTER);
     shape.forEach((q, i) => {

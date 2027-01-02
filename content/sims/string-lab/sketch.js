@@ -10,13 +10,16 @@ let pulseAt = null; // when the last flick began, on the string's own clock
 let shakeFrom = 0;
 let readouts;
 let buttons = {};
+let finger = null; // where the learner is holding the end, in meters up or down
+let rest = 0; // the end settling back after it is let go
 
 const v = () => S.speed(set.tension);
 const say = (text) => (document.getElementById("say").textContent = text);
 const ends = { fixed: "Held fast", loose: "Loose ring", none: "No end" };
 
 function hand(t) {
-  let y = 0;
+  if (finger !== null) return finger;
+  let y = rest;
   if (pulseAt !== null) y += S.bump(t - pulseAt, 0.3, 0.25);
   if (set.shaking) y += 0.03 * Math.sin(2 * Math.PI * set.hertz * (t - shakeFrom));
   return y;
@@ -24,7 +27,7 @@ function hand(t) {
 
 function advance(seconds) {
   const steps = Math.round(seconds / S.DT);
-  for (let i = 0; i < steps; i++) S.step(string, { v: v(), damping: set.damping, end: set.end, hand: hand(string.t + S.DT) });
+  for (let i = 0; i < steps; i++) rest *= 0.97, S.step(string, { v: v(), damping: set.damping, end: set.end, hand: hand(string.t + S.DT) });
 }
 
 function describe() {
@@ -35,6 +38,8 @@ function describe() {
 
 function calm() {
   string = S.make();
+  finger = null;
+  rest = 0;
   pulseAt = null;
   set.shaking = false;
   if (buttons.shake) buttons.shake.textContent = "Shake steadily";
@@ -100,6 +105,26 @@ new p5((p) => {
       } });
       made[key].setAttribute("aria-pressed", String(key === set.end));
     }
+    // Take hold of the end and move it: any flick or wave you make travels along the string
+    if (!still) {
+      const el = canvas.elt;
+      const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+      const onHand = (e) => { const [x, y] = at(e); return Math.abs(x - (narrow ? 36 : 70)) < 45 && Math.abs(y - H * 0.44) < 90; };
+      const move = (e) => { finger = Math.max(-0.5, Math.min(0.5, (H * 0.44 - at(e)[1]) / (narrow ? 170 : 210))); };
+      el.addEventListener("pointerdown", (e) => {
+        if (!onHand(e)) return;
+        el.setPointerCapture(e.pointerId);
+        set.shaking = false;
+        buttons.shake.textContent = "Shake steadily";
+        pulseAt = string.t;
+        say("Your hand has the end. Flick it, or wave it at a steady rate and look for loops.");
+        move(e);
+      });
+      el.addEventListener("pointermove", (e) => finger !== null && move(e));
+      for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { if (finger !== null) { rest = finger; finger = null; } });
+      el.addEventListener("touchstart", (e) => onHand(e.touches[0]) && e.preventDefault(), { passive: false });
+      el.addEventListener("touchmove", (e) => finger !== null && e.preventDefault(), { passive: false });
+    }
     const controls = document.getElementById("controls");
     SimKit.slider(controls, { label: "Tension", min: 2, max: 20, step: 0.5, value: set.tension, unit: "N", digits: 1, onChange: (n) => { set.tension = n; changed(); } });
     buttons.rate = SimKit.slider(controls, { label: "Shakes each second", min: 0.2, max: 5, step: 0.01, value: set.hertz, unit: "Hz", digits: 2, onChange: (n) => {
@@ -115,7 +140,7 @@ new p5((p) => {
     SimKit.checkbox(controls, { label: "Show the wave speed", checked: false, onChange: (on) => { set.showSpeed = on; changed(); } });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     if (still) p.noLoop();
-    say("The string is flat and at rest.");
+    say(still ? "The string is flat and at rest." : "The string is flat and at rest. Take the blue hand and move it, or use the buttons.");
     p.windowResized();
     if (ask.get("shake")) { set.hertz = Number(ask.get("shake")); buttons.rate.set(set.hertz); buttons.shake.click(); if (still) { advance(12); changed(); } }
   };
