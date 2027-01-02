@@ -4,6 +4,7 @@ const M = MotorModel;
 const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const set = { teslas: 0.2, amps: 2, loop: false, commutator: false, hand: 0 };
 let spin = { angle: 0, speed: 0 };
+let grab = null; // the loop held by a finger
 let readouts;
 
 const milli = (n, unit) => `${(n * 1000).toFixed(Math.abs(n) < 0.01 ? 1 : 0)} m${unit}`;
@@ -30,6 +31,51 @@ new p5((p) => {
     p.textAlign(align, p.CENTER);
     p.text(text, x, y);
   };
+
+  // Why the loop at this angle would turn one way, the other, or not at all
+  function why() {
+    const angle = still ? (set.hand * Math.PI) / 180 : spin.angle;
+    const turn = M.turning(set.teslas, set.amps, angle, set.commutator);
+    if (set.amps === 0) return "No current, so no push at any angle.";
+    const degrees = Math.round((((angle * 180) / Math.PI) % 360 + 360) % 360);
+    if (Math.abs(turn) < 0.0002) return `At ${degrees}° the two pushes pull straight apart along the arm. Nothing turns it: a stall, unless it is already spinning.`;
+    return `At ${degrees}° the pushes turn it ${turn > 0 ? "counterclockwise" : "clockwise"}.${set.commutator ? " The swapped current keeps the push the same way round after half a turn." : " Half a turn on, the push is the other way, so it rocks back."}`;
+  }
+
+  // Take hold of the loop and turn it to any angle; let go with a flick to spin it
+  function hands(canvas) {
+    const at = (e) => {
+      const box = canvas.getBoundingClientRect();
+      const x = ((e.clientX - box.left) * W) / box.width - W / 2, y = ((e.clientY - box.top) * H) / box.height - (H / 2 - (narrow ? 30 : 12));
+      return { far: Math.hypot(x, y), angle: Math.atan2(-y, x) };
+    };
+    const takes = (e) => set.loop && at(e).far < 140;
+    const near = (a, b) => Math.atan2(Math.sin(a - b), Math.cos(a - b));
+    canvas.addEventListener("touchstart", (e) => { if (e.touches.length === 1 && takes(e.touches[0])) e.preventDefault(); }, { passive: false });
+    canvas.addEventListener("pointerdown", (e) => {
+      if (e.button > 0 || !takes(e)) return;
+      grab = { offset: spin.angle - at(e).angle, last: e.timeStamp, speed: 0 };
+      canvas.setPointerCapture(e.pointerId);
+    });
+    canvas.addEventListener("pointermove", (e) => {
+      if (!grab) return;
+      const to = at(e).angle + grab.offset, dt = Math.max((e.timeStamp - grab.last) / 1000, 0.008);
+      grab.speed = near(to, spin.angle) / dt;
+      grab.last = e.timeStamp;
+      spin = { angle: spin.angle + near(to, spin.angle), speed: 0 };
+      if (still) { set.hand = Math.round((((spin.angle * 180) / Math.PI) % 360 + 360) % 360); handRow.set(set.hand); }
+      document.getElementById("say").textContent = why();
+      changed();
+    });
+    const let_go = (e) => {
+      if (!grab) return;
+      if (e.timeStamp - grab.last < 100) spin = { angle: spin.angle, speed: Math.max(-20, Math.min(20, grab.speed)) };
+      grab = null;
+      document.getElementById("say").textContent = why();
+    };
+    canvas.addEventListener("pointerup", let_go);
+    canvas.addEventListener("pointercancel", let_go);
+  }
 
   function changed() {
     describe();
@@ -67,6 +113,7 @@ new p5((p) => {
       if (on && set.loop && !still && set.amps !== 0 && Math.abs(spin.speed) < 0.3 && Math.abs(Math.cos(spin.angle)) < 0.1) spin = { angle: spin.angle + 0.3 * Math.sign(set.amps), speed: 0 };
       changed();
     } });
+    hands(canvas.elt);
     window.addEventListener("chalk-theme-change", () => p.redraw());
     document.getElementById("say").textContent = "One wire. The magnet's field points from N to S.";
     if (still) p.noLoop();
@@ -111,7 +158,7 @@ new p5((p) => {
   }
 
   p.draw = () => {
-    if (!still && set.loop) {
+    if (!still && set.loop && !grab) {
       spin = M.step(spin, set.teslas, set.amps, set.commutator, Math.min(p.deltaTime, 100) / 1000);
       if (p.frameCount % 6 === 0) describe();
     }

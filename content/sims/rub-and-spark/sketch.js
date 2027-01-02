@@ -66,6 +66,55 @@ new p5((p) => {
     p.redraw();
   }
 
+  // Where things stand on the drawing, for a finger to find them
+  const balloonRange = () => {
+    const left = narrow ? 14 : 60, sw = narrow ? 120 : 190, wallX = W - (narrow ? 60 : 130), rx = 70;
+    return { from: left + sw + rx - (narrow ? 22 : 6), to: wallX - rx + 4, y: (narrow ? 120 : 90) + 150 - (narrow ? 20 : 10) };
+  };
+
+  // Drag the balloon: scrubbing it against the sweater rubs charge across. Drag your hand toward the knob
+  function hands(canvas) {
+    let held = null;
+    const at = (e) => { const box = canvas.getBoundingClientRect(); return { x: ((e.clientX - box.left) * W) / box.width, y: ((e.clientY - box.top) * H) / box.height }; };
+    const takes = (e) => {
+      const pt = at(e);
+      if (view.scene === "balloon") {
+        const r = balloonRange(), bx = r.from + (r.to - r.from) * (view.ended === "sweater" ? 0 : view.ended ? 1 : view.place / 100);
+        const by = view.ended === "falls" || view.ended === "slides" ? H - (narrow ? 104 : 88) - 8 : r.y;
+        return Math.hypot(pt.x - bx, pt.y - by) < 100;
+      }
+      return Math.abs(pt.y - (H - 70 - (narrow ? 190 : 170))) < 80 && pt.x > W * 0.3;
+    };
+    canvas.addEventListener("touchstart", (e) => { if (e.touches.length === 1 && takes(e.touches[0])) e.preventDefault(); }, { passive: false });
+    canvas.addEventListener("pointerdown", (e) => {
+      if (e.button > 0 || !takes(e)) return;
+      held = { last: at(e), scrubbed: 0 };
+      canvas.setPointerCapture(e.pointerId);
+    });
+    canvas.addEventListener("pointermove", (e) => {
+      if (!held) return;
+      const pt = at(e);
+      if (view.scene === "balloon") {
+        const r = balloonRange();
+        view.place = Math.round(Math.max(0, Math.min(100, ((pt.x - r.from) / (r.to - r.from)) * 100)) / 5) * 5;
+        view.ended = null;
+        // Moving up and down, or to and fro, while against the sweater is rubbing
+        if (pt.x < r.from + 20) held.scrubbed += Math.hypot(pt.x - held.last.x, pt.y - held.last.y);
+        if (held.scrubbed > 180) { held.scrubbed = 0; view.moved = M.rub(view.moved); }
+        placeSlider.set(view.place);
+      } else {
+        const doorX = W - (narrow ? 90 : 200);
+        const gap = (doorX - 29 - pt.x - 10) / (narrow ? 5 : 8);
+        view.gap = Math.round(Math.max(0.5, Math.min(12, gap)) * 2) / 2;
+        view.sparked = null;
+        gapSlider.set(view.gap);
+      }
+      held.last = pt;
+      changed();
+    });
+    for (const end of ["pointerup", "pointercancel"]) canvas.addEventListener(end, () => (held = null));
+  }
+
   p.setup = () => {
     stage = document.getElementById("stage");
     const canvas = p.createCanvas(W, H);
@@ -96,6 +145,7 @@ new p5((p) => {
     dampBox = SimKit.checkbox(controls, { label: "A damp day", onChange: (on) => { view.damp = on; view.sparked = null; changed(); } });
     only.knob = added(before);
 
+    hands(canvas.elt);
     window.addEventListener("chalk-theme-change", () => p.redraw());
     p.noLoop();
     p.windowResized();
