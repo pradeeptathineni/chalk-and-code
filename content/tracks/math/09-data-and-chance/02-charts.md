@@ -6,8 +6,8 @@ level: 1
 tags: [math, data, charts]
 track: math
 unit: data-and-chance
-prerequisites: [math.data-and-chance.averages]
-sims: [spread]
+prerequisites: [math.data-and-chance.averages, math.decimals-and-percents.percent, math.fractions.fraction-of-an-amount, math.geometry.angles]
+sims: [cut-axis]
 sources:
   - { title: "Illustrative Mathematics, Grade 6 Unit 8: Data Sets and Distributions", url: "https://im.kendallhunt.com/MS/teachers/1/8/index.html", license: "CC-BY-4.0", use: reference }
   - { title: "OpenStax Introductory Statistics 2e, 2.1 Stem-and-Leaf Graphs, Line Graphs, and Bar Graphs", url: "https://openstax.org/books/introductory-statistics-2e/pages/2-1-stem-and-leaf-graphs-stemplots-line-graphs-and-bar-graphs", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -20,6 +20,22 @@ estimatedMinutes: 30
 > - pick a chart that fits the data
 > - read totals and differences from a chart
 > - spot an axis that exaggerates
+
+## From earlier lessons
+
+
+- From [Averages: mean, median and mode](./01-averages.md), unit 11: the mode is the value that turns up most often.
+- From [A fraction of an amount: share, then count](../02-fractions/08-a-fraction-of-an-amount.md), unit 3: to take a fraction of an amount, the bottom number shares and the top number counts.
+- From [Percent: out of 100](../03-decimals-and-percents/02-percent.md), unit 4: a percent is so many out of every 100.
+- From [Angles](../07-geometry/03-angles.md), unit 9: a full turn is 360°.
+
+Before you go on: what is one quarter of 360°?
+
+<details><summary>Answer</summary>
+
+90°. Share 360 into 4 equal parts. If that was new, open the second and fourth lessons above, then come back.
+
+</details>
 
 ## Start here
 
@@ -45,6 +61,12 @@ Only when the axis (the numbered line up the side) starts at **zero**. If it sta
 
 Pick the chart that fits the data, and check where its axis starts before you believe the picture.
 
+**Why the start matters.** A bar shows an amount by its length. The length you see is the value **minus where the axis starts**. Start at 0, and the lengths are 98 and 102: nearly the same, like the numbers. Start at 96, and they are 98 − 96 = 2 and 102 − 96 = 6: one three times the other, though the numbers are not.
+
+**how many times taller it looks = (bigger − start) ÷ (smaller − start)**
+
+The real comparison is bigger ÷ smaller. The two agree only when the start is 0.
+
 | Data | Good chart |
 |---|---|
 | Counts in groups (favorite fruit) | bar chart |
@@ -61,19 +83,16 @@ A **circle chart**, also called a pie chart, shows parts of one whole. The full 
 
 ## Play with it
 
-[![Middle and spread simulation](../../../sims/spread/preview.png)](../../../sims/spread/index.html)
+[![Where the axis starts simulation](../../../sims/cut-axis/preview.png)](../../../sims/cut-axis/index.html)
 
-Open the sim: [Middle and spread](../../../sims/spread/index.html)
+Open the sim: [Where the axis starts](../../../sims/cut-axis/index.html)
 
-Try this:
-1. Choose **Quiz scores**. Each dot is one score. Find the tallest stack: that is the mode. There can be more than one.
-2. Slide **A new value** to a score and press **Add the new value**. Watch one dot land on the line.
-3. Add a value far from all the others. Does the picture show it at a glance? Would a list of numbers?
-4. Press **Start over**. The box drawn under the dots comes in a later lesson; for now, read only the dots.
+Two bars show 60 and 66. Try this:
+1. The axis starts at 0. Before you move anything, predict: with the start at 54, how many times taller will the second bar look? Then slide **The axis starts at** to 54.
+2. Find the start that makes the second bar look three times as tall.
+3. Can any start above 0 keep the picture honest? Move the slider and watch both readouts.
 
-Then draw one yourself.
-
-Ask eight people how many siblings they have, or use this set: 0, 1, 1, 1, 2, 2, 3, 5. Draw a number line from 0 to 5 and put one dot above the number for every person.
+Then draw a dot plot. Ask eight people how many siblings they have, or use this set: 0, 1, 1, 1, 2, 2, 3, 5. Draw a number line from 0 to 5 and put one dot above the number for every person.
 
 ```text
     •
@@ -104,6 +123,27 @@ A bar chart shows 40 books lent in May and 44 in June. Its axis starts at 38.
 <details><summary>Answer</summary>
 
 $40 - 38 = 2$ and $44 - 38 = 6$, so June's bar looks 3 times as tall. The real change is 4 more on 40, which is 10 more for every 100.
+
+</details>
+
+## Say why
+
+
+Why does cutting the axis make a small difference look big, when every number on the chart is true? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Your eye compares the lengths of the bars.
+- Each length is the value minus the start, so the same amount has been cut from both.
+- Cutting the same amount from both leaves the gap between them as it was, but the bars are now short, so the same gap is a much bigger part of each bar.
+
+A new case: two phones last 20 hours and 22 hours. An advert wants the second bar to look twice as tall. Where must the axis start? Work it out, then open the next answer.
+
+</details>
+
+<details><summary>The new case</summary>
+
+At 18 hours. The bars are then 20 − 18 = 2 and 22 − 18 = 4, so one looks twice the other. The real gain is 2 hours on 20, which is 10 for every 100.
 
 </details>
 

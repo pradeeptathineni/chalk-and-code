@@ -18,6 +18,20 @@ defaultView: learn
 > - find the volume of a cone and of a ball
 > - explain the "one third" and "two thirds" by comparing each with the can that just holds it
 
+## From earlier lessons
+
+
+- From [Volume: filling a box](./02-volume.md), unit 9: volume is one layer, times the number of layers.
+- From [Circles and pi](./05-circles-and-pi.md), unit 9: the area of a circle is π × r × r, where r is the radius.
+
+Before you go on: a box has a floor of 12 square centimeters and is 5 cm tall. What is its volume?
+
+<details><summary>Answer</summary>
+
+60 cubic centimeters: each layer holds 12, and there are 5 layers. If that was new, open the first lesson above, then come back.
+
+</details>
+
 ## Start here
 
 Two soup cans are the same width, and one is twice as tall. Which holds more soup?
@@ -42,7 +56,7 @@ That is true of the flat side view. But a cone narrows in every direction at onc
 
 A round solid fills a set share of the smallest can that holds it.
 
-**Cylinder.** A box's volume is its base area times its height, because the base is stacked up layer by layer. A cylinder is the same thing with a circle for a base:
+**Cylinder.** A box's volume is its base area times its height, because the base is stacked up layer by layer. A cylinder is the same thing with a circle for a base. One layer 1 cm high holds as many cubic centimeters as the circle has square centimeters, π × r × r. There are h layers, so:
 
 $$V = \pi r^2 h$$
 
@@ -52,9 +66,11 @@ $$V = \tfrac{1}{3} \pi r^2 h$$
 
 Your rice told you so: three cones fill the glass. (Proving it takes more math than this course has, so here the experiment is the evidence. A pyramid and a box with the same base and height are related in the same way.)
 
-**Ball.** Put a ball in the smallest can that holds it. The can's radius is the ball's radius $r$, and its height is one ball-width, $2r$. The ball fills exactly **two thirds** of the can:
+**Ball.** First a guess: a ball sits in the smallest can that holds it. Does it fill more or less than half of it? The can's radius is the ball's radius $r$, and its height is one ball-width, $2r$. The ball fills exactly **two thirds** of the can:
 
 $$V = \tfrac{2}{3} \times \pi r^2 \times 2r = \tfrac{4}{3} \pi r^3$$
+
+**A test for the two thirds.** With the ball in the can, fill the can to the brim with water. Then lift the ball out without spilling. The water drops to **one third** of the height. A can is the same width all the way up, so a third of the height is a third of the room. The water was what the ball didn't fill, so the ball filled the other two thirds. A jar and a ball that only nearly fit give a rougher answer. This is evidence, not a proof; the proof takes more math than this course has.
 
 Archimedes found this about 2,250 years ago. He is said to have asked for a ball inside a can to be carved on his tomb.
 
@@ -91,6 +107,27 @@ An ice cream cone is 6 cm across at the top and 10 cm deep. How much ice cream f
 <details><summary>Answer</summary>
 
 The radius is 3 cm. The can would hold $3.14 \times 3 \times 3 \times 10 = 282.6$ cm³. The cone holds $282.6 \div 3 = 94.2$ cm³.
+
+</details>
+
+## Say why
+
+
+In the water test, why does the level left behind tell you the ball's volume? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The full can held the ball and the water together.
+- The water fills one third of the height, and every layer of a can is the same size, so the water is one third of the can.
+- What is left, two thirds, is the ball.
+
+A new case: a cone, a ball and a can all have radius r, and the cone and the can are 2r tall, the same as the ball. How do the three volumes compare? Decide, then open the next answer.
+
+</details>
+
+<details><summary>The new case</summary>
+
+The cone holds one third of the can and the ball two thirds. So cone : ball : can is 1 : 2 : 3, and the cone and the ball together hold exactly as much as the can. With r = 3 cm and π as 3.14: the can is 169.56 cm³, the cone 56.52 and the ball 113.04.
 
 </details>
 

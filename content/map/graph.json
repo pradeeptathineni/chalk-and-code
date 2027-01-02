@@ -4718,10 +4718,10 @@
       "href": "tracks/math/09-data-and-chance/02-charts"
     },
     {
-      "id": "sim.spread",
+      "id": "sim.cut-axis",
       "type": "sim",
-      "label": "spread",
-      "href": "sims/spread/index.html"
+      "label": "cut-axis",
+      "href": "sims/cut-axis/index.html"
     },
     {
       "id": "math.data-and-chance.chance",
@@ -4750,6 +4750,12 @@
       "unit": "data-and-chance",
       "summary": "Describe how spread out a set of numbers is, draw it as a box plot, and spot a value that doesn't belong.",
       "href": "tracks/math/09-data-and-chance/04-median-spread-and-box-plots"
+    },
+    {
+      "id": "sim.spread",
+      "type": "sim",
+      "label": "spread",
+      "href": "sims/spread/index.html"
     },
     {
       "id": "math.data-and-chance.scatter-plots-and-lines-of-fit",
@@ -13971,12 +13977,17 @@
       "type": "part-of"
     },
     {
-      "source": "math.geometry.angles",
+      "source": "math.geometry.circles-and-pi",
       "target": "math.geometry.compass-and-straightedge",
       "type": "prerequisite"
     },
     {
-      "source": "math.geometry.circles-and-pi",
+      "source": "math.geometry.which-three-lengths",
+      "target": "math.geometry.compass-and-straightedge",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.angles",
       "target": "math.geometry.compass-and-straightedge",
       "type": "prerequisite"
     },
@@ -13992,6 +14003,11 @@
     },
     {
       "source": "math.graphs-and-functions.the-coordinate-plane",
+      "target": "math.geometry.moving-and-turning-shapes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.negative-numbers.below-zero",
       "target": "math.geometry.moving-and-turning-shapes",
       "type": "prerequisite"
     },
@@ -14371,8 +14387,23 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.decimals-and-percents.percent",
+      "target": "math.data-and-chance.charts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.fraction-of-an-amount",
+      "target": "math.data-and-chance.charts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.angles",
+      "target": "math.data-and-chance.charts",
+      "type": "prerequisite"
+    },
+    {
       "source": "math.data-and-chance.charts",
-      "target": "sim.spread",
+      "target": "sim.cut-axis",
       "type": "uses-sim"
     },
     {
@@ -14822,6 +14853,16 @@
     },
     {
       "source": "math.powers-and-roots.exponents",
+      "target": "math.powers-and-roots.how-things-spread",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.decimals-and-percents.percent",
+      "target": "math.powers-and-roots.how-things-spread",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.fraction-of-an-amount",
       "target": "math.powers-and-roots.how-things-spread",
       "type": "prerequisite"
     },
