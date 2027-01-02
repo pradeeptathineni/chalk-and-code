@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:f26b428f8442214652b963e7c7518a8c02b4aead907dbbe730eb6a2480170bf9",
+  "version": "sha256:0916d86dc21024c5e5ebb4defa9c61a7af0936e43e27b59725926ded9149a3e5",
   "units": [
     {
       "id": "math.number-sense",
@@ -15,6 +15,7 @@
         "math.number-sense.place-value",
         "math.number-sense.mental-math",
         "math.number-sense.estimating",
+        "math.number-sense.grams-and-liters",
         "math.number-sense.rounding-to-a-place",
         "math.number-sense.adding-on-paper",
         "math.number-sense.subtracting-on-paper",
@@ -31,6 +32,7 @@
       "title": "Division and factors (Math)",
       "lessons": [
         "math.division-and-factors.what-division-means",
+        "math.division-and-factors.times-as-many",
         "math.division-and-factors.remainders",
         "math.division-and-factors.long-division",
         "math.division-and-factors.dividing-by-two-digits",
@@ -65,6 +67,7 @@
         "math.decimals-and-percents.discounts-and-tips",
         "math.decimals-and-percents.multiplying-and-dividing-decimals",
         "math.decimals-and-percents.fractions-as-decimals",
+        "math.decimals-and-percents.repeating-decimals-to-fractions",
         "math.decimals-and-percents.simple-interest",
         "math.decimals-and-percents.compound-interest"
       ]
@@ -108,6 +111,7 @@
       "lessons": [
         "math.graphs-and-functions.the-coordinate-plane",
         "math.graphs-and-functions.rules-tables-graphs",
+        "math.graphs-and-functions.story-graphs",
         "math.graphs-and-functions.lines-through-zero",
         "math.graphs-and-functions.slope-and-lines",
         "math.graphs-and-functions.spreadsheets",
@@ -122,6 +126,7 @@
         "math.geometry.area-and-perimeter",
         "math.geometry.volume",
         "math.geometry.nets-and-surface-area",
+        "math.geometry.slicing-solids",
         "math.geometry.protractor",
         "math.geometry.angles",
         "math.geometry.parallel-lines",
@@ -157,11 +162,13 @@
         "math.data-and-chance.charts",
         "math.data-and-chance.chance",
         "math.data-and-chance.median-spread-and-box-plots",
+        "math.data-and-chance.average-gap",
         "math.data-and-chance.histograms",
         "math.data-and-chance.scatter-plots-and-lines-of-fit",
         "math.data-and-chance.two-way-tables",
         "math.data-and-chance.chance-trees",
-        "math.data-and-chance.samples"
+        "math.data-and-chance.samples",
+        "math.data-and-chance.comparing-two-groups"
       ]
     },
     {
