@@ -7,10 +7,13 @@
 //
 // Every wire is 0 or 1. A yellow wire carries a 1 and a dim wire carries a 0.
 // Nothing here needs dragging: click or tap an input, press a button, or press a key.
+// Each adder has a number to make, and reaching it offers the next adder. A phone gets its own upright drawing.
 
-// Drawing size in pixels, and the three adders you can pick
-const W = 960;
-const H = 560;
+// Drawing size in its own units (set to suit the screen), and the three adders you can pick
+let W = 960;
+let H = 560;
+let narrow = false;
+let target = 21; // the number to make on the four-bit adder
 const MODES = ["Half adder", "Full adder", "Four-bit adder"];
 
 // Current state: which adder is showing, its inputs, and the rows found so far
@@ -131,10 +134,36 @@ function refresh() {
     if (b.name) b.el.textContent = `${nameOf[b.name]}: ${ins[b.name] ? "1" : "0"}`;
     else b.el.textContent = `${b.which} ${b.w}s bit: ${(b.which === "A" ? numA : numB)[b.i]}`;
   });
+  judge();
   if (mode < 2) {
     found[mode].add(currentRow());
     if (autoBtn) autoBtn.textContent = auto ? "Stop" : "Try every row";
   }
+}
+
+// The number the adder on screen is showing
+function shown() {
+  if (mode === 0) { const r = half(ins.A, ins.B); return r.carry * 2 + r.sum; }
+  if (mode === 1) { const r = full(ins.A, ins.B, ins.C); return r.cout * 2 + r.sum; }
+  const r = four();
+  return r.carries[4] * 16 + toNum(r.sums);
+}
+// Says what to make, and offers the next thing once it is made
+function judge() {
+  const line = document.getElementById("goal"), next = document.getElementById("next");
+  if (!next) return;
+  const want = [2, 3, target][mode];
+  const met = !auto && shown() === want;
+  const words = `${["Make the half adder show 2.", "Make the full adder show 3.", `Make A + B come to ${target}.`][mode]}${met ? " Done." : ""}`;
+  if (line.textContent !== words) line.textContent = words;
+  next.textContent = ["On to the full adder", "On to the four-bit adder", "Another number"][mode];
+  next.hidden = !met;
+}
+function nextGoal() {
+  if (mode < 2) return setMode(mode + 1);
+  const was = target;
+  while (target === was || target === shown()) target = 2 + Math.floor(Math.random() * 29);
+  refresh();
 }
 
 // Fills the readouts under the picture for the current adder
@@ -175,18 +204,21 @@ new p5((p) => {
     stage = document.getElementById("stage");
     const c = p.createCanvas(W, H);
     c.parent(stage);
-    SimKit.fit(p, stage, W / H);
     p.textFont("Helvetica");
 
     buttonsEl = document.getElementById("buttons");
     modeBtns = MODES.map((m, i) => SimKit.button(document.getElementById("modes"), { label: m, onClick: () => setMode(i) }));
     readouts = SimKit.readouts(document.getElementById("readouts"), { main: "Adder", a: "Inputs", b: "Outputs", c: "Rows found / checks out" });
+    const next = SimKit.button(document.getElementById("goals"), { label: "On to the full adder", primary: true, onClick: nextGoal });
+    next.id = "next";
     buildButtons();
+    p.windowResized();
     refresh();
 
     // One pointer listener covers mouse, touch and pen, so a tap never fires twice
     // The canvas scales evenly, so one scale factor converts both x and y to drawing units
-    stage.addEventListener("pointerdown", (e) => {
+    // A click, not a press, so that a finger starting to scroll flips nothing
+    stage.addEventListener("click", (e) => {
       const r = stage.getBoundingClientRect();
       const x = ((e.clientX - r.left) * W) / r.width;
       const y = ((e.clientY - r.top) * W) / r.width;
@@ -206,7 +238,13 @@ new p5((p) => {
   };
 
   // Keeps the canvas fitted to its box when the window changes size
-  p.windowResized = () => SimKit.fit(p, stage, W / H);
+  p.windowResized = () => {
+    narrow = (stage.clientWidth || 800) < 560;
+    W = narrow ? 400 : 960;
+    H = narrow ? [520, 680, 720][mode] : 560;
+    SimKit.fit(p, stage, W / H);
+    p.redraw();
+  };
 
   // Each frame: step auto mode if on, then draw the current adder
   p.draw = () => {
@@ -220,14 +258,14 @@ new p5((p) => {
         refresh();
       }
     }
+    // Each adder is a different height on a phone
+    if (narrow && H !== [520, 680, 720][mode]) p.windowResized();
     // Scale so everything is drawn in W by H units whatever the canvas size
     p.scale(p.width / W);
     SimKit.grid(p, 40);
     // Click targets are rebuilt every frame as the inputs are drawn
     hits = [];
-    if (mode === 0) drawHalf();
-    else if (mode === 1) drawFull();
-    else drawFour();
+    [narrow ? tallHalf : drawHalf, narrow ? tallFull : drawFull, narrow ? tallFour : drawFour][mode]();
     updateReadouts();
   };
 
@@ -236,7 +274,7 @@ new p5((p) => {
   // Yellow for a 1, dim for a 0
   const col = (v) => (v ? Chalk.yellow : Chalk.dim);
 
-  // A wire through a list of points, drawn in the colour of its value
+  // A wire through a list of points, drawn in the color of its value
   function wire(pts, v) {
     p.stroke(col(v));
     p.strokeWeight(4);
@@ -251,7 +289,7 @@ new p5((p) => {
     p.fill(col(v));
     p.circle(x, y, 12);
   }
-  // Draws centred text by default, with simple defaults for size and colour
+  // Draws centered text by default, with simple defaults for size and color
   function text(s, x, y, size, color, align) {
     p.noStroke();
     p.fill(color || Chalk.dim);
@@ -263,15 +301,13 @@ new p5((p) => {
   function box(x, y, w, h, label, lit) {
     p.stroke(Chalk.chalk);
     p.strokeWeight(3);
-    p.fill(lit ? Chalk.yellow : Chalk.grid);
+    p.fill(lit ? Chalk.yellow : Chalk.board);
     p.rect(x, y, w, h, 10);
-    // A long name takes two lines where the words are held at a readable size
-    const ink = lit ? Chalk.board : Chalk.chalk;
-    const [first, ...rest] = label.split(" ");
-    const step = p.lineOf(22);
-    if (rest.length && step > 26) {
-      text(first, x + w / 2, y + h / 2 - step / 2, 22, ink);
-      text(rest.join(" "), x + w / 2, y + h / 2 + step / 2, 22, ink);
+    const ink = SimKit.on(lit ? Chalk.yellow : Chalk.board), [first, ...rest] = label.split(" ");
+    // A name of three words is wider than its box on a phone, so it takes two lines there
+    if (!narrow && SimKit.small(p) && rest.length > 1) {
+      text(first, x + w / 2, y + h / 2 - 18, 22, ink);
+      text(rest.join(" "), x + w / 2, y + h / 2 + 18, 22, ink);
     } else text(label, x + w / 2, y + h / 2, 22, ink);
   }
   // An input you can click or tap, and a target for it. Green is 1 and pink is 0, like the logic gates sim
@@ -280,7 +316,7 @@ new p5((p) => {
     p.strokeWeight(4);
     p.fill(v ? Chalk.green : Chalk.pink);
     p.circle(x, y, 56);
-    text(v, x, y, 26, Chalk.board);
+    text(v, x, y, 26, SimKit.on(v ? Chalk.green : Chalk.pink));
     if (name) text(name, x, y - 42, 17, Chalk.chalk);
     hits.push({ x, y, fn });
   }
@@ -288,9 +324,9 @@ new p5((p) => {
   function output(x, y, name, v) {
     p.stroke(col(v));
     p.strokeWeight(4);
-    p.fill(v ? Chalk.yellow : Chalk.grid);
+    p.fill(v ? Chalk.yellow : Chalk.board);
     p.circle(x, y, 56);
-    text(v, x, y, 26, v ? Chalk.board : Chalk.chalk);
+    text(v, x, y, 26, v ? SimKit.on(Chalk.yellow) : Chalk.chalk);
     text(name, x, y + 42, 17, Chalk.chalk);
   }
 
@@ -315,8 +351,8 @@ new p5((p) => {
     input(80, 410, "B", B, () => flipInput("B"));
     output(670, 170, "Sum", r.sum);
     output(670, 390, "Carry", r.carry);
-    text("XOR gives the digit that stays in this place", 790, 262, 15, Chalk.dim);
-    text("AND gives the 1 that moves to the next place", 790, 482, 15, Chalk.dim);
+    text("XOR gives the digit that stays in this place", 790, 250, 15, Chalk.dim);
+    text("AND gives the 1 that moves to the next place", 790, 470, 15, Chalk.dim);
     text(`${A} + ${B} = ${r.carry}${r.sum} in binary`, 480, 520, 20, Chalk.chalk);
   }
 
@@ -389,10 +425,90 @@ new p5((p) => {
     wire([[130, 210], [98, 210]], r.carries[4]);
     output(70, 210, "", r.carries[4]);
     text("16s", 70, 465, 16, Chalk.dim);
-    if (p.lineOf(14) > 20) { text("carry", 912, 150, 14); text("in", 912, 150 + p.lineOf(14), 14); }
-    else text("carry in", 905, 190, 14);
+    text("carry in", 905, SimKit.small(p) ? 128 : 190, 14);
     // The sum as a decimal sum, for checking
     const total = r.carries[4] * 16 + toNum(r.sums);
     text(`${toNum(numA)} + ${toNum(numB)} = ${total}`, 480, 520, 22, Chalk.chalk);
+  }
+
+  // ---------- The same three adders, upright for a phone ----------
+
+  function tallHalf() {
+    const { A, B } = ins;
+    const r = half(A, B);
+    // A reaches both gates along the upper line, B along the lower one
+    wire([[75, 88], [75, 210]], A);
+    wire([[75, 130], [260, 130], [260, 210]], A);
+    wire([[325, 88], [325, 210]], B);
+    wire([[325, 170], [135, 170], [135, 210]], B);
+    dot(75, 130, A);
+    dot(325, 170, B);
+    wire([[105, 300], [105, 372]], r.sum);
+    wire([[295, 300], [295, 372]], r.carry);
+    box(40, 210, 130, 90, "XOR", r.sum);
+    box(230, 210, 130, 90, "AND", r.carry);
+    input(75, 60, null, A, () => flipInput("A"));
+    input(325, 60, null, B, () => flipInput("B"));
+    text("A", 30, 60, 20, Chalk.chalk);
+    text("B", 370, 60, 20, Chalk.chalk);
+    output(105, 400, "Sum", r.sum);
+    output(295, 400, "Carry", r.carry);
+    text(`${A} + ${B} = ${r.carry}${r.sum} in binary`, 200, 495, 22, Chalk.chalk);
+  }
+
+  function tallFull() {
+    const { A, B, C } = ins;
+    const r = full(A, B, C);
+    wire([[80, 98], [80, 170]], A);
+    wire([[200, 98], [200, 170]], B);
+    wire([[320, 98], [320, 330]], C);
+    wire([[200, 250], [200, 330]], r.s1);
+    wire([[85, 250], [85, 470]], r.c1);
+    wire([[200, 410], [200, 440], [145, 440], [145, 470]], r.c2);
+    wire([[300, 410], [300, 575]], r.sum);
+    wire([[115, 540], [115, 575]], r.cout);
+    box(50, 170, 200, 80, "Half adder 1", r.s1 || r.c1);
+    box(150, 330, 200, 80, "Half adder 2", r.sum || r.c2);
+    box(55, 470, 120, 70, "OR", r.cout);
+    input(80, 70, "A", A, () => flipInput("A"));
+    input(200, 70, "B", B, () => flipInput("B"));
+    input(320, 70, "Carry in", C, () => flipInput("C"));
+    output(115, 598, "Carry out", r.cout);
+    output(300, 598, "Sum", r.sum);
+    text("S1", 224, 292, 18);
+    text("C1", 62, 362, 18);
+    text("C2", 172, 428, 18);
+    text(`${A} + ${B} + ${C} = ${r.cout}${r.sum} in binary`, 200, 665, 20, Chalk.chalk);
+  }
+
+  // The 1s place is at the top, and each carry drops to the place below it
+  function tallFour() {
+    const r = four();
+    text("A", 50, 24, 20, Chalk.chalk);
+    text("B", 122, 24, 20, Chalk.chalk);
+    text("sum", 356, 24, 20, Chalk.chalk);
+    text("carry in 0", 290, 45, 16);
+    wire([[230, 35], [230, 65]], 0);
+    for (let i = 0; i < 4; i++) {
+      const k = 3 - i;
+      const y = 110 + i * 130;
+      const a = numA[k];
+      const b = numB[k];
+      const cout = r.carries[i + 1];
+      wire([[50, y + 26], [50, y + 38], [170, y + 38]], a);
+      wire([[148, y], [170, y]], b);
+      wire([[290, y], [330, y]], r.sums[k]);
+      wire([[230, y + 50], [230, y + 85]], cout);
+      box(170, y - 45, 120, 95, "Full adder", r.sums[k] || cout);
+      input(50, y, null, a, () => flipBit("A", k));
+      input(122, y, null, b, () => flipBit("B", k));
+      output(356, y, "", r.sums[k]);
+      text(`${[8, 4, 2, 1][k]}s`, 356, y + 48, 17);
+    }
+    output(230, 610, "", r.carries[4]);
+    text("16s", 285, 610, 17);
+    const total = r.carries[4] * 16 + toNum(r.sums);
+    text(`${toNum(numA)} + ${toNum(numB)} = ${total}`, 200, 685, 24, Chalk.chalk);
+    text("The 1s are on top. On paper they are the right-hand column.", 200, 710, 14);
   }
 });

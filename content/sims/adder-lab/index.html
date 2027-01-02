@@ -2,14 +2,18 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Adder lab: half adder, full adder, and a four-bit adder</title>
     <link rel="stylesheet" href="../lib/sim.css" />
+    <style>#goals [hidden] { display: none; }</style>
   </head>
   <body>
     <main class="sim">
       <h1>Adder lab</h1>
       <p class="hint">Pick an adder, then flip the inputs. Click an input in the picture, press its button, or use the keys: <b>M</b> changes the adder, <b>A</b> <b>B</b> <b>C</b> flip the inputs on the half and full adders, and <b>1</b> to <b>8</b> flip the bits of the two numbers on the four-bit adder.</p>
+      <p class="said" id="goal" role="status"></p>
+      <div class="buttons" id="goals"></div>
       <div class="stage" id="stage"></div>
       <div class="readouts" id="readouts" aria-live="polite"></div>
       <div class="buttons" id="modes"></div>
