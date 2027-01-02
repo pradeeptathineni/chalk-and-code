@@ -57,7 +57,7 @@ A wave carries energy, and at a wall that energy mostly has nowhere to go but ba
 Open the sim: [Wave machine](../../../sims/wave-machine/index.html)
 
 Try this:
-1. Press **Tied to a wall**, then **Pulse from the left**. Which way up does the pulse come back?
+1. Press **Everything**. Press **Tied to a wall**, then **Pulse from the left**. Which way up does the pulse come back?
 2. Press **Free to slide on a pole** and send another pulse. Which way up now? How high does the ring swing compared with the pulse?
 3. With the wall, watch the very end of the rope as the pulse arrives. Does it ever move?
 

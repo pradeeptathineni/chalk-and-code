@@ -56,7 +56,7 @@ Waves **pass straight through** each other. While they overlap they **add up**, 
 Open the sim: [Wave machine](../../../sims/wave-machine/index.html)
 
 Try this:
-1. Press **Pulse from the left**, then quickly **Pulse from the right**. Watch the middle when they meet. How tall is the rope at that moment?
+1. Press **Everything**. Press **Pulse from the left**, then quickly **Pulse from the right**. Watch the middle when they meet. How tall is the rope at that moment?
 2. Now press **Pulse from the left**, then **Upside-down pulse from the right**. What happens when they meet?
 3. After they've passed, do the pulses look any different from before they met?
 

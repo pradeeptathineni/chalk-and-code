@@ -54,7 +54,7 @@ There are two kinds:
 Open the sim: [Wave machine](../../../sims/wave-machine/index.html)
 
 Try this:
-1. Watch only the red bead. Does it ever move to the right with the wave?
+1. Press **Everything**. Watch only the red bead. Does it ever move to the right with the wave?
 2. Tick **Slinky**. Now what does the red coil do? Find the squashed-together bits and the stretched-out bits.
 3. Press **Pulse from the left**. A pulse is a single wave. Follow where its energy goes.
 
