@@ -43,6 +43,14 @@
     return { lost, need, room, dropped: Math.max(0, need - room) };
   }
 
+  // Play the week one day at a time. Each day brings a surprise that leaves all, half, or none of the free time. Blocks that don't
+  // fit are carried to the next day, and what is still carried after Sunday is missed
+  const SURPRISES = [{ share: 1, say: "The day goes as planned." }, { share: 1, say: "The day goes as planned." }, { share: 0.5, say: "Something runs long. Half the free time is gone." }, { share: 0, say: "Something comes up. No study time at all." }];
+  function playDay(w, d, carry, surprise) {
+    const room = Math.floor((FREE[w.free[d]] * SURPRISES[surprise].share) / BLOCK), due = dayMinutes(w, d) / BLOCK + carry, done = Math.min(due, room);
+    return { room, due, done, carry: due - done };
+  }
+
   // ---- The two-week plan. Each day holds one code: "-" nothing, "r" a spare day, "a" to "f" learn a piece,
   // "q" quiz from memory on everything learned so far, "m" mixed practice on all of it, "t" a practice run of the teaching. Day 14 is the teaching.
   const project = () => ({ topic: "", goal: "", who: 0, pieces: [], days: Array(LAST - 1).fill("-"), done: Array(LAST).fill(false) });
@@ -191,6 +199,6 @@
     return out.join("\n").trim();
   }
 
-  globalThis.WeekModel = { DAYS, DAY_NAMES, FREE, BLOCK, THINGS, PIECES, LAST, WHO, LETTERS, TROUBLES, clean, week, named, placed, dayMinutes, spare, weekChecks, loseDay,
+  globalThis.WeekModel = { SURPRISES, playDay, DAYS, DAY_NAMES, FREE, BLOCK, THINGS, PIECES, LAST, WHO, LETTERS, TROUBLES, clean, week, named, placed, dayMinutes, spare, weekChecks, loseDay,
     project, label, options, learnDay, recallDays, ready, readyAll, keeps, keepsAll, goalChecks, planChecks, draft, lose, teach, teachChecks, fresh, pack, unpack, dropPiece, example, empty, words };
 })();

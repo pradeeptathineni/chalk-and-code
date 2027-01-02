@@ -150,3 +150,9 @@ test("the ready-made example is a goal that passes step 1 and whose first draft 
   assert.deepEqual(failing(W.planChecks(p)), []);
   assert.deepEqual([W.readyAll(p), W.keepsAll(p)], [99, 84]);
 });
+test("playing a day: blocks that don't fit the day's free time slide to the next", () => {
+  const w = week([[0, 0, 2], [1, 0, 1]]); // Monday: three blocks, 40 minutes free
+  assert.deepEqual(W.playDay(w, 0, 0, 0), { room: 2, due: 3, done: 2, carry: 1 });
+  assert.deepEqual(W.playDay(w, 1, 1, 3), { room: 0, due: 1, done: 0, carry: 1 });
+  assert.deepEqual(W.playDay(w, 1, 1, 2), { room: 1, due: 1, done: 1, carry: 0 });
+});
