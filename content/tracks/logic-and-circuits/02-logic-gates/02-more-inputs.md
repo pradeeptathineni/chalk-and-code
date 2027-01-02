@@ -55,7 +55,7 @@ AND and OR can have more than two inputs. The rules stay the same.
 
 With $n$ inputs the table has $2^n$ rows. For three inputs, that's $2^3 = 8$.
 
-**Writing the rows in order.** Count in binary, with A as the leftmost digit. A changes slowest and C changes fastest.
+**Writing the rows in order.** Keep A on the left. A changes slowest, B twice as often, and C on every row. This order is also how binary counts, which unit 4 teaches.
 
 | A | B | C | A AND B AND C | A OR B OR C |
 |---|---|---|---|---|

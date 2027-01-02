@@ -62,7 +62,7 @@ A circuit with $n$ binary inputs has $2^n$ rows in its truth table. Test them in
 | 3 | 8 |
 | 4 | 16 |
 
-**Counting order** means you read the inputs as a binary number and count up. For three inputs A, B, and C, with A first:
+**Counting order** is the order from [More inputs](../02-logic-gates/02-more-inputs.md): the right input changes on every row, the next one every two rows, and the left one every four. It is also how binary counts, which unit 4 teaches. For three inputs A, B, and C, with A first:
 
 000, 001, 010, 011, 100, 101, 110, 111
 
@@ -163,7 +163,7 @@ It's NAND, which is NOT of AND. NAND gives 0 only when both inputs are 1. Row 00
 
 <details><summary>Answer</summary>
 
-All eight tests count. To put them in counting order, swap 100 and 011. In binary, 011 is 3, and 100 is 4.
+All eight tests count. To put them in counting order, swap 100 and 011. In counting order, C changes on every row and A only once, halfway down.
 
 </details>
 
@@ -184,7 +184,7 @@ AND gives 0 on row 10, so this circuit gives 1 there. For rows 00, 01, 10, and 1
 <details><summary>Answer</summary>
 
 1. Each input can be 0 or 1, so four inputs give $2^4 = 16$ rows.
-2. The answer is 100. Counting order is binary counting. 011 is 3, and 4 is 100.
+2. The answer is 100. C goes back to 0, B goes back to 0, and A changes to 1.
 3. A prediction gives you something to compare against. If you only watch the output, you may believe whatever it shows.
 
 </details>

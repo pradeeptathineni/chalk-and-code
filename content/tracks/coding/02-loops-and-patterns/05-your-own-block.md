@@ -67,7 +67,7 @@ Try this:
 3. Compare "Cards in your program" with "Cards followed". Why is one bigger?
 4. Remove the last card of the block. Predict where the three stairs go now, then step through them.
 
-In Scratch, open **My Blocks** and press **Make a Block**. Type a name. Snap your steps under the **define** block that appears, then drag your new block into a script.
+Scratch, the block program that unit 3 starts properly, can do this too. Skip this part if you would rather wait. In Scratch, open **My Blocks** and press **Make a Block**. Type a name. Snap your steps under the **define** block that appears, then drag your new block into a script.
 
 ## Worked example
 

@@ -62,6 +62,8 @@ Here are the ten places.
 | Register B | register | the bus | in |
 | Display | register | the bus | in |
 
+The table lists where each part sends and takes over shared wires. The ALU also gets its two numbers on wires straight from registers A and B, because the bus can carry only one byte at a time.
+
 Count the pins: sixteen. The control unit has sixteen control lines. Each line belongs on exactly one pin.
 
 Six kinds of part fill ten places. A register is used five times, because holding a value until told to take a new one is most of what a computer does. The program counter has to count up, so it takes a counter. Memory has to hold sixteen bytes and pick one, so it takes sixteen registers and a decoder.

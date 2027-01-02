@@ -66,32 +66,13 @@ Compare the fourth and sixth columns. They differ in rows 2 and 4. Two rules are
 
 Open the sim: [Gate bench](../../../sims/gate-bench/index.html?mode=mixed)
 
-Build both circuits on the bench.
-
-1. Make **Only A, not B**, and press **Check my circuit**. Which one row lights Q?
-2. Make **Not both**. The same two gates are on offer. Where does the NOT go now?
-3. In which rows do the two circuits differ?
-
-You can also build them in CircuitVerse.
-
-[![Gate bench simulation](../../../sims/gate-bench/preview.png)](../../../sims/gate-bench/index.html?mode=mixed)
-
-Open the sim: [Gate bench](../../../sims/gate-bench/index.html?mode=mixed)
+A **gate** is a part that does the job of one of these words in a circuit: AND, OR, or NOT. Unit 2 looks at gates closely. Here each one does just what its word says.
 
 Build both circuits on the bench.
 
 1. Make **Only A, not B**, and press **Check my circuit**. Which one row lights Q?
 2. Make **Not both**. The same two gates are on offer. Where does the NOT go now?
 3. In which rows do the two circuits differ?
-
-You can also build them in CircuitVerse.
-
-Open the simulator in [CircuitVerse](https://circuitverse.org).
-
-1. Build "A AND (NOT B)." Place two inputs, an **AND** gate, a **NOT** gate and an output. Put the NOT gate on the B wire before it reaches the AND.
-2. Test all four rows. Which row is the only one that gives 1?
-3. Move the NOT gate so it sits after the AND gate, just before the output. Now the circuit is NOT (A AND B). Test all four rows again.
-4. Compare your two columns. In which rows do they differ?
 
 ## Worked example
 

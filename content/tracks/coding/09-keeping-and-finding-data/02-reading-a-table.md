@@ -96,7 +96,7 @@ Wed 10
 
 `lines[1:]` is a slice: every line after the first. Now `rows` is a **list of dictionaries**, the most common shape for data in any language. The four patterns from the last unit answer almost any question about it.
 
-On your own computer, real files have extra cases, such as a comma inside a quoted value. Python's `csv` module (a ready-made set of tools that comes with Python) handles them. Here the table lives in a string, and the idea is the same. Reading one from a file comes in [Unit 14: Objects and files](../14-objects-and-files/index.md).
+On your own computer, real files have extra cases, such as a comma inside a quoted value. Python's `csv` module (a ready-made set of tools that comes with Python) handles them. Here the table lives in a string, and the idea is the same. Reading one from a file comes later, in [Objects and files](../14-objects-and-files/index.md).
 
 ## Play with it
 
