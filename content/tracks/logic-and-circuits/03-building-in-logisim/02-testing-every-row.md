@@ -7,7 +7,7 @@ tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: building-in-logisim
 prerequisites: [logic-and-circuits.building-in-logisim.first-circuit]
-sims: []
+sims: [truth-table-explorer]
 sources:
   - { title: "Logisim-evolution (circuit simulator)", url: "https://github.com/logisim-evolution/logisim-evolution", license: "GPL-3.0", use: reference }
   - { title: "Logisim (original site, Carl Burch's user's guide)", url: "http://www.cburch.com/logisim/", license: "GPL-2.0", use: reference }
@@ -81,6 +81,18 @@ Label your pins before you start, as you did in the last lesson. When a table sa
 **A second check.** In Logisim-evolution, use **Analyze Circuit** to see the truth table for your circuit. Check the order of the input labels, then compare each row with the one you recorded.
 
 ## Play with it
+
+[![Truth table explorer simulation](../../../sims/truth-table-explorer/preview.png)](../../../sims/truth-table-explorer/index.html)
+
+Open the sim: [Truth table explorer](../../../sims/truth-table-explorer/index.html)
+
+Start with the sealed box from above.
+
+1. Press **Mystery gate**. Flip switches, then press the name of the gate you think it is. Try to name it in as few flips as you can.
+2. Read what it says after you name it. Could another gate have fitted the rows you saw?
+3. Play again, and this time find every row before you name the gate.
+
+Then build and test one yourself.
 
 Use Logisim-evolution (or CircuitVerse). The labels matter, so name your pins.
 

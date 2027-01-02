@@ -7,7 +7,7 @@ tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: true-or-false
 prerequisites: [logic-and-circuits.true-or-false.and-or-not-in-words]
-sims: []
+sims: [gate-bench]
 sources:
   - { title: "OpenStax Contemporary Mathematics, Chapter 3 (Logic)", url: "https://openstax.org/books/contemporary-mathematics/pages/3-introduction", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "Wikipedia, Logical connective", url: "https://en.wikipedia.org/wiki/Logical_connective", license: "CC-BY-SA-4.0", use: reference }
@@ -61,6 +61,30 @@ To work out a mixed rule, give each step its own column in the [truth table](./0
 Compare the fourth and sixth columns. They differ in rows 2 and 4. Two rules are the same only if their columns match in every row.
 
 ## Play with it
+
+[![Gate bench simulation](../../../sims/gate-bench/preview.png)](../../../sims/gate-bench/index.html?mode=mixed)
+
+Open the sim: [Gate bench](../../../sims/gate-bench/index.html?mode=mixed)
+
+Build both circuits on the bench.
+
+1. Make **Only A, not B**, and press **Check my circuit**. Which one row lights Q?
+2. Make **Not both**. The same two gates are on offer. Where does the NOT go now?
+3. In which rows do the two circuits differ?
+
+You can also build them in CircuitVerse.
+
+[![Gate bench simulation](../../../sims/gate-bench/preview.png)](../../../sims/gate-bench/index.html?mode=mixed)
+
+Open the sim: [Gate bench](../../../sims/gate-bench/index.html?mode=mixed)
+
+Build both circuits on the bench.
+
+1. Make **Only A, not B**, and press **Check my circuit**. Which one row lights Q?
+2. Make **Not both**. The same two gates are on offer. Where does the NOT go now?
+3. In which rows do the two circuits differ?
+
+You can also build them in CircuitVerse.
 
 Open the simulator in [CircuitVerse](https://circuitverse.org).
 

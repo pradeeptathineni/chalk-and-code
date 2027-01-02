@@ -7,7 +7,7 @@ tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: building-in-logisim
 prerequisites: [logic-and-circuits.building-in-logisim.testing-every-row]
-sims: []
+sims: [gate-bench]
 sources:
   - { title: "Logisim-evolution (circuit simulator)", url: "https://github.com/logisim-evolution/logisim-evolution", license: "GPL-3.0", use: reference }
   - { title: "Logisim (original site, Carl Burch's user's guide)", url: "http://www.cburch.com/logisim/", license: "GPL-2.0", use: reference }
@@ -79,6 +79,28 @@ A feeds both the OR gate and the first AND gate. So does B. To make a **branch**
 Logisim's **splitter** part does a different job. It separates a bundle of bits on one wire. You won't need it until you work with multi-bit numbers.
 
 ## Play with it
+
+[![Gate bench simulation](../../../sims/gate-bench/preview.png)](../../../sims/gate-bench/index.html?mode=feeding)
+
+Open the sim: [Gate bench](../../../sims/gate-bench/index.html?mode=feeding)
+
+Build XOR on the bench first: Q is 1 when A or B is 1, but not both. You have four slots and only OR, AND, and NOT.
+
+1. Decide which gate says "at least one" and which says "both".
+2. Wire it, then press **Check my circuit**. If a row is wrong, set the inputs to that row and follow the yellow wires.
+
+Then build it in Logisim.
+
+[![Gate bench simulation](../../../sims/gate-bench/preview.png)](../../../sims/gate-bench/index.html?mode=feeding)
+
+Open the sim: [Gate bench](../../../sims/gate-bench/index.html?mode=feeding)
+
+Build XOR on the bench first: Q is 1 when A or B is 1, but not both. You have four slots and only OR, AND, and NOT.
+
+1. Decide which gate says "at least one" and which says "both".
+2. Wire it, then press **Check my circuit**. If a row is wrong, set the inputs to that row and follow the yellow wires.
+
+Then build it in Logisim.
 
 Use Logisim-evolution (or CircuitVerse). The steps below are for Logisim.
 

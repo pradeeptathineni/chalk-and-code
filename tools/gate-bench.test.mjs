@@ -20,6 +20,13 @@ const SOLUTIONS = {
   bit: "MF|b1a0c-|1",
   counter: "XNFF|23-3--0a-1a-|23",
   memory: "NAABBM|a--c0-ca-b1db2da34|5",
+  first: "A|ab-|0",
+  feeding: "OANA|ab-ab-1--02-|3",
+  nandnot: "D|aa-|0",
+  nandand: "DD|ab-00-|1",
+  nandor: "DDD|aa-bb-01-|2",
+  andnot: "NA|b--a0-|1",
+  notand: "AN|ab-0--|1",
 }
 
 test("every task has a circuit that passes, and an empty bench fails each", () => {

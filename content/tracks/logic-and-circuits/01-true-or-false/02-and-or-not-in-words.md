@@ -7,7 +7,7 @@ tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: true-or-false
 prerequisites: [logic-and-circuits.true-or-false.statements]
-sims: []
+sims: [logic-gates]
 sources:
   - { title: "OpenStax Contemporary Mathematics, Chapter 3 (Logic)", url: "https://openstax.org/books/contemporary-mathematics/pages/3-introduction", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "Wikipedia, Logical connective", url: "https://en.wikipedia.org/wiki/Logical_connective", license: "CC-BY-SA-4.0", use: reference }
@@ -79,6 +79,30 @@ A **truth table** is a list of every case and its result. With two statements th
 We'll use 1 for true and 0 for false. Then AND is "both are 1," OR is "at least one is 1," and NOT swaps 0 and 1. The next unit builds these as gates.
 
 ## Play with it
+
+[![Logic gates simulation](../../../sims/logic-gates/preview.png)](../../../sims/logic-gates/index.html)
+
+Open the sim: [Logic gates](../../../sims/logic-gates/index.html)
+
+Here AND is two switches in a row, OR is two side by side, and NOT is a switch that shorts the bulb out.
+
+1. Pick **AND**. Before you flip anything, say which of the four rows light the bulb. Then flip the switches and check.
+2. Pick **OR** and set both switches to 1. Is that "one or the other, but not both"? What does the bulb do?
+3. Pick **NOT**. One switch, two rows. What is the bulb doing when the switch is closed?
+
+To build the same three from gate symbols, use CircuitVerse.
+
+[![Logic gates simulation](../../../sims/logic-gates/preview.png)](../../../sims/logic-gates/index.html)
+
+Open the sim: [Logic gates](../../../sims/logic-gates/index.html)
+
+Here AND is two switches in a row, OR is two side by side, and NOT is a switch that shorts the bulb out.
+
+1. Pick **AND**. Before you flip anything, say which of the four rows light the bulb. Then flip the switches and check.
+2. Pick **OR** and set both switches to 1. Is that "one or the other, but not both"? What does the bulb do?
+3. Pick **NOT**. One switch, two rows. What is the bulb doing when the switch is closed?
+
+To build the same three from gate symbols, use CircuitVerse.
 
 Open the simulator in [CircuitVerse](https://circuitverse.org) to test all four rows.
 

@@ -12,6 +12,13 @@ const { W, w: BW, h: BH, outX } = G.LAYOUT
 const SOLUTIONS = {
   mux: "NAAO|a--b0-ca-12-|3", decoder: "NNAAAA|a--b--01-0b-a1-ab-|2345", slice: "XXXAAO|bd-a0-1c-a0-c1-34-|25", latch: "NAAS|a--ab-0b-12-|3",
   flip: "NLL|b--a0-1b-|2", bit: "MF|b1a0c-|1", counter: "XNFF|23-3--0a-1a-|23", memory: "NAABBM|a--c0-ca-b1db2da34|5",
+  first: "A|ab-|0",
+  feeding: "OANA|ab-ab-1--02-|3",
+  nandnot: "D|aa-|0",
+  nandand: "DD|ab-00-|1",
+  nandor: "DDD|aa-bb-01-|2",
+  andnot: "NA|b--a0-|1",
+  notand: "AN|ab-0--|1",
 }
 
 // The wires of a task's circuit that pass behind a box, as lines of words

@@ -7,7 +7,7 @@ tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: building-in-logisim
 prerequisites: [logic-and-circuits.logic-gates.nand-nor-xor]
-sims: []
+sims: [gate-bench]
 sources:
   - { title: "Logisim-evolution (circuit simulator)", url: "https://github.com/logisim-evolution/logisim-evolution", license: "GPL-3.0", use: reference }
   - { title: "Logisim-evolution releases (downloads)", url: "https://github.com/logisim-evolution/logisim-evolution/releases", license: "GPL-3.0", use: reference }
@@ -75,6 +75,28 @@ The toolbar has quick buttons for pins and common gates. The same parts are in t
 Switch to the Poke tool to test the circuit.
 
 ## Play with it
+
+[![Gate bench simulation](../../../sims/gate-bench/preview.png)](../../../sims/gate-bench/index.html?mode=first)
+
+Open the sim: [Gate bench](../../../sims/gate-bench/index.html?mode=first)
+
+Wire one here first.
+
+1. Put an **AND** gate in the slot. Press **Check my circuit** before you wire it, and read what it says.
+2. Wire A, B, and Q. Flip the inputs, then check again.
+
+Then do it in Logisim.
+
+[![Gate bench simulation](../../../sims/gate-bench/preview.png)](../../../sims/gate-bench/index.html?mode=first)
+
+Open the sim: [Gate bench](../../../sims/gate-bench/index.html?mode=first)
+
+Wire one here first.
+
+1. Put an **AND** gate in the slot. Press **Check my circuit** before you wire it, and read what it says.
+2. Wire A, B, and Q. Flip the inputs, then check again.
+
+Then do it in Logisim.
 
 These steps use Logisim-evolution. You can also try the circuit in CircuitVerse.
 
