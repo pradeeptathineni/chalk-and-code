@@ -93,7 +93,8 @@ A phone screen has only red, green, and blue dots. Why can it still look yellow?
 <details><summary>Compare with a model answer</summary>
 
 - Your eye has only three kinds of cone, and your brain names a color by how strongly each responds.
-- Red and green dots together set off the cones much as yellow light does, so you see yellow.
+- The dots are too small for your eye to tell apart, so light from a red dot and a green dot lands on the same cones.
+- Together they set off the cones much as yellow light does, so you see yellow.
 
 </details>
 

@@ -11482,7 +11482,7 @@
       "type": "prerequisite"
     },
     {
-      "source": "invisible-world.light-we-cant-see.light-is-a-wave",
+      "source": "invisible-world.light-we-cant-see.measure-light-with-a-ruler",
       "target": "invisible-world.lenses.the-microscope",
       "type": "prerequisite"
     },
