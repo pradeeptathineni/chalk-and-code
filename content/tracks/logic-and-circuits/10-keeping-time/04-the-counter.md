@@ -22,9 +22,9 @@ estimatedMinutes: 15
 
 ## From earlier lessons
 
-- From [The register](./03-the-register.md), unit 10: a register holds its byte until a tick finds its in signal on.
-- From [The multiplexer](../09-choosing/01-the-multiplexer.md), unit 9: a multiplexer chooses and never changes what it chooses.
-- From [Adding four bits](../05-a-machine-that-adds/03-adding-four-bits.md), unit 5: each column waits for the carry from its right.
+- From [The register: holding a byte](./03-the-register.md), unit 10: a register holds its byte until a tick finds its in signal on.
+- From [The multiplexer: picking one input](../09-choosing/01-the-multiplexer.md), unit 9: a multiplexer chooses and never changes what it chooses.
+- From [Adding four bits: a row of full adders](../05-a-machine-that-adds/03-adding-four-bits.md), unit 5: each column waits for the carry from its right.
 
 Before you go on: a multiplexer's select is 1. Which of its two inputs comes out?
 

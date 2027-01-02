@@ -24,7 +24,7 @@ estimatedMinutes: 45
 ## From earlier lessons
 
 - From [Animation](./02-animation.md), unit 7: an animation is a row of still pictures, each drawn a little differently.
-- From [Speeding up: acceleration](../../physics/01-motion/03-speeding-up.md), unit 2 of Physics: acceleration is how fast velocity changes, not how fast something is going.
+- From [Speeding up: acceleration and the constant-acceleration equations](../../physics/01-motion/03-speeding-up.md), unit 2 of Physics: acceleration is how fast velocity changes, not how fast something is going.
 
 Before you go on: a cart starts at rest and gains 3 m/s every second. How fast is it after 2 seconds?
 

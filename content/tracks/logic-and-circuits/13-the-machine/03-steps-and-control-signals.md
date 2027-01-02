@@ -25,7 +25,7 @@ estimatedMinutes: 20
 ## From earlier lessons
 
 - From [The bus: one sender at a time](../12-the-bus/01-one-sender-at-a-time.md), unit 12: everyone listens to the bus, and one part at a time may speak.
-- From [Fetch](./01-fetch.md), unit 13: a computer keeps its place with a counter.
+- From [Fetch: how a computer finds its next instruction](./01-fetch.md), unit 13: a computer keeps its place with a counter.
 - From [Instructions are numbers](./02-instructions-are-numbers.md), unit 13: the left four bits say what to do (the opcode), and the right four bits say where.
 
 Before you go on: register A has out on. May register B also turn its out on, to send a second number?

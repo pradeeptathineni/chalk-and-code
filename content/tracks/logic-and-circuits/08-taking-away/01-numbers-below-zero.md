@@ -23,7 +23,7 @@ estimatedMinutes: 15
 
 ## From earlier lessons
 
-- From [Adding four bits](../05-a-machine-that-adds/03-adding-four-bits.md), unit 5: each column waits for the carry from its right.
+- From [Adding four bits: a row of full adders](../05-a-machine-that-adds/03-adding-four-bits.md), unit 5: each column waits for the carry from its right.
 
 Before you go on: what is 0101 + 1010?
 

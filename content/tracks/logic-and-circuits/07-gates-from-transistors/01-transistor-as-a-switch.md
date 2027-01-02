@@ -26,9 +26,9 @@ estimatedMinutes: 40
 
 ## From earlier lessons
 
-- From [A complete loop](../../electricity/02-making-a-circuit/01-a-complete-loop.md), unit 2 of Electricity and electronics: no loop, no current: one gap stops it everywhere.
-- From [The water-pipe picture](../../electricity/04-voltage-current-resistance/01-water-pipe-picture.md), unit 4 of Electricity and electronics: voltage is the push, current is the flow, resistance holds it back.
-- From [Inside a diode](../../electricity/05-parts-with-personality/04-inside-a-diode.md), unit 5 of Electricity and electronics: N-type silicon has spare electrons that are free to move, and P-type silicon has holes that act like moving positive charges.
+- From [A complete loop](../../electricity/02-making-a-circuit/01-a-complete-loop.md), unit 3 of Electromagnetism: no loop, no current: one gap stops it everywhere.
+- From [The water-pipe picture](../../electricity/04-voltage-current-resistance/01-water-pipe-picture.md), unit 5 of Electromagnetism: voltage is the push, current is the flow, resistance holds it back.
+- From [Inside a diode: what a semiconductor is](../../electricity/05-parts-with-personality/04-inside-a-diode.md), unit 8 of Electromagnetism: N-type silicon has spare electrons that are free to move, and P-type silicon has holes that act like moving positive charges.
 
 Before you go on: a layer of silicon has no free electrons and no holes. Can current cross it?
 
