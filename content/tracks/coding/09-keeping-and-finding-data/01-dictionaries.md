@@ -6,7 +6,7 @@ level: 2
 tags: [coding, python, dictionaries]
 track: coding
 unit: keeping-and-finding-data
-prerequisites: [coding.lists-and-text.loops-inside-loops]
+prerequisites: [coding.lists-and-text.loops-inside-loops, coding.lists-and-text.walking-through-a-list, coding.lists-and-text.lists]
 sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, 5.5 Dictionaries", url: "https://docs.python.org/3/tutorial/datastructures.html#dictionaries", license: "PSF-2.0", use: reference }
@@ -18,6 +18,20 @@ defaultView: learn
 > - make a dictionary and look a value up by its key
 > - add, change, and safely read entries
 > - count how often things appear
+
+## From earlier lessons
+
+- From [Loops inside loops](../08-lists-and-text/04-loops-inside-loops.md), unit 8: the inner loop runs all the way through for each step of the outer loop.
+- From [Walking through a list](../08-lists-and-text/02-walking-through-a-list.md), unit 8: a single pass can count what it meets.
+- From [Lists: many values, one name](../08-lists-and-text/01-lists.md), unit 8: a list finds an item by its position.
+
+How do you get the third item of a list called names?
+
+<details><summary>Answer</summary>
+
+names[2].
+
+</details>
 
 ## Start here
 
@@ -158,6 +172,17 @@ melon 5
 ```
 
 The same key opens both dictionaries. That is what replaces the "same position in two lists" trick, and nothing breaks if either one is reordered.
+
+</details>
+
+## Say why
+
+Why is a dictionary safer than two lists kept side by side? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each value is stored under its own key.
+- Nothing depends on two lists staying in the same order.
 
 </details>
 

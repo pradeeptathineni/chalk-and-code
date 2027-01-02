@@ -6,7 +6,7 @@ level: 2
 tags: [coding, python, debugging, functions]
 track: coding
 unit: functions-and-tools
-prerequisites: [coding.functions-and-tools.inputs-and-outputs]
+prerequisites: [coding.functions-and-tools.inputs-and-outputs, coding.from-blocks-to-python.for-and-while]
 sims: [code-pad]
 sources:
   - { title: "Python Standard Library, pdb, The Python Debugger", url: "https://docs.python.org/3/library/pdb.html", license: "PSF-2.0", use: reference }
@@ -18,6 +18,19 @@ defaultView: learn
 > - run a program one line at a time and say what each line changed
 > - follow the order of lines when a function is called
 > - find a wrong answer by spotting the first line where a value isn't what you expected
+
+## From earlier lessons
+
+- From [Inputs and outputs](./02-inputs-and-outputs.md), unit 6: a function gets values through its parameters and hands one back with `return`.
+- From [for and while](../05-from-blocks-to-python/04-for-and-while.md), unit 5: `for` and `while` send the program back through lines again.
+
+After total = 0 and `for n in range(3): total = total + n`, what is total?
+
+<details><summary>Answer</summary>
+
+3.
+
+</details>
 
 ## Start here
 
@@ -153,6 +166,17 @@ It prints:
 ```
 
 `n` is 3, then 1, then -1. The loop tests `n > 0` before each trip: 5, 3, and 1 pass, and -1 stops it. A count that goes down by 2 from an odd number steps right over zero.
+
+</details>
+
+## Say why
+
+Why look for the first wrong value rather than the last? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Later values are built from earlier ones.
+- The first wrong one is where the mistake happened.
 
 </details>
 

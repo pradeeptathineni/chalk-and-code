@@ -6,7 +6,7 @@ level: 1
 tags: [coding, loops, patterns]
 track: coding
 unit: loops-and-patterns
-prerequisites: [coding.loops-and-patterns.drawing-shapes]
+prerequisites: [coding.loops-and-patterns.drawing-shapes, coding.loops-and-patterns.repeat-blocks]
 sims: [card-robot]
 sources:
   - { title: "Scratch, repeat block", url: "https://scratch.mit.edu/help/studio/tips/blocks/repeat/", license: "free to use; see its terms", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 30
 > - follow a repeat that has another repeat inside it
 > - say how many times the inside action happens in all
 > - draw a pattern of shapes with two repeats
+
+## From earlier lessons
+
+- From [Drawing shapes with loops](./03-drawing-shapes.md), unit 2: a turn is measured from the way you already face.
+- From [Repeat blocks](./01-repeat-blocks.md), unit 2: what is inside the repeat happens on every pass.
+
+How far do you turn at each corner of a square?
+
+<details><summary>Answer</summary>
+
+90 degrees.
+
+</details>
 
 ## Start here
 
@@ -97,6 +110,17 @@ After the first outside pass there are 2 taps and 1 wave. After all four outside
 <details><summary>Answer</summary>
 
 Each outside pass gives 2 taps and 1 wave. Four passes give 8 taps and 4 waves.
+
+</details>
+
+## Say why
+
+Why does a repeat of 3 inside a repeat of 4 run its action 12 times? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The whole inner repeat starts again on every outer pass.
+- So it does 3, four times over.
 
 </details>
 

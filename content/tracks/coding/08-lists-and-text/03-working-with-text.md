@@ -6,7 +6,7 @@ level: 2
 tags: [coding, python, strings]
 track: coding
 unit: lists-and-text
-prerequisites: [coding.lists-and-text.walking-through-a-list]
+prerequisites: [coding.lists-and-text.walking-through-a-list, coding.functions-and-tools.inputs-and-outputs, coding.lists-and-text.lists, coding.from-blocks-to-python.for-and-while]
 sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, 3.1.2 Text", url: "https://docs.python.org/3/tutorial/introduction.html#text", license: "PSF-2.0", use: reference }
@@ -19,6 +19,21 @@ defaultView: learn
 > - read a letter by its index and cut out a slice
 > - clean up typed text with `strip`, `lower`, and `replace`
 > - split a sentence into a list of words and join a list back into text
+
+## From earlier lessons
+
+- From [Walking through a list](./02-walking-through-a-list.md), unit 8: start a best-so-far with the first item, not with 0.
+- From [Inputs and outputs](../06-functions-and-your-own-tools/02-inputs-and-outputs.md), unit 6: `return` hands a value back to the program.
+- From [Lists: many values, one name](./01-lists.md), unit 8: the first item is at position 0.
+- From [for and while](../05-from-blocks-to-python/04-for-and-while.md), unit 5: a `for` loop can count with range.
+
+In word = ["c", "a", "t"], what is at position 0?
+
+<details><summary>Answer</summary>
+
+"c".
+
+</details>
 
 ## Start here
 
@@ -209,6 +224,17 @@ It prints:
 ```
 
 `in` asks whether the letter appears anywhere in `"aeiou"`. Without `.lower()` the capital E would be missed.
+
+</details>
+
+## Say why
+
+Why does name.upper() seem to do nothing on a line by itself? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Text can't be changed.
+- The method hands back new text, which is lost unless you store or use it.
 
 </details>
 

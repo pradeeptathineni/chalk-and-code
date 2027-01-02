@@ -6,7 +6,7 @@ level: 1
 tags: [coding, functions, patterns]
 track: coding
 unit: loops-and-patterns
-prerequisites: [coding.loops-and-patterns.repeat-inside-repeat]
+prerequisites: [coding.loops-and-patterns.repeat-inside-repeat, coding.loops-and-patterns.repeat-blocks]
 sims: [card-robot]
 sources:
   - { title: "Scratch VM, custom blocks", url: "https://github.com/scratchfoundation/scratch-vm/blob/develop/src/blocks/scratch3_procedures.js", license: "BSD-3-Clause", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 30
 > - make a block of your own from a group of instructions
 > - trace a program that uses the block more than once
 > - change the block and say which parts of the program change
+
+## From earlier lessons
+
+- From [A repeat inside a repeat](./04-a-repeat-inside-a-repeat.md), unit 2: the inside repeat does all its passes on every outside pass.
+- From [Repeat blocks](./01-repeat-blocks.md), unit 2: what is inside the repeat happens on every pass.
+
+Repeat 2 times: repeat 3 times: hop. How many hops?
+
+<details><summary>Answer</summary>
+
+6.
+
+</details>
 
 ## Start here
 
@@ -107,6 +120,17 @@ The first two lines of output are tap, tap. Write the rest, then count all the t
 <details><summary>Answer</summary>
 
 Tap, tap, clap, tap, tap, tap, tap. The block is used 3 times with 2 taps each: 6 taps.
+
+</details>
+
+## Say why
+
+Why does changing the block's definition change every place that uses it? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A use doesn't hold its own copy of the steps.
+- It runs whatever the name stands for.
 
 </details>
 

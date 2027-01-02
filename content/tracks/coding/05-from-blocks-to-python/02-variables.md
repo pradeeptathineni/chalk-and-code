@@ -6,7 +6,7 @@ level: 1
 tags: [coding, python, variables]
 track: coding
 unit: from-blocks-to-python
-prerequisites: [coding.from-blocks-to-python.print]
+prerequisites: [coding.from-blocks-to-python.print, coding.decisions-and-variables.keeping-score, math.division-and-factors.remainders]
 sims: [code-pad]
 sources:
   - { title: "OpenStax Introduction to Python Programming, 1.3 Variables", url: "https://openstax.org/books/introduction-python-programming/pages/1-3-variables", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 35
 > - store a value in a variable and change it
 > - ask a question with `input`
 > - use `int` before doing arithmetic with typed text
+
+## From earlier lessons
+
+- From [Your first Python program](./01-print.md), unit 5: text in quotes is shown as it is, and a sum without quotes is worked out first.
+- From [Keeping score](../04-decisions-and-variables/02-keeping-score.md), unit 4: a variable remembers a value until it is set or changed.
+- From [Remainders: when it doesn't come out even](../../math/10-division-and-factors/02-remainders.md), unit 2 of Math: the remainder is what is left over, always smaller than the number you divide by.
+
+What does print("2 + 2") show?
+
+<details><summary>Answer</summary>
+
+2 + 2
+
+</details>
 
 ## Start here
 
@@ -138,6 +152,17 @@ It prints:
 ```
 
 `coins` becomes 7, then 7 × 2 = 14. `-=` takes away from the current value. `saved` stays 10, because it got the value `coins` had at that moment.
+
+</details>
+
+## Say why
+
+Why is x = x + 1 not nonsense in Python? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The right side is worked out first, using the old value.
+- The result is then stored under the name x.
 
 </details>
 

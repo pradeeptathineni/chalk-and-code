@@ -6,7 +6,7 @@ level: 2
 tags: [coding, python, functions]
 track: coding
 unit: functions-and-tools
-prerequisites: [coding.functions-and-tools.naming-steps]
+prerequisites: [coding.functions-and-tools.naming-steps, coding.from-blocks-to-python.print]
 sims: [code-pad]
 sources:
   - { title: "OpenStax Introduction to Python Programming, 6.4 Parameters", url: "https://openstax.org/books/introduction-python-programming/pages/6-4-parameters", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 40
 > - write a function with parameters
 > - use `return` and store the result
 > - tell `return` apart from `print`
+
+## From earlier lessons
+
+- From [Naming a set of steps](./01-naming-steps.md), unit 6: `def` saves the steps, and a call runs them.
+- From [Your first Python program](../05-from-blocks-to-python/01-print.md), unit 5: Python stops with an error message when it can't do what a line asks.
+
+When do the lines inside a def run?
+
+<details><summary>Answer</summary>
+
+When the function is called.
+
+</details>
 
 ## Start here
 
@@ -175,6 +188,17 @@ It prints:
 ```
 
 If `a` is bigger, the function ends at the first `return`. Otherwise it reaches the second. Python also has this built in, as `max`.
+
+</details>
+
+## Say why
+
+Why can't a program use a value that a function only printed? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- print shows it on the screen.
+- return hands it back to the line that called, where it can be stored or used.
 
 </details>
 

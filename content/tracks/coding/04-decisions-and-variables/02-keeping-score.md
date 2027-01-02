@@ -6,7 +6,7 @@ level: 1
 tags: [coding, scratch, variables]
 track: coding
 unit: decisions-and-variables
-prerequisites: [coding.decisions-and-variables.if-and-else]
+prerequisites: [coding.decisions-and-variables.if-and-else, coding.events-and-games.first-game]
 sims: [catch-game]
 sources:
   - { title: "Scratch Wiki, Variable", url: "https://en.scratch-wiki.info/wiki/Variable", license: "CC-BY-SA-4.0", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 30
 > - explain a variable as a name for a value that can change
 > - use `set` and `change` correctly
 > - use a score in a condition
+
+## From earlier lessons
+
+- From [If and else](./01-if-and-else.md), unit 4: an if checks once, when the program reaches it, and runs one branch.
+- From [Your first game](../03-events-and-games/03-first-game.md), unit 3: give each sprite a short job, and test each one before adding the next.
+
+In an if with an else, how many of the two branches run?
+
+<details><summary>Answer</summary>
+
+Exactly one.
+
+</details>
 
 ## Start here
 
@@ -105,6 +118,17 @@ Write the value after each line.
 <details><summary>Answer</summary>
 
 10, 7, 4, 10. The third line ignores the 7 completely.
+
+</details>
+
+## Say why
+
+Why set the score once at the start and use change after that? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Set throws the old value away.
+- Change adds to the value that is remembered.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 2
 tags: [coding, scratch, random, probability]
 track: coding
 unit: decisions-and-variables
-prerequisites: [coding.decisions-and-variables.a-timer]
+prerequisites: [coding.decisions-and-variables.a-timer, coding.decisions-and-variables.keeping-score, math.data-and-chance.chance]
 sims: []
 sources:
   - { title: "Scratch Wiki, Pick Random () to () (block)", url: "https://en.scratch-wiki.info/wiki/Pick_Random_()_to_()_(block)", license: "CC-BY-SA-4.0", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 30
 > - choose a range for `pick random`
 > - store a random result so you can use it twice
 > - say why random results do not take turns
+
+## From earlier lessons
+
+- From [A timer](./03-a-timer.md), unit 4: a repeat until loop checks its question before each pass.
+- From [Keeping score](./02-keeping-score.md), unit 4: a variable remembers a value until it is set or changed.
+- From [Chance with coins and dice](../../math/09-data-and-chance/03-chance.md), unit 11 of Math: a coin or a die has no memory of the throws before.
+
+You flip heads three times. What is the chance of heads next?
+
+<details><summary>Answer</summary>
+
+Still one half.
+
+</details>
 
 ## Start here
 
@@ -80,6 +94,17 @@ List the pairs that total 5. What is the chance of 5?
 <details><summary>Answer</summary>
 
 1+4, 2+3, 3+2, 4+1. That is 4 of the 36 pairs, or 1 in 9.
+
+</details>
+
+## Say why
+
+Why do you store a random number before using it twice? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each pick is made fresh.
+- Asking again can give a different number.
 
 </details>
 
