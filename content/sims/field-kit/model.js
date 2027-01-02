@@ -68,12 +68,16 @@ function fieldKitModel() {
   const bell = (r) => Math.max(-2.5, Math.min(2.5, Math.sqrt(-2 * Math.log(1 - r())) * Math.cos(2 * Math.PI * r())));
 
   // One reading. target is -1 for the control, or the suspect's number. r is the source of scatter.
-  function read(place, station, target, r = Math.random) {
+  // The Geiger counter and the microphone can be held further off. Counts from a small source fall with the square of
+  // the distance, and a sound drops about 6 dB each time the distance doubles
+  const DISTANCES = [{ name: "Held close", share: 1, less: 0 }, { name: "Twice as far", share: 1 / 4, less: 6 }, { name: "Four times as far", share: 1 / 16, less: 12 }];
+
+  function read(place, station, target, r = Math.random, far = 0) {
     const here = place[station];
     const hot = target === here.hot;
-    if (station === "geiger") return { value: poisson(here.background + (hot ? here.strength : 0), r) };
+    if (station === "geiger") return { value: poisson(here.background + (hot ? here.strength * DISTANCES[far].share : 0), r) };
     if (station === "mic") {
-      const level = hot ? here.level + 2 * bell(r) : 14 + 3 * bell(r);
+      const level = hot ? here.level - DISTANCES[far].less + 2 * bell(r) : 14 + 3 * bell(r);
       return { value: Math.round(level), pitch: hot ? here.pitch : Math.round(21 + r() * 40) };
     }
     if (station === "heat") return { value: Math.round((here.room + (hot ? here.extra : 0) + 0.25 * bell(r)) * 10) / 10 };
@@ -145,7 +149,7 @@ function fieldKitModel() {
     return { claim, log };
   }
 
-  return { dice, gases, stations, order, room, read, judge, truth, pack, unpack, poisson };
+  return { dice, gases, stations, order, DISTANCES, room, read, judge, truth, pack, unpack, poisson };
 }
 
 globalThis.FieldKitModel = fieldKitModel();

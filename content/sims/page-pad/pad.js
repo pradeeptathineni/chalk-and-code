@@ -24,6 +24,8 @@
   chips.className = "buttons chips";
   chips.setAttribute("role", "group");
   chips.setAttribute("aria-label", "Write a tag");
+  // Each lesson brings the tags its own task uses; "More tags" brings the rest
+  const mine = { tags: ["h1", "p"], links: ["h1", "p", "a"], style: ["h1", "p"] }[new URLSearchParams(location.search).get("mode")];
   for (const tag of ["h1", "h2", "p", "ul", "li", "a", "strong", "button"]) {
     const b = document.createElement("button");
     b.type = "button";
@@ -39,7 +41,15 @@
       code.setSelectionRange(at, at);
       code.dispatchEvent(new Event("input"));
     });
+    b.hidden = !!mine && !mine.includes(tag);
     chips.append(b);
+  }
+  if (mine) {
+    const more = document.createElement("button");
+    more.type = "button";
+    more.textContent = "More tags";
+    more.addEventListener("click", () => { const first = [...chips.children].find((b) => b.hidden); for (const b of chips.children) b.hidden = false; more.remove(); first?.focus(); });
+    chips.append(more);
   }
   code.before(chips);
   code.addEventListener("input", () => { clearTimeout(wait); wait = setTimeout(() => { draw(); autosave(); }, 300); });

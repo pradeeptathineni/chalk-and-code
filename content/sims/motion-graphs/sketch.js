@@ -34,7 +34,20 @@
     return lifted.t - end.t < 0.15 && gap > 0 ? clamp(((end.x - from.x) / gap / (ui.W - 40)) * 20, 8) : 0;
   }
 
+  // One line in words for what each graph did over the last half second
+  function graphs(ui) {
+    const end = log[log.length - 1], from = log.findLast((q) => end.t - q.t >= 0.5) ?? log[0];
+    if (!end || !from || end.t === from.t) return "The graphs start as soon as the cart does.";
+    const way = (d, small) => (d > small ? "climbed" : d < -small ? "fell" : "stayed flat");
+    const moving = ui.step === NUMBERS;
+    const parts = [`position ${way(end.x - from.x, 0.1)}`];
+    if (ui.has(1) || moving) parts.push(`velocity ${way(end.v - from.v, 0.15)}${Math.abs(end.v) < 0.1 ? " at zero" : end.v > 0 ? " above zero" : " below zero"}`);
+    if (ui.has(2) || moving) parts.push(`acceleration ${Math.abs(end.a) < 0.1 ? "sat at zero" : end.a > 0 ? "sat above zero" : "sat below zero"}`);
+    return `Just now: ${parts.join(", ")}.`;
+  }
+
   function show(ui) {
+    if (ui.graphs) { const words = graphs(ui); if (ui.graphs.textContent !== words) ui.graphs.textContent = words; }
     ui.out?.set("t", `${t.toFixed(1)} s`);
     ui.out?.set("x", `${x.toFixed(1)} m`);
     ui.out?.set("v", `${v.toFixed(1)} m/s`);
@@ -75,6 +88,7 @@
       friction = false;
       start();
       ui.out = step === NUMBERS ? SimKit.readouts(ui.readouts, { t: "Time", x: "Position", v: "Velocity", a: "Acceleration" }) : null;
+      ui.graphs = ui.readouts.appendChild(Object.assign(document.createElement("p"), { className: "hint" }));
       show(ui);
       ui.say(step === NUMBERS ? "One push, the same the whole way." : "The cart is waiting. Nothing is drawn until something happens.");
     },

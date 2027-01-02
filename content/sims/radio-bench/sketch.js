@@ -234,7 +234,7 @@ new p5((p) => {
     const right = x + w - 10;
     const floor = y + h - 24;
     const at = (hz) => left + ((hz - 500e3) / 1200e3) * (right - left);
-    words(narrow ? "Three stations in the air" : "In the air: three stations. The curve is what your coil and capacitor let build up.", x, y + 14, Chalk.yellow, 15);
+    words(narrow ? "Three stations. Drag here to tune." : "In the air: three stations. Drag along the dial to tune. The curve is what your coil and capacitor let build up.", x, y + 14, Chalk.yellow, 15);
     if (narrow) words("The curve: what your coil and capacitor let build up", x, y + 32, Chalk.dim, 13);
     p.stroke(Chalk.dim);
     p.strokeWeight(1.5);
@@ -437,12 +437,47 @@ new p5((p) => {
       build.textContent = step < ORDERED.length ? "Add the next part" : "Build it again";
     } });
     keeping(sliders, boxes, silicon);
+    turnDial(canvas.elt, sliders.picofarads);
     describe();
     window.radioRedraw = () => p.redraw();
     window.addEventListener("chalk-theme-change", () => p.redraw());
     if (still) p.noLoop();
     p.windowResized();
   };
+
+  // The dial drawing is a control too: drag along it and the capacitor turns until the radio is tuned there
+  function turnDial(canvas, slider) {
+    let holding = null;
+    const at = (e) => {
+      const box = canvas.getBoundingClientRect();
+      return { x: ((e.clientX - box.left) * W) / box.width, y: ((e.clientY - box.top) * W) / box.width };
+    };
+    const span = () => ({ left: narrow ? 26 : 30, right: W - (narrow ? 26 : 30), top: 8, bottom: narrow ? 208 : 178 });
+    const on = (point) => setup.coil && setup.capacitor && point.y >= span().top && point.y <= span().bottom;
+    const turn = (point) => {
+      const { left, right } = span();
+      const hz = 500e3 + Math.max(0, Math.min(1, (point.x - left) / (right - left))) * 1200e3;
+      let best = setup.picofarads, off = Infinity;
+      for (let pf = RANGES.picofarads[0]; pf <= RANGES.picofarads[1]; pf++) {
+        const miss = Math.abs(M.tunedTo({ ...setup, picofarads: pf }) - hz);
+        if (miss < off) [best, off] = [pf, miss];
+      }
+      setup.picofarads = best;
+      slider.set(best);
+      changed();
+    };
+    canvas.addEventListener("touchstart", (e) => { if (e.touches.length === 1 && on(at(e.touches[0]))) e.preventDefault(); }, { passive: false });
+    canvas.addEventListener("pointerdown", (e) => {
+      if (e.button > 0 || !on(at(e))) return;
+      holding = e.pointerId;
+      canvas.setPointerCapture(holding);
+      turn(at(e));
+    });
+    canvas.addEventListener("pointermove", (e) => { if (e.pointerId === holding) turn(at(e)); });
+    const lift = () => { holding = null; };
+    canvas.addEventListener("pointerup", lift);
+    canvas.addEventListener("pointercancel", lift);
+  }
 
   p.windowResized = () => {
     narrow = (stage.clientWidth || 800) < 560;

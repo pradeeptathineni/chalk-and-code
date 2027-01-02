@@ -15,6 +15,8 @@ let last = null; // the newest reading, for the picture: { station, target, valu
 let restored = window.parent === window;
 let touched = false;
 let allOut = K.order.includes(ask.get("tool"));
+let far = 0; // how far off the Geiger counter or microphone is held
+const moves = (station) => station === "geiger" || station === "mic";
 let sketch;
 
 const label = (station, target) => (target === -1 ? K.stations[station].control : target === 99 ? "The glowing tube" : K.stations[station].suspects[target]);
@@ -23,7 +25,8 @@ const filed = () => K.order.filter((s) => books[s].verdict && books[s].verdict.g
 
 function measure(target) {
   const book = books[at];
-  const reading = { target, ...K.read(place, at, target) };
+  const held = moves(at) && target >= 0 ? far : 0;
+  const reading = { target, ...K.read(place, at, target, Math.random, held), ...(held ? { far: held } : {}) };
   book.log.push(reading);
   // Three readings for each place: a fourth pushes out the oldest one from that same place, never the control's
   const here = book.log.filter((x) => x.target === target);
@@ -34,7 +37,7 @@ function measure(target) {
   touched = true;
   const s = K.stations[at];
   const tail = at === "mic" ? ` The loudest pitch was ${reading.pitch} kHz.` : "";
-  say(at === "scope" ? `${label(at, target)}: ${show(at, reading)}.` : `${label(at, target)}: ${show(at, reading)} ${s.unit}.${tail}${dropped ? " The logbook keeps three readings for each place, so the oldest one here was dropped." : ""}`);
+  say(at === "scope" ? `${label(at, target)}: ${show(at, reading)}.` : `${label(at, target)}${held ? `, ${K.DISTANCES[held].name.toLowerCase()}` : ""}: ${show(at, reading)} ${s.unit}.${tail}${dropped ? " The logbook keeps three readings for each place, so the oldest one here was dropped." : ""}`);
   render();
   if (sketch) still ? sketch.redraw() : sketch.loop();
 }
@@ -82,12 +85,25 @@ function render() {
   targets.textContent = "";
   const list = [-1, ...(at === "scope" ? [99] : []), ...s.suspects.map((_, i) => i)];
   for (const t of list) SimKit.button(targets, { label: at === "scope" && t >= 0 && t < 99 ? `${label(at, t)} lamp` : label(at, t), onClick: () => measure(t) });
+  const distance = $("distance");
+  const focused = document.activeElement?.dataset?.far;
+  distance.textContent = "";
+  distance.hidden = !moves(at);
+  if (moves(at)) {
+    distance.append("How close:");
+    K.DISTANCES.forEach((d, i) => {
+      const b = SimKit.button(distance, { label: d.name, onClick: () => { far = i; render(); say(i ? `${d.name}. Measure the same suspect again and compare.` : "Held close."); } });
+      b.dataset.far = i;
+      b.setAttribute("aria-pressed", String(far === i));
+      if (focused === String(i)) b.focus();
+    });
+  }
   // The logbook: one row per place measured
   const rows = list.filter((t) => book.log.some((x) => x.target === t)).map((t) => {
     const got = book.log.filter((x) => x.target === t);
     if (at === "scope") return [label(at, t), show(at, got[0])];
     const values = got.map((x) => x.value);
-    return [label(at, t), got.map((x) => `${x.value.toFixed(s.digits)}${x.pitch ? ` at ${x.pitch} kHz` : ""}`).join(", "), (values.reduce((a, b) => a + b, 0) / values.length).toFixed(Math.max(1, s.digits))];
+    return [label(at, t), got.map((x) => `${x.value.toFixed(s.digits)}${x.pitch ? ` at ${x.pitch} kHz` : ""}${x.far ? ` (${K.DISTANCES[x.far].name.toLowerCase()})` : ""}`).join(", "), (values.reduce((a, b) => a + b, 0) / values.length).toFixed(Math.max(1, s.digits))];
   });
   table($("book"), at === "scope" ? ["Looked at", "Seen"] : ["Measured", `Readings (${s.unit})`, "Average"], rows);
   const claim = $("claim");

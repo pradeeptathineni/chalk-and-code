@@ -5,9 +5,10 @@
   const P = PendulumModel;
   const { dot, text } = Draw;
   const deg = (d) => (d * Math.PI) / 180;
-  const set = { length: 1, mass: 1, start: 15, world: "earth", drag: false, gate: false, count: false };
+  const set = { length: 1, mass: 1, start: 15, world: "earth", drag: false, gate: false, count: false, rod: false, beat: null };
   let bob = { angle: deg(set.start), speed: 0 };
   let clock = 0, swinging = false, dragging = false, swings = 0, changedBy = 0;
+  let over = 0;
   let trace = [], watch = { from: null, at: 0, swings: 0 }, laps = [], passes = [], gatePeriod = null, book;
 
   const g = () => P.worlds[set.world].g;
@@ -15,7 +16,7 @@
   function hold() {
     swinging = false;
     bob = { angle: deg(set.start), speed: 0 };
-    clock = swings = 0;
+    clock = swings = over = 0;
     trace = [];
     passes = [];
     gatePeriod = null;
@@ -26,6 +27,11 @@
     const before = bob;
     bob = P.step(bob, dt, set.length, g(), set.drag ? 0.08 : 0);
     clock += dt;
+    // On a stiff rod a hard enough push carries the ball right over, and the angle comes round the other side
+    if (Math.abs(bob.angle) > Math.PI) {
+      bob = { angle: bob.angle - Math.sign(bob.angle) * 2 * Math.PI, speed: bob.speed };
+      over += 1;
+    }
     // One full swing is over each time the bob turns round on the side it started from
     if (before.speed > 0 && bob.speed <= 0) swings += 1;
     // The light gate sits at the bottom and notes each pass to the right
@@ -33,6 +39,15 @@
       passes.push(clock - dt + (dt * -before.angle) / (bob.angle - before.angle));
       if (passes.length >= 2) gatePeriod = passes[passes.length - 1] - passes[passes.length - 2];
     }
+  }
+
+  // A push adds speed the way the ball is already going. A string would go slack near the top, so only a rod takes it
+  function push(ui) {
+    if (!swinging) letGo(ui);
+    bob = { angle: bob.angle, speed: bob.speed + (bob.speed < 0 ? -2.5 : 2.5) };
+    changed();
+    ui.say("Pushed. Each push adds speed. Can it reach the top?");
+    ui.rebuild();
   }
 
   // Something about it changed while it swings: the gate starts its timing again
@@ -102,13 +117,14 @@
     const left = x + 40, right = x + w - 10, top = y + 20, bottom = y + h - 18;
     const from = Math.max(0, clock - 12);
     const across = (t) => left + ((t - from) / 12) * (right - left);
-    const up = (a) => (top + bottom) / 2 - ((a * 180) / Math.PI / 80) * ((bottom - top) / 2);
+    const most = set.rod ? 180 : 80;
+    const up = (a) => (top + bottom) / 2 - ((a * 180) / Math.PI / most) * ((bottom - top) / 2);
     const line = (x1, y1, x2, y2) => { g2.beginPath(); g2.moveTo(x1, y1); g2.lineTo(x2, y2); g2.stroke(); };
     g2.strokeStyle = Chalk.dim;
     g2.lineWidth = 1.5;
     line(left, top, left, bottom);
     line(left, up(0), right, up(0));
-    for (const a of [-80, 0, 80]) text(g2, `${a}°`, left - 5, up(deg(a)) + 4, Chalk.dim, 11, "right");
+    for (const a of [-most, 0, most]) text(g2, `${a}°`, left - 5, up(deg(a)) + 4, Chalk.dim, 11, "right");
     for (let t = Math.ceil(from / 4) * 4; t <= from + 12; t += 4) text(g2, `${t} s`, Math.min(right - 8, across(t)), y + h - 4, Chalk.dim, 11);
     g2.strokeStyle = Chalk.yellow;
     g2.lineWidth = 2.5;
@@ -138,7 +154,7 @@
     reset(ui) {
       if (!book) book = document.querySelector("main").appendChild(Object.assign(document.createElement("div"), { id: "book" }));
       book.setAttribute("aria-live", "off");
-      if (ui.step < 4) Object.assign(set, { world: "earth", drag: false });
+      if (ui.step < 4) Object.assign(set, { world: "earth", drag: false, rod: false, beat: null });
       if (ui.step < 3) Object.assign(set, { mass: 1, gate: false });
       changedBy = 0;
       hold();
@@ -160,6 +176,17 @@
           ui.say(`Hanging on ${key === "moon" ? "the " : ""}${world.name}. Things fall there at ${world.g} m/s² (speeding up by ${world.g} m/s every second).`);
         }, { on: set.world === key });
       }
+      if (ui.has(4)) {
+        ui.button(set.beat ? "New beat" : "Set me a beat", () => {
+          const beats = [1.5, 2, 2.5].filter((b) => b !== set.beat);
+          set.beat = beats[Math.floor(Math.random() * beats.length)];
+          set.gate = true;
+          changed();
+          ui.rebuild();
+          ui.say(`Make one full swing take ${set.beat} seconds. The light gate will tell you.`);
+        }, { key: "beat" });
+        if (set.rod) ui.button("Give it a push", () => push(ui), { key: "push" });
+      }
       ui.time();
       if (ui.has(1)) SimKit.slider(ui.controls, { label: "String length", min: 0.2, max: 2, step: 0.05, value: set.length, unit: "m", digits: 2, onChange: (v) => {
         changedBy += Math.abs(v - set.length);
@@ -174,11 +201,23 @@
       }
       if (ui.has(2)) SimKit.checkbox(ui.controls, { label: "Count the swings for me", checked: set.count, onChange: (on) => { set.count = on; } });
       if (ui.has(4)) SimKit.checkbox(ui.controls, { label: "Air slows it", checked: set.drag, onChange: (on) => { set.drag = on; changed(); } });
+      if (ui.has(4)) SimKit.checkbox(ui.controls, { label: "Stiff rod, not string", checked: set.rod, onChange: (on) => {
+        set.rod = on;
+        hold();
+        ui.rebuild();
+        ui.say(on ? "A stiff rod can carry the ball over the top. Push it while it swings." : "A string again.");
+      } });
     },
     tick(ui, dt) {
       if (!swinging || dragging) return;
+      const before = over, was = gatePeriod;
       for (let left = dt; left > 0; left -= 0.002) advance(Math.min(left, 0.002));
       trace.push({ t: clock, angle: bob.angle });
+      if (over > before) ui.say("Over the top. It had speed left at the highest point, so it kept going round.");
+      if (set.beat && !over && gatePeriod !== null && gatePeriod !== was) {
+        const off = gatePeriod - set.beat;
+        ui.say(Math.abs(off) <= 0.05 ? `${gatePeriod.toFixed(2)} s. That is your beat of ${set.beat} s.` : `${gatePeriod.toFixed(2)} s, ${off > 0 ? "slower" : "quicker"} than ${set.beat} s. What would you change?`);
+      }
       if (trace.length > 1500) trace.shift();
       if (ui.step === 0 && swings >= 1) {
         ui.say("Back where it started, and not a bit higher.");
@@ -233,7 +272,7 @@
         line(px + 16, py + len + 28, px + 16, py + len + 14, Chalk.blue, 2.5);
       }
       // String and ball: a heavier ball is drawn bigger, and that is all the mass does
-      line(px, py, bx, by, Chalk.chalk, 2);
+      line(px, py, bx, by, Chalk.chalk, set.rod ? 5 : 2);
       dot(g2, bx, by, (14 + 9 * Math.cbrt(set.mass)) / 2 + 1, Chalk.yellow);
       text(g2, `${set.length.toFixed(2)} m, ${set.start}°`, px, 18, Chalk.dim, 12);
       if (ui.has(2)) {

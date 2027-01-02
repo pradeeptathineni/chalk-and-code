@@ -17,7 +17,7 @@ function wiringModel() {
   }
   const battery = (parallel, list) => (parallel ? list.reduce((a, b) => a + b, 0) : list[0]);
   // The board: dots in COLS columns and ROWS rows, and a place for one piece between each pair of neighbors
-  const COLS = 4, ROWS = 3, INSIDE = 0.05, WIRE = 0.001, FUSE = 5, LIT = 0.05;
+  const COLS = 4, ROWS = 3, INSIDE = 0.05, WIRE = 0.001, FUSE = 5, LIT = 0.05, RESISTOR = 12;
   const slots = [];
   for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++) {
     if (c + 1 < COLS) slots.push({ a: r * COLS + c, b: r * COLS + c + 1 });
@@ -25,9 +25,9 @@ function wiringModel() {
   }
   // The battery fills the upper place on the left side, its + end on the top dot
   const BATTERY = slots.findIndex((s) => s.a === 0 && s.b === COLS);
-  const ohms = (piece) => (!piece ? Infinity : piece.kind === "bulb" ? (piece.out ? Infinity : OHMS) : piece.kind === "switch" && piece.open ? Infinity : WIRE);
+  const ohms = (piece) => (!piece ? Infinity : piece.kind === "bulb" ? (piece.out ? Infinity : OHMS) : piece.kind === "switch" && piece.open ? Infinity : piece.kind === "resistor" ? RESISTOR : WIRE);
 
-  // `pieces` holds, for each place, nothing or { kind: "wire" | "bulb" | "switch", out, open }. Returns the current
+  // `pieces` holds, for each place, nothing or { kind: "wire" | "bulb" | "resistor" | "switch", out, open }. Returns the current
   // through each place, from its first dot to its second, and what the battery gives. A blown fuse gives nothing
   function solve(pieces) {
     const n = COLS * ROWS, plus = slots[BATTERY].a, minus = slots[BATTERY].b;
@@ -79,7 +79,7 @@ function wiringModel() {
     { ask: "Light one bulb brightly and two others dimly, all at once.", done: (p) => amps(p).some(full) && amps(p).filter(dim).length >= 2 },
   ];
 
-  return { VOLTS, OHMS, currents, battery, COLS, ROWS, LIT, slots, BATTERY, solve, puzzles };
+  return { VOLTS, OHMS, RESISTOR, currents, battery, COLS, ROWS, LIT, slots, BATTERY, solve, puzzles };
 }
 
 globalThis.WiringModel = wiringModel();
