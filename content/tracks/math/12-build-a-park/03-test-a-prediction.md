@@ -6,7 +6,7 @@ level: 3
 tags: [math, project, data, line-of-fit, prediction, rates]
 track: math
 unit: build-a-park
-prerequisites: [math.build-a-park.price-it, math.data-and-chance.scatter-plots-and-lines-of-fit, math.data-and-chance.median-spread-and-box-plots]
+prerequisites: [math.data-and-chance.scatter-plots-and-lines-of-fit, math.data-and-chance.median-spread-and-box-plots, math.graphs-and-functions.lines-through-zero, math.ratios-and-rates.unit-rates-and-speed]
 sims: [park-planner]
 sources: []
 audience: ["grades 6-8"]
@@ -17,6 +17,21 @@ defaultView: learn
 > - turn timing data into a rate with a line of fit
 > - make a prediction, write it down, and then test it
 > - report a result honestly: what you predicted, what happened, and how far off you were
+
+## From earlier lessons
+
+- From [Scatter plots and lines of fit](../09-data-and-chance/05-scatter-plots-and-lines-of-fit.md), unit 11: a line of fit predicts one measurement from another, give or take the usual miss.
+- From [Spread, quartiles, and box plots](../09-data-and-chance/04-median-spread-and-box-plots.md), unit 11: ask where the middle is and how spread out the values are.
+- From [Lines through zero: proportional graphs](../08-graphs-and-functions/07-lines-through-zero.md), unit 8: proportional means a straight line through zero.
+- From [Unit rates and speed](../05-ratios-and-rates/02-unit-rates-and-speed.md), unit 6: find the amount for 1, then compare.
+
+20 meters takes 16 seconds. How long does 1 meter take?
+
+<details><summary>Answer</summary>
+
+0.8 seconds.
+
+</details>
 
 ## Start here
 
@@ -102,6 +117,17 @@ For the sign, "about 3 minutes" is honest. "154 seconds" would claim more than a
 <details><summary>Answer</summary>
 
 $0.75 \times 160 = 120$ seconds. A typical miss is 5 in every 100, so 6 seconds here, and the give or take is 12: from 108 to 132. The difference is 9 seconds. That is more than the typical miss, as about half of walks are, and still inside the give or take. The prediction held.
+
+</details>
+
+## Say why
+
+Why write the prediction and its give or take before you measure? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- After seeing the result it is easy to say any number was close.
+- Written first, the result can show you were wrong, which makes it a test.
 
 </details>
 

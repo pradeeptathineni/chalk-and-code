@@ -6,7 +6,7 @@ level: 3
 tags: [math, geometry, pythagoras, right-angle]
 track: math
 unit: geometry
-prerequisites: [math.geometry.pythagorean-theorem, math.geometry.distance-on-a-grid]
+prerequisites: [math.geometry.pythagorean-theorem, math.geometry.distance-on-a-grid, math.geometry.which-three-lengths]
 sims: [grid-triangle]
 sources: []
 audience: ["grade 8"]
@@ -18,6 +18,20 @@ estimatedMinutes: 30
 > - test three side lengths for a right angle
 > - test three points on a grid for a right angle
 > - say why the theorem also works backwards
+
+## From earlier lessons
+
+- From [The Pythagorean theorem](./04-pythagorean-theorem.md), unit 9: in a right triangle, the squares on the two short sides add up to the square on the long side.
+- From [The distance between two points](./15-distance-on-a-grid.md), unit 9: a slanted distance is the long side of a right triangle.
+- From [Which three lengths make a triangle?](./17-which-three-lengths.md), unit 9: three side lengths fix one triangle.
+
+A corner is square and its sides are 6 and 8. How long is the slant across it?
+
+<details><summary>Answer</summary>
+
+10, because 36 + 64 = 100.
+
+</details>
 
 ## Start here
 
@@ -85,6 +99,17 @@ Try this:
 <details><summary>Answer</summary>
 
 26. Then $100 + 576 = 676$ and $26^2 = 676$, so yes.
+
+</details>
+
+## Say why
+
+Why does a long side that fits the squares prove the corner is square? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A square corner with those two sides has exactly that long side.
+- Three sides fix one triangle, so yours is the same triangle, square corner included.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [math, exponents, powers, patterns]
 track: math
 unit: powers-and-roots
-prerequisites: [math.powers-and-roots.exponents, math.fractions.what-a-fraction-is]
+prerequisites: [math.powers-and-roots.exponents, math.fractions.what-a-fraction-is, math.negative-numbers.subtracting-negatives]
 sims: [power-ladder]
 sources: []
 audience: ["grades 7–8"]
@@ -17,6 +17,20 @@ defaultView: learn
 > - explain why any number except 0, to the power 0, is 1
 > - work out a power with a negative exponent
 > - use the adding and subtracting rules when exponents are zero or negative
+
+## From earlier lessons
+
+- From [Exponents: multiplying again and again](./01-exponents.md), unit 10: an exponent counts how many copies of the base are multiplied together.
+- From [What a fraction is](../02-fractions/01-what-a-fraction-is.md), unit 3: a fraction counts equal parts of one whole.
+- From [Subtracting negative numbers](../04-negative-numbers/03-subtracting-negatives.md), unit 5: subtracting a number is adding its opposite.
+
+What is 2 to the power 3, and what do you divide by to get 2 to the power 2?
+
+<details><summary>Answer</summary>
+
+8, and you divide by 2 to get 4.
+
+</details>
 
 ## Start here
 
@@ -106,6 +120,17 @@ Work out $5^{-2}$ and $3^4 \times 3^{-1}$.
 <details><summary>Answer</summary>
 
 $5^{-2} = \tfrac{1}{5^2} = \tfrac{1}{25}$. $3^4 \times 3^{-1} = 3^3 = 27$, which is 81 divided by 3.
+
+</details>
+
+## Say why
+
+Why is any number other than zero, to the power 0, equal to 1? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each step down in the exponent divides by the base.
+- One step down from the base itself is the base divided by the base, which is 1.
 
 </details>
 

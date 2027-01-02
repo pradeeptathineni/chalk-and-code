@@ -19,6 +19,18 @@ estimatedMinutes: 30
 > - say a time as minutes past the hour or minutes to the next hour
 > - write a time in digits, with a.m. or p.m.
 
+## From earlier lessons
+
+- From [Place value: what each digit is worth](./01-place-value.md), unit 1: a 0 holds a place, so 05 means no tens and five ones.
+
+In 3:05, what does the 0 tell you?
+
+<details><summary>Answer</summary>
+
+There are no tens of minutes, only 5 single minutes.
+
+</details>
+
 ## Start here
 
 It is time for lunch, and the clock shows 12 o'clock. What time will it be one hour later?
@@ -115,6 +127,17 @@ The short hand is just past the 10. The long hand is on the 4. What time is it?
 <details><summary>Answer</summary>
 
 The short hand has passed the 10, so the hour is 10. The 4 stands for 20 minutes. The time is 10:20, or 20 minutes past 10.
+
+</details>
+
+## Say why
+
+Why do you read the short hand as the number it has passed, not the nearest one? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The short hand creeps forward as the minutes go by.
+- The next hour hasn't started until it reaches the next number.
 
 </details>
 

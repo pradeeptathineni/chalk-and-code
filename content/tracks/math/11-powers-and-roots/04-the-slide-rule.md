@@ -6,7 +6,7 @@ level: 3
 tags: [math, exponents, logarithms, tools]
 track: math
 unit: powers-and-roots
-prerequisites: [math.powers-and-roots.exponents, math.powers-and-roots.scientific-notation]
+prerequisites: [math.powers-and-roots.exponents, math.powers-and-roots.scientific-notation, math.powers-and-roots.zero-and-negative-exponents]
 sims: [slide-rule]
 sources: []
 audience: ["grade 8 and up"]
@@ -17,6 +17,20 @@ defaultView: learn
 > - add two numbers with two ordinary rulers
 > - multiply and divide two numbers on a slide rule's C and D scales
 > - explain why a scale spaced by powers multiplies when you add lengths
+
+## From earlier lessons
+
+- From [Exponents: multiplying again and again](./01-exponents.md), unit 10: multiplying powers of one base adds the exponents.
+- From [Scientific notation](./02-scientific-notation.md), unit 10: the power of ten carries the size, and the front number carries the digits.
+- From [Zero and negative exponents](./05-zero-and-negative-exponents.md), unit 10: 10 to the power 0 is 1.
+
+What is 10 to the power 2 times 10 to the power 3?
+
+<details><summary>Answer</summary>
+
+10 to the power 5.
+
+</details>
 
 ## Start here
 
@@ -107,6 +121,17 @@ Use the table of positions (2 at 0.301, 3 at 0.477, 4 at 0.602, 5 at 0.699, 6 at
 <details><summary>Answer</summary>
 
 $0.301 + 0.602 = 0.903$, which is the position of 8.
+
+</details>
+
+## Say why
+
+Why does adding two lengths on a slide rule multiply two numbers? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each mark sits at a length equal to its power of ten.
+- Adding lengths adds the powers, and adding powers multiplies the numbers.
 
 </details>
 
