@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:fc0960a45e4cb4bda3e2b22caafe4eb6f6d0f2bb503f830fa91ed3e4dbe6cf7f",
+  "version": "sha256:6e9eeb0a79e8a840b490c59a64e5c87a898449ed37372fc01c061de48ff763f5",
   "units": [
     {
       "id": "math.number-sense",
@@ -617,9 +617,10 @@
       "title": "Pushes and pulls (Physics)",
       "lessons": [
         "physics.pushes-and-pulls.forces-and-balance",
-        "physics.pushes-and-pulls.springs",
         "physics.pushes-and-pulls.friction",
         "physics.pushes-and-pulls.force-mass-acceleration",
+        "physics.space-and-gravity.why-things-fall",
+        "physics.pushes-and-pulls.springs",
         "physics.pushes-and-pulls.forces-in-pairs"
       ]
     },
@@ -660,10 +661,10 @@
       "title": "Waves and sound (Physics)",
       "lessons": [
         "physics.waves-and-sound.vibrations",
+        "physics.waves-and-sound.why-a-swing-keeps-time",
         "physics.waves-and-sound.making-notes",
         "physics.waves-and-sound.echoes",
         "physics.waves-and-sound.standing-waves",
-        "physics.waves-and-sound.why-a-swing-keeps-time",
         "physics.waves-and-sound.resonance",
         "physics.waves-and-sound.doppler"
       ]
@@ -672,7 +673,6 @@
       "id": "physics.space-and-gravity",
       "title": "Space and gravity (Physics)",
       "lessons": [
-        "physics.space-and-gravity.why-things-fall",
         "physics.space-and-gravity.gravity-with-numbers",
         "physics.space-and-gravity.orbits",
         "physics.space-and-gravity.moon-phases",

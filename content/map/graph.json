@@ -5313,11 +5313,11 @@
       "id": "physics.energy.kinds-and-changes",
       "type": "lesson",
       "label": "Energy changing form",
-      "level": 1,
-      "levelName": "Nudge",
+      "level": 2,
+      "levelName": "Rolling",
       "track": "physics",
       "unit": "energy",
-      "summary": "Name the common kinds of energy and trace how energy passes from one form to another.",
+      "summary": "Measure energy by lifting, keep an account as it changes form, and find where the missing part went.",
       "href": "tracks/physics/03-energy/01-kinds-and-changes"
     },
     {
@@ -5334,7 +5334,7 @@
       "levelName": "Rolling",
       "track": "physics",
       "unit": "energy",
-      "summary": "Follow energy between height and motion on a track, and predict how fast a cart goes and which hills it can climb.",
+      "summary": "Build the rules for height energy and motion energy from work and F = ma, then predict how fast a cart goes and which hills it can climb.",
       "href": "tracks/physics/03-energy/02-roller-coasters"
     },
     {
@@ -5436,11 +5436,11 @@
       "id": "physics.waves-and-sound.vibrations",
       "type": "lesson",
       "label": "Vibrations: back and forth, on time",
-      "level": 1,
-      "levelName": "Nudge",
+      "level": 2,
+      "levelName": "Rolling",
       "track": "physics",
       "unit": "waves-and-sound",
-      "summary": "Time a vibration, find its period and frequency, and test what changes them.",
+      "summary": "Explain what makes a thing swing back and forth, find its period and frequency, and predict what changes them.",
       "href": "tracks/physics/04-waves-and-sound/01-vibrations"
     },
     {
@@ -5457,7 +5457,7 @@
       "levelName": "Rolling",
       "track": "physics",
       "unit": "waves-and-sound",
-      "summary": "Change the pitch and loudness of a homemade instrument on purpose and explain why it works.",
+      "summary": "Use force and mass to explain why strings, rulers, and bottles sound high or low, and change their notes on purpose.",
       "href": "tracks/physics/04-waves-and-sound/02-making-notes"
     },
     {
@@ -5542,11 +5542,11 @@
       "id": "physics.space-and-gravity.why-things-fall",
       "type": "lesson",
       "label": "Why things fall",
-      "level": 1,
-      "levelName": "Nudge",
+      "level": 2,
+      "levelName": "Rolling",
       "track": "physics",
       "unit": "space-and-gravity",
-      "summary": "Explain which way gravity pulls, why heavy and light things fall together without air, and how weight differs from mass.",
+      "summary": "Use force, mass, and acceleration to explain why everything falls alike without air, what air changes, and which way is down.",
       "href": "tracks/physics/05-space-and-gravity/01-why-things-fall"
     },
     {
@@ -15146,6 +15146,16 @@
       "type": "part-of"
     },
     {
+      "source": "physics.pushes-and-pulls.forces-and-balance",
+      "target": "physics.energy.kinds-and-changes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "physics.energy.kinds-and-changes",
+      "type": "prerequisite"
+    },
+    {
       "source": "physics.energy.kinds-and-changes",
       "target": "sim.energy-chain",
       "type": "uses-sim"
@@ -15157,6 +15167,21 @@
     },
     {
       "source": "physics.energy.kinds-and-changes",
+      "target": "physics.energy.roller-coasters",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.work-and-power",
+      "target": "physics.energy.roller-coasters",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "physics.energy.roller-coasters",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.motion.speeding-up",
       "target": "physics.energy.roller-coasters",
       "type": "prerequisite"
     },
@@ -15321,9 +15346,24 @@
       "type": "part-of"
     },
     {
-      "source": "physics.waves-and-sound.vibrations",
-      "target": "sim.wave-machine",
-      "type": "uses-sim"
+      "source": "physics.measuring.timing",
+      "target": "physics.waves-and-sound.vibrations",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.motion.speeding-up",
+      "target": "physics.waves-and-sound.vibrations",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.two-directions.splitting-an-arrow",
+      "target": "physics.waves-and-sound.vibrations",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.space-and-gravity.why-things-fall",
+      "target": "physics.waves-and-sound.vibrations",
+      "type": "prerequisite"
     },
     {
       "source": "physics.waves-and-sound.vibrations",
@@ -15337,6 +15377,16 @@
     },
     {
       "source": "physics.waves-and-sound.vibrations",
+      "target": "physics.waves-and-sound.making-notes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.waves-and-sound.why-a-swing-keeps-time",
+      "target": "physics.waves-and-sound.making-notes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
       "target": "physics.waves-and-sound.making-notes",
       "type": "prerequisite"
     },
@@ -15416,6 +15466,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "physics.waves-and-sound.why-a-swing-keeps-time",
+      "type": "prerequisite"
+    },
+    {
       "source": "physics.waves-and-sound.why-a-swing-keeps-time",
       "target": "sim.spring-swing",
       "type": "uses-sim"
@@ -15484,6 +15539,21 @@
       "source": "physics.space-and-gravity.why-things-fall",
       "target": "unit.physics.space-and-gravity",
       "type": "part-of"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-and-balance",
+      "target": "physics.space-and-gravity.why-things-fall",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.motion.speeding-up",
+      "target": "physics.space-and-gravity.why-things-fall",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "physics.space-and-gravity.why-things-fall",
+      "type": "prerequisite"
     },
     {
       "source": "physics.space-and-gravity.why-things-fall",
@@ -15661,7 +15731,12 @@
       "type": "part-of"
     },
     {
-      "source": "physics.two-directions.splitting-an-arrow",
+      "source": "physics.pushes-and-pulls.forces-and-balance",
+      "target": "physics.two-directions.going-in-circles",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.motion.speeding-up",
       "target": "physics.two-directions.going-in-circles",
       "type": "prerequisite"
     },
@@ -15671,13 +15746,13 @@
       "type": "prerequisite"
     },
     {
-      "source": "physics.two-directions.going-in-circles",
-      "target": "sim.whirl",
-      "type": "uses-sim"
+      "source": "physics.two-directions.splitting-an-arrow",
+      "target": "physics.two-directions.going-in-circles",
+      "type": "prerequisite"
     },
     {
       "source": "physics.two-directions.going-in-circles",
-      "target": "sim.orbit-sandbox",
+      "target": "sim.whirl",
       "type": "uses-sim"
     },
     {
