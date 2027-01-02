@@ -3,8 +3,12 @@
 // Electromagnet: current flowing round a coil makes a magnetic field, just like a bar magnet.
 //   strength ∝ turns of wire × current, and an iron core makes it many times stronger.
 //
+// The compass and the pile of paperclips can be carried anywhere around the coil. The field there is drawn from a pole at
+// each end, falling off with the square of the distance, plus Earth's field for the compass.
+//
 // Generator: a magnet moving near a coil pushes current round the wire.
-//   current ∝ turns of wire × how fast the magnet moves (and nothing at all if it stops).
+//   current ∝ turns of wire × how fast the field through the coil changes, so nothing at all flows if the magnet stops,
+//   and it flows the other way once the magnet is past the middle.
 
 const W = 960;
 const H = 560;
@@ -20,7 +24,9 @@ let switchOn = true;
 let magnetX = 120;
 let lastMagnetX = 120;
 let made = 0; // current made, smoothed for the meter
-let dragging = false;
+let dragging = null; // "magnet", "compass", or "clips"
+const compass = { x: 800, y: 140 };
+const pile = { x: 690, y: 380 };
 let auto = false;
 let autoT = 0;
 
@@ -33,6 +39,10 @@ new p5((p) => {
     stage = document.getElementById("stage");
     p.createCanvas(W, H).parent(stage);
     SimKit.fit(p, stage, W / H);
+    stage.tabIndex = 0;
+    stage.setAttribute("role", "application");
+    stage.setAttribute("aria-label", "Coil. The arrow keys move the compass, or the magnet in Generator; Shift and the arrows move the paperclips.");
+    stage.addEventListener("keydown", keys);
     p.textFont("Helvetica");
     // Bigger labels on a phone, where the whole board is drawn small
     const plain = p.textSize.bind(p);
@@ -75,20 +85,50 @@ new p5((p) => {
 
   const mx = () => (p.mouseX * W) / p.width;
   const my = () => (p.mouseY * W) / p.width;
-  p.mousePressed = () => {
-    if (mode === "generator" && Math.abs(mx() - magnetX) < 90 && Math.abs(my() - COIL.y) < 40) {
-      dragging = true;
+  const within = (v, low, high) => Math.min(high, Math.max(low, v));
+  function carry(what, x, y) {
+    if (what === "magnet") magnetX = within(x, 70, W - 70);
+    else Object.assign(what === "compass" ? compass : pile, { x: within(x, 60, W - 60), y: within(y, 60, H - 80) });
+  }
+  function take(what) {
+    dragging = what;
+    if (what === "magnet") {
       auto = false;
       autoBtn.textContent = "Move it for me";
-      return false;
     }
+  }
+  p.mousePressed = () => {
+    if (mode === "generator") {
+      if (Math.abs(mx() - magnetX) > 90 || Math.abs(my() - COIL.y) > 60) return;
+      take("magnet");
+    } else if (Math.hypot(mx() - compass.x, my() - compass.y) < 80) take("compass");
+    else if (Math.hypot(mx() - pile.x, my() - pile.y) < 80) take("clips");
+    else return;
+    return false;
   };
   p.mouseDragged = () => {
     if (!dragging) return;
-    magnetX = Math.min(COIL.x2 - 40, Math.max(90, mx()));
+    carry(dragging, mx(), my());
     return false;
   };
-  p.mouseReleased = () => (dragging = false);
+  p.mouseReleased = () => {
+    dragging = null;
+  };
+  // The arrow keys carry the compass or the magnet, and with Shift the paperclips
+  function keys(event) {
+    const step = { ArrowLeft: [-30, 0], ArrowRight: [30, 0], ArrowUp: [0, -30], ArrowDown: [0, 30] }[event.key];
+    if (!step) return;
+    event.preventDefault();
+    const what = mode === "generator" ? "magnet" : event.shiftKey ? "clips" : "compass";
+    take(what);
+    const at = what === "magnet" ? { x: magnetX, y: COIL.y } : what === "compass" ? compass : pile;
+    carry(what, at.x + step[0], at.y + step[1]);
+    dragging = null;
+  }
+  const poles = () => {
+    const dir = reversed ? -1 : 1;
+    return { north: { x: dir > 0 ? COIL.x2 + 20 : COIL.x1 - 20, y: COIL.y }, south: { x: dir > 0 ? COIL.x1 - 20 : COIL.x2 + 20, y: COIL.y } };
+  };
 
   p.draw = () => {
     p.scale(p.width / W);
@@ -112,8 +152,7 @@ new p5((p) => {
     // Field lines: the coil acts like a bar magnet with poles at its ends.
     if (B > 0) {
       const alpha = Math.min(160, 25 + B / 12);
-      const north = { x: dir > 0 ? COIL.x2 + 20 : COIL.x1 - 20, y: COIL.y };
-      const south = { x: dir > 0 ? COIL.x1 - 20 : COIL.x2 + 20, y: COIL.y };
+      const { north, south } = poles();
       p.noFill();
       p.stroke(SimKit.fade(p, Chalk.chalk, alpha));
       for (let k = 1; k <= 5; k++) {
@@ -196,16 +235,29 @@ new p5((p) => {
     }
 
     // Paperclips: a pile on the table, and a chain hanging from the right end
-    const lifted = Math.min(12, Math.floor(B / 120));
-    const tipX = COIL.x2 + 60;
+    // The pile answers to whichever end is nearer, and less the further off it is
+    const ends = [COIL.x1 - 60, COIL.x2 + 60].map((x) => ({ x, away: Math.hypot(pile.x - x, pile.y - COIL.y - 40) }));
+    const near = ends[0].away < ends[1].away ? ends[0] : ends[1];
+    const lifted = Math.min(12, Math.floor((B / 120) * Math.min(1, (200 / near.away) ** 3)));
+    const tipX = near.x;
     for (let i = 0; i < lifted; i++) clip(tipX + (i % 2 ? 6 : -6), COIL.y + 22 + i * 18, i % 2 ? 0.3 : -0.3);
-    for (let i = 0; i < 12 - lifted; i++) clip(640 + (i % 4) * 22, 470 - Math.floor(i / 4) * 10, (i * 1.7) % 3);
+    for (let i = 0; i < 12 - lifted; i++) clip(pile.x - 33 + (i % 4) * 22, pile.y + 10 - Math.floor(i / 4) * 10, (i * 1.7) % 3);
+    p.noStroke();
+    p.fill(Chalk.dim);
+    p.textSize(13);
+    p.textAlign(p.CENTER, p.TOP);
+    p.text("drag the clips", pile.x, pile.y + 26);
 
     // Compass: lines up with Earth's field (pointing up the screen) plus the coil's field.
-    const cx = 800;
-    const cy = 140;
-    const fx = dir * B * 0.0006; // coil's field at the compass, mostly sideways
-    const angle = Math.atan2(fx, 1); // 0 = pointing north (up)
+    const { x: cx, y: cy } = compass;
+    // Out of the north pole and into the south one
+    const { north, south } = poles();
+    const pull = (pole) => {
+      const dx = cx - pole.x, dy = cy - pole.y, away = Math.max(60, Math.hypot(dx, dy));
+      return [(50 * B * dx) / away ** 3, (50 * B * dy) / away ** 3];
+    };
+    const [nx, ny] = pull(north), [sx, sy] = pull(south);
+    const angle = Math.atan2(nx - sx, 1 - (ny - sy)); // 0 = pointing north (up)
     p.noStroke();
     p.fill(255, 255, 255, 30);
     p.circle(cx, cy, 110);
@@ -225,7 +277,7 @@ new p5((p) => {
     p.fill(Chalk.dim);
     p.textSize(13);
     p.textAlign(p.CENTER, p.TOP);
-    p.text("compass (north is up)", cx, cy + 62);
+    p.text("drag the compass", cx, cy + 62);
 
     readouts.set("a", B ? `${Math.round(B)} = ${n} turns × ${current.value().toFixed(1)} A${core.value() ? " × 40 for the iron core" : ""}` : "0: no current, no magnet");
     readouts.set("b", `${lifted}`);
@@ -249,14 +301,15 @@ new p5((p) => {
   function drawGenerator() {
     if (auto) {
       autoT += 0.04;
-      magnetX = 230 + 150 * Math.sin(autoT);
+      magnetX = 420 + 330 * Math.sin(autoT * 0.6);
     }
     // Faraday's discovery: only a *changing* field makes current.
     const v = magnetX - lastMagnetX; // pixels moved this frame
     lastMagnetX = magnetX;
-    const tip = magnetX + 60; // right end of the magnet
-    const near = Math.exp(-Math.pow((tip - (COIL.x1 + 60)) / 140, 2)); // strongest as the tip enters the coil
-    const target = turns.value() * v * near * 0.05;
+    // The field through the coil is most when the magnet is in the middle; what makes current is how fast it changes
+    const off = (magnetX - (COIL.x1 + COIL.x2) / 2) / 160;
+    const slope = -2 * off * Math.exp(-off * off) * 1.17; // 1 at its steepest
+    const target = turns.value() * v * slope * 0.05;
     made += (target - made) * 0.25;
 
     // Coil (no core)
@@ -327,8 +380,8 @@ new p5((p) => {
     p.textAlign(p.LEFT, p.CENTER);
     p.text("bulb", COIL.x2 + 50, bulbY);
 
-    readouts.set("a", `${made >= 0 ? "" : "−"}${Math.abs(made).toFixed(2)} (relative)`);
-    readouts.set("b", Math.abs(made) < 0.05 ? "none: the magnet isn't moving" : made > 0 ? "flowing one way (magnet going in)" : "flowing the other way (magnet coming out)");
+    readouts.set("a", `${made > -0.005 ? "" : "−"}${Math.abs(made).toFixed(2)} (relative)`);
+    readouts.set("b", Math.abs(made) < 0.05 ? "none: the magnet isn't moving" : made > 0 ? "flowing one way" : "flowing the other way");
     readouts.set("c", glow > 0.6 ? "bright" : glow > 0.15 ? "glowing" : "off");
   }
 });
