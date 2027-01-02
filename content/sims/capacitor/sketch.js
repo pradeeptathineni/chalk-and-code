@@ -4,6 +4,8 @@ const C = CapacitorModel;
 const set = { cm2: 100, mm: 2, volts: 6, on: true };
 let stuck = 0; // the charge left on the plates when the battery was taken away
 let readouts;
+let lamp = false; // a lamp across the plates, once the battery is away
+let ticking = 0;
 
 const now = () => C.state({ cm2: set.cm2, mm: set.mm, volts: set.volts, charge: set.on ? undefined : stuck });
 const pico = (f) => `${(f * 1e12).toFixed(f < 1e-10 ? 1 : 0)} pF`;
@@ -48,8 +50,8 @@ new p5((p) => {
     canvas.elt.setAttribute("aria-label", "Two plates seen from the side, with the charges on them and the push between them. The numbers below say the same.");
     readouts = SimKit.readouts(document.getElementById("readouts"), { c: "Holds per volt", q: "Charge on each plate", v: "Voltage across", e: "Push in the gap", u: "Energy stored" });
     const controls = document.getElementById("controls");
-    SimKit.slider(controls, { label: "Plate area", min: 20, max: 200, step: 10, value: set.cm2, unit: "cm²", digits: 0, onChange: (v) => { set.cm2 = v; changed(); } });
-    SimKit.slider(controls, { label: "Gap", min: 0.5, max: 5, step: 0.5, value: set.mm, unit: "mm", digits: 1, onChange: (v) => { set.mm = v; changed(); } });
+    const area = SimKit.slider(controls, { label: "Plate area", min: 20, max: 200, step: 10, value: set.cm2, unit: "cm²", digits: 0, onChange: (v) => { set.cm2 = v; changed(); } });
+    const space = SimKit.slider(controls, { label: "Gap", min: 0.5, max: 5, step: 0.5, value: set.mm, unit: "mm", digits: 1, onChange: (v) => { set.mm = v; changed(); } });
     const battery = SimKit.slider(controls, { label: "Battery", min: 0, max: 12, step: 1, value: set.volts, unit: "V", digits: 0, onChange: (v) => { set.volts = v; changed(); } });
     SimKit.checkbox(document.getElementById("parts"), { label: "Battery connected", checked: true, onChange: (on) => {
       // Taking the battery away leaves the charge where it is. Putting it back resets the voltage to the battery's
@@ -57,7 +59,46 @@ new p5((p) => {
       set.on = on;
       battery.input.disabled = !on;
       changed();
+      drain();
     } });
+    SimKit.checkbox(document.getElementById("parts"), { label: "Light a lamp from the plates", onChange: (on) => { lamp = on; changed(); drain(); } });
+    // The lamp empties the plates. Bigger capacitance lasts longer. Shown billions of times slower than it happens
+    function drain() {
+      clearInterval(ticking);
+      if (set.on || !lamp) return;
+      ticking = setInterval(() => {
+        stuck *= Math.exp(-0.1 / (now().farads / 20e-12));
+        if (now().volts < 0.05) { stuck = 0; clearInterval(ticking); }
+        changed();
+      }, 100);
+    }
+    // Take hold of a plate: up and down changes the gap, its right end changes the area
+    const el = canvas.elt;
+    let held = null;
+    const at_ = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    const snap = (slider, v) => { const s = slider.input, step = Number(s.step); slider.set(Math.max(Number(s.min), Math.min(Number(s.max), Math.round(v / step) * step))); return slider.value(); };
+    const shape = () => {
+      const cx = narrow ? W / 2 : W * 0.6, cy = H / 2 + 10, long = 60 + (set.cm2 / 200) * (narrow ? 250 : 300), gap = 24 + set.mm * 26;
+      return { cx, cy, long, gap, right: cx + long / 2, left: cx - long / 2 };
+    };
+    const grabbed = (e) => {
+      const [x, y] = at_(e), s = shape();
+      const plate = Math.min(Math.abs(y - (s.cy - s.gap / 2 - 5)), Math.abs(y - (s.cy + s.gap / 2 + 5)));
+      if (plate > 26 || x < s.left - 20 || x > s.right + 34) return null;
+      return x > s.right - 34 ? "end" : "plate";
+    };
+    const move = (e) => {
+      const [x, y] = at_(e), s = shape();
+      if (held === "end") set.cm2 = snap(area, ((2 * (x - s.cx) - 60) / (narrow ? 250 : 300)) * 200);
+      else set.mm = snap(space, (2 * Math.abs(y - s.cy) - 10 - 24) / 26);
+      changed();
+    };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { held = null; });
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
+
     window.addEventListener("chalk-theme-change", () => p.redraw());
     p.noLoop();
     p.windowResized();
@@ -133,6 +174,25 @@ new p5((p) => {
       p.pop();
     }
 
+    // The lamp across the plates, brighter the more voltage is left
+    if (!set.on && lamp) {
+      const lx = narrow ? 44 : W * 0.16, glow = Math.min(1, s.volts / 12);
+      p.noStroke();
+      p.fill(SimKit.fade(p, Chalk.yellow, 200 * glow));
+      p.circle(lx + 60, cy + 120, 30 + 50 * glow);
+      p.stroke(Chalk.chalk);
+      p.strokeWeight(2.5);
+      p.noFill();
+      p.circle(lx + 60, cy + 120, 30);
+      p.line(lx, bottom + 5, lx, cy + 120);
+      p.line(lx, cy + 120, lx + 45, cy + 120);
+      words(s.volts < 0.05 ? "lamp: empty" : "lamp, slowed down", lx + 60, cy + 156, Chalk.yellow, 13);
+    }
+    // Round grips on the right ends of the plates
+    p.noStroke();
+    p.fill(Chalk.chalk);
+    p.circle(left + long - 4, top - 5, 14);
+    p.circle(left + long - 4, bottom + 5, 14);
     words("+ plate", left + long + 12, top - 5, Chalk.pink, 14, p.LEFT);
     words("– plate", left + long + 12, bottom + 5, Chalk.blue, 14, p.LEFT);
     if (narrow) {

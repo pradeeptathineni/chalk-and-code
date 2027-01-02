@@ -20,3 +20,12 @@ test("a goal is met by the counts, whatever the order", () => {
   assert.equal(T.same(["1", "x", "1", "x", "x"], { x: 3, y: 0, 1: 2 }), true);
   assert.equal(T.same(["x", "x"], { x: 3, y: 0, 1: 2 }), false);
 });
+
+test("pieces taken away cancel pieces added", () => {
+  const T = globalThis.TilesModel;
+  assert.equal(T.collected(["x", "x", "-x", "1", "-1"]), "x");
+  assert.equal(T.collected(["-x", "-1", "-1"]), "−x − 2");
+  assert.equal(T.written(["x", "-1"]), "x − 1");
+  assert.equal(T.value(["x", "-y"], 2, 5), -3);
+  assert.equal(T.worked(["x", "-y"], 2, 5), "1 × 2 − 1 × 5 = −3");
+});

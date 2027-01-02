@@ -5,6 +5,7 @@ const $ = (id) => document.getElementById(id);
 const set = { width: 12, rods: 0 };
 const limit = 100000, most = 120, beat = 8; // generations before the run stops, and frames between them
 let list = [], going = false, clock = 0, sparks = [], readouts;
+let steady = 0; // generations in a row between 10 and 200 splits
 
 function tell() {
   const k = R.each(set.width, set.rods), last = list[list.length - 1];
@@ -20,10 +21,11 @@ function tell() {
     : k > 1.03 ? `After ${most} generations it is still growing: ${last.toLocaleString("en-US")} splits in the last one, from 20 at the start. Growth this slow still runs away if nothing pushes the rods back in.`
     : k < 0.97 ? `After ${most} generations it is still fading. It will die out.`
     : `${most} generations and still going at about the same rate. Held here, the lump gives out heat steadily: this is how a reactor runs.`;
+  if (list.length) $("say").textContent += steady >= 30 ? ` You have held it between 10 and 200 splits for ${steady} generations.` : going ? ` Steady so far: ${steady} of 30 generations.` : "";
 }
 
-function fire() { list = [20]; going = true; clock = 0; sparks = []; burst(20); tell(); }
-function reset() { list = []; going = false; sparks = []; tell(); }
+function fire() { steady = 0; list = [20]; going = true; clock = 0; sparks = []; burst(20); tell(); }
+function reset() { steady = 0; list = []; going = false; sparks = []; tell(); }
 function burst(count) {
   for (let n = 0; n < Math.min(count, 140); n += 1) { const far = Math.sqrt(Math.random()), turn = 2 * Math.PI * Math.random(); sparks.push({ x: far * Math.cos(turn), y: far * Math.sin(turn), age: 0, way: 2 * Math.PI * Math.random() }); }
 }
@@ -42,7 +44,7 @@ new p5((p) => {
     readouts = SimKit.readouts($("readouts"), { each: "Each split leads to", last: "Splits in the last generation", gens: "Generations so far", all: "Splits in all" });
     const controls = $("controls");
     SimKit.slider(controls, { label: "Width of the lump", min: 6, max: 30, step: 1, value: set.width, unit: "cm", digits: 0, onChange: (v) => { set.width = v; reset(); } });
-    SimKit.slider(controls, { label: "Neutrons soaked up by control rods", min: 0, max: 80, step: 5, value: 0, unit: "%", digits: 0, onChange: (v) => { set.rods = v / 100; reset(); } });
+    SimKit.slider(controls, { label: "Neutrons soaked up by control rods", min: 0, max: 80, step: 5, value: 0, unit: "%", digits: 0, onChange: (v) => { set.rods = v / 100; if (going) tell(); else reset(); } });
     const buttons = document.createElement("div");
     buttons.className = "buttons";
     controls.append(buttons);
@@ -66,7 +68,7 @@ new p5((p) => {
       if (clock % beat === 0) {
         const last = list[list.length - 1];
         if (last === 0 || last >= limit || list.length > most) going = false;
-        else { const made = R.next(last, set.width, set.rods); list.push(made); burst(made); }
+        else { const made = R.next(last, set.width, set.rods); list.push(made); burst(made); steady = made >= 10 && made <= 200 ? steady + 1 : 0; }
         tell();
       }
     }

@@ -39,6 +39,7 @@ new p5((p) => {
   let H = 440;
   let narrow = false;
   let buttons = [];
+  const apart = {}; // each mode's distance slider
 
   const words = (text, x, y, color, size = 14, align = p.CENTER) => {
     p.noStroke();
@@ -69,11 +70,44 @@ new p5((p) => {
     const c = document.getElementById("charges");
     SimKit.slider(c, { label: "Left charge", min: -100, max: 100, step: 10, value: MODES.charges.left, unit: "nC", digits: 0, onChange: (v) => { amount("left", v); changed(); } });
     SimKit.slider(c, { label: "Right charge", min: -100, max: 100, step: 10, value: MODES.charges.right, unit: "nC", digits: 0, onChange: (v) => { amount("right", v); changed(); } });
-    SimKit.slider(c, { label: "Distance apart", min: 5, max: 30, step: 1, value: MODES.charges.apart * 100, unit: "cm", digits: 0, onChange: (v) => { MODES.charges.apart = v / 100; changed(); } });
+    apart.charges = SimKit.slider(c, { label: "Distance apart", min: 5, max: 30, step: 1, value: MODES.charges.apart * 100, unit: "cm", digits: 0, onChange: (v) => { MODES.charges.apart = v / 100; changed(); } });
     const m = document.getElementById("masses");
     SimKit.slider(m, { label: "Left mass", min: 1, max: 10, step: 1, value: MODES.masses.left, unit: "metric tons", digits: 0, onChange: (v) => { amount("left", v); changed(); } });
     SimKit.slider(m, { label: "Right mass", min: 1, max: 10, step: 1, value: MODES.masses.right, unit: "metric tons", digits: 0, onChange: (v) => { amount("right", v); changed(); } });
-    SimKit.slider(m, { label: "Distance apart", min: 2, max: 10, step: 0.5, value: MODES.masses.apart, unit: "m", digits: 1, onChange: (v) => { MODES.masses.apart = v; changed(); } });
+    apart.masses = SimKit.slider(m, { label: "Distance apart", min: 2, max: 10, step: 0.5, value: MODES.masses.apart, unit: "m", digits: 1, onChange: (v) => { MODES.masses.apart = v; changed(); } });
+    // Drag either body to move them apart or together
+    const el = canvas.elt;
+    let held = null;
+    const at_ = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    const edges = () => {
+      const w = narrow ? W : 560, left = narrow ? 96 : 120, span = w - (narrow ? 192 : 240);
+      return { left, span, least: narrow ? 116 : 90, y: (narrow ? 330 : H) * 0.46 };
+    };
+    const where = () => { const m = now(), s = edges(); return s.left + s.least + ((m.apart - m.near) / (m.far - m.near)) * (s.span - s.least); };
+    const grabbed = (e) => {
+      const [x, y] = at_(e), s = edges();
+      if (Math.abs(y - s.y) > 50) return null;
+      return Math.abs(x - where()) < 44 ? "right" : Math.abs(x - s.left) < 44 ? "left" : null;
+    };
+    let from = 0;
+    const move = (e) => {
+      const [x] = at_(e), s = edges(), m = now(), slider = apart[mode];
+      // The left body holds its place on the screen, so dragging it leftward moves them apart by the same amount
+      const to = held === "right" ? x : where() + (from ? from - x : 0);
+      from = held === "left" ? x : 0;
+      const meters = m.near + ((to - s.left - s.least) / (s.span - s.least)) * (m.far - m.near);
+      const step = Number(slider.input.step), v = Math.max(Number(slider.input.min), Math.min(Number(slider.input.max), Math.round((meters * m.per) / step) * step));
+      if (v === slider.value()) return;
+      slider.set(v);
+      m.apart = v / m.per;
+      changed();
+    };
+    el.addEventListener("pointerdown", () => (from = 0));
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { held = null; });
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     p.noLoop();
     p.windowResized();

@@ -6,7 +6,7 @@ const $ = (id) => document.getElementById(id);
 const ana = { out: 1.8, along: 1 }, ben = { out: 0.9, along: 1.6 };
 const thing = { out: 1, along: 0 };
 const ways = { at: { out: -1, along: 0 }, side: { out: 0, along: 1 } };
-const set = { way: "at", trace: false };
+const set = { way: "at", trace: false, guess: null };
 const meters = (n) => `${n.toFixed(2)} m`;
 let readouts, sketch;
 
@@ -20,6 +20,10 @@ function tell() {
   $("say").textContent = !set.trace
     ? "Light from the arrow bounces off the mirror to Ana and Ben. None of it goes behind the mirror. Tick the box to run their light straight back."
     : `Both dashed lines meet at one spot, ${meters(-image.out)} behind the mirror. That is where Ana and Ben both see the arrow. ${set.way === "at" ? "Its image points back out at the room." : "Its image points the same way it does."}`;
+  if (set.guess && set.trace) {
+    const miss = Math.hypot(set.guess.out - image.out, set.guess.along - image.along);
+    $("say").textContent += ` Your mark was ${miss < 0.25 ? "right on it" : `${miss.toFixed(1)} m away`}.`;
+  } else if (set.guess) $("say").textContent = "Your mark is placed. Now tick the box and see.";
   if (sketch) sketch.redraw();
 }
 
@@ -85,8 +89,8 @@ new p5((p) => {
     canvas.elt.setAttribute("aria-label", "A room from above with a mirror on one wall. Light goes from an arrow to the mirror and bounces to two people, Ana and Ben. When traced back, dashed lines behind the mirror meet at the arrow's image. The readings are below.");
     readouts = SimKit.readouts($("readouts"), { front: "Arrow in front of the mirror", behind: "Image behind the mirror", in: "Ana's light arrives tilted", off: "Ana's light leaves tilted", way: "Image points" });
     const controls = $("controls");
-    SimKit.slider(controls, { label: "Arrow to mirror", min: 0.5, max: 2, step: 0.25, value: thing.out, unit: "m", digits: 2, onChange: (v) => { thing.out = v; tell(); } });
-    SimKit.slider(controls, { label: "Ana's place", min: 0.4, max: 1.6, step: 0.2, value: ana.along, unit: "m", digits: 1, onChange: (v) => { ana.along = v; tell(); } });
+    const far = SimKit.slider(controls, { label: "Arrow to mirror", min: 0.5, max: 2, step: 0.25, value: thing.out, unit: "m", digits: 2, onChange: (v) => { thing.out = v; tell(); } });
+    const place = SimKit.slider(controls, { label: "Ana's place", min: 0.4, max: 1.6, step: 0.2, value: ana.along, unit: "m", digits: 1, onChange: (v) => { ana.along = v; tell(); } });
     SimKit.checkbox(controls, { label: "Trace the light back", onChange: (on) => { set.trace = on; tell(); } });
     const buttons = document.createElement("div");
     buttons.className = "buttons";
@@ -100,6 +104,32 @@ new p5((p) => {
       for (const [name, button] of choices) button.setAttribute("aria-pressed", String(name === way));
       tell();
     };
+    // Drag Ana, Ben, or the arrow. Tap behind the mirror to say where the image is
+    const metersAt = (x, y) => (narrow ? { out: (y - H / 2) / scale, along: (x - 140) / scale } : { out: (W / 2 - x) / scale, along: (y - 100) / scale });
+    const el = canvas.elt;
+    let held = null;
+    const at_ = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    const grabbed = (e) => {
+      const [x, y] = at_(e);
+      return [thing, ana, ben].find((q) => Math.hypot(at(q)[0] - x, at(q)[1] - y) < 30) || null;
+    };
+    const move = (e) => {
+      const m = metersAt(...at_(e)), clamp = (v, lo, hi) => Math.round(Math.max(lo, Math.min(hi, v)) * 20) / 20;
+      held.out = clamp(m.out, 0.4, 2);
+      held.along = clamp(m.along, 0, 1.8);
+      if (held === thing) { far.set(thing.out); set.guess = null; }
+      if (held === ana) place.set(ana.along);
+      tell();
+    };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { held = null; });
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
+    canvas.elt.addEventListener("click", (e) => {
+      const m = metersAt(...at_(e));
+      if (m.out < -0.15 && !set.trace) { set.guess = m; tell(); }
+    });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     choose("at");
     p.windowResized();
@@ -139,6 +169,10 @@ new p5((p) => {
       light(thing, hit, color);
       light(hit, who, color);
       if (set.trace) { p.stroke(color); p.strokeWeight(2); dashes(true); join(hit, image); dashes(false); }
+    }
+    if (set.guess) {
+      const [gx, gy] = at(set.guess);
+      p.stroke(Chalk.green); p.strokeWeight(3); p.line(gx - 9, gy - 9, gx + 9, gy + 9); p.line(gx - 9, gy + 9, gx + 9, gy - 9);
     }
     pointer(thing, ways[set.way], Chalk.pink);
     measure(thing, Chalk.pink);

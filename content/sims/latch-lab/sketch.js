@@ -12,9 +12,13 @@
 // The latch is solved by repeating the two gate equations until nothing changes.
 // Nothing here needs dragging: click or tap, press a button, or press a key.
 
-// Canvas size in drawing units; the canvas is scaled to fit the page
-const W = 960;
-const H = 560;
+// Canvas size in drawing units; the canvas is scaled to fit the page. A phone gets an upright drawing.
+let W = 960;
+let H = 560;
+let narrow = false;
+const SHIFT = { not: 150, sr: 60 }; // how far left each circuit moves on a phone
+let guessing = false;
+let pending = null; // a release waiting for a guess
 
 // Circuit state shared by the logic, the buttons and the drawing
 let mode = "not"; // "not" or "sr"
@@ -56,10 +60,12 @@ function settle() {
 
 // Plain-words sentence for the readout, based on the current inputs
 function describe() {
+  if (pending) return msg;
   if (mode === "not") {
     if (forced !== null) return `A hand is holding Q at ${forced}. Let go to see what the loop does.`;
     return msg || `Nothing is forcing the loop. It holds Q = ${Q}, because each NOT gate agrees with the other.`;
   }
+  if (msg.startsWith("Q is")) return msg;
   if (S === 1 && R === 1) return "S and R are both 1: both outputs are 0, so Q and Q-bar are not opposites. Avoid this pair.";
   if (S === 1) return "Set: S = 1 forces Q to 1.";
   if (R === 1) return "Reset: R = 1 forces Q to 0.";
@@ -68,7 +74,9 @@ function describe() {
 
 // Switches circuit and resets it to a clean starting state
 function setMode(m) {
+  pending = null;
   mode = m;
+  window.dispatchEvent(new Event("latch-mode"));
   S = 0;
   R = 0;
   forced = null;
@@ -89,14 +97,29 @@ function force(v) {
 // Removes the hand; the loop keeps the value it was left with
 function letGo() {
   if (mode !== "not") return;
+  if (guessing && forced !== null && !pending) return ask(letGo);
   forced = null;
   msg = "You let go. The loop keeps the value you left.";
   settle();
   refresh();
 }
+// Holds a release back until the learner has said what Q will be
+function ask(release) {
+  pending = release;
+  msg = "Before it lets go: what will Q be?";
+  refresh();
+}
+function answer(guess) {
+  if (!pending) return;
+  pending();
+  pending = null;
+  msg = `Q is ${Q}. You said ${guess}: ${guess === Q ? "right." : "not this time."}`;
+  refresh();
+}
 // Toggles S or R between 0 and 1 (SR latch only)
 function flipInput(which) {
   if (mode !== "sr") return;
+  if (guessing && (which === "S" ? S : R) === 1 && !pending) return ask(() => flipInput(which));
   msg = "";
   if (which === "S") S = 1 - S;
   else R = 1 - R;
@@ -106,6 +129,7 @@ function flipInput(which) {
 // Sets S and R to 0 together, which is the case where the gates race
 function releaseBoth() {
   if (mode !== "sr") return;
+  if (guessing && (S || R) && !pending) return ask(releaseBoth);
   msg = "";
   S = 0;
   R = 0;
@@ -146,6 +170,9 @@ function refresh() {
   btns.rel.style.display = isNot ? "none" : "";
   btns.s.textContent = `Input S: ${S ? "1 (pressed)" : "0"}`;
   btns.r.textContent = `Input R: ${R ? "1 (pressed)" : "0"}`;
+  for (const key of ["f1", "f0", "go", "s", "r", "rel", "pw"]) btns[key].disabled = Boolean(pending);
+  btns.say0.style.display = btns.say1.style.display = pending ? "" : "none";
+  btns.guess.textContent = guessing ? "Stop asking me" : "Ask me before it lets go";
   btns.go.textContent = forced === null ? "Let go (G)" : "Let go (G): hand is on";
 }
 
@@ -155,11 +182,12 @@ new p5((p) => {
   let stage;
 
   // Builds the canvas, buttons, readouts, click handling and keys
+  window.addEventListener("latch-mode", () => stage && p.windowResized());
   p.setup = () => {
     stage = document.getElementById("stage");
     const c = p.createCanvas(W, H);
     c.parent(stage);
-    SimKit.fit(p, stage, W / H);
+    p.windowResized();
     p.textFont("Helvetica");
 
     // Buttons that pick the circuit
@@ -178,6 +206,9 @@ new p5((p) => {
       r: SimKit.button(b, { label: "", onClick: () => flipInput("R") }),
       rel: SimKit.button(b, { label: "Let go of both at once", onClick: releaseBoth }),
       pw: SimKit.button(b, { label: "Power off and on (P)", onClick: powerCycle }),
+      say0: SimKit.button(b, { label: "Q will be 0", primary: true, onClick: () => answer(0) }),
+      say1: SimKit.button(b, { label: "Q will be 1", primary: true, onClick: () => answer(1) }),
+      guess: SimKit.button(b, { label: "", onClick: () => { guessing = !guessing; pending = null; msg = ""; refresh(); } }),
     };
     readouts = SimKit.readouts(document.getElementById("readouts"), { m: "Circuit", i: "Inputs", q: "Q", qb: "Q-bar", w: "What is happening" });
 
@@ -189,7 +220,8 @@ new p5((p) => {
     // Taps on the input knobs (SR latch) or the Q lamp (two NOTs) act like their buttons
     stage.addEventListener("pointerdown", (e) => {
       const r = stage.getBoundingClientRect();
-      const x = ((e.clientX - r.left) * W) / r.width;
+      if (pending) return;
+      const x = ((e.clientX - r.left) * W) / r.width + (narrow ? SHIFT[mode] : 0);
       const y = ((e.clientY - r.top) * W) / r.width;
       if (mode === "sr") {
         if (Math.hypot(x - 130, y - 120) < 55) flipInput("R");
@@ -212,12 +244,18 @@ new p5((p) => {
   };
 
   // Keeps the canvas fitted when the window changes size
-  p.windowResized = () => SimKit.fit(p, stage, W / H);
+  p.windowResized = () => {
+    narrow = (stage.clientWidth || 800) < 560;
+    W = !narrow ? 960 : mode === "not" ? 640 : 640;
+    H = !narrow ? 560 : mode === "not" ? 560 : 760;
+    SimKit.fit(p, stage, W / H);
+  };
 
   // Draws the active circuit, then updates the readouts
   p.draw = () => {
     p.scale(p.width / W);
     SimKit.grid(p, 40);
+    if (narrow) p.translate(-SHIFT[mode], 0);
     if (mode === "not") drawNot();
     else drawSR();
     readouts.set("m", mode === "not" ? "two NOTs" : "SR latch");
@@ -327,7 +365,7 @@ new p5((p) => {
       SimKit.arrow(p, 620, 70, 0, 74, Chalk.pink, "");
       label(`hand holds Q at ${forced}`, 620, 52, p.CENTER, 16, Chalk.pink);
     }
-    label(forced === null ? "Tap the Q lamp to force it to the other value." : "Tap the Q lamp again to let go.", 100, 535, p.LEFT, 15);
+    label(forced === null ? "Tap the Q lamp to force it to the other value." : "Tap the Q lamp again to let go.", narrow ? 170 : 100, 535, p.LEFT, 15);
   }
 
   // ---------- SR latch: two NOR gates, each fed by the other ----------
@@ -355,7 +393,7 @@ new p5((p) => {
     label("NOR 2", 345, 420, p.CENTER, 15);
     label("R = reset", 130, 70, p.CENTER, 15);
     label("S = set", 130, 430, p.CENTER, 15);
-    label("Click S or R to flip it.", 100, 535, p.LEFT, 15);
+    label("Tap S or R to flip it.", narrow ? 80 : 100, 535, p.LEFT, 15);
     drawSRTable();
   }
 
@@ -365,7 +403,8 @@ new p5((p) => {
     p.strokeWeight(4);
     p.fill(v ? Chalk.green : Chalk.pink);
     p.circle(cx, cy, 60);
-    label(`${v}`, cx, cy, p.CENTER, 26, Chalk.board);
+    // The name stands beside it already, and a phone has room for only the value
+    label(SimKit.small(p) ? `${v}` : `${name} = ${v}`, cx, cy, p.CENTER, 18, Chalk.board);
   }
 
   // Truth table for S and R, with the row matching the current inputs highlighted
@@ -377,15 +416,17 @@ new p5((p) => {
       [1, 0, "Q = 1"],
       [1, 1, "avoid"],
     ];
-    const x0 = 690;
-    const y0 = 220;
+    // On a phone the table sits under the circuit
+    const dx = narrow ? -450 : 0;
+    const x0 = 690 + dx;
+    const y0 = narrow ? 500 + 60 : 220;
     const rh = 44;
-    label("S", 725, y0, p.CENTER, 20, Chalk.chalk);
-    label("R", 785, y0, p.CENTER, 20, Chalk.chalk);
-    label("result", 870, y0, p.CENTER, 20, Chalk.chalk);
+    label("S", 725 + dx, y0, p.CENTER, 20, Chalk.chalk);
+    label("R", 785 + dx, y0, p.CENTER, 20, Chalk.chalk);
+    label("result", 870 + dx, y0, p.CENTER, 20, Chalk.chalk);
     p.stroke(Chalk.dim);
     p.strokeWeight(2);
-    p.line(x0, y0 + 20, 940, y0 + 20);
+    p.line(x0, y0 + 20, x0 + 250, y0 + 20);
     // Highlight the active row, then print its cells
     rows.forEach(([s, r, t], i) => {
       const y = y0 + 20 + rh * (i + 0.5);
@@ -394,9 +435,9 @@ new p5((p) => {
         p.fill(SimKit.fade(p, Chalk.yellow, 45));
         p.rect(x0, y - rh / 2, 250, rh, 6);
       }
-      label(`${s}`, 725, y, p.CENTER, 22, Chalk.chalk);
-      label(`${r}`, 785, y, p.CENTER, 22, Chalk.chalk);
-      label(t, 870, y, p.CENTER, 19, i === 3 ? Chalk.pink : Chalk.yellow);
+      label(`${s}`, 725 + dx, y, p.CENTER, 22, Chalk.chalk);
+      label(`${r}`, 785 + dx, y, p.CENTER, 22, Chalk.chalk);
+      label(t, 870 + dx, y, p.CENTER, 19, i === 3 ? Chalk.pink : Chalk.yellow);
     });
   }
 });

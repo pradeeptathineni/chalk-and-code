@@ -4,6 +4,7 @@
 // Distance from zero is shown apart from that, as a length with no direction.
 
 let a, b, far = false, readouts;
+let walking = 0;
 
 new p5((p) => {
   window.addEventListener("chalk-theme-change", () => p.redraw());
@@ -16,13 +17,47 @@ new p5((p) => {
     if (SimKit.keepWords && !p.wordsFloor) SimKit.keepWords(p);
     p.textFont("Helvetica");
     p.noLoop();
-    document.getElementById("hint").textContent = "Set two temperatures. Lower down is colder, and colder is less.";
+    document.getElementById("hint").textContent = "Drag either thermometer. Lower down is colder, and colder is less.";
     const controls = document.getElementById("controls");
     a = SimKit.slider(controls, { label: "Town A", min: -20, max: 20, step: 1, value: -8, digits: 0, onChange: refresh });
     b = SimKit.slider(controls, { label: "Town B", min: -20, max: 20, step: 1, value: -3, digits: 0, onChange: refresh });
     SimKit.checkbox(controls, { label: "Show distance from zero", onChange: (on) => { far = on; refresh(); } });
     const buttons = document.getElementById("buttons");
     SimKit.button(buttons, { label: "Swap the signs", onClick: () => { a.set(-a.value()); b.set(-b.value()); refresh(); } });
+    // Town A walks up or down one degree at a time, so the sum can be counted
+    const walk = (by) => {
+      clearInterval(walking);
+      const from = a.value(), to = Math.max(-20, Math.min(20, from + by));
+      walking = setInterval(() => {
+        if (a.value() === to) {
+          clearInterval(walking);
+          document.getElementById("say").textContent = `Town A went from ${show(from)}, ${to > from ? "up" : "down"} ${Math.abs(to - from)}, to ${show(to)}.`;
+          return;
+        }
+        a.set(a.value() + Math.sign(by));
+        refresh();
+      }, 280);
+    };
+    SimKit.button(buttons, { label: "A warms by 5", onClick: () => walk(5) });
+    SimKit.button(buttons, { label: "A cools by 5", onClick: () => walk(-5) });
+    // Drag either column
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at_ = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * p.width) / box.width, ((e.clientY - box.top) * p.width) / box.width]; };
+    const columns = () => { const mid = p.width / 2, off = Math.min(110, p.width * 0.26); return [[a, mid - off], [b, mid + off]]; };
+    const grabbed = (e) => columns().find(([, x]) => Math.abs(at_(e)[0] - x) < 30) || null;
+    const move = (e) => {
+      clearInterval(walking);
+      const top = 22, base = p.height - 34;
+      held[0].set(Math.max(-20, Math.min(20, Math.round(((base - at_(e)[1]) / (base - top)) * 40 - 20))));
+      refresh();
+    };
+    const release = () => {};
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { if (held === null) return; held = null; release(); });
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
     readouts = SimKit.readouts(document.getElementById("readouts"), { compare: "Compare", colder: "Colder", zero: "Distance from zero", gap: "Gap between them" });
     refresh();
   };

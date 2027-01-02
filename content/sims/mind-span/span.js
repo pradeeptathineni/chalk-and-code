@@ -13,10 +13,11 @@
     onRestore: (state, text) => { const kept = S.cleanLog(text); if (kept.length) { log = kept; if (stage === "ready") draw(); } } });
   const record = (what, n) => { got[what] = n; log = [...log, S.line(log.length + 1, what, n)].slice(-S.MOST); keep.keep({ rounds: log.length }, log.join("\n")); };
 
+  let mine = "";
   function begin(which) {
     test = which; pressed = ""; last = null; seed += 1; clearTimeout(timer);
     if (which === "span") { if (span.done) span = S.start(); shown = S.digits(seed, span.len); playOne(0); return; }
-    groups = which === "known" ? S.known(seed) : S.digits(seed, S.TWELVE).match(/\d{4}/g);
+    groups = which === "own" ? mine.match(/\d{4}/g) : which === "known" ? S.known(seed) : S.digits(seed, S.TWELVE).match(/\d{4}/g);
     shown = groups.join(""); showing = groups.join(" "); stage = "showAll"; draw();
     timer = setTimeout(() => { stage = "enter"; draw(); $("key-1")?.focus(); }, quick ? 300 : 8000);
   }
@@ -31,6 +32,7 @@
     const right = S.score(shown, pressed) === shown.length;
     last = { shown, pressed, right, test };
     if (test === "span") { span = S.step(span, right); if (span.done) record("span", span.best); }
+    else if (test === "own") got.own = S.score(shown, pressed); // never kept: what a learner types stays on the page
     else record(test, S.score(shown, pressed));
     stage = "result"; draw(); $("next")?.focus();
   }
@@ -49,6 +51,10 @@
           h("button", { type: "button", id: "go-plain", onclick: () => begin("plain") }, "Twelve with no pattern"),
           h("button", { type: "button", id: "go-known", onclick: () => begin("known") }, "Twelve as numbers you know")),
         h("p", { class: "small" }, "Find my span shows one digit a second, starting with three. Each twelve-digit test stays up for eight seconds. Watch without saying the digits aloud or writing them down."),
+        h("div", { class: "card" }, h("h3", {}, "Your own chunks"), h("p", { class: "small" }, "Type twelve digits you would find easy to hold, such as three years that matter to you. Don't use a PIN, a password, or a phone number. Nothing typed here is kept."),
+          h("input", { id: "mine", type: "text", inputmode: "numeric", autocomplete: "off", "aria-label": "Twelve digits of your own", value: mine, placeholder: "1969 2000 1492", oninput: (e) => { mine = e.target.value.replace(/\D/g, "").slice(0, 12); $("go-own").disabled = mine.length !== 12; } }),
+          h("button", { type: "button", id: "go-own", disabled: mine.length !== 12, onclick: () => begin("own") }, "Test these twelve")),
+        got.own !== undefined ? h("p", { id: "own-says" }, `Your own chunks: ${got.own} of 12 in place.${got.plain === null ? " Do the twelve with no pattern to compare." : ` No pattern: ${got.plain} of 12.`}`) : null,
         got.span !== null ? h("p", { id: "span-says" }, S.spanSays(got.span)) : null,
         got.plain !== null || got.known !== null ? h("p", { id: "twelve-says" }, S.twelveSays(got.plain, got.known)) : null,
         log.length ? h("div", { class: "card" }, h("h3", {}, "Your rounds so far"), h("ul", { class: "plain", id: "log" }, log.map((l) => h("li", { class: "small" }, l)))) : null);
@@ -72,7 +78,7 @@
       h("p", { class: "small" }, "It was"), slots("was", last.shown, null, !spanTest),
       h("p", { class: "small" }, "You pressed"), slots("you", last.pressed, S.marks(last.shown, last.pressed), !spanTest),
       spanTest ? h("p", { id: "span-next" }, span.done ? S.spanSays(span.best) : last.right ? `Next: ${span.len} digits.` : `One more try at ${span.len} digits. A second miss ends the test.`) : null,
-      !spanTest ? h("p", { id: "twelve-says" }, S.twelveSays(got.plain, got.known)) : null,
+      last.test === "own" ? h("p", { id: "own-says" }, `Your own chunks: ${n} of 12.${got.plain === null ? " Do the twelve with no pattern to compare." : ` No pattern: ${got.plain} of 12.`}`) : !spanTest ? h("p", { id: "twelve-says" }, S.twelveSays(got.plain, got.known)) : null,
       h("div", { class: "two" },
         spanTest && !span.done ? h("button", { type: "button", class: "primary", id: "next", onclick: () => begin("span") }, "Go on") : h("button", { type: "button", class: "primary", id: "next", onclick: () => { stage = "ready"; draw(); $("go-span")?.focus(); } }, "Back to the tests"),
         spanTest && !span.done ? h("button", { type: "button", id: "stop", onclick: () => { clearTimeout(timer); span = S.start(); stage = "ready"; draw(); $("go-span")?.focus(); } }, "Stop here") : h("button", { type: "button", id: "again", onclick: () => begin(last.test) }, "This test again")));

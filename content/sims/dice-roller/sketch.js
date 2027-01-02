@@ -10,6 +10,8 @@
 const EXPERIMENTS = {
   coin: { name: "One coin", outcomes: ["heads", "tails"], ways: [1, 1], throwOnce: () => die(2) },
   die: { name: "One die", outcomes: [1, 2, 3, 4, 5, 6], ways: [1, 1, 1, 1, 1, 1], throwOnce: () => die(6) },
+  loaded: { name: "A loaded die", outcomes: [1, 2, 3, 4, 5, 6], ways: [1, 1, 1, 1, 1, 3], throwOnce: () => Math.min(5, die(8)) },
+  twenty: { name: "A 20-sided die", outcomes: Array.from({ length: 20 }, (_, i) => i + 1), ways: Array(20).fill(1), throwOnce: () => die(20) },
   two: { name: "Two dice, added", outcomes: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], ways: [1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1], throwOnce: () => die(6) + die(6) },
 };
 
@@ -29,10 +31,11 @@ new p5((p) => {
   let total = 0;
   let waiting = 0; // throws still to make
   let last = null;
+  let bet = []; // the share the learner expects for each bar, drawn before throwing
   const kindButtons = {};
 
   function fit() {
-    const narrow = stage.clientWidth < 600;
+    const narrow = stage.clientWidth < 560;
     W = narrow ? 420 : 960;
     H = narrow ? 360 : 460;
     SimKit.fit(p, stage, W / H);
@@ -43,6 +46,7 @@ new p5((p) => {
     counts = EXPERIMENTS[kind].outcomes.map(() => 0);
     total = waiting = 0;
     last = null;
+    bet = counts.map(() => null);
     for (const [key, b] of Object.entries(kindButtons)) b.className = key === kind ? "primary" : "";
   }
 
@@ -62,7 +66,7 @@ new p5((p) => {
     p.textFont("Helvetica");
 
     const controls = document.getElementById("controls");
-    showTheory = SimKit.checkbox(controls, { label: "Show what theory expects (white lines)" });
+    showTheory = SimKit.checkbox(controls, { label: "Show what theory expects" });
 
     const buttons = document.getElementById("buttons");
     SimKit.button(buttons, { label: "Throw 1", onClick: () => (waiting += 1) });
@@ -76,6 +80,24 @@ new p5((p) => {
 
     readouts = SimKit.readouts(document.getElementById("readouts"), { n: "Throws", last: "Last", gap: "Furthest bar from theory" });
 
+    // Before the first throw, drag across the chart to draw the shape you expect
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at_ = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    const grabbed = (e) => {
+      const [, y] = at_(e);
+      return !total && !waiting && y > 30 && y < H - 40 ? "bet" : null;
+    };
+    const move = (e) => {
+      const [x, y] = at_(e), n = counts.length, i = Math.floor((x - 10) / ((W - 20) / n));
+      if (i < 0 || i >= n) return;
+      bet[i] = Math.max(0, Math.min(1, (H - 56 - y) / (H - 96))) * 0.6;
+    };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { held = null; });
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
     const wanted = new URLSearchParams(location.search).get("mode");
     reset(EXPERIMENTS[wanted] ? wanted : "die");
     fit();
@@ -93,11 +115,12 @@ new p5((p) => {
     p.background(Chalk.board);
 
     const e = EXPERIMENTS[kind];
-    const narrow = W < 600;
+    const narrow = W < 560;
     const ways = e.ways.reduce((a, b) => a + b, 0);
     const shares = counts.map((c) => (total ? c / total : 0));
     // The top of the chart: room for the tallest bar and the tallest expected line
-    const top = Math.max(...shares, ...e.ways.map((w) => w / ways)) * 1.15;
+    const drawing = !total && !waiting;
+    const top = drawing ? 0.6 : Math.max(...shares, ...bet.map((b) => b ?? 0), ...e.ways.map((w) => w / ways)) * 1.15;
     const floor = H - 56;
     const tall = floor - 40;
     const slot = (W - 20) / e.outcomes.length;
@@ -116,13 +139,19 @@ new p5((p) => {
         p.strokeWeight(3);
         p.line(x - bar / 2 - 2, y, x + bar / 2 + 2, y);
       }
+      if (bet[i] !== null) {
+        p.noFill();
+        p.stroke(Chalk.green);
+        p.strokeWeight(2);
+        p.rect(x - bar / 2, floor - (bet[i] / top) * tall, bar, (bet[i] / top) * tall);
+      }
       p.noStroke();
       p.textAlign(p.CENTER, p.CENTER);
       p.fill(Chalk.chalk);
-      p.textSize(16);
+      p.textSize(narrow && kind === "twenty" ? 11 : 16);
       p.text(name, x, floor + 16);
       p.fill(Chalk.yellow);
-      p.textSize(narrow && kind === "two" ? 11 : 14);
+      p.textSize(narrow && (kind === "two" || kind === "twenty") ? 10 : 14);
       p.text(counts[i], x, floor + 38);
       gap = Math.max(gap, Math.abs(shares[i] - e.ways[i] / ways));
     });
@@ -134,7 +163,7 @@ new p5((p) => {
     p.fill(Chalk.dim);
     p.textAlign(p.LEFT, p.TOP);
     p.textSize(14);
-    p.text("Bar height: share of all throws. Number below: how many.", 10, 10);
+    p.text(drawing ? "Drag across here to draw your bet, then throw." : "Bar: share of throws. Green outline: your bet.", 10, 10);
 
     readouts.set("n", total.toLocaleString("en-US"));
     readouts.set("last", last === null ? "–" : String(last));

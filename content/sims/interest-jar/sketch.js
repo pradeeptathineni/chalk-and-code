@@ -17,6 +17,10 @@ const NAMES = ["Simple", "Compound", "Side by side"];
 let view = "simple";
 const set = { ...M.START };
 let hidden = false;
+let guess = null; // cents: how tall the learner thinks the last bar will be
+let grown = null; // years shown so far while the bars grow
+// While the answer is hidden the height scale is fixed, so the scale itself gives nothing away
+const roof = () => set.amount * 100 * (set.years <= 10 ? 4 : 10);
 let readouts, viewBtns;
 const sliders = {};
 
@@ -47,6 +51,15 @@ function refresh() {
   readouts.set("simple", hidden ? "hidden" : M.money(simple.total));
   readouts.set("compound", hidden ? "hidden" : M.money(compound.total));
   readouts.set("gap", hidden ? "hidden" : M.money(compound.total - simple.total));
+  const end = last(view !== "simple").total;
+  document.getElementById("guess").textContent =
+    guess === null
+      ? hidden
+        ? "Tap the chart at the height you think the last bar will reach."
+        : ""
+      : hidden || grown !== null
+        ? `Your mark: about ${M.money(Math.round(guess / 100) * 100)}.`
+        : `You marked about ${M.money(Math.round(guess / 100) * 100)}. It came to ${M.money(end)}.`;
 }
 
 new p5((p) => {
@@ -82,6 +95,7 @@ new p5((p) => {
     const controls = document.getElementById("controls");
     const change = (key) => (v) => {
       set[key] = Math.round(v);
+      guess = grown = null;
       refresh();
     };
     const whole = (label, key, min, max, step) => SimKit.slider(controls, { label, min, max, step, value: set[key], digits: 0, onChange: change(key) });
@@ -93,10 +107,32 @@ new p5((p) => {
       checked: false,
       onChange: (v) => {
         hidden = v;
+        guess = grown = null;
         refresh();
       },
     });
 
+    let ticking = 0;
+    SimKit.button(controls, { label: "Grow year by year", onClick: () => {
+      clearInterval(ticking);
+      hidden = false;
+      sliders.hide.input.checked = false;
+      grown = 0;
+      refresh();
+      ticking = setInterval(() => {
+        if (grown === null || grown >= set.years) { clearInterval(ticking); grown = null; } else grown += 1;
+        refresh();
+        p.redraw();
+      }, Math.max(150, 3000 / set.years));
+    } });
+    stage.addEventListener("click", (e) => {
+      if (!hidden) return;
+      const box = stage.querySelector("canvas").getBoundingClientRect();
+      const y = ((e.clientY - box.top) * W) / box.width;
+      if (y < PLOT.top - 10 || y > PLOT.base) return;
+      guess = ((PLOT.base - y) / (PLOT.base - PLOT.top)) * roof();
+      refresh();
+    });
     const asked = new URLSearchParams(window.location.search);
     // A lesson opens one view, so the buttons that change view show only when no view was asked for
     if (VIEWS.includes(asked.get("mode"))) {
@@ -146,7 +182,7 @@ new p5((p) => {
     p.scale(p.width / W);
     // Both ways share one height scale, set by the bigger of the two, so they can be compared
     const top = last(true).total;
-    const scale = (PLOT.base - PLOT.top) / top;
+    const scale = (PLOT.base - PLOT.top) / (hidden || guess !== null ? Math.max(roof(), top) : top);
     words("Start", 34, 22, 19, Chalk.dim, p.LEFT);
     p.noStroke();
     p.fill(Chalk.dim);
@@ -164,7 +200,7 @@ new p5((p) => {
     const compound = M.grow(set.amount, set.rate, set.years, true);
     for (let year = 0; year <= set.years; year++) {
       const x = PLOT.left + slot * year;
-      const shown = !hidden || year === 0;
+      const shown = (!hidden || year === 0) && (grown === null || year <= grown);
       if (shown) {
         if (view === "both") {
           bar(x + slot * 0.08, slot * 0.4, simple[year], scale);
@@ -177,6 +213,14 @@ new p5((p) => {
     p.strokeWeight(2);
     p.line(PLOT.left - 6, PLOT.base, PLOT.right + 6, PLOT.base);
     words("years", W / 2, PLOT.base + 38, 19, Chalk.dim);
+    if (guess !== null) {
+      const y = PLOT.base - guess * scale;
+      p.stroke(Chalk.blue);
+      p.strokeWeight(3);
+      p.drawingContext.setLineDash([8, 6]);
+      p.line(PLOT.right - 2.5 * slot, y, PLOT.right, y);
+      p.drawingContext.setLineDash([]);
+    }
     if (!hidden) {
       const final = view === "simple" ? simple : compound;
       words(view === "both" ? "Left bar simple, right bar compound" : `Year ${set.years}: ${M.money(final[set.years].total)}`, W / 2, 54, 19, Chalk.chalk);

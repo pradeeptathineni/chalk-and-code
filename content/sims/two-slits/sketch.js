@@ -3,7 +3,7 @@
 // Two views, picked with the buttons or the page address:
 //   ?mode=tank   a ripple tank seen from above; tap anywhere to compare the two paths to that point (default)
 //   ?mode=light  light through two slits onto a screen, with a ruler and two markers to measure the bands
-// The numbers come from model.js. Nothing needs dragging: tap, use the sliders, or use the arrow keys.
+// The numbers come from model.js. Tap or drag, use the sliders, or use the arrow keys.
 
 const W = 540;
 const HEIGHTS = { tank: 500, light: 468 };
@@ -16,8 +16,8 @@ const S = TwoSlitsModel;
 const VIEWS = ["tank", "light"];
 const TITLES = { tank: "Ripple tank: two openings", light: "Light through two slits" };
 const HINTS = {
-  tank: "Waves spread from two openings in a wall. Tap the water to put the marker there: the lines show the path from each opening. Keys: arrows move the marker.",
-  light: "Light from two slits falls on a screen. Tap the screen to place the two markers and read the distance between them. Keys: arrows move marker B, Shift and arrows move marker A.",
+  tank: "Waves spread from two openings in a wall. Tap the water or drag the marker: the lines show the path from each opening. Keys: arrows move the marker.",
+  light: "Light from two slits falls on a screen. Tap the screen to place the two markers, or drag them, and read the distance between them. Keys: arrows move marker B, Shift and arrows move marker A.",
 };
 
 let view = "tank";
@@ -30,6 +30,7 @@ let shown = false; // whether a mystery lamp's wavelength has been shown
 let marks = { a: 0, b: 4.8 }; // light view markers, in millimeters from the middle of the screen
 let nextMark = "b";
 let readouts, viewBtns, lampBtns, btns, sliders;
+let hunting = null; // still spots found since the hunt began, as "x,y"
 
 const nmNow = () => (lamp < 0 ? sliders.color.value() : S.mystery[lamp].nm);
 const fixed = (v, d = 1) => v.toFixed(d);
@@ -81,6 +82,8 @@ function refresh() {
   btns.one.style.display = "";
   btns.one.textContent = tank ? (both ? "Cover one opening" : "Uncover the opening") : both ? "Cover one slit" : "Uncover the slit";
   btns.run.style.display = tank ? "" : "none";
+  btns.hunt.style.display = tank ? "" : "none";
+  btns.hunt.textContent = hunting ? "Stop the hunt" : "Find three still spots";
   btns.run.textContent = running ? "Pause the water" : "Run the water";
   btns.show.style.display = !tank && lamp >= 0 ? "" : "none";
   btns.show.textContent = shown ? "Hide the wavelength" : "Show the wavelength";
@@ -101,6 +104,10 @@ function refresh() {
             ? "Close to a half wavelength over. Crest meets trough: the water stays almost still."
             : "In between: the two waves partly cancel.",
     );
+    if (hunting && both) {
+      if (m.kind === "cancel" && probe.x > 8 && !hunting.some((h) => Math.hypot(h[0] - probe.x, h[1] - probe.y) < 6)) hunting.push([probe.x, probe.y]);
+      readouts.set("what", hunting.length >= 3 ? "Three still spots found. They lie along lines that fan out from between the openings." : `${m.kind === "cancel" ? "Still water here. " : ""}Still spots found: ${hunting.length} of 3. Each one must be well apart from the last.`);
+    }
     return;
   }
   const [gap, screen] = [sliders.slits.value(), sliders.screen.value()];
@@ -157,6 +164,14 @@ new p5((p) => {
           refresh();
         },
       }),
+      hunt: SimKit.button(row, {
+        label: "",
+        onClick: () => {
+          hunting = hunting ? null : [];
+          both = true;
+          refresh();
+        },
+      }),
       run: SimKit.button(row, {
         label: "",
         onClick: () => {
@@ -178,15 +193,50 @@ new p5((p) => {
     if (wanted) views.style.display = "none";
     setView(wanted || "tank");
 
-    stage.addEventListener("pointerdown", (e) => {
+    // Put a finger on the marker or a ruler line and drag it; in the tank, an opening can be dragged too
+    let held = null;
+    const at = (e) => {
       const r = stage.getBoundingClientRect();
-      const x = ((e.clientX - r.left) * W) / r.width;
-      const y = ((e.clientY - r.top) * W) / r.width;
+      return [((e.clientX - r.left) * W) / r.width, ((e.clientY - r.top) * W) / r.width];
+    };
+    const grabbed = (e) => {
+      const [x, y] = at(e);
       if (view === "tank") {
-        if (x > TK.wall && x < TK.right) moveProbe((x - TK.wall) / TK.scale, (y - TK.mid) / TK.scale);
+        const half = (sliders.gap.value() / 2) * TK.scale;
+        if (Math.abs(x - TK.wall) < 24 && Math.abs(Math.abs(y - TK.mid) - half) < 24) return "opening";
+        return x > TK.wall && x < TK.right && Math.hypot(x - TK.wall - probe.x * TK.scale, y - TK.mid - probe.y * TK.scale) < 30 ? "marker" : null;
+      }
+      if (y < LV.top - 30) return null;
+      const near = (key) => Math.abs(x - LV.mid - marks[key] * LV.scale);
+      const key = near("a") <= near("b") ? "a" : "b";
+      return near(key) < 18 ? key : null;
+    };
+    const move = (e) => {
+      const [x, y] = at(e);
+      if (held === "opening") {
+        sliders.gap.set(Math.max(2, Math.min(10, Math.round((2 * Math.abs(y - TK.mid)) / TK.scale))));
+        refresh();
+      } else if (held === "marker") moveProbe((x - TK.wall) / TK.scale, (y - TK.mid) / TK.scale);
+      else setMark(held, (x - LV.mid) / LV.scale);
+    };
+    stage.addEventListener("pointerdown", (e) => {
+      held = grabbed(e);
+      if (held === null) return;
+      stage.setPointerCapture(e.pointerId);
+    });
+    stage.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) stage.addEventListener(type, () => (held = null));
+    stage.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    stage.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
+    // A tap elsewhere still puts the marker there
+    stage.addEventListener("click", (e) => {
+      const [x, y] = at(e);
+      if (view === "tank") {
+        if (x > TK.wall + 24 && x < TK.right) moveProbe((x - TK.wall) / TK.scale, (y - TK.mid) / TK.scale);
         return;
       }
       if (y < LV.top - 30 || x < LV.left || x > LV.right) return;
+      if (["a", "b"].some((key) => Math.abs(x - LV.mid - marks[key] * LV.scale) < 18)) return;
       setMark(nextMark, (x - LV.mid) / LV.scale);
       nextMark = nextMark === "a" ? "b" : "a";
     });

@@ -121,12 +121,27 @@
         s.note ? h("p", { class: "small", id: "note" }, s.note) : null,
         check.rows.map((row) => { const entry = V.entryFor(vault, row.id); return h("div", { class: "flagged", id: `row-${row.id}` },
           h("p", {}, h("b", {}, nameOf(row.id)), h("span", { class: "small" }, `  ${row.site}  `), h("span", { class: "secret" }, dots(entry.pw.length))),
-          row.flags.length ? [h("ul", { class: "plain" }, row.flags.map((flag) => h("li", {}, h("span", { class: "mark bad" }, "! "), flag.say))),
+          h("div", { class: "row" }, h("button", { type: "button", id: `attack-${row.id}`, onclick: () => { s.attack = { id: row.id, ...attack(row.id) }; draw(); $("attack")?.scrollIntoView({ block: "nearest" }); } }, "Try an attack: this one leaks")),
+            s.attack?.id === row.id ? h("p", { id: "attack", role: "status" }, h("span", { class: `mark ${s.attack.bad ? "bad" : "good"}` }, s.attack.bad ? "Attack spreads. " : "Attack stops. "), s.attack.say) : null,
+            row.flags.length ? [h("ul", { class: "plain" }, row.flags.map((flag) => h("li", {}, h("span", { class: "mark bad" }, "! "), flag.say))),
             h("div", { class: "row" }, h("button", { type: "button", id: `fix-${row.id}`, onclick: () => {
               s.note = row.id === check.first ? "" : `Done. ${nameOf(check.first)} was the more urgent one: ${check.first === "mail" ? "reset links for the others arrive there" : "it carries the most risk"}. Do it next.`;
               V.save(vault, row.id, V.password(fresh())); draw(); $(`fix-${V.health(vault).first}`)?.focus(); } }, `Change it at ${row.site} to a made password`)) ] : h("p", { class: "small" }, h("span", { class: "mark good" }, "Fine. "), `${entry.pw.length} characters, used nowhere else.`)); })),
       check.percent === 100 ? done("h", "On real accounts the change is made on each site's own password page, reached by the saved address. The vault then saves the new one over the old.") : h("p", { class: "small" }, "Start with the login that could reset the others."),
     ];
+  }
+
+  // What an attacker gets from one leaked password: every login that shares it, and through the mail, every reset link
+  function attack(id) {
+    const word = (entry) => entry.pw.old ?? entry.pw.text;
+    const first = V.entryFor(vault, id);
+    const same = vault.entries.filter((entry) => word(entry) === word(first));
+    const names = (list) => list.map((entry) => V.SITES[entry.id].name).join(", ");
+    const rest = vault.entries.filter((entry) => !same.includes(entry));
+    if (same.some((entry) => entry.id === "mail"))
+      return { bad: true, say: `The password opens ${names(same)}. With the mail open, the attacker asks ${rest.length ? names(rest) : "every other site"} for a reset link and reads it there. Everything falls.` };
+    if (same.length > 1) return { bad: true, say: `The same password opens ${names(same)}. The others hold.` };
+    return { bad: false, say: `Only ${names(same)} is opened. No other login uses that password.` };
   }
 
   // ---- 6. The key to the vault
