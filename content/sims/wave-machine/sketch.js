@@ -80,11 +80,13 @@ new p5((p) => {
     for (const pl of pulses) {
       const travelled = v * (t - pl.t0);
       const centre = pl.from === "left" ? travelled - width * 2 : LEN - travelled + width * 2;
+      // A pulse sent from the right starts at the far end, so with that end tied or on a pole it grows out of it
       y += pl.sign * A * Math.exp(-Math.pow((x - centre) / width, 2));
+      if (pl.from === "right" && farEnd !== "open") y += (farEnd === "wall" ? -1 : 1) * pl.sign * A * Math.exp(-Math.pow((x - (2 * LEN - centre)) / width, 2));
       // The bounce: the rope moves as if a twin pulse came in from beyond the end. Tied fast, the twin is upside
       // down, so the two always cancel at the wall and the end never moves. Free to slide, the twin is the same
       // way up, so the end swings twice as high and the pulse comes back upright.
-      if (pl.from === "left" && farEnd !== "open") y += (farEnd === "wall" ? -1 : 1) * pl.sign * A * Math.exp(-Math.pow((x - (2 * LEN - centre)) / width, 2));
+      if (farEnd !== "open" && pl.from === "left") y += (farEnd === "wall" ? -1 : 1) * pl.sign * A * Math.exp(-Math.pow((x - (2 * LEN - centre)) / width, 2));
     }
     return y;
   }

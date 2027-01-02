@@ -202,11 +202,16 @@ new p5((p) => {
     const base = H / 2;
     p.stroke(Chalk.dim); p.strokeWeight(1); p.line(0, base, W, base);
     if (mode === "lens") {
-      const S = narrow ? 4.6 : 9, X = (cm) => W * 0.42 + cm * S, h = narrow ? 14 : 8;
-      const VS = narrow ? 5 : 9;
+      const h = narrow ? 14 : 8, S0 = narrow ? 4.6 : 9, VS0 = narrow ? 5 : 9, made = L.lens(set.f, set.object);
+      // Near the focal point the image is far off and tall, so each direction shrinks until it fits, down to a limit
+      const far = made.none ? 0 : made.distance, tall = made.none ? 0 : Math.abs(h * made.times);
+      const across = Math.max(0.2, Math.min(1, far > 0 ? (W * 0.58 - 30) / (far * S0) : 1, (W * 0.42 - 30) / (Math.max(set.object, set.f, -far) * S0)));
+      const up = Math.max(0.12, Math.min(1, (H / 2 - 30) / (Math.max(h, tall) * VS0)));
+      const S = S0 * across, X = (cm) => W * 0.42 + cm * S, VS = VS0 * up;
+      if (!made.none && (far * S > W * 0.58 || -far * S > W * 0.42 || tall * VS > H / 2)) words("The image is too far or too tall to draw. Its size and place are below.", 12, 20, 13, Chalk.yellow);
       arrow(X, VS, -set.object, h, Chalk.green, false);
       const img = through(X, VS, 0, set.f, -set.object, h, (W - X(0)) / S + 0, "lens");
-      if (img) { arrow(X, VS, img.x, img.h, Chalk.green, !img.real); if (X(img.x) > 0 && X(img.x) < W) words(img.real ? "image" : "image (seen through the lens)", X(img.x), img.real ? base - 10 : Math.max(16, base - img.h * VS - 10), 13, Chalk.green, p.CENTER); }
+      if (img) { arrow(X, VS, img.x, img.h, Chalk.green, !img.real); if (X(img.x) > 0 && X(img.x) < W) words(img.real ? "image" : "image (seen through the lens)", Math.max(100, Math.min(W - 100, X(img.x))), img.real ? base - 10 : Math.max(16, base - img.h * VS - 10), 13, Chalk.green, p.CENTER); }
       words("thing", X(-set.object), base + 20, 13, Chalk.green, p.CENTER);
       words("Dots mark one focal length each side of the lens.", W - 12, H - 12, 13, Chalk.dim, p.RIGHT);
     } else {

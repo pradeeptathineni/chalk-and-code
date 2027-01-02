@@ -55,6 +55,7 @@ function tellSubtract(w) {
   }
   const real = w.a - w.b;
   if (real >= 0) return `Subtracting: B is flipped and the carry in is 1. ${sumLine}. ${w.a} − ${w.b} is ${real}. The carry out is 1 and is not part of the answer.`;
+  if (real < -SIZE / 2) return `Subtracting: B is flipped and the carry in is 1. ${sumLine}. ${w.a} − ${w.b} is ${show(real)}, which is below −8, the lowest a four-bit signed number can hold, so ${bitsOf(w.sum)} can't show it. The carry out is 0: a borrow was needed.`;
   return `Subtracting: B is flipped and the carry in is 1. ${sumLine}. Read ${bitsOf(w.sum)} as a signed number: ${show(signedOf(w.sum))}. ${w.a} − ${w.b} is ${show(real)}.`;
 }
 

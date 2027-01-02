@@ -34,11 +34,12 @@ new p5((p) => {
     if (n < 2) return say("1 is left out: it has only one factor, so it is neither prime nor made from primes.");
     if (crossed[n]) return say(`${n} is already crossed out: it is a multiple of ${crossed[n]}.`);
     if (used.includes(n)) return say(`The multiples of ${n} are already crossed out.`);
-    let fresh = 0;
-    for (let m = 2 * n; m <= LAST; m += n) if (!crossed[m]) { crossed[m] = n; fresh++; }
+    let fresh = 0, first = 0;
+    for (let m = 2 * n; m <= LAST; m += n) if (!crossed[m]) { crossed[m] = n; fresh++; first ||= m; }
     used.push(n);
-    say(fresh ? `Multiples of ${n}: ${fresh} more crossed out. The first new one was ${n} × ${n} = ${n * n}.`
-      : `Multiples of ${n}: nothing new. ${n} × ${n} = ${n * n} is past ${LAST}, and every smaller multiple was already gone.`);
+    say(fresh ? `Multiples of ${n}: ${fresh} more crossed out. The first new one was ${n} × ${first / n} = ${first}.`
+      : n * n > LAST ? `Multiples of ${n}: nothing new. ${n} × ${n} = ${n * n} is past ${LAST}, and every smaller multiple was already gone.`
+      : `Multiples of ${n}: nothing new. They were all crossed out already.`);
     refresh();
   }
 

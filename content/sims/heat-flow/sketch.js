@@ -6,7 +6,8 @@ const $ = (id) => document.getElementById(id);
 const a = { made: "iron", kg: 1, temp: 80 }, b = { made: "water", kg: 1, temp: 20 };
 const view = { together: false, time: 0 };
 let readouts, button;
-const span = () => 5 * F.pace(a, b); // the stretch of time the graph covers
+// The stretch of time the graph covers: at least five paces, and long enough for the gap to fall under 0.05 °C
+const span = () => Math.max(5, Math.log(Math.abs(a.temp - b.temp) / 0.04)) * F.pace(a, b);
 const clock = (s) => (s < 120 ? `${s.toFixed(s < 10 ? 1 : 0)} s` : s < 7200 ? `${Math.round(s / 60)} min` : `${(s / 3600).toFixed(1)} hours`);
 const joules = (j) => (Math.abs(j) >= 1000 ? `${(j / 1000).toFixed(1)} kJ` : `${Math.round(j)} J`);
 const short = (block) => F.materials[block.made].name.split(" (")[0].toLowerCase();

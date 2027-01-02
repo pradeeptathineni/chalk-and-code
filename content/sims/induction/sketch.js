@@ -11,8 +11,9 @@ let readouts;
 let place;
 
 const moment = () => (set.flipped ? -F.MOMENT : F.MOMENT);
-// The end of the meter's scale: a little more than a fast push makes with this many turns
-const full = () => Math.ceil(F.peak(0.8, set.turns) * 1.15 * 20) / 20;
+// The end of the meter's scale: a little more than a fast push makes with the most turns. It stays put, so more turns
+// draw a taller trace
+const full = () => Math.ceil(F.peak(0.8, 500) * 1.15 * 20) / 20;
 const say = (text) => (document.getElementById("say").textContent = text);
 
 function describe() {

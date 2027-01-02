@@ -98,7 +98,7 @@ new p5((p) => {
     }
     SimKit.button(buttons, { label: "Show the next step", primary: true, onClick: () => {
       const steps = G.CHALLENGES[name].steps;
-      if (shown < 0) { board = G.start(name); shown = 0; history = []; }
+      if (shown < 0) { save(); board = G.start(name); shown = 0; }
       else save();
       pending = null;
       const step = steps[shown++];

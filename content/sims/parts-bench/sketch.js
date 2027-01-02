@@ -95,11 +95,16 @@ new p5((p) => {
     p.noFill();
     p.line(180, 205, 180, 130);
     p.line(180, 130, x2, 130);
-    p.line(x2, 130, x2, swapped ? 440 : 200);
+    p.line(x2, 130, x2, 200);
     p.stroke(Chalk.dim); // black lead from −
     p.line(180, 355, 180, 440);
     p.line(180, 440, x2 + 90, 440);
-    p.line(x2 + 90, 440, x2 + 90, swapped ? 130 : 360);
+    p.line(x2 + 90, 440, x2 + 90, 360);
+    // The part's own "+" leg: at the top by the red wire, or at the bottom once the part is turned around
+    p.noStroke();
+    p.fill(Chalk.chalk);
+    p.textSize(30);
+    p.text("+ leg", x2 - 55, swapped ? 390 : 170);
   }
 
   p.draw = () => {
@@ -152,6 +157,10 @@ new p5((p) => {
       const x = 560;
       wires(x);
       const cx = x + 45;
+      // Turned around, the part is drawn upside down between the same two wires
+      p.push();
+      // The motor shows it by spinning the other way, so it is not mirrored: that would cancel the change
+      if (flip.value() && part !== 1) { p.translate(0, 550); p.scale(1, -1); }
       if (part === 0) {
         if (s.out > 0) {
           p.noStroke();
@@ -191,6 +200,7 @@ new p5((p) => {
           }
         }
       }
+      p.pop();
     }
 
     battery(180, 280);

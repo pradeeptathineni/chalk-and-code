@@ -57,6 +57,17 @@ new p5((p) => {
     p.redraw();
   }
 
+  // A new resistor or capacitor sets a new pace from here on, so "one time constant" is counted from this moment.
+  // With reduced motion the whole curve is redrawn from the last flip, and that stays its start
+  function anew() {
+    if (!still && flips.length) {
+      run.from = run.volts;
+      run.flipped = run.clock;
+      run.settled = false;
+    }
+    changed();
+  }
+
   function flip() {
     set.filling = !set.filling;
     run.from = run.volts;
@@ -96,8 +107,8 @@ new p5((p) => {
       changed();
     } });
     const controls = document.getElementById("controls");
-    SimKit.slider(controls, { label: "Resistor", min: 1, max: 20, step: 1, value: set.kilohms, unit: "kΩ", digits: 0, onChange: (v) => { set.kilohms = v; changed(); } });
-    SimKit.slider(controls, { label: "Capacitor", min: 100, max: 1000, step: 100, value: set.microfarads, unit: "µF", digits: 0, onChange: (v) => { set.microfarads = v; changed(); } });
+    SimKit.slider(controls, { label: "Resistor", min: 1, max: 20, step: 1, value: set.kilohms, unit: "kΩ", digits: 0, onChange: (v) => { set.kilohms = v; anew(); } });
+    SimKit.slider(controls, { label: "Capacitor", min: 100, max: 1000, step: 100, value: set.microfarads, unit: "µF", digits: 0, onChange: (v) => { set.microfarads = v; anew(); } });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     if (still) p.noLoop();
     say("The capacitor is empty and the switch is on Empty.");

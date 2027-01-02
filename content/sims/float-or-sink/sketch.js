@@ -22,7 +22,7 @@ function describe() {
   readouts.set("dense", secret ? "work it out" : `${F.density(b.material, b.hollow).toFixed(2)} g in each cm³`);
   readouts.set("liquid", `${liquid.dense.toFixed(2)} g in each cm³`);
   readouts.set("under", `${(100 * share).toFixed(0)}%`);
-  $("say").textContent = secret ? "The mystery block is solid, and its size is its own: the two sliders are switched off. It sinks. Read the scale in air and held under fresh water, and work out its size and its density from those."
+  $("say").textContent = secret ? `The mystery block is solid, and its size is its own: the two sliders are switched off. ${floats ? "It floats in this liquid, so a scale can't weigh it held under. Choose Fresh water to get that reading." : `It sinks. Read the scale in air and held under ${liquid.name.toLowerCase()}, and work out its size and its density from those.`}`
     : floats
     ? `It floats with ${(100 * share).toFixed(0)}% of it under the surface. It sank in until the liquid it pushed aside weighed as much as the whole block: ${grams(up)}.`
     : `It sinks. Even wholly under, it pushes aside only ${grams(up)} of liquid, and it weighs ${grams(m)}. The liquid still pushes up on it: hung from a scale under the surface it reads ${grams(up)} less than in air.`;
