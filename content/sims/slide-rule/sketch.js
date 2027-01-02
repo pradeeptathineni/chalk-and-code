@@ -15,7 +15,7 @@ const HINTS = {
 };
 const asked = new URLSearchParams(location.search).get("mode");
 let mode = MODES[asked] ? asked : "add";
-let first, second, a, b, readouts;
+let first, second, a, b, readouts, guess;
 
 new p5((p) => {
   window.addEventListener("chalk-theme-change", () => p.redraw());
@@ -38,10 +38,51 @@ new p5((p) => {
     a = SimKit.slider(controls, { label: "Slide the top scale: its 1 sits over", min: 1, max: 10, step: 0.05, value: 2, digits: 2, onChange: refresh });
     b = SimKit.slider(controls, { label: "Look at this number on the top scale", min: 1, max: 10, step: 0.05, value: 3, digits: 2, onChange: refresh });
     readouts = SimKit.readouts(document.getElementById("readouts"), { sum: "Read underneath", back: "Backwards" });
+    const geometry = () => ({ x0: 22, x1: p.width - 22, mid: p.height / 2, tall: Math.min(46, p.height * 0.24) });
+    const place = (v) => { const g = geometry(); return g.x0 + (mode === "add" ? v / 20 : Math.log10(v) / 2) * (g.x1 - g.x0); };
+    const number = (x) => { const g = geometry(), share = (x - g.x0) / (g.x1 - g.x0); return mode === "add" ? share * 20 : 10 ** (share * 2); };
+    const ends = () => {
+      const shift = place((mode === "add" ? first : a).value()) - place(mode === "add" ? 0 : 1);
+      return { shift, cursor: place((mode === "add" ? second : b).value()) + shift };
+    };
+    // Drag on the picture; elsewhere a finger still scrolls the page
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * p.width) / box.width, ((e.clientY - box.top) * p.height) / box.height]; };
+    // The cursor line by itself, or the whole top ruler
+    const grabbed = (e) => {
+      const [x, y] = at(e), g = geometry(), now = ends();
+      if (Math.abs(x - now.cursor) < 16 && y > g.mid - g.tall - 20 && y < g.mid + g.tall + 40) return { what: "cursor" };
+      return y > g.mid - g.tall - 10 && y < g.mid && x > place(mode === "add" ? 0 : 1) + now.shift - 20 && x < place(10) + now.shift + 20 ? { what: "ruler", x, shift: now.shift } : null;
+    };
+    const move = (e) => {
+      const x = at(e)[0], adding = mode === "add";
+      const slider = held.what === "ruler" ? (adding ? first : a) : adding ? second : b;
+      const want = held.what === "ruler" ? number(place(adding ? 0 : 1) + held.shift + x - held.x) : number(x - ends().shift);
+      const lo = adding ? 0 : 1, value = Math.max(lo, Math.min(10, adding ? Math.round(want) : Math.round(want * 20) / 20));
+      if (value === slider.value()) return;
+      slider.set(value);
+      refresh();
+    };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => (held = null));
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
+    guess = SimGuess({
+      parent: document.getElementById("say"),
+      near: 0.5,
+      truth: () => (mode === "add" ? first.value() + second.value() : Number((a.value() * b.value()).toPrecision(3))),
+      answer: () => (mode === "add" ? `${first.value() + second.value()}` : sig(a.value() * b.value())),
+      question: () => (mode === "add" ? `${first.value()} + ${second.value()}` : `${a.value()} × ${b.value()}`),
+      change: () => refresh(),
+    });
     refresh();
   };
 
   function refresh() {
+    if (!guess) return;
+    guess.sync();
     for (const key in modeButtons) modeButtons[key].className = key === mode ? "primary" : "";
     document.getElementById("hint").textContent = HINTS[mode];
     const adding = mode === "add";
@@ -53,6 +94,10 @@ new p5((p) => {
     } else {
       readouts.set("sum", `${sig(a.value())} × ${sig(b.value())} = ${sig(a.value() * b.value())}`);
       readouts.set("back", `${sig(a.value() * b.value())} ÷ ${sig(b.value())} = ${sig(a.value())}`);
+    }
+    if (guess.covered()) {
+      readouts.set("sum", "?");
+      readouts.set("back", "?");
     }
     SimKit.fit(p, stage, (stage.clientWidth || 800) < 600 ? 1.5 : 3);
     p.redraw();
@@ -118,6 +163,6 @@ new p5((p) => {
     bar(join, end, below, Chalk.green, adding || narrow ? `${adding ? second.value() : sig(b.value())}` : `length for ${sig(b.value())}`);
     p.noStroke(); p.fill(Chalk.yellow); p.textSize(14); p.textAlign(end > p.width - 120 ? p.RIGHT : p.LEFT, p.BOTTOM);
     const answer = adding ? `${first.value() + second.value()}` : sig(a.value() * b.value());
-    p.text(`reads ${answer}`, end + (end > p.width - 120 ? -6 : 6), mid - tall - 18);
+    p.text(guess && guess.covered() ? "reads ?" : `reads ${answer}`, end + (end > p.width - 120 ? -6 : 6), mid - tall - 18);
   };
 });

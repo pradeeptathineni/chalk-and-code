@@ -23,6 +23,15 @@
     (stage === "done" ? $("again") : $("say-true"))?.focus();
   }
 
+  // Felt sure against right, one pair of bars for each round kept
+  function history() {
+    const rounds = log.map((l) => /Felt (\d+)% sure, right (\d+)%/.exec(l)).filter(Boolean).map((m) => [Number(m[1]), Number(m[2])]);
+    if (rounds.length < 2) return null;
+    const bar = (pct, label, dim) => h("div", { class: "meter", role: "img", "aria-label": `${label} ${pct}%` }, h("span", { style: `inline-size:${pct}%;${dim ? "opacity:0.5" : ""}` }));
+    return h("div", { class: "card" }, h("h3", {}, "Your gap, round by round"), h("p", { class: "small" }, "Faded bar: how sure you felt. Solid bar: how often you were right."),
+      h("div", { class: "stack" }, rounds.slice(-6).map(([felt, right], i, all) => h("div", { class: "level" }, h("span", { class: "small" }, `Round ${rounds.length - all.length + i + 1}: felt ${felt}%, right ${right}%`), bar(felt, "felt sure", true), bar(right, "right", false)))));
+  }
+
   function draw() {
     const stageEl = $("stage");
     const put = (...kids) => stageEl.replaceChildren(...kids.flat().filter(Boolean)); // a missing part is left out, never printed as "null"
@@ -53,6 +62,7 @@
       r.sureWrong.length ? h("div", { class: "card" }, h("h3", {}, `Certain, and wrong (${r.sureWrong.length})`), h("p", { class: "small" }, "These are the ones worth most. You would never have checked them."),
         h("ul", { class: "plain missed", id: "sure-wrong" }, r.sureWrong.map((s) => h("li", {}, h("b", {}, s.words), " ", h("span", { class: "mark bad" }, s.truth ? "True." : "False."), ` ${s.why}`)))) : h("p", { class: "good", id: "none-wrong" }, "Nothing you were certain of was wrong."),
       r.wrong.length > r.sureWrong.length ? h("div", { class: "card" }, h("h3", {}, "The other misses"), h("ul", { class: "plain missed" }, r.wrong.filter((s) => !r.sureWrong.includes(s)).map((s) => h("li", {}, h("b", {}, s.words), " ", h("span", { class: "mark" }, s.truth ? "True." : "False."), ` ${s.why}`)))) : null,
+      history(),
       h("p", { class: "small" }, "Twelve statements is a small sample. Play three rounds before you trust the pattern."),
       h("button", { type: "button", class: "primary", id: "again", onclick: () => { stage = "ready"; draw(); $("start")?.focus(); } }, "Another round"));
   }

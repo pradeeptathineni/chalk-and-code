@@ -29,7 +29,7 @@ function describe() {
 }
 
 new p5((p) => {
-  let stage, W = 960, H = 400, narrow = false;
+  let stage, W = 960, H = 400, narrow = false, hand = false, where = { x: 0, y: 0, w: 0 }; // the block as drawn
   const words = (text, x, y, size, color = Chalk.dim, align = p.LEFT) => { p.noStroke(); p.fill(color); p.textSize(size); p.textAlign(align, p.BASELINE); p.text(text, x, y); };
   const arrow = (x, y, long, color) => { if (Math.abs(long) < 3) return; p.stroke(color); p.strokeWeight(3); p.line(x, y, x, y + long); const tip = y + long, way = Math.sign(long); p.line(x, tip, x - 6, tip - 8 * way); p.line(x, tip, x + 6, tip - 8 * way); };
 
@@ -51,9 +51,9 @@ new p5((p) => {
     canvas.elt.setAttribute("role", "img");
     canvas.elt.setAttribute("aria-label", "A tank of liquid seen from the side with a block in it, an arrow down for the block's weight and an arrow up for the liquid's push, and a beaker holding the liquid the block pushed aside. The numbers are in the readings below.");
     readouts = SimKit.readouts($("readouts"), { air: "On a scale in air", held: "On a scale, held under", dense: "The block", liquid: "The liquid", under: "Under the surface" });
-    const controls = $("controls"), named = Object.entries(F.materials).map(([key, m]) => [key, m.name]);
-    select(controls, "Block made of", [...named, ["mystery", "A mystery metal"]], set.material, (v) => { set.material = v; drop(); });
-    select(controls, "Liquid", Object.entries(F.liquids).map(([key, l]) => [key, l.name]), set.liquid, (v) => { set.liquid = v; drop(); });
+    const controls = $("controls"), picks = $("picks"), named = Object.entries(F.materials).map(([key, m]) => [key, m.name]);
+    select(picks, "Block made of", [...named, ["mystery", "A mystery metal"]], set.material, (v) => { set.material = v; drop(); });
+    select(picks, "Liquid", Object.entries(F.liquids).map(([key, l]) => [key, l.name]), set.liquid, (v) => { set.liquid = v; drop(); });
     SimKit.slider(controls, { label: "Size of the block", min: 100, max: 1000, step: 50, value: set.size, unit: "cm³", digits: 0, onChange: (v) => { set.size = v; drop(); } });
     SimKit.slider(controls, { label: "Hollow inside", min: 0, max: 95, step: 5, value: 0, unit: "%", digits: 0, onChange: (v) => { set.hollow = v / 100; drop(); } });
     sliders = [...controls.querySelectorAll("input[type=range]")];
@@ -68,6 +68,28 @@ new p5((p) => {
     $("judge").append(more);
     SimKit.button(more, { label: "Check my answer", onClick: () => { $("verdict").textContent = F.judge(set.hidden, set.guess).why; } });
     SimKit.button(more, { label: "New mystery metal", onClick: () => { set.hidden = F.mystery(); $("verdict").textContent = "A new mystery block is ready. Choose it under Block made of."; if (set.material === "mystery") drop(); } });
+    // Take hold of the block and lower it in
+    const el = canvas.elt;
+    let held = null;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    let grip = 0;
+    const grabbed = (e) => {
+      const [x, y] = at(e);
+      if (x < where.x - 12 || x > where.x + where.w + 12 || y < where.y - 12 || y > where.y + where.w + 12) return null;
+      grip = y - (where.y + where.w);
+      return "block";
+    };
+    const move = (e) => {
+      hand = true;
+      const px = narrow ? 8.5 : 8, sy = narrow ? 112 : 104;
+      state = { depth: Math.max(-6, Math.min(rack, (at(e)[1] - grip - sy) / px)), speed: 0 };
+    };
+    const release = () => (hand = false);
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { if (held === null) return; held = null; release(); });
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     describe();
     p.windowResized();
@@ -82,7 +104,7 @@ new p5((p) => {
 
   p.draw = () => {
     const b = block(), s = side();
-    for (let n = 0; n < 10; n += 1) state = F.step(state, 1 / 600, s, b.material, b.hollow, set.liquid, rack);
+    if (!hand) for (let n = 0; n < 10; n += 1) state = F.step(state, 1 / 600, s, b.material, b.hollow, set.liquid, rack);
     p.scale(p.width / W);
     p.background(Chalk.board);
     const size = narrow ? 17 : 14, px = narrow ? 8.5 : 8;
@@ -95,6 +117,7 @@ new p5((p) => {
     p.stroke(Chalk.dim); p.strokeWeight(1.5); p.drawingContext.setLineDash([6, 6]); p.line(tx, sy + rack * px + 2, tx + tw, sy + rack * px + 2); p.drawingContext.setLineDash([]);
     // The block
     const bw = s * px, bx = tx + tw / 2 - bw / 2 - (narrow ? 60 : 0), bottom = sy + state.depth * px, top = bottom - bw;
+    where = { x: bx, y: top, w: bw };
     p.stroke(Chalk.chalk); p.strokeWeight(2); p.fill(SimKit.fade(p, set.material === "mystery" ? Chalk.dim : Chalk.green, 200)); p.rect(bx, top, bw, bw, 3);
     if (b.hollow > 0) { const inner = bw * Math.cbrt(b.hollow); p.stroke(Chalk.dim); p.strokeWeight(1.5); p.fill(Chalk.board); p.rect(bx + (bw - inner) / 2, top + (bw - inner) / 2, inner, inner, 2); }
     // The two forces: the block's weight down, the liquid's push up
@@ -104,6 +127,10 @@ new p5((p) => {
     arrow(ax, top + bw / 2, long.down, Chalk.pink); arrow(ax + 28, top + bw / 2, -long.up, Chalk.blue);
     words(`weight ${grams(m)}`, ax + 44, top + bw / 2 + 22, size, Chalk.pink);
     words(set.material === "mystery" ? "push" : `push ${grams(up)}`, ax + 44, top + bw / 2 - 12, size, Chalk.blue);
+    if (hand) {
+      const held = Math.round(m - up);
+      words(held > 0 ? `your finger holds up ${grams(held)}` : held < 0 ? `your finger pushes down ${grams(-held)}` : "it needs no finger here", tx + 10, sy - 46 - (narrow ? 40 : 30), size, Chalk.yellow);
+    }
     if (set.pushes && state.depth > 0) {
       // The liquid squeezes harder the deeper it is: a long push up on the bottom face, a shorter one down on the top
       // Drawn in proportion to each other: the bottom arrow fills the space, and the top one is its share of that

@@ -19,7 +19,8 @@ const second = { on: false, rate: 4 };
 let mystery = -1;
 let said = null; // the learner's answer to the mystery: true, false, or null before they answer
 const score = { right: 0, tried: 0 };
-let readouts, viewBtns;
+let readouts, viewBtns, guess;
+let mostNow = 1; // the top of the graph as last drawn
 const sliders = {};
 const buttons = {};
 
@@ -29,6 +30,11 @@ function refresh() {
   if (!readouts) return;
   const table = view === "table";
   const m = puzzle();
+  if (guess) {
+    guess.sync();
+    document.getElementById("ask").textContent = m ? "" : `How many liters will be in the bucket after 10 minutes?${guess.covered() ? "" : ` ${M.tidy(set.already + 10 * set.rate)}.`}`;
+    document.getElementById("ask").parentElement.style.display = m ? "none" : "";
+  }
   viewBtns.forEach((b, i) => {
     b.setAttribute("aria-pressed", String((i === 0) === table));
     b.className = (i === 0) === table ? "primary" : "";
@@ -48,7 +54,7 @@ function refresh() {
       : `${m.name}: someone plotted ${m.across} across and ${m.up} up. Do the dots sit on a straight line through zero?`
     : table
       ? "A tap runs into a bucket. Choose how fast it runs and how much water was in the bucket already, then read liters ÷ minutes down the last column."
-      : "The same tap as a graph: minutes across, liters up. Look at where the line starts, and at the ring around zero.";
+      : "The same tap as a graph: minutes across, liters up. Drag the line to change the tap. Look at where it starts, and at the ring around zero.";
   if (m) {
     readouts.set("mystery", `${m.name}: ${m.up} against ${m.across}`);
     readouts.set("answer", said === null ? "–" : `${said === m.proportional ? "Right." : "Not this time."} ${m.proportional ? "Proportional." : "Not proportional."} ${m.why}`);
@@ -128,6 +134,38 @@ new p5((p) => {
       },
     });
 
+    guess = SimGuess({
+      parent: document.getElementById("ask"),
+      truth: () => set.already + 10 * set.rate,
+      answer: () => `${M.tidy(set.already + 10 * set.rate)} liters`,
+      question: () => `${set.rate} ${set.already}`,
+      change: () => refresh(),
+    });
+    // On the graph, drag anywhere along the line's right half to tilt it
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    const grabbed = (e) => {
+      if (view !== "graph" || puzzle()) return null;
+      const [x, y] = at(e), minutes = ((x - PLOT.left) / (PLOT.right - PLOT.left)) * M.LAST;
+      const on = upTo(set.already + set.rate * minutes, mostNow);
+      return minutes > M.LAST * 0.25 && minutes < M.LAST + 0.5 && Math.abs(y - Math.max(PLOT.top, on)) < 30 ? "line" : null;
+    };
+    const move = (e) => {
+      const [x, y] = at(e), minutes = Math.max(0.5, ((x - PLOT.left) / (PLOT.right - PLOT.left)) * M.LAST);
+      const liters = ((PLOT.bottom - y) / (PLOT.bottom - PLOT.top)) * mostNow;
+      const rate = Math.max(0.5, Math.min(6, Math.round(((liters - set.already) / minutes) * 2) / 2));
+      if (rate === set.rate) return;
+      set.rate = rate;
+      sliders.rate.set(rate);
+      refresh();
+    };
+    const release = () => {};
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { if (held === null) return; const was = held; held = null; release(was); });
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
     const asked = new URLSearchParams(window.location.search);
     const number = (name, least, most, by) => (asked.has(name) ? Math.max(least, Math.min(most, Math.round(Number(asked.get(name)) / by) * by || least)) : null);
     // A lesson opens one view, so the buttons that change view show only when no view was asked for
@@ -245,6 +283,7 @@ new p5((p) => {
       words(said === null ? "Straight through zero?" : m.proportional ? "Straight, and through zero" : "Not straight through zero", PLOT.right, 18, 19, tint, p.RIGHT);
     } else {
       const mostY = M.TOP;
+      mostNow = mostY;
       axes(M.LAST, mostY, "minutes", "liters", 1);
       // Each line stops where it reaches the top of the graph, and so do its points
       const line = (tap) => p.line(acrossTo(0, M.LAST), upTo(tap.already, mostY), acrossTo(M.leaves(tap), M.LAST), upTo(M.liters(tap, M.leaves(tap)), mostY));

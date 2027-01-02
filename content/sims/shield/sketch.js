@@ -4,6 +4,8 @@
 const S = ShieldModel;
 const set = { nano: 3, centimeters: 18, shell: true, lines: false };
 let readouts;
+let probe = null; // where the learner has put a small test charge, in meters
+let chargeSlider = null, gapSlider = null;
 
 const setup = () => ({ q: set.nano * 1e-9, d: set.centimeters / 100, shell: set.shell });
 const strength = (v) => `${Math.round(S.size(v))} N/C`;
@@ -63,9 +65,31 @@ new p5((p) => {
     readouts = SimKit.readouts(document.getElementById("readouts"), { m: "Push at the middle of the ball", n: "Just outside, near side", f: "Just outside, far side" });
     const controls = document.getElementById("controls");
     SimKit.slider(controls, { label: "Charge", min: -5, max: 5, step: 1, value: set.nano, unit: "nC", digits: 0, onChange: (v) => { set.nano = v; changed(); } });
-    SimKit.slider(controls, { label: "Charge to the ball's middle", min: 12, max: 30, step: 1, value: set.centimeters, unit: "cm", digits: 0, onChange: (v) => { set.centimeters = v; changed(); } });
+    gapSlider = SimKit.slider(controls, { label: "Charge to the ball's middle", min: 12, max: 30, step: 1, value: set.centimeters, unit: "cm", digits: 0, onChange: (v) => { set.centimeters = v; changed(); } });
     SimKit.checkbox(controls, { label: "Metal ball in place", checked: true, onChange: (on) => { set.shell = on; changed(); } });
     SimKit.checkbox(controls, { label: "Draw field lines", checked: false, onChange: (on) => { set.lines = on; changed(); } });
+    // Drag the charge nearer or farther. Touch anywhere else to put a test charge there and drag it about
+    const el = canvas.elt;
+    let held = null;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    const onCharge = (e) => { const [x, y] = at(e), c = px(-set.centimeters / 100, 0); return Math.hypot(x - c.x, y - c.y) < 34; };
+    const onProbe = (e) => { if (!probe) return false; const [x, y] = at(e), c = px(probe.x, probe.y); return Math.hypot(x - c.x, y - c.y) < 34; };
+    const move = (e) => {
+      const [x, y] = at(e);
+      if (held === "charge") {
+        const cm = Math.max(12, Math.min(30, Math.round(-meters(x, y).x * 100)));
+        if (cm === set.centimeters) return;
+        set.centimeters = cm;
+        gapSlider.set(cm);
+        changed();
+      } else { probe = meters(x, y); p.redraw(); }
+    };
+    el.addEventListener("pointerdown", (e) => { held = onCharge(e) ? "charge" : onProbe(e) ? "probe" : null; if (!held) return; el.setPointerCapture(e.pointerId); });
+    el.addEventListener("pointermove", (e) => held && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => (held = null));
+    el.addEventListener("click", (e) => { if (onCharge(e)) return; probe = meters(...at(e)); p.redraw(); });
+    el.addEventListener("touchstart", (e) => (onCharge(e.touches[0]) || onProbe(e.touches[0])) && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held && e.preventDefault(), { passive: false });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     p.noLoop();
     p.windowResized();
@@ -212,6 +236,19 @@ new p5((p) => {
       p.circle(at.x, at.y, S.R * 2 * scale);
       p.drawingContext.setLineDash([]);
       plate("where the ball was", at.x, at.y + S.R * scale + (narrow ? 28 : 24), Chalk.dim, 13);
+    }
+    // The test charge, and the push it feels
+    if (probe) {
+      const at = px(probe.x, probe.y);
+      const push = S.field(now, probe.x, probe.y), size = S.size(push);
+      if (size >= 1) {
+        const long = Math.min(70, 14 + 18 * Math.log10(size));
+        SimKit.arrow(p, at.x, at.y, (push.x / size) * long, (-push.y / size) * long, Chalk.green);
+      }
+      p.noStroke();
+      p.fill(Chalk.green);
+      p.circle(at.x, at.y, narrow ? 18 : 14);
+      plate(size >= 1 ? `test charge: ${Math.round(size)} N/C` : "test charge: no push", at.x, at.y - (narrow ? 30 : 24), Chalk.green, 12);
     }
     // The charge outside
     const c = px(-now.d, 0);

@@ -4,6 +4,8 @@
 const A = ArrowModel;
 const set = { length: 5, degrees: 30, parts: true, second: false, length2: 4, degrees2: 120 };
 let readouts;
+let grid = { x: 0, y: 0, per: 1 }; // where the drawing put its middle, and pixels for one unit
+let target = null; // a point to reach with the arrows
 const signed = (n, digits = 2) => `${n < -0.0005 ? "−" : ""}${Math.abs(n).toFixed(digits)}`;
 
 function describe() {
@@ -37,6 +39,13 @@ new p5((p) => {
     const one = A.parts(set.length, set.degrees);
     const way = (n, plus, minus) => (Math.abs(n) < 0.005 ? "nothing" : `${Math.abs(n).toFixed(2)} ${n > 0 ? plus : minus}`);
     document.getElementById("say").textContent = `An arrow ${set.length.toFixed(1)} long at ${set.degrees}° is ${way(one.across, "to the right", "to the left")} and ${way(one.up, "up", "down")}.`;
+    if (target) {
+      const parts = [{ length: set.length, degrees: set.degrees }];
+      if (set.second) parts.push({ length: set.length2, degrees: set.degrees2 });
+      const sum = A.add(parts);
+      const off = Math.hypot(sum.across - target.across, sum.up - target.up);
+      document.getElementById("say").textContent = off < 0.4 ? `Hit: ${target.across} across and ${target.up} up.` : `Reach the point ${target.across} across and ${target.up} up. You are ${off.toFixed(1)} away.`;
+    }
     p.redraw();
   }
 
@@ -53,6 +62,48 @@ new p5((p) => {
     SimKit.slider(controls, { label: "Angle", min: 0, max: 360, step: 5, value: set.degrees, unit: "°", digits: 0, onChange: (n) => { set.degrees = n; changed(); } });
     SimKit.checkbox(controls, { label: "Show the parts", checked: true, onChange: (on) => { set.parts = on; changed(); } });
     SimKit.checkbox(controls, { label: "Add a second arrow", onChange: (on) => { set.second = on; for (const s of extra) s.input.disabled = !on; changed(); } });
+    const buttons = document.createElement("div");
+    buttons.className = "buttons";
+    controls.append(buttons);
+    SimKit.button(buttons, { label: "Give me a point to hit", onClick: () => {
+      do target = { across: Math.floor(Math.random() * 11) - 5, up: Math.floor(Math.random() * 11) - 5 };
+      while (Math.hypot(target.across, target.up) < 2);
+      changed();
+    } });
+    const main = [...controls.querySelectorAll("input[type=range]")];
+    const put = (input, value) => { if (Number(input.value) === value) return; input.value = value; input.dispatchEvent(new Event("input")); };
+    // Drag on the picture; elsewhere a finger still scrolls the page
+    const el = canvas.elt;
+    let held = null;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * p.width) / box.width, ((e.clientY - box.top) * p.height) / box.height]; };
+    const tip = (second) => {
+      const one = A.parts(set.length, set.degrees), two = A.parts(set.length2, set.degrees2);
+      const across = one.across + (second ? two.across : 0), up = one.up + (second ? two.up : 0);
+      const k = p.width / W;
+      return [(grid.x + across * grid.per) * k, (grid.y - up * grid.per) * k];
+    };
+    const grabbed = (e) => {
+      const [x, y] = at(e);
+      const near = (second) => { const [tx, ty] = tip(second); return Math.hypot(x - tx, y - ty) < 30; };
+      return set.second && near(true) ? "second" : near(false) ? "first" : null;
+    };
+    const move = (e) => {
+      const [x, y] = at(e), k = p.width / W, one = A.parts(set.length, set.degrees);
+      // The second arrow is measured from the tip of the first
+      const ox = held === "second" ? grid.x + one.across * grid.per : grid.x;
+      const oy = held === "second" ? grid.y - one.up * grid.per : grid.y;
+      const dx = (x / k - ox) / grid.per, dy = (oy - y / k) / grid.per;
+      const length = Math.min(8, Math.round(Math.hypot(dx, dy) * 2) / 2);
+      const degrees = (Math.round((((Math.atan2(dy, dx) * 180) / Math.PI + 360) % 360) / 5) * 5) % 360;
+      const [len, deg] = held === "second" ? [extra[0].input, extra[1].input] : [main[0], main[1]];
+      put(len, length);
+      put(deg, degrees);
+    };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => (held = null));
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
     const extra = [
       SimKit.slider(controls, { label: "Second length", min: 0, max: 8, step: 0.5, value: set.length2, digits: 1, onChange: (n) => { set.length2 = n; changed(); } }),
       SimKit.slider(controls, { label: "Second angle", min: 0, max: 360, step: 5, value: set.degrees2, unit: "°", digits: 0, onChange: (n) => { set.degrees2 = n; changed(); } }),
@@ -93,6 +144,7 @@ new p5((p) => {
     const far = set.second ? Math.max(Math.abs(first.across), Math.abs(first.up), Math.abs(first.across + both.across), Math.abs(first.up + both.up)) : 0;
     const reach = Math.max(8.5, 2 * Math.ceil(far / 2) + 0.5);
     const per = Math.min(W / 2 - 20, H / 2 - 20) / reach;
+    grid = { x: cx, y: cy, per };
     p.stroke(Chalk.grid);
     p.strokeWeight(1);
     const each = reach > 9 ? 2 : 1;
@@ -111,6 +163,12 @@ new p5((p) => {
       words(String(i), cx - (narrow ? 14 : 10), cy - i * per, Chalk.dim, 10);
     }
 
+    if (target) {
+      p.noFill();
+      p.stroke(Chalk.green);
+      p.strokeWeight(3);
+      p.circle(cx + target.across * per, cy - target.up * per, 22);
+    }
     const one = A.parts(set.length, set.degrees);
     // The angle, as an arc from the across direction
     if (set.length > 0 && set.degrees > 0) {
@@ -123,6 +181,9 @@ new p5((p) => {
     if (set.parts) split(cx, cy, one, per, false);
     p.push();
     SimKit.arrow(p, cx, cy, one.across * per, -one.up * per, Chalk.chalk);
+    p.noStroke();
+    p.fill(Chalk.yellow);
+    p.circle(cx + one.across * per, cy - one.up * per, 14);
     p.pop();
     if (set.parts && set.length > 0) {
       if (Math.abs(one.across) > 0.3) words(`${signed(one.across)}`, cx + (one.across * per) / 2, cy + (one.up >= 0 ? 1 : -1) * (narrow ? 34 : 26), Chalk.blue, 12);
@@ -137,6 +198,9 @@ new p5((p) => {
       SimKit.arrow(p, tx, ty, two.across * per, -two.up * per, Chalk.green);
       SimKit.arrow(p, cx, cy, (one.across + two.across) * per, -(one.up + two.up) * per, Chalk.yellow);
       p.pop();
+      p.noStroke();
+      p.fill(Chalk.green);
+      p.circle(tx + two.across * per, ty - two.up * per, 14);
       words("second arrow, drawn from the tip of the first", narrow ? W / 2 : 190, H - (narrow ? 44 : 34), Chalk.green, 11);
       words("both together", narrow ? W / 2 : 190, H - (narrow ? 20 : 16), Chalk.yellow, 11);
     }

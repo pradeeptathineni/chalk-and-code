@@ -10,6 +10,8 @@
 
 const story = new URLSearchParams(location.search).get("mode") === "plans";
 let m1, b1, m2, b2, readouts;
+let target = null; // a point both lines have to pass through
+const REACH = story ? 10 : 3; // how far along the second handle of a line sits
 
 new p5((p) => {
   window.addEventListener("chalk-theme-change", () => p.redraw());
@@ -23,7 +25,7 @@ new p5((p) => {
     if (SimKit.keepWords && !p.wordsFloor) SimKit.keepWords(p);
     p.textFont("Helvetica");
     p.noLoop();
-    document.getElementById("hint").textContent = "Each line is every pair (x, y) that fits its equation. Move the sliders. Where is the pair that fits both?";
+    document.getElementById("hint").textContent = "Each line is every pair (x, y) that fits its equation. Drag the round handles or move the sliders. Where is the pair that fits both?";
     const controls = document.getElementById("controls");
     const pair = (name, slope, start) => story
       ? [SimKit.slider(controls, { label: `${name}: price for each GB`, min: 0, max: 5, step: 0.5, value: slope, digits: 1, onChange: refresh }),
@@ -34,7 +36,44 @@ new p5((p) => {
     [m2, b2] = story ? pair("Plan B", 0.5, 25) : pair("Pink", -1, 5);
     if (story) document.getElementById("hint").textContent = "Plan A is blue and Plan B is pink. Across is GB used in a month, up is the bill in USD. Where do the two bills match?";
     readouts = SimKit.readouts(document.getElementById("readouts"), story ? { a: "Plan A", b: "Plan B", c: "Same bill at" } : { a: "Blue", b: "Pink", c: "Both true at" });
+    const say = document.getElementById("say");
+    if (!story) SimKit.button(document.getElementById("buttons"), { label: "Give me a point to hit", onClick: () => {
+      const roll = () => Math.round(Math.random() * 10) - 5;
+      do target = { x: roll() || 2, y: roll() }; while (m1.value() * target.x + b1.value() === target.y || m2.value() * target.x + b2.value() === target.y);
+      say.textContent = `Make both lines pass through the ring at (${num(target.x)}, ${num(target.y)}).`;
+      refresh();
+    } });
+    // Each line has two handles: one slides it up and down, the other tilts it
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * p.width) / box.width, ((e.clientY - box.top) * p.width) / box.width]; };
+    const handles = () => [[m1, b1], [m2, b2]].flatMap(([m, b]) => [0, REACH].map((x) => ({ m, b, x, px: toX(x), py: toY(m.value() * x + b.value()) })));
+    const grabbed = (e) => {
+      const [x, y] = at(e);
+      let best = null, near = 24;
+      for (const h of handles()) { const d = Math.hypot(h.px - x, h.py - y); if (d < near) [best, near] = [h, d]; }
+      return best;
+    };
+    const move = (e) => {
+      const y = fromY(at(e)[1]);
+      const snap = (v, slider) => { const s = slider.input, step = Number(s.step); return Math.max(Number(s.min), Math.min(Number(s.max), Math.round(v / step) * step)); };
+      if (held.x === 0) held.b.set(snap(y, held.b));
+      else held.m.set(snap((y - held.b.value()) / held.x, held.m));
+      refresh();
+    };
+    const release = () => {};
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { if (held === null) return; held = null; release(); });
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
     refresh();
+  };
+  let toX = () => 0, toY = () => 0, fromY = () => 0; // set each time the picture is drawn
+  const grips = () => {
+    for (const [m, b, color] of [[m1, b1, Chalk.blue], [m2, b2, Chalk.pink]]) for (const x of [0, REACH]) {
+      p.stroke(color); p.strokeWeight(3); p.fill(Chalk.board); p.circle(toX(x), toY(m.value() * x + b.value()), 15);
+    }
   };
 
   const crossing = () => {
@@ -47,6 +86,11 @@ new p5((p) => {
     readouts.set("a", rule(m1.value(), b1.value()));
     readouts.set("b", rule(m2.value(), b2.value()));
     const at = crossing();
+    if (target) {
+      const through = (m, b) => Math.abs(m.value() * target.x + b.value() - target.y) < 1e-9;
+      const count = (through(m1, b1) ? 1 : 0) + (through(m2, b2) ? 1 : 0);
+      if (count) document.getElementById("say").textContent = count === 2 ? `Both lines pass through (${num(target.x)}, ${num(target.y)}). It solves both equations${at ? "" : ", and so does every other point on them"}.` : "One line is through the ring. Now the other.";
+    }
     if (story) {
       readouts.set("a", `USD ${num(b1.value())} + ${num(m1.value())} for each GB`);
       readouts.set("b", `USD ${num(b2.value())} + ${num(m2.value())} for each GB`);
@@ -62,6 +106,7 @@ new p5((p) => {
     if (story) return plans();
     const span = 10, u = Math.min(p.width, p.height) / (2 * span + 1), cx = p.width / 2, cy = p.height / 2;
     const X = (x) => cx + x * u, Y = (y) => cy - y * u, wide = Math.ceil(p.width / u / 2);
+    [toX, toY, fromY] = [X, Y, (y) => (cy - y) / u];
     p.strokeWeight(1);
     for (let i = -wide; i <= wide; i++) { p.stroke(i === 0 ? Chalk.chalk : Chalk.grid); p.line(X(i), 0, X(i), p.height); }
     for (let j = -span; j <= span; j++) { p.stroke(j === 0 ? Chalk.chalk : Chalk.grid); p.line(0, Y(j), p.width, Y(j)); }
@@ -96,12 +141,15 @@ new p5((p) => {
       p.noStroke(); p.fill(Chalk.yellow); p.textSize(13); p.textAlign(p.CENTER, p.TOP);
       p.text(`They cross off the picture, at (${num(at.x)}, ${num(at.y)})`, p.width / 2, 8);
     }
+    if (target) { p.noFill(); p.stroke(Chalk.green); p.strokeWeight(3); p.circle(X(target.x), Y(target.y), 22); }
+    grips();
   };
 
   // The phone plans: only the corner where GB and dollars are zero or more, with its own scale on each axis
   function plans() {
     const left = 44, right = p.width - 14, top = 14, bottom = p.height - 40, GB = 20, USD = 60;
     const X = (x) => left + (x / GB) * (right - left), Y = (y) => bottom - (y / USD) * (bottom - top);
+    [toX, toY, fromY] = [X, Y, (y) => ((bottom - y) / (bottom - top)) * USD];
     p.strokeWeight(1); p.textSize(11);
     for (let x = 0; x <= GB; x += 2) { p.stroke(x ? Chalk.grid : Chalk.chalk); p.line(X(x), top, X(x), bottom); }
     for (let y = 0; y <= USD; y += 10) { p.stroke(y ? Chalk.grid : Chalk.chalk); p.line(left, Y(y), right, Y(y)); }
@@ -134,5 +182,6 @@ new p5((p) => {
       p.noStroke(); p.fill(Chalk.yellow); p.textSize(13); p.textAlign(p.CENTER, p.TOP);
       p.text(`The bills match off the picture, at ${num(at.x)} GB`, (left + right) / 2, top + 2);
     }
+    grips();
   }
 });

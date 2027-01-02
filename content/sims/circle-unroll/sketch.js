@@ -10,12 +10,13 @@
 
 const MODES = { around: "Around", area: "Area" };
 const HINTS = {
-  around: "Roll the wheel one full turn. Change its size and roll again. How many wheel-widths does it travel?",
+  around: "Tap under the ruler where you think one turn will end. Then drag the wheel to roll it. Change its size and roll again. How many wheel-widths does it travel?",
   area: "Cut the circle into more wedges, then slide them into a row. What shape does the row become?",
 };
 const asked = new URLSearchParams(location.search).get("mode");
 let mode = MODES[asked] ? asked : "around";
 let size, turn, wedges, spread, readouts;
+let mark = null; // where the learner thinks one full turn will end, in wheel-widths
 
 new p5((p) => {
   window.addEventListener("chalk-theme-change", () => p.redraw());
@@ -41,6 +42,35 @@ new p5((p) => {
     SimKit.button(buttons, { label: "One full turn", primary: true, onClick: () => { (mode === "around" ? turn : spread).set(1); refresh(); } });
     SimKit.button(buttons, { label: "Back to the start", onClick: () => { (mode === "around" ? turn : spread).set(0); refresh(); } });
     readouts = SimKit.readouts(document.getElementById("readouts"), { a: "", b: "", c: "" });
+    const unit = () => (p.width - 40) / 4.2;
+    const ground = () => p.height * 0.72;
+    // Drag on the picture; elsewhere a finger still scrolls the page
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * p.width) / box.width, ((e.clientY - box.top) * p.height) / box.height]; };
+    const grabbed = (e) => {
+      if (mode !== "around") return null;
+      const [x, y] = at(e), r = unit() / 2;
+      return Math.hypot(x - (20 + r + turn.value() * Math.PI * unit()), y - (ground() - r)) < r + 12 ? "wheel" : null;
+    };
+    const move = (e) => {
+      const t = Math.max(0, Math.min(1, Math.round(((at(e)[0] - 20 - unit() / 2) / (Math.PI * unit())) * 100) / 100));
+      if (t === turn.value()) return;
+      turn.set(t);
+      refresh();
+    };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => (held = null));
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
+    // A tap under the ruler says where one turn will end
+    el.addEventListener("click", (e) => {
+      const [x, y] = at(e);
+      if (mode !== "around" || y < ground() - 6) return;
+      mark = Math.max(0, Math.min(3.5, (x - 20 - unit() / 2) / unit()));
+      refresh();
+    });
     refresh();
   };
 
@@ -84,6 +114,13 @@ new p5((p) => {
       p.noStroke(); p.fill(Chalk.dim);
       p.text(i === 0 ? "0" : `${i} width${i > 1 ? "s" : ""}`, x0 + i * unit, ground + 14);
       p.text(`${i * d} cm`, x0 + i * unit, ground + 14 + p.lineOf(15));
+    }
+    if (mark !== null) {
+      const at = x0 + mark * unit;
+      p.stroke(Chalk.pink); p.strokeWeight(3); p.line(at, ground - 10, at, ground + 12);
+      p.noStroke(); p.fill(Chalk.pink); p.textAlign(p.CENTER, p.TOP); p.textSize(13);
+      const off = Math.abs(mark - Math.PI);
+      p.text(t < 1 ? "your mark" : off < 0.12 ? `your mark: ${mark.toFixed(2)}, very close` : `your mark: ${mark.toFixed(2)}, it was ${Math.PI.toFixed(2)}`, Math.max(80, Math.min(p.width - 90, at)), ground + 14 + 2 * p.lineOf(15));
     }
     // The part of the rim already laid on the ground
     p.stroke(Chalk.yellow); p.strokeWeight(5);
