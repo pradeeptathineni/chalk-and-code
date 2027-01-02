@@ -22,7 +22,7 @@ estimatedMinutes: 25
 
 ## From earlier lessons
 
-- From [Air is stuff, and it pushes](../07-air-and-pressure/01-air-pushes.md), unit 2: air is made of particles far too small to see, moving fast, and each hit is a tiny push.
+- From [Air is stuff, and it pushes: the ocean of air we live at the bottom of](../07-air-and-pressure/01-air-pushes.md), unit 2: air is made of particles far too small to see, moving fast, and each hit is a tiny push.
 
 Before you go on: an empty-looking glass stands on a table. Is anything hitting its sides?
 

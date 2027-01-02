@@ -23,7 +23,7 @@ estimatedMinutes: 30
 
 ## From earlier lessons
 
-- From [Sound is a wave](./01-sound-is-a-wave.md), unit 1: sound is squeezes passed through the air at about 340 meters every second; frequency is how many arrive each second, and wavelength = speed ÷ frequency.
+- From [Sound is a wave: pitch, loudness and the edges of hearing](./01-sound-is-a-wave.md), unit 1: sound is squeezes passed through the air at about 340 meters every second; frequency is how many arrive each second, and wavelength = speed ÷ frequency.
 - From [Force, mass and acceleration](../../physics/02-pushes-and-pulls/03-force-mass-acceleration.md), unit 3 of Physics: net force = mass × acceleration, so a thing with more mass is harder to get moving.
 
 Before you go on: a sound has a frequency of 170 Hz. How long is one wave in air?

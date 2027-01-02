@@ -24,7 +24,7 @@ estimatedMinutes: 20
 
 ## From earlier lessons
 
-- From [Everything is jiggling](./01-jiggling-particles.md), unit 3: everything is made of particles that never stop moving, faster on average when warmer.
+- From [Everything is jiggling: the tiny particles that make up the world](./01-jiggling-particles.md), unit 3: everything is made of particles that never stop moving, faster on average when warmer.
 - From [Energy changing form](../../physics/03-energy/01-kinds-and-changes.md), unit 6 of Physics: moving things have energy, counted in joules, and energy is never used up; it moves or changes form.
 
 Before you go on: a fast marble hits a still one, and the still one rolls off. Where did its energy come from?

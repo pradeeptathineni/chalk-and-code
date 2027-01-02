@@ -23,9 +23,9 @@ estimatedMinutes: 30
 
 ## From earlier lessons
 
-- From [Air is stuff, and it pushes](./01-air-pushes.md), unit 2: air pressure comes from moving particles hitting things, and the weight of the air above packs the air below.
-- From [Suck or push?](./02-suck-or-push.md), unit 2: air is pushed from higher pressure towards lower pressure.
-- From [Why things float](./04-why-things-float.md), unit 2: a thing that weighs less than the fluid it pushes aside is pushed up, in air as in water.
+- From [Air is stuff, and it pushes: the ocean of air we live at the bottom of](./01-air-pushes.md), unit 2: air pressure comes from moving particles hitting things, and the weight of the air above packs the air below.
+- From [Suck or push? Straws, syringes and suction cups](./02-suck-or-push.md), unit 2: air is pushed from higher pressure towards lower pressure.
+- From [Why things float: the push from below](./04-why-things-float.md), unit 2: a thing that weighs less than the fluid it pushes aside is pushed up, in air as in water.
 
 Before you go on: you sip on a straw. What pushes the drink up?
 

@@ -25,8 +25,8 @@ estimatedMinutes: 20
 
 ## From earlier lessons
 
-- From [Unstable atoms](./01-unstable-atoms.md), unit 6: alpha, beta, and gamma are stopped by different things, and alpha is harmless outside you but harmful if breathed in.
-- From [Half-life](./02-half-life.md), unit 6: each half-life halves the number of unstable atoms that are left.
+- From [Unstable atoms: the accidental discovery of radioactivity](./01-unstable-atoms.md), unit 6: alpha, beta, and gamma are stopped by different things, and alpha is harmless outside you but harmful if breathed in.
+- From [Half-life: random atoms, predictable crowds](./02-half-life.md), unit 6: each half-life halves the number of unstable atoms that are left.
 
 Before you go on: 800 unstable atoms have a half-life of 10 minutes. How many decay in the first 10 minutes?
 

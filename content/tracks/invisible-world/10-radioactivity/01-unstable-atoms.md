@@ -23,9 +23,9 @@ estimatedMinutes: 30
 
 ## From earlier lessons
 
-- From [Everything is jiggling](../08-heat-and-atoms/01-jiggling-particles.md), unit 3: everything is made of atoms, far too small to see.
-- From [Static electricity](../01-pushes-without-touching/03-static-electricity.md), unit 1 of Electromagnetism: there are two kinds of charge, positive and negative; like charges repel and unlike charges attract.
-- From [X-rays and gamma rays](../04-light-we-cant-see/04b-x-rays-and-gamma-rays.md), unit 12 of Electromagnetism: gamma rays are light with a great deal of energy, and they go through much that ordinary light can't.
+- From [Everything is jiggling: the tiny particles that make up the world](../08-heat-and-atoms/01-jiggling-particles.md), unit 3: everything is made of atoms, far too small to see.
+- From [Static electricity: balloons, sparks and lightning](../01-pushes-without-touching/03-static-electricity.md), unit 1 of Electromagnetism: there are two kinds of charge, positive and negative; like charges repel and unlike charges attract.
+- From [X-rays and gamma rays: light that goes through you](../04-light-we-cant-see/04b-x-rays-and-gamma-rays.md), unit 12 of Electromagnetism: gamma rays are light with a great deal of energy, and they go through much that ordinary light can't.
 
 Before you go on: a positive thing passes close to a small negative thing. Which way is the small one tugged?
 
