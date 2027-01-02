@@ -6,7 +6,7 @@ level: 2
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: logic-gates
-prerequisites: [logic-and-circuits.logic-gates.more-inputs]
+prerequisites: [logic-and-circuits.logic-gates.more-inputs, logic-and-circuits.logic-gates.and-or-not, logic-and-circuits.logic-gates.gates-from-switches]
 sims: [truth-table-explorer]
 sources:
   - { title: "Wikipedia, NAND gate", url: "https://en.wikipedia.org/wiki/NAND_gate", license: "CC-BY-SA-4.0", use: reference }
@@ -22,6 +22,20 @@ estimatedMinutes: 20
 > - fill in the truth tables for NAND, NOR, and XOR
 > - recognize their symbols, including the small circle
 > - say in words when each one gives 1
+
+## From earlier lessons
+
+- From [More inputs: three-input gates and eight-row tables](./02-more-inputs.md), unit 2: each new input doubles the number of rows.
+- From [AND, OR, and NOT gates](./01-and-or-not.md), unit 2: AND needs every input, and OR needs at least one.
+- From [Gates made from switches](./01b-gates-from-switches.md), unit 2: series makes AND, and parallel makes OR.
+
+What does an AND gate give for inputs 1 and 0?
+
+<details><summary>Answer</summary>
+
+0.
+
+</details>
 
 ## Start here
 
@@ -102,6 +116,17 @@ A garden light should be on only when neither of two sensors sees daylight. A se
 <details><summary>Answer</summary>
 
 The light is 1, 0, 0, 0. That is NOR: it gives 1 only when both inputs are 0.
+
+</details>
+
+## Say why
+
+Why is XOR different from OR in only one row? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- XOR gives 1 when the inputs differ.
+- When both are 1 they don't differ, though OR still gives 1.
 
 </details>
 

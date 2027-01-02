@@ -22,6 +22,18 @@ estimatedMinutes: 20
 > - use NOT to flip a statement without guessing at its "opposite"
 > - fill in a table with one row for every case
 
+## From earlier lessons
+
+- From [True or false: statements](./01-statements.md), unit 1: a statement is true or false, even when you don't know which.
+
+Is "Close the door" a statement?
+
+<details><summary>Answer</summary>
+
+No. It can't be true or false.
+
+</details>
+
 ## Start here
 
 A sign on the playground says: "You may use the swings if you are under 10 AND you have a helmet." Leo is 8 and has no helmet. May Leo use the swings?
@@ -141,6 +153,17 @@ A car starts only if the key is in AND the brake is pressed. K is "The key is in
 <details><summary>Answer</summary>
 
 K AND P is true, false, false, false. The car starts in one case only: the key is in and the brake is pressed.
+
+</details>
+
+## Say why
+
+Why can you work out an AND without knowing what its two parts are about? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The result depends only on whether each part is true or false.
+- AND needs both.
 
 </details>
 

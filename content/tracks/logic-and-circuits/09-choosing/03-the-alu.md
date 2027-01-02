@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: choosing
-prerequisites: [logic-and-circuits.choosing.decoder]
+prerequisites: [logic-and-circuits.choosing.decoder, logic-and-circuits.taking-away.two-flags-zero-and-carry, logic-and-circuits.taking-away.subtracting-with-an-adder]
 sims: [logic-parts]
 sources:
   - { title: "Wikipedia, Arithmetic logic unit", url: "https://en.wikipedia.org/wiki/Arithmetic_logic_unit", license: "CC-BY-SA-4.0", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 15
 > - name the inputs and outputs of an ALU
 > - give the answer and both flags for any two four-bit numbers, adding or subtracting
 > - say why an ALU needs no "go" button
+
+## From earlier lessons
+
+- From [The decoder: one line out of many](./02-the-decoder.md), unit 9: a decoder turns a number into one live wire.
+- From [Two flags: zero and carry](../08-taking-away/03-two-flags-zero-and-carry.md), unit 8: the flags say whether the result was zero and whether it carried.
+- From [Subtracting with an adder](../08-taking-away/02-subtracting-with-an-adder.md), unit 8: to subtract, flip B and carry in a 1.
+
+How does one adder also subtract?
+
+<details><summary>Answer</summary>
+
+By flipping B and carrying in a 1.
+
+</details>
 
 ## Start here
 
@@ -111,6 +125,17 @@ A is 7, B is 7 and subtract is 1.
 3. 1, because nothing had to be borrowed: 7 is at least as big as 7.
 4. 1110, which is 14, since 7 + 7 is 14.
 5. Z is 0 and C is 0. 14 fits in four bits.
+
+</details>
+
+## Say why
+
+Why is the ALU always answering? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It is made only of gates, so its output follows its inputs.
+- The control wire only chooses which question it answers.
 
 </details>
 

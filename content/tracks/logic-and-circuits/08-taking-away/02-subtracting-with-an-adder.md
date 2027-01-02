@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: taking-away
-prerequisites: [logic-and-circuits.taking-away.numbers-below-zero]
+prerequisites: [logic-and-circuits.taking-away.numbers-below-zero, logic-and-circuits.a-machine-that-adds.four-bit-adder, logic-and-circuits.logic-gates.nand-nor-xor]
 sims: [take-away]
 sources:
   - { title: "Wikipedia, Adder–subtractor", url: "https://en.wikipedia.org/wiki/Adder%E2%80%93subtractor", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 15
 > - subtract two four-bit numbers on the adder by hand
 > - say what the subtract switch does to B and to the carry in
 > - explain why four XOR gates are all the adder needs to subtract
+
+## From earlier lessons
+
+- From [Numbers below zero](./01-numbers-below-zero.md), unit 8: flip every bit and add 1, and you have the opposite.
+- From [Adding four bits: a row of full adders](../05-a-machine-that-adds/03-adding-four-bits.md), unit 5: each column waits for the carry from its right.
+- From [NAND, NOR, and XOR](../02-logic-gates/03-nand-nor-xor.md), unit 2: XOR gives 1 when two inputs differ.
+
+What is a bit XOR 1?
+
+<details><summary>Answer</summary>
+
+The bit flipped.
+
+</details>
 
 ## Start here
 
@@ -116,6 +130,17 @@ Work out 3 − 5 on the adder. A is 0011 and B is 0101.
 3. 0011 + 1010 + 1.
 4. 1110. Ones: 1 + 0 + 1 writes 0 and carries 1. Twos: 1 + 1 + 1 writes 1 and carries 1. Fours: 0 + 0 + 1 writes 1. Eights: 0 + 1 writes 1.
 5. −2, because −8 + 4 + 2 = −2. And 3 − 5 is −2.
+
+</details>
+
+## Say why
+
+Why does an adder subtract when B is flipped and a 1 is carried in? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Flip and add 1 gives the opposite of B.
+- Adding the opposite is subtracting.
 
 </details>
 

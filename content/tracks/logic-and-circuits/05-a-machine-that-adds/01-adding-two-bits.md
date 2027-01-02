@@ -6,7 +6,7 @@ level: 2
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: a-machine-that-adds
-prerequisites: [logic-and-circuits.counting-in-binary.binary-on-your-fingers, logic-and-circuits.building-in-logisim.gates-feeding-gates]
+prerequisites: [logic-and-circuits.counting-in-binary.binary-on-your-fingers, logic-and-circuits.building-in-logisim.gates-feeding-gates, logic-and-circuits.logic-gates.nand-nor-xor, math.number-sense.adding-on-paper]
 sims: [adder-lab]
 sources:
   - { title: "Wikipedia, Adder (electronics) (half adder section)", url: "https://en.wikipedia.org/wiki/Adder_(electronics)", license: "CC-BY-SA-4.0", use: reference }
@@ -23,6 +23,21 @@ estimatedMinutes: 40
 > - say what the sum and the carry are
 > - match the sum to XOR and the carry to AND
 > - build a half adder from two gates and test all four rows
+
+## From earlier lessons
+
+- From [Binary on your fingers](../04-counting-in-binary/03-binary-on-your-fingers.md), unit 4: which ones are up matters as much as how many.
+- From [Gates feeding gates](../03-building-in-logisim/03-gates-feeding-gates.md), unit 3: fill in one column per gate.
+- From [NAND, NOR, and XOR](../02-logic-gates/03-nand-nor-xor.md), unit 2: XOR gives 1 when two inputs differ.
+- From [Adding on paper: carry the ten](../../math/01-number-sense/07-adding-on-paper.md), unit 1 of Math: ten in one column makes one in the column to its left.
+
+How is two written in binary?
+
+<details><summary>Answer</summary>
+
+10.
+
+</details>
 
 ## Start here
 
@@ -122,6 +137,17 @@ Check the row A = 0, B = 1.
 <details><summary>Answer</summary>
 
 XOR gives 1, so the sum is 1. AND gives 0, so the carry is 0. The answer is 01, which is binary for 1. And 0 + 1 is 1, so it checks out.
+
+</details>
+
+## Say why
+
+Why is the carry an AND of the two bits? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- You carry only when 1 + 1 makes two.
+- That happens exactly when both are 1.
 
 </details>
 

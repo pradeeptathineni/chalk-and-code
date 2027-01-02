@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: the-machine
-prerequisites: [logic-and-circuits.the-bus.moving-a-byte]
+prerequisites: [logic-and-circuits.the-bus.moving-a-byte, logic-and-circuits.keeping-time.counter, logic-and-circuits.memory.sixteen-bytes, logic-and-circuits.the-bus.one-sender]
 sims: [the-machine]
 sources:
   - { title: "Wikipedia, Program counter", url: "https://en.wikipedia.org/wiki/Program_counter", license: "CC-BY-SA-4.0", use: reference }
@@ -21,6 +21,21 @@ estimatedMinutes: 15
 > - trace the two clock ticks that fetch one instruction
 > - explain why fetching takes two ticks when there is only one bus
 > - predict the program counter and the instruction register after any number of ticks
+
+## From earlier lessons
+
+- From [Moving a byte across the bus](../12-the-bus/02-moving-a-byte.md), unit 12: one out, one in, one tick.
+- From [The counter: a register that counts](../10-keeping-time/04-the-counter.md), unit 10: a counter counts by itself and jumps when it is given a number.
+- From [Memory: sixteen bytes and an address](../11-memory/01-sixteen-bytes-and-an-address.md), unit 11: the address says where, and the byte is what is there.
+- From [The bus: one sender at a time](../12-the-bus/01-one-sender-at-a-time.md), unit 12: one part at a time may speak.
+
+What do you need to switch on to copy a byte from one register to another?
+
+<details><summary>Answer</summary>
+
+The sender's out and the receiver's in, for one tick.
+
+</details>
 
 ## Start here
 
@@ -97,6 +112,17 @@ Carry on from the table above. Address 2 holds 1110 0000.
 2. The memory address register.
 3. 1110 0000, the byte at address 2.
 4. The instruction register holds 1110 0000 and the program counter holds 3. It counted up on the same tick the byte was fetched.
+
+</details>
+
+## Say why
+
+Why does a fetch take two ticks? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The address has to cross the bus first, then the instruction.
+- Only one can be on the bus at a time.
 
 </details>
 

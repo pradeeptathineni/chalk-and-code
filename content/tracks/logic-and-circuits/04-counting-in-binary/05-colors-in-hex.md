@@ -22,6 +22,18 @@ estimatedMinutes: 25
 > - write the code for a color you want
 > - say how many colors three bytes can name
 
+## From earlier lessons
+
+- From [Hexadecimal: four bits in one digit](./04-hexadecimal.md), unit 4: split the bits into fours, and write one digit for each four.
+
+What is hex F in ordinary numbers?
+
+<details><summary>Answer</summary>
+
+15.
+
+</details>
+
 ## Start here
 
 A room has a red lamp, a green lamp, and a blue lamp. Only the blue one is on. What color is the light in the room?
@@ -121,6 +133,17 @@ You want a strong orange. Orange is full red, a bit more than half green, and no
 2. 99.
 3. 00.
 4. #FF9900.
+
+</details>
+
+## Say why
+
+Why does the first digit of a pair change a color more than the second? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The first counts sixteens.
+- The second counts ones.
 
 </details>
 

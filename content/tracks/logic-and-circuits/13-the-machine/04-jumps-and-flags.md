@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: the-machine
-prerequisites: [logic-and-circuits.the-machine.steps-and-control-signals]
+prerequisites: [logic-and-circuits.the-machine.steps-and-control-signals, logic-and-circuits.keeping-time.counter, logic-and-circuits.taking-away.two-flags-zero-and-carry, logic-and-circuits.keeping-time.clock-and-flip-flop]
 sims: [the-machine]
 sources:
   - { title: "Wikipedia, Branch (computer science)", url: "https://en.wikipedia.org/wiki/Branch_(computer_science)", license: "CC-BY-SA-4.0", use: reference }
@@ -21,6 +21,21 @@ estimatedMinutes: 20
 > - say when the zero flag changes and what it remembers
 > - trace a loop and predict when it ends
 > - explain how a machine with no judgment can still make a choice
+
+## From earlier lessons
+
+- From [Steps and control signals](./03-steps-and-control-signals.md), unit 13: every instruction is a short list of steps, and each step is a few wires switched on.
+- From [The counter: a register that counts](../10-keeping-time/04-the-counter.md), unit 10: a counter counts by itself and jumps when it is given a number.
+- From [Two flags: zero and carry](../08-taking-away/03-two-flags-zero-and-carry.md), unit 8: the flags say whether the result was zero and whether it carried.
+- From [The clock and the flip-flop](../10-keeping-time/02-the-clock-and-the-flip-flop.md), unit 10: a flip-flop remembers a bit from one tick to the next.
+
+What makes a counter jump?
+
+<details><summary>Answer</summary>
+
+Loading a new number into it.
+
+</details>
 
 ## Start here
 
@@ -123,6 +138,17 @@ This program is in memory. Address 15 holds the number 1.
 3. Nothing, so the next instruction comes from address 3, which is JUMP 1.
 4. Three times: A goes 3, 2, 1, 0.
 5. 0. OUT is outside the loop, so the display gets one value, after the loop has ended.
+
+</details>
+
+## Say why
+
+Why must the flag be remembered? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The jump comes after the sum is over.
+- A flip-flop keeps the answer until the jump asks.
 
 </details>
 
