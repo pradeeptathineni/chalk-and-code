@@ -123,7 +123,7 @@ The sim opens on a large apple. There are two tall boxes, one for your guess and
 
 <details><summary>Answer</summary>
 
-10 − 2 = 8, so the can holds 8 liters.
+10 − 2 = 8. The can holds that many liters.
 
 </details>
 

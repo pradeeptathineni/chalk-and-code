@@ -62,7 +62,13 @@ Both lines now have the same tail after the point. Subtract the first line from 
 - On the left, 100 of $x$ take away 1 of $x$ leaves $99x$.
 - On the right, 27.272727… take away 0.272727… leaves exactly 27.
 
-So $99x = 27$. Divide 27 by 99 to get $x = \frac{27}{99}$, which is $\frac{3}{11}$.
+So $99x = 27$.
+
+Divide both sides by 99.
+
+$x = \frac{27}{99}$
+
+In lowest terms, that is $\frac{3}{11}$.
 
 Check it the same way. Divide 3 by 11. The digits are 0.272727…, and they go on repeating. It matches.
 
@@ -86,7 +92,7 @@ Then take away one of the number. You are left with 9, 99 or 999 of it.
 2. Take 10 of it: $10x = 1.666…$
 3. Take 100 of it: $100x = 16.666…$
 4. Both of the new lines end in the same run of sixes. Subtract the smaller from the bigger: $90x = 15$.
-5. So $x = \frac{15}{90}$, which is $\frac{1}{6}$.
+5. Divide by 90. That gives $x = \frac{15}{90}$. In lowest terms it is $\frac{1}{6}$.
 
 A decimal that repeats can always be written as a fraction this way. Numbers that can be written as a fraction of two whole numbers, with a bottom that is not zero, are called **rational**.
 
@@ -127,7 +133,7 @@ The sim opens on 0.333….
 
 <details><summary>Answer</summary>
 
-Two digits, so multiply by 100. Then $99x = 45$. So $x = \frac{45}{99}$, which is $\frac{5}{11}$.
+Two digits, so multiply by 100. Then $99x = 45$. So $x = \frac{45}{99}$. In lowest terms it is $\frac{5}{11}$.
 
 </details>
 
@@ -137,7 +143,7 @@ Two digits, so multiply by 100. Then $99x = 45$. So $x = \frac{45}{99}$, which i
 
 <details><summary>Answer</summary>
 
-$10x - x = 7$, so $9x = 7$ and $x = \frac{7}{9}$.
+Take $x$ from $10x$. That leaves $9x = 7$. So $x = \frac{7}{9}$.
 
 </details>
 
@@ -145,7 +151,7 @@ $10x - x = 7$, so $9x = 7$ and $x = \frac{7}{9}$.
 
 <details><summary>Answer</summary>
 
-$99x = 18$, so $x = \frac{18}{99} = \frac{2}{11}$.
+First, $99x = 18$. So $x = \frac{18}{99}$. In lowest terms it is $\frac{2}{11}$.
 
 </details>
 
@@ -153,7 +159,11 @@ $99x = 18$, so $x = \frac{18}{99} = \frac{2}{11}$.
 
 <details><summary>Answer</summary>
 
-$100x = 83.333…$ and $10x = 8.333…$. Subtract: $90x = 75$, so $x = \frac{75}{90} = \frac{5}{6}$.
+Write $100x = 83.333…$ first.
+
+Under it write $10x = 8.333…$
+
+Subtract, and $90x = 75$. So $x = \frac{75}{90}$. In lowest terms it is $\frac{5}{6}$.
 
 </details>
 

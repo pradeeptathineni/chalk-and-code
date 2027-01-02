@@ -76,8 +76,8 @@ There are two ways to compare, and they are not the same.
 The same kind of sentence can leave out a different number.
 
 - **The big amount is missing.** Ben has 4 and Ana has 3 times as many. Multiply: 3 × 4 = 12.
-- **The small amount is missing.** Ana has 12, which is 3 times as many as Ben. Split 12 into 3 equal groups: 12 ÷ 3 = 4.
-- **The number of times is missing.** Ana has 12 and Ben has 4. Count how many groups of 4 fit in 12: 12 ÷ 4 = 3.
+- **The small amount is missing.** Ana has 12, which is 3 times as many as Ben. Split Ana's amount into 3 equal groups. 12 ÷ 3 = 4.
+- **The number of times is missing.** Ana has 12 and Ben has 4. Count how many of Ben's groups fit in Ana's. 12 ÷ 4 = 3.
 
 Ask one question first: which amount is the group being copied? It is the one named after "as".
 
@@ -104,7 +104,7 @@ The sim opens with Ben's 4 blocks and one copy for Ana.
 
 1. The group being copied is the blue ribbon, named after "as".
 2. Three copies of the blue ribbon make 18 cm.
-3. Split 18 into 3 equal parts: 18 ÷ 3 = 6.
+3. Split the red length into 3 equal parts. 18 ÷ 3 = 6.
 4. The blue ribbon is 6 cm.
 5. Check: 3 × 6 = 18, which is the red ribbon.
 
@@ -119,7 +119,7 @@ The sim opens with Ben's 4 blocks and one copy for Ana.
 
 <details><summary>Answer</summary>
 
-Sam's 5 pages are the group. Priya has 4 copies, so 4 × 5 = 20 pages.
+Sam's 5 pages are the group. Priya has 4 copies of it. 4 × 5 = 20 pages.
 
 </details>
 

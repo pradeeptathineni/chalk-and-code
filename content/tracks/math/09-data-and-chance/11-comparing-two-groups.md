@@ -122,7 +122,7 @@ The sim opens on the first test. Blue dots grew in shade and pink dots in sun.
 
 <details><summary>Answer</summary>
 
-The difference is 8 cm. The average gap is 4 cm. 8 ÷ 4 = 2, so the means are 2 average gaps apart.
+The difference is 8 cm. The average gap is 4 cm. Divide: 8 ÷ 4 = 2. The means are 2 average gaps apart.
 
 </details>
 
@@ -132,7 +132,7 @@ The difference is 8 cm. The average gap is 4 cm. 8 ÷ 4 = 2, so the means are 2 
 
 <details><summary>Answer</summary>
 
-The difference is 4, and 4 ÷ 2 = 2.
+The difference is 4. Divide: 4 ÷ 2 = 2.
 
 </details>
 
@@ -140,7 +140,7 @@ The difference is 4, and 4 ÷ 2 = 2.
 
 <details><summary>Answer</summary>
 
-The difference is 4, and 4 ÷ 8 = 0.5.
+The difference is 4. Divide: 4 ÷ 8 = 0.5.
 
 </details>
 

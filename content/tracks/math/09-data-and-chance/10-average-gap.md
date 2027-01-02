@@ -125,7 +125,7 @@ The sim opens on Mia's four times as four dots. Take the controls one at a time.
 
 1. Add the heights. The total is 60 cm.
 2. Divide by 4 plants. The mean is 15 cm.
-3. Find each gap from 15. In order they are 3, 0, 0 and 3.
+3. Find each gap from 15. Plants 1 and 4 are 3 cm away. Plants 2 and 3 are right on the mean, so their gap is 0.
 4. Add the gaps. The total is 6 cm.
 5. Divide by 4 plants. The average gap is 1.5 cm.
 
@@ -157,7 +157,7 @@ The mean is 10. Each number is 3 away, so the average gap is 3.
 
 </details>
 
-2. Find the average gap of 5, 5, 5 and 5.
+2. Four numbers are all 5. Find the average gap.
 
 <details><summary>Answer</summary>
 
@@ -165,11 +165,14 @@ The mean is 5 and every gap is 0. The average gap is 0.
 
 </details>
 
-3. Find the average gap of 2, 6, 6 and 10.
+3. Find the average gap of this set.
+
+| Number | 2 | 6 | 6 | 10 |
+|---|---|---|---|---|
 
 <details><summary>Answer</summary>
 
-The mean is 6. The gaps are 4, 0, 0 and 4. They add to 8, and 8 shared over 4 is 2.
+The mean is 6. The two 6s have no gap. The other two numbers are each 4 away. The gaps add to 8. Shared over the four numbers, that is 2.
 
 </details>
 
