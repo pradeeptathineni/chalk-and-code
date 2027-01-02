@@ -79,7 +79,7 @@ new p5((p) => {
 
     const b = document.getElementById("buttons");
     SimKit.button(b, { label: "Fire", primary: true, onClick: () => fire() });
-    SimKit.button(b, { label: "Set speed for a circle", onClick: () => speed.set((circleSpeed / 1000).toFixed(2)) });
+    SimKit.button(b, { label: "Set speed for a circular orbit", onClick: () => speed.set((circleSpeed / 1000).toFixed(2)) });
     SimKit.button(b, { label: "Clear paths", onClick: () => { old.length = 0; ball = null; } });
 
     readouts = SimKit.readouts(document.getElementById("readouts"), { h: "Height", v: "Speed now", t: "Time", laps: "Laps", what: "What happened" });
@@ -154,7 +154,7 @@ new p5((p) => {
     p.fill(Chalk.dim);
     p.textSize(22);
     p.textAlign(p.LEFT, p.TOP);
-    p.text(`circle: ${(circleSpeed / 1000).toFixed(2)} km/s`, 16, 16);
+    p.text(`circular orbit: ${(circleSpeed / 1000).toFixed(2)} km/s`, 16, 16);
     p.text(`escape: ${(escapeSpeed / 1000).toFixed(2)} km/s`, 16, 46);
   };
 });

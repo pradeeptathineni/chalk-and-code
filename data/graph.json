@@ -5565,11 +5565,11 @@
       "id": "physics.space-and-gravity.orbits",
       "type": "lesson",
       "label": "Orbits: falling and missing",
-      "level": 2,
-      "levelName": "Rolling",
+      "level": 3,
+      "levelName": "Accelerating",
       "track": "physics",
       "unit": "space-and-gravity",
-      "summary": "Explain an orbit as a fall that keeps missing the ground, and predict what launch speed does.",
+      "summary": "Use force, mass, and acceleration to explain why an orbiting thing falls and never lands, and work out the speed it needs.",
       "href": "tracks/physics/05-space-and-gravity/02-orbits"
     },
     {
@@ -15607,7 +15607,17 @@
       "type": "part-of"
     },
     {
-      "source": "physics.space-and-gravity.why-things-fall",
+      "source": "physics.two-directions.going-in-circles",
+      "target": "physics.space-and-gravity.orbits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.space-and-gravity.gravity-with-numbers",
+      "target": "physics.space-and-gravity.orbits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
       "target": "physics.space-and-gravity.orbits",
       "type": "prerequisite"
     },
