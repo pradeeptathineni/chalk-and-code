@@ -7,7 +7,7 @@ tags: [security, privacy, ai]
 track: security
 unit: privacy
 prerequisites: []
-sims: []
+sims: [copies]
 sources:
   - { title: "CISA, Limit Your Digital Footprint", url: "https://www.cisa.gov/resources-tools/training/limit-your-digital-footprint", license: "public domain (US government work)", use: reference }
   - { title: "FTC (2024), A Look Behind the Screens: data practices of social media and video streaming services", url: "https://search.ftc.gov/system/files/ftc_gov/pdf/Social-Media-6b-Report-9-11-2024.pdf", license: "public domain (US government work)", use: reference }
@@ -73,6 +73,16 @@ Many let you switch off using your chats to train the model (to improve the prog
 Then delete the chat or post. That hides it from you and starts its removal, though a copy may last.
 
 ## Play with it
+
+[![Where copies go](../../../sims/copies/preview.png)](../../../sims/copies/index.html)
+
+Open the sim: [Where copies go](../../../sims/copies/index.html)
+
+Try this:
+1. Send something, then delete it. Which copies are out of your reach?
+2. Send it to one friend, then to eight. How does the count change?
+
+### Without a screen
 
 Sort what to type into a chatbot with the cards on this page.
 

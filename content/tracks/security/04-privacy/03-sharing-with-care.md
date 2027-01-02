@@ -7,7 +7,7 @@ tags: [security, privacy, sharing]
 track: security
 unit: privacy
 prerequisites: []
-sims: []
+sims: [copies]
 sources:
   - { title: "FTC, Protecting Your Child's Privacy Online", url: "https://consumer.ftc.gov/articles/protecting-your-childs-privacy-online", license: "public domain (US government work)", use: reference }
   - { title: "NCMEC, Take It Down", url: "https://takeitdown.ncmec.org/", license: "free to use; see its terms", use: reference }
@@ -49,6 +49,17 @@ Don't post full names with school, home address, phone number, travel plans, pas
 If anyone pressures or threatens a young person over private or nude pictures, **that young person is not in trouble**. Don't forward the image, even as evidence. An adult can report to the [CyberTipline](https://report.cybertip.org/) and police. [Take It Down](https://takeitdown.ncmec.org/) can help stop the spread of nude or sexual images taken when the person was under 18, even if they are an adult now. In an emergency, call your local emergency number.
 
 ## Play with it
+
+[![Where copies go](../../../sims/copies/preview.png)](../../../sims/copies/index.html)
+
+Open the sim: [Where copies go](../../../sims/copies/index.html)
+
+Try this:
+1. Send the photo, then let some days pass. Who has it?
+2. Delete your post. How many copies are left?
+3. Take the clues out before you send. What can a stranger still learn?
+
+### Without a screen
 
 Draw a "photo" with stick figures and add background details: a sign, a calendar, a jersey.
 
