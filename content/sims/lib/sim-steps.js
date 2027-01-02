@@ -5,7 +5,7 @@
 // <main class="sim steps"> that holds only a title.
 //
 //   SimSteps({
-//     about: "what the drawing shows, for a screen reader",
+//     about: "what the drawing shows, for a screen reader", start: 0,  // the step it opens on
 //     steps: [{ task }, { task }, { task, name: "Everything", all: true }, { task, name: "Real numbers", extra: true }],
 //     view: (ui, cssWidth) => [width, height],  // the drawing's own units; it is scaled to the page's width
 //     reset(ui), controls(ui), draw(ui, g, p), tick(ui, dt),
@@ -96,7 +96,7 @@ window.SimSteps = (sim) => {
       canvas.tabIndex = 0;
       canvas.setAttribute("role", "application");
       canvas.setAttribute("aria-label", sim.about);
-      open(0);
+      open(sim.start ?? 0);
       listen();
     };
     p.windowResized = () => { const was = `${ui.W} ${ui.H}`; size(); if (`${ui.W} ${ui.H}` !== was) sim.reset(ui); };

@@ -1,211 +1,204 @@
 // Wave machine: a wave carries energy along, but each bit of the rope only moves up and down.
-//
-// For a steady wave started from the left end:
-//     displacement = amplitude × sin(2π × (frequency × t − x / wavelength))
-// and every wave obeys
-//     speed = wavelength × frequency
-//
-// Pulses just add up where they meet (superposition), then carry on as if nothing happened.
+// Shake the end by hand, let a machine shake it, change the speed, and send single pulses into a wall or a ring.
+// The rope is in model.js. For a steady wave, speed = wavelength × frequency.
 
-const W = 960;
-const H = 560;
-const PX_PER_M = 100; // 100 pixels on screen = 1 metre
-const X0 = 40; // where the rope starts
-const LEN = 880; // rope length in pixels (8.8 m)
-const BEADS = 89;
+(() => {
+  const M = WaveModel;
+  const { dot, text } = Draw;
+  const RED = 60; // the marked point
+  const set = { amp: 50, freq: 1, speed: 2, slinky: false, far: "open" };
+  let rope = M.rope(), spare = 0, phase = 0, steady = false, hand = null, held = 0, easing = 0, far = 0;
+  const sentTo = new Set();
 
-let amp, freq, speed, slinky, readouts;
-let mode = "steady"; // "steady" or "pulses"
-let t = 0; // seconds since the wave started
-let pulses = []; // {from: "left"|"right", t0, sign}
-let farEnd = "open"; // what a pulse from the left meets at the right end: "open" (it runs off), "wall" (tied fast), "ring" (free to slide)
+  const length = () => M.GAPS * M.GAP;
+  const wavelength = () => set.speed / set.freq;
 
-new p5((p) => {
-  window.addEventListener("chalk-theme-change", () => p.redraw());
-  let stage;
-  let steadyBtn;
-
-  p.setup = () => {
-    stage = document.getElementById("stage");
-    p.createCanvas(W, H).parent(stage);
-    SimKit.fit(p, stage, W / H);
-    p.textFont("Helvetica");
-
-    const controls = document.getElementById("controls");
-    amp = SimKit.slider(controls, { label: "Amplitude (how big)", min: 10, max: 90, step: 1, value: 50, unit: "cm", digits: 0 });
-    freq = SimKit.slider(controls, { label: "Frequency (shakes per second)", min: 0.2, max: 3, step: 0.1, value: 1, unit: "Hz" });
-    speed = SimKit.slider(controls, { label: "Wave speed", min: 0.5, max: 4, step: 0.1, value: 2, unit: "m/s" });
-    slinky = SimKit.checkbox(controls, { label: "Slinky (push and pull) instead of rope", onChange: () => {} });
-
-    const buttons = document.getElementById("buttons");
-    steadyBtn = SimKit.button(buttons, { label: "Steady wave", primary: true, onClick: () => { mode = "steady"; t = 0; pulses = []; } });
-    SimKit.button(buttons, { label: "Pulse from the left", onClick: () => addPulse("left", 1) });
-    SimKit.button(buttons, { label: "Pulse from the right", onClick: () => addPulse("right", 1) });
-    SimKit.button(buttons, { label: "Upside-down pulse from the right", onClick: () => addPulse("right", -1) });
-
-    // What the far end of the rope is tied to. A pulse sent from the left bounces off it.
-    const ends = document.getElementById("ends");
-    const endButtons = [];
-    for (const [value, label] of [["open", "Runs off the end"], ["wall", "Tied to a wall"], ["ring", "Free to slide on a pole"]]) {
-      endButtons.push([value, SimKit.button(ends, { label, onClick: () => { farEnd = value; mode = "pulses"; pulses = []; t = 0; mark(); } })]);
-    }
-    const mark = () => endButtons.forEach(([value, b]) => { const on = farEnd === value; b.className = on ? "primary" : ""; b.setAttribute("aria-pressed", on); });
-    mark();
-
-    readouts = SimKit.readouts(document.getElementById("readouts"), { l: "Wavelength", f: "Frequency", v: "Speed", check: "Wavelength × frequency" });
-  };
-
-  p.windowResized = () => SimKit.fit(p, stage, W / H);
-
-  function addPulse(from, sign) {
-    if (mode !== "pulses") {
-      mode = "pulses";
-      pulses = [];
-      t = 0;
-    }
-    pulses.push({ from, t0: t, sign });
+  function still() {
+    rope = M.rope();
+    spare = phase = held = easing = far = 0;
+    hand = null;
   }
 
-  // Displacement (pixels) of the rope at distance x (pixels from the left end) at time t.
-  function displacement(x) {
-    const A = amp.value(); // cm → we draw 1 cm as 1 px
-    const v = speed.value() * PX_PER_M; // pixels per second
-    if (mode === "steady") {
-      if (x > v * t) return 0; // the wave hasn't got here yet
-      const lambda = v / freq.value();
-      return A * Math.sin(2 * Math.PI * (freq.value() * t - x / lambda));
-    }
-    let y = 0;
-    const width = 40;
-    for (const pl of pulses) {
-      const travelled = v * (t - pl.t0);
-      const centre = pl.from === "left" ? travelled - width * 2 : LEN - travelled + width * 2;
-      // A pulse sent from the right starts at the far end, so with that end tied or on a pole it grows out of it
-      y += pl.sign * A * Math.exp(-Math.pow((x - centre) / width, 2));
-      if (pl.from === "right" && farEnd !== "open") y += (farEnd === "wall" ? -1 : 1) * pl.sign * A * Math.exp(-Math.pow((x - (2 * LEN - centre)) / width, 2));
-      // The bounce: the rope moves as if a twin pulse came in from beyond the end. Tied fast, the twin is upside
-      // down, so the two always cancel at the wall and the end never moves. Free to slide, the twin is the same
-      // way up, so the end swings twice as high and the pulse comes back upright.
-      if (farEnd !== "open" && pl.from === "left") y += (farEnd === "wall" ? -1 : 1) * pl.sign * A * Math.exp(-Math.pow((x - (2 * LEN - centre)) / width, 2));
-    }
-    return y;
+  function words(ui) {
+    if (!ui.out) return;
+    ui.out.set("l", steady ? `${wavelength().toFixed(2)} m` : "–");
+    ui.out.set("f", steady ? `${set.freq.toFixed(1)} Hz` : "–");
+    ui.out.set("v", `${set.speed.toFixed(1)} m/s`);
   }
 
-  p.draw = () => {
-    p.scale(p.width / W);
-    // On a phone the whole board shrinks, so its words are drawn bigger to stay readable
-    const small = p.width < 560 ? 2.3 : 1;
-    SimKit.grid(p, 50);
-    t += Math.min(p.deltaTime, 100) / 1000; // real time, so periods are right on any screen
-    pulses = pulses.filter((pl) => speed.value() * PX_PER_M * (t - pl.t0) < (pl.from === "left" && farEnd !== "open" ? 2 * LEN + 200 : LEN + 200));
+  function send(ui, way, sign) {
+    // A single pulse is clearest on a rope that nothing is shaking
+    if (steady) { steady = false; still(); ui.rebuild(); words(ui); }
+    ui.paused = false;
+    M.pulse(rope, way > 0 ? 14 : M.GAPS - 14, way, sign * set.amp);
+    ui.say(set.far === "wall" ? "Watch it at the wall: which way up does it come back?" : set.far === "ring" ? "Watch the ring: which way up does it come back, and how high?" : "One pulse. It carries energy along, and the rope stays where it was.");
+    if (set.far !== "open") sentTo.add(set.far);
+    if (ui.step === 3 && sentTo.size === 2) ui.done();
+  }
 
-    const mid = 250;
-    const lambdaM = speed.value() / freq.value();
+  const FAR = { open: "Runs off the end", wall: "Tied to a wall", ring: "Free to slide on a pole" };
 
-    // Rest line
-    p.stroke(Chalk.dim);
-    p.drawingContext.setLineDash([4, 6]);
-    p.line(X0, mid, X0 + LEN, mid);
-    p.drawingContext.setLineDash([]);
-
-    if (!slinky.value()) {
-      // Rope: each bead moves up and down only.
-      p.noFill();
-      p.stroke(Chalk.chalk);
-      p.strokeWeight(3);
-      p.beginShape();
-      for (let x = 0; x <= LEN; x += 4) p.vertex(X0 + x, mid - displacement(x));
-      p.endShape();
-      p.strokeWeight(1);
-      for (let i = 0; i < BEADS; i++) {
-        const x = (i * LEN) / (BEADS - 1);
-        const red = i === 30;
-        p.noStroke();
-        p.fill(red ? Chalk.pink : Chalk.blue);
-        p.circle(X0 + x, mid - displacement(x), red ? 16 : 7);
-      }
-    } else {
-      // Slinky: each coil moves left and right only, so the wave shows as squashed and stretched bits.
-      for (let i = 0; i < BEADS; i++) {
-        const x = (i * LEN) / (BEADS - 1);
-        const dx = 0.35 * displacement(x);
-        const red = i === 30;
-        p.stroke(red ? Chalk.pink : Chalk.blue);
-        p.strokeWeight(red ? 5 : 2);
-        p.line(X0 + x + dx, mid - 60, X0 + x + dx, mid + 60);
-      }
-      p.strokeWeight(1);
+  function advance() {
+    let left = null;
+    // The end follows the finger over a few steps: a jump from one step to the next would ripple the whole rope
+    if (hand !== null) left = held += (hand - held) * 0.2;
+    else if (steady) {
+      phase += 2 * Math.PI * set.freq * M.stepTime(set.speed);
+      left = set.amp * Math.sin(phase);
+    } else if (easing) {
+      // A hand that lets go brings the end back to rest, and then is out of the way
+      easing = Math.abs(easing) < 1 ? 0 : easing * 0.85;
+      left = easing;
     }
+    M.step(rope, left, set.far);
+  }
 
-    // What the far end is tied to
-    if (mode === "pulses" && farEnd !== "open" && !slinky.value()) {
-      p.stroke(Chalk.chalk);
-      p.strokeWeight(4);
-      if (farEnd === "wall") {
-        p.line(X0 + LEN + 6, mid - 110, X0 + LEN + 6, mid + 110);
-        p.noStroke();
-        p.fill(Chalk.chalk);
-        p.circle(X0 + LEN, mid, 12);
+  // Where point i is drawn: between the last two steps, so a slow wave still moves smoothly
+  const at = (i, part) => rope.before[i] + (rope.now[i] - rope.before[i]) * part;
+  const place = (ui) => ({ x0: 20, wide: ui.W - 40, mid: ui.H * 0.45, unit: Math.min(1.15, ui.H / 260) * 0.9 });
+
+  SimSteps({
+    about: "A rope seen from the side, with one bead marked red. Drag the left end up and down to shake it. With the keyboard, the up and down arrows send a pulse.",
+    steps: [
+      { task: "Shake the left end up and down. Does the red bead ever move along the rope?" },
+      { task: "Let the machine shake it. Change how fast and how far. What happens to the wavelength?" },
+      { task: "Now change the wave speed, and leave the shaking alone. What happens to the wavelength?" },
+      { task: "Send one pulse into a wall, then into a sliding ring. Which way up does each come back?" },
+      { task: "Everything together. Make two pulses meet, or find a shaking that stands still against a wall.", name: "Everything", all: true },
+    ],
+    view: (ui, css) => (css < 600 ? [340, 250] : [760, 320]),
+    reset(ui) {
+      steady = ui.step === 1 || ui.step === 2 || ui.step === 4;
+      Object.assign(set, { far: "open", slinky: false });
+      if (ui.step < 2) set.speed = 2;
+      if (ui.step < 1) Object.assign(set, { amp: 50, freq: 1 });
+      sentTo.clear();
+      still();
+      ui.out = ui.step >= 1 ? SimKit.readouts(ui.readouts, { l: "Wavelength", f: "Frequency", v: "Speed" }) : null;
+      words(ui);
+      // A shaking machine is movement nobody asked for
+      if (ui.calm && steady) ui.paused = true;
+      ui.say(ui.paused ? "Press Play to see it move." : steady ? "Watch the red bead: it only goes up and down." : "The rope is at rest.");
+    },
+    controls(ui) {
+      if (ui.has(1)) ui.button("Steady wave", () => {
+        steady = !steady;
+        still();
+        ui.rebuild();
+        words(ui);
+        ui.say(steady ? "The machine is shaking the end." : "The machine is off. The rope is at rest.");
+      }, { on: steady, key: "steady" });
+      if (ui.has(3)) ui.button("Pulse from the left", () => send(ui, 1, 1));
+      if (ui.has(4)) {
+        ui.button("Pulse from the right", () => send(ui, -1, 1));
+        ui.button("Upside-down pulse from the right", () => send(ui, -1, -1));
+      }
+      if (ui.has(3)) for (const [key, label] of Object.entries(FAR)) ui.button(label, () => {
+        set.far = key;
+        steady = false;
+        still();
+        ui.rebuild();
+        words(ui);
+        ui.say(key === "wall" ? "The far end is tied to a wall and can't move. Send a pulse." : key === "ring" ? "The far end is a ring, free to slide up and down a pole. Send a pulse." : "A wave runs off the far end.");
+      }, { on: set.far === key });
+      ui.time();
+      const slider = (key, label, min, max, step, unit, digits) => SimKit.slider(ui.controls, { label, min, max, step, value: set[key], unit, digits, onChange: (n) => {
+        set[key] = n;
+        words(ui);
+        if (steady) ui.say(`One wavelength is now ${wavelength().toFixed(2)} m, and ${wavelength().toFixed(2)} × ${set.freq.toFixed(1)} = ${set.speed.toFixed(1)} m/s, the speed.`);
+        if ((ui.step === 1 && key === "freq") || (ui.step === 2 && key === "speed")) ui.done();
+      } });
+      if (ui.has(1)) {
+        slider("amp", "Amplitude", 10, 90, 1, "cm", 0);
+        slider("freq", "Frequency", 0.2, 3, 0.1, "Hz", 1);
+      }
+      if (ui.has(2)) slider("speed", "Wave speed", 0.5, 4, 0.1, "m/s", 1);
+      if (ui.has(4)) SimKit.checkbox(ui.controls, { label: "Slinky (push and pull) instead of rope", checked: set.slinky, onChange: (on) => {
+        set.slinky = on;
+        ui.say(on ? "Each coil goes back and forth. Find where they bunch up and where they spread out." : "Each bead goes up and down.");
+      } });
+    },
+    tick(ui, dt) {
+      const one = M.stepTime(set.speed);
+      for (spare += dt; spare >= one; spare -= one) advance();
+      // How far the red bead has travelled up and down, in all
+      far = Math.max(far, Math.abs(rope.now[RED]));
+      if (ui.step === 0 && far > 20 && Math.abs(rope.now[RED]) < 3) {
+        ui.say("The wave went past. The red bead moved up and down, and stayed where it was.");
+        ui.done();
+      }
+    },
+    hit(ui, p) {
+      const { x0 } = place(ui);
+      return p.x < x0 + 70;
+    },
+    down(ui, p) {
+      steady = false;
+      ui.paused = false;
+      ui.rebuild();
+      words(ui);
+      this.move(ui, p);
+    },
+    move(ui, p) {
+      const { mid, unit } = place(ui);
+      hand = Math.max(-90, Math.min(90, (mid - p.y) / unit));
+    },
+    up() {
+      easing = held;
+      held = 0;
+      hand = null;
+    },
+    key(ui, key) {
+      if (key !== "ArrowUp" && key !== "ArrowDown") return false;
+      send(ui, 1, key === "ArrowUp" ? 1 : -1);
+      return true;
+    },
+    draw(ui, g) {
+      const { x0, wide, mid, unit } = place(ui);
+      const part = Math.min(1, spare / M.stepTime(set.speed));
+      const x = (i) => x0 + (i / M.GAPS) * wide;
+      const line = (x1, y1, x2, y2, color, width) => { g.strokeStyle = color; g.lineWidth = width; g.beginPath(); g.moveTo(x1, y1); g.lineTo(x2, y2); g.stroke(); };
+      g.fillStyle = Chalk.board;
+      g.fillRect(0, 0, ui.W, ui.H);
+      g.setLineDash([4, 6]);
+      line(x0, mid, x0 + wide, mid, Chalk.dim, 1);
+      g.setLineDash([]);
+      if (set.slinky) {
+        for (let i = 0; i <= M.GAPS; i += 3) {
+          const side = x(i) + (0.35 * at(i, part) * wide) / 880;
+          line(side, mid - 45, side, mid + 45, i === RED ? Chalk.pink : Chalk.blue, i === RED ? 4 : 1.5);
+        }
       } else {
-        p.line(X0 + LEN, mid - 130, X0 + LEN, mid + 130);
-        p.noFill();
-        p.strokeWeight(3);
-        p.stroke(Chalk.yellow);
-        p.circle(X0 + LEN, mid - displacement(LEN), 18);
+        g.strokeStyle = Chalk.chalk;
+        g.lineWidth = 3;
+        g.beginPath();
+        for (let i = 0; i <= M.GAPS; i++) g[i ? "lineTo" : "moveTo"](x(i), mid - at(i, part) * unit);
+        g.stroke();
+        for (let i = 0; i <= M.GAPS; i += 6) dot(g, x(i), mid - at(i, part) * unit, i === RED ? 6 : 3, i === RED ? Chalk.pink : Chalk.blue);
+        // What the far end is tied to
+        if (set.far === "wall") line(x(M.GAPS) + 5, mid - 95, x(M.GAPS) + 5, mid + 95, Chalk.chalk, 5);
+        if (set.far === "ring") {
+          line(x(M.GAPS), mid - 100, x(M.GAPS), mid + 100, Chalk.chalk, 3);
+          g.strokeStyle = Chalk.yellow;
+          g.lineWidth = 3;
+          g.beginPath(); g.arc(x(M.GAPS), mid - at(M.GAPS, part) * unit, 8, 0, 7); g.stroke();
+        }
       }
-      p.strokeWeight(1);
-    }
-
-    // The hand shaking the left end (steady mode)
-    if (mode === "steady") {
-      p.noStroke();
-      p.fill(Chalk.chalk);
-      const hy = slinky.value() ? 0 : displacement(0);
-      const hx = slinky.value() ? 0.35 * displacement(0) : 0;
-      p.circle(X0 - 10 + hx, mid - hy, 26);
-    }
-
-    // Measure one wavelength with a ruler under the rope.
-    if (mode === "steady" && lambdaM * PX_PER_M < LEN - 20) {
-      const ry = mid + 130;
-      const len = lambdaM * PX_PER_M;
-      const startX = X0 + 120;
-      p.stroke(Chalk.yellow);
-      p.strokeWeight(2);
-      p.line(startX, ry, startX + len, ry);
-      p.line(startX, ry - 8, startX, ry + 8);
-      p.line(startX + len, ry - 8, startX + len, ry + 8);
-      p.strokeWeight(1);
-      p.noStroke();
-      p.fill(Chalk.yellow);
-      p.textSize(14 * small);
-      p.textAlign(p.CENTER, p.TOP);
-      p.text(`one wavelength = ${lambdaM.toFixed(2)} m`, startX + len / 2, ry + 12);
-    }
-
-    // Metre marks
-    p.fill(Chalk.dim);
-    p.noStroke();
-    p.textSize(12 * small);
-    p.textAlign(p.CENTER, p.TOP);
-    for (let m = 0; m <= 8; m++) p.text(`${m} m`, X0 + m * PX_PER_M, H - 30);
-
-    p.textAlign(p.LEFT, p.TOP);
-    p.textSize(14 * small);
-    p.fill(Chalk.chalk);
-    p.text(mode === "steady" ? "Watch the red bead: it only goes " + (slinky.value() ? "back and forth." : "up and down.") + " The wave moves along; the " + (slinky.value() ? "slinky" : "rope") + " stays put." : (farEnd === "wall" ? "The far end is tied to a wall and can't move. Send a pulse from the left." : farEnd === "ring" ? "The far end is a ring, free to slide up and down a pole. Send a pulse from the left." : "Pulses pass right through each other. Where they overlap, they add up."), X0, 12, LEN);
-
-    steadyBtn.className = mode === "steady" ? "primary" : "";
-    if (mode === "steady") {
-      readouts.set("l", `${lambdaM.toFixed(2)} m`);
-      readouts.set("f", `${freq.value().toFixed(1)} Hz`);
-      readouts.set("v", `${speed.value().toFixed(1)} m/s`);
-      readouts.set("check", `${lambdaM.toFixed(2)} × ${freq.value().toFixed(1)} = ${(lambdaM * freq.value()).toFixed(1)} m/s, the speed`);
-    } else {
-      readouts.set("l", "–");
-      readouts.set("f", "–");
-      readouts.set("v", `${speed.value().toFixed(1)} m/s`);
-      readouts.set("check", "–");
-    }
-  };
-});
+      // The hand on the near end
+      const end = set.slinky ? 0 : at(0, part);
+      dot(g, x0, mid - end * unit, 12, Chalk.chalk);
+      if (ui.step === 0) text(g, "shake here", x0 - 6, mid + 40, Chalk.dim, 12, "left");
+      // One wavelength, measured under the rope
+      const span = (wavelength() / length()) * wide;
+      const ruler = ui.H - 38;
+      if (steady && span < wide - 40) {
+        const from = x0 + 40;
+        line(from, ruler, from + span, ruler, Chalk.yellow, 2);
+        line(from, ruler - 6, from, ruler + 6, Chalk.yellow, 2);
+        line(from + span, ruler - 6, from + span, ruler + 6, Chalk.yellow, 2);
+        text(g, "one wavelength", Math.max(from + 50, from + span / 2), ruler - 10, Chalk.yellow, 12);
+      }
+      for (let m = 0; m <= 8; m += 2) text(g, `${m} m`, x0 + (m / length()) * wide, ui.H - 8, Chalk.dim, 11);
+    },
+  });
+})();

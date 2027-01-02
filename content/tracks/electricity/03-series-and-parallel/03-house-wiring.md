@@ -58,7 +58,7 @@ A **wall switch** is different. It is **in series**, and only with the light it 
 Open the sim: [Series and parallel](../../../sims/series-parallel/index.html?mode=parallel)
 
 Try this:
-1. Pick **Parallel** and treat each bulb as a room. Unscrew one. Which rooms notice?
+1. Press **Everything**. Pick **Parallel** and treat each bulb as a room. Unscrew one. Which rooms notice?
 2. Add bulbs one at a time. What happens to **Battery current**?
 3. Switch to **Series**. Describe a house wired this way.
 

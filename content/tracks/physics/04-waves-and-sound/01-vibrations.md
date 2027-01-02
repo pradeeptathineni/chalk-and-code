@@ -60,7 +60,7 @@ A vibrating thing that shakes what is next to it can start a **wave**. That is t
 Open the sim: [Wave machine](../../../sims/wave-machine/index.html)
 
 Try this:
-1. Tick **Slinky** and watch the red coil. Does it go anywhere, or go back and forth?
+1. Press **Everything**. Tick **Slinky** and watch the red coil. Does it go anywhere, or go back and forth?
 2. Set the frequency to 0.5 Hz. Time ten cycles of the red coil. What is one period?
 3. Change only the amplitude. Does the period change?
 

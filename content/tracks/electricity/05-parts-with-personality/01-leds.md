@@ -76,9 +76,10 @@ Open the sim: [Parts with personality](../../../sims/parts-bench/index.html)
 The sim's LED comes with a 330 Ω resistor.
 
 Try this:
-1. Pick **LED** at 3 V. Tick **Swap the part's two leads**. What is the current now?
+1. Press **Everything**. Pick **LED** at 3 V. Tick **Swap the part's two leads**. What is the current now?
 2. Swap back. Lower the voltage until it goes dark. At about what voltage?
-3. Raise it to 9 V. What does the sim warn you about, and what would you change?
+3. Raise it to 9 V. What does the sim warn you about, and what would you change? Wait a few seconds and see.
+4. Press **1** and clip the LED up yourself.
 
 ## Worked example
 

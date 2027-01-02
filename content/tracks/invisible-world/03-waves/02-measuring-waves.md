@@ -64,7 +64,7 @@ For sound, the wavelength goes with the note. For light, it goes with the color.
 Open the sim: [Wave machine](../../../sims/wave-machine/index.html)
 
 Try this:
-1. Keep the speed at 2 m/s. Change the frequency from 1 Hz to 2 Hz. What happens to the wavelength?
+1. Press **Everything**. Keep the speed at 2 m/s. Change the frequency from 1 Hz to 2 Hz. What happens to the wavelength?
 2. Keep the frequency at 1 Hz. Change the speed. What happens to the wavelength now?
 3. Change the amplitude. Do the wavelength, frequency or speed change?
 

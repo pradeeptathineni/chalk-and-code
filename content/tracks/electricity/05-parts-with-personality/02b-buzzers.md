@@ -53,7 +53,7 @@ Its rating is often a range, such as "3–5 V".
 Open the sim: [Parts with personality](../../../sims/parts-bench/index.html)
 
 Try this:
-1. Pick **Buzzer**. Find the voltages where it beeps.
+1. Press **Everything**. Pick **Buzzer**. Find the voltages where it beeps.
 2. Tick **Swap the part's two leads**. What happens?
 
 **On the table:** connect an active buzzer to two AA cells, red lead to +. Keep it away from ears.

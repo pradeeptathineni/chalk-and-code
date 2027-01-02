@@ -62,7 +62,7 @@ A spinning motor also pushes back against the battery, which cuts the current. H
 Open the sim: [Parts with personality](../../../sims/parts-bench/index.html)
 
 Try this:
-1. Pick **Motor**. Slide from 0 V to 3 V. Does it start straight away?
+1. Press **Everything**. Pick **Motor**. Slide from 0 V to 3 V. Does it start straight away?
 2. Swap the leads and watch the direction.
 3. Raise the voltage above 4.5 V. What does the sim warn you about?
 

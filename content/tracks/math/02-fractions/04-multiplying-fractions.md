@@ -62,7 +62,7 @@ Times less than 1 shrinks, times 1 keeps the same, times more than 1 grows.
 Open the sim: [Fraction bars, multiplying](../../../sims/fraction-bars/index.html?mode=multiply)
 
 Try this:
-1. Set 1 out of 3 and 1 out of 2. Count all the boxes and the yellow ones.
+1. Press **Everything**. Set 1 out of 3 and 1 out of 2. Count all the boxes and the yellow ones.
 2. Predict the yellow count for 2 out of 3 of 4 out of 5, then check.
 3. Swap the two fractions. What changes in the picture, and what stays?
 

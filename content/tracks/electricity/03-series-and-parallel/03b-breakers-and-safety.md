@@ -61,7 +61,7 @@ Parallel currents add, so several strong appliances on one circuit can ask for m
 Open the sim: [Series and parallel](../../../sims/series-parallel/index.html?mode=parallel)
 
 Try this:
-1. Pick **Parallel** and watch **Battery current** as you add bulbs.
+1. Press **Everything**. Pick **Parallel** and watch **Battery current** as you add bulbs.
 2. Where in the picture would a fuse go so that it feels all of that current?
 3. Where would it feel only one bulb's current? What would it miss there?
 

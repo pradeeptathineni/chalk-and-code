@@ -58,7 +58,7 @@ To compare, give both fractions the same size of part, which means the same bott
 Open the sim: [Fraction bars and pizzas](../../../sims/fraction-bars/index.html)
 
 Try this:
-1. Set pink to 1 out of 2. Find three blue fractions that are equivalent.
+1. Press **Everything**. Set pink to 1 out of 2. Find three blue fractions that are equivalent.
 2. Compare 2 out of 3 with 3 out of 4. Predict the sign first.
 3. Set pink to 2 out of 5. Find a blue fraction with a different denominator that matches it. Can blue match it with 8 equal parts? Why not?
 

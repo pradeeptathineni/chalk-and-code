@@ -54,7 +54,7 @@ $V_\text{out}$ is measured between the middle point and the − end. Put a light
 Open the sim: [Parts with personality](../../../sims/parts-bench/index.html)
 
 Try this:
-1. Pick **Light sensor** with 6 V. Slide the light from 0 to 100. Which way does the output go?
+1. Press **Everything**. Pick **Light sensor** with 6 V. Slide the light from 0 to 100. Which way does the output go?
 2. Find the light level where the output is half the battery. What must the sensor's resistance be there?
 3. Change the battery to 9 V without changing the light. Does the output's share of the battery change?
 
