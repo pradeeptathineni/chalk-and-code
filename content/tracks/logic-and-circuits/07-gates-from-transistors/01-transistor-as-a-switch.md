@@ -62,7 +62,7 @@ It feels right because the wire into the gate looks like the start of the path.
 
 Think of a faucet. You turn the handle to let water flow, but the water comes from the pipe.
 
-In the lamp circuit, the gate acts like the handle. Its voltage controls a separate path for current. The supply provides the current that lights the lamp.
+Picture a lamp wired to a supply through a transistor. One connection of the transistor, called its gate, acts like the handle. (It is not a logic gate, just the name of the control wire.) Its voltage controls a separate path for current. The supply provides the current that lights the lamp.
 
 ## The idea
 
@@ -82,7 +82,7 @@ Look inside an n-type one. The source and the drain are two patches of N-type si
 
 Over that gap sits the gate, a strip of conductor, with a very thin layer of insulator under it. Gate, insulator, silicon: two plates with a gap between them. Charge can't cross the insulator, but it can feel across it.
 
-Put a positive voltage on the gate. Opposite charges attract, so electrons are pulled up against the underside of the insulator. With enough of them gathered there, that strip of silicon has free electrons from source to drain. The strip is called the **channel**. The switch is closed (ON). Take the voltage away and the electrons drift off, the channel is gone, and the switch is open (OFF).
+Put a positive voltage on the gate. Opposite charges attract, so electrons, drawn in mostly from the two N-type patches, are pulled up against the underside of the insulator. With enough of them gathered there, that strip of silicon has free electrons from source to drain. The strip is called the **channel**. The switch is closed (ON). Take the voltage away and the electrons drift off, the channel is gone, and the switch is open (OFF).
 
 Because the insulator blocks it, almost no steady current flows into the gate.
 

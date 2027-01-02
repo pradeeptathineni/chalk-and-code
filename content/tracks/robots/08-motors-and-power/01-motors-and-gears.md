@@ -82,7 +82,7 @@ Here are the three gearings of the rescue robot, which you will choose between i
 | Balanced | 12, 36 | 3 to 1 | 20 cm/s | 0.6 N |
 | Strong | 12, 60 | 5 to 1 | 12 cm/s | 1.0 N |
 
-Multiply top speed by most push in each row: 30 × 0.4, 20 × 0.6, 12 × 1.0. Every row gives 12.
+Multiply top speed by most push in each row: 30 × 0.4, 20 × 0.6, 12 × 1.0. Every row gives 12 (newtons × cm each second).
 
 It has to. The gears multiply the push by the ratio and divide the speed by it, so the ratio cancels. Push × speed is work each second, which is **power**. Gears can trade speed for push, and they cannot make more power.
 
@@ -121,7 +121,7 @@ On smooth floor the drag is small and every gearing runs near its top speed, so 
 | Balanced | 0.6 N | 1 − 0.38 ÷ 0.6 = 0.37 | 0.37 × 20 = 7.3 cm/s |
 | Strong | 1.0 N | 1 − 0.38 ÷ 1.0 = 0.62 | 0.62 × 12 = 7.4 cm/s |
 
-The order has turned over. The fast robot is nearly stalled and crawls, and the strong robot, the slowest on the floor, is now the quickest of the three.
+(Each speed is worked out before the share is rounded.) The order has turned over. The fast robot is nearly stalled and crawls, and the strong robot, the slowest on the floor, is now the quickest of the three.
 
 The robot yard uses a simpler picture of the same thing. On its gravel the fast robot keeps 5 in 100 of its speed, the balanced robot a quarter, and the strong robot all of it. The bench's numbers for Balanced and Strong differ from those, because the bench works the drag out and the yard uses three fixed shares. Both agree on what matters for a design: the order, and the fast robot's crawl.
 
@@ -156,7 +156,7 @@ A robot must cross a rug that drags on the wheel with 0.3 N. Which of the three 
 - Balanced: 0.5 × 20 = 10 cm/s
 - Strong: 0.7 × 12 = 8.4 cm/s
 
-Balanced wins. Look at what is special about it: the drag, 0.3 N, is exactly half of its most push, 0.6 N. That is a pattern worth knowing. A gearing is at its best against a drag of about half its most push. Gear lower than that and you give away speed you did not need to. Gear higher and the drag eats most of your speed.
+Balanced wins. Look at what is special about it: the drag, 0.3 N, is exactly half of its most push, 0.6 N. That is a pattern worth knowing. A gearing is at its best against a drag of about half its most push. Use a bigger ratio than that and you give away speed you did not need to. Use a smaller one and the drag eats most of your speed.
 
 ## Your turn (faded example)
 
@@ -171,7 +171,7 @@ Fastest: ____
 
 <details><summary>Answer</summary>
 
-Fast: 0.5, then 0.5 × 30 = 15 cm/s. Balanced: 0.67, then 0.67 × 20 = 13.3 cm/s. Strong: 0.8, then 0.8 × 12 = 9.6 cm/s. Fast is the fastest, and 0.2 N is half of its most push, as the pattern says.
+Fast: 0.5, then 0.5 × 30 = 15 cm/s. Balanced: about 0.67 (two thirds), and two thirds of 20 is 13.3 cm/s. Strong: 0.8, then 0.8 × 12 = 9.6 cm/s. Fast is the fastest, and 0.2 N is half of its most push, as the pattern says.
 
 </details>
 

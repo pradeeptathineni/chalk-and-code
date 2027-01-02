@@ -57,7 +57,7 @@ Each firefly has one state, counting. A count of 100 moves it out: it flashes an
 ```text
 forever:
     add 1 to count
-    if I see a flash:
+    for each flash I see:
         count = count + count / 10
     if count >= 100:
         flash
@@ -82,11 +82,11 @@ Predict: Bo jumps to 66. Bo flashes 34 steps later. What is Ana's count then, be
 | Bo | Ana 31 | 34 |
 | Ana | Bo 66 | 72 |
 
-It moves. At Ana's flashes Bo's count climbs: 60, 63, 66. At Bo's flashes Ana's falls: 34, 31.
+Counts are rounded. It moves. At Ana's flashes Bo's count climbs: 60, 63, 66. At Bo's flashes Ana's falls: 34, 31.
 
 </details>
 
-Being about half a turn apart does not last. Each round pushes the two further from half and half, until one flash lifts the other past 100. Then they flash at once. Two that flash at the same moment get no jump from each other, so they stay together.
+Being about half a turn apart does not last, unless the count is exactly at the one balance point, about 48, which any small difference leaves. Each round pushes the two further from half and half, until one flash lifts the other past 100. Then they flash at once. Two that flash at the same moment get no jump from each other, so they stay together.
 
 Suppose the jump were always 10, whatever the count. Bo goes from 60 to 70 and flashes 30 later. Ana, at 30, goes to 40 and flashes 60 later, when Bo is at 60 again. The same gap returns for good. The jump has to **grow with the count** for the gap to keep moving one way. With no jump at all, nothing changes either.
 
@@ -104,7 +104,7 @@ Open the sim: [Fireflies in step](../../../sims/fireflies/index.html)
 
 Try this:
 1. Guess whether they will ever flash together. Then switch the rule on and watch the dial.
-2. Find a small **Hurry** that still gets them in step.
+2. **Hurry** is the size of the jump. Find a small one that still gets them in step.
 3. Make **How far it sees** small. What happens?
 4. Once they are in step, drag a lamp across them.
 

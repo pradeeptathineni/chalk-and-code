@@ -59,7 +59,7 @@ Walk a square on the floor. At each corner, how much do you turn? Is it the same
 
 In a spin, one wheel rolls forward and the other rolls back at the same speed. The robot's middle stays put, and each wheel rolls around a circle. That circle's distance across is the distance between the two wheels.
 
-In the robot yard the wheels are about 7.6 cm apart, and at speed 1 each rolls 20 cm a second.
+The robot yard turns as if its wheels were 7.6 cm apart, whatever the drawing shows, and at speed 1 each rolls 20 cm a second.
 
 Predict: the circle is 7.6 cm across. How far does each wheel roll in a quarter turn, and how long does that take?
 
@@ -88,7 +88,7 @@ forward(1, 2)
 turnLeft(1, 0.3)
 ```
 
-Walk the corners of a square: after one turn you face down the next side, and after the fourth you face the way you started. That is one whole turn, 360 degrees, shared among the corners. It is so for any closed shape that does not cross itself. So for a shape with equal sides and equal corners (a **regular** shape), each corner turn is $360 \div \text{number of sides}$. [Loops that dance](../03-loops-that-dance/index.md) shows how to stop typing the same two lines.
+Walk the corners of a square: after one turn you face down the next side, and after the fourth you face the way you started. That is one whole turn, 360 degrees, shared among the corners. It is so for any closed shape that does not cross itself, counting a turn the other way as taking some back. So for a shape with equal sides and equal corners (a **regular** shape), each corner turn is $360 \div \text{number of sides}$. [Loops that dance](../03-loops-that-dance/index.md) shows how to stop typing the same two lines.
 
 ## Play with it
 
@@ -99,7 +99,7 @@ Open the sim: [Robot yard](../../../sims/robot-yard/index.html?mode=square)
 Press **Run** and watch the pink line.
 
 Try this:
-1. The yard program uses a loop, which you will learn later. Replace it with the eight lines above and press **Run**.
+1. The yard program uses a loop, written the robot's way, which the next unit teaches. Replace it with the eight lines above and press **Run**.
 2. Change every `0.3` to `0.2`. Predict the shape first.
 3. Draw a triangle with three sides and three turns. What time gives a 120 degree turn?
 4. Go back to the eight-line square and delete the last turn. Is the square still a square? Where does the robot face?

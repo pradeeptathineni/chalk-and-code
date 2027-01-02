@@ -143,14 +143,14 @@ Open the sim: [Catch game](../../../sims/catch-game/index.html)
 
 Play the game and pull it apart before you build it.
 
-1. In step 1, hold an arrow both ways. Which one starts without a pause?
+1. In step 1, hold an arrow both ways. Which one moves, pauses, and then carries on?
 2. In step 2, change how fast the apple falls and how far the bowl steps.
 3. In step 3, take out the touch check and catch an apple.
 
 Build the bowl first and test it. Then add the apple. Add the cat last.
 
 Try this:
-1. Compare `when [right arrow] key pressed` with the `forever` version while you hold the key. Which one starts without a pause?
+1. Compare `when [right arrow] key pressed` with the `forever` version while you hold the key. Which one moves, pauses, and then carries on?
 2. Change the apple's −5 to −2, then to −12. Which is fair to play?
 3. Give the bowl a step of 3. Can you still reach every apple?
 

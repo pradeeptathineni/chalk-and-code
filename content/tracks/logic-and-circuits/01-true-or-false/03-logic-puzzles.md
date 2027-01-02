@@ -104,7 +104,7 @@ Open the sim: [Knights and knaves](../../../sims/knights/index.html)
 Try every case yourself.
 
 1. Work through steps 1 to 4. Before you tap a row, say whether it will fit.
-2. In step 2, why does neither case fit?
+2. In the sim's step 2, why does neither case fit?
 3. In **Everything**, write a puzzle of your own with exactly one answer. Predict which row fits before you check.
 
 Then write one on paper for someone at home, with its case table. If two rows fit, add a second speaker or change a sentence until only one does.

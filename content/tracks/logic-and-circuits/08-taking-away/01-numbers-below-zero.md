@@ -1,7 +1,7 @@
 ---
 id: logic-and-circuits.taking-away.numbers-below-zero
 title: "Numbers below zero"
-summary: "Read four bits as a number that can be negative, and make the opposite of any number by flipping its bits and adding one."
+summary: "Read four bits as a number that can be negative, and make the opposite of a number by flipping its bits and adding one."
 level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
@@ -72,7 +72,7 @@ So 1101 is −8 + 4 + 1, which is −3. And every pattern that starts with 1 is 
 
 The opposite of a number is whatever you add to it to get 0. So for 3 we are looking for the bits that take 0011 around the ring to 0000.
 
-Predict: add any number to itself with every bit flipped, such as 0011 + 1100. What do you get? Is it the same for every number?
+Predict: add a number to a copy of itself with every bit flipped, such as 0011 + 1100. What do you get? Is it the same for every number?
 
 <details><summary>Answer</summary>
 
@@ -87,7 +87,7 @@ Predict: add any number to itself with every bit flipped, such as 0011 + 1100. W
 
 So "flipped number + 1" is exactly what adds back to zero. It is the opposite: **flip every bit, then add 1.** Take 3, which is 0011. Flipped, it is 1100. Add 1 and it is 1101, which is −3. Do the same to 1101 and you are back at 0011. This way of writing negative numbers is called **two's complement**, and nearly every computer uses it.
 
-Why does the left bit count as −8? A pattern that starts with 1 sits in the half that we agreed to read 16 steps lower: 1101 is 13 plain, and 13 − 16 = −3. Counting the left bit as −8 where it was 8 takes off exactly those 16. The same step shows that 8 and −8 are one place on the ring, because they are 16 apart.
+Why does the left bit count as −8? A pattern that starts with 1 sits in the half that we agreed to read 16 steps lower: 1101 is 13 plain, and 13 − 16 = −3. Counting the left bit as −8 where it was 8 takes off exactly those 16. The same step shows that 8 and −8 are one place on the ring, because they are 16 apart. So −8 is its own opposite, and 8 has no signed pattern: the method works for −7 to 7. With six bits the left bit counts as −32.
 
 The bits never say which reading is meant. 1101 is 13 if you are counting and −3 if you are keeping a signed number. Whoever uses the bits decides.
 
@@ -160,7 +160,7 @@ A case you haven't seen: with eight bits, what do you add to 0010 1000 (40) to g
 
 ## Say why
 
-Why does flipping every bit and adding 1 give the opposite of any number? Say it aloud or write it, then compare.
+Why does flipping every bit and adding 1 give the opposite of a number from −7 to 7? Say it aloud or write it, then compare.
 
 <details><summary>Compare with a model answer</summary>
 

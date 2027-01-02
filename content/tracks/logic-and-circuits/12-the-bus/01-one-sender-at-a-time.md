@@ -26,7 +26,7 @@ estimatedMinutes: 15
 - From [Making NOT from two transistors](../07-gates-from-transistors/02-making-not.md), unit 7: one transistor pulls Q to the supply or to ground while the other breaks the opposite path.
 - From [Memory: sixteen bytes and an address](../11-memory/01-sixteen-bytes-and-an-address.md), unit 11: the address says where, and the byte is what is there.
 
-Before you go on: when a CMOS gate's output is 0, what is the output wire joined to?
+Before you go on: when a gate built from transistors, as in unit 7, puts out 0, what is the output wire joined to?
 
 <details><summary>Answer</summary>
 
@@ -48,7 +48,7 @@ The parts of a computer need to pass bytes to one another. Do they each need a p
 
 Every circuit so far has been wired that way: this output to that input.
 
-Count the wires. The machine at the end of this course has nine parts, and a byte is eight wires. Joining every part to every other part takes hundreds of wires, and each register would need a multiplexer to choose which of the others to listen to. Add a tenth part and everything has to be wired again. There is a cheaper way, and real computers use it.
+Count the wires. The machine at the end of this course has nine parts, and a byte is eight wires. Joining every part to every other part takes hundreds of wires, and each register would need a multiplexer to choose which of the others to listen to. Add a tenth part and it needs new wires to all the others. There is a cheaper way, and real computers use it.
 
 ## The idea
 
@@ -68,7 +68,7 @@ A clash. An AND that is off does not go quiet: it puts out 0, which joins the wi
 
 </details>
 
-An OR gate does no better: whatever you feed it, its output is joined to the supply or to ground.
+An OR gate does no better: fed a 0 or anything else, its output is joined to the supply or to ground.
 
 What is needed is a third choice: **neither**. Turn off both the transistor to the supply and the transistor to ground, and the output is joined to nothing. It puts no value on the wire, so another part can.
 
@@ -85,7 +85,7 @@ That gives three cases.
 | none | nothing: an empty bus, which in this course's machine reads as 0000 0000 |
 | two or more | a clash: the parts push different bits onto the same wire, and nothing on it can be trusted |
 
-The 0000 0000 is this machine's choice. Real wires with no sender can read as anything, so a real machine adds a part to each bus wire that pulls it gently to 0 when nobody is sending.
+The 0000 0000 is this machine's choice. Real wires with no sender can read as anything, so a real machine adds something to each bus wire that holds it at a known value when nobody is sending.
 
 A clash is a mistake in the control wires, never a way to combine two numbers. In a real circuit, two outputs pushing against each other can also damage the chips. The rule has no exceptions: one sender at a time.
 

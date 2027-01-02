@@ -81,7 +81,7 @@ Some sentences have a blank in them. "$x + 2 = 5$" is true if $x$ is 3 and false
 | true | false |
 | false | true |
 
-In these circuits, **1** stands for true and **0** stands for false. For "The door is closed," set the **input**, the value you feed into a circuit, to 1 when the door is closed and 0 otherwise.
+In a circuit, **1** stands for true and **0** stands for false. For "The door is closed," set the **input**, the value you feed into a circuit, to 1 when the door is closed and 0 otherwise.
 
 ## Play with it
 

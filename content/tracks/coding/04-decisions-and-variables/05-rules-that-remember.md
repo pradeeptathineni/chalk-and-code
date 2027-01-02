@@ -47,7 +47,7 @@ Here is a game. Two players choose at the same time to **share** or **keep**. Sh
 
 ## The common wrong idea
 
-"Keeping is always the smart choice." It feels right because in any one round you get more by keeping, whatever the other player does. But over many rounds, what you do now changes what they do next.
+"Keeping is always the smart choice." It feels right because in any one round you get more by keeping, whatever the other player does. But against a player who remembers, what you do now changes what they do next.
 
 ## The idea
 
@@ -65,12 +65,13 @@ repeat 10
 
 This rule is called **copy**: start by sharing, then do what they did last. It shares with sharers and stops sharing with keepers.
 
-One round can go three ways:
+One round can go four ways:
 
 | You | Them | You get | They get |
 |---|---|---|---|
 | share | share | 2 | 2 |
 | keep | share | 3 | -1 |
+| share | keep | -1 | 3 |
 | keep | keep | 0 | 0 |
 
 Two more rules to compare with: **always share** and **always keep**. Neither one remembers anything.

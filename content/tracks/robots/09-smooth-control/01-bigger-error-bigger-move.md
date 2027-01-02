@@ -41,15 +41,15 @@ You carry a full bowl of soup to the table. Do you walk at full speed and stop d
 
 ## The common wrong idea
 
-"To stop at the right place, check the sensor often enough and call `stop()` at the right moment." It feels right because that is how [Stop before the wall](../04-sensing-the-world/02-stop-before-the-wall.md) worked. That robot was light. A heavy robot keeps rolling after `stop()`, so the moment the sensor says "here" is already too late. Checking more often does not help. The robot has to arrive slowly.
+"To stop at the right place, check the sensor often enough and call `stop()` at the right moment." It feels right because that is how [Stop before the wall](../04-sensing-the-world/02-stop-before-the-wall.md) worked. That robot was light. A heavy robot keeps rolling after `stop()`, so the moment the sensor says "here" is already too late. Checking more often does not help. Calling `stop()` early by just the right amount would work for one speed and one load. Arriving slowly works without knowing either.
 
 ## The idea
 
 ### Why a heavy robot keeps rolling
 
-Calling `stop()` does not stop anything by itself. A force has to slow the robot, and force = mass × acceleration. The motors can only push so hard, so the more mass, the slower the speed changes, and the farther the robot travels meanwhile.
+Calling `stop()` does not stop anything by itself. A force has to slow the robot, and force = mass × acceleration. A motor's push is limited, so the more mass, the slower the speed changes, and the farther the robot travels meanwhile.
 
-The yard's heavy robot rolls on by about **speed × 0.6 seconds** after `stop()`.
+The yard uses a simple model of this, and its heavy robot rolls on by about **speed × 0.6 seconds** after `stop()`.
 
 Predict: it drives at speed 0.5, which is 10 cm each second, and stops right at the target. How far past does it end up?
 
@@ -199,7 +199,7 @@ The error is $6000 - 6400 = -400$. The speed is $-0.12$, so the robot backs up s
 
 <details><summary>Answer</summary>
 
-0.001 swings across zero about twice and 0.003 several times. A smaller gain reacts less sharply near the target, so each overshoot is smaller and dies out sooner.
+0.001 swings across zero fewer times than 0.003. A smaller gain reacts less sharply near the target, so each overshoot is smaller and dies out sooner.
 
 </details>
 

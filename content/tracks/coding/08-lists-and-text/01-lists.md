@@ -230,7 +230,7 @@ What does it print?
 
 ## Say why
 
-Why can a change through `b` show up in `a` for a list, but `a = 9` never changes `b` for a number? Say it aloud or write it, then compare.
+Why can a change through `b` show up in `a` for a list, but giving `a` a new value never changes `b`? Say it aloud or write it, then compare.
 
 <details><summary>Compare with a model answer</summary>
 

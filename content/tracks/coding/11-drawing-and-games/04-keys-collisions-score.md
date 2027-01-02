@@ -44,9 +44,9 @@ That is four parts: movement, control, collision, and score. You built movement 
 
 ## The common wrong idea
 
-"The program has to keep asking 'is a key pressed?'"
+"A program can only notice a key by asking over and over, in its own loop."
 
-It feels right because that is how you would do it by hand: keep looking. Games work the other way around. You tell the screen once, "when the Left key is pressed, call this function", and get on with other things. The screen calls your function when it happens. You met this in Scratch as the `when key pressed` block. It is called an **event**, and the function is its **handler**.
+It feels right because that is how you would do it by hand, and your Scratch catch game did it with `forever` and `if key pressed?`. Python's turtle screen does the looking for you. You tell it once, "when the Left key is pressed, call this function", and get on with other things. The screen calls your function when it happens. You met this in Scratch as the `when key pressed` block. It is called an **event**, and the function is its **handler**.
 
 ## The idea
 
@@ -168,7 +168,7 @@ How it is built:
 
 1. **The setup** at the top makes the screen, the basket, the apple, and a pen for the score, and one dictionary, `game`, that holds the score, the misses, and the apple's speed.
 2. **`main`** is seven lines: drop an apple, show the score, wire two keys, listen, start the frames, stay alive. Read it and you know the whole game.
-3. **Three small functions return values and touch no turtles:** `clamp` keeps a number between two limits, so the basket can't leave the board. `caught` says whether an apple at one place is touching a basket at another. `next_speed` says how fast apples fall at a given score. Each has a test, and **Run tests** runs them without playing the game.
+3. **Three small functions return values and touch no turtles:** `clamp` keeps a number between two limits, so the basket can't leave the board. `caught` says whether an apple at one place is touching a basket at another. A basket is wide and flat, so it checks a box (close enough across, and close enough down) instead of the round distance above. `next_speed` says how fast apples fall at a given score. Each has a test, and **Run tests** runs them without playing the game.
 4. **`frame`** is the loop: move the apple down, check for a catch or a miss, draw, and ask for the next frame, unless three apples have been missed. Then it writes "Game over" and doesn't ask again. That is how the game ends.
 
 Notice what was done to make a game testable: the rules (`caught`, `next_speed`, `clamp`) are kept apart from the drawing. The drawing is hard to test; the rules are not.

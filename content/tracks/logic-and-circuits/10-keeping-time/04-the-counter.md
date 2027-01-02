@@ -63,6 +63,8 @@ If both are on at the same tick, in wins. If both are off, the counter keeps its
 
 ### The loop, drawn
 
+Call the number the register holds **Q**. Each chooser below is a multiplexer.
+
 ```text
   Q (what it holds) ──────┬──────────────► first chooser, "0" side
                           └─► adder (+1) ─► first chooser, "1" side
@@ -91,7 +93,7 @@ The input. The first chooser passes Q + 1, but the second chooser is last, and w
 | off | on | takes the input |
 | on | on | takes the input |
 
-The counter in this lesson has four bits, so it counts 0 to 15. One more tick after 15 takes it around to 0, the same ring of sixteen you met with the adder: the carry out of the top bit has nowhere to go.
+The counter in this lesson has four bits, so it counts 0 to 15. One more tick after 15 takes it around to 0, a ring of sixteen: the carry out of the top bit has nowhere to go.
 
 Why keep the in signal at all? A counter that can only count walks through 0, 1, 2, 3 forever. A counter that can be given a number can be sent somewhere else and carry on from there. The machine at the end of this course keeps its place in a program with a counter, and a jump is nothing more than giving that counter a new number.
 

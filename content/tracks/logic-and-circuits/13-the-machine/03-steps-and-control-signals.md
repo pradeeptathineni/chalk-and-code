@@ -26,7 +26,7 @@ estimatedMinutes: 20
 
 - From [The bus: one sender at a time](../12-the-bus/01-one-sender-at-a-time.md), unit 12: everyone listens to the bus, and one part at a time may speak.
 - From [Fetch](./01-fetch.md), unit 13: a computer keeps its place with a counter.
-- From [Instructions are numbers](./02-instructions-are-numbers.md), unit 13: the left four bits say what to do, and the right four bits say where.
+- From [Instructions are numbers](./02-instructions-are-numbers.md), unit 13: the left four bits say what to do (the opcode), and the right four bits say where.
 
 Before you go on: register A has out on. May register B also turn its out on, to send a second number?
 
@@ -133,7 +133,7 @@ Carry out ADD 13. A holds 38, and memory holds 27 at address 13. The instruction
 
 1. IR out and MAR in, the same as step 3 of LOAD.
 2. Memory out and B in.
-3. ALU out, A in and flags in. The ALU is always adding whatever is in A and B, so its answer is ready as soon as B has its number.
+3. ALU out, A in and flags in. The ALU is always working out A plus B, or A minus B while subtract is on, so its answer is ready as soon as B has its number.
 4. 65, which is 38 + 27.
 5. Five: two to fetch and three to carry out.
 

@@ -65,7 +65,9 @@ One way to label a new one:
 2. Find the nearest example.
 3. Copy its label.
 
-This is called **nearest neighbor**. A second way asks the three nearest examples to vote. Why three? One example may be odd, or labelled by mistake. Nearest neighbor copies that mistake. With three, the other two outvote it.
+Counting steps is an easier measure than the straight-line distance, and it serves here.
+
+This is called **nearest neighbor**. A second way asks the three nearest examples to vote. Why three? One example may be odd, or labelled by mistake. Nearest neighbor copies that mistake. With three, the other two can outvote it if they agree.
 
 Nearness only stands for likeness when the measurements have something to do with the label.
 
