@@ -7,6 +7,9 @@
   const asked = new URLSearchParams(location.search).get("show");
   let tab = TABS.some((t) => t.id === asked) ? asked : "review";
   let box = B.fresh(), queue = [], shown = false, tally = { right: 0, wrong: 0 }, note = "";
+  // How sure the learner said they were before turning a card, and how those cards went
+  let sure = "", told = {};
+  const SURE = ["Sure", "Not sure", "No idea"];
   let pending = ""; // which reset was pressed once and is waiting for a second press
 
   const keep = keeper({ name: "Card box", onStatus: (say) => { $("status").textContent = say; },
@@ -19,12 +22,15 @@
     queue = shuffled(B.today(box), box.day * 7 + box.cards.length).map(({ item }) => item);
     shown = false;
     tally = { right: 0, wrong: 0 };
+    sure = "";
+    told = {};
   }
   function answer(right) {
     const card = queue.shift();
     card.pile = B.after(card.pile, right);
     tally[right ? "right" : "wrong"] += 1;
     shown = false;
+    if (sure) { const t = (told[sure] ??= [0, 0]); t[0] += right ? 1 : 0; t[1] += 1; sure = ""; }
     if (!queue.length) { box.done = true; box.late = 0; }
     changed();
     $("stage").querySelector("button.primary, button")?.focus();
@@ -43,6 +49,7 @@
       return [head, h("p", { class: "small", id: "left" }, `${queue.length} card${queue.length === 1 ? "" : "s"} left today. This one is in pile ${card.pile}.`),
         h("div", { class: "ask" }, h("p", { class: "front", id: "front" }, card.front),
           shown ? h("p", { class: "back", id: "back" }, card.back) : h("p", { class: "small" }, "Say or write your answer first.")),
+        shown ? null : h("div", { class: "row", role: "group", "aria-label": "How sure are you? This is yours to skip" }, h("span", { class: "small" }, "How sure are you?"), SURE.map((how) => h("button", { type: "button", "aria-pressed": String(sure === how), onclick: () => { sure = sure === how ? "" : how; draw(); } }, how))),
         shown ? h("div", { class: "row" }, h("button", { type: "button", class: "primary", id: "right", onclick: () => answer(true) }, "I had it"), h("button", { type: "button", id: "wrong", onclick: () => answer(false) }, "I didn't have it"))
           : h("button", { type: "button", class: "primary", id: "turn", onclick: () => { shown = true; draw(); $("right")?.focus(); } }, "Turn the card over"),
         pilesRow()];
@@ -50,6 +57,7 @@
     const did = tally.right + tally.wrong;
     return [head,
       h("p", { id: "done" }, did ? `Done for today: ${tally.right} right, ${tally.wrong} back to pile 1.` : box.done ? "Today's review is done." : "No cards come up today."),
+      Object.keys(told).length ? h("ul", { class: "plain", id: "sureness" }, SURE.filter((how) => told[how]).map((how) => h("li", {}, `${how}: ${told[how][0]} of ${told[how][1]} right.`))) : null,
       pilesRow(),
       h("p", { class: "small" }, `Tomorrow is day ${box.day + 1}: pile${B.duePiles(box.day + 1).length > 1 ? "s" : ""} ${B.duePiles(box.day + 1).join(" and ")}.`),
       h("button", { type: "button", class: "primary", id: "next", onclick: nextDay }, `Start day ${box.day + 1}`),

@@ -1,4 +1,5 @@
-// Free-body builder: every force on one crate, drawn as an arrow.
+// Free-body builder: every force on one crate, drawn as an arrow. A finger can drag a push arrow longer or shorter, or
+// shove the crate and let go, and the flag asks for the crate to be stopped on it.
 //
 // Up and down, the floor pushes back exactly as hard as gravity pulls:
 //     weight = mass × g        normal force = weight
@@ -18,8 +19,10 @@ const PX_PER_M = 60;
 
 let right, left, mass, grip, readouts;
 let v = 0; // m/s, positive to the right
-let x = 0; // metres from the middle
+let x = 0; // meters from the middle
 let running = false;
+const FLAGS = [3, -4, 5, -6, 2];
+let flag = 0, drag = null, moved = false;
 
 // Friction force (N) for the current pushes and velocity.
 function friction(push, velocity, m, mu) {
@@ -47,10 +50,59 @@ new p5((p) => {
 
     const b = document.getElementById("buttons");
     goButton = SimKit.button(b, { label: "Go", primary: true, onClick: () => { running = !running; goButton.textContent = running ? "Pause" : "Go"; } });
-    SimKit.button(b, { label: "Reset", onClick: () => { v = 0; x = 0; running = false; goButton.textContent = "Go"; } });
+    SimKit.button(b, { label: "Reset", onClick: () => { v = 0; x = 0; running = moved = false; goButton.textContent = "Go"; aim(); } });
+    SimKit.button(b, { label: "Move the flag", onClick: () => { flag = (flag + 1) % FLAGS.length; aim(); } });
+    aim();
+
+    // Where a finger is, in the drawing's own measure, and what it has hold of: a push arrow's tip or the crate
+    const canvas = document.querySelector("#stage canvas");
+    const at = (e) => { const r = canvas.getBoundingClientRect(); return { x: ((e.clientX - r.left) / r.width) * W, y: ((e.clientY - r.top) / r.height) * H }; };
+    const crate = () => { const size = 70 + mass.value() * 5; return { size, x: W / 2 + x * PX_PER_M, y: 380 - size / 2 }; };
+    const held = ({ x: px, y: py }) => {
+      const c = crate();
+      if (py < 260 || py > 420) return null;
+      if (Math.abs(px - c.x) < c.size / 2) return "crate";
+      const tip = { right: c.x + c.size / 2 + right.value() * PX_PER_N, left: c.x - c.size / 2 - left.value() * PX_PER_N };
+      return Object.keys(tip).find((side) => Math.abs(px - tip[side]) < 60) ?? null;
+    };
+    const set = (slider, value) => {
+      slider.input.value = String(Math.max(0, Math.min(100, Math.round(value / 5) * 5)));
+      slider.input.dispatchEvent(new Event("input", { bubbles: true }));
+    };
+    canvas.addEventListener("touchstart", (e) => { if (held(at(e.touches[0]))) e.preventDefault(); }, { passive: false });
+    canvas.addEventListener("pointerdown", (e) => {
+      const point = at(e), what = held(point);
+      if (!what) return;
+      canvas.setPointerCapture(e.pointerId);
+      drag = { what, trail: [{ x: point.x, t: e.timeStamp }], from: x - point.x / PX_PER_M };
+      if (what === "crate") v = 0;
+    });
+    canvas.addEventListener("pointermove", (e) => {
+      if (!drag) return;
+      const point = at(e), c = crate();
+      drag.trail.push({ x: point.x, t: e.timeStamp });
+      if (drag.what === "crate") x = Math.max(-7.5, Math.min(7.5, drag.from + point.x / PX_PER_M));
+      else if (drag.what === "right") set(right, (point.x - c.x - c.size / 2) / PX_PER_N);
+      else set(left, (c.x - c.size / 2 - point.x) / PX_PER_N);
+    });
+    canvas.addEventListener("pointerup", (e) => {
+      if (drag?.what === "crate") {
+        // The speed of the finger over its last tenth of a second is the speed the crate leaves with
+        const end = at(e), since = drag.trail.findLast((s) => e.timeStamp - s.t >= 60) ?? drag.trail[0];
+        const speed = (end.x - since.x) / PX_PER_M / Math.max(0.06, (e.timeStamp - since.t) / 1000);
+        v = Math.abs(speed) < 0.5 || e.timeStamp - since.t > 200 ? 0 : Math.max(-8, Math.min(8, speed));
+        if (v) { running = moved = true; goButton.textContent = "Pause"; }
+      }
+      drag = null;
+    });
+    canvas.addEventListener("pointercancel", () => (drag = null));
 
     readouts = SimKit.readouts(document.getElementById("readouts"), { net: "Net force", a: "Acceleration", v: "Velocity", state: "Forces along the floor" });
   };
+
+  function aim(text) {
+    document.getElementById("say").textContent = text ?? `Stop the crate on the flag, ${Math.abs(FLAGS[flag])} m to the ${FLAGS[flag] > 0 ? "right" : "left"}. Drag a push arrow, or shove the crate and let go.`;
+  }
 
   p.windowResized = () => SimKit.fit(p, stage, W / H);
 
@@ -69,7 +121,13 @@ new p5((p) => {
   }
 
   p.draw = () => {
-    if (running) step(Math.min(p.deltaTime, 50) / 1000);
+    if (running && !drag) step(Math.min(p.deltaTime, 50) / 1000);
+    if (running && v) moved = true;
+    else if (moved && !drag) {
+      moved = false;
+      const off = x - FLAGS[flag];
+      aim(Math.abs(off) < 0.4 ? "Stopped on the flag. Move the flag and try again with less grip." : `Stopped ${Math.abs(off).toFixed(1)} m ${off > 0 ? "right" : "left"} of the flag. Try again.`);
+    }
 
     const m = mass.value();
     const push = right.value() - left.value();
@@ -83,9 +141,17 @@ new p5((p) => {
     p.stroke(Chalk.chalk);
     p.strokeWeight(3);
     p.line(0, floor, W, floor);
-    // Floor marks every metre, so the motion is visible.
+    // Floor marks every meter, so the motion is visible.
     p.strokeWeight(1);
     for (let i = -8; i <= 8; i++) p.line(W / 2 + i * PX_PER_M, floor, W / 2 + i * PX_PER_M - 12, floor + 14);
+
+    const fx = W / 2 + FLAGS[flag] * PX_PER_M;
+    p.stroke(Chalk.green);
+    p.strokeWeight(4);
+    p.line(fx, floor, fx, floor + 55);
+    p.noStroke();
+    p.fill(Chalk.green);
+    p.triangle(fx, floor + 25, fx + 30, floor + 38, fx, floor + 50);
 
     const size = 70 + m * 5;
     const cx = W / 2 + x * PX_PER_M;
