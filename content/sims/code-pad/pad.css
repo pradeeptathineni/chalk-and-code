@@ -28,6 +28,9 @@
 .paint .row.now { background: color-mix(in srgb, var(--chalk-yellow) 22%, transparent); display: inline-block; min-width: 100%; }
 .paint .row.bad { background: color-mix(in srgb, var(--chalk-pink) 25%, transparent); display: inline-block; min-width: 100%; }
 
+.glance { margin: 6px 0 0; padding: 6px 10px; border-left: 4px solid var(--chalk-yellow); background: var(--paper); font: 0.9rem / 1.4 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+.guess { display: grid; gap: 4px; margin: 8px 0; }
+.guess textarea { font: var(--code-size) / 1.4 var(--mono); padding: 8px; border-radius: 8px; border: 2px solid var(--chalk-yellow); background: var(--paper); color: var(--chalk); }
 .pad .buttons button:disabled { opacity: 0.45; cursor: default; }
 .output { margin: 0; min-height: 4.5em; max-height: 18em; overflow: auto; padding: 10px; border: 1px solid var(--board-line, #2b4237); border-radius: 8px; background: var(--paper); color: var(--chalk);
   font: 0.95rem / 1.45 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
