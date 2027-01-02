@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, classes, objects, inheritance]
 track: coding
 unit: objects-and-files
-prerequisites: [coding.objects-and-files.many-objects]
+prerequisites: [coding.objects-and-files.many-objects, coding.objects-and-files.methods]
 sims: [code-pad]
 sources:
   - { title: "Python documentation, The Python Tutorial, Inheritance", url: "https://docs.python.org/3/tutorial/classes.html#inheritance", license: "PSF-2.0", use: reference }
@@ -19,6 +19,19 @@ defaultView: learn
 > - write a class that builds on another, and say what it gets for free
 > - replace a method in the child class, and call the parent's with `super()`
 > - test what kind an object is with `isinstance`, and choose between "is a" and "has a"
+
+## From earlier lessons
+
+- From [Many objects](./03-many-objects.md), unit 15: `b = a` makes a second name, not a second object.
+- From [Methods: what an object can do](./02-methods.md), unit 15: a method is something an object can do.
+
+What arrives as `self` in rex.bark()?
+
+<details><summary>Answer</summary>
+
+rex.
+
+</details>
 
 ## Start here
 
@@ -291,6 +304,17 @@ It prints:
 ```text
 Bus 12 with 40 seats
 ```
+
+</details>
+
+## Say why
+
+Why build one class on another instead of copying it? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The child gets the parent's methods.
+- It writes only what differs, so shared behavior is written once.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, classes, objects, lists]
 track: coding
 unit: objects-and-files
-prerequisites: [coding.objects-and-files.methods, coding.keeping-and-finding-data.sorting]
+prerequisites: [coding.objects-and-files.methods, coding.keeping-and-finding-data.sorting, coding.lists-and-text.lists, coding.lists-and-text.walking-through-a-list]
 sims: [code-pad]
 sources:
   - { title: "Python documentation, Sorting Techniques", url: "https://docs.python.org/3/howto/sorting.html", license: "PSF-2.0", use: reference }
@@ -19,6 +19,21 @@ defaultView: learn
 > - build a list of objects from rows of data
 > - loop over objects to total, find, pick out, and sort them
 > - say what happens when two names mean the same object
+
+## From earlier lessons
+
+- From [Methods: what an object can do](./02-methods.md), unit 15: a method is something an object can do, and the object arrives as `self`.
+- From [Sorting: putting things in order](../09-keeping-and-finding-data/04-sorting.md), unit 9: `sorted` gives back a new list, and can be told what to sort by.
+- From [Lists: many values, one name](../08-lists-and-text/01-lists.md), unit 8: two names can point to the same list.
+- From [Walking through a list](../08-lists-and-text/02-walking-through-a-list.md), unit 8: a loop can keep a total or a best-so-far.
+
+b = a for a list a. You append to b. Does a change?
+
+<details><summary>Answer</summary>
+
+Yes. They are one list.
+
+</details>
 
 ## Start here
 
@@ -307,6 +322,17 @@ Bo
 ```
 
 `key=score_of` has no brackets. You hand `sorted` the function, and it calls it on each player.
+
+</details>
+
+## Say why
+
+Why does changing an object through a loop variable change the list's object? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The variable points at the object; it holds no copy.
+- So there is only one object to change.
 
 </details>
 

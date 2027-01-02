@@ -6,7 +6,7 @@ level: 3
 tags: [coding, tools, browser, html, javascript]
 track: coding
 unit: a-programmers-tools
-prerequisites: [coding.a-programmers-tools.version-control]
+prerequisites: [coding.a-programmers-tools.version-control, coding.making-things-move.drawing-with-code, coding.when-things-go-wrong.hunting-bugs, coding.when-things-go-wrong.reading-errors]
 sims: [inspector]
 sources:
   - { title: "MDN Web Docs, What are browser developer tools?", url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools", license: "CC BY-SA 2.5, reference only", use: reference }
@@ -22,6 +22,21 @@ defaultView: learn
 > - find the piece of a page that draws any part of it, and change it on your own screen
 > - run JavaScript in the console and read its error messages
 > - explain why changing a page this way changes nothing for anyone else
+
+## From earlier lessons
+
+- From [Version control: never lose working code](./03-version-control.md), unit 12: commit small and often, because what you never committed may be gone for good.
+- From [Drawing with code](../07-making-things-move/01-drawing-with-code.md), unit 7: a program can say what a page draws and where.
+- From [Hunting bugs](../10-when-things-go-wrong/03-hunting-bugs.md), unit 10: say what should happen, then look for the first place where it does not.
+- From [Errors are messages, not verdicts](../10-when-things-go-wrong/01-reading-errors.md), unit 10: an error message names what failed.
+
+What do you look at when an error appears?
+
+<details><summary>Answer</summary>
+
+The line that says what failed.
+
+</details>
 
 ## Start here
 
@@ -121,6 +136,17 @@ Changes made here last until you ______ the page, and are seen by ______.
 <details><summary>Answer</summary>
 
 Inspect. Elements (or Inspector). Console. Reload. Nobody else.
+
+</details>
+
+## Say why
+
+Why doesn't changing a page in the inspector change the website? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Your browser holds its own copy of the page.
+- The website's files are on another computer.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, recursion, turtle, drawing]
 track: coding
 unit: under-the-hood
-prerequisites: [coding.under-the-hood.recursion, coding.drawing-and-games.functions-that-draw]
+prerequisites: [coding.under-the-hood.recursion, coding.drawing-and-games.functions-that-draw, coding.under-the-hood.counting-steps, coding.drawing-and-games.draw-with-the-turtle]
 sims: [code-pad]
 sources:
   - { title: "Python documentation, turtle", url: "https://docs.python.org/3/library/turtle.html", license: "reference only", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 45
 > - say why each call must leave the pen where it found it
 > - count the calls a branching function makes, and how they grow with each level
 > - tell how deep the calls go from how many there are
+
+## From earlier lessons
+
+- From [Functions that call themselves](./03-recursion.md), unit 14: a function that calls itself needs a stopping case and a step toward it.
+- From [Functions that draw](../11-drawing-and-games/02-functions-that-draw.md), unit 11: a drawing function that ends where it began is safe to use again.
+- From [Counting steps](./02-counting-steps.md), unit 14: what matters is how the work grows.
+- From [Draw with the turtle](../11-drawing-and-games/01-draw-with-the-turtle.md), unit 11: the turtle turns by how far it swings from straight ahead.
+
+What two things must a function that calls itself have?
+
+<details><summary>Answer</summary>
+
+A stopping case and a step toward it.
+
+</details>
 
 ## Start here
 
@@ -125,6 +140,17 @@ The calls at the last level have `depth` 0 and draw nothing, so the bush has $1 
 1. 1, 2, 4, 8, and 16.
 2. $1 + 2 + 4 + 8 + 16 = 31$ calls.
 3. $1 + 2 + 4 + 8 = 15$ branches.
+
+</details>
+
+## Say why
+
+Why must each call put the pen back? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The next branch starts from wherever the pen is left.
+- Put back, every branch starts from the right place.
 
 </details>
 

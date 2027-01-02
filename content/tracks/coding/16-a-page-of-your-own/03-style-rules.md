@@ -6,7 +6,7 @@ level: 2
 tags: [coding, web, css]
 track: coding
 unit: a-page-of-your-own
-prerequisites: [coding.a-page-of-your-own.links]
+prerequisites: [coding.a-page-of-your-own.links, coding.a-programmers-tools.the-browser-inspector, coding.a-page-of-your-own.tags]
 sims: [page-pad]
 sources:
   - { title: "MDN Web Docs, What is CSS?", url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS", license: "CC BY-SA 2.5, reference only", use: reference }
@@ -17,6 +17,20 @@ defaultView: learn
 > **After this lesson you can:**
 > - write a rule that changes how a tag looks
 > - find which part of a rule picks the tag and which part makes the change
+
+## From earlier lessons
+
+- From [Links: a way to another page](./02-links.md), unit 13: a link's words are for the reader, and its address decides where it really goes.
+- From [The browser's inspector](../12-a-programmers-tools/04-the-browser-inspector.md), unit 12: the inspector lists the style rules for a piece of the page.
+- From [Tags: naming the pieces of a page](./01-tags.md), unit 13: a tag says what a piece is.
+
+Which tag marks a paragraph?
+
+<details><summary>Answer</summary>
+
+The p tag.
+
+</details>
 
 ## Start here
 
@@ -84,6 +98,17 @@ Fill in the blanks.
 <details><summary>Answer</summary>
 
 `h1` and `:`.
+
+</details>
+
+## Say why
+
+Why does one rule change every paragraph at once? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A rule names a kind of tag.
+- It reaches every tag of that kind.
 
 </details>
 
