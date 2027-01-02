@@ -52,7 +52,7 @@ Now a harder one. A kilogram of iron and a kilogram of water are each given the 
 
 It feels right because heat is heat, and a thermometer reads every material the same way.
 
-But materials differ, a lot. The same heat that warms a kilogram of water by 1 °C warms a kilogram of iron by more than 9 °C.
+But materials differ, a lot. The same heat that warms a kilogram of water by 1 °C warms a kilogram of iron by more than 9 °C. A big part of the reason is that iron's atoms are heavy, so a kilogram of iron has far fewer atoms sharing the heat than a kilogram of water has.
 
 ## The idea
 
