@@ -157,6 +157,7 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Flip the sign](./flip-the-sign/index.html) | an inequality on a number line, and why multiplying by −1 flips it | [Inequalities](../tracks/math/06-expressions-and-equations/04-inequalities.md) |
 | [Strips that fit](./strips-that-fit/index.html) | dividing by a fraction as counting pieces | [Dividing fractions](../tracks/math/02-fractions/05-dividing-fractions.md) |
 | [Middle and spread](./spread/index.html) | median, quartiles, box plots, and what one extreme value does | [Spread, quartiles, and box plots](../tracks/math/09-data-and-chance/04-median-spread-and-box-plots.md) |
+| [Where the axis starts](./cut-axis/index.html) | two bars, and how their heights compare as the start of the axis moves | [Charts that tell the truth](../tracks/math/09-data-and-chance/02-charts.md) |
 | [Scatter and fit](./scatter-fit/index.html) | scatter plots, a line of fit, misses, and prediction | [Scatter plots and lines of fit](../tracks/math/09-data-and-chance/05-scatter-plots-and-lines-of-fit.md) |
 | [Park planner](./park-planner/index.html) | a park to plan to scale, price against a budget, and test a prediction on | [Build a park](../tracks/math/12-build-a-park/index.md) |
 | [Code breaker](./code-breaker/index.html) | breaking a shift code by sliding a chart of everyday English under the coded letters' counts, and a swapped-letter code by counts, small words, and doubles | [Break a code by counting letters](../tracks/security/06-underneath/05-breaking-a-code-by-counting.md) |
