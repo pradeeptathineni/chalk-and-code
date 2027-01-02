@@ -4,7 +4,7 @@
   const M = CatchModel;
   const { text, dot } = Draw;
   let game = M.start(), forever = true, fall = 5, step = 10, check = true, zero = true, keep = "change", miss = false;
-  let held = 0, until = 0, wait = 0, clock = 0, caught = 0, ran = "";
+  let held = 0, until = 0, wait = 0, clock = 0, caught = 0, ran = "", falling = true;
 
   const rules = (ui) => ({ fall: ui.has(1) ? fall : 0, check: ui.has(2) ? check : true, keep, miss: ui.has(4) && miss });
   // The drawing is the Scratch stage (480 by 360) with two arrow keys under it
@@ -21,6 +21,8 @@
   function green(ui) {
     const before = game.score;
     game = M.flag(game, ui.has(3) ? zero : true);
+    falling = true;
+    ui.rebuild();
     ran = ui.has(3) && before ? (zero ? "Green flag: score set back to 0." : `Green flag: nothing set the score, so it is still ${before}.`) : "";
     ui.say(ran || "Green flag clicked.");
     if (ui.step === 3 && !zero && before) ui.done();
@@ -41,6 +43,8 @@
       game = M.start();
       forever = true; fall = 5; step = 10; check = true; zero = true; keep = "change"; miss = false;
       held = 0; caught = 0;
+      // With reduced motion the apple waits to be asked
+      falling = !ui.calm;
       ui.say("Hold an arrow under the stage, or use your arrow keys.");
     },
     controls(ui) {
@@ -48,6 +52,7 @@
       ui.button("Green flag", () => green(ui), { key: "flag" });
       ui.button("Move in a forever loop", () => { forever = true; set("The loop asks about the key 30 times a second, so the bowl moves at once."); }, { on: forever, key: "forever" });
       ui.button("Move when key pressed", () => { forever = false; set("One move, a pause, then repeats. Hold an arrow and watch for the pause."); }, { on: !forever, key: "event" });
+      if (ui.calm && ui.has(1)) ui.button(falling ? "Stop the apple" : "Start the apple", () => { falling = !falling; set(falling ? "The apple falls." : "The apple waits."); }, { key: "fall" });
       if (ui.has(1)) SimKit.slider(ui.controls, { label: "Apple: change y by minus", min: 2, max: 12, step: 1, value: fall, digits: 0, onChange: (v) => { fall = v; ui.say(`From top to floor takes ${(340 / v / M.RATE).toFixed(1)} seconds.`); if (ui.step === 1) ui.done(); } });
       if (ui.has(1)) SimKit.slider(ui.controls, { label: "Bowl: change x by", min: 2, max: 20, step: 1, value: step, digits: 0, onChange: (v) => { step = v; ui.say(`The bowl crosses ${v * M.RATE} steps of the stage each second.`); } });
       if (ui.has(2)) ui.button("if touching Bowl", () => { check = !check; set(check ? "The touch check is back." : "Block removed. Nothing ever asks whether the apple is touching the bowl."); if (ui.step === 2 && !check) ui.done(); }, { on: check, key: "check" });
@@ -77,7 +82,7 @@
       while (ui.acc >= 1 / M.RATE) {
         ui.acc -= 1 / M.RATE;
         if (forever && held) game = M.move(game, held * step);
-        if (!ui.has(1)) continue;
+        if (!ui.has(1) || !falling) continue;
         const was = game;
         game = M.tick(game, rules(ui));
         if (!check && ui.has(2) && M.touching(game) && !M.touching(was)) ui.say("The apple passed through the bowl. Nothing asked about touching.");
