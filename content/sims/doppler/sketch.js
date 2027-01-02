@@ -3,7 +3,7 @@
 // Sliders set the source's speed and the pitch it sends. The readouts give the pitch heard straight ahead, straight
 // behind, and by the listener at this moment. A checkbox plays what the listener hears.
 // The source sets off as the page opens. For pictures: ?speed=170&pitch=400&at=3.4 (the moment to show, in seconds; time then stands still).
-// Every number comes from model.js. Nothing needs dragging.
+// Every number comes from model.js. The source and the listener can be dragged.
 
 const W = 540;
 const H = 330;
@@ -18,12 +18,21 @@ let going = true; // the source sets off as the page opens; the sound stays off 
 let frozen = false;
 let readouts, goBtn, soundBox;
 let audio, tone, volume;
+let legs = null; // the run so far, once the source has been steered in flight
+const heardAt = () => (legs ? M.legHeard(set, legs, clock) : M.heard(set, clock));
+const placeAt = () => (legs ? M.legAt(legs, clock).x : M.sourceAt(set, clock));
+// From this moment the source is at x and moving at v
+function steer(x, v) {
+  if (!legs) legs = [{ t: 0, x: set.speed ? M.PATH.from : M.PATH.parked, v: set.speed }];
+  legs = legs.filter((l) => l.t < clock);
+  legs.push({ t: clock, x, v });
+}
 const sliders = {};
 const hz = (n) => `${Math.round(n)} Hz`;
 
 // What the listener hears now, in words
 function heardNow() {
-  const pitches = M.heard(set, clock);
+  const pitches = heardAt();
   if (pitches.length === 2) return `two sounds at once: ${hz(pitches[0])} and ${hz(pitches[1])}`;
   if (pitches.length === 1) return hz(pitches[0]);
   if (set.speed >= M.SOUND && clock > 0 && M.sourceAt(set, clock) < M.PATH.to) return "nothing yet: the source is ahead of its own sound";
@@ -32,7 +41,7 @@ function heardNow() {
 // The tone follows what the listener hears, and falls silent when nothing arrives
 function sing() {
   if (!tone) return;
-  const [pitch] = M.heard(set, clock);
+  const [pitch] = heardAt();
   const on = going && soundBox.value() && pitch;
   if (pitch) tone.frequency.setTargetAtTime(Math.min(pitch, 4000), audio.currentTime, 0.02);
   volume.gain.setTargetAtTime(on ? 0.06 : 0, audio.currentTime, 0.03);
@@ -63,6 +72,7 @@ function refresh() {
 }
 function again() {
   clock = 0;
+  legs = null;
   refresh();
 }
 
@@ -82,7 +92,7 @@ new p5((p) => {
     p.textFont("Helvetica");
     p.frameRate(30);
     document.getElementById("hint").textContent =
-      "A source of sound crosses from left to right, sending out waves. A listener stands beside its path. Each ring drawn stands for 80 waves. What does the listener hear as it passes?";
+      "A source of sound crosses from left to right, sending out waves. A listener stands beside its path. Each ring drawn stands for 80 waves. What does the listener hear as it passes? Drag the dot or the square, or change the speed while it flies.";
     document.getElementById("title").textContent = "A moving source of sound";
 
     readouts = SimKit.readouts(document.getElementById("readouts"), {
@@ -96,7 +106,12 @@ new p5((p) => {
       set[k] = v;
       again();
     };
-    sliders.speed = SimKit.slider(controls, { label: "Source speed", min: 0, max: 400, step: 10, value: set.speed, digits: 0, unit: "m/s", onChange: change("speed") });
+    sliders.speed = SimKit.slider(controls, { label: "Source speed", min: 0, max: 400, step: 10, value: set.speed, digits: 0, unit: "m/s", onChange: (v) => {
+      // In flight the source carries on from where it is, at the new speed
+      if (clock > 0) steer(placeAt(), v);
+      set.speed = v;
+      refresh();
+    } });
     sliders.pitch = SimKit.slider(controls, { label: "Pitch sent", min: 200, max: 800, step: 10, value: set.pitch, digits: 0, unit: "Hz", onChange: change("pitch") });
     soundBox = SimKit.checkbox(controls, {
       label: "Play what the listener hears",
@@ -118,6 +133,36 @@ new p5((p) => {
     });
     SimKit.button(buttons, { label: "From the start", onClick: again });
 
+    // Take hold of the source or the listener
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    let last = null;
+    const grabbed = (e) => {
+      const [x, y] = at(e);
+      if (Math.hypot(x - M.LISTENER.x * SCALE, y - PATH_Y - M.LISTENER.off * SCALE) < 30) return "listener";
+      return Math.hypot(x - placeAt() * SCALE, y - PATH_Y) < 30 ? "source" : null;
+    };
+    const move = (e) => {
+      const [x, y] = at(e);
+      if (held === "listener") {
+        M.LISTENER.x = Math.round(Math.max(20, Math.min(W * 2 - 20, x / SCALE)));
+        M.LISTENER.off = Math.round(Math.max(20, Math.min((AIR - PATH_Y - 14) / SCALE, (y - PATH_Y) / SCALE)));
+      } else {
+        const to = Math.max(M.PATH.from, Math.min(M.PATH.to - 1, x / SCALE)), now = performance.now();
+        const v = last ? Math.max(-300, Math.min(300, (to - last.x) / Math.max(0.03, (now - last.now) / 1000))) : 0;
+        steer(to, v);
+        last = { x: to, now };
+      }
+      refresh();
+    };
+    // Let go, and the source carries on at the slider's speed
+    const release = () => { if (last) steer(last.x, set.speed); last = null; };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { if (held === null) return; held = null; release(); });
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
     const asked = new URLSearchParams(window.location.search);
     for (const k of ["speed", "pitch"]) {
       if (asked.has(k)) set[k] = Number(asked.get(k));
@@ -142,7 +187,7 @@ new p5((p) => {
     if (going && !frozen) {
       clock += Math.min(p.deltaTime / 1000, 0.1);
       // Once the source has stopped and its last ring has left the picture, it sets off again
-      if (clock > M.crossing(set) + 2.5) clock = 0;
+      if (clock > (legs ? M.legEnd(legs) : M.crossing(set)) + 2.5) [clock, legs] = [0, null];
       sing();
       refresh();
     }
@@ -159,23 +204,23 @@ new p5((p) => {
     p.noFill();
     p.strokeWeight(1.5);
     p.stroke(SimKit.fade(p, Chalk.chalk, 170));
-    for (const ring of M.rings(set, clock)) {
+    for (const ring of legs ? M.legRings(set, legs, clock) : M.rings(set, clock)) {
       if (ring.reach * SCALE > 900 || ring.reach <= 0) continue;
       p.circle(ring.x * SCALE, PATH_Y, ring.reach * SCALE * 2);
     }
     // The listener: a square. It lights while sound is arriving
-    const hears = M.heard(set, clock).length > 0;
+    const hears = heardAt().length > 0;
     const [lx, ly] = [M.LISTENER.x * SCALE, PATH_Y + M.LISTENER.off * SCALE];
     p.stroke(Chalk.blue);
     p.strokeWeight(2.5);
     p.fill(hears ? Chalk.blue : Chalk.board);
     p.rect(lx - 9, ly - 9, 18, 18, 2);
     // The source: a dot, with an arrowhead the way it is going
-    const sx = M.sourceAt(set, clock) * SCALE;
+    const sx = placeAt() * SCALE;
     p.noStroke();
     p.fill(Chalk.yellow);
     p.circle(sx, PATH_Y, 16);
-    if (set.speed && clock < M.crossing(set)) p.triangle(sx + 24, PATH_Y, sx + 13, PATH_Y - 7, sx + 13, PATH_Y + 7);
+    if (set.speed && clock < (legs ? M.legEnd(legs) : M.crossing(set))) p.triangle(sx + 24, PATH_Y, sx + 13, PATH_Y - 7, sx + 13, PATH_Y + 7);
     // The words sit under the air, where no ring covers them
     p.noStroke();
     p.fill(Chalk.board);

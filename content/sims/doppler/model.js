@@ -64,7 +64,41 @@ function dopplerModel() {
     return pitches.sort((a, b) => b - a);
   }
 
-  return { SOUND, WAVES, PATH, LISTENER, START, ahead, behind, waveAhead, waveBehind, crossing, sourceAt, gap, rings, heard };
+  // A run that was steered in flight is a list of legs: from time t the source was at x, moving at v (v may be backward)
+  function legAt(legs, s) {
+    let leg = legs[0];
+    for (const l of legs) if (l.t <= s) leg = l;
+    return { x: Math.max(PATH.from, Math.min(PATH.to, leg.x + leg.v * (s - leg.t))), v: leg.v };
+  }
+  // The moment the steered source reaches the end of its path and stops sending
+  function legEnd(legs) {
+    for (let i = 0; i < legs.length; i++) {
+      const leg = legs[i], next = i + 1 < legs.length ? legs[i + 1].t : Infinity;
+      if (leg.v > 0 && leg.t + (PATH.to - leg.x) / leg.v <= next) return leg.t + Math.max(0, PATH.to - leg.x) / leg.v;
+    }
+    return Infinity;
+  }
+  function legRings(set, legs, seconds) {
+    const out = [], last = Math.min(seconds, legEnd(legs));
+    for (let k = 0; k * gap(set) <= last + 1e-9; k++) out.push({ x: legAt(legs, k * gap(set)).x, reach: SOUND * (seconds - k * gap(set)) });
+    return out;
+  }
+  // No formula here: look for every moment the sound that left then is just arriving now
+  function legHeard(set, legs, seconds) {
+    const last = Math.min(seconds, legEnd(legs)), pitches = [];
+    const early = (s) => Math.hypot(LISTENER.x - legAt(legs, s).x, LISTENER.off) - SOUND * (seconds - s);
+    for (let a = 0; a < last; a += 0.01) {
+      let lo = a, hi = Math.min(last, a + 0.01);
+      const sign = early(lo) < 0;
+      if (sign === early(hi) < 0) continue;
+      for (let n = 0; n < 30; n++) { const mid = (lo + hi) / 2; if (early(mid) < 0 === sign) lo = mid; else hi = mid; }
+      const source = legAt(legs, lo), toward = (LISTENER.x - source.x) / Math.hypot(LISTENER.x - source.x, LISTENER.off);
+      pitches.push(set.pitch / Math.abs(1 - (source.v / SOUND) * toward));
+    }
+    return pitches.sort((a, b) => b - a);
+  }
+
+  return { legAt, legEnd, legRings, legHeard, SOUND, WAVES, PATH, LISTENER, START, ahead, behind, waveAhead, waveBehind, crossing, sourceAt, gap, rings, heard };
 }
 
 // One name for the page and for the test
