@@ -39,6 +39,15 @@ function build() {
         const next = inputs[`${c}${r + step}`];
         if (step && next) { e.preventDefault(); next.focus(); }
       });
+      // While a formula is waiting for a cell, tapping one writes its name in
+      input.addEventListener("pointerdown", (e) => {
+        const at = document.activeElement, editing = at === bar ? chosen : Object.keys(inputs).find((key) => inputs[key] === at);
+        if (!editing || editing === name || !/^=.*[=+\-*/(:,]\s*$|^=\s*$/.test(at.value)) return;
+        e.preventDefault();
+        at.value += name;
+        cells[editing] = bar.value = at.value;
+        refresh(at === bar ? undefined : editing);
+      });
       inputs[name] = input;
       row.insertCell().append(input);
     }
@@ -54,12 +63,34 @@ function refresh(typing) {
     if (name !== typing && document.activeElement !== input) input.value = S.show(result);
     input.className = [("error" in result) ? "problem" : raw.startsWith("=") ? "formula" : "text" in result ? "words" : "", reads.has(name) ? "read" : ""].join(" ").trim();
   }
+  chart(values);
   document.getElementById("name").textContent = chosen;
   if (document.activeElement !== bar) bar.value = cells[chosen] ?? "";
   const result = values[chosen];
   if ("error" in result) say(`${chosen} can't be worked out: it ${result.error}.`);
   else if ((cells[chosen] ?? "").startsWith("=")) say(`${chosen} holds the formula ${cells[chosen]} and shows ${S.show(result)}. The cells it reads are shaded.`);
   else if (typing) say("");
+}
+
+// The numbers in the chosen cell's column, as bars from zero
+function chart(values) {
+  const col = chosen[0], box = document.getElementById("chart");
+  const found = [];
+  for (let r = 1; r <= S.ROWS; r++) {
+    const v = values[`${col}${r}`];
+    if ((cells[`${col}${r}`] ?? "").trim() && typeof v?.value === "number") found.push([r, v.value]);
+  }
+  box.hidden = found.length < 2;
+  if (box.hidden) return;
+  const most = Math.max(...found.map(([, v]) => Math.abs(v))) || 1;
+  box.setAttribute("aria-label", `Bars for column ${col}: ${found.map(([r, v]) => `row ${r}, ${v}`).join("; ")}`);
+  box.replaceChildren(Object.assign(document.createElement("b"), { textContent: `Column ${col}` }), ...found.map(([r, v]) => {
+    const row = document.createElement("div"), bar = document.createElement("i");
+    bar.style.width = `${(Math.abs(v) / most) * 70}%`;
+    if (v < 0) bar.className = "below";
+    row.append(Object.assign(document.createElement("span"), { textContent: r }), bar, Object.assign(document.createElement("span"), { textContent: Number(v.toFixed(2)) }));
+    return row;
+  }));
 }
 
 function load(key) {
