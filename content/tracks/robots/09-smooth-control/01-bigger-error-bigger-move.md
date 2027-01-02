@@ -6,7 +6,7 @@ level: 3
 tags: [robots, python, control, sensors]
 track: robots
 unit: smooth-control
-prerequisites: [robots.sensing-the-world.stop-before-the-wall, robots.decide.if-and-else, robots.measure.keep-a-log]
+prerequisites: [robots.sensing-the-world.stop-before-the-wall, robots.measure.keep-a-log, physics.pushes-and-pulls.force-mass-acceleration]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -21,15 +21,43 @@ estimatedMinutes: 40
 > - write a loop where the speed shrinks as the robot nears its target
 > - read a chart of the error and tell a gain that is too small from one that is too big
 
+## From earlier lessons
+
+- From [Force, mass and acceleration](../../physics/02-pushes-and-pulls/03-force-mass-acceleration.md), unit 3 of Physics: net force = mass × acceleration, so more mass needs more force to change speed just as quickly.
+- From [Stop before the wall](../04-sensing-the-world/02-stop-before-the-wall.md), unit 4: a while loop checks its test before every pass, and stops when the test is false.
+- From [Keep a log](../07-measure/02-keep-a-log.md), unit 7: on the yard's front sensor, each centimeter closer to the wall adds about 116 to the reading.
+
+Before you go on: two carts roll at the same speed and get the same braking force. One has twice the mass. Which stops sooner?
+
+<details><summary>Answer</summary>
+
+The lighter one. With the same force, twice the mass slows half as quickly. If that was new, open the first lesson above, then come back.
+
+</details>
+
 ## Start here
 
 You carry a full bowl of soup to the table. Do you walk at full speed and stop dead at the chair? Or do you slow down over the last few steps? Now think about a robot with real weight. When its program says `stop()`, what do its wheels do for the next half second?
 
 ## The common wrong idea
 
-"To stop at the right place, check the sensor often enough and call `stop()` at the right moment." It feels right because that is how [Stop before the wall](../04-sensing-the-world/02-stop-before-the-wall.md) worked. That robot was light. A heavy robot keeps rolling after `stop()`, so the moment the sensor says "here" is already too late. Checking more often does not help. The robot has to arrive slowly.
+"To stop at the right place, check the sensor often enough and call `stop()` at the right moment." It feels right because that is how [Stop before the wall](../04-sensing-the-world/02-stop-before-the-wall.md) worked. That robot was light. A heavy robot keeps rolling after `stop()`, so the moment the sensor says "here" is already too late. Checking more often does not help. Calling `stop()` early by just the right amount would work for one speed and one load. Arriving slowly works without knowing either.
 
 ## The idea
+
+### Why a heavy robot keeps rolling
+
+Calling `stop()` does not stop anything by itself. A force has to slow the robot, and force = mass × acceleration. A motor's push is limited, so the more mass, the slower the speed changes, and the farther the robot travels meanwhile.
+
+The yard uses a simple model of this, and its heavy robot rolls on by about **speed × 0.6 seconds** after `stop()`.
+
+Predict: it drives at speed 0.5, which is 10 cm each second, and stops right at the target. How far past does it end up?
+
+<details><summary>Answer</summary>
+
+About 10 × 0.6 = 6 cm.
+
+</details>
 
 Give the robot a **target**: the sensor reading it should end on. The **error** is how far the reading is from the target.
 
@@ -90,7 +118,19 @@ Follow three moments in one run.
 
 The line `max(-1, min(1, speed))` is a **limit**. `min(1, speed)` keeps the speed from going above 1, and `max(-1, ...)` keeps it from going below $-1$.
 
-Now the gain. In the yard, three gains give three different runs.
+### What a gain asks for, in cm
+
+The sensor adds about 116 for each centimeter, and speed 1 is 20 cm each second. So with a gain of 0.0003, each centimeter left asks for 116 × 0.0003 × 20 ≈ 0.7 cm each second. With 10 cm to go, about 7 cm each second.
+
+Predict from that before you run: which gain overshoots badly, 0.0001 or 0.003? How far from the target is the robot when a gain of 0.003 first eases off full speed?
+
+<details><summary>Answer</summary>
+
+0.003. Full speed lasts until the error times 0.003 drops below 1, an error of about 333, which is under 3 cm. A heavy robot doing 20 cm each second cannot stop in that. A gain of 0.0001 asks for only 2.3 cm each second at 10 cm out, so it crawls.
+
+</details>
+
+Now check the prediction. In the yard, three gains give three different runs.
 
 | Gain | What happens | The chart |
 |---|---|---|
@@ -117,6 +157,26 @@ The error is $4000 - 3200 = 800$. The speed is $800 \times 0.0005 = 0.4$, forwar
 
 </details>
 
+A case you haven't seen: you load the robot until it rolls on by speed × 1.2 seconds. With the same gain, what changes, and which way would you move the gain?
+
+<details><summary>Answer</summary>
+
+It rolls twice as far from any speed, so it overshoots more. Lower the gain, so it is going more slowly when it gets close.
+
+</details>
+
+## Say why
+
+Why does slowing down near the target work for a heavy robot when calling `stop()` at the target does not? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Stopping takes a force, and with more mass the same force changes the speed more slowly, so the robot rolls on.
+- It rolls farther the faster it is going.
+- A speed in proportion to the error is already small near the target, so there is little rolling left to do. Too big a gain keeps the speed high until it is too late.
+
+</details>
+
 ## Practice
 
 1. With `target = 6000` and `gain = 0.0003`, what speed does a reading of 4000 give?
@@ -139,7 +199,7 @@ The error is $6000 - 6400 = -400$. The speed is $-0.12$, so the robot backs up s
 
 <details><summary>Answer</summary>
 
-0.001 swings across zero about twice and 0.003 several times. A smaller gain reacts less sharply near the target, so each overshoot is smaller and dies out sooner.
+0.001 swings across zero fewer times than 0.003. A smaller gain reacts less sharply near the target, so each overshoot is smaller and dies out sooner.
 
 </details>
 

@@ -81,20 +81,28 @@ Some sentences have a blank in them. "$x + 2 = 5$" is true if $x$ is 3 and false
 | true | false |
 | false | true |
 
-In these circuits, **1** stands for true and **0** stands for false. For "The door is closed," set the **input**, the value you feed into a circuit, to 1 when the door is closed and 0 otherwise.
+In a circuit, **1** stands for true and **0** stands for false. For "The door is closed," set the **input**, the value you feed into a circuit, to 1 when the door is closed and 0 otherwise.
 
 ## Play with it
 
-You'll make a wire that says true or false, and then flip it. You need a browser and the free tool [CircuitVerse](https://circuitverse.org). Open its simulator (the "Launch Simulator" button). You don't need an account.
+Sort these six. Decide each one before you open the answer, and say what would settle it.
 
-1. Pick the statement "The door is closed." Write it on paper. You'll use the wire to stand for it.
-2. In the left panel, choose **Input** and click the canvas to place it. Choose **Output** and place it to the right.
-3. Drag from the small dot on the Input to the dot on the Output. That draws a wire between them.
-4. Click the Input. It switches between 0 and 1. The Output shows the same number. Say what each number means: 1 means "The door is closed" is true, and 0 means it's false.
-5. Delete the wire (click it, then press Delete). Place a **NOT** gate from **Gates** between the Input and Output. Wire the Input to the gate and the gate to the Output. Set the Input to 1. What does the Output show?
-6. The Output stands for "The door is not closed." It should read 0. Switch the Input to 0 and check the other row of the table.
+1. The number of people living on your street is even.
+2. Wear a coat.
+3. Pizza tastes better than soup.
+4. There is a coin under the bed.
+5. Are you ready?
+6. 40 + 2 = 43.
 
-If you'd rather not use the tool, flip a coin 10 times and call heads 1 and tails 0. Write each result as "The coin landed heads: true" or "false."
+<details><summary>Answer</summary>
+
+Statements: 1, 4, and 6. Counting would settle 1, looking would settle 4, and adding settles 6, which is false. You don't know 1 or 4 yet, and they are statements all the same. 2 is a command, 3 is a matter of taste, and 5 is a question: nothing anyone could check would make them true or false.
+
+</details>
+
+Now put "not" in each statement you found. Predict its truth value from the old one before you check: "40 + 2 is not 43" has to be true, because "40 + 2 = 43" is false.
+
+Then make two sentences of your own: one that nobody knows the answer to but that is still a statement, and one that sounds like a fact but is a matter of taste.
 
 ## Worked example
 
@@ -137,6 +145,18 @@ D. Seventeen is a scary number.
 1. A and C are statements. B is a command. D is an opinion.
 2. A is true because the only positive factors of 17 are 1 and 17. C is false because 17 + 4 is 21.
 3. "Seventeen plus four is not 22." It's true, because C was false and "not" flips it.
+
+</details>
+
+## Say why
+
+"There is a coin under the bed" is a statement before anyone looks. "Pizza tastes better than soup" is not, even after everyone has tasted both. Why? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A statement is true or false, never both.
+- The coin is there or it isn't, whether or not you know. Looking only tells you which.
+- For the pizza there is nothing to find out: the answer changes with who is judging.
 
 </details>
 

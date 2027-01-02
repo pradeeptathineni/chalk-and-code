@@ -55,7 +55,7 @@ A memory is those lockers. What stands in for the slip, the key and the peering 
 
 "The address tells the data where to go, so the data travels only to the row it is meant for."
 
-It is a natural picture: a letter goes to one house. In the circuit, the bus wire runs to the input of every row, all the time. Every row sees every byte.
+It is a natural picture: a letter goes to one house. In the circuit, the data wire, which the bench calls **Bus**, runs to the input of every row, all the time. Every row sees every byte.
 
 What goes to one row only is the permission to take it. The address steers the In signal, never the data.
 

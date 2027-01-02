@@ -6,7 +6,7 @@ level: 3
 tags: [robots, engineering, gears, ratio]
 track: robots
 unit: motors-and-power
-prerequisites: [robots.measure.keep-a-log]
+prerequisites: [robots.measure.keep-a-log, physics.energy.levers, physics.energy.work-and-power]
 sims: [robot-bench]
 sources: []
 audience: ["grades 6–8"]
@@ -18,6 +18,20 @@ estimatedMinutes: 45
 > - find a gear ratio by counting teeth
 > - work out a wheel's top speed and its most push from the ratio
 > - predict a wheel's speed against a drag, and choose the gearing that is fastest there
+
+## From earlier lessons
+
+- From [Levers and simple machines](../../physics/03-energy/03-levers.md), unit 6 of Physics: force times distance from the pivot decides it, and a smaller push has to travel farther.
+- From [Work and power](../../physics/03-energy/04-work-and-power.md), unit 6 of Physics: work is force times distance along the force, and power is how fast work is done.
+- From [Keep a log](../07-measure/02-keep-a-log.md), unit 7: a log keeps what happened, so you can look at all of it afterward.
+
+Before you go on: you push a box with 2 N and it moves 10 cm each second. How much work do you do in a second?
+
+<details><summary>Answer</summary>
+
+2 N × 0.1 m = 0.2 joules each second, which is a power of 0.2 watts. If that was new, open the second lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -68,13 +82,36 @@ Here are the three gearings of the rescue robot, which you will choose between i
 | Balanced | 12, 36 | 3 to 1 | 20 cm/s | 0.6 N |
 | Strong | 12, 60 | 5 to 1 | 12 cm/s | 1.0 N |
 
-Multiply top speed by most push in each row: 30 × 0.4, 20 × 0.6, 12 × 1.0. Every row gives 12. That is the price list. Gears can move the motor's effort toward speed or toward push, and they cannot make more of it.
+Multiply top speed by most push in each row: 30 × 0.4, 20 × 0.6, 12 × 1.0. Every row gives 12 (newtons × cm each second).
+
+It has to. The gears multiply the push by the ratio and divide the speed by it, so the ratio cancels. Push × speed is work each second, which is **power**. Gears can trade speed for push, and they cannot make more power.
+
+The 12 is not a power the robot ever delivers: at top speed it pushes nothing, and at its most push it isn't moving. We come to what it does deliver next.
 
 ### Speed against a drag
 
 Top speed is the speed with nothing to push. Most push is the push with no speed at all, when the wheel is held still. That state is called a **stall**. Real driving is in between, and a motor slows in step with how hard it has to push:
 
 **Speed = top speed × (1 − drag ÷ most push)**
+
+This is a fact about the motor, found by measuring it. Measure before you trust it: on the bench, set Balanced, slide the drag to 0, 0.15, 0.3, 0.45, and 0.6 N, and write down **Speed now** each time. Plot them. The points fall on a straight line from 20 cm/s down to 0.
+
+The power the wheel delivers is the drag it is working against × its speed:
+
+| Drag (N) | 0 | 0.15 | 0.3 | 0.45 | 0.6 |
+|---|---|---|---|---|---|
+| Speed (cm/s) | 20 | 15 | 10 | 5 | 0 |
+| Drag × speed | 0 | 2.25 | 3 | 2.25 | 0 |
+
+Predict before you read on: why is drag × speed zero at both ends?
+
+<details><summary>Answer</summary>
+
+With no drag there is nothing to work against. At a stall nothing moves. In between both are more than zero, and the product is largest halfway.
+
+</details>
+
+So a gearing delivers the most power against a drag of half its most push.
 
 On smooth floor the drag is small and every gearing runs near its top speed, so Fast wins. Now put 0.38 N of drag on the wheel, about what rough gravel does:
 
@@ -84,7 +121,7 @@ On smooth floor the drag is small and every gearing runs near its top speed, so 
 | Balanced | 0.6 N | 1 − 0.38 ÷ 0.6 = 0.37 | 0.37 × 20 = 7.3 cm/s |
 | Strong | 1.0 N | 1 − 0.38 ÷ 1.0 = 0.62 | 0.62 × 12 = 7.4 cm/s |
 
-The order has turned over. The fast robot is nearly stalled and crawls, and the strong robot, the slowest on the floor, is now the quickest of the three.
+(Each speed is worked out before the share is rounded.) The order has turned over. The fast robot is nearly stalled and crawls, and the strong robot, the slowest on the floor, is now the quickest of the three.
 
 The robot yard uses a simpler picture of the same thing. On its gravel the fast robot keeps 5 in 100 of its speed, the balanced robot a quarter, and the strong robot all of it. The bench's numbers for Balanced and Strong differ from those, because the bench works the drag out and the yard uses three fixed shares. Both agree on what matters for a design: the order, and the fast robot's crawl.
 
@@ -119,7 +156,7 @@ A robot must cross a rug that drags on the wheel with 0.3 N. Which of the three 
 - Balanced: 0.5 × 20 = 10 cm/s
 - Strong: 0.7 × 12 = 8.4 cm/s
 
-Balanced wins. Look at what is special about it: the drag, 0.3 N, is exactly half of its most push, 0.6 N. That is a pattern worth knowing. A gearing is at its best against a drag of about half its most push. Gear lower than that and you give away speed you did not need to. Gear higher and the drag eats most of your speed.
+Balanced wins. Look at what is special about it: the drag, 0.3 N, is exactly half of its most push, 0.6 N. That is a pattern worth knowing. A gearing is at its best against a drag of about half its most push. Use a bigger ratio than that and you give away speed you did not need to. Use a smaller one and the drag eats most of your speed.
 
 ## Your turn (faded example)
 
@@ -134,7 +171,27 @@ Fastest: ____
 
 <details><summary>Answer</summary>
 
-Fast: 0.5, then 0.5 × 30 = 15 cm/s. Balanced: 0.67, then 0.67 × 20 = 13.3 cm/s. Strong: 0.8, then 0.8 × 12 = 9.6 cm/s. Fast is the fastest, and 0.2 N is half of its most push, as the pattern says.
+Fast: 0.5, then 0.5 × 30 = 15 cm/s. Balanced: about 0.67 (two thirds), and two thirds of 20 is 13.3 cm/s. Strong: 0.8, then 0.8 × 12 = 9.6 cm/s. Fast is the fastest, and 0.2 N is half of its most push, as the pattern says.
+
+</details>
+
+A case you haven't seen: a new gearing has a 12-tooth motor gear and a 48-tooth wheel gear. What drag does it suit best, and how fast does it go there?
+
+<details><summary>Answer</summary>
+
+The ratio is 4, so the most push is 4 × 0.2 = 0.8 N and the top speed is 3 ÷ 4 × 20 = 15 cm/s. It suits a drag of 0.4 N, where it keeps half its top speed: 7.5 cm/s.
+
+</details>
+
+## Say why
+
+Why can a gear give more push but not more speed at the same time, and why does each gearing have a drag it suits best? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The gears multiply the push by the ratio and divide the speed by it, so push × speed, the power, is not raised.
+- A motor slows as it pushes harder, so drag × speed is zero with no drag and zero at a stall.
+- It peaks in between, at half the most push. A different ratio moves the most push, and so moves that best drag.
 
 </details>
 

@@ -3157,7 +3157,7 @@
       "levelName": "Accelerating",
       "track": "logic-and-circuits",
       "unit": "taking-away",
-      "summary": "Read four bits as a number that can be negative, and make the opposite of any number by flipping its bits and adding one.",
+      "summary": "Read four bits as a number that can be negative, and make the opposite of a number by flipping its bits and adding one.",
       "href": "tracks/logic-and-circuits/08-taking-away/01-numbers-below-zero"
     },
     {
@@ -7282,6 +7282,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.events-and-games.when-something-happens",
+      "target": "coding.events-and-games.first-game",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.loops-and-patterns.repeat-blocks",
+      "target": "coding.events-and-games.first-game",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.events-and-games.first-game",
       "target": "sim.catch-game",
       "type": "uses-sim"
@@ -7373,6 +7383,11 @@
     },
     {
       "source": "coding.decisions-and-variables.keeping-score",
+      "target": "coding.decisions-and-variables.rules-that-remember",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.decisions-and-variables.if-and-else",
       "target": "coding.decisions-and-variables.rules-that-remember",
       "type": "prerequisite"
     },
@@ -7667,6 +7682,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "physics.motion.speeding-up",
+      "target": "coding.making-things-move.bouncing-ball",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.making-things-move.bouncing-ball",
       "target": "sim.bouncing-ball",
       "type": "uses-sim"
@@ -7683,6 +7703,11 @@
     },
     {
       "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.lists-and-text.lists",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.variables",
       "target": "coding.lists-and-text.lists",
       "type": "prerequisite"
     },
@@ -8107,6 +8132,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.drawing-and-games.keys-collisions-score",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.pythagorean-theorem",
+      "target": "coding.drawing-and-games.keys-collisions-score",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.drawing-and-games.keys-collisions-score",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -8272,7 +8307,7 @@
       "type": "part-of"
     },
     {
-      "source": "coding.a-programmers-tools.ai-assistants",
+      "source": "math.graphs-and-functions.the-coordinate-plane",
       "target": "coding.a-programmers-tools.learning-from-examples",
       "type": "prerequisite"
     },
@@ -12282,7 +12317,17 @@
       "type": "part-of"
     },
     {
-      "source": "logic-and-circuits.remembering.sr-latch",
+      "source": "electricity.making-a-circuit.a-complete-loop",
+      "target": "logic-and-circuits.gates-from-transistors.transistor-as-a-switch",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.water-pipe-picture",
+      "target": "logic-and-circuits.gates-from-transistors.transistor-as-a-switch",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.parts-with-personality.inside-a-diode",
       "target": "logic-and-circuits.gates-from-transistors.transistor-as-a-switch",
       "type": "prerequisite"
     },
@@ -12617,6 +12662,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.choosing.multiplexer",
+      "target": "logic-and-circuits.keeping-time.counter",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.a-machine-that-adds.four-bit-adder",
+      "target": "logic-and-circuits.keeping-time.counter",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.keeping-time.counter",
       "target": "sim.logic-parts",
       "type": "uses-sim"
@@ -12782,6 +12837,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.gates-from-transistors.making-not",
+      "target": "logic-and-circuits.the-bus.one-sender",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.the-bus.one-sender",
       "target": "sim.logic-parts",
       "type": "uses-sim"
@@ -12878,6 +12938,16 @@
     },
     {
       "source": "logic-and-circuits.the-machine.instructions-are-numbers",
+      "target": "logic-and-circuits.the-machine.steps-and-control-signals",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.fetch",
+      "target": "logic-and-circuits.the-machine.steps-and-control-signals",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-bus.one-sender",
       "target": "logic-and-circuits.the-machine.steps-and-control-signals",
       "type": "prerequisite"
     },
@@ -16217,6 +16287,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.geometry.circles-and-pi",
+      "target": "robots.driving.turning-and-squares",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.loops-and-patterns.drawing-shapes",
+      "target": "robots.driving.turning-and-squares",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.driving.turning-and-squares",
       "target": "sim.robot-yard",
       "type": "uses-sim"
@@ -16722,6 +16802,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "physics.energy.levers",
+      "target": "robots.motors-and-power.motors-and-gears",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.work-and-power",
+      "target": "robots.motors-and-power.motors-and-gears",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.motors-and-power.motors-and-gears",
       "target": "sim.robot-bench",
       "type": "uses-sim"
@@ -16772,12 +16862,12 @@
       "type": "prerequisite"
     },
     {
-      "source": "robots.decide.if-and-else",
+      "source": "robots.measure.keep-a-log",
       "target": "robots.smooth-control.bigger-error-bigger-move",
       "type": "prerequisite"
     },
     {
-      "source": "robots.measure.keep-a-log",
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
       "target": "robots.smooth-control.bigger-error-bigger-move",
       "type": "prerequisite"
     },

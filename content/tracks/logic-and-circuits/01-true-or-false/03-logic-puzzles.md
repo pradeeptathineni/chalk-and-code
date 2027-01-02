@@ -11,7 +11,6 @@ sims: [knights]
 sources:
   - { title: "Wikipedia, Knights and Knaves", url: "https://en.wikipedia.org/wiki/Knights_and_Knaves", license: "CC-BY-SA-4.0", use: reference }
   - { title: "OpenStax Contemporary Mathematics, Chapter 3 (Logic)", url: "https://openstax.org/books/contemporary-mathematics/pages/3-introduction", license: "CC-BY-NC-SA-4.0", use: reference }
-  - { title: "CircuitVerse (browser circuit simulator)", url: "https://circuitverse.org", license: "MIT", use: reference }
 audience: ["grades 6–8"]
 defaultView: learn
 estimatedMinutes: 40
@@ -22,6 +21,18 @@ estimatedMinutes: 40
 > - tell whether a statement fits a knight or a knave
 > - use AND, OR, and NOT to check what someone said
 > - explain why trying every case finds every solution
+
+## From earlier lessons
+
+- From [Mixing AND, OR, and NOT](./02b-mixing-and-or-not.md), unit 1: inside the parentheses first, one column at a time.
+
+Before you go on: A is true and B is false. What is (NOT A) OR (NOT B)?
+
+<details><summary>Answer</summary>
+
+True. NOT A is false and NOT B is true, and OR needs only one of them.
+
+</details>
 
 ## Start here
 
@@ -62,9 +73,27 @@ For a puzzle like this, you don't have to guess. You can **try every case** and 
 
 Think of it as a truth table with one more column, "Fits?" Since you listed every case, you can't miss a solution.
 
-The tools are the ones from the last lesson. "We are both knaves" is (NOT A) AND (NOT B), where A means "Ann is a knight" and B means "Ben is a knight." "At least one of us is a knave" is (NOT A) OR (NOT B).
+The tools are the ones you recalled. "We are both knaves" is (NOT A) AND (NOT B), where A means "Ann is a knight" and B means "Ben is a knight." "At least one of us is a knave" is (NOT A) OR (NOT B).
 
-The same method works on other puzzles. If three kids each make a claim and exactly one claim is true, try each possible culprit and count the true claims.
+### The missing cookie
+
+The same method works when the rule is different. One of Amy, Ben, and Cal ate the cookie. Amy says "Cal ate it." Ben says "I didn't eat it." Cal says "Amy is lying." Exactly one of the three statements is true.
+
+There are three cases, one for each eater. The rule for a case to fit: it makes exactly one statement true.
+
+Predict who it was. Then fill in the three cases and count the true statements in each.
+
+<details><summary>Answer</summary>
+
+| Eater | "Cal ate it" | "I didn't eat it" | "Amy is lying" | True ones | Fits? |
+|---|---|---|---|---|---|
+| Amy | false | true | true | 2 | no |
+| Ben | false | false | true | 1 | yes |
+| Cal | true | true | false | 2 | no |
+
+Ben ate it.
+
+</details>
 
 ## Play with it
 
@@ -72,29 +101,13 @@ The same method works on other puzzles. If three kids each make a claim and exac
 
 Open the sim: [Knights and knaves](../../../sims/knights/index.html)
 
-Try every case here first, then build the checker.
+Try every case yourself.
 
-1. Work through steps 1 to 4. At each one, tap rows of the table until none says "not tried".
-2. In step 2, why does neither case fit?
-3. In **Everything**, write a puzzle of your own with exactly one answer.
+1. Work through steps 1 to 4. Before you tap a row, say whether it will fit.
+2. In the sim's step 2, why does neither case fit?
+3. In **Everything**, write a puzzle of your own with exactly one answer. Predict which row fits before you check.
 
-You'll build a puzzle checker in [CircuitVerse](https://circuitverse.org) (simulator, no account needed). The puzzle:
-
-- Ann says: "Ben and I are both knights."
-- Ben says: "Ann is a knave."
-
-Let input A be 1 if Ann is a knight and 0 if she's a knave, and B the same for Ben.
-
-1. Place two **Input** items (A and B) and one **Output**. Add these gates: two **AND** gates, one **NOT** gate, and two **XNOR** gates. An XNOR outputs 1 when its two inputs are the same.
-2. Wire A and B into the first AND. That's what Ann said: "A and B."
-3. Wire A and the first AND's output into an XNOR. It gives 1 when Ann's kind matches what she said: a knight said something true (1 and 1), or a knave said something false (0 and 0). Call this the Ann check.
-4. Wire A into the NOT. That's what Ben said: "Ann is a knave." Wire B and the NOT's output into the second XNOR. That's the Ben check.
-5. Wire both XNOR outputs into the second AND, and that into the Output. The Output is 1 only when both speakers fit their kind.
-6. Click the inputs through all four cases: 00, 01, 10, 11. Which case gives 1? Who is the knight?
-
-If you'd rather not build it, make a four-row table on paper and test each case by hand.
-
-For the case that gives 1, check both sentences by hand: does each speaker's kind match what they said?
+Then write one on paper for someone at home, with its case table. If two rows fit, add a second speaker or change a sentence until only one does.
 
 ## Worked example
 
@@ -135,6 +148,26 @@ Cy says: "At least one of us is a knave." (Cy and Di are the two people. Di says
 <details><summary>Answer</summary>
 
 From top to bottom, the statement is false, true, true, and true. In row 1, a knight would be lying. In rows 3 and 4, a knave would be telling the truth. Only row 2 fits. Cy is a knight, and Di is a knave.
+
+</details>
+
+A case you haven't seen: Kit says "Lou is a knave." Lou says "Kit and I are both knights." Use a table to find both.
+
+<details><summary>Answer</summary>
+
+Kit is a knight and Lou is a knave. With Kit a knight and Lou a knave, Kit's claim is true and Lou's is false, as it should be. The other three rows each break one speaker's rule.
+
+</details>
+
+## Say why
+
+Why can you be sure that no solution was missed? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each person is a knight or a knave, and nothing else, so the table lists every way it could be.
+- Every row is tested against every speaker's rule.
+- A solution would be one of the rows, and a row is dropped only when it breaks a rule.
 
 </details>
 

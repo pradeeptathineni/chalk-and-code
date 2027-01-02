@@ -20,6 +20,18 @@ estimatedMinutes: 30
 > - describe each member as a clock with one rule
 > - say what has to be true for the rule to work across the whole group
 
+## From earlier lessons
+
+- From [States](./01-states.md), unit 10: for every state, know what will move you out of it.
+
+Before you go on: a robot is in the state "waiting". What must its rules say about that state?
+
+<details><summary>Answer</summary>
+
+What will move it out, such as a count reaching 100. If that was new, open the lesson above, then come back.
+
+</details>
+
 ## Start here
 
 A room of people starts clapping. Nobody counts them in. What often happens after a few seconds?
@@ -40,9 +52,45 @@ In the Great Smoky Mountains there is a kind of firefly whose males flash in bur
 
 Picture each firefly as a clock that counts from 0 up to 100. At 100 it flashes and starts again from 0. Left alone, each one keeps its own time, so the field twinkles.
 
-Now add one rule: **when you see a flash, jump your count a little ahead.** The jump is a share of where you already are. With a jump of one tenth, a count of 40 becomes 44, and a count of 95 passes 100, so that firefly flashes at once.
+Each firefly has one state, counting. A count of 100 moves it out: it flashes and starts again. As a loop:
 
-Two that flash at the same moment stay together from then on. Small groups form, then join into bigger ones.
+```text
+forever:
+    add 1 to count
+    for each flash I see:
+        count = count + count / 10
+    if count >= 100:
+        flash
+        count = 0
+```
+
+The second step is the rule: **when you see a flash, jump your count a little ahead.** The jump is a share of where you already are. With a jump of one tenth, a count of 40 becomes 44, and a count of 95 passes 100, so that firefly flashes at once.
+
+### Why two fireflies end up together
+
+Take two, Ana and Bo. Ana flashes when Bo's count is 60.
+
+Predict: Bo jumps to 66. Bo flashes 34 steps later. What is Ana's count then, before and after Ana's jump? Keep going: does the listener's count settle, or move?
+
+<details><summary>Answer</summary>
+
+| Who flashes | Other's count | After its jump |
+|---|---|---|
+| Ana | Bo 60 | 66 |
+| Bo | Ana 34 | 37 |
+| Ana | Bo 63 | 69 |
+| Bo | Ana 31 | 34 |
+| Ana | Bo 66 | 72 |
+
+Counts are rounded. It moves. At Ana's flashes Bo's count climbs: 60, 63, 66. At Bo's flashes Ana's falls: 34, 31.
+
+</details>
+
+Being about half a turn apart does not last, unless the count is exactly at the one balance point, about 48, which any small difference leaves. Each round pushes the two further from half and half, until one flash lifts the other past 100. Then they flash at once. Two that flash at the same moment get no jump from each other, so they stay together.
+
+Suppose the jump were always 10, whatever the count. Bo goes from 60 to 70 and flashes 30 later. Ana, at 30, goes to 40 and flashes 60 later, when Bo is at 60 again. The same gap returns for good. The jump has to **grow with the count** for the gap to keep moving one way. With no jump at all, nothing changes either.
+
+A group that flashes together acts like one bright firefly, and pulls others in. So small groups form, then join into bigger ones.
 
 The rule only works through what each one can see. If each sees only its closest neighbors, parts of the field may settle on different beats, or never settle.
 
@@ -56,8 +104,8 @@ Open the sim: [Fireflies in step](../../../sims/fireflies/index.html)
 
 Try this:
 1. Guess whether they will ever flash together. Then switch the rule on and watch the dial.
-2. Find a small **Hurry** that still gets them in step.
-3. Make **How far it sees** small. What happens?
+2. **Hurry** is the size of the jump. Find a small one that still gets them in step.
+3. Choose **Everything**, then make **How far it sees** small. What happens?
 4. Once they are in step, drag a lamp across them.
 
 ## Worked example
@@ -81,6 +129,26 @@ Jump: ____. New count: ____. What happens now?
 <details><summary>Answer</summary>
 
 The jump is 9.2 and the new count is 101.2. That is past 100, so it flashes at once and starts again from 0.
+
+</details>
+
+A case you haven't seen: two rows of fireflies face away and cannot see each other. Each row sees itself. What happens?
+
+<details><summary>Answer</summary>
+
+Each row falls into step on its own, and nothing links the two beats, so they stay as far apart as they happened to end up.
+
+</details>
+
+## Say why
+
+Why does a jump that is a share of the count bring two fireflies together, when a fixed jump may not? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A late count jumps more than an early one.
+- So each round moves the gap in one direction, away from half and half, until one flash tips the other over 100.
+- A fixed jump adds to one and then takes the same back from the other's turn, so the gap can return to where it was for ever.
 
 </details>
 

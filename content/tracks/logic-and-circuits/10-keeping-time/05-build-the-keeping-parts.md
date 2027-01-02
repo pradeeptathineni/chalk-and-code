@@ -77,7 +77,7 @@ Each row uses the row above it.
 
 **The flip-flop.** Slot 1 is a NOT gate on Clock. Slot 2 is a latch with D from D and Store from slot 1. Slot 3 is a latch with D from slot 2 and Store from Clock. Q comes from slot 3. One latch is always shut, so D can never run straight through.
 
-**The register bit.** Slot 1 is a multiplexer: Select from In, A from slot 2, B from Bus. Slot 2 is a flip-flop: D from slot 1, Clock from Clock. The wire from slot 2 back to slot 1 is a loop, and it is safe, because the flip-flop only looks at its D at a tick. On the bench, put both parts in before you wire them, so each one can name the other. The counter has loops too, and is built the same way.
+**The register bit.** The bench calls the wire that brings in the new bit **Bus**. For now it is only that input; [the bus unit](../12-the-bus/01-one-sender-at-a-time.md) shows what it is shared with. Slot 1 is a multiplexer: Select from In, A from slot 2, B from Bus. Slot 2 is a flip-flop: D from slot 1, Clock from Clock. The wire from slot 2 back to slot 1 is a loop, and it is safe, because the flip-flop only looks at its D at a tick. On the bench, put both parts in before you wire them, so each one can name the other. The counter has loops too, and is built the same way.
 
 **The counter.** Counting in binary has one rule for each bit. The ones bit flips at every tick. The twos bit flips only when the ones bit is 1. "Flip" is NOT. "Flip only when" is XOR.
 

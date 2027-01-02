@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:f0aad22a6021b16e2c06a74400e3a8f8e5d3a1b4276893ac32e734b66923e726",
+  "version": "sha256:78f697f65dbeb7267e0a748623d03fe16a1ee09cd659c31f67b7f57ed005c695",
   "units": [
     {
       "id": "math.number-sense",
@@ -151,7 +151,8 @@
         "math.powers-and-roots.zero-and-negative-exponents",
         "math.powers-and-roots.scientific-notation",
         "math.powers-and-roots.square-roots",
-        "math.powers-and-roots.the-slide-rule"
+        "math.powers-and-roots.the-slide-rule",
+        "math.powers-and-roots.how-things-spread"
       ]
     },
     {
@@ -216,7 +217,8 @@
         "coding.decisions-and-variables.if-and-else",
         "coding.decisions-and-variables.keeping-score",
         "coding.decisions-and-variables.a-timer",
-        "coding.decisions-and-variables.random-numbers"
+        "coding.decisions-and-variables.random-numbers",
+        "coding.decisions-and-variables.rules-that-remember"
       ]
     },
     {
@@ -434,7 +436,8 @@
       "lessons": [
         "robots.behaviors.states",
         "robots.behaviors.which-behavior-wins",
-        "robots.behaviors.safe-stops"
+        "robots.behaviors.safe-stops",
+        "robots.behaviors.flashing-together"
       ]
     },
     {
@@ -893,11 +896,11 @@
       "title": "Parts with personality (Electricity and electronics)",
       "lessons": [
         "electricity.parts-with-personality.leds",
+        "electricity.parts-with-personality.inside-a-diode",
         "electricity.parts-with-personality.motors-and-buzzers",
         "electricity.parts-with-personality.buzzers",
         "electricity.parts-with-personality.sensors",
         "electricity.parts-with-personality.voltage-divider",
-        "electricity.parts-with-personality.inside-a-diode",
         "electricity.parts-with-personality.inside-a-battery"
       ]
     },

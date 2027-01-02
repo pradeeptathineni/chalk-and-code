@@ -66,7 +66,7 @@ else:
     forward(0.5, 0.1)
 ```
 
-Remember that `0` means something is close.
+You have used a chain like this already, in [Follow the light](../04-sensing-the-world/03-follow-the-light.md). Here is how its order works. Remember that `0` means something is close.
 
 - `and` is true only when both sides are true.
 - `or` is true when at least one side is true.
