@@ -47,6 +47,9 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Certificate check](./cert-chain/index.html) | follow a browser's checks on a certificate and find which slips fail | security: certificates |
 | [Where copies go](./copies/index.html) | send a photo, watch it passed on, delete yours, and count what is left | security: privacy |
 | [The update race](./patch-race/index.html) | let days run after a fix is published and see which devices are taken | security: updates |
+| [Fireflies in step](./fireflies/index.html) | switch on one small rule and watch a field of flashing clocks fall into step | [Flashing together](../tracks/robots/10-behaviors/04-flashing-together.md) |
+| [How it catches on](./catching-on/index.html) | start something in one dot and change what decides whether it takes over | [How things spread](../tracks/math/11-powers-and-roots/06-how-things-spread.md) |
+| [Share or keep](./sharing-game/index.html) | play rules for sharing against each other, then let a crowd copy the best | [Rules that remember](../tracks/coding/04-decisions-and-variables/05-rules-that-remember.md) |
 | [Lock and lost](./screen-lock/index.html) | compare screen locks, set up what you need, then lose the phone | security: devices |
 | [Pendulum](./pendulum/index.html) | a bob on a string with a stopwatch and a light gate: what sets the time of a swing, and how well a thumb can time it | physics: timing, error, and vibrations |
 | [String lab](./string-lab/index.html) | a string flicked or shaken at one end: pulses that reflect from a held or loose end, wave speed from tension, and standing waves | physics: making notes, echoes, standing waves |

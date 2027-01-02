@@ -1,6 +1,9 @@
 {
   "_note": "Frame height in pixels for each embedded sim, by folder name. 'map' is the topic map. Read by the SimEmbed transformer and tools/build-indexes.mjs.",
   "heights": {
+    "fireflies": 860,
+    "catching-on": 860,
+    "sharing-game": 700,
     "sign-in-attacks": 860,
     "guess-time": 860,
     "hash-bench": 860,
