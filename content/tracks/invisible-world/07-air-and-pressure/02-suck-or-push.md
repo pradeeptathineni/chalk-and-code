@@ -43,7 +43,7 @@ It pushes back. You already know this one: trapped air pushes. Here you'll find 
 
 </details>
 
-When you drink through a straw, do you pull the drink up? Here's a puzzle: no matter how strong your lungs are, you could never drink water through a straw more than about **10 meters** tall. Why would there be a limit?
+When you drink through a straw, do you pull the drink up? Here's a puzzle: no matter how strong your lungs are, you could never drink water through a straw that climbs more than about **10 meters** straight up. Why would there be a limit?
 
 ## The common wrong idea
 

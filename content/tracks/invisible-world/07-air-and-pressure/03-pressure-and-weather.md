@@ -63,7 +63,7 @@ A sealed bottle can't spread out. The open air can. The same heating then does s
 
 **Free to spread: heat makes air rise.** Over sun-warmed ground nothing holds the air in. The faster particles push outwards and the warm air spreads into more room. Now each liter of it holds fewer particles, so it weighs less than a liter of the cooler air around it. By the floating rule, it is pushed up.
 
-The warmed column of air now stands taller than the cool air beside it. Up high, that leaves more air above a given level over the warm ground than next door, so more pressure there, and some air is pushed away sideways. That leaves less air above that patch of ground, so the **pressure** at the ground drops. Next door, over cooler ground or water, the pressure is now higher. Air is pushed from high pressure to low, and that moving air is **wind**.
+The warmed column of air now stands taller than the cool air beside it. Up high, that leaves more air above a given level over the warm ground than next door, so more pressure there, and some air is pushed away sideways. That leaves less air above that patch of ground, so the **pressure** at the ground drops. Next door, over cooler ground or water, the pressure is now higher. (This is what happens on a calm day. Larger winds can hide it.) Air is pushed from high pressure to low, and that moving air is **wind**.
 
 **Rising air makes clouds.** As air rises, the pressure around it falls, so it spreads out. To spread, it has to shove the surrounding air back. Its particles give up some of their motion doing that, and slower particles mean cooler air. Air holds water as an invisible gas, and cooled far enough that gas turns into tiny drops, as on a cold glass ([condensation](../08-heat-and-atoms/05-condensation.md)). The drops are a **cloud**.
 
@@ -108,7 +108,7 @@ Sea. Air rises over the sea, so the pressure there is lower. The wind blows from
 
 ## Say why
 
-Heating raises the pressure in a sealed bottle, yet sun-warmed ground gets low pressure. Why the difference? Say it aloud or write it, then compare.
+Heating raises the pressure in a sealed bottle, yet sun-warmed ground gets low pressure on a calm day. Why the difference? Say it aloud or write it, then compare.
 
 <details><summary>Compare with a model answer</summary>
 
