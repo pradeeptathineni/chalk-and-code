@@ -17,6 +17,12 @@
       td.ch { font-size: 1.25rem; color: var(--chalk-yellow); }
       td span { display: block; white-space: nowrap; }
     </style>
+    <style>
+      #table .byte { display: grid; grid-template-columns: 2.2em repeat(4, 32px); align-items: center; margin-block-end: 6px; }
+      #table .bit:nth-of-type(5) { grid-column-start: 2; }
+      .bit { min-height: 44px; margin: 0; padding: 0; border: 1px solid var(--chalk-dim); background: none; color: inherit; font: inherit; }
+      .bit[aria-pressed="true"] { border-width: 3px; font-weight: bold; }
+    </style>
   </head>
   <body>
     <main class="sim">
@@ -27,6 +33,7 @@
       </label>
       <div class="buttons" id="try" role="group" aria-label="Examples"></div>
       <div class="readouts" id="readouts" aria-live="polite"></div>
+      <p class="said" id="read" role="status"></p>
       <div id="table"></div>
     </main>
     <script src="../lib/sim-kit.js"></script>

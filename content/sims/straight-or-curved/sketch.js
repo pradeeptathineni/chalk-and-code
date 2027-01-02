@@ -11,7 +11,7 @@ const RULES = {
   double: { label: "Double each step", name: "y = 2ˣ", f: (x) => 2 ** x, color: () => Chalk.pink },
 };
 const shown = { add: true, square: true, double: false };
-let upTo, readouts;
+let upTo, readouts, guess;
 
 new p5((p) => {
   window.addEventListener("chalk-theme-change", () => p.redraw());
@@ -28,10 +28,22 @@ new p5((p) => {
     for (const [key, rule] of Object.entries(RULES)) SimKit.checkbox(controls, { label: `${rule.label} (${rule.name})`, checked: shown[key], onChange: (on) => { shown[key] = on; refresh(); } });
     upTo = SimKit.slider(controls, { label: "Show x from 0 up to", min: 1, max: 10, step: 1, value: 2, digits: 0, onChange: refresh });
     readouts = SimKit.readouts(document.getElementById("readouts"), { a: "Largest so far", b: "Steps are equal for" });
+    const next = () => { const k = ["double", "square", "add"].find((n) => shown[n]) || "double"; return { rule: RULES[k], x: upTo.value() + 1 }; };
+    guess = SimGuess({
+      parent: document.getElementById("say"),
+      truth: () => next().rule.f(next().x),
+      answer: () => `${next().rule.f(next().x)}. Move the slider to ${next().x} to see that row`,
+      question: () => `${next().rule.name} ${next().x}`,
+      change: () => { const n = next(); document.getElementById("say").textContent = guess.covered() ? `What will ${n.rule.name} be at x = ${n.x}?` : ""; },
+    });
     refresh();
   };
 
   function refresh() {
+    if (!guess) return;
+    guess.sync();
+    const k = ["double", "square", "add"].find((n) => shown[n]) || "double";
+    document.getElementById("say").textContent = guess.covered() ? `What will ${RULES[k].name} be at x = ${upTo.value() + 1}?` : "";
     const x = upTo.value(), on = Object.keys(RULES).filter((k) => shown[k]);
     const top = on.sort((a, b) => RULES[b].f(x) - RULES[a].f(x))[0];
     readouts.set("a", top ? `${RULES[top].name}, with ${RULES[top].f(x)} at x = ${x}` : "tick a rule");
