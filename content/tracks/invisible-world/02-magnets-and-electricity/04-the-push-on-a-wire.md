@@ -68,7 +68,7 @@ Put the N pole on your left and the S pole on your right. The magnet's field poi
 | above the wire | right | left | they partly cancel: a weaker field |
 | below the wire | right | right | they add: a stronger field |
 
-The field is crowded below the wire and thin above it. Crowded field lines act as if they push each other apart. Before you read on, which way do you think the wire goes?
+The field is crowded below the wire and thin above it. **Field lines** are curves that follow the arrows, drawn closer together where the field is stronger. Crowded field lines act as if they push each other apart. That is a fact to borrow here. Before you read on, which way do you think the wire goes?
 
 <details><summary>Answer</summary>
 

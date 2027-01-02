@@ -91,7 +91,7 @@ Current direction is drawn the other way from the electrons, from + to −. So o
 
 ### Why the base needs a resistor
 
-Past the knee, a diode's current shoots up with hardly any more voltage. The base is no different, so, like an LED, it needs a resistor in series to limit its current.
+A diode's **knee** is the voltage where its current takes off, about 0.7 V here. Past the knee, a diode's current shoots up with hardly any more voltage. The base is no different, so, like an LED, it needs a resistor in series to limit its current.
 
 ### As a switch
 

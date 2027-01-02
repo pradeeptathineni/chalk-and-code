@@ -113,7 +113,7 @@ Read what it says, and why:
 - **More speed:** the force grows with the speed, but the force a circle needs grows with speed squared. The circle has to be wider.
 - **Stronger field or more charge:** more force, more acceleration, a tighter circle.
 
-For an electron, in handy units: radius in centimeters is about 0.57 × speed (in thousands of kilometers each second) ÷ field (in millitesla).
+For an electron, in handy units: radius in centimeters is about 0.57 × speed (in thousands of kilometers each second) ÷ field (in millitesla). The 0.57 is an electron's mass divided by its charge, which never change, turned into these units.
 
 One more surprise: the time to go once around doesn't depend on the speed. Twice the speed makes a circle twice as far around, covered twice as fast. The two cancel exactly.
 
