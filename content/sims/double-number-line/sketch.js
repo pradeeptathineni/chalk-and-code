@@ -65,6 +65,11 @@ new p5((p) => {
     stage = document.getElementById("stage");
     const canvas = p.createCanvas(960, 420).parent(stage).elt;
     canvas.style.touchAction = "pan-y pinch-zoom"; // sideways drags move the marker, up and down still scrolls
+    // A finger that lands by the marker keeps it, whichever way it then moves
+    canvas.addEventListener("touchstart", (e) => {
+      const box = canvas.getBoundingClientRect();
+      if (e.touches.length === 1 && Math.abs(((e.touches[0].clientX - box.left) / box.width) * W - xOf(topValue.value())) < 30) e.preventDefault();
+    }, { passive: false });
     canvas.addEventListener("pointerdown", (e) => {
       canvas.setPointerCapture(e.pointerId);
       const box = canvas.getBoundingClientRect();

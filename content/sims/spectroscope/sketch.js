@@ -75,6 +75,13 @@ new p5((p) => {
       describe();
     };
     canvas.elt.style.touchAction = "pan-y pinch-zoom";
+    // A finger that lands by the marker keeps it, whichever way it then moves; elsewhere up and down still scrolls
+    canvas.elt.addEventListener("touchstart", (e) => {
+      if (e.touches.length !== 1) return;
+      const box = canvas.elt.getBoundingClientRect(), x0 = narrow ? 14 : 30;
+      const at = x0 + ((set.marker - S.range.from) / (S.range.to - S.range.from)) * (W - 2 * x0);
+      if (Math.abs(((e.touches[0].clientX - box.left) * W) / box.width - at) < 30) e.preventDefault();
+    }, { passive: false });
     canvas.elt.addEventListener("pointerdown", (e) => { held = true; canvas.elt.setPointerCapture(e.pointerId); carry(e); });
     canvas.elt.addEventListener("pointermove", (e) => held && carry(e));
     for (const name of ["pointerup", "pointercancel"]) canvas.elt.addEventListener(name, () => (held = false));
