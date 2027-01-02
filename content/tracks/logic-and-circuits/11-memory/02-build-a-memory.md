@@ -125,7 +125,6 @@ A memory on the bench has its Out wired from slot 4, not from slot 6. Everything
 2. With Address at 0, Out shows row ___, which is ___ (right or wrong).
 3. With Address at 1, Out should show row ___ and shows row ___.
 4. The script writes a 1 to row 0 and then sets Address to 1. Row 1 holds ___, and Out shows ___.
-5. So the bench stops at look ___.
 
 <details><summary>Answer</summary>
 
@@ -133,7 +132,6 @@ A memory on the bench has its Out wired from slot 4, not from slot 6. Everything
 2. Row 0, which is right.
 3. It should show row 1, and it shows row 0.
 4. Row 1 holds 0, and Out shows 1.
-5. Look 2.
 
 </details>
 

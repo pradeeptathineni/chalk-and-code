@@ -24,7 +24,7 @@ defaultView: learn
 - From [Functions that draw](./02-functions-that-draw.md), unit 11: a drawing function that ends where it began is safe to use again.
 - From [Animation](../07-making-things-move/02-animation.md), unit 7: an animation is a row of still pictures, each drawn a little differently.
 - From [A bouncing ball](../07-making-things-move/03-bouncing-ball.md), unit 7: gravity changes the speed, and the speed changes the position.
-- From [Dictionaries: look it up by name](../09-keeping-and-finding-data/01-dictionaries.md), unit 9: a function can change a value inside a dictionary it is given.
+- From [Dictionaries: look it up by name](../09-keeping-and-finding-data/01-dictionaries.md), unit 9: a dictionary holds values under names, and you can change one. A function given a dictionary changes that same dictionary.
 
 Speed is 3. What is the speed after gravity adds 1 twice?
 

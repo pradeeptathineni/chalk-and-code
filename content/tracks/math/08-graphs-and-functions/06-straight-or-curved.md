@@ -65,7 +65,7 @@ Two bending rules worth knowing by sight:
 - **Squaring**, $y = x^2$. The steps go up evenly (1, 3, 5, 7). It's the area of a square of side $x$.
 - **Doubling**, $y = 2^x$. Each value is the one before **times** 2, so the steps themselves double. Slow at first, then faster than either of the others.
 
-**Adding or multiplying?** That's the question to ask of any growing thing. Add the same amount each time and you get a line. Multiply by the same amount each time and you get a curve that runs away.
+**Adding or multiplying?** That's the question to ask of any growing thing. Add the same amount each time and you get a line. Multiply by the same number bigger than 1 each time and you get a curve that runs away.
 
 ## Play with it
 

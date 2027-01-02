@@ -61,7 +61,7 @@ Use volts, amps and ohms together. So 20 mA is 0.02 A, and 1 kΩ is 1000 Ω. A h
 
 $V$ means the voltage **across that part**, not just the battery's number. In a series circuit, resistances add: $R = R_1 + R_2$.
 
-Not everything obeys the law. A bulb's resistance rises as it heats, and an LED behaves quite differently, as the next lesson shows.
+Not everything obeys the law. A bulb's resistance rises as it heats, and an LED behaves quite differently, as a later lesson on LEDs shows.
 
 ## Play with it
 

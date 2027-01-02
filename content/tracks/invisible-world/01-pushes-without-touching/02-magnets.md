@@ -101,7 +101,7 @@ Why does a compass needle point north? Say it aloud or write it, then compare.
 <details><summary>Compare with a model answer</summary>
 
 - The needle is a small magnet.
-- It lines up with whatever field it sits in, and with nothing closer that is Earth's.
+- It lines up with the field it sits in. With no magnet nearby, that is Earth's field, which points the needle's north end north.
 
 </details>
 

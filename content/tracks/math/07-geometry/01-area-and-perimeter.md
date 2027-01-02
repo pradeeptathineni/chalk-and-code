@@ -55,7 +55,7 @@ The **base** is the side you measure the height from. A **parallelogram** is a f
 
 Cut a triangle off one end of a parallelogram and slide it to the other: it becomes a rectangle with the same base and height. Two copies of any triangle fit together into a parallelogram, so one triangle is half.
 
-**Height** is measured straight up from the base, at a right angle. The slanted side is longer and isn't the height.
+**Height** is measured straight up from the base, at a right angle (like the corner of a sheet of paper). The slanted side is longer and isn't the height.
 
 ## Play with it
 

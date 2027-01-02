@@ -71,7 +71,7 @@ A gate is only its table. Any wiring that gives the AND table, 0, 0, 0, 1, is an
 
 **OR** takes three. Flip A with one NAND, flip B with another, and feed both into a third. The third gives 0 only when both flipped signals are 1, which means A and B were both 0.
 
-Every circuit can be made from NOT, AND and OR, so every circuit can be made from NAND alone. That lets a maker stock one kind of gate. [Unit 7](../07-gates-from-transistors/03-making-and.md) builds NAND from transistors.
+Every circuit can be made from NOT, AND and OR, (the next lesson shows why), so every circuit can be made from NAND alone. That lets a maker stock one kind of gate. [Unit 7](../07-gates-from-transistors/03-making-and.md) builds NAND from transistors.
 
 ## Play with it
 

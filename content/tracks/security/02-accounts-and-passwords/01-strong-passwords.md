@@ -62,7 +62,7 @@ Three words cover it: **long**, **random**, **unique**.
 
 **Don't use the examples from any lesson, this one included.** Printed examples end up on guessers' lists.
 
-A **password manager** is a program that makes, stores and fills in passwords. You remember one long passphrase (a password made of several words) for the manager and protect it with a second sign-in step. It remembers the rest, and it usually won't fill a password into a look-alike site, which helps against phishing. Phones and browsers have one built in, and there are separate apps.
+A **password manager** is a program that makes, stores and fills in passwords. You remember one long passphrase (a password made of several words) for the manager and protect it with a second sign-in step (an extra check such as a code, which the next lesson explains). It remembers the rest, and it usually won't fill a password into a look-alike site, which helps against phishing. Phones and browsers have one built in, and there are separate apps.
 
 If you can't use one yet, a paper list kept somewhere private at home is better than reusing one password. Don't carry it in a school bag or a wallet.
 

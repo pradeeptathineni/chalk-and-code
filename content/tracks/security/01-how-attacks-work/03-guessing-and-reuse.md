@@ -69,7 +69,7 @@ $$10 \times 10 \times 10 = 10^3 = 1{,}000$$
 
 So every extra place multiplies the total by the number of things that can go in it. It doesn't just add them.
 
-**"But the site blocks me after a few wrong tries."** On the sign-in page, a well-run site does. Now suppose a thief breaks into the site and copies its list of passwords. Sites store them scrambled, so the thief can't just read them. But the thief can scramble a guess the same way, on their own computer, and see whether it matches. No site is counting the tries there. (How the scrambling works comes in [Passwords stored as fingerprints](../06-underneath/03-hashing.md).)
+**"But the site blocks me after a few wrong tries."** On the sign-in page, a well-run site does. Now suppose a thief breaks into the site and copies its list of passwords. A well-run site stores them scrambled, so the thief can't just read them. But the thief can scramble a guess the same way, on their own computer, and see whether it matches. No site is counting the tries there. (How the scrambling works comes in [Passwords stored as fingerprints](../06-underneath/03-hashing.md).)
 
 That is why a fast computer matters. Take 8 random lowercase letters: $26^8 = 208{,}827{,}064{,}576$ choices. At 10 billion guesses each second, all of them take about 21 seconds. (Real speed depends a lot on how the site scrambled them.) Fifteen random letters give $26^{15}$ choices, which is about 8 billion times as many.
 

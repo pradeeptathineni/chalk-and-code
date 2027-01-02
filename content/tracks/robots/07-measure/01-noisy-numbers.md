@@ -155,7 +155,7 @@ How much better is the middle value? The yard's sensor was read 22,000 times wit
 
 Read down the "Close" column. A single reading is close less than half the time, and its worst miss is the whole reading: a 0 where a wall is.
 
-Now look at the two means. Taking more readings made the mean worse. With 21 readings there is at least one 0 among them about 6 times in 10, and every 0 pulls the mean down by about 160. More data does not help if the method lets the bad data in.
+Now look at the two means. Taking more readings made the mean close less often. With 21 readings there is at least one 0 among them about 6 times in 10, and every 0 pulls the mean down by about 160. More data does not help if the method lets the bad data in.
 
 The middle value gets better with more readings, as you would hope, and its worst miss shrinks.
 

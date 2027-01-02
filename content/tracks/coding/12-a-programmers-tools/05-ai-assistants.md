@@ -187,6 +187,8 @@ def test_that_finds_the_bug():
 
 <details><summary>Answer</summary>
 
+Against the code as offered, `test_ordinary` passes and `test_all_negative` stops with `AssertionError`, because starting from 0 gives 0 for a list of negative numbers. Here is the fixed function with both tests:
+
 ```python
 def largest(numbers):
     best = numbers[0]
@@ -212,7 +214,7 @@ It prints:
 all passed
 ```
 
-The version that started from 0 gives 0 for a list of negative numbers. You met this bug in Unit 8. An assistant makes the same mistakes people do, because it learned from what people wrote.
+You met this bug in Unit 8. An assistant makes the same mistakes people do, because it learned from what people wrote.
 
 </details>
 

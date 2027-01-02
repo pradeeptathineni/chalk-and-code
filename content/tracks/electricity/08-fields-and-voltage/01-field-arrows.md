@@ -91,11 +91,11 @@ Try this:
 
 Charge A is +2 nC (the n means a billionth, so 2 nC is two billionths of a coulomb). Charge B is –2 nC, 6 squares (30 cm) to A's right. The test charge sits midway between them and 4 squares (20 cm) up. What is the push there?
 
-1. **How far from each charge?** 3 squares across and 4 up makes a 3-4-5 triangle: 5 squares, which is 25 cm, from each.
+1. **How far from each charge?** 3 squares across and 4 up makes a 3-4-5 triangle: 5 squares, which is 25 cm, from each. (Draw 3 across and 4 up on squared paper and measure the slanted side: it is 5.) So an arrow along that slant goes 3 parts across and 4 parts up for every 5 parts of its length: its across part is 3/5 of it, and its up part is 4/5.
 2. **How hard does each push?** The sim reads 288 N/C from A and 288 N/C from B. Same size of charge, same distance, same push.
 3. **Which way?** A is positive, so its arrow points away from A: up and to the right. B is negative, so its arrow points toward B: down and to the right.
 4. **Add them tip to tail.** Each arrow goes 3 parts across for every 4 parts up or down. The "up" of one cancels the "down" of the other. The "across" parts add: each is 3/5 of 288, which is 173 N/C.
-5. **Together:** 173 + 173 = 345 N/C, pointing straight to the right. (The sim keeps the decimals, so it reads 345, not 346.)
+5. **Together:** 173 + 173 = 345 N/C, pointing straight to the right. (The sim uses 8.99 billion rather than 9 billion, so it reads 345, not 346.)
 
 Two pushes of 288 made one of 345, not 576. Arrows only add in full when they point the same way.
 

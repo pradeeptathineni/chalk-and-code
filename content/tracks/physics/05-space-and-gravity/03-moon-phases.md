@@ -50,7 +50,7 @@ Have you ever seen the Moon in the daytime? Draw what it looked like, and mark w
 
 It feels right because shadows do make dark parts, and Earth's shadow sometimes does cross the Moon.
 
-Earth's shadow reaches the Moon only during a **lunar eclipse**, which happens at a full Moon. The ordinary phases come from our **viewing angle**.
+Earth's shadow reaches the Moon only during a **lunar eclipse**, which happens at a full Moon. The ordinary phases come from our **viewing angle**. The Moon's path is tilted a little, so at most full Moons it passes above or below Earth's shadow and no eclipse happens.
 
 ## The idea
 

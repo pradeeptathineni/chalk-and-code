@@ -61,7 +61,7 @@ It sounds like a goal. But there is no day on which you could say it's done, and
 
 **1. One thing, the right size.** Too big: "Spanish". Too small: "the word for dog". About right: "the past tense of regular Spanish verbs". A good test: it should need several sittings and fit in two weeks of 20-minute blocks.
 
-**2. A finish someone could watch.** Decades of research on goals agree that a specific, hard goal gets more done than "do your best". Write yours so that a person standing beside you on day 14 could say yes or no:
+**2. A finish someone could watch.** Decades of research on goals agree that a specific, hard goal usually gets more done than "do your best", especially once you know how to start. Write yours so that a person standing beside you on day 14 could say yes or no:
 
 - Vague: "understand fractions better"
 - Watchable: "divide any number by a fraction and show why the rule works"

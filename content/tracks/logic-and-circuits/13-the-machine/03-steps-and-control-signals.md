@@ -104,6 +104,8 @@ Try this:
 4. Turn on **PC out** and **A out** together and tick. Read what the machine says happened.
 5. Carry on to the end of the program. Count how many ticks ADD 13 takes, fetch included.
 
+OUT needs just one step after the fetch: **A out, display in**. A puts its value on the bus, and the display takes it.
+
 ## Worked example
 
 Carry out LOAD 12. Memory holds the number 38 at address 12. The instruction has already been fetched, so the instruction register holds 0001 1100.

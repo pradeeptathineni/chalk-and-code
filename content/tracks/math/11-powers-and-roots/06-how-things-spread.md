@@ -87,8 +87,8 @@ Try this:
 Each case meets 4 new people, and the chance is 40%.
 
 1. New cases per case: $4 \times 0.4 = 1.6$.
-2. After three rounds, the **expected** number of new cases from one start, the average over many starts, is $1.6^3 = 4.096$, about 4.
-3. After ten rounds it is $1.6^{10}$, about 110.
+2. In the third round, the **expected** number of new cases from one start, the average over many starts, is $1.6^3 = 4.096$, about 4.
+3. In the tenth round it is $1.6^{10}$, about 110.
 
 These are averages early on. Later, fewer people are left to catch it, so growth slows and stops.
 

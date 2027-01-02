@@ -95,7 +95,7 @@ Go back to the free game. "Make changes to your device" means "let me do anythin
 1. Disconnect it from the internet. That stops it sending and receiving.
 2. Tell an adult, or at work, whoever looks after the computers. Do it early: nobody is in trouble for reporting.
 3. From a different device, change the passwords for anything you signed in to on the strange one, starting with email, and sign out all other devices. A password stealer on the strange device could read the new password as you type it.
-4. Run a scan with the built-in protection, if your device has one. If not, update it and remove apps you don't know. If the trouble stays, the sure fix is to wipe the device and set it up again, which is why the backup matters.
+4. Run a scan with the built-in protection, if your device has one. If not, remove apps you don't know, then reconnect only long enough to update it. If the trouble stays, the sure fix is to wipe the device and set it up again, which is why the backup matters.
 
 **If you think someone you know is watching your phone,** don't do those steps yet. Removing a watching app, or changing passwords, can tip that person off, and that can be dangerous. First, use a different device that they can't reach, such as a friend's phone or a library computer. Then talk to a trusted adult who isn't that person, or in the US call the National Domestic Violence Hotline at 1-800-799-7233. They help with a safety plan and with keeping evidence before anything is wiped.
 

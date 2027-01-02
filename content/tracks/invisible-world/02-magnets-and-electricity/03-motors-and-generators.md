@@ -72,7 +72,7 @@ It sticks. Unlike poles pull together, so the coil rocks there for a moment and 
 3. **The trick.** Just as the coil gets there, reverse its current. Its ends trade places, so the end beside the S is now a south pole too. Like poles push apart. The coil is already moving, so it coasts past and is pushed on around.
 4. Half a turn later it is about to stick again, and the current is reversed again.
 
-So the coil keeps turning because its poles are swapped every half turn, just before they would settle. The switch that does it is a split ring on the axle called the **commutator**: the spinning itself works the switch. The ring is cut into two halves, one joined to each end of the coil, and two springy contacts called **brushes** press on it and bring in the battery's current. Every half turn the halves trade brushes, so the current goes through the coil the other way. That is the motor in fans, drills, toy cars, and your robot's wheels.
+So the coil keeps turning because its poles are swapped every half turn, just before they would settle. The switch that does it is a split ring on the axle called the **commutator**: the spinning itself works the switch. The ring is cut into two halves, one joined to each end of the coil, and two springy contacts called **brushes** press on it and bring in the battery's current. Every half turn the halves trade brushes, so the current goes through the coil the other way. That kind of motor is in fans, drills, toy cars, and your robot's wheels.
 
 ### A speaker: the same force, back and forth
 

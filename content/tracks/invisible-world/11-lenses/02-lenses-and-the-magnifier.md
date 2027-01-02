@@ -78,7 +78,7 @@ Open the sim: [The light bench](../../../sims/light-bench/index.html?mode=lens)
 Try this:
 1. Start with the thing 30 cm away and the focal length at 10 cm. Is the image bigger or smaller than the thing? Which way up?
 2. Slide **Thing's distance from the lens** down to 20 cm. How big is the image now?
-3. Keep sliding toward 10 cm. What happens to the image as the thing nears the focal point?
+3. Keep sliding toward 10 cm. What happens to the image as the thing's distance nears the focal length?
 4. Go inside the focal length, to 9 cm. Where is the image now, and which way up? Read how many times bigger it looks.
 5. Move the thing to 5 cm, then shorten **Focal length of the lens** to 6 cm. How many times bigger does it look now? A shorter focal length lets you bring the thing closer.
 

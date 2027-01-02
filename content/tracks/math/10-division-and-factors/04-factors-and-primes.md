@@ -72,7 +72,7 @@ Find every factor of 36, then decide whether 37 is prime.
 1. Test in order and write each partner: $1 \times 36$, $2 \times 18$, $3 \times 12$, $4 \times 9$. 5 doesn't divide 36. $6 \times 6$.
 2. The next test would be 7, and $7 \times 7 = 49$ is past 36, so every later pair would repeat one you have. Stop.
 3. Factors of 36: 1, 2, 3, 4, 6, 9, 12, 18, 36. That's nine, an odd count, because $6 \times 6$ pairs 6 with itself.
-4. Now 37. Test 2, 3, and 5: none divides it. The next prime is 7, and $7 \times 7 = 49$ is past 37, so there is nothing left to test. 37 is prime.
+4. Now 37. Test 2, 3, and 5: none divides it. (Only primes need testing: if 4 or 6 divided it, 2 would too.) The next prime is 7, and $7 \times 7 = 49$ is past 37, so there is nothing left to test. 37 is prime.
 
 ## Your turn (faded example)
 

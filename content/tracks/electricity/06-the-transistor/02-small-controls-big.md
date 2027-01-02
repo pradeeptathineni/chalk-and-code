@@ -70,7 +70,7 @@ When the base current is large enough, the transistor is **fully on**, also call
 
 For a switch we want fully on or fully off. In between, the transistor itself gets warm. So give the base about two or more times the current that the gain says is needed. That margin covers a weak transistor.
 
-A motor, or the coil of wire in a relay (a switch worked by a magnet), gives a voltage kick when switched off. Put a **flyback diode** across it, pointing toward +, to protect the transistor.
+A motor, or the coil of wire in a relay (a switch worked by a magnet), gives a voltage kick when switched off. Put a **flyback diode** across it, pointing toward +, to protect the transistor. It gives the kick's current a loop to flow round, so the voltage can't climb high enough to damage the transistor.
 
 ## Play with it
 

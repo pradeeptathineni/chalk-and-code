@@ -27,7 +27,7 @@ You have 2 cups of ten beans and 4 loose beans. A friend asks for 6 beans. You d
 
 "In each column, take the smaller digit from the bigger one."
 
-It feels right because the smaller from the bigger always works, and nobody has to think about which number is on top. For 3,524 − 1,276, this way gives 2 thousands, 3 hundreds, 5 tens and 2 ones: 2,352.
+It feels right because you can always take the smaller digit from the bigger one, and nobody has to think about which number is on top. For 3,524 − 1,276, this way gives 2 thousands, 3 hundreds, 5 tens and 2 ones: 2,352.
 
 But add that back: 2,352 and 1,276 make 3,628, which is more than the 3,524 there was to begin with. In the ones column the top number has 4 and must give up 6. Taking 4 from 6 answers a different question. The top number needs more ones, and it can get them from its own tens.
 

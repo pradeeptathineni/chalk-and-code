@@ -73,7 +73,7 @@ A metal is full of charges that are free to move. Put a piece of metal near a po
 
 They keep moving as long as there is any push left inside the metal to move them. So they stop only when the push inside is exactly zero. It takes far less than a millionth of a second.
 
-Now make the metal hollow. The push is zero in the metal all around the hollow, and it is zero in the hollow too. Whatever is inside feels nothing of the charge outside. This is called a **Faraday cage**, after Michael Faraday, who built a room of metal foil in 1836, sat inside it with his instruments, and had sparks thrown at the outside. His instruments showed nothing.
+Now make the metal hollow. The push is zero in the metal all around the hollow, and it is zero in the hollow too. The metal's charges have shifted until their own push cancels the outside push, and with no charge inside the hollow there is nothing left to push. A lightning strike is charge too: it runs through the outer metal and leaves from the other side. Whatever is inside feels nothing of the charge outside. This is called a **Faraday cage**, after Michael Faraday, who built a room of metal foil in 1836, sat inside it with his instruments, and had sparks thrown at the outside. His instruments showed nothing.
 
 ### Two things to notice
 

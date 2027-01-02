@@ -64,7 +64,7 @@ The weekend looks empty from Monday. By Saturday it has filled up, and now one d
 
 **2. Use small blocks.** A block here is 20 minutes on one subject. Small blocks fit real days, and they're [quick to start](./03-starting-and-staying-with-it.md).
 
-**3. Spread each subject.** Three blocks of math on Monday, Wednesday, and Friday are remembered longer than the same three on Saturday. That is [spacing](../01-learning-that-sticks/02-space-it-out.md). Two subjects on one day are fine, and even good: it is [mixed practice](../01-learning-that-sticks/03-mix-your-practice.md).
+**3. Spread each subject.** Three blocks of math on Monday, Wednesday, and Friday are remembered longer than the same three on Saturday. That is [spacing](../01-learning-that-sticks/02-space-it-out.md). Two subjects on one day are fine.
 
 **4. Start early in the week.** A week that begins on Thursday has nowhere to move anything.
 

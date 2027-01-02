@@ -48,7 +48,7 @@ The parts of a computer need to pass bytes to one another. Do they each need a p
 
 Every circuit so far has been wired that way: this output to that input.
 
-Count the wires. The machine at the end of this course has nine parts, and a byte is eight wires. Joining every part to every other part takes hundreds of wires, and each register would need a multiplexer to choose which of the others to listen to. Add a tenth part and it needs new wires to all the others. There is a cheaper way, and real computers use it.
+Count the wires. The machine at the end of this course has ten parts, and a byte is eight wires. Joining every part to every other part takes hundreds of wires, and each register would need a multiplexer to choose which of the others to listen to. Add one more part and it needs new wires to all the others. There is a cheaper way, and real computers use it.
 
 ## The idea
 

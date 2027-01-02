@@ -177,7 +177,7 @@ This goes below the stall check and above the seeking. Test: home in 40 of 40 ru
 
 Two things in version 3 are worth a second look.
 
-The inner loop counts. `while steps < 20` gives the drive past the wall a limit, so a robot facing open floor cannot drive forever. Every loop that waits on a sensor needs a second way out, as in [Safe stops](../10-behaviors/03-safe-stops.md).
+The inner loop counts. `while steps < 20` gives the drive past the wall a limit, so a robot facing open floor cannot drive forever. A loop that waits on a sensor should have a second way out, as in [Safe stops](../10-behaviors/03-safe-stops.md). The turning loop above it has none: a failed sensor would leave the robot turning, so give it a count too when you build your own.
 
 "Turn left" is a choice made from the map. A robot facing the lamp meets the tall wall with the gap on its left. In another building the gap could be on the right, and this rule would lead the robot away from it. The program fits this yard. A program that had to work in any building would need to remember more.
 

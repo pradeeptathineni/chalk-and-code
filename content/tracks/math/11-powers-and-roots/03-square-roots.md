@@ -65,7 +65,7 @@ $$\sqrt{25} = 5 \quad \text{because} \quad 5 \times 5 = 25$$
 
 Numbers like 1, 4, 9, 16, 25, 36, ... are **perfect squares**: their roots are whole numbers. (Also, $(-5) \times (-5) = 25$, so 25 has two square roots, 5 and $-5$. The sign $\sqrt{\phantom{0}}$ means the positive one.)
 
-**Estimating.** Most numbers aren't perfect squares. Trap them between two that are. For $\sqrt{30}$: $5^2 = 25$ and $6^2 = 36$, so the root is between 5 and 6, a bit nearer to 5.5. Try it: $5.5^2 = 30.25$. Just over, so $\sqrt{30}$ is a shade under 5.5.
+**Estimating.** Most numbers aren't perfect squares. Trap them between two that are. For $\sqrt{30}$: $5^2 = 25$ and $6^2 = 36$, so the root is between 5 and 6. Try it: $5.5^2 = 30.25$. Just over, so $\sqrt{30}$ is a shade under 5.5.
 
 **Cube roots.** A cube that is 2 long, 2 wide and 2 tall holds $2 \times 2 \times 2 = 8$ little cubes. The **cube root** goes the other way, from the volume to the edge, and is written with a small 3:
 

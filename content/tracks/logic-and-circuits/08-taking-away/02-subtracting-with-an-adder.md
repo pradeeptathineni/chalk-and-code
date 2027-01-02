@@ -76,7 +76,7 @@ When the switch is 0, the bit comes through as it is. When the switch is 1, the 
 
 Now one wire does both jobs. Switch off: B goes in as it is, the carry in is 0, and the adder adds. Switch on: B goes in flipped, the carry in is 1, and the adder subtracts.
 
-The adder has a carry out too. In this lesson, leave it out of the answer. The answer is the four sum bits. If A is smaller than B, read those bits as a signed number.
+The adder has a carry out too. In this lesson, leave it out of the answer. The answer is the four sum bits. If A is smaller than B, and both are from 0 to 7, read those bits as a signed number.
 
 ## Play with it
 

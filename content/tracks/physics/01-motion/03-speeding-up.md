@@ -59,7 +59,7 @@ Acceleration has a sign, as velocity does. When the two signs match, the object 
 **The velocity graph holds everything.** With constant acceleration, the $v$–$t$ graph is a straight line that starts at $v_0$, the velocity at time zero.
 
 - Its **slope** is the acceleration. After a time $t$ the velocity has changed by $at$, so $v = v_0 + at$.
-- The **area** under it is the displacement. The shape under the line is a trapezoid with sides $v_0$ and $v$ and width $t$, so $\Delta x = \tfrac12 (v_0 + v)\thinspace t$. In words: the average of the first and last velocity, times the time.
+- The **area** under it is the displacement. The shape under the line is a trapezoid with sides $v_0$ and $v$ and width $t$, so $\Delta x = \tfrac12 (v_0 + v)\thinspace t$. In words: the average of the first and last velocity, times the time. It works because each thin strip under the line is a velocity times a short time, which is the distance covered in that time.
 
 The other two equations are those two put together. Write $v_0 + at$ in place of $v$ in the area, and $v$ drops out: $\Delta x = v_0 t + \tfrac12 a t^2$. Write $(v - v_0)/a$ in place of $t$, and the time drops out: $v^2 = v_0^2 + 2a\thinspace \Delta x$.
 

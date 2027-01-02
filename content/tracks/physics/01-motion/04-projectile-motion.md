@@ -39,7 +39,7 @@ You drop one coin and flick another off the edge of a table at the same moment. 
 
 It feels right because the flicked coin travels farther, so it seems to need a different time.
 
-They land together. Falling is a vertical motion. How fast you are going sideways does not change how fast you fall. That one fact is the whole lesson.
+They land together. Falling is a vertical motion. How fast you are going sideways does not change how fast you fall. The reason is that gravity pulls only downward. Nothing pushes sideways, so the sideways speed stays as it was. The downward pull, and so the downward acceleration, is the same however fast the thing is moving sideways. That one fact is the whole lesson.
 
 ## The idea
 
@@ -55,7 +55,7 @@ Useful results for a launch from ground level, landing at the same height:
 
 $$t_\text{flight} = \frac{2v_0\sin\theta}{g} \qquad H_\text{max} = \frac{(v_0\sin\theta)^2}{2g} \qquad R = \frac{v_0^2\sin 2\theta}{g}$$
 
-Here $\sin 2\theta$ means the sine of twice the launch angle.
+Here $\sin 2\theta$ means the sine of twice the launch angle. $\theta$ is the launch angle above level, and $h$ is the height you launch from.
 
 Don't memorize those three. Derive them once from the table above, and you'll be able to rebuild them whenever you need them.
 

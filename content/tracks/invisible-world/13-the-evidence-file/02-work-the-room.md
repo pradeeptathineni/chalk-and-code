@@ -62,7 +62,7 @@ An instrument only turns one unseen thing into something you can read. The answe
 
 Each instrument in the kit changes one thing your senses miss into one your senses catch.
 
-| Unseen thing | Instrument | What it turns it into | Where it came up |
+| Unseen thing | Instrument | What it turns it into | Where the idea came up |
 |---|---|---|---|
 | Radiation | Geiger counter | clicks you can count | [Living with radiation](../10-radioactivity/03-living-with-radiation.md) |
 | Which gas is glowing | Spectroscope | bright lines at fixed places | [The spectroscope](../11-lenses/05-the-spectroscope.md) |

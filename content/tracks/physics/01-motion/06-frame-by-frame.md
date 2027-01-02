@@ -55,7 +55,7 @@ Where was it moving fastest? Decide, and say why, before you read on.
 
 A crowded patch looks busy, and busy looks fast.
 
-But the lamp flashes at a steady beat. Every gap between two images took the same time. A small gap means the thing covered little ground in that time: it was slow there. A wide gap means it was fast. In the picture above it sped up from left to right.
+But the lamp flashes at a steady beat. Every gap between two images took the same time. A small gap means the thing covered little ground in that time: it was slow there. A wide gap means it was fast. In the picture above it moved fastest on the right. If it travelled from left to right, it sped up.
 
 ## The idea
 

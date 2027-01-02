@@ -25,7 +25,7 @@ estimatedMinutes: 35
 
 - From [A maze runner](./03-maze-runner.md), unit 6: a rule that passed one maze has been tested on one maze.
 
-A wall follower solved your maze. Will it solve every maze?
+Your maze runner's rule solved one maze. Will it solve every maze?
 
 <details><summary>Answer</summary>
 

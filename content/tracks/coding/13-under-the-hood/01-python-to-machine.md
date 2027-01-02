@@ -52,7 +52,7 @@ It prints:
 65
 ```
 
-Four lines. Now the uncomfortable fact: the chip in your computer has no idea what `total` is, what `=` means, or what `print` does. It can't read. It can do perhaps a dozen kinds of tiny thing: copy a number from memory, add two numbers, put a number somewhere, jump to another instruction. Everything a computer has ever done is built out of those.
+Four lines. Now the uncomfortable fact: the chip in your computer has no idea what `total` is, what `=` means, or what `print` does. It can't read. It can do only a fixed set of tiny things: copy a number from memory, add two numbers, put a number somewhere, jump to another instruction. Everything a computer has ever done is built out of those.
 
 So something has to stand between your four lines and the chip.
 

@@ -101,7 +101,7 @@ Find a resistor for a red LED ($V_f = 2$ V) on 9 V, aiming for 15 mA.
 3. $R = 7 / 0.015 \approx 467$ Ω.
 4. Round up to a real value: 470 Ω.
 5. Check the current: $7 / 470 \approx 0.0149$ A, about 14.9 mA. Under 20 mA.
-6. Check the heat in the resistor: power is $V \times I = 7 \times 0.0149 \approx 0.10$ W. A common quarter-watt (0.25 W) resistor can take it.
+6. Check the heat in the resistor: power, the energy turned to heat each second, measured in watts, is $V \times I = 7 \times 0.0149 \approx 0.10$ W. A common quarter-watt (0.25 W) resistor can take it.
 
 ## Your turn (faded example)
 

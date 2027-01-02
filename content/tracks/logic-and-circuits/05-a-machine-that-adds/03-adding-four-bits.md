@@ -66,6 +66,8 @@ But the digits in a column aren't the whole story. The carry from the column on 
 
 ## The idea
 
+Each gate takes a tiny time to react, so a signal that has to pass through more gates takes longer to arrive.
+
 Number the columns from the right. Column 0 is the 1s place, column 1 is the 2s place, column 2 is the 4s place, and column 3 is the 8s place.
 
 To add two four-bit numbers, use four full adders:
@@ -96,7 +98,7 @@ Try this:
 3. Set A to 1111 and B to 0001. The four sum bits are all 0. Where did the answer go?
 4. Try your own pair of numbers, predict the answer, then check it. Does the last readout say "yes", meaning the adder's answer matches plain addition?
 
-In Logisim-evolution, make your full adder from the last lesson into a small circuit of its own. Then place four copies in a row and wire each carry out to the carry in on its left. Use input pins with four bits for A and B, and test a few sums.
+In Logisim-evolution, make your full adder from the last lesson into a small circuit of its own. Then place four copies in a row and wire each carry out to the carry in on its left. For A and B, place input pins and set **Data Bits** to 4. Add a **Splitter** (in Wiring) with Fan Out 4 and Bit Width In 4 to get the four single wires, and test a few sums.
 
 ## Worked example
 

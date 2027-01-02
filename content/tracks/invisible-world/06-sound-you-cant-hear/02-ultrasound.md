@@ -61,7 +61,7 @@ Bats can see, but at night most kinds rely on something better: **echolocation**
 
 Why such high pitches? A wave bounces back strongly from things about its own size or bigger. Much smaller things send back only a faint echo. A bat call at 50,000 Hz has waves about **7 mm** long, so small that they bounce off a tiny insect. A low sound would wash right past it.
 
-Dolphins do the same underwater, with clicks pitched up to about 150,000 vibrations a second. Ships use it too and call it **sonar**. And doctors use ultrasound at millions of vibrations a second to make pictures of the inside of the body, like a baby before it's born. Sound bounces differently off bone, muscle and fluid, so the echoes draw a picture, without ionizing radiation, the high-energy kind that X-rays use, which can damage cells.
+Dolphins do the same underwater, with clicks pitched up to about 150,000 vibrations a second. Ships use it too and call it **sonar**. And doctors use ultrasound at millions of vibrations a second to make pictures of the inside of the body, like a baby before it's born. Sound bounces differently off bone, muscle and fluid, so the echoes draw a picture, sharp enough to show small parts because such high-pitched waves are very short, without ionizing radiation, the high-energy kind that X-rays use, which can damage cells.
 
 ## Play with it
 

@@ -45,7 +45,7 @@ You couldn't walk without it. Your shoe pushes back on the floor, and friction s
 **Friction** is a force along two touching surfaces. It points against the sliding, or against the sliding that would happen.
 
 - **Still (static) friction** matches your push, up to a limit. Push gently and it pushes back gently.
-- **Sliding (kinetic) friction** acts once the surfaces move past each other. It is usually a bit weaker than the limit.
+- **Sliding (kinetic) friction** acts once the surfaces move past each other. It is usually a bit weaker than the limit, because surfaces at rest have time to settle into each other's bumps, and sliding surfaces ride over them.
 
 What sets the limit:
 

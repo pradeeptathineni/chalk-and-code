@@ -120,7 +120,7 @@ Three runs in the yard:
 
 Notice three things. `break` jumps out of the loop at once, so `stop()` runs next whichever check fired. The variable `why` records the reason, so you are not left guessing. And the time limit was chosen with care: 8 seconds is longer than the trip should ever take, and short enough that nothing overheats.
 
-A time limit that is too short ends good runs early, as the third row shows. One that is too long protects nothing. Time the job a few times and allow about double.
+A time limit that is too short ends good runs early, as the third row shows. One that is too long protects nothing. Time the job a few times and allow at least double. A limit with room to spare costs little while the other checks are also watching.
 
 **With a real robot:** before every session, check that you can stop it. Test each safety check on purpose: cover the sensor with tape and see that the stall check fires.
 

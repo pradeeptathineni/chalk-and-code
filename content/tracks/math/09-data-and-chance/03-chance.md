@@ -147,7 +147,7 @@ No, it favors you. Your ways are $5 + 6 + 5 = 16$. Your friend's are $1 + 2 + 3 
 
 ## Try it outside the lesson
 
-**One thing to do today:** Play the dice game from the last practice question with two real dice or the sim, with a partner if you like, then design your own fair version.
+**One thing to do today:** Make up a game with two dice, roll them 36 times with two real dice or the sim, with a partner if you like, then design your own fair version.
 
 **Worth keeping:** A coin or a die has no memory of the throws before.
 

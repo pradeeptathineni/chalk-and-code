@@ -29,7 +29,7 @@ estimatedMinutes: 20
 
 - From [The electromagnetic spectrum: from radio to gamma rays](./02-the-spectrum.md), unit 12: the shorter the wave, the more energy each packet of light carries.
 - From [Shake a charge, make a wave](../03-waves/06-shake-a-charge.md), unit 11: a shaken charge sends out a wave.
-- From [Waves bounce: echoes and bending](../03-waves/03b-waves-bounce.md), unit 11: a wave that meets a new material can bounce back, bend, or be stopped.
+- From [Waves bounce: echoes and bending](../03-waves/03b-waves-bounce.md), unit 11: a wave that meets a new material can bounce back or change direction.
 
 Which packet carries more energy, one of red light or one of blue?
 

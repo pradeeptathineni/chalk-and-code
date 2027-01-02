@@ -66,7 +66,7 @@ The **half-life** is the time it takes for half of the atoms to decay. Each kind
 | carbon-14 | about 5,700 years |
 | uranium-238 | about 4.5 billion years, about the age of the Earth |
 
-**Carbon dating.** Every living thing takes in carbon, and a tiny fraction of it is radioactive carbon-14. When a plant or animal dies, it stops taking in new carbon, and the carbon-14 already inside it starts to halve, every 5,700 years. Measure how much is left in an old bone or a piece of wood, and you can tell how long ago it died.
+**Carbon dating.** Every living thing takes in carbon, and a tiny fraction of it is radioactive carbon-14. When a plant or animal dies, it stops taking in new carbon, and the carbon-14 already inside it starts to halve, every 5,700 years. Living things all hold about the same share of it, so the starting amount is known. Measure how much is left in an old bone or a piece of wood, and you can tell how long ago it died.
 
 ## Play with it
 

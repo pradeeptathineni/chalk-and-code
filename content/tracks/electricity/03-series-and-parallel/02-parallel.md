@@ -48,6 +48,7 @@ That happens in series. In parallel each bulb is connected straight across the b
 Parts are **in parallel** when each sits on its own path between the same two points.
 
 - Each branch gets the **same voltage**, the battery's.
+- That holds while the battery can keep up. A plain wire across the battery draws so much current that the battery's voltage drops, and the bulbs dim or go out.
 - Each branch draws its own current. The battery supplies the **sum**.
 - A gap in one branch leaves the others working.
 - More branches mean more total current, so the battery runs down sooner.

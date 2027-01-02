@@ -78,7 +78,7 @@ A diode is one crystal that is P-type on one side and N-type on the other. The l
 
 Right at the junction, spare electrons from the N side wander across and drop into holes on the P side. Each time that happens, a free electron and a hole are both gone. Soon a thin layer on both sides of the junction has no free electrons and no holes. Call it the **empty layer**. Nothing in it can carry current.
 
-The crossing also stops itself. The electrons that crossed leave charged atoms behind, and those atoms push the next electrons back. The layer stays thin, and it stays.
+The crossing also stops itself. The electrons that crossed leave charged atoms behind, and the charged atoms on both sides hold the next electrons back. The layer stays thin, and it stays.
 
 ### One way: the layer closes
 
@@ -88,7 +88,7 @@ At first only a trickle gets through. Then, over a small range of voltage, the l
 
 ### The other way: the layer widens
 
-Turn the battery around. Now it pulls holes and electrons away from the junction. The empty layer gets wider, and nothing crosses. Only a tiny leak is left. In silicon it is millions of times smaller than the forward current. In germanium it is thousands of times smaller.
+Turn the battery around. Now it pulls holes and electrons away from the junction. The empty layer gets wider, and nothing crosses. Only a tiny leak is left. In silicon it is millions of times smaller than the forward current. In germanium, another semiconductor, it is thousands of times smaller.
 
 ### The curve
 

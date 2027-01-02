@@ -61,6 +61,8 @@ Picture a line straight down from the [center of mass](./05-balance-point.md).
 - If the line lands inside the base, the weight turns the object back onto its base. It stands.
 - If the line lands outside the base, the weight turns the object over its edge. It tips.
 
+A round bottom is different. As it leans, the point touching the floor rolls sideways. If the center of mass is low enough, that point moves out past it, so the weight turns the object back upright.
+
 The edge it tips over acts as a pivot. This is the lever rule again, with the object's whole weight acting at the center of mass.
 
 Two things make an object steadier, because both make the line harder to push past the edge:

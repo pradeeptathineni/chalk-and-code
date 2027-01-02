@@ -7232,6 +7232,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.loops-and-patterns.drawing-shapes",
+      "target": "coding.loops-and-patterns.your-own-block",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.loops-and-patterns.your-own-block",
       "target": "sim.card-robot",
       "type": "uses-sim"
@@ -7328,6 +7333,11 @@
     },
     {
       "source": "coding.events-and-games.first-game",
+      "target": "coding.decisions-and-variables.keeping-score",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.events-and-games.sprites-that-talk",
       "target": "coding.decisions-and-variables.keeping-score",
       "type": "prerequisite"
     },
@@ -7857,11 +7867,6 @@
       "type": "part-of"
     },
     {
-      "source": "coding.keeping-and-finding-data.reading-a-table",
-      "target": "coding.keeping-and-finding-data.searching",
-      "type": "prerequisite"
-    },
-    {
       "source": "coding.lists-and-text.lists",
       "target": "coding.keeping-and-finding-data.searching",
       "type": "prerequisite"
@@ -7873,6 +7878,11 @@
     },
     {
       "source": "coding.lists-and-text.walking-through-a-list",
+      "target": "coding.keeping-and-finding-data.searching",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.variables",
       "target": "coding.keeping-and-finding-data.searching",
       "type": "prerequisite"
     },
@@ -8637,6 +8647,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.keeping-and-finding-data.sorting",
+      "target": "coding.objects-and-files.a-program-that-remembers",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.objects-and-files.a-program-that-remembers",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -8718,6 +8733,11 @@
     },
     {
       "source": "coding.when-things-go-wrong.reading-errors",
+      "target": "coding.your-own-program.let-someone-use-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.working-with-text",
       "target": "coding.your-own-program.let-someone-use-it",
       "type": "prerequisite"
     },
@@ -9218,6 +9238,11 @@
     },
     {
       "source": "electricity.series-and-parallel.parallel",
+      "target": "electricity.voltage-current-resistance.measuring-with-a-meter",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.series-and-parallel.breakers-and-safety",
       "target": "electricity.voltage-current-resistance.measuring-with-a-meter",
       "type": "prerequisite"
     },
@@ -9957,6 +9982,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "electricity.voltage-current-resistance.power-and-energy",
+      "target": "invisible-world.magnets-and-electricity.alternating-current",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.magnets-and-electricity.alternating-current",
       "target": "sim.alternating-current",
       "type": "uses-sim"
@@ -10447,6 +10477,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.light-we-cant-see.light-is-a-wave",
+      "target": "invisible-world.light-we-cant-see.measure-light-with-a-ruler",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.light-we-cant-see.measure-light-with-a-ruler",
       "target": "sim.two-slits",
       "type": "uses-sim"
@@ -10593,6 +10628,11 @@
     },
     {
       "source": "invisible-world.waves.shake-a-charge",
+      "target": "invisible-world.signals-through-the-air.gps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.ratios-and-rates.unit-rates-and-speed",
       "target": "invisible-world.signals-through-the-air.gps",
       "type": "prerequisite"
     },
@@ -11027,6 +11067,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.air-and-pressure.pressure-and-weather",
+      "target": "invisible-world.heat-and-atoms.condensation",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.heat-and-atoms.condensation",
       "target": "sim.cold-glass",
       "type": "uses-sim"
@@ -11123,6 +11168,11 @@
     },
     {
       "source": "physics.energy.kinds-and-changes",
+      "target": "invisible-world.colour-and-seeing.why-things-have-colour",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.colour-and-seeing.how-we-see",
       "target": "invisible-world.colour-and-seeing.why-things-have-colour",
       "type": "prerequisite"
     },
@@ -11497,6 +11547,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.light-we-cant-see.measure-light-with-a-ruler",
+      "target": "invisible-world.lenses.the-spectroscope",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.lenses.the-spectroscope",
       "target": "sim.spectroscope",
       "type": "uses-sim"
@@ -11548,6 +11603,11 @@
     },
     {
       "source": "math.ratios-and-rates.unit-rates-and-speed",
+      "target": "invisible-world.seeing-inside.a-picture-from-echoes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.sound-you-cant-hear.sound-is-a-wave",
       "target": "invisible-world.seeing-inside.a-picture-from-echoes",
       "type": "prerequisite"
     },
@@ -12133,6 +12193,11 @@
     },
     {
       "source": "logic-and-circuits.counting-in-binary.hexadecimal",
+      "target": "logic-and-circuits.counting-in-binary.colors-in-hex",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.colour-and-seeing.how-we-see",
       "target": "logic-and-circuits.counting-in-binary.colors-in-hex",
       "type": "prerequisite"
     },
@@ -14032,6 +14097,16 @@
       "type": "part-of"
     },
     {
+      "source": "math.number-sense.multiplication-as-area",
+      "target": "math.expressions-and-equations.letters-for-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.order-of-operations",
+      "target": "math.expressions-and-equations.letters-for-numbers",
+      "type": "prerequisite"
+    },
+    {
       "source": "math.expressions-and-equations.letters-for-numbers",
       "target": "sim.expression-tiles",
       "type": "uses-sim"
@@ -14518,6 +14593,11 @@
     },
     {
       "source": "math.graphs-and-functions.the-coordinate-plane",
+      "target": "math.graphs-and-functions.spreadsheets",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.slope-and-lines",
       "target": "math.graphs-and-functions.spreadsheets",
       "type": "prerequisite"
     },
@@ -15212,6 +15292,16 @@
       "type": "part-of"
     },
     {
+      "source": "math.negative-numbers.below-zero",
+      "target": "physics.motion.where-is-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.negative-numbers.subtracting-negatives",
+      "target": "physics.motion.where-is-it",
+      "type": "prerequisite"
+    },
+    {
       "source": "physics.motion.where-is-it",
       "target": "sim.motion-graphs",
       "type": "uses-sim"
@@ -15542,6 +15632,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "physics.energy.balance-point",
+      "type": "prerequisite"
+    },
+    {
       "source": "physics.energy.balance-point",
       "target": "sim.balance-point",
       "type": "uses-sim"
@@ -15798,6 +15893,11 @@
     },
     {
       "source": "physics.motion.relative-velocity",
+      "target": "physics.waves-and-sound.doppler",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.measuring-waves",
       "target": "physics.waves-and-sound.doppler",
       "type": "prerequisite"
     },
@@ -17252,6 +17352,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "security.how-attacks-work.reading-a-link-and-a-sender",
+      "target": "security.how-attacks-work.is-it-true",
+      "type": "prerequisite"
+    },
+    {
       "source": "security.how-attacks-work.is-it-true",
       "target": "sim.claim-check",
       "type": "uses-sim"
@@ -17385,6 +17490,11 @@
       "source": "security.devices-and-updates.backups",
       "target": "unit.security.devices-and-updates",
       "type": "part-of"
+    },
+    {
+      "source": "security.devices-and-updates.harmful-software",
+      "target": "security.devices-and-updates.backups",
+      "type": "prerequisite"
     },
     {
       "source": "security.devices-and-updates.backups",
@@ -17683,6 +17793,11 @@
     },
     {
       "source": "security.how-attacks-work.reading-a-link-and-a-sender",
+      "target": "security.underneath.how-a-page-reaches-you",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.underneath.public-keys",
       "target": "security.underneath.how-a-page-reaches-you",
       "type": "prerequisite"
     },

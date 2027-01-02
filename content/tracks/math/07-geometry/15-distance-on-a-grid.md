@@ -62,7 +62,7 @@ A slanted distance is the long side of a right triangle whose other two sides ru
 3. Find the lengths of those two sides by subtracting coordinates.
 4. Use [the Pythagorean theorem](./04-pythagorean-theorem.md): square both, add, and take the square root.
 
-For points $(x_1, y_1)$ and $(x_2, y_2)$, the level side is the difference of the $x$ numbers and the upright side is the difference of the $y$ numbers:
+For points $(x_1, y_1)$ and $(x_2, y_2)$, where the small 1 and 2 only mark the first point and the second, the level side is the difference of the $x$ numbers and the upright side is the difference of the $y$ numbers:
 
 $$\text{distance}^2 = (x_2 - x_1)^2 + (y_2 - y_1)^2$$
 

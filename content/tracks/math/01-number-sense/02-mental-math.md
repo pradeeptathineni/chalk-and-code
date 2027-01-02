@@ -47,9 +47,9 @@ What is $38 + 25$? Do it in your head, then tell someone exactly what you did. C
 
 ## The common wrong idea
 
-"The right way is to line up the digits in your head and carry."
+"The right way is to line up the digits in your head, as on paper."
 
-It feels right because that is the method often taught on paper. Try $300 - 298$. Borrowing takes several steps, but counting up from 298 shows 2 at once.
+It feels right because that is the method often taught on paper. Try $300 - 298$. The paper method takes several steps, but counting up from 298 shows 2 at once.
 
 That method is fine on paper. In your head it asks you to hold many small digits at once. Moving whole chunks is often easier.
 

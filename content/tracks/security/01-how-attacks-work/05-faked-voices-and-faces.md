@@ -64,14 +64,14 @@ So the answer to "what would you need to hear" is: nothing you hear can settle i
 
 **A voice, a face, or a video shows what someone sounds or looks like. It doesn't show who is on the other end. What you check is the request, by a way the caller didn't choose.**
 
-**Look at the request, not the voice.** The scams lesson named the levers: hurry, secrecy, money, fear. They are the same here, and they are easier to notice than a flaw in the sound.
+**Look at the request, not the voice.** The scams lesson named levers such as hurry and secrecy. Here, also watch for money and fear. They work the same way, and they are easier to notice than a flaw in the sound.
 
 - "Right now" or "in the next hour"
 - "Don't tell anyone"
 - Money, gift cards, a code, or a password
 - A reason you can't call back: "my phone's broken", "I'm using a friend's"
 
-Two or more of these together, and the voice counts for nothing.
+Even one of these means check. The voice never settles it.
 
 **Check by a way they didn't choose.**
 

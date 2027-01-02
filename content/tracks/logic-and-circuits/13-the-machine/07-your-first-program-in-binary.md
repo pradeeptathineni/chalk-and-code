@@ -129,7 +129,7 @@ In the sim, press **Take one number from another**. The goal is to show the numb
 2. 0001 1100.
 3. SUB 13, which is 0011 1101.
 4. 1110 0000 for OUT and 1111 0000 for HALT.
-5. 35. Enter it and press Check my program: it also tries 9 minus 9 and 200 minus 1.
+5. 42. Enter it and press Check my program: it also tries 9 minus 9 and 200 minus 1.
 
 </details>
 

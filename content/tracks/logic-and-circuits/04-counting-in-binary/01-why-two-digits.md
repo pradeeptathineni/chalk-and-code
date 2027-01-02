@@ -67,7 +67,7 @@ Look at how you write ten. You have no single digit for ten. You write 1 and 0 s
 
 A **bit** is a binary digit, either 0 or 1. A switch can show one bit. Off means 0, and on means 1.
 
-In a typical digital circuit, a low voltage means 0 and a high voltage means 1. Each has a range, so a small change in voltage can leave the bit unchanged. With ten levels between the same low and high voltages, a small change could more easily give you the wrong digit.
+In a typical digital circuit, a low voltage (voltage is the electrical push) means 0 and a high voltage means 1. Each has a range, so a small change in voltage can leave the bit unchanged. With ten levels between the same low and high voltages, a small change could more easily give you the wrong digit.
 
 In decimal, each place is worth ten times the one to its right. From right to left, you have ones, tens, hundreds, and so on. In **binary**, each place is worth twice the one to its right. You have ones, twos, fours, eights, and so on.
 

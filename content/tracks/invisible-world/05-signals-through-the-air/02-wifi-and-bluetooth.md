@@ -24,7 +24,7 @@ estimatedMinutes: 30
 
 - From [A message on a wave: on-off, AM and FM](./01-a-message-on-a-wave.md), unit 13: a steady wave carries no message until something about it is changed.
 - From [Tuning: picking one station out of many](../03-waves/05-tuning.md), unit 11: a tuned circuit answers its own frequency.
-- From [Waves bounce: echoes and bending](../03-waves/03b-waves-bounce.md), unit 11: a wave that meets a wall can bounce back or be stopped.
+- From [Waves bounce: echoes and bending](../03-waves/03b-waves-bounce.md), unit 11: a wave that meets a wall can bounce back.
 - From [Measuring waves: amplitude, wavelength, frequency and speed](../03-waves/02-measuring-waves.md), unit 11: wavelength = speed ÷ frequency.
 
 Does a steady, unchanging wave carry a message?

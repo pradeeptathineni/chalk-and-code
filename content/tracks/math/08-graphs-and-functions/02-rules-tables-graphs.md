@@ -60,7 +60,7 @@ The table is a list of points. Plot them and they fall on a straight line, becau
 Open the sim: [Line plotter](../../../sims/line-plotter/index.html?mode=line)
 
 Try this:
-1. Set slope 3 and starting value 2. The pairs listed under the graph include $(0, 2)$, $(1, 5)$ and $(2, 8)$, the same as in the table.
+1. Set **slope** (how much y goes up for each 1 that x goes up) to 3, and the starting value to 2. The pairs listed under the graph include $(0, 2)$, $(1, 5)$ and $(2, 8)$, the same as in the table.
 2. Change only the starting value. What happens to the line?
 3. Ask a partner to tick **Hide the answers** and move both sliders while you look away. Write the rule you think the line shows, then untick to check.
 

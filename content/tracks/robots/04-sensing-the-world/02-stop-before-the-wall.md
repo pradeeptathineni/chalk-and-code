@@ -55,6 +55,8 @@ In a dark room you can find a wall by holding your hand out. Could a robot "reac
 
 ## The idea
 
+The robot looks, then drives a little before it looks again. In that gap it keeps moving, by its speed × the time between looks, so it has to decide to stop before it reaches the spot where it wants to be.
+
 The robot sends out **infrared** light, which you can't see, and checks for it bouncing back. [The invisible world](../../invisible-world/index.md) has more on this light.
 
 The Scribbler has two kinds of obstacle sensing:

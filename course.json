@@ -6,7 +6,7 @@
     "high school learners ready for algebra and trigonometry"
   ],
   "license": "CC-BY-SA-4.0",
-  "version": "sha256:4e66f50f8701b46bbc36f0c2a29115864e64628368afcdc5ccf40675ee1b94a9",
+  "version": "sha256:f7e61d2d29a45e251b6a1d11ba1378869867f58d6f7fcc3646cb409644d038bc",
   "units": [
     {
       "id": "math.number-sense",
@@ -64,8 +64,8 @@
         "math.decimals-and-percents.tenths-and-hundredths",
         "math.decimals-and-percents.adding-and-subtracting-decimals",
         "math.decimals-and-percents.percent",
-        "math.decimals-and-percents.discounts-and-tips",
         "math.decimals-and-percents.multiplying-and-dividing-decimals",
+        "math.decimals-and-percents.discounts-and-tips",
         "math.decimals-and-percents.fractions-as-decimals",
         "math.decimals-and-percents.repeating-decimals-to-fractions",
         "math.decimals-and-percents.simple-interest",

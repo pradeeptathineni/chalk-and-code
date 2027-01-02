@@ -107,7 +107,7 @@ Try this:
 3. In the rows where Cout is 1, watch which half adder made the carry. Can you find a row where both half adders make one?
 4. Count the 1s on the inputs for each row. Does the two-digit output always match the count?
 
-In Logisim-evolution, build the half adder first as its own small circuit, with XOR and AND. Then place two copies, add the OR gate, and wire them as in the sim. Test all eight rows with the poke tool, and compare with the table.
+In Logisim-evolution, build the half adder first as its own small circuit, with XOR and AND. To do that, choose **Project > Add Circuit**, name it, and build it there. Then open `main` again, click the new name in the left panel, and click on the canvas to place a copy. Then place two copies, add the OR gate, and wire them as in the sim. Test all eight rows with the poke tool, and compare with the table.
 
 ## Worked example
 

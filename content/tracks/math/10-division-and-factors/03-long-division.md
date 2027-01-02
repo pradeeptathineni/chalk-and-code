@@ -82,9 +82,9 @@ On paper it looks like this. Each line is one of the chunks above, with its zero
         0        nothing left
 ```
 
-**When the first digit is too small.** In $456 \div 6$, there are no 6s in 4, so nothing goes above the 4. Take the first two digits together: 45 tens. Seven 6s are 42, so write 7 above the 5, with 3 tens left. Bring down the 6 to make 36, and six 6s are 36. The answer is 76, a two-digit number, which the estimate agrees with: $6 \times 70 = 420$.
-
 The digits 1, 2, 4 land above the hundreds, tens, and ones: 124.
+
+**When the first digit is too small.** In $456 \div 6$, there are no 6s in 4, so nothing goes above the 4. Take the first two digits together: 45 tens. Seven 6s are 42, so write 7 above the 5, with 3 tens left. Bring down the 6 to make 36, and six 6s are 36. The answer is 76, a two-digit number, which the estimate agrees with: $6 \times 70 = 420$.
 
 ## Play with it
 

@@ -75,7 +75,7 @@ Unpolarized light has as much shaking one way as any other, so a filter passes *
 
 ### A second filter
 
-Now the light is lined up, and the second filter's angle matters. Shaking at a slant can be thought of as part along the filter's direction and part across it. The filter passes the part along it.
+Now the light is lined up, and the second filter's angle matters. Shaking at a slant can be thought of as part along the filter's direction and part across it. The filter passes the part along it. The light's energy goes with the square of that part's size, which gives these shares:
 
 | Second filter turned by | Share of the lined-up light it passes |
 |---|---|

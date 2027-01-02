@@ -30,7 +30,7 @@ Don't give one number. List **every** number of rides that works.
 
 </details>
 
-The equations you solved before had one answer. This question has several, and "0 rides" is one of them. You need a way to write "any of these."
+Most equations you solved before had one answer. This question has several, and "0 rides" is one of them. You need a way to write "any of these."
 
 ## The common wrong idea
 

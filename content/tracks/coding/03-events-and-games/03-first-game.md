@@ -121,7 +121,7 @@ when green flag clicked
             set y to 170
 ```
 
-`go to [random position]` picks a new place each time, and `set y to 170` then lifts the apple to the top, so only the left-to-right place stays random.
+`<` means "is less than". `go to [random position]` picks a new place each time, and `set y to 170` then lifts the apple to the top, so only the left-to-right place stays random.
 
 ### Job 3: the cat
 

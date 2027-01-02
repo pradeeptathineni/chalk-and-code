@@ -58,9 +58,9 @@ But it is a fact about pendulums. It does not hold for everything that swings. O
 
 ## The idea
 
-**A pull back toward the middle.** A mass hanging still on a spring is at its **rest place**. Move it away, up or down, and the spring pulls it back toward that place. The farther you move it, the harder the pull: that is the [spring rule](../02-pushes-and-pulls/05-springs.md), force = stiffness × stretch.
+**A pull back toward the middle.** A mass hanging still on a spring is at its **rest place**. Move it away, up or down, and the spring pulls it back toward that place. The farther you move it, the harder the pull back. The spring still pulls up at the rest place, just enough to hold the weight, so the **net** force there is zero. Away from it, the net force is stiffness × the distance from the rest place, by the [spring rule](../02-pushes-and-pulls/05-springs.md).
 
-**It overshoots.** Let go, and the pull speeds the mass up toward the rest place. When it gets there the pull is zero, but the mass is moving fast, so it carries on through. Now the pull points the other way and slows it, stops it, and brings it back. Nothing rubs much, so it repeats.
+**It overshoots.** Let go, and the pull speeds the mass up toward the rest place. When it gets there the net force is zero, but the mass is moving fast, so it carries on through. Now the pull points the other way and slows it, stops it, and brings it back. Nothing rubs much, so it repeats.
 
 **Why the size of the bounce doesn't matter.** Pull the mass twice as far and the spring pulls back twice as hard at every matching point along the way. By $a = F \div m$ the acceleration doubles too. So it has twice as far to go and moves twice as fast, and the time is the same. That is what makes a spring a timekeeper: big bounces and small ones take the same time.
 
@@ -79,7 +79,7 @@ $$T = 2\pi\sqrt{\frac{L}{g}}$$
 
 $L$ is the length in meters and $g$ is 9.8 N/kg on Earth. The longer the string, the farther there is to go at the same acceleration, which is why $L$ is on top. A spring's pull doesn't grow with the mass hung on it, so nothing cancels, and the mass stays in its rule.
 
-The pendulum rule holds for small swings. In [Timing](../06-measuring/02-timing.md) you saw that wide swings run a little slow.
+The pendulum rule holds for small swings. In [How sure are you?](../06-measuring/03-how-sure.md) you saw that wide swings run a little slow.
 
 ## Play with it
 
@@ -132,7 +132,7 @@ Four times the mass doubles the period of a spring but leaves a pendulum's alone
 
 <details><summary>Compare with a model answer</summary>
 
-- A spring pulls with the same force whatever mass is on it, so four times the mass has a quarter of the acceleration and takes twice as long.
+- At the same distance from its rest place, a spring gives the same net pull whatever the mass, so four times the mass has a quarter of the acceleration and takes twice as long.
 - Gravity is what pulls a pendulum back, and it pulls four times as hard on four times the mass.
 - So the pendulum's acceleration, and its period, stay the same.
 

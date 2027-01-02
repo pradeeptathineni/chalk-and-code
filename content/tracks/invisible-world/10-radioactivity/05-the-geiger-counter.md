@@ -103,7 +103,7 @@ A counter reads 100 in a minute beside a tile, and 96 in a minute across the roo
 
 1. The difference is $100 - 96 = \square$.
 2. A count of about 100 scatters by about $\square$ either way.
-3. So the difference is $\square$ (bigger than / within) the scatter.
+3. So the difference is $\square$ (well over / not well over) the scatter. A difference of two counts scatters more than one count, so ask for at least twice the scatter.
 
 <details><summary>Answer</summary>
 

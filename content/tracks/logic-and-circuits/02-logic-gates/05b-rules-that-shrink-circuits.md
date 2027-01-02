@@ -72,7 +72,7 @@ Each rule can be proved with a table of two, four, or eight rows.
 
 One more, too plain for a table: X OR X is X. Saying a thing twice adds nothing, so you may use a row twice.
 
-A circuit with fewer gates costs less, uses less power, and answers faster.
+A circuit with fewer gates costs less, uses less power, and often answers faster.
 
 **A rule can also change the kind of gate.** Take (A AND B) OR (C AND D). Put two NOTs on it, which changes nothing. Then break the inner bar with [De Morgan's rule](./05-the-rules-of-logic.md):
 

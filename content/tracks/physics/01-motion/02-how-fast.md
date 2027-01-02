@@ -48,7 +48,7 @@ $$v_\text{avg} = \frac{\Delta x}{\Delta t}$$
 
 **Average speed** is distance divided by time. Speed never goes negative; velocity carries a sign for direction.
 
-On a position–time graph, $\frac{\Delta x}{\Delta t}$ is rise over run. So:
+On a position–time graph, $\frac{\Delta x}{\Delta t}$ is rise over run: how far up the graph goes for each step across. Time runs across and position runs up. So:
 
 - straight line → constant velocity
 - steeper line → faster

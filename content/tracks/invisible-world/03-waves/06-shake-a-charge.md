@@ -126,7 +126,7 @@ Why does only a charge that speeds up or slows down send out a wave? Say it alou
 <details><summary>Compare with a model answer</summary>
 
 - A change in a charge's push travels outward at a fixed speed.
-- A charge that never changes its motion sends out no such change.
+- A charge moving steadily, or not at all, sends out no kink. Only a change in its velocity (speeding up, slowing, or turning) does.
 
 </details>
 

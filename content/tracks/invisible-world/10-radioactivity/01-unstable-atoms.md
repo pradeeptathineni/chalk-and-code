@@ -61,7 +61,7 @@ Most atoms do stay the same. Some don't.
 
 **Unstable nuclei.** Protons all repel each other, and a strong pull that acts only at very close range holds the nucleus together. Neutrons add to the strong pull without adding any push. In some nuclei the mix of protons and neutrons is badly balanced. At a random moment such a nucleus changes and throws something out. What it throws out is **radiation**, and an atom that does this is **radioactive**. That is what fogged Becquerel's plates. Marie and Pierre Curie gave it the name.
 
-**The three main kinds.** In beta decay the electron isn't one of those outside. A neutron in the nucleus changes into a proton, and a new electron is made and thrown out. Gamma light is energy the nucleus still had to spare after a change.
+**The three main kinds.** (This radiation is not the gentle infrared glow that also goes by that name: warm things are not radioactive.) In beta decay the electron isn't one of those outside. A neutron in the nucleus changes into a proton, and a new electron is made and thrown out. A change like this is called **decay**. Gamma light is energy the nucleus still had to spare after a change.
 
 | Radiation | What it is | Charge (a proton's is +1) | Stopped by |
 |---|---|---|---|

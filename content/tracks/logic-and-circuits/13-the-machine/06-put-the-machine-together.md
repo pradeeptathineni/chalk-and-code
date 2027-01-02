@@ -81,7 +81,7 @@ The table lists where each part sends and takes over shared wires. The ALU also 
 
 Count the pins: sixteen. The control unit has sixteen control lines. Each line belongs on exactly one pin.
 
-Six kinds of part fill ten places. A register is used five times, because holding a value until told to take a new one is most of what a computer does. The program counter has to count up, so it takes a counter. Memory has to hold sixteen bytes and pick one, so it takes sixteen registers and a decoder.
+Six kinds of part fill ten places. A register is used five times, because holding a value until told to take a new one is most of what a computer does. The program counter has to count up, so it takes a counter. Memory has to hold sixteen bytes and pick one, so it takes sixteen registers, a decoder to choose which one is written, and a multiplexer to choose which one is read.
 
 Two places are not on the bus. The flags listen to two wires from the ALU, carry and zero. The control unit listens to the opcode and the flags, and it sends control lines, never a byte.
 

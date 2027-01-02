@@ -24,7 +24,7 @@ estimatedMinutes: 30
 ## From earlier lessons
 
 - From [Shake a charge, make a wave](../03-waves/06-shake-a-charge.md), unit 11: shake a charge and a wave leaves it. Shake faster and the waves are shorter.
-- From [The electromagnetic spectrum: from radio to gamma rays](./02-the-spectrum.md), unit 12: infrared has waves a little longer than red light, and red has the longest waves we can see.
+- From [The electromagnetic spectrum: from radio to gamma rays](./02-the-spectrum.md), unit 12: infrared sits just beyond red light, with waves longer than red's, and red has the longest waves we can see.
 - From [Waves bounce: echoes and bending](../03-waves/03b-waves-bounce.md), unit 11: a wave that meets a wall can bounce back. That is reflection.
 
 Before you go on: two charges shake, one faster than the other. Which one sends out the shorter waves?
@@ -45,7 +45,7 @@ Warmth. You already know this one. Some of what reaches your hand is a light you
 
 </details>
 
-Point a TV remote at your phone's camera, look at the screen, and press a button. (If nothing shows, try the other camera: some phones filter infrared out.) What do you see, and why can the phone see it when you can't?
+Point a TV remote at your phone's camera, look at the screen, and press a button. (If nothing shows, try the other camera: some phones filter infrared out.) What do you see, and why can the phone see it when you can't? (The sensor in a camera also responds to infrared just past red. Your eye does not.)
 
 ## The common wrong idea
 

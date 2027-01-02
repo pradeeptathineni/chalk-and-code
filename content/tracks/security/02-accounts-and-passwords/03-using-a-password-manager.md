@@ -77,7 +77,7 @@ A person can be fooled by a page that looks right. The manager never looks at th
 
 **Codes too.** Many managers and authenticator apps also show the six-digit codes for two-step sign-in. At setup, the site and the app share a secret once, usually by scanning a square. After that, both work out the same six digits from the secret and the clock, with a new code every half minute. Nothing is sent between them. A site takes the current code, and often the one just before in case the clocks differ, and nothing older.
 
-**The key to the vault.** The manager is locked with one passphrase, and that is the one worth remembering. Make it long, use it nowhere else, and turn on a second step for the manager itself.
+**The key to the vault.** A password manager that is a separate app works like this; one built into a phone or browser uses your device lock and account instead. The manager is locked with one passphrase, and that is the one worth remembering. Make it long, use it nowhere else, and turn on a second step for the manager itself.
 
 With most managers the company that makes it can't open your vault or reset your passphrase. That is what keeps it private. It also means a forgotten passphrase is gone for good, so write a recovery sheet on paper and keep it at home with other important papers.
 
