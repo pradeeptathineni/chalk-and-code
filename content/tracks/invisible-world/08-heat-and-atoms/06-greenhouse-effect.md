@@ -99,7 +99,7 @@ Try this:
 
 ## Worked example
 
-Suppose the gas catches three quarters of the ground's infrared, and the ground has settled, sending up 160 parts.
+Suppose the gas catches three quarters of the ground's infrared, and the ground has settled, sending up 160 parts. That is more than the Sun's 100 because the ground also gets back what the gas sends down.
 
 1. The gas catches three quarters of 160, which is 120. The other 40 go straight to space.
 2. The gas shines the 120 half up and half down: 60 each way.
