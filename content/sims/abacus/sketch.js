@@ -36,6 +36,16 @@ new p5((p) => {
     SimKit.button(buttons, { label: "How do I add on this rod?", onClick: help });
     SimKit.button(buttons, { label: "Clear", onClick: () => fresh(false) });
     SimKit.button(buttons, { label: "New numbers", onClick: () => fresh(true) });
+    const own = document.getElementById("own"), ask = () => {
+      const found = /^\s*(\d{1,5})\s*(?:\+\s*(\d{1,5})\s*)?$/.exec(own.value);
+      const total = found ? Number(found[1]) + Number(found[2] ?? 0) : NaN;
+      if (!(total <= 99999)) return say("Type a number, or two with a plus between them, that come to 99,999 or less.");
+      if (found[2] === undefined) { mode = "show"; target = Number(found[1]); }
+      else { mode = "add"; start = Number(found[1]); plus = Number(found[2]); }
+      fresh(false);
+    };
+    SimKit.button(document.getElementById("own-go"), { label: "Set it up", onClick: ask });
+    own.addEventListener("keydown", (e) => e.key === "Enter" && ask());
     readouts = SimKit.readouts(document.getElementById("readouts"), { shows: "The abacus shows", rod: "Chosen rod", goal: "Goal" });
     canvas.elt.addEventListener("pointerdown", (e) => {
       const rect = canvas.elt.getBoundingClientRect(), k = p.width / rect.width;
@@ -73,8 +83,16 @@ new p5((p) => {
       say(`The ${PLACES[picked]} digit of ${target.toLocaleString("en-US")} is ${d}: ${d >= 5 ? "the five bead" + (d > 5 ? ` and ${d - 5} one bead${d - 5 > 1 ? "s" : ""}` : "") : d === 0 ? "no beads" : `${d} one bead${d > 1 ? "s" : ""}`} at the beam.`);
       return;
     }
-    const d = AbacusModel.digit(AbacusModel.fromNumber(plus)[picked]);
-    say(`To add ${d} on the ${PLACES[picked]} rod, which shows ${AbacusModel.digit(rods[picked])}: ${AbacusModel.plan(AbacusModel.digit(rods[picked]), d).say}`);
+    // What is still to be added, whatever has been moved so far; take the rightmost rod of it first
+    const left = goal() - AbacusModel.value(rods);
+    if (left === 0) return say("It's all there.");
+    if (left < 0) return say(`There is ${(-left).toLocaleString("en-US")} too much on the rods. Take it off, or press Clear.`);
+    const parts = AbacusModel.fromNumber(left).map(AbacusModel.digit);
+    picked = parts.findLastIndex((digit) => digit > 0);
+    rodSlider.input.value = 5 - picked;
+    const d = parts[picked];
+    refresh();
+    say(`Still to add: ${left.toLocaleString("en-US")}. To add ${d} on the ${PLACES[picked]} rod, which shows ${AbacusModel.digit(rods[picked])}: ${AbacusModel.plan(AbacusModel.digit(rods[picked]), d).say}`);
   }
 
   // Where things are drawn, in canvas units
