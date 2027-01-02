@@ -6,7 +6,7 @@ level: 3
 tags: [physics, light, electromagnetism, photons]
 track: invisible-world
 unit: light-we-cant-see
-prerequisites: [invisible-world.light-we-cant-see.measure-light-with-a-ruler]
+prerequisites: [invisible-world.light-we-cant-see.measure-light-with-a-ruler, invisible-world.light-we-cant-see.two-slits, invisible-world.light-we-cant-see.the-spectrum, electricity.fields-and-voltage.voltage-as-height]
 sims: [photon-gate]
 sources: []
 audience: ["grades 7\u20138 and up"]
@@ -19,6 +19,21 @@ estimatedMinutes: 40
 > - work out the energy of one packet from its wavelength
 > - predict whether a given light frees electrons from a given metal, and how much energy they leave with
 > - say what brightness changes and what color changes
+
+## From earlier lessons
+
+- From [Measure light with a ruler](./06-measure-light-with-a-ruler.md), unit 12: each color of light has a wavelength you can measure.
+- From [How we know light is a wave: two slits](./05-two-slits.md), unit 12: light makes bands as waves do.
+- From [The electromagnetic spectrum: from radio to gamma rays](./02-the-spectrum.md), unit 12: the shorter the wave, the more energy each packet of light carries.
+- From [Voltage as height](../../electricity/08-fields-and-voltage/03-voltage-as-height.md), unit 6: voltage is the energy given to each bit of charge.
+
+Which has the shorter wavelength, blue light or red?
+
+<details><summary>Answer</summary>
+
+Blue.
+
+</details>
 
 ## Start here
 
@@ -136,6 +151,17 @@ Light of 250 nm shines on zinc, which asks for 4.3 eV.
 <details><summary>Answer</summary>
 
 1240 ÷ 250 = 4.96 eV, which is more than 4.3 eV. Each electron leaves with at most 4.96 − 4.3 = 0.66 eV. With 400 nm light, no electrons come out: each packet carries 3.1 eV, less than zinc asks for, and brightness only adds more packets of the same size.
+
+</details>
+
+## Say why
+
+Why can't brighter red light do what dim blue light does here? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each electron takes its energy from one packet.
+- Brighter light brings more packets, not bigger ones.
 
 </details>
 

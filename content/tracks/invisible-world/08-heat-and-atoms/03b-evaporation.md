@@ -6,7 +6,7 @@ level: 2
 tags: [states-of-matter, evaporation, cooling]
 track: invisible-world
 unit: heat-and-atoms
-prerequisites: [invisible-world.heat-and-atoms.changing-state]
+prerequisites: [invisible-world.heat-and-atoms.changing-state, invisible-world.heat-and-atoms.temperature-and-heat, invisible-world.heat-and-atoms.jiggling-particles]
 sims: [states-of-matter]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 13 (Temperature, Kinetic Theory, and the Gas Laws) and 14 (Heat and Heat Transfer Methods)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 15
 > - explain how a puddle dries without boiling
 > - explain why evaporation cools
 > - say what makes water dry faster
+
+## From earlier lessons
+
+- From [Melting and boiling: why ice floats](./03-changing-state.md), unit 3: particles jiggle and stick, and the winner decides whether something is a liquid or a gas.
+- From [Hot and cold: what temperature really is](./02-temperature-and-heat.md), unit 3: temperature tells how fast the particles move on average.
+- From [Everything is jiggling: the tiny particles that make up the world](./01-jiggling-particles.md), unit 3: particles are moving all the time, and not all at one speed.
+
+Do all the molecules in warm water move at the same speed?
+
+<details><summary>Answer</summary>
+
+No. Some are faster than others.
+
+</details>
 
 ## Start here
 
@@ -79,6 +93,17 @@ You step out of a swimming pool on a windy day and feel freezing.
 <details><summary>Answer</summary>
 
 The water evaporates, the fastest molecules carry heat away from your skin, and the wind sweeps the vapor away so evaporation keeps going quickly. That's why you feel colder in the wind than standing still.
+
+</details>
+
+## Say why
+
+Why does sweat cool you as it dries? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The fastest molecules are the ones that escape.
+- Those left are slower on average, so the liquid is cooler and draws heat from you.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 2
 tags: [evidence, measurement, radioactivity]
 track: invisible-world
 unit: the-evidence-file
-prerequisites: [invisible-world.radioactivity.half-life]
+prerequisites: [invisible-world.radioactivity.the-geiger-counter, invisible-world.heat-and-atoms.how-we-know-atoms, math.data-and-chance.averages]
 sims: [field-kit]
 sources: []
 audience: ["grades 6–10"]
@@ -18,6 +18,20 @@ estimatedMinutes: 30
 > - say what a control is and why a reading means nothing without one
 > - tell a gap that matters from ordinary scatter
 > - make a finding strong by repeating it and ruling out the other suspects
+
+## From earlier lessons
+
+- From [The Geiger counter: clicks, background and luck](../10-radioactivity/05-the-geiger-counter.md), unit 6: a count tells you about a source only when you compare it with the background count.
+- From [How do we know atoms are there? The speck that won't keep still](../08-heat-and-atoms/04-how-we-know-atoms.md), unit 3: an explanation earns trust when what it predicts is checked.
+- From [Averages: mean, median and mode](../../math/09-data-and-chance/01-averages.md), unit 11 of Math: before you trust an average, ask which kind it is.
+
+The background reads 20, 24, and 22. Does one reading of 23 show a source?
+
+<details><summary>Answer</summary>
+
+No. It is inside the usual scatter.
+
+</details>
 
 ## Start here
 
@@ -89,6 +103,17 @@ A thermal camera reads a wall at 20.9, 21.2, and 21.0 °C. One chair reads 21.3 
 1. 0.3 °C (from 20.9 to 21.2).
 2. About 0.3 °C above the average of about 21.0. That is the same size as the scatter, so it shows nothing.
 3. About 3.2 °C, ten times the scatter, seen twice. The second chair is warmer than the room: someone sat there.
+
+</details>
+
+## Say why
+
+Why does a reading need both a control and repeats? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The control shows what you get with nothing there.
+- Repeats show the scatter, and only a difference bigger than that counts.
 
 </details>
 

@@ -20,6 +20,18 @@ estimatedMinutes: 30
 > - explain what frequency means and measure it
 > - use speed = wavelength × frequency
 
+## From earlier lessons
+
+- From [What is a wave? Energy on the move](./01-what-is-a-wave.md), unit 11: a wave carries energy from place to place, while the material mostly stays where it was.
+
+A wave passes along a rope. Does a bit of rope travel to the far end?
+
+<details><summary>Answer</summary>
+
+No. It moves and comes back, while the energy goes on.
+
+</details>
+
 ## Start here
 
 First, one from daily life. In a bath, you make a small splash and then a big one. Which makes the taller waves?
@@ -87,6 +99,17 @@ Water waves travel past a pier at 2 m/s, and 0.5 of a wave passes every second. 
 <details><summary>Answer</summary>
 
 wavelength = speed ÷ frequency, so $2 \div 0.5 = 4$ m.
+
+</details>
+
+## Say why
+
+Why do faster shakes on the same rope give shorter waves? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The rope sets how fast waves travel.
+- A new wave starts sooner, so the one before has not gone as far.
 
 </details>
 

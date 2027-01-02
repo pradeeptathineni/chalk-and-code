@@ -20,6 +20,18 @@ estimatedMinutes: 30
 > - find the frequency from the time for one cycle, and the other way around
 > - say what the 60 Hz and the 120 V of a wall socket mean
 
+## From earlier lessons
+
+- From [Faraday's law: a changing field makes a voltage](./05-faradays-law.md), unit 7: only a changing field makes a voltage, faster change giving more.
+
+A magnet is pushed into a coil and then pulled out. What happens to the voltage?
+
+<details><summary>Answer</summary>
+
+It reverses.
+
+</details>
+
 ## Start here
 
 Rub your hands together, back and forth. Do they get warm only on the way out, or on the way back too?
@@ -99,6 +111,17 @@ A radio station's signal has a frequency of 1,000,000 Hz.
 1. 1 ÷ 1,000,000 = 0.000001 s, one millionth of a second.
 2. 2,000,000 times.
 3. There are 120 pulses, two for each cycle.
+
+</details>
+
+## Say why
+
+Why does a coil turning in a field make current that goes back and forth? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The field through the coil rises and then falls.
+- So the voltage reverses once each turn.
 
 </details>
 

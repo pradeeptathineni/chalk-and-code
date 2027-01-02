@@ -6,7 +6,7 @@ level: 2
 tags: [electromagnetism, electromagnets]
 track: invisible-world
 unit: magnets-and-electricity
-prerequisites: [invisible-world.magnets-and-electricity.a-wire-makes-a-magnet]
+prerequisites: [invisible-world.magnets-and-electricity.a-wire-makes-a-magnet, electricity.what-is-electricity.current, invisible-world.pushes-without-touching.magnets]
 sims: [electromagnet]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 22 (Magnetism) and 23 (Electromagnetic Induction)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 30
 > - name three ways to make an electromagnet stronger
 > - explain why an iron core helps so much
 > - explain why being able to switch a magnet off is useful
+
+## From earlier lessons
+
+- From [A wire makes a magnet: the compass that twitched](./01-a-wire-makes-a-magnet.md), unit 7: a current makes a magnetic field around its wire.
+- From [Current: charge on the move](../../electricity/01-what-is-electricity/02-current.md), unit 2: current is charge passing each second, measured in amps.
+- From [Magnets and their fields: poles, compasses and the Earth](../01-pushes-without-touching/02-magnets.md), unit 1: every magnet has a north and a south pole.
+
+What happens to a wire's magnetic field when the current stops?
+
+<details><summary>Answer</summary>
+
+It is gone.
+
+</details>
 
 ## Start here
 
@@ -82,6 +96,17 @@ A coil has 20 turns, carries 3 A and has an iron core.
 <details><summary>Answer</summary>
 
 $20 \times 3 = 60$. With the core, $60 \times 40 = 2400$. Without it, the strength is just 60.
+
+</details>
+
+## Say why
+
+Why does winding the wire into more turns make a stronger magnet? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Every turn carries the same current and makes its own field.
+- The fields of the turns add.
 
 </details>
 

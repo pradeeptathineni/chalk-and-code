@@ -6,7 +6,7 @@ level: 2
 tags: [static-electricity, charge, electric-force]
 track: invisible-world
 unit: pushes-without-touching
-prerequisites: [invisible-world.pushes-without-touching.forces-at-a-distance]
+prerequisites: [invisible-world.pushes-without-touching.forces-at-a-distance, invisible-world.pushes-without-touching.magnets]
 sims: [rub-and-spark, field-lines]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 18 (Electric Charge and Electric Field) and 22 (Magnetism)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 25
 > - explain what electric charge is and where it comes from
 > - predict whether two charged things attract or repel
 > - explain why a rubbed balloon sticks to a wall, and what a spark is
+
+## From earlier lessons
+
+- From [Forces at a distance: gravity, magnetism and static](./01-forces-at-a-distance.md), unit 1: some pushes and pulls work without touching, and they get weaker with distance.
+- From [Magnets and their fields: poles, compasses and the Earth](./02-magnets.md), unit 1: like poles push apart and unlike poles pull together.
+
+Two north poles are brought close. What do they do?
+
+<details><summary>Answer</summary>
+
+They push apart.
+
+</details>
 
 ## Start here
 
@@ -99,6 +112,17 @@ You rub two balloons on your hair and hang them side by side on strings.
 <details><summary>Answer</summary>
 
 Both are negative. Like charges repel, so the balloons swing apart from each other.
+
+</details>
+
+## Say why
+
+Why can a charged balloon stick to a wall that has no charge? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It shifts the wall's charges, bringing the unlike kind nearer and the like kind farther.
+- The near pull is stronger than the far push.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 2
 tags: [heat, conduction, convection, radiation]
 track: invisible-world
 unit: heat-and-atoms
-prerequisites: [invisible-world.heat-and-atoms.temperature-and-heat]
+prerequisites: [invisible-world.heat-and-atoms.temperature-and-heat, invisible-world.air-and-pressure.why-things-float, invisible-world.light-we-cant-see.infrared, physics.energy.kinds-and-changes]
 sims: [states-of-matter, heat-flow]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 13 (Temperature, Kinetic Theory, and the Gas Laws) and 14 (Heat and Heat Transfer Methods)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 15
 > - tell conduction, convection and radiation apart
 > - explain why a wool sweater keeps you warm
 > - say how the Sun's warmth crosses empty space
+
+## From earlier lessons
+
+- From [Hot and cold: what temperature really is](./02-temperature-and-heat.md), unit 3: heat moves from hotter to colder.
+- From [Why things float: the push from below](../07-air-and-pressure/04-why-things-float.md), unit 2: a thing rises if it is less dense than what is around it.
+- From [Infrared all around you: remotes, warm bodies and robot eyes](../04-light-we-cant-see/03-infrared.md), unit 12 of Electromagnetism: warm things give off infrared, a light our eyes can't see.
+- From [Energy changing form](../../physics/03-energy/01-kinds-and-changes.md), unit 6 of Physics: energy is never used up; it moves or changes form.
+
+A hot spoon sits in cold water. Which way does heat go?
+
+<details><summary>Answer</summary>
+
+From the spoon into the water.
+
+</details>
 
 ## Start here
 
@@ -79,6 +94,17 @@ A pot of soup sits on a stove.
 <details><summary>Answer</summary>
 
 Conduction, convection, radiation.
+
+</details>
+
+## Say why
+
+Why can the Sun warm Earth across empty space? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Touching and flowing both need material.
+- Light needs none, and it carries energy.
 
 </details>
 

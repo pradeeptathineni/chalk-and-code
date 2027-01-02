@@ -22,6 +22,18 @@ estimatedMinutes: 40
 > - work out a wavelength from the spacing, the slit gap, and the distance to the screen
 > - explain the colors on a CD
 
+## From earlier lessons
+
+- From [How we know light is a wave: two slits](./05-two-slits.md), unit 12: two waves can add up or cancel, and light does both.
+
+What makes a bright band in the two slit pattern?
+
+<details><summary>Answer</summary>
+
+The two waves arrive in step and add.
+
+</details>
+
 ## Start here
 
 First, one from daily life. You want to know how thick one sheet of paper is, and all you have is a ruler. Do you measure one sheet, or a thick stack of them?
@@ -106,6 +118,17 @@ Slits 0.5 mm apart. Screen 1.5 m away. The bands are 1.35 mm apart.
 <details><summary>Answer</summary>
 
 The screen is 1500 mm away. Wavelength $= 1.35 \times 0.5 \div 1500 = 0.00045$ mm, which is 450 nm. That is blue light.
+
+</details>
+
+## Say why
+
+Why do closer slits spread the bands farther apart? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A bright band needs the two paths to differ by a whole wavelength.
+- With slits closer together, you must look farther to the side to get that difference.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [mri, magnets, radio, medicine, evidence]
 track: invisible-world
 unit: seeing-inside
-prerequisites: [invisible-world.seeing-inside.x-ray-shadows]
+prerequisites: [invisible-world.seeing-inside.x-ray-shadows, invisible-world.waves.tuning, invisible-world.pushes-without-touching.magnets, invisible-world.radioactivity.living-with-radiation]
 sims: [see-inside]
 sources: []
 audience: ["grades 6–10"]
@@ -19,6 +19,21 @@ estimatedMinutes: 40
 > - explain how a field that grows across the body turns pitch into place
 > - work out where an answer came from, given its pitch
 > - say what MRI shows that X-rays show poorly, and what its dangers are
+
+## From earlier lessons
+
+- From [X-ray shadows: from one picture to a slice](./01-x-ray-shadows.md), unit 7: one shadow can't say how deep a thing is.
+- From [Tuning: picking one station out of many](../03-waves/05-tuning.md), unit 11 of Electromagnetism: a tuned circuit answers its own frequency.
+- From [Magnets and their fields: poles, compasses and the Earth](../01-pushes-without-touching/02-magnets.md), unit 1 of Electromagnetism: a small magnet lines up with the field it sits in.
+- From [Radiation all around us: bananas, bricks and smoke alarms](../10-radioactivity/03-living-with-radiation.md), unit 6: some radiation can harm cells, so how much you get matters.
+
+What does a radio's tuned circuit do with other frequencies?
+
+<details><summary>Answer</summary>
+
+It hardly answers them.
+
+</details>
 
 ## Start here
 
@@ -107,6 +122,17 @@ Same scanner. An answer is heard 17 kHz below the middle pitch.
 
 1. About 4.
 2. The left, where the field is weaker. The water is about 4 cm to the left of the middle.
+
+</details>
+
+## Say why
+
+Why does a field that changes across the body make a picture possible? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each spot then answers at its own pitch, because the pitch is set by the field.
+- So the pitch of a signal says where it came from.
 
 </details>
 

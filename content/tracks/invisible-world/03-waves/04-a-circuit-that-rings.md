@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electromagnetism, resonance, capacitor, inductor, frequency]
 track: invisible-world
 unit: waves
-prerequisites: [invisible-world.magnets-and-electricity.inductors, electricity.fields-and-voltage.filling-and-emptying]
+prerequisites: [invisible-world.magnets-and-electricity.inductors, electricity.fields-and-voltage.capacitors, electricity.fields-and-voltage.filling-and-emptying, invisible-world.waves.measuring-waves]
 sims: [ringing]
 sources:
   - { title: "OpenStax University Physics Volume 2, 14.5 Oscillations in an LC Circuit", url: "https://openstax.org/books/university-physics-volume-2/pages/14-5-oscillations-in-an-lc-circuit", license: "CC-BY-4.0", use: reference }
@@ -19,6 +19,21 @@ estimatedMinutes: 30
 > - explain why a capacitor and a coil pass energy back and forth
 > - predict what a bigger coil or a bigger capacitor does to the frequency
 > - say why the ringing dies away, and what would keep it going
+
+## From earlier lessons
+
+- From [Inductors: coils that resist a change](../02-magnets-and-electricity/07-inductors.md), unit 7: a coil's current can't jump.
+- From [Capacitors: holding charge apart](../../electricity/08-fields-and-voltage/04-capacitors.md), unit 6: a capacitor holds charge apart, and charge = capacitance × voltage.
+- From [Filling and emptying a capacitor](../../electricity/08-fields-and-voltage/05-filling-and-emptying.md), unit 6: a capacitor's voltage can't jump.
+- From [Measuring waves: amplitude, wavelength, frequency and speed](./02-measuring-waves.md), unit 11: frequency is how many swings there are each second.
+
+Can the current through a coil stop in an instant?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
 
 ## Start here
 
@@ -110,6 +125,17 @@ A circuit rings at 600 Hz. The coil is swapped for one nine times as big.
 1. 3.
 2. 3.
 3. 600 ÷ 3 = 200 Hz.
+
+</details>
+
+## Say why
+
+Why does the charge swing back and forth instead of just settling? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- When the capacitor is empty, the coil keeps the current going.
+- That charges the capacitor the other way round, and the swing repeats.
 
 </details>
 

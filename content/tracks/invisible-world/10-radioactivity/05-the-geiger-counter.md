@@ -6,7 +6,7 @@ level: 3
 tags: [radioactivity, detectors, geiger-counter, measurement]
 track: invisible-world
 unit: radioactivity
-prerequisites: [invisible-world.radioactivity.time-distance-and-shielding]
+prerequisites: [invisible-world.radioactivity.time-distance-and-shielding, invisible-world.radioactivity.the-cloud-chamber, math.powers-and-roots.square-roots]
 sims: [geiger-counter]
 sources:
   - { title: "US Nuclear Regulatory Commission, What is a Geiger Counter? (checked January 1, 2027)", url: "https://www.nrc.gov/reading-rm/basic-ref/students/science-101/what-is-a-geiger-counter.html", license: "public domain (US government work)", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 25
 > - say what makes one click
 > - take the background away from a count
 > - say how much a count is likely to differ next time, by luck
+
+## From earlier lessons
+
+- From [Time, distance and shielding: staying safe near radiation](./03b-time-distance-and-shielding.md), unit 6: less time, more distance, and more shielding cut what reaches you.
+- From [The cloud chamber: the trail a single particle leaves](./04-the-cloud-chamber.md), unit 6: trails appear even with no source, from radiation that is always around.
+- From [Square roots, cube roots, and irrational numbers](../../math/11-powers-and-roots/03-square-roots.md), unit 10 of Math: a square root is the side of a square with that area.
+
+Would a detector far from any source read nothing at all?
+
+<details><summary>Answer</summary>
+
+No. There is always some background radiation.
+
+</details>
 
 ## Start here
 
@@ -94,6 +108,17 @@ A counter reads 100 in a minute beside a tile, and 96 in a minute across the roo
 <details><summary>Answer</summary>
 
 4; 10; within. You can't yet say the tile adds anything.
+
+</details>
+
+## Say why
+
+Why must a count be compared with the background before it says anything? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Some clicks come with no source there.
+- Only a gain bigger than the usual scatter shows the source.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 2
 tags: [states-of-matter, condensation, water-vapor, weather]
 track: invisible-world
 unit: heat-and-atoms
-prerequisites: [invisible-world.heat-and-atoms.evaporation]
+prerequisites: [invisible-world.heat-and-atoms.evaporation, invisible-world.heat-and-atoms.temperature-and-heat]
 sims: [cold-glass]
 sources:
   - { title: "NOAA JetStream, Learning Lesson: Sweatin' to the Coldies (checked January 1, 2027)", url: "https://www.noaa.gov/jetstream/ll-sweatin", license: "public domain (US government work)", use: reference }
@@ -23,6 +23,19 @@ estimatedMinutes: 25
 > - say where the water on the outside of a cold glass comes from
 > - explain condensation as more water molecules landing than leaving
 > - explain dew, a fogged mirror and a cloud the same way
+
+## From earlier lessons
+
+- From [Evaporation: why sweating cools you](./03b-evaporation.md), unit 3: evaporation takes the fastest molecules out of a liquid into the air.
+- From [Hot and cold: what temperature really is](./02-temperature-and-heat.md), unit 3: colder means slower particles.
+
+Where does the water in a drying puddle go?
+
+<details><summary>Answer</summary>
+
+Into the air, as molecules we can't see.
+
+</details>
 
 ## Start here
 
@@ -100,6 +113,17 @@ You step from a cold street into a warm, damp kitchen, and your glasses fog over
 <details><summary>Answer</summary>
 
 Colder; land, leave; leave. The water came from the kitchen air, and warm lenses let it go again.
+
+</details>
+
+## Say why
+
+Why do drops form on a cold glass and not a warm one? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Water molecules land on both.
+- On the cold one fewer get away again than land, so drops grow.
 
 </details>
 

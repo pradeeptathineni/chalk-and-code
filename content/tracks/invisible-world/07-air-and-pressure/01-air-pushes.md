@@ -6,7 +6,7 @@ level: 1
 tags: [air, pressure, particles]
 track: invisible-world
 unit: air-and-pressure
-prerequisites: []
+prerequisites: [math.number-sense.multiplication-as-area, physics.pushes-and-pulls.forces-and-balance]
 sims: [air-pressure]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 11 (Fluid Statics) and 13 (Temperature, Kinetic Theory, and the Gas Laws)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 25
 > - explain what air pressure is, using the idea of particles
 > - say roughly how hard the air pushes on you
 > - explain why you don't feel squashed
+
+## From earlier lessons
+
+- From [Multiplication as area](../../math/01-number-sense/04-multiplication-as-area.md), unit 1 of Math: area is rows of squares, so length times width.
+- From [Pushes, pulls and balance](../../physics/02-pushes-and-pulls/01-forces-and-balance.md), unit 3 of Physics: forces that balance leave the motion as it was; a net force changes it.
+
+A paper lies still with equal pushes on both sides. What is the net force?
+
+<details><summary>Answer</summary>
+
+Zero.
+
+</details>
 
 ## Start here
 
@@ -79,6 +92,17 @@ A sheet of paper is about 20 cm by 30 cm.
 <details><summary>Answer</summary>
 
 600 square centimeters, so about 600 kg, more than the weight of a grand piano, pressing on a sheet of paper. And the same push from below, which is why it doesn't move.
+
+</details>
+
+## Say why
+
+Why don't you feel the air pushing on you? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It pushes from every side.
+- You notice it only when the two sides of something get unequal pushes.
 
 </details>
 

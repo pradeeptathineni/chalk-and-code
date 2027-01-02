@@ -6,7 +6,7 @@ level: 2
 tags: [radioactivity, half-life, probability]
 track: invisible-world
 unit: radioactivity
-prerequisites: [invisible-world.radioactivity.unstable-atoms]
+prerequisites: [invisible-world.radioactivity.unstable-atoms, math.fractions.multiplying-fractions]
 sims: [half-life]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 31 (Radioactivity and Nuclear Physics) and 32 (Medical Applications of Nuclear Physics)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 30
 > - explain what a half-life is
 > - work out how much is left after a whole number of half-lives
 > - explain how carbon dating tells us the age of old things
+
+## From earlier lessons
+
+- From [Unstable atoms: the accidental discovery of radioactivity](./01-unstable-atoms.md), unit 6: an unstable atom can change and give off radiation.
+- From [Multiplying fractions: a part of a part](../../math/02-fractions/04-multiplying-fractions.md), unit 3 of Math: a fraction of something means multiply.
+
+What is half of half of 80?
+
+<details><summary>Answer</summary>
+
+20.
+
+</details>
 
 ## Start here
 
@@ -84,6 +97,17 @@ You start with 1,000 atoms of carbon-14 in a piece of wood. How many are left af
 <details><summary>Answer</summary>
 
 2 half-lives: $1{,}000 \to 500 \to 250$. About 250 are left.
+
+</details>
+
+## Say why
+
+Why can a crowd's decay be predicted when one atom's can't? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each atom has the same chance in each second, and no one can say when it will go.
+- Among very many, the same share of those left goes in each equal time.
 
 </details>
 

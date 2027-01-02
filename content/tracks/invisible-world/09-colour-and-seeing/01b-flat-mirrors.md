@@ -6,7 +6,7 @@ level: 1
 tags: [light, mirrors, reflection, vision]
 track: invisible-world
 unit: colour-and-seeing
-prerequisites: [invisible-world.colour-and-seeing.how-we-see]
+prerequisites: [invisible-world.colour-and-seeing.how-we-see, math.geometry.angles]
 sims: [flat-mirror]
 sources:
   - { title: "OpenStax Physics, section 16.1 Reflection (checked January 1, 2027)", url: "https://openstax.org/books/physics/pages/16-1-reflection", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -21,6 +21,19 @@ estimatedMinutes: 25
 > - say how far behind a flat mirror an image is
 > - explain why, using the way light bounces
 > - explain why writing looks backward in a mirror
+
+## From earlier lessons
+
+- From [How we see: light, eyes and three color sensors](./01-how-we-see.md), unit 4: you see a thing when light from it enters your eyes.
+- From [Angles](../../math/07-geometry/03-angles.md), unit 9 of Math: an angle measures the turn, not the length of the lines.
+
+A lamp is on in a room. How do you see the chair beside it?
+
+<details><summary>Answer</summary>
+
+Light from the lamp bounces off the chair and into your eyes.
+
+</details>
 
 ## Start here
 
@@ -94,6 +107,17 @@ A lamp hangs 3 meters in front of a mirror, a little higher than your head. You 
 <details><summary>Answer</summary>
 
 3 meters behind; 1 meter; $1 + 3 = 4$ meters. Where you stand changes how far you are from the image, but not where the image is.
+
+</details>
+
+## Say why
+
+Why does your image seem to be behind the glass? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Light from you bounces off the mirror and leaves at the angle it arrived.
+- Your eye traces it straight back, to a point as far behind the glass as you are in front.
 
 </details>
 

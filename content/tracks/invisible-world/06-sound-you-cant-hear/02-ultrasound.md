@@ -6,7 +6,7 @@ level: 2
 tags: [sound, ultrasound, echolocation]
 track: invisible-world
 unit: sound-you-cant-hear
-prerequisites: [invisible-world.sound-you-cant-hear.sound-is-a-wave]
+prerequisites: [invisible-world.sound-you-cant-hear.sound-is-a-wave, math.ratios-and-rates.unit-rates-and-speed]
 sims: [hearing-range]
 sources:
   - { title: "OpenStax College Physics 2e, chapter 17 (Physics of Hearing)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 30
 > - explain how echolocation works
 > - use an echo's timing to work out a distance
 > - explain why bats and doctors use very high-pitched sound
+
+## From earlier lessons
+
+- From [Sound is a wave: pitch, loudness and the edges of hearing](./01-sound-is-a-wave.md), unit 1: sound is a squeeze passed along through air, and more squeezes each second sound higher.
+- From [Unit rates and speed](../../math/05-ratios-and-rates/02-unit-rates-and-speed.md), unit 6 of Math: find the amount for 1, then compare.
+
+Sound goes 340 m each second. How far does it go in 2 seconds?
+
+<details><summary>Answer</summary>
+
+680 m.
+
+</details>
 
 ## Start here
 
@@ -79,6 +92,17 @@ The echo from a moth comes back after 0.01 seconds.
 <details><summary>Answer</summary>
 
 $340 \times 0.01 = 3.4$ m there and back, so the moth is **1.7 m** away. The bat has a fraction of a second to catch it, and it does this over and over, sending more and more calls per second as it closes in.
+
+</details>
+
+## Say why
+
+Why does a bat need very high pitches to find a moth? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Higher pitch means shorter waves.
+- Only waves about as small as the moth bounce back well.
 
 </details>
 
