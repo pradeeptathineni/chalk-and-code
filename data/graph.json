@@ -126,6 +126,12 @@
       "href": "tracks/coding/03-events-and-games/01-when-something-happens"
     },
     {
+      "id": "sim.event-scripts",
+      "type": "sim",
+      "label": "event-scripts",
+      "href": "sims/event-scripts/index.html"
+    },
+    {
       "id": "coding.events-and-games.sprites-that-talk",
       "type": "lesson",
       "label": "Sprites that talk",
@@ -146,6 +152,12 @@
       "unit": "events-and-games",
       "summary": "Build a catch game with a steered sprite, a falling sprite, a touch test, and a message, then test it.",
       "href": "tracks/coding/03-events-and-games/03-first-game"
+    },
+    {
+      "id": "sim.catch-game",
+      "type": "sim",
+      "label": "catch-game",
+      "href": "sims/catch-game/index.html"
     },
     {
       "id": "unit.coding.decisions-and-variables",
@@ -195,6 +207,23 @@
       "unit": "decisions-and-variables",
       "summary": "Use pick random to vary a game, choose the range, and keep one roll in a variable.",
       "href": "tracks/coding/04-decisions-and-variables/04-random-numbers"
+    },
+    {
+      "id": "coding.decisions-and-variables.rules-that-remember",
+      "type": "lesson",
+      "label": "Rules that remember",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "coding",
+      "unit": "decisions-and-variables",
+      "summary": "Write a rule that keeps what happened last time in a variable, and use it to decide what to do next.",
+      "href": "tracks/coding/04-decisions-and-variables/05-rules-that-remember"
+    },
+    {
+      "id": "sim.sharing-game",
+      "type": "sim",
+      "label": "sharing-game",
+      "href": "sims/sharing-game/index.html"
     },
     {
       "id": "unit.coding.from-blocks-to-python",
@@ -326,6 +355,12 @@
       "unit": "making-things-move",
       "summary": "Place shapes on a p5.js canvas using x and y, color them, and draw a row with a loop.",
       "href": "tracks/coding/07-making-things-move/01-drawing-with-code"
+    },
+    {
+      "id": "sim.canvas-shapes",
+      "type": "sim",
+      "label": "canvas-shapes",
+      "href": "sims/canvas-shapes/index.html"
     },
     {
       "id": "coding.making-things-move.animation",
@@ -2403,6 +2438,12 @@
       "href": "tracks/invisible-world/09-colour-and-seeing/03b-why-the-sky-is-blue"
     },
     {
+      "id": "sim.sky-colour",
+      "type": "sim",
+      "label": "sky-colour",
+      "href": "sims/sky-colour/index.html"
+    },
+    {
       "id": "unit.invisible-world.radioactivity",
       "type": "unit",
       "label": "radioactivity"
@@ -2456,6 +2497,12 @@
       "unit": "radioactivity",
       "summary": "Learn the three rules people who work with radiation use, and why twice as far means a quarter as much.",
       "href": "tracks/invisible-world/10-radioactivity/03b-time-distance-and-shielding"
+    },
+    {
+      "id": "sim.stand-back",
+      "type": "sim",
+      "label": "stand-back",
+      "href": "sims/stand-back/index.html"
     },
     {
       "id": "invisible-world.radioactivity.the-cloud-chamber",
@@ -2712,6 +2759,12 @@
       "href": "tracks/logic-and-circuits/01-true-or-false/02-and-or-not-in-words"
     },
     {
+      "id": "sim.logic-gates",
+      "type": "sim",
+      "label": "logic-gates",
+      "href": "sims/logic-gates/index.html"
+    },
+    {
       "id": "logic-and-circuits.true-or-false.mixing-and-or-not",
       "type": "lesson",
       "label": "Mixing AND, OR, and NOT",
@@ -2723,6 +2776,12 @@
       "href": "tracks/logic-and-circuits/01-true-or-false/02b-mixing-and-or-not"
     },
     {
+      "id": "sim.gate-bench",
+      "type": "sim",
+      "label": "gate-bench",
+      "href": "sims/gate-bench/index.html"
+    },
+    {
       "id": "logic-and-circuits.true-or-false.logic-puzzles",
       "type": "lesson",
       "label": "Logic puzzles: knights, knaves, and a missing cookie",
@@ -2732,6 +2791,12 @@
       "unit": "true-or-false",
       "summary": "Solve puzzles about who tells the truth by trying every case and keeping only the ones that fit.",
       "href": "tracks/logic-and-circuits/01-true-or-false/03-logic-puzzles"
+    },
+    {
+      "id": "sim.knights",
+      "type": "sim",
+      "label": "knights",
+      "href": "sims/knights/index.html"
     },
     {
       "id": "unit.logic-and-circuits.logic-gates",
@@ -2748,12 +2813,6 @@
       "unit": "logic-gates",
       "summary": "Read the symbols for AND, OR and NOT and fill in the truth table for each gate.",
       "href": "tracks/logic-and-circuits/02-logic-gates/01-and-or-not"
-    },
-    {
-      "id": "sim.logic-gates",
-      "type": "sim",
-      "label": "logic-gates",
-      "href": "sims/logic-gates/index.html"
     },
     {
       "id": "logic-and-circuits.logic-gates.gates-from-switches",
@@ -3185,12 +3244,6 @@
       "href": "tracks/logic-and-circuits/09-choosing/04-build-the-choosing-parts"
     },
     {
-      "id": "sim.gate-bench",
-      "type": "sim",
-      "label": "gate-bench",
-      "href": "sims/gate-bench/index.html"
-    },
-    {
       "id": "unit.logic-and-circuits.keeping-time",
       "type": "unit",
       "label": "keeping-time"
@@ -3570,6 +3623,12 @@
       "href": "tracks/math/01-number-sense/02-mental-math"
     },
     {
+      "id": "sim.number-jumps",
+      "type": "sim",
+      "label": "number-jumps",
+      "href": "sims/number-jumps/index.html"
+    },
+    {
       "id": "math.number-sense.estimating",
       "type": "lesson",
       "label": "Estimating: close enough, on purpose",
@@ -3579,6 +3638,12 @@
       "unit": "number-sense",
       "summary": "Round numbers to get a quick answer and use it to catch mistakes.",
       "href": "tracks/math/01-number-sense/03-estimating"
+    },
+    {
+      "id": "sim.dot-guess",
+      "type": "sim",
+      "label": "dot-guess",
+      "href": "sims/dot-guess/index.html"
     },
     {
       "id": "math.number-sense.multiplication-as-area",
@@ -4653,10 +4718,10 @@
       "href": "tracks/math/09-data-and-chance/02-charts"
     },
     {
-      "id": "sim.spread",
+      "id": "sim.cut-axis",
       "type": "sim",
-      "label": "spread",
-      "href": "sims/spread/index.html"
+      "label": "cut-axis",
+      "href": "sims/cut-axis/index.html"
     },
     {
       "id": "math.data-and-chance.chance",
@@ -4685,6 +4750,12 @@
       "unit": "data-and-chance",
       "summary": "Describe how spread out a set of numbers is, draw it as a box plot, and spot a value that doesn't belong.",
       "href": "tracks/math/09-data-and-chance/04-median-spread-and-box-plots"
+    },
+    {
+      "id": "sim.spread",
+      "type": "sim",
+      "label": "spread",
+      "href": "sims/spread/index.html"
     },
     {
       "id": "math.data-and-chance.scatter-plots-and-lines-of-fit",
@@ -4933,6 +5004,12 @@
       "href": "tracks/math/11-powers-and-roots/01-exponents"
     },
     {
+      "id": "sim.power-ladder",
+      "type": "sim",
+      "label": "power-ladder",
+      "href": "sims/power-ladder/index.html"
+    },
+    {
       "id": "math.powers-and-roots.scientific-notation",
       "type": "lesson",
       "label": "Scientific notation",
@@ -4993,6 +5070,23 @@
       "unit": "powers-and-roots",
       "summary": "Follow the pattern of powers downward to see why a zero exponent gives 1 and a negative exponent divides.",
       "href": "tracks/math/11-powers-and-roots/05-zero-and-negative-exponents"
+    },
+    {
+      "id": "math.powers-and-roots.how-things-spread",
+      "type": "lesson",
+      "label": "How things spread",
+      "level": 2,
+      "levelName": "Rolling",
+      "track": "math",
+      "unit": "powers-and-roots",
+      "summary": "Use repeated multiplying to see why something passed on from person to person either fizzles out or takes over.",
+      "href": "tracks/math/11-powers-and-roots/06-how-things-spread"
+    },
+    {
+      "id": "sim.catching-on",
+      "type": "sim",
+      "label": "catching-on",
+      "href": "sims/catching-on/index.html"
     },
     {
       "id": "unit.math.build-a-park",
@@ -5460,6 +5554,12 @@
       "unit": "space-and-gravity",
       "summary": "Explain which way gravity pulls, why heavy and light things fall together without air, and how weight differs from mass.",
       "href": "tracks/physics/05-space-and-gravity/01-why-things-fall"
+    },
+    {
+      "id": "sim.falling",
+      "type": "sim",
+      "label": "falling",
+      "href": "sims/falling/index.html"
     },
     {
       "id": "physics.space-and-gravity.orbits",
@@ -6092,6 +6192,23 @@
       "href": "tracks/robots/10-behaviors/03-safe-stops"
     },
     {
+      "id": "robots.behaviors.flashing-together",
+      "type": "lesson",
+      "label": "Flashing together",
+      "level": 3,
+      "levelName": "Accelerating",
+      "track": "robots",
+      "unit": "behaviors",
+      "summary": "See how many simple machines with one small rule, and no leader, can fall into step.",
+      "href": "tracks/robots/10-behaviors/04-flashing-together"
+    },
+    {
+      "id": "sim.fireflies",
+      "type": "sim",
+      "label": "fireflies",
+      "href": "sims/fireflies/index.html"
+    },
+    {
       "id": "unit.robots.rescue-run",
       "type": "unit",
       "label": "rescue-run"
@@ -6151,6 +6268,12 @@
       "href": "tracks/security/01-how-attacks-work/01-phishing"
     },
     {
+      "id": "sim.message-check",
+      "type": "sim",
+      "label": "message-check",
+      "href": "sims/message-check/index.html"
+    },
+    {
       "id": "security.how-attacks-work.reading-a-link-and-a-sender",
       "type": "lesson",
       "label": "Reading a link and a sender",
@@ -6177,6 +6300,12 @@
       "unit": "how-attacks-work",
       "summary": "Explain why common, short and reused passwords fail, and why length helps.",
       "href": "tracks/security/01-how-attacks-work/03-guessing-and-reuse"
+    },
+    {
+      "id": "sim.guess-time",
+      "type": "sim",
+      "label": "guess-time",
+      "href": "sims/guess-time/index.html"
     },
     {
       "id": "security.how-attacks-work.scams-and-social-engineering",
@@ -6251,6 +6380,12 @@
       "href": "tracks/security/02-accounts-and-passwords/02-two-factor"
     },
     {
+      "id": "sim.sign-in-attacks",
+      "type": "sim",
+      "label": "sign-in-attacks",
+      "href": "sims/sign-in-attacks/index.html"
+    },
+    {
       "id": "security.accounts-and-passwords.using-a-password-manager",
       "type": "lesson",
       "label": "Using a password manager",
@@ -6295,6 +6430,12 @@
       "href": "tracks/security/03-devices-and-updates/01-updates"
     },
     {
+      "id": "sim.patch-race",
+      "type": "sim",
+      "label": "patch-race",
+      "href": "sims/patch-race/index.html"
+    },
+    {
       "id": "security.devices-and-updates.harmful-software",
       "type": "lesson",
       "label": "Harmful software and how it gets in",
@@ -6334,6 +6475,12 @@
       "href": "tracks/security/03-devices-and-updates/04-locks-and-lost-devices"
     },
     {
+      "id": "sim.screen-lock",
+      "type": "sim",
+      "label": "screen-lock",
+      "href": "sims/screen-lock/index.html"
+    },
+    {
       "id": "security.devices-and-updates.your-home-network",
       "type": "lesson",
       "label": "Your home network",
@@ -6367,6 +6514,12 @@
       "href": "tracks/security/04-privacy/01-what-apps-collect"
     },
     {
+      "id": "sim.app-permissions",
+      "type": "sim",
+      "label": "app-permissions",
+      "href": "sims/app-permissions/index.html"
+    },
+    {
       "id": "security.privacy.settings-that-matter",
       "type": "lesson",
       "label": "Settings that matter",
@@ -6387,6 +6540,12 @@
       "unit": "privacy",
       "summary": "Pause before posting, protect other people's information, and get help if something shared goes wrong.",
       "href": "tracks/security/04-privacy/03-sharing-with-care"
+    },
+    {
+      "id": "sim.copies",
+      "type": "sim",
+      "label": "copies",
+      "href": "sims/copies/index.html"
     },
     {
       "id": "security.privacy.what-stays-behind",
@@ -6454,6 +6613,12 @@
       "href": "tracks/security/06-underneath/01-padlocks-and-codes"
     },
     {
+      "id": "sim.code-wheel",
+      "type": "sim",
+      "label": "code-wheel",
+      "href": "sims/code-wheel/index.html"
+    },
+    {
       "id": "security.underneath.public-keys",
       "type": "lesson",
       "label": "Two keys: public-key encryption",
@@ -6463,6 +6628,12 @@
       "unit": "underneath",
       "summary": "Explain how a public key locks and a private key unlocks, and try it with very small numbers.",
       "href": "tracks/security/06-underneath/02-public-keys"
+    },
+    {
+      "id": "sim.key-pair",
+      "type": "sim",
+      "label": "key-pair",
+      "href": "sims/key-pair/index.html"
     },
     {
       "id": "security.underneath.hashing",
@@ -6476,6 +6647,12 @@
       "href": "tracks/security/06-underneath/03-hashing"
     },
     {
+      "id": "sim.hash-bench",
+      "type": "sim",
+      "label": "hash-bench",
+      "href": "sims/hash-bench/index.html"
+    },
+    {
       "id": "security.underneath.certificates",
       "type": "lesson",
       "label": "Certificates and the padlock in your browser",
@@ -6485,6 +6662,12 @@
       "unit": "underneath",
       "summary": "Say what a certificate proves, what HTTPS protects, and what neither one promises.",
       "href": "tracks/security/06-underneath/04-certificates"
+    },
+    {
+      "id": "sim.cert-chain",
+      "type": "sim",
+      "label": "cert-chain",
+      "href": "sims/cert-chain/index.html"
     },
     {
       "id": "security.underneath.breaking-a-code-by-counting",
@@ -6691,6 +6874,12 @@
       "href": "tracks/study-skills/01-learning-that-sticks/06-exam-strategy"
     },
     {
+      "id": "sim.exam-clock",
+      "type": "sim",
+      "label": "exam-clock",
+      "href": "sims/exam-clock/index.html"
+    },
+    {
       "id": "study-skills.learning-that-sticks.explain-it-to-yourself",
       "type": "lesson",
       "label": "Explain it to yourself",
@@ -6728,6 +6917,12 @@
       "unit": "learning-that-sticks",
       "summary": "Tie names, lists, and new words to pictures, places, and stories you already know, and know when a hook is the wrong tool.",
       "href": "tracks/study-skills/01-learning-that-sticks/09-memory-hooks"
+    },
+    {
+      "id": "sim.memory-hooks",
+      "type": "sim",
+      "label": "memory-hooks",
+      "href": "sims/memory-hooks/index.html"
     },
     {
       "id": "unit.study-skills.habits-that-carry-it",
@@ -6806,6 +7001,12 @@
       "unit": "habits-that-carry-it",
       "summary": "Sleep is when the day's learning is kept. Plan your hours back from your wake-up time, and stop trading sleep for study.",
       "href": "tracks/study-skills/02-habits-that-carry-it/05-sleep-on-it"
+    },
+    {
+      "id": "sim.sleep-planner",
+      "type": "sim",
+      "label": "sleep-planner",
+      "href": "sims/sleep-planner/index.html"
     },
     {
       "id": "study-skills.habits-that-carry-it.studying-with-a-chatbot",
@@ -7021,6 +7222,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.events-and-games.when-something-happens",
+      "target": "sim.event-scripts",
+      "type": "uses-sim"
+    },
+    {
       "source": "coding.events-and-games.sprites-that-talk",
       "target": "unit.coding.events-and-games",
       "type": "part-of"
@@ -7039,6 +7245,11 @@
       "source": "coding.events-and-games.sprites-that-talk",
       "target": "coding.events-and-games.first-game",
       "type": "prerequisite"
+    },
+    {
+      "source": "coding.events-and-games.first-game",
+      "target": "sim.catch-game",
+      "type": "uses-sim"
     },
     {
       "source": "unit.coding.decisions-and-variables",
@@ -7066,6 +7277,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.decisions-and-variables.keeping-score",
+      "target": "sim.catch-game",
+      "type": "uses-sim"
+    },
+    {
       "source": "coding.decisions-and-variables.a-timer",
       "target": "unit.coding.decisions-and-variables",
       "type": "part-of"
@@ -7084,6 +7300,21 @@
       "source": "coding.decisions-and-variables.a-timer",
       "target": "coding.decisions-and-variables.random-numbers",
       "type": "prerequisite"
+    },
+    {
+      "source": "coding.decisions-and-variables.rules-that-remember",
+      "target": "unit.coding.decisions-and-variables",
+      "type": "part-of"
+    },
+    {
+      "source": "coding.decisions-and-variables.keeping-score",
+      "target": "coding.decisions-and-variables.rules-that-remember",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.decisions-and-variables.rules-that-remember",
+      "target": "sim.sharing-game",
+      "type": "uses-sim"
     },
     {
       "source": "unit.coding.from-blocks-to-python",
@@ -7244,6 +7475,11 @@
       "source": "coding.functions-and-tools.inputs-and-outputs",
       "target": "coding.making-things-move.drawing-with-code",
       "type": "prerequisite"
+    },
+    {
+      "source": "coding.making-things-move.drawing-with-code",
+      "target": "sim.canvas-shapes",
+      "type": "uses-sim"
     },
     {
       "source": "coding.making-things-move.animation",
@@ -9626,6 +9862,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.colour-and-seeing.why-the-sky-is-blue",
+      "target": "sim.sky-colour",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.invisible-world.radioactivity",
       "target": "track.invisible-world",
       "type": "part-of"
@@ -9694,6 +9935,11 @@
       "source": "math.fractions.multiplying-fractions",
       "target": "invisible-world.radioactivity.time-distance-and-shielding",
       "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.radioactivity.time-distance-and-shielding",
+      "target": "sim.stand-back",
+      "type": "uses-sim"
     },
     {
       "source": "invisible-world.radioactivity.the-cloud-chamber",
@@ -9961,6 +10207,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.true-or-false.and-or-not-in-words",
+      "target": "sim.logic-gates",
+      "type": "uses-sim"
+    },
+    {
       "source": "logic-and-circuits.true-or-false.mixing-and-or-not",
       "target": "unit.logic-and-circuits.true-or-false",
       "type": "part-of"
@@ -9971,6 +10222,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.true-or-false.mixing-and-or-not",
+      "target": "sim.gate-bench",
+      "type": "uses-sim"
+    },
+    {
       "source": "logic-and-circuits.true-or-false.logic-puzzles",
       "target": "unit.logic-and-circuits.true-or-false",
       "type": "part-of"
@@ -9979,6 +10235,11 @@
       "source": "logic-and-circuits.true-or-false.mixing-and-or-not",
       "target": "logic-and-circuits.true-or-false.logic-puzzles",
       "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.true-or-false.logic-puzzles",
+      "target": "sim.knights",
+      "type": "uses-sim"
     },
     {
       "source": "unit.logic-and-circuits.logic-gates",
@@ -10054,6 +10315,11 @@
       "source": "logic-and-circuits.logic-gates.nand-nor-xor",
       "target": "logic-and-circuits.logic-gates.everything-from-nand",
       "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.everything-from-nand",
+      "target": "sim.gate-bench",
+      "type": "uses-sim"
     },
     {
       "source": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
@@ -10136,6 +10402,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.building-in-logisim.first-circuit",
+      "target": "sim.gate-bench",
+      "type": "uses-sim"
+    },
+    {
       "source": "logic-and-circuits.building-in-logisim.testing-every-row",
       "target": "unit.logic-and-circuits.building-in-logisim",
       "type": "part-of"
@@ -10146,6 +10417,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.building-in-logisim.testing-every-row",
+      "target": "sim.truth-table-explorer",
+      "type": "uses-sim"
+    },
+    {
       "source": "logic-and-circuits.building-in-logisim.gates-feeding-gates",
       "target": "unit.logic-and-circuits.building-in-logisim",
       "type": "part-of"
@@ -10154,6 +10430,11 @@
       "source": "logic-and-circuits.building-in-logisim.testing-every-row",
       "target": "logic-and-circuits.building-in-logisim.gates-feeding-gates",
       "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.building-in-logisim.gates-feeding-gates",
+      "target": "sim.gate-bench",
+      "type": "uses-sim"
     },
     {
       "source": "unit.logic-and-circuits.counting-in-binary",
@@ -10976,6 +11257,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.number-sense.mental-math",
+      "target": "sim.number-jumps",
+      "type": "uses-sim"
+    },
+    {
       "source": "math.number-sense.estimating",
       "target": "unit.math.number-sense",
       "type": "part-of"
@@ -10989,6 +11275,11 @@
       "source": "math.number-sense.mental-math",
       "target": "math.number-sense.estimating",
       "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.estimating",
+      "target": "sim.dot-guess",
+      "type": "uses-sim"
     },
     {
       "source": "math.number-sense.multiplication-as-area",
@@ -11866,12 +12157,17 @@
       "type": "part-of"
     },
     {
-      "source": "math.geometry.angles",
+      "source": "math.geometry.circles-and-pi",
       "target": "math.geometry.compass-and-straightedge",
       "type": "prerequisite"
     },
     {
-      "source": "math.geometry.circles-and-pi",
+      "source": "math.geometry.which-three-lengths",
+      "target": "math.geometry.compass-and-straightedge",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.angles",
       "target": "math.geometry.compass-and-straightedge",
       "type": "prerequisite"
     },
@@ -11887,6 +12183,11 @@
     },
     {
       "source": "math.graphs-and-functions.the-coordinate-plane",
+      "target": "math.geometry.moving-and-turning-shapes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.negative-numbers.below-zero",
       "target": "math.geometry.moving-and-turning-shapes",
       "type": "prerequisite"
     },
@@ -12246,8 +12547,23 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.decimals-and-percents.percent",
+      "target": "math.data-and-chance.charts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.fraction-of-an-amount",
+      "target": "math.data-and-chance.charts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.angles",
+      "target": "math.data-and-chance.charts",
+      "type": "prerequisite"
+    },
+    {
       "source": "math.data-and-chance.charts",
-      "target": "sim.spread",
+      "target": "sim.cut-axis",
       "type": "uses-sim"
     },
     {
@@ -12566,6 +12882,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.powers-and-roots.exponents",
+      "target": "sim.power-ladder",
+      "type": "uses-sim"
+    },
+    {
       "source": "math.powers-and-roots.scientific-notation",
       "target": "unit.math.powers-and-roots",
       "type": "part-of"
@@ -12639,6 +12960,36 @@
       "source": "math.fractions.what-a-fraction-is",
       "target": "math.powers-and-roots.zero-and-negative-exponents",
       "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.zero-and-negative-exponents",
+      "target": "sim.power-ladder",
+      "type": "uses-sim"
+    },
+    {
+      "source": "math.powers-and-roots.how-things-spread",
+      "target": "unit.math.powers-and-roots",
+      "type": "part-of"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "math.powers-and-roots.how-things-spread",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.decimals-and-percents.percent",
+      "target": "math.powers-and-roots.how-things-spread",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.fractions.fraction-of-an-amount",
+      "target": "math.powers-and-roots.how-things-spread",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.how-things-spread",
+      "target": "sim.catching-on",
+      "type": "uses-sim"
     },
     {
       "source": "unit.math.build-a-park",
@@ -13199,6 +13550,11 @@
       "source": "physics.space-and-gravity.why-things-fall",
       "target": "unit.physics.space-and-gravity",
       "type": "part-of"
+    },
+    {
+      "source": "physics.space-and-gravity.why-things-fall",
+      "target": "sim.falling",
+      "type": "uses-sim"
     },
     {
       "source": "physics.space-and-gravity.orbits",
@@ -14001,6 +14357,21 @@
       "type": "uses-sim"
     },
     {
+      "source": "robots.behaviors.flashing-together",
+      "target": "unit.robots.behaviors",
+      "type": "part-of"
+    },
+    {
+      "source": "robots.behaviors.states",
+      "target": "robots.behaviors.flashing-together",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.behaviors.flashing-together",
+      "target": "sim.fireflies",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.robots.rescue-run",
       "target": "track.robots",
       "type": "part-of"
@@ -14081,6 +14452,11 @@
       "type": "part-of"
     },
     {
+      "source": "security.how-attacks-work.phishing",
+      "target": "sim.message-check",
+      "type": "uses-sim"
+    },
+    {
       "source": "security.how-attacks-work.reading-a-link-and-a-sender",
       "target": "unit.security.how-attacks-work",
       "type": "part-of"
@@ -14101,6 +14477,11 @@
       "type": "part-of"
     },
     {
+      "source": "security.how-attacks-work.guessing-and-reuse",
+      "target": "sim.guess-time",
+      "type": "uses-sim"
+    },
+    {
       "source": "security.how-attacks-work.scams-and-social-engineering",
       "target": "unit.security.how-attacks-work",
       "type": "part-of"
@@ -14109,6 +14490,11 @@
       "source": "security.how-attacks-work.phishing",
       "target": "security.how-attacks-work.scams-and-social-engineering",
       "type": "prerequisite"
+    },
+    {
+      "source": "security.how-attacks-work.scams-and-social-engineering",
+      "target": "sim.message-check",
+      "type": "uses-sim"
     },
     {
       "source": "security.how-attacks-work.faked-voices-and-faces",
@@ -14156,6 +14542,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "security.accounts-and-passwords.strong-passwords",
+      "target": "sim.guess-time",
+      "type": "uses-sim"
+    },
+    {
       "source": "security.accounts-and-passwords.two-factor",
       "target": "unit.security.accounts-and-passwords",
       "type": "part-of"
@@ -14164,6 +14555,11 @@
       "source": "security.accounts-and-passwords.strong-passwords",
       "target": "security.accounts-and-passwords.two-factor",
       "type": "prerequisite"
+    },
+    {
+      "source": "security.accounts-and-passwords.two-factor",
+      "target": "sim.sign-in-attacks",
+      "type": "uses-sim"
     },
     {
       "source": "security.accounts-and-passwords.using-a-password-manager",
@@ -14196,6 +14592,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "security.accounts-and-passwords.passkeys",
+      "target": "sim.sign-in-attacks",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.security.devices-and-updates",
       "target": "track.security",
       "type": "part-of"
@@ -14204,6 +14605,11 @@
       "source": "security.devices-and-updates.updates",
       "target": "unit.security.devices-and-updates",
       "type": "part-of"
+    },
+    {
+      "source": "security.devices-and-updates.updates",
+      "target": "sim.patch-race",
+      "type": "uses-sim"
     },
     {
       "source": "security.devices-and-updates.harmful-software",
@@ -14241,6 +14647,11 @@
       "type": "part-of"
     },
     {
+      "source": "security.devices-and-updates.locks-and-lost-devices",
+      "target": "sim.screen-lock",
+      "type": "uses-sim"
+    },
+    {
       "source": "security.devices-and-updates.your-home-network",
       "target": "unit.security.devices-and-updates",
       "type": "part-of"
@@ -14271,6 +14682,11 @@
       "type": "part-of"
     },
     {
+      "source": "security.privacy.what-apps-collect",
+      "target": "sim.app-permissions",
+      "type": "uses-sim"
+    },
+    {
       "source": "security.privacy.settings-that-matter",
       "target": "unit.security.privacy",
       "type": "part-of"
@@ -14281,14 +14697,29 @@
       "type": "prerequisite"
     },
     {
+      "source": "security.privacy.settings-that-matter",
+      "target": "sim.app-permissions",
+      "type": "uses-sim"
+    },
+    {
       "source": "security.privacy.sharing-with-care",
       "target": "unit.security.privacy",
       "type": "part-of"
     },
     {
+      "source": "security.privacy.sharing-with-care",
+      "target": "sim.copies",
+      "type": "uses-sim"
+    },
+    {
       "source": "security.privacy.what-stays-behind",
       "target": "unit.security.privacy",
       "type": "part-of"
+    },
+    {
+      "source": "security.privacy.what-stays-behind",
+      "target": "sim.copies",
+      "type": "uses-sim"
     },
     {
       "source": "unit.security.families-and-classrooms",
@@ -14331,6 +14762,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "security.families-and-classrooms.household-plan",
+      "target": "sim.safety-plan",
+      "type": "uses-sim"
+    },
+    {
       "source": "unit.security.underneath",
       "target": "track.security",
       "type": "part-of"
@@ -14339,6 +14775,11 @@
       "source": "security.underneath.padlocks-and-codes",
       "target": "unit.security.underneath",
       "type": "part-of"
+    },
+    {
+      "source": "security.underneath.padlocks-and-codes",
+      "target": "sim.code-wheel",
+      "type": "uses-sim"
     },
     {
       "source": "security.underneath.public-keys",
@@ -14351,9 +14792,19 @@
       "type": "prerequisite"
     },
     {
+      "source": "security.underneath.public-keys",
+      "target": "sim.key-pair",
+      "type": "uses-sim"
+    },
+    {
       "source": "security.underneath.hashing",
       "target": "unit.security.underneath",
       "type": "part-of"
+    },
+    {
+      "source": "security.underneath.hashing",
+      "target": "sim.hash-bench",
+      "type": "uses-sim"
     },
     {
       "source": "security.underneath.certificates",
@@ -14369,6 +14820,11 @@
       "source": "security.underneath.hashing",
       "target": "security.underneath.certificates",
       "type": "prerequisite"
+    },
+    {
+      "source": "security.underneath.certificates",
+      "target": "sim.cert-chain",
+      "type": "uses-sim"
     },
     {
       "source": "security.underneath.breaking-a-code-by-counting",
@@ -14586,6 +15042,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "study-skills.learning-that-sticks.exam-strategy",
+      "target": "sim.exam-clock",
+      "type": "uses-sim"
+    },
+    {
       "source": "study-skills.learning-that-sticks.explain-it-to-yourself",
       "target": "unit.study-skills.learning-that-sticks",
       "type": "part-of"
@@ -14619,6 +15080,11 @@
       "source": "study-skills.learning-that-sticks.only-a-few-things-at-once",
       "target": "study-skills.learning-that-sticks.memory-hooks",
       "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.memory-hooks",
+      "target": "sim.memory-hooks",
+      "type": "uses-sim"
     },
     {
       "source": "unit.study-skills.habits-that-carry-it",
@@ -14699,6 +15165,11 @@
       "source": "study-skills.learning-that-sticks.space-it-out",
       "target": "study-skills.habits-that-carry-it.sleep-on-it",
       "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.habits-that-carry-it.sleep-on-it",
+      "target": "sim.sleep-planner",
+      "type": "uses-sim"
     },
     {
       "source": "study-skills.habits-that-carry-it.studying-with-a-chatbot",

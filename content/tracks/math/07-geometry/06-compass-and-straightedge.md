@@ -6,7 +6,7 @@ level: 2
 tags: [math, geometry, constructions, tools]
 track: math
 unit: geometry
-prerequisites: [math.geometry.angles, math.geometry.circles-and-pi]
+prerequisites: [math.geometry.circles-and-pi, math.geometry.which-three-lengths, math.geometry.angles]
 sims: [compass-and-straightedge]
 sources: []
 audience: ["grades 5–8"]
@@ -17,6 +17,21 @@ defaultView: learn
 > - use a compass to carry a distance from one place to another
 > - construct an equal-sided triangle, the midpoint of a line, and half of an angle
 > - say why each construction is exact, not just close
+
+## From earlier lessons
+
+
+- From [Circles and pi](./05-circles-and-pi.md), unit 9: the radius runs from the center to the edge, so every point on a circle is one radius from the center.
+- From [Which three lengths make a triangle?](./17-which-three-lengths.md), unit 9: when three lengths make a triangle, they make only one shape.
+- From [Angles](./03-angles.md), unit 9: half a turn, a straight line, is 180°, and a triangle's three angles add to 180°.
+
+Before you go on: two triangles both have sides of 4 cm, 5 cm and 6 cm. One is drawn upside down. Are their angles the same?
+
+<details><summary>Answer</summary>
+
+Yes. Three lengths fix one shape, so one triangle is the other turned or flipped, and its angles match. If that was new, open the second lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -59,11 +74,17 @@ New points appear only where lines and circles **cross**. That is the whole game
 
 Why it works: C is on the first circle, so AC equals AB. C is on the second circle, so BC equals AB. All three sides are equal. This is the very first proposition in Euclid's book.
 
+**The fact behind the next two.** Three side lengths make only one triangle shape. So if two triangles have the same three sides, one is the other turned or flipped, and their matching angles are equal.
+
 **Construction 2: the middle of AB.**
 
-Draw the same two circles. They cross at two points, C above and D below. Draw the line CD. It crosses AB at its exact middle, at a right angle.
+Draw the same two circles. They cross at two points, C above and D below. Draw the line CD. Look where it crosses AB.
 
-Why it works: C is equally far from A and B. So is D. So is every point on the line between them, including the one where it crosses AB.
+Predict first: is the crossing at the middle of AB, or a little to one side? Why?
+
+Why it works: both circles have radius AB, so AC, BC, AD and BD are all that length. Look at triangles CAD and CBD. CA equals CB, AD equals BD, and CD belongs to both. Three equal sides mean they are the same triangle, one flipped over, with the shared side CD staying where it is. So fold the paper along CD and A lands on B. Call the point where CD meets AB M. The fold lays AM onto BM, so they are equal. It also lays the two angles at M onto each other, and together they make a straight line, so each is 180° ÷ 2 = 90°.
+
+The name for M is the **midpoint** of AB, and the line CD is its **perpendicular bisector**: a line that cuts it in half at a right angle.
 
 **Construction 3: half of an angle at V.**
 
@@ -71,7 +92,7 @@ Why it works: C is equally far from A and B. So is D. So is every point on the l
 2. Draw a circle around A through B, and one around B through A. Call the crossing farther from V point C.
 3. Draw the line VC.
 
-Why it works: three sticks make only one triangle. Join three sticks at their ends and the shape is fixed: it can't be pushed into another one, which is why bridges and roof frames are built from triangles. Triangles VAC and VBC have the same three side lengths (VA and VB, AC and BC, and VC shared), so they are the same triangle flipped over. The two angles at V must match.
+Why it works: it is the same fact again. Join three sticks at their ends and the shape is fixed, which is why bridges and roof frames are built from triangles. Triangles VAC and VBC have the same three side lengths (VA and VB, AC and BC, and VC shared), so they are the same triangle flipped over. The two angles at V must match.
 
 ## Play with it
 
@@ -107,6 +128,27 @@ Construct a 30° angle.
 <details><summary>Answer</summary>
 
 Each angle of an equal-sided triangle is 60°, because three equal angles add up to 180°. Halve one of them: half of 60° is 30°.
+
+</details>
+
+## Say why
+
+
+You were told that CD crosses AB at its exact middle. Why is that certain, and not only close? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- C and D are each one radius from A and one radius from B, because both circles have radius AB.
+- So triangles CAD and CBD have the same three sides, and three sides make only one triangle shape.
+- Folding along CD lays A on B, so the two halves of AB are equal.
+
+A new case: you have a triangle PQR on paper and want an exact copy somewhere else, with only your two tools. How, and why is the copy exact? Decide, then open the next answer.
+
+</details>
+
+<details><summary>The new case</summary>
+
+Draw a line and mark P on it. Set the compass to the length PQ and carry it onto the line to get Q. Set it to PR and draw an arc around the new P. Set it to QR and draw an arc around the new Q. Where the arcs cross is R. The copy is exact because the compass carried all three lengths, and three lengths make only one triangle.
 
 </details>
 

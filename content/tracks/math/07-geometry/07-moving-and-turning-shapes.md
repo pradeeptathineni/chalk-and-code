@@ -6,7 +6,7 @@ level: 3
 tags: [math, geometry, transformations, congruence]
 track: math
 unit: geometry
-prerequisites: [math.graphs-and-functions.the-coordinate-plane, math.geometry.angles]
+prerequisites: [math.graphs-and-functions.the-coordinate-plane, math.negative-numbers.below-zero, math.geometry.angles]
 sims: [shape-moves]
 sources: []
 audience: ["grade 8"]
@@ -17,6 +17,21 @@ defaultView: learn
 > - slide, flip, and turn a shape on a coordinate grid and write where each corner lands
 > - say what each move keeps the same
 > - show two shapes are congruent by finding moves that carry one onto the other
+
+## From earlier lessons
+
+
+- From [The coordinate plane](../08-graphs-and-functions/01-the-coordinate-plane.md), unit 8: a point (x, y) is x across from the origin, then y up.
+- From [Below zero: temperature, debt and the number line](../04-negative-numbers/01-below-zero.md), unit 5: on a grid, a negative across means go left, and a negative up means go down.
+- From [Angles](./03-angles.md), unit 9: a quarter turn is 90°, and half a turn is 180°.
+
+Before you go on: where do you end up if you start at the origin and walk to (−3, 2)?
+
+<details><summary>Answer</summary>
+
+Three squares left, then two up. If that was new, open the first two lessons above, then come back.
+
+</details>
 
 ## Start here
 
@@ -53,6 +68,22 @@ There are three **rigid moves**, ways to carry a shape without changing its size
 
 The shape you start with is the **original**, and where it ends up is the **image**. Corner $A$ lands on $A'$ ("A prime").
 
+**Why the rules are what they are.** Think of the point (3, 1) as a walk from the origin O: 3 right, then 1 up. A move does something to the walk, and the point goes with it.
+
+- **Slide.** Every point takes the same extra walk, a across and b up. So add a to x and b to y.
+- **Flip over the x-axis.** The axis is a mirror lying flat. Right is still right, but up becomes down. So x stays and y changes sign: (3, −1).
+- **Quarter turn counterclockwise.** Turn the whole walk a quarter turn about O. "3 right" now points up, and "1 up" now points left. So you end 1 left and 3 up: (−1, 3). The two numbers have traded places, and the one that came from "up" changed sign. That is (x, y) → (−y, x).
+
+```text
+before: 3 right, 1 up        after: 1 left, 3 up
+
+                        (−1, 3) •──┐
+                                   │
+                                   │
+                                   │       • (3, 1)
+                                   O───────┘
+```
+
 **What rigid moves keep.** Every side length, every angle, and the area. Parallel sides stay parallel. That is why they are called rigid: the shape is carried, never stretched.
 
 **What they can change.** Position, and which way the shape faces. A flip also reverses the order of the corners: if they read A, B, C clockwise before, they read counterclockwise after. A slide or a turn never does that, so a reversed order tells you a flip was used.
@@ -67,8 +98,10 @@ Open the sim: [Move a shape](../../../sims/shape-moves/index.html)
 
 Try this:
 1. Predict where corner A, at $(1, 1)$, lands after a slide of 3 across and 2 down. Then press **Slide** and read the readout.
+
+   Before each of the next two, say where A will land and why, using "right becomes up" or "up becomes down".
 2. Press **Start over**, then **Quarter turn about O** four times, predicting A each time. What happens after the fourth?
-3. Flip over the x-axis, then over the y-axis. Which single move would have done the same job? (Try two quarter turns.)
+3. Flip over the x-axis, then over the y-axis. Which single move would have done the same job?
 
 ## Worked example
 
@@ -88,6 +121,27 @@ Point $A(4, 1)$ is given a quarter turn counterclockwise about the origin, then 
 <details><summary>Answer</summary>
 
 The turn gives $(-1, 4)$. The flip gives $(-1, -4)$.
+
+</details>
+
+## Say why
+
+
+A quarter turn swaps the two numbers of a point and changes one sign. Why? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A point is a walk: x across, then y up.
+- Turning the walk a quarter turn makes "across" point up and "up" point left.
+- So the old x is now the up number, and the old y is now a leftward, negative, across number.
+
+A new case: a quarter turn **clockwise** about the origin is not in the table. Where does (4, 1) land, and what is the rule? Work it out from the walk, then open the next answer.
+
+</details>
+
+<details><summary>The new case</summary>
+
+Clockwise, "4 right" points down and "1 up" points right. So you end 1 right and 4 down: (1, −4). The rule is (x, y) → (y, −x). Check it: a counterclockwise quarter turn of (1, −4) gives (4, 1), back where you started.
 
 </details>
 
