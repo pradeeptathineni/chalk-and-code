@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electromagnetism, alternating-current, frequency, generators]
 track: invisible-world
 unit: magnets-and-electricity
-prerequisites: [invisible-world.magnets-and-electricity.faradays-law]
+prerequisites: [invisible-world.magnets-and-electricity.faradays-law, electricity.voltage-current-resistance.power-and-energy]
 sims: [alternating-current]
 sources:
   - { title: "OpenStax College Physics 2e, 20.5 Alternating Current versus Direct Current", url: "https://openstax.org/books/college-physics-2e/pages/20-5-alternating-current-versus-direct-current", license: "CC-BY-4.0", use: reference }
@@ -23,6 +23,7 @@ estimatedMinutes: 30
 ## From earlier lessons
 
 - From [Faraday's law: a changing field makes a voltage](./05-faradays-law.md), unit 7: only a changing field makes a voltage, faster change giving more.
+- From [Power: how fast energy is used](../../electricity/04-voltage-current-resistance/04-power-and-energy.md), unit 5: resistance turns electrical energy into heat.
 
 A magnet is pushed into a coil and then pulled out. What happens to the voltage?
 
@@ -64,9 +65,9 @@ A coil that takes 2 seconds for each turn makes AC at 1 ÷ 2 = 0.5 Hz. The gener
 
 ### How big
 
-The highest voltage in each cycle is the **peak**. Spin the coil faster and two things happen: the frequency goes up, and the peak goes up too, because the flux is changing faster. More turns also raise the peak.
+The highest voltage in each cycle is the **peak**. Spin the coil faster and two things happen: the frequency goes up, and the peak goes up too, because the flux is changing faster. More turns also raise the peak, because every turn gets its own voltage and they add up.
 
-A wall socket in the United States is labeled 120 V. Its voltage really swings between +170 V and –170 V. The 120 is the steady voltage that would heat a lamp just as much.
+A wall socket in the United States is labeled 120 V. Its voltage really swings between +170 V and –170 V. The 120 is the steady voltage that would heat a lamp just as much. It is lower than the peak because the voltage reaches 170 V for only an instant in each swing.
 
 ### Twice each cycle
 
@@ -175,7 +176,7 @@ Facing the field, with the most flux through it. At that instant the flux has st
 
 ## Try it outside the lesson
 
-**Where this is used:** Most of the world's electricity is made as AC, by coils and magnets turning past each other (solar panels are the exception: they make DC), and sent out as AC because its voltage is easy to change. A phone charger's first job is to turn AC back into DC. Sound in a wire is AC at the frequency of the note. And a radio signal is AC at a very high frequency: the current in the antenna of the radio you will build swings about a million times a second.
+**Where this is used:** Most of the world's electricity is made as AC, by coils and magnets turning past each other (solar panels are the exception: they make DC), and sent out as AC because its voltage is easy to change (with transformers, the next lesson). A phone charger's first job is to turn AC back into DC. Sound in a wire is AC at the frequency of the note. And a radio signal is AC at a very high frequency: the current in the antenna of the radio you will build swings about a million times a second.
 
 **Stay safe:** wall-socket electricity can kill. Everything in this course is built with batteries and small parts. Never open or repair anything that plugs into the wall unless you are qualified to ([OSHA electrical safety](https://www.osha.gov/sites/default/files/publications/OSHA3294.pdf), checked January 1, 2027).
 

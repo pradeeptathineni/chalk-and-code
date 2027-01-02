@@ -22,7 +22,7 @@ estimatedMinutes: 25
 
 ## From earlier lessons
 
-- From [The Geiger counter: clicks, background and luck](./05-the-geiger-counter.md), unit 6: a count tells you about a source only when you compare it with the background count.
+- From [The Geiger counter: clicks, background and luck](./05-the-geiger-counter.md), unit 6: a count tells you about a source only when you compare it with the background, and a count of about N usually lands within about the square root of N.
 - From [Unstable atoms: the accidental discovery of radioactivity](./01-unstable-atoms.md), unit 6: different kinds of radiation are stopped by different things.
 - From [Half-life: random atoms, predictable crowds](./02-half-life.md), unit 6: each half-life halves what is left.
 - From [Time, distance and shielding: staying safe near radiation](./03b-time-distance-and-shielding.md), unit 6: more distance and more shielding cut what reaches you.
@@ -67,7 +67,7 @@ No thickness of lead stops every gamma ray. Each extra centimeter, for the sourc
 - if aluminum cuts what is left, that part was beta
 - whatever still gets through aluminum is gamma
 
-**Lead halves gamma, again and again.** No thickness of lead stops every gamma ray. For the source in this lesson, each centimeter lets half through: 1 cm leaves a half, 2 cm a quarter, 3 cm an eighth. It is the same halving pattern as [half-life](./02-half-life.md), with thickness in place of time.
+**Lead halves gamma, again and again.** No thickness of lead stops every gamma ray. For the source in this lesson, each centimeter lets half through: 1 cm leaves a half, 2 cm a quarter, 3 cm an eighth. That is because each gamma ray has the same chance of being stopped in each centimeter, so every centimeter takes the same share of what reaches it. It is the same halving pattern as [half-life](./02-half-life.md), with thickness in place of time.
 
 ## Play with it
 

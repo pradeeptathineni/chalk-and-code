@@ -61,9 +61,9 @@ From a small source, radiation spreads out across **and** up. Twice as far away,
 **Less time, more distance and something in the way each cut the radiation that reaches you.**
 
 **The three rules for staying safe**, used by everyone who works with radiation ([EPA](https://www.epa.gov/radiation/protecting-yourself-radiation), checked January 1, 2027):
-1. **Time**: spend as little time near it as you can.
+1. **Time**: spend as little time near it as you can. The dose keeps adding up for as long as you are there.
 2. **Distance**: stay as far away as you can. Radiation spreads out, so moving twice as far from a small source cuts it to a quarter. This pattern is called the **inverse-square law**: divide by the distance multiplier times itself.
-3. **Shielding**: put something in the way: paper for alpha, metal for beta, lead or concrete for gamma.
+3. **Shielding**: put something in the way: paper for alpha, metal for beta, lead or concrete for gamma. Alpha is heavy and strongly charged, so it uses up its energy almost at once. Gamma has no charge and hits an atom only now and then, so it takes a thick, dense wall.
 
 **If you come across something marked as radioactive, or think you have touched one:** leave it, move away, tell an adult at home if you are a child, and contact your state radiation control office ([EPA](https://www.epa.gov/radiation/protecting-yourself-radiation), checked January 1, 2027). Finding one is nobody's fault.
 

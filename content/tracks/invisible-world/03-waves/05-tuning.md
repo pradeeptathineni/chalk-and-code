@@ -63,6 +63,8 @@ Now let three signals push at once, each at its own frequency. The circuit answe
 
 > a smaller capacitor tunes to a higher frequency; a bigger one tunes lower
 
+Why? A smaller capacitor takes less charge to fill, so each swing is over sooner.
+
 That is all a tuning knob does. It doesn't reach out to the station. It changes what the circuit is ready to answer.
 
 ### Sharp or broad
@@ -71,6 +73,8 @@ Draw how strongly the circuit answers at each frequency and you get a hill with 
 
 - **Little resistance:** a tall, narrow hill. The circuit answers one frequency and almost nothing either side. Stations close together can be told apart.
 - **More resistance:** a low, wide hill. Neighbors leak in, and you hear two stations at once.
+
+Why does resistance widen the hill? It drains each swing quickly, so only the last few pushes still count. A few pushes can't drift far out of step, so a slightly wrong frequency does nearly as well as the right one. With little resistance, many pushes build on each other, and even a small error in timing adds up until they work against each other.
 
 Anything that takes energy out of the circuit counts as resistance here, including the earpiece you listen with. That is why a simple radio can find it hard to separate two strong stations.
 

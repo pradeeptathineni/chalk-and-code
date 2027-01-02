@@ -85,7 +85,7 @@ Robert Millikan spent ten years on careful measurements to prove Einstein wrong,
 
 ### How big is a packet?
 
-The shorter the wavelength, the more energy each packet carries. A handy unit for energies this small is the **electron volt** (eV): the energy one electron gains when a battery pushes it through 1 volt.
+The shorter the wavelength, the more energy each packet carries. A shorter wave shakes more times each second, and a packet's energy grows in step with that frequency. A handy unit for energies this small is the **electron volt** (eV): the energy one electron gains when a battery pushes it through 1 volt.
 
 **Energy of one packet, in eV = 1240 ÷ wavelength in nanometers**
 

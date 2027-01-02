@@ -63,7 +63,7 @@ It feels right because the things we see sink, such as stones and coins, feel he
 
 **A liquid squeezes harder the deeper you go.** From [Air is stuff, and it pushes](./01-air-pushes.md), air presses on everything in it, from every side, because of the weight of the air above. Water does the same, and water is far heavier. Every 10 meters down adds as much squeeze as the whole of the air above you. You feel it in your ears at the bottom of a pool.
 
-**So the push up on the bottom beats the push down on the top.** Picture a block under water. The water pushes in on every face. The pushes on the sides cancel. But the bottom face is deeper than the top face, so the water pushes up on the bottom harder than it pushes down on the top. What is left over is a push upward. Every liquid does this to everything in it, whether it floats or not.
+**So the push up on the bottom beats the push down on the top.** Picture a block under water. The water pushes in on every face. The pushes on opposite sides cancel, because they are at the same depths and point opposite ways. But the bottom face is deeper than the top face, so the water pushes up on the bottom harder than it pushes down on the top. What is left over is a push upward. Every liquid does this to everything in it, whether it floats or not.
 
 **How big is the push?** Exactly the weight of the liquid the thing has pushed aside. Think of the water that was there before the block. It was held up by the water around it, or it would have sunk. The surrounding water can't tell the block from the water it replaced, so it pushes up on the block just as hard. Archimedes worked this out in Sicily about 2,250 years ago.
 
@@ -91,13 +91,15 @@ It feels right because the things we see sink, such as stones and coins, feel he
 
 $$\text{share under the surface} = \frac{\text{density of the thing}}{\text{density of the liquid}}$$
 
+Why this works: the thing's weight comes from its whole size at its own density. The push comes from only the part under the surface, at the liquid's density. For the two to match, a thing half as dense as the liquid needs only half its size under.
+
 Pine, at half the density of water, floats half under. Ice floats with 92% under, which is why most of an iceberg is out of sight.
 
 **The ship.** A ship is a steel shell full of air. Its density is its whole mass shared over its whole outside size, air and all, and that comes to less than water. The pin has no air in it. A ship that fills with water loses its air, and then it is only steel.
 
-**A denser liquid pushes harder.** Sea water has salt dissolved in it and is a little denser than fresh, so ships ride slightly higher at sea than in a river. The water of the Dead Sea is so salty, at 1.24 grams in each cm³, that people float in it with their arms and legs out of the water.
+**A denser liquid pushes harder.** Sea water has salt dissolved in it and is a little denser than fresh, so each bit pushed aside weighs more and the push is bigger, so ships ride slightly higher at sea than in a river. The water of the Dead Sea is so salty, at 1.24 grams in each cm³, that people float in it with their arms and legs out of the water.
 
-**Air does it too.** Air is a fluid, and it pushes up on everything in it with the weight of the air pushed aside. For you that is about the weight of an egg, too little to notice. A hot-air balloon is big enough to notice. Hot air is less dense than cool air, so a huge bag of it weighs less than the cool air it pushes aside, and up it goes.
+**Air does it too.** Air is a fluid, and it pushes up on everything in it with the weight of the air pushed aside. For you that is about the weight of an egg, too little to notice. A hot-air balloon is big enough to notice. Hot air is less dense than cool air, because its faster particles spread into more room and each liter holds fewer of them, so a huge bag of it weighs less than the cool air it pushes aside, and up it goes.
 
 ## Play with it
 

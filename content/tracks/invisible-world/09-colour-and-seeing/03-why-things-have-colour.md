@@ -6,7 +6,7 @@ level: 2
 tags: [color, light, reflection]
 track: invisible-world
 unit: colour-and-seeing
-prerequisites: [invisible-world.colour-and-seeing.mixing-colours, physics.energy.kinds-and-changes]
+prerequisites: [invisible-world.colour-and-seeing.mixing-colours, physics.energy.kinds-and-changes, invisible-world.colour-and-seeing.how-we-see]
 sims: [colour-mixing]
 sources:
   - { title: "OpenStax College Physics 2e, chapter 26 (Vision and Optical Instruments)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -24,6 +24,7 @@ estimatedMinutes: 20
 
 - From [Mixing light and mixing paint: why screens and printers use different colors](./02-mixing-colours.md), unit 4: adding colored lights heads toward white, and mixing paints or inks heads toward dark.
 - From [Energy changing form](../../physics/03-energy/01-kinds-and-changes.md), unit 6 of Physics: energy is never used up; it moves or changes form.
+- From [How we see: light, eyes and three color sensors](./01-how-we-see.md), unit 4: your brain names a color by comparing how strongly three kinds of cone respond.
 
 Red light and green light land on the same white spot. What color do you see?
 
@@ -60,6 +61,8 @@ An apple doesn't *have* red the way it has a stalk. It **reflects** red light an
 - **White** things reflect all colors. **Black** things soak up all colors (which is why a black T-shirt gets hot in the sun: the light it soaks up turns into heat).
 - A colored thing reflects the light that makes its color and soaks up the rest. A yellow banana, for example, reflects red and green light, which together look yellow.
 - So what color something *looks* depends on two things: what light shines on it, and what it reflects.
+
+Why do things reflect different colors? It depends on what the surface is made of. Each material soaks up some colors of light and sends the rest back.
 
 ## Play with it
 

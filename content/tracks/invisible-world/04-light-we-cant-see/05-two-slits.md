@@ -61,7 +61,7 @@ With two slits, there are places on the wall where light from one slit and light
 
 ## The idea
 
-**Two openings, two sets of waves.** Waves that pass through a narrow opening spread out in rings on the far side. Two openings make two sets of rings that overlap.
+**Two openings, two sets of waves.** Waves that pass through a narrow opening spread out in rings on the far side. The water in the gap bobs up and down, and like a dropped pebble, that bobbing sends out rings. Two openings make two sets of rings that overlap.
 
 **At any point, compare the two paths.** Measure how far the point is from each opening. What matters is the difference, counted in wavelengths.
 
@@ -76,7 +76,7 @@ A whole extra wavelength changes nothing, because one full wave later a crest is
 
 **The experiment.** In 1803 Thomas Young reported doing this with light. He split one thin beam of sunlight in two with the edge of a card, and he later described the same test with two slits. On the screen are bright bands with dark bands between them. Dark, where two lights meet: only a wave does that. The bands are called **interference fringes**, and the adding and canceling is called **interference**.
 
-**Why you don't see it every day.** The wavelength of light is less than a thousandth of a millimeter. For bands wide enough to see, the slits have to be a fraction of a millimeter apart and the light has to come from one small source. Two lamps in a room don't keep step with each other, so their bands shift too fast to see and blur into even light.
+**Why you don't see it every day.** The wavelength of light is less than a thousandth of a millimeter. For bands wide enough to see, the slits have to be a fraction of a millimeter apart (slits farther apart put the bands so close together that you can't tell them apart) and the light has to come from one small source. Two lamps in a room don't keep step with each other, so their bands shift too fast to see and blur into even light.
 
 **What the experiment doesn't say.** It shows that light travels as a wave. A hundred years later, other experiments showed that light also arrives in separate packets. Both are true, and that story comes two lessons from now, in Light comes in packets.
 

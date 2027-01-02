@@ -75,7 +75,7 @@ A photograph is made from light that bounced off the front of something. An X-ra
 | bone | about 1.4 cm |
 | steel | less than 2 mm |
 
-Bone stops more because it is denser and because it holds calcium, a heavier atom than the ones in water. It is the same halving pattern as lead and gamma rays in [What is the source giving out?](../10-radioactivity/05b-distance-and-shields.md): each extra halving thickness halves what is left.
+Bone stops more because it is denser and because it holds calcium, a heavier atom than the ones in water. A heavier atom has more electrons for the rays to run into. It is the same halving pattern as lead and gamma rays in [What is the source giving out?](../10-radioactivity/05b-distance-and-shields.md): each extra halving thickness halves what is left.
 
 **Reading the picture.** Film that many rays reached turns dark. Film in the shadow stays pale. So bone is pale, flesh is gray, and lungs full of air are dark. A crack in a bone shows as a thin dark line, because along that line the rays met less bone.
 
@@ -85,7 +85,7 @@ Bone stops more because it is denser and because it holds calcium, a heavier ato
 
 **Many views make a slice.** Take shadows from every direction around the body and a computer can work backward to the one arrangement that would cast all of them. The result is a picture of a slice through the body, as if it had been cut across and looked at from the end. This is a CT scan. Allan Cormack worked out the mathematics in the 1960s, Godfrey Hounsfield built the machine, and the first patient was scanned in 1971.
 
-**The cost.** X-rays are ionizing radiation, the kind from [Living with radiation](../10-radioactivity/03-living-with-radiation.md): they can damage the molecules in living cells. One chest picture gives about what you get from natural background in ten days. A CT scan of the chest is made from hundreds of shadows and gives about two years' worth. That is why nobody is scanned without a reason, and why the person taking the picture steps behind a screen: the patient gets one dose, and they would get one from every patient, all day.
+**The cost.** X-rays are ionizing radiation, the kind from [Living with radiation](../10-radioactivity/03-living-with-radiation.md): they can damage the molecules in living cells. Ionizing means one packet carries enough energy to knock an electron off an atom. One chest picture gives about what you get from natural background in ten days. A CT scan of the chest is made from hundreds of shadows and gives about two years' worth. That is why nobody is scanned without a reason, and why the person taking the picture steps behind a screen: the patient gets one dose, and they would get one from every patient, all day.
 
 ## Play with it
 
