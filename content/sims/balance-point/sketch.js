@@ -11,7 +11,7 @@ const M = BalancePoint;
 const VIEWS = ["plank", "tip"];
 const TITLES = { plank: "The balance point", tip: "Will it tip?" };
 const HINTS = {
-  plank: "A 2 kg plank, 200 cm long, with two blocks on it. Slide the blocks and the pivot. Where must the pivot stand for the plank to balance?",
+  plank: "A 2 kg plank, 200 cm long, with two blocks on it. Drag the blocks and the pivot. Tap below the ground where you think the balance point is.",
   tip: "A 20 kg cabinet stands on a board, with a load on one shelf. Tilt the board. The dot is the center of mass, and the line under it points straight down.",
 };
 const HEIGHTS = { plank: 330, tip: 458 };
@@ -19,6 +19,7 @@ const PV = { left: 40, scale: 2.3, top: 196, ground: 286 }; // plank view: where
 const TV = { hinge: [60, 380], along: 220 }; // tip view: the board's hinge, and where the cabinet's middle stands along it
 
 let view = "plank";
+let guess = null; // the mark where the learner thinks it balances
 let set = { ...M.START.plank };
 let shown = false; // the balance point is marked
 let readouts, viewBtns, showBtn;
@@ -29,6 +30,7 @@ function setView(v) {
   view = VIEWS.includes(v) ? v : "plank";
   set = { ...M.START[view] };
   shown = false;
+  guess = null;
   for (const k of KEYS[view]) sliders[k].set(set[k]);
   refresh();
 }
@@ -79,7 +81,41 @@ new p5((p) => {
     p.createCanvas(W, HEIGHTS.plank).parent(stage);
     if (SimKit.keepWords) SimKit.keepWords(p, 13);
     p.textFont("Helvetica");
-    p.frameRate(12);
+    p.frameRate(30);
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * W) / box.width, ((e.clientY - box.top) * W) / box.width]; };
+    const snap = (v, step, lo, hi) => Math.max(lo, Math.min(hi, Math.round(v / step) * step));
+    const cm = (x) => (x - PV.left) / PV.scale;
+    const grabbed = (e) => {
+      if (view !== "plank") return null;
+      const [x, y] = at(e);
+      if (y > PV.top + 20 && y < PV.ground + 10 && Math.abs(x - (PV.left + set.pivot * PV.scale)) < 30) return "pivot";
+      if (y < PV.top - 60 || y > PV.top + 20) return null;
+      return ["A", "B"].find((n) => set["mass" + n] && Math.abs(x - (PV.left + set["at" + n] * PV.scale)) < 30) ?? null;
+    };
+    const move = (e) => {
+      const key = held === "pivot" ? "pivot" : "at" + held;
+      const value = held === "pivot" ? snap(cm(at(e)[0]), 1, 20, 180) : snap(cm(at(e)[0]), 5, 0, 200);
+      if (set[key] === value) return;
+      set[key] = value;
+      if (held !== "pivot") guess = null;
+      sliders[key].set(value);
+      refresh();
+    };
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => (held = null));
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
+    // A tap under the ground line says where you think the balance point is
+    el.addEventListener("click", (e) => {
+      const [x, y] = at(e);
+      if (view !== "plank" || y < PV.ground + 6) return;
+      guess = Math.max(0, Math.min(200, Math.round((x - PV.left) / PV.scale)));
+      shown = true;
+      refresh();
+    });
 
     const views = document.getElementById("views");
     viewBtns = VIEWS.map((v) => SimKit.button(views, { label: v === "plank" ? "Plank" : "Cabinet", onClick: () => setView(v) }));
@@ -194,7 +230,14 @@ new p5((p) => {
     if (set.massA) notes.push([`A: ${set.massA} kg at ${set.atA} cm`, Chalk.blue]);
     if (set.massB) notes.push([`B: ${set.massB} kg at ${set.atB} cm`, Chalk.pink]);
     notes.forEach(([text, tint], k) => words(text, k ? W - 14 : 14, 56, 19, tint, k ? p.RIGHT : p.LEFT));
-    words(`pivot at ${set.pivot} cm`, 14, PV.ground + 24, 19, Chalk.dim);
+    if (guess === null) words(`pivot at ${set.pivot} cm`, 14, PV.ground + 24, 19, Chalk.dim);
+    else {
+      const off = Math.abs(guess - M.center(set));
+      words(`your guess: ${guess} cm${off <= 3 ? ", very close" : ""}`, 14, PV.ground + 24, 19, off <= 3 ? Chalk.green : Chalk.pink);
+      p.stroke(Chalk.pink);
+      p.strokeWeight(3);
+      p.line(x(guess), PV.ground - 2, x(guess), PV.ground + 10);
+    }
     if (shown) words(`balance point: ${one(M.center(set))} cm`, W - 14, PV.ground + 24, 19, Chalk.yellow, p.RIGHT);
   }
 
