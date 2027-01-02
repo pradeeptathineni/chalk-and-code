@@ -39,10 +39,10 @@ new p5((p) => {
   let handle = null; // the yellow dot: {x, y, move(x, y)} in drawing units
   let drag = null; // the move function while a dot is being dragged
 
-  const narrow = () => W < 600;
+  const narrow = () => W < 560;
 
   function fit() {
-    const small = stage.clientWidth < 600;
+    const small = stage.clientWidth < 560;
     W = small ? 420 : 960;
     H = small ? 420 : 480;
     SimKit.fit(p, stage, W / H);
@@ -155,6 +155,15 @@ new p5((p) => {
     p.endShape(p.CLOSE);
   }
 
+  // The shortest edge found so far that holds 24 square units, one for each shape
+  const bestEdge = {};
+
+  function goal(text) {
+    const el = document.getElementById("goal");
+    if (el.textContent !== text) el.textContent = text;
+    el.style.display = text ? "" : "none";
+  }
+
   function drawArea() {
     const base = sliders.base.value();
     const height = sliders.height.value();
@@ -180,7 +189,13 @@ new p5((p) => {
     p.drawingContext.setLineDash([6, 6]);
     p.line(...at(footX, height), ...at(footX, 0));
     p.drawingContext.setLineDash([]);
-    label(`height ${height}`, at(footX, 0)[0] + 38, at(0, height / 2)[1], Chalk.board);
+    // On a tag of its own, since a narrow shape is thinner than the words
+    const [hx, hy] = [at(footX, 0)[0] + 46, at(0, height / 2)[1]];
+    p.noStroke();
+    p.fill(Chalk.board);
+    p.rectMode(p.CENTER);
+    p.rect(hx, hy, 68, 22, 6);
+    label(`height ${height}`, hx, hy);
     label(`base ${base}`, at(base / 2, 0)[0], y0 + 20);
     dot(...corner);
 
@@ -197,12 +212,17 @@ new p5((p) => {
     };
 
     const m = measure(shape, base, height, slant);
+    const edge = round2(m.perimeter);
+    const met = m.area === 24;
+    if (met && !(bestEdge[shape] <= edge)) bestEdge[shape] = edge;
+    goal(`Goal: make an area of 24 with the shortest edge you can.${met ? ` This one has area 24 and an edge of ${edge}.` : ""}${bestEdge[shape] ? ` Shortest ${shape} so far: ${bestEdge[shape]}.` : ""}`);
     readouts.set("area", `${round2(m.area)} square units`);
     readouts.set("second", `${round2(m.perimeter)} units`);
     readouts.set("third", shape === "triangle" ? `½ × ${base} × ${height} = ${round2(m.area)}` : `${base} × ${height} = ${m.area}`);
   }
 
   function drawVolume() {
+    goal("");
     const l = sliders.length.value();
     const w = sliders.width.value();
     const h = sliders.tall.value();
@@ -245,6 +265,7 @@ new p5((p) => {
   let frozen = null; // keeps the scale still while the apex is dragged
 
   function drawAngles() {
+    goal("");
     const A = sliders.angleA.value();
     const B = sliders.angleB.value();
     const C = 180 - A - B;
@@ -270,7 +291,7 @@ new p5((p) => {
     wedge(pc[0], pc[1], r, 180 + A, 360 - B, Chalk.green);
     label("A", pa[0] - 14, pa[1] + 14);
     label("B", pb[0] + 14, pb[1] + 14);
-    label("C", pc[0], pc[1] - 24);
+    label("C", pc[0], Math.max(10, pc[1] - 24));
     dot(...pc);
 
     // The same three angles side by side on a straight line
@@ -305,6 +326,7 @@ new p5((p) => {
   }
 
   function drawPythagoras() {
+    goal("");
     const a = sliders.a.value();
     const b = sliders.b.value();
     const corner = sliders.corner.value();

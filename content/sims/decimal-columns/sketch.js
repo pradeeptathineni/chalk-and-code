@@ -18,6 +18,8 @@ let view = "sum";
 const sum = { ...M.START };
 const frac = { ...M.START_DIVIDE };
 let wrong = false;
+let yourself = false; // the answer row is the learner's to write
+let mine = {}; // column -> the digit written there
 let readouts, viewBtns;
 const sliders = {};
 
@@ -29,7 +31,7 @@ function refresh() {
     b.className = (i === 0) === adding ? "primary" : "";
   });
   for (const key of ["firstWholes", "firstExtra", "secondWholes", "secondExtra"]) sliders[key].input.closest(".control").style.display = adding ? "" : "none";
-  for (const key of ["take", "wrong"]) sliders[key].input.closest(".check").style.display = adding ? "" : "none";
+  for (const key of ["take", "wrong", "own"]) sliders[key].input.closest(".check").style.display = adding ? "" : "none";
   for (const key of ["top", "bottom"]) sliders[key].input.closest(".control").style.display = adding ? "none" : "";
   for (const key of ["sum", "estimate", "answer"]) readouts.row(key).style.display = adding ? "" : "none";
   for (const key of ["decimal", "why"]) readouts.row(key).style.display = adding ? "none" : "";
@@ -40,12 +42,23 @@ function refresh() {
     const w = M.work(sum);
     readouts.set("sum", `${M.name(w.first)} ${w.sign} ${M.name(w.second)}`);
     readouts.set("estimate", M.estimate(sum));
-    readouts.set("answer", w.done ? M.name(w.done.total) : "the second number is bigger, so there is nothing to take it from");
+    const asked = JSON.stringify(sum);
+    if (asked !== refresh.asked) { refresh.asked = asked; mine = {}; }
+    readouts.set("answer", !w.done ? "the second number is bigger, so there is nothing to take it from" : yourself && !solved() ? "yours to write" : M.name(w.done.total));
   } else {
     readouts.set("decimal", `${frac.top}/${frac.bottom} = ${M.say(frac.top, frac.bottom)}`);
     readouts.set("why", M.why(frac.top, frac.bottom));
   }
 }
+
+// The columns the answer needs, and whether what is written in them is right
+function columns() {
+  const w = M.work(sum);
+  const shown = Math.max(w.shown, w.done ? M.places(w.done.total) : 0);
+  const d = w.done ? M.digits(w.done.total) : [];
+  return (d[0] ? [0] : []).concat([1], Array.from({ length: shown }, (_, i) => 2 + i)).map((i) => ({ i, digit: d[i] }));
+}
+const solved = () => columns().every((c) => mine[c.i] === c.digit);
 
 function setView(next) {
   view = next === "divide" ? "divide" : "sum";
@@ -91,6 +104,18 @@ new p5((p) => {
         wrong = v;
         refresh();
       },
+    });
+    sliders.own = SimKit.checkbox(controls, { label: "Write the answer yourself", onChange: (v) => { yourself = v; mine = {}; refresh(); } });
+    // Tap a place in the answer row to write a digit there; tap again for the next one
+    const canvas = stage.querySelector("canvas");
+    canvas.addEventListener("click", (e) => {
+      if (view !== "sum" || !yourself || wrong) return;
+      const box = canvas.getBoundingClientRect();
+      const x = ((e.clientX - box.left) * W) / box.width, y = ((e.clientY - box.top) * H) / box.height;
+      const cell = columns().find((c) => Math.abs(x - COLS[c.i]) < 34 && Math.abs(y - ROWS.answer) < 30);
+      if (!cell) return;
+      mine[cell.i] = mine[cell.i] === undefined ? 0 : (mine[cell.i] + 1) % 10;
+      refresh();
     });
     sliders.top = SimKit.slider(controls, { label: "Top of the fraction", min: 1, max: 12, step: 1, value: frac.top, digits: 0, onChange: change(frac, "top") });
     sliders.bottom = SimKit.slider(controls, { label: "Bottom of the fraction", min: 2, max: 12, step: 1, value: frac.bottom, digits: 0, onChange: change(frac, "bottom") });
@@ -159,6 +184,12 @@ new p5((p) => {
       p.strokeWeight(2);
       p.line(40, ROWS.rule, W - 40, ROWS.rule);
       words("?", COLS[4], ROWS.answer, 30, Chalk.pink);
+      if (clash) {
+        const digits = (count) => Number(M.name(count).replace(".", ""));
+        const places = Math.max(M.places(w.first), M.places(w.second));
+        const got = (digits(w.first) + (sum.takeAway ? -1 : 1) * digits(w.second)) / 10 ** places;
+        words(`Lined up like this you might get ${got.toFixed(places)}`, W / 2, ROWS.note + 26, 19, Chalk.pink);
+      }
       words(clash ? `The points don't line up: ${clash.first} sit over ${clash.second}` : "Same number of digits after the point, so the points still line up", W / 2, ROWS.note, 19, clash ? Chalk.pink : Chalk.chalk);
       return;
     }
@@ -175,6 +206,18 @@ new p5((p) => {
     p.line(40, ROWS.rule, W - 40, ROWS.rule);
     if (!w.done) {
       words("The second number is bigger", W / 2, ROWS.note, 19, Chalk.pink);
+      return;
+    }
+    if (yourself) {
+      for (const c of columns()) {
+        p.noFill();
+        p.stroke(mine[c.i] === undefined ? Chalk.yellow : mine[c.i] === c.digit ? Chalk.green : Chalk.pink);
+        p.strokeWeight(2);
+        p.rect(COLS[c.i] - 24, ROWS.answer - 24, 48, 48, 8);
+        if (mine[c.i] !== undefined) words(String(mine[c.i]), COLS[c.i], ROWS.answer, 30, mine[c.i] === c.digit ? Chalk.green : Chalk.pink);
+      }
+      if (columns().length > 1) words(".", POINT, ROWS.answer, 30, Chalk.chalk);
+      words(solved() ? "Every place is right" : "Tap a box to write its digit. Start at the right", W / 2, ROWS.note, 19, solved() ? Chalk.green : Chalk.chalk);
       return;
     }
     // A small 1 over each column that was carried into, or that gave one of its own to the column on its right

@@ -4,12 +4,20 @@
 const M = PowerLineModel;
 const set = { watts: 1e6, turns: 100, km: 100, steady: false };
 let readouts;
+const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+let best = 0; // the fewest turns that have met the goal
 
 function describe() {
   const t = M.trip(set);
   readouts.set("c", set.steady ? "none" : M.tidy(t.amps, "A"));
   readouts.set("l", set.steady ? "nothing is sent" : `${M.tidy(t.lost, "W")} (${(1 - t.share) * 100 < 0.1 ? "less than 0.1" : ((1 - t.share) * 100).toFixed(1)}%)`);
   readouts.set("r", set.steady ? "nothing" : `${M.tidy(t.reach, "W")} at ${M.tidy(t.townVolts, "V")}`);
+  const share = (1 - t.share) * 100;
+  const met = !set.steady && share < 1;
+  if (met && (!best || set.turns < best)) best = set.turns;
+  const line = `Goal: lose under 1% in the line with as few turns as you can.${met ? ` Met with ${set.turns} turns.` : ""}${best ? ` Your fewest so far: ${best}.` : ""}`;
+  const goal = document.getElementById("goal");
+  if (goal.textContent !== line) goal.textContent = line;
   const say = document.getElementById("say");
   const text = M.say(set);
   if (say.textContent !== text) say.textContent = text;
@@ -48,7 +56,7 @@ new p5((p) => {
     SimKit.slider(controls, { label: "Length of the line", min: 50, max: 300, step: 50, value: set.km, unit: "km", digits: 0, onChange: (v) => { set.km = v; changed(); } });
     SimKit.checkbox(controls, { label: "The station makes steady current (DC) instead of alternating", checked: false, onChange: (on) => { set.steady = on; changed(); } });
     window.addEventListener("chalk-theme-change", () => p.redraw());
-    p.noLoop();
+    if (still) p.noLoop();
     p.windowResized();
   };
 
@@ -122,6 +130,23 @@ new p5((p) => {
     p.strokeWeight(2);
     const pylons = narrow ? 2 : 4;
     for (let k = 1; k <= pylons; k++) { const x = from + (k / (pylons + 1)) * (to - from); p.line(x, y - 46, x - 9, y + 30); p.line(x, y - 46, x + 9, y + 30); p.line(x - 6, y + 2, x + 6, y + 2); }
+    // Power on its way: dots move along the line, faster for more current, and wasted heat rises off it
+    if (live && !still) {
+      const time = p.millis() / 1000;
+      p.noStroke();
+      p.fill(Chalk.yellow);
+      const speed = 20 + Math.min(160, t.amps);
+      for (let d = (time * speed) % 40; d < to - from; d += 40) p.circle(from + d, y - 46, 6);
+      p.noFill();
+      p.strokeWeight(2);
+      for (let i = 0; i < Math.round(hot * 14); i++) {
+        const x = from + ((i + 0.5) / Math.max(1, Math.round(hot * 14))) * (to - from), rise = (time * 22 + i * 17) % 34;
+        p.stroke(SimKit.fade(p, Chalk.pink, 200 - rise * 5));
+        p.beginShape();
+        for (let k = 0; k <= 6; k++) p.vertex(x + Math.sin(k + time * 6 + i) * 3, y - 56 - rise - k * 3);
+        p.endShape();
+      }
+    }
     words(`${set.km} km of line`, (from + to) / 2, y - (narrow ? 76 : 70), Chalk.chalk, 12);
 
     // What each stretch carries

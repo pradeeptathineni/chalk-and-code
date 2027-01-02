@@ -20,6 +20,7 @@ let one = { ...M.START };
 let sum = { ...M.START_SUM };
 let target = -1;
 let readouts, viewBtns;
+let guessing = false, placed = null; // Place it yourself: the answer stays covered until checked
 const sliders = {};
 const buttons = {};
 
@@ -43,6 +44,9 @@ function refresh() {
   for (const key of ["single", "mixed", "between", "target"]) readouts.row(key).style.display = line ? "" : "none";
   for (const key of ["s1", "s2", "s3", "answer", "other"]) readouts.row(key).style.display = line ? "none" : "";
   readouts.row("target").style.display = line && target >= 0 ? "" : "none";
+  const task = JSON.stringify([view, sum]);
+  if (task !== refresh.task) { refresh.task = task; placed = null; }
+  document.getElementById("place").hidden = line;
   document.getElementById("hint").textContent = line
     ? "Each bar is one whole. Choose how many equal parts a whole is cut into, then count parts. Keep counting past the end of the first bar."
     : "Two mixed numbers with the same size of part. Solid parts are the first number. Striped parts are added on, and crossed parts are taken away.";
@@ -57,11 +61,12 @@ function refresh() {
     }
   } else {
     const s = M.steps(sum);
-    readouts.set("s1", s.lines[0]);
-    readouts.set("s2", s.lines[1] || "–");
-    readouts.set("s3", s.lines[2] || "–");
-    readouts.set("answer", s.answer);
-    readouts.set("other", s.single);
+    const covered = guessing && placed !== "checked";
+    readouts.set("s1", covered ? "find it first" : s.lines[0]);
+    readouts.set("s2", covered ? "–" : s.lines[1] || "–");
+    readouts.set("s3", covered ? "–" : s.lines[2] || "–");
+    readouts.set("answer", covered ? "?" : s.answer);
+    readouts.set("other", covered ? "?" : s.single);
   }
 }
 
@@ -163,6 +168,19 @@ new p5((p) => {
       },
     });
 
+    const place = document.getElementById("place");
+    SimKit.checkbox(place, { label: "Put the answer on the line first", onChange: (v) => { guessing = v; placed = null; check.hidden = !v; document.getElementById("say").textContent = v ? "Tap or drag on the number line where you think the answer is." : ""; refresh(); } });
+    const check = SimKit.button(place, { label: "Check my mark", onClick: () => {
+      const w = M.work(sum);
+      if (!w || typeof placed !== "number") return (document.getElementById("say").textContent = "Mark the line first.");
+      const said = M.mixedName(placed, sum.parts);
+      document.getElementById("say").textContent = placed === w.total ? `Yes: ${said}.` : `You marked ${said}. Count the parts again: it is ${M.mixedName(w.total, sum.parts)}.`;
+      placed = "checked";
+      refresh();
+    } });
+    check.hidden = true;
+    hands(stage.querySelector("canvas"));
+
     const asked = new URLSearchParams(window.location.search);
     const whole = (name, least, most) => (asked.has(name) ? Math.max(least, Math.min(most, Math.round(Number(asked.get(name))) || least)) : null);
     const wanted = asked.get("mode");
@@ -195,6 +213,22 @@ new p5((p) => {
     fit();
   };
   p.windowResized = fit;
+
+  // Count along the number line with a finger
+  function hands(canvas) {
+    let holding = false;
+    const at = (e) => { const box = canvas.getBoundingClientRect(); return { x: ((e.clientX - box.left) * W) / box.width, y: ((e.clientY - box.top) * H) / box.height }; };
+    const takes = (e) => at(e).y > BAR.top - 4 && (view === "line" || guessing);
+    const act = (e) => {
+      const count = Math.max(0, Math.min(wholesShown() * parts(), Math.round(((at(e).x - LEFT) / unit()) * parts())));
+      if (view === "line") { one.count = count; sliders.count.set(count); } else placed = count;
+      refresh();
+    };
+    canvas.addEventListener("touchstart", (e) => { if (e.touches.length === 1 && takes(e.touches[0])) e.preventDefault(); }, { passive: false });
+    canvas.addEventListener("pointerdown", (e) => { if (e.button > 0 || !takes(e)) return; holding = true; canvas.setPointerCapture(e.pointerId); act(e); });
+    canvas.addEventListener("pointermove", (e) => { if (holding) act(e); });
+    for (const end of ["pointerup", "pointercancel"]) canvas.addEventListener(end, () => (holding = false));
+  }
 
   const words = (text, x, y, size, tint, alignX = p.CENTER) => {
     p.noStroke();
@@ -278,7 +312,14 @@ new p5((p) => {
     } else {
       const w = M.work(sum);
       const s = M.steps(sum);
-      if (!w) {
+      if (w && guessing && placed !== "checked") {
+        const first = M.count(sum.firstWholes, sum.firstExtra, d);
+        const second = M.count(sum.secondWholes, sum.secondExtra, d);
+        for (let i = 0; i < all; i++) part(i, i < first ? "solid" : "empty");
+        numberLine();
+        words(`${M.mixedName(first, d)} ${sum.takeAway ? "−" : "+"} ${M.mixedName(second, d)} = ?`, W / 2, 22, 20, Chalk.yellow);
+        if (typeof placed === "number") mark(placed, "yours", Chalk.pink);
+      } else if (!w) {
         const first = M.count(sum.firstWholes, sum.firstExtra, d);
         for (let i = 0; i < all; i++) part(i, i < first ? "solid" : "empty");
         numberLine();

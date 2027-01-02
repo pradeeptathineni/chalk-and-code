@@ -16,6 +16,7 @@ let W = 960;
 let H = 420;
 let rate, topValue, hide, readouts;
 let scene = "walk";
+let guess;
 
 new p5((p) => {
   window.addEventListener("chalk-theme-change", () => p.redraw());
@@ -25,7 +26,7 @@ new p5((p) => {
 
   // A narrow screen gets a narrower drawing, so the labels stay readable.
   function fit() {
-    const narrow = stage.clientWidth < 600;
+    const narrow = stage.clientWidth < 560;
     W = narrow ? 420 : 960;
     H = narrow ? 360 : 420;
     SimKit.fit(p, stage, W / H);
@@ -43,6 +44,15 @@ new p5((p) => {
     for (const [k, b] of Object.entries(buttonsByScene)) b.className = k === key ? "primary" : "";
   }
 
+  let stretch = null; // dragging the bottom dot: how far along it was taken hold of, and the rate then
+  function stretchTo(event) {
+    const box = event.target.getBoundingClientRect();
+    const x = ((event.clientX - box.left) / box.width) * W;
+    const s = SCENES[scene];
+    const next = Math.round((stretch.rate + (x - stretch.x) / (W / 12)) * 2) / 2;
+    rate.set(Math.min(s.max, Math.max(s.min, next)));
+  }
+
   // Turn a pointer position into a value on the top line, in steps of 0.5.
   function dragTo(event) {
     const box = event.target.getBoundingClientRect();
@@ -54,21 +64,36 @@ new p5((p) => {
   p.setup = () => {
     stage = document.getElementById("stage");
     const canvas = p.createCanvas(960, 420).parent(stage).elt;
-    canvas.style.touchAction = "pan-y"; // sideways drags move the marker, up and down still scrolls
-    canvas.addEventListener("pointerdown", (e) => { dragging = true; canvas.setPointerCapture(e.pointerId); dragTo(e); });
-    canvas.addEventListener("pointermove", (e) => dragging && dragTo(e));
-    for (const type of ["pointerup", "pointercancel"]) canvas.addEventListener(type, () => (dragging = false));
+    canvas.style.touchAction = "pan-y pinch-zoom"; // sideways drags move the marker, up and down still scrolls
+    canvas.addEventListener("pointerdown", (e) => {
+      canvas.setPointerCapture(e.pointerId);
+      const box = canvas.getBoundingClientRect();
+      const x = ((e.clientX - box.left) / box.width) * W, y = ((e.clientY - box.top) / box.height) * H;
+      // The bottom dot stretches the bottom line, which changes the rate. Anywhere else moves the pair
+      if (Math.abs(x - xOf(topValue.value())) < 30 && Math.abs(y - H * 0.66) < 30) stretch = { x, rate: rate.value() };
+      else { dragging = true; dragTo(e); }
+    });
+    canvas.addEventListener("pointermove", (e) => { if (stretch) stretchTo(e); else if (dragging) dragTo(e); });
+    for (const type of ["pointerup", "pointercancel"]) canvas.addEventListener(type, () => { dragging = false; stretch = null; });
     p.textFont("Helvetica");
 
     const controls = document.getElementById("controls");
     rate = SimKit.slider(controls, { label: "Unit rate (bottom for 1 of top)", min: 0.5, max: 3, step: 0.5, value: 1.5 });
     topValue = SimKit.slider(controls, { label: "Marker (top line)", min: 0, max: TOP_MAX, step: 0.5, value: 4 });
-    hide = SimKit.checkbox(controls, { label: "Hide the bottom value (predict it)" });
 
     const buttons = document.getElementById("buttons");
     for (const [key, s] of Object.entries(SCENES)) buttonsByScene[key] = SimKit.button(buttons, { label: s.name, onClick: () => setScene(key) });
 
     readouts = SimKit.readouts(document.getElementById("readouts"), { pair: "Pair", ratio: "Ratio", unit: "Unit rate" });
+
+    guess = SimGuess({
+      parent: document.getElementById("stage"),
+      truth: () => rate.value() * topValue.value(),
+      answer: () => `${+(rate.value() * topValue.value()).toFixed(2)} ${SCENES[scene].bottom}`,
+      question: () => `${scene} ${rate.value()} ${topValue.value()}`,
+      change: () => p.redraw(),
+    });
+    hide = { value: () => guess.covered() };
 
     const wanted = new URLSearchParams(location.search).get("mode");
     setScene(SCENES[wanted] ? wanted : "walk");
@@ -80,15 +105,16 @@ new p5((p) => {
   p.draw = () => {
     p.scale(p.width / W);
     SimKit.grid(p, 40);
+    guess.sync();
     const s = SCENES[scene];
     const r = rate.value();
     const t = topValue.value();
     const b = r * t;
     const yTop = H * 0.34;
     const yBottom = H * 0.66;
-    const narrow = W < 600;
+    const narrow = W < 560;
 
-    // The two lines, labelled
+    // The two lines, labeled
     p.stroke(Chalk.chalk);
     p.strokeWeight(3);
     p.line(left(), yTop, right(), yTop);
@@ -129,7 +155,7 @@ new p5((p) => {
 
     p.textSize(16);
     p.fill(Chalk.chalk);
-    p.text("Pink marks show the unit rate: what goes with 1.", W / 2, H - 20);
+    p.text(narrow ? "Drag the lower dot to change the rate." : "Pink marks show what goes with 1. Drag the lower dot to change the rate.", W / 2, H - 20);
 
     const bText = hide.value() ? "?" : +b.toFixed(2);
     readouts.set("pair", `${t} ${s.top} ↔ ${bText} ${s.bottom}`);

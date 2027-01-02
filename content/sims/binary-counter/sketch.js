@@ -9,9 +9,11 @@
 // slider with the arrow keys, or press a key.
 
 
-// Canvas size in drawing units (the canvas scales to fit the page)
-const W = 960;
-const H = 480;
+// Canvas size in drawing units (the canvas scales to fit the page). A phone gets its own, with larger lamps
+let W = 960;
+let H = 480;
+let narrow = false;
+let wanted = null; // a number to make
 
 // Current state: how many bits, the number they hold, and the message shown
 let nBits = 5;
@@ -39,9 +41,15 @@ const maxValue = () => 2 ** nBits - 1;
 const bitOf = (v, k) => Math.floor(v / 2 ** k) % 2;
 
 
-// Where each bit sits (x of its centre), bit 0 on the right
-const slotX = (k) => W / 2 + ((nBits - 1) / 2 - k) * Math.min(100, 840 / nBits);
-const SLOT_Y = 250;
+// Where each bit sits (x of its center), bit 0 on the right
+// On a phone eight bits take two rows of four, the small places in the lower row
+const across = () => (narrow ? Math.min(nBits, nBits === 8 ? 4 : 5) : nBits);
+const rowOf = (k) => (narrow && nBits === 8 && k < 4 ? 1 : 0);
+const slotX = (k) => {
+  const inRow = narrow && nBits === 8 ? k % 4 : k;
+  return W / 2 + ((across() - 1) / 2 - inRow) * (narrow ? Math.min(100, W / across()) : Math.min(100, 840 / nBits));
+};
+const slotY = (k) => (narrow ? 170 + rowOf(k) * 260 : 250);
 
 
 // Sets the number, keeps the slider in step and shows a message
@@ -87,7 +95,9 @@ function setBits(n) {
   // Change the slider limit before fitting the number to the new range
   if (numSlider) numSlider.input.max = maxValue();
   setValue(Math.min(value, maxValue()), `Now ${n} bits: the numbers run from 0 to ${maxValue()}.`);
+  if (wanted !== null && wanted > maxValue()) wanted = null;
   refresh();
+  window.dispatchEvent(new Event("resize"));
 }
 
 
@@ -139,7 +149,6 @@ new p5((p) => {
     stage = document.getElementById("stage");
     const c = p.createCanvas(W, H);
     c.parent(stage);
-    SimKit.fit(p, stage, W / H);
     p.textFont("Helvetica");
 
     // Buttons: bit count, add or take one, reset and auto-count
@@ -162,6 +171,12 @@ new p5((p) => {
     });
 
     // The number slider and the fingers option, then the text readouts
+    SimKit.button(buttons, { label: "Give me a number to make", onClick: () => {
+      stopAuto();
+      do wanted = 1 + Math.floor(Math.random() * maxValue()); while (wanted === value);
+      setValue(0, `Make ${wanted} by flipping lamps.`);
+    } });
+
     const controls = document.getElementById("controls");
     numSlider = SimKit.slider(controls, {
       label: "Number",
@@ -182,9 +197,11 @@ new p5((p) => {
     fingerBox = SimKit.checkbox(controls, { label: "Show bits as fingers" });
     readouts = SimKit.readouts(document.getElementById("readouts"), { b: "Binary", d: "Decimal", s: "Sum", m: "Note" });
     refresh();
+    p.windowResized();
 
     // One pointer listener covers mouse, touch and pen: a press on a bit flips it
-    stage.addEventListener("pointerdown", (e) => {
+    // A click, not a press, so that a finger starting to scroll flips nothing
+    stage.addEventListener("click", (e) => {
       // Convert the press to drawing units even on a small screen
       const r = c.elt.getBoundingClientRect();
       const x = ((e.clientX - r.left) * W) / r.width;
@@ -192,7 +209,7 @@ new p5((p) => {
 
       // Use the same target for a lamp and a folded or raised finger
       for (let k = 0; k < nBits; k++) {
-        if (Math.abs(x - slotX(k)) < 45 && Math.abs(y - SLOT_Y) < 110) return toggleBit(k);
+        if (Math.abs(x - slotX(k)) < 48 && Math.abs(y - slotY(k)) < 100) return toggleBit(k);
       }
     });
 
@@ -210,7 +227,12 @@ new p5((p) => {
   };
 
   // Keep the whole row visible when the window changes size
-  p.windowResized = () => SimKit.fit(p, stage, W / H);
+  p.windowResized = () => {
+    narrow = (stage.clientWidth || 800) < 560;
+    W = narrow ? 420 : 960;
+    H = narrow ? (nBits === 8 ? 640 : 380) : 480;
+    SimKit.fit(p, stage, W / H);
+  };
 
   // Advances the auto-count, then draws the bits and updates the readouts
   p.draw = () => {
@@ -231,15 +253,18 @@ new p5((p) => {
     p.fill(Chalk.dim);
     p.textSize(16);
     p.textAlign(p.CENTER, p.CENTER);
-    p.text(`${nBits} bits: the numbers run from 0 to ${maxValue()}`, W / 2, 40);
+    const met = wanted !== null && value === wanted;
+    p.fill(wanted === null ? Chalk.dim : met ? Chalk.green : Chalk.yellow);
+    p.textSize(narrow ? 20 : 16);
+    p.text(wanted === null ? `${nBits} bits: the numbers run from 0 to ${maxValue()}` : met ? `You made ${wanted}.` : `Make ${wanted}`, W / 2, narrow ? 28 : 40);
 
     // Read each bit from the number shown below the row
     for (let k = 0; k < nBits; k++) drawBit(k, bitOf(value, k));
 
     // The same number written both ways
     p.fill(Chalk.chalk);
-    p.textSize(30);
-    p.text(`${bitString()} in binary = ${value} in decimal`, W / 2, 430);
+    p.textSize(narrow ? 20 : 30);
+    p.text(`${bitString()} in binary = ${value} in decimal`, W / 2, H - (narrow ? 22 : 50));
 
     // Repeat the result outside the canvas with the sum and any wrap message
     readouts.set("b", bitString());
@@ -251,6 +276,7 @@ new p5((p) => {
   // Draws one bit: its place value, a lamp or finger, its 0 or 1 and its key
   function drawBit(k, on) {
     const x = slotX(k);
+    const SLOT_Y = slotY(k);
     const place = 2 ** k;
 
     // Place value above the bit, yellow when that bit counts
@@ -258,10 +284,10 @@ new p5((p) => {
     p.fill(on ? Chalk.yellow : Chalk.dim);
     p.textSize(22);
     p.textAlign(p.CENTER, p.CENTER);
-    p.text(place, x, 120);
+    p.text(place, x, SLOT_Y - 100);
     p.textSize(14);
     p.fill(Chalk.dim);
-    if (k === 0) p.text("ones place", x, 146);
+    if (k === 0) p.text("ones place", x, SLOT_Y - 80);
 
     if (!fingersOn()) {
       // A lamp: lit with a glow for 1, dark for 0
@@ -288,9 +314,9 @@ new p5((p) => {
     p.noStroke();
     p.fill(on ? Chalk.yellow : Chalk.chalk);
     p.textSize(34);
-    p.text(on ? 1 : 0, x, 360);
+    p.text(on ? 1 : 0, x, SLOT_Y + (narrow ? 100 : 110));
     p.fill(Chalk.dim);
     p.textSize(14);
-    p.text(`key ${k + 1}`, x, 392);
+    if (!narrow) p.text(`key ${k + 1}`, x, SLOT_Y + 142);
   }
 });

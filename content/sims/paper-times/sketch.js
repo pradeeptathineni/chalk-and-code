@@ -17,6 +17,9 @@ let view = "one";
 const one = { ...M.START };
 const two = { ...M.START_TWO };
 let hidden = false;
+let yourself = false; // the learner writes each row
+let mine = {}; // "row column" -> the digit written there
+let lit = 4; // the column last written, for the rectangle
 let readouts, viewBtns;
 const sliders = {};
 
@@ -35,6 +38,8 @@ function refresh() {
   document.getElementById("hint").textContent = single
     ? "Multiply each column by the one digit, starting from the right. Ten or more in a column: keep the ones digit there and carry the tens to the next column."
     : "One row for the ones digit of the multiplier, one row for its tens digit, then add the two rows.";
+  const task = JSON.stringify([view, one, two]);
+  if (task !== refresh.task) { refresh.task = task; mine = {}; lit = 4; }
   const n = single ? M.amount(one.hundreds, one.rest) : M.amount(two.hundreds, two.rest);
   const by = single ? one.by : two.tens * 10 + two.ones;
   readouts.set("sum", `${M.name(n)} × ${by}`);
@@ -51,6 +56,16 @@ function refresh() {
     readouts.set("answer", hidden ? "hidden" : two.noZero ? `${M.name(done.slipTotal)}, which is wrong` : M.name(done.total));
   }
 }
+
+// The rows the learner fills: where each sits, and the number that belongs there
+function toFill() {
+  if (view === "one") return [{ key: "a", y: ONE.answer, value: M.byDigit(M.amount(one.hundreds, one.rest), one.by).total }];
+  const done = M.byTwo(M.amount(two.hundreds, two.rest), two.tens, two.ones);
+  return [{ key: "o", y: TWO.first, value: done.rowOnes }, { key: "t", y: TWO.second, value: done.rowTens }, { key: "s", y: TWO.answer, value: done.total }];
+}
+// The places a number takes, right to left as columns
+const places = (value) => { const d = M.digits(value); const first = d.findIndex((x) => x > 0); return d.map((digit, i) => ({ i, digit })).slice(first < 0 ? 4 : first); };
+const right = (row) => places(row.value).every((c) => mine[`${row.key} ${c.i}`] === c.digit);
 
 function setView(next) {
   view = next === "two" ? "two" : "one";
@@ -100,6 +115,22 @@ new p5((p) => {
         hidden = v;
         refresh();
       },
+    });
+
+    SimKit.checkbox(controls, { label: "Fill in the digits yourself", onChange: (v) => { yourself = v; mine = {}; refresh(); } });
+    const canvas = stage.querySelector("canvas");
+    canvas.addEventListener("click", (e) => {
+      if (!yourself) return;
+      const box = canvas.getBoundingClientRect();
+      const x = ((e.clientX - box.left) * W) / box.width, y = ((e.clientY - box.top) * W) / box.width;
+      for (const row of toFill()) {
+        const cell = places(row.value).find((c) => Math.abs(x - COLS[c.i]) < 40 && Math.abs(y - row.y) < 21);
+        if (!cell) continue;
+        const key = `${row.key} ${cell.i}`;
+        mine[key] = mine[key] === undefined ? 0 : (mine[key] + 1) % 10;
+        lit = cell.i;
+        p.redraw();
+      }
     });
 
     const asked = new URLSearchParams(window.location.search);
@@ -162,6 +193,37 @@ new p5((p) => {
     p.line(from, y, W - 14, y);
   }
 
+  // The learner's own row: a box for each place, green when right
+  function boxes(row) {
+    for (const c of places(row.value)) {
+      const said = mine[`${row.key} ${c.i}`];
+      const color = said === undefined ? Chalk.yellow : said === c.digit ? Chalk.green : Chalk.pink;
+      p.noFill();
+      p.stroke(color);
+      p.strokeWeight(2);
+      p.rect(COLS[c.i] - 24, row.y - 19, 48, 38, 8);
+      if (said !== undefined) words(String(said), COLS[c.i], row.y, 28, color);
+    }
+  }
+
+  // The same product as a rectangle: one strip for each place of the top number. The strip for the column in hand lights up
+  function rectangle(n, by) {
+    const parts = [[Math.floor(n / 100) * 100, 2], [Math.floor((n % 100) / 10) * 10, 3], [n % 10, 4]].filter(([value]) => value > 0);
+    let x = 60;
+    const wide = 440, weights = parts.map(([value]) => 1 + Math.log10(value));
+    const all = weights.reduce((a, b) => a + b, 0);
+    words(String(by), 36, H - 46, 20, Chalk.chalk);
+    parts.forEach(([value, column], i) => {
+      const w = (wide * weights[i]) / all;
+      p.stroke(Chalk.chalk);
+      p.strokeWeight(1.5);
+      p.fill(SimKit.fade(p, Chalk.yellow, column === Math.max(lit, parts[0][1]) ? 110 : 20));
+      p.rect(x, H - 74, w, 56);
+      words(`${value} × ${by}`, x + w / 2, H - 46, 18, Chalk.chalk);
+      x += w;
+    });
+  }
+
   function drawOne() {
     const n = M.amount(one.hundreds, one.rest);
     const done = M.byDigit(n, one.by);
@@ -170,6 +232,13 @@ new p5((p) => {
     words("×", 110, ONE.by, 30, Chalk.chalk);
     words(String(one.by), COLS[4], ONE.by, 30, Chalk.chalk);
     rule(ONE.rule, 90);
+    if (yourself) {
+      const row = toFill()[0];
+      boxes(row);
+      words(right(row) ? "Every place is right" : "Tap a box to write its digit. Start at the right", W / 2, ONE.note - 46, 18, right(row) ? Chalk.green : Chalk.chalk);
+      rectangle(n, one.by);
+      return;
+    }
     if (hidden) {
       words("?", COLS[4], ONE.answer, 30, Chalk.yellow);
       words("Work it out on paper first", W / 2, ONE.note, 19, Chalk.chalk);
@@ -193,6 +262,12 @@ new p5((p) => {
     words(`× ${two.ones}`, 56, TWO.first, 22, Chalk.dim);
     words(`× ${two.noZero ? two.tens : two.tens * 10}`, 56, TWO.second, 22, two.noZero ? Chalk.pink : Chalk.dim);
     rule(TWO.under, 90);
+    if (yourself) {
+      const all = toFill();
+      all.forEach(boxes);
+      words(all.every(right) ? "Every place is right" : "Tap a box to write its digit", W / 2, TWO.note, 18, all.every(right) ? Chalk.green : Chalk.chalk);
+      return;
+    }
     if (hidden) {
       for (const y of [TWO.first, TWO.second, TWO.answer]) words("?", COLS[4], y, 30, Chalk.yellow);
       words("Work out both rows on paper first", W / 2, TWO.note, 19, Chalk.chalk);
