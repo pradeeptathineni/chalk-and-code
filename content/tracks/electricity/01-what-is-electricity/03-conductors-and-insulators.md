@@ -6,7 +6,7 @@ level: 2
 tags: [physics, electricity, materials]
 track: electricity
 unit: what-is-electricity
-prerequisites: [electricity.what-is-electricity.current]
+prerequisites: [electricity.what-is-electricity.free-electrons, electricity.what-is-electricity.current]
 sims: [charge-flow]
 sources:
   - { title: "OpenStax College Physics 2e, 18.2 Conductors and Insulators", url: "https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -22,6 +22,19 @@ estimatedMinutes: 40
 > - explain the difference using charges that are free or held
 > - say why a wire has metal inside and plastic outside
 > - keep yourself safe around mains electricity and water
+
+## From earlier lessons
+
+- From [What is already in the wire](./01b-free-electrons.md), unit 2: a wire is already full of charge, and its own electrons are free to move.
+- From [Current: charge on the move](./02-current.md), unit 2: current is charge passing each second, and what goes into a bulb comes out.
+
+Where do the moving electrons in a copper wire come from?
+
+<details><summary>Answer</summary>
+
+From the copper itself. They were there before any battery was connected.
+
+</details>
 
 ## Start here
 
@@ -98,6 +111,17 @@ A drink can does not light the bulb when you touch its painted side. It does whe
 <details><summary>Answer</summary>
 
 The metal does conduct, as the rim test shows. A thin layer of paint or coating sat between your wire and the metal on the side. That layer is an insulator.
+
+</details>
+
+## Say why
+
+Why does salty water conduct while plastic doesn't? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A material conducts when some of its charges are free to travel.
+- Salty water has charged particles that can move, and plastic holds its charges in place.
 
 </details>
 

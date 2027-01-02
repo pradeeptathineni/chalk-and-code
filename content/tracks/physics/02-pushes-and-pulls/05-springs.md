@@ -19,6 +19,18 @@ estimatedMinutes: 35
 > - use a spring to measure a force you don't know
 > - say why a spring scale reads weight, and what happens past a spring's limit
 
+## From earlier lessons
+
+- From [Pushes, pulls and balance](./01-forces-and-balance.md), unit 3: forces that balance leave the motion as it was, and a net force changes it.
+
+A bag hangs still from a hook. What do you know about the forces on it?
+
+<details><summary>Answer</summary>
+
+They balance: the hook pulls up as hard as gravity pulls down.
+
+</details>
+
 ## Start here
 
 First, one from daily life. You hang one bag of apples from a stretchy cord, then hang a second bag with it. Does the cord stretch more or less?
@@ -59,7 +71,7 @@ After that the spring is a measuring tool. Read a stretch, multiply by $k$, and 
 
 **Why the load hangs still.** Two forces act on it. Gravity pulls it down with its weight. The spring pulls it up. It hangs still, so they balance, as in [Pushes, pulls and balance](./01-forces-and-balance.md). The spring's pull equals the weight, which is why reading the spring tells you the weight.
 
-**Weights for testing.** On Earth, each 100 g of mass weighs 0.98 N, a little under 1 N. So a 200 g brass mass pulls with 1.96 N.
+**Weights for testing.** Weight = mass × 9.8 N for each kilogram, so each 100 g, which is 0.1 kg, weighs 0.98 N. So a 200 g brass mass pulls with 1.96 N.
 
 **A spring scale reads weight.** It answers to the pull, wherever it is. Take the same brass to the Moon, where gravity pulls about a sixth as hard, and the spring stretches about a sixth as far. The brass hasn't changed. Its weight has.
 
@@ -101,6 +113,17 @@ A 3 N weight stretches a spring by 7.5 cm. A lunch box then stretches it by 5 cm
 <details><summary>Answer</summary>
 
 $k = 0.4$ N/cm, so the lunch box weighs $0.4 \times 5 = 2$ N.
+
+</details>
+
+## Say why
+
+Why can a stretched spring tell you what something weighs? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- When the load hangs still, the spring pulls up as hard as the weight pulls down.
+- The stretch grows in step with the force, so the stretch shows that force.
 
 </details>
 

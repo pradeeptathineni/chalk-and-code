@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electronics, computer-science]
 track: electricity
 unit: from-switches-to-computers
-prerequisites: [electricity.the-transistor.a-circuit-that-decides]
+prerequisites: [electricity.the-transistor.a-circuit-that-decides, electricity.voltage-current-resistance.ohms-law, electricity.the-transistor.small-controls-big, logic-and-circuits.gates-from-transistors.making-not]
 sims: [transistor-switch]
 sources:
   - { title: "Wikipedia, Logic level", url: "https://en.wikipedia.org/wiki/Logic_level", license: "CC-BY-SA-4.0", use: reference }
@@ -22,6 +22,21 @@ estimatedMinutes: 35
 > - explain why two bands are safer than exact values
 > - describe what a chip is
 > - follow one switch's output into the next
+
+## From earlier lessons
+
+- From [A circuit that decides](../06-the-transistor/03-a-circuit-that-decides.md), unit 9: sense, make a signal, act.
+- From [Ohm's law](../04-voltage-current-resistance/02-ohms-law.md), unit 5: with no current through a resistor there is no voltage across it.
+- From [A small current controls a big one](../06-the-transistor/02-small-controls-big.md), unit 9: a transistor with enough base current is a switch that is fully on.
+- From [Making NOT from two transistors](../../logic-and-circuits/07-gates-from-transistors/02-making-not.md), unit 7 of Logic and circuits: a transistor stage turns a high input into a low output.
+
+No current flows through a 1,000 ohm resistor. What is the voltage across it?
+
+<details><summary>Answer</summary>
+
+Zero.
+
+</details>
 
 ## Start here
 
@@ -99,6 +114,17 @@ Use the same limits. A 1 has sagged to 1.5 V.
 <details><summary>Answer</summary>
 
 No and no. It is in the gap, so the next stage may read it either way. Designers keep signals out of the gap, apart from the brief moment of changing.
+
+</details>
+
+## Say why
+
+Why do two voltage bands with a gap between them let small wobbles do no harm? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A voltage means 0 or 1 by which band it is in, not by its exact value.
+- Each stage puts out a full level again, so wobbles don't add up.
 
 </details>
 

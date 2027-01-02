@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, recursion, functions]
 track: coding
 unit: under-the-hood
-prerequisites: [coding.under-the-hood.counting-steps, coding.functions-and-tools.step-through-it, coding.lists-and-text.working-with-text]
+prerequisites: [coding.under-the-hood.counting-steps, coding.functions-and-tools.step-through-it, coding.lists-and-text.working-with-text, coding.functions-and-tools.inputs-and-outputs]
 sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, 4.8 Defining Functions", url: "https://docs.python.org/3/tutorial/controlflow.html#defining-functions", license: "reference only", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 45
 > - name the two parts every such function needs
 > - say what the waiting calls are doing, and read them in the code pad
 > - tell what goes wrong when the stopping case is missing or can't be reached
+
+## From earlier lessons
+
+- From [Counting steps](./02-counting-steps.md), unit 14: what matters is how the work grows when the data grows.
+- From [Step through it: watch a program run](../06-functions-and-your-own-tools/04-step-through-it.md), unit 6: a call pauses the caller until the function returns.
+- From [Working with text](../08-lists-and-text/03-working-with-text.md), unit 8: a slice like word[1:] is the text without its first letter.
+- From [Inputs and outputs](../06-functions-and-your-own-tools/02-inputs-and-outputs.md), unit 6: `return` hands a value back to the caller.
+
+What is "cat"[1:]?
+
+<details><summary>Answer</summary>
+
+"at".
+
+</details>
 
 ## Start here
 
@@ -171,6 +186,17 @@ It prints:
 ```
 
 An empty list has 0 items. Any other list has 1 item plus however many are in the rest.
+
+</details>
+
+## Say why
+
+Why must a function that calls itself have a stopping case? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each call hands a smaller job on.
+- Without a case that needs no call, the calls never end and no answers come back.
 
 </details>
 

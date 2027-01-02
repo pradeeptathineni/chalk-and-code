@@ -22,6 +22,18 @@ estimatedMinutes: 30
 > - use two hands to reach 1,023
 > - explain why each finger is worth double the one before it
 
+## From earlier lessons
+
+- From [Converting numbers](./02-converting-numbers.md), unit 4: each place is worth twice the one to its right.
+
+What is binary 101 in ordinary numbers?
+
+<details><summary>Answer</summary>
+
+5.
+
+</details>
+
 ## Start here
 
 You hold a 5-dollar bill and a 1-dollar bill. How much money is that?
@@ -112,6 +124,17 @@ Show 26 on your right hand.
 <details><summary>Answer</summary>
 
 16 fits in 26, and 10 is left. 8 fits in 10, and 2 is left. 4 doesn't fit in 2. 2 fits in 2, and 0 is left. 1 doesn't fit. The pinky, ring finger, and index finger are up: 16 + 8 + 2 = 26.
+
+</details>
+
+## Say why
+
+Why is the third finger worth 4? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The first two can make up to 3.
+- The next finger must be the next number, 4.
 
 </details>
 

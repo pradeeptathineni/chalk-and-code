@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: choosing
-prerequisites: [logic-and-circuits.choosing.alu]
+prerequisites: [logic-and-circuits.choosing.alu, logic-and-circuits.a-machine-that-adds.full-adder, logic-and-circuits.choosing.multiplexer, logic-and-circuits.choosing.decoder]
 sims: [gate-bench]
 sources:
   - { title: "Wikipedia, Multiplexer", url: "https://en.wikipedia.org/wiki/Multiplexer", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 25
 > - wire a multiplexer and a two-bit decoder from NOT, AND and OR gates
 > - wire one bit of the ALU from three XOR gates, two AND gates and an OR gate
 > - read a failed test and find the wire that caused it
+
+## From earlier lessons
+
+- From [The ALU: one part that adds, subtracts and reports](./03-the-alu.md), unit 9: the ALU is always answering, and a control wire chooses the question.
+- From [The full adder: adding a carry](../05-a-machine-that-adds/02-the-full-adder.md), unit 5: a full adder counts three bits and writes the count in binary.
+- From [The multiplexer: picking one input](./01-the-multiplexer.md), unit 9: a multiplexer chooses and never changes what it chooses.
+- From [The decoder: one line out of many](./02-the-decoder.md), unit 9: a decoder turns a number into one live wire.
+
+How many outputs of a decoder with 2 inputs are on at once?
+
+<details><summary>Answer</summary>
+
+One.
+
+</details>
 
 ## Start here
 
@@ -122,6 +137,17 @@ A decoder on the bench fails with: "With A1 0, A0 1, Line 1 should be 1 and your
 3. NOT A1, and A0.
 4. Line 2. Its pattern is 10, the same two bits in the other order, so the two are easy to cross.
 5. Line 0 and Line 3.
+
+</details>
+
+## Say why
+
+Why isn't a part built until every input has been tried? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It can be right on most inputs and wrong on one.
+- Only trying them all shows it.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 1
 tags: [robots, python, sensors]
 track: robots
 unit: sensing-the-world
-prerequisites: [robots.loops-that-dance.say-it-once]
+prerequisites: [robots.loops-that-dance.say-it-once, coding.from-blocks-to-python.if, electricity.parts-with-personality.sensors, coding.lists-and-text.lists]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 30
 > - read the light sensors with `getLight`
 > - explain that a small reading means bright
 > - pick a threshold from your own measurements
+
+## From earlier lessons
+
+- From [Say it once with a loop](../03-loops-that-dance/01-say-it-once.md), unit 3: indented lines repeat.
+- From [Decisions in Python](../../coding/05-from-blocks-to-python/03-if.md), unit 5 of Coding: Python runs the first branch that is true and skips the rest.
+- From [Sensors](../../electricity/05-parts-with-personality/03-sensors.md), unit 8 of Electromagnetism: a sensor changes its resistance with what it senses.
+- From [Lists: many values, one name](../../coding/08-lists-and-text/01-lists.md), unit 8 of Coding: the first item in a list is at position 0.
+
+In [5, 8, 2], what is at position 0?
+
+<details><summary>Answer</summary>
+
+5.
+
+</details>
 
 ## Start here
 
@@ -99,6 +114,17 @@ the light is on it when the reading is ____ that number
 <details><summary>Answer</summary>
 
 $(400 + 2600) \div 2 = 1500$. The light is on it when the reading is below 1500, because small means bright.
+
+</details>
+
+## Say why
+
+Why must you measure before choosing the number that divides dark from light? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The sensor's numbers depend on the room.
+- The line has to fall between the readings you really get.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: gates-from-transistors
-prerequisites: [logic-and-circuits.gates-from-transistors.transistor-as-a-switch]
+prerequisites: [logic-and-circuits.gates-from-transistors.transistor-as-a-switch, electricity.voltage-current-resistance.ohms-law, electricity.voltage-current-resistance.power-and-energy, logic-and-circuits.logic-gates.gates-from-switches]
 sims: [transistor-switch]
 sources:
   - { title: "Wikipedia, CMOS (complementary pairs of n-type and p-type transistors)", url: "https://en.wikipedia.org/wiki/CMOS", license: "CC-BY-SA-4.0", use: reference }
@@ -23,6 +23,21 @@ estimatedMinutes: 45
 > - build a NOT gate from a resistor and one transistor, and from two transistors
 > - work out the current and power a resistor version wastes
 > - say why the two-transistor version uses almost no steady current
+
+## From earlier lessons
+
+- From [The transistor as a switch](./01-transistor-as-a-switch.md), unit 7: the voltage on the gate opens or closes a separate path.
+- From [Ohm's law](../../electricity/04-voltage-current-resistance/02-ohms-law.md), unit 5 of Electromagnetism: voltage = current × resistance.
+- From [Power: how fast energy is used](../../electricity/04-voltage-current-resistance/04-power-and-energy.md), unit 5 of Electromagnetism: power = voltage × current.
+- From [Gates made from switches](../02-logic-gates/01b-gates-from-switches.md), unit 2: a switch across the bulb makes NOT.
+
+What does a NOT gate give for a 1?
+
+<details><summary>Answer</summary>
+
+0.
+
+</details>
 
 ## Start here
 
@@ -118,6 +133,17 @@ The same circuit has a 2 kΩ resistor, still with 5 V and A = 1.
 <details><summary>Answer</summary>
 
 The transistor still holds Q at ground, so the full 5 V is across the resistor. The current is $5 / 2000 = 0.0025$ A, or 2.5 mA. The power is $5 \times 0.0025 = 0.0125$ W, or 12.5 mW. Doubling the resistance halves the current. At the same voltage, that cuts the wasted power in half while A = 1.
+
+</details>
+
+## Say why
+
+Why use two opposite transistors and not one with a resistor? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- One joins the output to the supply or to ground while the other breaks the opposite path.
+- So no current flows steadily from supply to ground.
 
 </details>
 

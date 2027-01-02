@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: the-bus
-prerequisites: [logic-and-circuits.the-bus.one-sender]
+prerequisites: [logic-and-circuits.the-bus.one-sender, logic-and-circuits.keeping-time.register]
 sims: [logic-parts]
 sources:
   - { title: "Wikipedia, Bus (computing)", url: "https://en.wikipedia.org/wiki/Bus_(computing)", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 15
 > - copy a byte from one register to another with an out signal, an in signal and a tick
 > - say what every register holds after any tick
 > - plan a job that takes several ticks, such as swapping two registers
+
+## From earlier lessons
+
+- From [The bus: one sender at a time](./01-one-sender-at-a-time.md), unit 12: everyone listens to the bus, and one part at a time may speak.
+- From [The register: holding a byte](../10-keeping-time/03-the-register.md), unit 10: a register holds its byte until a tick finds its in signal on.
+
+How many parts may send on the bus at once?
+
+<details><summary>Answer</summary>
+
+One.
+
+</details>
 
 ## Start here
 
@@ -110,6 +123,17 @@ A holds 12, B holds 7 and C holds 0. The goal: all three registers hold 7.
 3. One. Two registers can take the same byte on the same tick.
 4. 7. Sending is copying.
 5. 0. They would take 0000 0000 from the empty bus.
+
+</details>
+
+## Say why
+
+Why is the sender's byte still there after a move? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A tick copies what is on the bus into each part that has in on.
+- Copying takes nothing from the sender.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science, design]
 track: logic-and-circuits
 unit: logic-gates
-prerequisites: [logic-and-circuits.logic-gates.rules-that-shrink-circuits]
+prerequisites: [logic-and-circuits.logic-gates.rules-that-shrink-circuits, logic-and-circuits.logic-gates.a-circuit-from-any-table, logic-and-circuits.logic-gates.more-inputs]
 sims: [logic-map]
 sources:
   - { title: "Wikipedia, Karnaugh map", url: "https://en.wikipedia.org/wiki/Karnaugh_map", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 45
 > - circle blocks of 1s by the rules, around the edges too
 > - read each circle as one AND gate and write the smaller circuit
 > - say when a circuit can't be made smaller this way
+
+## From earlier lessons
+
+- From [Rules that shrink a circuit](./05b-rules-that-shrink-circuits.md), unit 2: if the table is the same, the smaller circuit does the same job.
+- From [A circuit from any table](./04-a-circuit-from-any-table.md), unit 2: one AND for each 1 row, then one OR.
+- From [More inputs: three-input gates and eight-row tables](./02-more-inputs.md), unit 2: each new input doubles the number of rows.
+
+How many rows does a table with four inputs have?
+
+<details><summary>Answer</summary>
+
+16.
+
+</details>
 
 ## Start here
 
@@ -130,6 +144,17 @@ A three-input table has Q as 1 in rows 000, 001, 100, and 101.
 <details><summary>Answer</summary>
 
 Row A 0 reads 1, 1, 0, 0, and so does row A 1. The 1s make one block of 4 cells, the two left columns. Across it A changes, B stays 0, and C changes. Q = NOT B: one gate. The method from the table would have used 3 NOT gates, 4 AND gates, and an OR.
+
+</details>
+
+## Say why
+
+Why can two touching 1s on the map become one smaller term? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Neighboring cells differ in only one input.
+- The output is 1 either way, so that input doesn't matter there.
 
 </details>
 

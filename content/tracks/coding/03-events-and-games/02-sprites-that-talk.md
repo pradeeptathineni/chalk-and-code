@@ -20,6 +20,18 @@ estimatedMinutes: 30
 > - make a sprite act when it receives a message
 > - choose between `broadcast` and `broadcast and wait`
 
+## From earlier lessons
+
+- From [When something happens](./01-when-something-happens.md), unit 3: a script starts only when the event on its top block happens.
+
+When does a script under "when flag clicked" start?
+
+<details><summary>Answer</summary>
+
+When the flag is clicked.
+
+</details>
+
 ## Start here
 
 A coach blows a whistle and the whole team starts running. Did the coach have to name each player? You already know this one: no. Each player was waiting for the whistle.
@@ -97,6 +109,17 @@ when I receive [dog again]
 ```
 
 A new message name is needed. Reusing `dog turn` would make the dog ask "Who is there?" again.
+
+</details>
+
+## Say why
+
+Why use "broadcast and wait" instead of plain "broadcast"? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Plain broadcast starts the others and the sender carries on at once.
+- "And wait" holds the sender until they have finished.
 
 </details>
 

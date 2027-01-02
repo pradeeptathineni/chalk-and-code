@@ -6,7 +6,7 @@ level: 3
 tags: [evidence, writing, project]
 track: invisible-world
 unit: the-evidence-file
-prerequisites: [invisible-world.the-evidence-file.work-the-room]
+prerequisites: [invisible-world.the-evidence-file.work-the-room, invisible-world.the-evidence-file.what-counts-as-evidence]
 sims: [field-kit]
 sources: []
 audience: ["grades 6–10"]
@@ -18,6 +18,19 @@ estimatedMinutes: 45
 > - write a finding as a claim, the readings behind it, and the reason they count
 > - say honestly how sure you are, and what would change your mind
 > - finish and keep an evidence file of five findings
+
+## From earlier lessons
+
+- From [Work the room: six instruments, six unseen things](./02-work-the-room.md), unit 8: an instrument gives a reading, and the answer comes from comparing it with a control.
+- From [What counts as evidence: controls, scatter, and repeats](./01-what-counts-as-evidence.md), unit 8: a reading counts only when it stands clear of a control, again and again.
+
+One reading is a little above the control, once. Is that enough for a claim?
+
+<details><summary>Answer</summary>
+
+No. It needs to clear the scatter and repeat.
+
+</details>
 
 ## Start here
 
@@ -95,6 +108,17 @@ Logbook for the ultrasonic microphone, loudest level above 20 kHz. Hallway: 13 d
 1. A device in socket 2 is giving out sound at 31 kHz, above human hearing.
 2. Socket 2 is about 49 dB above the hallway, and socket 1 reads like the hallway.
 3. It holds, but it is not strong: nothing was repeated, and socket 3 was never measured, so it has not been ruled out.
+
+</details>
+
+## Say why
+
+Why must a finding carry its readings and reasons with it? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Someone else can only check what they can see.
+- A claim with no readings has to be taken on trust.
 
 </details>
 

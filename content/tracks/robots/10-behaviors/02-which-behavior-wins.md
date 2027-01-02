@@ -6,7 +6,7 @@ level: 3
 tags: [robots, python, decisions, behaviors]
 track: robots
 unit: behaviors
-prerequisites: [robots.behaviors.states, robots.smooth-control.follow-a-wall]
+prerequisites: [robots.behaviors.states, robots.smooth-control.follow-a-wall, coding.decisions-and-variables.if-and-else, robots.measure.noisy-numbers]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 50
 > - write a behavior as a small function that acts or passes
 > - order behaviors so the most urgent one wins
 > - predict what a change of order does, and name what a set of behaviors cannot do
+
+## From earlier lessons
+
+- From [States](./01-states.md), unit 10: for every state, know what will move you out of it.
+- From [Follow a wall](../09-smooth-control/02-follow-a-wall.md), unit 9: measure, correct, and measure again.
+- From [If and else](../../coding/04-decisions-and-variables/01-if-and-else.md), unit 4 of Coding: an if checks once, when the program reaches it.
+- From [Noisy numbers](../07-measure/01-noisy-numbers.md), unit 7: a function can hand back a value with return.
+
+What must you know about every state?
+
+<details><summary>Answer</summary>
+
+What will move the robot out of it.
+
+</details>
 
 ## Start here
 
@@ -147,6 +162,17 @@ rest goes ____ seek, because ____
 <details><summary>Answer</summary>
 
 `acted = escape() or rest() or avoid() or seek() or wander()`. Rest goes after escape, because a stalled motor must be dealt with first. It goes before seek, because a behavior only wins over the ones to its right.
+
+</details>
+
+## Say why
+
+Why is the order of the behaviors the design? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The first one that acts hides those after it.
+- So safety goes first, then the goal, then the fallback.
 
 </details>
 

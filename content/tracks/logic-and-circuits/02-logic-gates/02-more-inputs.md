@@ -6,7 +6,7 @@ level: 1
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: logic-gates
-prerequisites: [logic-and-circuits.logic-gates.gates-from-switches]
+prerequisites: [logic-and-circuits.logic-gates.gates-from-switches, logic-and-circuits.logic-gates.and-or-not, math.powers-and-roots.exponents]
 sims: [truth-table-explorer]
 sources:
   - { title: "Wikipedia, Truth table (rows, counting order, how tables are read)", url: "https://en.wikipedia.org/wiki/Truth_table", license: "CC-BY-SA-4.0", use: reference }
@@ -22,6 +22,20 @@ estimatedMinutes: 35
 > - say what a three-input AND and a three-input OR do
 > - explain why each new input doubles the number of rows
 > - read an eight-row table and say which switches and gates would make it
+
+## From earlier lessons
+
+- From [Gates made from switches](./01b-gates-from-switches.md), unit 2: series makes AND, parallel makes OR, and a switch across the bulb makes NOT.
+- From [AND, OR, and NOT gates](./01-and-or-not.md), unit 2: AND needs every input, and OR needs at least one.
+- From [Exponents: multiplying again and again](../../math/11-powers-and-roots/01-exponents.md), unit 10 of Math: 2 to the power 3 means 2 × 2 × 2.
+
+How many rows does a table for two inputs have?
+
+<details><summary>Answer</summary>
+
+4.
+
+</details>
 
 ## Start here
 
@@ -130,6 +144,17 @@ Here is another lamp. Q for rows 000 to 111 is 0, 0, 0, 1, 1, 1, 1, 1.
 <details><summary>Answer</summary>
 
 The lit rows are 011, 100, 101, 110, and 111. Whenever A is 1, the lamp is on, so A alone is enough. With A = 0, only 011 lights it, which needs B and C both on. So Q = A OR (B AND C). Wire B and C in series, then put A in parallel with that pair. Rows 001 and 010 each have only one of B and C, and A is 0, so Q is 0, as the table says.
+
+</details>
+
+## Say why
+
+Why does a third input double the rows? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The new input can be 0 or 1.
+- Every old row appears once with each.
 
 </details>
 

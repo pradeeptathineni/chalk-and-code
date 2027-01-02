@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: keeping-time
-prerequisites: [logic-and-circuits.choosing.alu, logic-and-circuits.remembering.sr-latch]
+prerequisites: [logic-and-circuits.choosing.alu, logic-and-circuits.remembering.sr-latch, logic-and-circuits.logic-gates.and-or-not]
 sims: [logic-parts]
 sources:
   - { title: "Wikipedia, Flip-flop (electronics): Gated D latch", url: "https://en.wikipedia.org/wiki/Flip-flop_(electronics)#Gated_D_latch", license: "CC-BY-SA-4.0", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 15
 > - say what the D and store wires of a D latch do
 > - say what Q is after any sequence of changes to D and store
 > - build a D latch from an SR latch, two AND gates and a NOT gate
+
+## From earlier lessons
+
+- From [The ALU: one part that adds, subtracts and reports](../09-choosing/03-the-alu.md), unit 9: the ALU is always answering, and keeps nothing.
+- From [The SR latch](../06-remembering/02-the-sr-latch.md), unit 6: with S and R both 0, the latch holds its bit.
+- From [AND, OR, and NOT gates](../02-logic-gates/01-and-or-not.md), unit 2: AND needs every input, and NOT flips.
+
+What must S and R be for an SR latch to hold?
+
+<details><summary>Answer</summary>
+
+Both 0.
+
+</details>
 
 ## Start here
 
@@ -110,6 +124,17 @@ Q starts at 1. D is 0 and store is 0.
 3. 1. It is still open, so Q follows D.
 4. 1. The latch shut while D was 1.
 5. Store dropped to 0.
+
+</details>
+
+## Say why
+
+Why can a D latch never get set and reset at the same time? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Set comes from D and reset from NOT D.
+- Only one of those can be 1.
 
 </details>
 

@@ -19,6 +19,18 @@ estimatedMinutes: 35
 > - work out where a loaded plank balances
 > - find the center of mass of a flat shape with a string and a weight
 
+## From earlier lessons
+
+- From [Levers and simple machines](./03-levers.md), unit 6: force times distance from the pivot decides it.
+
+10 N sits 3 m from a pivot. What force 1 m out on the other side balances it?
+
+<details><summary>Answer</summary>
+
+30 N.
+
+</details>
+
 ## Start here
 
 First, one from daily life. To balance a ruler flat on one finger, do you put your finger near one end or near the middle?
@@ -91,6 +103,17 @@ The same plank carries 1 kg at the 10 cm mark and 5 kg at the 150 cm mark.
 <details><summary>Answer</summary>
 
 $200 + 10 + 750 = 960$, the total is 8 kg, and $960 / 8 = 120$ cm. It is toward the heavy block, as it should be.
+
+</details>
+
+## Say why
+
+Why can two sides with unequal weights balance? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- What must match is the turning effect, weight times distance from the support.
+- A little weight far out matches more weight close in.
 
 </details>
 

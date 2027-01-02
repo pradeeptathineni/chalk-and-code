@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, classes, objects]
 track: coding
 unit: objects-and-files
-prerequisites: [coding.when-things-go-wrong.reading-errors]
+prerequisites: [coding.when-things-go-wrong.reading-errors, coding.keeping-and-finding-data.dictionaries, coding.functions-and-tools.inputs-and-outputs]
 sims: [code-pad]
 sources:
   - { title: "Python documentation, The Python Tutorial, Classes", url: "https://docs.python.org/3/tutorial/classes.html", license: "PSF-2.0", use: reference }
@@ -18,6 +18,20 @@ defaultView: learn
 > - write a class with `__init__` and make objects from it
 > - read and change an object's attributes with a dot
 > - say what `self` is, and tell a class from the objects made from it
+
+## From earlier lessons
+
+- From [Errors are messages, not verdicts](../10-when-things-go-wrong/01-reading-errors.md), unit 10: read an error from the last line up.
+- From [Dictionaries: look it up by name](../09-keeping-and-finding-data/01-dictionaries.md), unit 9: a dictionary keeps several facts about one thing under their names.
+- From [Inputs and outputs](../06-functions-and-your-own-tools/02-inputs-and-outputs.md), unit 6: a function gets values through its parameters.
+
+pet = {"name": "Rex"}. How do you get the name?
+
+<details><summary>Answer</summary>
+
+pet["name"].
+
+</details>
 
 ## Start here
 
@@ -219,6 +233,17 @@ Lima 18
 ```
 
 Without `self.` in front, `name = name` would only copy an input onto itself, and the object would stay empty.
+
+</details>
+
+## Say why
+
+Why does changing one object leave another of the same class alone? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The class is the plan.
+- Each object holds its own values.
 
 </details>
 

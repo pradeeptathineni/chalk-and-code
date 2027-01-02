@@ -6,7 +6,7 @@ level: 2
 tags: [wifi, bluetooth, radio, signals]
 track: invisible-world
 unit: signals-through-the-air
-prerequisites: [invisible-world.signals-through-the-air.a-message-on-a-wave]
+prerequisites: [invisible-world.signals-through-the-air.a-message-on-a-wave, invisible-world.waves.tuning, invisible-world.waves.waves-bounce, invisible-world.waves.measuring-waves]
 sims: [signal-on-a-wave, light-spectrum]
 sources:
   - { title: "OpenStax College Physics 2e, chapter 24 (Electromagnetic Waves)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,21 @@ estimatedMinutes: 30
 > - explain what wifi is, using the words wave, frequency and bits
 > - explain why wifi gets weaker through walls and further away
 > - explain why a microwave oven can slow down your wifi
+
+## From earlier lessons
+
+- From [A message on a wave: on-off, AM and FM](./01-a-message-on-a-wave.md), unit 13: a steady wave carries no message until something about it is changed.
+- From [Tuning: picking one station out of many](../03-waves/05-tuning.md), unit 11: a tuned circuit answers its own frequency.
+- From [Waves bounce: echoes and bending](../03-waves/03b-waves-bounce.md), unit 11: a wave that meets a wall can bounce back or be stopped.
+- From [Measuring waves: amplitude, wavelength, frequency and speed](../03-waves/02-measuring-waves.md), unit 11: wavelength = speed ÷ frequency.
+
+Does a steady, unchanging wave carry a message?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
 
 ## Start here
 
@@ -84,6 +99,17 @@ Wifi at 2.4 GHz has waves about 12.5 cm long. Light travels 300,000,000 m every 
 <details><summary>Answer</summary>
 
 $300{,}000{,}000 \div 5{,}000{,}000{,}000 = 0.06$ m, which is 6 cm. Shorter waves get soaked up by walls more easily, which is one reason 5 GHz wifi is fast nearby but doesn't reach as far.
+
+</details>
+
+## Say why
+
+Why is the connection worse two rooms away? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The signal spreads out and walls soak some of it up.
+- The receiver gets less signal against the same noise.
 
 </details>
 

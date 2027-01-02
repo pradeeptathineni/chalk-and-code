@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, project, planning]
 track: coding
 unit: your-own-program
-prerequisites: [coding.when-things-go-wrong.hunting-bugs]
+prerequisites: [coding.when-things-go-wrong.hunting-bugs, coding.functions-and-tools.inputs-and-outputs, coding.when-things-go-wrong.tests, coding.keeping-and-finding-data.dictionaries]
 sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, Defining Functions", url: "https://docs.python.org/3/tutorial/controlflow.html#defining-functions", license: "PSF-2.0", use: reference }
@@ -18,6 +18,21 @@ defaultView: learn
 > - say what your program does in one line
 > - cut an idea down to a first version you can finish this week
 > - list the functions it needs, with each one's inputs and output, before writing them
+
+## From earlier lessons
+
+- From [Hunting bugs](../10-when-things-go-wrong/03-hunting-bugs.md), unit 10: say what should happen, then look for the first place where it does not.
+- From [Inputs and outputs](../06-functions-and-your-own-tools/02-inputs-and-outputs.md), unit 6: `return` hands a value back to the program.
+- From [Tests: prove it works](../10-when-things-go-wrong/02-tests.md), unit 10: a passing test proves only the cases it checks.
+- From [Dictionaries: look it up by name](../09-keeping-and-finding-data/01-dictionaries.md), unit 9: a dictionary finds a value by its key.
+
+Which is easier to test, a function that returns its answer or one that only prints it?
+
+<details><summary>Answer</summary>
+
+The one that returns it.
+
+</details>
 
 ## Start here
 
@@ -138,6 +153,17 @@ One sound choice: **must** a and d; **later** c and g; **never** (for this versi
 "A text adventure with three rooms where you win by finding the way out."
 
 Yours may differ. What matters is that the must list is short enough to finish, and that it is a whole program by itself: you can start it, play it, and reach an end.
+
+</details>
+
+## Say why
+
+Why plan a small first version? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It can be finished and tested.
+- A working small thing can then grow.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [coding, tools, git, version-control]
 track: coding
 unit: a-programmers-tools
-prerequisites: [coding.a-programmers-tools.editor-and-tests]
+prerequisites: [coding.a-programmers-tools.editor-and-tests, coding.a-programmers-tools.the-terminal]
 sims: [terminal]
 sources:
   - { title: "Git reference manual", url: "https://git-scm.com/docs", license: "reference only", use: reference }
@@ -20,6 +20,19 @@ defaultView: learn
 > - record changes with `git add` and `git commit`, and write a message that helps later
 > - read what changed with `git status`, `git diff`, and `git log`
 > - throw away a change that went wrong
+
+## From earlier lessons
+
+- From [An editor, and running your tests](./02-editor-and-tests.md), unit 12: edit, save, run, read, and fix.
+- From [The terminal: talk to the computer in words](./01-the-terminal.md), unit 12: a terminal does what the line says, and `rm` has no trash.
+
+Do your edits reach the file on disk before you save?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
 
 ## Start here
 
@@ -162,6 +175,17 @@ $ git diff
 $ git add quiz.py
 $ git commit -m "Accept answers with capital letters"
 ```
+
+</details>
+
+## Say why
+
+Why commit small and often? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- You can go back only to states you committed.
+- Small ones lose little and are easy to read.
 
 </details>
 

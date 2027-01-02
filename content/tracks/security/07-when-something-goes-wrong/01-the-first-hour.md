@@ -6,7 +6,7 @@ level: 2
 tags: [security, recovery]
 track: security
 unit: when-something-goes-wrong
-prerequisites: [security.how-attacks-work.phishing, security.accounts-and-passwords.two-factor]
+prerequisites: [security.how-attacks-work.phishing, security.accounts-and-passwords.two-factor, security.accounts-and-passwords.strong-passwords, security.devices-and-updates.harmful-software]
 sims: [safety-plan]
 sources:
   - { title: "FTC, IdentityTheft.gov (recovery steps)", url: "https://www.identitytheft.gov/", license: "public domain (US government work)", use: reference }
@@ -22,6 +22,21 @@ estimatedMinutes: 30
 > - put the first steps after a takeover in order
 > - reach an account by a door you chose, not one you were sent
 > - say who to call when money is involved
+
+## From earlier lessons
+
+- From [Phishing: messages that want you to hurry](../01-how-attacks-work/01-phishing.md), unit 1: a warning message can itself be the trap.
+- From [Two-factor sign-in](../02-accounts-and-passwords/02-two-factor.md), unit 2: a second step can stop someone who has your password.
+- From [Long, unique passwords and password managers](../02-accounts-and-passwords/01-strong-passwords.md), unit 2: reset links for other accounts go to your email.
+- From [Harmful software and how it gets in](../03-devices-and-updates/02-harmful-software.md), unit 3: harmful software can see a new password as you type it.
+
+Which account can reset most of your others?
+
+<details><summary>Answer</summary>
+
+Your email.
+
+</details>
 
 ## Start here
 
@@ -85,6 +100,17 @@ Sam (made up) typed a card number into a page that turned out to be fake.
 <details><summary>Answer</summary>
 
 The bank, on the number printed on the back of the card, never a number from the message or from a search. Sam asks the bank to block the card and send a new one. After that Sam reports it, watches the account for a few weeks, and tells whoever else shares the card.
+
+</details>
+
+## Say why
+
+Why stop the loss before you tell people? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- What is still moving, like money, gets harder to recover every minute.
+- Then shut the ways back in, and then tell.
 
 </details>
 

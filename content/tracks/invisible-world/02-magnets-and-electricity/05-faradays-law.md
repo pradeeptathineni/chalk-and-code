@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electromagnetism, induction, faraday, generators]
 track: invisible-world
 unit: magnets-and-electricity
-prerequisites: [invisible-world.magnets-and-electricity.motors-and-generators]
+prerequisites: [invisible-world.magnets-and-electricity.motors-and-generators, electricity.fields-and-voltage.field-lines-and-shielding, invisible-world.magnets-and-electricity.moving-charges-curve]
 sims: [induction]
 sources:
   - { title: "OpenStax College Physics 2e, 23.2 Faraday's Law of Induction: Lenz's Law", url: "https://openstax.org/books/college-physics-2e/pages/23-2-faradays-law-of-induction-lenzs-law", license: "CC-BY-4.0", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 30
 > - say what has to happen for a magnet to make a voltage in a coil
 > - predict what moving faster, or adding turns, does to that voltage
 > - work out the voltage from the change in flux, the time it took, and the number of turns
+
+## From earlier lessons
+
+- From [Motors, speakers and generators: magnets that move, and moves that make electricity](./03-motors-and-generators.md), unit 7: a generator turns movement into electricity.
+- From [Field lines, and why a metal box keeps a field out](../../electricity/08-fields-and-voltage/02-field-lines-and-shielding.md), unit 6: crowded field lines mean a strong field.
+- From [Moving charges curve: auroras and old televisions](./09-moving-charges-curve.md), unit 7: a magnetic field pushes a moving charge sideways.
+
+What does it take for a magnet and a coil to make electricity?
+
+<details><summary>Answer</summary>
+
+Movement between them.
+
+</details>
 
 ## Start here
 
@@ -99,6 +113,17 @@ The flux through each turn of a 200-turn coil falls by 0.001 Wb as a magnet is p
 1. 200 × 0.001 ÷ 0.1 = 2 V.
 2. 1 V. Twice the time, half the voltage.
 3. The opposite way. The flux is falling instead of rising.
+
+</details>
+
+## Say why
+
+Why does a magnet resting inside a coil make no voltage? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Only a changing amount of field through the coil makes voltage.
+- A strong field that stays the same changes nothing.
 
 </details>
 

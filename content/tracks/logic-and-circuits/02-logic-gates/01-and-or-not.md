@@ -6,7 +6,7 @@ level: 1
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: logic-gates
-prerequisites: [logic-and-circuits.true-or-false.logic-puzzles]
+prerequisites: [logic-and-circuits.true-or-false.logic-puzzles, logic-and-circuits.true-or-false.and-or-not-in-words, math.powers-and-roots.exponents]
 sims: [logic-gates]
 sources:
   - { title: "Wikipedia, Logic gate (symbols, truth tables, the two symbol sets)", url: "https://en.wikipedia.org/wiki/Logic_gate", license: "CC-BY-SA-4.0", use: reference }
@@ -21,6 +21,20 @@ estimatedMinutes: 20
 > - say what AND, OR, and NOT do to inputs that are 1 (true) or 0 (false)
 > - fill in a truth table with one row for every combination of inputs
 > - recognize the three gate symbols
+
+## From earlier lessons
+
+- From [Logic puzzles: knights, knaves, and a missing cookie](../01-true-or-false/03-logic-puzzles.md), unit 1: try every case and keep the ones that fit every rule.
+- From [AND, OR, and NOT in words](../01-true-or-false/02-and-or-not-in-words.md), unit 1: AND needs both, OR needs at least one, and NOT only flips true and false.
+- From [Exponents: multiplying again and again](../../math/11-powers-and-roots/01-exponents.md), unit 10 of Math: an exponent counts how many copies of the base are multiplied together.
+
+What is false OR true?
+
+<details><summary>Answer</summary>
+
+True.
+
+</details>
 
 ## Start here
 
@@ -109,6 +123,17 @@ A doorbell has a front button and a back button. The bell rings if either button
 <details><summary>Answer</summary>
 
 Q is 0, 1, 1, 1. That's OR, drawn with a curved back and a pointed front. If both are pressed, the bell still rings. That's row 11, and OR gives 1 there.
+
+</details>
+
+## Say why
+
+Why does an OR gate give 1 for three of its four input rows? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- OR needs at least one input to be 1.
+- Only the row with both at 0 fails that.
 
 </details>
 

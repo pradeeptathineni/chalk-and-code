@@ -6,7 +6,7 @@ level: 2
 tags: [coding, python, functions]
 track: coding
 unit: functions-and-tools
-prerequisites: [coding.from-blocks-to-python.for-and-while]
+prerequisites: [coding.from-blocks-to-python.for-and-while, coding.loops-and-patterns.your-own-block, coding.from-blocks-to-python.if]
 sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, More Control Flow Tools", url: "https://docs.python.org/3/tutorial/controlflow.html", license: "PSF-2.0", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 30
 > - define a function with `def` and call it
 > - trace where the program goes during a call
 > - see when a repeated group deserves a name
+
+## From earlier lessons
+
+- From [for and while](../05-from-blocks-to-python/04-for-and-while.md), unit 5: use `for` when you know the number of passes.
+- From [Make your own block](../02-loops-and-patterns/05-your-own-block.md), unit 2: define a block once, use it as often as you like.
+- From [Decisions in Python](../05-from-blocks-to-python/03-if.md), unit 5: the indented lines belong to the line above them.
+
+How many times does the body of `for i in range(3):` run?
+
+<details><summary>Answer</summary>
+
+3 times.
+
+</details>
 
 ## Start here
 
@@ -140,6 +154,17 @@ It prints:
 menu
 ----------
 ```
+
+</details>
+
+## Say why
+
+Why does nothing happen when a program only has a def? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- def saves the steps under a name.
+- They run only when a call asks for them.
 
 </details>
 

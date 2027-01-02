@@ -6,7 +6,7 @@ level: 1
 tags: [coding, loops, drawing]
 track: coding
 unit: loops-and-patterns
-prerequisites: [coding.loops-and-patterns.spotting-patterns]
+prerequisites: [coding.loops-and-patterns.spotting-patterns, coding.loops-and-patterns.repeat-blocks, math.geometry.angles, math.graphs-and-functions.the-coordinate-plane]
 sims: [card-robot]
 sources:
   - { title: "Scratch, repeat block", url: "https://scratch.mit.edu/help/studio/tips/blocks/repeat/", license: "free to use; see its terms", use: reference }
@@ -21,6 +21,21 @@ estimatedMinutes: 35
 > - draw a square using four passes of a move and a quarter turn
 > - record the corner and direction after each pass
 > - explain what changes when a loop runs one pass too few or too many
+
+## From earlier lessons
+
+- From [Spotting the repeating pattern](./02-spotting-patterns.md), unit 2: check a repeat by writing it all out again.
+- From [Repeat blocks](./01-repeat-blocks.md), unit 2: what is inside the repeat happens on every pass.
+- From [Angles](../../math/07-geometry/03-angles.md), unit 9 of Math: an angle measures the turn, and a full turn is 360 degrees.
+- From [The coordinate plane](../../math/08-graphs-and-functions/01-the-coordinate-plane.md), unit 8 of Math: a point is named across first, then up.
+
+How many degrees is a quarter of a full turn?
+
+<details><summary>Answer</summary>
+
+90 degrees.
+
+</details>
 
 ## Start here
 
@@ -97,6 +112,17 @@ Start at (0, 0) facing east. Repeat move 20 and turn right 90 four times.
 <details><summary>Answer</summary>
 
 Pass 2 reaches (20, -20), facing west. Pass 3 reaches (0, -20), facing north. Pass 4 reaches (0, 0), facing east. Each move follows the direction left by the previous turn.
+
+</details>
+
+## Say why
+
+Why do you turn 360 divided by the number of sides? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Going once round the shape, you end up facing the way you began.
+- So all the equal turns together make one full turn.
 
 </details>
 

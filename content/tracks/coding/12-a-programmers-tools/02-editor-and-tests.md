@@ -6,7 +6,7 @@ level: 3
 tags: [coding, tools, editor, terminal, testing]
 track: coding
 unit: a-programmers-tools
-prerequisites: [coding.a-programmers-tools.the-terminal]
+prerequisites: [coding.a-programmers-tools.the-terminal, coding.when-things-go-wrong.tests, coding.functions-and-tools.step-through-it, coding.from-blocks-to-python.print]
 sims: [terminal]
 sources:
   - { title: "Python Setup and Usage", url: "https://docs.python.org/3/using/index.html", license: "PSF-2.0", use: reference }
@@ -20,6 +20,21 @@ defaultView: learn
 > - say what a code editor does that a word processor doesn't
 > - run a Python file and its tests from the terminal
 > - read a failing test's report and go straight to the line
+
+## From earlier lessons
+
+- From [The terminal: talk to the computer in words](./01-the-terminal.md), unit 12: a terminal does what the line says, from the folder you are in.
+- From [Tests: prove it works](../10-when-things-go-wrong/02-tests.md), unit 10: a passing test proves only the cases it checks.
+- From [Step through it: watch a program run](../06-functions-and-your-own-tools/04-step-through-it.md), unit 6: look for the first line where a value is not what you expected.
+- From [Your first Python program](../05-from-blocks-to-python/01-print.md), unit 5: Python shows text in quotes as it is.
+
+You run a file and get "no such file". What do you check?
+
+<details><summary>Answer</summary>
+
+Which folder you are in, and the file's name.
+
+</details>
 
 ## Start here
 
@@ -125,6 +140,17 @@ $ python3 -m pytest quiz.py
 ```
 
 Both commands are the same line, which is why the up arrow is worth knowing.
+
+</details>
+
+## Say why
+
+Why can a fix seem to change nothing? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The terminal runs the file saved on disk.
+- An edit you haven't saved isn't in it.
 
 </details>
 

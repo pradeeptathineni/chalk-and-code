@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, files, json, objects]
 track: coding
 unit: objects-and-files
-prerequisites: [coding.objects-and-files.a-file-line-by-line]
+prerequisites: [coding.objects-and-files.a-file-line-by-line, coding.objects-and-files.methods, coding.when-things-go-wrong.reading-errors]
 sims: [code-pad]
 sources:
   - { title: "Python documentation, json, JSON encoder and decoder", url: "https://docs.python.org/3/library/json.html", license: "PSF-2.0", use: reference }
@@ -18,6 +18,20 @@ defaultView: learn
 > - save lists and dictionaries to a file with `json.dump` and load them with `json.load`
 > - write the three steps of a program that remembers: load, change, save
 > - turn your own objects into dictionaries to save them, and back into objects after loading
+
+## From earlier lessons
+
+- From [A file, line by line](./06-a-file-line-by-line.md), unit 15: strip each line before you compare or split it.
+- From [Methods: what an object can do](./02-methods.md), unit 15: a method is something an object can do.
+- From [Errors are messages, not verdicts](../10-when-things-go-wrong/01-reading-errors.md), unit 10: try and except catch a failure you expect.
+
+Where do a program's variables go when it ends?
+
+<details><summary>Answer</summary>
+
+They are gone.
+
+</details>
 
 ## Start here
 
@@ -300,6 +314,17 @@ It prints:
 ```
 
 `dump` writes to the file and `load` reads from it. The list in the file still holds only `milk`, because the program never saved it again.
+
+</details>
+
+## Say why
+
+Why must a program load before it changes and saves? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Its memory starts empty each run.
+- Saving without loading would replace the old records with only the new ones.
 
 </details>
 

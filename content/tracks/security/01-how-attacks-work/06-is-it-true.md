@@ -6,7 +6,7 @@ level: 2
 tags: [security, scams, misinformation]
 track: security
 unit: how-attacks-work
-prerequisites: [security.how-attacks-work.faked-voices-and-faces]
+prerequisites: [security.how-attacks-work.faked-voices-and-faces, math.data-and-chance.charts]
 sims: [claim-check]
 sources: []
 audience: ["grades 6\u201312", "adults", "small teams"]
@@ -19,6 +19,19 @@ estimatedMinutes: 35
 > - run four checks on a post, away from the post itself
 > - tell a real picture with a wrong story from a made-up one
 > - say "can't tell yet", and not pass it on
+
+## From earlier lessons
+
+- From [Voices and faces that are faked](./05-faked-voices-and-faces.md), unit 1: check the request, by a way they didn't choose.
+- From [Charts that tell the truth](../../math/09-data-and-chance/02-charts.md), unit 11 of Math: check where the axis starts before you compare the bars.
+
+Who should pick the way you check a claim, you or the sender?
+
+<details><summary>Answer</summary>
+
+You.
+
+</details>
 
 ## Start here
 
@@ -115,6 +128,17 @@ A classmate shares: "Town to replace school buses with catapults, says transport
 <details><summary>Answer</summary>
 
 Surprise, and a laugh. Check who is behind it: the site is unknown, so look it up. The verdict is made up. Laughing is fine: it's a joke. Passing it on without saying where it came from turns a joke into a false story, so say it's from a joke site or don't pass it on.
+
+</details>
+
+## Say why
+
+Why can't a post vouch for itself? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- What makes it false is often what was left out.
+- That evidence has to be found outside the post.
 
 </details>
 

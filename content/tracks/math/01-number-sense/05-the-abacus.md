@@ -6,7 +6,7 @@ level: 1
 tags: [math, abacus, place-value, addition, tools]
 track: math
 unit: number-sense
-prerequisites: [math.number-sense.place-value]
+prerequisites: [math.number-sense.place-value, math.number-sense.adding-on-paper]
 sims: [abacus]
 sources: []
 audience: ["grades 3-5"]
@@ -17,6 +17,19 @@ defaultView: learn
 > - read and set any number up to 99,999 on an abacus
 > - add two numbers on it, one rod at a time
 > - say how trading beads is the same thing as carrying
+
+## From earlier lessons
+
+- From [Place value: what each digit is worth](./01-place-value.md), unit 1: where a digit sits says how much it counts.
+- From [Adding on paper: carry the ten](./07-adding-on-paper.md), unit 1: ten in one column makes one in the column to its left.
+
+You have 13 ones. How do you set that out in tens and ones?
+
+<details><summary>Answer</summary>
+
+1 ten and 3 ones.
+
+</details>
 
 ## Start here
 
@@ -108,6 +121,17 @@ Check on paper: $36 + 47 = 83$. ✓
 <details><summary>Answer</summary>
 
 Tens rod 2, ones rod 4. 9 is 10 take away 1. Take 1 off the ones rod: it shows 3. The tens rod shows 3. The abacus reads 33.
+
+</details>
+
+## Say why
+
+Why is moving to the next rod the same as carrying? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each rod is one place.
+- Ten on one rod is worth exactly one bead on the rod to its left, so trading keeps the number the same.
 
 </details>
 

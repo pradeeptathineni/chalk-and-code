@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, files]
 track: coding
 unit: objects-and-files
-prerequisites: [coding.objects-and-files.a-kind-of-a-kind]
+prerequisites: [coding.objects-and-files.a-kind-of-a-kind, coding.from-blocks-to-python.variables, coding.lists-and-text.working-with-text]
 sims: [code-pad]
 sources:
   - { title: "Python documentation, The Python Tutorial, Reading and Writing Files", url: "https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files", license: "PSF-2.0", use: reference }
@@ -19,6 +19,20 @@ defaultView: learn
 > - write text to a file and read it back, with `open` and `with`
 > - choose between `"w"`, which starts the file again, and `"a"`, which adds to the end
 > - turn numbers into text on the way in and back into numbers on the way out
+
+## From earlier lessons
+
+- From [A kind of a kind](./04-a-kind-of-a-kind.md), unit 15: build one class on another only when the child really is a kind of the parent.
+- From [Variables and input](../05-from-blocks-to-python/02-variables.md), unit 5: text must be turned into a number before you do sums with it.
+- From [Working with text](../08-lists-and-text/03-working-with-text.md), unit 8: a string method hands back new text.
+
+What does int("7") + 1 give?
+
+<details><summary>Answer</summary>
+
+8.
+
+</details>
 
 ## Start here
 
@@ -262,6 +276,17 @@ blue
 ```
 
 The second `open` must use `"a"`. With `"w"` the file would hold only `blue`.
+
+</details>
+
+## Say why
+
+Why use "a" and not "w" to add to a saved file? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- "w" empties the file the moment it opens.
+- "a" keeps what is there and adds at the end.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, data, dictionaries]
 track: coding
 unit: keeping-and-finding-data
-prerequisites: [coding.keeping-and-finding-data.dictionaries]
+prerequisites: [coding.keeping-and-finding-data.dictionaries, coding.lists-and-text.working-with-text, coding.lists-and-text.walking-through-a-list]
 sims: [code-pad]
 sources:
   - { title: "RFC 4180, Common Format for Comma-Separated Values (CSV) Files", url: "https://www.rfc-editor.org/rfc/rfc4180", license: "IETF Trust", use: reference }
@@ -19,6 +19,20 @@ defaultView: learn
 > - split a table of text into rows and each row into its values
 > - keep each row as a dictionary, with the column names as keys
 > - answer "how many", "what is the average", and "which is the largest" about a column
+
+## From earlier lessons
+
+- From [Dictionaries: look it up by name](./01-dictionaries.md), unit 9: a dictionary finds a value by its key, not by its position.
+- From [Working with text](../08-lists-and-text/03-working-with-text.md), unit 8: a string method hands back new text.
+- From [Walking through a list](../08-lists-and-text/02-walking-through-a-list.md), unit 8: a loop can keep a total or a best-so-far.
+
+ages = {"Ana": 9}. How do you get Ana's age?
+
+<details><summary>Answer</summary>
+
+ages["Ana"].
+
+</details>
 
 ## Start here
 
@@ -176,6 +190,17 @@ It prints:
 ```
 
 With the column as a plain list of numbers, `sum`, `max`, and `min` work on it directly.
+
+</details>
+
+## Say why
+
+Why convert a number read from a file before you add it? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- What is read from a text file is text.
+- Adding text joins it instead of adding amounts.
 
 </details>
 

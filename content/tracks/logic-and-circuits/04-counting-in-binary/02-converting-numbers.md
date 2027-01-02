@@ -6,7 +6,7 @@ level: 1
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: counting-in-binary
-prerequisites: [logic-and-circuits.counting-in-binary.why-two-digits]
+prerequisites: [logic-and-circuits.counting-in-binary.why-two-digits, math.number-sense.place-value]
 sims: [binary-counter]
 sources:
   - { title: "Wikipedia, Binary number", url: "https://en.wikipedia.org/wiki/Binary_number", license: "CC-BY-SA-4.0", use: reference }
@@ -21,6 +21,19 @@ estimatedMinutes: 35
 > - turn a binary number into a decimal number
 > - turn a decimal number into binary
 > - check a conversion by converting back
+
+## From earlier lessons
+
+- From [Why two digits are enough](./01-why-two-digits.md), unit 4: each extra bit doubles the number of patterns.
+- From [Place value: what each digit is worth](../../math/01-number-sense/01-place-value.md), unit 1 of Math: where a digit sits says how much it counts.
+
+How many patterns do 3 bits make?
+
+<details><summary>Answer</summary>
+
+8.
+
+</details>
 
 ## Start here
 
@@ -115,6 +128,17 @@ Convert 37 to binary.
 <details><summary>Answer</summary>
 
 Subtract 32 from 37 and you have 5 left. Neither 16 nor 8 fits, so write two 0s. Take 4 and you have 1 left. Skip 2 and take 1. That gives you $100101_2$. Check by adding 32 + 4 + 1 = 37.
+
+</details>
+
+## Say why
+
+Why does every number have only one binary form? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each place is one more than all the places below it together.
+- So you must use a place exactly when the number needs it.
 
 </details>
 

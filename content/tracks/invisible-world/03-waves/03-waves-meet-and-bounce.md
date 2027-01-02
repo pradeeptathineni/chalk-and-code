@@ -6,7 +6,7 @@ level: 2
 tags: [waves, interference]
 track: invisible-world
 unit: waves
-prerequisites: [invisible-world.waves.measuring-waves]
+prerequisites: [invisible-world.waves.measuring-waves, invisible-world.waves.what-is-a-wave]
 sims: [wave-machine]
 sources:
   - { title: "OpenStax College Physics 2e, chapter 16 (Oscillatory Motion and Waves)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 20
 > - predict what happens when two pulses meet
 > - work out how high the rope is where they overlap
 > - explain how noise-canceling headphones make sound quieter
+
+## From earlier lessons
+
+- From [Measuring waves: amplitude, wavelength, frequency and speed](./02-measuring-waves.md), unit 11: a wave has crests, and its amplitude is how far it moves from rest.
+- From [What is a wave? Energy on the move](./01-what-is-a-wave.md), unit 11: a wave carries energy, while the material mostly stays where it was.
+
+What does a bit of rope do as a wave goes by?
+
+<details><summary>Answer</summary>
+
+It moves aside and back.
+
+</details>
 
 ## Start here
 
@@ -80,6 +93,17 @@ A pulse 30 cm **up** meets a pulse 30 cm **down**.
 <details><summary>Answer</summary>
 
 0: the rope is flat for an instant. Then the two pulses reappear and carry on, as the sim shows.
+
+</details>
+
+## Say why
+
+Why can two waves meet and then carry on unchanged? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each bit of rope is moved by both at once, so the two movements add.
+- Neither wave alters the other.
 
 </details>
 

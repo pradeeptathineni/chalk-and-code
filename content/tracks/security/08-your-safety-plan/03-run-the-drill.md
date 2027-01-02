@@ -6,7 +6,7 @@ level: 4
 tags: [security, planning, project]
 track: security
 unit: your-safety-plan
-prerequisites: [security.your-safety-plan.write-your-plan, security.when-something-goes-wrong.the-first-hour]
+prerequisites: [security.your-safety-plan.write-your-plan, security.when-something-goes-wrong.the-first-hour, security.devices-and-updates.backups]
 sims: [safety-plan]
 sources:
   - { title: "CISA, Secure Our World", url: "https://www.cisa.gov/secure-our-world", license: "public domain (US government work)", use: reference }
@@ -21,6 +21,20 @@ estimatedMinutes: 45
 > - run a pretend bad day against your own plan
 > - tell what the plan saved and what it missed
 > - fix the plan and test it again
+
+## From earlier lessons
+
+- From [Write your plan](./02-write-your-plan.md), unit 8: close the weakest gap first, then look again.
+- From [The first hour](../07-when-something-goes-wrong/01-the-first-hour.md), unit 7: stop the loss, lock them out, then tell.
+- From [Backups you can get back](../03-devices-and-updates/03-backups.md), unit 3: a backup you have not restored from is only a hope.
+
+How do you know a backup works?
+
+<details><summary>Answer</summary>
+
+By restoring from it.
+
+</details>
 
 ## Start here
 
@@ -81,6 +95,17 @@ Run **A voice you know asks for money** on your plan.
 <details><summary>Answer</summary>
 
 The ending has three lines, one each for the call-back rule, the shared word, and the rule about how money may be sent. The first line holds once the hang-up-and-call-back rule is ticked. Each rule you add turns one more line.
+
+</details>
+
+## Say why
+
+Why is a plan a guess until it has been tried? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- On paper, a missing number or code doesn't show.
+- Trying it shows what is missing.
 
 </details>
 

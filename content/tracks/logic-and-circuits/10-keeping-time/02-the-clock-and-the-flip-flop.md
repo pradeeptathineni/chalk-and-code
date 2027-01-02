@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: keeping-time
-prerequisites: [logic-and-circuits.keeping-time.d-latch]
+prerequisites: [logic-and-circuits.keeping-time.d-latch, logic-and-circuits.a-machine-that-adds.four-bit-adder]
 sims: [logic-parts]
 sources:
   - { title: "Wikipedia, Flip-flop (electronics)", url: "https://en.wikipedia.org/wiki/Flip-flop_(electronics)", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 15
 > - say what a clock wire does
 > - say what a flip-flop holds after any number of ticks
 > - read a timing diagram of clock, D and Q
+
+## From earlier lessons
+
+- From [The D latch: what to store, and when](./01-the-d-latch.md), unit 10: D says what, store says when.
+- From [Adding four bits: a row of full adders](../05-a-machine-that-adds/03-adding-four-bits.md), unit 5: carries take time to pass along the row.
+
+While store is 1, what does a D latch's Q do?
+
+<details><summary>Answer</summary>
+
+It follows D.
+
+</details>
 
 ## Start here
 
@@ -101,6 +114,17 @@ Q starts at 0 and D is 0. The clock is at 0.
 3. 0. Falling does nothing.
 4. 1, because D was 1 at the moment the clock rose.
 5. 1 until the next tick.
+
+</details>
+
+## Say why
+
+Why take D only at the tick? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Signals settle at different times.
+- By the tick they have all arrived, and changes between ticks are ignored.
 
 </details>
 

@@ -23,6 +23,18 @@ estimatedMinutes: 15
 > - fill in a table one column at a time
 > - show whether two rules give the same results
 
+## From earlier lessons
+
+- From [AND, OR, and NOT in words](./02-and-or-not-in-words.md), unit 1: AND needs both, OR needs at least one, and NOT only flips true and false.
+
+What is true AND false?
+
+<details><summary>Answer</summary>
+
+False.
+
+</details>
+
 ## Start here
 
 What is $(2 + 3) \times 4$? Work it out before you read on.
@@ -103,6 +115,17 @@ A rule says: "Stay inside if it is raining OR it is NOT warm. Otherwise, go outs
 <details><summary>Answer</summary>
 
 NOT W is false, true, false, true. Then R OR (NOT W) is true, true, false, true. You stay inside in rows 1, 2, and 4. You go outside only in row 3, when it isn't raining and it is warm. Look at row 1: NOT W is false, but R is true, so the rule is true. One true part is enough.
+
+</details>
+
+## Say why
+
+Why does moving a NOT across a parenthesis change the table? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Parentheses fix what each operation takes in.
+- NOT then flips a different thing.
 
 </details>
 

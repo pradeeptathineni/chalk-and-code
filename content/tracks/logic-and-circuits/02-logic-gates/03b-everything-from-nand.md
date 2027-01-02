@@ -22,6 +22,18 @@ estimatedMinutes: 15
 > - make AND and OR from NAND gates alone
 > - say why a builder might stock only one kind of gate
 
+## From earlier lessons
+
+- From [NAND, NOR, and XOR](./03-nand-nor-xor.md), unit 2: NAND and NOR are AND and OR flipped.
+
+What does NAND give for inputs 1 and 1?
+
+<details><summary>Answer</summary>
+
+0.
+
+</details>
+
 ## Start here
 
 A builder has a box of one kind of brick and no others. Can a brick still be used to make both a wall and a step?
@@ -115,6 +127,17 @@ Now build AND from NAND gates only. AND is NAND followed by NOT.
 <details><summary>Answer</summary>
 
 X is 1, 1, 1, 0 for the rows 00, 01, 10, 11. The second gate flips it, so the final output is 0, 0, 0, 1. That's the AND table. Two NAND gates make an AND gate.
+
+</details>
+
+## Say why
+
+Why can NAND gates build any circuit? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- NOT, AND, and OR can each be made from NAND.
+- Those three can make any truth table.
 
 </details>
 

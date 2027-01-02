@@ -20,6 +20,18 @@ estimatedMinutes: 30
 > - put the main phases in order
 > - say why a phase is not Earth's shadow
 
+## From earlier lessons
+
+- From [Orbits: falling and missing](./02-orbits.md), unit 8: the Moon goes round Earth in an orbit, falling while moving sideways fast enough to keep missing it.
+
+What keeps the Moon going round Earth instead of flying off straight?
+
+<details><summary>Answer</summary>
+
+Earth's gravity, which pulls it toward Earth the whole way round.
+
+</details>
+
 ## Start here
 
 First, one from daily life. Does the Moon always look the same shape?
@@ -79,6 +91,17 @@ You see half of the Moon lit, high in the south at sunrise (seen from the northe
 <details><summary>Answer</summary>
 
 The Sun is in the east, so the Moon is a quarter turn west of it. It is shrinking toward new, so this is the last quarter.
+
+</details>
+
+## Say why
+
+Why does the Moon seem to change shape? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The Sun always lights one half of it.
+- As the Moon goes round us, we see that half from a changing angle.
 
 </details>
 

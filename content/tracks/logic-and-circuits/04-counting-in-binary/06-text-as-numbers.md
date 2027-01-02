@@ -6,7 +6,7 @@ level: 2
 tags: [binary, hexadecimal, text, unicode]
 track: logic-and-circuits
 unit: counting-in-binary
-prerequisites: [logic-and-circuits.counting-in-binary.hexadecimal]
+prerequisites: [logic-and-circuits.counting-in-binary.hexadecimal, logic-and-circuits.counting-in-binary.why-two-digits]
 sims: [text-codes]
 sources:
   - { title: "Unicode Consortium, FAQ: UTF-8, UTF-16, UTF-32 and BOM (checked January 1, 2027)", url: "https://www.unicode.org/faq/utf_bom.html", license: "reference only", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 25
 > - turn short words into numbers and back using a table
 > - say what ASCII and Unicode are
 > - say why some characters take more than one byte
+
+## From earlier lessons
+
+- From [Hexadecimal: four bits in one digit](./04-hexadecimal.md), unit 4: two hex digits make one byte.
+- From [Why two digits are enough](./01-why-two-digits.md), unit 4: each extra bit doubles the number of patterns.
+
+How many patterns does a byte of 8 bits have?
+
+<details><summary>Answer</summary>
+
+256.
+
+</details>
 
 ## Start here
 
@@ -96,6 +109,17 @@ Write "Ab" as numbers.
 <details><summary>Answer</summary>
 
 A is 65. b is $66 + 32 = 98$.
+
+</details>
+
+## Say why
+
+Why must both sides agree on a table to read text? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Only numbers are stored and sent.
+- The table says which letter each number stands for.
 
 </details>
 

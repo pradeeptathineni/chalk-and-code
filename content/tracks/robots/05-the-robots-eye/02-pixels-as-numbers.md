@@ -6,7 +6,7 @@ level: 2
 tags: [robots, python, images, color]
 track: robots
 unit: robots-eye
-prerequisites: [robots.robots-eye.taking-a-picture]
+prerequisites: [robots.robots-eye.taking-a-picture, invisible-world.colour-and-seeing.how-we-see, invisible-world.colour-and-seeing.mixing-colours, math.data-and-chance.averages]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 30
 > - read red, green and blue from a pixel
 > - describe a color as three numbers from 0 to 255
 > - change every pixel with a loop
+
+## From earlier lessons
+
+- From [Take a picture](./01-taking-a-picture.md), unit 5: x counts across from the left and y counts down from the top, both starting at 0.
+- From [How we see: light, eyes and three color sensors](../../invisible-world/09-colour-and-seeing/01-how-we-see.md), unit 4 of The invisible world: your eye's cones tell colors apart.
+- From [Mixing light and mixing paint: why screens and printers use different colors](../../invisible-world/09-colour-and-seeing/02-mixing-colours.md), unit 4 of The invisible world: adding red and green light makes yellow.
+- From [Averages: mean, median and mode](../../math/09-data-and-chance/01-averages.md), unit 11 of Math: to find a mean, share the total equally.
+
+Which pixel is at x = 0, y = 0?
+
+<details><summary>Answer</summary>
+
+The top left one.
+
+</details>
 
 ## Start here
 
@@ -101,6 +116,17 @@ gray value: (30 + 180 + 90) / 3 = ____
 <details><summary>Answer</summary>
 
 Green is strongest. The gray value is $300 \div 3 = 100$.
+
+</details>
+
+## Say why
+
+Why are three numbers enough for a pixel? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The screen adds red, green, and blue light.
+- Your eye has three kinds of color sensor to match.
 
 </details>
 

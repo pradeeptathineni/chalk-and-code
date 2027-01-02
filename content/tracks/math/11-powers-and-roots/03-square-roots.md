@@ -6,7 +6,7 @@ level: 3
 tags: [math, square-roots, cube-roots, irrational-numbers]
 track: math
 unit: powers-and-roots
-prerequisites: [math.powers-and-roots.exponents, math.geometry.pythagorean-theorem]
+prerequisites: [math.powers-and-roots.exponents, math.geometry.pythagorean-theorem, math.decimals-and-percents.fractions-as-decimals]
 sims: [root-zoom]
 sources: []
 audience: ["grade 8"]
@@ -18,6 +18,20 @@ defaultView: learn
 > - trap a square root between closer and closer decimals
 > - find the cube root of a perfect cube and estimate any other between two whole numbers
 > - say what an irrational number is and give examples
+
+## From earlier lessons
+
+- From [Exponents: multiplying again and again](./01-exponents.md), unit 10: 5 to the power 2 means 5 × 5.
+- From [The Pythagorean theorem](../07-geometry/04-pythagorean-theorem.md), unit 9: in a right triangle, the squares on the two short sides add up to the square on the long side.
+- From [Fractions as decimals: ending and repeating](../03-decimals-and-percents/06-fractions-as-decimals.md), unit 4: a fraction's decimal either ends or falls into a repeat.
+
+A right triangle has short sides 1 and 1. What is the area of the square on its long side?
+
+<details><summary>Answer</summary>
+
+2.
+
+</details>
 
 ## Start here
 
@@ -111,6 +125,17 @@ Estimate $\sqrt{20}$ to one decimal place.
 <details><summary>Answer</summary>
 
 $16$ and $25$. $4.5^2 = 20.25$, too big. $4.4^2 = 19.36$, too small. Since $4.45^2$ is under 20, the root is above 4.45 and rounds to 4.5.
+
+</details>
+
+## Say why
+
+Why can you trap a square root between two guesses? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A longer side always makes a bigger square.
+- So a guess whose square is too small is below the root, and one too big is above it.
 
 </details>
 

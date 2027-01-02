@@ -6,7 +6,7 @@ level: 2
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: building-in-logisim
-prerequisites: [logic-and-circuits.building-in-logisim.first-circuit]
+prerequisites: [logic-and-circuits.building-in-logisim.first-circuit, logic-and-circuits.logic-gates.more-inputs, logic-and-circuits.logic-gates.nand-nor-xor]
 sims: [truth-table-explorer]
 sources:
   - { title: "Logisim-evolution (circuit simulator)", url: "https://github.com/logisim-evolution/logisim-evolution", license: "GPL-3.0", use: reference }
@@ -23,6 +23,20 @@ estimatedMinutes: 40
 > - poke each row in Logisim and record the output
 > - compare your recorded table with the table you expected
 > - explain why testing only some rows can miss a mistake
+
+## From earlier lessons
+
+- From [Your first circuit in Logisim](./01-your-first-circuit.md), unit 3: parts that sit side by side are not connected until a wire joins them.
+- From [More inputs: three-input gates and eight-row tables](../02-logic-gates/02-more-inputs.md), unit 2: each new input doubles the number of rows.
+- From [NAND, NOR, and XOR](../02-logic-gates/03-nand-nor-xor.md), unit 2: XOR gives 1 when two inputs differ.
+
+How many rows must you try for three inputs?
+
+<details><summary>Answer</summary>
+
+8.
+
+</details>
 
 ## Start here
 
@@ -138,6 +152,17 @@ A circuit with three inputs, A, B, and C, has a 3-input AND gate inside. You wan
 <details><summary>Answer</summary>
 
 There are $2^3 = 8$ rows: 000, 001, 010, 011, 100, 101, 110, 111. AND gives 1 only when all three inputs are 1, so Q is 0 in seven rows and 1 in the last. A gate that was really OR would give 0 at 000 and 1 at 111, which matches AND on both rows. So no, those two tests would not catch it. You'd need a row like 001, where AND gives 0 and OR gives 1.
+
+</details>
+
+## Say why
+
+Why isn't it enough to test most of the rows? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Two circuits can agree on all rows but one.
+- The untested row may be the wrong one.
 
 </details>
 

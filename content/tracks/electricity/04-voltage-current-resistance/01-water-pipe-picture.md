@@ -6,7 +6,7 @@ level: 2
 tags: [physics, electricity, resistance]
 track: electricity
 unit: voltage-current-resistance
-prerequisites: [electricity.series-and-parallel.series]
+prerequisites: [electricity.series-and-parallel.series, electricity.what-is-electricity.current, electricity.making-a-circuit.batteries-and-bulbs]
 sims: [ohms-law]
 sources:
   - { title: "OpenStax College Physics 2e, 19.1 Electric Potential Energy: Potential Difference", url: "https://openstax.org/books/college-physics-2e/pages/19-1-electric-potential-energy-potential-difference", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -21,6 +21,20 @@ estimatedMinutes: 30
 > - match voltage, current and resistance to parts of a water system
 > - predict how current changes when voltage or resistance changes
 > - name two ways a wire is not like a pipe
+
+## From earlier lessons
+
+- From [Bulbs in series](../03-series-and-parallel/01-series.md), unit 4: one path has one current, and one gap stops everything.
+- From [Current: charge on the move](../01-what-is-electricity/02-current.md), unit 2: current is charge passing each second.
+- From [Batteries and bulbs](../02-making-a-circuit/02-batteries-and-bulbs.md), unit 3: cells facing the same way add their volts.
+
+In one loop with two bulbs, how do the currents in them compare?
+
+<details><summary>Answer</summary>
+
+They are the same.
+
+</details>
 
 ## Start here
 
@@ -103,6 +117,17 @@ Keep 6 V. Swap the resistor for one with three times the resistance.
 <details><summary>Answer</summary>
 
 The push is unchanged, the path is 3 times as hard, so the current is $60 / 3 = 20$ mA.
+
+</details>
+
+## Say why
+
+Why is it wrong to say that a resistor uses up current? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Resistance holds the flow back all round the loop.
+- The same current goes in one end and comes out the other.
 
 </details>
 

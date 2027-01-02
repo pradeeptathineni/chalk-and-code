@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, lists, tuples]
 track: coding
 unit: keeping-and-finding-data
-prerequisites: [coding.keeping-and-finding-data.sorting]
+prerequisites: [coding.keeping-and-finding-data.sorting, coding.lists-and-text.walking-through-a-list, coding.lists-and-text.lists, coding.keeping-and-finding-data.dictionaries]
 sims: [code-pad]
 sources:
   - { title: "Python Tutorial, Data Structures", url: "https://docs.python.org/3/tutorial/datastructures.html", license: "PSF-2.0", use: reference }
@@ -18,6 +18,21 @@ defaultView: learn
 > - read a tuple and unpack it into names
 > - say what list a comprehension makes
 > - rewrite a short loop as a comprehension, and back
+
+## From earlier lessons
+
+- From [Sorting: putting things in order](./04-sorting.md), unit 9: `sorted` gives back a new list, but `.sort()` changes the list you have.
+- From [Walking through a list](../08-lists-and-text/02-walking-through-a-list.md), unit 8: a loop can build a new list one item at a time.
+- From [Lists: many values, one name](../08-lists-and-text/01-lists.md), unit 8: the first item is at position 0.
+- From [Dictionaries: look it up by name](./01-dictionaries.md), unit 9: a dictionary finds a value by its key.
+
+What does sorted([3, 1, 2]) give back?
+
+<details><summary>Answer</summary>
+
+[1, 2, 3], as a new list.
+
+</details>
 
 ## Start here
 
@@ -126,6 +141,17 @@ It prints:
 ```text
 [25, 31]
 ```
+
+</details>
+
+## Say why
+
+Why can a comprehension replace a building loop? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It names the same three things: what to go through, what to keep, and what to put in.
+- It puts them on one line and hands back the new list.
 
 </details>
 

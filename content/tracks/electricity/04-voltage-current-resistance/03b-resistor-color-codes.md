@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electricity, resistance]
 track: electricity
 unit: voltage-current-resistance
-prerequisites: [electricity.voltage-current-resistance.led-resistor]
+prerequisites: [electricity.voltage-current-resistance.led-resistor, electricity.voltage-current-resistance.water-pipe-picture]
 sims: [ohms-law]
 sources:
   - { title: "Wikipedia, Electronic color code", url: "https://en.wikipedia.org/wiki/Electronic_color_code", license: "CC-BY-SA-4.0", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 15
 > - read the first three bands of a resistor
 > - pick the colors for a value you need
 > - say what the gold band means
+
+## From earlier lessons
+
+- From [Choosing a resistor for an LED](./03-led-resistor.md), unit 5: an LED cannot limit its own current, so a resistor in series must.
+- From [The water-pipe picture](./01-water-pipe-picture.md), unit 5: resistance holds the flow back, and it is counted in ohms.
+
+Which passes less current from the same battery, 100 ohms or 1,000 ohms?
+
+<details><summary>Answer</summary>
+
+1,000 ohms.
+
+</details>
 
 ## Start here
 
@@ -84,6 +97,17 @@ A resistor is brown, black, red, then gold.
 <details><summary>Answer</summary>
 
 1, 0, two zeros: 1000 Ω, also written 1 kΩ.
+
+</details>
+
+## Say why
+
+Why is the third band a count of zeros and not a third digit? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Resistor values range from a few ohms to millions.
+- Two digits and a count of zeros covers that range on a very small part.
 
 </details>
 

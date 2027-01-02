@@ -19,6 +19,19 @@ estimatedMinutes: 30
 > - work out a relative frequency of a row, a column, or the whole table
 > - say whether two things appear to go together
 
+## From earlier lessons
+
+- From [Charts that tell the truth](./02-charts.md), unit 11: a chart compares counts in groups, so check each group's total.
+- From [Percent: out of 100](../03-decimals-and-percents/02-percent.md), unit 4: a percent means that many out of every 100.
+
+12 out of 50 is what percent?
+
+<details><summary>Answer</summary>
+
+24%.
+
+</details>
+
 ## Start here
 
 In one group, 5 of 10 children own a bike. In another, 6 of 30 do. In which group is owning a bike more common?
@@ -105,6 +118,17 @@ At a club, 40 members came by bus and 8 of them were late. 25 came on foot and 2
 <details><summary>Answer</summary>
 
 $8 \div 40$ gives 20%, and $2 \div 25$ gives 8%. The shares differ, so they appear to go together in this club.
+
+</details>
+
+## Say why
+
+Why compare shares instead of counts between two groups? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A bigger group has bigger counts even when nothing differs.
+- The share inside each group takes its size out.
 
 </details>
 

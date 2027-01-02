@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electricity, transistor]
 track: electricity
 unit: the-transistor
-prerequisites: [electricity.the-transistor.switch-with-no-moving-parts]
+prerequisites: [electricity.the-transistor.switch-with-no-moving-parts, electricity.voltage-current-resistance.ohms-law, electricity.parts-with-personality.inside-a-diode, electricity.voltage-current-resistance.power-and-energy]
 sims: [transistor-control]
 sources:
   - { title: "Wikipedia, Bipolar junction transistor (current gain)", url: "https://en.wikipedia.org/wiki/Bipolar_junction_transistor", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 45
 > - explain current gain
 > - tell partly on from fully on
 > - choose a base resistor with a safety margin
+
+## From earlier lessons
+
+- From [A switch with no moving parts](./01-switch-with-no-moving-parts.md), unit 9: the base controls, and the battery supplies the energy.
+- From [Ohm's law](../04-voltage-current-resistance/02-ohms-law.md), unit 5: voltage = current × resistance, so a loop has a largest current it can carry.
+- From [Inside a diode: what a semiconductor is](../05-parts-with-personality/04-inside-a-diode.md), unit 8: a junction passes current one way once the voltage across it is high enough.
+- From [Power: how fast energy is used](../04-voltage-current-resistance/04-power-and-energy.md), unit 5: power = voltage × current, and it heats the part.
+
+A 6 V battery drives a 60 ohm lamp. What is the most current it can get?
+
+<details><summary>Answer</summary>
+
+0.1 A.
+
+</details>
 
 ## Start here
 
@@ -91,6 +106,17 @@ A lamp needs 20 mA, the gain is 100 and the signal is 3 V.
 <details><summary>Answer</summary>
 
 The least is $20 / 100 = 0.2$ mA. The resistor has $3 - 0.7 = 2.3$ V, so $R = 2.3 / 0.0005 = 4600$ Ω. Use 4.7 kΩ, giving about 0.49 mA.
+
+</details>
+
+## Say why
+
+Why does extra base current stop mattering at some point? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The collector current follows the gain times the base current only up to a ceiling.
+- The battery and the lamp's resistance set that ceiling.
 
 </details>
 

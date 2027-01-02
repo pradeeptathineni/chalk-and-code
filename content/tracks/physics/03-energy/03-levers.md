@@ -6,7 +6,7 @@ level: 2
 tags: [physics, energy, machines]
 track: physics
 unit: energy
-prerequisites: [physics.energy.kinds-and-changes, physics.pushes-and-pulls.forces-and-balance]
+prerequisites: [physics.pushes-and-pulls.forces-and-balance, physics.pushes-and-pulls.force-mass-acceleration, physics.energy.work-and-power, physics.energy.kinds-and-changes]
 sims: [levers]
 sources:
   - { title: "OpenStax College Physics 2e, 9.5 Simple Machines", url: "https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,21 @@ estimatedMinutes: 30
 > - find the pivot, load, and effort in a lever
 > - use force × distance from the pivot to balance one
 > - explain what you give up when a machine saves you force
+
+## From earlier lessons
+
+- From [Pushes, pulls and balance](../02-pushes-and-pulls/01-forces-and-balance.md), unit 3: forces that balance leave the motion as it was.
+- From [Force, mass and acceleration](../02-pushes-and-pulls/03-force-mass-acceleration.md), unit 3: on Earth, weight = mass × 9.8, in newtons.
+- From [Work and power](./04-work-and-power.md), unit 6: work is force × distance, and a ramp lowers the force by making the distance longer.
+- From [Energy changing form](./01-kinds-and-changes.md), unit 6: energy is never used up; it moves or changes form.
+
+What does a 30 kg child weigh in newtons?
+
+<details><summary>Answer</summary>
+
+294 N.
+
+</details>
 
 ## Start here
 
@@ -83,6 +98,17 @@ A 20 kg child sits 1.5 m from the middle of a seesaw. Where should a 30 kg child
 <details><summary>Answer</summary>
 
 $20 \times 1.5 = 30$, so $30d = 30$ and $d = 1$ m on the other side. The heavier child sits closer.
+
+</details>
+
+## Say why
+
+Why can a small push far from the pivot balance a big load close to it? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The far end moves farther than the near end.
+- The same work spread over more distance needs less force.
 
 </details>
 

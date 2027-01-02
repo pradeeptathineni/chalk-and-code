@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: the-machine
-prerequisites: [logic-and-circuits.the-machine.fetch]
+prerequisites: [logic-and-circuits.the-machine.fetch, logic-and-circuits.memory.sixteen-bytes, logic-and-circuits.counting-in-binary.hexadecimal, logic-and-circuits.keeping-time.register]
 sims: [the-machine]
 sources:
   - { title: "Wikipedia, Opcode", url: "https://en.wikipedia.org/wiki/Opcode", license: "CC-BY-SA-4.0", use: reference }
@@ -21,6 +21,21 @@ estimatedMinutes: 15
 > - read any byte as an instruction with the table of codes
 > - write an instruction as a byte
 > - explain what makes a byte an instruction and not a number
+
+## From earlier lessons
+
+- From [Fetch: how a computer finds its next instruction](./01-fetch.md), unit 13: a computer keeps its place with a counter.
+- From [Memory: sixteen bytes and an address](../11-memory/01-sixteen-bytes-and-an-address.md), unit 11: the address says where, and the byte is what is there.
+- From [Hexadecimal: four bits in one digit](../04-counting-in-binary/04-hexadecimal.md), unit 4: split the bits into fours, and write one digit for each four.
+- From [The register: holding a byte](../10-keeping-time/03-the-register.md), unit 10: a register holds one byte.
+
+What is binary 0010 1110 in hex?
+
+<details><summary>Answer</summary>
+
+2E.
+
+</details>
 
 ## Start here
 
@@ -130,6 +145,17 @@ Decode 1000 0101, then write LOAD 9 as a byte.
 3. 5, because 0101 is 4 + 1.
 4. JUMPZ 5: carry on from address 5 if the zero flag is 1.
 5. LOAD is 0001, and 9 is 1001, so LOAD 9 is 0001 1001.
+
+</details>
+
+## Say why
+
+Why is the same byte a number in one place and an instruction in another? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Memory holds only bits.
+- A byte is an instruction only when it is fetched and split into action and address.
 
 </details>
 

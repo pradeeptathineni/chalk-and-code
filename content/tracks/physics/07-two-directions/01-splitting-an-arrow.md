@@ -6,7 +6,7 @@ level: 2
 tags: [physics, vectors, components, sine, cosine, trigonometry]
 track: physics
 unit: two-directions
-prerequisites: [physics.pushes-and-pulls.forces-and-balance, physics.motion.how-fast]
+prerequisites: [physics.pushes-and-pulls.forces-and-balance, physics.motion.how-fast, math.geometry.pythagorean-theorem]
 sims: [arrow-parts]
 sources: []
 audience: ["grades 7–8 and up"]
@@ -18,6 +18,20 @@ estimatedMinutes: 40
 > - split an arrow into its across part and its up part
 > - say what sine and cosine are, and find them for any angle
 > - build an arrow back from its parts, and add two arrows
+
+## From earlier lessons
+
+- From [Pushes, pulls and balance](../02-pushes-and-pulls/01-forces-and-balance.md), unit 3: a force can be drawn as an arrow that shows how hard and which way.
+- From [How fast? Speed, velocity and the slope of a position graph](../01-motion/02-how-fast.md), unit 2: velocity says how fast and which way.
+- From [The Pythagorean theorem](../../math/07-geometry/04-pythagorean-theorem.md), unit 9 of Math: in a right triangle, the squares on the two short sides add up to the square on the long side.
+
+The two short sides of a right triangle are 3 and 4. How long is the long side?
+
+<details><summary>Answer</summary>
+
+5.
+
+</details>
 
 ## Start here
 
@@ -112,6 +126,17 @@ You pull a sled with a rope that slants 20° above the ground. Your pull is 50 N
 <details><summary>Answer</summary>
 
 Along the ground: $50 \times 0.940 = 47$ N. Upward: $50 \times 0.342 = 17.1$ N. Only the 47 N drags the sled forward. The rest lifts it a little.
+
+</details>
+
+## Say why
+
+Why don't an arrow's across part and up part add up to its length? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The two parts meet at a right angle, and the arrow is the long side.
+- So their squares add up to the arrow's square.
 
 </details>
 

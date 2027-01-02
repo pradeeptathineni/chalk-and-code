@@ -6,7 +6,7 @@ level: 2
 tags: [heat, temperature, specific-heat, measurement]
 track: invisible-world
 unit: heat-and-atoms
-prerequisites: [invisible-world.heat-and-atoms.temperature-and-heat]
+prerequisites: [invisible-world.heat-and-atoms.temperature-and-heat, physics.energy.kinds-and-changes, math.decimals-and-percents.multiplying-and-dividing-decimals]
 sims: [heat-flow]
 sources:
   - { title: "OpenStax College Physics 2e, 14.2 Temperature Change and Heat Capacity", url: "https://openstax.org/books/college-physics-2e/pages/14-2-temperature-change-and-heat-capacity", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 25
 > - say how the heat needed grows with mass and with temperature rise
 > - work out the heat needed to warm something, from a table of materials
 > - plan a fair test that changes one thing at a time
+
+## From earlier lessons
+
+- From [Hot and cold: what temperature really is](./02-temperature-and-heat.md), unit 3: temperature tells how fast the particles are jiggling on average.
+- From [Energy changing form](../../physics/03-energy/01-kinds-and-changes.md), unit 6 of Physics: energy is measured in joules.
+- From [Multiplying and dividing decimals](../../math/03-decimals-and-percents/04-multiplying-and-dividing-decimals.md), unit 4 of Math: estimate first, so you know where the point goes.
+
+What is 0.5 × 4 × 10?
+
+<details><summary>Answer</summary>
+
+20.
+
+</details>
 
 ## Start here
 
@@ -97,6 +111,17 @@ A 3 kg block of aluminum warms from 15 °C to 25 °C.
 <details><summary>Answer</summary>
 
 The rise is 10 °C. The heat is $3 \times 900 \times 10 = 27{,}000$ J, or 27 kJ.
+
+</details>
+
+## Say why
+
+Why do two liters of water need twice the heat of one for the same rise? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- There are twice as many particles.
+- Each needs the same extra energy to speed up as much.
 
 </details>
 

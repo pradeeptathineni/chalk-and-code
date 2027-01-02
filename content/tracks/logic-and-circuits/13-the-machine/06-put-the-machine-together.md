@@ -6,7 +6,7 @@ level: 4
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: the-machine
-prerequisites: [logic-and-circuits.the-machine.build-the-control-unit]
+prerequisites: [logic-and-circuits.the-machine.build-the-control-unit, logic-and-circuits.keeping-time.register, logic-and-circuits.choosing.alu, logic-and-circuits.the-machine.jumps-and-flags]
 sims: [the-machine]
 sources:
   - { title: "Wikipedia, Computer architecture", url: "https://en.wikipedia.org/wiki/Computer_architecture", license: "CC-BY-SA-4.0", use: reference }
@@ -21,6 +21,21 @@ estimatedMinutes: 35
 > - connect every part and run each control line to the pin it belongs on
 > - predict what goes wrong when a part, a connection or one wire is missing
 > - work back from what a broken machine does to the piece at fault
+
+## From earlier lessons
+
+- From [Build the control unit](./05-build-the-control-unit.md), unit 13: the control unit is a counter, a decoder, and a table.
+- From [The register: holding a byte](../10-keeping-time/03-the-register.md), unit 10: a register holds its byte until a tick finds its in signal on.
+- From [The ALU: one part that adds, subtracts and reports](../09-choosing/03-the-alu.md), unit 9: the ALU is always answering, and a control wire chooses the question.
+- From [Jumps and flags](./04-jumps-and-flags.md), unit 13: a flag decides whether a jump happens.
+
+What carries bytes between the parts?
+
+<details><summary>Answer</summary>
+
+The bus.
+
+</details>
 
 ## Start here
 
@@ -128,6 +143,17 @@ Another machine is complete, but its builder put a register in the program count
 3. 0.
 4. LOAD 12. A is filled with 38 over and over.
 5. OUT, at address 2. It never gets past address 0, so it never reaches HALT either, which is why it does not stop.
+
+</details>
+
+## Say why
+
+Why does one missing control wire break just one thing? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each line gives one order.
+- Without it only that order never arrives.
 
 </details>
 

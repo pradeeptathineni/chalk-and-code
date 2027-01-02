@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: choosing
-prerequisites: [logic-and-circuits.choosing.multiplexer]
+prerequisites: [logic-and-circuits.choosing.multiplexer, logic-and-circuits.counting-in-binary.converting-numbers, logic-and-circuits.logic-gates.a-circuit-from-any-table, logic-and-circuits.logic-gates.and-or-not]
 sims: [logic-parts]
 sources:
   - { title: "Wikipedia, Binary decoder", url: "https://en.wikipedia.org/wiki/Binary_decoder", license: "CC-BY-SA-4.0", use: reference }
@@ -19,6 +19,21 @@ estimatedMinutes: 15
 > - say what a decoder does with the number it is given
 > - say which line is on for any four input bits
 > - write the AND gate that makes any one output line
+
+## From earlier lessons
+
+- From [The multiplexer: picking one input](./01-the-multiplexer.md), unit 9: a multiplexer chooses and never changes what it chooses.
+- From [Converting numbers](../04-counting-in-binary/02-converting-numbers.md), unit 4: each place is worth twice the one to its right.
+- From [A circuit from any table](../02-logic-gates/04-a-circuit-from-any-table.md), unit 2: one AND picks out one row.
+- From [AND, OR, and NOT gates](../02-logic-gates/01-and-or-not.md), unit 2: AND needs every input, and NOT flips.
+
+What number is binary 10?
+
+<details><summary>Answer</summary>
+
+2.
+
+</details>
 
 ## Start here
 
@@ -106,6 +121,17 @@ The input bits are 0110.
 3. The 4s bit and the 2s bit.
 4. The 8s bit and the 1s bit.
 5. Line 7. The input is then 0111.
+
+</details>
+
+## Say why
+
+Why is exactly one line of a decoder on? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each line has an AND that fits one pattern only.
+- The input is one pattern at a time.
 
 </details>
 

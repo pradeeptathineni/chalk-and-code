@@ -6,7 +6,7 @@ level: 2
 tags: [waves, reflection, echo, refraction]
 track: invisible-world
 unit: waves
-prerequisites: [invisible-world.waves.waves-meet-and-bounce]
+prerequisites: [invisible-world.waves.waves-meet-and-bounce, invisible-world.waves.measuring-waves]
 sims: [wave-machine]
 sources:
   - { title: "OpenStax College Physics 2e, chapter 16 (Oscillatory Motion and Waves)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 20
 > - explain what an echo is
 > - use an echo's time to work out how far away a wall is
 > - say which way up a pulse comes back from the end of a rope
+
+## From earlier lessons
+
+- From [Waves meet: adding up and canceling out](./03-waves-meet-and-bounce.md), unit 11: waves add where they overlap, then carry on.
+- From [Measuring waves: amplitude, wavelength, frequency and speed](./02-measuring-waves.md), unit 11: how fast a wave goes is set by what it travels in.
+
+A crest and an equal trough meet. What is the rope like at that spot and moment?
+
+<details><summary>Answer</summary>
+
+Flat.
+
+</details>
 
 ## Start here
 
@@ -81,6 +94,17 @@ A boat sends a click straight down. The echo returns after 2 seconds. Sound trav
 <details><summary>Answer</summary>
 
 3000 m traveled, so the water is $3000 \div 2 = 1500$ m deep.
+
+</details>
+
+## Say why
+
+Why does a wave come back upside down from a fixed end? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The end cannot move.
+- The returning wave must cancel the arriving one there, so it is the other way up.
 
 </details>
 

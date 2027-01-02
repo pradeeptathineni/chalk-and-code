@@ -6,7 +6,7 @@ level: 3
 tags: [robots, python, engineering, states]
 track: robots
 unit: rescue-run
-prerequisites: [robots.rescue-run.design-it, robots.behaviors.which-behavior-wins, robots.robots-eye.find-a-color]
+prerequisites: [robots.rescue-run.design-it, robots.behaviors.which-behavior-wins, robots.robots-eye.find-a-color, robots.behaviors.safe-stops]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 60
 > - split a long job into stages, each with one task and one way out
 > - hold a place for an unwritten stage so the rest can be tested
 > - add one rule at a time and say, from a test, what that rule fixed
+
+## From earlier lessons
+
+- From [Design it](./01-design-it.md), unit 11: write down what must be true before you choose a design.
+- From [Which behavior wins](../10-behaviors/02-which-behavior-wins.md), unit 10: the order of the rules is the design.
+- From [Find a color](../05-the-robots-eye/03-find-a-color.md), unit 5: count the matching pixels to learn if it is there, and average their x to learn where.
+- From [Safe stops](../10-behaviors/03-safe-stops.md), unit 10: every waiting loop needs another way to end.
+
+The pixel count is 0. Is the color in view?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
 
 ## Start here
 
@@ -188,6 +203,17 @@ The test cannot show: ____
 <details><summary>Answer</summary>
 
 Each stub is `stop()` then `break`. The test can show that `load` does its task and hands over to `drive`. It cannot show anything about driving or unloading, because those are not written.
+
+</details>
+
+## Say why
+
+Why add only one piece before testing? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A new failure then belongs to that piece.
+- You can also see what it fixed.
 
 </details>
 

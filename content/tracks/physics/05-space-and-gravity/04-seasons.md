@@ -6,7 +6,7 @@ level: 2
 tags: [physics, space, seasons]
 track: physics
 unit: space-and-gravity
-prerequisites: [physics.space-and-gravity.orbits]
+prerequisites: [physics.space-and-gravity.orbits, math.fractions.what-a-fraction-is]
 sims: []
 sources:
   - { title: "NASA Space Place, What Causes the Seasons?", url: "https://spaceplace.nasa.gov/seasons/en/", license: "public-domain", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 30
 > - explain seasons using Earth's tilt
 > - say why low sunlight warms less
 > - say why July is winter in some places
+
+## From earlier lessons
+
+- From [Orbits: falling and missing](./02-orbits.md), unit 8: Earth goes round the Sun once a year.
+- From [What a fraction is](../../math/02-fractions/01-what-a-fraction-is.md), unit 3 of Math: one amount shared into more equal parts gives each part less.
+
+The same light is spread over twice the ground. How much does each part get?
+
+<details><summary>Answer</summary>
+
+Half as much.
+
+</details>
 
 ## Start here
 
@@ -79,6 +92,17 @@ At another slant the patch covers 15 squares.
 <details><summary>Answer</summary>
 
 1.5 times the area, so each square gets two thirds as much.
+
+</details>
+
+## Say why
+
+Why does tilt, and not distance, make summer warm? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The half tilted toward the Sun gets steeper light, packed into less ground.
+- It also gets longer days.
 
 </details>
 

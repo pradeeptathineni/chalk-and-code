@@ -21,6 +21,18 @@ estimatedMinutes: 25
 > - read a field-line picture: where the field is strong, and which way it points
 > - explain why a compass points north
 
+## From earlier lessons
+
+- From [Forces at a distance: gravity, magnetism and static](./01-forces-at-a-distance.md), unit 1: some pushes and pulls work without touching, and they get weaker with distance.
+
+Does a magnet have to touch a paper clip to pull it?
+
+<details><summary>Answer</summary>
+
+No. It pulls across a gap, more weakly farther away.
+
+</details>
+
 ## Start here
 
 First, one from daily life. You want a paper note to stay on the fridge door. What little thing do people often hold it there with?
@@ -79,6 +91,17 @@ Two magnets lie end to end: **N–S** then **N–S**.
 <details><summary>Answer</summary>
 
 The facing ends are S (first magnet) and N (second). Unlike poles attract, so they pull together. The "Two magnets" setup in the sim attracts too, but there the first magnet's N faces the second one's S.
+
+</details>
+
+## Say why
+
+Why does a compass needle point north? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The needle is a small magnet.
+- It lines up with whatever field it sits in, and with nothing closer that is Earth's.
 
 </details>
 

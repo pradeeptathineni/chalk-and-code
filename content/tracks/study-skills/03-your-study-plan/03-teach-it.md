@@ -6,7 +6,7 @@ level: 3
 tags: [study-skills, teaching, project]
 track: study-skills
 unit: your-study-plan
-prerequisites: [study-skills.your-study-plan.plan-the-two-weeks, study-skills.learning-that-sticks.explain-it-to-yourself]
+prerequisites: [study-skills.your-study-plan.plan-the-two-weeks, study-skills.learning-that-sticks.explain-it-to-yourself, study-skills.learning-that-sticks.test-yourself]
 sims: [week-planner]
 sources:
   - { title: "Fiorella and Mayer (2013), The relative benefits of learning by teaching and teaching expectancy, Contemporary Educational Psychology", url: "https://doi.org/10.1016/j.cedpsych.2013.06.001", license: "all rights reserved", use: reference }
@@ -21,6 +21,20 @@ estimatedMinutes: 40
 > - say your hard thing in one plain sentence
 > - prepare an example, the common wrong idea, and three questions for your learner
 > - teach without notes, and turn what you couldn't explain into a study list
+
+## From earlier lessons
+
+- From [Plan the two weeks](./02-plan-the-two-weeks.md), unit 3: give every day a job, and bring every piece back.
+- From [Explain it to yourself](../01-learning-that-sticks/07-explain-it-to-yourself.md), unit 1: if you can say why, you're starting to understand it.
+- From [Test yourself, don't reread](../01-learning-that-sticks/01-test-yourself.md), unit 1: recall from memory, then check.
+
+What should you do with a piece you learned last week?
+
+<details><summary>Answer</summary>
+
+Bring it back from memory.
+
+</details>
 
 ## Start here
 
@@ -110,6 +124,17 @@ Someone is teaching "why we have seasons".
 <details><summary>Answer</summary>
 
 Many answers work. An example: "Tilt a flashlight at a table. Straight down, the light is a small bright circle. Tilted, it spreads out and is dimmer." The wrong idea: "Summer is when Earth is closest to the Sun. It can't be, because the north and south have summer at opposite times." A question: "Why is it winter in Australia when it's summer in Canada?"
+
+</details>
+
+## Say why
+
+Why does teaching without notes show what to study next? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- You have to recall it and put it in order.
+- Where you stall is what you don't yet know.
 
 </details>
 

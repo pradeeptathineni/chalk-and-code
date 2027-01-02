@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electromagnetism, resonance, radio, frequency]
 track: invisible-world
 unit: waves
-prerequisites: [invisible-world.waves.a-circuit-that-rings]
+prerequisites: [invisible-world.waves.a-circuit-that-rings, invisible-world.magnets-and-electricity.alternating-current, electricity.voltage-current-resistance.power-and-energy]
 sims: [tuning]
 sources:
   - { title: "OpenStax College Physics 2e, 23.12 RLC Series AC Circuits", url: "https://openstax.org/books/college-physics-2e/pages/23-12-rlc-series-ac-circuits", license: "CC-BY-4.0", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 30
 > - explain why a ringing circuit builds up a signal at one frequency and ignores the rest
 > - tune a circuit to a chosen frequency by changing its capacitor
 > - say what makes tuning sharp or broad, and why that matters
+
+## From earlier lessons
+
+- From [A circuit that rings](./04-a-circuit-that-rings.md), unit 11: a coil and a capacitor together ring at their own frequency.
+- From [Alternating current: back and forth](../02-magnets-and-electricity/06-alternating-current.md), unit 7: AC swings both ways at a set frequency.
+- From [Power: how fast energy is used](../../electricity/04-voltage-current-resistance/04-power-and-energy.md), unit 5: resistance turns electrical energy into heat.
+
+Do bigger parts make a circuit ring faster or slower?
+
+<details><summary>Answer</summary>
+
+Slower.
+
+</details>
 
 ## Start here
 
@@ -99,6 +113,17 @@ A circuit is tuned to 900 kHz with a 100 pF capacitor. You want 300 kHz, a third
 1. 3.
 2. 3 × 3 = 9.
 3. 100 × 9 = 900 pF.
+
+</details>
+
+## Say why
+
+Why does one station build up while the others don't? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Pushes in step with the circuit's own ringing add each time.
+- Pushes at other rates get out of step and cancel.
 
 </details>
 

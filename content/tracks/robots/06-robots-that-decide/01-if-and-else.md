@@ -6,7 +6,7 @@ level: 2
 tags: [robots, python, decisions]
 track: robots
 unit: decide
-prerequisites: [robots.sensing-the-world.stop-before-the-wall]
+prerequisites: [robots.sensing-the-world.stop-before-the-wall, coding.from-blocks-to-python.if, coding.decisions-and-variables.if-and-else]
 sims: [robot-yard]
 sources:
   - { title: "Python tutorial, control flow", url: "https://docs.python.org/3/tutorial/controlflow.html", license: "PSF-2.0", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 30
 > - write `if`, `elif` and `else` chains
 > - combine tests with `and` and `or`
 > - order conditions from most specific to least
+
+## From earlier lessons
+
+- From [Stop before the wall](../04-sensing-the-world/02-stop-before-the-wall.md), unit 4: getIR gives 0 when something is close.
+- From [Decisions in Python](../../coding/05-from-blocks-to-python/03-if.md), unit 5 of Coding: Python runs the first branch that is true and skips the rest.
+- From [If and else](../../coding/04-decisions-and-variables/01-if-and-else.md), unit 4 of Coding: an if checks once, when the program reaches it.
+
+In an if and else, how many branches run?
+
+<details><summary>Answer</summary>
+
+One.
+
+</details>
 
 ## Start here
 
@@ -103,6 +117,17 @@ left 1, right 0:  ____
 <details><summary>Answer</summary>
 
 `else` (drive forward). The first branch (back up and turn). The `right == 0` branch (turn left).
+
+</details>
+
+## Say why
+
+Why put the narrower case first? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Only the first true branch runs.
+- A wider test above it would catch its values, so it could never be reached.
 
 </details>
 

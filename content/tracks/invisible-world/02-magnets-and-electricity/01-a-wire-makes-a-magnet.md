@@ -6,7 +6,7 @@ level: 1
 tags: [electromagnetism, current, compass]
 track: invisible-world
 unit: magnets-and-electricity
-prerequisites: [invisible-world.pushes-without-touching.magnets]
+prerequisites: [invisible-world.pushes-without-touching.magnets, electricity.what-is-electricity.current]
 sims: [electromagnet]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 22 (Magnetism) and 23 (Electromagnetic Induction)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 25
 > - describe the experiment that showed electricity and magnetism are linked
 > - explain what happens to a compass near a wire carrying current
 > - predict what happens when the current is reversed or switched off
+
+## From earlier lessons
+
+- From [Magnets and their fields: poles, compasses and the Earth](../01-pushes-without-touching/02-magnets.md), unit 1: a compass is a small magnet that lines up with the field it sits in.
+- From [Current: charge on the move](../../electricity/01-what-is-electricity/02-current.md), unit 2: current is charge passing each second.
+
+What does a compass needle do near a bar magnet?
+
+<details><summary>Answer</summary>
+
+It turns to line up with the magnet's field.
+
+</details>
 
 ## Start here
 
@@ -78,6 +91,17 @@ You reverse the battery, so the coil's north pole is now on the left.
 <details><summary>Answer</summary>
 
 The right-hand end is now the south pole. A compass's north end is attracted to a south pole, so the compass now swings to point towards the coil, the other way from before.
+
+</details>
+
+## Say why
+
+Why does the compass swing back when you switch the current off? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The moving charge makes the wire's field.
+- With no current that field is gone, and Earth's is what remains.
 
 </details>
 

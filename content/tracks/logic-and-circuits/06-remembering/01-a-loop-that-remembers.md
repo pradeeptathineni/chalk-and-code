@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: remembering
-prerequisites: [logic-and-circuits.a-machine-that-adds.four-bit-adder]
+prerequisites: [logic-and-circuits.a-machine-that-adds.four-bit-adder, logic-and-circuits.logic-gates.and-or-not, logic-and-circuits.true-or-false.and-or-not-in-words]
 sims: [latch-lab]
 sources:
   - { title: "Wikipedia, Sequential logic (circuits whose output depends on past inputs)", url: "https://en.wikipedia.org/wiki/Sequential_logic", license: "CC-BY-SA-4.0", use: reference }
@@ -21,6 +21,20 @@ estimatedMinutes: 40
 > - show that a ring of two NOT gates has exactly two steady states
 > - explain why the same inputs can give different outputs once a circuit has a memory
 > - predict what a gate with its output fed back does over a run of inputs
+
+## From earlier lessons
+
+- From [Adding four bits: a row of full adders](../05-a-machine-that-adds/03-adding-four-bits.md), unit 5: each column waits for the carry from its right.
+- From [AND, OR, and NOT gates](../02-logic-gates/01-and-or-not.md), unit 2: OR needs at least one input, and NOT flips.
+- From [AND, OR, and NOT in words](../01-true-or-false/02-and-or-not-in-words.md), unit 1: OR needs at least one.
+
+What is the output of an OR gate with one input already 1?
+
+<details><summary>Answer</summary>
+
+1, whatever the other is.
+
+</details>
 
 ## Start here
 
@@ -126,6 +140,17 @@ Now use an AND gate with its output fed back. The rule is Q(new) = A AND Q(old).
 <details><summary>Answer</summary>
 
 Q is 1, 1, 0, 0, 0. In step 4, 1 AND 0 = 0, so Q stays at 0 once it has dropped. The OR version remembers that A was ever 1 and the AND version remembers that A was ever 0. Each can change in one direction only.
+
+</details>
+
+## Say why
+
+Why can a circuit with a loop remember? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- An output is fed back as an input.
+- The gate then uses its own last answer.
 
 </details>
 

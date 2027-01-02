@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, algorithms, sorting]
 track: coding
 unit: keeping-and-finding-data
-prerequisites: [coding.keeping-and-finding-data.searching]
+prerequisites: [coding.keeping-and-finding-data.searching, coding.lists-and-text.walking-through-a-list, coding.functions-and-tools.inputs-and-outputs, coding.lists-and-text.lists]
 sims: [code-pad]
 sources:
   - { title: "Python documentation, Sorting Techniques", url: "https://docs.python.org/3/howto/sorting.html", license: "PSF-2.0", use: reference }
@@ -18,6 +18,21 @@ defaultView: learn
 > - sort a list by hand, by finding the smallest item again and again
 > - use `sorted` and `.sort()`, and say how they differ
 > - sort by any rule with `key=`, and from largest to smallest with `reverse=True`
+
+## From earlier lessons
+
+- From [Searching: one by one, or by halves](./03-searching.md), unit 9: halving works only when the items are in order.
+- From [Walking through a list](../08-lists-and-text/02-walking-through-a-list.md), unit 8: start a best-so-far with the first item.
+- From [Inputs and outputs](../06-functions-and-your-own-tools/02-inputs-and-outputs.md), unit 6: `return` hands a value back to the program.
+- From [Lists: many values, one name](../08-lists-and-text/01-lists.md), unit 8: a list can be changed in place.
+
+Can you search [5, 2, 9] by halves as it stands?
+
+<details><summary>Answer</summary>
+
+No. It isn't in order.
+
+</details>
 
 ## Start here
 
@@ -189,6 +204,17 @@ Christina
 ```
 
 `Alexander` and `Christina` both have nine letters, so they keep their starting order.
+
+</details>
+
+## Say why
+
+Why does sorting by hand slow down so much as the list grows? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each round looks through what is left again.
+- Twice the items means about four times the looks.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: keeping-time
-prerequisites: [logic-and-circuits.keeping-time.counter, logic-and-circuits.choosing.build-the-choosing-parts]
+prerequisites: [logic-and-circuits.keeping-time.counter, logic-and-circuits.choosing.build-the-choosing-parts, logic-and-circuits.remembering.sr-latch, logic-and-circuits.taking-away.subtracting-with-an-adder]
 sims: [gate-bench]
 sources:
   - { title: "Wikipedia, Flip-flop (electronics)", url: "https://en.wikipedia.org/wiki/Flip-flop_(electronics)", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 30
 > - build a D latch from an SR latch and three gates
 > - build a flip-flop from two latches, a register bit from a flip-flop, and a two-bit counter from two flip-flops
 > - say why a part that remembers has to be tested in order, one change at a time
+
+## From earlier lessons
+
+- From [The counter: a register that counts](./04-the-counter.md), unit 10: a counter counts by itself and jumps when it is given a number.
+- From [Build it: a multiplexer, a decoder and one bit of the ALU](../09-choosing/04-build-the-choosing-parts.md), unit 9: a part is built when every input has been tried.
+- From [The SR latch](../06-remembering/02-the-sr-latch.md), unit 6: with S and R both 0, the latch holds its bit.
+- From [Subtracting with an adder](../08-taking-away/02-subtracting-with-an-adder.md), unit 8: XOR with a control wire flips a bit on command.
+
+What does a register do on a tick with its in signal off?
+
+<details><summary>Answer</summary>
+
+It keeps its byte.
+
+</details>
 
 ## Start here
 
@@ -116,6 +131,17 @@ A counter on the bench has Ones wired right. Twos' flip-flop takes its D from th
 3. 11. It should read 01.
 4. Look 1.
 5. The XOR gate, whose pins come from Twos and Ones.
+
+</details>
+
+## Say why
+
+Why must a remembering part be tested in order, step by step? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Its output depends on what came before.
+- The same inputs can give different results after a different past.
 
 </details>
 

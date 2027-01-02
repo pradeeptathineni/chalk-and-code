@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electromagnetism, waves, radio, antenna, ground]
 track: invisible-world
 unit: waves
-prerequisites: [invisible-world.waves.shake-a-charge, electricity.fields-and-voltage.capacitors]
+prerequisites: [invisible-world.waves.shake-a-charge, electricity.fields-and-voltage.capacitors, electricity.fields-and-voltage.voltage-as-height, electricity.making-a-circuit.a-complete-loop]
 sims: [antenna-wire]
 sources:
   - { title: "OpenStax College Physics 2e, 24.2 Production of Electromagnetic Waves", url: "https://openstax.org/books/college-physics-2e/pages/24-2-production-of-electromagnetic-waves", license: "CC-BY-4.0", use: reference }
@@ -19,6 +19,21 @@ estimatedMinutes: 30
 > - explain what a radio wave does to a wire
 > - work out the voltage a wave gives a short upright wire
 > - say why an antenna needs a ground, and what happens without one
+
+## From earlier lessons
+
+- From [Shake a charge, make a wave](./06-shake-a-charge.md), unit 11: a wave shakes the charges it reaches.
+- From [Capacitors: holding charge apart](../../electricity/08-fields-and-voltage/04-capacitors.md), unit 6: two conductors with a gap between them are a capacitor.
+- From [Voltage as height](../../electricity/08-fields-and-voltage/03-voltage-as-height.md), unit 6: charge only moves when there is a difference in voltage.
+- From [A complete loop](../../electricity/02-making-a-circuit/01-a-complete-loop.md), unit 3: current needs a complete path.
+
+Does a wire with both ends at the same voltage carry current?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
 
 ## Start here
 
@@ -105,6 +120,17 @@ A walkie-talkie uses 150 MHz, which is 150,000,000 Hz. How long is a quarter-wav
 1. 300,000,000 ÷ 150,000,000 = 2 m.
 2. 0.5 m.
 3. 50 cm.
+
+</details>
+
+## Say why
+
+Why does a radio's antenna need a connection to ground? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The wave pushes charge along the wire.
+- A current flows only if the charge has somewhere to go and come from.
 
 </details>
 

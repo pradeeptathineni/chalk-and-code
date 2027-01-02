@@ -6,7 +6,7 @@ level: 2
 tags: [security, encryption]
 track: security
 unit: underneath
-prerequisites: []
+prerequisites: [security.how-attacks-work.guessing-and-reuse, math.powers-and-roots.exponents]
 sims: [code-wheel]
 sources:
   - { title: "Wikipedia, Caesar cipher", url: "https://en.wikipedia.org/wiki/Caesar_cipher", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 35
 > - use the words plaintext, ciphertext and key
 > - encrypt and decrypt with a shift code
 > - explain why a small number of keys is weak
+
+## From earlier lessons
+
+- From [Guessing and reuse: how passwords fall](../01-how-attacks-work/03-guessing-and-reuse.md), unit 1: a guesser tries choices one after another, likely ones first.
+- From [Exponents: multiplying again and again](../../math/11-powers-and-roots/01-exponents.md), unit 10 of Math: an exponent counts how many copies of the base are multiplied together.
+
+How many two digit codes are there, 00 to 99?
+
+<details><summary>Answer</summary>
+
+100.
+
+</details>
 
 ## Start here
 
@@ -117,6 +130,17 @@ Decrypt `GEJI` with key 4.
 <details><summary>Answer</summary>
 
 Backwards. G becomes C and E becomes A. J becomes F and I becomes E, so the message is `CAFE`.
+
+</details>
+
+## Say why
+
+Why can the method of a code be public? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Safety rests on the key, which stays secret.
+- With too few keys, someone can simply try them all.
 
 </details>
 

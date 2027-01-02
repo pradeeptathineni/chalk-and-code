@@ -6,7 +6,7 @@ level: 3
 tags: [ultrasound, echoes, medicine, sound, evidence]
 track: invisible-world
 unit: seeing-inside
-prerequisites: [invisible-world.sound-you-cant-hear.ultrasound]
+prerequisites: [invisible-world.sound-you-cant-hear.ultrasound, math.ratios-and-rates.unit-rates-and-speed]
 sims: [see-inside]
 sources: []
 audience: ["grades 6–10"]
@@ -19,6 +19,19 @@ estimatedMinutes: 35
 > - work out how deep a surface is from the time its echo takes
 > - say why the probe needs gel, and why bone and air leave shadows
 > - choose between a high pitch and a low one for a job
+
+## From earlier lessons
+
+- From [Too high to hear: bat sonar, dolphins and seeing inside the body](../06-sound-you-cant-hear/02-ultrasound.md), unit 1: the longer an echo takes, the further away the thing it bounced off.
+- From [Unit rates and speed](../../math/05-ratios-and-rates/02-unit-rates-and-speed.md), unit 6 of Math: find the amount for 1, then compare.
+
+Sound goes 1,500 m each second in water. How far does it go in 2 seconds?
+
+<details><summary>Answer</summary>
+
+3,000 m.
+
+</details>
 
 ## Start here
 
@@ -108,6 +121,17 @@ An echo comes back 40 µs after the pulse.
 
 1. 6.16 cm.
 2. 3.08 cm, or about 3.1 cm deep.
+
+</details>
+
+## Say why
+
+Why does a scanner halve the echo's trip to get the depth? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The pulse goes down to the surface and back.
+- The time covers the depth twice.
 
 </details>
 

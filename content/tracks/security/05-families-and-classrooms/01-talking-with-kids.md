@@ -23,6 +23,18 @@ estimatedMinutes: 25
 > - respond to a mistake without punishing honesty
 > - know where to report serious problems
 
+## From earlier lessons
+
+- From [Scams and social engineering](../01-how-attacks-work/04-scams-and-social-engineering.md), unit 1: scams push you to act fast, so pause and check.
+
+What does a scam usually try to stop you doing?
+
+<details><summary>Answer</summary>
+
+Pausing to check.
+
+</details>
+
 ## Start here
 
 First, one from daily life. You spill something and tell someone, and they shout. Next time, are you more likely or less likely to tell them?
@@ -91,6 +103,17 @@ A student says a game friend they've never met wants their address to send a pre
 <details><summary>Answer</summary>
 
 Start with "Thanks for telling me." Ask what else the person has asked for or said, without blaming. Don't share the address, keep the messages, block and report the account. If there is secrecy, pressure, pictures or talk of meeting, report it to police or the CyberTipline, and tell the school if the person may be in contact with other students.
+
+</details>
+
+## Say why
+
+Why does your first reaction matter so much? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A child who is met calmly tells you again.
+- One who is met with anger may keep the next problem to themselves.
 
 </details>
 

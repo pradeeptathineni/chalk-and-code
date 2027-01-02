@@ -19,6 +19,19 @@ estimatedMinutes: 30
 > - change minutes into hours and minutes, and back
 > - read a time on the 24-hour clock
 
+## From earlier lessons
+
+- From [Telling time: two hands, two scales](./09-telling-time.md), unit 1: the hour is the number the short hand is on or last passed.
+- From [Subtracting on paper: open a bigger piece](./08-subtracting-on-paper.md), unit 1: opening a bigger piece changes how a number is set out, not how much it is.
+
+The short hand is between 4 and 5, and the long hand is on 6. What time is it?
+
+<details><summary>Answer</summary>
+
+4:30.
+
+</details>
+
 ## Start here
 
 A show starts at 3 o'clock and ends at 5 o'clock. How long is it?
@@ -118,6 +131,17 @@ Swimming practice runs from 3:25 p.m. to 6:10 p.m. How long is it?
 <details><summary>Answer</summary>
 
 35 minutes, then 2 hours, then 10 minutes. The minutes add to 45, which is less than 60, so the answer is 2 hours 45 minutes.
+
+</details>
+
+## Say why
+
+Why can't you subtract two times the way you subtract ordinary numbers? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- An hour holds 60 minutes, not 100.
+- So when you open an hour you get 60 minutes, or you count up in hops.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electromagnetism, inductor, coil, timing]
 track: invisible-world
 unit: magnets-and-electricity
-prerequisites: [invisible-world.magnets-and-electricity.faradays-law]
+prerequisites: [invisible-world.magnets-and-electricity.faradays-law, invisible-world.magnets-and-electricity.the-field-pushes-back, electricity.fields-and-voltage.filling-and-emptying, electricity.voltage-current-resistance.ohms-law]
 sims: [coil-current]
 sources:
   - { title: "OpenStax College Physics 2e, 23.9 Inductance", url: "https://openstax.org/books/college-physics-2e/pages/23-9-inductance", license: "CC-BY-4.0", use: reference }
@@ -19,6 +19,21 @@ estimatedMinutes: 30
 > - explain why a coil pushes back when its current changes
 > - work out a time constant from an inductance and a resistance
 > - say what happens, and why, when a coil's circuit is suddenly broken
+
+## From earlier lessons
+
+- From [Faraday's law: a changing field makes a voltage](./05-faradays-law.md), unit 7: a changing field through a coil makes a voltage.
+- From [The field pushes back: a magnet falling slowly through a copper pipe](./10-the-field-pushes-back.md), unit 7: an induced current always opposes the change that made it.
+- From [Filling and emptying a capacitor](../../electricity/08-fields-and-voltage/05-filling-and-emptying.md), unit 6: resistance sets how fast a capacitor fills.
+- From [Ohm's law](../../electricity/04-voltage-current-resistance/02-ohms-law.md), unit 5: current = voltage ÷ resistance once things have settled.
+
+10 V sits across 5 ohms. What current flows?
+
+<details><summary>Answer</summary>
+
+2 A.
+
+</details>
 
 ## Start here
 
@@ -112,6 +127,17 @@ A 10 H coil is joined to a 6 V battery through a 5 Ω resistor.
 1. 6 ÷ 5 = 1.2 A.
 2. 10 ÷ 5 = 2 s.
 3. 63%: 0.63 × 1.2 = 0.76 A.
+
+</details>
+
+## Say why
+
+Why can't the current in a coil jump? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A changing current changes the coil's own field.
+- That makes a voltage against the change.
 
 </details>
 
