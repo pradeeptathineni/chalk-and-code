@@ -7,7 +7,7 @@ tags: [security, mfa]
 track: security
 unit: accounts-and-passwords
 prerequisites: [security.accounts-and-passwords.strong-passwords]
-sims: []
+sims: [sign-in-attacks]
 sources:
   - { title: "NIST SP 800-63B-4, Authentication and Authenticator Management (Sec. 3, authenticators and passwords)", url: "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/", license: "public domain (US government work)", use: reference }
   - { title: "CISA Secure Our World, Turn On MFA (archived page)", url: "https://www.cisa.gov/secure-our-world/turn-mfa", license: "public domain (US government work)", use: reference }
@@ -58,6 +58,28 @@ Some authenticator entries don't copy to a new phone. Move them and test sign-in
 **If you already gave away a code or approved a prompt:** it happens to anyone. Open the real app or site yourself, change the password, and sign out devices you don't know. If money is involved, call the bank on the number on your card. A child tells a grown-up right away.
 
 ## Play with it
+
+[![Who gets in?](../../../sims/sign-in-attacks/preview.png)](../../../sims/sign-in-attacks/index.html)
+
+Open the sim: [Who gets in?](../../../sims/sign-in-attacks/index.html)
+
+Try this:
+1. Turn on a texted code, then send the fake sign-in page. Guess first.
+2. Which protection is stopped by taking over a phone number, and which is not?
+3. Try all four attacks on a passkey.
+
+### Without a screen
+
+[![Who gets in?](../../../sims/sign-in-attacks/preview.png)](../../../sims/sign-in-attacks/index.html)
+
+Open the sim: [Who gets in?](../../../sims/sign-in-attacks/index.html)
+
+Try this:
+1. Turn on a texted code, then send the fake sign-in page. Guess first.
+2. Which protection is stopped by taking over a phone number, and which is not?
+3. Try all four attacks on a passkey.
+
+### Without a screen
 
 Act out a sign-in with three people: you, the website, and a pretender with a paper "fake page".
 

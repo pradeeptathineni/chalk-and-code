@@ -7,7 +7,7 @@ tags: [radioactivity, safety, inverse-square]
 track: invisible-world
 unit: radioactivity
 prerequisites: [invisible-world.radioactivity.living-with-radiation, math.fractions.multiplying-fractions]
-sims: []
+sims: [stand-back]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 31 (Radioactivity and Nuclear Physics) and 32 (Medical Applications of Nuclear Physics)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "US EPA, Protecting Yourself from Radiation (checked January 1, 2027)", url: "https://www.epa.gov/radiation/protecting-yourself-radiation", license: "public domain (US government work)", use: reference }
@@ -53,6 +53,28 @@ From a small source, radiation spreads out across **and** up. Twice as far away,
 **If you come across something marked as radioactive, or think you have touched one:** leave it, move away, tell an adult at home if you are a child, and contact your state radiation control office ([EPA](https://www.epa.gov/radiation/protecting-yourself-radiation), checked January 1, 2027). Finding one is nobody's fault.
 
 ## Play with it
+
+[![Time, distance, and shielding](../../../sims/stand-back/preview.png)](../../../sims/stand-back/index.html)
+
+Open the sim: [Time, distance, and shielding](../../../sims/stand-back/index.html)
+
+Try this:
+1. Drag the person from 1 m to 2 m. Before you look: half the dose?
+2. Find which shield stops alpha, beta, and gamma.
+3. A job needs 20 minutes. Keep the dose at 30 or under.
+
+### Without a screen
+
+[![Time, distance, and shielding](../../../sims/stand-back/preview.png)](../../../sims/stand-back/index.html)
+
+Open the sim: [Time, distance, and shielding](../../../sims/stand-back/index.html)
+
+Try this:
+1. Drag the person from 1 m to 2 m. Before you look: half the dose?
+2. Find which shield stops alpha, beta, and gamma.
+3. A job needs 20 minutes. Keep the dose at 30 or under.
+
+### Without a screen
 
 You can watch the distance rule with light, which spreads out the same way. You need a flashlight, a sheet of squared paper, and a ruler.
 

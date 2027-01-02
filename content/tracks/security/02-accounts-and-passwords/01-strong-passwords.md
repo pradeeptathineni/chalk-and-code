@@ -7,7 +7,7 @@ tags: [security, passwords]
 track: security
 unit: accounts-and-passwords
 prerequisites: [security.how-attacks-work.guessing-and-reuse]
-sims: []
+sims: [guess-time]
 sources:
   - { title: "NIST SP 800-63B-4, Authentication and Authenticator Management (Sec. 3, authenticators and passwords)", url: "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/", license: "public domain (US government work)", use: reference }
   - { title: "CISA Secure Our World, Use Strong Passwords (archived page)", url: "https://www.cisa.gov/secure-our-world/use-strong-passwords", license: "public domain (US government work)", use: reference }
@@ -59,6 +59,28 @@ If you can't use one yet, a paper list kept somewhere private at home is better 
 **If someone may already have a password of yours:** it happens to anyone. Open the real app or site yourself and change it, starting with email. If money is involved, call the bank on the number on your card. A child asks a grown-up to help.
 
 ## Play with it
+
+[![How long to guess it?](../../../sims/guess-time/preview.png)](../../../sims/guess-time/index.html)
+
+Open the sim: [How long to guess it?](../../../sims/guess-time/index.html)
+
+Try this:
+1. Roll four words from the 36-word list, then from the 7,776-word list. Compare the times.
+2. Which helps more here: one more word, or a bigger list?
+3. Never use a phrase the sim printed. Say why.
+
+### Without a screen
+
+[![How long to guess it?](../../../sims/guess-time/preview.png)](../../../sims/guess-time/index.html)
+
+Open the sim: [How long to guess it?](../../../sims/guess-time/index.html)
+
+Try this:
+1. Roll four words from the 36-word list, then from the 7,776-word list. Compare the times.
+2. Which helps more here: one more word, or a bigger list?
+3. Never use a phrase the sim printed. Say why.
+
+### Without a screen
 
 Roll a die to build a practice word list. Write 36 words in a 6 by 6 grid. Roll twice (row, column) to pick each word.
 

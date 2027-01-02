@@ -7,7 +7,7 @@ tags: [physics, gravity, space]
 track: physics
 unit: space-and-gravity
 prerequisites: []
-sims: []
+sims: [falling]
 sources:
   - { title: "OpenStax College Physics 2e, 6.5 Newton's Universal Law of Gravitation", url: "https://openstax.org/books/college-physics-2e/pages/6-5-newtons-universal-law-of-gravitation", license: "CC-BY-NC-SA-4.0", use: reference }
   - { title: "NASA Space Place, What Is Gravity?", url: "https://spaceplace.nasa.gov/what-is-gravity/en/", license: "public-domain", use: reference }
@@ -50,6 +50,28 @@ Without air, falling things speed up at the same rate. Near Earth's surface thei
 **Mass** is how much stuff you have. **Weight** is how hard gravity pulls it. On the Moon your mass is the same, and your weight is about one sixth.
 
 ## Play with it
+
+[![Drop two things](../../../sims/falling/preview.png)](../../../sims/falling/index.html)
+
+Open the sim: [Drop two things](../../../sims/falling/index.html)
+
+Try this:
+1. Drop the steel ball and the feather. Guess first.
+2. Take the air away and drop them again.
+3. Drop flat paper and crumpled paper. They weigh the same, so what differs?
+
+### Without a screen
+
+[![Drop two things](../../../sims/falling/preview.png)](../../../sims/falling/index.html)
+
+Open the sim: [Drop two things](../../../sims/falling/index.html)
+
+Try this:
+1. Drop the steel ball and the feather. Guess first.
+2. Take the air away and drop them again.
+3. Drop flat paper and crumpled paper. They weigh the same, so what differs?
+
+### Without a screen
 
 1. Drop two things of different weight from shoulder height, such as a coin and a set of keys. Listen for one click or two.
 2. Put a small piece of paper flat on top of a large book, with no edge sticking out. Drop the book. What does the paper do?

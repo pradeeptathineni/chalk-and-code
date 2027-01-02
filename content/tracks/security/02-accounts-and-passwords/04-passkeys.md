@@ -7,7 +7,7 @@ tags: [security, passkeys]
 track: security
 unit: accounts-and-passwords
 prerequisites: [security.accounts-and-passwords.two-factor]
-sims: []
+sims: [sign-in-attacks]
 sources:
   - { title: "NIST SP 800-63B-4, Authentication and Authenticator Management (Sec. 3, authenticators and passwords)", url: "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/", license: "public domain (US government work)", use: reference }
   - { title: "NIST SP 800-63B-4, Appendix B, Syncable Authenticators", url: "https://pages.nist.gov/800-63-4/sp800-63b/syncable/", license: "public domain (US government work)", use: reference }
@@ -64,6 +64,28 @@ Passkeys don't stop every attack. Someone who can unlock your device can use wha
 **If you already added a stranger's device or typed your password on a fake page:** it happens to anyone. Open the real site yourself, change the password, remove devices and passkeys you don't know, and check the recovery email and phone. A child tells a grown-up right away.
 
 ## Play with it
+
+[![Who gets in?](../../../sims/sign-in-attacks/preview.png)](../../../sims/sign-in-attacks/index.html)
+
+Open the sim: [Who gets in?](../../../sims/sign-in-attacks/index.html)
+
+Try this:
+1. Send the fake sign-in page at a password with an app code. What does the fake page get?
+2. Change to a passkey and send it again. Why is there nothing to hand over?
+3. In Everything, find a protection that stops all four attacks.
+
+### Without a screen
+
+[![Who gets in?](../../../sims/sign-in-attacks/preview.png)](../../../sims/sign-in-attacks/index.html)
+
+Open the sim: [Who gets in?](../../../sims/sign-in-attacks/index.html)
+
+Try this:
+1. Send the fake sign-in page at a password with an app code. What does the fake page get?
+2. Change to a passkey and send it again. Why is there nothing to hand over?
+3. In Everything, find a protection that stops all four attacks.
+
+### Without a screen
 
 Make two cards for a site: a "lock card" with a shape cut out of it (public) and the cut-out shape (private). Keep the shape hidden in your hand.
 

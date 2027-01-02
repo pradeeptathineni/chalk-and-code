@@ -35,6 +35,13 @@ Each sim is a single page with a p5.js sketch. Open one directly, or meet it ins
 | [Power meter](./power-meter/index.html) | a battery and a heater: current, power, energy over time, cost, and a ladder of everyday powers | [Power: how fast energy is used](../tracks/electricity/04-voltage-current-resistance/04-power-and-energy.md), [Energy and cost: kilowatt-hours](../tracks/electricity/04-voltage-current-resistance/04b-energy-and-cost.md) |
 | [The radio bench](./radio-bench/index.html) | a crystal radio to tune, take apart, and hear: antenna, tuned circuit, diode, earpiece | the electromagnetism course's final build |
 | [Table launch](./table-launch/index.html) | a ball off a table: timing a speed, predicting a landing, and judging the prediction against the scatter of real runs | the physics course's final build |
+| [Who gets in?](./sign-in-attacks/index.html) | send attacks at an account protected by a password, a code, or a passkey, and see which get through | security: signing in |
+| [How long to guess it?](./guess-time/index.html) | roll words into a passphrase and watch the time to guess it climb from seconds to ages | security: passwords |
+| [Fingerprints for words](./hash-bench/index.html) | tap letters and watch a toy hash and SHA-256 change, find collisions, and add salt | security: hashing |
+| [Time, distance, and shielding](./stand-back/index.html) | drag a person away from a small radioactive source, choose the time, and put a shield in the way | invisible world: radiation safety |
+| [Why the sky is blue](./sky-colour/index.html) | drag the Sun to the horizon and change the air to see which colors are scattered | invisible world: color |
+| [Up and down the powers](./power-ladder/index.html) | climb and descend the powers of a base, through zero and into fractions | math: exponents |
+| [Drop two things](./falling/index.html) | drop a ball, a feather, or paper with and without air, on three worlds | physics: falling |
 | [Pendulum](./pendulum/index.html) | a bob on a string with a stopwatch and a light gate: what sets the time of a swing, and how well a thumb can time it | physics: timing, error, and vibrations |
 | [String lab](./string-lab/index.html) | a string flicked or shaken at one end: pulses that reflect from a held or loose end, wave speed from tension, and standing waves | physics: making notes, echoes, standing waves |
 | [Ruler and vernier](./vernier/index.html) | reading a width off a millimeter ruler and off a vernier caliper, and how close each gets | [How long is it, really?](../tracks/physics/06-measuring/01-how-long.md) |

@@ -7,7 +7,7 @@ tags: [security, hashing, passwords]
 track: security
 unit: underneath
 prerequisites: []
-sims: []
+sims: [hash-bench]
 sources:
   - { title: "NIST FIPS 180-4, Secure Hash Standard", url: "https://csrc.nist.gov/pubs/fips/180-4/upd1/final", license: "public domain (US government work)", use: reference }
   - { title: "Python documentation, hashlib", url: "https://docs.python.org/3/library/hashlib.html", license: "PSF-2.0", use: reference }
@@ -68,6 +68,28 @@ Plain SHA-256 is fast, so it is not enough on its own for passwords. A hash also
 There are only so many outputs, so with one more input than outputs, two must match. A matching hash shows two copies are the same, not that a file is safe.
 
 ## Play with it
+
+[![Fingerprints for words](../../../sims/hash-bench/preview.png)](../../../sims/hash-bench/index.html)
+
+Open the sim: [Fingerprints for words](../../../sims/hash-bench/index.html)
+
+Try this:
+1. Find a word with the same toy hash as `dog`.
+2. Change one letter and count how many of SHA-256's bits move.
+3. Give two people the same password, then add salt.
+
+### Without a screen
+
+[![Fingerprints for words](../../../sims/hash-bench/preview.png)](../../../sims/hash-bench/index.html)
+
+Open the sim: [Fingerprints for words](../../../sims/hash-bench/index.html)
+
+Try this:
+1. Find a word with the same toy hash as `dog`.
+2. Change one letter and count how many of SHA-256's bits move.
+3. Give two people the same password, then add salt.
+
+### Without a screen
 
 Use the toy hash on your own made-up words.
 

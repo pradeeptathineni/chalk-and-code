@@ -7,7 +7,7 @@ tags: [color, light, scattering, sky]
 track: invisible-world
 unit: colour-and-seeing
 prerequisites: [invisible-world.colour-and-seeing.why-things-have-colour]
-sims: []
+sims: [sky-colour]
 sources:
   - { title: "NASA Space Place, Why Is the Sky Blue?", url: "https://spaceplace.nasa.gov/blue-sky/en/", license: "public domain (US government work)", use: reference }
   - { title: "OpenStax College Physics 2e, chapter 26 (Vision and Optical Instruments)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -52,6 +52,28 @@ The sky is blue far inland too, with no sea for hundreds of miles. The blue come
 And in space, with no air to scatter light, the sky is black even when the Sun is shining. Astronauts on the Moon saw a pitch-black sky in full daylight.
 
 ## Play with it
+
+[![Why the sky is blue](../../../sims/sky-colour/preview.png)](../../../sims/sky-colour/index.html)
+
+Open the sim: [Why the sky is blue](../../../sims/sky-colour/index.html)
+
+Try this:
+1. Drag the Sun down to the horizon. What happens to its color, and why?
+2. Read the bars. Which color is taken out first?
+3. Take the air away. Guess the sky's color before you do.
+
+### Without a screen
+
+[![Why the sky is blue](../../../sims/sky-colour/preview.png)](../../../sims/sky-colour/index.html)
+
+Open the sim: [Why the sky is blue](../../../sims/sky-colour/index.html)
+
+Try this:
+1. Drag the Sun down to the horizon. What happens to its color, and why?
+2. Read the bars. Which color is taken out first?
+3. Take the air away. Guess the sky's color before you do.
+
+### Without a screen
 
 You can make a small sky at the kitchen table. You need a clear glass of water, a flashlight, and a few drops of milk.
 

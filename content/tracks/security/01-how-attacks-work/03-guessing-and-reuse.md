@@ -7,7 +7,7 @@ tags: [security, passwords]
 track: security
 unit: how-attacks-work
 prerequisites: []
-sims: []
+sims: [guess-time]
 sources:
   - { title: "NIST SP 800-63B-4, Authentication and Authenticator Management (Sec. 3, authenticators and passwords)", url: "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/", license: "public domain (US government work)", use: reference }
   - { title: "CISA Secure Our World, Use Strong Passwords (archived page)", url: "https://www.cisa.gov/secure-our-world/use-strong-passwords", license: "public domain (US government work)", use: reference }
@@ -66,6 +66,28 @@ This counting only works for **random** choices. `iloveyou` is 8 letters, but it
 **If a password of yours has already leaked:** it happens to anyone. Change it on your email first, then everywhere else you used it. If money is involved, call the bank on the number on your card. A child asks a grown-up to help.
 
 ## Play with it
+
+[![How long to guess it?](../../../sims/guess-time/preview.png)](../../../sims/guess-time/index.html)
+
+Open the sim: [How long to guess it?](../../../sims/guess-time/index.html)
+
+Try this:
+1. Pick one of the phrases people choose. Where does the marker land?
+2. Change how fast the guesser can guess.
+3. In Everything, share one passphrase across five accounts. What does one leak open?
+
+### Without a screen
+
+[![How long to guess it?](../../../sims/guess-time/preview.png)](../../../sims/guess-time/index.html)
+
+Open the sim: [How long to guess it?](../../../sims/guess-time/index.html)
+
+Try this:
+1. Pick one of the phrases people choose. Where does the marker land?
+2. Change how fast the guesser can guess.
+3. In Everything, share one passphrase across five accounts. What does one leak open?
+
+### Without a screen
 
 Make a "lock" from 2 paper strips with the digits 0–9. A partner secretly picks a setting.
 
