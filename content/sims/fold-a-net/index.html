@@ -6,6 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Fold a net: nets and surface area</title>
     <link rel="stylesheet" href="../lib/sim.css" />
+  <style>
+      #own h2 { font-size: 1.05rem; margin: 14px 0 0; }
+      #own-grid { display: grid; grid-template-columns: repeat(5, 44px); gap: 2px; }
+      #own-grid button { height: 44px; padding: 0; border: 1px solid var(--chalk-dim); border-radius: 4px; background: transparent; color: var(--chalk); font: inherit; }
+      #own-grid button[aria-pressed="true"] { background: var(--chalk-blue); color: var(--board); border-color: var(--chalk-blue); }
+      #own-grid button.clash { background: var(--chalk-pink); border-color: var(--chalk-pink); }
+    </style>
   </head>
   <body>
     <main class="sim">
@@ -16,10 +23,17 @@
       <div class="readouts" id="readouts" aria-live="polite"></div>
       <div class="controls" id="controls"></div>
       <div class="buttons" id="buttons"></div>
+      <section id="own" aria-labelledby="own-title">
+        <h2 id="own-title">Make your own cube net</h2>
+        <p class="hint">Tap six squares that touch edge to edge, then see whether they fold into a closed cube.</p>
+        <div id="own-grid" role="group" aria-label="Squares"></div>
+        <p class="hint" id="own-said" role="status"></p>
+      </section>
     </main>
     <script src="../lib/p5.min.js"></script>
     <script src="../lib/sim-kit.js"></script>
     <script src="model.js"></script>
     <script src="sketch.js"></script>
+    <script src="own.js"></script>
   </body>
 </html>

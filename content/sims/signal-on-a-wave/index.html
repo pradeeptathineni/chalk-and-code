@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <meta name="darkreader-lock" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>A message on a wave</title>
     <link rel="stylesheet" href="../lib/sim.css" />
@@ -14,6 +15,7 @@
       <div class="readouts" id="readouts"></div>
       <div class="controls" id="controls"><label class="control"><span class="row"><span>Your message (up to 8 letters)</span></span><input id="msg" type="text" maxlength="8" value="HI WIFI" style="font-size:1.1rem;padding:4px 6px;border-radius:6px;border:1px solid var(--board-line);background:var(--panel);color:var(--ink)" /></label></div>
       <div class="buttons" id="buttons"></div>
+      <p class="hint" id="why" role="status"></p>
     </main>
     <script src="../lib/p5.min.js"></script>
     <script src="../lib/sim-kit.js"></script>
