@@ -63,6 +63,7 @@ const M = MODES[asked] ?? MODES.order;
 const clone = (c) => (typeof c === "string" ? c : c.cards ? { ...c, cards: c.cards.map(clone) } : { ...c });
 const copy = (p) => ({ before: [...p.before], count: p.count, inside: p.inside.map(clone), after: [...p.after], ...(p.block && { block: [...p.block] }) });
 
+let editing = false; // tapping squares places blocks and the goal
 let board = M.board, program = copy(M.program), result, shown = 0, guess = null, picked = null, timer = null;
 
 const name = (card) => (card === "B" ? M.own : typeof card === "string" ? R.NAMES[card] : card.card === "M" ? `MOVE ${card.n}` : `TURN RIGHT ${card.n}°`);
@@ -91,8 +92,9 @@ function drawGrid() {
       if (goal) says.push(board.goal.dir === undefined ? "goal" : `goal, facing ${R.FACING[board.goal.dir]}`);
       if (here) says.push(`robot facing ${R.FACING[now.dir]}`);
       if (guess && guess[0] === x && guess[1] === y) says.push("your guess");
-      const sq = el(guessing && !blocked ? "button" : "div", { className: "square" });
-      if (sq.tagName === "BUTTON") { sq.type = "button"; sq.addEventListener("click", () => { guess = [x, y]; render(); }); }
+      const start = board.start.x === x && board.start.y === y;
+      const sq = el((editing && !start) || (!editing && guessing && !blocked) ? "button" : "div", { className: "square" });
+      if (sq.tagName === "BUTTON") { sq.type = "button"; sq.addEventListener("click", () => { if (editing) paint(x, y); else { guess = [x, y]; render(); } }); sq.dataset.at = `${x},${y}`; }
       else sq.setAttribute("role", "img");
       sq.setAttribute("aria-label", says.join(", "));
       if (blocked) sq.classList.add("blocked");
@@ -113,6 +115,18 @@ function drawGrid() {
   box.append(el("span", { className: "axis" }));
   for (let x = 0; x < board.cols; x++) box.append(el("span", { className: "axis", textContent: x, ariaHidden: "true" }));
   return el("div", {}, [box, el("p", { className: "caption", textContent: "A position is (column, row). Columns count from the left and rows from the bottom, both starting at 0." })]);
+}
+
+// One tap makes an empty square blocked, the next makes it the goal, and the next empties it
+function paint(x, y) {
+  const blocked = board.blocked.filter(([bx, by]) => bx !== x || by !== y);
+  const goal = board.goal && board.goal.x === x && board.goal.y === y ? null : board.goal;
+  if (blocked.length < board.blocked.length) board = { ...board, blocked, goal: { x, y } };
+  else if (board.goal && !goal) board = { ...board, blocked, goal: null };
+  else board = { ...board, blocked: [...blocked, [x, y]], goal };
+  guess = null;
+  changed();
+  $("stage").querySelector(`[data-at="${x},${y}"]`)?.focus();
 }
 
 function drawPaper() {
@@ -223,6 +237,15 @@ function buildControls() {
   SimKit.button($("buttons"), { label: "Run", onClick: run }).id = "run";
   SimKit.button($("buttons"), { label: "Back to the start", onClick: () => { stop(); shown = 0; render(); } });
   SimKit.button($("buttons"), { label: M.nest ? "The lesson's shapes" : M.pen ? "The lesson's square" : M.target ? "Clear the cards" : "The lesson's cards", onClick: () => { program = copy(M.program); board = M.board; guess = null; picked = null; rebuildSettings(); changed(); } });
+  if (!M.pen && !M.target) {
+    const mine = SimKit.button($("buttons"), { label: "Make my own board", onClick: () => {
+      editing = !editing;
+      mine.setAttribute("aria-pressed", String(editing));
+      stop();
+      shown = 0;
+      render();
+    } });
+  }
   if (M.boards) SimKit.button($("buttons"), { label: "New board", onClick: () => { board = R.newBoard(); program = R.empty(); guess = null; picked = null; changed(); } });
 }
 
@@ -309,7 +332,8 @@ function render() {
   drawTrace();
   const total = last(), now = result.rows[shown];
   const say = $("say");
-  if (!total && M.own) say.textContent = program.block.length ? `Add a ${M.own} card to the program.` : `The ${M.own} block is empty, so each ${M.own} card does nothing. Add cards to the block.`;
+  if (editing) say.textContent = "Tap a square once to block it, again to make it the goal, and again to empty it. Press the button again when you are done.";
+  else if (!total && M.own) say.textContent = program.block.length ? `Add a ${M.own} card to the program.` : `The ${M.own} block is empty, so each ${M.own} card does nothing. Add cards to the block.`;
   else if (!total) say.textContent = M.pen ? "Zero passes: the move and the turn are skipped, so nothing is drawn." : program.inside.length ? "Zero passes: the cards inside the repeat are skipped, and there is no card after it to run." : "Add a card to start.";
   else if (shown >= total) say.textContent = verdict();
   else if (shown === 0) say.textContent = M.guess ? (guess ? `Your guess: ${at(...guess)}. Press Step to follow one card, or Run for all of them.` : "Tap the square where you think the robot will finish. Then press Step to follow one card, or Run for all of them.") : "Press Step to follow one card, or Run for all of them.";
