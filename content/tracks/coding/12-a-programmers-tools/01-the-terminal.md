@@ -6,7 +6,7 @@ level: 2
 tags: [coding, tools, terminal, files]
 track: coding
 unit: a-programmers-tools
-prerequisites: [coding.when-things-go-wrong.hunting-bugs]
+prerequisites: [coding.when-things-go-wrong.hunting-bugs, coding.when-things-go-wrong.reading-errors]
 sims: [terminal]
 sources:
   - { title: "The Open Group Base Specifications, Shell and Utilities", url: "https://pubs.opengroup.org/onlinepubs/9799919799/", license: "The Open Group, reference only", use: reference }
@@ -19,6 +19,19 @@ defaultView: learn
 > - say what a terminal is and why programmers use one
 > - move between folders and look inside them with `pwd`, `ls`, and `cd`
 > - make, read, move, rename, and delete files and folders by command
+
+## From earlier lessons
+
+- From [Hunting bugs](../10-when-things-go-wrong/03-hunting-bugs.md), unit 10: say what should happen, then look for the first place where it does not.
+- From [Errors are messages, not verdicts](../10-when-things-go-wrong/01-reading-errors.md), unit 10: read an error from the last line up.
+
+A command prints an error. Which line do you read first?
+
+<details><summary>Answer</summary>
+
+The last one.
+
+</details>
 
 ## Start here
 
@@ -143,6 +156,17 @@ math
 ~/school $ cat todo.txt
 math
 ```
+
+</details>
+
+## Say why
+
+Why does it matter which folder you are in? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Commands act from the folder you are standing in.
+- The same words in another folder touch other files.
 
 </details>
 

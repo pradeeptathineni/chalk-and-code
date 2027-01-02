@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, debugging]
 track: coding
 unit: when-things-go-wrong
-prerequisites: [coding.when-things-go-wrong.tests]
+prerequisites: [coding.when-things-go-wrong.tests, coding.functions-and-tools.step-through-it, coding.keeping-and-finding-data.searching, coding.telling-a-computer.acting-and-debugging]
 sims: [code-pad]
 sources:
   - { title: "Python Standard Library, pdb, The Python Debugger", url: "https://docs.python.org/3/library/pdb.html", license: "PSF-2.0", use: reference }
@@ -18,6 +18,21 @@ defaultView: learn
 > - find a bug that gives a wrong answer with no error message
 > - use Step and `print` to compare what you expected with what happened
 > - shrink the search by halves, and fix one thing at a time
+
+## From earlier lessons
+
+- From [Tests: prove it works](./02-tests.md), unit 10: a passing test proves only the cases it checks.
+- From [Step through it: watch a program run](../06-functions-and-your-own-tools/04-step-through-it.md), unit 6: look for the first line where a value is not what you expected.
+- From [Searching: one by one, or by halves](../09-keeping-and-finding-data/03-searching.md), unit 9: halving works only when the items are in order.
+- From [Acting out a program and debugging](../01-telling-a-computer/02-acting-and-debugging.md), unit 1: look for the first step that differs from the plan.
+
+All tests pass. Can the program still be wrong?
+
+<details><summary>Answer</summary>
+
+Yes, on a case no test checks.
+
+</details>
 
 ## Start here
 
@@ -186,6 +201,17 @@ It prints:
 ```
 
 `items[-2:]` says the same thing more briefly.
+
+</details>
+
+## Say why
+
+Why predict before you watch the program run? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A silent bug is where what you believe and what happens part.
+- You can only spot that place if you said what you believed.
 
 </details>
 

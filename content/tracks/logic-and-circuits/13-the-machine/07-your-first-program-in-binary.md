@@ -6,7 +6,7 @@ level: 4
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: the-machine
-prerequisites: [logic-and-circuits.the-machine.put-the-machine-together]
+prerequisites: [logic-and-circuits.the-machine.put-the-machine-together, logic-and-circuits.the-machine.instructions-are-numbers, logic-and-circuits.the-machine.fetch]
 sims: [the-machine]
 sources:
   - { title: "Wikipedia, Machine code", url: "https://en.wikipedia.org/wiki/Machine_code", license: "CC-BY-SA-4.0", use: reference }
@@ -21,6 +21,20 @@ estimatedMinutes: 20
 > - turn each instruction into a byte and enter it in memory
 > - say why a program starts at address 0 and ends with HALT
 > - check that a program works for numbers other than the ones on screen
+
+## From earlier lessons
+
+- From [Put the machine together](./06-put-the-machine-together.md), unit 13: a computer is parts you already know, joined by a bus and control lines.
+- From [Instructions are numbers](./02-instructions-are-numbers.md), unit 13: the left four bits say what to do, and the right four bits say where.
+- From [Fetch: how a computer finds its next instruction](./01-fetch.md), unit 13: a computer keeps its place with a counter.
+
+Where does the program counter start?
+
+<details><summary>Answer</summary>
+
+At address 0.
+
+</details>
 
 ## Start here
 
@@ -116,6 +130,17 @@ In the sim, press **Take one number from another**. The goal is to show the numb
 3. SUB 13, which is 0011 1101.
 4. 1110 0000 for OUT and 1111 0000 for HALT.
 5. 35. Enter it and press Check my program: it also tries 9 minus 9 and 200 minus 1.
+
+</details>
+
+## Say why
+
+Why must data sit apart from the instructions? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The machine runs whatever the counter reaches.
+- A number in its path would be read as an instruction.
 
 </details>
 

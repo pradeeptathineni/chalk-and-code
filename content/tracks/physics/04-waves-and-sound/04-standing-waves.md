@@ -6,7 +6,7 @@ level: 3
 tags: [physics, waves, standing waves, resonance, music]
 track: physics
 unit: waves-and-sound
-prerequisites: [physics.waves-and-sound.making-notes, physics.waves-and-sound.echoes]
+prerequisites: [physics.waves-and-sound.making-notes, physics.waves-and-sound.echoes, invisible-world.waves.measuring-waves, invisible-world.waves.waves-meet-and-bounce]
 sims: [string-lab]
 sources: []
 audience: ["grades 6–8 and up"]
@@ -18,6 +18,21 @@ estimatedMinutes: 40
 > - say why a string held at both ends swings wide only at certain rates
 > - predict those rates from the string's length and wave speed
 > - explain what a small, well-timed push does that a big, badly timed one can't
+
+## From earlier lessons
+
+- From [Making notes: strings, rulers, and bottles](./02-making-notes.md), unit 7: what vibrates sets the note: shorter, lighter, or tighter usually means higher.
+- From [Echoes: timing sound](./03-echoes.md), unit 7: a sound that meets a wall comes back.
+- From [Measuring waves: amplitude, wavelength, frequency and speed](../../invisible-world/03-waves/02-measuring-waves.md), unit 11 of Electromagnetism: when the speed stays the same, more waves each second means shorter waves.
+- From [Waves meet: adding up and canceling out](../../invisible-world/03-waves/03-waves-meet-and-bounce.md), unit 11 of Electromagnetism: waves pass through each other: they add where they overlap, then carry on.
+
+Two crests meet in the same place. What does the water do there?
+
+<details><summary>Answer</summary>
+
+It rises higher, because the two add.
+
+</details>
 
 ## Start here
 
@@ -111,6 +126,17 @@ Then find both in the simulation.
 <details><summary>Answer</summary>
 
 $f_1 = 14.1 / 12 \approx 1.18$ Hz, and $f_2 \approx 2.35$ Hz. Doubling the tension did not double the pitch: the wave speed goes with the square root of the tension.
+
+</details>
+
+## Say why
+
+Why does a string held at both ends swing wide only at certain rates? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The wave reflects from the end and meets the next push.
+- The pushes add only when a whole number of half wavelengths fits the string.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [robots, python, navigation, data]
 track: robots
 unit: measure
-prerequisites: [robots.measure.keep-a-log, robots.driving.never-quite-square]
+prerequisites: [robots.measure.keep-a-log, robots.driving.never-quite-square, math.graphs-and-functions.the-coordinate-plane, math.geometry.pythagorean-theorem]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 50
 > - keep a robot's position in two variables and update them after each move
 > - explain why small errors in turning grow into large errors in position
 > - use a landmark to correct a position the robot has lost track of
+
+## From earlier lessons
+
+- From [Keep a log](./02-keep-a-log.md), unit 7: a log keeps what happened, so you can look at all of it afterward.
+- From [Why the square never comes out square](../02-driving/03-never-quite-square.md), unit 2: code says what to ask of the motors, not what they did, so measure.
+- From [The coordinate plane](../../math/08-graphs-and-functions/01-the-coordinate-plane.md), unit 8 of Math: a point is named across first, then up.
+- From [The Pythagorean theorem](../../math/07-geometry/04-pythagorean-theorem.md), unit 9 of Math: in a right triangle, the squares on the short sides add to the square on the long side.
+
+Do the motor commands tell you where the robot really is?
+
+<details><summary>Answer</summary>
+
+No. They tell you what was asked.
+
+</details>
 
 ## Start here
 
@@ -166,6 +181,17 @@ after the third: x = ____, y = ____
 <details><summary>Answer</summary>
 
 After the first drive: 30, 0, facing east, then it turns to face north. After the second: 30, 30, then it turns to face west. After the third: 0, 30.
+
+</details>
+
+## Say why
+
+Why does a position added up from moves drift farther off over time? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Every small heading error stays in the sum.
+- The farther you drive on a wrong heading, the farther off you are.
 
 </details>
 

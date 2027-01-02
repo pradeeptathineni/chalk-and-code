@@ -6,7 +6,7 @@ level: 2
 tags: [physics, electricity, circuits]
 track: electricity
 unit: making-a-circuit
-prerequisites: [electricity.making-a-circuit.batteries-and-bulbs]
+prerequisites: [electricity.making-a-circuit.a-complete-loop, electricity.making-a-circuit.batteries-and-bulbs]
 sims: [circuit-loop, circuit-kit]
 sources:
   - { title: "Wikipedia, Switch", url: "https://en.wikipedia.org/wiki/Switch", license: "CC-BY-SA-4.0", use: reference }
@@ -22,6 +22,19 @@ estimatedMinutes: 40
 > - explain what open and closed mean
 > - find a fault by testing one thing at a time
 > - say why a short circuit is dangerous
+
+## From earlier lessons
+
+- From [A complete loop](./01-a-complete-loop.md), unit 3: no loop, no current: one gap stops it everywhere.
+- From [Batteries and bulbs](./02-batteries-and-bulbs.md), unit 3: same way, the volts add; backwards, they subtract.
+
+Two 1.5 V cells face the same way. What voltage do they give?
+
+<details><summary>Answer</summary>
+
+3 volts.
+
+</details>
 
 ## Start here
 
@@ -117,6 +130,17 @@ The bulb is dark. When you touch a spare wire across the switch's two fasteners,
 <details><summary>Answer</summary>
 
 The wire goes round the switch, so the rest of the loop must be fine, and the fault is in the switch. Perhaps the paper clip is not pressing on the second fastener. This test is safe only because the bulb stays in the loop.
+
+</details>
+
+## Say why
+
+Why does a switch work wherever you put it in a single loop? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The current flows round the whole loop at once.
+- A gap anywhere stops it everywhere.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 2
 tags: [physics, kinematics, measurement, video analysis, motion sensor, graphs, spreadsheet]
 track: physics
 unit: motion
-prerequisites: [physics.motion.speeding-up, physics.measuring.how-sure]
+prerequisites: [physics.motion.how-fast, physics.motion.speeding-up, physics.measuring.how-sure]
 sims: [frame-by-frame, sheet]
 sources: []
 audience: ["grades 6–8 and up"]
@@ -18,6 +18,20 @@ estimatedMinutes: 40
 > - turn a strobe picture or a video into a table of time and position
 > - find speed from the slope of position against time, and acceleration from the slope of speed against time
 > - explain how a motion sensor measures distance with sound, and why small marking errors make big speed errors
+
+## From earlier lessons
+
+- From [How fast? Speed, velocity and the slope of a position graph](./02-how-fast.md), unit 2: velocity is the change in position divided by the time it took, and its sign says which way.
+- From [Speeding up: acceleration and the constant-acceleration equations](./03-speeding-up.md), unit 2: acceleration is how fast velocity changes, not how fast something is going.
+- From [How sure are you?](../06-measuring/03-how-sure.md), unit 1: a measurement says how much when it also says how far off it could be.
+
+Something moves 6 cm in 2 seconds. What is its velocity?
+
+<details><summary>Answer</summary>
+
+3 cm each second, in the direction it moved.
+
+</details>
 
 ## Start here
 
@@ -111,6 +125,17 @@ A lamp flashes 5 times a second. A puck's images are at 0.10 m, 0.34 m, and 0.58
 <details><summary>Answer</summary>
 
 Each gap takes 0.2 s. Both gaps are 0.24 m, so both speeds are $0.24 \div 0.2 = 1.2$ m/s. The puck moves at a steady speed.
+
+</details>
+
+## Say why
+
+With a steady flash, what do the gaps between positions tell you? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The time between flashes is the same, so a wider gap means a higher speed.
+- A change in the gaps from one to the next means it is accelerating.
 
 </details>
 

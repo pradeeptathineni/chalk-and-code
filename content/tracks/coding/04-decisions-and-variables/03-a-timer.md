@@ -6,7 +6,7 @@ level: 2
 tags: [coding, scratch, variables, time]
 track: coding
 unit: decisions-and-variables
-prerequisites: [coding.decisions-and-variables.keeping-score]
+prerequisites: [coding.decisions-and-variables.keeping-score, coding.decisions-and-variables.if-and-else, coding.loops-and-patterns.repeat-blocks]
 sims: []
 sources:
   - { title: "Scratch Wiki, Timer", url: "https://en.scratch-wiki.info/wiki/Timer", license: "CC-BY-SA-4.0", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 30
 > - build a countdown with a variable
 > - stop a game when time runs out
 > - use `timer` to measure how long something takes
+
+## From earlier lessons
+
+- From [Keeping score](./02-keeping-score.md), unit 4: set replaces the value, and change adds to it.
+- From [If and else](./01-if-and-else.md), unit 4: a condition is a question that is true or false.
+- From [Repeat blocks](../02-loops-and-patterns/01-repeat-blocks.md), unit 2: what is inside the repeat happens on every pass.
+
+Time is 10. You "change time by -1" three times. What is it?
+
+<details><summary>Answer</summary>
+
+7.
+
+</details>
 
 ## Start here
 
@@ -100,6 +114,17 @@ Part 2:
 ```
 
 The `timer` block holds the seconds since `reset timer`. To keep the number, use `set [result] to timer` first.
+
+</details>
+
+## Say why
+
+Why can a "repeat until" loop finish a pass after its answer has turned true? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It asks its question only before a pass.
+- A pass that has started runs to the end.
 
 </details>
 

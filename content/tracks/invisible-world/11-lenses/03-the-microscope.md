@@ -6,7 +6,7 @@ level: 3
 tags: [light, lenses, microscope, cells]
 track: invisible-world
 unit: lenses
-prerequisites: [invisible-world.lenses.lenses-and-the-magnifier]
+prerequisites: [invisible-world.lenses.lenses-and-the-magnifier, invisible-world.light-we-cant-see.light-is-a-wave, math.number-sense.multiplication-as-area]
 sims: [light-bench]
 sources: []
 audience: ["grades 6–10"]
@@ -18,6 +18,20 @@ estimatedMinutes: 35
 > - explain what each of a microscope's two lenses does
 > - work out total magnification
 > - explain why no light microscope can show an atom
+
+## From earlier lessons
+
+- From [Lenses and the magnifier](./02-lenses-and-the-magnifier.md), unit 5: what you see through a lens depends on how far the thing is from it.
+- From [Light is a wave: wavelength, frequency and one speed for all](../04-light-we-cant-see/01-light-is-a-wave.md), unit 12 of Electromagnetism: visible light is a wave with a very short wavelength.
+- From [Multiplication as area](../../math/01-number-sense/04-multiplication-as-area.md), unit 1 of Math: multiplying counts equal rows.
+
+A thing is much closer to a magnifying glass than its focal length. Does it look bigger or smaller?
+
+<details><summary>Answer</summary>
+
+Bigger, and the right way up.
+
+</details>
 
 ## Start here
 
@@ -90,6 +104,17 @@ An objective makes an image 20 times the thing's size. The eyepiece magnifies 15
 
 1. 300 times.
 2. $0.08 \times 300 = 24$ mm.
+
+</details>
+
+## Say why
+
+Why do the two magnifications multiply instead of adding? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The first lens makes a bigger picture.
+- The second lens magnifies that whole picture again.
 
 </details>
 

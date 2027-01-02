@@ -21,6 +21,18 @@ estimatedMinutes: 30
 > - count full groups and write the leftover actions separately
 > - expand a repeat block to check the original order
 
+## From earlier lessons
+
+- From [Repeat blocks](./01-repeat-blocks.md), unit 2: what is inside the repeat happens on every pass; what is after it happens once.
+
+Repeat 3 times: clap. Then jump. How many claps and jumps?
+
+<details><summary>Answer</summary>
+
+3 claps and 1 jump.
+
+</details>
+
 ## Start here
 
 Write these colors in a row:
@@ -102,6 +114,17 @@ __
 <details><summary>Answer</summary>
 
 Three full pairs use six actions. Put 3 in the repeat count and tap after the loop. Expanding gives tap, clap, tap, clap, tap, clap, tap.
+
+</details>
+
+## Say why
+
+Why should you write a loop out in full to check it? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It shows every pass and the leftovers.
+- The loop is right only if that gives the same actions in the same order.
 
 </details>
 

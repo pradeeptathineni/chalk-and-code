@@ -6,7 +6,7 @@ level: 2
 tags: [coding, javascript, p5js, animation]
 track: coding
 unit: making-things-move
-prerequisites: [coding.making-things-move.drawing-with-code]
+prerequisites: [coding.making-things-move.drawing-with-code, coding.from-blocks-to-python.if, coding.from-blocks-to-python.variables]
 sims: []
 sources:
   - { title: "p5.js reference, draw()", url: "https://p5js.org/reference/p5/draw/", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,20 @@ estimatedMinutes: 40
 > - explain what a frame is
 > - move a shape with a position and a speed
 > - make it turn back at a wall
+
+## From earlier lessons
+
+- From [Drawing with code](./01-drawing-with-code.md), unit 7: x counts to the right and y counts down, both from the top left corner.
+- From [Decisions in Python](../05-from-blocks-to-python/03-if.md), unit 5: an if runs its lines only when its condition is true.
+- From [Variables and input](../05-from-blocks-to-python/02-variables.md), unit 5: a name keeps its value until you store another.
+
+A ball is at y = 10. You add 5 to y. Does it move up or down?
+
+<details><summary>Answer</summary>
+
+Down.
+
+</details>
 
 ## Start here
 
@@ -111,6 +125,17 @@ Then find when it first turns up or down. After n frames, y = ______. It turns o
 The limits are one radius in from the top (20) and bottom (200 − 20 = 180).
 
 After n frames, y = 100 + 2n. It turns when y > 180, so n > 40. That is frame 41, where y is 182.
+
+</details>
+
+## Say why
+
+Why must the ball's position be made outside draw()? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- draw() runs again for every picture.
+- A value made inside it would start over each time.
 
 </details>
 

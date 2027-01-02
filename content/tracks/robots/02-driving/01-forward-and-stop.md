@@ -6,7 +6,7 @@ level: 1
 tags: [robots, python]
 track: robots
 unit: driving
-prerequisites: [robots.hello-robot.wake-it-up]
+prerequisites: [robots.hello-robot.wake-it-up, math.ratios-and-rates.unit-rates-and-speed]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 30
 > - drive with `forward`, `backward` and `stop`
 > - use speed and time to predict distance
 > - explain what the two motors are doing
+
+## From earlier lessons
+
+- From [Wake the robot up](../01-hello-robot/01-wake-it-up.md), unit 1: a program runs one command at a time, from top to bottom.
+- From [Unit rates and speed](../../math/05-ratios-and-rates/02-unit-rates-and-speed.md), unit 6 of Math: find the amount for 1, then compare.
+
+Something moves 5 cm each second. How far in 3 seconds?
+
+<details><summary>Answer</summary>
+
+15 cm.
+
+</details>
 
 ## Start here
 
@@ -97,6 +110,17 @@ backward(1, 1)
 <details><summary>Answer</summary>
 
 70 cm forward, 0 cm while waiting, then $20 \times 1 = 20$ cm back. It ends 50 cm ahead, after $7 + 2 + 1 = 10$ seconds.
+
+</details>
+
+## Say why
+
+Why does the robot turn when one wheel runs faster? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- That wheel covers more ground in the same time.
+- So that side gets ahead and the robot swings to the other.
 
 </details>
 

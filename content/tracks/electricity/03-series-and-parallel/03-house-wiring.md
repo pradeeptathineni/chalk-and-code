@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electricity, circuits]
 track: electricity
 unit: series-and-parallel
-prerequisites: [electricity.series-and-parallel.parallel]
+prerequisites: [electricity.series-and-parallel.parallel, electricity.making-a-circuit.switches-and-broken-loops]
 sims: [series-parallel]
 sources:
   - { title: "Wikipedia, Electrical wiring", url: "https://en.wikipedia.org/wiki/Electrical_wiring", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 15
 > - give reasons why homes use parallel wiring
 > - say how a wall switch is joined to its light
 > - add up the currents of things that share a circuit
+
+## From earlier lessons
+
+- From [Bulbs in parallel](./02-parallel.md), unit 4: each branch gets the same voltage, and the battery supplies the sum of the currents.
+- From [Switches and broken loops](../02-making-a-circuit/03-switches-and-broken-loops.md), unit 3: closed means on, and an open switch breaks its path.
+
+Two branches draw 2 A and 3 A. What current does the supply give?
+
+<details><summary>Answer</summary>
+
+5 A.
+
+</details>
 
 ## Start here
 
@@ -81,6 +94,17 @@ On one circuit: a lamp draws 0.5 A, a laptop charger 1 A and a fan 2 A.
 <details><summary>Answer</summary>
 
 $0.5 + 1 + 2 = 3.5$ A, then 1.5 A. The lamp's voltage is the same, because it has its own path to the supply.
+
+</details>
+
+## Say why
+
+Why are homes wired in parallel and not in series? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each thing gets the full voltage and works on its own.
+- The price is that the currents add in the supply wires.
 
 </details>
 

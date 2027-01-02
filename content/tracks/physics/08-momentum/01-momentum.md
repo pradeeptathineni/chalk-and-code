@@ -6,7 +6,7 @@ level: 2
 tags: [physics, momentum, impulse, safety]
 track: physics
 unit: momentum
-prerequisites: [physics.pushes-and-pulls.force-mass-acceleration]
+prerequisites: [physics.motion.where-is-it, physics.motion.speeding-up, physics.pushes-and-pulls.force-mass-acceleration]
 sims: [collision-track]
 sources: []
 audience: ["grades 6–8"]
@@ -18,6 +18,20 @@ estimatedMinutes: 35
 > - work out a momentum and say which way it points
 > - explain why two moving things can add up to no momentum at all
 > - say why airbags, bent knees, and crumpling car fronts all do the same job
+
+## From earlier lessons
+
+- From [Where is it? Position, distance and displacement](../01-motion/01-where-is-it.md), unit 2: a position has a sign that says which side of zero it is on.
+- From [Speeding up: acceleration and the constant-acceleration equations](../01-motion/03-speeding-up.md), unit 2: acceleration is how fast velocity changes.
+- From [Force, mass and acceleration](../02-pushes-and-pulls/03-force-mass-acceleration.md), unit 3: net force = mass × acceleration, so more mass needs more force to change speed just as quickly.
+
+What net force gives a 2 kg cart an acceleration of 3 m/s each second?
+
+<details><summary>Answer</summary>
+
+6 newtons.
+
+</details>
 
 ## Start here
 
@@ -94,6 +108,17 @@ An egg of mass 0.06 kg hits the floor at 4 m/s.
 <details><summary>Answer</summary>
 
 The momentum is 0.24 kg·m/s. On tile the force is $0.24 / 0.002 = 120$ N, and the egg breaks. On the pillow it is $0.24 / 0.1 = 2.4$ N, and it doesn't.
+
+</details>
+
+## Say why
+
+Why does stopping something over a longer time take less force? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The momentum that has to go is the same however you stop it.
+- Force times time equals that change, so more time means less force.
 
 </details>
 

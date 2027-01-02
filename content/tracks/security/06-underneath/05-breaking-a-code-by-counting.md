@@ -20,6 +20,18 @@ estimatedMinutes: 40
 > - explain why a code can have a huge number of keys and still be weak
 > - say what a modern cipher does that these codes don't
 
+## From earlier lessons
+
+- From [Padlocks and secret codes](./01-padlocks-and-codes.md), unit 6: a code with few keys falls to trying them all.
+
+A shift code has 25 useful shifts. Can a person try them all?
+
+<details><summary>Answer</summary>
+
+Yes.
+
+</details>
+
 ## Start here
 
 First, one from daily life. In English words, which letter do you see more often, E or Z?
@@ -122,6 +134,17 @@ Break `CNW CNWCB BNWC CX CQN CNWCQ BCANNC`. It's a shift code.
 <details><summary>Answer</summary>
 
 C is the most common letter. `EPY` is nonsense, so E was the wrong guess. From T on to C is 9 places: U, V, W, X, Y, Z, A, B, C. Going back 9, `CNW` reads `TEN`, and the note is `TEN TENTS SENT TO THE TENTH STREET`. The note is short and full of T's, so T beat E.
+
+</details>
+
+## Say why
+
+Why doesn't a huge number of keys protect a letter swapping code? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each letter always becomes the same letter.
+- So the counts show through, and the keys need never be tried.
 
 </details>
 

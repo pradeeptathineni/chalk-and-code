@@ -6,7 +6,7 @@ level: 1
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: logic-gates
-prerequisites: [logic-and-circuits.logic-gates.and-or-not]
+prerequisites: [logic-and-circuits.logic-gates.and-or-not, electricity.making-a-circuit.a-complete-loop, electricity.series-and-parallel.parallel, electricity.series-and-parallel.breakers-and-safety]
 sims: [logic-gates]
 sources:
   - { title: "Wikipedia, Logic gate (symbols, truth tables, the two symbol sets)", url: "https://en.wikipedia.org/wiki/Logic_gate", license: "CC-BY-SA-4.0", use: reference }
@@ -22,6 +22,21 @@ estimatedMinutes: 15
 > - wire two switches so a bulb behaves like AND or like OR
 > - explain how a switch across a bulb acts as NOT
 > - say why a switch must never be wired directly across a battery
+
+## From earlier lessons
+
+- From [AND, OR, and NOT gates](./01-and-or-not.md), unit 2: AND needs every input, OR needs at least one, and NOT flips.
+- From [A complete loop](../../electricity/02-making-a-circuit/01-a-complete-loop.md), unit 3 of Electromagnetism: no loop, no current: one gap stops it everywhere.
+- From [Bulbs in parallel](../../electricity/03-series-and-parallel/02-parallel.md), unit 4 of Electromagnetism: parallel branches give current more than one path.
+- From [Breakers, fuses and staying safe](../../electricity/03-series-and-parallel/03b-breakers-and-safety.md), unit 4 of Electromagnetism: a path that skips the load can let a large current heat the wires.
+
+Two switches sit in one path. One is open. Does the bulb light?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
 
 ## Start here
 
@@ -93,6 +108,17 @@ A doorbell has a front button and a back button. Either one should ring it.
 <details><summary>Answer</summary>
 
 It is OR. The buttons go in parallel, each on its own path. With only the back button pressed the bell rings, because that one path is complete.
+
+</details>
+
+## Say why
+
+Why do two switches in series make AND? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Current needs a path through both.
+- One open switch leaves a gap in the only path.
 
 </details>
 

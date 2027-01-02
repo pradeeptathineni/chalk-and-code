@@ -6,7 +6,7 @@ level: 3
 tags: [robots, python, safety, sensors]
 track: robots
 unit: behaviors
-prerequisites: [robots.behaviors.which-behavior-wins]
+prerequisites: [robots.behaviors.which-behavior-wins, robots.motors-and-power.the-meter-and-the-battery, robots.decide.if-and-else, robots.driving.forward-and-stop]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 40
 > - explain why a loop that waits for one sensor is not safe
 > - add a stall check and a time limit to any driving loop
 > - say why a robot should stop, not carry on, when it is unsure
+
+## From earlier lessons
+
+- From [Which behavior wins](./02-which-behavior-wins.md), unit 10: safety first, the goal next, the fallback last.
+- From [The meter and the battery](../08-motors-and-power/02-the-meter-and-the-battery.md), unit 8: a motor that is held still draws the most current.
+- From [If, elif and else](../06-robots-that-decide/01-if-and-else.md), unit 6: in one chain, only the first true branch runs.
+- From [Forward, backward and stop](../02-driving/01-forward-and-stop.md), unit 2: at a steady speed, distance is speed times time.
+
+Which rule goes first in the chain, safety or the goal?
+
+<details><summary>Answer</summary>
+
+Safety.
+
+</details>
 
 ## Start here
 
@@ -127,6 +142,17 @@ stop()
 <details><summary>Answer</summary>
 
 The first blank is `getStall()` and the second is `currentTime()`. The loop now ends at the lamp, on a stall, or after 40 seconds.
+
+</details>
+
+## Say why
+
+Why isn't a sensor enough to end a waiting loop? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A dead sensor reads like a clear path.
+- A time limit or a count ends the loop whatever the sensor says.
 
 </details>
 

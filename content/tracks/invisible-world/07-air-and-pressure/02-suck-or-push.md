@@ -6,7 +6,7 @@ level: 2
 tags: [air, pressure, suction]
 track: invisible-world
 unit: air-and-pressure
-prerequisites: [invisible-world.air-and-pressure.air-pushes]
+prerequisites: [invisible-world.air-and-pressure.air-pushes, physics.pushes-and-pulls.forces-and-balance]
 sims: [air-pressure]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 11 (Fluid Statics) and 13 (Temperature, Kinetic Theory, and the Gas Laws)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 30
 > - explain how a straw really works
 > - explain how a suction cup sticks to a wall
 > - predict what happens when you squeeze or stretch a space full of air
+
+## From earlier lessons
+
+- From [Air is stuff, and it pushes: the ocean of air we live at the bottom of](./01-air-pushes.md), unit 2: air is made of moving particles, and their hits push on everything from every side.
+- From [Pushes, pulls and balance](../../physics/02-pushes-and-pulls/01-forces-and-balance.md), unit 3 of Physics: when two pushes are unequal, the net force moves a thing toward the weaker side.
+
+What makes air push on a wall?
+
+<details><summary>Answer</summary>
+
+Countless moving particles hitting it.
+
+</details>
 
 ## Start here
 
@@ -82,6 +95,17 @@ Now you pull the piston out from 250 to 500.
 <details><summary>Answer</summary>
 
 The space doubled, so the particles hit the walls half as often, and the pressure halves, back to normal.
+
+</details>
+
+## Say why
+
+Why does juice go up a straw when you suck? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- You lower the pressure inside the straw.
+- The air outside pushes harder on the juice and drives it up.
 
 </details>
 

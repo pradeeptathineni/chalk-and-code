@@ -19,6 +19,19 @@ estimatedMinutes: 35
 > - use one multiplication for each year
 > - say why compound interest pulls ahead of simple interest
 
+## From earlier lessons
+
+- From [Simple interest: the same every year](./07-simple-interest.md), unit 4: a yearly rate is a percent of the money, paid for each year.
+- From [Discounts and tips](./03-discounts-and-tips.md), unit 4: a percent rise can be done as one multiplication, and always ask "a percent of what?"
+
+What one multiplication raises 200 by 5%?
+
+<details><summary>Answer</summary>
+
+200 × 1.05, which is 210.
+
+</details>
+
 ## Start here
 
 A jar has 2 coins. You double them, then double again. How many coins are in the jar?
@@ -96,6 +109,17 @@ Find USD 300 after 2 years at 10% compound interest.
 <details><summary>Answer</summary>
 
 Year 1 is $300 \times 1.1 = 330$. Year 2 is $330 \times 1.1 = 363$. Simple interest would give USD 360.
+
+</details>
+
+## Say why
+
+Why do the yearly steps of compound interest grow? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each year's percent is taken of the whole amount now, past interest included.
+- The amount is bigger each year, so the same percent of it is bigger too.
 
 </details>
 

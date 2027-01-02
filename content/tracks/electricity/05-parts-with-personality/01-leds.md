@@ -6,7 +6,7 @@ level: 2
 tags: [physics, electricity, led]
 track: electricity
 unit: parts-with-personality
-prerequisites: [electricity.voltage-current-resistance.led-resistor]
+prerequisites: [electricity.voltage-current-resistance.led-resistor, electricity.voltage-current-resistance.ohms-law, electricity.series-and-parallel.series]
 sims: [parts-bench]
 sources:
   - { title: "Wikipedia, Light-emitting diode", url: "https://en.wikipedia.org/wiki/Light-emitting_diode", license: "CC-BY-SA-4.0", use: reference }
@@ -21,6 +21,20 @@ estimatedMinutes: 35
 > - explain what a diode does
 > - read forward voltage and maximum current from a part's information
 > - compare an LED with a filament bulb
+
+## From earlier lessons
+
+- From [Choosing a resistor for an LED](../04-voltage-current-resistance/03-led-resistor.md), unit 5: a resistor in series takes the leftover voltage and so sets the current.
+- From [Ohm's law](../04-voltage-current-resistance/02-ohms-law.md), unit 5: voltage = current × resistance.
+- From [Bulbs in series](../03-series-and-parallel/01-series.md), unit 4: one loop has one current.
+
+A 5 V supply feeds an LED that holds 2 V, through 300 ohms. What current flows?
+
+<details><summary>Answer</summary>
+
+0.01 A, because the resistor gets 3 V.
+
+</details>
 
 ## Start here
 
@@ -101,6 +115,17 @@ The same LED on 9 V with the 330 Ω resistor.
 <details><summary>Answer</summary>
 
 The share is $9 - 2 = 7$ V and the current is $7 / 330 \approx 0.021$ A, about 21 mA. That is just over the 20 mA limit. Use a bigger resistor, such as 470 Ω, which gives about 15 mA.
+
+</details>
+
+## Say why
+
+Why does an LED need a resistor beside it in the same loop? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The LED keeps a nearly fixed voltage and can't limit the current itself.
+- The resistor takes the rest of the voltage and sets the current for the whole loop.
 
 </details>
 

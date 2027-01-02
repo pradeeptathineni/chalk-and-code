@@ -6,7 +6,7 @@ level: 2
 tags: [light, x-rays, gamma-rays, safety]
 track: invisible-world
 unit: light-we-cant-see
-prerequisites: [invisible-world.light-we-cant-see.ultraviolet-and-beyond]
+prerequisites: [invisible-world.light-we-cant-see.ultraviolet-and-beyond, invisible-world.light-we-cant-see.the-spectrum, invisible-world.waves.waves-bounce]
 sims: [light-spectrum]
 sources:
   - { title: "NASA Science, X-Rays", url: "https://science.nasa.gov/ems/11_xrays/", license: "public domain (US government work)", use: reference }
@@ -21,6 +21,20 @@ estimatedMinutes: 20
 > - explain how an X-ray picture shows your bones
 > - say what gamma rays are and where they come from
 > - explain why X-rays are used only when there is a reason
+
+## From earlier lessons
+
+- From [Ultraviolet: sunburn and glowing posters](./04-ultraviolet-and-beyond.md), unit 12: what matters is the energy in each packet of light and how much arrives.
+- From [The electromagnetic spectrum: from radio to gamma rays](./02-the-spectrum.md), unit 12: the shorter the wave, the more energy each packet carries.
+- From [Waves bounce: echoes and bending](../03-waves/03b-waves-bounce.md), unit 11: a wave that meets a new material can be stopped there or pass through.
+
+Which has more energy in each packet, ultraviolet or visible light?
+
+<details><summary>Answer</summary>
+
+Ultraviolet.
+
+</details>
 
 ## Start here
 
@@ -81,6 +95,17 @@ A bag goes through an X-ray scanner. Inside are a wool sweater and a metal key. 
 <details><summary>Answer</summary>
 
 Easily, more, light. Fewer X-rays arrive behind the key, so the picture shows its shape as a light shadow, just like bone.
+
+</details>
+
+## Say why
+
+Why does an X-ray picture show bones? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The rays mostly pass through soft tissue and are stopped more by dense bone.
+- The detector records the shadow.
 
 </details>
 

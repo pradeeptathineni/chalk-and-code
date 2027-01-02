@@ -6,7 +6,7 @@ level: 2
 tags: [light, refraction, optics]
 track: invisible-world
 unit: lenses
-prerequisites: [invisible-world.colour-and-seeing.how-we-see]
+prerequisites: [invisible-world.colour-and-seeing.how-we-see, invisible-world.colour-and-seeing.flat-mirrors, math.geometry.angles]
 sims: [light-bench]
 sources: []
 audience: ["grades 6–10"]
@@ -18,6 +18,20 @@ estimatedMinutes: 30
 > - say which way a beam of light turns when it enters or leaves water or glass
 > - explain why things under water look bent or closer than they are
 > - explain how light can be trapped inside glass
+
+## From earlier lessons
+
+- From [How we see: light, eyes and three color sensors](../09-colour-and-seeing/01-how-we-see.md), unit 4: you see a thing when light from it enters your eyes.
+- From [Behind the glass: where your mirror image is](../09-colour-and-seeing/01b-flat-mirrors.md), unit 4: your eye traces light straight back along the way it came in.
+- From [Angles](../../math/07-geometry/03-angles.md), unit 9 of Math: an angle measures the turn between two lines.
+
+In a mirror, why does your image seem to be behind the glass?
+
+<details><summary>Answer</summary>
+
+Your eye traces the bounced light straight back.
+
+</details>
 
 ## Start here
 
@@ -91,6 +105,17 @@ You stand on a bank and see a coin on the bottom of a pool. Light from the coin 
 1. Faster.
 2. Away from it, so it leaves the water at a flatter slant.
 3. Shallower. That is why pools and streams are deeper than they look.
+
+</details>
+
+## Say why
+
+Why does a straw in water look broken? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Light from under the water turns as it crosses into air.
+- Your eye traces it straight back, so that part seems to be somewhere else.
 
 </details>
 

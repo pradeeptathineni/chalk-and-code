@@ -6,7 +6,7 @@ level: 2
 tags: [radioactivity, safety, inverse-square]
 track: invisible-world
 unit: radioactivity
-prerequisites: [invisible-world.radioactivity.living-with-radiation, math.fractions.multiplying-fractions]
+prerequisites: [invisible-world.radioactivity.living-with-radiation, invisible-world.radioactivity.unstable-atoms, math.number-sense.multiplication-as-area, math.powers-and-roots.exponents]
 sims: [stand-back]
 sources:
   - { title: "OpenStax College Physics 2e, chapters 31 (Radioactivity and Nuclear Physics) and 32 (Medical Applications of Nuclear Physics)", url: "https://openstax.org/details/books/college-physics-2e", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 20
 > - use the three rules: time, distance and shielding
 > - work out how much radiation reaches you from farther away
 > - choose the shield for each kind of radiation
+
+## From earlier lessons
+
+- From [Radiation all around us: bananas, bricks and smoke alarms](./03-living-with-radiation.md), unit 6: radiation is all around us, and how much and how long matter.
+- From [Unstable atoms: the accidental discovery of radioactivity](./01-unstable-atoms.md), unit 6: different kinds of radiation are stopped by different things.
+- From [Multiplication as area](../../math/01-number-sense/04-multiplication-as-area.md), unit 1 of Math: a square twice as wide and twice as tall covers four times the area.
+- From [Exponents: multiplying again and again](../../math/11-powers-and-roots/01-exponents.md), unit 10 of Math: an exponent counts how many copies of the base are multiplied together.
+
+What is 3 to the power 2?
+
+<details><summary>Answer</summary>
+
+9.
+
+</details>
 
 ## Start here
 
@@ -104,6 +119,17 @@ You stand 1 meter from a weak source, then step back to 3 meters.
 <details><summary>Answer</summary>
 
 3 times further away, so the radiation drops by $3 \times 3 = 9$. You get about one-ninth as much.
+
+</details>
+
+## Say why
+
+Why does doubling your distance from a small source cut what reaches you to a quarter? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The same radiation spreads over an area that grows both ways.
+- At twice the distance that area is four times as big.
 
 </details>
 

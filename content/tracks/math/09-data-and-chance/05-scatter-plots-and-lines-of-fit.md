@@ -6,7 +6,7 @@ level: 3
 tags: [math, data, scatter-plot, line-of-fit, prediction]
 track: math
 unit: data-and-chance
-prerequisites: [math.graphs-and-functions.slope-and-lines, math.data-and-chance.charts]
+prerequisites: [math.graphs-and-functions.slope-and-lines, math.data-and-chance.charts, math.data-and-chance.average-gap, math.graphs-and-functions.the-coordinate-plane]
 sims: [scatter-fit]
 sources: []
 audience: ["grade 8"]
@@ -17,6 +17,21 @@ defaultView: learn
 > - draw a scatter plot and say whether it shows a link, and which way it goes
 > - place a line of fit and say what its slope means
 > - predict with the line, and say how far to trust the prediction
+
+## From earlier lessons
+
+- From [Slope and straight lines](../08-graphs-and-functions/03-slope-and-lines.md), unit 8: slope is the change up or down for each step across.
+- From [Charts that tell the truth](./02-charts.md), unit 11: check where the axis starts before you compare.
+- From [How spread out? Find the average gap](./10-average-gap.md), unit 11: spread is how far the values sit from the middle, counting every gap as a distance.
+- From [The coordinate plane](../08-graphs-and-functions/01-the-coordinate-plane.md), unit 8: a point is read across first, then up.
+
+A line goes up 6 when it goes 3 across. What is its slope?
+
+<details><summary>Answer</summary>
+
+2.
+
+</details>
 
 ## Start here
 
@@ -105,6 +120,17 @@ Open the sim: [Scatter and fit](../../../sims/scatter-fit/index.html)
 <details><summary>Answer</summary>
 
 $-1.5 \times 6 + 24 = 15$ thousand dollars. Each year goes with about 1,500 dollars less. The rule hits zero at $x = 16$, but that's beyond the data, and old cars don't become free. Don't trust it there.
+
+</details>
+
+## Say why
+
+Why should you trust a line of fit only inside the data? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The line was drawn through what was measured.
+- Outside that range nothing shows the two still move the same way.
 
 </details>
 

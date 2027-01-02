@@ -6,7 +6,7 @@ level: 2
 tags: [physics, measurement, timing, stopwatch, reaction time]
 track: physics
 unit: measuring
-prerequisites: []
+prerequisites: [math.powers-and-roots.square-roots]
 sims: [pendulum]
 sources: []
 audience: ["grades 5–8"]
@@ -18,6 +18,18 @@ estimatedMinutes: 35
 > - measure your reaction time with nothing but a ruler
 > - say why a stopwatch reading depends on the person holding it
 > - time many swings and divide, to shrink the error of a single one
+
+## From earlier lessons
+
+- From [Square roots, cube roots, and irrational numbers](../../math/11-powers-and-roots/03-square-roots.md), unit 10 of Math: a square root is the side of a square with that area.
+
+What is the square root of 49?
+
+<details><summary>Answer</summary>
+
+7.
+
+</details>
 
 ## Start here
 
@@ -102,6 +114,17 @@ This one looks ahead, to a rule that [Speeding up](../01-motion/03-speeding-up.m
 <details><summary>Answer</summary>
 
 $2 \times 0.20 = 0.40$, and $0.40 / 9.81 \approx 0.0408$. The square root is about 0.20 s, as in the table.
+
+</details>
+
+## Say why
+
+Why does timing ten swings and dividing by ten help? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Your thumb's error is about the same however long you time.
+- Dividing by ten leaves only a tenth of that error on each swing.
 
 </details>
 

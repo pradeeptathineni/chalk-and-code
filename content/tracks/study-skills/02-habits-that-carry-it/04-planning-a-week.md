@@ -6,7 +6,7 @@ level: 2
 tags: [study-skills, planning, spacing]
 track: study-skills
 unit: habits-that-carry-it
-prerequisites: [study-skills.learning-that-sticks.space-it-out, study-skills.habits-that-carry-it.starting-and-staying-with-it]
+prerequisites: [study-skills.learning-that-sticks.space-it-out, study-skills.habits-that-carry-it.starting-and-staying-with-it, study-skills.learning-that-sticks.mix-your-practice]
 sims: [week-planner]
 sources:
   - { title: "Buehler, Griffin, and Ross (1994), Exploring the planning fallacy, Journal of Personality and Social Psychology", url: "https://doi.org/10.1037/0022-3514.67.3.366", license: "all rights reserved", use: reference }
@@ -21,6 +21,20 @@ estimatedMinutes: 35
 > - count the free time each day of your week really has
 > - place 20-minute blocks so each subject comes back on separate days
 > - leave spare blocks, and check that the week survives a lost day
+
+## From earlier lessons
+
+- From [Space it out](../01-learning-that-sticks/02-space-it-out.md), unit 1: go back after a gap.
+- From [Starting, and staying with it](./03-starting-and-staying-with-it.md), unit 2: make the first step small, and decide the time ahead.
+- From [Mix your practice](../01-learning-that-sticks/03-mix-your-practice.md), unit 1: practice choosing the method, as well as using it.
+
+When should you decide the time you will study?
+
+<details><summary>Answer</summary>
+
+Ahead of time.
+
+</details>
 
 ## Start here
 
@@ -110,6 +124,17 @@ Priya has 40 free minutes on each school day and none on the weekend. She needs 
 <details><summary>Answer</summary>
 
 $6 \times 20 = 120$ minutes planned. $200 - 120 = 80$ minutes spare, which is 4 blocks. Science on Monday, Tuesday, Thursday, and Friday works, with French on Wednesday and one other day. Any plan with science on four separate days and no day over 40 minutes is fine.
+
+</details>
+
+## Say why
+
+Why leave some of the week empty? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Things take longer than we expect.
+- A spare block catches what slips.
 
 </details>
 

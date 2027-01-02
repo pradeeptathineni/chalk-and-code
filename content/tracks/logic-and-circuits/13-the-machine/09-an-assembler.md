@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: the-machine
-prerequisites: [logic-and-circuits.the-machine.write-your-own-program]
+prerequisites: [logic-and-circuits.the-machine.write-your-own-program, logic-and-circuits.the-machine.instructions-are-numbers]
 sims: [assembler]
 sources:
   - { title: "Wikipedia, Assembly language", url: "https://en.wikipedia.org/wiki/Assembly_language", license: "CC-BY-SA-4.0", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 20
 > - write a program for the machine in assembly language
 > - say which byte the assembler makes from any line
 > - use a name for an address, so a program still works after a line is added
+
+## From earlier lessons
+
+- From [Write your own program](./08-write-your-own-program.md), unit 13: a loop jumps back to an address.
+- From [Instructions are numbers](./02-instructions-are-numbers.md), unit 13: the left four bits say what to do, and the right four bits say where.
+
+Where does a loop's jump go?
+
+<details><summary>Answer</summary>
+
+Back to the address where the loop starts.
+
+</details>
 
 ## Start here
 
@@ -122,6 +135,17 @@ n: 9
 3. 0001 0100.
 4. 0011 0100.
 5. 0, because 9 − 9 is 0.
+
+</details>
+
+## Say why
+
+Why must the assembler read all the lines before making bytes? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A jump can name a line further down.
+- Its address is known only after the lines are counted.
 
 </details>
 

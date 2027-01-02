@@ -6,7 +6,7 @@ level: 3
 tags: [study-skills, planning, spacing, project]
 track: study-skills
 unit: your-study-plan
-prerequisites: [study-skills.your-study-plan.choose-one-hard-thing, study-skills.learning-that-sticks.space-it-out]
+prerequisites: [study-skills.your-study-plan.choose-one-hard-thing, study-skills.learning-that-sticks.space-it-out, study-skills.learning-that-sticks.mix-your-practice, study-skills.habits-that-carry-it.planning-a-week]
 sims: [week-planner, memory-lab]
 sources:
   - { title: "Cepeda and others (2008), Spacing effects in learning: a temporal ridgeline of optimal retention", url: "https://pubmed.ncbi.nlm.nih.gov/19076480/", license: "all rights reserved", use: reference }
@@ -21,6 +21,21 @@ estimatedMinutes: 40
 > - lay your pieces across 13 days so each one comes back at least twice
 > - read a plan against seven checks and fix the first one that fails
 > - test a plan against lost days before they happen
+
+## From earlier lessons
+
+- From [Choose one hard thing](./01-choose-one-hard-thing.md), unit 3: a goal you can check tells you what to do next.
+- From [Space it out](../01-learning-that-sticks/02-space-it-out.md), unit 1: go back after a gap, and quiz yourself when you do.
+- From [Mix your practice](../01-learning-that-sticks/03-mix-your-practice.md), unit 1: practice choosing the method, as well as using it.
+- From [Planning a week](../02-habits-that-carry-it/04-planning-a-week.md), unit 2: plan with the time you really have, and leave some of it empty.
+
+Is "get better at math" a goal you can check?
+
+<details><summary>Answer</summary>
+
+No. It needs a finish someone could watch.
+
+</details>
 
 ## Start here
 
@@ -123,6 +138,17 @@ A plan for three pieces has these jobs: day 1 learn piece 1, day 5 learn piece 2
 <details><summary>Answer</summary>
 
 Piece 3 comes back once, at the practice run on day 13. The plan fails "comes back at least twice", "first quiz within two days", "mixed practice in the second week", and "a spare day". The planner puts it at 92% ready and 38% a month later: fine on the day, and most of it gone soon after. A good first change: put a quiz on the day after each new piece.
+
+</details>
+
+## Say why
+
+Why must each piece come back on later days? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Learning it once lets it slip.
+- Each return from memory after a gap makes it last.
 
 </details>
 

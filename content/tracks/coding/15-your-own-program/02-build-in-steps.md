@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, project, testing]
 track: coding
 unit: your-own-program
-prerequisites: [coding.your-own-program.plan-it-small]
+prerequisites: [coding.your-own-program.plan-it-small, coding.when-things-go-wrong.tests, coding.when-things-go-wrong.hunting-bugs, coding.when-things-go-wrong.reading-errors]
 sims: [code-pad]
 sources:
   - { title: "pytest documentation, Get Started", url: "https://docs.pytest.org/en/stable/getting-started.html", license: "MIT", use: reference }
@@ -18,6 +18,21 @@ defaultView: learn
 > - build a program in steps that each end with something that runs
 > - write a function and its test together
 > - keep a working copy to go back to when a change goes wrong
+
+## From earlier lessons
+
+- From [Plan it small](./01-plan-it-small.md), unit 16: a small finished program teaches more than a big one left halfway.
+- From [Tests: prove it works](../10-when-things-go-wrong/02-tests.md), unit 10: a passing test proves only the cases it checks.
+- From [Hunting bugs](../10-when-things-go-wrong/03-hunting-bugs.md), unit 10: say what should happen, then look for the first place where it does not.
+- From [Errors are messages, not verdicts](../10-when-things-go-wrong/01-reading-errors.md), unit 10: try and except catch a failure you expect.
+
+What should your first version be?
+
+<details><summary>Answer</summary>
+
+Small enough to finish and test.
+
+</details>
 
 ## Start here
 
@@ -211,6 +226,17 @@ Good.
 ```
 
 The tests sit on both sides of each boundary, 3 and 4, 6 and 7, where a `<` typed for `<=` would hide.
+
+</details>
+
+## Say why
+
+Why keep the program working at the end of every step? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- If it worked a step ago, the new fault is in what you just changed.
+- That makes it quick to find.
 
 </details>
 

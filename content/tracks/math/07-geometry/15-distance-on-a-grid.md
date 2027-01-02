@@ -6,7 +6,7 @@ level: 3
 tags: [math, geometry, coordinates, pythagoras, distance]
 track: math
 unit: geometry
-prerequisites: [math.geometry.pythagorean-theorem, math.graphs-and-functions.the-coordinate-plane]
+prerequisites: [math.geometry.pythagorean-theorem, math.graphs-and-functions.the-coordinate-plane, math.negative-numbers.multiplying-and-dividing-negatives]
 sims: [grid-triangle]
 sources: []
 audience: ["grade 8"]
@@ -18,6 +18,20 @@ estimatedMinutes: 30
 > - find the distance between two points that are not in line across or up
 > - draw the level and upright sides that go with a slanted line
 > - estimate a distance that doesn't come out whole
+
+## From earlier lessons
+
+- From [The Pythagorean theorem](./04-pythagorean-theorem.md), unit 9: in a right triangle, the squares on the two short sides add up to the square on the long side.
+- From [The coordinate plane](../08-graphs-and-functions/01-the-coordinate-plane.md), unit 8: a point is named across first, then up.
+- From [Multiplying and dividing negatives](../04-negative-numbers/04-multiplying-and-dividing-negatives.md), unit 5: two numbers with the same sign multiply to a positive one.
+
+A right triangle has short sides 3 and 4. How long is its long side?
+
+<details><summary>Answer</summary>
+
+5, because 9 + 16 = 25.
+
+</details>
 
 ## Start here
 
@@ -90,6 +104,17 @@ Adding 6 and 8 would give 14, which is the walk round the corner.
 <details><summary>Answer</summary>
 
 12 and 5, then $144 + 25 = 169$, so the distance is 13.
+
+</details>
+
+## Say why
+
+Why does the Pythagorean theorem give the distance between two points? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The level gap and the upright gap meet at a right angle.
+- The slanted distance between the points is the long side of that right triangle.
 
 </details>
 

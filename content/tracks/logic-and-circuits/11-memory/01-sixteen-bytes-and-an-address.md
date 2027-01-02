@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: memory
-prerequisites: [logic-and-circuits.keeping-time.counter, logic-and-circuits.choosing.decoder]
+prerequisites: [logic-and-circuits.keeping-time.counter, logic-and-circuits.choosing.decoder, logic-and-circuits.keeping-time.register, logic-and-circuits.choosing.multiplexer]
 sims: [logic-parts]
 sources:
   - { title: "Wikipedia, Random-access memory", url: "https://en.wikipedia.org/wiki/Random-access_memory", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 15
 > - say what an address is and what the memory address register holds
 > - say which byte memory hands over for any address
 > - store a byte at one address without touching the others
+
+## From earlier lessons
+
+- From [The counter: a register that counts](../10-keeping-time/04-the-counter.md), unit 10: a counter counts by itself and jumps when it is given a number.
+- From [The decoder: one line out of many](../09-choosing/02-the-decoder.md), unit 9: a decoder turns a number into one live wire.
+- From [The register: holding a byte](../10-keeping-time/03-the-register.md), unit 10: a register holds its byte until a tick finds its in signal on.
+- From [The multiplexer: picking one input](../09-choosing/01-the-multiplexer.md), unit 9: a multiplexer passes the input its select line names.
+
+How many lines does a decoder with a 4 bit input drive?
+
+<details><summary>Answer</summary>
+
+16.
+
+</details>
 
 ## Start here
 
@@ -104,6 +119,17 @@ Row 3 holds 1111 0000. You want row 6 to hold 0000 1001.
 3. 0000 1001, and the in signal.
 4. Tick.
 5. 1111 0000, because its decoder line was 0, so the tick did not reach it.
+
+</details>
+
+## Say why
+
+Why does only one row of memory answer? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The decoder turns the address into one live line.
+- Only that row is read or stored.
 
 </details>
 

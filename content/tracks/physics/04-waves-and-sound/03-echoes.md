@@ -6,7 +6,7 @@ level: 2
 tags: [physics, sound, echoes]
 track: physics
 unit: waves-and-sound
-prerequisites: [physics.waves-and-sound.vibrations]
+prerequisites: [physics.waves-and-sound.vibrations, physics.motion.how-fast, physics.measuring.timing]
 sims: [string-lab]
 sources:
   - { title: "OpenStax College Physics 2e, 17.2 Speed of Sound, Frequency, and Wavelength", url: "https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -21,6 +21,20 @@ estimatedMinutes: 30
 > - say why soft things make a room quieter
 
 An **echo** is sound that has bounced off a surface and come back, the way a ball comes back off a wall. [Waves bounce](../../invisible-world/03-waves/03b-waves-bounce.md), in Electromagnetism, shows any wave doing it. Here you'll measure with one.
+
+## From earlier lessons
+
+- From [Vibrations: back and forth, on time](./01-vibrations.md), unit 7: frequency is cycles each second, and period is the time for one.
+- From [How fast? Speed, velocity and the slope of a position graph](../01-motion/02-how-fast.md), unit 2: speed is distance divided by time.
+- From [Timing: you are part of the stopwatch](../06-measuring/02-timing.md), unit 1: timing many repeats and dividing shrinks the error from your thumb.
+
+A sound goes 680 m in 2 seconds. What is its speed?
+
+<details><summary>Answer</summary>
+
+340 m/s.
+
+</details>
 
 ## Start here
 
@@ -95,6 +109,17 @@ At 34 m from a wall, ten gaps take 2.0 s.
 <details><summary>Answer</summary>
 
 One gap is 0.2 s. The round trip is 68 m, so the speed is $68 / 0.2 = 340$ m/s.
+
+</details>
+
+## Say why
+
+Why do you halve the trip to find how far away the wall is? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The sound goes to the wall and comes back.
+- The time you measured covers the distance twice.
 
 </details>
 

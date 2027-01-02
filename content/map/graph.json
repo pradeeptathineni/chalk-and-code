@@ -7111,6 +7111,11 @@
       "type": "part-of"
     },
     {
+      "source": "coding.telling-a-computer.instructions-in-order",
+      "target": "coding.telling-a-computer.arrow-card-routes",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.telling-a-computer.acting-and-debugging",
       "target": "coding.telling-a-computer.arrow-card-routes",
       "type": "prerequisite"
@@ -7166,6 +7171,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.loops-and-patterns.repeat-blocks",
+      "target": "coding.loops-and-patterns.drawing-shapes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.angles",
+      "target": "coding.loops-and-patterns.drawing-shapes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.the-coordinate-plane",
+      "target": "coding.loops-and-patterns.drawing-shapes",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.loops-and-patterns.drawing-shapes",
       "target": "sim.card-robot",
       "type": "uses-sim"
@@ -7181,6 +7201,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.loops-and-patterns.repeat-blocks",
+      "target": "coding.loops-and-patterns.repeat-inside-repeat",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.loops-and-patterns.repeat-inside-repeat",
       "target": "sim.card-robot",
       "type": "uses-sim"
@@ -7192,6 +7217,11 @@
     },
     {
       "source": "coding.loops-and-patterns.repeat-inside-repeat",
+      "target": "coding.loops-and-patterns.your-own-block",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.loops-and-patterns.repeat-blocks",
       "target": "coding.loops-and-patterns.your-own-block",
       "type": "prerequisite"
     },
@@ -7212,6 +7242,11 @@
     },
     {
       "source": "coding.loops-and-patterns.drawing-shapes",
+      "target": "coding.events-and-games.when-something-happens",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.telling-a-computer.instructions-in-order",
       "target": "coding.events-and-games.when-something-happens",
       "type": "prerequisite"
     },
@@ -7261,12 +7296,22 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.events-and-games.when-something-happens",
+      "target": "coding.decisions-and-variables.if-and-else",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.decisions-and-variables.keeping-score",
       "target": "unit.coding.decisions-and-variables",
       "type": "part-of"
     },
     {
       "source": "coding.decisions-and-variables.if-and-else",
+      "target": "coding.decisions-and-variables.keeping-score",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.events-and-games.first-game",
       "target": "coding.decisions-and-variables.keeping-score",
       "type": "prerequisite"
     },
@@ -7286,12 +7331,32 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.decisions-and-variables.if-and-else",
+      "target": "coding.decisions-and-variables.a-timer",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.loops-and-patterns.repeat-blocks",
+      "target": "coding.decisions-and-variables.a-timer",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.decisions-and-variables.random-numbers",
       "target": "unit.coding.decisions-and-variables",
       "type": "part-of"
     },
     {
       "source": "coding.decisions-and-variables.a-timer",
+      "target": "coding.decisions-and-variables.random-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.decisions-and-variables.keeping-score",
+      "target": "coding.decisions-and-variables.random-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.chance",
       "target": "coding.decisions-and-variables.random-numbers",
       "type": "prerequisite"
     },
@@ -7326,6 +7391,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.events-and-games.when-something-happens",
+      "target": "coding.from-blocks-to-python.print",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.telling-a-computer.instructions-in-order",
+      "target": "coding.from-blocks-to-python.print",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.from-blocks-to-python.print",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -7337,6 +7412,16 @@
     },
     {
       "source": "coding.from-blocks-to-python.print",
+      "target": "coding.from-blocks-to-python.variables",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.decisions-and-variables.keeping-score",
+      "target": "coding.from-blocks-to-python.variables",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.remainders",
       "target": "coding.from-blocks-to-python.variables",
       "type": "prerequisite"
     },
@@ -7356,6 +7441,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.decisions-and-variables.if-and-else",
+      "target": "coding.from-blocks-to-python.if",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.from-blocks-to-python.if",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -7371,6 +7461,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.loops-and-patterns.repeat-blocks",
+      "target": "coding.from-blocks-to-python.for-and-while",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.decisions-and-variables.a-timer",
+      "target": "coding.from-blocks-to-python.for-and-while",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.variables",
+      "target": "coding.from-blocks-to-python.for-and-while",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.from-blocks-to-python.for-and-while",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -7382,6 +7487,16 @@
     },
     {
       "source": "coding.from-blocks-to-python.for-and-while",
+      "target": "coding.from-blocks-to-python.asking-questions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.variables",
+      "target": "coding.from-blocks-to-python.asking-questions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.print",
       "target": "coding.from-blocks-to-python.asking-questions",
       "type": "prerequisite"
     },
@@ -7406,6 +7521,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.loops-and-patterns.your-own-block",
+      "target": "coding.functions-and-tools.naming-steps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.if",
+      "target": "coding.functions-and-tools.naming-steps",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.functions-and-tools.naming-steps",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -7417,6 +7542,11 @@
     },
     {
       "source": "coding.functions-and-tools.naming-steps",
+      "target": "coding.functions-and-tools.inputs-and-outputs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.print",
       "target": "coding.functions-and-tools.inputs-and-outputs",
       "type": "prerequisite"
     },
@@ -7436,6 +7566,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.from-blocks-to-python.variables",
+      "target": "coding.functions-and-tools.reusing-code",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.functions-and-tools.reusing-code",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -7447,6 +7582,11 @@
     },
     {
       "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.functions-and-tools.step-through-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.for-and-while",
       "target": "coding.functions-and-tools.step-through-it",
       "type": "prerequisite"
     },
@@ -7471,6 +7611,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.from-blocks-to-python.for-and-while",
+      "target": "coding.making-things-move.drawing-with-code",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.functions-and-tools.naming-steps",
+      "target": "coding.making-things-move.drawing-with-code",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.the-coordinate-plane",
+      "target": "coding.making-things-move.drawing-with-code",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.making-things-move.drawing-with-code",
       "target": "sim.canvas-shapes",
       "type": "uses-sim"
@@ -7482,6 +7637,16 @@
     },
     {
       "source": "coding.making-things-move.drawing-with-code",
+      "target": "coding.making-things-move.animation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.if",
+      "target": "coding.making-things-move.animation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.variables",
       "target": "coding.making-things-move.animation",
       "type": "prerequisite"
     },
@@ -7536,6 +7701,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.lists-and-text.walking-through-a-list",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.lists-and-text.walking-through-a-list",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -7551,6 +7721,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.lists-and-text.working-with-text",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.lists",
+      "target": "coding.lists-and-text.working-with-text",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.for-and-while",
+      "target": "coding.lists-and-text.working-with-text",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.lists-and-text.working-with-text",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -7562,6 +7747,16 @@
     },
     {
       "source": "coding.lists-and-text.working-with-text",
+      "target": "coding.lists-and-text.loops-inside-loops",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.loops-and-patterns.repeat-inside-repeat",
+      "target": "coding.lists-and-text.loops-inside-loops",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.lists",
       "target": "coding.lists-and-text.loops-inside-loops",
       "type": "prerequisite"
     },
@@ -7586,6 +7781,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.lists-and-text.walking-through-a-list",
+      "target": "coding.keeping-and-finding-data.dictionaries",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.lists",
+      "target": "coding.keeping-and-finding-data.dictionaries",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.keeping-and-finding-data.dictionaries",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -7597,6 +7802,16 @@
     },
     {
       "source": "coding.keeping-and-finding-data.dictionaries",
+      "target": "coding.keeping-and-finding-data.reading-a-table",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.working-with-text",
+      "target": "coding.keeping-and-finding-data.reading-a-table",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.walking-through-a-list",
       "target": "coding.keeping-and-finding-data.reading-a-table",
       "type": "prerequisite"
     },
@@ -7616,6 +7831,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.lists-and-text.lists",
+      "target": "coding.keeping-and-finding-data.searching",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.for-and-while",
+      "target": "coding.keeping-and-finding-data.searching",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.walking-through-a-list",
+      "target": "coding.keeping-and-finding-data.searching",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.keeping-and-finding-data.searching",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -7631,6 +7861,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.lists-and-text.walking-through-a-list",
+      "target": "coding.keeping-and-finding-data.sorting",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.keeping-and-finding-data.sorting",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.lists",
+      "target": "coding.keeping-and-finding-data.sorting",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.keeping-and-finding-data.sorting",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -7642,6 +7887,21 @@
     },
     {
       "source": "coding.keeping-and-finding-data.sorting",
+      "target": "coding.keeping-and-finding-data.tuples-and-comprehensions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.walking-through-a-list",
+      "target": "coding.keeping-and-finding-data.tuples-and-comprehensions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.lists",
+      "target": "coding.keeping-and-finding-data.tuples-and-comprehensions",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.dictionaries",
       "target": "coding.keeping-and-finding-data.tuples-and-comprehensions",
       "type": "prerequisite"
     },
@@ -7666,6 +7926,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.from-blocks-to-python.variables",
+      "target": "coding.when-things-go-wrong.reading-errors",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.when-things-go-wrong.reading-errors",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.dictionaries",
+      "target": "coding.when-things-go-wrong.reading-errors",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.when-things-go-wrong.reading-errors",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -7677,6 +7952,21 @@
     },
     {
       "source": "coding.when-things-go-wrong.reading-errors",
+      "target": "coding.when-things-go-wrong.tests",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.functions-and-tools.reusing-code",
+      "target": "coding.when-things-go-wrong.tests",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.when-things-go-wrong.tests",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.working-with-text",
       "target": "coding.when-things-go-wrong.tests",
       "type": "prerequisite"
     },
@@ -7696,6 +7986,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.functions-and-tools.step-through-it",
+      "target": "coding.when-things-go-wrong.hunting-bugs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.searching",
+      "target": "coding.when-things-go-wrong.hunting-bugs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.telling-a-computer.acting-and-debugging",
+      "target": "coding.when-things-go-wrong.hunting-bugs",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.when-things-go-wrong.hunting-bugs",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -7709,6 +8014,16 @@
       "source": "coding.drawing-and-games.draw-with-the-turtle",
       "target": "unit.coding.drawing-and-games",
       "type": "part-of"
+    },
+    {
+      "source": "coding.loops-and-patterns.drawing-shapes",
+      "target": "coding.drawing-and-games.draw-with-the-turtle",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.for-and-while",
+      "target": "coding.drawing-and-games.draw-with-the-turtle",
+      "type": "prerequisite"
     },
     {
       "source": "coding.when-things-go-wrong.hunting-bugs",
@@ -7731,6 +8046,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.drawing-and-games.functions-that-draw",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.loops-and-patterns.drawing-shapes",
+      "target": "coding.drawing-and-games.functions-that-draw",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.drawing-and-games.functions-that-draw",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -7742,6 +8067,21 @@
     },
     {
       "source": "coding.drawing-and-games.functions-that-draw",
+      "target": "coding.drawing-and-games.make-it-move",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.making-things-move.animation",
+      "target": "coding.drawing-and-games.make-it-move",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.making-things-move.bouncing-ball",
+      "target": "coding.drawing-and-games.make-it-move",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.dictionaries",
       "target": "coding.drawing-and-games.make-it-move",
       "type": "prerequisite"
     },
@@ -7781,6 +8121,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.lists-and-text.walking-through-a-list",
+      "target": "coding.drawing-and-games.a-chart-from-a-table",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.drawing-and-games.a-chart-from-a-table",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -7801,6 +8146,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.when-things-go-wrong.reading-errors",
+      "target": "coding.a-programmers-tools.the-terminal",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.a-programmers-tools.the-terminal",
       "target": "sim.terminal",
       "type": "uses-sim"
@@ -7812,6 +8162,21 @@
     },
     {
       "source": "coding.a-programmers-tools.the-terminal",
+      "target": "coding.a-programmers-tools.editor-and-tests",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.when-things-go-wrong.tests",
+      "target": "coding.a-programmers-tools.editor-and-tests",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.functions-and-tools.step-through-it",
+      "target": "coding.a-programmers-tools.editor-and-tests",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.print",
       "target": "coding.a-programmers-tools.editor-and-tests",
       "type": "prerequisite"
     },
@@ -7831,6 +8196,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.a-programmers-tools.the-terminal",
+      "target": "coding.a-programmers-tools.version-control",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.a-programmers-tools.version-control",
       "target": "sim.terminal",
       "type": "uses-sim"
@@ -7846,6 +8216,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.making-things-move.drawing-with-code",
+      "target": "coding.a-programmers-tools.the-browser-inspector",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.when-things-go-wrong.hunting-bugs",
+      "target": "coding.a-programmers-tools.the-browser-inspector",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.when-things-go-wrong.reading-errors",
+      "target": "coding.a-programmers-tools.the-browser-inspector",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.a-programmers-tools.the-browser-inspector",
       "target": "sim.inspector",
       "type": "uses-sim"
@@ -7857,6 +8242,16 @@
     },
     {
       "source": "coding.a-programmers-tools.the-browser-inspector",
+      "target": "coding.a-programmers-tools.ai-assistants",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.when-things-go-wrong.tests",
+      "target": "coding.a-programmers-tools.ai-assistants",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.walking-through-a-list",
       "target": "coding.a-programmers-tools.ai-assistants",
       "type": "prerequisite"
     },
@@ -7911,6 +8306,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.from-blocks-to-python.for-and-while",
+      "target": "coding.under-the-hood.python-to-machine",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.instructions-are-numbers",
+      "target": "coding.under-the-hood.python-to-machine",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.jumps-and-flags",
+      "target": "coding.under-the-hood.python-to-machine",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.under-the-hood.python-to-machine",
       "target": "sim.the-machine",
       "type": "uses-sim"
@@ -7922,6 +8332,21 @@
     },
     {
       "source": "coding.under-the-hood.python-to-machine",
+      "target": "coding.under-the-hood.counting-steps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.searching",
+      "target": "coding.under-the-hood.counting-steps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.sorting",
+      "target": "coding.under-the-hood.counting-steps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.loops-inside-loops",
       "target": "coding.under-the-hood.counting-steps",
       "type": "prerequisite"
     },
@@ -7951,6 +8376,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.under-the-hood.recursion",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.under-the-hood.recursion",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -7967,6 +8397,16 @@
     },
     {
       "source": "coding.drawing-and-games.functions-that-draw",
+      "target": "coding.under-the-hood.recursion-that-draws",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.under-the-hood.counting-steps",
+      "target": "coding.under-the-hood.recursion-that-draws",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.drawing-and-games.draw-with-the-turtle",
       "target": "coding.under-the-hood.recursion-that-draws",
       "type": "prerequisite"
     },
@@ -7991,6 +8431,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.keeping-and-finding-data.dictionaries",
+      "target": "coding.objects-and-files.a-class-of-your-own",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.objects-and-files.a-class-of-your-own",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.objects-and-files.a-class-of-your-own",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -8002,6 +8452,16 @@
     },
     {
       "source": "coding.objects-and-files.a-class-of-your-own",
+      "target": "coding.objects-and-files.methods",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.objects-and-files.methods",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.working-with-text",
       "target": "coding.objects-and-files.methods",
       "type": "prerequisite"
     },
@@ -8026,6 +8486,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.lists-and-text.lists",
+      "target": "coding.objects-and-files.many-objects",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.walking-through-a-list",
+      "target": "coding.objects-and-files.many-objects",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.objects-and-files.many-objects",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -8041,6 +8511,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.objects-and-files.methods",
+      "target": "coding.objects-and-files.a-kind-of-a-kind",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.objects-and-files.a-kind-of-a-kind",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -8052,6 +8527,16 @@
     },
     {
       "source": "coding.objects-and-files.a-kind-of-a-kind",
+      "target": "coding.objects-and-files.writing-and-reading-a-file",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.variables",
+      "target": "coding.objects-and-files.writing-and-reading-a-file",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.working-with-text",
       "target": "coding.objects-and-files.writing-and-reading-a-file",
       "type": "prerequisite"
     },
@@ -8076,6 +8561,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.when-things-go-wrong.reading-errors",
+      "target": "coding.objects-and-files.a-file-line-by-line",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.dictionaries",
+      "target": "coding.objects-and-files.a-file-line-by-line",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.objects-and-files.a-file-line-by-line",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -8087,6 +8582,16 @@
     },
     {
       "source": "coding.objects-and-files.a-file-line-by-line",
+      "target": "coding.objects-and-files.a-program-that-remembers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.objects-and-files.methods",
+      "target": "coding.objects-and-files.a-program-that-remembers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.when-things-go-wrong.reading-errors",
       "target": "coding.objects-and-files.a-program-that-remembers",
       "type": "prerequisite"
     },
@@ -8111,6 +8616,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "coding.your-own-program.plan-it-small",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.when-things-go-wrong.tests",
+      "target": "coding.your-own-program.plan-it-small",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.keeping-and-finding-data.dictionaries",
+      "target": "coding.your-own-program.plan-it-small",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.your-own-program.plan-it-small",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -8122,6 +8642,21 @@
     },
     {
       "source": "coding.your-own-program.plan-it-small",
+      "target": "coding.your-own-program.build-in-steps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.when-things-go-wrong.tests",
+      "target": "coding.your-own-program.build-in-steps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.when-things-go-wrong.hunting-bugs",
+      "target": "coding.your-own-program.build-in-steps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.when-things-go-wrong.reading-errors",
       "target": "coding.your-own-program.build-in-steps",
       "type": "prerequisite"
     },
@@ -8141,6 +8676,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.when-things-go-wrong.reading-errors",
+      "target": "coding.your-own-program.let-someone-use-it",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.your-own-program.let-someone-use-it",
       "target": "sim.code-pad",
       "type": "uses-sim"
@@ -8152,6 +8692,21 @@
     },
     {
       "source": "coding.your-own-program.let-someone-use-it",
+      "target": "coding.your-own-program.keep-and-run",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-programmers-tools.the-terminal",
+      "target": "coding.your-own-program.keep-and-run",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-programmers-tools.editor-and-tests",
+      "target": "coding.your-own-program.keep-and-run",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.functions-and-tools.reusing-code",
       "target": "coding.your-own-program.keep-and-run",
       "type": "prerequisite"
     },
@@ -8206,6 +8761,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.a-programmers-tools.the-browser-inspector",
+      "target": "coding.a-page-of-your-own.style-rules",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-page-of-your-own.tags",
+      "target": "coding.a-page-of-your-own.style-rules",
+      "type": "prerequisite"
+    },
+    {
       "source": "coding.a-page-of-your-own.style-rules",
       "target": "sim.page-pad",
       "type": "uses-sim"
@@ -8217,6 +8782,16 @@
     },
     {
       "source": "coding.a-page-of-your-own.style-rules",
+      "target": "coding.a-page-of-your-own.your-page",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-programmers-tools.editor-and-tests",
+      "target": "coding.a-page-of-your-own.your-page",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.a-programmers-tools.the-browser-inspector",
       "target": "coding.a-page-of-your-own.your-page",
       "type": "prerequisite"
     },
@@ -8234,6 +8809,11 @@
       "source": "electricity.what-is-electricity.charge",
       "target": "unit.electricity.what-is-electricity",
       "type": "part-of"
+    },
+    {
+      "source": "invisible-world.pushes-without-touching.static-electricity",
+      "target": "electricity.what-is-electricity.charge",
+      "type": "prerequisite"
     },
     {
       "source": "electricity.what-is-electricity.charge",
@@ -8276,6 +8856,11 @@
       "type": "part-of"
     },
     {
+      "source": "electricity.what-is-electricity.free-electrons",
+      "target": "electricity.what-is-electricity.conductors-and-insulators",
+      "type": "prerequisite"
+    },
+    {
       "source": "electricity.what-is-electricity.current",
       "target": "electricity.what-is-electricity.conductors-and-insulators",
       "type": "prerequisite"
@@ -8316,6 +8901,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "electricity.what-is-electricity.current",
+      "target": "electricity.making-a-circuit.batteries-and-bulbs",
+      "type": "prerequisite"
+    },
+    {
       "source": "electricity.making-a-circuit.batteries-and-bulbs",
       "target": "sim.circuit-loop",
       "type": "uses-sim"
@@ -8329,6 +8919,11 @@
       "source": "electricity.making-a-circuit.switches-and-broken-loops",
       "target": "unit.electricity.making-a-circuit",
       "type": "part-of"
+    },
+    {
+      "source": "electricity.making-a-circuit.a-complete-loop",
+      "target": "electricity.making-a-circuit.switches-and-broken-loops",
+      "type": "prerequisite"
     },
     {
       "source": "electricity.making-a-circuit.batteries-and-bulbs",
@@ -8391,6 +8986,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "electricity.making-a-circuit.switches-and-broken-loops",
+      "target": "electricity.series-and-parallel.house-wiring",
+      "type": "prerequisite"
+    },
+    {
       "source": "electricity.series-and-parallel.house-wiring",
       "target": "sim.series-parallel",
       "type": "uses-sim"
@@ -8402,6 +9002,11 @@
     },
     {
       "source": "electricity.series-and-parallel.house-wiring",
+      "target": "electricity.series-and-parallel.breakers-and-safety",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.series-and-parallel.parallel",
       "target": "electricity.series-and-parallel.breakers-and-safety",
       "type": "prerequisite"
     },
@@ -8422,6 +9027,16 @@
     },
     {
       "source": "electricity.series-and-parallel.series",
+      "target": "electricity.voltage-current-resistance.water-pipe-picture",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.what-is-electricity.current",
+      "target": "electricity.voltage-current-resistance.water-pipe-picture",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.making-a-circuit.batteries-and-bulbs",
       "target": "electricity.voltage-current-resistance.water-pipe-picture",
       "type": "prerequisite"
     },
@@ -8471,6 +9086,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "electricity.series-and-parallel.series",
+      "target": "electricity.voltage-current-resistance.led-resistor",
+      "type": "prerequisite"
+    },
+    {
       "source": "electricity.voltage-current-resistance.led-resistor",
       "target": "sim.ohms-law",
       "type": "uses-sim"
@@ -8486,6 +9106,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "electricity.voltage-current-resistance.water-pipe-picture",
+      "target": "electricity.voltage-current-resistance.resistor-color-codes",
+      "type": "prerequisite"
+    },
+    {
       "source": "electricity.voltage-current-resistance.resistor-color-codes",
       "target": "sim.ohms-law",
       "type": "uses-sim"
@@ -8497,6 +9122,11 @@
     },
     {
       "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.voltage-current-resistance.power-and-energy",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.water-pipe-picture",
       "target": "electricity.voltage-current-resistance.power-and-energy",
       "type": "prerequisite"
     },
@@ -8531,6 +9161,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "electricity.series-and-parallel.series",
+      "target": "electricity.voltage-current-resistance.measuring-with-a-meter",
+      "type": "prerequisite"
+    },
+    {
       "source": "electricity.series-and-parallel.parallel",
       "target": "electricity.voltage-current-resistance.measuring-with-a-meter",
       "type": "prerequisite"
@@ -8556,6 +9191,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "electricity.what-is-electricity.current",
+      "target": "electricity.voltage-current-resistance.any-circuit",
+      "type": "prerequisite"
+    },
+    {
       "source": "electricity.voltage-current-resistance.any-circuit",
       "target": "sim.loop-walk",
       "type": "uses-sim"
@@ -8576,6 +9216,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "electricity.voltage-current-resistance.water-pipe-picture",
+      "target": "electricity.voltage-current-resistance.loop-rule",
+      "type": "prerequisite"
+    },
+    {
       "source": "electricity.voltage-current-resistance.loop-rule",
       "target": "sim.loop-walk",
       "type": "uses-sim"
@@ -8592,6 +9237,16 @@
     },
     {
       "source": "electricity.voltage-current-resistance.led-resistor",
+      "target": "electricity.parts-with-personality.leds",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.parts-with-personality.leds",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.series-and-parallel.series",
       "target": "electricity.parts-with-personality.leds",
       "type": "prerequisite"
     },
@@ -8671,6 +9326,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "electricity.what-is-electricity.charge",
+      "target": "electricity.parts-with-personality.inside-a-diode",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.what-is-electricity.free-electrons",
+      "target": "electricity.parts-with-personality.inside-a-diode",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.loop-rule",
+      "target": "electricity.parts-with-personality.inside-a-diode",
+      "type": "prerequisite"
+    },
+    {
       "source": "electricity.parts-with-personality.inside-a-diode",
       "target": "sim.diode-lab",
       "type": "uses-sim"
@@ -8681,7 +9351,22 @@
       "type": "part-of"
     },
     {
-      "source": "electricity.voltage-current-resistance.ohms-law",
+      "source": "electricity.what-is-electricity.free-electrons",
+      "target": "electricity.parts-with-personality.inside-a-battery",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.what-is-electricity.charge",
+      "target": "electricity.parts-with-personality.inside-a-battery",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.making-a-circuit.a-complete-loop",
+      "target": "electricity.parts-with-personality.inside-a-battery",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.making-a-circuit.batteries-and-bulbs",
       "target": "electricity.parts-with-personality.inside-a-battery",
       "type": "prerequisite"
     },
@@ -8721,6 +9406,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.the-transistor.small-controls-big",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.parts-with-personality.inside-a-diode",
+      "target": "electricity.the-transistor.small-controls-big",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.power-and-energy",
+      "target": "electricity.the-transistor.small-controls-big",
+      "type": "prerequisite"
+    },
+    {
       "source": "electricity.the-transistor.small-controls-big",
       "target": "sim.transistor-control",
       "type": "uses-sim"
@@ -8737,6 +9437,16 @@
     },
     {
       "source": "electricity.parts-with-personality.voltage-divider",
+      "target": "electricity.the-transistor.a-circuit-that-decides",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.parts-with-personality.sensors",
+      "target": "electricity.the-transistor.a-circuit-that-decides",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.parts-with-personality.inside-a-diode",
       "target": "electricity.the-transistor.a-circuit-that-decides",
       "type": "prerequisite"
     },
@@ -8761,6 +9471,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "electricity.from-switches-to-computers.signals-and-chips",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.the-transistor.small-controls-big",
+      "target": "electricity.from-switches-to-computers.signals-and-chips",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.gates-from-transistors.making-not",
+      "target": "electricity.from-switches-to-computers.signals-and-chips",
+      "type": "prerequisite"
+    },
+    {
       "source": "electricity.from-switches-to-computers.signals-and-chips",
       "target": "sim.transistor-switch",
       "type": "uses-sim"
@@ -8772,6 +9497,21 @@
     },
     {
       "source": "electricity.from-switches-to-computers.signals-and-chips",
+      "target": "electricity.from-switches-to-computers.gates-to-a-computer",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.a-machine-that-adds.adding-two-bits",
+      "target": "electricity.from-switches-to-computers.gates-to-a-computer",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.remembering.loop-that-remembers",
+      "target": "electricity.from-switches-to-computers.gates-to-a-computer",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.why-two-digits",
       "target": "electricity.from-switches-to-computers.gates-to-a-computer",
       "type": "prerequisite"
     },
@@ -8796,12 +9536,12 @@
       "type": "part-of"
     },
     {
-      "source": "invisible-world.pushes-without-touching.static-electricity",
+      "source": "electricity.what-is-electricity.charge",
       "target": "electricity.fields-and-voltage.field-arrows",
       "type": "prerequisite"
     },
     {
-      "source": "electricity.what-is-electricity.charge",
+      "source": "invisible-world.pushes-without-touching.how-hard-do-charges-push",
       "target": "electricity.fields-and-voltage.field-arrows",
       "type": "prerequisite"
     },
@@ -8817,6 +9557,16 @@
     },
     {
       "source": "electricity.fields-and-voltage.field-arrows",
+      "target": "electricity.fields-and-voltage.field-lines-and-shielding",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.what-is-electricity.conductors-and-insulators",
+      "target": "electricity.fields-and-voltage.field-lines-and-shielding",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.pushes-without-touching.magnets",
       "target": "electricity.fields-and-voltage.field-lines-and-shielding",
       "type": "prerequisite"
     },
@@ -8921,6 +9671,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.pushes-without-touching.magnets",
+      "target": "invisible-world.pushes-without-touching.static-electricity",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.pushes-without-touching.static-electricity",
       "target": "sim.rub-and-spark",
       "type": "uses-sim"
@@ -8937,6 +9692,11 @@
     },
     {
       "source": "invisible-world.pushes-without-touching.static-electricity",
+      "target": "invisible-world.pushes-without-touching.how-hard-do-charges-push",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.pushes-without-touching.forces-at-a-distance",
       "target": "invisible-world.pushes-without-touching.how-hard-do-charges-push",
       "type": "prerequisite"
     },
@@ -8961,6 +9721,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "electricity.what-is-electricity.current",
+      "target": "invisible-world.magnets-and-electricity.a-wire-makes-a-magnet",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.magnets-and-electricity.a-wire-makes-a-magnet",
       "target": "sim.electromagnet",
       "type": "uses-sim"
@@ -8972,6 +9737,16 @@
     },
     {
       "source": "invisible-world.magnets-and-electricity.a-wire-makes-a-magnet",
+      "target": "invisible-world.magnets-and-electricity.electromagnets",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.what-is-electricity.current",
+      "target": "invisible-world.magnets-and-electricity.electromagnets",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.pushes-without-touching.magnets",
       "target": "invisible-world.magnets-and-electricity.electromagnets",
       "type": "prerequisite"
     },
@@ -9021,6 +9796,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "electricity.fields-and-voltage.field-lines-and-shielding",
+      "target": "invisible-world.magnets-and-electricity.faradays-law",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.moving-charges-curve",
+      "target": "invisible-world.magnets-and-electricity.faradays-law",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.magnets-and-electricity.faradays-law",
       "target": "sim.induction",
       "type": "uses-sim"
@@ -9051,6 +9836,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.magnets-and-electricity.the-field-pushes-back",
+      "target": "invisible-world.magnets-and-electricity.inductors",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.filling-and-emptying",
+      "target": "invisible-world.magnets-and-electricity.inductors",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "invisible-world.magnets-and-electricity.inductors",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.magnets-and-electricity.inductors",
       "target": "sim.coil-current",
       "type": "uses-sim"
@@ -9067,6 +9867,16 @@
     },
     {
       "source": "invisible-world.magnets-and-electricity.electromagnets",
+      "target": "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.field-arrows",
+      "target": "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.pushes-without-touching.how-hard-do-charges-push",
       "target": "invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil",
       "type": "prerequisite"
     },
@@ -9111,6 +9921,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.pushes-without-touching.magnets",
+      "target": "invisible-world.magnets-and-electricity.the-field-pushes-back",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.magnets-and-electricity.the-field-pushes-back",
       "target": "sim.pipe-drop",
       "type": "uses-sim"
@@ -9132,6 +9947,11 @@
     },
     {
       "source": "electricity.voltage-current-resistance.power-and-energy",
+      "target": "invisible-world.magnets-and-electricity.transformers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.ohms-law",
       "target": "invisible-world.magnets-and-electricity.transformers",
       "type": "prerequisite"
     },
@@ -9181,6 +10001,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.waves.what-is-a-wave",
+      "target": "invisible-world.waves.waves-meet-and-bounce",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.waves.waves-meet-and-bounce",
       "target": "sim.wave-machine",
       "type": "uses-sim"
@@ -9192,6 +10017,11 @@
     },
     {
       "source": "invisible-world.waves.waves-meet-and-bounce",
+      "target": "invisible-world.waves.waves-bounce",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.measuring-waves",
       "target": "invisible-world.waves.waves-bounce",
       "type": "prerequisite"
     },
@@ -9211,7 +10041,17 @@
       "type": "prerequisite"
     },
     {
+      "source": "electricity.fields-and-voltage.capacitors",
+      "target": "invisible-world.waves.a-circuit-that-rings",
+      "type": "prerequisite"
+    },
+    {
       "source": "electricity.fields-and-voltage.filling-and-emptying",
+      "target": "invisible-world.waves.a-circuit-that-rings",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.measuring-waves",
       "target": "invisible-world.waves.a-circuit-that-rings",
       "type": "prerequisite"
     },
@@ -9227,6 +10067,16 @@
     },
     {
       "source": "invisible-world.waves.a-circuit-that-rings",
+      "target": "invisible-world.waves.tuning",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.alternating-current",
+      "target": "invisible-world.waves.tuning",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.power-and-energy",
       "target": "invisible-world.waves.tuning",
       "type": "prerequisite"
     },
@@ -9256,6 +10106,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.pushes-without-touching.how-hard-do-charges-push",
+      "target": "invisible-world.waves.shake-a-charge",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.waves.shake-a-charge",
       "target": "sim.shake-a-charge",
       "type": "uses-sim"
@@ -9272,6 +10127,16 @@
     },
     {
       "source": "electricity.fields-and-voltage.capacitors",
+      "target": "invisible-world.waves.antennas-and-the-ground",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.voltage-as-height",
+      "target": "invisible-world.waves.antennas-and-the-ground",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.making-a-circuit.a-complete-loop",
       "target": "invisible-world.waves.antennas-and-the-ground",
       "type": "prerequisite"
     },
@@ -9336,6 +10201,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.waves.shake-a-charge",
+      "target": "invisible-world.light-we-cant-see.ultraviolet-and-beyond",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.waves-bounce",
+      "target": "invisible-world.light-we-cant-see.ultraviolet-and-beyond",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.light-we-cant-see.ultraviolet-and-beyond",
       "target": "sim.light-spectrum",
       "type": "uses-sim"
@@ -9347,6 +10222,16 @@
     },
     {
       "source": "invisible-world.light-we-cant-see.ultraviolet-and-beyond",
+      "target": "invisible-world.light-we-cant-see.x-rays-and-gamma-rays",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.light-we-cant-see.the-spectrum",
+      "target": "invisible-world.light-we-cant-see.x-rays-and-gamma-rays",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.waves-bounce",
       "target": "invisible-world.light-we-cant-see.x-rays-and-gamma-rays",
       "type": "prerequisite"
     },
@@ -9367,6 +10252,11 @@
     },
     {
       "source": "invisible-world.waves.waves-meet-and-bounce",
+      "target": "invisible-world.light-we-cant-see.two-slits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.measuring-waves",
       "target": "invisible-world.light-we-cant-see.two-slits",
       "type": "prerequisite"
     },
@@ -9401,6 +10291,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.light-we-cant-see.two-slits",
+      "target": "invisible-world.light-we-cant-see.light-comes-in-packets",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.light-we-cant-see.the-spectrum",
+      "target": "invisible-world.light-we-cant-see.light-comes-in-packets",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.fields-and-voltage.voltage-as-height",
+      "target": "invisible-world.light-we-cant-see.light-comes-in-packets",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.light-we-cant-see.light-comes-in-packets",
       "target": "sim.photon-gate",
       "type": "uses-sim"
@@ -9412,6 +10317,21 @@
     },
     {
       "source": "invisible-world.light-we-cant-see.light-is-a-wave",
+      "target": "invisible-world.light-we-cant-see.polarized-light",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.what-is-a-wave",
+      "target": "invisible-world.light-we-cant-see.polarized-light",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.shake-a-charge",
+      "target": "invisible-world.light-we-cant-see.polarized-light",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.measuring-waves",
       "target": "invisible-world.light-we-cant-see.polarized-light",
       "type": "prerequisite"
     },
@@ -9441,6 +10361,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.waves.shake-a-charge",
+      "target": "invisible-world.signals-through-the-air.a-message-on-a-wave",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.text-as-numbers",
+      "target": "invisible-world.signals-through-the-air.a-message-on-a-wave",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.signals-through-the-air.a-message-on-a-wave",
       "target": "sim.signal-on-a-wave",
       "type": "uses-sim"
@@ -9452,6 +10382,21 @@
     },
     {
       "source": "invisible-world.signals-through-the-air.a-message-on-a-wave",
+      "target": "invisible-world.signals-through-the-air.wifi-and-bluetooth",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.tuning",
+      "target": "invisible-world.signals-through-the-air.wifi-and-bluetooth",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.waves-bounce",
+      "target": "invisible-world.signals-through-the-air.wifi-and-bluetooth",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.measuring-waves",
       "target": "invisible-world.signals-through-the-air.wifi-and-bluetooth",
       "type": "prerequisite"
     },
@@ -9472,6 +10417,11 @@
     },
     {
       "source": "invisible-world.signals-through-the-air.a-message-on-a-wave",
+      "target": "invisible-world.signals-through-the-air.gps",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.shake-a-charge",
       "target": "invisible-world.signals-through-the-air.gps",
       "type": "prerequisite"
     },
@@ -9501,6 +10451,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "electricity.parts-with-personality.inside-a-diode",
+      "target": "invisible-world.signals-through-the-air.getting-the-message-back",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.signals-through-the-air.getting-the-message-back",
       "target": "sim.detector",
       "type": "uses-sim"
@@ -9522,6 +10477,16 @@
     },
     {
       "source": "electricity.the-transistor.small-controls-big",
+      "target": "invisible-world.signals-through-the-air.louder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.power-and-energy",
+      "target": "invisible-world.signals-through-the-air.louder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.motors-and-generators",
       "target": "invisible-world.signals-through-the-air.louder",
       "type": "prerequisite"
     },
@@ -9561,6 +10526,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.ratios-and-rates.unit-rates-and-speed",
+      "target": "invisible-world.sound-you-cant-hear.ultrasound",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.sound-you-cant-hear.ultrasound",
       "target": "sim.hearing-range",
       "type": "uses-sim"
@@ -9591,6 +10561,16 @@
       "type": "part-of"
     },
     {
+      "source": "math.number-sense.multiplication-as-area",
+      "target": "invisible-world.air-and-pressure.air-pushes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-and-balance",
+      "target": "invisible-world.air-and-pressure.air-pushes",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.air-and-pressure.air-pushes",
       "target": "sim.air-pressure",
       "type": "uses-sim"
@@ -9602,6 +10582,11 @@
     },
     {
       "source": "invisible-world.air-and-pressure.air-pushes",
+      "target": "invisible-world.air-and-pressure.suck-or-push",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-and-balance",
       "target": "invisible-world.air-and-pressure.suck-or-push",
       "type": "prerequisite"
     },
@@ -9632,6 +10617,21 @@
     },
     {
       "source": "invisible-world.air-and-pressure.air-pushes",
+      "target": "invisible-world.air-and-pressure.why-things-float",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-and-balance",
+      "target": "invisible-world.air-and-pressure.why-things-float",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.volume",
+      "target": "invisible-world.air-and-pressure.why-things-float",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.grams-and-liters",
       "target": "invisible-world.air-and-pressure.why-things-float",
       "type": "prerequisite"
     },
@@ -9681,6 +10681,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.air-and-pressure.why-things-float",
+      "target": "invisible-world.heat-and-atoms.how-heat-moves",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.light-we-cant-see.infrared",
+      "target": "invisible-world.heat-and-atoms.how-heat-moves",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.kinds-and-changes",
+      "target": "invisible-world.heat-and-atoms.how-heat-moves",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.heat-and-atoms.how-heat-moves",
       "target": "sim.states-of-matter",
       "type": "uses-sim"
@@ -9701,6 +10716,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "physics.energy.kinds-and-changes",
+      "target": "invisible-world.heat-and-atoms.warming-things-up",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.decimals-and-percents.multiplying-and-dividing-decimals",
+      "target": "invisible-world.heat-and-atoms.warming-things-up",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.heat-and-atoms.warming-things-up",
       "target": "sim.heat-flow",
       "type": "uses-sim"
@@ -9711,7 +10736,22 @@
       "type": "part-of"
     },
     {
+      "source": "invisible-world.heat-and-atoms.jiggling-particles",
+      "target": "invisible-world.heat-and-atoms.changing-state",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.heat-and-atoms.temperature-and-heat",
+      "target": "invisible-world.heat-and-atoms.changing-state",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.heat-and-atoms.warming-things-up",
+      "target": "invisible-world.heat-and-atoms.changing-state",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.air-and-pressure.why-things-float",
       "target": "invisible-world.heat-and-atoms.changing-state",
       "type": "prerequisite"
     },
@@ -9731,6 +10771,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.heat-and-atoms.temperature-and-heat",
+      "target": "invisible-world.heat-and-atoms.evaporation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.heat-and-atoms.jiggling-particles",
+      "target": "invisible-world.heat-and-atoms.evaporation",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.heat-and-atoms.evaporation",
       "target": "sim.states-of-matter",
       "type": "uses-sim"
@@ -9746,6 +10796,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.data-and-chance.averages",
+      "target": "invisible-world.heat-and-atoms.how-we-know-atoms",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.square-roots",
+      "target": "invisible-world.heat-and-atoms.how-we-know-atoms",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.light-we-cant-see.light-is-a-wave",
+      "target": "invisible-world.heat-and-atoms.how-we-know-atoms",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.heat-and-atoms.how-we-know-atoms",
       "target": "sim.jiggle-watch",
       "type": "uses-sim"
@@ -9757,6 +10822,11 @@
     },
     {
       "source": "invisible-world.heat-and-atoms.evaporation",
+      "target": "invisible-world.heat-and-atoms.condensation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.heat-and-atoms.temperature-and-heat",
       "target": "invisible-world.heat-and-atoms.condensation",
       "type": "prerequisite"
     },
@@ -9777,6 +10847,16 @@
     },
     {
       "source": "invisible-world.heat-and-atoms.how-heat-moves",
+      "target": "invisible-world.heat-and-atoms.greenhouse-effect",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.kinds-and-changes",
+      "target": "invisible-world.heat-and-atoms.greenhouse-effect",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.decimals-and-percents.percent",
       "target": "invisible-world.heat-and-atoms.greenhouse-effect",
       "type": "prerequisite"
     },
@@ -9811,6 +10891,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.geometry.angles",
+      "target": "invisible-world.colour-and-seeing.flat-mirrors",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.colour-and-seeing.flat-mirrors",
       "target": "sim.flat-mirror",
       "type": "uses-sim"
@@ -9841,6 +10926,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "physics.energy.kinds-and-changes",
+      "target": "invisible-world.colour-and-seeing.why-things-have-colour",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.colour-and-seeing.why-things-have-colour",
       "target": "sim.colour-mixing",
       "type": "uses-sim"
@@ -9852,6 +10942,16 @@
     },
     {
       "source": "invisible-world.colour-and-seeing.why-things-have-colour",
+      "target": "invisible-world.colour-and-seeing.why-the-sky-is-blue",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.light-we-cant-see.light-is-a-wave",
+      "target": "invisible-world.colour-and-seeing.why-the-sky-is-blue",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.air-and-pressure.air-pushes",
       "target": "invisible-world.colour-and-seeing.why-the-sky-is-blue",
       "type": "prerequisite"
     },
@@ -9896,6 +10996,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.fractions.multiplying-fractions",
+      "target": "invisible-world.radioactivity.half-life",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.radioactivity.half-life",
       "target": "sim.half-life",
       "type": "uses-sim"
@@ -9926,7 +11031,17 @@
       "type": "prerequisite"
     },
     {
-      "source": "math.fractions.multiplying-fractions",
+      "source": "invisible-world.radioactivity.unstable-atoms",
+      "target": "invisible-world.radioactivity.time-distance-and-shielding",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.multiplication-as-area",
+      "target": "invisible-world.radioactivity.time-distance-and-shielding",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
       "target": "invisible-world.radioactivity.time-distance-and-shielding",
       "type": "prerequisite"
     },
@@ -9946,6 +11061,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "electricity.what-is-electricity.charge",
+      "target": "invisible-world.radioactivity.the-cloud-chamber",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.heat-and-atoms.condensation",
+      "target": "invisible-world.radioactivity.the-cloud-chamber",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.moving-charges-curve",
+      "target": "invisible-world.radioactivity.the-cloud-chamber",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.radioactivity.the-cloud-chamber",
       "target": "sim.cloud-chamber",
       "type": "uses-sim"
@@ -9957,6 +11087,16 @@
     },
     {
       "source": "invisible-world.radioactivity.time-distance-and-shielding",
+      "target": "invisible-world.radioactivity.the-geiger-counter",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.radioactivity.the-cloud-chamber",
+      "target": "invisible-world.radioactivity.the-geiger-counter",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.square-roots",
       "target": "invisible-world.radioactivity.the-geiger-counter",
       "type": "prerequisite"
     },
@@ -9976,6 +11116,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.radioactivity.unstable-atoms",
+      "target": "invisible-world.radioactivity.distance-and-shields",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.radioactivity.half-life",
+      "target": "invisible-world.radioactivity.distance-and-shields",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.radioactivity.time-distance-and-shielding",
+      "target": "invisible-world.radioactivity.distance-and-shields",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.radioactivity.distance-and-shields",
       "target": "sim.geiger-counter",
       "type": "uses-sim"
@@ -9986,7 +11141,17 @@
       "type": "part-of"
     },
     {
+      "source": "invisible-world.radioactivity.unstable-atoms",
+      "target": "invisible-world.radioactivity.splitting-and-joining-atoms",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.radioactivity.half-life",
+      "target": "invisible-world.radioactivity.splitting-and-joining-atoms",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.what-is-electricity.charge",
       "target": "invisible-world.radioactivity.splitting-and-joining-atoms",
       "type": "prerequisite"
     },
@@ -10011,6 +11176,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.colour-and-seeing.flat-mirrors",
+      "target": "invisible-world.lenses.bending-light",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.angles",
+      "target": "invisible-world.lenses.bending-light",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.lenses.bending-light",
       "target": "sim.light-bench",
       "type": "uses-sim"
@@ -10022,6 +11197,16 @@
     },
     {
       "source": "invisible-world.lenses.bending-light",
+      "target": "invisible-world.lenses.lenses-and-the-magnifier",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.colour-and-seeing.flat-mirrors",
+      "target": "invisible-world.lenses.lenses-and-the-magnifier",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.decimals-and-percents.multiplying-and-dividing-decimals",
       "target": "invisible-world.lenses.lenses-and-the-magnifier",
       "type": "prerequisite"
     },
@@ -10041,6 +11226,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.light-we-cant-see.light-is-a-wave",
+      "target": "invisible-world.lenses.the-microscope",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.multiplication-as-area",
+      "target": "invisible-world.lenses.the-microscope",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.lenses.the-microscope",
       "target": "sim.light-bench",
       "type": "uses-sim"
@@ -10052,6 +11247,21 @@
     },
     {
       "source": "invisible-world.lenses.the-microscope",
+      "target": "invisible-world.lenses.the-telescope",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.lenses.lenses-and-the-magnifier",
+      "target": "invisible-world.lenses.the-telescope",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.multiplication-as-area",
+      "target": "invisible-world.lenses.the-telescope",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.division-and-factors.dividing-by-two-digits",
       "target": "invisible-world.lenses.the-telescope",
       "type": "prerequisite"
     },
@@ -10076,6 +11286,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.light-we-cant-see.light-is-a-wave",
+      "target": "invisible-world.lenses.the-spectroscope",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.lenses.the-spectroscope",
       "target": "sim.spectroscope",
       "type": "uses-sim"
@@ -10091,7 +11306,22 @@
       "type": "part-of"
     },
     {
+      "source": "invisible-world.light-we-cant-see.x-rays-and-gamma-rays",
+      "target": "invisible-world.seeing-inside.x-ray-shadows",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.radioactivity.distance-and-shields",
+      "target": "invisible-world.seeing-inside.x-ray-shadows",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.light-we-cant-see.light-comes-in-packets",
+      "target": "invisible-world.seeing-inside.x-ray-shadows",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.radioactivity.living-with-radiation",
       "target": "invisible-world.seeing-inside.x-ray-shadows",
       "type": "prerequisite"
     },
@@ -10111,6 +11341,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.ratios-and-rates.unit-rates-and-speed",
+      "target": "invisible-world.seeing-inside.a-picture-from-echoes",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.seeing-inside.a-picture-from-echoes",
       "target": "sim.see-inside",
       "type": "uses-sim"
@@ -10122,6 +11357,21 @@
     },
     {
       "source": "invisible-world.seeing-inside.x-ray-shadows",
+      "target": "invisible-world.seeing-inside.listening-to-water",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.tuning",
+      "target": "invisible-world.seeing-inside.listening-to-water",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.pushes-without-touching.magnets",
+      "target": "invisible-world.seeing-inside.listening-to-water",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.radioactivity.living-with-radiation",
       "target": "invisible-world.seeing-inside.listening-to-water",
       "type": "prerequisite"
     },
@@ -10141,7 +11391,17 @@
       "type": "part-of"
     },
     {
-      "source": "invisible-world.radioactivity.half-life",
+      "source": "invisible-world.radioactivity.the-geiger-counter",
+      "target": "invisible-world.the-evidence-file.what-counts-as-evidence",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.heat-and-atoms.how-we-know-atoms",
+      "target": "invisible-world.the-evidence-file.what-counts-as-evidence",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.averages",
       "target": "invisible-world.the-evidence-file.what-counts-as-evidence",
       "type": "prerequisite"
     },
@@ -10161,6 +11421,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.light-we-cant-see.infrared",
+      "target": "invisible-world.the-evidence-file.work-the-room",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.lenses.the-spectroscope",
+      "target": "invisible-world.the-evidence-file.work-the-room",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.air-and-pressure.pressure-and-weather",
+      "target": "invisible-world.the-evidence-file.work-the-room",
+      "type": "prerequisite"
+    },
+    {
       "source": "invisible-world.the-evidence-file.work-the-room",
       "target": "sim.field-kit",
       "type": "uses-sim"
@@ -10172,6 +11447,11 @@
     },
     {
       "source": "invisible-world.the-evidence-file.work-the-room",
+      "target": "invisible-world.the-evidence-file.write-the-file",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.the-evidence-file.what-counts-as-evidence",
       "target": "invisible-world.the-evidence-file.write-the-file",
       "type": "prerequisite"
     },
@@ -10251,6 +11531,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.true-or-false.and-or-not-in-words",
+      "target": "logic-and-circuits.logic-gates.and-or-not",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "logic-and-circuits.logic-gates.and-or-not",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.logic-gates.and-or-not",
       "target": "sim.logic-gates",
       "type": "uses-sim"
@@ -10262,6 +11552,21 @@
     },
     {
       "source": "logic-and-circuits.logic-gates.and-or-not",
+      "target": "logic-and-circuits.logic-gates.gates-from-switches",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.making-a-circuit.a-complete-loop",
+      "target": "logic-and-circuits.logic-gates.gates-from-switches",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.series-and-parallel.parallel",
+      "target": "logic-and-circuits.logic-gates.gates-from-switches",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.series-and-parallel.breakers-and-safety",
       "target": "logic-and-circuits.logic-gates.gates-from-switches",
       "type": "prerequisite"
     },
@@ -10281,6 +11586,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.logic-gates.and-or-not",
+      "target": "logic-and-circuits.logic-gates.more-inputs",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "logic-and-circuits.logic-gates.more-inputs",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.logic-gates.more-inputs",
       "target": "sim.truth-table-explorer",
       "type": "uses-sim"
@@ -10292,6 +11607,16 @@
     },
     {
       "source": "logic-and-circuits.logic-gates.more-inputs",
+      "target": "logic-and-circuits.logic-gates.nand-nor-xor",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.and-or-not",
+      "target": "logic-and-circuits.logic-gates.nand-nor-xor",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.gates-from-switches",
       "target": "logic-and-circuits.logic-gates.nand-nor-xor",
       "type": "prerequisite"
     },
@@ -10326,6 +11651,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.logic-gates.more-inputs",
+      "target": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.and-or-not",
+      "target": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
       "target": "sim.logic-map",
       "type": "uses-sim"
@@ -10337,6 +11672,16 @@
     },
     {
       "source": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
+      "target": "logic-and-circuits.logic-gates.the-rules-of-logic",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.true-or-false.mixing-and-or-not",
+      "target": "logic-and-circuits.logic-gates.the-rules-of-logic",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.true-or-false.and-or-not-in-words",
       "target": "logic-and-circuits.logic-gates.the-rules-of-logic",
       "type": "prerequisite"
     },
@@ -10361,6 +11706,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
+      "target": "logic-and-circuits.logic-gates.rules-that-shrink-circuits",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.logic-gates.rules-that-shrink-circuits",
       "target": "sim.logic-map",
       "type": "uses-sim"
@@ -10372,6 +11722,16 @@
     },
     {
       "source": "logic-and-circuits.logic-gates.rules-that-shrink-circuits",
+      "target": "logic-and-circuits.logic-gates.the-map-that-shrinks-circuits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
+      "target": "logic-and-circuits.logic-gates.the-map-that-shrinks-circuits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.more-inputs",
       "target": "logic-and-circuits.logic-gates.the-map-that-shrinks-circuits",
       "type": "prerequisite"
     },
@@ -10396,6 +11756,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.logic-gates.and-or-not",
+      "target": "logic-and-circuits.building-in-logisim.first-circuit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.gates-from-switches",
+      "target": "logic-and-circuits.building-in-logisim.first-circuit",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.building-in-logisim.first-circuit",
       "target": "sim.gate-bench",
       "type": "uses-sim"
@@ -10411,6 +11781,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.logic-gates.more-inputs",
+      "target": "logic-and-circuits.building-in-logisim.testing-every-row",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.nand-nor-xor",
+      "target": "logic-and-circuits.building-in-logisim.testing-every-row",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.building-in-logisim.testing-every-row",
       "target": "sim.truth-table-explorer",
       "type": "uses-sim"
@@ -10422,6 +11802,21 @@
     },
     {
       "source": "logic-and-circuits.building-in-logisim.testing-every-row",
+      "target": "logic-and-circuits.building-in-logisim.gates-feeding-gates",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.nand-nor-xor",
+      "target": "logic-and-circuits.building-in-logisim.gates-feeding-gates",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
+      "target": "logic-and-circuits.building-in-logisim.gates-feeding-gates",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.true-or-false.mixing-and-or-not",
       "target": "logic-and-circuits.building-in-logisim.gates-feeding-gates",
       "type": "prerequisite"
     },
@@ -10446,6 +11841,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.number-sense.place-value",
+      "target": "logic-and-circuits.counting-in-binary.why-two-digits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.more-inputs",
+      "target": "logic-and-circuits.counting-in-binary.why-two-digits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "logic-and-circuits.counting-in-binary.why-two-digits",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.counting-in-binary.why-two-digits",
       "target": "sim.binary-counter",
       "type": "uses-sim"
@@ -10457,6 +11867,11 @@
     },
     {
       "source": "logic-and-circuits.counting-in-binary.why-two-digits",
+      "target": "logic-and-circuits.counting-in-binary.converting-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.place-value",
       "target": "logic-and-circuits.counting-in-binary.converting-numbers",
       "type": "prerequisite"
     },
@@ -10491,6 +11906,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.number-sense.place-value",
+      "target": "logic-and-circuits.counting-in-binary.hexadecimal",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "logic-and-circuits.counting-in-binary.hexadecimal",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.counting-in-binary.hexadecimal",
       "target": "sim.hex-digits",
       "type": "uses-sim"
@@ -10521,6 +11946,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.counting-in-binary.why-two-digits",
+      "target": "logic-and-circuits.counting-in-binary.text-as-numbers",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.counting-in-binary.text-as-numbers",
       "target": "sim.text-codes",
       "type": "uses-sim"
@@ -10546,6 +11976,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.logic-gates.nand-nor-xor",
+      "target": "logic-and-circuits.a-machine-that-adds.adding-two-bits",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.adding-on-paper",
+      "target": "logic-and-circuits.a-machine-that-adds.adding-two-bits",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.a-machine-that-adds.adding-two-bits",
       "target": "sim.adder-lab",
       "type": "uses-sim"
@@ -10561,6 +12001,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
+      "target": "logic-and-circuits.a-machine-that-adds.full-adder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.the-map-that-shrinks-circuits",
+      "target": "logic-and-circuits.a-machine-that-adds.full-adder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.and-or-not",
+      "target": "logic-and-circuits.a-machine-that-adds.full-adder",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.a-machine-that-adds.full-adder",
       "target": "sim.adder-lab",
       "type": "uses-sim"
@@ -10572,6 +12027,16 @@
     },
     {
       "source": "logic-and-circuits.a-machine-that-adds.full-adder",
+      "target": "logic-and-circuits.a-machine-that-adds.four-bit-adder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.adding-on-paper",
+      "target": "logic-and-circuits.a-machine-that-adds.four-bit-adder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.converting-numbers",
       "target": "logic-and-circuits.a-machine-that-adds.four-bit-adder",
       "type": "prerequisite"
     },
@@ -10596,6 +12061,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.logic-gates.and-or-not",
+      "target": "logic-and-circuits.remembering.loop-that-remembers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.true-or-false.and-or-not-in-words",
+      "target": "logic-and-circuits.remembering.loop-that-remembers",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.remembering.loop-that-remembers",
       "target": "sim.latch-lab",
       "type": "uses-sim"
@@ -10607,6 +12082,16 @@
     },
     {
       "source": "logic-and-circuits.remembering.loop-that-remembers",
+      "target": "logic-and-circuits.remembering.sr-latch",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.nand-nor-xor",
+      "target": "logic-and-circuits.remembering.sr-latch",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.why-two-digits",
       "target": "logic-and-circuits.remembering.sr-latch",
       "type": "prerequisite"
     },
@@ -10646,6 +12131,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "electricity.voltage-current-resistance.ohms-law",
+      "target": "logic-and-circuits.gates-from-transistors.making-not",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.power-and-energy",
+      "target": "logic-and-circuits.gates-from-transistors.making-not",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.gates-from-switches",
+      "target": "logic-and-circuits.gates-from-transistors.making-not",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.gates-from-transistors.making-not",
       "target": "sim.transistor-switch",
       "type": "uses-sim"
@@ -10657,6 +12157,16 @@
     },
     {
       "source": "logic-and-circuits.gates-from-transistors.making-not",
+      "target": "logic-and-circuits.gates-from-transistors.making-and",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.gates-from-switches",
+      "target": "logic-and-circuits.gates-from-transistors.making-and",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.everything-from-nand",
       "target": "logic-and-circuits.gates-from-transistors.making-and",
       "type": "prerequisite"
     },
@@ -10696,6 +12206,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.a-machine-that-adds.four-bit-adder",
+      "target": "logic-and-circuits.taking-away.subtracting-with-an-adder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.nand-nor-xor",
+      "target": "logic-and-circuits.taking-away.subtracting-with-an-adder",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.taking-away.subtracting-with-an-adder",
       "target": "sim.take-away",
       "type": "uses-sim"
@@ -10707,6 +12227,16 @@
     },
     {
       "source": "logic-and-circuits.taking-away.subtracting-with-an-adder",
+      "target": "logic-and-circuits.taking-away.two-flags-zero-and-carry",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.nand-nor-xor",
+      "target": "logic-and-circuits.taking-away.two-flags-zero-and-carry",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.numbers-below-zero",
       "target": "logic-and-circuits.taking-away.two-flags-zero-and-carry",
       "type": "prerequisite"
     },
@@ -10731,6 +12261,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.logic-gates.and-or-not",
+      "target": "logic-and-circuits.choosing.multiplexer",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.converting-numbers",
+      "target": "logic-and-circuits.choosing.multiplexer",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.choosing.multiplexer",
       "target": "sim.logic-parts",
       "type": "uses-sim"
@@ -10742,6 +12282,21 @@
     },
     {
       "source": "logic-and-circuits.choosing.multiplexer",
+      "target": "logic-and-circuits.choosing.decoder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.converting-numbers",
+      "target": "logic-and-circuits.choosing.decoder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
+      "target": "logic-and-circuits.choosing.decoder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.and-or-not",
       "target": "logic-and-circuits.choosing.decoder",
       "type": "prerequisite"
     },
@@ -10761,6 +12316,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.taking-away.two-flags-zero-and-carry",
+      "target": "logic-and-circuits.choosing.alu",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.subtracting-with-an-adder",
+      "target": "logic-and-circuits.choosing.alu",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.choosing.alu",
       "target": "sim.logic-parts",
       "type": "uses-sim"
@@ -10772,6 +12337,21 @@
     },
     {
       "source": "logic-and-circuits.choosing.alu",
+      "target": "logic-and-circuits.choosing.build-the-choosing-parts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.a-machine-that-adds.full-adder",
+      "target": "logic-and-circuits.choosing.build-the-choosing-parts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.multiplexer",
+      "target": "logic-and-circuits.choosing.build-the-choosing-parts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.decoder",
       "target": "logic-and-circuits.choosing.build-the-choosing-parts",
       "type": "prerequisite"
     },
@@ -10801,6 +12381,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.logic-gates.and-or-not",
+      "target": "logic-and-circuits.keeping-time.d-latch",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.keeping-time.d-latch",
       "target": "sim.logic-parts",
       "type": "uses-sim"
@@ -10816,6 +12401,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.a-machine-that-adds.four-bit-adder",
+      "target": "logic-and-circuits.keeping-time.clock-and-flip-flop",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.keeping-time.clock-and-flip-flop",
       "target": "sim.logic-parts",
       "type": "uses-sim"
@@ -10827,6 +12417,16 @@
     },
     {
       "source": "logic-and-circuits.keeping-time.clock-and-flip-flop",
+      "target": "logic-and-circuits.keeping-time.register",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.multiplexer",
+      "target": "logic-and-circuits.keeping-time.register",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.converting-numbers",
       "target": "logic-and-circuits.keeping-time.register",
       "type": "prerequisite"
     },
@@ -10866,6 +12466,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.remembering.sr-latch",
+      "target": "logic-and-circuits.keeping-time.build-the-keeping-parts",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.subtracting-with-an-adder",
+      "target": "logic-and-circuits.keeping-time.build-the-keeping-parts",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.keeping-time.build-the-keeping-parts",
       "target": "sim.gate-bench",
       "type": "uses-sim"
@@ -10881,6 +12491,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.keeping-time.clock-and-flip-flop",
+      "target": "logic-and-circuits.keeping-time.machines-with-states",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
+      "target": "logic-and-circuits.keeping-time.machines-with-states",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.decoder",
+      "target": "logic-and-circuits.keeping-time.machines-with-states",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.keeping-time.machines-with-states",
       "target": "sim.state-machine",
       "type": "uses-sim"
@@ -10892,6 +12517,11 @@
     },
     {
       "source": "logic-and-circuits.keeping-time.machines-with-states",
+      "target": "logic-and-circuits.keeping-time.design-a-state-machine",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.a-circuit-from-any-table",
       "target": "logic-and-circuits.keeping-time.design-a-state-machine",
       "type": "prerequisite"
     },
@@ -10921,6 +12551,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.keeping-time.register",
+      "target": "logic-and-circuits.memory.sixteen-bytes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.multiplexer",
+      "target": "logic-and-circuits.memory.sixteen-bytes",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.memory.sixteen-bytes",
       "target": "sim.logic-parts",
       "type": "uses-sim"
@@ -10937,6 +12577,16 @@
     },
     {
       "source": "logic-and-circuits.keeping-time.build-the-keeping-parts",
+      "target": "logic-and-circuits.memory.build-a-memory",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.multiplexer",
+      "target": "logic-and-circuits.memory.build-a-memory",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.decoder",
       "target": "logic-and-circuits.memory.build-a-memory",
       "type": "prerequisite"
     },
@@ -10976,6 +12626,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.keeping-time.register",
+      "target": "logic-and-circuits.the-bus.moving-a-byte",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.the-bus.moving-a-byte",
       "target": "sim.logic-parts",
       "type": "uses-sim"
@@ -10996,6 +12651,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.keeping-time.counter",
+      "target": "logic-and-circuits.the-machine.fetch",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.memory.sixteen-bytes",
+      "target": "logic-and-circuits.the-machine.fetch",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-bus.one-sender",
+      "target": "logic-and-circuits.the-machine.fetch",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.the-machine.fetch",
       "target": "sim.the-machine",
       "type": "uses-sim"
@@ -11007,6 +12677,21 @@
     },
     {
       "source": "logic-and-circuits.the-machine.fetch",
+      "target": "logic-and-circuits.the-machine.instructions-are-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.memory.sixteen-bytes",
+      "target": "logic-and-circuits.the-machine.instructions-are-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.counting-in-binary.hexadecimal",
+      "target": "logic-and-circuits.the-machine.instructions-are-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.register",
       "target": "logic-and-circuits.the-machine.instructions-are-numbers",
       "type": "prerequisite"
     },
@@ -11041,6 +12726,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.keeping-time.counter",
+      "target": "logic-and-circuits.the-machine.jumps-and-flags",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.two-flags-zero-and-carry",
+      "target": "logic-and-circuits.the-machine.jumps-and-flags",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.clock-and-flip-flop",
+      "target": "logic-and-circuits.the-machine.jumps-and-flags",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.the-machine.jumps-and-flags",
       "target": "sim.the-machine",
       "type": "uses-sim"
@@ -11052,6 +12752,21 @@
     },
     {
       "source": "logic-and-circuits.the-machine.jumps-and-flags",
+      "target": "logic-and-circuits.the-machine.build-the-control-unit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.counter",
+      "target": "logic-and-circuits.the-machine.build-the-control-unit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.decoder",
+      "target": "logic-and-circuits.the-machine.build-the-control-unit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.steps-and-control-signals",
       "target": "logic-and-circuits.the-machine.build-the-control-unit",
       "type": "prerequisite"
     },
@@ -11071,6 +12786,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.keeping-time.register",
+      "target": "logic-and-circuits.the-machine.put-the-machine-together",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.choosing.alu",
+      "target": "logic-and-circuits.the-machine.put-the-machine-together",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.jumps-and-flags",
+      "target": "logic-and-circuits.the-machine.put-the-machine-together",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.the-machine.put-the-machine-together",
       "target": "sim.the-machine",
       "type": "uses-sim"
@@ -11082,6 +12812,16 @@
     },
     {
       "source": "logic-and-circuits.the-machine.put-the-machine-together",
+      "target": "logic-and-circuits.the-machine.your-first-program-in-binary",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.instructions-are-numbers",
+      "target": "logic-and-circuits.the-machine.your-first-program-in-binary",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.fetch",
       "target": "logic-and-circuits.the-machine.your-first-program-in-binary",
       "type": "prerequisite"
     },
@@ -11101,6 +12841,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.the-machine.jumps-and-flags",
+      "target": "logic-and-circuits.the-machine.write-your-own-program",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.instructions-are-numbers",
+      "target": "logic-and-circuits.the-machine.write-your-own-program",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.taking-away.two-flags-zero-and-carry",
+      "target": "logic-and-circuits.the-machine.write-your-own-program",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.the-machine.write-your-own-program",
       "target": "sim.the-machine",
       "type": "uses-sim"
@@ -11116,6 +12871,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.the-machine.instructions-are-numbers",
+      "target": "logic-and-circuits.the-machine.find-the-bug",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.your-first-program-in-binary",
+      "target": "logic-and-circuits.the-machine.find-the-bug",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.the-machine.find-the-bug",
       "target": "sim.the-machine",
       "type": "uses-sim"
@@ -11127,6 +12892,11 @@
     },
     {
       "source": "logic-and-circuits.the-machine.write-your-own-program",
+      "target": "logic-and-circuits.the-machine.assembler",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-machine.instructions-are-numbers",
       "target": "logic-and-circuits.the-machine.assembler",
       "type": "prerequisite"
     },
@@ -11156,6 +12926,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.gates-from-transistors.transistor-as-a-switch",
+      "target": "logic-and-circuits.real-tools.reading-a-datasheet",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.and-or-not",
+      "target": "logic-and-circuits.real-tools.reading-a-datasheet",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.real-tools.reading-a-datasheet",
       "target": "sim.datasheet",
       "type": "uses-sim"
@@ -11167,6 +12947,16 @@
     },
     {
       "source": "logic-and-circuits.real-tools.reading-a-datasheet",
+      "target": "logic-and-circuits.real-tools.datasheet-timing",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.clock-and-flip-flop",
+      "target": "logic-and-circuits.real-tools.datasheet-timing",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.register",
       "target": "logic-and-circuits.real-tools.datasheet-timing",
       "type": "prerequisite"
     },
@@ -11186,6 +12976,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "logic-and-circuits.the-machine.steps-and-control-signals",
+      "target": "logic-and-circuits.real-tools.logic-analyzer",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.keeping-time.clock-and-flip-flop",
+      "target": "logic-and-circuits.real-tools.logic-analyzer",
+      "type": "prerequisite"
+    },
+    {
       "source": "logic-and-circuits.real-tools.logic-analyzer",
       "target": "sim.logic-analyzer",
       "type": "uses-sim"
@@ -11197,6 +12997,21 @@
     },
     {
       "source": "logic-and-circuits.choosing.build-the-choosing-parts",
+      "target": "logic-and-circuits.real-tools.describe-a-circuit-in-text",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.a-machine-that-adds.full-adder",
+      "target": "logic-and-circuits.real-tools.describe-a-circuit-in-text",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.logic-gates.nand-nor-xor",
+      "target": "logic-and-circuits.real-tools.describe-a-circuit-in-text",
+      "type": "prerequisite"
+    },
+    {
+      "source": "logic-and-circuits.the-bus.one-sender",
       "target": "logic-and-circuits.real-tools.describe-a-circuit-in-text",
       "type": "prerequisite"
     },
@@ -11302,6 +13117,11 @@
     },
     {
       "source": "math.number-sense.place-value",
+      "target": "math.number-sense.the-abacus",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.adding-on-paper",
       "target": "math.number-sense.the-abacus",
       "type": "prerequisite"
     },
@@ -12251,6 +14071,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.geometry.area-and-perimeter",
+      "target": "math.geometry.nets-and-surface-area",
+      "type": "prerequisite"
+    },
+    {
       "source": "math.geometry.nets-and-surface-area",
       "target": "sim.fold-a-net",
       "type": "uses-sim"
@@ -12311,6 +14136,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.negative-numbers.multiplying-and-dividing-negatives",
+      "target": "math.geometry.distance-on-a-grid",
+      "type": "prerequisite"
+    },
+    {
       "source": "math.geometry.distance-on-a-grid",
       "target": "sim.grid-triangle",
       "type": "uses-sim"
@@ -12327,6 +14157,11 @@
     },
     {
       "source": "math.geometry.distance-on-a-grid",
+      "target": "math.geometry.testing-a-right-angle",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.which-three-lengths",
       "target": "math.geometry.testing-a-right-angle",
       "type": "prerequisite"
     },
@@ -12427,6 +14262,11 @@
     },
     {
       "source": "math.division-and-factors.order-of-operations",
+      "target": "math.graphs-and-functions.spreadsheets",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.the-coordinate-plane",
       "target": "math.graphs-and-functions.spreadsheets",
       "type": "prerequisite"
     },
@@ -12582,6 +14422,16 @@
     },
     {
       "source": "math.data-and-chance.charts",
+      "target": "math.data-and-chance.scatter-plots-and-lines-of-fit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.average-gap",
+      "target": "math.data-and-chance.scatter-plots-and-lines-of-fit",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.the-coordinate-plane",
       "target": "math.data-and-chance.scatter-plots-and-lines-of-fit",
       "type": "prerequisite"
     },
@@ -12851,6 +14701,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.fractions.equivalent-fractions",
+      "target": "math.powers-and-roots.exponents",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.area-and-perimeter",
+      "target": "math.powers-and-roots.exponents",
+      "type": "prerequisite"
+    },
+    {
       "source": "math.powers-and-roots.exponents",
       "target": "sim.power-ladder",
       "type": "uses-sim"
@@ -12866,7 +14726,12 @@
       "type": "prerequisite"
     },
     {
-      "source": "math.decimals-and-percents.tenths-and-hundredths",
+      "source": "math.powers-and-roots.exponents",
+      "target": "math.powers-and-roots.scientific-notation",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.decimals-and-percents.multiplying-and-dividing-decimals",
       "target": "math.powers-and-roots.scientific-notation",
       "type": "prerequisite"
     },
@@ -12891,6 +14756,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.decimals-and-percents.fractions-as-decimals",
+      "target": "math.powers-and-roots.square-roots",
+      "type": "prerequisite"
+    },
+    {
       "source": "math.powers-and-roots.square-roots",
       "target": "sim.root-zoom",
       "type": "uses-sim"
@@ -12911,6 +14781,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.powers-and-roots.zero-and-negative-exponents",
+      "target": "math.powers-and-roots.the-slide-rule",
+      "type": "prerequisite"
+    },
+    {
       "source": "math.powers-and-roots.the-slide-rule",
       "target": "sim.slide-rule",
       "type": "uses-sim"
@@ -12927,6 +14802,11 @@
     },
     {
       "source": "math.fractions.what-a-fraction-is",
+      "target": "math.powers-and-roots.zero-and-negative-exponents",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.negative-numbers.subtracting-negatives",
       "target": "math.powers-and-roots.zero-and-negative-exponents",
       "type": "prerequisite"
     },
@@ -12971,6 +14851,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.ratios-and-rates.recipes-and-maps",
+      "target": "math.build-a-park.draw-it-to-scale",
+      "type": "prerequisite"
+    },
+    {
       "source": "math.build-a-park.draw-it-to-scale",
       "target": "sim.park-planner",
       "type": "uses-sim"
@@ -12996,6 +14881,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.expressions-and-equations.inequalities",
+      "target": "math.build-a-park.price-it",
+      "type": "prerequisite"
+    },
+    {
       "source": "math.build-a-park.price-it",
       "target": "sim.park-planner",
       "type": "uses-sim"
@@ -13011,17 +14901,22 @@
       "type": "part-of"
     },
     {
-      "source": "math.build-a-park.price-it",
-      "target": "math.build-a-park.test-a-prediction",
-      "type": "prerequisite"
-    },
-    {
       "source": "math.data-and-chance.scatter-plots-and-lines-of-fit",
       "target": "math.build-a-park.test-a-prediction",
       "type": "prerequisite"
     },
     {
       "source": "math.data-and-chance.median-spread-and-box-plots",
+      "target": "math.build-a-park.test-a-prediction",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.lines-through-zero",
+      "target": "math.build-a-park.test-a-prediction",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.ratios-and-rates.unit-rates-and-speed",
       "target": "math.build-a-park.test-a-prediction",
       "type": "prerequisite"
     },
@@ -13101,6 +14996,16 @@
       "type": "part-of"
     },
     {
+      "source": "physics.motion.where-is-it",
+      "target": "physics.motion.relative-velocity",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.motion.how-fast",
+      "target": "physics.motion.relative-velocity",
+      "type": "prerequisite"
+    },
+    {
       "source": "physics.motion.projectile-motion",
       "target": "physics.motion.relative-velocity",
       "type": "prerequisite"
@@ -13114,6 +15019,11 @@
       "source": "physics.motion.frame-by-frame",
       "target": "unit.physics.motion",
       "type": "part-of"
+    },
+    {
+      "source": "physics.motion.how-fast",
+      "target": "physics.motion.frame-by-frame",
+      "type": "prerequisite"
     },
     {
       "source": "physics.motion.speeding-up",
@@ -13286,12 +15196,22 @@
       "type": "part-of"
     },
     {
-      "source": "physics.energy.kinds-and-changes",
+      "source": "physics.pushes-and-pulls.forces-and-balance",
       "target": "physics.energy.levers",
       "type": "prerequisite"
     },
     {
-      "source": "physics.pushes-and-pulls.forces-and-balance",
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "physics.energy.levers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.work-and-power",
+      "target": "physics.energy.levers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.kinds-and-changes",
       "target": "physics.energy.levers",
       "type": "prerequisite"
     },
@@ -13306,17 +15226,22 @@
       "type": "part-of"
     },
     {
-      "source": "physics.energy.kinds-and-changes",
-      "target": "physics.energy.work-and-power",
-      "type": "prerequisite"
-    },
-    {
       "source": "physics.pushes-and-pulls.force-mass-acceleration",
       "target": "physics.energy.work-and-power",
       "type": "prerequisite"
     },
     {
+      "source": "physics.pushes-and-pulls.forces-and-balance",
+      "target": "physics.energy.work-and-power",
+      "type": "prerequisite"
+    },
+    {
       "source": "physics.pushes-and-pulls.springs",
+      "target": "physics.energy.work-and-power",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.kinds-and-changes",
       "target": "physics.energy.work-and-power",
       "type": "prerequisite"
     },
@@ -13356,6 +15281,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "physics.energy.levers",
+      "target": "physics.energy.will-it-tip",
+      "type": "prerequisite"
+    },
+    {
       "source": "physics.energy.will-it-tip",
       "target": "sim.balance-point",
       "type": "uses-sim"
@@ -13371,6 +15301,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.decimals-and-percents.percent",
+      "target": "physics.energy.efficiency",
+      "type": "prerequisite"
+    },
+    {
       "source": "physics.energy.efficiency",
       "target": "sim.energy-chain",
       "type": "uses-sim"
@@ -13382,6 +15317,16 @@
     },
     {
       "source": "physics.energy.efficiency",
+      "target": "physics.energy.energy-sources",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.work-and-power",
+      "target": "physics.energy.energy-sources",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.heat-and-atoms.greenhouse-effect",
       "target": "physics.energy.energy-sources",
       "type": "prerequisite"
     },
@@ -13461,6 +15406,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "physics.motion.how-fast",
+      "target": "physics.waves-and-sound.echoes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.measuring.timing",
+      "target": "physics.waves-and-sound.echoes",
+      "type": "prerequisite"
+    },
+    {
       "source": "physics.waves-and-sound.echoes",
       "target": "sim.string-lab",
       "type": "uses-sim"
@@ -13477,6 +15432,16 @@
     },
     {
       "source": "physics.waves-and-sound.echoes",
+      "target": "physics.waves-and-sound.standing-waves",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.measuring-waves",
+      "target": "physics.waves-and-sound.standing-waves",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.waves.waves-meet-and-bounce",
       "target": "physics.waves-and-sound.standing-waves",
       "type": "prerequisite"
     },
@@ -13531,6 +15496,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "physics.energy.work-and-power",
+      "target": "physics.waves-and-sound.resonance",
+      "type": "prerequisite"
+    },
+    {
       "source": "physics.waves-and-sound.resonance",
       "target": "sim.spring-swing",
       "type": "uses-sim"
@@ -13547,6 +15517,11 @@
     },
     {
       "source": "physics.waves-and-sound.echoes",
+      "target": "physics.waves-and-sound.doppler",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.motion.relative-velocity",
       "target": "physics.waves-and-sound.doppler",
       "type": "prerequisite"
     },
@@ -13621,6 +15596,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.fractions.what-a-fraction-is",
+      "target": "physics.space-and-gravity.seasons",
+      "type": "prerequisite"
+    },
+    {
       "source": "physics.space-and-gravity.gravity-with-numbers",
       "target": "unit.physics.space-and-gravity",
       "type": "part-of"
@@ -13631,7 +15611,17 @@
       "type": "prerequisite"
     },
     {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "physics.space-and-gravity.gravity-with-numbers",
+      "type": "prerequisite"
+    },
+    {
       "source": "physics.pushes-and-pulls.forces-in-pairs",
+      "target": "physics.space-and-gravity.gravity-with-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.scientific-notation",
       "target": "physics.space-and-gravity.gravity-with-numbers",
       "type": "prerequisite"
     },
@@ -13651,6 +15641,11 @@
       "type": "part-of"
     },
     {
+      "source": "math.decimals-and-percents.tenths-and-hundredths",
+      "target": "physics.measuring.how-long",
+      "type": "prerequisite"
+    },
+    {
       "source": "physics.measuring.how-long",
       "target": "sim.vernier",
       "type": "uses-sim"
@@ -13659,6 +15654,11 @@
       "source": "physics.measuring.timing",
       "target": "unit.physics.measuring",
       "type": "part-of"
+    },
+    {
+      "source": "math.powers-and-roots.square-roots",
+      "target": "physics.measuring.timing",
+      "type": "prerequisite"
     },
     {
       "source": "physics.measuring.timing",
@@ -13672,6 +15672,16 @@
     },
     {
       "source": "physics.measuring.timing",
+      "target": "physics.measuring.how-sure",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.averages",
+      "target": "physics.measuring.how-sure",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.square-roots",
       "target": "physics.measuring.how-sure",
       "type": "prerequisite"
     },
@@ -13702,6 +15712,11 @@
     },
     {
       "source": "physics.motion.how-fast",
+      "target": "physics.two-directions.splitting-an-arrow",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.pythagorean-theorem",
       "target": "physics.two-directions.splitting-an-arrow",
       "type": "prerequisite"
     },
@@ -13751,6 +15766,16 @@
       "type": "part-of"
     },
     {
+      "source": "physics.motion.where-is-it",
+      "target": "physics.momentum.momentum",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.motion.speeding-up",
+      "target": "physics.momentum.momentum",
+      "type": "prerequisite"
+    },
+    {
       "source": "physics.pushes-and-pulls.force-mass-acceleration",
       "target": "physics.momentum.momentum",
       "type": "prerequisite"
@@ -13791,12 +15816,22 @@
       "type": "part-of"
     },
     {
+      "source": "physics.measuring.timing",
+      "target": "physics.land-it.measure-the-launch",
+      "type": "prerequisite"
+    },
+    {
       "source": "physics.measuring.how-sure",
       "target": "physics.land-it.measure-the-launch",
       "type": "prerequisite"
     },
     {
       "source": "physics.motion.how-fast",
+      "target": "physics.land-it.measure-the-launch",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.forces-and-balance",
       "target": "physics.land-it.measure-the-launch",
       "type": "prerequisite"
     },
@@ -13811,12 +15846,22 @@
       "type": "part-of"
     },
     {
-      "source": "physics.land-it.measure-the-launch",
+      "source": "physics.motion.speeding-up",
       "target": "physics.land-it.predict-the-landing",
       "type": "prerequisite"
     },
     {
       "source": "physics.motion.projectile-motion",
+      "target": "physics.land-it.predict-the-landing",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.space-and-gravity.why-things-fall",
+      "target": "physics.land-it.predict-the-landing",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.land-it.measure-the-launch",
       "target": "physics.land-it.predict-the-landing",
       "type": "prerequisite"
     },
@@ -13837,6 +15882,16 @@
     },
     {
       "source": "physics.energy.roller-coasters",
+      "target": "physics.land-it.test-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.energy.kinds-and-changes",
+      "target": "physics.land-it.test-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.measuring.how-sure",
       "target": "physics.land-it.test-it",
       "type": "prerequisite"
     },
@@ -13871,6 +15926,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.sound-you-cant-hear.sound-is-a-wave",
+      "target": "robots.hello-robot.beeps",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.hello-robot.beeps",
       "target": "sim.robot-yard",
       "type": "uses-sim"
@@ -13882,6 +15942,21 @@
     },
     {
       "source": "robots.hello-robot.beeps",
+      "target": "robots.hello-robot.say-your-name",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.variables",
+      "target": "robots.hello-robot.say-your-name",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.print",
+      "target": "robots.hello-robot.say-your-name",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.hello-robot.wake-it-up",
       "target": "robots.hello-robot.say-your-name",
       "type": "prerequisite"
     },
@@ -13902,6 +15977,11 @@
     },
     {
       "source": "robots.hello-robot.wake-it-up",
+      "target": "robots.driving.forward-and-stop",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.ratios-and-rates.unit-rates-and-speed",
       "target": "robots.driving.forward-and-stop",
       "type": "prerequisite"
     },
@@ -13936,6 +16016,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.data-and-chance.averages",
+      "target": "robots.driving.never-quite-square",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.measuring.how-sure",
+      "target": "robots.driving.never-quite-square",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.driving.never-quite-square",
       "target": "sim.robot-yard",
       "type": "uses-sim"
@@ -13956,6 +16046,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.from-blocks-to-python.for-and-while",
+      "target": "robots.loops-that-dance.say-it-once",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.loops-and-patterns.repeat-blocks",
+      "target": "robots.loops-that-dance.say-it-once",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.loops-that-dance.say-it-once",
       "target": "sim.robot-yard",
       "type": "uses-sim"
@@ -13971,6 +16071,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.functions-and-tools.naming-steps",
+      "target": "robots.loops-that-dance.build-your-moves",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "robots.loops-that-dance.build-your-moves",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.loops-that-dance.build-your-moves",
       "target": "sim.robot-yard",
       "type": "uses-sim"
@@ -13982,6 +16092,21 @@
     },
     {
       "source": "robots.loops-that-dance.build-your-moves",
+      "target": "robots.loops-that-dance.robot-dance",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.lists",
+      "target": "robots.loops-that-dance.robot-dance",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.walking-through-a-list",
+      "target": "robots.loops-that-dance.robot-dance",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.driving.forward-and-stop",
       "target": "robots.loops-that-dance.robot-dance",
       "type": "prerequisite"
     },
@@ -14006,6 +16131,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.from-blocks-to-python.if",
+      "target": "robots.sensing-the-world.light-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.parts-with-personality.sensors",
+      "target": "robots.sensing-the-world.light-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.lists",
+      "target": "robots.sensing-the-world.light-numbers",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.sensing-the-world.light-numbers",
       "target": "sim.robot-yard",
       "type": "uses-sim"
@@ -14021,6 +16161,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.light-we-cant-see.infrared",
+      "target": "robots.sensing-the-world.stop-before-the-wall",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.for-and-while",
+      "target": "robots.sensing-the-world.stop-before-the-wall",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.driving.forward-and-stop",
+      "target": "robots.sensing-the-world.stop-before-the-wall",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.sensing-the-world.stop-before-the-wall",
       "target": "sim.robot-yard",
       "type": "uses-sim"
@@ -14032,6 +16187,21 @@
     },
     {
       "source": "robots.sensing-the-world.stop-before-the-wall",
+      "target": "robots.sensing-the-world.follow-the-light",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.from-blocks-to-python.if",
+      "target": "robots.sensing-the-world.follow-the-light",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.driving.turning-and-squares",
+      "target": "robots.sensing-the-world.follow-the-light",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.sensing-the-world.light-numbers",
       "target": "robots.sensing-the-world.follow-the-light",
       "type": "prerequisite"
     },
@@ -14056,6 +16226,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.graphs-and-functions.the-coordinate-plane",
+      "target": "robots.robots-eye.taking-a-picture",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.number-sense.multiplication-as-area",
+      "target": "robots.robots-eye.taking-a-picture",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.robots-eye.taking-a-picture",
       "target": "sim.robot-yard",
       "type": "uses-sim"
@@ -14071,6 +16251,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "invisible-world.colour-and-seeing.how-we-see",
+      "target": "robots.robots-eye.pixels-as-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.colour-and-seeing.mixing-colours",
+      "target": "robots.robots-eye.pixels-as-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.averages",
+      "target": "robots.robots-eye.pixels-as-numbers",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.robots-eye.pixels-as-numbers",
       "target": "sim.robot-yard",
       "type": "uses-sim"
@@ -14082,6 +16277,16 @@
     },
     {
       "source": "robots.robots-eye.pixels-as-numbers",
+      "target": "robots.robots-eye.find-a-color",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.averages",
+      "target": "robots.robots-eye.find-a-color",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.sensing-the-world.follow-the-light",
       "target": "robots.robots-eye.find-a-color",
       "type": "prerequisite"
     },
@@ -14106,6 +16311,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.from-blocks-to-python.if",
+      "target": "robots.decide.if-and-else",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.decisions-and-variables.if-and-else",
+      "target": "robots.decide.if-and-else",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.decide.if-and-else",
       "target": "sim.robot-yard",
       "type": "uses-sim"
@@ -14126,6 +16341,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.lists-and-text.lists",
+      "target": "robots.decide.tic-tac-toe",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.functions-and-tools.inputs-and-outputs",
+      "target": "robots.decide.tic-tac-toe",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.decide.tic-tac-toe",
       "target": "sim.robot-yard",
       "type": "uses-sim"
@@ -14142,6 +16367,16 @@
     },
     {
       "source": "robots.sensing-the-world.follow-the-light",
+      "target": "robots.decide.maze-runner",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.sensing-the-world.stop-before-the-wall",
+      "target": "robots.decide.maze-runner",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.driving.turning-and-squares",
       "target": "robots.decide.maze-runner",
       "type": "prerequisite"
     },
@@ -14186,6 +16421,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.data-and-chance.averages",
+      "target": "robots.measure.noisy-numbers",
+      "type": "prerequisite"
+    },
+    {
+      "source": "coding.lists-and-text.lists",
+      "target": "robots.measure.noisy-numbers",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.measure.noisy-numbers",
       "target": "sim.robot-yard",
       "type": "uses-sim"
@@ -14197,6 +16442,16 @@
     },
     {
       "source": "robots.measure.noisy-numbers",
+      "target": "robots.measure.keep-a-log",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.slope-and-lines",
+      "target": "robots.measure.keep-a-log",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.driving.forward-and-stop",
       "target": "robots.measure.keep-a-log",
       "type": "prerequisite"
     },
@@ -14217,6 +16472,16 @@
     },
     {
       "source": "robots.driving.never-quite-square",
+      "target": "robots.measure.where-am-i",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.graphs-and-functions.the-coordinate-plane",
+      "target": "robots.measure.where-am-i",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.geometry.pythagorean-theorem",
       "target": "robots.measure.where-am-i",
       "type": "prerequisite"
     },
@@ -14252,6 +16517,21 @@
     },
     {
       "source": "robots.motors-and-power.motors-and-gears",
+      "target": "robots.motors-and-power.the-meter-and-the-battery",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.voltage-current-resistance.measuring-with-a-meter",
+      "target": "robots.motors-and-power.the-meter-and-the-battery",
+      "type": "prerequisite"
+    },
+    {
+      "source": "electricity.parts-with-personality.inside-a-battery",
+      "target": "robots.motors-and-power.the-meter-and-the-battery",
+      "type": "prerequisite"
+    },
+    {
+      "source": "invisible-world.magnets-and-electricity.motors-and-generators",
       "target": "robots.motors-and-power.the-meter-and-the-battery",
       "type": "prerequisite"
     },
@@ -14301,6 +16581,21 @@
       "type": "prerequisite"
     },
     {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "robots.smooth-control.follow-a-wall",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.driving.never-quite-square",
+      "target": "robots.smooth-control.follow-a-wall",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.negative-numbers.multiplying-and-dividing-negatives",
+      "target": "robots.smooth-control.follow-a-wall",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.smooth-control.follow-a-wall",
       "target": "sim.robot-yard",
       "type": "uses-sim"
@@ -14316,6 +16611,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.geometry.circles-and-pi",
+      "target": "robots.smooth-control.follow-a-line",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.ratios-and-rates.unit-rates-and-speed",
+      "target": "robots.smooth-control.follow-a-line",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.smooth-control.follow-a-line",
       "target": "sim.line-track",
       "type": "uses-sim"
@@ -14327,6 +16632,21 @@
     },
     {
       "source": "robots.smooth-control.follow-a-line",
+      "target": "robots.smooth-control.three-terms",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.pushes-and-pulls.force-mass-acceleration",
+      "target": "robots.smooth-control.three-terms",
+      "type": "prerequisite"
+    },
+    {
+      "source": "physics.motion.how-fast",
+      "target": "robots.smooth-control.three-terms",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.measure.noisy-numbers",
       "target": "robots.smooth-control.three-terms",
       "type": "prerequisite"
     },
@@ -14351,6 +16671,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "robots.decide.if-and-else",
+      "target": "robots.behaviors.states",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.behaviors.states",
       "target": "sim.robot-yard",
       "type": "uses-sim"
@@ -14371,6 +16696,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "coding.decisions-and-variables.if-and-else",
+      "target": "robots.behaviors.which-behavior-wins",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.measure.noisy-numbers",
+      "target": "robots.behaviors.which-behavior-wins",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.behaviors.which-behavior-wins",
       "target": "sim.robot-yard",
       "type": "uses-sim"
@@ -14382,6 +16717,21 @@
     },
     {
       "source": "robots.behaviors.which-behavior-wins",
+      "target": "robots.behaviors.safe-stops",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.motors-and-power.the-meter-and-the-battery",
+      "target": "robots.behaviors.safe-stops",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.decide.if-and-else",
+      "target": "robots.behaviors.safe-stops",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.driving.forward-and-stop",
       "target": "robots.behaviors.safe-stops",
       "type": "prerequisite"
     },
@@ -14431,6 +16781,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "robots.driving.forward-and-stop",
+      "target": "robots.rescue-run.design-it",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.rescue-run.design-it",
       "target": "sim.robot-yard",
       "type": "uses-sim"
@@ -14456,6 +16811,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "robots.behaviors.safe-stops",
+      "target": "robots.rescue-run.build-it-in-stages",
+      "type": "prerequisite"
+    },
+    {
       "source": "robots.rescue-run.build-it-in-stages",
       "target": "sim.robot-yard",
       "type": "uses-sim"
@@ -14467,6 +16827,21 @@
     },
     {
       "source": "robots.rescue-run.build-it-in-stages",
+      "target": "robots.rescue-run.test-it-like-an-engineer",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.averages",
+      "target": "robots.rescue-run.test-it-like-an-engineer",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.samples",
+      "target": "robots.rescue-run.test-it-like-an-engineer",
+      "type": "prerequisite"
+    },
+    {
+      "source": "robots.rescue-run.design-it",
       "target": "robots.rescue-run.test-it-like-an-engineer",
       "type": "prerequisite"
     },
@@ -14541,6 +16916,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "security.how-attacks-work.phishing",
+      "target": "security.how-attacks-work.faked-voices-and-faces",
+      "type": "prerequisite"
+    },
+    {
       "source": "security.how-attacks-work.faked-voices-and-faces",
       "target": "sim.safety-plan",
       "type": "uses-sim"
@@ -14552,6 +16932,11 @@
     },
     {
       "source": "security.how-attacks-work.faked-voices-and-faces",
+      "target": "security.how-attacks-work.is-it-true",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.data-and-chance.charts",
       "target": "security.how-attacks-work.is-it-true",
       "type": "prerequisite"
     },
@@ -14611,6 +16996,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "security.how-attacks-work.reading-a-link-and-a-sender",
+      "target": "security.accounts-and-passwords.using-a-password-manager",
+      "type": "prerequisite"
+    },
+    {
       "source": "security.accounts-and-passwords.using-a-password-manager",
       "target": "sim.vault",
       "type": "uses-sim"
@@ -14622,6 +17012,11 @@
     },
     {
       "source": "security.accounts-and-passwords.two-factor",
+      "target": "security.accounts-and-passwords.passkeys",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.how-attacks-work.reading-a-link-and-a-sender",
       "target": "security.accounts-and-passwords.passkeys",
       "type": "prerequisite"
     },
@@ -14741,6 +17136,21 @@
       "type": "part-of"
     },
     {
+      "source": "security.privacy.what-apps-collect",
+      "target": "security.privacy.sharing-with-care",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.privacy.settings-that-matter",
+      "target": "security.privacy.sharing-with-care",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.how-attacks-work.faked-voices-and-faces",
+      "target": "security.privacy.sharing-with-care",
+      "type": "prerequisite"
+    },
+    {
       "source": "security.privacy.sharing-with-care",
       "target": "sim.copies",
       "type": "uses-sim"
@@ -14749,6 +17159,16 @@
       "source": "security.privacy.what-stays-behind",
       "target": "unit.security.privacy",
       "type": "part-of"
+    },
+    {
+      "source": "security.privacy.sharing-with-care",
+      "target": "security.privacy.what-stays-behind",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.how-attacks-work.guessing-and-reuse",
+      "target": "security.privacy.what-stays-behind",
+      "type": "prerequisite"
     },
     {
       "source": "security.privacy.what-stays-behind",
@@ -14811,6 +17231,16 @@
       "type": "part-of"
     },
     {
+      "source": "security.how-attacks-work.guessing-and-reuse",
+      "target": "security.underneath.padlocks-and-codes",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "security.underneath.padlocks-and-codes",
+      "type": "prerequisite"
+    },
+    {
       "source": "security.underneath.padlocks-and-codes",
       "target": "sim.code-wheel",
       "type": "uses-sim"
@@ -14826,6 +17256,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "math.division-and-factors.remainders",
+      "target": "security.underneath.public-keys",
+      "type": "prerequisite"
+    },
+    {
+      "source": "math.powers-and-roots.exponents",
+      "target": "security.underneath.public-keys",
+      "type": "prerequisite"
+    },
+    {
       "source": "security.underneath.public-keys",
       "target": "sim.key-pair",
       "type": "uses-sim"
@@ -14834,6 +17274,11 @@
       "source": "security.underneath.hashing",
       "target": "unit.security.underneath",
       "type": "part-of"
+    },
+    {
+      "source": "security.how-attacks-work.guessing-and-reuse",
+      "target": "security.underneath.hashing",
+      "type": "prerequisite"
     },
     {
       "source": "security.underneath.hashing",
@@ -14852,6 +17297,11 @@
     },
     {
       "source": "security.underneath.hashing",
+      "target": "security.underneath.certificates",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.how-attacks-work.reading-a-link-and-a-sender",
       "target": "security.underneath.certificates",
       "type": "prerequisite"
     },
@@ -14886,6 +17336,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "security.how-attacks-work.reading-a-link-and-a-sender",
+      "target": "security.underneath.how-a-page-reaches-you",
+      "type": "prerequisite"
+    },
+    {
       "source": "security.underneath.how-a-page-reaches-you",
       "target": "sim.page-trip",
       "type": "uses-sim"
@@ -14907,6 +17362,16 @@
     },
     {
       "source": "security.accounts-and-passwords.two-factor",
+      "target": "security.when-something-goes-wrong.the-first-hour",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.accounts-and-passwords.strong-passwords",
+      "target": "security.when-something-goes-wrong.the-first-hour",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.devices-and-updates.harmful-software",
       "target": "security.when-something-goes-wrong.the-first-hour",
       "type": "prerequisite"
     },
@@ -14951,6 +17416,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "security.accounts-and-passwords.strong-passwords",
+      "target": "security.your-safety-plan.what-to-protect",
+      "type": "prerequisite"
+    },
+    {
       "source": "security.your-safety-plan.what-to-protect",
       "target": "sim.safety-plan",
       "type": "uses-sim"
@@ -14971,6 +17441,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "security.accounts-and-passwords.two-factor",
+      "target": "security.your-safety-plan.write-your-plan",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.how-attacks-work.faked-voices-and-faces",
+      "target": "security.your-safety-plan.write-your-plan",
+      "type": "prerequisite"
+    },
+    {
       "source": "security.your-safety-plan.write-your-plan",
       "target": "sim.safety-plan",
       "type": "uses-sim"
@@ -14987,6 +17467,11 @@
     },
     {
       "source": "security.when-something-goes-wrong.the-first-hour",
+      "target": "security.your-safety-plan.run-the-drill",
+      "type": "prerequisite"
+    },
+    {
+      "source": "security.devices-and-updates.backups",
       "target": "security.your-safety-plan.run-the-drill",
       "type": "prerequisite"
     },
@@ -15041,6 +17526,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "study-skills.learning-that-sticks.test-yourself",
+      "target": "study-skills.learning-that-sticks.mix-your-practice",
+      "type": "prerequisite"
+    },
+    {
       "source": "study-skills.learning-that-sticks.mix-your-practice",
       "target": "sim.name-the-method",
       "type": "uses-sim"
@@ -15091,12 +17581,22 @@
       "type": "prerequisite"
     },
     {
+      "source": "study-skills.learning-that-sticks.test-yourself",
+      "target": "study-skills.learning-that-sticks.explain-it-to-yourself",
+      "type": "prerequisite"
+    },
+    {
       "source": "study-skills.learning-that-sticks.only-a-few-things-at-once",
       "target": "unit.study-skills.learning-that-sticks",
       "type": "part-of"
     },
     {
       "source": "study-skills.learning-that-sticks.test-yourself",
+      "target": "study-skills.learning-that-sticks.only-a-few-things-at-once",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.worked-examples-first",
       "target": "study-skills.learning-that-sticks.only-a-few-things-at-once",
       "type": "prerequisite"
     },
@@ -15112,6 +17612,16 @@
     },
     {
       "source": "study-skills.learning-that-sticks.only-a-few-things-at-once",
+      "target": "study-skills.learning-that-sticks.memory-hooks",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.test-yourself",
+      "target": "study-skills.learning-that-sticks.memory-hooks",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.explain-it-to-yourself",
       "target": "study-skills.learning-that-sticks.memory-hooks",
       "type": "prerequisite"
     },
@@ -15132,6 +17642,11 @@
     },
     {
       "source": "study-skills.learning-that-sticks.test-yourself",
+      "target": "study-skills.habits-that-carry-it.notes-you-can-test-yourself-from",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.space-it-out",
       "target": "study-skills.habits-that-carry-it.notes-you-can-test-yourself-from",
       "type": "prerequisite"
     },
@@ -15166,6 +17681,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "study-skills.learning-that-sticks.only-a-few-things-at-once",
+      "target": "study-skills.habits-that-carry-it.starting-and-staying-with-it",
+      "type": "prerequisite"
+    },
+    {
       "source": "study-skills.habits-that-carry-it.starting-and-staying-with-it",
       "target": "sim.focus-block",
       "type": "uses-sim"
@@ -15186,6 +17706,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "study-skills.learning-that-sticks.mix-your-practice",
+      "target": "study-skills.habits-that-carry-it.planning-a-week",
+      "type": "prerequisite"
+    },
+    {
       "source": "study-skills.habits-that-carry-it.planning-a-week",
       "target": "sim.week-planner",
       "type": "uses-sim"
@@ -15197,6 +17722,11 @@
     },
     {
       "source": "study-skills.learning-that-sticks.space-it-out",
+      "target": "study-skills.habits-that-carry-it.sleep-on-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.test-yourself",
       "target": "study-skills.habits-that-carry-it.sleep-on-it",
       "type": "prerequisite"
     },
@@ -15236,6 +17766,16 @@
       "type": "prerequisite"
     },
     {
+      "source": "study-skills.learning-that-sticks.explain-it-to-yourself",
+      "target": "study-skills.your-study-plan.choose-one-hard-thing",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.only-a-few-things-at-once",
+      "target": "study-skills.your-study-plan.choose-one-hard-thing",
+      "type": "prerequisite"
+    },
+    {
       "source": "study-skills.your-study-plan.choose-one-hard-thing",
       "target": "sim.week-planner",
       "type": "uses-sim"
@@ -15252,6 +17792,16 @@
     },
     {
       "source": "study-skills.learning-that-sticks.space-it-out",
+      "target": "study-skills.your-study-plan.plan-the-two-weeks",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.mix-your-practice",
+      "target": "study-skills.your-study-plan.plan-the-two-weeks",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.habits-that-carry-it.planning-a-week",
       "target": "study-skills.your-study-plan.plan-the-two-weeks",
       "type": "prerequisite"
     },
@@ -15277,6 +17827,11 @@
     },
     {
       "source": "study-skills.learning-that-sticks.explain-it-to-yourself",
+      "target": "study-skills.your-study-plan.teach-it",
+      "type": "prerequisite"
+    },
+    {
+      "source": "study-skills.learning-that-sticks.test-yourself",
       "target": "study-skills.your-study-plan.teach-it",
       "type": "prerequisite"
     },

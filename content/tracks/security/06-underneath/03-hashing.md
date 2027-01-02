@@ -6,7 +6,7 @@ level: 3
 tags: [security, hashing, passwords]
 track: security
 unit: underneath
-prerequisites: []
+prerequisites: [security.how-attacks-work.guessing-and-reuse]
 sims: [hash-bench]
 sources:
   - { title: "NIST FIPS 180-4, Secure Hash Standard", url: "https://csrc.nist.gov/pubs/fips/180-4/upd1/final", license: "public domain (US government work)", use: reference }
@@ -21,6 +21,18 @@ estimatedMinutes: 35
 > - compute a toy hash and find a collision
 > - explain why a hash isn't encryption
 > - say what a salt is for
+
+## From earlier lessons
+
+- From [Guessing and reuse: how passwords fall](../01-how-attacks-work/03-guessing-and-reuse.md), unit 1: common passwords are tried first.
+
+Which is tried first, a common password or a random one?
+
+<details><summary>Answer</summary>
+
+A common one.
+
+</details>
 
 ## Start here
 
@@ -123,6 +135,17 @@ Find the toy hash of `sun`.
 <details><summary>Answer</summary>
 
 $19 + 21 + 14 = 54$, so the hash is 4, colliding with `cat`.
+
+</details>
+
+## Say why
+
+Why can a site check your password without storing it? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The same input always gives the same hash.
+- So it compares hashes, and the hash can't be read backward.
 
 </details>
 

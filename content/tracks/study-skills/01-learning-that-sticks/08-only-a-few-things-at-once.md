@@ -6,7 +6,7 @@ level: 2
 tags: [study-skills, memory, working-memory]
 track: study-skills
 unit: learning-that-sticks
-prerequisites: [study-skills.learning-that-sticks.test-yourself]
+prerequisites: [study-skills.learning-that-sticks.test-yourself, study-skills.learning-that-sticks.worked-examples-first]
 sims: [mind-span]
 sources:
   - { title: "Miller (1956), The magical number seven, plus or minus two", url: "https://doi.org/10.1037/h0043158", license: "all rights reserved", use: reference }
@@ -24,6 +24,19 @@ estimatedMinutes: 30
 > - say how many separate things a person can hold in mind at once
 > - turn many small pieces into a few bigger ones
 > - set up a study session so that paper holds what your head can't
+
+## From earlier lessons
+
+- From [Test yourself, don't reread](./01-test-yourself.md), unit 1: close it, recall it, check it.
+- From [Worked examples first](./04-worked-examples-first.md), unit 1: a worked example shows the whole method before you try it.
+
+Does recalling mean looking at the answer first?
+
+<details><summary>Answer</summary>
+
+No. Hide it first.
+
+</details>
 
 ## Start here
 
@@ -124,6 +137,17 @@ You're reading a science page about how a volcano erupts, and by the end of each
 1. Four.
 2. One line saying what happened in that step.
 3. Learn the two words first, by testing yourself on them until they come at once. While you still have to work out what a word means, it takes space that the new idea needs. Once you know it cold, it's one chunk and costs almost nothing.
+
+</details>
+
+## Say why
+
+Why does writing things down help you think? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Only a few pieces fit in mind at once.
+- What is on paper doesn't take up that room.
 
 </details>
 

@@ -21,6 +21,18 @@ estimatedMinutes: 35
 > - read the shortest way off the numbers, and say how many steps it takes
 > - tell from the numbers when no way exists
 
+## From earlier lessons
+
+- From [A maze runner](./03-maze-runner.md), unit 6: a rule that passed one maze has been tested on one maze.
+
+A wall follower solved your maze. Will it solve every maze?
+
+<details><summary>Answer</summary>
+
+Not necessarily.
+
+</details>
+
 ## Start here
 
 First, one from daily life. A table stands between you and a door. Do you walk through the table or around it?
@@ -127,6 +139,17 @@ The bottom right square's number is ____.
 <details><summary>Answer</summary>
 
 The left column reads 3, 4, 5 going down, so the robot is still on 5. The wave can now reach the bottom row only from the robot's end, so the row reads 5, 6, 7, 8. The bottom right square is 8 steps from the goal, even though it sits two squares below it.
+
+</details>
+
+## Say why
+
+Why is the first number to reach a square its shortest distance? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The numbers spread one step at a time from the goal.
+- Anything that arrives later has taken more steps.
 
 </details>
 

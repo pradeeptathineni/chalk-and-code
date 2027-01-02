@@ -6,7 +6,7 @@ level: 2
 tags: [coding, python, errors, exceptions]
 track: coding
 unit: when-things-go-wrong
-prerequisites: [coding.keeping-and-finding-data.sorting]
+prerequisites: [coding.keeping-and-finding-data.sorting, coding.from-blocks-to-python.variables, coding.functions-and-tools.inputs-and-outputs, coding.keeping-and-finding-data.dictionaries]
 sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, Errors and Exceptions", url: "https://docs.python.org/3/tutorial/errors.html", license: "PSF-2.0", use: reference }
@@ -18,6 +18,21 @@ defaultView: learn
 > - read an error message: what kind, on which line, and what it says
 > - name the six errors beginners meet most and what usually causes each
 > - catch an error you expect with `try` and `except`, so the program carries on
+
+## From earlier lessons
+
+- From [Sorting: putting things in order](../09-keeping-and-finding-data/04-sorting.md), unit 9: `sorted` gives back a new list, but `.sort()` changes the list you have and gives back `None`.
+- From [Variables and input](../05-from-blocks-to-python/02-variables.md), unit 5: typed text must be turned into a number before you do sums with it.
+- From [Inputs and outputs](../06-functions-and-your-own-tools/02-inputs-and-outputs.md), unit 6: `return` hands a value back, and a function without one gives back `None`.
+- From [Dictionaries: look it up by name](../09-keeping-and-finding-data/01-dictionaries.md), unit 9: a dictionary finds a value by its key.
+
+What does x hold after x = nums.sort()?
+
+<details><summary>Answer</summary>
+
+None.
+
+</details>
 
 ## Start here
 
@@ -173,6 +188,17 @@ It prints:
 ```
 
 `prices.get(item, 0)` does the same in one line. `try` and `except` earn their place when there is no such shortcut.
+
+</details>
+
+## Say why
+
+Why read an error from the last line up? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The last line says what failed.
+- The lines above say how the program got there.
 
 </details>
 

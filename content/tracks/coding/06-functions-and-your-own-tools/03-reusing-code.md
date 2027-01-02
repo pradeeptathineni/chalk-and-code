@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, functions, modules]
 track: coding
 unit: functions-and-tools
-prerequisites: [coding.functions-and-tools.inputs-and-outputs]
+prerequisites: [coding.functions-and-tools.inputs-and-outputs, coding.from-blocks-to-python.variables]
 sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, Modules", url: "https://docs.python.org/3/tutorial/modules.html", license: "PSF-2.0", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 40
 > - build one function from another
 > - check a function with `assert`
 > - import your own file and a module that comes with Python
+
+## From earlier lessons
+
+- From [Inputs and outputs](./02-inputs-and-outputs.md), unit 6: `return` hands a value back to the program, and `print` only shows it.
+- From [Variables and input](../05-from-blocks-to-python/02-variables.md), unit 5: a name stands for the value stored under it.
+
+double(n) returns n * 2. What is double(3) + 1?
+
+<details><summary>Answer</summary>
+
+7.
+
+</details>
 
 ## Start here
 
@@ -163,6 +176,17 @@ It prints:
 ```
 
 9 + 16 = 25 and 36 + 64 = 100.
+
+</details>
+
+## Say why
+
+Why import a function instead of copying it into each program? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- There is then only one copy.
+- A fix made there reaches every program that uses it.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 2
 tags: [security, planning, project]
 track: security
 unit: your-safety-plan
-prerequisites: [security.how-attacks-work.guessing-and-reuse, security.accounts-and-passwords.two-factor]
+prerequisites: [security.how-attacks-work.guessing-and-reuse, security.accounts-and-passwords.two-factor, security.accounts-and-passwords.strong-passwords]
 sims: [safety-plan]
 sources:
   - { title: "CISA, Secure Our World", url: "https://www.cisa.gov/secure-our-world", license: "public domain (US government work)", use: reference }
@@ -21,6 +21,20 @@ estimatedMinutes: 30
 > - list what a home or a small team has that is worth protecting
 > - say which things matter most, and why
 > - follow how one taken account leads to the next
+
+## From earlier lessons
+
+- From [Guessing and reuse: how passwords fall](../01-how-attacks-work/03-guessing-and-reuse.md), unit 1: a reused password lets one leak open other accounts.
+- From [Two-factor sign-in](../02-accounts-and-passwords/02-two-factor.md), unit 2: a second step holds even when the password is known.
+- From [Long, unique passwords and password managers](../02-accounts-and-passwords/01-strong-passwords.md), unit 2: reset links go to your email.
+
+If your email is taken, what else can be reset?
+
+<details><summary>Answer</summary>
+
+Every account that sends reset links there.
+
+</details>
 
 ## Start here
 
@@ -84,6 +98,17 @@ Tick **Social and messaging** and put it in a stranger's hands.
 <details><summary>Answer</summary>
 
 With the four starting things plus social and nothing else chosen, 4 of 5 fall. The email falls because it has the same password as social and messaging. The phone holds: knowing a password doesn't put a device in someone's hand.
+
+</details>
+
+## Say why
+
+Why can a small account matter more than an expensive one? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- What it opens can matter more than what it is worth.
+- One taken account leads to the next.
 
 </details>
 

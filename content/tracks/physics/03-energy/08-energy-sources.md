@@ -6,7 +6,7 @@ level: 2
 tags: [physics, energy, renewable, electricity, environment]
 track: physics
 unit: energy
-prerequisites: [physics.energy.efficiency]
+prerequisites: [physics.energy.efficiency, physics.energy.work-and-power, invisible-world.heat-and-atoms.greenhouse-effect]
 sims: [energy-chain]
 sources:
   - { title: "U.S. Energy Information Administration, Sources of energy (checked January 1, 2027)", url: "https://www.eia.gov/energyexplained/what-is-energy/sources-of-energy.php", license: "public domain (US government work)", use: reference }
@@ -25,6 +25,20 @@ estimatedMinutes: 25
 > - tell renewable sources from nonrenewable ones
 > - compare sources on the same questions
 > - say why a power system often uses more than one source
+
+## From earlier lessons
+
+- From [Efficiency: where the wasted energy goes](./07-efficiency.md), unit 6: wasted energy is not gone, it went where you didn't want it.
+- From [Work and power](./04-work-and-power.md), unit 6: power is energy each second, measured in watts.
+- From [The greenhouse effect: why an invisible gas keeps the ground warm](../../invisible-world/08-heat-and-atoms/06-greenhouse-effect.md), unit 3 of The invisible world: sunlight gets in, some gases catch the infrared on its way out, and the ground settles warmer.
+
+How many joules does a 100 watt lamp use in one second?
+
+<details><summary>Answer</summary>
+
+100 joules.
+
+</details>
 
 ## Start here
 
@@ -100,6 +114,17 @@ A windy island has little flat land and no river. It burns oil for electricity n
 <details><summary>Answer</summary>
 
 Wind suits it. For calm days it needs stored energy or a second source that can run when asked, which might be the old oil plant used less often.
+
+</details>
+
+## Say why
+
+Why use a mix of sources instead of the single best one? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each source is weak at some hours or has a cost of its own.
+- A mix lets one cover the times when another gives little.
 
 </details>
 

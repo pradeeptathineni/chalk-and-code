@@ -6,7 +6,7 @@ level: 2
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: building-in-logisim
-prerequisites: [logic-and-circuits.building-in-logisim.testing-every-row]
+prerequisites: [logic-and-circuits.building-in-logisim.testing-every-row, logic-and-circuits.logic-gates.nand-nor-xor, logic-and-circuits.logic-gates.a-circuit-from-any-table, logic-and-circuits.true-or-false.mixing-and-or-not]
 sims: [gate-bench]
 sources:
   - { title: "Logisim-evolution (circuit simulator)", url: "https://github.com/logisim-evolution/logisim-evolution", license: "GPL-3.0", use: reference }
@@ -23,6 +23,21 @@ estimatedMinutes: 45
 > - send one input to two gates, and tell a joined wire from a crossing wire
 > - work out each stage of a circuit and predict its final table
 > - build XOR from AND, OR, and NOT, and prove it with a test of every row
+
+## From earlier lessons
+
+- From [Testing every row](./02-testing-every-row.md), unit 3: a circuit is tested when every row is tested.
+- From [NAND, NOR, and XOR](../02-logic-gates/03-nand-nor-xor.md), unit 2: XOR gives 1 when two inputs differ.
+- From [A circuit from any table](../02-logic-gates/04-a-circuit-from-any-table.md), unit 2: one AND for each 1 row, then one OR.
+- From [Mixing AND, OR, and NOT](../01-true-or-false/02b-mixing-and-or-not.md), unit 1: inside the parentheses first, one column at a time.
+
+What is 1 XOR 1?
+
+<details><summary>Answer</summary>
+
+0.
+
+</details>
 
 ## Start here
 
@@ -149,6 +164,17 @@ Predict the table for Q = (A AND B) OR (NOT A). This time one input needs a bran
 <details><summary>Answer</summary>
 
 A AND B is 0, 0, 0, 1. NOT A is 1, 1, 0, 0. Q is 1, 1, 0, 1. Only row 10 gives the OR gate two zeros. There are three gates. A feeds the AND and NOT gates, and their outputs feed the OR gate.
+
+</details>
+
+## Say why
+
+Why work out the table one column for each gate? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each gate's output feeds the next.
+- A later column needs the earlier one finished.
 
 </details>
 

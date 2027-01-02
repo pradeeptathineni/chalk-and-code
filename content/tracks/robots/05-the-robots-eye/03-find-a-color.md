@@ -6,7 +6,7 @@ level: 3
 tags: [robots, python, images]
 track: robots
 unit: robots-eye
-prerequisites: [robots.robots-eye.pixels-as-numbers]
+prerequisites: [robots.robots-eye.pixels-as-numbers, math.data-and-chance.averages, robots.sensing-the-world.follow-the-light]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 45
 > - count pixels that pass a color test
 > - find the average x of those pixels
 > - steer the robot toward a colored card
+
+## From earlier lessons
+
+- From [Pixels are numbers](./02-pixels-as-numbers.md), unit 5: each color pixel is three numbers: red, green, and blue.
+- From [Averages: mean, median and mode](../../math/09-data-and-chance/01-averages.md), unit 11 of Math: to find a mean, share the total equally.
+- From [Follow the light](../04-sensing-the-world/03-follow-the-light.md), unit 4: sense, decide, move a little, and sense again.
+
+Is a pixel with red 250, green 20, blue 20 red?
+
+<details><summary>Answer</summary>
+
+Yes.
+
+</details>
 
 ## Start here
 
@@ -123,6 +137,17 @@ the red is to the ____ so turn ____
 <details><summary>Answer</summary>
 
 The middle is 128. 200 is bigger, so the red is to the right and the robot turns right.
+
+</details>
+
+## Say why
+
+Why does the average x of the matching pixels help the robot steer? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The count says the color is there.
+- The average x says which side it is on.
 
 </details>
 

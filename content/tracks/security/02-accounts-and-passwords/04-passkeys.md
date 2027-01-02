@@ -6,7 +6,7 @@ level: 2
 tags: [security, passkeys]
 track: security
 unit: accounts-and-passwords
-prerequisites: [security.accounts-and-passwords.two-factor]
+prerequisites: [security.accounts-and-passwords.two-factor, security.how-attacks-work.reading-a-link-and-a-sender]
 sims: [sign-in-attacks]
 sources:
   - { title: "NIST SP 800-63B-4, Authentication and Authenticator Management (Sec. 3, authenticators and passwords)", url: "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/", license: "public domain (US government work)", use: reference }
@@ -21,6 +21,19 @@ estimatedMinutes: 30
 > - describe a passkey as a matched pair of keys
 > - explain why it doesn't work on a look-alike site
 > - make a recovery plan before you need it
+
+## From earlier lessons
+
+- From [Two-factor sign-in](./02-two-factor.md), unit 2: keep recovery codes somewhere safe, for the day the second step is lost.
+- From [Reading a link and a sender](../01-how-attacks-work/02-reading-a-link-and-a-sender.md), unit 1: first single slash, go left, name and ending.
+
+What are recovery codes for?
+
+<details><summary>Answer</summary>
+
+Getting back in when you can't use your usual second step.
+
+</details>
 
 ## Start here
 
@@ -115,6 +128,17 @@ A passkey for `books.example` is on your tablet. A link takes you to `books-exam
 <details><summary>Answer</summary>
 
 No. The passkey is tied to the real site's name, and this is a different name. A page asking for a password because your passkey "isn't working" is a warning sign: close it and open the real site yourself.
+
+</details>
+
+## Say why
+
+Why does a look-alike site get nothing from a passkey? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The secret never leaves your device.
+- It is only used for the site it was made for.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electromagnetism, magnetic-field, right-hand-rule, compass, coil, tools]
 track: invisible-world
 unit: magnets-and-electricity
-prerequisites: [invisible-world.magnets-and-electricity.a-wire-makes-a-magnet, invisible-world.magnets-and-electricity.electromagnets]
+prerequisites: [invisible-world.magnets-and-electricity.a-wire-makes-a-magnet, invisible-world.magnets-and-electricity.electromagnets, electricity.fields-and-voltage.field-arrows, invisible-world.pushes-without-touching.how-hard-do-charges-push]
 sims: [wire-field]
 sources:
   - { title: "OpenStax College Physics 2e, 22.9 Magnetic Fields Produced by Currents", url: "https://openstax.org/books/college-physics-2e/pages/22-9-magnetic-fields-produced-by-currents-amperes-law", license: "CC-BY-4.0", use: reference }
@@ -19,6 +19,21 @@ estimatedMinutes: 40
 > - use your right hand to find which way the field circles a wire
 > - work out the strength of the field near a wire and inside a coil
 > - use a compass to compare a current's field with Earth's
+
+## From earlier lessons
+
+- From [A wire makes a magnet: the compass that twitched](./01-a-wire-makes-a-magnet.md), unit 7: a current makes a magnetic field that circles its wire.
+- From [Electromagnets: magnets you can switch on and off](./02-electromagnets.md), unit 7: more turns or more current make the field stronger.
+- From [Drawing the push: field arrows](../../electricity/08-fields-and-voltage/01-field-arrows.md), unit 6: what happens at a spot is all the arrows there, added.
+- From [How hard do charges push?](../01-pushes-without-touching/04-how-hard-do-charges-push.md), unit 1: the push from a charge falls with distance, to a quarter at twice as far.
+
+Two equal arrows at one spot point opposite ways. What is the total?
+
+<details><summary>Answer</summary>
+
+Nothing.
+
+</details>
 
 ## Start here
 
@@ -123,6 +138,17 @@ A wire carries 8 A. A compass sits 10 cm away.
 1. 20 × 8 ÷ 10 = 16 µT.
 2. Less.
 3. Less than 45°.
+
+</details>
+
+## Say why
+
+Why does a long wire's field only halve at twice the distance? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A long wire has current stretched all along it, not at one point.
+- Farther away, more of that length counts, so the field falls more slowly.
 
 </details>
 

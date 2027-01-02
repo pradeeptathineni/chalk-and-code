@@ -6,7 +6,7 @@ level: 4
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: real-tools
-prerequisites: [logic-and-circuits.the-machine.find-the-bug]
+prerequisites: [logic-and-circuits.the-machine.find-the-bug, logic-and-circuits.the-machine.steps-and-control-signals, logic-and-circuits.keeping-time.clock-and-flip-flop]
 sims: [logic-analyzer]
 sources:
   - { title: "Wikipedia, Logic analyzer", url: "https://en.wikipedia.org/wiki/Logic_analyzer", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 25
 > - read a capture: which control lines were on and what the bus carried at any tick
 > - find the first tick where a faulty machine departs from its program
 > - use a trigger to jump to the part of a long capture that matters
+
+## From earlier lessons
+
+- From [Find the bug in your program](../13-the-machine/08b-find-the-bug.md), unit 13: look for the first wrong value, and fix one thing at a time.
+- From [Steps and control signals](../13-the-machine/03-steps-and-control-signals.md), unit 13: each step is a few wires switched on.
+- From [The clock and the flip-flop](../10-keeping-time/02-the-clock-and-the-flip-flop.md), unit 10: things are stored on the tick.
+
+Which wrong value do you chase first?
+
+<details><summary>Answer</summary>
+
+The first one.
+
+</details>
 
 ## Start here
 
@@ -100,6 +114,17 @@ Ticks 10 to 12 of the healthy machine are the third instruction. The byte at add
 3. A out.
 4. display in.
 5. 65.
+
+</details>
+
+## Say why
+
+Why capture every tick and not just the final display? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The display says that something went wrong.
+- The first tick that differs says when.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, loops, lists]
 track: coding
 unit: lists-and-text
-prerequisites: [coding.lists-and-text.working-with-text]
+prerequisites: [coding.lists-and-text.working-with-text, coding.loops-and-patterns.repeat-inside-repeat, coding.lists-and-text.lists]
 sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, 5.1.4 Nested List Comprehensions", url: "https://docs.python.org/3/tutorial/datastructures.html#nested-list-comprehensions", license: "PSF-2.0", use: reference }
@@ -19,6 +19,20 @@ defaultView: learn
 > - predict how many times the inside of a nested loop runs
 > - print a table with rows and columns
 > - keep a board as a list of lists and reach a square with two indexes
+
+## From earlier lessons
+
+- From [Working with text](./03-working-with-text.md), unit 8: a string method hands back new text, so store it if you want to keep it.
+- From [A repeat inside a repeat](../02-loops-and-patterns/04-a-repeat-inside-a-repeat.md), unit 2: the inside repeat does all its passes on every outside pass.
+- From [Lists: many values, one name](./01-lists.md), unit 8: two names can point to the same list.
+
+Repeat 2 times: repeat 5 times: clap. How many claps?
+
+<details><summary>Answer</summary>
+
+10.
+
+</details>
 
 ## Start here
 
@@ -201,6 +215,17 @@ It prints:
 ```
 
 The inside runs 36 times, once for each way two dice can land. Six of them add up to 7, which is why 7 is the most common roll.
+
+</details>
+
+## Say why
+
+Why does a grid need two indexes? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- One picks the row, which is itself a list.
+- The other picks the place inside that row.
 
 </details>
 

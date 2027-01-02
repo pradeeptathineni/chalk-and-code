@@ -20,6 +20,18 @@ estimatedMinutes: 18
 > - say what running something costs
 > - explain why a kettle costs less than it looks
 
+## From earlier lessons
+
+- From [Power: how fast energy is used](./04-power-and-energy.md), unit 5: power is how fast energy is used, and power = voltage × current.
+
+A lamp on 230 V takes 0.5 A. What is its power?
+
+<details><summary>Answer</summary>
+
+115 watts.
+
+</details>
+
 ## Start here
 
 You leave one lamp on for a minute and another, just like it, on all night. Which one costs more?
@@ -89,6 +101,17 @@ A 2000 W heater runs for 3 hours, at 17 cents a kilowatt-hour.
 1. 2 kW.
 2. 2 × 3 = 6 kWh.
 3. 6 × 17 = 102 cents, a little over a dollar.
+
+</details>
+
+## Say why
+
+Why can a kettle used for minutes cost less than a lamp left on for days? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Energy is power times time.
+- A small power over a very long time can come to more than a large power over a short one.
 
 </details>
 

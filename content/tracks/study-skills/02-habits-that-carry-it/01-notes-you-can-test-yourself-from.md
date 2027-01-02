@@ -6,7 +6,7 @@ level: 2
 tags: [study-skills, notes, retrieval]
 track: study-skills
 unit: habits-that-carry-it
-prerequisites: [study-skills.learning-that-sticks.test-yourself]
+prerequisites: [study-skills.learning-that-sticks.test-yourself, study-skills.learning-that-sticks.space-it-out]
 sims: [card-box]
 sources:
   - { title: "Dunlosky and others (2013), Improving students' learning with effective learning techniques", url: "https://doi.org/10.1177/1529100612453266", license: "all rights reserved", use: reference }
@@ -21,6 +21,19 @@ estimatedMinutes: 30
 > - set up a page with a question column, a notes column, and a two-line summary
 > - write notes in your own words instead of copying
 > - turn a page of notes into questions and quiz yourself from them
+
+## From earlier lessons
+
+- From [Test yourself, don't reread](../01-learning-that-sticks/01-test-yourself.md), unit 1: recalling from memory teaches more than rereading.
+- From [Space it out](../01-learning-that-sticks/02-space-it-out.md), unit 1: go back after a gap.
+
+What should you do before you check an answer?
+
+<details><summary>Answer</summary>
+
+Try to recall it with the answer hidden.
+
+</details>
 
 ## Start here
 
@@ -120,6 +133,17 @@ Ideas spread faster (religion, science)
 <details><summary>Answer</summary>
 
 Many answers work. For line 2: "Why were books rare before the press?" For lines 3 and 4: "How did the press change who could read, and what spread because of it?" A summary: "The press made books fast and cheap to copy. More people could read, and ideas traveled faster."
+
+</details>
+
+## Say why
+
+Why write notes you can cover? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Hiding the answer makes you pull it from memory.
+- Notes you can only reread don't ask for that.
 
 </details>
 

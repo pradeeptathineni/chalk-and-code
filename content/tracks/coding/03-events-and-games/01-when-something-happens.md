@@ -6,7 +6,7 @@ level: 1
 tags: [coding, scratch, events]
 track: coding
 unit: events-and-games
-prerequisites: [coding.loops-and-patterns.drawing-shapes]
+prerequisites: [coding.loops-and-patterns.drawing-shapes, coding.telling-a-computer.instructions-in-order]
 sims: [event-scripts]
 sources:
   - { title: "Scratch Wiki, Events blocks", url: "https://en.scratch-wiki.info/wiki/Events_Blocks", license: "CC-BY-SA-4.0", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 30
 > - say what an event is
 > - start scripts with the green flag, a key, or a click on a sprite
 > - predict which scripts run after an event
+
+## From earlier lessons
+
+- From [Drawing shapes with loops](../02-loops-and-patterns/03-drawing-shapes.md), unit 2: a place on the stage is named by x across and y up.
+- From [Telling a computer: instructions in order](../01-telling-a-computer/01-instructions-in-order.md), unit 1: a computer follows the steps in the order they are given.
+
+Which is farther right, x = 20 or x = 80?
+
+<details><summary>Answer</summary>
+
+x = 80.
+
+</details>
 
 ## Start here
 
@@ -124,6 +137,17 @@ Start with the flag. Tap up, up, right, down. What are x and y now?
 <details><summary>Answer</summary>
 
 Up and up make y 40. Right makes x 10. Down brings y to 20. The sprite is at x 10, y 20. Each tap changes only the number its script names.
+
+</details>
+
+## Say why
+
+Why can a script sit on the screen and do nothing? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A script runs only when the event on its top block happens.
+- Where it sits doesn't matter.
 
 </details>
 

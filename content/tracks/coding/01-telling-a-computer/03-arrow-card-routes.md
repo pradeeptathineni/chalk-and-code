@@ -6,7 +6,7 @@ level: 1
 tags: ["coding", "algorithms", "debugging"]
 track: "coding"
 unit: "telling-a-computer"
-prerequisites: ["coding.telling-a-computer.acting-and-debugging"]
+prerequisites: [coding.telling-a-computer.instructions-in-order, coding.telling-a-computer.acting-and-debugging]
 sims: ["card-robot"]
 sources:
   - { title: "Blockly", url: "https://developers.google.com/blockly", license: "Apache-2.0", use: reference }
@@ -51,6 +51,19 @@ notebookPrompts:
 > **After this lesson you can:**
 > - write a card sequence that avoids a blocked square
 > - test every move and explain a correction
+
+## From earlier lessons
+
+- From [Telling a computer: instructions in order](./01-instructions-in-order.md), unit 1: a computer follows the steps in the order they are given.
+- From [Acting out a program and debugging](./02-acting-and-debugging.md), unit 1: look for the first step that differs from the plan.
+
+A route goes wrong at card 3 of 8. Which card do you look at first?
+
+<details><summary>Answer</summary>
+
+Card 3.
+
+</details>
 
 ## Start here
 
@@ -122,6 +135,17 @@ Start at (3, 0) facing west. Block (2, 0). Reach (2, 1).
 <details><summary>Answer</summary>
 
 RIGHT faces north. FORWARD reaches (3, 1). LEFT faces west and FORWARD reaches (2, 1). The route avoids (2, 0).
+
+</details>
+
+## Say why
+
+Why can a route that ends on the goal still be wrong? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The end square says nothing about the moves before it.
+- A move may have broken a rule on the way.
 
 </details>
 

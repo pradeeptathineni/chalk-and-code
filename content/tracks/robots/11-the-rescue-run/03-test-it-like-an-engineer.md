@@ -6,7 +6,7 @@ level: 3
 tags: [robots, python, engineering, testing, data]
 track: robots
 unit: rescue-run
-prerequisites: [robots.rescue-run.build-it-in-stages]
+prerequisites: [robots.rescue-run.build-it-in-stages, math.data-and-chance.averages, math.data-and-chance.samples, robots.rescue-run.design-it]
 sims: [robot-yard]
 sources:
   - { title: "Learning Computing with Robots, 2011 edition (Institute for Personal Robots in Education)", url: "https://cs.brynmawr.edu/~dkumar/Myro/Text/Fall2011Calico/PDF/LCRCalicoV2.pdf", license: "free to reproduce and modify with notice to the editor; see the terms in the book", use: reference }
@@ -20,6 +20,21 @@ estimatedMinutes: 60
 > - sum up ten runs with a count, a mean and a range
 > - change one thing, test again, and say whether the change helped
 > - tell a difference that is real from one that is run-to-run luck
+
+## From earlier lessons
+
+- From [Build it in stages](./02-build-it-in-stages.md), unit 11: add one piece, test it, and only then add the next.
+- From [Averages: mean, median and mode](../../math/09-data-and-chance/01-averages.md), unit 11 of Math: the mean shares the total equally.
+- From [Samples: what a handful says about the whole bag](../../math/09-data-and-chance/07-samples.md), unit 11 of Math: small samples vary.
+- From [Design it](./01-design-it.md), unit 11: write down what must be true.
+
+What is the mean of 10, 12, and 14?
+
+<details><summary>Answer</summary>
+
+12.
+
+</details>
 
 ## Start here
 
@@ -193,6 +208,17 @@ Does it pass "at least 8 of 10"? ____
 <details><summary>Answer</summary>
 
 Home in 9 of 10. The nine times add up to 490, so the mean is about 54.4 s. The range is 48 to 70 s. It passes, since 9 is at least 8.
+
+</details>
+
+## Say why
+
+Why isn't one better run proof that a change helped? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Runs vary by themselves.
+- A change counts only if it beats that spread.
 
 </details>
 

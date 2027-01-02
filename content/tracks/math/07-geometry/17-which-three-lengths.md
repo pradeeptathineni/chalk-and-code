@@ -19,6 +19,18 @@ estimatedMinutes: 25
 > - explain why some sets can't
 > - find which third lengths work when two are known
 
+## From earlier lessons
+
+- From [Angles](./03-angles.md), unit 9: an angle measures the turn between two lines, not the length of the lines.
+
+If you make an angle's two lines longer, does the angle change?
+
+<details><summary>Answer</summary>
+
+No. The turn between them is the same.
+
+</details>
+
 ## Start here
 
 You want to walk from your door to a shop. One way goes straight there. Another goes by way of a friend's house. Which is longer?
@@ -91,6 +103,17 @@ Try this:
 <details><summary>Answer</summary>
 
 15, then 16, which is longer than 15, so yes.
+
+</details>
+
+## Say why
+
+Why can't sticks of 3, 4, and 10 cm make a triangle? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The 3 and 4 cm sticks together reach only 7 cm.
+- Even laid almost flat they can't meet across the 10 cm stick.
 
 </details>
 

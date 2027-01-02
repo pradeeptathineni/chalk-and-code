@@ -6,7 +6,7 @@ level: 3
 tags: [security, networks, encryption]
 track: security
 unit: underneath
-prerequisites: [security.underneath.certificates]
+prerequisites: [security.underneath.certificates, security.how-attacks-work.reading-a-link-and-a-sender]
 sims: [page-trip]
 sources: []
 audience: ["grades 6\u20138 and up", "adults"]
@@ -19,6 +19,19 @@ estimatedMinutes: 40
 > - explain what a packet is and why a router only needs its label
 > - say who on the way knows which site you're visiting, and who can read what you send
 > - say what https protects, what a VPN changes, and what neither one does
+
+## From earlier lessons
+
+- From [Certificates and the padlock in your browser](./04-certificates.md), unit 6: the padlock covers the connection; the address tells you who is on the other end.
+- From [Reading a link and a sender](../01-how-attacks-work/02-reading-a-link-and-a-sender.md), unit 1: first single slash, go left, name and ending.
+
+Does a padlock prove who you think you are talking to?
+
+<details><summary>Answer</summary>
+
+No. Read the address.
+
+</details>
 
 ## Start here
 
@@ -120,6 +133,17 @@ Sam opens `http://oldforum.example/login` at a hotel and types a made-up usernam
 <details><summary>Answer</summary>
 
 It isn't locked: the address starts with `http`, with no `s`. Everyone on the way knows the site's name, and everyone on the way can read the username: other people on the hotel's Wi-Fi, the hotel, its internet company, and the networks in between. Sam should look for `https` or the lock, and not type anything private without it.
+
+</details>
+
+## Say why
+
+Why can others on the way still see which site you visit? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- They pass your packets along, so they read what is needed to route them.
+- The lock hides only what is inside.
 
 </details>
 

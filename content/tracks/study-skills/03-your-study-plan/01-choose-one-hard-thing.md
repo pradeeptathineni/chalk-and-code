@@ -6,7 +6,7 @@ level: 3
 tags: [study-skills, goals, project]
 track: study-skills
 unit: your-study-plan
-prerequisites: [study-skills.habits-that-carry-it.planning-a-week]
+prerequisites: [study-skills.habits-that-carry-it.planning-a-week, study-skills.learning-that-sticks.explain-it-to-yourself, study-skills.learning-that-sticks.only-a-few-things-at-once]
 sims: [week-planner]
 sources:
   - { title: "Locke and Latham (2002), Building a practically useful theory of goal setting and task motivation, American Psychologist", url: "https://doi.org/10.1037/0003-066x.57.9.705", license: "all rights reserved", use: reference }
@@ -20,6 +20,20 @@ estimatedMinutes: 30
 > - choose a hard thing that fits two weeks
 > - write a goal as something a person could watch you do
 > - split it into three to six pieces, in an order that builds
+
+## From earlier lessons
+
+- From [Planning a week](../02-habits-that-carry-it/04-planning-a-week.md), unit 2: plan with the time you really have, and leave some of it empty.
+- From [Explain it to yourself](../01-learning-that-sticks/07-explain-it-to-yourself.md), unit 1: if you can say why, you're starting to understand it.
+- From [Only a few things at once](../01-learning-that-sticks/08-only-a-few-things-at-once.md), unit 1: pieces known well enough to count as one leave room for the new idea.
+
+What should a week's plan leave?
+
+<details><summary>Answer</summary>
+
+Some empty time.
+
+</details>
 
 ## Start here
 
@@ -100,6 +114,17 @@ The hard thing: "Reading a weather map."
 <details><summary>Answer</summary>
 
 Many answers work. For example: teach someone at home. Pieces: the symbols; high and low pressure; fronts and what they bring; putting it together for one place. Each should be learnable in one sitting, and later ones should use earlier ones.
+
+</details>
+
+## Say why
+
+Why choose a finish that someone could watch you do? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It tells you what to do next.
+- It tells you when you are done.
 
 </details>
 

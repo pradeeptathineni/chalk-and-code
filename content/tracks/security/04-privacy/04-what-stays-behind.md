@@ -6,7 +6,7 @@ level: 1
 tags: [security, privacy, ai]
 track: security
 unit: privacy
-prerequisites: []
+prerequisites: [security.privacy.sharing-with-care, security.how-attacks-work.guessing-and-reuse]
 sims: [copies]
 sources:
   - { title: "CISA, Limit Your Digital Footprint", url: "https://www.cisa.gov/resources-tools/training/limit-your-digital-footprint", license: "public domain (US government work)", use: reference }
@@ -24,6 +24,19 @@ estimatedMinutes: 12
 > - say what can stay behind after you delete something
 > - say what a chatbot may keep of what you type
 > - decide what not to type, and what to do if you already did
+
+## From earlier lessons
+
+- From [Sharing with care](./03-sharing-with-care.md), unit 4: once it leaves your device, you do not control where it goes.
+- From [Guessing and reuse: how passwords fall](../01-how-attacks-work/03-guessing-and-reuse.md), unit 1: when a password leaks, change it everywhere you used it.
+
+You send a photo to one friend. Who controls it now?
+
+<details><summary>Answer</summary>
+
+You no longer do.
+
+</details>
 
 ## Start here
 
@@ -112,6 +125,17 @@ Kai (made up), 13, wants advice about a fight with a friend. He begins typing th
 <details><summary>Answer</summary>
 
 It is mostly his friend's. He can leave out the name, school, and secret and describe only what happened in general. A parent, school counselor, or another adult he trusts can help with the real thing.
+
+</details>
+
+## Say why
+
+Why doesn't delete erase something for sure? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It changes what you are shown.
+- Other people and companies may still hold copies.
 
 </details>
 

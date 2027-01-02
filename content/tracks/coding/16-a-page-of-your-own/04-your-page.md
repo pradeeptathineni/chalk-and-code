@@ -6,7 +6,7 @@ level: 2
 tags: [coding, web, html, files, safety]
 track: coding
 unit: a-page-of-your-own
-prerequisites: [coding.a-page-of-your-own.style-rules]
+prerequisites: [coding.a-page-of-your-own.style-rules, coding.a-programmers-tools.editor-and-tests, coding.a-programmers-tools.the-browser-inspector]
 sims: [page-pad]
 sources:
   - { title: "MDN Web Docs, Publishing your website", url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Publishing_your_website", license: "CC BY-SA 2.5, reference only", use: reference }
@@ -19,6 +19,20 @@ defaultView: learn
 > - put a title, a heading, paragraphs, a link, and rules into one page
 > - save the page as a file and open it in a browser
 > - say who can see it, and what to leave out
+
+## From earlier lessons
+
+- From [Style rules: how a page looks](./03-style-rules.md), unit 13: HTML says what each piece is, and a CSS rule says how it looks.
+- From [An editor, and running your tests](../12-a-programmers-tools/02-editor-and-tests.md), unit 12: a change is in the file only after you save it.
+- From [The browser's inspector](../12-a-programmers-tools/04-the-browser-inspector.md), unit 12: your browser works on its own copy of a page.
+
+You edit the page file but don't save. What does a reload show?
+
+<details><summary>Answer</summary>
+
+The old page.
+
+</details>
 
 ## Start here
 
@@ -101,6 +115,17 @@ What the reader sees goes inside the ______ tag.
 <details><summary>Answer</summary>
 
 `.html`, `title`, and `body`.
+
+</details>
+
+## Say why
+
+Why can't other people see the page on your computer? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It is a file on one computer.
+- They see it only when a copy is on a computer that sends it to them.
 
 </details>
 

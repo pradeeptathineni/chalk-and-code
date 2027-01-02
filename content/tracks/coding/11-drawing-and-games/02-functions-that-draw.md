@@ -6,7 +6,7 @@ level: 2
 tags: [coding, python, turtle, functions, coordinates]
 track: coding
 unit: drawing-and-games
-prerequisites: [coding.drawing-and-games.draw-with-the-turtle]
+prerequisites: [coding.drawing-and-games.draw-with-the-turtle, coding.functions-and-tools.inputs-and-outputs, coding.loops-and-patterns.drawing-shapes]
 sims: [code-pad]
 sources:
   - { title: "Python Standard Library, turtle", url: "https://docs.python.org/3/library/turtle.html", license: "PSF-2.0", use: reference }
@@ -18,6 +18,20 @@ defaultView: learn
 > - write a function that draws a shape of any size
 > - move the pen to a point with `goto(x, y)`
 > - build a picture from functions that call other functions
+
+## From earlier lessons
+
+- From [Draw with the turtle](./01-draw-with-the-turtle.md), unit 11: once round a shape, the turns add up to 360.
+- From [Inputs and outputs](../06-functions-and-your-own-tools/02-inputs-and-outputs.md), unit 6: a function gets values through its parameters.
+- From [Drawing shapes with loops](../02-loops-and-patterns/03-drawing-shapes.md), unit 2: x counts across and y counts up on the stage.
+
+How far do you turn at each corner of a six sided shape?
+
+<details><summary>Answer</summary>
+
+60 degrees.
+
+</details>
 
 ## Start here
 
@@ -169,6 +183,17 @@ row_of_squares(4, 30)
 ```
 
 `square` ends where it began, so moving on by `size + 10` leaves a gap of 10 every time.
+
+</details>
+
+## Say why
+
+Why should a drawing function end where it began? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The next call then starts from a known place and heading.
+- So it can be used again safely.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 3
 tags: [coding, tools, ai, testing, judgment]
 track: coding
 unit: a-programmers-tools
-prerequisites: [coding.a-programmers-tools.the-browser-inspector]
+prerequisites: [coding.a-programmers-tools.the-browser-inspector, coding.when-things-go-wrong.tests, coding.lists-and-text.walking-through-a-list]
 sims: [code-pad]
 sources:
   - { title: "NIST AI 600-1, Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile", url: "https://doi.org/10.6028/NIST.AI.600-1", license: "Public domain (US government work)", use: reference }
@@ -23,6 +23,20 @@ defaultView: learn
 > - name the jobs it helps with and the ways it goes wrong
 > - check code you didn't write with the same tools you use on your own
 > - decide when using one helps you learn and when it stops you learning
+
+## From earlier lessons
+
+- From [The browser's inspector](./04-the-browser-inspector.md), unit 12: never paste into the console what you don't understand.
+- From [Tests: prove it works](../10-when-things-go-wrong/02-tests.md), unit 10: a passing test proves only the cases it checks.
+- From [Walking through a list](../08-lists-and-text/02-walking-through-a-list.md), unit 8: start a best-so-far with the first item, not with 0.
+
+Finding the largest of [-4, -2] with a best that starts at 0, what comes out?
+
+<details><summary>Answer</summary>
+
+0, which is wrong.
+
+</details>
 
 ## Start here
 
@@ -199,6 +213,17 @@ all passed
 ```
 
 The version that started from 0 gives 0 for a list of negative numbers. You met this bug in Unit 8. An assistant makes the same mistakes people do, because it learned from what people wrote.
+
+</details>
+
+## Say why
+
+Why must you test code an assistant wrote? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- It writes likely text without running it.
+- Only reading, running, and testing show that it works.
 
 </details>
 

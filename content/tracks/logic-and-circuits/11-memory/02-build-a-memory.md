@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: memory
-prerequisites: [logic-and-circuits.memory.sixteen-bytes, logic-and-circuits.keeping-time.build-the-keeping-parts]
+prerequisites: [logic-and-circuits.memory.sixteen-bytes, logic-and-circuits.keeping-time.build-the-keeping-parts, logic-and-circuits.choosing.multiplexer, logic-and-circuits.choosing.decoder]
 sims: [gate-bench]
 sources:
   - { title: "Wikipedia, Random-access memory", url: "https://en.wikipedia.org/wiki/Random-access_memory", license: "CC-BY-SA-4.0", use: reference }
@@ -19,6 +19,21 @@ estimatedMinutes: 20
 > - build a two-row memory from register bits, a multiplexer and gates
 > - say which gates steer a write and which part steers a read
 > - say how the same plan grows to sixteen rows of eight bits
+
+## From earlier lessons
+
+- From [Memory: sixteen bytes and an address](./01-sixteen-bytes-and-an-address.md), unit 11: the address says where, and the byte is what is there.
+- From [Build it: a latch, a flip-flop, a register bit and a counter](../10-keeping-time/05-build-the-keeping-parts.md), unit 10: a register bit holds until its in signal is on at a tick.
+- From [The multiplexer: picking one input](../09-choosing/01-the-multiplexer.md), unit 9: a multiplexer passes the input its select line names.
+- From [The decoder: one line out of many](../09-choosing/02-the-decoder.md), unit 9: a decoder turns a number into one live wire.
+
+What does the address tell a memory?
+
+<details><summary>Answer</summary>
+
+Which row to use.
+
+</details>
 
 ## Start here
 
@@ -119,6 +134,17 @@ A memory on the bench has its Out wired from slot 4, not from slot 6. Everything
 3. It should show row 1, and it shows row 0.
 4. Row 1 holds 0, and Out shows 1.
 5. Look 2.
+
+</details>
+
+## Say why
+
+Why can the data go to every row at once? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A row stores only when its own in signal is on.
+- The address turns on just one.
 
 </details>
 

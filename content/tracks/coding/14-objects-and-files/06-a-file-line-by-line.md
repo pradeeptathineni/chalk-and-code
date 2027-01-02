@@ -6,7 +6,7 @@ level: 3
 tags: [coding, python, files, data]
 track: coding
 unit: objects-and-files
-prerequisites: [coding.objects-and-files.writing-and-reading-a-file, coding.keeping-and-finding-data.reading-a-table]
+prerequisites: [coding.objects-and-files.writing-and-reading-a-file, coding.keeping-and-finding-data.reading-a-table, coding.when-things-go-wrong.reading-errors, coding.keeping-and-finding-data.dictionaries]
 sims: [code-pad]
 sources:
   - { title: "Python documentation, The Python Tutorial, Methods of File Objects", url: "https://docs.python.org/3/tutorial/inputoutput.html#methods-of-file-objects", license: "PSF-2.0", use: reference }
@@ -19,6 +19,21 @@ defaultView: learn
 > - loop over a file's lines and strip the new line from each
 > - split each line into values and build a list of rows
 > - catch `FileNotFoundError`, so a program works the first time it runs
+
+## From earlier lessons
+
+- From [Writing and reading a file](./05-writing-and-reading-a-file.md), unit 15: `"w"` empties a file the moment it opens, and `"a"` adds to the end.
+- From [Reading a table of data](../09-keeping-and-finding-data/02-reading-a-table.md), unit 9: split a row into its values.
+- From [Errors are messages, not verdicts](../10-when-things-go-wrong/01-reading-errors.md), unit 10: try and except catch a failure you expect.
+- From [Dictionaries: look it up by name](../09-keeping-and-finding-data/01-dictionaries.md), unit 9: a dictionary can keep a count under each key.
+
+What does "a,b".split(",") give?
+
+<details><summary>Answer</summary>
+
+["a", "b"].
+
+</details>
 
 ## Start here
 
@@ -269,6 +284,17 @@ It prints:
 ```text
 19
 ```
+
+</details>
+
+## Say why
+
+Why strip a line before comparing it? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each line ends with a newline character.
+- "yes" with a newline is not equal to "yes".
 
 </details>
 

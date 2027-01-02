@@ -6,7 +6,7 @@ level: 2
 tags: [security, scams, deepfakes]
 track: security
 unit: how-attacks-work
-prerequisites: [security.how-attacks-work.scams-and-social-engineering]
+prerequisites: [security.how-attacks-work.scams-and-social-engineering, security.how-attacks-work.phishing]
 sims: [safety-plan]
 sources:
   - { title: "FBI IC3, Criminals Use Generative Artificial Intelligence to Facilitate Financial Fraud (PSA, December 3, 2024)", url: "https://www.ic3.gov/PSA/2024/PSA241203", license: "public domain (US government work)", use: reference }
@@ -22,6 +22,19 @@ estimatedMinutes: 30
 > - explain why a voice, a photo, or a video no longer proves who is there
 > - check a surprising request by a way the caller didn't choose
 > - set up a family or team code word and say when to use it
+
+## From earlier lessons
+
+- From [Scams and social engineering](./04-scams-and-social-engineering.md), unit 1: pause, then check by a way you already had.
+- From [Phishing: messages that want you to hurry](./01-phishing.md), unit 1: call back on a number you already had, not the one you were given.
+
+A caller asks for money at once. What is your first move?
+
+<details><summary>Answer</summary>
+
+Pause, and check by a way you already had.
+
+</details>
 
 ## Start here
 
@@ -120,6 +133,17 @@ A message arrives in the team chat from the club chair's account, with a voice n
 1. Hurry, secrecy, and money (gift card codes are money).
 2. Calling back, which is the check that would end it.
 3. Call her anyway on the number you already have, or ask in person. Buy nothing until you have reached her by a way the message didn't choose.
+
+</details>
+
+## Say why
+
+Why can't a familiar voice prove who is calling? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A voice can be copied and a caller ID chosen.
+- Only a route the caller did not pick can check the request.
 
 </details>
 

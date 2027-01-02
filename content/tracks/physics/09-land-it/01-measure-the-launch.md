@@ -6,7 +6,7 @@ level: 3
 tags: [physics, project, measurement, speed, timing]
 track: physics
 unit: land-it
-prerequisites: [physics.measuring.how-sure, physics.motion.how-fast]
+prerequisites: [physics.measuring.timing, physics.measuring.how-sure, physics.motion.how-fast, physics.pushes-and-pulls.forces-and-balance]
 sims: [table-launch]
 sources: []
 audience: ["grades 6–8 and up"]
@@ -18,6 +18,21 @@ estimatedMinutes: 40
 > - find a speed from a marked distance and a time
 > - say why a thumb can't time something that is over in a third of a second
 > - write a speed with its doubt
+
+## From earlier lessons
+
+- From [Timing: you are part of the stopwatch](../06-measuring/02-timing.md), unit 1: you are part of the stopwatch, so your thumb adds error.
+- From [How sure are you?](../06-measuring/03-how-sure.md), unit 1: a measurement says how much when it also says how far off it could be.
+- From [How fast? Speed, velocity and the slope of a position graph](../01-motion/02-how-fast.md), unit 2: speed is distance divided by time.
+- From [Pushes, pulls and balance](../02-pushes-and-pulls/01-forces-and-balance.md), unit 3: with no net force, a thing keeps moving as it was.
+
+A ball rolls 60 cm in 0.5 s. What is its speed?
+
+<details><summary>Answer</summary>
+
+120 cm/s, or 1.2 m/s.
+
+</details>
 
 ## Start here
 
@@ -97,6 +112,17 @@ Lower the release to 10 cm. Five gate times: 0.431, 0.427, 0.430, 0.426, and 0.4
 <details><summary>Answer</summary>
 
 The sum is 2.145 s and the average is 0.429 s. The speed is $0.500 / 0.429 \approx 1.17$ m/s.
+
+</details>
+
+## Say why
+
+Why does the speed measured on the flat table equal the launch speed? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Nothing much pushes the ball along the table, so it keeps its speed.
+- It still has that speed when it leaves the edge.
 
 </details>
 

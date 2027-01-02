@@ -6,7 +6,7 @@ level: 3
 tags: [light, lenses, telescope, astronomy]
 track: invisible-world
 unit: lenses
-prerequisites: [invisible-world.lenses.the-microscope]
+prerequisites: [invisible-world.lenses.the-microscope, invisible-world.lenses.lenses-and-the-magnifier, math.number-sense.multiplication-as-area, math.division-and-factors.dividing-by-two-digits]
 sims: [light-bench]
 sources: []
 audience: ["grades 6–10"]
@@ -19,6 +19,21 @@ estimatedMinutes: 40
 > - work out a telescope's magnification and how much more light it gathers than an eye
 > - explain why big telescopes use mirrors
 > - say what Galileo saw near Jupiter and why it mattered
+
+## From earlier lessons
+
+- From [The microscope: two lenses and a new world](./03-the-microscope.md), unit 5: magnifying can't bring back detail that the wave nature of light has lost.
+- From [Lenses and the magnifier](./02-lenses-and-the-magnifier.md), unit 5: what you see through a lens depends on how far the thing is from it.
+- From [Multiplication as area](../../math/01-number-sense/04-multiplication-as-area.md), unit 1 of Math: a square twice as wide and twice as tall covers four times the area.
+- From [Dividing by a two-digit number](../../math/10-division-and-factors/07-dividing-by-two-digits.md), unit 2 of Math: round to guess, then multiply to test.
+
+A square window is twice as wide and twice as tall. How many times the area?
+
+<details><summary>Answer</summary>
+
+4 times.
+
+</details>
 
 ## Start here
 
@@ -106,6 +121,17 @@ A telescope's mirror has a focal length of 80 cm and is 14 cm across. The eyepie
 1. 40 times.
 2. 20 times as wide.
 3. $20 \times 20 = 400$ times as much light.
+
+</details>
+
+## Say why
+
+Why does a wider telescope show fainter things? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The light collected grows with the area of the opening.
+- Twice as wide gathers four times the light.
 
 </details>
 

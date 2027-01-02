@@ -6,7 +6,7 @@ level: 3
 tags: [physics, measurement, error, uncertainty, average, spreadsheet]
 track: physics
 unit: measuring
-prerequisites: [physics.measuring.timing]
+prerequisites: [physics.measuring.timing, math.data-and-chance.averages, math.powers-and-roots.square-roots]
 sims: [pendulum, sheet]
 sources: []
 audience: ["grades 6–8 and up"]
@@ -18,6 +18,20 @@ estimatedMinutes: 45
 > - write a measurement as a value, give or take a doubt
 > - find the spread of a set of readings, and the doubt of their average
 > - decide whether two results agree, and tell bad luck from a real fault
+
+## From earlier lessons
+
+- From [Timing: you are part of the stopwatch](./02-timing.md), unit 1: timing many repeats and dividing shrinks the error from your thumb.
+- From [Averages: mean, median and mode](../../math/09-data-and-chance/01-averages.md), unit 11 of Math: before you trust an average, ask which kind it is.
+- From [Square roots, cube roots, and irrational numbers](../../math/11-powers-and-roots/03-square-roots.md), unit 10 of Math: a square root is the side of a square with that area.
+
+What is the mean of 4, 5, and 6?
+
+<details><summary>Answer</summary>
+
+5.
+
+</details>
 
 ## Start here
 
@@ -121,6 +135,17 @@ Four readings of a length: 12.4, 12.7, 12.5, and 12.8 cm.
 <details><summary>Answer</summary>
 
 The sum is 50.4, so the average is 12.6 cm. The distances are −0.2, 0.1, −0.1, and 0.2. Their squares add to 0.10. Divided by 3 that is about 0.033, and the square root is about 0.18 cm. The doubt of the average is $0.18 / 2 = 0.09$ cm. Round the doubt to one digit, 0.09, and the value to the same place. Result: $12.60 \pm 0.09$ cm.
+
+</details>
+
+## Say why
+
+Why do more readings help with one kind of error and not another? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Random errors go both ways, so they partly cancel when averaged.
+- An error that always pushes the same way is in every reading, so averaging keeps it.
 
 </details>
 

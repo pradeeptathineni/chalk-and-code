@@ -6,7 +6,7 @@ level: 3
 tags: [physics, turning, balance, center-of-mass, stability]
 track: physics
 unit: energy
-prerequisites: [physics.energy.balance-point]
+prerequisites: [physics.energy.balance-point, physics.energy.levers]
 sims: [balance-point]
 sources: []
 audience: ["grades 6–8"]
@@ -18,6 +18,19 @@ estimatedMinutes: 35
 > - say when a standing object tips over
 > - explain why a wide base and a low load make something steady
 > - find the tilt at which a simple object tips
+
+## From earlier lessons
+
+- From [The balance point: where the weight acts](./05-balance-point.md), unit 6: things balance when the support is under the center of mass.
+- From [Levers and simple machines](./03-levers.md), unit 6: force times distance from the pivot decides which way something turns.
+
+A ruler balances on your finger at one spot. Where is its center of mass?
+
+<details><summary>Answer</summary>
+
+Directly above that spot.
+
+</details>
 
 ## Start here
 
@@ -106,6 +119,17 @@ The same cabinet has its 20 kg load on a shelf 140 cm up.
 <details><summary>Answer</summary>
 
 $4400 / 40 = 110$ cm, and $30 / 110 \approx 0.27$, which is a tilt of about 15.3°. It tips sooner than the empty cabinet.
+
+</details>
+
+## Say why
+
+Why does a thing tip once its center of mass is past the edge of its base? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Its weight acts straight down from the center of mass.
+- Past the edge, that pull turns it about the edge and over instead of back.
 
 </details>
 

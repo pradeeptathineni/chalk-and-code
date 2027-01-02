@@ -6,7 +6,7 @@ level: 1
 tags: [physics, electricity, batteries]
 track: electricity
 unit: making-a-circuit
-prerequisites: [electricity.making-a-circuit.a-complete-loop]
+prerequisites: [electricity.making-a-circuit.a-complete-loop, electricity.what-is-electricity.current]
 sims: [circuit-loop, circuit-kit]
 sources:
   - { title: "OpenStax College Physics 2e, 21.2 Electromotive Force: Terminal Voltage", url: "https://openstax.org/books/college-physics-2e/pages/21-2-electromotive-force-terminal-voltage", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -21,6 +21,19 @@ estimatedMinutes: 30
 > - add up the voltage of cells in a row
 > - predict what a backwards cell does
 > - match a bulb to a battery
+
+## From earlier lessons
+
+- From [A complete loop](./01-a-complete-loop.md), unit 3: no loop, no current: one gap stops it everywhere.
+- From [Current: charge on the move](../01-what-is-electricity/02-current.md), unit 2: current is charge passing each second, and it isn't used up in the bulb.
+
+One wire of a lit circuit is pulled off. What happens to the current at the other wire?
+
+<details><summary>Answer</summary>
+
+It stops too.
+
+</details>
 
 ## Start here
 
@@ -110,6 +123,17 @@ A radio takes four AA cells. One has been put in backwards.
 <details><summary>Answer</summary>
 
 Three cells give $3 \times 1.5 = 4.5$ V. The backwards cell takes away 1.5 V, so the radio gets 3 V instead of 6 V. It may be weak or not work. Never leave a cell backwards: it can leak or get hot.
+
+</details>
+
+## Say why
+
+Why does a second cell the same way make the bulb brighter? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The two cells' volts add, so the push is bigger.
+- A bigger push drives more current through the same bulb.
 
 </details>
 
