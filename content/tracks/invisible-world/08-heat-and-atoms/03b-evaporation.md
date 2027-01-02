@@ -141,7 +141,7 @@ Your breath sweeps away the molecules that have just left, so fewer fall back. T
 
 ## Try it outside the lesson
 
-**One thing to do today:** dab a little cool water on the back of one hand, leave the other dry, and wave both gently in the air. Notice which feels cooler.
+**One thing to do today:** dab a little water, about as warm as your hand, on the back of one hand, leave the other dry, and wave both gently in the air. Notice which feels cooler.
 
 **Worth keeping:** evaporation takes the fastest molecules first, so it cools what stays behind.
 
