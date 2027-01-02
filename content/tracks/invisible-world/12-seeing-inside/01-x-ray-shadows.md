@@ -75,7 +75,7 @@ A photograph is made from light that bounced off the front of something. An X-ra
 | bone | about 1.4 cm |
 | steel | less than 2 mm |
 
-Bone stops more because it is denser and because it holds calcium, a heavier atom than the ones in water. A heavier atom has more electrons for the rays to run into. It is the same halving pattern as lead and gamma rays in [What is the source giving out?](../10-radioactivity/05b-distance-and-shields.md): each extra halving thickness halves what is left.
+Bone stops more because it is denser and because it holds calcium, a heavier atom than the ones in water. A heavier atom holds its inner electrons more tightly, and those are far better at soaking up X-rays. It is the same halving pattern as lead and gamma rays in [What is the source giving out?](../10-radioactivity/05b-distance-and-shields.md): each extra halving thickness halves what is left.
 
 **Reading the picture.** Film that many rays reached turns dark. Film in the shadow stays pale. So bone is pale, flesh is gray, and lungs full of air are dark. A crack in a bone shows as a thin dark line, because along that line the rays met less bone.
 

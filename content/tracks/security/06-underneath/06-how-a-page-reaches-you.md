@@ -83,7 +83,7 @@ Every machine a packet passes through can copy it. What they get depends on whet
 | **http** (open) | everyone on the way | everyone on the way, and they could change it |
 | **https** (locked) | everyone on the way | only the site |
 
-With **https**, your phone and the site agree on a key before anything else is sent, as in the public keys lesson. The inside of every packet is locked with it. The label stays readable, because routers need it. The label holds only a number. But the lookup, and usually the first message that sets up the lock, carry the site's name in the open. So the cafe can tell you're on your school's site. It can't tell which page you opened or what you typed.
+With **https**, your phone and the site agree on a key before anything else is sent, as in the public keys lesson. The inside of every packet is locked with it. The label stays readable, because routers need it. The label holds only a number. But the lookup and the first message that sets up the lock usually carry the site's name in the open. So the cafe can tell you're on your school's site. It can't tell which page you opened or what you typed.
 
 Almost every site uses https now, which is why using a cafe's or an airport's Wi-Fi is usually safe. Look for `https` or the lock in the address bar before you type anything private.
 
