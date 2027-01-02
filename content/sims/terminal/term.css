@@ -25,6 +25,11 @@
 .steps code, .term .hint code { font-family: var(--mono); }
 .tree { margin: 0; padding: 10px; border: 1px solid var(--board-line, #2b4237); border-radius: 8px; font: 0.9rem / 1.4 var(--mono); max-height: 14em; overflow: auto; }
 .tree .here { color: var(--chalk-yellow); font-weight: 700; }
+.tree .new { color: var(--chalk-green); animation: arrive 1.2s ease; }
+.tree .gone { color: var(--chalk-pink); text-decoration: line-through; animation: leave 2.5s ease forwards; }
+@keyframes arrive { from { opacity: 0; background: var(--chalk-green); } }
+@keyframes leave { 60% { opacity: 1; } to { opacity: 0.25; } }
+@media (prefers-reduced-motion: reduce) { .tree .new { animation: none; } .tree .gone { display: none; } }
 .line button { font: inherit; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--chalk-dim); background: transparent; color: var(--chalk); cursor: pointer; }
 .term #done { margin-top: 8px; color: var(--chalk-green); }
 

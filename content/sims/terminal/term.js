@@ -12,15 +12,27 @@
     for (const l of lines) { const row = document.createElement("span"); if (l.c) row.className = l.c; row.textContent = l.t + "\n"; screen.append(row); }
     screen.scrollTop = screen.scrollHeight;
   }
+  let was = []; // the folder picture's rows after the last command
   function show() {
     $("prompt").textContent = `${shell.shown()} $`;
     const tree = $("tree"); tree.replaceChildren();
-    for (const row of shell.tree()) { const el = document.createElement("span"); if (row.here) el.className = "here"; el.textContent = row.text + (row.here ? "   (you are here)" : "") + "\n"; tree.append(el); }
+    // Rows that were not there a moment ago light up, and ones that have gone stay a moment, struck through
+    const rows = shell.tree();
+    const add = (text, cls) => { const el = document.createElement("span"); el.className = cls; el.textContent = text + "\n"; tree.append(el); };
+    const left = [...was];
+    for (const row of rows) {
+      const i = left.indexOf(row.text);
+      if (i >= 0) left.splice(i, 1);
+      add(row.text + (row.here ? "   (you are here)" : ""), `${row.here ? "here" : ""}${i < 0 && was.length ? " new" : ""}`);
+    }
+    for (const text of left) add(text, "gone");
+    was = rows.map((row) => row.text);
     const steps = $("steps"); let all = task.steps.length > 0;
     [...steps.children].forEach((li, i) => { const ok = task.steps[i].ok(shell); li.classList.toggle("ok", ok); li.setAttribute("aria-label", `${ok ? "Done" : "To do"}: ${li.textContent}`); all &&= ok; });
     $("done").textContent = all ? task.done ?? "" : "";
   }
   function start() {
+    was = [];
     shell = new Shell(task.files);
     if (task.start) { shell.run(`cd ${task.start}`); shell.history.length = 0; shell.trail.length = 0; }
     screen.replaceChildren(); editor.hidden = true; at = 0;

@@ -60,7 +60,16 @@
       const box = make("input"); box.type = "checkbox"; box.checked = on; box.setAttribute("aria-label", `${name} rule on`);
       box.addEventListener("change", () => { page.toggle(picked, name); log.off++; draw(); });
       const field = make("input"); field.type = "text"; field.value = value; field.spellcheck = false; field.setAttribute("aria-label", `${name} value`);
-      field.addEventListener("change", () => { if (field.value !== value && page.setStyle(picked, name, field.value.trim())) log.style++; draw(); });
+      field.addEventListener("change", () => {
+        const typed = field.value.trim();
+        if (field.value === value) return;
+        // A browser drops a line it can't read; this page also turns away anything long or that points elsewhere
+        const read = !window.CSS?.supports || CSS.supports(name, typed);
+        const took = read && page.setStyle(picked, name, typed);
+        if (took) log.style++;
+        draw();
+        $("why-not").textContent = took ? "" : !typed ? `An empty value says nothing, so ${name} keeps its old one.` : !read ? `“${typed.slice(0, 30)}” is not a value ${name} understands, so the browser would ignore the line. The old value stays.` : `This practice page only takes short, plain values: letters, numbers, #, %, and brackets. The old value stays.`;
+      });
       li.append(box, make("span", name), field); rules.append(li);
     }
   }

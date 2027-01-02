@@ -16,3 +16,6 @@
 .page .results ul { margin: 4px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; }
 .page .results .pass b { color: var(--chalk-green); }
 .page .results .fail b { color: var(--chalk-pink); }
+
+/* The tag buttons sit small above the editor */
+.page .chips button { padding: 4px 8px; font-family: var(--mono, monospace); }

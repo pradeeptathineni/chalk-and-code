@@ -19,6 +19,29 @@
     $("links").replaceChildren(); for (const l of built.links) item($("links"), `"${l.words || "(no words)"}" goes to ${l.to || "(no address)"}`);
     $("links-box").hidden = !built.links.length;
   }
+  // A phone keyboard hides < and >, so the common tags can be tapped in
+  const chips = document.createElement("div");
+  chips.className = "buttons chips";
+  chips.setAttribute("role", "group");
+  chips.setAttribute("aria-label", "Write a tag");
+  for (const tag of ["h1", "h2", "p", "ul", "li", "a", "strong", "button"]) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.textContent = `<${tag}>`;
+    b.setAttribute("aria-label", `Write a ${tag} tag`);
+    b.addEventListener("click", () => {
+      // Whatever is selected ends up inside the tag, and the cursor waits between the two halves
+      const from = code.selectionStart, to = code.selectionEnd, inner = code.value.slice(from, to);
+      const open = tag === "a" ? '<a href="">' : `<${tag}>`;
+      code.setRangeText(`${open}${inner}</${tag}>`, from, to, "end");
+      code.focus();
+      const at = from + open.length + inner.length;
+      code.setSelectionRange(at, at);
+      code.dispatchEvent(new Event("input"));
+    });
+    chips.append(b);
+  }
+  code.before(chips);
   code.addEventListener("input", () => { clearTimeout(wait); wait = setTimeout(() => { draw(); autosave(); }, 300); });
 
   $("check").addEventListener("click", () => {
