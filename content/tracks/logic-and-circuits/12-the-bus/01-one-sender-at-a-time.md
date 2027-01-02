@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: the-bus
-prerequisites: [logic-and-circuits.memory.sixteen-bytes]
+prerequisites: [logic-and-circuits.memory.sixteen-bytes, logic-and-circuits.gates-from-transistors.making-not]
 sims: [logic-parts]
 sources:
   - { title: "Wikipedia, Bus (computing)", url: "https://en.wikipedia.org/wiki/Bus_(computing)", license: "CC-BY-SA-4.0", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 15
 > - say what a bus is and why a computer uses one
 > - say what the bus carries for any set of out signals
 > - say why only one part may send at a time
+
+## From earlier lessons
+
+- From [Making NOT from two transistors](../07-gates-from-transistors/02-making-not.md), unit 7: one transistor pulls Q to the supply or to ground while the other breaks the opposite path.
+- From [Memory: sixteen bytes and an address](../11-memory/01-sixteen-bytes-and-an-address.md), unit 11: the address says where, and the byte is what is there.
+
+Before you go on: when a gate built from transistors, as in unit 7, puts out 0, what is the output wire joined to?
+
+<details><summary>Answer</summary>
+
+Ground, through a transistor that is ON. A 0 is a connection, not an absence. If that was new, open the first lesson above.
+
+</details>
 
 ## Start here
 
@@ -35,7 +48,7 @@ The parts of a computer need to pass bytes to one another. Do they each need a p
 
 Every circuit so far has been wired that way: this output to that input.
 
-Count the wires. The machine at the end of this course has nine parts, and a byte is eight wires. Joining every part to every other part takes hundreds of wires, and each register would need a multiplexer to choose which of the others to listen to. Add a tenth part and everything has to be wired again. There is a cheaper way, and real computers use it.
+Count the wires. The machine at the end of this course has nine parts, and a byte is eight wires. Joining every part to every other part takes hundreds of wires, and each register would need a multiplexer to choose which of the others to listen to. Add a tenth part and it needs new wires to all the others. There is a cheaper way, and real computers use it.
 
 ## The idea
 
@@ -43,10 +56,26 @@ Count the wires. The machine at the end of this course has nine parts, and a byt
 
 The **bus** in this course is eight wires, one for each bit of a byte. Every part's output can reach it, and every part's input listens to it.
 
-If every output were joined to the bus all the time, the bytes would collide. So each part has a gate at its door, worked by a control wire called the **out signal**.
+### What keeps a part off the wires
 
-- Out on: the part is joined to the bus and its byte is on the wires.
-- Out off: the part is cut off from the bus. It keeps its byte to itself.
+Every part's output touches the bus. So something has to stop the parts that should be quiet.
+
+Predict: you put an AND gate between each part and the bus, and hold it off by giving it a 0. Part A sends a 1. Part B's gate is held off. What happens on the wire?
+
+<details><summary>Answer</summary>
+
+A clash. An AND that is off does not go quiet: it puts out 0, which joins the wire to ground. A's output joins the same wire to the supply. Supply is now wired to ground through two transistors, a short.
+
+</details>
+
+An OR gate does no better: fed a 0 or anything else, its output is joined to the supply or to ground.
+
+What is needed is a third choice: **neither**. Turn off both the transistor to the supply and the transistor to ground, and the output is joined to nothing. It puts no value on the wire, so another part can.
+
+So each part has this kind of gate at its door, worked by a control wire called the **out signal**. It is often called a **three-state** gate: 1, 0, or joined to nothing.
+
+- Out on: the gate passes the part's bit to the wire.
+- Out off: both transistors are off. The part is cut off from the bus and keeps its byte to itself.
 
 That gives three cases.
 
@@ -56,7 +85,7 @@ That gives three cases.
 | none | nothing: an empty bus, which in this course's machine reads as 0000 0000 |
 | two or more | a clash: the parts push different bits onto the same wire, and nothing on it can be trusted |
 
-The 0000 0000 is this machine's choice. Real wires with no sender can read as anything, so a real machine adds a part to each bus wire that pulls it gently to 0 when nobody is sending.
+The 0000 0000 is this machine's choice. Real wires with no sender can read as anything, so a real machine adds something to each bus wire that holds it at a known value when nobody is sending.
 
 A clash is a mistake in the control wires, never a way to combine two numbers. In a real circuit, two outputs pushing against each other can also damage the chips. The rule has no exceptions: one sender at a time.
 
@@ -110,6 +139,26 @@ Register A holds 9 and register B holds 200. Both out signals are off.
 3. A clash. Nothing on it can be trusted.
 4. A's out signal.
 5. 9. Sending never changes the sender.
+
+</details>
+
+A case you haven't seen: a part's out gate is broken, and its transistor to ground is always on. Its out signal is off. Another part sends 0000 1111. What goes wrong?
+
+<details><summary>Answer</summary>
+
+One wire is stuck joined to ground. Where the sender puts a 1 on that wire, there is a clash. Where the sender puts a 0, the wire still reads 0, so the fault hides until someone sends a 1 there.
+
+</details>
+
+## Say why
+
+Why can't an AND gate held at 0 keep a part off the bus? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A gate's 0 is a path to ground, so the wire is still being driven.
+- If another part sends a 1, the two paths join the supply to ground.
+- Only turning off both transistors leaves the wire free for another sender.
 
 </details>
 

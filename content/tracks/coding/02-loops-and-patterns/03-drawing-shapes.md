@@ -82,7 +82,7 @@ Try this:
 
 With paper: mark a starting corner with an arrow on grid paper. Draw one side four squares long, turn right, and mark the new direction. Repeat until you have drawn four sides.
 
-In Scratch, add the Pen extension. Put pen up, move the sprite (the character or picture your blocks control) to a starting point with room to draw, point it right, and put pen down. Place move 40 steps and turn clockwise 90 degrees inside repeat 4, and put pen up after the loop.
+Scratch is a free site where you snap blocks together to make a character move. Unit 3 starts it properly, so skip this part if you would rather wait. In Scratch, add the Pen extension. Put pen up, move the sprite (the character or picture your blocks control) to a starting point with room to draw, point it right, and put pen down. Place move 40 steps and turn clockwise 90 degrees inside repeat 4, and put pen up after the loop.
 
 ## Worked example
 

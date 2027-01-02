@@ -1409,7 +1409,7 @@ def average(numbers):
     done: "You decided what each function does when things go wrong, and wrote that down as a test.",
   },
   unit13: {
-    title: "Code pad: Unit 13 problems",
+    title: "Code pad: Recursion problems",
     task: "Three functions. Two of them must call themselves. Write each one, then press Check my work.",
     code: `# Problem 1. base multiplied by itself n times, with no ** and no loop.
 #            power(base, 0) is 1. Make power call itself.
@@ -1442,7 +1442,7 @@ def halvings(n):
     done: "Each call took a smaller piece, and one case stopped without calling again.",
   },
   unit14: {
-    title: "Code pad: Unit 14 problems",
+    title: "Code pad: Objects and files problems",
     task: "A class, and a pair of functions that save names to a file and read them back. Then press Check my work.",
     code: `# Problem 1. A Jar holds marbles. A new jar holds 0. add(n) puts n more in.
 #            take(n) removes n and gives True, or gives False and removes nothing

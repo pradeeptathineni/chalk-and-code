@@ -6,7 +6,7 @@ level: 2
 tags: [coding, python, lists]
 track: coding
 unit: lists-and-text
-prerequisites: [coding.functions-and-tools.inputs-and-outputs]
+prerequisites: [coding.functions-and-tools.inputs-and-outputs, coding.from-blocks-to-python.variables]
 sims: [code-pad]
 sources:
   - { title: "The Python Tutorial, 3.1.3 Lists", url: "https://docs.python.org/3/tutorial/introduction.html#lists", license: "PSF-2.0", use: reference }
@@ -19,6 +19,18 @@ defaultView: learn
 > - make a list and read an item by its position
 > - change, add, and remove items
 > - say why the first position is 0, and what happens past the end
+
+## From earlier lessons
+
+- From [Variables and input](../05-from-blocks-to-python/02-variables.md), unit 5: `=` works out the right side first, and then stores it under the name on the left.
+
+Before you go on: `a = 4`, then `b = a`, then `a = 9`. What are `a` and `b`?
+
+<details><summary>Answer</summary>
+
+`a` is 9 and `b` is 4. The last line gave `a` a new value and left `b` alone. If that was new, open the lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -94,7 +106,20 @@ It prints:
 True False
 ```
 
-`b = a` does not make a second list. Both names then mean the same list, so a change made through one name shows through the other. This differs from giving a name a new number, which leaves other names alone.
+### A name points at a value
+
+Think of a name as a label with a string tied to a value. `=` ties the string. `b = a` ties `b` to the same value `a` is tied to. It copies nothing.
+
+With numbers that never shows, because nothing can change the number 4 itself. `a = 9` only moves `a`'s string to another value.
+
+A list can be changed itself. There are two different things you can do:
+
+| Line | What happens |
+|---|---|
+| `a.append(3)` | changes the list that `a` points at |
+| `a = [1, 2, 3]` | makes a new list and moves `a`'s string to it |
+
+Predict both before you open the answer.
 
 ```python
 a = [1, 2]
@@ -103,11 +128,20 @@ b.append(3)
 print(a)
 ```
 
-It prints:
-
-```text
-[1, 2, 3]
+```python
+a = [1, 2]
+b = a
+b = [7]
+print(a)
 ```
+
+<details><summary>Answer</summary>
+
+The first prints `[1, 2, 3]`: one list with two names, and `append` changed it. The second prints `[1, 2]`: `b = [7]` moved `b` to a new list and did not touch the old one.
+
+</details>
+
+To get a separate copy, write `b = a.copy()`.
 
 ## Play with it
 
@@ -172,6 +206,37 @@ Kai Nia 4
 ```
 
 `runners[len(runners) - 1]` also gives the last one. `-1` says the same thing in fewer keys.
+
+</details>
+
+A case you haven't seen:
+
+```python
+team = ["Ana"]
+squad = team
+reserve = team.copy()
+squad.append("Bo")
+team = ["Cy"]
+print(squad, reserve, team)
+```
+
+What does it print?
+
+<details><summary>Answer</summary>
+
+`['Ana', 'Bo'] ['Ana'] ['Cy']`. `squad` and `team` named one list when Bo was added. `reserve` was a copy made before. The last line moved `team` to a new list and left `squad` on the old one.
+
+</details>
+
+## Say why
+
+Why can a change through `b` show up in `a` for a list, but giving `a` a new value never changes `b`? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- `b = a` gives one value a second name; it makes no copy.
+- `append` changes the value itself, so every name pointing at it sees the change.
+- `a = 9` changes which value `a` points at. It changes no value, so `b` still points at the old one.
 
 </details>
 

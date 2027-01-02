@@ -1,7 +1,7 @@
 ---
 id: logic-and-circuits.taking-away.numbers-below-zero
 title: "Numbers below zero"
-summary: "Read four bits as a number that can be negative, and make the opposite of any number by flipping its bits and adding one."
+summary: "Read four bits as a number that can be negative, and make the opposite of a number by flipping its bits and adding one."
 level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
@@ -20,6 +20,18 @@ estimatedMinutes: 15
 > - read any four bits as a signed number from −8 to 7
 > - make the opposite of a number by flipping every bit and adding 1
 > - say why the same four bits can be 13 or −3
+
+## From earlier lessons
+
+- From [Adding four bits: a row of full adders](../05-a-machine-that-adds/03-adding-four-bits.md), unit 5: each column waits for the carry from its right.
+
+Before you go on: what is 0101 + 1010?
+
+<details><summary>Answer</summary>
+
+1111, which is 5 + 10 = 15. No column carries, because each has one 1 and one 0. If that was new, open the lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -56,7 +68,26 @@ A number read this way is a **signed number**. The rule for reading one is short
 
 So 1101 is −8 + 4 + 1, which is −3. And every pattern that starts with 1 is negative.
 
-To make the opposite of a number, do two things: **flip every bit, then add 1.** Take 3, which is 0011. Flipped, it is 1100. Add 1 and it is 1101, which is −3. Do the same to 1101 and you are back at 0011. This way of writing negative numbers is called **two's complement**, and nearly every computer uses it.
+### Why flipping and adding 1 makes the opposite
+
+The opposite of a number is whatever you add to it to get 0. So for 3 we are looking for the bits that take 0011 around the ring to 0000.
+
+Predict: add a number to a copy of itself with every bit flipped, such as 0011 + 1100. What do you get? Is it the same for every number?
+
+<details><summary>Answer</summary>
+
+1111, every time. In each column one bit is 1 and the other is 0, so each column gives 1 and nothing carries.
+
+</details>
+
+1111 is one step short of 0000. So one more 1 wraps it around:
+
+- number + flipped number = 1111
+- number + flipped number + 1 = 0000
+
+So "flipped number + 1" is exactly what adds back to zero. It is the opposite: **flip every bit, then add 1.** Take 3, which is 0011. Flipped, it is 1100. Add 1 and it is 1101, which is −3. Do the same to 1101 and you are back at 0011. This way of writing negative numbers is called **two's complement**, and nearly every computer uses it.
+
+Why does the left bit count as −8? A pattern that starts with 1 sits in the half that we agreed to read 16 steps lower: 1101 is 13 plain, and 13 − 16 = −3. Counting the left bit as −8 where it was 8 takes off exactly those 16. The same step shows that 8 and −8 are one place on the ring, because they are 16 apart. So −8 is its own opposite, and 8 has no signed pattern: the method works for −7 to 7. With six bits the left bit counts as −32.
 
 The bits never say which reading is meant. 1101 is 13 if you are counting and −3 if you are keeping a signed number. Whoever uses the bits decides.
 
@@ -116,6 +147,26 @@ Write −2 in four bits, then read 1100 as a signed number.
 3. 1110. Check: −8 + 4 + 2 = −2.
 4. −8.
 5. 4, so 1100 is −8 + 4 = −4.
+
+</details>
+
+A case you haven't seen: with eight bits, what do you add to 0010 1000 (40) to get 0000 0000?
+
+<details><summary>Answer</summary>
+
+1101 1000. Flip 0010 1000 to get 1101 0111, then add 1. The two add to 1 0000 0000, and the ninth bit falls off.
+
+</details>
+
+## Say why
+
+Why does flipping every bit and adding 1 give the opposite of a number from −7 to 7? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- A number plus its flip has exactly one 1 in every column, which is 1111.
+- One more wraps 1111 around to 0000, because the fifth bit falls off.
+- So flip plus 1 is the thing that adds to the number to make 0, which is what the opposite means.
 
 </details>
 

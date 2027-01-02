@@ -6,7 +6,7 @@ level: 3
 tags: [logic, circuits, computer-science]
 track: logic-and-circuits
 unit: gates-from-transistors
-prerequisites: [logic-and-circuits.remembering.sr-latch]
+prerequisites: [electricity.making-a-circuit.a-complete-loop, electricity.voltage-current-resistance.water-pipe-picture, electricity.parts-with-personality.inside-a-diode]
 sims: [transistor-switch]
 sources:
   - { title: "Wikipedia, MOSFET (gate, source, drain, n-type and p-type)", url: "https://en.wikipedia.org/wiki/MOSFET", license: "CC-BY-SA-4.0", use: reference }
@@ -23,6 +23,20 @@ estimatedMinutes: 40
 > - explain how a voltage on the gate switches a path on or off
 > - tell an n-type transistor from a p-type one
 > - use one transistor to light a lamp from an input
+
+## From earlier lessons
+
+- From [A complete loop](../../electricity/02-making-a-circuit/01-a-complete-loop.md), unit 3 of Electromagnetism: no loop, no current: one gap stops it everywhere.
+- From [The water-pipe picture](../../electricity/04-voltage-current-resistance/01-water-pipe-picture.md), unit 5 of Electromagnetism: voltage is the push, current is the flow, resistance holds it back.
+- From [Inside a diode: what a semiconductor is](../../electricity/05-parts-with-personality/04-inside-a-diode.md), unit 8 of Electromagnetism: N-type silicon has spare electrons that are free to move, and P-type silicon has holes that act like moving positive charges.
+
+Before you go on: a layer of silicon has no free electrons and no holes. Can current cross it?
+
+<details><summary>Answer</summary>
+
+No. Current is charge on the move, and nothing there can move. If that was new, open the third lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -48,7 +62,7 @@ It feels right because the wire into the gate looks like the start of the path.
 
 Think of a faucet. You turn the handle to let water flow, but the water comes from the pipe.
 
-In the lamp circuit, the gate acts like the handle. Its voltage controls a separate path for current. The supply provides the current that lights the lamp.
+Picture a lamp wired to a supply through a transistor. One connection of the transistor, called its gate, acts like the handle. (It is not a logic gate, just the name of the control wire.) Its voltage controls a separate path for current. The supply provides the current that lights the lamp.
 
 ## The idea
 
@@ -62,7 +76,27 @@ The kind of transistor we'll use is called a **MOSFET**. We'll draw it as a swit
 | **source** | one end of the path |
 | **drain** | the other end of the path |
 
-A thin layer insulates the gate from the silicon underneath. Almost no steady current flows into the gate. The voltage between the gate and the source creates an electric field. When a conducting channel forms between the source and the drain, the switch is closed (ON). Without that channel, the switch is open (OFF).
+### Why a voltage can make a path
+
+Look inside an n-type one. The source and the drain are two patches of N-type silicon. The silicon between them is P-type, so there is no ready path of free electrons from one patch to the other.
+
+Over that gap sits the gate, a strip of conductor, with a very thin layer of insulator under it. Gate, insulator, silicon: two plates with a gap between them. Charge can't cross the insulator, but it can feel across it.
+
+Put a positive voltage on the gate. Opposite charges attract, so electrons, drawn in mostly from the two N-type patches, are pulled up against the underside of the insulator. With enough of them gathered there, that strip of silicon has free electrons from source to drain. The strip is called the **channel**. The switch is closed (ON). Take the voltage away and the electrons drift off, the channel is gone, and the switch is open (OFF).
+
+Because the insulator blocks it, almost no steady current flows into the gate.
+
+### The other kind
+
+A p-type transistor is the mirror image: P-type patches in N-type silicon.
+
+Predict: what must the gate do, compared with the source, to make a channel of holes there?
+
+<details><summary>Answer</summary>
+
+Be lower than the source. Holes act as positive charges, so a gate at a lower voltage attracts them. With the source at the supply, a gate at 0 does it.
+
+</details>
 
 A MOSFET has no moving parts. Billions of these tiny switches can fit on one chip. The first working transistor was built at Bell Labs in 1947. Before that, computers used relays and vacuum tubes.
 
@@ -118,6 +152,26 @@ Swap the n-type for a p-type transistor. Put it between the supply and the lamp,
 <details><summary>Answer</summary>
 
 For A = 0, the p-type is ON, so current flows through the lamp and it lights. For A = 1, the p-type is OFF and the lamp is dark. The table is 1, then 0, so the lamp flips A. That's the truth table for NOT.
+
+</details>
+
+A case you haven't seen: a p-type transistor has its source at the supply, and its gate is wired to the supply too. Is there a channel?
+
+<details><summary>Answer</summary>
+
+No. The gate is not lower than the source, so nothing attracts holes. The switch is open.
+
+</details>
+
+## Say why
+
+Why does a 1 on the gate close an n-type transistor but open a p-type one? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The gate and the silicon face each other across an insulator, so the gate's voltage pulls or pushes charge without any current crossing.
+- In an n-type, a gate higher than the source gathers electrons into a channel.
+- A p-type needs holes, which gather when the gate is lower than its source. With the source at the supply, that happens when the gate is 0.
 
 </details>
 

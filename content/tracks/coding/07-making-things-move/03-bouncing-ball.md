@@ -6,7 +6,7 @@ level: 3
 tags: [coding, javascript, p5js, physics, simulation]
 track: coding
 unit: making-things-move
-prerequisites: [coding.making-things-move.animation]
+prerequisites: [coding.making-things-move.animation, physics.motion.speeding-up]
 sims: [bouncing-ball]
 sources:
   - { title: "p5.js reference, draw()", url: "https://p5js.org/reference/p5/draw/", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 45
 > - update a velocity (speed with a direction) with gravity, then a position with the velocity
 > - bounce a ball and make each bounce lower
 > - turn real gravity, in meters and seconds, into pixels and frames
+
+## From earlier lessons
+
+- From [Animation](./02-animation.md), unit 7: an animation is a row of still pictures, each drawn a little differently.
+- From [Speeding up: acceleration and the constant-acceleration equations](../../physics/01-motion/03-speeding-up.md), unit 2 of Physics: acceleration is how fast velocity changes, not how fast something is going.
+
+Before you go on: a cart starts at rest and gains 3 m/s every second. How fast is it after 2 seconds?
+
+<details><summary>Answer</summary>
+
+6 m/s. Its velocity changes by 3 m/s in each second. If that was new, open the second lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -36,6 +49,18 @@ It feels right because a falling ball is moving, so it seems gravity just hands 
 Gravity **changes** the speed, by the same amount every moment. The ball starts at zero and gets faster and faster. So the code needs two updates, not one.
 
 ## The idea
+
+A falling ball's velocity keeps changing, by the same amount in each equal step of time. That change of velocity is its **acceleration**. Near the ground, when air resistance is small, it is the same for every ball: gravity's acceleration.
+
+So the program keeps two numbers: where the ball is (`y`) and its velocity (`vy`). A **frame** is one still picture, and `draw` runs once for each.
+
+Predict: `vy` starts at 0 and grows by 0.5 each frame. What is `vy` after 4 frames? Does the ball move the same distance in each of them?
+
+<details><summary>Answer</summary>
+
+`vy` is 2. No: it moves 0.5, then 1, then 1.5, then 2, because it moves by the velocity it has in that frame.
+
+</details>
 
 ```javascript
 let y = 50;
@@ -60,17 +85,27 @@ function draw() {
 }
 ```
 
-`const` makes a name whose value never changes, and `height` is the height of the canvas, 400 here. `vy` is the up-and-down velocity. A ball that also moves sideways has a second one, `vx`, added to `x` each frame. At a side wall the code flips it with `vx = -vx;`.
+`const` makes a name whose value never changes, and `height` is the height of the canvas, 400 here. On the canvas `y` grows downward, so a positive `vy` means moving down and a positive `gravity` means the acceleration points down.
 
 Each frame:
 
-1. Gravity changes the velocity `vy`. Positive means downward here.
-2. The velocity changes the position `y`.
+1. Acceleration changes the velocity: `vy = vy + gravity`.
+2. Velocity changes the position: `y = y + vy`.
 3. Below the floor? Put the ball back on it, flip the velocity, and keep 80 percent of the speed.
 
-### Real gravity
+Why lose speed at a bounce? The ball and floor squash and spring back. Part of the motion's energy ends up as heat and sound, so the ball leaves slower than it came. `bounce` says how much speed is left.
 
-Near the ground, gravity adds about 9.8 meters per second to the speed every second, when air resistance is small. Say 100 pixels stand for 1 meter and there are 60 frames a second. Then:
+A ball that also moves sideways has a second velocity, `vx`, added to `x` each frame. At a side wall the code flips it with `vx = -vx;`. Gravity leaves `vx` alone.
+
+### Real gravity, in pixels and frames
+
+Near the ground, gravity's acceleration is about 9.8 meters per second, every second. Say 100 pixels stand for 1 meter and there are 60 frames a second. Change one unit at a time.
+
+1. Meters to pixels: 9.8 m/s every second × 100 = 980 pixels per second, every second.
+2. How much does the velocity change in one frame? A frame is 1/60 of a second, so 980 ÷ 60 ≈ 16.3 pixels per second.
+3. The program counts velocity in pixels per **frame**, so divide by 60 again: 16.3 ÷ 60 ≈ 0.272.
+
+We divide by 60 twice because time appears twice: once in "velocity" and once in "every second".
 
 $$9.8 \times 100 / (60 \times 60) \approx 0.272$$
 
@@ -118,6 +153,26 @@ The ball hits the floor moving at `vy = 18` with `bounce = 0.8`. What is `vy` ri
 <details><summary>Answer</summary>
 
 After the bounce, `vy = -18 * 0.8 = -14.4`. One frame later, −14.4 + 0.5 = −13.9. It is negative, so the ball goes up, slowing by 0.5 each frame until it turns.
+
+</details>
+
+A case you haven't seen: your picture uses 200 pixels for a meter and runs at 30 frames a second. What `gravity` is Earth?
+
+<details><summary>Answer</summary>
+
+9.8 × 200 = 1960, then 1960 ÷ (30 × 30) ≈ 2.18. Each frame lasts twice as long as at 60 frames, and that counts twice.
+
+</details>
+
+## Say why
+
+Why does the program need two updates each frame, and why is the gap between the ball's positions not the same every time? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Gravity is an acceleration: it changes the velocity, not the position.
+- `vy = vy + gravity` makes that change, and `y = y + vy` moves the ball by the velocity it now has.
+- The velocity is different in each frame, so the distance moved in each frame is different too.
 
 </details>
 
