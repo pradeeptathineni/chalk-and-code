@@ -67,6 +67,20 @@ function flipBit(which, place) {
   refresh();
 }
 // Wheel view moves
+let walking = 0;
+// Takes 5 away one step at a time, and says where the ring wraps
+function walkBack() {
+  clearInterval(walking);
+  let left = 5, said = "";
+  walking = setInterval(() => {
+    if (!left-- || view !== "wheel") return clearInterval(walking);
+    const was = a;
+    step(-1);
+    if (was === 0) said += " It passed from 0 round to 15: as a plain count, that is a borrow.";
+    if (was === 8) said += " It passed from −8 round to 7: as a signed number, that is overflow.";
+    readouts.set("what", `Taking away 5: ${5 - left} done.${said}`);
+  }, 450);
+}
 function step(by) {
   a = (a + by + T.SIZE) & T.MASK;
   last = by > 0 ? "up" : "down";
@@ -103,7 +117,7 @@ function refresh() {
     bitBtnsB[i].setAttribute("aria-pressed", onB ? "true" : "false");
   });
   document.getElementById("bitsB").style.display = wheel ? "none" : "";
-  btns.up.style.display = btns.down.style.display = btns.flip.style.display = wheel ? "" : "none";
+  btns.up.style.display = btns.down.style.display = btns.flip.style.display = btns.walk.style.display = wheel ? "" : "none";
   btns.sub.style.display = wheel ? "none" : "";
   btns.sub.textContent = `Subtract switch (M): ${subtract ? "on" : "off"}`;
   btns.sub.setAttribute("aria-pressed", subtract ? "true" : "false");
@@ -119,7 +133,10 @@ function refresh() {
   readouts.set("one", `${T.bitsOf(a)} (${a})`);
   readouts.set("two", `${T.bitsOf(b)} (${b})`);
   readouts.set("three", view === "flags" ? `${T.bitsOf(w.sum)} (${w.sum}), Z = ${w.zero}, C = ${w.carry}` : `${T.bitsOf(w.sum)}, carry out ${w.carry}`);
-  readouts.set("what", view === "flags" ? T.tellFlags(w) : T.tellSubtract(w));
+  // Read as signed numbers, the true answer may not fit in four bits
+  const real = T.signedOf(a) + (subtract ? -T.signedOf(b) : T.signedOf(b));
+  const over = view === "subtract" && (real < -8 || real > 7) ? ` Read as signed numbers this is overflow: ${T.show(T.signedOf(a))} ${subtract ? "−" : "+"} ${T.show(T.signedOf(b))} is ${T.show(real)}, outside −8 to 7, and the bits read ${T.show(T.signedOf(w.sum))}.` : "";
+  readouts.set("what", (view === "flags" ? T.tellFlags(w) : T.tellSubtract(w)) + over);
 }
 
 new p5((p) => {
@@ -147,6 +164,7 @@ new p5((p) => {
       up: SimKit.button(row, { label: "Up one (U)", onClick: () => step(1) }),
       down: SimKit.button(row, { label: "Down one (D)", onClick: () => step(-1) }),
       flip: SimKit.button(row, { label: "Flip every bit (F)", onClick: flipAll }),
+      walk: SimKit.button(row, { label: "Take away 5, step by step", onClick: walkBack }),
       sub: SimKit.button(row, { label: "", onClick: toggleSubtract }),
       again: SimKit.button(row, { label: "Start over (S)", onClick: startOver }),
     };

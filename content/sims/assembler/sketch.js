@@ -20,6 +20,7 @@ const box = document.getElementById("source");
 const inFrame = window.parent !== window;
 let made = Machine.assemble("");
 let ran = "";
+let live = null; // the machine being stepped through
 let note = "";
 let readouts;
 
@@ -31,6 +32,7 @@ function runIt() {
   ran = `${shown.length ? `The display showed ${shown.slice(0, 16).join(", ")}${shown.length > 16 ? " and more" : ""}` : "The display showed nothing"}${m.halted ? `, and the machine halted after ${m.ticks} ticks.` : ", and the machine had not halted after 2,000 ticks."}`;
 }
 function assembleNow() {
+  live = null;
   made = Machine.assemble(box.value);
   ran = "";
   refresh();
@@ -41,6 +43,14 @@ function refresh() {
   readouts.set("made", made.errors.length ? `${made.errors.length} ${made.errors.length === 1 ? "line needs" : "lines need"} fixing` : `${lines} ${lines === 1 ? "byte" : "bytes"} from ${lines} ${lines === 1 ? "line" : "lines"}`);
   readouts.set("what", made.errors.length ? made.errors.slice(0, 3).map((e) => `Line ${e.line}: ${e.message}`).join(" ") : note || ran || "Every line became one byte. Press Run it to see what the machine does with them.");
   note = "";
+}
+// One whole instruction: tick until the machine is ready to fetch the next
+function stepOne() {
+  if (made.errors.length) return runIt();
+  if (!live || live.halted) live = Machine.newMachine(made.bytes);
+  const at = live.pc;
+  do Machine.tick(live); while (!live.halted && live.step !== 0 && live.ticks < 2000);
+  ran = `Address ${at}: ${Machine.readAs(live.ram[at])}. The accumulator holds ${live.a}, the display shows ${live.shown.length ? live.out : "nothing yet"}.${live.halted ? " Halted. Step again to start over." : ` Next: address ${live.pc}.`}`;
 }
 // Hands the program to the page that holds this simulation, which may keep it in the learner's notebook (bright's "keep this")
 function keepIt() {
@@ -79,7 +89,8 @@ new p5((p) => {
     box.value = EXAMPLES[wanted] || EXAMPLES.add;
     box.addEventListener("input", assembleNow);
     const row = document.getElementById("buttons");
-    SimKit.button(row, { label: "Run it", primary: true, onClick: () => { runIt(); refresh(); } });
+    SimKit.button(row, { label: "Run it", primary: true, onClick: () => { live = null; runIt(); refresh(); } });
+    SimKit.button(row, { label: "Step one instruction", onClick: () => { stepOne(); refresh(); p.redraw(); } });
     SimKit.button(row, { label: "Example: add two numbers", onClick: () => { box.value = EXAMPLES.add; assembleNow(); } });
     SimKit.button(row, { label: "Example: count down with a loop", onClick: () => { box.value = EXAMPLES.count; assembleNow(); } });
     if (inFrame) SimKit.button(row, { label: "Keep this program", onClick: keepIt });
@@ -102,11 +113,19 @@ new p5((p) => {
     p.text("as a number", W - 16, 20);
     for (let address = 0; address < 16; address++) {
       const y = TOP + address * ROW + ROW / 2;
-      const byte = made.bytes[address];
+      const byte = live ? live.ram[address] : made.bytes[address];
       const filled = made.filled.includes(address);
       if (filled) {
         p.fill(SimKit.fade(p, Chalk.green, 45));
         p.rect(8, y - ROW / 2 + 2, W - 16, ROW - 4, 6);
+      }
+      // While stepping, the instruction about to be carried out is ringed
+      if (live && !live.halted && live.pc === address) {
+        p.noFill();
+        p.stroke(Chalk.yellow);
+        p.strokeWeight(3);
+        p.rect(8, y - ROW / 2 + 2, W - 16, ROW - 4, 6);
+        p.noStroke();
       }
       // Every byte can be read both ways. The machine decides which by where its program counter is, so both are shown
       p.fill(filled ? Chalk.chalk : Chalk.dim);
