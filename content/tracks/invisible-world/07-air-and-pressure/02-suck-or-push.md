@@ -59,7 +59,7 @@ There's no such thing as a pull from "suction". When you sip on a straw, you **l
 Open the sim: [Air pressure](../../../sims/air-pressure/index.html)
 
 Try this:
-1. Press **Squeeze to half**. What happened to the pressure? Why do the particles hit the walls more often?
+1. Press **Squeeze to half**, guess what the pressure will do, and watch. Why do the particles hit the walls more often?
 2. Make the box as big as it goes. What happens to the pressure now?
 3. If the box were a syringe, which way would air be pushed when you make the box bigger?
 

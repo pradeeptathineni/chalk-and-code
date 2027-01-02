@@ -6,7 +6,20 @@ const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const set = { fast: 30, milli: 2, sign: -1 }; // speed in thousands of km/s, field in millitesla
 const now = () => ({ speed: set.fast * 1e6, tesla: set.milli / 1000, sign: set.sign });
 let readouts;
-let clock = 0; // seconds of the particle's own time since it was fired
+let clock = 0; // seconds of the particle's own time since the field or charge last changed
+const launch = { x: 0, y: 0, angle: 0 }; // where it is fired from, in meters, and which way, in radians
+let from = { ...launch }; // where the present stretch of path began
+let trail = []; // where it has been since it was fired
+let target = null; // a ring to steer into
+let tries = 0, hit = false;
+let aim = null; // an arrow being pulled
+
+// Where it is now: the model's path starts at zero heading right, so turn it and move it to where this stretch began
+function where(s, time) {
+  const a = M.at(s, time);
+  const cos = Math.cos(from.angle), sin = Math.sin(from.angle);
+  return { x: from.x + a.x * cos - a.y * sin, y: from.y + a.x * sin + a.y * cos, vx: a.vx * cos - a.vy * sin, vy: a.vx * sin + a.vy * cos };
+}
 
 function describe() {
   const s = now();
@@ -44,7 +57,7 @@ new p5((p) => {
   }
 
   function changed(restart = true) {
-    if (restart) clock = 0;
+    if (restart) { clock = 0; from = { ...launch }; trail = []; hit = false; }
     describe();
     buttons.forEach(([sign, button]) => { button.className = set.sign === sign ? "primary" : ""; button.setAttribute("aria-pressed", set.sign === sign); });
     p.redraw();
@@ -58,15 +71,72 @@ new p5((p) => {
     canvas.elt.setAttribute("role", "img");
     canvas.elt.setAttribute("aria-label", "A particle fired from the left across a magnetic field, which is drawn as rows of dots or crosses. Its path is a circle, or a straight line with no field. One arrow on the particle shows the way it is going and another shows the sideways push toward the middle of the circle. The numbers below say the same.");
     readouts = SimKit.readouts(document.getElementById("readouts"), { r: "Radius of the circle", t: "Once around takes", f: "Sideways push" });
-    for (const [sign, label] of [[-1, "An electron"], [1, "Its positive twin"]]) buttons.push([sign, SimKit.button(document.getElementById("modes"), { label, onClick: () => { set.sign = sign; changed(); } })]);
+    for (const [sign, label] of [[-1, "An electron"], [1, "Its positive twin"]]) buttons.push([sign, SimKit.button(document.getElementById("modes"), { label, onClick: () => { turnTo(() => (set.sign = sign)); } })]);
     const controls = document.getElementById("controls");
     SimKit.slider(controls, { label: "Speed, thousands of km each second", min: 20, max: 50, step: 5, value: set.fast, unit: "", digits: 0, onChange: (v) => { set.fast = v; changed(); } });
-    SimKit.slider(controls, { label: "Field (minus points into the screen)", min: -4, max: 4, step: 0.5, value: set.milli, unit: "mT", digits: 1, onChange: (v) => { set.milli = v; changed(); } });
+    SimKit.slider(controls, { label: "Field (minus points into the screen)", min: -4, max: 4, step: 0.5, value: set.milli, unit: "mT", digits: 1, onChange: (v) => { turnTo(() => (set.milli = v)); } });
+    SimKit.slider(controls, { label: "Aim, degrees up from the right", min: -180, max: 180, step: 5, value: 0, unit: "°", digits: 0, onChange: (v) => { launch.angle = (v * Math.PI) / 180; changed(); } });
     if (!still) SimKit.button(document.getElementById("modes"), { label: "Fire again", onClick: () => changed() });
+    SimKit.button(document.getElementById("modes"), { label: "Give me a target", onClick: () => {
+      const side = () => (Math.random() < 0.5 ? -1 : 1);
+      target = { x: side() * (0.05 + Math.random() * 0.12), y: side() * (0.04 + Math.random() * 0.12), r: 0.018 };
+      tries = 0;
+      changed();
+      document.getElementById("say").textContent = "Send it through the ring. Change the field or the speed, aim, or pull a new arrow from the launcher.";
+    } });
+    pull(canvas.elt);
     window.addEventListener("chalk-theme-change", () => p.redraw());
     if (still) p.noLoop();
     p.windowResized();
   };
+
+  // A new field or charge takes hold where the particle is now, so a flight can be steered
+  function turnTo(change) {
+    if (still) { change(); return changed(); }
+    const here = where(now(), clock);
+    change();
+    from = { x: here.x, y: here.y, angle: Math.atan2(here.vy, here.vx) };
+    clock = 0;
+    changed(false);
+  }
+
+  const scaleNow = () => (narrow ? 800 : 1000);
+
+  // Pull an arrow out of the launcher to fire. A tap anywhere else moves the launcher there
+  function pull(canvas) {
+    const at = (e) => {
+      const box = canvas.getBoundingClientRect();
+      return { x: ((e.clientX - box.left) * W) / box.width, y: ((e.clientY - box.top) * H) / box.height };
+    };
+    const home = () => ({ x: W / 2 + launch.x * scaleNow(), y: H / 2 - launch.y * scaleNow() });
+    const near = (pt) => Math.hypot(pt.x - home().x, pt.y - home().y) < (narrow ? 60 : 44);
+    let moved = false;
+    canvas.addEventListener("touchstart", (e) => { if (e.touches.length === 1 && near(at(e.touches[0]))) e.preventDefault(); }, { passive: false });
+    canvas.addEventListener("pointerdown", (e) => { if (e.button > 0 || !near(at(e))) return; aim = at(e); moved = false; canvas.setPointerCapture(e.pointerId); });
+    canvas.addEventListener("pointermove", (e) => {
+      if (!aim) return;
+      aim = at(e);
+      moved ||= !near(aim);
+      p.redraw();
+    });
+    canvas.addEventListener("pointercancel", () => { aim = null; p.redraw(); });
+    canvas.addEventListener("pointerup", () => {
+      if (!aim) return;
+      const dx = aim.x - home().x, dy = home().y - aim.y;
+      aim = null;
+      if (!moved) return p.redraw();
+      launch.angle = Math.atan2(dy, dx);
+      tries++;
+      changed();
+    });
+    canvas.addEventListener("click", (e) => {
+      const pt = at(e);
+      if (moved || near(pt)) { moved = false; return; }
+      launch.x = (pt.x - W / 2) / scaleNow();
+      launch.y = (H / 2 - pt.y) / scaleNow();
+      changed();
+    });
+  }
 
   p.windowResized = () => {
     narrow = (stage.clientWidth || 800) < 560;
@@ -97,40 +167,61 @@ new p5((p) => {
     }
     plate(s.tesla === 0 ? "no magnetic field" : s.tesla > 0 ? "dots: the field points out of the screen, toward you" : "crosses: the field points into the screen, away from you", W / 2, narrow ? 22 : 18, Chalk.blue, 12);
 
-    // The whole path, faint
+    // The path it will take if nothing changes, faint
     const r = M.radius(s.speed, s.tesla);
     const way = M.turn(s.sign, s.tesla);
+    const period = M.period(s.tesla);
     p.noFill();
     p.stroke(SimKit.fade(p, Chalk.chalk, 90));
     p.strokeWeight(1.5);
     p.drawingContext.setLineDash([5, 6]);
-    if (way === 0) p.line(x0, y0, W, y0);
-    else { const c = px(0, way * r); p.circle(c.x, c.y, 2 * r * scale); }
+    p.beginShape();
+    for (let k = 0; k <= 90; k++) { const at = where(s, (k / 90) * (way === 0 ? 1 / s.speed : period)); const q = px(at.x, at.y); p.vertex(q.x, q.y); }
+    p.endShape();
     p.drawingContext.setLineDash([]);
 
     // Where it is now
-    const period = M.period(s.tesla);
     if (still) clock = way === 0 ? 0.12 / s.speed : period * 0.125;
     else {
       clock += (Math.min(p.deltaTime, 100) / 1000) * SLOW;
-      if (way === 0 && s.speed * clock * scale > W - x0 + 30) clock = 0; // off the edge: fire it again
+    }
+    const here = where(s, clock);
+    const spot = px(here.x, here.y);
+    // Gone off the edge on a straight line: fire it again
+    if (way === 0 && (spot.x < -30 || spot.x > W + 30 || spot.y < -30 || spot.y > H + 30)) { clock = 0; from = { ...launch }; trail = []; }
+    if (!still) trail.push({ x: here.x, y: here.y });
+    if (trail.length > 420) trail.shift();
+    // The ring: reached by the flight, or, with nothing moving, by the path drawn
+    if (target && !hit) {
+      const reached = (at) => Math.hypot(at.x - target.x, at.y - target.y) < target.r;
+      const path = still ? Array.from({ length: 181 }, (_, k) => where(s, (k / 180) * (way === 0 ? 0.5 / s.speed : period))) : [here];
+      if (path.some(reached)) {
+        hit = true;
+        document.getElementById("say").textContent = `Through the ring${tries ? ` after ${tries} pull${tries === 1 ? "" : "s"} of the arrow` : ""}. Ask for another target.`;
+      }
+    }
+    if (target) {
+      const q = px(target.x, target.y);
+      p.noFill();
+      p.stroke(hit ? Chalk.green : Chalk.yellow);
+      p.strokeWeight(3);
+      p.circle(q.x, q.y, 2 * target.r * scale);
     }
     // The part already traveled, bright
-    const upTo = way === 0 ? clock : Math.min(clock, period);
     p.stroke(Chalk.yellow);
     p.strokeWeight(2.5);
     p.noFill();
     p.beginShape();
-    for (let k = 0; k <= 80; k++) { const at = M.at(s, (k / 80) * upTo); const q = px(at.x, at.y); p.vertex(q.x, q.y); }
+    if (still) for (let k = 0; k <= 40; k++) { const at = where(s, (k / 40) * clock); const q = px(at.x, at.y); p.vertex(q.x, q.y); }
+    else for (const at of trail) { const q = px(at.x, at.y); p.vertex(q.x, q.y); }
     p.endShape();
-    const here = M.at(s, clock);
-    const spot = px(here.x, here.y);
     // Arrows: the way it is going, and the push on it
     const ux = here.vx / s.speed;
     const uy = -here.vy / s.speed;
     SimKit.arrow(p, spot.x, spot.y, ux * 52, uy * 52, Chalk.yellow);
     if (way !== 0) {
-      const c = px(0, way * r);
+      // The push points to the middle of the circle, a quarter turn from the way it is going
+      const c = { x: spot.x + way * uy * r * scale, y: spot.y - way * ux * r * scale };
       const d = Math.hypot(c.x - spot.x, c.y - spot.y) || 1;
       const reach = 20 + 5 * Math.abs(set.milli) * (set.fast / 30);
       SimKit.arrow(p, spot.x, spot.y, ((c.x - spot.x) / d) * reach, ((c.y - spot.y) / d) * reach, Chalk.pink);
@@ -141,11 +232,17 @@ new p5((p) => {
     p.circle(spot.x, spot.y, narrow ? 16 : 14);
     words(s.sign < 0 ? "–" : "+", spot.x, spot.y - 1, Chalk.board, 11);
     if (spot.x < -10 || spot.x > W + 10 || spot.y < -10 || spot.y > H + 10) plate("off the screen: it will come back around", W / 2, H / 2 + (way > 0 ? 70 : -70), Chalk.yellow, 12);
-    // Where it was fired from
+    // Where it is fired from
+    const start = px(launch.x, launch.y);
+    p.noFill();
+    p.stroke(Chalk.dim);
+    p.strokeWeight(2);
+    p.circle(start.x, start.y, narrow ? 44 : 34);
     p.noStroke();
     p.fill(Chalk.dim);
-    p.circle(x0, y0, 7);
-    plate("fired from here, to the right", x0 - (narrow ? 90 : 110), y0 + (way > 0 ? 1 : -1) * (narrow ? 44 : 36), Chalk.dim, 11);
+    p.circle(start.x, start.y, 7);
+    plate("pull an arrow from here", start.x, start.y + (way > 0 ? 1 : -1) * (narrow ? 44 : 36), Chalk.dim, 11);
+    if (aim) SimKit.arrow(p, start.x, start.y, aim.x - start.x, aim.y - start.y, Chalk.green);
     // Key
     const ky = H - (narrow ? 26 : 18);
     words("yellow arrow: the way it is going", narrow ? W / 2 : W * 0.27, narrow ? ky - 30 : ky, Chalk.yellow, 11);
