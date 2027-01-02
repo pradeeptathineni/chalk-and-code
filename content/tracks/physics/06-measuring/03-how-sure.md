@@ -76,8 +76,8 @@ Four readings halve the doubt. A hundred readings cut it to a tenth. Each extra 
 
 Open the sim: [Pendulum](../../../sims/pendulum/index.html)
 
-1. Set **String length** to 1.00 m and **Start angle** to 5°. Press **Let go**.
-2. Time ten swings with **Start the stopwatch**. Do it five times. The table under the simulation keeps your readings.
+1. Press **Everything**. Set **String length** to 1.00 m and **Start angle** to 5°. Press **Let go**.
+2. Time ten swings with **Start the stopwatch**. Do it five times. The table under the controls keeps your readings.
 3. Open the spreadsheet: [Spreadsheet](../../../sims/sheet/index.html), and press **Empty sheet**. Type your five times into A1 to A5.
 4. In B1 type `=AVERAGE(A1:A5)`. In B2 type `=STDEV(A1:A5)`. In B3 type `=B2/COUNT(A1:A5)^0.5`. That last one is the doubt of your average.
 5. Write your time for ten swings as a value, give or take a doubt. Divide both by ten for one swing.

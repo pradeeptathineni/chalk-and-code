@@ -70,7 +70,7 @@ Now a pendulum, where you can change one thing at a time.
 
 Open the sim: [Pendulum](../../../sims/pendulum/index.html)
 
-4. Tick **Light gate at the bottom** and press **Let go**. Write down the time of one swing.
+4. Press **Everything**, tick **Light gate at the bottom**, and press **Let go**. Write down the time of one swing.
 5. Change only **Mass of the bob**, from 1 kg to 3 kg. Predict, then look. Did the time change?
 6. Put the mass back. Change only **String length**, from 1 m to 0.25 m. What happened to the time?
 7. Put the length back. Choose **Moon**. Why would a pendulum clock run slow there?

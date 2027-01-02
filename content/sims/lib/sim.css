@@ -96,8 +96,8 @@ html, body {
 .said { margin: 0; min-height: 2.9em; color: var(--chalk-dim); font-size: var(--sim-label, 0.9375rem); }
 .sim.steps .stage canvas { touch-action: manipulation; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 .sim.steps .stage canvas:focus-visible { outline: 2px solid var(--chalk-blue); outline-offset: 2px; }
-.sim.steps .controls { display: flex; flex-direction: column; gap: 2px; border: 0; padding: 0; }
-.sim.steps .control { flex-direction: row; align-items: center; gap: 10px; }
+.sim.steps .controls { display: flex; flex-wrap: wrap; gap: 2px 14px; border: 0; padding: 0; }
+.sim.steps .control { flex: 1 0 100%; flex-direction: row; align-items: center; gap: 10px; }
 .sim.steps .control .row { display: contents; }
 .sim.steps .control input[type="range"] { order: 1; flex: 1; min-width: 0; }
 .sim.steps .control output { order: 2; min-width: 4.2em; text-align: right; }

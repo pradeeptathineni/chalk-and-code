@@ -81,7 +81,7 @@ Try this:
 4. Put the mass back to 0.5 kg and set **Stiffness of the spring** to 80 N/m. Predict, then time it.
 5. Find two different pairs of mass and stiffness that bounce once a second. What do the pairs have in common?
 
-Then open the [Pendulum](../../../sims/pendulum/index.html), set its string length to 1 m and its start angle to 10°, and time ten swings. Does the rule give the same?
+Then open the [Pendulum](../../../sims/pendulum/index.html), press **Everything**, set its string length to 1 m and its start angle to 10°, and time ten swings. Does the rule give the same?
 
 At home, hang a bag from a few rubber bands looped together and put coins in it. Time 10 bounces with 5 coins and then with 20. Rubber bands are not perfect springs, so expect roughly double, not exactly.
 
