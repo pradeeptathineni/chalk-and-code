@@ -52,6 +52,8 @@ One number can stand in for a whole list, and different ways of choosing it tell
 
 For the stickers (2, 3, 3, 4, 18): mean 6, median 3, mode 3, range 16. The median is usually the better "typical" value when one value is far from the rest.
 
+The mode is the one to use when the answers are words, not numbers. If five friends name their favorite fruit and three say mango, mango is the mode. There is no mean or median of fruit names.
+
 ## Play with it
 
 [![Level the cups simulation](../../../sims/level-the-cups/preview.png)](../../../sims/level-the-cups/index.html)
