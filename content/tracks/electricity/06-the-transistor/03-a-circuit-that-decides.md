@@ -6,7 +6,7 @@ level: 4
 tags: [physics, electricity, transistor, sensors]
 track: electricity
 unit: the-transistor
-prerequisites: [electricity.the-transistor.small-controls-big, electricity.parts-with-personality.voltage-divider]
+prerequisites: [electricity.the-transistor.small-controls-big, electricity.parts-with-personality.voltage-divider, electricity.parts-with-personality.sensors, electricity.parts-with-personality.inside-a-diode]
 sims: [transistor-control]
 sources:
   - { title: "Wikipedia, Voltage divider", url: "https://en.wikipedia.org/wiki/Voltage_divider", license: "CC-BY-SA-4.0", use: reference }
@@ -21,6 +21,21 @@ estimatedMinutes: 60
 > - explain how a divider feeds a transistor's base
 > - build a light that comes on in the dark
 > - tune it, or reverse what it does
+
+## From earlier lessons
+
+- From [A small current controls a big one](./02-small-controls-big.md), unit 9: for a switch, give the base enough current, with a margin, to be fully on.
+- From [Two resistors sharing a voltage](../05-parts-with-personality/03b-voltage-divider.md), unit 8: a divider turns a change in resistance into a change in voltage.
+- From [Sensors](../05-parts-with-personality/03-sensors.md), unit 8: a sensor changes its resistance.
+- From [Inside a diode: what a semiconductor is](../05-parts-with-personality/04-inside-a-diode.md), unit 8: a junction holds near a fixed voltage once it conducts.
+
+Two equal resistors share 6 V. What is the voltage between them?
+
+<details><summary>Answer</summary>
+
+3 V.
+
+</details>
 
 ## Start here
 
@@ -94,6 +109,17 @@ Change the fixed resistor to 10 kΩ. Find the tipping point.
 <details><summary>Answer</summary>
 
 The resistor takes 5.3 V, so $R = 10000 \times 0.7 / 5.3 \approx 1320$ Ω. The sensor must now be very low, meaning very bright light, to turn the LED off.
+
+</details>
+
+## Say why
+
+Why does the light on a sensor end up switching an LED? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The sensor's resistance changes, so the divider's voltage changes.
+- Once that voltage reaches the base junction's knee, base current flows and the transistor switches the LED.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 4
 tags: [electronics, computer-science]
 track: electricity
 unit: from-switches-to-computers
-prerequisites: [electricity.from-switches-to-computers.signals-and-chips]
+prerequisites: [electricity.from-switches-to-computers.signals-and-chips, logic-and-circuits.a-machine-that-adds.adding-two-bits, logic-and-circuits.remembering.loop-that-remembers, logic-and-circuits.counting-in-binary.why-two-digits]
 sims: [adder-lab, latch-lab]
 sources:
   - { title: "Wikipedia, Central processing unit", url: "https://en.wikipedia.org/wiki/Central_processing_unit", license: "CC-BY-SA-4.0", use: reference }
@@ -21,6 +21,21 @@ estimatedMinutes: 50
 > - name what a processor needs besides arithmetic
 > - say what a clock does
 > - trace fetch, decode and execute through a short program
+
+## From earlier lessons
+
+- From [From switches to signals and chips](./01-signals-and-chips.md), unit 10: two bands with a gap between them let small wobbles do no harm.
+- From [Adding two bits: the half adder](../../logic-and-circuits/05-a-machine-that-adds/01-adding-two-bits.md), unit 5 of Logic and circuits: the sum is XOR and the carry is AND.
+- From [A loop that remembers](../../logic-and-circuits/06-remembering/01-a-loop-that-remembers.md), unit 6 of Logic and circuits: a loop lets a circuit's output depend on what happened before.
+- From [Why two digits are enough](../../logic-and-circuits/04-counting-in-binary/01-why-two-digits.md), unit 4 of Logic and circuits: each extra bit doubles the number of patterns, and a pattern can stand for a number.
+
+How many patterns can 3 bits make?
+
+<details><summary>Answer</summary>
+
+8.
+
+</details>
 
 ## Start here
 
@@ -120,6 +135,17 @@ The program is: LOAD 9, ADD 6, ADD 6, SHOW, STOP.
 <details><summary>Answer</summary>
 
 9, then 15, then 21, and it shows 21.
+
+</details>
+
+## Say why
+
+Why does a computer need a clock? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The gates take a little time to settle after an input changes.
+- The clock lets each step start only after the last one has settled.
 
 </details>
 

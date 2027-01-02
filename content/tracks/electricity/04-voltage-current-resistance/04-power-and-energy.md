@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electricity, power, watts]
 track: electricity
 unit: voltage-current-resistance
-prerequisites: [electricity.voltage-current-resistance.ohms-law]
+prerequisites: [electricity.voltage-current-resistance.ohms-law, electricity.voltage-current-resistance.water-pipe-picture]
 sims: [power-meter]
 sources:
   - { title: "OpenStax College Physics 2e, 20.4 Electric Power and Energy", url: "https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy", license: "CC-BY-4.0", use: reference }
@@ -20,6 +20,19 @@ estimatedMinutes: 18
 > - work out the power of a circuit from its voltage and current
 > - say what a watt is
 > - predict what more resistance or more voltage does to the heat
+
+## From earlier lessons
+
+- From [Ohm's law](./02-ohms-law.md), unit 5: voltage = current × resistance.
+- From [The water-pipe picture](./01-water-pipe-picture.md), unit 5: voltage is the push, current is the flow, and resistance holds it back.
+
+On a 12 V supply, what current flows through 6 ohms?
+
+<details><summary>Answer</summary>
+
+2 A.
+
+</details>
 
 ## Start here
 
@@ -82,6 +95,17 @@ A lamp on a 6 V battery carries 0.5 A.
 
 1. 6 × 0.5 = 3 W.
 2. 3 joules.
+
+</details>
+
+## Say why
+
+Why is power voltage times current? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Voltage is the energy given to each bit of charge.
+- Current is how much charge passes each second, so the product is energy each second.
 
 </details>
 
