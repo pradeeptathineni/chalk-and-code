@@ -6,7 +6,7 @@ level: 3
 tags: [physics, electromagnetism, magnetism, motor, force]
 track: invisible-world
 unit: magnets-and-electricity
-prerequisites: [invisible-world.magnets-and-electricity.electromagnets]
+prerequisites: [invisible-world.magnets-and-electricity.the-field-of-a-wire-and-a-coil, electricity.fields-and-voltage.field-arrows, invisible-world.magnets-and-electricity.motors-and-generators, physics.pushes-and-pulls.force-mass-acceleration]
 sims: [motor-push]
 sources:
   - { title: "OpenStax College Physics 2e, 22.7 Magnetic Force on a Current-Carrying Conductor", url: "https://openstax.org/books/college-physics-2e/pages/22-7-magnetic-force-on-a-current-carrying-conductor", license: "CC-BY-4.0", use: reference }
@@ -16,9 +16,24 @@ estimatedMinutes: 30
 ---
 
 > **After this lesson you can:**
-> - say which way a magnet pushes a wire that carries current
+> - work out which way a magnet pushes a wire that carries current, and say why
 > - work out the size of the push from the field, the current, and the length of wire
-> - explain why a motor needs its current swapped every half turn
+> - use the push on each side of a loop to explain a motor
+
+## From earlier lessons
+
+- From [How strong, and which way? The field of a wire and a coil](./08-the-field-of-a-wire-and-a-coil.md), unit 7: the field of a current circles the wire. Point your right thumb along the current and your fingers curl the way the field goes. Fields are measured in teslas (T).
+- From [Drawing the push: field arrows](../../electricity/08-fields-and-voltage/01-field-arrows.md), unit 6: what happens at a spot is all the arrows there, added. Arrows the same way add up, and opposite arrows cancel.
+- From [Motors, speakers and generators: magnets that move, and moves that make electricity](./03-motors-and-generators.md), unit 7: a motor's current is reversed every half turn by the commutator.
+- From [Force, mass and acceleration](../../physics/02-pushes-and-pulls/03-force-mass-acceleration.md), unit 3 of Physics: force is measured in newtons (N), and a net force changes how something moves.
+
+Before you go on: a wire points straight at you, and its current flows toward you. Which way does its field go at the top of the wire: to your left or to your right?
+
+<details><summary>Answer</summary>
+
+To your left. Point your right thumb at yourself: your fingers curl counterclockwise, so they go left across the top and right across the bottom. Keep this picture, because you need it next. If that was new, open the first lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -44,33 +59,58 @@ It feels right because that is what magnets do to most things. But the push on a
 
 **A magnet pushes a wire that carries current across its field. The push is sideways: at right angles to the field and to the current.**
 
-Hold a wire between the poles of a magnet so that it crosses the field. Switch on a current. The wire jumps, up or down, out of the gap. Turn the current around and it jumps the other way. Turn the magnet around and the push also flips.
+### Why sideways
 
-### Which way
+Put the N pole on your left and the S pole on your right. The magnet's field points right, everywhere in the gap. Now put in the wire from the question above, with its current flowing toward you. At each spot there are two arrows to add:
 
-Use your right hand. Point your fingers along the field, from the N pole to the S pole. Stick your thumb out along the current. Your palm now faces the way the wire is pushed.
+| Spot | Magnet's field | Wire's own field | Together |
+|---|---|---|---|
+| above the wire | right | left | they partly cancel: a weaker field |
+| below the wire | right | right | they add: a stronger field |
+
+The field is crowded below the wire and thin above it. Crowded field lines act as if they push each other apart. Before you read on, which way do you think the wire goes?
+
+<details><summary>Answer</summary>
+
+Up, from the strong side to the weak side. (The wire's field is small beside the magnet's, so the difference between the sides is small too. It is enough.) That is at right angles to the field, which points right, and to the current, which points at you.
+
+</details>
+
+Now reverse the current. The wire's circles reverse, so the crowded side is above, and the wire is pushed **down**. Turn the magnet around instead, and the push flips too. Do both, and it is up again.
+
+And if the wire lies *along* the field, pointing from N to S? Its circles cross the magnet's field at right angles all the way around. No side is more crowded than the other, so there is no push at all.
+
+### A quick way to get the direction
+
+Use your right hand, held flat. Point your fingers along the magnet's field, from N to S. Stick your thumb out along the current. Your palm faces the way the wire is pushed. Try it on the wire above: fingers right, thumb toward you, palm up. This is a different hand rule from the curled fingers: that one gives the wire's own field, and this one gives the push.
 
 ### How hard
 
-Think of a sail. A stronger wind pushes it harder, and so does a bigger sail. The push on a wire also grows with what you give it. Three things set its size, and they multiply:
+A current is charge on the move, and the field pushes on each moving charge. The pushes add up along the wire. So:
+
+- Twice the **length** in the field has twice as many moving charges in it: twice the push.
+- Twice the **current** is twice as much charge passing each second: twice the push.
+- Twice the **field** pushes twice as hard on every one of them.
+
+Each one multiplies the push, so they multiply together:
 
 > push = field × current × length
 
-- **field** is how strong the magnet is, measured in **teslas** (T). A fridge magnet is around 0.005 T at its face. A strong motor magnet is 0.2 T to 1 T.
-- **current** is in amps.
-- **length** is how much wire sits inside the field, in meters.
+With the field in teslas, the current in amps, and the length in meters, the push comes out in newtons. One newton is about the weight of a small apple. A field of 0.2 T on 0.05 m of wire carrying 2 A gives 0.2 × 2 × 0.05 = 0.02 N, about the weight of two paperclips. A motor gets a useful push by winding hundreds of turns, so the length adds up.
 
-The answer comes out in **newtons** (N), the unit of force. One newton is about the weight of a small apple. A field of 0.2 T on 0.05 m of wire carrying 2 A gives 0.2 × 2 × 0.05 = 0.02 N. That is small, about the weight of two paperclips. A motor gets a useful push by winding hundreds of turns, so the length adds up.
-
-This only counts the wire that *crosses* the field. A wire lying along the field, pointing from N to S, feels no push at all.
+A strong motor magnet is 0.2 T to 1 T. In letters the rule is $F = B I L$: $B$ for the field, $I$ for the current, and $L$ for the length.
 
 ### From a push to a spin
 
-Bend the wire into a loop on an axle, a thin rod that the loop can turn on. Current goes away from you down one side and comes back toward you up the other. The two sides carry opposite currents, so one is pushed up and the other down. Together they turn the loop.
+Bend the wire into a loop on an axle, lying flat in the gap. Current goes away from you down one side and comes back toward you along the other. Use what you just worked out: which way is each side pushed?
 
-There is a catch. Once the loop has turned to stand upright, the two pushes only pull its sides apart. It stops there. To keep going, the current in the loop has to be swapped every half turn, just as the loop coasts through upright. Then the side that has arrived on the left is always the one pushed down, and the loop goes around and around.
+<details><summary>Answer</summary>
 
-The part that does the swapping is the **commutator**: a split ring on the axle that rubs against two fixed contacts.
+Opposite ways, because their currents are opposite. The side with current coming toward you is pushed up, and the other side is pushed down. One up and one down turns the loop.
+
+</details>
+
+When the loop stands upright, the two pushes are still up and down, so they only stretch it. It settles there. That is the sticking point you met in the last motor lesson, where the coil's poles had lined up. The cure is the same: the commutator swaps the current just as the loop coasts through upright, so the side that has arrived on the right is always pushed the same way, and the loop goes around and around.
 
 ## Play with it
 
@@ -79,12 +119,12 @@ The part that does the swapping is the **commutator**: a split ring on the axle 
 Open the sim: [The push on a wire](../../../sims/motor-push/index.html)
 
 Try this:
-1. One wire, 2 A, 0.2 T. Check the push yourself: field × current × length, with 0.05 m of wire. The sim shows it in **mN**, thousandths of a newton.
-2. Slide the current through zero to –2 A. Before you look: what happens to the arrow?
-3. Find two different settings that give the same push.
-4. Tick **Bend the wire into a loop**. Watch it swing and settle. At what angle does it stop? Why are the pushes no use there?
-5. Tick **Swap the current every half turn**. What changes?
-6. With the motor spinning, make the current negative. Which way does it spin now?
+1. Tick **Show the two fields adding**. One wire, 2 A, 0.2 T. Where is the field crowded, and where is it thin? Does the push point from crowded to thin?
+2. Predict the picture and the push at –2 A. Then slide the current through zero to –2 A.
+3. Work out the push for 3 A and 0.4 T, with 0.05 m of wire. Then set it and check. The sim shows it in **mN**, thousandths of a newton.
+4. Find two different settings that give the same push. Why do they?
+5. Tick **Bend the wire into a loop**. Predict the angle where it will stop. Then watch.
+6. Tick **Swap the current every half turn**. What changes? Make the current negative: which way will it spin?
 
 **On the whiteboard:** draw the loop standing upright, with the two pushes on it. Then draw it lying flat. Mark which drawing has the pushes turning the loop and which has them only stretching it.
 
@@ -111,6 +151,18 @@ A wire carries 2 A across a field of 0.5 T. A length of 0.2 m is inside the fiel
 1. 0.5 × 2 × 0.2 = 0.2 N.
 2. 0.4 N.
 3. 0.4 N, in the opposite direction.
+
+</details>
+
+## Say why
+
+A wire runs straight away from you, and its current flows away from you. The N pole is on your left and the S pole on your right. Which way is the wire pushed, and why? Don't use the flat-hand rule: use the two fields.
+
+<details><summary>Compare with a model answer</summary>
+
+- With the current going away, the wire's field circles clockwise: right across the top and left across the bottom.
+- The magnet's field points right. So above the wire the two add, and below it they cancel.
+- The wire is pushed from the crowded side to the thin side: down.
 
 </details>
 
@@ -150,14 +202,14 @@ The current in the loop has to be swapped every half turn, as the loop passes up
 
 ## Check yourself
 
-1. Which way is a current pushed by a magnet's field?
-2. What three things set the size of the push?
+1. A current is pushed sideways by a magnet. Sideways to what, and why?
+2. What three things set the size of the push, and why does length matter?
 3. What does a commutator do?
 
 <details><summary>Answer</summary>
 
-1. Sideways: at right angles to both the field and the current.
-2. The strength of the field, the current, and the length of wire inside the field.
+1. At right angles to the field and to the current. The wire's own field adds to the magnet's on one side and cancels it on the other, and the wire is pushed toward the weak side.
+2. The field, the current, and the length of wire inside the field. More length means more moving charges being pushed.
 3. It swaps the current in the loop every half turn, so the turning effect always points the same way around.
 
 </details>

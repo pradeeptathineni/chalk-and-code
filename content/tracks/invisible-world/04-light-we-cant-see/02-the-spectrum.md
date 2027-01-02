@@ -1,12 +1,12 @@
 ---
 id: invisible-world.light-we-cant-see.the-spectrum
 title: "The electromagnetic spectrum: from radio to gamma rays"
-summary: "Put every kind of light in order, and see how small a slice our eyes can see."
+summary: "Put every kind of light in order, and use the energy of one packet to work out what each kind can do."
 level: 1
 tags: [light, electromagnetic-spectrum]
 track: invisible-world
 unit: light-we-cant-see
-prerequisites: [invisible-world.light-we-cant-see.light-is-a-wave]
+prerequisites: [invisible-world.light-we-cant-see.light-is-a-wave, invisible-world.waves.shake-a-charge]
 sims: [light-spectrum]
 sources:
   - { title: "OpenStax College Physics 2e, 24.3 The Electromagnetic Spectrum", url: "https://openstax.org/books/college-physics-2e/pages/24-3-the-electromagnetic-spectrum", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -17,9 +17,22 @@ estimatedMinutes: 25
 ---
 
 > **After this lesson you can:**
-> - name the seven kinds of light in order, from the longest waves to the shortest
-> - give an everyday use for each one
-> - explain which kinds carry more energy and why that matters
+> - put the seven kinds of light in order and say what changes along the line
+> - predict what a kind of light can do from the energy in each packet
+> - explain why a brighter lamp is not the same as a stronger packet
+
+## From earlier lessons
+
+- From [Light is a wave: wavelength, frequency and one speed for all](./01-light-is-a-wave.md), unit 12: radio and visible light are the same kind of wave, with one speed in empty space.
+- From [Shake a charge, make a wave](../03-waves/06-shake-a-charge.md), unit 11: shake a charge and a wave leaves it. Shake faster and the waves are shorter.
+
+Before you go on: one charge shakes slowly and another shakes very fast. Which one makes the longer waves?
+
+<details><summary>Answer</summary>
+
+The slow one. All the waves go at one speed, so the longer the wait between shakes, the farther each wave gets before the next one starts. If that was new, open the second lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -43,7 +56,7 @@ The rainbow is a **tiny** slice. Open the sim and find the colored stripe on the
 
 ## The idea
 
-Put every kind of light in a line, from the longest waves to the shortest, and you get the **electromagnetic spectrum**. (A *spectrum* is a whole range of something, laid out in order. *Electromagnetic* is the scientists' word for "made of electricity and magnetism", which is what light is.)
+Put every kind of light in a line, from the slowest shake to the fastest, and you get the **electromagnetic spectrum**. (A *spectrum* is a whole range of something, laid out in order. *Electromagnetic* means made of electricity and magnetism, which is what light is.) Faster shaking means shorter waves, so the same line runs from the longest waves to the shortest.
 
 | Kind of light | Wave size, roughly | Where you meet it |
 |---|---|---|
@@ -55,9 +68,26 @@ Put every kind of light in a line, from the longest waves to the shortest, and y
 | X-ray | an atom | X-rays at the doctor and dentist |
 | Gamma ray | smaller than an atom | radioactive atoms, exploding stars |
 
-A sentence to remember the order: **R**eal **M**onkeys **I**n **V**ests **U**se **X**-ray **G**oggles.
+The names are ours. There are no walls between them, only one long range that we cut into pieces. A sentence to remember the order: **R**eal **M**onkeys **I**n **V**ests **U**se **X**-ray **G**oggles.
 
-Light doesn't flow out smoothly like water from a tap. It comes in tiny bundles of energy called **photons**. Think of each one as a little packet. As the waves get shorter, each packet carries **more energy**. One packet of radio, microwave, infrared or visible light is too weak to damage the inside of our cells, though very strong beams, like lasers, can still burn. Ultraviolet has enough to cause sunburn. X-rays and gamma rays have enough to go right through us and damage cells, which is why doctors use them carefully.
+### One packet at a time
+
+Here is a fact you'll have to borrow for now. Light hands over its energy in tiny packets called **photons**, and **the faster the wave shakes, the more energy is in each packet**. You'll see the experiment that proves it in [Light comes in packets: the experiment waves can't explain](./07-light-comes-in-packets.md), later in this unit.
+
+Why does the size of a packet matter? To damage the inside of a cell, light has to break something: knock an electron loose, or split a molecule. That takes a certain amount of energy, all at once, and almost always from **one** packet.
+
+Think of a tall step. One good jump gets you up. A thousand tiny hops don't, however fast you do them. Now predict: a very bright red lamp sends out far more packets than a weak ultraviolet one. Which can give you a sunburn?
+
+<details><summary>Answer</summary>
+
+The ultraviolet one. Each of its packets has enough energy to do damage inside a skin cell. No single red packet has, so more of them only means more tiny hops.
+
+</details>
+
+So there are two different things to ask about any light:
+
+- **How much energy is in each packet?** The kind of light decides. It sets *what* the light can do: radio, microwave, infrared, and visible packets are too weak to damage cells this way. Ultraviolet packets can. X-ray and gamma packets have thousands of times more than visible ones, and can do much more harm, which is why doctors use them carefully.
+- **How many packets arrive?** Brightness decides. It sets *how much* gets done. Many weak packets can still add up to plenty of heat, which is how a microwave oven cooks and how a strong laser burns.
 
 ## Play with it
 
@@ -66,9 +96,9 @@ Light doesn't flow out smoothly like water from a tap. It comes in tiny bundles 
 Open the sim: [Light spectrum](../../../sims/light-spectrum/index.html)
 
 Try this:
-1. Slide from the far left to the far right and say the name of each kind of light out loud as you cross into it.
-2. Press **Wifi**. Read "One wave is about the size of". Hold your hand up: that's roughly one wifi wave.
-3. Find the edges of the visible stripe. What color is right next to infrared? What color is right next to ultraviolet?
+1. Press **Guess where something sits** and use the order to place it. Do a few.
+2. Press **Wifi**. Read "One wave is about the size of". Hold your hand up: that's roughly one wifi wave. Is a wifi packet stronger or weaker than one from a lamp? Say how you know.
+3. Slide from the far left to the far right. What happens to the frequency, and so to the energy in each packet? Stop where you think one packet first becomes strong enough to harm a cell, then read the "Safe?" box.
 
 ## Worked example
 
@@ -88,6 +118,18 @@ Put these in order from longest wave to shortest: **sunburn, an FM radio station
 <details><summary>Answer</summary>
 
 Ultraviolet, radio, microwave. Order: **FM radio, wifi, sunburn**.
+
+</details>
+
+## Say why
+
+Someone says, "I sit next to a wifi router all day. That must add up to as much harm as an X-ray." Answer them using packets.
+
+<details><summary>Compare with a model answer</summary>
+
+- Wifi is microwave light. Its waves are as long as your hand, so it shakes slowly and each packet has very little energy, far less than a packet from a lamp.
+- Breaking something inside a cell takes enough energy from one packet. A wifi packet never has it, and more of them doesn't change that. All they can do together is warm you, and a router is much too weak for you to feel it.
+- An X-ray packet has enough by itself, which is why even X-rays from a faint source are used with care.
 
 </details>
 
@@ -111,15 +153,15 @@ Both are light, and "radiation" just means energy spreading out. But wifi waves 
 
 ## Check yourself
 
-1. Name the seven kinds of light in order, from longest waves to shortest.
-2. Which kind of light is a TV remote? Which is wifi?
-3. As the waves get shorter, what happens to the energy?
+1. What changes as you go along the spectrum from radio to gamma rays?
+2. Why can a weak ultraviolet lamp do something a bright red lamp can't?
+3. Which kind of light is a TV remote? Which is wifi?
 
 <details><summary>Answer</summary>
 
-1. Radio, microwave, infrared, visible, ultraviolet, X-ray, gamma ray. The list runs from longest waves to shortest.
-2. A TV remote uses infrared, and wifi uses microwaves. Both are electromagnetic waves outside visible light.
-3. Energy increases as wavelength gets shorter. Frequency rises, and each photon carries more energy.
+1. The charge shakes faster, so the waves get shorter, the frequency goes up, and each packet carries more energy.
+2. Each ultraviolet packet has enough energy to damage something in a cell. No red packet has, however many there are.
+3. A TV remote uses infrared, and wifi uses microwaves.
 
 </details>
 

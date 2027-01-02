@@ -12,6 +12,15 @@ function motorModel() {
   // Looking along the wire with the field pointing right, a current coming toward you is pushed up (positive)
   const push = (teslas, amps, meters = LENGTH) => teslas * amps * meters;
 
+  // The wire's own field at a spot `right` and `up` from it, circling counterclockwise for a current toward you.
+  // It is far stronger here than in life, or it could not be seen beside the magnet's: a real 2 A wire makes only
+  // 0.04 mT at 1 cm. Distances are in widths of the wire as drawn
+  const DRAWN = 0.1;
+  function wireField(amps, right, up) {
+    const far2 = Math.max(right * right + up * up, 1);
+    return { right: (-DRAWN * amps * up) / far2, up: (DRAWN * amps * right) / far2 };
+  }
+
   // The current in the first side of the loop. A commutator swaps the connections every half turn, so the
   // side that is on the left always carries current the same way
   const sideCurrent = (amps, angle, commutator) => (commutator && Math.cos(angle) < 0 ? -amps : amps);
@@ -35,7 +44,7 @@ function motorModel() {
     return { angle, speed };
   }
 
-  return { LENGTH, ARM, push, sideCurrent, turning, step };
+  return { LENGTH, ARM, push, wireField, sideCurrent, turning, step };
 }
 
 globalThis.MotorModel = motorModel();

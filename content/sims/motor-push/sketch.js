@@ -2,7 +2,7 @@
 
 const M = MotorModel;
 const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-const set = { teslas: 0.2, amps: 2, loop: false, commutator: false, hand: 0 };
+const set = { teslas: 0.2, amps: 2, loop: false, commutator: false, hand: 0, fields: false };
 let spin = { angle: 0, speed: 0 };
 let grab = null; // the loop held by a finger
 let readouts;
@@ -100,6 +100,11 @@ new p5((p) => {
       handRow.input.disabled = true;
     }
     const parts = document.getElementById("parts");
+    SimKit.checkbox(parts, { label: "Show the two fields adding", checked: false, onChange: (on) => {
+      set.fields = on;
+      document.getElementById("say").textContent = on ? "Each arrow is the magnet's field plus the wire's own, added. Long arrows: a strong field. Short arrows: a weak one. The wire's field is drawn far stronger than in life, so you can see it." : "One wire. The magnet's field points from N to S.";
+      changed();
+    } });
     SimKit.checkbox(parts, { label: "Bend the wire into a loop", checked: false, onChange: (on) => {
       set.loop = on;
       spin = { angle: 0, speed: 0 };
@@ -182,7 +187,8 @@ new p5((p) => {
     words("S", right + pole / 2, cy, Chalk.board, 26);
 
     // The field across the gap: more lines for a stronger magnet
-    const lines = 2 + Math.round(set.teslas / 0.05);
+    const adding = set.fields && !set.loop;
+    const lines = adding ? 0 : 2 + Math.round(set.teslas / 0.05);
     for (let i = 0; i < lines; i++) {
       const y = cy - tall / 2 + ((i + 0.5) / lines) * tall;
       p.stroke(Chalk.dim);
@@ -192,6 +198,21 @@ new p5((p) => {
         const x = left + part * gap;
         p.line(x, y, x - 8, y - 5);
         p.line(x, y, x - 8, y + 5);
+      }
+    }
+
+    // The two fields added at each spot: an arrow as long as the magnet's own fills half its place
+    if (adding) {
+      const cell = narrow ? 40 : 46;
+      for (let x = left + cell * 0.7; x < right - cell * 0.4; x += cell) for (let y = cy - tall / 2 + cell * 0.5; y < cy + tall / 2; y += cell) {
+        if (Math.hypot(x - cx, y - cy) < 20) continue;
+        const own = M.wireField(set.amps, (x - cx) / 20, (cy - y) / 20), across = set.teslas + own.right;
+        const size = Math.hypot(across, own.up), long = Math.min(cell * 0.9, (size / set.teslas) * cell * 0.45);
+        if (long < 4) continue;
+        p.push();
+        p.strokeWeight(2);
+        SimKit.arrow(p, x - ((across / size) * long) / 2, y + ((own.up / size) * long) / 2, (across / size) * long, (-own.up / size) * long, size > set.teslas * 1.15 ? Chalk.green : Chalk.dim);
+        p.pop();
       }
     }
 

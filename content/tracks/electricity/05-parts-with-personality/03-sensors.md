@@ -1,12 +1,12 @@
 ---
 id: electricity.parts-with-personality.sensors
 title: "Sensors"
-summary: "See that a light sensor and a temperature sensor change their resistance, and what that does to the current."
+summary: "See why light or warmth changes a sensor's resistance, and what that does to the current."
 level: 3
 tags: [physics, electricity, sensors]
 track: electricity
 unit: parts-with-personality
-prerequisites: [electricity.parts-with-personality.motors-and-buzzers]
+prerequisites: [electricity.voltage-current-resistance.ohms-law, electricity.voltage-current-resistance.what-sets-resistance, electricity.parts-with-personality.inside-a-diode]
 sims: [parts-bench]
 sources:
   - { title: "Wikipedia, Photoresistor", url: "https://en.wikipedia.org/wiki/Photoresistor", license: "CC-BY-SA-4.0", use: reference }
@@ -17,8 +17,23 @@ estimatedMinutes: 18
 ---
 
 > **After this lesson you can:**
-> - say what a light sensor and a temperature sensor change
-> - predict what more light or more warmth does to the current
+> - explain why light or warmth lowers a sensor's resistance
+> - predict what that does to the current
+> - say why a plain metal wire can't do the same job
+
+## From earlier lessons
+
+- From [Ohm's law](../04-voltage-current-resistance/02-ohms-law.md), unit 5: current = voltage ÷ resistance.
+- From [What sets a wire's resistance](../04-voltage-current-resistance/02b-what-sets-resistance.md), unit 5: a wire's material sets its resistance, and in a metal what holds the current back is electrons being knocked off course.
+- From [Inside a diode: what a semiconductor is](./04-inside-a-diode.md), unit 8: a semiconductor is in between. Nearly all of its electrons are busy holding atoms together, so very few are free to move.
+
+Before you go on: a part on a steady 6 V battery goes from 3 kΩ to 6 kΩ. What happens to the current?
+
+<details><summary>Answer</summary>
+
+It halves, from 2 mA to 1 mA. The same voltage across twice the resistance drives half the current. If that was new, open the first lesson above, then come back.
+
+</details>
 
 ## Start here
 
@@ -42,12 +57,28 @@ The sensors here send nothing. Each is a part whose resistance changes.
 
 ## The idea
 
-**A sensor is a part whose resistance changes with what is around it.**
+**A sensor is a part whose resistance changes with what is around it.** These two do it by setting electrons free.
 
-- A **photoresistor** (light sensor) has **less** resistance in bright light.
-- A common kind of **thermistor** (temperature sensor) has less resistance when warmer.
+Both are made of semiconductors. In the dark and the cold, nearly every electron is held in place, so there is almost nothing to carry a current, and the resistance is high. An electron held in place can break free if it is given enough energy.
 
-Put one in a loop with a battery. Ohm's law does the rest: less resistance means more current.
+- In a **photoresistor** (light sensor), **light** brings the energy. Each bit of light that is soaked up can knock an electron loose. Brighter light frees more of them.
+- In a **thermistor** (temperature sensor) of the common kind, **warmth** brings it. The warmer it is, the harder its atoms jiggle, and the more electrons are shaken loose.
+
+More free electrons means more charge to carry the current, so **less resistance**. And when the light goes, or the part cools, the electrons drop back into place and the resistance rises again.
+
+Put one in a loop with a battery, and Ohm's law does the rest: less resistance, more current.
+
+### Why not just use a metal wire?
+
+Guess first: if you warm a copper wire, does its resistance go down too?
+
+<details><summary>Answer</summary>
+
+No, it goes up a little. Copper's free electrons are all free already, so warmth has no more to release. All it does is make the atoms jiggle harder, which knocks the electrons off course more often.
+
+</details>
+
+So the same warmth does opposite things. In a semiconductor the number of free electrons is what matters most, and warmth raises it. In a metal the number is fixed, and warmth only gets in their way.
 
 ## Play with it
 
@@ -58,8 +89,8 @@ Open the sim: [Parts with personality](../../../sims/parts-bench/index.html)
 The sim keeps a fixed 10 kΩ resistor in the loop with the sensor.
 
 Try this:
-1. Press **Everything**. Pick **Light sensor** with 6 V. Slide the light from 0 to 100. Which way does **Current** go?
-2. Leave the light at 50 and change the battery. The current changes. Did the light change, and so did the sensor's resistance?
+1. Press **Everything**. Pick **Light sensor** with 6 V. Which way will the current go as it gets brighter? Say why in terms of electrons, then slide the light from 0 to 100.
+2. Leave the light at 50 and change the battery. The current changes. Did the number of free electrons in the sensor change? Did its resistance?
 
 **Feel the change.** Connect two AA cells, the sensor, a red LED and a 330 Ω resistor in one loop. Fit a short cardboard tube over the sensor, so you can shine a flashlight down it while the LED stays in shade. Then cover the tube. If your sensor's resistance falls low enough, the LED glows faintly in the light and goes out when covered. Little voltage is left over, so do not expect much.
 
@@ -82,6 +113,18 @@ A thermistor on 5 V is 10 kΩ when cool and 5 kΩ when warm.
 <details><summary>Answer</summary>
 
 0.5 mA, then 1 mA. It doubles.
+
+</details>
+
+## Say why
+
+A light sensor sits by a window in a loop with a steady battery. All evening, the current slowly falls. Explain it from the electrons up.
+
+<details><summary>Compare with a model answer</summary>
+
+- As it gets darker, less light reaches the sensor, so fewer electrons are knocked loose, and those already loose drop back into place.
+- Fewer free electrons means more resistance.
+- The battery's voltage is the same, so by Ohm's law more resistance means less current.
 
 </details>
 
@@ -121,14 +164,14 @@ It rises, because the warmer thermistor has less resistance.
 
 ## Check yourself
 
-1. What does a photoresistor do in bright light?
-2. What does a common thermistor do when warmed?
+1. Why does a photoresistor's resistance fall in bright light?
+2. Why does warming a thermistor lower its resistance, when warming copper raises it?
 3. Does a sensor send a message?
 
 <details><summary>Answer</summary>
 
-1. Its resistance falls.
-2. Its resistance falls.
+1. Light gives held electrons the energy to break free, so there are more of them to carry current.
+2. Warmth frees more electrons in the thermistor. Copper's are already free, so warmth only knocks them about more.
 3. No. Its resistance changes, and the circuit responds.
 
 </details>
