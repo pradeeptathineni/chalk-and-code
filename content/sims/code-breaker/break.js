@@ -36,7 +36,7 @@
       note === LONG ? h("p", { class: "small" }, "This is note 6 again, locked another way: every letter gets its own shift, from a key as long as the note. Try to make the charts fit.") : null,
       h("div", { class: "card" }, h("h2", {}, "The coded note"), h("pre", { class: "note" }, text)),
       h("div", { class: "card" },
-        h("h2", {}, "Letters in the coded note"), h("p", { class: "small" }, "Press a bar to say \"this letter is really E\"."),
+        h("h2", {}, "Letters in the coded note"), h("p", { class: "small" }, "Press a bar to say \"this letter is really E\", or drag the lower chart along."),
         // A full-height bar is at least E's share of everyday English, so the long-key note's flat counts look flat beside the chart below
         chart("coded", "Letters in the coded note", M.LETTERS, count, (c) => { key = (c - 4 + 26) % 26; draw(); }, (Math.max(...M.ENGLISH) / 100) * M.total(count)),
         h("h2", {}, "Letters in everyday English"),
@@ -102,6 +102,23 @@
           clue.doubles.length ? h("li", {}, `Written twice in a row: ${clue.doubles.join(", ")}. Common doubles are LL, EE, SS, OO, and TT.`) : null)),
     ];
   }
+
+  // A finger can drag the everyday-English chart: every column's width moved is one place of the key
+  let from = null, pid = 0;
+  $("stage").addEventListener("pointerdown", (e) => {
+    const chartEl = e.target.closest(".chart.usual");
+    if (!chartEl) return;
+    from = { x: e.clientX, key, step: chartEl.getBoundingClientRect().width / 26 };
+    pid = e.pointerId;
+    $("stage").setPointerCapture(pid);
+  });
+  $("stage").addEventListener("pointermove", (e) => {
+    if (!from || e.pointerId !== pid) return;
+    // Dragging the chart right lays its letters under later coded letters, which is a larger key
+    const next = (((from.key + Math.round((e.clientX - from.x) / from.step)) % 26) + 26) % 26;
+    if (next !== key) { key = next; draw(); }
+  });
+  for (const name of ["pointerup", "pointercancel"]) $("stage").addEventListener(name, () => (from = null));
 
   function draw() {
     $("tabs").replaceChildren(...TABS.map((t) => h("button", { type: "button", "aria-pressed": tab === t.id ? "true" : "false", onclick: () => { tab = t.id; draw(); } }, t.name)));

@@ -12,8 +12,8 @@ const M = LineTrack;
 const VIEWS = ["line", "pid"];
 const TITLES = { line: "Follow a line", pid: "Three terms: P, I, and D" };
 const HINTS = {
-  line: "The sensor row under the robot's nose reports how far the line is from its middle. The turn is the gain times that error. Set the gain and the speed, then press Run.",
-  pid: "P answers the error now, I answers error that stays, and D answers how fast the error is changing. Set the three gains, then press Run.",
+  line: "The sensor row under the robot's nose reports how far the line is from its middle. The turn is the gain times that error. Set the gain and the speed, then press Run. Change a gain or nudge the robot while it drives.",
+  pid: "P answers the error now, I answers error that stays, and D answers how fast the error is changing. Set the three gains, then press Run. Change them or nudge the robot while it drives.",
 };
 const MAP = { top: 8, height: 300 };
 const CHART = { top: 350, height: 150, left: 46, right: 528 };
@@ -27,11 +27,22 @@ let set = { ...START.line };
 let result = null; // the whole run, worked out when a control changes
 let shown = 0; // how many samples of it are drawn so far
 let playing = false;
+let changes = []; // what the learner changed while the robot was driving
 let readouts, viewBtns, btns;
 const sliders = {};
 const boxes = {};
 
+// A change made while the robot drives counts from where it is now, and what it has already done stays
+function now(change) {
+  changes.push({ t: result.samples[Math.max(0, shown - 1)].t, ...change });
+  result = M.run({ ...first, changes });
+  shown = Math.min(shown, result.samples.length);
+  refresh();
+}
+let first = null; // the settings the run started with
 function work() {
+  changes = [];
+  first = { ...set };
   result = M.run(set);
   shown = 0;
   playing = false;
@@ -105,7 +116,8 @@ new p5((p) => {
     const controls = document.getElementById("controls");
     const change = (k) => (v) => {
       set[k] = v;
-      work();
+      if (playing) now({ [k]: v });
+      else work();
     };
     sliders.p = SimKit.slider(controls, { label: "Gain P", min: 0, max: 60, step: 1, value: 10, digits: 0, onChange: change("p") });
     sliders.i = SimKit.slider(controls, { label: "Gain I", min: 0, max: 40, step: 1, value: 0, digits: 0, onChange: change("i") });
@@ -133,6 +145,10 @@ new p5((p) => {
           refresh();
         },
       }),
+      nudge: SimKit.button(buttons, { label: "Nudge the robot", onClick: () => {
+        if (!playing) playing = true, shown = Math.max(1, shown >= result.samples.length ? 1 : shown);
+        now({ nudge: 3 });
+      } }),
       again: SimKit.button(buttons, { label: "Back to the start", onClick: () => work() }),
     };
 

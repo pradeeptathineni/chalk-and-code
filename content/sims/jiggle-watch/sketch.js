@@ -6,6 +6,7 @@ const $ = (id) => document.getElementById(id);
 const set = { celsius: 20, radius: 12, show: false, trace: true, fast: false, running: true };
 const go = 5; // seconds in one go: how far the speck gets in this time is what is averaged
 let world, path, from, goes, readouts, sketch, startButton;
+let mark = null; // where the learner says the speck will be, and when to look
 const microns = (units) => (units / 10).toFixed(1);
 
 function fresh() {
@@ -13,6 +14,7 @@ function fresh() {
   path = [[world.speck.x, world.speck.y]];
   from = { x: world.speck.x, y: world.speck.y, time: 0 };
   goes = [];
+  mark = null;
   tell();
 }
 
@@ -22,7 +24,9 @@ function tell() {
   readouts.set("hits", world.hits.toLocaleString("en-US"));
   readouts.set("now", `${microns(here)} µm`);
   readouts.set("mean", goes.length ? `${microns(goes.reduce((a, b) => a + b, 0) / goes.length)} µm (${goes.length} ${goes.length === 1 ? "go" : "goes"})` : "–");
-  $("say").textContent = set.show
+  $("say").textContent = mark && mark.off !== null
+    ? `After ${go} seconds it was ${microns(mark.off)} µm from your mark. Nobody can do much better: each lurch is chance.`
+    : set.show
     ? "Each dot is an air molecule, drawn far bigger than life. None is aimed at the speck. At any moment a few more happen to strike one side than the other, and the speck lurches."
     : "The speck never settles. Every 5 seconds the watch notes how far it got and starts a new go from where it is. One go tells you little: the average of many is the measurement.";
 }
@@ -51,6 +55,10 @@ new p5((p) => {
     controls.append(buttons);
     startButton = SimKit.button(buttons, { label: "Pause", primary: true, onClick: () => { set.running = !set.running; startButton.textContent = set.running ? "Pause" : "Carry on"; } });
     SimKit.button(buttons, { label: "Start again", onClick: fresh });
+    canvas.elt.addEventListener("click", (e) => {
+      const box = canvas.elt.getBoundingClientRect(), S = J.box.wide / box.width;
+      mark = { x: (e.clientX - box.left) * S, y: (e.clientY - box.top) * S, at: world.time + go, off: null };
+    });
     window.addEventListener("chalk-theme-change", () => p.redraw());
     fresh();
     p.windowResized();
@@ -65,6 +73,10 @@ new p5((p) => {
     if (set.running) {
       for (let n = 0; n < (set.fast ? 8 : 2); n += 1) {
         J.step(world, 1 / 120);
+        if (mark && mark.off === null && world.time >= mark.at) {
+          mark.off = Math.hypot(world.speck.x - mark.x, world.speck.y - mark.y);
+          tell();
+        }
         if (world.time - from.time >= go) {
           goes.push(Math.hypot(world.speck.x - from.x, world.speck.y - from.y));
           from = { x: world.speck.x, y: world.speck.y, time: world.time };
@@ -85,6 +97,10 @@ new p5((p) => {
     if (set.trace && path.length > 1) {
       p.noFill(); p.stroke(Chalk.pink); p.strokeWeight(narrow ? 3 : 1.6);
       p.beginShape(); for (const [x, y] of path) p.vertex(x * S, y * S); p.endShape();
+    }
+    if (mark) {
+      p.noFill(); p.stroke(Chalk.green); p.strokeWeight(narrow ? 4 : 2.5);
+      p.circle(mark.x * S, mark.y * S, narrow ? 30 : 18);
     }
     // Where this go began
     p.noFill(); p.stroke(Chalk.dim); p.strokeWeight(narrow ? 3 : 1.5);

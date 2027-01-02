@@ -22,3 +22,6 @@
 .safe .pad button { text-align: center; padding: 4px 0; font: 700 16px var(--mono); }
 .safe .pad button.used { opacity: 0.55; font-weight: 400; }
 .safe .tally { font: 14px / 1.7 var(--mono); overflow-wrap: anywhere; }
+
+/* The lower chart is dragged sideways, so a sideways finger is not a scroll */
+.safe .chart.usual { touch-action: pan-y pinch-zoom; cursor: grab; }

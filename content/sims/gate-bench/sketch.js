@@ -20,7 +20,7 @@ const asked = new URLSearchParams(location.search);
 const group = tasksIn(asked.get("mode")).length ? asked.get("mode") : "choosing";
 const keys = tasksIn(group);
 const HINTS = {
-  choosing: "Each slot takes one gate. Choose a slot, put a gate in, then choose each of its pins and say where its wire comes from. <b>Check my circuit</b> tries every combination of inputs.",
+  choosing: "Each slot takes one gate. Choose a slot, put a gate in, then choose each of its pins and say where its wire comes from, or pull a wire onto it from an input or another gate. <b>Check my circuit</b> tries every combination of inputs.",
   keeping: "These parts remember. Some slots take a block you have already built. Choose a slot, put a part in, and wire each pin. Flip the inputs by hand to watch it work, then press <b>Check my circuit</b>.",
   memory: "Build a memory from register bits, a multiplexer and a few gates. Choose a slot, put a part in, and wire each pin. Flip the inputs by hand to watch it work, then press <b>Check my circuit</b>.",
 };
@@ -218,13 +218,29 @@ new p5((p) => {
     said = "The bench is empty. Slot 1 is chosen: put a part in it.";
     fit();
 
-    stage.addEventListener("pointerdown", (e) => {
+    const under = (e) => {
       const r = c.elt.getBoundingClientRect();
       const x = ((e.clientX - r.left) * W) / r.width;
       const y = ((e.clientY - r.top) * W) / r.width;
-      const hit = hits.findLast((h) => Math.abs(x - h.x) <= h.w / 2 && Math.abs(y - h.y) <= h.h / 2);
-      if (hit) hit.fn();
+      return hits.findLast((h) => Math.abs(x - h.x) <= h.w / 2 && Math.abs(y - h.y) <= h.h / 2);
+    };
+    // A tap does what it did before. Pulled from an input or a part onto another place, it runs a wire there
+    let from = null;
+    stage.addEventListener("pointerdown", (e) => { from = under(e); });
+    stage.addEventListener("pointerup", (e) => {
+      const start = from, end = under(e);
+      from = null;
+      if (!start) return;
+      if (!end || (end.x === start.x && end.y === start.y)) return end && end.fn();
+      if (!start.src || end.at === undefined) return;
+      place = end.at;
+      const empty = isOut() ? 0 : pinsHere().findIndex((_, i) => !circuit().pins[place][i]);
+      if (!isOut() && !circuit().kinds[place]) { pin = null; said = `Slot ${place + 1} is empty. Put a part in it, then pull a wire to it.`; return; }
+      pin = Math.max(0, empty);
+      wire(start.src);
     });
+    stage.addEventListener("pointercancel", () => (from = null));
+    stage.addEventListener("touchstart", (e) => under(e.touches[0])?.src && e.preventDefault(), { passive: false });
   };
   p.windowResized = fit;
 
@@ -284,7 +300,7 @@ new p5((p) => {
     spec().inputs.forEach((name, i) => {
       const [x, y] = inAt(i);
       lamp(x, y, inputs[i], name, p.LEFT);
-      hits.push({ x, y, w: 60, h: 60, fn: () => flip(i) });
+      hits.push({ x, y, w: 60, h: 60, src: `i${i}`, fn: () => flip(i) });
     });
     // Slots
     spec().at.forEach(([x, y], k) => {
@@ -314,7 +330,7 @@ new p5((p) => {
         p.fill(memory.values[k] ? Chalk.yellow : Chalk.board);
         p.circle(x + BOX.w / 2, y, 10);
       }
-      hits.push({ x, y, w: BOX.w, h: BOX.h, fn: () => { place = k; pin = null; } });
+      hits.push({ x, y, w: BOX.w, h: BOX.h, src: `s${k}`, at: k, fn: () => { place = k; pin = null; } });
     });
     // Outputs
     spec().outputs.forEach((name, j) => {
@@ -326,7 +342,7 @@ new p5((p) => {
         p.strokeWeight(3);
         p.circle(x, y, 50);
       }
-      hits.push({ x, y, w: 60, h: 60, fn: () => { place = slots() + j; pin = 0; } });
+      hits.push({ x, y, w: 60, h: 60, at: slots() + j, fn: () => { place = slots() + j; pin = 0; } });
     });
     p.pop();
     page();

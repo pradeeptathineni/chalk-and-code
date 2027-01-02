@@ -96,6 +96,41 @@ function checkTable() {
   refresh();
 }
 
+// The table as a picture: a circle for each state and an arrow for each filled box
+function diagram() {
+  const NS = "http://www.w3.org/2000/svg", svg = document.getElementById("diagram");
+  const s = (tag, attrs, text) => { const n = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v); if (text !== undefined) n.textContent = text; return n; };
+  const spots = [[80, 80], [240, 80], [240, 220], [80, 220]], R = 30;
+  const parts = [s("defs", {})];
+  parts[0].append(s("marker", { id: "head", viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 7, markerHeight: 7, orient: "auto" }));
+  parts[0].firstChild.append(s("path", { d: "M0 0 L10 5 L0 10 z", class: "head" }));
+  table.forEach((row, from) => {
+    for (const which of ["L", "R"]) {
+      const to = row[which];
+      if (to === null) continue;
+      const [x1, y1] = spots[from], [x2, y2] = spots[to], side = which === "L" ? 1 : -1;
+      let d, lx, ly;
+      if (to === from) {
+        // A loop on the outer side of the circle: Left above or left, Right below or right
+        const out = x1 < 160 ? -1 : 1, up = which === "L" ? -1 : 1;
+        d = `M${x1 + out * 10} ${y1 + up * 28} C${x1 + out * 30} ${y1 + up * 72} ${x1 + out * 72} ${y1 + up * 40} ${x1 + out * 29} ${y1 + up * 8}`;
+        [lx, ly] = [x1 + out * 52, y1 + up * 46];
+      } else {
+        // Each arrow bows to its own side, so the two directions between a pair stay apart
+        const dx = x2 - x1, dy = y2 - y1, long = Math.hypot(dx, dy), bow = which === "L" ? 20 : 40;
+        const cx = (x1 + x2) / 2 - (dy / long) * bow, cy = (y1 + y2) / 2 + (dx / long) * bow;
+        const a = Math.hypot(cx - x1, cy - y1), b = Math.hypot(cx - x2, cy - y2);
+        d = `M${x1 + ((cx - x1) / a) * R} ${y1 + ((cy - y1) / a) * R} Q${cx} ${cy} ${x2 + ((cx - x2) / b) * R} ${y2 + ((cy - y2) / b) * R}`;
+        [lx, ly] = [(x1 + 2 * cx + x2) / 4, (y1 + 2 * cy + y2) / 4];
+      }
+      parts.push(s("path", { d, class: side > 0 ? "left" : "right", "marker-end": "url(#head)" }), s("text", { x: lx, y: ly + 5, class: side > 0 ? "left" : "right" }, which));
+    }
+  });
+  spots.forEach(([x, y], i) => parts.push(s("circle", { cx: x, cy: y, r: R, class: i === at && !stuck ? "now" : "" }), s("text", { x, y: y + 5 }, ["none", "one", "two", "open"][i])));
+  svg.replaceChildren(...parts);
+  svg.setAttribute("aria-label", `The lock's table as a diagram: ${table.map((row, i) => `from ${M.lockStates[i]}, Left goes to ${row.L === null ? "nowhere yet" : M.lockStates[row.L]} and Right to ${row.R === null ? "nowhere yet" : M.lockStates[row.R]}`).join("; ")}.`);
+}
+
 function setView(v) {
   view = VIEWS.includes(v) ? v : "light";
   stopClock();
@@ -131,6 +166,7 @@ function refresh() {
   btns.run.textContent = timer ? "Stop the clock" : "Run the clock";
   btns.bits.textContent = showBits ? "Hide the bits" : "Show the bits";
 
+  document.getElementById("diagram").toggleAttribute("hidden", light);
   if (light) {
     const g = M.lightGates((state >> 1) & 1, state & 1, car ? 1 : 0);
     readouts.set("one", M.light[state].name);
@@ -139,6 +175,7 @@ function refresh() {
     readouts.set("four", String(ticks));
     return;
   }
+  diagram();
   readouts.set("one", codeWords(key));
   readouts.set("two", presses ? M.say(presses) : "none yet");
   readouts.set("three", stuck ? "stopped at an empty box" : at === 3 ? "open" : `shut, in state ${M.lockStates[at]}`);

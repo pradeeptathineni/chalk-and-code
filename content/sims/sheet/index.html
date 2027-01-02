@@ -20,18 +20,23 @@
       .grid input.problem { color: var(--chalk-pink); }
       .grid input.read { background: rgba(255, 255, 255, 0.09); }
       .grid input:focus { outline: 2px solid var(--chalk-yellow); outline-offset: -2px; }
+      #chart div { display: flex; align-items: center; gap: 6px; font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+      #chart div span:first-child { width: 1.6rem; color: var(--chalk-dim); text-align: right; }
+      #chart i { display: block; height: 10px; min-width: 1px; background: var(--chalk-blue); border-radius: 3px; }
+      #chart i.below { background: var(--chalk-pink); }
       @media (max-width: 520px) { .grid input { font-size: 0.8rem; padding: 6px 2px; } }
     </style>
   </head>
   <body>
     <main class="sim">
       <h1>Spreadsheet</h1>
-      <p class="hint">Type a number, a word, or a formula that starts with = (like =A2*3) into any cell. A formula reads other cells and updates by itself when they change.</p>
+      <p class="hint">Type a number, a word, or a formula that starts with = (like =A2*3) into any cell. A formula reads other cells and updates by itself when they change. While typing a formula, tap a cell to put its name in.</p>
       <div class="buttons" id="examples"></div>
       <div class="bar"><b id="name">A1</b><input id="formula" aria-label="What is typed in the chosen cell" autocomplete="off" spellcheck="false" /></div>
       <table class="grid" data-stage><thead id="head"></thead><tbody id="body"></tbody></table>
       <p class="hint" id="say" role="status"></p>
       <div class="buttons" id="buttons"></div>
+      <div id="chart" role="img" hidden></div>
     </main>
     <script src="../lib/sim-kit.js"></script>
     <script src="model.js"></script>

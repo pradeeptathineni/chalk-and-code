@@ -161,6 +161,10 @@ new p5((p) => {
     const guess = decode();
     const shown = Math.min(SHOW_BITS, bits.length);
 
+    // Where each line stands: on a phone the words are taller and the waves give them room
+    const at = SimKit.small(p) ? { letters: 38, one: 78, bits: 94, two: 154, sent: 90, three: 288, got: 110, four: 442, guess: 462, note: 492 }
+      : { letters: 34, one: 70, bits: 90, two: 140, sent: 110, three: 290, got: 130, four: 470, guess: 490, note: 520 };
+
     // Bit boundaries and letters
     for (let i = 0; i <= shown; i++) {
       p.stroke(Chalk.grid);
@@ -171,40 +175,43 @@ new p5((p) => {
     p.textSize(14);
     p.fill(Chalk.chalk);
     const text = msgInput.value || " ";
-    for (let L = 0; L < Math.min(2, text.length); L++) p.text(`"${text[L]}"`, X0 + (L * 8 + 4) * BIT_W, 34);
+    for (let L = 0; L < Math.min(2, text.length); L++) p.text(`"${text[L]}"`, X0 + (L * 8 + 4) * BIT_W, at.letters);
 
     // 1. Bits
-    label("1. The message as bits", 70);
+    label("1. The message as bits", at.one);
     for (let i = 0; i < shown; i++) {
       p.fill(bits[i] ? Chalk.yellow : Chalk.dim);
       p.textSize(22);
       p.textAlign(p.CENTER, p.CENTER);
-      p.text(bits[i], X0 + (i + 0.5) * BIT_W, 90);
+      p.text(bits[i], X0 + (i + 0.5) * BIT_W, at.bits);
     }
 
     // 2. Wave sent
-    label("2. The wave sent from the antenna", 140);
-    trace(sent, 140, 110, Chalk.blue);
+    label("2. The wave sent from the antenna", at.two);
+    trace(sent, at.two, at.sent, Chalk.blue);
 
     // 3. Wave received
-    label("3. The wave that arrives, with noise picked up on the way", 290);
-    trace(received, 290, 130, Chalk.yellow);
+    label("3. The wave that arrives, with noise picked up on the way", at.three);
+    trace(received, at.three, at.got, Chalk.yellow);
 
     // 4. Receiver's guesses
-    label("4. What the receiver works out", 470);
+    label("4. What the receiver works out", at.four);
     for (let i = 0; i < shown; i++) {
       const ok = guess[i] === bits[i];
       p.fill(ok ? Chalk.green : Chalk.pink);
       p.textSize(22);
       p.textAlign(p.CENTER, p.CENTER);
-      p.text(guess[i], X0 + (i + 0.5) * BIT_W, 490);
+      p.text(guess[i], X0 + (i + 0.5) * BIT_W, at.guess);
     }
     p.fill(Chalk.dim);
     p.textSize(12);
     p.textAlign(p.LEFT, p.TOP);
-    if (bits.length > SHOW_BITS) p.text(`Showing the first 2 letters; all ${text.length} are sent.`, X0, 520);
+    if (bits.length > SHOW_BITS) p.text(`Showing the first 2 letters; all ${text.length} are sent.`, X0, at.note);
 
     const wrong = guess.reduce((s, g, i) => s + (g !== bits[i] ? 1 : 0), 0);
+    const first = guess.findIndex((g, i) => g !== bits[i]);
+    document.getElementById("why").textContent = first < 0 ? "Every bit came through. Turn up the noise until one flips."
+      : `Bit ${first + 1} was sent as ${bits[first]} and read as ${guess[first]}: ${mode === "fm" ? "the noise was strong enough that the wiggles matched the other speed better." : guess[first] ? "noise made the wave there look big, and big means 1." : "noise cancelled part of the wave there, so it looked small, and small means 0."}`;
     readouts.set("got", `"${fromBits(guess)}"`);
     readouts.set("wrong", `${wrong} of ${bits.length}`);
   };

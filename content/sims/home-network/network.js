@@ -15,9 +15,19 @@
   const meter = () => [h("p", {}, h("b", { id: "covered" }, `${N.covered(plan)}% covered.`), ` ${N.gaps(plan).length} things left to change.`), h("div", { class: "meter", "aria-hidden": "true" }, h("span", { style: `inline-size:${N.covered(plan)}%` }))];
 
   // ---- Step 1: the settings page of a made-up box
+  // Every gadget, and how many of the four outsiders reach it with the settings as they are now
+  function house() {
+    const reached = N.ACTORS.map((a) => N.reach(plan, a.id).rows);
+    return h("ul", { class: "plain house", id: "house", "aria-label": "The house: how many of the four outsiders reach each thing" }, N.DEVICES.map((device, i) => {
+      const count = reached.filter((rows) => rows[i].reached).length;
+      return h("li", { class: count ? "hit" : "" }, h("b", {}, device.name), h("span", {}, count ? `reached by ${count} of ${N.ACTORS.length}` : "safe"), plan.set.guest === "y" && plan.guest.includes(device.id) ? h("span", { class: "small" }, "guest network") : null);
+    }));
+  }
+
   function boxStep() {
     return [
       meter(),
+      house(),
       h("div", { class: "screen", id: "box" }, h("p", { class: "bar" }, "The box's settings page"),
         N.SETTINGS.map((setting) => h("label", { class: "field" }, setting.ask,
           h("select", { id: `set-${setting.id}`, onchange: (event) => { plan.set[setting.id] = event.target.value; changed(); $(`set-${setting.id}`)?.focus(); } }, setting.options.map((option) => h("option", { value: option.id, selected: plan.set[setting.id] === option.id }, option.say)))))),

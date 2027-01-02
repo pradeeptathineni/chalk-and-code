@@ -54,12 +54,21 @@
     ];
   }
 
+  // The laptop and every place in use, each showing what the chosen day does to it
+  const HARM = { delete: "a file deleted", theft: "taken", fire: "burned", ransom: "scrambled", disk: "won't start", rot: "photos gone gray" };
+  function picture(one) {
+    const box = (name, harm) => h("li", { class: `where${harm ? " hit" : ""}` }, h("b", {}, name), h("span", {}, harm || "unharmed"));
+    return h("ul", { class: "plain places", "aria-label": "What the day does to each copy" }, box("Family laptop", HARM[one.id]),
+      R.PLACES.filter((place) => plan.places[place.id]).map((place) => box(place.name, one.hits.includes(place.id) ? HARM[one.id] : one.mirror && place.mirror ? "copied the damage" : "")));
+  }
+
   // ---- Step 3: six bad days
   function dayStep() {
     const one = R.dayById[day], result = R.after(plan, day), sum = R.total(plan);
     const hidden = Object.keys(plan.places).filter((id) => R.faultOf(plan, id) && !plan.tested.includes(id)).length;
     return [
       h("div", { class: "row", role: "group", "aria-label": "Bad days" }, R.DAYS.map((d) => h("button", { type: "button", "aria-pressed": String(day === d.id), onclick: () => { day = d.id; if (!plan.ran.includes(d.id)) plan.ran.push(d.id); changed(); } }, d.name))),
+      picture(one),
       h("div", { class: "card", id: "result" }, h("p", {}, one.say),
         h("ul", { class: "plain" }, result.rows.map((row) => { const file = R.FILES.find((f) => f.id === row.file);
           return h("li", {}, h("span", { class: `mark ${row.back ? "good" : "bad"}` }, row.untouched ? "Unharmed " : row.back ? "Back " : "Lost "), h("b", {}, file.name), row.untouched ? "" : row.back ? `: ${days(row.age)}, from the ${R.placeById[row.from].name.toLowerCase()}.` : ": no good copy anywhere."); })),

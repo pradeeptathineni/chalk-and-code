@@ -8,7 +8,7 @@ let mode = asked === "meter" ? "meter" : "gears";
 const el = (id) => document.getElementById(id);
 const say = (text) => (el("say").textContent = text);
 const ABOUT = {
-  gears: "A small gear on the motor turns a bigger gear on the wheel. Change the teeth, add some drag, and watch what the wheel gains and what it gives up.",
+  gears: "A small gear on the motor turns a bigger gear on the wheel. Change the teeth, add some drag, hold the big gear with a finger, and watch what the wheel gains and what it gives up.",
   meter: "A pack of six AA batteries, a switch, a motor, and the wires between them. Put the meter's probes on any two points to read the volts between them, or to test whether they are joined.",
 };
 
@@ -133,6 +133,7 @@ new p5((p) => {
     const cy = narrow ? 205 : 232;
     const x1 = (narrow ? 26 : 40) + 24 * pitch + 5;
     const x2 = x1 + r1 + r2;
+    made.wheel = { x: x2, y: cy, r: r2 + 10 };
     // The wheel's gear turns the other way, and slower by the ratio. Half a tooth of offset lets the teeth sit in the gaps
     const wheelAngle = p.PI - gear.motorAngle / r + p.PI / gear.driven;
     p.noStroke();
@@ -387,6 +388,17 @@ new p5((p) => {
         gear.running = !gear.running;
         made.run.textContent = gear.running ? "Stop the motor" : "Run the motor";
       } });
+      // A finger on the big gear is a very heavy drag; letting go puts the drag back as it was
+      let before = null;
+      const onWheel = (e) => {
+        const box = canvas.getBoundingClientRect(), k = W / box.width, w = made.wheel;
+        return mode === "gears" && w && Math.hypot((e.clientX - box.left) * k - w.x, (e.clientY - box.top) * k - w.y) < w.r;
+      };
+      const hold = (value) => { gear.drag = value; made.drag.set(value); changed(); };
+      canvas.addEventListener("pointerdown", (e) => { if (!onWheel(e)) return; before = gear.drag; canvas.setPointerCapture(e.pointerId); hold(1); });
+      for (const name of ["pointerup", "pointercancel"]) canvas.addEventListener(name, () => { if (before !== null) hold(before); before = null; });
+      canvas.addEventListener("touchstart", (e) => onWheel(e.touches[0]) && e.preventDefault(), { passive: false });
+      canvas.addEventListener("contextmenu", (e) => e.preventDefault());
       SimKit.button(el("parts"), { label: "Reset the counts", onClick: () => {
         Object.assign(gear, { motorTurns: 0, motorAngle: 0, owed: 0 });
         changed();
@@ -400,7 +412,7 @@ new p5((p) => {
       picker("The rescue robot's gearings", [["", "Choose one"], ...Object.entries(B.GEARINGS).map(([name, [a, b]]) => [name, `${name[0].toUpperCase()}${name.slice(1)}: ${a} and ${b} teeth`])], "", (name) => name && setTeeth(...B.GEARINGS[name]));
       made.driving = SimKit.slider(el("controls"), { label: "Teeth on the motor's gear", min: 8, max: 24, step: 4, value: gear.driving, digits: 0, onChange: (v) => setTeeth(v, gear.driven) });
       made.driven = SimKit.slider(el("controls"), { label: "Teeth on the wheel's gear", min: 12, max: 60, step: 12, value: gear.driven, digits: 0, onChange: (v) => setTeeth(gear.driving, v) });
-      SimKit.slider(el("controls"), { label: "Drag on the wheel", min: 0, max: 1, step: 0.01, value: gear.drag, unit: "N", digits: 2, onChange: (v) => { gear.drag = v; changed(); } });
+      made.drag = SimKit.slider(el("controls"), { label: "Drag on the wheel", min: 0, max: 1, step: 0.01, value: gear.drag, unit: "N", digits: 2, onChange: (v) => { gear.drag = v; changed(); } });
     } else {
       canvas.setAttribute("aria-label", "A loop of a battery, a switch, and a motor, with nine named points on its wires, and a meter with a red and a black probe. Tap a point to move the red probe. The line and the numbers below say the same.");
       readouts = SimKit.readouts(el("readouts"), { meter: "Meter reads", amps: "Current in the loop", battery: "Battery at its terminals", motor: "Motor", probes: "Readings taken" });

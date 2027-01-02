@@ -20,6 +20,7 @@ let board = G.start(name);
 let tool = "compass";
 let pending = null; // the first point of a line or circle, waiting for its second
 let hover = null;
+  let ghost = 0; // how many faint hints have been asked for
 let history = [];
 let shown = 0; // how many written steps are on the board, or -1 once the learner has drawn something else
 let readouts;
@@ -34,6 +35,7 @@ new p5((p) => {
 
   function begin(next) {
     name = next; board = G.start(name); pending = null; history = []; shown = 0; hover = null;
+    ghost = 0;
     say("");
     refresh();
   }
@@ -46,6 +48,7 @@ new p5((p) => {
     for (const key in toolButtons) toolButtons[key].className = key === tool ? "primary" : "";
     const challenge = G.CHALLENGES[name];
     document.getElementById("hint").textContent = `${challenge.goal} ${TOOL_HINTS[tool]}`;
+    document.getElementById("ghost").disabled = !challenge.steps.length || ghost >= challenge.steps.length || solved();
     document.getElementById("next").disabled = !challenge.steps.length || (shown >= challenge.steps.length);
     document.getElementById("undo").disabled = !history.length;
     const made = board.shapes.filter((s) => !s.given);
@@ -96,6 +99,12 @@ new p5((p) => {
     for (const [key, label] of Object.entries(TOOLS)) {
       toolButtons[key] = SimKit.button(tools, { label, onClick: () => { tool = key; pending = null; say(""); refresh(); } });
     }
+    // The hint is drawn faintly over the learner's own marks, and they draw it themselves
+    SimKit.button(buttons, { label: "Faint hint on my board", onClick: () => {
+      const step = G.CHALLENGES[name].steps[ghost++];
+      say(`Hint ${ghost} of ${G.CHALLENGES[name].steps.length}, drawn faintly: ${step.say} Now draw it yourself.`);
+      refresh();
+    } }).id = "ghost";
     SimKit.button(buttons, { label: "Show the next step", primary: true, onClick: () => {
       const steps = G.CHALLENGES[name].steps;
       if (shown < 0) { save(); board = G.start(name); shown = 0; }
@@ -144,6 +153,19 @@ new p5((p) => {
     const done = solved();
     for (const shape of board.shapes) {
       drawShape(shape, shape.given ? Chalk.chalk : shape.kind === "circle" ? Chalk.green : Chalk.blue, shape.given ? 2.5 : 1.5);
+    }
+    // The hint: what its step would draw, worked out on a fresh board so the learner's marks stay
+    if (ghost && !done) {
+      const model = G.start(name), steps = G.CHALLENGES[name].steps;
+      let before = 0;
+      for (let i = 0; i < ghost; i++) { if (i === ghost - 1) before = model.shapes.length; G.apply(model, steps[i]); }
+      const mine = board;
+      board = model;
+      p.drawingContext.setLineDash([3, 7]);
+      for (const shape of model.shapes.slice(before)) drawShape(shape, Chalk.yellow, 2);
+      p.drawingContext.setLineDash([]);
+      for (const q of model.points) { p.noFill(); p.stroke(Chalk.yellow); p.strokeWeight(1); p.circle(X(q.x), Y(q.y), 14); }
+      board = mine;
     }
     // What the next tap would draw
     if (hover && pending && tool !== "point") {

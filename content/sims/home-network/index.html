@@ -8,6 +8,11 @@
     <link rel="stylesheet" href="../lib/sim.css" />
     <link rel="stylesheet" href="../safety-plan/kit.css" />
     
+  <style>
+      .safe ul.house { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: 6px; }
+      .house li { border: 2px solid var(--chalk-green); border-radius: 10px; padding: 6px 8px; display: flex; flex-direction: column; font-size: 0.9rem; }
+      .house li.hit { border-color: var(--chalk-pink); border-style: dashed; }
+    </style>
   </head>
   <body>
     <main class="sim safe">

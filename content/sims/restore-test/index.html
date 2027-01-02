@@ -8,6 +8,15 @@
     <link rel="stylesheet" href="../lib/sim.css" />
     <link rel="stylesheet" href="../safety-plan/kit.css" />
     
+  <style>
+      .safe ul.places { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: 8px; }
+      .places .where { border: 2px solid var(--chalk-dim); border-radius: 10px; padding: 8px; display: flex; flex-direction: column; gap: 4px; }
+      .places .where span { color: var(--chalk-green); }
+      .places .where.hit { border-style: dashed; border-color: var(--chalk-pink); animation: jolt 0.5s ease; }
+      .places .where.hit span { color: var(--chalk-pink); }
+      @keyframes jolt { 20% { transform: translateX(-5px) rotate(-2deg); } 50% { transform: translateX(5px) rotate(2deg); } 80% { transform: translateX(-3px); } }
+      @media (prefers-reduced-motion: reduce) { .places .where.hit { animation: none; } }
+    </style>
   </head>
   <body>
     <main class="sim safe">

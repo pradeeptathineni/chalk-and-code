@@ -132,7 +132,10 @@
       ];
     }
     const s = P.SCENES[scene.at];
-    const out = [h("section", { class: "card" }, h("h2", { id: "scene-title" }, s.title), h("p", {}, s.open[plan.home]))];
+    const total = s.end(plan).length;
+    const out = [h("section", { class: "card" }, h("h2", { id: "scene-title" }, s.title), h("p", {}, s.open[plan.home]),
+      h("p", { class: "small", id: "guess-ask" }, `First, a guess if you like: how many of ${total} things will your plan keep safe?`),
+      h("div", { class: "row", role: "group", "aria-label": "Your guess" }, Array.from({ length: total + 1 }, (_, n) => h("button", { type: "button", "aria-pressed": String(scene.guess === n), disabled: scene.move === 3, onclick: () => { scene.guess = n; draw(); } }, String(n)))))];
     s.moves.slice(0, scene.move + 1).forEach((move, m) => {
       const live = m === scene.move, tried = scene.picked[m] ?? [];
       out.push(h("section", { class: "card", "aria-label": `Choice ${m + 1} of 3` }, h("h3", {}, `${m + 1} of 3. ${move.ask}`),
@@ -152,6 +155,7 @@
       const weakest = missed.find((line) => line.id && plan.things[line.id]);
       out.push(h("section", { class: "card", id: "ending", tabindex: "-1", "aria-label": "How the plan held up" }, h("h2", {}, "How the plan held up"),
         h("p", { id: "held-count" }, h("b", {}, `${end.length - missed.length} of ${end.length} held.`), ` You chose ${scene.right} of 3 right on the first try.`),
+        scene.guess === undefined ? null : h("p", { id: "guess-was" }, scene.guess === end.length - missed.length ? `You guessed ${scene.guess}, and that is what held.` : `You guessed ${scene.guess}. ${scene.guess > end.length - missed.length ? "Fewer held than you expected: look at the lines below." : "More held than you expected."}`),
         h("ul", { class: "plain" }, end.map((line) => h("li", {}, h("span", { class: `mark ${line.held ? "good" : "bad"}` }, line.held ? "Held" : "Didn't hold"), " ", h("b", {}, nameOf(line.id)), `: ${line.say}`))),
         h("div", { class: "row" },
           missed.length ? h("button", { type: "button", class: "primary", id: "fix", onclick: () => { open.plan = weakest ? weakest.id : missed.some((line) => /number/.test(line.say)) ? "badday" : "rules"; focus = `fold-${open.plan}`; scene = null; go("plan"); } }, "Fix the plan") : null,

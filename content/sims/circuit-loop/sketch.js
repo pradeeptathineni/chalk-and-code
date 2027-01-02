@@ -19,6 +19,7 @@ let closed = false;
 let broken = false;
 let unscrewed = false;
 let offset = 0;
+let guess = null; // what the learner thinks the bulb will do
 let cells, flip, readouts, switchBtn, breakBtn, bulbBtn;
 
 // Net battery voltage. The last cell is the one that can be turned around.
@@ -72,6 +73,13 @@ new p5((p) => {
     breakBtn = SimKit.button(buttons, { label: "Cut the wire", onClick: () => toggle("wire") });
     bulbBtn = SimKit.button(buttons, { label: "Unscrew the bulb", onClick: () => toggle("bulb") });
 
+    const ask = document.createElement("div");
+    ask.className = "buttons";
+    ask.setAttribute("role", "group");
+    ask.setAttribute("aria-label", "Guess before closing the switch");
+    ask.append("Before you close it, the bulb will be:");
+    for (const word of ["dark", "dim", "bright"]) SimKit.button(ask, { label: word, onClick: () => { guess = word; update(); } }).dataset.guess = word;
+    buttons.before(ask);
     readouts = SimKit.readouts(document.getElementById("readouts"), { push: "Push", loop: "Loop", bulb: "Bulb" });
     update();
   };
@@ -92,7 +100,9 @@ new p5((p) => {
     const v = Math.abs(voltage());
     readouts.set("push", `${v.toFixed(1)} V`);
     readouts.set("loop", complete() ? "complete" : "broken");
-    readouts.set("bulb", !flowing() ? "dark" : v > 2 ? "bright" : "dim");
+    const now = !flowing() ? "dark" : v > 2 ? "bright" : "dim";
+    readouts.set("bulb", !guess || !closed ? now : `${now}, ${guess === now ? "as you said" : `and you said ${guess}`}`);
+    for (const b of document.querySelectorAll("[data-guess]")) b.setAttribute("aria-pressed", String(b.dataset.guess === guess));
   }
 
   p.draw = () => {
@@ -115,7 +125,7 @@ new p5((p) => {
       p.circle(x, y, 14);
     }
 
-    // Gaps: cover the wire with board colour, then draw the part that fills them
+    // Gaps: cover the wire with board color, then draw the part that fills them
     p.fill(Chalk.board);
     p.rect(W / 2 - 60, T - 20, 120, 40); // switch
     p.rect(L - 45, 220, 90, 130); // battery

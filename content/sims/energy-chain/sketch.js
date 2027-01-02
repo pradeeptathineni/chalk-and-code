@@ -9,6 +9,7 @@ const names = {
 };
 const set = { source: "sun", converter: "panel", user: "led", strength: 100 };
 let readouts;
+const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const flow = () => E.flow(set.source, set.converter, set.user, set.strength / 100);
 const low = (name) => (name.startsWith("LED") ? name : name.toLowerCase());
@@ -20,6 +21,10 @@ function describe() {
   readouts.set("use", `${J(f.useful)} as ${E.users[set.user].makes}`);
   readouts.set("heat", `${J(f.heatAtConverter + f.heatAtUser)}`);
   readouts.set("share", `${(f.share * 100).toFixed(1)}%`);
+  const goal = document.getElementById("goal");
+  goal.textContent = set.source !== "rider" ? "Goal: get the most light a cyclist can make."
+    : set.converter === "dynamo" && set.user === "led" && set.strength === 100 ? `You found it: ${J(f.useful)} of light each second, the most this cyclist can make.`
+    : f.fits && E.users[set.user].makes === "light" ? `${J(f.useful)} of light each second. A cyclist can make more than that.` : "Goal: get the most light a cyclist can make.";
   const el = document.getElementById("say");
   if (!f.fits) el.textContent = `A ${low(names.converter[set.converter])} takes ${E.converters[set.converter].takes}, not ${E.sources[set.source].form}. All ${J(f.supplied)} go by unused each second. Change a link.`;
   else el.textContent = `Each second: ${J(f.supplied)} in. ${J(f.heatAtConverter)} become heat at the ${low(names.converter[set.converter])}, ${set.user === "heater" ? "" : `${J(f.heatAtUser)} become heat at the ${low(names.user[set.user])}, `}and ${J(f.useful)} come out as ${E.users[set.user].makes}. Add them up.`;
@@ -65,7 +70,8 @@ new p5((p) => {
     }
     SimKit.slider(document.getElementById("controls"), { label: "Strength of the supply", min: 10, max: 100, step: 10, value: 100, unit: "%", digits: 0, onChange: (n) => { set.strength = n; changed(); } });
     window.addEventListener("chalk-theme-change", () => p.redraw());
-    p.noLoop();
+    if (still) p.noLoop();
+    else p.frameRate(30);
     describe();
     p.windowResized();
   };
@@ -138,6 +144,19 @@ new p5((p) => {
     } else {
       // Nothing gets through: the supply runs past the converter and away
       heat(stops[1], f.supplied * per, `unused ${J(f.supplied)}`);
+    }
+    // Packets of energy moving along, more of them for more energy, under the boxes
+    if (!still) {
+      const legs = f.fits ? [[stops[0], stops[1], f.supplied], [stops[1], stops[2], f.electric], [stops[2], stops[3], f.useful]] : [[stops[0], stops[1], f.supplied]];
+      p.noStroke();
+      p.fill(Chalk.chalk);
+      for (const [from, to, joules] of legs) {
+        const count = Math.max(1, Math.round(joules / 60));
+        for (let i = 0; i < count; i++) {
+          const [x, y] = at(from + ((p.millis() / 2200 + i / count) % 1) * (to - from), 0);
+          p.circle(x, y, 5);
+        }
+      }
     }
     box(stops[0], names.source[set.source], E.sources[set.source].form, Chalk.yellow);
     box(stops[1], names.converter[set.converter], `takes ${E.converters[set.converter].takes}`, Chalk.blue);

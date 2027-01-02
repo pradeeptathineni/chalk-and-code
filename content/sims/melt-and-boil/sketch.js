@@ -5,7 +5,7 @@ const M = MeltAndBoilModel;
 const $ = (id) => document.getElementById(id);
 const set = { watts: 500, grams: 100, fast: false, running: true };
 const rate = 10; // seconds of heating shown in each real second
-let heat, time, trail, readouts, startButton;
+let heat, time, trail, readouts, startButton, amount;
 const kj = (joules) => `${(joules / 1000).toFixed(1)} kJ`;
 const clock = (seconds) => `${Math.floor(seconds / 60)} min ${String(Math.floor(seconds % 60)).padStart(2, "0")} s`;
 const names = { ice: "ice", melting: "ice and water", water: "water", boiling: "water and steam", steam: "steam" };
@@ -18,6 +18,7 @@ const sayings = {
 };
 
 function fresh() {
+  set.grams = amount ? amount.value() : set.grams;
   heat = 0; time = 0; trail = [[0, M.start]];
   tell();
 }
@@ -48,11 +49,22 @@ new p5((p) => {
     readouts = SimKit.readouts($("readouts"), { temp: "Thermometer", state: "In the pot", heat: "Heat put in", time: "Time" });
     const controls = $("controls");
     SimKit.slider(controls, { label: "Heater", min: -1000, max: 1000, step: 100, value: set.watts, unit: "joules a second", digits: 0, onChange: (v) => { set.watts = v; tell(); } });
-    SimKit.slider(controls, { label: "Amount in the pot", min: 50, max: 200, step: 50, value: set.grams, unit: "g", digits: 0, onChange: (v) => { set.grams = v; fresh(); } });
+    amount = SimKit.slider(controls, { label: "Amount in the pot at the start", min: 50, max: 200, step: 50, value: set.grams, unit: "g", digits: 0, onChange: () => fresh() });
     SimKit.checkbox(controls, { label: "Run 4 times faster", onChange: (on) => (set.fast = on) });
     const buttons = document.createElement("div");
     buttons.className = "buttons";
     controls.append(buttons);
+    // Heat is counted from ice at the start temperature, so ice at that temperature brings none and boiling water brings a lot
+    const add = (grams, each) => {
+      if (set.grams + grams > 300) return ($("say").textContent = "The pot is full. Start again to empty it.");
+      set.grams += grams;
+      heat += each * grams;
+      trail = [[heat, M.state(heat, set.grams).temp]];
+      tell();
+      p.redraw();
+    };
+    SimKit.button(buttons, { label: "Drop in 25 g of ice", onClick: () => add(25, 0) });
+    SimKit.button(buttons, { label: "Pour in 25 g of boiling water", onClick: () => add(25, M.marks.c) });
     startButton = SimKit.button(buttons, { label: "Pause", primary: true, onClick: () => { set.running = !set.running; startButton.textContent = set.running ? "Pause" : "Carry on"; } });
     SimKit.button(buttons, { label: "Start again", onClick: fresh });
     window.addEventListener("chalk-theme-change", () => p.redraw());

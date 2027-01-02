@@ -84,7 +84,7 @@ new p5((p) => {
   p.windowResized = () => {
     narrow = (stage.clientWidth || 800) < 560;
     W = narrow ? 480 : 960;
-    H = narrow ? 900 : 460;
+    H = narrow ? 800 : 460;
     SimKit.fit(p, stage, W / H);
     changed();
   };
@@ -160,11 +160,18 @@ new p5((p) => {
   p.draw = () => {
     p.scale(p.width / W);
     p.background(Chalk.board);
-    circuit(narrow ? 30 : 20, narrow ? 0 : 40);
+    // On a phone the two waves come first and the circuit sits smaller under them
+    if (narrow) {
+      p.push();
+      p.translate(60, 500);
+      p.scale(0.86);
+      circuit(0, -20);
+      p.pop();
+    } else circuit(20, 40);
     const x0 = narrow ? 30 : 500;
     const x1 = W - (narrow ? 24 : 40);
-    const a = narrow ? [420, 560] : [60, 180];
-    const b = narrow ? [650, 850] : [270, 420];
+    const a = narrow ? [60, 190] : [60, 180];
+    const b = narrow ? [280, 470] : [270, 420];
     chart(x0, x1, a[0], a[1], `Into the base: ${M.tidy(set.rest, "A")} resting, swinging by ${M.tidy(set.signal, "A")}`, 26e-6, (t) => Math.max(0, set.rest + set.signal * Math.sin(2 * Math.PI * t)), Chalk.blue, []);
     chart(x0, x1, b[0], b[1], `Through the earpiece: swinging by ${M.tidy(M.swing(set), "A")}`, M.MOST * 1.12, (t) => M.through(set, t), Chalk.yellow, [[M.MOST, "the most the battery can give: 1.50 mA"]]);
   };

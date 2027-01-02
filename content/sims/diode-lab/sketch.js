@@ -11,7 +11,7 @@ const H = 470;
 const M = DiodeLab;
 const VIEWS = ["junction", "swing"];
 const HINTS = {
-  junction: "A diode and a 100 Ω resistor in a row, across a battery you can set either way round. The left half of the diode has holes and the right half has free electrons.",
+  junction: "A diode and a 100 Ω resistor in a row, across a battery you can set either way round. The left half of the diode has holes and the right half has free electrons. Drag along the curve to move the dot.",
   swing: "The battery is swapped for a source that swings both ways. The thick line is the voltage that reaches the resistor.",
 };
 const STRIP = { left: 50, right: 490, top: 62, bottom: 142 };
@@ -46,7 +46,9 @@ function refresh() {
     readouts.set("across", `${two(s.diode)} V`);
     readouts.set("current", amps(s.mA));
     readouts.set("resistor", `${two(s.resistor)} V`);
-    readouts.set("state", M.state(set.kind, set.battery));
+    // An LED wants enough current to light well and not so much that it burns: about 10 to 25 mA
+    const goal = !M.KINDS[set.kind].led ? "" : s.mA < 10 ? ". Goal: light the LED with 10 to 25 mA" : s.mA <= 25 ? ". Well lit, and safe" : ". Too much: a small LED would burn out";
+    readouts.set("state", M.state(set.kind, set.battery) + goal);
   } else {
     const top = M.peak(set.kind, set.swing);
     readouts.set("source", `${set.swing.toFixed(1)} V each way`);
@@ -65,9 +67,31 @@ new p5((p) => {
     if (p.width !== w || p.height !== h) p.resizeCanvas(w, h);
   };
 
+  // A finger can carry the dot along the curve: the battery is whatever puts that much across the diode
+  function carry(e, canvas) {
+    const box = canvas.getBoundingClientRect(), c = CHART;
+    const x = ((e.clientX - box.left) * W) / box.width;
+    const v = c.volts[0] + ((x - c.left) / (c.right - c.left)) * (c.volts[1] - c.volts[0]);
+    const needed = v + (Math.min(M.current(set.kind, v), 100) * M.RESISTOR) / 1000;
+    set.battery = Math.round(Math.max(-6, Math.min(6, needed)) * 10) / 10;
+    sliders.battery.set(set.battery);
+    refresh();
+  }
+
   p.setup = () => {
     stage = document.getElementById("stage");
-    p.createCanvas(W, H).parent(stage);
+    const canvas = p.createCanvas(W, H).parent(stage).elt;
+    // Only the chart takes hold; a swipe elsewhere still scrolls
+    const onChart = (e) => {
+      const box = canvas.getBoundingClientRect();
+      return view === "junction" && ((e.clientY - box.top) * W) / box.width > CHART.top - 20;
+    };
+    let held = false;
+    canvas.addEventListener("pointerdown", (e) => { if (onChart(e)) { held = true; canvas.setPointerCapture(e.pointerId); carry(e, canvas); } });
+    canvas.addEventListener("pointermove", (e) => held && carry(e, canvas));
+    for (const name of ["pointerup", "pointercancel"]) canvas.addEventListener(name, () => (held = false));
+    canvas.addEventListener("touchstart", (e) => onChart(e.touches[0]) && e.preventDefault(), { passive: false });
+    canvas.addEventListener("touchmove", (e) => held && e.preventDefault(), { passive: false });
     if (SimKit.keepWords) SimKit.keepWords(p, 13);
     p.textFont("Helvetica");
     p.frameRate(12);
@@ -108,6 +132,13 @@ new p5((p) => {
         },
       }),
     );
+
+    SimKit.button(buttons, { label: "Turn the diode round", onClick: () => {
+      // The same as swapping the battery's leads, which is what the drawing shows
+      set.battery = -set.battery;
+      sliders.battery.set(set.battery);
+      refresh();
+    } });
 
     const asked = new URLSearchParams(window.location.search);
     if (M.KINDS[asked.get("kind")]) set.kind = asked.get("kind");
