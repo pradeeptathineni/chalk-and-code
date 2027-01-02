@@ -132,7 +132,7 @@ while timeRemaining(60) and getLight("center") > 150:
 stop()
 ```
 
-`avoid` looks at all three obstacle sensors. Something straight ahead means turn on the spot. Something on the right means curve left, and something on the left means curve right. `seek` is the steering from [Follow a wall](../09-smooth-control/02-follow-a-wall.md), with the difference between the right and left light sensors as the error. When no sensor sees the lamp, every light reading is near 3000 and `seek` passes.
+`avoid` looks at all three obstacle sensors. Something straight ahead means turn on the spot. Something on the right means curve left, and something on the left means curve right. `seek` is the steering from [Follow a wall](../09-smooth-control/02-follow-a-wall.md), with the difference between the right and left light sensors as the error. A smaller light reading means brighter. When no sensor sees the lamp, every light reading is near 3000 and `seek` passes.
 
 These are four runs in the yard, each with a different priority line.
 
@@ -147,7 +147,7 @@ Look at the second row. With `seek` ahead of `avoid`, the robot can see the lamp
 
 Now the wall. In the second room a long wall stands between the robot and the lamp, and the robot never arrives. `seek` drives it at the wall, `avoid` turns it away, `seek` turns it back. Each behavior is doing its job and the robot is stuck. A set of behaviors with no memory cannot decide "I will go around, even though that leads away from the light for a while". That takes a state, such as "getting past the wall", that stays set until the wall is behind it. The final project uses both ideas together.
 
-**With a real robot:** add one behavior at a time, lowest priority first, and test after each one. Start with wander alone.
+**With a real robot:** add one behavior at a time, lowest priority first, and test after each one, so a new problem points to the behavior you just added. Start with wander alone.
 
 ## Your turn (faded example)
 

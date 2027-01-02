@@ -6,7 +6,7 @@ level: 3
 tags: [security, networks, encryption]
 track: security
 unit: underneath
-prerequisites: [security.underneath.certificates, security.how-attacks-work.reading-a-link-and-a-sender]
+prerequisites: [security.underneath.certificates, security.how-attacks-work.reading-a-link-and-a-sender, security.underneath.public-keys]
 sims: [page-trip]
 sources: []
 audience: ["grades 6\u20138 and up", "adults"]
@@ -24,6 +24,7 @@ estimatedMinutes: 40
 
 - From [Certificates and the padlock in your browser](./04-certificates.md), unit 6: the padlock covers the connection; the address tells you who is on the other end.
 - From [Reading a link and a sender](../01-how-attacks-work/02-reading-a-link-and-a-sender.md), unit 1: first single slash, go left, name and ending.
+- From [Two keys: public-key encryption](./02-public-keys.md), unit 6: a secure web connection uses public keys to agree on a shared key, then encrypts the data with it.
 
 Does a padlock prove who you think you are talking to?
 
@@ -82,7 +83,7 @@ Every machine a packet passes through can copy it. What they get depends on whet
 | **http** (open) | everyone on the way | everyone on the way, and they could change it |
 | **https** (locked) | everyone on the way | only the site |
 
-With **https**, your phone and the site agree on a key before anything else is sent, as in the certificates lesson. The inside of every packet is locked with it. The label stays readable, because routers need it. So the cafe can tell you're on your school's site. It can't tell which page you opened or what you typed.
+With **https**, your phone and the site agree on a key before anything else is sent, as in the public keys lesson. The inside of every packet is locked with it. The label stays readable, because routers need it. The label holds only a number. But the lookup, and usually the first message that sets up the lock, carry the site's name in the open. So the cafe can tell you're on your school's site. It can't tell which page you opened or what you typed.
 
 Almost every site uses https now, which is why using a cafe's or an airport's Wi-Fi is usually safe. Look for `https` or the lock in the address bar before you type anything private.
 

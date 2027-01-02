@@ -25,7 +25,7 @@ estimatedMinutes: 35
 
 ## From earlier lessons
 
-- From [Two keys: public-key encryption](./02-public-keys.md), unit 6: the public key locks, and only the private key opens.
+- From [Two keys: public-key encryption](./02-public-keys.md), unit 6: the public key locks and only the private key opens, and a digital signature made with the private key can be checked with the public one.
 - From [Hashing: fingerprints for data](./03-hashing.md), unit 6: a hash changes completely when one letter changes.
 - From [Reading a link and a sender](../01-how-attacks-work/02-reading-a-link-and-a-sender.md), unit 1: first single slash, go left, name and ending.
 
@@ -71,11 +71,11 @@ root authority  (already trusted by your browser)
              signs -> certificate for school.example
 ```
 
-The browser checks each signature, the dates and that the name matches the address. The site must also prove it holds the private key. The signature is made over a **hash** of the certificate, so changing one letter breaks it.
+The browser checks each signature, the dates and that the name matches the address. The site must also prove it holds the private key, because a certificate is public and anyone could copy it. The signature is made over a **hash** of the certificate, so changing one letter breaks it.
 
 **HTTPS** then gives you three things: others on the way can't read the traffic, they can't change it unnoticed, and you reached the holder of that name.
 
-**Warnings.** If your browser says a connection isn't private, stop. Don't click through, especially before signing in or paying. Check the device's clock, try a different network, or ask for help: a child asks a grown-up, and an adult asks whoever looks after the device.
+**Warnings.** If your browser says a connection isn't private, stop. It could not confirm who is at the other end. Don't click through, especially before signing in or paying. Check the device's clock (a wrong date can make a good certificate look expired), try a different network, or ask for help: a child asks a grown-up, and an adult asks whoever looks after the device.
 
 **If you already typed a password** on a page you now doubt, go to the real site yourself, change that password and turn on a second sign-in step. If you gave card or bank details, call the number on your card. It happens to anyone.
 

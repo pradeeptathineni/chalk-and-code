@@ -56,7 +56,7 @@ The first line opens the box. The second connects your computer to the robot. `c
 
 No robot? The on-screen robot yard is already connected. You can leave out `initialize`.
 
-**With a real robot:** put it on the floor, not a table. Ask an adult to fit the batteries, using a matching fresh set.
+**With a real robot:** put it on the floor, not a table, so it can't drive off an edge. Ask an adult to fit the batteries, using a matching fresh set. Mixing old and new batteries, or different kinds, can make them leak or get hot.
 
 ## Play with it
 
@@ -84,7 +84,7 @@ beep(0.5, 880)
 ```
 
 1. `from myro import *` loads the commands. Nothing moves or sounds yet.
-2. `beep(0.5, 440)` makes a sound for half a second. 440 sets how high it is.
+2. `beep(0.5, 440)` makes a sound for half a second. 440 sets how high it is. It is how many times a second the speaker shakes back and forth, and more shakes make a higher sound.
 3. `wait(1)` does nothing for one second. The robot is not broken, it is waiting.
 4. `beep(0.5, 880)` makes a higher sound for half a second.
 
@@ -105,6 +105,17 @@ How many sounds do you hear? How long does the whole program take?
 <details><summary>Answer</summary>
 
 Three sounds. The times add: $1 + 0.5 + 1 + 0.5 + 2 = 5$ seconds. The two `wait` lines make silence, so they count toward the time but not the sounds.
+
+</details>
+
+## Say why
+
+Why does swapping two lines change what the robot does? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The robot does one command at a time, from top to bottom.
+- It finishes each one before the next, so the order of the lines is the order of the actions.
 
 </details>
 

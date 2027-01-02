@@ -34,7 +34,7 @@ A flaw doesn't slow anything down or show on the screen. The device can work per
 
 ## The idea
 
-Software has mistakes. Some let an attacker in: these are **vulnerabilities**. A **patch**, delivered as an update, closes one. Once a fix is published, attackers know where to look on devices that haven't installed it, so waiting raises the risk.
+Software has mistakes. Some let an attacker in: these are **vulnerabilities**. A **patch**, delivered as an update, closes one. Once a fix is published, attackers know where to look on devices that haven't installed it, because the fix shows what was broken. So waiting raises the risk.
 
 - Turn on **automatic updates** for the system, browser and apps.
 - Restart when asked. Many fixes wait for a restart.
@@ -42,9 +42,9 @@ Software has mistakes. Some let an attacker in: these are **vulnerabilities**. A
 - A device too old to get updates keeps its open windows. Plan to replace it, or keep it off the internet and away from accounts that matter.
 - Remove apps you don't use. Less software means fewer flaws.
 
-**Fake updates.** A web page shouting "Your computer is infected, click to update" is not an update. Update from the device's own settings or its official app store.
+**Fake updates.** A web page shouting "Your computer is infected, click to update" is not an update. Update from the device's own settings or its official app store. A web page can show any message it likes, and what it offers may be harmful software.
 
-**If you already installed something from a pop-up,** it happens to careful people too. Stop signing in to accounts on that device. With help from someone you trust, update your security software, run a scan and remove what it finds. A child tells an adult. Then change your passwords, starting with email, and turn on a second sign-in step. If you paid, call your bank or card company. In the US, report it at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/).
+**If you already installed something from a pop-up,** it happens to careful people too. Stop signing in to accounts on that device, because a harmful program there may record what you type. With help from someone you trust, update your security software, run a scan and remove what it finds. A child tells an adult. Then change your passwords, starting with email because it can reset the others, and turn on a second sign-in step. If you paid, call your bank or card company. In the US, report it at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/).
 
 ## Play with it
 
@@ -86,6 +86,17 @@ A game console asks to update while you're playing.
 <details><summary>Answer</summary>
 
 It may fix security flaws as well as bugs. Finish or save, then install the same day. Turn on automatic updates and let it run when the console is resting.
+
+</details>
+
+## Say why
+
+Why does waiting to update raise your risk? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- An update closes a flaw that an attacker could use.
+- Once the fix is out, attackers know where to look on devices that still lack it.
 
 </details>
 

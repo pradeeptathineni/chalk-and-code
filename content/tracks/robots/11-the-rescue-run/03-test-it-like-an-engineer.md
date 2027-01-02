@@ -182,7 +182,7 @@ R6 asks for 8 of 10. This robot passed twice and failed twice, with no change be
 
 The design that looked close on paper is the worst of the three in the yard. Paper told you where to start. The test told you what was true.
 
-**With a real robot:** ten runs take an afternoon, so plan them. Put the robot down at the same mark each time, charge the battery first, and fill in the table as you go. Do not leave out the bad runs. They are the ones you learn from.
+**With a real robot:** ten runs take an afternoon, so plan them. Put the robot down at the same mark each time, charge the battery first, and fill in the table as you go. A different start, or a tired battery that slows the motors, would mix a second change into your runs. Do not leave out the bad runs. They are the ones you learn from.
 
 ### Write it up
 

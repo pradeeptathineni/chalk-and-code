@@ -124,6 +124,17 @@ A second question could be "What does a plant make, and what gas does it give of
 
 </details>
 
+## Say why
+
+Why can recalling beat rereading a week later? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each honest try at pulling something out of memory makes it easier to pull out again.
+- Rereading mostly practices recognizing it, and a test usually asks you to recall it.
+
+</details>
+
 ## Practice
 
 1. Which is retrieval: highlighting a sentence, or saying it with the book closed?
