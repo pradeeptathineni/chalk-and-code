@@ -7,7 +7,7 @@ tags: [math, exponents, powers, patterns]
 track: math
 unit: powers-and-roots
 prerequisites: [math.powers-and-roots.exponents, math.fractions.what-a-fraction-is]
-sims: []
+sims: [power-ladder]
 sources: []
 audience: ["grades 7–8"]
 defaultView: learn
@@ -68,7 +68,18 @@ Again the division rule agrees: $2^2 \div 2^5$ cancels two 2s and leaves three u
 
 ## Play with it
 
-No screen for this one. Use paper and a calculator.
+[![Up and down the powers](../../../sims/power-ladder/preview.png)](../../../sims/power-ladder/index.html)
+
+Open the sim: [Up and down the powers](../../../sims/power-ladder/index.html)
+
+Try this:
+1. Go down to the power 0. Before you look: what should be there?
+2. Keep going down. Does the value ever reach zero?
+3. In Everything, try base 10.
+
+### Without a screen
+
+Use paper and a calculator.
 
 Try this:
 1. Write the row of powers of 3 from $3^4$ down to $3^{-2}$ by dividing by 3 each time. Check $3^0$ and $3^{-1}$ on a calculator.

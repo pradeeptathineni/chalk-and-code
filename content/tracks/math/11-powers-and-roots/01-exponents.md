@@ -7,7 +7,7 @@ tags: [math, exponents, powers]
 track: math
 unit: powers-and-roots
 prerequisites: [math.division-and-factors.order-of-operations]
-sims: []
+sims: [power-ladder]
 sources: []
 audience: ["grades 6–8"]
 defaultView: learn
@@ -60,7 +60,18 @@ $$\frac{2^5}{2^2} = \frac{2 \times 2 \times 2 \times 2 \times 2}{2 \times 2} = 2
 
 ## Play with it
 
-No screen for this one. Use paper.
+[![Up and down the powers](../../../sims/power-ladder/preview.png)](../../../sims/power-ladder/index.html)
+
+Open the sim: [Up and down the powers](../../../sims/power-ladder/index.html)
+
+Try this:
+1. Climb from the power 1 to the power 5. What does each rung do?
+2. Open step 4 and multiply $2^2$ by $2^3$. Count the rungs.
+3. Divide instead. What happens to the exponents?
+
+### Without a screen
+
+Use paper.
 
 Try this:
 1. Fold a sheet as many times as you can, and write the layers as powers of 2: $2^1$, $2^2$, ... How far did you get?
