@@ -25,7 +25,7 @@ estimatedMinutes: 40
 - From [Everything is jiggling: the tiny particles that make up the world](./01-jiggling-particles.md), unit 3: tiny particles never stop moving, and move faster when hot.
 - From [Averages: mean, median and mode](../../math/09-data-and-chance/01-averages.md), unit 11 of Math: before you trust an average, ask which kind it is.
 - From [Square roots, cube roots, and irrational numbers](../../math/11-powers-and-roots/03-square-roots.md), unit 10 of Math: a square root is the side of a square with that area.
-- From [Light is a wave: wavelength, frequency and one speed for all](../04-light-we-cant-see/01-light-is-a-wave.md), unit 12 of Electromagnetism: visible light has a wavelength, far bigger than a molecule.
+- From [Light is a wave: wavelength, frequency and one speed for all](../04-light-we-cant-see/01-light-is-a-wave.md), unit 12 of Electromagnetism: light is a wave, and each color has its own wavelength.
 
 What is the square root of 16?
 
@@ -55,7 +55,7 @@ By 1910 almost all of them had changed their minds. Nobody had seen an atom in t
 
 It feels right because seeing is how we settle most things.
 
-Light is a wave, and it can't show the shape of anything much smaller than its own wavelength. The wave washes around something that small and carries on almost unchanged, so it brings no picture of the shape to your eye. An atom is thousands of times smaller than that, so no microscope that works by light can show what one looks like or pick it out from its neighbors. (The unit on [lenses](../11-lenses/index.md) comes back to this.) Atoms were settled by an argument: from something you can see, a speck that won't keep still, to something you can't. Pictures of single atoms came decades later, from quite different kinds of instrument.
+Light is a wave, and it can't show the shape of anything much smaller than its own wavelength. The wave washes around something that small and carries on almost unchanged, so it brings no picture of the shape to your eye. The wavelength of light you can see is about half a thousandth of a millimeter. An atom is thousands of times smaller than that, so no microscope that works by light can show what one looks like or pick it out from its neighbors. (The unit on [lenses](../11-lenses/index.md) comes back to this.) Atoms were settled by an argument: from something you can see, a speck that won't keep still, to something you can't. Pictures of single atoms came decades later, from quite different kinds of instrument.
 
 ## The idea
 

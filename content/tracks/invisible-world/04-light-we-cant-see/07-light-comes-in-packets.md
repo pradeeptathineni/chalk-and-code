@@ -100,7 +100,7 @@ The shorter the wavelength, the more energy each packet carries. A shorter wave 
 
 Each metal holds its electrons with its own grip. Sodium lets one go for about 2.3 eV. Zinc asks for about 4.3 eV, and copper about 4.7 eV.
 
-**Energy the electron leaves with = the packet's energy − what the metal asks for**
+**The most energy an electron can leave with = the packet's energy − what the metal asks for**
 
 If that comes out below zero, no electron leaves. Violet light on sodium: 3.1 − 2.3 = 0.8 eV to spare. Red light on sodium: 2.0 is less than 2.3, so nothing. Visible light can't free electrons from zinc or copper at all. They need ultraviolet.
 

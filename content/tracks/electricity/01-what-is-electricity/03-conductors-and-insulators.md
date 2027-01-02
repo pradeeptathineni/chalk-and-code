@@ -64,6 +64,8 @@ A **conductor** has charges that are free to move through it. Metals are good co
 
 An **insulator** holds its charges tightly. Plastic, rubber, glass, dry wood and dry paper are insulators.
 
+An insulator can still fail. Damp cotton or paper conducts, and a very high push, called **high voltage**, can drive current through materials that normally hold it back.
+
 A wire uses both. The metal core carries the current. The plastic coat keeps it from touching things it should not.
 
 Water is a special case. Very pure water has very few ions, so it conducts poorly. Tap water and salt water carry **ions**, charged atoms or groups of atoms, which can move. That is why water and electricity are a dangerous mix. Your body is mostly salty water, so it conducts too.
@@ -78,6 +80,8 @@ Try this:
 1. Press **Everything** and slide **Battery** to 2 cells. With **Metal** chosen, what moves, and which way?
 2. Press **Plastic** and slide the battery to 4. Does a bigger push get a flow going here?
 3. Press **Salt water**. How is what moves different from a metal?
+
+A **volt** (V) measures how hard a battery pushes. A **loop** is an unbroken path from one end of the battery, through the bulb, and back to the other end.
 
 **Build a tester.** You need two AA cells in a holder, a 3 V flashlight bulb in a holder, and three wires with clips.
 

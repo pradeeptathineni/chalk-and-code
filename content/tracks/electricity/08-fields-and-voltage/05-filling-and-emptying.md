@@ -193,7 +193,7 @@ At the very start. The capacitor has no voltage yet, so the whole battery voltag
 
 **Worth keeping:** a capacitor's voltage can't jump, and resistance × capacitance sets how long it takes.
 
-**Where this is used:** A camera flash takes a few seconds to be ready because a capacitor is filling through a resistance. The pause before a car's inside light fades is a capacitor emptying. Touch screens time how fast tiny capacitors fill to find your finger. Every timer chip, every blinking light, and every tone control uses a resistor and a capacitor to set a pace. In a radio, a small capacitor smooths away the fast radio wave and keeps the slower sound that rides on it.
+**Where this is used:** A camera flash takes a few seconds to be ready because a capacitor is filling through a resistance. The pause before a car's inside light fades is a capacitor emptying. Touch screens time how fast tiny capacitors fill to find your finger. Many timers, blinking lights, and tone controls use a resistor and a capacitor to set a pace. In a radio, a small capacitor smooths away the fast radio wave and keeps the slower sound that rides on it.
 
 ## Where this goes next
 

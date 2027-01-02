@@ -59,7 +59,7 @@ It helps against spills, theft, fire, mistakes, and **ransomware**, a harmful pr
 
 Protect backups like the originals, because they hold the same files: a lock or encryption (scrambling that only your password undoes) on the drive, a strong sign-in on the cloud account.
 
-**Keep older copies too.** Most automatic backups make the drive match the laptop. A backup like that, holding only its newest copy, will copy yesterday's mistake over the good copy tonight. A backup that keeps **versions**, meaning earlier copies of each file, lets you go back to before the mistake.
+**Keep older copies too.** Some automatic backups make the drive match the laptop. A backup like that, holding only its newest copy, will copy yesterday's mistake over the good copy tonight. A backup that keeps **versions**, meaning earlier copies of each file, lets you go back to before the mistake.
 
 **Test it.** Until you've restored a file, you only hope you have a backup. Backups stop quietly: a drive fills up, or a folder was never included. A test restore is the only thing that finds out.
 

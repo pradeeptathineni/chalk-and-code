@@ -63,7 +63,7 @@ It feels right because we read addresses the way we read sentences: from the lef
 
 ## The idea
 
-**Find the first single slash after the `//`. Go left from it to the name and its ending. That piece decides where the link goes, and nothing else does.** If there is no single slash, start from the end of the address. It decides because one owner registers a name with its ending, and that owner alone controls where it leads, whatever words sit around it.
+**Find the first single slash after the `//`. Go left from it to the name and its ending. That piece decides where the link goes, and nothing else does.** If a `?` or `#` comes before that slash, go left from it instead. If there is none of the three, start from the end of the address. It decides because one owner registers a name with its ending, and that owner alone controls where it leads, whatever words sit around it.
 
 Here is an address with every piece it can have:
 

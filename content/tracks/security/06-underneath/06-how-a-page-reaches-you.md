@@ -83,9 +83,9 @@ Every machine a packet passes through can copy it. What they get depends on whet
 | **http** (open) | everyone on the way | everyone on the way, and they could change it |
 | **https** (locked) | everyone on the way | only the site |
 
-With **https**, your phone and the site agree on a key before anything else is sent, as in the public keys lesson. The inside of every packet is locked with it. The label stays readable, because routers need it. The label holds only a number. But the lookup and the first message that sets up the lock usually carry the site's name in the open. So the cafe can tell you're on your school's site. It can't tell which page you opened or what you typed.
+With **https**, your phone and the site agree on a key before anything else is sent, as in the public keys lesson. The inside of every packet is locked with it. The label stays readable, because routers need it. The label holds numbers, not names or contents. But the lookup and the first message that sets up the lock usually carry the site's name in the open. So the cafe can tell you're on your school's site. It can't tell which page you opened or what you typed.
 
-Almost every site uses https now, which is why using a cafe's or an airport's Wi-Fi is usually safe. Look for `https` or the lock in the address bar before you type anything private.
+Almost every site uses https now, which is why using a cafe's or an airport's Wi-Fi is usually safe. Before you type anything private, tap the symbol beside the address and read what it says about the connection.
 
 ### What a VPN changes
 
@@ -97,7 +97,7 @@ A VPN doesn't replace https. Past the VPN company's computer, an open connection
 
 ### What none of this tells you
 
-A lock on the connection means nobody on the way can read or change what's sent. It says nothing about who is at the far end. Scam sites use https too, and their locks are just as real. Reading the address still comes first.
+A lock on the connection means nobody on the way can read or change what's sent. It doesn't show that the owner is honest, or is who you meant. Scam sites use https too, and their locks are just as real. Reading the address still comes first.
 
 ## Play with it
 
@@ -133,7 +133,7 @@ Sam opens `http://oldforum.example/login` at a hotel and types a made-up usernam
 
 <details><summary>Answer</summary>
 
-It isn't locked: the address starts with `http`, with no `s`. Everyone on the way knows the site's name, and everyone on the way can read the username: other people on the hotel's Wi-Fi, the hotel, its internet company, and the networks in between. Sam should look for `https` or the lock, and not type anything private without it.
+It isn't locked: the address starts with `http`, with no `s`. Everyone on the way knows the site's name, and everyone on the way can read the username: other people on the hotel's Wi-Fi, the hotel, its internet company, and the networks in between. Sam should check that the address starts with `https`, and not type anything private without it.
 
 </details>
 
@@ -206,9 +206,9 @@ It tells you nobody on the way can read what you send. It doesn't tell you the s
 
 ## Try it outside the lesson
 
-**One thing to do today:** open a site you use often and find `https` or the lock in the address bar. Tap it and read what your browser says about the connection.
+**One thing to do today:** open a site you use often and tap the symbol beside the address. Read what your browser says about the connection.
 
-**Worth keeping:** a locked connection protects what you send on the way; it does not show who is at the other end.
+**Worth keeping:** a locked connection protects what you send on the way; it does not show that the site is honest.
 
 ## Where this goes next
 
