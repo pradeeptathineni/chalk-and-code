@@ -19,21 +19,42 @@ new p5((p) => {
     if (SimKit.keepWords && !p.wordsFloor) SimKit.keepWords(p);
     p.textFont("Helvetica");
     p.noLoop();
-    document.getElementById("hint").textContent = "Add pieces to build an expression. A bar's length is the number its letter stands for.";
+    document.getElementById("hint").textContent = "Add pieces to build an expression. A bar's length is the number its letter stands for. Hollow bars are taken away. Drag bars to reorder them.";
     const modes = document.getElementById("modes");
     for (const k of T.KINDS) SimKit.button(modes, { label: `Add ${k === "1" ? "a 1" : `an ${k}`.replace("an y", "a y")}`, onClick: () => { if (tiles.length < 14) tiles.push(k); else say("The row is full. Take a piece away first."); refresh(); } });
+    for (const k of T.KINDS) SimKit.button(modes, { label: `Take away ${k === "1" ? "a 1" : k === "x" ? "an x" : "a y"}`, onClick: () => { if (tiles.length < 14) tiles.push(`-${k}`); else say("The row is full. Take a piece off first."); refresh(); } });
     const controls = document.getElementById("controls");
     SimKit.checkbox(controls, { label: "Collect like pieces", onChange: (on) => { grouped = on; refresh(); } });
     xs = SimKit.slider(controls, { label: "x stands for", min: 0, max: 8, step: 1, value: 3, digits: 0, onChange: refresh });
     ys = SimKit.slider(controls, { label: "y stands for", min: 0, max: 8, step: 1, value: 5, digits: 0, onChange: refresh });
     const buttons = document.getElementById("buttons");
-    SimKit.button(buttons, { label: "Take away the last piece", onClick: () => { tiles.pop(); refresh(); } });
+    SimKit.button(buttons, { label: "Remove the last piece", onClick: () => { tiles.pop(); refresh(); } });
     SimKit.button(buttons, { label: "Clear", onClick: () => { tiles = []; refresh(); } });
     SimKit.button(buttons, { label: "New goal", onClick: () => { goal = (goal + 1) % GOALS.length; tiles = []; refresh(); } });
+    // Drag a bar to another place in the row
+    const el = stage.querySelector("canvas");
+    let held = null;
+    const at_ = (e) => { const box = el.getBoundingClientRect(); return [((e.clientX - box.left) * p.width) / box.width, ((e.clientY - box.top) * p.width) / box.width]; };
+    const hit = (e) => { const [x, y] = at_(e); return drawn.findIndex((d) => x >= d.x - 3 && x <= d.x + Math.max(d.w, 14) + 3 && y >= d.y - 3 && y <= d.y + d.h + 3); };
+    const grabbed = (e) => (grouped || hit(e) < 0 ? null : hit(e));
+    const move = (e) => {
+      const over = hit(e);
+      if (over < 0 || over === held) return;
+      tiles.splice(over, 0, ...tiles.splice(held, 1));
+      held = over;
+      refresh();
+    };
+    const release = () => {};
+    el.addEventListener("pointerdown", (e) => { held = grabbed(e); if (held === null) return; el.setPointerCapture(e.pointerId); move(e); });
+    el.addEventListener("pointermove", (e) => held !== null && move(e));
+    for (const type of ["pointerup", "pointercancel"]) el.addEventListener(type, () => { if (held === null) return; held = null; release(); });
+    el.addEventListener("touchstart", (e) => grabbed(e.touches[0]) !== null && e.preventDefault(), { passive: false });
+    el.addEventListener("touchmove", (e) => held !== null && e.preventDefault(), { passive: false });
     readouts = SimKit.readouts(document.getElementById("readouts"), { goal: "Goal", written: "Written out", collected: "Collected", value: "Its value" });
     refresh();
   };
 
+  let drawn = []; // where each bar was last drawn
   function refresh() {
     readouts.set("goal", `build ${goalText()}`);
     readouts.set("written", T.written(tiles));
@@ -48,8 +69,8 @@ new p5((p) => {
 
   p.draw = () => {
     p.background(Chalk.board);
-    const m = 14, order = grouped ? [...tiles].sort((a, b) => T.KINDS.indexOf(a) - T.KINDS.indexOf(b)) : tiles;
-    const len = (k) => (k === "x" ? xs.value() : k === "y" ? ys.value() : 1);
+    const m = 14, order = grouped ? [...tiles].sort((a, b) => T.KINDS.indexOf(a.replace("-", "")) - T.KINDS.indexOf(b.replace("-", "")) || a.length - b.length) : tiles;
+    const len = (k) => (k.endsWith("x") ? xs.value() : k.endsWith("y") ? ys.value() : 1);
     // One unit of length, so the longest row there can be still fits: wrap onto rows of at most `per` units
     const total = order.reduce((s, k) => s + len(k), 0), rowsWanted = p.width < 480 ? 4 : 2;
     // Rows of bars must stay above the total line: with many long bars, use more, thinner rows
@@ -65,20 +86,23 @@ new p5((p) => {
     let x = 0, row = 0;
     const colors = { x: Chalk.blue, y: Chalk.green, 1: Chalk.yellow };
     p.textAlign(p.CENTER, p.CENTER); p.textSize(14);
+    drawn = [];
     for (const k of order) {
-      const w = len(k);
+      const w = len(k), kind = k.replace("-", ""), less = k !== kind;
       if (x + w > per + 0.001) { x = 0; row++; }
       const px = m + x * u, py = m + 6 + row * (tall + 8);
-      p.stroke(Chalk.board); p.strokeWeight(2); p.fill(colors[k]);
+      // A piece taken away is hollow
+      if (less) { p.stroke(colors[kind]); p.strokeWeight(2); p.noFill(); } else { p.stroke(Chalk.board); p.strokeWeight(2); p.fill(colors[kind]); }
+      drawn.push({ x: px, y: py, w: Math.max(w * u, 5), h: tall });
       // A letter that stands for 0 still shows, as a sliver, so the piece doesn't vanish
       p.rect(px, py, Math.max(w * u, 5), tall, 4);
-      if (w * u >= 14) { p.noStroke(); p.fill(Chalk.board); p.text(k, px + (w * u) / 2, py + tall / 2); }
+      if (w * u >= 14) { p.noStroke(); p.fill(less ? colors[kind] : Chalk.board); p.text(less ? `−${kind}` : kind, px + (w * u) / 2, py + tall / 2); }
       x += Math.max(w, 5 / u);
     }
     if (!order.length) { p.noStroke(); p.fill(Chalk.dim); p.textAlign(p.LEFT, p.TOP); p.text("No pieces yet.", m, m + 6); }
     // The whole length, as a ruler line underneath
     p.stroke(Chalk.dim); p.strokeWeight(1.5); p.line(m, base, p.width - m, base);
     p.noStroke(); p.fill(Chalk.chalk); p.textAlign(p.LEFT, p.TOP); p.textSize(13);
-    p.text(`Total length: ${T.value(tiles, xs.value(), ys.value())}   (x is ${xs.value()}, y is ${ys.value()})`, m, base + 8);
+    p.text(`Total: ${String(T.value(tiles, xs.value(), ys.value())).replace("-", "−")}   (x is ${xs.value()}, y is ${ys.value()})`, m, base + 8);
   };
 });
