@@ -6,7 +6,7 @@ level: 3
 tags: [physics, vibrations, resonance, friction, graphs]
 track: physics
 unit: waves-and-sound
-prerequisites: [physics.waves-and-sound.why-a-swing-keeps-time, physics.waves-and-sound.standing-waves]
+prerequisites: [physics.waves-and-sound.why-a-swing-keeps-time, physics.waves-and-sound.standing-waves, physics.energy.work-and-power]
 sims: [spring-swing]
 sources: []
 audience: ["grades 6–8 and up"]
@@ -18,6 +18,20 @@ estimatedMinutes: 40
 > - say what resonance is and when it happens
 > - draw and read a curve of swing size against push rate
 > - explain what friction does to the height and the width of the peak
+
+## From earlier lessons
+
+- From [Why a swing keeps time: springs and pendulums](./05-why-a-swing-keeps-time.md), unit 7: a swinging thing has its own rate, set by what it is made of.
+- From [Standing waves: when a string picks its notes](./04-standing-waves.md), unit 7: a string held at both ends swings wide only at certain rates.
+- From [Work and power](../03-energy/04-work-and-power.md), unit 6: a force along the motion gives energy, and one against it takes energy away.
+
+You push a moving swing the way it is already going. What happens to its energy?
+
+<details><summary>Answer</summary>
+
+It goes up, because the force is along the motion.
+
+</details>
 
 ## Start here
 
@@ -101,6 +115,17 @@ With medium friction the sizes are 4.8 cm at 0.9, 10.5 cm at 1.0, and 4.3 cm at 
 <details><summary>Answer</summary>
 
 10.5 times; half is about 5.3 cm; both are a little below it. The medium peak is half as tall as the light one and about twice as wide.
+
+</details>
+
+## Say why
+
+Why do pushes in time build a big swing, and why does it stop growing? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each push comes while the swing moves that way, so each adds energy.
+- A bigger swing loses more to friction, until the loss matches what each push gives.
 
 </details>
 

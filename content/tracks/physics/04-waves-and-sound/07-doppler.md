@@ -6,7 +6,7 @@ level: 3
 tags: [physics, waves, sound, doppler, pitch, speed]
 track: physics
 unit: waves-and-sound
-prerequisites: [physics.waves-and-sound.vibrations, physics.waves-and-sound.echoes]
+prerequisites: [physics.waves-and-sound.vibrations, physics.waves-and-sound.echoes, physics.motion.relative-velocity]
 sims: [doppler]
 sources: []
 audience: ["grades 6–8 and up"]
@@ -18,6 +18,20 @@ estimatedMinutes: 40
 > - explain why a siren sounds higher coming toward you and lower going away
 > - work out the pitch heard ahead of a moving source and behind it
 > - say how the same effect measures the speed of a car and of a galaxy
+
+## From earlier lessons
+
+- From [Vibrations: back and forth, on time](./01-vibrations.md), unit 7: frequency is cycles each second.
+- From [Echoes: timing sound](./03-echoes.md), unit 7: sound takes time to travel, at a speed set by the air.
+- From [Relative velocity: crossing a river](../01-motion/05-relative-velocity.md), unit 2: a velocity always means relative to something, so name what.
+
+500 waves reach you in one second. What frequency do you hear?
+
+<details><summary>Answer</summary>
+
+500 hertz.
+
+</details>
 
 ## Start here
 
@@ -99,6 +113,17 @@ A train's horn sends 510 Hz. The train moves at 20 m/s.
 <details><summary>Answer</summary>
 
 Ahead: $510 \times 340 / 320 \approx 542$ Hz. Behind: $510 \times 340 / 360 \approx 482$ Hz.
+
+</details>
+
+## Say why
+
+Why does a siren coming toward you sound higher? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each wave travels at the same speed from where it was sent.
+- The source has moved closer before the next one, so the waves arrive more often.
 
 </details>
 

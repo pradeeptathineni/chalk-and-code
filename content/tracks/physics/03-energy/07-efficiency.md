@@ -6,7 +6,7 @@ level: 2
 tags: [physics, energy, efficiency, percentages]
 track: physics
 unit: energy
-prerequisites: [physics.energy.kinds-and-changes]
+prerequisites: [physics.energy.kinds-and-changes, math.decimals-and-percents.percent]
 sims: [energy-chain]
 sources:
   - { title: "OpenStax College Physics 2e, 7.6 Conservation of Energy", url: "https://openstax.org/books/college-physics-2e/pages/7-6-conservation-of-energy", license: "CC-BY-NC-SA-4.0", use: reference }
@@ -19,6 +19,19 @@ estimatedMinutes: 25
 > - work out efficiency as a share or a percentage
 > - say where the energy that didn't do the job went
 > - work out the efficiency of several steps in a row
+
+## From earlier lessons
+
+- From [Energy changing form](./01-kinds-and-changes.md), unit 6: energy is never used up; it moves or changes form.
+- From [Percent: out of 100](../../math/03-decimals-and-percents/02-percent.md), unit 4 of Math: a percent means that many out of every 100.
+
+What is 20% of 50 joules?
+
+<details><summary>Answer</summary>
+
+10 joules.
+
+</details>
 
 ## Start here
 
@@ -92,6 +105,17 @@ A pulley takes 200 J of your work and raises a load, giving it 150 J of height e
 <details><summary>Answer</summary>
 
 $150 \div 200 = 0.75$, which is 75%. Wasted: $200 - 150 = 50$ J, as heat at the pulley.
+
+</details>
+
+## Say why
+
+Why is the energy left after two steps in a row so much less than what went in? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each step passes on only its share of what reaches it.
+- The rest isn't gone; it went where you didn't want it, mostly as heat.
 
 </details>
 

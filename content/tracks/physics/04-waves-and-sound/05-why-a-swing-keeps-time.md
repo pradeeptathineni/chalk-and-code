@@ -6,7 +6,7 @@ level: 3
 tags: [physics, vibrations, period, springs, pendulum]
 track: physics
 unit: waves-and-sound
-prerequisites: [physics.waves-and-sound.vibrations, physics.pushes-and-pulls.springs]
+prerequisites: [physics.waves-and-sound.vibrations, physics.pushes-and-pulls.springs, physics.pushes-and-pulls.force-mass-acceleration, physics.energy.kinds-and-changes]
 sims: [spring-swing, pendulum]
 sources: []
 audience: ["grades 6–8 and up"]
@@ -18,6 +18,21 @@ estimatedMinutes: 40
 > - say what makes a bouncing mass or a swinging pendulum come back, again and again
 > - predict how the period of a mass on a spring changes with its mass and the spring's stiffness
 > - work out the period of a pendulum from its length
+
+## From earlier lessons
+
+- From [Vibrations: back and forth, on time](./01-vibrations.md), unit 7: frequency is cycles each second, and period is the time for one.
+- From [Springs and the spring scale](../02-pushes-and-pulls/05-springs.md), unit 3: a spring's stretch or squeeze grows with the force.
+- From [Force, mass and acceleration](../02-pushes-and-pulls/03-force-mass-acceleration.md), unit 3: net force = mass × acceleration.
+- From [Energy changing form](../03-energy/01-kinds-and-changes.md), unit 6: energy is never used up; it moves or changes form.
+
+The same force pushes 1 kg and then 2 kg. Which accelerates less?
+
+<details><summary>Answer</summary>
+
+The 2 kg mass, at half as much.
+
+</details>
 
 ## Start here
 
@@ -110,6 +125,17 @@ The mass is now 2 kg, on the same 20 N/m spring.
 <details><summary>Answer</summary>
 
 $2 / 20 = 0.1$, and $\sqrt{0.1} \approx 0.316$, so $T \approx 1.99$ s. Four times the mass, twice the period.
+
+</details>
+
+## Say why
+
+Why does more mass on a spring make a slower bounce? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The spring pulls just as hard at the same stretch.
+- By F = ma, more mass then accelerates less, so each swing takes longer.
 
 </details>
 

@@ -6,7 +6,7 @@ level: 2
 tags: [physics, measurement, ruler, vernier, caliper]
 track: physics
 unit: measuring
-prerequisites: []
+prerequisites: [math.decimals-and-percents.tenths-and-hundredths]
 sims: [vernier]
 sources: []
 audience: ["grades 5–8"]
@@ -18,6 +18,18 @@ estimatedMinutes: 35
 > - read a ruler to half a millimeter, and say why not finer
 > - avoid the two mistakes that spoil ruler readings
 > - read a vernier caliper to a tenth of a millimeter
+
+## From earlier lessons
+
+- From [Tenths and hundredths](../../math/03-decimals-and-percents/01-tenths-and-hundredths.md), unit 4 of Math: compare decimals place by place, not by how long they look.
+
+Which is longer, 2.4 cm or 2.35 cm?
+
+<details><summary>Answer</summary>
+
+2.4 cm, because 4 tenths is more than 3 tenths.
+
+</details>
 
 ## Start here
 
@@ -101,6 +113,17 @@ The sliding scale's zero is between 37 and 38 on the main scale. Its line 3 sits
 <details><summary>Answer</summary>
 
 37 whole millimeters and 3 tenths: 37.3 mm.
+
+</details>
+
+## Say why
+
+Why can a vernier read a tenth of a millimeter that your eye can't judge in a gap? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Each vernier division is a tenth of a millimeter short of a main one.
+- So the one line that matches counts the tenths, and your eye judges a match far better than a gap.
 
 </details>
 

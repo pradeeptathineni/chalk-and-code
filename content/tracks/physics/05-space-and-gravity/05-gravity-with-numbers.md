@@ -6,7 +6,7 @@ level: 3
 tags: [physics, gravity, inverse square, weight, orbit]
 track: physics
 unit: space-and-gravity
-prerequisites: [physics.space-and-gravity.why-things-fall, physics.pushes-and-pulls.forces-in-pairs]
+prerequisites: [physics.space-and-gravity.why-things-fall, physics.pushes-and-pulls.force-mass-acceleration, physics.pushes-and-pulls.forces-in-pairs, math.powers-and-roots.scientific-notation]
 sims: [two-pulls]
 sources: []
 audience: ["grades 6–8 and up"]
@@ -18,6 +18,21 @@ estimatedMinutes: 40
 > - work out the pull of gravity between two masses
 > - say what happens to the pull when the distance doubles
 > - work out how fast things fall on another world from its mass and size
+
+## From earlier lessons
+
+- From [Why things fall](./01-why-things-fall.md), unit 8: down means toward Earth's center, and without air all things speed up alike.
+- From [Force, mass and acceleration](../02-pushes-and-pulls/03-force-mass-acceleration.md), unit 3: net force = mass × acceleration, and weight = mass × 9.8 on Earth.
+- From [Pushing back: forces come in pairs](../02-pushes-and-pulls/04-forces-in-pairs.md), unit 3: forces come in pairs that are equal and opposite and act on two different things.
+- From [Scientific notation](../../math/11-powers-and-roots/02-scientific-notation.md), unit 10 of Math: the power of ten carries the size of a number.
+
+Earth pulls on you. Do you pull on Earth, and how hard?
+
+<details><summary>Answer</summary>
+
+Yes, exactly as hard, in the opposite direction.
+
+</details>
 
 ## Start here
 
@@ -115,6 +130,17 @@ Mars has $M = 6.417 \times 10^{23}$ kg and $R = 3.39 \times 10^6$ m.
 <details><summary>Answer</summary>
 
 $R^2 \approx 11.49 \times 10^{12}$ and $G \times M \approx 42.83 \times 10^{12}$, so $g \approx 42.83 / 11.49 \approx 3.73$ m/s². You'd weigh a little over a third of your Earth weight.
+
+</details>
+
+## Say why
+
+Why does a hammer fall at the same rate as a coin, without air? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- The heavier one is pulled harder, in step with its mass.
+- It also takes more force to speed up, in step with its mass, so the mass cancels.
 
 </details>
 

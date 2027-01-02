@@ -19,6 +19,18 @@ estimatedMinutes: 35
 > - use a spring to measure a force you don't know
 > - say why a spring scale reads weight, and what happens past a spring's limit
 
+## From earlier lessons
+
+- From [Pushes, pulls and balance](./01-forces-and-balance.md), unit 3: forces that balance leave the motion as it was, and a net force changes it.
+
+A bag hangs still from a hook. What do you know about the forces on it?
+
+<details><summary>Answer</summary>
+
+They balance: the hook pulls up as hard as gravity pulls down.
+
+</details>
+
 ## Start here
 
 First, one from daily life. You hang one bag of apples from a stretchy cord, then hang a second bag with it. Does the cord stretch more or less?
@@ -101,6 +113,17 @@ A 3 N weight stretches a spring by 7.5 cm. A lunch box then stretches it by 5 cm
 <details><summary>Answer</summary>
 
 $k = 0.4$ N/cm, so the lunch box weighs $0.4 \times 5 = 2$ N.
+
+</details>
+
+## Say why
+
+Why can a stretched spring tell you what something weighs? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- When the load hangs still, the spring pulls up as hard as the weight pulls down.
+- The stretch grows in step with the force, so the stretch shows that force.
 
 </details>
 
