@@ -14,12 +14,15 @@
       .pick { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0 0; }
       .pick select { font: inherit; padding: 8px 10px; min-height: 44px; border-radius: 8px; background: var(--board, #1f2f28); color: var(--chalk, #f4f1e8); border: 1px solid var(--chalk-dim, #aab8b0); max-width: 100%; }
       details { margin-top: 12px; }
+      #goals [hidden] { display: none; }
     </style>
   </head>
   <body>
     <main class="sim">
       <h1>Build a circuit</h1>
-      <p class="hint">Nine posts, and a gap between each pair of neighbors. Choose a gap, then put a part in it: a wire, a battery, a bulb, or a switch. Build any shape you like and see what lights.</p>
+      <p class="hint">Nine posts, and a gap between each pair of neighbors. Drag a part from the buttons into a gap, or choose a gap and press a part. Build any shape you like and see what lights.</p>
+      <p class="said" id="goal" role="status"></p>
+      <div class="buttons" id="goals"></div>
       <div class="stage" id="stage"></div>
       <p class="hint" id="say" aria-live="polite"></p>
       <div class="readouts" id="readouts"></div>

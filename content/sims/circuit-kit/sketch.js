@@ -7,6 +7,18 @@ let board = M.starter();
 let chosen = 0; // the gap the part buttons act on
 let readouts;
 let drift = 0;
+let goal = 0; // which goal is open
+let carried = null; // a part being dragged from the tray, in the drawing's units
+
+const lit = (s) => s.bulbs.filter((b) => b.lit);
+// Goals, easiest first. Each is checked against what the board is doing now
+const GOALS = [
+  ["Light a bulb.", (s) => lit(s).length >= 1],
+  ["Light two bulbs, equally bright.", (s) => lit(s).length >= 2 && Math.max(...lit(s).map((b) => b.glow)) - Math.min(...lit(s).map((b) => b.glow)) < 0.05],
+  ["Light two bulbs, each as bright as one alone on one battery.", (s) => lit(s).filter((b) => Math.abs(b.glow - 1) < 0.12).length >= 2],
+  ["Add a switch that puts out one bulb and leaves another lit.", (s, b) => b.some((g, i) => g?.part === "switch" && !g.open && lit(s).length >= 2 && lit(M.look(b.map((o, k) => (k === i ? { ...o, open: true } : o)))).length >= 1 && lit(M.look(b.map((o, k) => (k === i ? { ...o, open: true } : o)))).length < lit(s).length)],
+  ["Make a bulb glow brighter than one battery can, without a short circuit.", (s) => lit(s).some((b) => b.glow > 1.4)],
+];
 
 const NAMES = { wire: "Wire", battery: "Battery", bulb: "Bulb", switch: "Switch" };
 const cap = (text) => text[0].toUpperCase() + text.slice(1);
@@ -47,6 +59,11 @@ new p5((p) => {
     const text = M.say(board);
     if (say.textContent !== text) say.textContent = text;
     document.getElementById("list").textContent = M.list(board);
+    const done = goal < GOALS.length && !s.short && GOALS[goal][1](s, board);
+    const words = goal >= GOALS.length ? "Every goal met. Build whatever you like." : `Goal ${goal + 1} of ${GOALS.length}: ${GOALS[goal][0]}${done ? " Done." : ""}`;
+    const line = document.getElementById("goal");
+    if (line.textContent !== words) line.textContent = words;
+    document.getElementById("next").hidden = !done;
   }
 
   function changed() {
@@ -91,6 +108,9 @@ new p5((p) => {
     const parts = document.getElementById("parts");
     for (const part of ["empty", "wire", "battery", "bulb", "switch"]) partButtons.push([part, SimKit.button(parts, { label: part === "empty" ? "Nothing" : NAMES[part], onClick: () => put(part) })]);
     const buttons = document.getElementById("buttons");
+    const next = SimKit.button(document.getElementById("goals"), { label: "Next goal", primary: true, onClick: () => { goal++; changed(); } });
+    next.id = "next";
+    partButtons.forEach(([part, button]) => tray(canvas.elt, part, button));
     act = SimKit.button(buttons, { label: "Close the switch", onClick: action });
     SimKit.button(buttons, { label: "Start again", onClick: () => { board = M.starter(); chosen = 0; changed(); } });
     SimKit.button(buttons, { label: "Clear the board", onClick: () => { board = M.empty(); chosen = 6; changed(); } });
@@ -98,16 +118,7 @@ new p5((p) => {
 
     // Tap a gap to choose it. Tap a switch that is already chosen to open or close it.
     canvas.elt.addEventListener("click", (e) => {
-      const box = canvas.elt.getBoundingClientRect();
-      const x = ((e.clientX - box.left) / box.width) * W;
-      const y = ((e.clientY - box.top) / box.height) * H;
-      let best = -1;
-      let reach = narrow ? 70 : 62;
-      M.GAPS.forEach((g, i) => {
-        const [a, b] = ends(i);
-        const d = Math.hypot(x - (a[0] + b[0]) / 2, y - (a[1] + b[1]) / 2);
-        if (d < reach) { reach = d; best = i; }
-      });
+      const best = gapAt(canvas.elt, e);
       if (best < 0) return;
       if (best === chosen && board[best] && board[best].part === "switch") return action();
       chosen = best;
@@ -118,6 +129,51 @@ new p5((p) => {
     if (still) p.noLoop();
     p.windowResized();
   };
+
+  function point(canvas, e) {
+    const box = canvas.getBoundingClientRect();
+    return [((e.clientX - box.left) / box.width) * W, ((e.clientY - box.top) / box.height) * H];
+  }
+  // The gap nearest a press, or -1
+  function gapAt(canvas, e) {
+    const [x, y] = point(canvas, e);
+    let best = -1;
+    let reach = narrow ? 70 : 62;
+    M.GAPS.forEach((g, i) => {
+      const [a, b] = ends(i);
+      const d = Math.hypot(x - (a[0] + b[0]) / 2, y - (a[1] + b[1]) / 2);
+      if (d < reach) { reach = d; best = i; }
+    });
+    return best;
+  }
+
+  // Drag a part from its button straight into a gap. A plain press still puts it in the chosen gap
+  function tray(canvas, part, button) {
+    button.style.touchAction = "none";
+    let start = null;
+    let moved = false;
+    button.addEventListener("pointerdown", (e) => { if (e.button > 0) return; start = [e.clientX, e.clientY]; moved = false; button.setPointerCapture(e.pointerId); });
+    button.addEventListener("pointermove", (e) => {
+      if (!start) return;
+      moved ||= Math.hypot(e.clientX - start[0], e.clientY - start[1]) > 12;
+      if (!moved) return;
+      carried = { part, at: point(canvas, e) };
+      const over = gapAt(canvas, e);
+      if (over >= 0) chosen = over;
+      p.redraw();
+    });
+    button.addEventListener("pointercancel", () => { start = carried = null; p.redraw(); });
+    button.addEventListener("pointerup", (e) => {
+      start = carried = null;
+      if (!moved) return;
+      const over = gapAt(canvas, e);
+      if (over < 0) return changed();
+      chosen = over;
+      put(part);
+    });
+    // The click that ends a drag is not a press
+    button.addEventListener("click", (e) => { if (moved) { e.stopImmediatePropagation(); moved = false; } }, true);
+  }
 
   p.windowResized = () => {
     narrow = (stage.clientWidth || 800) < 560;
@@ -248,8 +304,14 @@ new p5((p) => {
       words("+", px, py, Chalk.chalk, 15);
     });
 
+    if (carried) {
+      p.noStroke();
+      p.fill(SimKit.fade(p, Chalk.blue, 210));
+      p.rect(carried.at[0] - 60, carried.at[1] - 70, 120, 40, 10);
+      words(carried.part === "empty" ? "Nothing" : NAMES[carried.part], carried.at[0], carried.at[1] - 50, Chalk.board, 13);
+    }
     if (s.short) words("Short circuit", W / 2, narrow ? 22 : 20, Chalk.pink, 15);
     drift += 1;
-    if (!s.flowing) p.noLoop();
+    if (!s.flowing && !carried) p.noLoop();
   };
 });

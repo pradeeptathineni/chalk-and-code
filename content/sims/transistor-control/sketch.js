@@ -18,7 +18,9 @@ const VCE = 0.2;
 const TOP = 47000; // the fixed resistor in the night light
 const ICMAX = (SUPPLY - VCE) / LAMP; // amps
 
-let night = false;
+let night = new URLSearchParams(location.search).get("mode") === "night";
+let simple = !night; // the first stage hands over only the input voltage
+let unplugged, burnt = false;
 let vin, rb, light, readouts, tabs;
 let bDot = 0;
 let cDot = 0;
@@ -33,8 +35,9 @@ function solve() {
     ohms = (TOP * s) / (TOP + s);
   } else {
     source = vin.value();
-    ohms = rb.value() * 1000;
+    ohms = simple ? 100000 : Math.max(rb.value() * 1000, 10);
   }
+  if (burnt || unplugged?.checked) return { source, ib: 0, ic: 0, full: false };
   const ib = Math.max(source - VBE, 0) / ohms;
   const ic = Math.min(GAIN * ib, ICMAX);
   return { source, ib, ic, full: GAIN * ib >= ICMAX };
@@ -53,11 +56,15 @@ new p5((p) => {
 
     const controls = document.getElementById("controls");
     vin = SimKit.slider(controls, { label: "Input voltage", min: 0, max: 5, step: 0.1, value: 0, unit: "V", onChange: update });
-    rb = SimKit.slider(controls, { label: "Base resistor", min: 1, max: 100, step: 1, value: 100, unit: "kΩ", digits: 0, onChange: update });
+    rb = SimKit.slider(controls, { label: "Base resistor", min: 0, max: 100, step: 1, value: 100, unit: "kΩ", digits: 0, onChange: update });
     light = SimKit.slider(controls, { label: "Light on the sensor", min: 0, max: 100, step: 5, value: 80, unit: "%", digits: 0, onChange: update });
 
     const buttons = document.getElementById("buttons");
-    tabs = ["You control it", "Night light"].map((name, i) => SimKit.button(buttons, { label: name, onClick: () => { night = i === 1; update(); } }));
+    tabs = ["Just the voltage", "You control it", "Night light"].map((name, i) => SimKit.button(buttons, { label: name, onClick: () => { simple = i === 0; night = i === 2; update(); } }));
+    SimKit.checkbox(controls, { label: "Pull the base wire out", onChange: update });
+    unplugged = controls.querySelector("input[type=checkbox]");
+    const fix = SimKit.button(buttons, { label: "Fit a new transistor", onClick: () => { burnt = false; rb.set(100); vin.set(0); update(); } });
+    fix.id = "fix";
 
     readouts = SimKit.readouts(document.getElementById("readouts"), { ib: "Base current", ic: "Lamp current", times: "Times bigger", s: "Transistor" });
     update();
@@ -68,14 +75,25 @@ new p5((p) => {
   function update() {
     const show = (s, on) => (s.input.parentElement.style.display = on ? "" : "none");
     show(vin, !night);
-    show(rb, !night);
+    show(rb, !night && !simple);
     show(light, night);
-    tabs.forEach((b, i) => { b.className = (i === 1) === night ? "primary" : ""; b.setAttribute("aria-pressed", (i === 1) === night); });
-    const s = solve();
+    const stageNow = night ? 2 : simple ? 0 : 1;
+    tabs.forEach((b, i) => { b.className = i === stageNow ? "primary" : ""; b.setAttribute("aria-pressed", i === stageNow); });
+    let s = solve();
+    const amps = s.ib;
+    if (!burnt && amps > 0.02) { burnt = true; s = solve(); }
+    document.getElementById("fix").hidden = !burnt;
+    const say = document.getElementById("say");
+    say.textContent = burnt
+      ? "Burnt out. With next to no resistor, far more current rushed into the base than the transistor can stand. The resistor is what protects it."
+      : unplugged.checked
+        ? "With the base wire out, no current can get into the base, so the lamp stays off whatever you do. The big path is whole, but the transistor holds it open."
+        : s.full && amps > 0.0005 ? `The lamp cannot get brighter. The base is now getting ${(amps * 1000).toFixed(1)} mA, far more than the 0.12 mA needed to turn it fully on.`
+          : simple ? "Raise the input. Nothing happens at first. Where does the lamp start?" : "";
     readouts.set("ib", `${(s.ib * 1000).toFixed(2)} mA`);
     readouts.set("ic", `${(s.ic * 1000).toFixed(1)} mA`);
     readouts.set("times", s.ib > 0 ? `${(s.ic / s.ib).toFixed(0)}` : "–");
-    readouts.set("s", s.ib === 0 ? "off" : s.full ? "fully on" : "partly on");
+    readouts.set("s", burnt ? "burnt out" : s.ib === 0 ? "off" : s.full ? "fully on" : "partly on");
   }
 
   // A path of straight segments with dots spaced along it, moved by `offset`
@@ -132,7 +150,8 @@ new p5((p) => {
       p.circle(130, 400, 20 + light.value() * 0.7);
     } else {
       path([[200, 310], [590, 310]], bDot, Chalk.blue, 10, 3);
-      box(390, 310, `${rb.value()} kΩ`);
+      box(390, 310, `${simple ? 100 : rb.value()} kΩ`);
+      if (unplugged.checked) { p.noStroke(); p.fill(Chalk.board); p.rect(490, 296, 60, 28); p.fill(Chalk.pink); p.textSize(28); p.text("wire out", 520, 268); }
       p.noStroke();
       p.fill(Chalk.blue);
       p.textSize(28);
@@ -143,7 +162,7 @@ new p5((p) => {
     // The transistor
     p.stroke(Chalk.blue);
     p.strokeWeight(4);
-    p.fill(s.ib === 0 ? Chalk.grid : Chalk.green);
+    p.fill(burnt ? Chalk.pink : s.ib === 0 ? Chalk.grid : Chalk.green);
     p.circle(640, 310, 110);
     p.stroke(Chalk.chalk);
     p.strokeWeight(7);
