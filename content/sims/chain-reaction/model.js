@@ -21,8 +21,9 @@ function chainReactionModel() {
   function next(now, width, rods, r = Math.random) {
     const p = chance(width, rods);
     if (now > 400) {
-      // A big crowd: the average, with the scatter a crowd that size has
-      const mean = now * freed * p, spread = Math.sqrt(now * freed * p * (1 - p));
+      // A big crowd: the average, with the scatter a crowd that size has, from which neutrons split and
+      // from whether each split threw out 2 or 3 (variance 0.25)
+      const mean = now * freed * p, spread = Math.sqrt(now * (freed * p * (1 - p) + 0.25 * p * p));
       const bell = Math.sqrt(-2 * Math.log(1 - r())) * Math.cos(2 * Math.PI * r());
       return Math.max(0, Math.round(mean + spread * bell));
     }
