@@ -120,6 +120,32 @@ new p5((p) => {
     SimKit.button(steps, { label: "Previous pin", onClick: () => step(-1) });
     SimKit.button(steps, { label: "Next pin", onClick: () => step(1) });
     readouts = SimKit.readouts(el("readouts"), { now: "Reading the sheet" });
+    // On the one-part timing drawing, the two places where D changes can be pulled along with a finger
+    let edge = null;
+    const timeAt = (e) => {
+      const box = stage.querySelector("canvas").getBoundingClientRect();
+      const x = ((e.clientX - box.left) / box.width) * W, y = ((e.clientY - box.top) / box.width) * W;
+      const c = Sheet.caught(part, volts, before, after);
+      const start = -c.setup * 2.3, end = Math.max(c.delay * 1.25, c.hold * 4, 20);
+      return { y, t: start + ((x - LEFTX) / (W - 16 - LEFTX)) * (end - start) };
+    };
+    const onD = (e) => view === "timing" && trial === "one" && Math.abs(timeAt(e).y - 150) < 40;
+    const pull = (e) => {
+      const input = el("sliders").querySelectorAll("input[type=range]")[edge];
+      const t = timeAt(e).t;
+      input.value = Math.round(edge ? t : -t);
+      input.dispatchEvent(new Event("input", { bubbles: true }));
+    };
+    stage.addEventListener("pointerdown", (e) => {
+      if (!onD(e)) return;
+      edge = timeAt(e).t < (after - before) / 2 ? 0 : 1;
+      stage.setPointerCapture(e.pointerId);
+      pull(e);
+    });
+    stage.addEventListener("pointermove", (e) => edge !== null && pull(e));
+    for (const name of ["pointerup", "pointercancel"]) stage.addEventListener(name, () => (edge = null));
+    stage.addEventListener("touchstart", (e) => onD(e.touches[0]) && e.preventDefault(), { passive: false });
+    stage.addEventListener("touchmove", (e) => edge !== null && e.preventDefault(), { passive: false });
     // A tap on a pin of the drawing chooses it
     stage.addEventListener("pointerdown", (event) => {
       if (view !== "pins") return;
