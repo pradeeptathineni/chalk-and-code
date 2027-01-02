@@ -86,6 +86,17 @@ It reflects mostly red light, the part of white light it does not soak up. That 
 
 </details>
 
+## Say why
+
+A phone screen has only red, green, and blue dots. Why can it still look yellow? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Your eye has only three kinds of cone, and your brain names a color by how strongly each responds.
+- Red and green dots together set off the cones much as yellow light does, so you see yellow.
+
+</details>
+
 ## Practice
 
 1. Why do colors fade at dusk, even though you can still see shapes?

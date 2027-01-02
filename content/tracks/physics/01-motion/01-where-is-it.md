@@ -86,10 +86,16 @@ For the fridge trip, taking the desk as $x=0$ and the fridge direction as positi
 
 Open the sim: [Motion graphs](../../../sims/motion-graphs/index.html)
 
-Try this:
-1. Press **Numbers**. Set $x_0 = -6$, $v_0 = 2$, $a = 0$ and press Go. Pause at about 3 s. What is the displacement so far? Here $x_0$ is the starting position, $v_0$ is the starting velocity (meters each second, with a sign for direction), and $a$ is acceleration, how fast the velocity changes. The next two lessons teach the last two.
-2. Press **Try: turn around**, then **Go**. The cart goes forward, stops, and comes back. Watch the position graph: where is the cart furthest in the positive direction?
-3. In that same run, find a moment when the displacement is zero but the distance is not.
+Try this. The cart starts at $x = -6$ m.
+1. Drag the cart to 5 m. Before you work it out: is the displacement positive or negative? Then find it.
+2. Drag it back to 0 m. What is the displacement from where it started? What distance has it covered?
+3. Drag it back to -6 m. One of the two numbers is now zero. Which one, and why?
+
+<details><summary>Answer</summary>
+
+First drag: positive, $5 - (-6) = +11$ m. Second: displacement $0 - (-6) = +6$ m, distance $11 + 5 = 16$ m. Third: displacement is zero, because the cart ended where it began. Distance is $16 + 6 = 22$ m, because it counts every leg.
+
+</details>
 
 ## Worked example
 

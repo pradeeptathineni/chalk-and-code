@@ -93,6 +93,17 @@ Location is needed. Microphone and contacts are not, unless you use a feature su
 
 </details>
 
+## Say why
+
+A flashlight app asks for your contacts. Why should you say no? Say it aloud or write it, then compare.
+
+<details><summary>Compare with a model answer</summary>
+
+- Making light doesn't need your contacts, so the app can do its job without them.
+- Data you hand over can be combined with other facts, and may be sold or shared.
+
+</details>
+
 ## Practice
 
 1. Give one example of data you give and one your device gives.
