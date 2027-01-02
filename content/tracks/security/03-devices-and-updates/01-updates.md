@@ -7,7 +7,7 @@ tags: [security, updates]
 track: security
 unit: devices-and-updates
 prerequisites: []
-sims: []
+sims: [patch-race]
 sources:
   - { title: "CISA Secure Our World, Update Software (archived page)", url: "https://www.cisa.gov/secure-our-world/update-software", license: "public domain (US government work)", use: reference }
   - { title: "CISA, Cybersecurity Awareness Month (four core steps)", url: "https://www.cisa.gov/cybersecurity-awareness-month", license: "public domain (US government work)", use: reference }
@@ -47,6 +47,17 @@ Software has mistakes. Some let an attacker in: these are **vulnerabilities**. A
 **If you already installed something from a pop-up,** it happens to careful people too. Stop signing in to accounts on that device. With help from someone you trust, update your security software, run a scan and remove what it finds. A child tells an adult. Then change your passwords, starting with email, and turn on a second sign-in step. If you paid, call your bank or card company. In the US, report it at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/).
 
 ## Play with it
+
+[![The update race](../../../sims/patch-race/preview.png)](../../../sims/patch-race/index.html)
+
+Open the sim: [The update race](../../../sims/patch-race/index.html)
+
+Try this:
+1. Run two weeks with nobody updating.
+2. Turn on automatic updates for half the devices, then nearly all.
+3. Restart late, then soon. What does a few days cost?
+
+### Without a screen
 
 With permission, open the settings on one device and find the update screen.
 

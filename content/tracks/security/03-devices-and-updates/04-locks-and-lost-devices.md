@@ -7,7 +7,7 @@ tags: [security, devices, screen-lock]
 track: security
 unit: devices-and-updates
 prerequisites: []
-sims: []
+sims: [screen-lock]
 sources:
   - { title: "NIST SP 800-63B-4, Authentication and Authenticator Management (Sec. 3, authenticators and passwords)", url: "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/", license: "public domain (US government work)", use: reference }
   - { title: "CISA Secure Our World, Update Software (archived page)", url: "https://www.cisa.gov/secure-our-world/update-software", license: "public domain (US government work)", use: reference }
@@ -54,6 +54,17 @@ Watch out afterwards: a text saying "Your phone has been found, sign in here" ma
 Before you sell or give away a phone, back up what you want, sign out and remove the phone from your accounts, then do a factory reset, which erases it back to how it was when new.
 
 ## Play with it
+
+[![Lock and lost](../../../sims/screen-lock/preview.png)](../../../sims/screen-lock/index.html)
+
+Open the sim: [Lock and lost](../../../sims/screen-lock/index.html)
+
+Try this:
+1. Compare the codes. How long does a thief need for each?
+2. Make the phone wait after wrong tries.
+3. Lose the phone with nothing set up. Which steps are gone?
+
+### Without a screen
 
 Write the six steps above on six slips and shuffle them.
 

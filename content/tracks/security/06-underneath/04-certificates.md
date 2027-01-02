@@ -7,7 +7,7 @@ tags: [security, certificates, https]
 track: security
 unit: underneath
 prerequisites: [security.underneath.public-keys, security.underneath.hashing]
-sims: []
+sims: [cert-chain]
 sources:
   - { title: "FTC, What To Do if You Were Scammed", url: "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed", license: "public domain (US government work)", use: reference }
   - { title: "MDN, Transport Layer Security", url: "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security", license: "CC-BY-SA-2.5", use: reference }
@@ -70,6 +70,17 @@ Browsers change their icons, so some show a settings symbol instead of a padlock
 HTTPS hides what you send, but others on the network may still see which site you connect to. Your device also trusts any root certificate you install, and whoever holds it can make certificates your device accepts. Install one only if the person responsible for the device asks.
 
 ## Play with it
+
+[![Certificate check](../../../sims/cert-chain/preview.png)](../../../sims/cert-chain/index.html)
+
+Open the sim: [Certificate check](../../../sims/cert-chain/index.html)
+
+Try this:
+1. Check the real site one step at a time.
+2. Find which slip fails at which check.
+3. Visit the look-alike site. Why is there no warning?
+
+### Without a screen
 
 Act the chain with three people: Root, Intermediate and Site. Each writes a slip vouching for the next and signs it with a mark only they use.
 
