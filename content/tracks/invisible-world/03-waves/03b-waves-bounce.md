@@ -61,7 +61,7 @@ A wave carries energy, and at a wall that energy mostly has nowhere to go but ba
 
 **Why the pulse flips at a wall.** In the last lesson, two waves added where they overlapped. At the wall the end of the rope can't move. As the pulse lifts the end, the wall pulls it back down just as hard, and that pull sends an upside-down copy back along the rope. At the wall, pulse and copy cancel. If the end is free to slide on a pole, nothing holds it down, and the pulse comes back the same way up.
 
-**Bending (refraction).** When a wave goes from one material into another where it travels at a different speed, it can change direction. That's why a straw in a glass of water looks bent. Light travels more slowly in water than in air, so it changes direction as it leaves the water on its way to your eye.
+**Bending (refraction).** When a wave goes from one material into another where it travels at a different speed, it can change direction. One side of the wave reaches the new material first and changes speed first, so the whole front swings round. That's why a straw in a glass of water looks bent. Light travels more slowly in water than in air, so it changes direction as it leaves the water on its way to your eye.
 
 ## Play with it
 

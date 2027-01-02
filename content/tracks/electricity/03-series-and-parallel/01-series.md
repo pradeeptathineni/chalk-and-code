@@ -50,7 +50,7 @@ Parts are **in series** when they are one after another on a single path.
 - Each extra bulb makes the path harder to get through, so there is **less current**, and all of them are dimmer.
 - **One gap stops everything.** Remove one bulb and the rest go out.
 
-The measure of how hard a part is to get through is called **resistance**. In series, resistances add. [Unit 4](../04-voltage-current-resistance/index.md) puts numbers on it.
+The measure of how hard a part is to get through is called **resistance**. In series, resistances add. [Unit 5](../04-voltage-current-resistance/index.md) puts numbers on it.
 
 ## Play with it
 

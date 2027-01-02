@@ -131,7 +131,7 @@ Five runs are a small sample, so the square was run 200 times at each setting.
 
 Sides three times as long made the robot eight times as lost. That is the clue to where the error comes from. A turn that is 10° off does no harm at the corner. The harm comes on the next drive: after 40 cm at 10° off, the robot is 7 cm to one side of where it believes it is. After 60 cm it is more than 10 cm to the side. A wrong heading turns into a wrong position in proportion to how far the robot drives on it, and every later turn starts from the wrong heading too.
 
-More laps make it worse, though not in step with the laps. Four laps gave about twice the error of one, not four times. The errors are random, so some of them cancel. They never cancel completely, and the error keeps growing for as long as the robot keeps going.
+More laps make it worse, though not in step with the laps. Four laps gave about twice the error of one, not four times. The yard's wobble is random, so some of it cancels. A steady error, such as one weak motor, does not. They never cancel completely, and the error keeps growing for as long as the robot keeps going.
 
 ### A landmark puts it right
 
@@ -147,6 +147,7 @@ def steady():
     return sorted(readings)[2]
 
 turnLeft(0.5, 1.2)        # a half turn: face west
+facing = 2
 while steady() < 4640:
     forward(0.3)
 stop()

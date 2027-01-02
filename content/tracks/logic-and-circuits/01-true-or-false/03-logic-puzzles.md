@@ -66,7 +66,7 @@ Ben can't say "I am a knave." If he's a knight, he'd be lying. If he's a knave, 
 
 For a puzzle like this, you don't have to guess. You can **try every case** and keep only the ones that work. You do this when you hunt for lost keys: you think of each place they could be, and drop each place that turns out wrong.
 
-1. **List the cases.** Each person is a knight or a knave. One person gives 2 cases. Two people give $2 \times 2 = 4$. Three people give $2^3 = 8$.
+1. **List the cases.** Each person is a knight or a knave. One person gives 2 cases. Two people give $2 \times 2 = 4$. Three people give $2 \times 2 \times 2 = 8$.
 2. **Test each case.** Is each statement true or false in that case?
 3. **Check each speaker.** A knight's statement must be true. A knave's must be false. If any speaker breaks the rule, cross the case out.
 4. **Read the answer.** Each case that fits is a solution. If none fit, there's no solution.

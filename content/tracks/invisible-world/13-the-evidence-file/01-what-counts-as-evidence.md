@@ -67,7 +67,7 @@ So 17 against 13 is no evidence at all. But 100 against 13 is: no ordinary wobbl
 
 **Rule out the others.** If there are three rocks and you measured only one, a doubter can ask, "How do you know they aren't all like that?" Measure all three. When two read like the control and one stands far above it, there is nothing left to argue about.
 
-Those four habits are how every unseen thing in this course was found. Nobody saw an atom, heard ultrasound, or felt radiation first. They saw a reading that stood clear of its control.
+Those four habits are how findings in this course were made sure. Nobody saw an atom, heard ultrasound, or felt radiation first. They saw a reading that stood clear of its control.
 
 ## Play with it
 
@@ -102,7 +102,7 @@ A thermal camera reads a wall at 20.9, 21.2, and 21.0 °C. One chair reads 21.3 
 
 1. 0.3 °C (from 20.9 to 21.2).
 2. About 0.3 °C above the average of about 21.0. That is the same size as the scatter, so it shows nothing.
-3. About 3.2 °C, ten times the scatter, seen twice. The second chair is warmer than the room: someone sat there.
+3. About 3.2 °C, ten times the scatter, seen twice. The second chair is warmer than the room. With no sun or heater near it, someone probably sat there.
 
 </details>
 

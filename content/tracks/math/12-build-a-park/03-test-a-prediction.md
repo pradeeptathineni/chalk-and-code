@@ -71,7 +71,7 @@ That's a line through the origin, since no distance takes no time. The slope is 
 
 **The typical miss** is how far the dots sit from the line, on average. A slow walker is slow the whole way, so misses grow with distance: 3 seconds off over 40 m is a bad miss, and 3 seconds off over 300 m is a good one. So state it as a share: seconds missed in every 100 seconds predicted.
 
-**Your give or take is twice the typical miss.** The typical miss is an average, so about half of all walks miss by more than it. Double it, and most walks land inside.
+**Your give or take is twice the typical miss.** The typical miss is an average, so some walks miss by more than it. Double it, and most walks land inside.
 
 **Predict, then test.** Measure the route's length on the plan, multiply by your slope, and write the prediction down with its give or take. Only then walk it.
 
@@ -116,7 +116,7 @@ For the sign, "about 3 minutes" is honest. "154 seconds" would claim more than a
 
 <details><summary>Answer</summary>
 
-$0.75 \times 160 = 120$ seconds. A typical miss is 5 in every 100, so 6 seconds here, and the give or take is 12: from 108 to 132. The difference is 9 seconds. That is more than the typical miss, as about half of walks are, and still inside the give or take. The prediction held.
+$0.75 \times 160 = 120$ seconds. A typical miss is 5 in every 100, so 6 seconds here, and the give or take is 12: from 108 to 132. The difference is 9 seconds. That is more than the typical miss, as some walks are, and still inside the give or take. The prediction held.
 
 </details>
 

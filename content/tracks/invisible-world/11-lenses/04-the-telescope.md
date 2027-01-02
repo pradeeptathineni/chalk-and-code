@@ -63,7 +63,7 @@ Magnifying is the second job, and the easy one. The first job is to collect ligh
 
 **The eyepiece** is a magnifier pointed at that image, exactly as in the microscope. It sits its own focal length past the image, so the tube is as long as the two focal lengths added together.
 
-**How much it magnifies.** Two stars that sit a small angle apart in the sky leave the eyepiece a bigger angle apart. The magnification is the front lens's focal length divided by the eyepiece's:
+**How much it magnifies.** Two stars that sit a small angle apart in the sky leave the eyepiece a bigger angle apart. The magnification is the front lens's focal length divided by the eyepiece's, because a longer front lens makes a bigger first picture and a shorter eyepiece lets you look at it from closer:
 
 $$\text{magnification} = \frac{\text{focal length of the front lens}}{\text{focal length of the eyepiece}}$$
 

@@ -82,7 +82,7 @@ Out comes from slot 4. Slot 2 is A's door, open when Select is 0. Slot 3 is B's 
 | 5 | AND | slot 2, and Carry in | a carry made by the carry coming in |
 | 6 | OR | slot 4, and slot 5 | Carry out |
 
-Slot 1 is the whole of subtraction. An XOR gate with one pin at 0 passes its other pin unchanged, and with that pin at 1 it flips it. Every later slot uses slot 1 in place of B.
+Slot 1 does subtraction's flipping; the carry in of 1 does the rest. An XOR gate with one pin at 0 passes its other pin unchanged, and with that pin at 1 it flips it. Every later slot uses slot 1 in place of B.
 
 A slice is one bit wide. The ALU in this course's machine is eight of them in a row, each Carry out wired to the next Carry in. Build one and you have built them all.
 

@@ -89,7 +89,7 @@ A class of 30 sits at tables of 4. How many tables are needed?
 
 You have 50 beads. A bracelet uses 8. How many bracelets can you finish, and how many beads are left?
 
-1. The closest multiple of 8 that is not over 50 is $8 \times \square = \square$.
+1. The most eights that fit in 50 make $8 \times \square = \square$.
 2. $50 - \square = \square$, so $50 \div 8 \to \square$ remainder $\square$.
 3. An unfinished bracelet doesn't count, so round $\square$: $\square$ bracelets, with $\square$ beads left.
 

@@ -50,6 +50,8 @@ It feels right because that is how you would do it by hand, and your Scratch cat
 
 ## The idea
 
+`str(12)` turns the number 12 into the text `"12"`, so `+` can join it to other text.
+
 **Keys.** Write a function for what the key should do. Hand it to the screen with the key's name. Then tell the screen to listen.
 
 ```python

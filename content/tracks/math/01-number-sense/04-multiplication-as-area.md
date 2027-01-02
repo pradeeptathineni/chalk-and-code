@@ -75,7 +75,7 @@ Find $14 \times 22$.
 
 1. Draw 14 rows of 22.
 2. Cut both sides into tens and ones, because you can multiply each of those in one step: 10 and 4, 20 and 2.
-3. That makes four parts, and each needs counting: $10 \times 20 = 200$, $10 \times 2 = 20$, $4 \times 20 = 80$, $4 \times 2 = 8$.
+3. That makes four parts, and each needs counting: $10 \times 20 = 200$, $10 \times 2 = 20$, $4 \times 20 = 80$, $4 \times 2 = 8$. (10 × 20 is 10 rows of 2 tens, which is 20 tens, or 200.)
 4. Add the parts to get the whole rectangle: $200 + 20 + 80 + 8 = 308$.
 
 ## Your turn (faded example)

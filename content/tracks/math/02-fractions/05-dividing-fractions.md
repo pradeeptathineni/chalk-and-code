@@ -90,6 +90,8 @@ Six batches.
 
 **And one with two fractions: $\frac{3}{4} \div \frac{1}{8}$.**
 
+A whole holds 8 eighths, so three quarters of a whole holds $\frac{3}{4} \times 8$ of them. It is the same cut-then-group step as before.
+
 $$\frac{3}{4} \times \frac{8}{1} = \frac{24}{4} = 6$$
 
 Six eighths fit in three quarters.

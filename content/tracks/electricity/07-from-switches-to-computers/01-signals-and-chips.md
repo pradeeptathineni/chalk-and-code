@@ -88,7 +88,7 @@ Open the sim: [Transistor switches make gates](../../../sims/transistor-switch/i
 
 Try this:
 1. Pick **NOT**. Flip A. Say each voltage as a 0 or a 1.
-2. Pick **AND**. Where does one stage's output become another's input?
+2. Pick **AND**, a gate that puts out 1 only when both its inputs are 1. Where does one stage's output become another's input?
 3. Press **Try every row** and write the table. Which layer of the list above is this?
 
 ## Worked example

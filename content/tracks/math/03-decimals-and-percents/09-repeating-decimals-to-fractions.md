@@ -49,7 +49,7 @@ Turn your fraction back into a decimal. Write it under the decimal you started w
 
 $\frac{27}{100}$ is 0.27, and then it stops. The decimal we started with goes on: 0.272727…. The fraction threw away everything after the first pair.
 
-We need a way to handle the digits that never stop. We will call them the **tail**. Give the number a name, $x$.
+We need a way to handle the digits that never stop. We will call them the **tail**. Give the number a name, $x$. Then $100x$ means 100 of it, and $99x$ means 99 of it. If two things are equal, dividing both by the same number keeps them equal.
 
 $x = 0.272727…$
 

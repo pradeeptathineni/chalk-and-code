@@ -45,7 +45,7 @@ You are back where you started, facing the way you began, and you have walked a 
 
 "To draw a triangle, turn by the angle inside the corner: 60."
 
-It feels right because a triangle with equal sides has 60 in each corner. The turtle turns by how far it **swings away from straight ahead**, which is the outside angle: 120 for the triangle. Walk it: at each corner of a triangle you turn well past a quarter turn. Whatever the shape, the turns add up to one full turn, 360, because you end up facing the way you started.
+It feels right because a triangle with equal sides has 60 in each corner. The turtle turns by how far it **swings away from straight ahead**, which is the outside angle: 120 for the triangle. Walk it: at each corner of a triangle you turn well past a quarter turn. Going once round a shape whose sides don't cross, the turns add up to one full turn, 360, because you end up facing the way you started.
 
 ## The idea
 

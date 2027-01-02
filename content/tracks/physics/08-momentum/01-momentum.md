@@ -70,7 +70,7 @@ The slow bowling ball has five times the momentum, which is what your hands knew
 
 $$\text{force} \times \text{time} = \text{change in momentum}$$
 
-This is Newton's second law, written the way Newton wrote it. Read it for a thing that must be stopped: the change in momentum is fixed, so force and time trade off. Double the time, halve the force. **A longer stop is a gentler stop.**
+This is Newton's second law, written the way Newton wrote it. To see that it is the $F = ma$ you know: acceleration is the change in velocity divided by the time, so $F \times t$ is the mass times the change in velocity. Read it for a thing that must be stopped: the change in momentum is fixed, so force and time trade off. Double the time, halve the force. **A longer stop is a gentler stop.**
 
 That one line explains a great deal of safety design. An airbag, a crumpling car front, a bicycle helmet's foam, bent knees on landing, a catcher's glove drawn back: each stretches the stopping time so the force stays small.
 

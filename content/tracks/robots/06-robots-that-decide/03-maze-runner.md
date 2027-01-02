@@ -28,7 +28,7 @@ estimatedMinutes: 60
 - From [Stop before the wall](../04-sensing-the-world/02-stop-before-the-wall.md), unit 4: the robot reads its front sensor to tell that a wall is near.
 - From [Turning, and drawing a square](../02-driving/02-turning-and-squares.md), unit 2: the second number in a turn is seconds.
 
-How long does a rule wait before it looks again?
+In "sense, decide, move a little", when does the robot sense again?
 
 <details><summary>Answer</summary>
 

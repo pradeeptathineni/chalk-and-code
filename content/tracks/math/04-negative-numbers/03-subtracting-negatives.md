@@ -37,7 +37,7 @@ You owe USD 5 for a snack. Your friend says, "Forget USD 3 of it." Did you gain 
 
 "Two minuses make a plus, so $-5 - 3 = 8$."
 
-The slogan drops the question of **which** minuses. $-5 - 3$ starts in debt and takes away more: $-8$. Only subtracting a **negative** turns into adding.
+The slogan drops the question of **which** minuses. $-5 - 3$ starts in debt and takes away more: $-8$. Only subtracting a **negative** turns into adding a positive.
 
 ## The idea
 

@@ -64,7 +64,7 @@ That first line is **Newton's first law**.
 Open the sim: [Free-body builder](../../../sims/free-body/index.html)
 
 Try this:
-1. Leave the grip at 0.40. Set the right push to 15 N and press **Go**. Why does nothing move? Now try 20 N.
+1. Leave the grip at 0.40. Grip sets how hard friction can hold the crate, which the next lesson measures. Set the right push to 15 N and press **Go**. Why does nothing move? Now try 20 N.
 2. Set the grip to 0. Press **Reset**, push right with 30 N, press **Go**, then slide the push back to 0. Predict what the crate does.
 3. With the grip still at 0, get the crate moving, then set both pushes to 40 N. Are the forces balanced? Is the crate still?
 

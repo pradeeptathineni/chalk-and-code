@@ -24,7 +24,7 @@ estimatedMinutes: 50
 - From [Motors and gears](./01-motors-and-gears.md), unit 8: gears trade speed for push, and a motor held still is stalled.
 - From [Measuring with a meter without fooling yourself](../../electricity/04-voltage-current-resistance/05-measuring-with-a-meter.md), unit 5 of Electromagnetism: volts across, amps in the loop, ohms with the power off.
 - From [Inside a battery: why it pushes, runs flat and recharges](../../electricity/05-parts-with-personality/05-inside-a-battery.md), unit 8 of Electromagnetism: a battery doesn't hold the electrons, it holds the push.
-- From [Motors, speakers and generators: magnets that move, and moves that make electricity](../../invisible-world/02-magnets-and-electricity/03-motors-and-generators.md), unit 7 of Electromagnetism: a spinning motor also makes a voltage of its own.
+- From [Motors, speakers and generators: magnets that move, and moves that make electricity](../../invisible-world/02-magnets-and-electricity/03-motors-and-generators.md), unit 7 of Electromagnetism: a coil turning near a magnet makes a voltage, and a spinning motor is a coil turning near a magnet.
 
 Where do you put the meter to read a battery's volts?
 
@@ -97,7 +97,7 @@ A wire can break inside its plastic cover, where nothing shows. The motor stops,
 
 **With the power on, use volts.** No current flows, so the battery's whole voltage is left standing across the gap. Put the black probe on B− and walk the red probe around the loop from B+. It reads 9 V at every point that still reaches B+, and 0 V at every point past the break. The break is between the last 9 and the first 0.
 
-**With the power off, use continuity.** The meter sends a tiny current of its own between the probes and beeps if it comes back. If it shows OL, for "open loop", there is no path. Check the middle of the stretch first. One reading tells you which half the break is in, the next reading halves that half, and so on. Six pieces of the loop lie past the switch, and three readings are enough for any of them.
+**With the power off, use continuity.** On a real robot, take the battery out too. The meter sends a tiny current of its own between the probes and beeps if it comes back. If it shows OL, for "open loop", there is no path. Check the middle of the stretch first. One reading tells you which half the break is in, the next reading halves that half, and so on. Six pieces of the loop lie past the switch, and three readings are enough for any of them.
 
 ### Before you use a real meter
 

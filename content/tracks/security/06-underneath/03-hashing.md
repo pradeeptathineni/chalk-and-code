@@ -92,17 +92,6 @@ Try this:
 
 ### Without a screen
 
-[![Fingerprints for words](../../../sims/hash-bench/preview.png)](../../../sims/hash-bench/index.html)
-
-Open the sim: [Fingerprints for words](../../../sims/hash-bench/index.html)
-
-Try this:
-1. Find a word with the same toy hash as `dog`.
-2. Change one letter and count how many of SHA-256's bits move.
-3. Give two people the same password, then add salt.
-
-### Without a screen
-
 Use the toy hash on your own made-up words.
 
 Try this:

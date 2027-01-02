@@ -65,7 +65,7 @@ Mon,21,12
 Tue,19,11
 Wed,24,14"""
 
-lines = table.split("\n")
+lines = table.split("\n")    # "\n" stands for a new line
 print(lines[0])
 print(lines[1].split(","))
 ```

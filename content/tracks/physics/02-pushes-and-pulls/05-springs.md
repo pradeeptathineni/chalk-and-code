@@ -67,7 +67,7 @@ Find $k$ once, by hanging a weight you know:
 
 $$k = \frac{\text{force}}{\text{stretch}}$$
 
-After that the spring is a measuring tool. Read a stretch, multiply by $k$, and you have a force. That is all a **spring scale** is: a spring, a pointer, and a strip marked in newtons by somebody who did this job at the factory. Luggage scales and kitchen scales work this way.
+After that the spring is a measuring tool. Read a stretch, multiply by $k$, and you have a force. That is all a **spring scale** is: a spring, a pointer, and a strip marked in newtons by somebody who did this job at the factory. Many luggage and kitchen scales work this way.
 
 **Why the load hangs still.** Two forces act on it. Gravity pulls it down with its weight. The spring pulls it up. It hangs still, so they balance, as in [Pushes, pulls and balance](./01-forces-and-balance.md). The spring's pull equals the weight, which is why reading the spring tells you the weight.
 

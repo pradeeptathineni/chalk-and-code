@@ -17,7 +17,7 @@ estimatedMinutes: 40
 > **After this lesson you can:**
 > - estimate a share of a whole group from a sample
 > - say how far a sample of a given size is likely to be off
-> - explain why four times the sample gives about half the wobble
+> - say what four times the sample does to the wobble
 > - tell a fair sample from a lopsided one
 
 ## Start here

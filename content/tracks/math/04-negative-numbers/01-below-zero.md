@@ -68,7 +68,7 @@ Open the sim: [Walk the number line](../../../sims/number-line-walk/index.html)
 
 Try this:
 1. It starts at −3 adding 5. Predict where the walker stops, then press **Walk**.
-2. Start at 2 and add −5. That is the night in the puzzle. Where do you land?
+2. Start at 2 and go 5 colder. That is the night in the puzzle. Where do you land?
 3. Find a start and a number that end exactly at 0.
 
 A second one, for comparing:

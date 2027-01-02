@@ -68,6 +68,7 @@ Making a commit takes two steps, and the gap between them is on purpose:
 | `git log` | the history. `git log --oneline` is the short form |
 | `git diff` | the exact lines changed since they were last staged: `-` lines were removed, `+` lines added |
 | `git restore file` | throw away changes to a file that are not staged. **They are gone** |
+| `git restore --source=HEAD~1 file` | bring back the file as it was one commit earlier |
 
 ```text
 ~/projects/guess $ git init

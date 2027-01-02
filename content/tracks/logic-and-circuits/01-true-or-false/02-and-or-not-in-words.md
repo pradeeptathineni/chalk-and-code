@@ -64,6 +64,8 @@ The same goes for "It is not hot." It might be warm, or mild, or cold. All of th
 
 ## The idea
 
+A **gate** is a part that does AND, OR, or NOT.
+
 **AND, OR and NOT are exact rules for whether the result is true or false.**
 
 Take two statements. Call them A and B. AND and OR join two statements. NOT works on one statement at a time.
@@ -96,7 +98,7 @@ We'll use 1 for true and 0 for false. Then AND is "both are 1," OR is "at least 
 
 Open the sim: [Logic gates](../../../sims/logic-gates/index.html)
 
-Here AND is two switches in a row, OR is two side by side, and NOT is a switch that shorts the bulb out.
+Here AND is two switches in a row, OR is two side by side, and NOT is a switch that makes a path around the bulb.
 
 1. Pick **AND**. Before you flip anything, say which of the four rows light the bulb. Then flip the switches and check.
 2. Pick **OR** and set both switches to 1. Is that "one or the other, but not both"? What does the bulb do?
@@ -108,7 +110,7 @@ To build the same three from gate symbols, use CircuitVerse.
 
 Open the sim: [Logic gates](../../../sims/logic-gates/index.html)
 
-Here AND is two switches in a row, OR is two side by side, and NOT is a switch that shorts the bulb out.
+Here AND is two switches in a row, OR is two side by side, and NOT is a switch that makes a path around the bulb.
 
 1. Pick **AND**. Before you flip anything, say which of the four rows light the bulb. Then flip the switches and check.
 2. Pick **OR** and set both switches to 1. Is that "one or the other, but not both"? What does the bulb do?

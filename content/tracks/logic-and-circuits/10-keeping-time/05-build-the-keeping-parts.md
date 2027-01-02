@@ -73,7 +73,7 @@ Each row uses the row above it.
 | Register bit | 1 multiplexer, 1 flip-flop | In is the select. The multiplexer hands the flip-flop its own Q, or the bus. |
 | Two-bit counter | 1 NOT, 1 XOR, 2 flip-flops | Ones takes NOT Ones. Twos takes Twos XOR Ones. |
 
-**The D latch.** The SR latch from Unit 6 remembers, but it needs two wires, and setting both at once is not allowed. Two AND gates fix both problems. With Store at 0, both AND gates give 0, so the SR latch is left alone and holds. With Store at 1, exactly one of them gives 1: Set when D is 1, Reset when D is 0.
+**The D latch.** The SR latch from Unit 6 remembers, but it needs two wires, and setting both at once is not allowed. Two AND gates and a NOT gate fix both problems. With Store at 0, both AND gates give 0, so the SR latch is left alone and holds. With Store at 1, exactly one of them gives 1: Set when D is 1, Reset when D is 0.
 
 **The flip-flop.** Slot 1 is a NOT gate on Clock. Slot 2 is a latch with D from D and Store from slot 1. Slot 3 is a latch with D from slot 2 and Store from Clock. Q comes from slot 3. One latch is always shut, so D can never run straight through.
 
@@ -121,16 +121,14 @@ A counter on the bench has Ones wired right. Twos' flip-flop takes its D from th
 1. At the first tick, Ones becomes ___.
 2. At the same tick, Twos takes NOT Ones, and Ones was 0 just before the tick, so Twos becomes ___.
 3. So after one tick the counter reads ___, and it should read ___.
-4. The bench stops at look ___.
-5. The right source for Twos' D is ___.
+4. The right source for Twos' D is ___.
 
 <details><summary>Answer</summary>
 
 1. 1.
 2. 1.
 3. 11. It should read 01.
-4. Look 1.
-5. The XOR gate, whose pins come from Twos and Ones.
+4. The XOR gate, whose pins come from Twos and Ones.
 
 </details>
 

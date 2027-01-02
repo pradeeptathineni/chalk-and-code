@@ -60,7 +60,7 @@ It will be fairly fresh. The planner puts Plan A at 91% ready on day 14. But it 
 
 ## The idea
 
-**Every day gets a job, and every piece comes back.**
+**Every day you plan to study gets a job, and every piece comes back.**
 
 A day can hold one of five jobs:
 

@@ -134,7 +134,7 @@ reading = 116 × (60 − gap)        for gaps under 60 cm
 gap = 60 − reading ÷ 116
 ```
 
-**Check it** with a row that was not used to make it. At 31 cm the rule says 116 × 29 = 3364. The table says 3274. They differ by 90, which is ordinary jitter for this sensor.
+**Check it** with a row that was not used to make it. A rule always fits the rows it was made from, so only a new row can test it. At 31 cm the rule says 116 × 29 = 3364. The table says 3274. They differ by 90, which is ordinary jitter for this sensor.
 
 **Use it.** Stop 15 cm from the wall. The rule says the reading there is 116 × 45 = 5220.
 
@@ -158,7 +158,7 @@ Did it stop at 15 cm? This was run 100 times for each row, with `steady()` takin
 
 Two things pull in opposite directions.
 
-A single reading stops the robot early. Jitter throws up a high reading before the robot is really there, and one high reading is enough to end the loop.
+At slow speeds, a single reading stops the robot early. Jitter throws up a high reading before the robot is really there, and one high reading is enough to end the loop.
 
 A steady reading stops the robot late. Five readings take a quarter of a second, and the robot keeps driving while they are taken. By the time the middle value says "15 cm", the robot is closer than that. At full speed with nine readings it stops 3 cm from the wall, 12 cm past the mark.
 

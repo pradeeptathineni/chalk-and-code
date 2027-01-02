@@ -51,7 +51,7 @@ The ball is big, but it is full of air. The bottle is small, but it is full of w
 
 The right way is to weigh both. We count how heavy a thing is in **grams** and **kilograms**. A gram is very small. A kilogram is 1,000 grams.
 
-The ball is about 100 grams. The bottle of water is about 1 kilogram, which is 1,000 grams. Since 1,000 ÷ 100 = 10, the bottle is about 10 times as heavy.
+The ball is about 100 grams. The bottle of water is about 1 kilogram, which is 1,000 grams. Ten hundreds make 1,000, so the bottle weighs about as much as ten of the balls.
 
 Now check it the same way, one in each hand. The small bottle pulls your hand down. The big ball barely does.
 
@@ -111,7 +111,7 @@ The sim opens on a loaf of bread. There are two tall boxes, one for your guess a
 
 1. A large apple is about 200 grams.
 2. There are 5 apples.
-3. Multiply: 5 × 200 = 1,000.
+3. Add five of them: 200 + 200 + 200 + 200 + 200 = 1,000.
 4. The bag is about 1,000 grams, which is 1 kilogram.
 
 ## Your turn (faded example)

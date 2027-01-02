@@ -66,7 +66,7 @@ A fingerprint or face unlock is handy, with the PIN behind it. Set the screen to
 | 3. Don't collect it from a stranger or an unfamiliar place. Give the location to police. | A device can be replaced. You can't. |
 | 4. Change the passwords of your email and other key accounts, and sign the device out of them from their security pages. | If the lock fails, email could reset your other accounts. |
 | 5. Call the phone carrier to suspend service, and the bank if a card was on it. | A finder could otherwise get your text codes, or pay with the card. |
-| 6. If it won't come back, erase it remotely. | Erasing ends your chance of finding it, so it comes last. Your photos survive only in a backup. |
+| 6. If it won't come back, erase it remotely. | Erasing ends your chance of finding it, so it comes last. With phone service suspended, the order arrives only if the phone finds Wi-Fi. Your photos survive only in a backup. |
 
 In step 4, leave the device on the account that runs find-my-device. Removing it there can stop you from locating or erasing it. Keep an iPhone or iPad in your account even after erasing, so a thief still can't set it up as new.
 

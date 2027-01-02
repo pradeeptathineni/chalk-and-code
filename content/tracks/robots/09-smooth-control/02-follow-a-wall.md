@@ -87,7 +87,7 @@ The wall runs along the bottom of the yard, and partway along it steps back by 1
 Try this:
 1. Press **Run**. The robot starts too close. Watch it swing out, settle, and then find the wall again after the step.
 2. Read the chart. How many seconds until the error stays small? Where on the chart is the step?
-3. Let the run finish. At the far wall the robot turns the corner, and it bumps on the way. Keep that in mind. The next unit fixes it.
+3. Let the run finish. At the far wall the robot turns the corner, and it bumps on the way. Keep that in mind.
 
 ## Worked example
 

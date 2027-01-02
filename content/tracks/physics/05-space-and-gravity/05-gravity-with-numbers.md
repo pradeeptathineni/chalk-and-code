@@ -111,7 +111,7 @@ Open the sim: [Two pulls](../../../sims/two-pulls/index.html)
 2. $G \times M = 6.674 \times 7.342 \times 10^{11} \approx 49.0 \times 10^{11}$
 3. $g = 49.0 \times 10^{11} / (3.017 \times 10^{12}) \approx 1.62$ m/s²
 
-That is about a sixth of Earth's, as the astronauts found. The mass alone would have made it an eighty-first. Being 3.7 times closer to the center multiplies that by $3.7^2 \approx 13.5$.
+That is about a sixth of Earth's, as the astronauts found. The mass alone would have made it an eighty-first. Being 3.7 times closer to the center multiplies that by $3.67^2 \approx 13.5$.
 
 **The space station.** It is 400 km up, so its distance from the Earth's center is $6{,}371 + 400 = 6{,}771$ km. The pull goes with one over distance squared:
 

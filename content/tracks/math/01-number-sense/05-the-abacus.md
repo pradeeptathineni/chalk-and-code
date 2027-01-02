@@ -51,7 +51,7 @@ Your eye can take in up to about four things at once. Past that you have to coun
 
 "An abacus is a toy for small children, with ten beads on each wire." That's a counting frame, and it's fine for learning to count.
 
-A real abacus is a calculator. Each rod holds one digit using only five beads, and a practiced user adds a column of prices on it faster than most people can type them. Shopkeepers across Asia used one daily well into the age of electronic calculators.
+A real abacus is a calculator. Each rod of a Japanese soroban holds one digit using only five beads, and a practiced user adds a column of prices on it faster than most people can type them. Shopkeepers across Asia used one daily well into the age of electronic calculators.
 
 ## The idea
 

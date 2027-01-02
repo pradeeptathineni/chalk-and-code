@@ -27,7 +27,7 @@ estimatedMinutes: 15
 - From [Light is a wave: wavelength, frequency and one speed for all](../04-light-we-cant-see/01-light-is-a-wave.md), unit 12 of Electromagnetism: visible light is a wave, and each color has its own wavelength.
 - From [Air is stuff, and it pushes: the ocean of air we live at the bottom of](../07-air-and-pressure/01-air-pushes.md), unit 2: air is made of moving particles.
 
-Which has the longer wavelength, red light or blue?
+From crest to crest, violet light is about 400 billionths of a meter and red about 700. Blue sits close to violet. Which has the longer wavelength, red or blue?
 
 <details><summary>Answer</summary>
 
@@ -59,24 +59,13 @@ The sky is blue far inland too, with no sea for hundreds of miles. The blue come
 
 **Air scatters blue light (bounces it off in all directions) much more than red light.**
 
-**Why is the sky blue?** Sunlight is white, a mix of all colors. On its way through the air, it bumps into air molecules (the tiny particles air is made of), and these scatter **blue** light (short waves) all over the sky much more than red light (long waves). Look anywhere in the sky and you see that scattered blue.
+**Why is the sky blue?** Sunlight is white, a mix of all colors. On its way through the air, it bumps into air molecules (the tiny particles air is made of), and these scatter **blue** light (short waves) all over the sky much more than red light (long waves): the shorter the wave, the more tiny molecules scatter it. Look anywhere in the sky and you see that scattered blue.
 
 **Why are sunsets red and orange?** At sunset, sunlight travels through much more air to reach you. By the time it arrives, most of the blue has been scattered away sideways, leaving the reds and oranges.
 
 And in space, with no air to scatter light, the sky is black even when the Sun is shining. Astronauts on the Moon saw a pitch-black sky in full daylight.
 
 ## Play with it
-
-[![Why the sky is blue](../../../sims/sky-colour/preview.png)](../../../sims/sky-colour/index.html)
-
-Open the sim: [Why the sky is blue](../../../sims/sky-colour/index.html)
-
-Try this:
-1. Drag the Sun down to the horizon. What happens to its color, and why?
-2. Read the bars. Which color is taken out first?
-3. Take the air away. Guess the sky's color before you do.
-
-### Without a screen
 
 [![Why the sky is blue](../../../sims/sky-colour/preview.png)](../../../sims/sky-colour/index.html)
 

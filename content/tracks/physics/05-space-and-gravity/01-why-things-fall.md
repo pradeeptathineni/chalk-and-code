@@ -25,7 +25,7 @@ estimatedMinutes: 30
 ## From earlier lessons
 
 - From [Pushes, pulls and balance](../02-pushes-and-pulls/01-forces-and-balance.md), unit 3: the net force is what is left when all the forces on a thing are added. If it is zero, the motion doesn't change.
-- From [Speeding up: acceleration and the constant-acceleration equations](../01-motion/03-speeding-up.md), unit 2: velocity is speed and direction together, and acceleration is how much it changes each second, in m/s².
+- From [Speeding up: acceleration and the constant-acceleration equations](../01-motion/03-speeding-up.md), unit 2: velocity carries a direction as well as a speed, and acceleration is how much the velocity changes each second, in m/s².
 - From [Force, mass and acceleration](../02-pushes-and-pulls/03-force-mass-acceleration.md), unit 3: net force = mass × acceleration, so $a = F \div m$. Mass is how much stuff there is, in kilograms, and how hard it is to change its motion. Weight is gravity's pull on it: 9.8 newtons for each kilogram on Earth.
 
 Before you go on: what does a 5 kg bag of rice weigh on Earth?

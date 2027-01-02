@@ -75,7 +75,7 @@ The left four bits are the **opcode**, short for operation code. It is a number 
 
 A is the register that holds the running answer. The jumps and the flags get their own lesson.
 
-The right four bits are an address, 0 through 15. Four bits are exactly enough to name any of the sixteen rows of memory.
+The right four bits are usually an address, 0 through 15 (for LOADI they are the number itself). Four bits are exactly enough to name any of the sixteen rows of memory.
 
 Reading a byte as an instruction is called **decoding** it. To decode 0010 1111:
 

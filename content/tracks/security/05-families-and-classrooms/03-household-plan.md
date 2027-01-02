@@ -64,7 +64,7 @@ It feels right because the adults know the accounts today. But if the phone that
 |---|---|---|
 | 1 | List what matters: email, bank, phone account, cloud photos, school, and the devices. | You can't protect what you forgot. |
 | 2 | Email and money first: long unique passwords in a password manager, then a second step or passkeys. | Email resets the other accounts. Money lost can be hard to get back. |
-| 3 | Automatic updates on every device and the router. Change the router's admin password. | Updates close known faults. A new password stops people using the factory one. |
+| 3 | Automatic updates on every device and the router. Change the router's settings sign-in (its admin password). | Updates close known faults. A new password stops people using the factory one. |
 | 4 | Screen locks and find-my-device. | A lost phone otherwise hands over the accounts from step 2. |
 | 5 | Backups by 3-2-1 (three copies, two kinds of storage, one somewhere else), with a date to test a restore. | Locks keep others out. Only a copy brings photos back. |
 | 6 | Family rule: no money or codes because of a call or message. Hang up and call back. | Passwords and locks don't help if someone is talked into handing things over. |

@@ -100,7 +100,7 @@ Noor gets ready to teach her brother.
 
 1. **One sentence:** "Dividing by a fraction asks how many pieces of that size fit into the number."
 2. **Example:** "Three pizzas cut into halves make six half-pizzas, so 3 divided by one half is 6."
-3. **Wrong idea:** "People think dividing always makes a number smaller. Dividing by something less than 1 makes it bigger, because small pieces fit in many times."
+3. **Wrong idea:** "People think dividing always makes a number smaller. Dividing a positive number by a fraction between 0 and 1 makes it bigger, because small pieces fit in many times."
 4. **Questions:**
    1. "What is 4 divided by one half?"
    2. "How many quarters fit into 2?"

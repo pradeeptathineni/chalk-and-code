@@ -26,7 +26,7 @@ estimatedMinutes: 20
 
 - From [Ultraviolet: sunburn and glowing posters](./04-ultraviolet-and-beyond.md), unit 12: what matters is the energy in each packet of light and how much arrives.
 - From [The electromagnetic spectrum: from radio to gamma rays](./02-the-spectrum.md), unit 12: the shorter the wave, the more energy each packet carries.
-- From [Waves bounce: echoes and bending](../03-waves/03b-waves-bounce.md), unit 11: a wave that meets a new material can be stopped there or pass through.
+- From [Waves bounce: echoes and bending](../03-waves/03b-waves-bounce.md), unit 11: a wave that meets a new material can bounce back or change direction.
 
 Which has more energy in each packet, ultraviolet or visible light?
 

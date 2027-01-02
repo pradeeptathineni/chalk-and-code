@@ -18,7 +18,7 @@ estimatedMinutes: 25
 
 > **After this lesson you can:**
 > - round to the nearest ten or hundred
-> - estimate a sum, difference or product
+> - estimate a sum
 > - decide whether an exact answer is reasonable
 
 ## From earlier lessons

@@ -89,17 +89,6 @@ Try this:
 
 ### Without a screen
 
-[![Who gets in?](../../../sims/sign-in-attacks/preview.png)](../../../sims/sign-in-attacks/index.html)
-
-Open the sim: [Who gets in?](../../../sims/sign-in-attacks/index.html)
-
-Try this:
-1. Send the fake sign-in page at a password with an app code. What does the fake page get?
-2. Change to a passkey and send it again. Why is there nothing to hand over?
-3. In Everything, find a protection that stops all four attacks.
-
-### Without a screen
-
 Make two cards for a site: a "lock card" with a shape cut out of it (public) and the cut-out shape (private). Keep the shape hidden in your hand.
 
 Try this:
@@ -137,7 +126,7 @@ Why does a look-alike site get nothing from a passkey? Say it aloud or write it,
 
 <details><summary>Compare with a model answer</summary>
 
-- The secret never leaves your device.
+- The private key is never handed to the site.
 - It is only used for the site it was made for.
 
 </details>

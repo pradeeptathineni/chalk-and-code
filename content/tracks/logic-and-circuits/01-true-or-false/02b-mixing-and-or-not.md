@@ -82,7 +82,7 @@ Open the sim: [Gate bench](../../../sims/gate-bench/index.html?mode=mixed)
 
 Build both circuits on the bench.
 
-1. Make **Only A, not B**, and press **Check my circuit**. Which one row lights Q?
+1. Make **Only A, not B**, and press **Check my circuit**. Which one row lights the output, Q?
 2. Make **Not both**. The same two gates are on offer. Where does the NOT go now?
 3. In which rows do the two circuits differ?
 

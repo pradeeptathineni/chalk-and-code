@@ -46,6 +46,8 @@ It feels right because that is how people count. Python counts how far an item i
 
 ## The idea
 
+Adding two lists with `+` makes a new list and changes neither: `[5] + [6]` gives `[5, 6]`.
+
 A **list** keeps values in order under one name. Square brackets make it, and commas separate the items.
 
 ```python

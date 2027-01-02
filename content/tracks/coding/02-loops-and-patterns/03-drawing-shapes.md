@@ -63,7 +63,7 @@ repeat 4 times:
 
 Start facing east. On a grid with north up, a right turn from east points south. Four quarter turns add up to 360 degrees, one full turn. The move draws a side; the turn draws no side.
 
-Any shape with equal sides and equal corners works the same way: the turns share one full turn, so each turn is 360 divided by the number of sides. An **equilateral** triangle is one with three equal sides.
+Any shape with equal sides and equal corners, whose sides don't cross, works the same way: the turns share one full turn, so each turn is 360 divided by the number of sides. An **equilateral** triangle is one with three equal sides.
 
 In `(20, -40)`, the first number says how far right and the second how far up. A minus sign means the other way, so `-40` as the second number means 40 below the starting line at 0.
 

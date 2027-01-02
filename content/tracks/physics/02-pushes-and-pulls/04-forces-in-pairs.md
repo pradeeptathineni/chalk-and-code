@@ -52,6 +52,7 @@ You never get one force by itself. To name the partner, swap the two names:
 | your foot pushes the ground backward | the ground pushes your foot forward |
 | a rocket pushes gas down | the gas pushes the rocket up |
 | Earth pulls you down | you pull Earth up |
+| a swimmer's hand pushes water back | the water pushes the swimmer forward |
 
 So why don't the two cancel? Forces cancel only when they act on the **same** object. The two in a pair act on **different** objects. A free-body diagram shows one object, so only one of the pair appears on it.
 

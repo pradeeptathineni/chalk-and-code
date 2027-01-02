@@ -107,7 +107,7 @@ Open the sim: [Scatter and fit](../../../sims/scatter-fit/index.html)
 **What do the two numbers in the rule mean?**
 
 3. The slope 0.45: each extra minute goes with about 0.45 more points, so 20 more minutes goes with about 9 points.
-4. The 38: the line's value at zero minutes. Someone who doesn't study still scores something.
+4. The 38: the line's value at zero minutes. If the data reach down near zero minutes, someone who doesn't study still scores something.
 
 ## Your turn (faded example)
 

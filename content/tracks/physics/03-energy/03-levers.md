@@ -51,7 +51,7 @@ A small child and a grown-up want to balance on a seesaw. Where should each sit?
 
 "A machine gives you free energy."
 
-A lever can let you lift something far heavier than you could alone. But your end has to move farther than the load does. You push more gently over a longer distance. The energy you put in is at least what the load gains.
+A lever can let you lift something far heavier than you could alone. But your end has to move farther than the load does. You push more gently over a longer distance. The **load** is the weight you move, the **effort** is your push, and the **pivot** is the point the lever turns on. The energy you put in is at least what the load gains.
 
 ## The idea
 
